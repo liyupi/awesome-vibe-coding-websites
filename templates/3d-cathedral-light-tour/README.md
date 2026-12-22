@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/3d-cathedral-light-tour?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-cathedral-light-tour/a8823f9c-6399-48c1-89ab-f800529f6b71/webp.1a548464ee.webp" width="100%" alt="3D Cathedral Light Tour — Interactive 3D Gothic Cathedral Light Tour built by Gemini 4 Neon, Kimi K3.1 Pro and DeepSeek V4.1 Flash"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-cathedral-light-tour?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-cathedral-light-tour?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 3D Cathedral Light Tour is an interactive architecture explainer set inside a procedural Three.js interior. The default case follows Alderquay Cathedral, a fictional Gothic building created for the Vault & Light Atlas. It suits architecture educators, students, museum teams, and designers who want to explain how structure and daylight work together without a video, downloaded model, or remote service.
 

@@ -1,39 +1,40 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
 # 3D 当代雕塑博物馆
 
-请完全按照以下描述构建此网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
+严格按照以下说明构建本网站。将 `[VARIABLES]` 替换为你自己的内容；其余所有规范保持不变。
 
 ## 简介
-一个可行走、可环绕的 Three.js 3D 当代艺术画廊展亭，为 [BRAND] 呈现由 [CURATOR_NAME] 在 [CITY] 策划的展览“[EXHIBITION_TITLE]”。展亭置于阳光充沛的粗野主义洞石混凝土中庭内，头顶的板条天窗百叶投下戏剧性的温暖光束，洒落在五件原创程序化 3D 雕塑装置上。访客可自由环绕/平移，点击任意雕塑或按数字键 1–5（或使用 Prev/Next 导览箭头），平滑滑入亲密的画廊取景，并伴随滑出的策展说明牌抽屉；可在 Morning Skylight、Noon Zen 和 Evening Gallery Spotlights 之间切换建筑照明；通过交互式 2D Pavilion Minimap 导航；开启微妙的可选 Web Audio 共振画廊谐波；并打开可打印的 Exhibition Catalog 视图。
+为位于 [CITY] 的 [BRAND] 打造一座可漫游、可环绕观览的 Three.js 3D 当代艺术雕塑馆，呈现由 [CURATOR_NAME] 策展的「[EXHIBITION_TITLE]」特展。展馆坐落于阳光倾泻的粗野主义洞石混凝土中庭之内，顶部格栅天窗将充满戏剧张力的暖色日光束投射在五件原创程序化 3D 雕塑装置之上。访客可自由旋转/平移视角，点击任意雕塑或按下数字键 1–5（以及上一件/下一件导览箭头），丝滑飞入私密的展厅最佳观赏构图，同时展开侧滑策展展签抽屉；还可自由切换「晨光天窗」「正午禅意」「夜场展厅射灯」三种建筑光影模式，借助交互式 2D 展馆平面小地图自由导航，按需开启柔和的 Web Audio 展厅共振泛音，并打开支持打印的展览画册视图。
 
-- 受众：博物馆、当代艺术画廊、建筑工作室、文化基金会，以及展示空间 3D 展览的数字艺术家。
-- 目标：在第 1 帧即实现宁静的建筑博物馆氛围——真实的阳光混凝土、温暖的洞石纹理、博物馆级程序化雕塑，以及丝滑的相机编排。
-- 基调：建筑般的宁静、策展的智识、温暖的画廊日光、克制的博物馆字体排印。
+- 目标受众：博物馆、当代艺术画廊、建筑事务所、文化艺术基金会以及展示空间 3D 展览的数字艺术家。
+- 目标：在首帧即营造出静谧高雅的建筑美术馆氛围——真实沐浴阳光的混凝土墙面、温润的洞石肌理、美术馆级程序化雕塑以及如丝顺滑的镜头调度。
+- 语气与格调：建筑级静谧感、策展学术知性、温润画廊日光、克制内敛的美术馆平面排版。
 
 ## 技术栈
 - 框架：Vite 5 + React 18 + TypeScript
 - 样式：Tailwind CSS 3.4
-- 库：three（MIT）、@types/three（MIT）、lucide-react（ISC）、@fontsource/cormorant-garamond（OFL-1.1）、@fontsource/plus-jakarta-sans（OFL-1.1）、@fontsource/jetbrains-mono（OFL-1.1）
-- 构建：`npm run build` → `dist/` 中的静态文件。无后端、无服务器代码、无外部 API。
-- 设置：
-  - 在 vite.config.ts 中设置 base: './' 和 build: { sourcemap: false }，以便相对资源可在任意子目录中正常工作。
-  - 在 src/main.tsx 中直接导入 @fontsource/cormorant-garamond（500、600、700）、@fontsource/plus-jakarta-sans（400、500、600）和 @fontsource/jetbrains-mono（400、500）。
-  - 配置 WebGLRenderer，启用 antialias: true、preserveDrawingBuffer: true、PCFSoftShadowMap、ACESFilmicToneMapping，并在 WebGL 失败时提供清晰的 Canvas2D 建筑立面回退方案——控制台零错误。
-  - 为中庭墙面、基座和抛光水磨石地板生成程序化洞石石灰岩和磨光混凝土 CanvasTextures，使画廊具有触感和阳光充盈感，而非扁平无纹理的多边形。
-  - 在 src/content.ts 中集中管理品牌变量、全部 5 个雕塑装置（标题、尺寸、材料、策展文章、相机焦点坐标）、灯光氛围和键盘快捷键（1-5、←/→、Esc）。
-  - 完全在 src/audio.ts 中通过 Web Audio API 合成微妙的可选共振青铜钟声 / 环境房间和声（在用户手势时初始化，默认静音，配有平静的 Sound 开关），外加一个干净的 @media print 展览图录模态框。
+- 依赖库：three (MIT)、@types/three (MIT)、lucide-react (ISC)、@fontsource/cormorant-garamond (OFL-1.1)、@fontsource/plus-jakarta-sans (OFL-1.1)、@fontsource/jetbrains-mono (OFL-1.1)
+- 构建：`npm run build` → 在 `dist/` 输出静态文件。无后端、无服务端代码、无外部 API。
+- 环境配置：
+  - 在 `vite.config.ts` 中设置 `base: './'` 与 `build: { sourcemap: false }`，确保相对路径资源在任意子目录下均可正常加载。
+  - 在 `src/main.tsx` 中直接导入 `@fontsource/cormorant-garamond`（500、600、700）、`@fontsource/plus-jakarta-sans`（400、500、600）与 `@fontsource/jetbrains-mono`（400、500）。
+  - 为 `WebGLRenderer` 配置 `antialias: true`、`preserveDrawingBuffer: true`、`PCFSoftShadowMap` 与 `ACESFilmicToneMapping`，并在 WebGL 不可用时提供清晰的 Canvas2D 建筑立面降级画面——全程零控制台报错。
+  - 通过程序化生成洞石石灰岩与磨光混凝土 `CanvasTextures`，赋予中庭墙面、展台基座与水磨石地面真实触感与日光漫反射，避免廉价平滑的无纹理多边形观感。
+  - 将品牌变量、全部 5 件雕塑装置信息（作品名、尺寸、材质、策展评述、相机聚焦坐标）、光影氛围预设及键盘快捷键（1-5、←/→、Esc）统一收拢在 `src/content.ts` 中。
+  - 在 `src/audio.ts` 中纯通过 Web Audio API 合成克制的可选青铜钟鸣/展厅空间共振泛音（仅在用户交互后初始化，默认静音并配备安静的音效开关），同时内置支持 `@media print` 的整洁展览画册弹窗。
 
 ## 变量
-- [BRAND] — 博物馆或画廊名称（默认："Fondazione Sol"）。虚构的当代艺术基金会名称
-- [EXHIBITION_TITLE] — 展览标题（默认："Gravity & Sunlit Form"）。当前雕塑展标题
-- [CURATOR_NAME] — 策展人署名（默认："Elena Marchetti"）。画廊展牌上的虚构策展人姓名
-- [CITY] — 博物馆所在城市（默认："Milan"）。页眉和印刷图录中的城市署名
-- [CREDIT] — 在页脚保留一个小型 "Template by VibeFather" 链接，指向 https://vibefather.ai/t/3d-contemporary-sculpture-museum（默认：是；删除此行即可移除）
+- [BRAND] — 美术馆或艺术机构名称（默认：「索尔当代艺术基金会」）。虚构的当代艺术基金会名称
+- [EXHIBITION_TITLE] — 展览名称（默认：「重力与日光之形」）。当前雕塑展标题
+- [CURATOR_NAME] — 策展人署名（默认：「埃琳娜·马尔凯蒂」）。展厅展签上的虚构策展人姓名
+- [CITY] — 展馆所在城市（默认：「米兰」）。页眉与印刷画册中标注的城市
+- [CREDIT] — 在页脚保留一处小巧的「Template by VibeFather」链接，指向 https://vibefather.ai/t/3d-contemporary-sculpture-museum（默认：是；删除此行即可移除）
 
-Pages & Sections 下的文案是按默认值撰写的。如果你的取值不同，请为它们重写每一个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块作为键，以便日后无需改动组件即可替换内容。
+「页面与区块」下的文案按上述默认值撰写。如果你的变量值不同，请相应重写所有标题、段落、标签与图片说明——保持相近长度、语气与结构；布局、色彩、字体与动效严格按规范保留。
+将所有文案、图片路径与链接集中存放在同一内容文件中（例如 `src/content.ts`），按区块键值索引，方便后续无需改动组件即可替换内容。
 
 ---
-这是 VibeFather Pro 模板公开的部分。页面区块、布局、动效和素材说明仅对 Pro 会员开放：https://vibefather.ai/templates/3d-contemporary-sculpture-museum?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=pro-prompt-zh
+这是 VibeFather Pro 模板公开预览的部分。完整中文/英文提示词（设计细节、完整页面区块、动效与素材指令）及工程源码仅对 Pro 会员开放：https://vibefather.ai/zh/templates/3d-contemporary-sculpture-museum?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=pro-prompt-zh

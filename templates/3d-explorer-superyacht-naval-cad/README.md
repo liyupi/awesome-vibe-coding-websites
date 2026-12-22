@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/3d-explorer-superyacht-naval-cad?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-explorer-superyacht-naval-cad/1a556b44-4d05-4a5f-90ec-6a16f3bd206c/webp.05bc0d8b16.webp" width="100%" alt="3D Explorer Superyacht Naval CAD — 3D Explorer Superyacht &amp; Naval Cutaway CAD built by GPT-6.3 Astra"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-explorer-superyacht-naval-cad?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-explorer-superyacht-naval-cad?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A luxury Three.js naval architecture and sea-trial configurator staging a 48-meter ice-class explorer superyacht on a live GLSL Gerstner ocean. Toggle seamlessly between full expedition hull and a precision multi-deck starboard cutaway revealing furnished saloons, wheelhouse helm, owner suite, engine room, and fold-down aft beach club terraces. Customize hull lacquers, teak decking, and aft deck modules, dial Beaufort sea states to watch realistic buoyancy pitch, roll, and bow wake foam alongside live hydrostatic range and displacement curves, and export 20-second sea-trial WebM commercials or 3D OBJ models.
 

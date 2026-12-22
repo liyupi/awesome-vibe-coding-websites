@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/template-library-landing-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/template-library-landing-page/3e09db51-c28a-4a06-a5ab-699addbd2ab8/webp.d9fb9a2333.webp" width="100%" alt="Template Library Landing Page — Dark Template Library Landing Page built by MiniMax M4 and Claude Opus 5.5"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/template-library-landing-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/template-library-landing-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 Lumen Index is a single-page landing template for a library or marketplace of website templates, prompts or developer resources. The hero opens on a headline about vibe-coding templates. Below it is a wall of browser-frame cards in four rows that scroll sideways in alternating directions. Each card is a small invented website drawn in CSS and SVG: a ceramics shop, a fintech dashboard, a Swiss-style portfolio, a docs site, a pixel game. There are no screenshots or bitmaps, and the whole build stays small and sharp at any size.
 

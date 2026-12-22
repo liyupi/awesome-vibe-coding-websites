@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/sea-salt-brand-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/sea-salt-brand-website/2bd85f7b-3fff-407a-99ac-274953a33ea1/webp.ee1d5f7cc3.webp" width="100%" alt="Sea Salt Brand Website — Tidal WebGL Artisan Food Store built by MiniMax M4, Gemini 4 Neon and GPT-6.1 Sol"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/sea-salt-brand-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/sea-salt-brand-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 This sea salt brand website starts with a surface you can disturb. Move a pointer or a finger across the opening scene and the water breaks into small ripples over a submerged wordmark. As the page moves, the waterline falls, exposing clay and clusters of salt. The material becomes the introduction to a fictional coastal producer, rather than a decorative background behind a sales pitch.
 

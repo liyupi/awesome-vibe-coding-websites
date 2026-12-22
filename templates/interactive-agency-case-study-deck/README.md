@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/interactive-agency-case-study-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/interactive-agency-case-study-deck/96d85f20-32f0-43ee-bccb-1cadf17e4cdc/webp.f5cdf4e300.webp" width="100%" alt="Interactive Agency Case Study Deck — Interactive 10-Slide Agency Portfolio Case Study Presentation Deck built by GPT-6.3 Astra"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/interactive-agency-case-study-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/interactive-agency-case-study-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 Win your next flagship client with a 10-slide Swiss-editorial interactive case study presentation deck built right in the browser. Move beyond static slides with a draggable Before/After UI redesign slider, a live Figma-style spacing redline inspector, an interactive color-and-type contrast tester, a scrubbable spring-motion playground, and animated post-launch impact charts. Switch among four studio themes, customize agency and client details inline, present fullscreen with a laser pointer trail, share a live #gift= pitch link, or export 2x slide PNGs and a 20-second reel.
 

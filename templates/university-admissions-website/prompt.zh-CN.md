@@ -1,119 +1,120 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
 # 大学招生网站
 
-完全按照以下描述构建此网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
+请严格按照以下规范构建本网站。将文中的 [VARIABLES] 替换为你自己的内容，其余设计与结构均保持不变。
 
 ## 简介
-为位于 [LOCATION] 的虚构 [BRAND] 打造一个自信的单页招生网站，目标受众为 [AUDIENCE]。该大学的身份标识是一个强有力的无徽章字标，采用编辑风格的衬线字体——任何地方都不出现印章、徽章、盾牌、吉祥物或类似标志的图案。页面以一张黄金时刻的校园方庭照片为锚点，随后呈现一个项目查找器，支持按层次、领域和形式筛选十一个虚构项目；一条校园生活照片带；一条带有轮次截止日期标签的申请-审核-决定时间线；一个双滑块费用与资助估算器，配有明确标注为虚构的示例数字；以及一个在本地保存的参观日报名。
+为坐落于 [LOCATION]、面向 [AUDIENCE] 的虚构学府 [BRAND] 构建自信从容的单页招生官网。整座大学的视觉识别依托不含校徽的纯排印文字徽标，以刊物级衬线体排布——全站不出现任何印章、校徽、盾牌、吉祥物或类徽标图形。页面以金色黄昏中的校园主草坪摄影为首屏锚点，依次展开覆盖十一门虚构专业、支持学历层次/学科领域/授课形式筛选的专业检索器、校园生活写真横带、带批次标签的「申请—评审—决定」时间线、采用明确虚构示例数据的双滑块学费与助学金估算器，以及保存在本地浏览器的校园开放日预约表单。
 
-- 受众：[AUDIENCE]——未来的学生以及帮助他们做决定的人——再加上招生和营销团队，他们正在为学院、音乐学院或培训机构调整这一结构。
-- 目标：带领访客从方庭照片走向入围项目清单和已保留的参观日名额：通过一次交互将项目筛选至他们的兴趣范围，用透明的示例估算器让费用清晰可读，并在浏览器中保存一份参观请求，不留任何死胡同。
-- 基调：温暖、笃定且具体——这是一个深知自身价值却无需自夸的地方的声音。编辑风格的标题，平实的辅助句子，可信的虚构数字。绝不浮夸，绝不推销，绝不是真实机构。
+- 目标受众：[AUDIENCE]——准学生与协助其做出升学选择的家人师长——以及希望将此架构复用于学院、音乐学院或培训机构的招生与品牌团队。
+- 目标：引导访客从主草坪摄影自然走向心仪专业收藏与开放日时段预约：单次交互即可精准筛选感兴趣的项目，以透明的示例估算器讲清学费构成，并将预约请求保存在浏览器本地，全程无死胡同。
+- 语调：温润、笃定且言之有物——如同深知自身价值却从不自夸的学府之声。刊物感主标题、平实克制的辅助句子、合情合理的虚构数据。不装腔作势，不搞推销话术，绝不影射任何真实院校。
 
 ## 技术栈
 - 框架：Vite 6 + React 18 + TypeScript
 - 样式：Tailwind CSS 3.4
-- 库：react（MIT）、react-dom（MIT）、vite（MIT）、typescript（Apache-2.0）、tailwindcss（MIT）、motion（MIT）、lucide-react（ISC）、@fontsource/fraunces（OFL-1.1）、@fontsource/source-sans-3（OFL-1.1）
-- 构建：`npm run build` → 静态文件输出到 `dist/`。无后端、无服务端代码、无外部 API。
-- 设置：
-  - 创建一个 Vite 6 + React 18 + TypeScript 项目，base 设为 './'，build.outDir 设为 'dist'，build.sourcemap 设为 false。不使用路由、无后端、无服务端代码。
-  - 安装 Tailwind CSS 3.4 及 PostCSS 和 Autrefixer。用下方精确的调色板扩展主题，并设置 fontFamily.display 为 'Fraunces'、fontFamily.body 为 'Source Sans 3'。
-  - 通过 @fontsource/fraunces 和 @fontsource/source-sans-3 自托管 Fraunces 字重 600 和 700，以及 Source Sans 3 字重 400、600 和 700，在 src/main.tsx 中导入。绝不从 CDN 加载字体。
-  - 使用来自 'motion/react' 的 Motion（motion、AnimatePresence、useReducedMotion）实现筛选过渡、显现和估算器补间动画；每个动画都要以 useReducedMotion() 为条件。
-  - 将所有文案和数据放在 src/content.ts 中：品牌字符串、字标拆分、主视觉文案、十一条项目记录（level、area、format、one-liner）、筛选词汇表、时间线文案、估算器常量与公式、参观日标签、地址和页脚注释。当变量值变化时，在该文件中重写依赖的文案，并从 [BRAND] 派生字标、存储键和 slug，确保不残留默认品牌的痕迹。
-  - 在代码中构建无徽章字标：将 [BRAND] 拆分，使最后一个词位于第二行，使用加字距的大写字母（默认：'STONEWATER' 大字在上方，'UNIVERSITY' 在下方，字距 0.35em，黄铜色）；绝不添加徽章、印章、盾牌或纹章。
-  - 将候选清单和参观日请求持久化到 localStorage，键名分别为 [BRAND_SLUG] + '-shortlist' 和 [BRAND_SLUG] + '-visit-request'；验证恢复的 JSON，并从格式错误的数据中静默恢复。
-  - 仅使用以下 lucide-react 图标：GraduationCap、Bookmark、RotateCcw、MapPin、ArrowRight、ChevronDown、Users、Clock、CalendarCheck、Check。
-  - 在构建前将六张生成的图片下载到 Assets 中列出的确切公共路径。在项目根目录创建 ASSETS.md，列出每个文件的路径、来源 URL、作者或生成器以及许可证。
-  - 一个纯 <title> 为 [BRAND] 以及一个 favicon（一个海军蓝方块，内含 [BRAND] 的首字母，使用 Fraunces 字体）就足够了；不需要 meta 描述、Open Graph 标签、JSON-LD 或站点地图。
+- 依赖库：react (MIT)、react-dom (MIT)、vite (MIT)、typescript (Apache-2.0)、tailwindcss (MIT)、motion (MIT)、lucide-react (ISC)、@fontsource/fraunces (OFL-1.1)、@fontsource/source-sans-3 (OFL-1.1)
+- 构建：`npm run build` → 输出静态文件至 `dist/`。无后端、无服务端代码、无外部 API。
+- 配置：
+  - 创建 Vite 6 + React 18 + TypeScript 项目，设置 `base: './'`、`build.outDir: 'dist'` 与 `build.sourcemap: false`。无路由、无后端、无服务端代码。
+  - 安装 Tailwind CSS 3.4 及 PostCSS、Autoprefixer。在主题中扩展下文精确色板，并将 `fontFamily.display` 设为 `'Fraunces'`、`fontFamily.body` 设为 `'Source Sans 3'`。
+  - 通过 `@fontsource/fraunces` 本地自托管 Fraunces 字重 600 与 700，通过 `@fontsource/source-sans-3` 本地自托管 Source Sans 3 字重 400、600 与 700，统一在 `src/main.tsx` 中引入。严禁从 CDN 加载字体。
+  - 使用 `motion/react` 的 Motion（motion、AnimatePresence、useReducedMotion）实现筛选过渡、滚动显影与估算器数字缓动；所有动画均受 `useReducedMotion()` 门控。
+  - 将全部文案与数据集中维护在 `src/content.ts`：品牌字符串、文字徽标分行配置、首屏文案、十一条专业记录（学历层次、学科领域、授课形式、一句话简介）、筛选词表、时间线文案、估算器常量与公式、开放日日期芯片、地址与页脚声明。当变量值更改时，同步重写其中关联文案，并基于 [BRAND] 派生文字徽标、存储键名与 slug，彻底清除默认品牌残留。
+  - 在代码中构建无校徽文字徽标：将 [BRAND] 拆分排布，使末词置于第二行并呈宽字距黄铜色大写（默认顶部大号「石水」/「STONEWATER」，下方 0.35em 字距黄铜色「大学」/「UNIVERSITY」）；严禁添加校徽、印章、盾牌或徽记。
+  - 将收藏清单与开放日预约请求持久化至 `localStorage`，键名分别以 `[BRAND_SLUG] + '-shortlist'` 与 `[BRAND_SLUG] + '-visit-request'` 命名；恢复数据时须校验 JSON 合法性，遇损坏数据静默恢复。
+  - 仅限使用以下 `lucide-react` 图标：GraduationCap、Bookmark、RotateCcw、MapPin、ArrowRight、ChevronDown、Users、Clock、CalendarCheck、Check。
+  - 构建前先将「素材」所列六张生成照片下载至指定 `public` 路径。在项目根目录编写 `ASSETS.md`，列明每个文件的路径、来源 URL、作者或生成工具与许可证。
+  - 仅需包含 [BRAND] 的简洁 `<title>` 与一枚 favicon（深海军蓝底方格内嵌 Fraunces 体 [BRAND] 首字母或首字）即可；无需 meta 描述、Open Graph 标签、JSON-LD 或站点地图。
 
 ## 变量
-- [BRAND] — 大学名称（默认：“Stonewater University”）。虚构的机构名称；无徽章的文字标识和存储键均由此派生。
-- [LOCATION] — 位置（默认：“Millhaven, Vermont”）。校区所在的城镇和州；用于文案、地址和替代文本。
-- [AUDIENCE] — 受众（默认：“first-year, transfer, and graduate applicants”）。招生页面面向的对象。
-- [SIGNATURE_STRENGTH] — 标志性优势（默认：“freshwater science and sustainability studies”）。该校的知名领域；影响主视觉文案、专业方向和校园图片说明。
-- [CREDIT] — 在页脚保留一个小型“Template by VibeFather”链接，指向 https://vibefather.ai/t/university-admissions-website（默认：是；删除此行即可移除）
+- [BRAND] — 大学名称（默认：「石水大学」）。虚构院校名；无校徽文字徽标与存储键名均由其派生。
+- [LOCATION] — 所在地点（默认：「佛蒙特州米尔黑文」）。校园所处的城镇与州/省名，用于文案、地址与替代文本。
+- [AUDIENCE] — 目标招生群体（默认：「本科新生、转学生与研究生申请者」）。招生页面面向的对话人群。
+- [SIGNATURE_STRENGTH] — 招牌学科优势（默认：「淡水科学与可持续发展研究」）。学校最具代表性的学术特色，贯穿首屏文案、专业介绍与校园图注。
+- [CREDIT] — 在页脚保留一个指向 https://vibefather.ai/t/university-admissions-website 的小号「Template by VibeFather」署名链接（默认：yes；删除此行即可移除）
 
-页面与区块下的文案是按默认值撰写的。如果你的值不同，请为它们重写每一个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块作为键，以便之后无需改动组件即可替换内容。
+「页面与区块」中的文案均按默认值编写。如你修改了变量值，请同步重写所有标题、段落、标签与图像说明，保持相同的篇幅、语调与结构；布局、配色、字体与动效规范保持不变。
+请将所有文案、图片路径与链接集中保存在单一内容文件中（例如 `src/content.ts`），按区块分键管理，便于后续替换内容而无需修改组件代码。
 
-## 设计
-### 颜色
-- 学院蓝（Collegiate blue）`#1E3A5C` — 主色：按钮、首屏遮罩、页脚色带
-- 墨海军蓝（Ink navy）`#14273E` — 标题与正文文字
-- 暖石色（Warm stone）`#F5F0E5` — 页面底色与区块色带
-- 深石色（Deep stone）`#E7DECC` — 栏轨、标签片与细线边框
-- 羊皮纸色（Parchment）`#FDFBF5` — 石色底上的卡片与面板
-- 黄铜色（Brass）`#B08A4F` — 强调色：分隔线、激活的筛选器、时间线节点、滑块拇指
-- 石板蓝（Slate blue）`#4A5871` — 次要文字与元信息行
+## 设计规范
+### 色彩
+- 学院蓝（Collegiate blue）`#1E3A5C` — 主色：行动按钮、首屏压暗遮罩、页脚通栏
+- 墨海军蓝（Ink navy）`#14273E` — 主标题与正文文字
+- 暖石白（Warm stone）`#F5F0E5` — 页面主底色与浅色区块底板
+- 深石米（Deep stone）`#E7DECC` — 筛选侧栏、标签芯片与细线边框
+- 羊皮纸白（Parchment）`#FDFBF5` — 暖石底上的卡片与面板表面
+- 黄铜金（Brass）`#B08A4F` — 强调色：装饰细线、激活筛选态、时间线节点、滑块手柄
+- 板岩蓝（Slate blue）`#4A5871` — 次要文字与元信息行
 
-### 字体排印
-- 展示字体：大标题、字标、项目名称、净成本数字：Fraunces（OFL），字重 600/700
-- 正文字体：段落、筛选器、元信息、表单：Source Sans 3（OFL），字重 400/600/700
+### 字体排版
+- 展示字体：主标题、文字徽标、专业名称、净学费数字：Fraunces (OFL)，字重 600/700
+- 正文字体：段落、筛选器、元信息、表单：Source Sans 3 (OFL)，字重 400/600/700
 
 ### 布局与动效
-- 间距：8px 基础网格。内容外壳最大宽度 1200px，桌面端侧内边距 32px，移动端 20px。页头 84px。桌面端区块垂直内边距 104px，移动端 64px。项目网格间距 20px。正文每行最多 64 个字符。
-- 圆角：编辑风格、近乎直角：卡片、输入框和照片为 2px；仅筛选标签片和等级标签使用 999px 全圆角胶囊。照片置于 1px 深石色边框上，悬停或精选卡片带 8px 黄铜色顶部线条。
-- 动效：首屏：四联照片在 900ms 内从 scale 1.06 稳定到 1，其上覆有海军蓝遮罩，遮罩从 55% 淡入至其静止渐变；标题行上升 18px，错峰 90ms。
-- 动效：项目查找器：筛选后的卡片通过 AnimatePresence 以 200ms 淡入滑动退出和进入；结果计数交叉淡变 160ms；书签切换在 180ms 内弹至 1.12 并填充黄铜色。
-- 动效：估算器：净成本数字在 320ms 内补间变化，同时堆叠成本条以 320ms 宽度过渡重新分配；滑块拇指带有 2px 黄铜色聚焦环。
-- 动效：区块在滚动时显现一次：上升 16px，伴随 480ms ease-out 淡入，同级卡片错峰 60ms。
-- 动效：在 prefers-reduced-motion: reduce 下，上述所有过渡变为 100ms 不透明度变化。无视差、无滚动劫持、无自定义光标、无自动播放媒体。
-- 图像：一组摄影作品，一次黄金时刻拍摄：校园石材建筑、河滨步道、工作室和绿色方庭，统一暖色调——蜜色高光、长阴影、柔和薄雾、深蓝阴影，35mm 镜头。学生仅以远景和背影出现；无可辨认的面孔、无可读的标牌、无真实地标。字标、筛选器 UI、时间线和估算器均为代码绘制；绝不绘制任何纹章、印章或徽记。
+- 间距：8px 基础网格。内容外壳最大宽度 1200px，桌面端左右内边距 32px、移动端 20px。顶栏高 84px。区块上下内边距桌面端 104px、移动端 64px。专业卡片网格间距 20px。长段落单行不超过 64 字符。
+- 圆角：偏向刊物方正气质：卡片、输入框与照片仅 2px 圆角；仅筛选标签芯片与学历层次徽标采用 999px 全胶囊圆角。照片配 1px 深石米边框，悬停或精选卡片顶部饰 8px 黄铜金横线。
+- 动效：首屏：主草坪照片在 900ms 内自 scale 1.06 舒缓收至 1，海军蓝遮罩先自 55% 淡入至稳态渐变；标题逐行上浮 18px，错峰 90ms。
+- 动效：专业检索器：经筛选卡片通过 `AnimatePresence` 以 200ms 淡入滑动出入场；结果计数 160ms 交叉淡入淡出；收藏书签按钮在 180ms 内弹至 1.12 倍并填满黄铜金。
+- 动效：估算器：净学费数字在 320ms 内平滑插值过渡，堆叠费用柱条同步以 320ms 宽度过渡重分比例；滑块手柄配 2px 黄铜金聚焦环。
+- 动效：各区块滚动入场执行一次：480ms ease-out 淡入并上浮 16px，同级卡片错峰 60ms。
+- 动效：在 `prefers-reduced-motion: reduce` 下，上述所有过渡一律退化为 100ms 纯透明度变化。严禁视差滚动、滚动劫持、自定义光标或自动播放媒体。
+- 图像与视觉：出自同一组金色黄昏拍摄的校园纪实摄影：石砌教学楼、河畔步道、工坊与绿意草坪统一呈现暖金影调——蜜色高光、拉长夕影、柔雾与深蓝暗部，35mm 镜头质感。学生仅以远景与背影出现；无可辨识正脸、无清晰标牌文字、无真实地标。文字徽标、筛选界面、时间线与估算器均由代码绘制；全程绝不绘制任何校徽、印章或徽记。
 
 ## 页面与区块
-### [BRAND] — 招生（`index.html`）
-1. **页眉与首屏** — 页眉（84px，羊皮纸色 92% 不透明度并带背景模糊，1px 深石色底边线）：无徽章字标——[BRAND] 使用 Fraunces 700 大写字母，最后一个词另起一行，字距为 0.35em 的黄铜色（默认 'STONEWATER' 在上、'UNIVERSITY' 在下）；导航锚点：Programs、Campus life、Admissions、Cost & aid；右对齐的学院蓝胶囊按钮 'Sign up for a visit'。首屏：全出血 16:9 黄金时刻四方院照片，覆盖海军蓝遮罩，左侧加深至 65%；眉题 'ADMISSIONS · [LOCATION]'；H1 'Study where the river bends.'；段落 '[BRAND] is a university of 11,400 students built on small seminars, [SIGNATURE_STRENGTH], and quads that actually get used. Filter our programs, sketch a sample net cost, and come walk the riverwalk yourself.'；按钮 'Explore programs'（黄铜填充、墨海军蓝文字）和 'Sign up for a visit day'（白色描边、白色文字）。按钮下方的数据条：'11,400 students · 140+ programs · 15 : 1 student–faculty ratio · 86% receive aid'。
-   布局：全高首屏（最小 640px）：照片绝对定位并使用 object-cover；内容位于外壳内，左下对齐，最大宽度 640px。H1 使用 Fraunces，字号 clamp(44px, 5.2vw, 72px)，行高 1.04，白色。数据条为玻璃带（白色 12%），四个数据之间用黄铜色细线分隔。移动端：照片变为固定的 16:9 区块，遮罩更重，H1 降至 clamp(34px, 9vw, 44px)，数据换行为 2×2 网格；所有点击目标至少 44px。
-   动效：照片从 1.06 在 900ms 内稳定；眉题、H1、段落、按钮和数据条上升 18px，间隔 90ms 错开；遮罩先淡入，持续 400ms。
-2. **项目查找器** — 暖石色区块。眉题 'FIND YOUR FIT'；标题 'Programs, filtered your way.'；引导语 'Eleven of our most-asked-about programs below — the full catalog lists 140+. Shortlist the ones you like.' 筛选器，均为单选：Level [All, Undergraduate, Graduate]；Area [All, Arts & Humanities, Business, Computing, Science & Engineering, Health & Education]；Format [All, On campus, Hybrid, Online]。当任一筛选器激活时，显示带 RotateCcw 图标的 'Reset filters' 文字按钮。结果标题 'Showing 11 of 11 programs' 实时更新。十一条项目记录（level · area · format · 一句话简介）：'B.A. Environmental Humanities'（Undergraduate · Arts & Humanities · On campus）'Literature, ethics, and the living world, taught beside the river.'；'B.S. Computer Science'（Undergraduate · Computing · On campus）'Systems and software craft, capped by a build for a regional partner.'；'B.B.A. Sustainable Business'（Undergraduate · Business · Hybrid）'Markets and supply chains with the long view built in.'；'B.S. Freshwater Science'（Undergraduate · Science & Engineering · On campus）'Rivers, lakes, and fieldwork from week one — our signature program.'；'B.S. Nursing'（Undergraduate · Health & Education · On campus）'Simulation labs first, community clinics from the start.'；'B.A. Digital Media Design'（Undergraduate · Arts & Humanities · Hybrid）'Interfaces, motion, and storytelling in studio cohorts.'；'M.S. Data Engineering'（Graduate · Computing · Online）'Pipelines and platforms on a part-time calendar.'；'M.F.A. Creative Writing'（Graduate · Arts & Humanities · Hybrid）'Short campus residencies between online workshop terms.'；'M.B.A. for Working Professionals'（Graduate · Business · Hybrid）'Evening seminars that respect your day job.'；'M.S. Environmental Policy'（Graduate · Science & Engineering · Online）'Policy craft for water, land, and climate work.'；'M.Ed. Learning Design'（Graduate · Health & Education · Online）'Curriculum and technology for working educators.' 每张卡片：level 胶囊标签、项目名称、一句话简介、元信息行 'area · format'，以及 Bookmark 切换按钮 'Shortlist'。空状态：'No programs match those filters — try clearing one.' 并带 Reset 按钮。候选清单持久化在 localStorage 中。
-   布局：桌面端：左侧 280px 粘性筛选栏，包含三组带标签的胶囊按钮组；右侧结果为两列羊皮纸卡片网格（2px 圆角，1px 深石色边框），高度统一；计数行位于网格上方，石板蓝色，旁边有实时的 'Shortlist (N)' 书签计数。移动端：筛选栏变为网格上方三行可水平滚动的芯片行。卡片悬停时顶部出现 8px 黄铜色线条；Bookmark 图标激活时填充黄铜色，并带 aria-pressed。空状态完全替换网格，且不会让用户陷入死胡同。
-   动效：筛选变化时，卡片通过 AnimatePresence 以 200ms 淡入滑动动画过渡；计数交叉淡入淡出 160ms；书签弹出 180ms；整个网格在滚动时一次性显现，间隔 60ms 错开。
-3. **校园生活条带** — 羊皮纸区块。眉题 'CAMPUS LIFE'；标题 'Stone halls, green quads, a working river.' 四张照片配说明卡片：'The main quad at golden hour — where seminars spill outside.'；'The riverwalk between the library and the boathouse.'；'Fabrication studios, open late for cohort projects.'；'Pick-up games on the lower green, most Thursdays.' 条带下方的辅助文字：'Eleven hundred acres of it, ten minutes from downtown [LOCATION] by the foot ferry.'
-   布局：四列 4:3 照片，直角，1px 深石色边框；每张说明位于小羊皮纸卡片中，与照片底边重叠 12px（translateY）。平板端 2×2；移动端单列，说明仍然重叠。桌面端照片使用 object-cover，统一高度 280px。
-   动效：一次性显现：四个画框上升 16px，间隔 70ms 错开；此条带无悬停缩放。
-4. **招生时间线** — 暖石色带。眉题 'HOW TO APPLY'；标题 'Three steps, two rounds, zero application-fee games.' 垂直时间线：'01 Apply — One essay, one recommendation, your transcripts. Choose the Early round (decisions sooner, no binding promise) or the Regular round.'；'02 Review — Admissions readers reply in four to six weeks. Every application is read twice, by humans.'；'03 Decide — Celebrate, compare, and claim your spot by the national reply window in spring.' 侧栏：讲座厅照片（4:3）上方是 'Which round fits you?' 卡片：'Early — decisions arrive first, typically within four weeks. Best when [BRAND] is your clear first choice.' 和 'Regular — one cycle, six weeks at most. Best when you want to compare offers.' 仅轮次标签；任何地方都不出现日历日期。
-   布局：两列：时间线占 60%，在 2px 深石色垂直线上有三个黄铜色节点，每步为 Fraunces 64px 数字、标题和两行文案；右侧 40% 放置照片和轮次对比卡片（羊皮纸色，2px 圆角）。移动端：时间线堆叠，线条沿左边缘，然后是照片，最后是对比卡片。
-   动效：区块显现时，节点以 300ms 黄铜色填充绘制，间隔 120ms 错开；其余为一次性 16px 上升。
-5. **费用与助学金估算器** — 深石色带。眉题 'COST & AID'；标题 'A sample net price, in two sliders.' 滑块 1 'Family contribution per year'：$0–$60,000，步长 $2,500，默认 $15,000。滑块 2 'Living arrangement'，三个停靠点：'On campus'、'Off campus in [LOCATION]'、'With family'。计算固定为样本本科年度：学杂费 $34,800；食宿——校内 $12,400，校外 $10,900，与家人同住 $4,200；书籍与用品 $1,100；[BRAND] Grant = max(0, min(28000, round((50000 − contribution) × 0.6 / 100) × 100))。输出卡片：学费、食宿和书籍的分项；堆叠水平条（学院蓝学费、石板蓝食宿、黄铜色书籍），助学金以斜线覆盖层显示，跨越其在总额中的份额；大数字 'Sample net cost: $27,300 / year'（默认值）；以及注释 'Invented sample figures for this demo — not a financial aid offer or a promise of aid.' 幽灵按钮 'Ask about aid on a visit' 锚定到访问区块。
-   布局：两列：滑块在左（每个带标签、Fraunces 600 实时值、44px 轨道和黄铜色滑块），输出在右为羊皮纸卡片，包含分项、全卡片宽度的 18px 堆叠条，以及墨海军蓝 Fraunces 600 40px 的净费用数字。两个控件均为原生 range 输入重新样式化，完全支持键盘操作，aria-valuetext 如 '$15,000 per year' 和 'Living on campus'。所有货币使用千位分隔符格式化。移动端：滑块堆叠在输出卡片上方。
-   动效：净费用数字在数值间补间 320ms；堆叠条各段宽度过渡 320ms；斜线助学金覆盖层在条形稳定后 200ms 淡入。
-6. **访问日报名** — 学院蓝（Collegiate-blue）色带配羊皮纸色文字。眉题 'VISIT'；标题 'Come see the golden hour yourself.'；文案 'Pick a weekday and a morning or afternoon slot. Tours leave from Founders Gate, deep-dives start in the program halls, and aid walkthroughs happen in the welcome center — every visit ends on the quad.' 日期选项为周一至周六；时段选项为 9:30、11:00、14:00；一个三选项分段控件用于选择访问类型：'Campus tour'、'Program deep-dive'、'Aid & cost walkthrough'；姓名和邮箱输入框（仅本地）；提交胶囊按钮 'Save my visit-day request'。确认面板：'Request saved — {day} at {time} · {type}. This demo stores your request in this browser; a live site would send it to the visit office.'，并带一个 'Change my request' 链接，点击后恢复已填写的表单。表单下方：'Prefer a virtual session? Choose any weekday slot and say so in the confirmation step.'
-   布局：一张 760px 宽（2px 圆角）的羊皮纸色卡片居中于蓝色色带上。选项为 44px 胶囊；选中的日期选项填充学院蓝配羊皮纸色文字，选中的时段选项填充黄铜色（brass）配墨蓝（ink-navy）文字；分段控件滑动一个黄铜色滑块。本地校验：姓名必填，邮箱须匹配简单模式；错误以内联红色文字显示。将请求持久化到以 [BRAND_SLUG] 为键的 localStorage，并在重新加载时恢复。确认面板为 aria-live='polite'。移动端：卡片保持 20px 内边距，选项换行。
-   动效：选项选中时弹至 1.06（180ms）；分段滑块滑动 200ms；确认面板交叉淡入 240ms。减少动效时每项变化即时生效。
-7. **页脚** — 墨蓝色页脚。左侧：小号重复的字标；地址行 '12 Riverwalk Terrace, [LOCATION]'。中间：锚点导航 Programs、Campus life、Admissions、Cost & aid、Sign up for a visit。右侧：注释 'This is a fictional university created for a website template — programs, rates, and figures are invented samples.' 以及可选的 [CREDIT] 链接。页脚内容上方有一条 2px 黄铜色分隔线。
-   布局：桌面端为三段式 flex 行（字标块、导航、注释），移动端堆叠，间距 24px。墨蓝底色配羊皮纸色文字；注释为石板蓝（slate blue）13px。无社交图标、无订阅表单、无社会证明数字。
-   动效：静态；无页脚动画。
+### [BRAND] — 招生官网（`index.html`）
+1. **顶栏与首屏** — 顶栏（高 84px、92% 羊皮纸白配背景模糊、底部 1px 深石米边框）：无校徽文字徽标——[BRAND] 以 Fraunces 700 大写排布，末词折至第二行以 0.35em 黄铜金宽字距呈现（默认「石水」居上、「大学」居下）；导航锚点「开设专业」「校园生活」「申请流程」「学费与资助」；右侧学院蓝胶囊按钮「预约校园访校」。首屏：全出血 16:9 金色黄昏主草坪照片，覆盖左侧加深至 65% 的海军蓝渐变遮罩；眉标「招生信息 · [LOCATION]」；H1「在河流拐弯处，开启求学之路。」；段落「[BRAND] 是一所拥有 11,400 名学子的综合大学，以小班研讨、[SIGNATURE_STRENGTH] 与真正被师生日常占据的草坪闻名。筛选感兴趣的项目，试算一份示例净学费，再亲自来河畔步道走一走。」；双按钮「探索开设专业」（黄铜金底、墨海军蓝字）与「预约校园开放日」（白描边、白字）。按钮下方为统计通条：「11,400 名在校生 · 140+ 门专业项目 · 15 : 1 师生比 · 86% 学生获得资助」。
+   布局：全屏高首屏（最小高 640px）：照片绝对定位并 `object-cover`；内容居于外壳左下对齐，最大宽 640px。H1 使用 Fraunces `clamp(44px, 5.2vw, 72px)`、行高 1.04、纯白。统计通条为 12% 透明白色玻璃带，四项数据间以黄铜金细竖线分隔。移动端：照片转为固定 16:9 画幅并加重遮罩，H1 降至 `clamp(34px, 9vw, 44px)`，统计项折为 2×2 网格；所有触控目标不小于 44px。
+   动效：照片 900ms 内自 1.06 缩至 1；眉标、H1、段落、按钮与统计条以 90ms 错峰上浮 18px；遮罩率先在 400ms 内淡入。
+2. **专业检索器** — 暖石白区块。眉标「寻找契合方向」；标题「按你的方式，筛选心仪专业。」；导语「下方精选十一门咨询度最高的项目——完整招生目录共涵盖 140+ 个专业。可将心仪项目加入收藏清单。」三组单选筛选器：学历层次 `[全部, 本科, 研究生]`；学科领域 `[全部, 人文与艺术, 商科, 计算机科学, 理工科学, 健康与教育]`；授课形式 `[全部, 校园面授, 混合授课, 线上修读]`。任一筛选激活时即浮现带 RotateCcw 图标的「重置筛选」文字按钮。结果标题「当前显示 11 / 11 门专业」实时更新。十一条专业记录（学历层次 · 学科领域 · 授课形式 · 一句话简介）：「环境人文文学士（B.A.）」（本科 · 人文与艺术 · 校园面授）「在河畔研讨文学、伦理与生命世界。」；「计算机科学理学士（B.S.）」（本科 · 计算机科学 · 校园面授）「锤炼系统与软件工程功底，并以面向区域伙伴的实战项目收官。」；「可持续商业管理学士（B.B.A.）」（本科 · 商科 · 混合授课）「将长远生态视角融入市场运作与供应链设计。」；「淡水科学理学士（B.S.）」（本科 · 理工科学 · 校园面授）「自第一周起深入河流湖泊开展野外采样——本校招牌王牌专业。」；「护理学理学士（B.S.）」（本科 · 健康与教育 · 校园面授）「先在仿真临床实验室夯实技能，同步深入社区诊所实践。」；「数字媒体设计文学士（B.A.）」（本科 · 人文与艺术 · 混合授课）「在工作室班组中打磨界面、动效与视觉叙事。」；「数据工程理学硕士（M.S.）」（研究生 · 计算机科学 · 线上修读）「契合在职节奏的数据流水线与平台架构深造。」；「创意写作艺术硕士（M.F.A.）」（研究生 · 人文与艺术 · 混合授课）「在线工坊学期之间穿插紧凑的校园驻地创作。」；「在职工商管理硕士（M.B.A.）」（研究生 · 商科 · 混合授课）「体谅职场日常的晚间研讨课体系。」；「环境政策理学硕士（M.S.）」（研究生 · 理工科学 · 线上修读）「聚焦水资源、土地与气候议题的政策实务训练。」；「学习设计教育学硕士（M.Ed.）」（研究生 · 健康与教育 · 线上修读）「专为在职教育工作者打造的课程设计与教育技术项目。」每张卡片包含：学历胶囊标签、专业名称、一句话简介、元信息行「学科领域 · 授课形式」，以及带 Bookmark 图标的「收藏」切换按钮。空状态提示：「暂无符合该组合条件的专业——试着放宽其中一项。」并附带可用的「重置筛选」按钮。收藏清单持久保存于 `localStorage`。
+   布局：桌面端左侧 280px 吸顶筛选栏排布三组带标题胶囊；右侧为羊皮纸白卡片（2px 圆角、1px 深石米边框）构成的 2 列等高网格；网格上方板岩蓝结果计数旁并列实时「已收藏 (N)」书签计数。移动端筛选栏转为三行可横向滚动的芯片条置于网格上方。卡片悬停时顶部显现 8px 黄铜金横线；激活收藏时 Bookmark 图标填充黄铜金并标示 `aria-pressed`。空状态完整替换网格，绝不出现死胡同。
+   动效：筛选变更时卡片经 `AnimatePresence` 以 200ms 淡入滑动过渡；计数 160ms 交叉淡入淡出；书签按钮 180ms 轻弹；整组网格首次滚动入屏时以 60ms 错峰显影。
+3. **校园生活写真带** — 羊皮纸白区块。眉标「校园生活」；标题「石砌学堂、绿茵草坪与奔流不息的河。」四幅照片各配图注卡片：「金色黄昏里的主草坪——研讨课常在这里移师户外。」；「连接图书馆与划船坞的河畔步道。」；「深夜依旧亮灯的工坊，陪班组打磨结课作品。」；「每周四傍晚，下草坪总有随性开打的球赛。」横带下方一行辅助说明：「占地一千一百英亩，乘步行渡轮十分钟即达 [LOCATION] 市中心。」
+   布局：四列 4:3 直角照片配 1px 深石米边框；每张图注置于小号羊皮纸白卡片内并向上叠压照片底边 12px（`translateY`）。平板端 2×2 网格；移动端单列排布且图注维持叠压。桌面端照片以 `object-cover` 统一高度 280px。
+   动效：一次性入场显影：四幅画框以 70ms 错峰上浮 16px；此横带不设悬停放大。
+4. **申请流程时间线** — 暖石白区块。眉标「如何申请」；标题「三个步骤、两个批次，绝无申请费套路。」竖向时间线：「01 提交申请 —— 一篇文书、一封推荐信与成绩单。可选早申批次（更快获知结果，非绑定承诺）或常规批次。」；「02 人工评审 —— 招生审阅官在四至六周内给出回复。每一份申请材料均由真人独立审阅两遍。」；「03 确认入学 —— 欢庆录取、从容对比，并在春季全国统一回复窗口期前锁定席位。」右侧栏：上方为 4:3 阶梯教室照片，下方为「哪个批次更适合你？」对比卡片：「早申批次 —— 优先发放结果，通常四周内揭晓。适合已将 [BRAND] 视为明确首选的申请者。」以及「常规批次 —— 统一评审周期，最长不超过六周。适合希望综合比较多个录取与资助方案的申请者。」仅用批次标签，全处不出现具体日历日期。
+   布局：两栏结构：左侧 60% 为 2px 深石米竖线串联的三枚黄铜金节点，每步含 64px Fraunces 编号、标题与两行正文；右侧 40% 容纳照片与批次对比卡片（羊皮纸白、2px 圆角）。移动端竖向堆叠，时间线紧贴左侧边缘，随后依次为照片与对比卡。
+   动效：区块入屏时节点以 120ms 错峰、300ms 黄铜金填充点亮；其余元素执行一次性 16px 上浮。
+5. **学费与资助估算器** — 深石米区块。眉标「学费与资助」；标题「拖动两个滑块，测算示例净学费。」滑块 1「家庭年度出资能力」：$0–$60,000，步长 $2,500，默认 $15,000。滑块 2「住宿方式」，三档停靠：「校内住宿」、「[LOCATION] 校外租房」、「与家人同住」。示例本科一学年固定算法：学费与杂费 $34,800；食宿费——校内 $12,400、校外 $10,900、与家人同住 $4,200；教材与学具 $1,100；[BRAND] 助学金 = `max(0, min(28000, round((50000 − contribution) × 0.6 / 100) × 100))`。输出卡片：依次列出学费、食宿、教材明细；一条堆叠横向柱状图（学院蓝表学费、板岩蓝表食宿、黄铜金表教材），上方以斜纹半透明层覆盖助学金所抵扣比例；大号结果「示例净学费：$27,300 / 年」（默认值计算结果）；以及清晰免责说明「本演示采用虚构示例数据——不构成正式资助要约或奖助承诺。」附幽灵按钮「访校时详询资助方案」锚点至访校区块。
+   布局：两栏结构：左栏为滑块区（每项配标签、Fraunces 600 实时数值、44px 触控轨道与黄铜金手柄）；右栏为羊皮纸白输出卡片，包含费用明细、与卡片等宽的 18px 堆叠柱条以及墨海军蓝 Fraunces 600 40px 净学费大字。两个滑块均采用美化后的原生 range 控件，完整支持键盘操作并附带 `aria-valuetext`（如「每年 $15,000」与「校内住宿」）。所有金额均带千分位分隔符。移动端滑块堆叠于输出卡片上方。
+   动效：净学费数字在 320ms 内缓动过渡；堆叠柱条各段同步以 320ms 调整宽度；助学金斜纹叠层在柱条稳定后 200ms 淡入。
+6. **校园开放日预约** — 学院蓝通栏配羊皮纸白文字。眉标「校园访校」；标题「亲自来感受金色黄昏。」；说明「任选一个日期与上午或下午时段。校园导览自创始人门出发，专业深度参访于各院系教学楼启程，学费资助讲解在迎新中心进行——每场行程都会在主草坪收尾。」日期芯片周一至周六；时段芯片 9:30、11:00、14:00；三选一分段控件切换访校类型：「校园导览」、「专业深度体验」、「学费与资助讲解」；姓名与电子邮箱输入框（纯本地）；胶囊提交按钮「保存我的访校预约」。确认面板：「预约已保存 —— {day} {time} · {type}。本演示仅将预约保存在当前浏览器中；正式官网会将其发送至招生访校办公室。」并附「修改预约信息」链接以还原已填表单。表单下方备注：「偏好线上宣讲？任选工作日时段并在确认步骤注明即可。」
+   布局：宽 760px 的羊皮纸白卡片（2px 圆角）居中置于学院蓝区块之上。芯片为 44px 胶囊；选中日期填充学院蓝配羊皮纸白字，选中时段填充黄铜金配墨海军蓝字；分段控件带滑动黄铜金滑块。本地校验：姓名必填、邮箱须符合基本格式，错误以行内红色文案提示。按 `[BRAND_SLUG]` 命名键保存至 `localStorage` 并在刷新后恢复。确认区设 `aria-live='polite'`。移动端卡片保持 20px 内边距且芯片自然折行。
+   动效：选中芯片在 180ms 内弹至 1.06 倍；分段滑块滑动 200ms；确认面板 240ms 交叉淡入。减弱动态效果下各项切换即时完成。
+7. **页脚** — 墨海军蓝通栏。左栏：缩小版文字徽标与地址行「[LOCATION] 河畔露台路 12 号」。中栏：锚点导航开设专业、校园生活、申请流程、学费与资助、预约校园访校。右栏：声明「本页为网站模板虚构之大学——所列专业、费用与数据均为演示示例。」以及可选的 [CREDIT] 链接。页脚内容顶部饰 2px 黄铜金横线。
+   布局：桌面端三段横向 flex 排布（文字徽标块、导航、声明），移动端以 24px 间距垂直堆叠。墨海军蓝底配羊皮纸白文字，声明文字为 13px 板岩蓝。不放社交图标、订阅表单或虚构口碑数据。
+   动效：静态，无页脚动画。
 
-## 资源
-- 图片：Hero 四方院照片。将 https://media.vibefather.ai/assets/73548a67-9db2-4f00-b518-6ccf6caddb7e/quad-golden-hour.webp 下载到 public/images/quad-golden-hour.webp。替代文本：'A campus quad with stone halls in golden-hour light.' 用作深蓝色遮罩层下方的全出血 Hero 锚点图。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请在 ASSETS.md 中记录该确切署名。
-- 图片：图书馆拱廊。将 https://media.vibefather.ai/assets/73548a67-9db2-4f00-b518-6ccf6caddb7e/library-arches.webp 下载到 public/images/library-arches.webp。替代文本：'A stone library arcade in warm evening light.' 用于校园生活横条。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请在 ASSETS.md 中记录该确切署名。
-- 图片：河畔步道。将 https://media.vibefather.ai/assets/73548a67-9db2-4f00-b518-6ccf6caddb7e/riverwalk.webp 下载到 public/images/riverwalk.webp。替代文本：'A riverside path on campus with low sun on the water.' 用于校园生活横条。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请在 ASSETS.md 中记录该确切署名。
-- 图片：制造工作室。将 https://media.vibefather.ai/assets/73548a67-9db2-4f00-b518-6ccf6caddb7e/studio-lab.webp 下载到 public/images/studio-lab.webp。替代文本：'A bright fabrication studio with workbenches in late-afternoon light.' 用于校园生活横条。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请在 ASSETS.md 中记录该确切署名。
-- 图片：阶梯教室。将 https://media.vibefather.ai/assets/73548a67-9db2-4f00-b518-6ccf6caddb7e/lecture-hall.webp 下载到 public/images/lecture-hall.webp。替代文本：'A warm wooden lecture hall with tall windows and empty seats.' 用于招生时间线旁边。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请在 ASSETS.md 中记录该确切署名。
-- 图片：下草坪。将 https://media.vibefather.ai/assets/73548a67-9db2-4f00-b518-6ccf6caddb7e/lower-green.webp 下载到 public/images/lower-green.webp。替代文本：'Distant students playing on a green lawn at golden hour, seen from behind.' 用于校园生活横条。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请在 ASSETS.md 中记录该确切署名。
-- 图标：安装 lucide-react，并且只使用 GraduationCap、Bookmark、RotateCcw、MapPin、ArrowRight、ChevronDown、Users、Clock、CalendarCheck 和 Check。ISC 许可证。不要绘制任何校徽、印章、吉祥物或品牌标志；身份识别仅依靠字体字标本身。请在 ASSETS.md 中记录该包和许可证。
-- 字体：通过 @fontsource/fraunces 自托管 Fraunces 字重 600 和 700（OFL-1.1）。请在 ASSETS.md 中记录该包和许可证；不要使用字体 CDN。
-- 字体：通过 @fontsource/source-sans-3 自托管 Source Sans 3 字重 400、600 和 700（OFL-1.1）。请在 ASSETS.md 中记录该包和许可证；不要使用字体 CDN。
+## 素材
+- image：首屏主草坪照片。下载 https://media.vibefather.ai/assets/73548a67-9db2-4f00-b518-6ccf6caddb7e/quad-golden-hour.webp 至 `public/images/quad-golden-hour.webp`。替代文本：「金色黄昏光照下的石砌教学楼与校园主草坪。」用作海军蓝遮罩下的全出血首屏主图。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请在 `ASSETS.md` 中如实记录该署名。
+- image：图书馆连廊。下载 https://media.vibefather.ai/assets/73548a67-9db2-4f00-b518-6ccf6caddb7e/library-arches.webp 至 `public/images/library-arches.webp`。替代文本：「沐浴在温暖暮光中的石砌图书馆拱廊。」用于校园生活写真带。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请在 `ASSETS.md` 中如实记录该署名。
+- image：河畔步道。下载 https://media.vibefather.ai/assets/73548a67-9db2-4f00-b518-6ccf6caddb7e/riverwalk.webp 至 `public/images/riverwalk.webp`。替代文本：「斜阳洒向水面的校园临河步道。」用于校园生活写真带。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请在 `ASSETS.md` 中如实记录该署名。
+- image：制造工坊。下载 https://media.vibefather.ai/assets/73548a67-9db2-4f00-b518-6ccf6caddb7e/studio-lab.webp 至 `public/images/studio-lab.webp`。替代文本：「午后斜光里摆放着工作台的明亮制造工坊。」用于校园生活写真带。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请在 `ASSETS.md` 中如实记录该署名。
+- image：阶梯教室。下载 https://media.vibefather.ai/assets/73548a67-9db2-4f00-b518-6ccf6caddb7e/lecture-hall.webp 至 `public/images/lecture-hall.webp`。替代文本：「高窗明亮、座席整洁的温润木质阶梯教室。」配用于申请流程时间线旁。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请在 `ASSETS.md` 中如实记录该署名。
+- image：下草坪。下载 https://media.vibefather.ai/assets/73548a67-9db2-4f00-b518-6ccf6caddb7e/lower-green.webp 至 `public/images/lower-green.webp`。替代文本：「金色黄昏里在绿茵草坪上活动的远景学生背影。」用于校园生活写真带。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请在 `ASSETS.md` 中如实记录该署名。
+- icon：安装 `lucide-react` 并仅限使用 GraduationCap、Bookmark、RotateCcw、MapPin、ArrowRight、ChevronDown、Users、Clock、CalendarCheck 与 Check。ISC 许可。严禁绘制任何校徽、印章、吉祥物或品牌图形标志；品牌识别仅由纯文字徽标承担。在 `ASSETS.md` 中记录该依赖包与许可证。
+- font：通过 `@fontsource/fraunces` (OFL-1.1) 本地自托管 Fraunces 字重 600 与 700。在 `ASSETS.md` 中记录该字体包与许可证；严禁使用字体 CDN。
+- font：通过 `@fontsource/source-sans-3` (OFL-1.1) 本地自托管 Source Sans 3 字重 400、600 与 700。在 `ASSETS.md` 中记录该字体包与许可证；严禁使用字体 CDN。
 
-## 不要做
-- 任何地方都不得出现真实的大学、学院、吉祥物、印章、徽章、纹章、盾徽、字母组合图案或类似标志的图形。身份标识仅限由 [BRAND] 衍生的字体字标。
-- 照片必须展示建筑、景观和从背后或远处拍摄的学生生活——不得出现可辨认的面孔、可读的标牌，也不得将真实校园或地标呈现为这所大学。
-- 费用数字是虚构的样本：严格按照规定实现估算器数学逻辑，每个输出都标注为 'sample'，并在净额数字旁保持 'not a financial aid offer' 提示可见。
-- 截止日期仅使用笼统标签（Early / Regular）和相对表述——绝不使用真实日历日期、倒计时或任何基于访客时钟计算的内容。
-- 所有项目、统计数据、建筑、教职人员和资助数字均为虚构；绝不引用认证机构、排名、体育联盟或真实机构。
-- 表单仅限本地：任何地方都不得有提交、API、电子邮件或日历服务；仅将候选清单和参观请求持久化到 localStorage，并验证恢复的数据。
-- 无后端、服务器代码、数据库、认证或分析。通过单一构建命令在 dist/ 中生成静态输出。
-- 仅通过列出的 Fontsource 包自托管字体；绝不加载 Google Fonts、Adobe Fonts 或任何 CDN 样式表或脚本。
-- 生产环境无 source map，不将 src/ 复制到 dist/，保持 dist/ 在 20 MB 以下，并保持 Vite 的 base 为相对路径。
-- 不使用 Unsplash、Pexels、Pixabay、Google Images、占位图服务或热链接文件；仅使用六张生成的图片和原创代码绘制的 UI。
-- 不做 SEO 工作：无 meta 描述、Open Graph 标签、JSON-LD、站点地图或关键词堆砌的标题。一个包含 [BRAND] 的普通标题和一个 favicon 就足够了。
-- 筛选后的项目视图绝不能走入死胡同：始终显示带有可用 Reset 的空状态，且每个内部链接都是文件名或页内锚点，绝不是裸目录。
-- 在所有地方尊重 prefers-reduced-motion；无滚动劫持、视差、自定义光标或自动播放媒体。
-- 所有文案保持美式英语，并从 [BRAND] 和 [BRAND_SLUG] 构建品牌派生字符串（字标、存储键、slug、alt 文本），以便替代变量值永远不会留下默认品牌残留。
-- 网站必须在 1440×900 和 390×844 下渲染，且控制台零错误。
+## 禁忌事项
+- 严禁出现真实大学、学院、吉祥物、印章、校徽、纹章、盾牌、花押字母或类徽标图形。全站视觉识别严格仅使用基于 [BRAND] 派生的纯排印文字徽标。
+- 照片须呈现建筑、风光以及背影或远景中的校园生活——严禁可辨识正面人脸、可读标牌文字，或将真实高校与地标冒充本校。
+- 费用数据均为虚构示例：严格按规范公式实现估算器逻辑，所有结果均须标注「示例」，并在净学费数字旁保持「不构成正式资助要约」的可见提示。
+- 申请截止时间仅使用批次标签（早申 / 常规）与相对表述——严禁出现真实日历日期、倒计时或任何基于访客系统时钟的计算。
+- 所有专业、统计数据、楼宇名称、教职工与资助数字均为虚构；严禁提及真实认证机构、大学排名、体育联盟或现实院校。
+- 表单仅限本地运行：严禁对接任何提交接口、API、邮件或日历服务；仅将收藏与访校预约保存至 `localStorage` 并校验恢复数据。
+- 无后端、服务端代码、数据库、认证或统计埋点。单一构建命令产出静态文件至 `dist/`。
+- 仅通过所列 Fontsource 字体包自托管字体；严禁加载 Google Fonts、Adobe Fonts 或任何 CDN 样式表与脚本。
+- 生产环境禁用 source maps，不得将 `src/` 复制至 `dist/`，`dist/` 总大小控制在 20 MB 以内，并保持 Vite 的相对 `base` 配置。
+- 严禁使用 Unsplash、Pexels、Pixabay、Google Images、占位图服务或外部盗链文件；仅使用上述六张生成照片与原创代码绘制 UI。
+- 不做额外 SEO 堆砌：无 meta 描述、Open Graph 标签、JSON-LD、站点地图或关键词堆砌标题。简洁的 [BRAND] 标题与 favicon 即可。
+- 筛选后的专业列表绝不可陷入死胡同：无匹配结果时务必展示含可用「重置筛选」按钮的空状态，且所有站内链接均为文件名或页内锚点，绝不使用裸目录路径。
+- 全站严格遵循 `prefers-reduced-motion`；严禁滚动劫持、视差效果、自定义光标或自动播放媒体。
+- 保持全站文案语言风格统一流畅，并基于 [BRAND] 与 [BRAND_SLUG] 派生全部品牌关联字符串（文字徽标、存储键名、slug、替代文本），确保修改变量后不残留默认院校痕迹。
+- 站点须在 1440×900 与 390×844 视口下干净渲染且零控制台报错。
 
 ---
 — Prompt by VibeFather · https://vibefather.ai/t/university-admissions-website · CC BY-NC 4.0 (non-commercial; commercial use needs a VibeFather Pro license) · Request removal: https://vibefather.ai/takedown

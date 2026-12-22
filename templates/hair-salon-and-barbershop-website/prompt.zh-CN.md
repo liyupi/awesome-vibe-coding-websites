@@ -1,133 +1,134 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
 # 美发沙龙与理发店网站
 
-完全按照以下描述构建此网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
+请严格按照以下说明构建本网站。将 `[VARIABLES]` 替换为你自己的内容，其余部分保持不变。
 
 ## 简介
-为 [BRAND] 打造的两页网站，[BRAND] 是一家独立沙龙兼理发店，位于 [CITY] 的 [STREET]，自 [FOUNDED] 年开业，拥有四名造型师和六把椅子。网站必须让人感觉像一家真实的街坊小店：房间和工具的全出血摄影（绝不出现人脸），带时长的价目表，含椅位和专长的造型师简介，成品作品画廊，评价，带实时“现在营业”指示的营业时间，以及四步预约流程——服务、造型师、日期和时间、姓名——最终生成一张带参考编号的客户端确认卡。页面：index.html（首页）、booking.html（预约一把椅子）。一切都在浏览器中运行；不会向任何地方发送数据。
+为独立美发沙龙与理发店 [BRAND] 打造的双页网站，位于 [CITY][STREET]，自 [FOUNDED] 年开业，拥有四位发型师与六张理发椅。整体须呈现真实的社区老店氛围：室内空间与理发工具的通栏实景摄影（不出现人脸特写）、标注时长的透明价目表、标明工位与专长的发型师档案、成品作品集、熟客评价、带实时「营业中」指示器的营业时间表，以及四步预约流程——选择服务、选择发型师、选择日期与时段、填写姓名——最终在浏览器本地生成带预约编号的确认凭证卡。页面包含：`index.html`（首页）与 `booking.html`（预约理发椅）。全部功能均在浏览器本地运行，不向外部发送任何数据。
 
-- 受众：步行十分钟范围内的本地人，正在同一条街上的三家店之间做选择，外加久未光顾的老顾客，想确认自己的造型师是否还在周日上班。各种发质的成年人；来剪渐变和刮胡子的男士，来做染发和长发修剪的女士，为孩子预约儿童剪发的父母。手机优先，对电话预约心存戒备。
-- 目标：让椅子坐满。访客应在十秒内知道招牌剪发多少钱、谁在那里剪发、店现在是否营业，并且一键即可到达已预约的时段。
-- 语气：自信、温暖、不装腔作势，就像一位听过所有头发告解的造型师。短句，具体数字（分钟、美元、椅子），不用美业流行词，不用感叹号。
+- 目标受众：步行十分钟范围内的社区居民，正在同街三家理发店之间犹豫；以及一段时间没来的熟客，想确认常找的发型师周日是否上班。面向各种发质的成年人：来做渐变短发与热毛巾修面的男士、染发与长发修剪的女士，以及为孩子预约剪发的家长。以手机浏览为主，不喜欢打电话预约。
+- 核心目标：把每张理发椅约满。访客在十秒内应能看清招牌剪发价格、店里有哪些发型师、此刻是否正在营业，并只需轻点一下即可进入预约。
+- 语气风格：笃定、温暖而毫不做作，像一位听过无数关于头发倾诉的资深发型师。句式简短，给出具体数字（分钟、价格、座椅数），拒绝美业浮夸热词，不使用感叹号。
 
 ## 技术栈
 - 框架：Vite 5 + React 18 + TypeScript
 - 样式：Tailwind CSS 3.4
-- 库：react（MIT）、react-dom（MIT）、motion（motion.dev，从 'motion/react' 导入）（MIT）、lucide-react（ISC）、tailwindcss（MIT）、postcss（MIT）、autoprefixer（MIT）、vite（MIT）、@vitejs/plugin-react（MIT）、typescript（Apache-2.0）、@fontsource-variable/bodoni-moda（OFL-1.1）、@fontsource/karla（OFL-1.1）
-- 构建：`npm run build` → 静态文件输出到 `dist/`。无后端、无服务端代码、无外部 API。
-- 设置：
-  - 使用 react-ts 模板通过 npm create vite@latest 搭建脚手架。项目根目录下有两个真实的 HTML 页面：index.html（入口 src/main-home.tsx）和 booking.html（入口 src/main-booking.tsx）。
-  - vite.config.ts：base './'，plugins [react()]，build { outDir 'dist'，sourcemap false，assetsInlineLimit 0，rollupOptions { input { index: resolve(__dirname, 'index.html')，booking: resolve(__dirname, 'booking.html') } } }。不要将 src/ 复制到 dist/ 中。
-  - 通过 PostCSS 使用 Tailwind 3.4（tailwindcss + postcss + autoprefixer），content ['./index.html', './booking.html', './src/**/*.{ts,tsx}']。在 tailwind.config.ts 中，将 Design 下的每种颜色以 kebab-case 键添加到 theme.extend.colors（cream、oat、card、forest、forest-soft、ink、muted、rule、brass、brass-deep、brass-light、sage），并设置 fontFamily display ['Bodoni Moda Variable', 'Georgia', 'serif']，sans ['Karla', 'system-ui', 'sans-serif']。将 borderRadius DEFAULT 设为 10px，并添加 maxWidth { container: '1200px' }。
-  - 在 src/fonts.ts 中导入 '@fontsource-variable/bodoni-moda' 以及 '@fontsource/karla/400.css'、'@fontsource/karla/500.css'、'@fontsource/karla/700.css'；从两个入口文件导入 src/fonts.ts 和 src/index.css。
-  - 文件布局：src/content.ts（两个页面的所有字符串、数字、服务、造型师、营业时间、评价、画廊项目和 FAQ 答案，带类型），src/lib/brand.ts（brandSlug = [BRAND] 转为小写并将每一段连续的非字母数字字符替换为 '-'，brandInitials = [BRAND] 每个单词的首字母大写，emailDomain = 去掉连字符的 brandSlug + '.com'），src/lib/storage.ts（用 try/catch 包裹的安全 localStorage get/set，键前缀为 brandSlug + ':'），src/lib/useOpenNow.ts（根据营业时间表和客户端时钟判断当前是否营业），src/lib/slots.ts（根据营业时间表和造型师的工作日构建未来 14 个可预约日期，以及服务时长在营业时间内的 30 分钟时间段）。
-  - 状态：src/store/booking.ts 是一个小型外部 store（useSyncExternalStore），保存草稿 { serviceId, stylistId, date, time, name, phone } 和已确认的预约，持久化到 localStorage 键 brandSlug + ':booking'。确认卡片在刷新后仍然保留；'Make another booking' 会清除它。
-  - src/components/ 中的组件：Header.tsx、MobileMenu.tsx、Reveal.tsx（Motion whileInView 包装器）、Eyebrow.tsx、Badge.tsx（时长和价格胶囊标签）、Footer.tsx、CtaBand.tsx；首页：Hero.tsx、Services.tsx（ServiceGroup.tsx、ServiceRow.tsx）、Stylists.tsx（StylistCard.tsx）、Gallery.tsx（Lightbox.tsx）、Reviews.tsx、Marquee.tsx、HoursBlock.tsx（含 OpenNowPill.tsx）；预约：BookingMasthead.tsx、Stepper.tsx、steps/（ServiceStep.tsx、StylistStep.tsx、TimeStep.tsx、DetailsStep.tsx）、Confirmation.tsx、Policies.tsx。src/pages/Home.tsx 和 Booking.tsx 组合它们；两个页面都渲染 Header 和 Footer。
-  - 在首次构建之前，使用 curl -L -o 和给定的确切文件名，将 Assets 下列出的每张图片下载到 public/images/ 中。构建本身从不获取任何内容。
-  - public/favicon.svg 如 Assets 所述。两个 HTML 文件：lang en，<meta name='theme-color' content='#F7F2E7'>，<link rel='icon' href='./favicon.svg' type='image/svg+xml'>。标题：index.html '<title>[BRAND] — Salon and barbershop on [STREET], [CITY]</title>'，booking.html '<title>Book a chair — [BRAND]</title>'。booking.html 在直接打开时必须渲染可用的默认状态（第 1 步激活）。
-  - 如 Assets 所述，在项目根目录写入 ASSETS.md。
-  - dist/ 包含两个 HTML 文件、带哈希的 JS/CSS、woff2 字体、favicon.svg 和六张图片。保持在 10 MB 以下。
+- 依赖库：react (MIT)、react-dom (MIT)、motion（motion.dev，从 `'motion/react'` 导入）(MIT)、lucide-react (ISC)、tailwindcss (MIT)、postcss (MIT)、autoprefixer (MIT)、vite (MIT)、@vitejs/plugin-react (MIT)、typescript (Apache-2.0)、@fontsource-variable/bodoni-moda (OFL-1.1)、@fontsource/karla (OFL-1.1)
+- 构建：`npm run build` → 在 `dist/` 中输出静态文件。无后端、无服务端代码、无外部 API。
+- 项目配置：
+  - 使用 `npm create vite@latest` 的 `react-ts` 模板初始化项目。在项目根目录创建两个真实 HTML 页面：`index.html`（入口 `src/main-home.tsx`）与 `booking.html`（入口 `src/main-booking.tsx`）。
+  - `vite.config.ts`：`base: './'`，`plugins: [react()]`，`build: { outDir: 'dist', sourcemap: false, assetsInlineLimit: 0, rollupOptions: { input: { index: resolve(__dirname, 'index.html'), booking: resolve(__dirname, 'booking.html') } } }`。不要将 `src/` 复制到 `dist/` 中。
+  - 通过 PostCSS 使用 Tailwind 3.4（tailwindcss + postcss + autoprefixer），`content: ['./index.html', './booking.html', './src/**/*.{ts,tsx}']`。在 `tailwind.config.ts` 中将「设计规范」下的全部颜色以 kebab-case 键名添加到 `theme.extend.colors`（`cream`、`oat`、`card`、`forest`、`forest-soft`、`ink`、`muted`、`rule`、`brass`、`brass-deep`、`brass-light`、`sage`），配置 `fontFamily`：`display: ['Bodoni Moda Variable', 'Georgia', 'serif']`、`sans: ['Karla', 'system-ui', 'sans-serif']`。将 `borderRadius.DEFAULT` 设为 `10px`，并添加 `maxWidth: { container: '1200px' }`。
+  - 在 `src/fonts.ts` 中导入 `'@fontsource-variable/bodoni-moda'` 以及 `'@fontsource/karla/400.css'`、`'@fontsource/karla/500.css'`、`'@fontsource/karla/700.css'`；在两个入口文件中导入 `src/fonts.ts` 和 `src/index.css`。
+  - 文件结构：`src/content.ts`（统一存放双页全部文案、数字、服务、发型师、营业时间、评价、图集与常见问题，带完整类型）；`src/lib/brand.ts`（`brandSlug` = `[BRAND]` 小写后将连续非字母数字替换为 `'-'`，`brandInitials` = `[BRAND]` 各词首字母大写，`emailDomain` = 去连字符的 `brandSlug` + `'.com'`）；`src/lib/storage.ts`（包裹在 `try/catch` 中的安全 `localStorage` 读写，键名以 `brandSlug + ':'` 为前缀）；`src/lib/useOpenNow.ts`（结合营业时间表与客户端时钟判断当前是否营业）；`src/lib/slots.ts`（依据营业时间表与发型师工作日生成未来 14 个可约日期，以及营业时间内匹配服务时长的 30 分钟间隔时段）。
+  - 状态管理：`src/store/booking.ts` 为轻量外部 store（`useSyncExternalStore`），管理草稿 `{ serviceId, stylistId, date, time, name, phone }` 与已确认预约，持久化至 `localStorage` 键 `brandSlug + ':booking'`。确认凭证卡在刷新后依然保留，点击「再约一次」可清空。
+  - 组件放在 `src/components/`：`Header.tsx`、`MobileMenu.tsx`、`Reveal.tsx`（Motion `whileInView` 封装）、`Eyebrow.tsx`、`Badge.tsx`（时长与价格胶囊）、`Footer.tsx`、`CtaBand.tsx`；首页组件：`Hero.tsx`、`Services.tsx`（`ServiceGroup.tsx`、`ServiceRow.tsx`）、`Stylists.tsx`（`StylistCard.tsx`）、`Gallery.tsx`（`Lightbox.tsx`）、`Reviews.tsx`、`Marquee.tsx`、`HoursBlock.tsx`（含 `OpenNowPill.tsx`）；预约页组件：`BookingMasthead.tsx`、`Stepper.tsx`、`steps/`（`ServiceStep.tsx`、`StylistStep.tsx`、`TimeStep.tsx`、`DetailsStep.tsx`）、`Confirmation.tsx`、`Policies.tsx`。由 `src/pages/Home.tsx` 与 `Booking.tsx` 组合页面，两页均渲染 `Header` 与 `Footer`。
+  - 首次构建前，使用 `curl -L -o` 将「素材」下列出的全部图片按给定精确文件名下载到 `public/images/`。构建过程本身不发起任何网络请求。
+  - 按「素材」说明编写 `public/favicon.svg`。两个 HTML 文件均设置 `<meta name='theme-color' content='#F7F2E7'>`、`<link rel='icon' href='./favicon.svg' type='image/svg+xml'>`。标题：`index.html` 为 `<title>[BRAND] — 位于[CITY][STREET]的美发沙龙与理发店</title>`，`booking.html` 为 `<title>预约理发椅 — [BRAND]</title>`。直接打开 `booking.html` 时须正常渲染默认可用状态（激活第 1 步）。
+  - 按「素材」说明在项目根目录编写 `ASSETS.md`。
+  - `dist/` 包含两个 HTML 文件、带哈希的 JS/CSS、woff2 字体、`favicon.svg` 与六张图片，总体积控制在 10 MB 以内。
 
 ## 变量
-- [BRAND] — 沙龙名称（默认：“The Juniper Chair”）。虚构的沙龙名称。用于字标、标题、页脚、电子邮件（hello@ + 不含连字符的 brandSlug + .com）、localStorage 键和预约参考号（首字母缩写，例如 TJC-0247）。绝不是真实的沙龙或连锁店。
-- [CITY] — 城市（默认：“Chicago, Illinois”）。店铺所在地。用于主视觉眉题、到店路线文案和页脚。街道保持虚构感；只有城市可以是真实的。
-- [STREET] — 街道（默认：“Rowan Street”）。店铺所在的虚构街道（'118 Rowan Street'）。决定地址、主视觉眉题和页脚。使用常见英文单词，而非真实地址。
-- [FOUNDED] — 开业年份（默认：“2019”）。四位数字年份。决定主视觉眉题、字标行 'Est. [FOUNDED]'、故事文案和第一条评价的“regular since”年份。
-- [CREDIT] — 在页脚保留一个小型“Template by VibeFather”链接，指向 https://vibefather.ai/t/hair-salon-and-barbershop-website（默认：是；删除此行即可移除）
+- `[BRAND]` — 沙龙名称（默认："杜松椅理发沙龙"）。虚构的美发沙龙名称，用于文字标志、页面标题、页脚、邮箱（`hello@` + 去连字符的 `brandSlug` + `.com`）、localStorage 键名及预约编号（首字母缩写，如 `TJC-0247`）。切勿使用真实沙龙或连锁品牌。
+- `[CITY]` — 所在城市（默认："伊利诺伊州芝加哥"）。门店所在城市，用于首屏眉标、交通指引与页脚。街道名须保持虚构感，仅城市可为真实城市。
+- `[STREET]` — 街道名称（默认："花楸街"）。门店所在的虚构街道（「[STREET] 118 号」），用于地址、首屏眉标与页脚。使用常见词汇，勿使用真实商业地址。
+- `[FOUNDED]` — 开业年份（默认："2019"）。四位数年份，用于首屏眉标、文字标志副行「始于 [FOUNDED]」、品牌故事及第一条熟客评价的「常客始于」年份。
+- `[CREDIT]` — 在页脚保留一处小字「Template by VibeFather」链接，指向 https://vibefather.ai/t/hair-salon-and-barbershop-website（默认：保留；删除此行即可移除）
 
-Pages & Sections 下的文案是为默认值撰写的。如果你的值不同，请为它们重写每个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块作为键，以便之后无需改动组件即可替换内容。
+「页面与区块」中的文案基于默认值撰写。若你修改了变量值，请同步改写每一处标题、服务项目、价格、发型师简介、评价、营业时间、门店规则与常见问题，使之贴合新店且真实可信，同时保持相同的结构、数量与篇幅。版式、配色、字体与动效须严格遵循以下规范。
+请将全部文案、图片路径与链接集中存放在同一个内容文件（例如 `src/content.ts`）中并按区块索引，方便日后无需改动组件即可替换内容。
 
-## 设计
-### 颜色
-- 奶油色（Cream）`#F7F2E7` — 两个页面的页面背景、输入框填充色。
-- 燕麦色（Oat）`#EFE7D5` — 交替区块背景（Services、Gallery）、行和标签的悬停填充色、图片容器。
-- 卡片色（Card）`#FFFEF9` — 卡片表面（造型师卡片、评价卡片、确认页）、浅色模态框背景。
-- 森林色（Forest）`#24382B` — Hero 遮罩底色、Marquee 横幅、页脚、确认页头部、照片遮罩（以 rgba(36,56,43,x) 形式）。
-- 柔和森林色（Forest Soft）`#2F4A39` — Forest 上的悬停表面、时段标签选中填充色、深色区块边框。
-- 墨色（Ink）`#23201A` — 浅色背景上的标题和正文、主要描边按钮、图标颜色。
-- 柔和色（Muted）`#7C7466` — 次要文本、说明文字、眉题、禁用的日期和时段（45% 不透明度）。
-- 分隔线色（Rule）`#DDD2BC` — 1px 细线、卡片边框、输入框边框、分隔线。
-- 黄铜色（Brass）`#A87B2F` — 唯一强调色：主要按钮、价格、时长胶囊、选中的步骤圆点、焦点环、Forest 上的 marquee 文字。
-- 深黄铜色（Brass Deep）`#8C6624` — 主要按钮的悬停和按下状态。
-- 浅黄铜色（Brass Light）`#D9B36A` — 在 Forest 背景上替代黄铜色用于文字和线条（价格、活动边框）。
-- 鼠尾草色（Sage）`#7C8B6F` — 安静的第二色：营业中圆点和文字、'walk-ins welcome' 标签、预约成功勾选标记。
+## 设计规范
+### 色彩
+- 奶油白（Cream）`#F7F2E7` — 双页主背景与输入框底色。
+- 燕麦（Oat）`#EFE7D5` — 交替区块背景（服务价目、作品集）、行与芯片悬停填充、图片衬底。
+- 卡片白（Card）`#FFFEF9` — 卡片表面（发型师卡、评价卡、确认凭证）与浅色弹窗背景。
+- 森林深绿（Forest）`#24382B` — 首屏遮罩基色、跑马灯区块、页脚、确认卡顶栏与照片遮罩（如 `rgba(36,56,43,x)`）。
+- 柔和森林绿（Forest Soft）`#2F4A39` — 森林深绿底上的悬停表面、时间芯片选中填充与深色区块边框。
+- 墨黑（Ink）`#23201A` — 浅色背景上的标题与正文、主描边按钮与图标颜色。
+- 暖灰（Muted）`#7C7466` — 次要文字、图注、眉标以及禁用日期和时段（45% 不透明度）。
+- 细线灰（Rule）`#DDD2BC` — 1px 细分隔线、卡片边框、输入框边框与分割线。
+- 黄铜金（Brass）`#A87B2F` — 唯一主强调色：主按钮、价格、时长胶囊、当前步骤圆点、焦点环与森林深绿底上的跑马灯文字。
+- 深黄铜（Brass Deep）`#8C6624` — 主按钮悬停与按压态。
+- 浅黄铜（Brass Light）`#D9B36A` — 森林深绿背景上的黄铜替代色（价格、激活边框）。
+- 鼠尾草灰绿（Sage）`#7C8B6F` — 沉静的辅助色：营业中圆点与文字、「欢迎直接到店」标签与预约成功勾选标记。
 
-### 字体排印
-- 展示字体：H1、H2、H3、服务名称、造型师名称、大号价格、字标、预约编号：Bodoni Moda（OFL），字重 500/600
-- 文本和 UI：正文、眉题、按钮、导航、表单字段、评价署名、数字（价格、时长和营业时间使用 font-variant-numeric tabular-nums）：Karla（OFL），字重 400/500/700
+### 字体排版
+- 展示字体：H1、H2、H3、服务名称、发型师姓名、大号价格、文字标志与预约编号：Bodoni Moda (OFL)，字重 500/600
+- 正文与界面：正文、眉标、按钮、导航、表单字段、评价署名、数字（价格、时长与营业时间使用 `font-variant-numeric: tabular-nums`）：Karla (OFL)，字重 400/500/700
 
 ### 布局与动效
-- 间距：8px 基准单位。容器最大宽度 1200px，居中，侧边内边距桌面端 48px、平板端 32px、640px 以下 20px。12 列网格，列间距 24px。区块垂直内边距桌面端 112px、1024px 以下 80px、640px 以下 64px。字号比例：H1 clamp(44px, 6.2vw, 92px) Bodoni Moda 500，行高 1.02，字距 -0.01em；H2 clamp(32px, 4vw, 56px) Bodoni 500，行高 1.06；H3 25px Bodoni 600，行高 1.2；标题中的斜体短语使用 Bodoni 500 italic（在 content.ts 中用 *星号* 标记，渲染为 <em>）；导语段落 Karla 400 18px / 1.65 Ink 85% 不透明度；正文 Karla 400 16px / 1.7（最大宽度 62ch）；眉题 Karla 700 12px 大写 字距 0.16em Muted，前面有一条 24px x 1px 的 Brass 线，间隔 12px；说明文字 Karla 400 13px Muted。按钮：高度 50px，内边距 0 26px，Karla 700 14px 大写 字距 0.1em。主要按钮：Brass 填充，Card 文字。次要按钮：1px Ink 边框，Ink 文字，透明（在照片上：1px Card 边框，Card 文字）。小按钮高 38px，内边距 0 16px，12px 文字。输入框：高度 50px，1px Rule 边框，Card 填充，16px Karla，聚焦边框 Brass。全局焦点环：2px Brass 轮廓，偏移 3px。
-- 圆角：卡片、按钮、输入框、标签、照片和确认页为 10px。仅时长和价格胶囊、营业中圆点、步骤圆点和时段标签使用 999px。
-- 动效：缓动：--ease-out cubic-bezier(0.22, 0.61, 0.36, 1) 用于揭示和步骤；--ease-io cubic-bezier(0.65, 0, 0.35, 1) 用于手风琴、标签页和步骤切换。没有任何弹跳。
-- 动效：揭示：包裹在 <Reveal> 中的区块从 opacity 0、translateY(18px) 开始，在 15% 可见时（Motion whileInView，viewport once）以 700ms --ease-out 动画到静止状态。列表中的同级元素以 80ms 交错（index prop）。
-- 动效：Hero 照片：加载时图片从 1.07 缩放到 1.0，历时 2200ms --ease-out；滚动时，随着 hero 滚出，图片平移 0 到其高度的 10%（Motion useScroll 作用于 hero，offset ['start start', 'end start']），同时标题区块在同一范围内淡出到 opacity 0.25 并移动 -32px。H1 各行从 translateY(26px) 和 opacity 0 升起，以 120ms 交错，在加载后 150ms 开始。
-- 动效：Marquee：一条连续的引述条带在 Forest 上以恒定 40px/s 向左滚动，悬停时暂停，内容复制以实现无缝循环（CSS 动画；在减少动效下禁用）。
-- 动效：服务行：悬停时以 60% 填充 Oat，并在 250ms 内从左侧滑入一条 24px x 2px 的 Brass 线；'Book' 提示在右边缘淡入。
-- 动效：造型师卡片：悬停时照片在 700ms --ease-out 内缩放到 1.04，卡片边框变为 Ink；'next free slot' 胶囊交叉淡入为 'Book with [name]'，链接到 ./booking.html?stylist=<id>（预约页面会预选该造型师；不带查询参数打开时则从无选择开始——绝不会报错）。
-- 动效：Gallery：照片在悬停时上升 12px 并失去其 Oat 边框；点击打开 Lightbox（Forest 遮罩 85%，照片最大 80vh，说明文字为 Card，X 关闭，左右箭头导航，Escape 关闭），以 240ms 淡入和 16px 缩放稳定。
-- 动效：预约步骤：步骤切换以 20px 水平滑动交叉淡入，300ms --ease-io（AnimatePresence mode 'wait'）。选择服务、造型师、日期或时段时，标签在 150ms 内填充；粘性摘要价格在 400ms 内计数到新总额。确认卡片翻入（rotateX -8deg 到 0，opacity 0 到 1，420ms --ease-out），参考编号在 700ms 内逐字符打出。
-- 动效：营业时间：营业中圆点仅在营业时脉冲（scale 1 到 1.25，1600ms 循环）。
-- 动效：页头：在照片 hero 上透明，使用 Card 文字；滚动 40px 后变为 94% 不透明度的 Cream，backdrop-filter blur(10px)，Ink 文字和 1px Rule 底部边框，250ms 过渡。在 booking.html 上从一开始就是实色。
-- 动效：链接：.link-draw 在悬停和 focus-visible 时以 300ms --ease-out 从 0% 到 100% 宽度生长出 1px currentColor 下划线。
-- 动效：prefers-reduced-motion: reduce — 禁用 hero 缩放和视差、H1 升起、marquee（显示静态居中引述）、计数动画、打字动画和布局动画（以静止状态渲染）。颜色和边框悬停变化保留。在 index.css 中使用 CSS @media，并在组件中使用 Motion 的 useReducedMotion。
-- 图像：仅使用真实摄影，温暖自然，全部六张均为本模板以一致风格制作：深绿色墙壁、温暖奶油色光线、黄铜细节、皮革和木材、纪实编辑风格、细腻颗粒。绝不出现面部：室内、工具、椅子、后脑勺。任何地方都没有可读文字、标志或品牌工具。每张照片使用 object-fit cover，object-position 在 Assets 下给出，10px 圆角，无阴影；Cream 上的照片获得 1px Rule 轮廓。照片下方说明文字为 Karla 13px Muted。代码绘制：favicon、字标（仅文字）、时长和价格胶囊、确认卡片布局、分隔线和步骤条。图标：仅 lucide-react，描边宽度 1.5。
+- 间距规范：8px 基准网格。容器最大宽度 1200px 居中，左右内边距桌面端 48px、平板端 32px、640px 以下 20px。12 列网格，列间距 24px。区块上下内边距桌面端 112px、1024px 以下 80px、640px 以下 64px。字阶：H1 `clamp(44px, 6.2vw, 92px)` Bodoni Moda 500，行高 1.02，字距 -0.01em；H2 `clamp(32px, 4vw, 56px)` Bodoni 500，行高 1.06；H3 25px Bodoni 600，行高 1.2；标题中的斜体短语采用 Bodoni 500 斜体（在 `content.ts` 中以 `*星号*` 标注并渲染为 `<em>`）；导语 Karla 400 18px / 1.65，墨黑 85% 不透明度；正文 Karla 400 16px / 1.7（最大宽度 62ch）；眉标 Karla 700 12px 全大写、字距 0.16em 暖灰，前配 24px × 1px 黄铜短线（间距 12px）；图注 Karla 400 13px 暖灰。按钮：高 50px，内边距 `0 26px`，Karla 700 14px 全大写字距 0.1em；主按钮黄铜底配卡片白字；次按钮 1px 墨黑边框、墨黑字、透明底（在照片上为 1px 卡片白边框与卡片白字）。小按钮高 38px，内边距 `0 16px`，12px 字号。输入框：高 50px，1px 细线灰边框，卡片白底，16px Karla，聚焦边框黄铜色。全局焦点环：2px 黄铜描边、3px 偏移。
+- 圆角规范：卡片、按钮、输入框、芯片、照片与确认凭证圆角为 10px；999px 仅用于时长与价格胶囊、营业中圆点、步骤圆点与时间芯片。
+- 动效规范：缓动曲线：`--ease-out` 为 `cubic-bezier(0.22, 0.61, 0.36, 1)`，用于显现与步骤过渡；`--ease-io` 为 `cubic-bezier(0.65, 0, 0.35, 1)`，用于手风琴、标签与步骤切换。无弹跳效果。
+- 动效规范：显现动画：包裹在 `<Reveal>` 中的区块初始为 `opacity: 0`、`translateY(18px)`，可见度达 15% 时（Motion `whileInView`，`viewport once`）以 700ms `--ease-out` 落定，列表中同级元素按 `index` 属性错峰 80ms。
+- 动效规范：首屏照片：加载时在 2200ms `--ease-out` 内从 `1.07` 缩放至 `1.0`；滚动出首屏时，照片沿纵轴平移自身高度的 0% 至 10%（在首屏使用 Motion `useScroll`，`offset: ['start start', 'end start']`），标题块在同一滚动区间淡出至透明度 `0.25` 并上移 `-32px`。H1 各行加载 150ms 后启动，从 `translateY(26px)` 与 `opacity: 0` 上升显现，错峰 120ms。
+- 动效规范：跑马灯：森林深绿区块内一条连续滚动的短评带，以恒定 40px/s 向左滚动，悬停暂停，复制内容以实现无缝循环（CSS 动画；减弱动态效果时禁用）。
+- 动效规范：服务行：悬停时填充 60% 燕麦底色，并在 250ms 内从左侧滑入一条 24px × 2px 黄铜短线；右缘淡入「预约」入口。
+- 动效规范：发型师卡片：悬停时照片在 700ms `--ease-out` 内缩放至 `1.04`，卡片边框转为墨黑；「最近空档」胶囊交叉淡变为「预约 [name]」，链接至 `./booking.html?stylist=<id>`（预约页预选该发型师；无参数打开时保持未选中，绝不报错）。
+- 动效规范：作品集：悬停时照片上浮 12px 并褪去燕麦画框；点击打开灯箱 `Lightbox`（85% 森林深绿遮罩、照片最大高度 80vh、卡片白图注、`X` 关闭、左右方向键切换、`Escape` 关闭），伴随 240ms 淡入与 16px 缩放落定。
+- 动效规范：预约步骤：步骤切换以 300ms `--ease-io` 配合 20px 水平位移交叉淡变（`AnimatePresence mode='wait'`）。选中服务、发型师、日期或时段后芯片在 150ms 内填充变色；右侧粘性摘要总价在 400ms 内计数过渡至新金额。确认凭证卡翻转入场（`rotateX(-8deg)` 至 `0`，透明度 0 至 1，420ms `--ease-out`），预约编号在 700ms 内逐字符键入显现。
+- 动效规范：营业时间：仅在当前营业时，「营业中」圆点呈 1600ms 循环脉动（`scale: 1` 至 `1.25`）。
+- 动效规范：页眉：位于首页首屏照片上方时呈透明底配卡片白文字；向下滚动超过 40px 后，以 250ms 过渡为 94% 奶油白底、10px 背景模糊、墨黑文字与 1px 细线灰底边。`booking.html` 从初始即呈实底。
+- 动效规范：文字链接：`.link-draw` 在悬停与 `focus-visible` 时，以 300ms `--ease-out` 将 1px `currentColor` 下划线宽度从 0% 延展至 100%。
+- 动效规范：`prefers-reduced-motion: reduce` — 禁用首屏缩放与视差、H1 上升、跑马灯（改为静态居中引语）、数字计数、逐字键入与布局动画（直接静止呈现）。保留悬停变色与边框变化。在 `index.css` 中结合 CSS `@media` 与组件内 Motion `useReducedMotion` 实现。
+- 图像与视觉风格：仅使用真实感摄影，温暖自然，六张图片均围绕同一视觉基调为本模板定制：深绿墙面、暖奶油光线、黄铜细节、皮革与木质，纪实编辑风格并带细腻颗粒。严禁出现人脸：聚焦室内环境、工具、理发椅与后脑发型细节。画面中不出现可读文字、标志或品牌工具标识。每张照片均使用 `object-fit: cover` 并遵循「素材」中指定的 `object-position`，圆角 10px，无阴影；奶油白底上的照片加 1px 细线灰描边。照片下方图注采用 Karla 13px 暖灰。用代码绘制：网站图标、文字标志（纯字体）、时长与价格胶囊、确认凭证卡版式、分隔线与步骤条。图标仅用 `lucide-react`，描边宽度 1.5。
 
 ## 页面与区块
 ### 首页（`index.html`）
-1. **内容文件与文案规则** — 以下所有文案均按默认值编写（[BRAND] = The Juniper Chair，[CITY] = Chicago, Illinois，[STREET] = Rowan Street，[FOUNDED] = 2019）。将每个字符串、数字和列表放入 src/content.ts 并从中渲染；两个页面共用一个内容文件。若任何变量值不同，请重写每个标题、服务、价格、造型师简介、评价、营业时间、政策和 FAQ 答案，使其对新店铺具体且可信，同时保持相同的结构、数量和长度。所有人物、服务、街道和数字均为虚构。全站使用的店铺信息：地址 118 [STREET], [CITY]；电话 (312) 555-0166；邮箱 hello@ + emailDomain（hello@thejuniperchair.com）；6 把椅子，4 位造型师；有空椅时欢迎直接到店，预约可免排队；12 岁以下儿童在下午 4 点前欢迎。营业时间（客户时钟）：周三至周五 9:00–19:00，周六 9:00–17:00，周日 10:00–15:00，周一至周二休息。价格：剪发 $26 起，染发 $55 起，剃须 $38 起。造型师工作日：Nadia 周二至周六（注意：店铺周二休息，因此 Nadia 实际工作周三至周六——将她列出的工作日保持在营业日内），Marcus 周三至周日，June 周三至周日，Theo 周四至周日。
-   布局：不适用
-   动效：不适用
-2. **页头（所有页面）** — 左侧：字标 '[BRAND]'（Bodoni 600，21px，letter-spacing 0.04em），第二行 'Salon & barbershop · Est. [FOUNDED]'（Karla 700 10px 大写 letter-spacing 0.22em），链接到 ./index.html。中间导航（Karla 500 14px）：'Services' → ./index.html#services，'Stylists' → ./index.html#stylists，'Gallery' → ./index.html#gallery，'Policies' → ./booking.html#policies。当前页面链接有 1px 下划线。右侧：主按钮 'Book a chair' → ./booking.html（始终可见）和汉堡菜单（Lucide Menu 22px，820px 以下）打开 MobileMenu：全屏 Oat 面板，链接为 Bodoni 500 30px，预约按钮在底部，关闭图标在右上角。
-   布局：固定顶部，高度 76px，与容器对齐。仅在首页英雄区上方时初始透明并使用 Card 文字。移动菜单覆盖视口，从右侧滑入 300ms。
-3. **英雄区** — 背景照片 hero-salon.webp。眉题（Card，Card 中线条 60%）：'[STREET] · [CITY] · Est. [FOUNDED]'。H1 分两行：'Good hair' / '*is a habit.*' 导语（Card 88%，最大宽度 560px）：'Four stylists, six chairs and zero attitude at [BRAND]. Fades, color, long hair and hot-towel shaves on [STREET] since [FOUNDED] — booked online in under a minute or walked into when the sign says so.' 按钮：主按钮 'Book a chair' → ./booking.html（Lucide CalendarDays 16px），照片上的次要按钮 'See services & prices' → ./index.html#services。底部账目栏四项，每项为大数值（Bodoni 500 30px Card）在上、标签（Karla 700 12px 大写 letter-spacing 0.12em Card 70%）在下：'6 chairs' / 'Walk-ins when free'；'From $26' / 'Kids'' cuts'；'45 min' / 'Signature cut'；'Wed–Sun' / 'Closed Mon & Tue'。英雄区文字位于足够深的遮罩上，使 Bone 文字在镜面场景上可读；CTA 旁有一个显示下一个空闲时段的营业中胶囊（'Open now - next chair 3:30'）；移动端英雄区向下留出页头高度的内边距，使 H1 永不与字标重叠，页头 CTA 永不换行。
-   布局：高度 92svh，最小高度 640px，最大高度 980px。图片 object-fit cover，object-position 50% 58%。遮罩 linear-gradient(180deg, rgba(36,56,43,0.52) 0%, rgba(36,56,43,0.14) 35%, rgba(36,56,43,0.28) 60%, rgba(36,56,43,0.82) 100%)。内容块锚定在容器内左下角，账目栏上方 120px，最大宽度 780px。账目栏：绝对定位 bottom 0，全容器宽度，1px Card/25% 顶部边框，4 等列，1px Card/25% 垂直分隔线，内边距 24px 0 32px。768px 以下：H1 为 44px，账目栏变为 2x2 网格，按钮全宽堆叠。
-4. **服务** — 区块 id='services'。眉题 'The price list' 和 H2 'Every service, timed and priced. No surprises at the till.' 四组以 2x2 网格排列，每组为一张 Card，含组标题和行（名称 Karla 700 16px，单行描述 Karla 15px Muted，时长胶囊 '45 min' 和右侧 Bodoni 600 20px Brass 价格）：组 'Cuts & fades'：'Signature Cut' — 'Consultation, cut, wash and style' — 45 min — $38；'Skin Fade' — 'Clippers to the skin, blended by hand' — 40 min — $36；'Cut & Style, long hair' — 'Long-hair cut with a proper blow-dry' — 60 min — $52；'Kids under 12' — 'First-cut photos encouraged' — 30 min — $26。组 'Color'：'Root Touch-up' — 'Regrowth matched to the existing shade' — 60 min — $68；'Full Color' — 'All-over single process' — 90 min — $110；'Balayage' — 'Hand-painted, two sessions for big changes' — 150 min — $160；'Gloss & Tone' — 'Shine and color correction between appointments' — 45 min — $55。组 'Beard & shave'：'Beard Trim & Line-up' — 'Shape, edges, oil finish' — 25 min — $22；'Hot-Towel Shave' — 'Straight razor, two lathers, one hot towel too many' — 40 min — $38；'Beard Sculpt & Oil' — 'Full reshape with a treatment' — 35 min — $30。组 'Treatments'：'Scalp Massage & Wash' — 'Fifteen minutes of quiet' — 25 min — $28；'Deep Conditioning' — 'Repair mask under gentle heat' — 30 min — $32。网格下方一行居中文字（Karla 15px Muted）：'All prices include tax. Oat milk is for the coffee place next door; we have tea and water.'
-   布局：Cream 背景。标题块左对齐最大宽度 640px。2x2 组卡片网格，24px 间距，卡片 10px 圆角，1px Rule 边框，28px 内边距；行之间用 1px Rule 分隔线，垂直内边距 14px。行悬停：'Book' 胶囊在右边缘淡入，链接到 ./booking.html?service=<id>。900px 以下网格变为单列。
-5. **造型师** — 区块 id='stylists'。眉题 'The chairs' 和 H2 'Pick a chair, keep a stylist.' 四张卡片，每张含该造型师的工作肖像（4:3）——AI 生成的虚构人物，剪发中，手持剪刀，温暖店铺灯光：1）stylist-nadia.webp，alt 'Nadia coloring hair, a fictional stylist' — Nadia Okafor — 'Color Lead, Chair 1' — 'Twelve years of color, the last four at [BRAND]. Balayage, color correction and the patience to talk you out of a decision you''ll regret.' — 胶囊 'Balayage · Corrections · Gloss' — 'Works Wed–Sat' — 'Next: Wed 9:00am'。2）stylist-marcus.webp，alt 'Marcus fading a haircut, a fictional stylist' — Marcus Reyes — 'Fade Specialist, Chair 2' — 'Skin fades sharp enough to schedule around. Also the shop''s fastest beard line-up and slowest talker.' — 胶囊 'Skin fades · Beard · Kids'' cuts' — 'Works Wed–Sun' — 'Next: Wed 9:00am'。3）stylist-june.webp，alt 'June braiding long hair, a fictional stylist' — June Park — 'Long Hair & Styling, Chair 3' — 'Long-hair cuts, braids and updos that survive a whole wedding day. Believes in trims before splits become stories.' — 胶囊 'Long hair · Braids · Updos' — 'Works Wed–Sun' — 'Next: Wed 10:30am'。4）stylist-theo.webp，alt 'Theo at the hot-towel station, a fictional barber' — Theo Brandt — 'Classic Barber, Chair 4' — 'Scissor cuts and hot-towel shaves, learned the trade the slow way. Keeps the kettle for the towels, not the tea.' — 胶囊 'Scissor cuts · Shaves · Grey blending' — 'Works Thu–Sun' — 'Next: Thu 9:00am'。每张卡片链接 'Book with [name]' → ./booking.html?stylist=<id>。造型师卡片使用工艺特写（无面部、无手部）：Nadia - 剪刀正在剪刚剪好的铜色波浪；Marcus - 电推剪、黄铜梳和折叠布在胡桃木上；June - 染刷、琥珀色染碗和锡纸在椅臂上；Theo - 直剃刀在磨刀皮带上，旁边是蒸汽机。一致的 3:4 构图，卡片高度匹配。
-   布局：Oat 背景。桌面端四等列（24px 间距），1024px 以下 2x2，640px 以下单列。卡片：工作肖像在上（宽高比 4:3，10px 圆角，1px Rule 轮廓），姓名 Bodoni 600 24px，角色行 Karla 700 12px 大写 Brass，简介 Karla 15px / 1.6，胶囊，工作日和下一个空闲行，全宽小号次要按钮。
-6. **画廊** — 区块 id='gallery'。眉题 'Recent work' 和 H2 'The backs of heads we''re proud of.' 六图马赛克带说明：gallery-fade.webp 'Skin fade, three weeks in — still holding'；stylist-june.webp（复用）'June mid-braid, wedding #14 of the season'；gallery-fade.webp（复用，通过 object-position 不同裁剪）'Low fade with a soft part'；tools-color.webp（复用）'Nadia''s Tuesday kit'；shave-tools.webp（复用）'Theo''s tools, sharpened weekly'；hero-salon.webp（复用）'The room, Saturday 9am'。每张下方说明为 Karla 13px Muted。瀑布流网格对齐齐平，间距均匀；渐变照片为后脑勺发际线特写，不露镜中脸；没有照片重复使用造型师卡片中的图片；所有画廊照片共享深绿与黄铜色调。
-   布局：Cream 背景。桌面端 6 列马赛克：第 1 和第 4 项跨 2 行（宽高比 3:4），其余宽高比 1:1，12px 间距，10px 圆角。900px 以下：2 列，宽高比 1:1（无高项）。点击打开 Lightbox（与 Motion 中的条带规则共享）。
-7. **Marquee（滚动横幅）** — Forest 色带，一条连续滚动的短引语条，使用 Bodoni 500 italic 22px Brass Light，引语之间用 4 角星分隔（以 SVG 绘制）：'"Best fade in three blocks."' · '"Nadia is a color genius."' · '"Booked at midnight, cut at nine."' · '"The shave is a religious experience."' · '"They remember how you take your tea."' · '"Zero small talk, if you ask nicely."'
-   布局：全宽色带，垂直内边距 40px，overflow hidden，内容复制以实现无缝循环。上下各 1px Brass Light 边框，30% 不透明度。
-8. **Reviews（评价）** — Eyebrow 'Word of mouth' 和 H2 'The regulars, quoted.' 三张引语卡片，置于 Card 上：1) '"Marcus spent forty minutes on a fade most shops rush in ten. Worth every dollar, and the queue agrees."' — Devon R.，2021 年起的常客。2) '"Nadia fixed a box-dye disaster over two sessions and never once made me feel bad about it. That''s the whole review."' — Priya S.，balayage 转粉。3) '"Booked online at 11pm for a Saturday slot, walked in, sat down, no phone calls, no fuss. Why doesn''t everywhere work like this?"' — Tom W.，每三周剪一次。每张卡片：大号开引号（Bodoni 600 48px Brass），引语 Bodoni 500 21px / 1.4，署名 Karla 600 13px Muted。
-   布局：Oat 背景。三等宽列，24px 间距，卡片 10px 圆角、1px Rule 边框、32px 内边距，桌面端中间卡片向下偏移 24px。低于 860px：堆叠，无偏移。
-9. **Hours and visit（营业时间与到店）** — 左侧：'This week' 卡片（Card），含 OpenNowPill 和营业时间表：Wed–Fri 9:00–19:00 / Sat 9:00–17:00 / Sun 10:00–15:00 / Mon–Tue Closed，当天行加粗并带 2px Brass 左边框；说明文字 'Walk-ins welcome whenever a chair is free; bookings skip the queue.' 右侧：'Getting here' 三行，配 Lucide 图标：TrainFront 'Transit' — 'Two blocks from the Mulberry stop; the Green Line drops you closer if the weather disagrees.'；Bike 'Bike' — 'Racks outside the flower shop next door.'；Car 'Car' — 'Metered on [STREET] until 6pm; the alley is for deliveries and dramatic exits.' 两者下方，Forest 上的 CtaBand：H2 用 Card 色 'The chair is warmer than the weather.'，主按钮 'Book a chair' → ./booking.html，说明文字 Card 55% 'Open Wed–Sun · From $22 · Under a minute to book'。
-   布局：Cream 背景。营业时间卡片 5 列，交通行 6 列偏移 1，24px 间距，图标置于 44px Oat 圆角方块中。CtaBand 全宽位于下方，垂直内边距 96px，居中堆叠。
-10. **Footer（页脚，所有页面）** — Forest 背景。四列：1) 文字标识 '[BRAND]'（Bodoni 600 22px Card），下方 'Salon & barbershop · [STREET], [CITY]'。2) 'Find us'：地址 '118 [STREET]'、'[CITY]'、电话 (312) 555-0166、hello@ + emailDomain。3) 'Hours'：精简版营业时间表，说明文字 'Holiday hours taped to the door, in brass pen.' 4) 'Around the shop'：'Services' → ./index.html#services、'Stylists' → ./index.html#stylists、'Book a chair' → ./booking.html、'Policies' → ./booking.html#policies。底部一行位于 1px Card/15% 分隔线下方：'© [BRAND]. Cut well, be kind.' 文字 Card 80%，链接 Card 带 .link-draw。
-   布局：垂直内边距 72px，4 等宽列，底部行距分隔线 40px。低于 768px：两列，然后堆叠。
+1. **内容文件与文案规则** — 下述全部文案均基于默认值编写（`[BRAND]` = 杜松椅理发沙龙，`[CITY]` = 伊利诺伊州芝加哥，`[STREET]` = 花楸街，`[FOUNDED]` = 2019）。请将所有文字、数字与列表放入 `src/content.ts` 并统一渲染，双页共用同一内容文件。若任何变量更改，请同步改写全部标题、服务、价格、发型师简介、评价、营业时间、规则与常见问题，使其贴合新店且真实可信，同时保持结构、数量与篇幅一致。所有人物、服务、街道与数据均为虚构。全站共用的门店事实：地址 `[CITY][STREET] 118 号`；电话 `(312) 555-0166`；邮箱 `hello@` + `emailDomain`（`hello@thejuniperchair.com`）；6 张理发椅、4 位发型师；有空椅时欢迎直接到店，线上预约免排队；12 岁以下儿童欢迎在下午 4 点前到店。营业时间（按客户端时钟）：周三至周五 9:00–19:00，周六 9:00–17:00，周日 10:00–15:00，周一至周二店休。参考起价：剪发 $26 起、染发 $55 起、修面 $38 起。发型师排班日：娜迪亚周二至周六（注：门店周二店休，因此娜迪亚实际出勤为周三至周六——请确保所列排班位于营业日内）、马库斯周三至周日、琼周三至周日、西奥周四至周日。
+   布局：无
+   动效：无
+2. **页眉（全站共用）** — 左侧：文字标志「[BRAND]」（Bodoni 600，21px，字距 0.04em），第二行「美发沙龙与理发店 · 始于 [FOUNDED]」（Karla 700 10px 全大写字距 0.22em），链接至 `./index.html`。居中导航（Karla 500 14px）：「服务价目」→ `./index.html#services`、「发型师」→ `./index.html#stylists`、「作品集」→ `./index.html#gallery`、「门店须知」→ `./booking.html#policies`。当前页链接带 1px 下划线。右侧：主按钮「预约理发椅」→ `./booking.html`（始终可见），以及 820px 以下显示的汉堡按钮（Lucide `Menu` 22px），点击展开 `MobileMenu`：全屏燕麦面板，Bodoni 500 30px 链接，底部置预约按钮，右上角置关闭图标。
+   布局：顶部固定，高 76px，与容器对齐。仅在首页首屏上方初始透明并采用卡片白文字。移动端菜单以 300ms 从右侧滑出覆盖全屏。
+3. **首屏** — 背景照片 `hero-salon.webp`。眉标（卡片白，短线为卡片白 60%）：「[STREET] · [CITY] · 始于 [FOUNDED]」。两行 H1：「好发型」/「*是一种习惯。*」导语（卡片白 88%，最大宽度 560px）：「四位发型师，六张理发椅，毫无架子的 [BRAND]。自 [FOUNDED] 年扎根 [STREET]，专注渐变短发、染发、长发修剪与热毛巾修面——线上不到一分钟即可约好，看到空椅招牌也能直接推门进来。」按钮：主按钮「预约理发椅」→ `./booking.html`（Lucide `CalendarDays` 16px），照片上次按钮「查看服务与价格」→ `./index.html#services`。底部四栏数据索引，每栏为大数值（Bodoni 500 30px 卡片白）配标签（Karla 700 12px 全大写字距 0.12em 卡片白 70%）：「6 张理发椅」/「有空即可进店」；「$26 起」/「儿童剪发」；「45 分钟」/「招牌剪发」；「周三至周日」/「周一、二店休」。首屏文字置于足够深的暗色遮罩上，确保镜面场景上的浅色文案清晰可读；按钮旁展示带最近空档的「营业中」胶囊（「营业中 · 下一个空椅 15:30」）；移动端首屏顶部须留出页眉高度的内边距，防止 H1 与文字标志重叠，且页眉预约按钮不得折行。
+   布局：高度 `92svh`，`min-height: 640px`，`max-height: 980px`。图片 `object-fit: cover`，`object-position: 50% 58%`。遮罩 `linear-gradient(180deg, rgba(36,56,43,0.52) 0%, rgba(36,56,43,0.14) 35%, rgba(36,56,43,0.28) 60%, rgba(36,56,43,0.82) 100%)`。文案块锚定于容器左下角，位于数据索引上方 120px，最大宽度 780px。数据索引绝对定位贴底、占满容器宽，顶部 1px 卡片白 25% 边框，四等分列配 1px 卡片白 25% 竖线，内边距 `24px 0 32px`。768px 以下：H1 44px，索引转为 2×2 网格，按钮全宽堆叠。
+4. **服务价目表** — 区块 `id='services'`。眉标「价目清单」，H2「每项服务都标明时长与价格，结账绝无意外。」四组项目呈 2×2 卡片网格，每张卡片含分组标题与服务行（名称 Karla 700 16px、单行简介 Karla 15px 暖灰、右侧时长胶囊「45 分钟」与 Bodoni 600 20px 黄铜价格）：分组「剪发与渐变」：「招牌剪发」—「沟通设计、精剪、洗护与造型」— 45 分钟 — $38；「寸头渐变」—「推剪贴皮起势，手工精细衔接」— 40 分钟 — $36；「长发剪吹造型」—「长发层次修剪与完整吹风造型」— 60 分钟 — $52；「12 岁以下儿童剪发」—「欢迎拍下第一次剪发留念」— 30 分钟 — $26。分组「染发」：「发根补染」—「精准匹配既有发色」— 60 分钟 — $68；「全头单色染」—「全头均匀上色」— 90 分钟 — $110；「手刷渐层染（Balayage）」—「手工刷染，跨度较大建议分两次完成」— 150 分钟 — $160；「光泽调色」—「两次染发间的提亮与校色」— 45 分钟 — $55。分组「胡须与修面」：「胡须修剪与轮廓线」—「修型、利落收边与护须油收尾」— 25 分钟 — $22；「热毛巾剃须」—「直剃刀、两遍泡沫，再多敷一条热毛巾」— 40 分钟 — $38；「胡须精雕与养护」—「整体重塑搭配护理」— 35 分钟 — $30。分组「护理项目」：「头皮舒缓按摩与洗护」—「十五分钟彻底放空」— 25 分钟 — $28；「深层发膜修护」—「温和加热修护发丝」— 30 分钟 — $32。网格下方居中一行说明（Karla 15px 暖灰）：「所有价格均已含税。燕麦拿铁请找隔壁咖啡馆；我们备好了热茶与温水。」
+   布局：奶油白背景。标题区左对齐最大宽度 640px。2×2 分组卡片网格，间距 24px，卡片圆角 10px、1px 细线灰边框、内边距 28px；行间 1px 细线灰分隔，上下内边距 14px。行悬停时右缘淡入「预约」胶囊，链接至 `./booking.html?service=<id>`。900px 以下转为单列。
+5. **发型师团队** — 区块 `id='stylists'`。眉标「四张工位」，H2「挑一张椅子，认准一位发型师。」四张卡片，每张配 4:3 工作画面——温暖店光下的 AI 生成虚构发型师作业照或器物匠艺照：1）`stylist-nadia.webp`，alt「虚构发型师娜迪亚正在调配染发」— 娜迪亚·奥卡福（Nadia Okafor）—「染发主理 · 1 号椅」—「十二年染发经验，近四年都在 [BRAND]。擅长手刷渐层、染后纠偏，也有耐心劝阻你冲动剪坏头发。」— 标签「渐层染 · 校色 · 提亮」—「周三至周六出勤」—「最近空档：周三 9:00」。2）`stylist-marcus.webp`，alt「虚构发型师马库斯正在修剪渐变发型」— 马库斯·雷耶斯（Marcus Reyes）—「渐变专家 · 2 号椅」—「寸头渐变利落到值得专门空出日程。也是店里修胡须最快、说话最慢的人。」— 标签「渐变短发 · 修须 · 儿童剪发」—「周三至周日出勤」—「最近空档：周三 9:00」。3）`stylist-june.webp`，alt「虚构发型师琼正在编织长发」— 琼·朴（June Park）—「长发与造型 · 3 号椅」—「擅长长发层次、编发与撑得住整场婚礼的盘发。坚信趁分叉还没成故事前就该修剪。」— 标签「长发 · 编发 · 盘发」—「周三至周日出勤」—「最近空档：周三 10:30」。4）`stylist-theo.webp`，alt「虚构理发师西奥在热毛巾工位前」— 西奥·勃兰特（Theo Brandt）—「经典理发师 · 4 号椅」—「按老派慢工练就的剪刀手艺与热毛巾剃须。烧水壶永远先留给热毛巾，再考虑泡茶。」— 标签「精剪 · 修面 · 白发柔和过渡」—「周四至周日出勤」—「最近空档：周四 9:00」。每张卡片链接「预约 [name]」→ `./booking.html?stylist=<id>`。发型师卡片优先采用器物与工序特写（不露脸、不露手）：娜迪亚为铜色波浪长发后轻剪的剪刀；马库斯为胡桃木台面上的推剪、黄铜梳与叠好的毛巾；琼为椅背扶手上的染发刷、琥珀色染膏碗与锡纸；西奥为蒸汽机旁荡刀布上的直剃刀。保持一致的构图比例与等高卡片。
+   布局：燕麦背景。桌面端四等分列（间距 24px），1024px 以下 2×2，640px 以下单列。卡片依次为顶部图（4:3，圆角 10px，1px 细线灰描边）、姓名 Bodoni 600 24px、职称 Karla 700 12px 全大写黄铜色、简介 Karla 15px / 1.6、专长胶囊、出勤日与最近空档行，以及全宽小号次按钮。
+6. **作品集** — 区块 `id='gallery'`。眉标「近期作品」，H2「值得端详的后脑勺细节。」六图拼贴配图注：`gallery-fade.webp`「寸头渐变，长了三周依然利落」；`stylist-june.webp`（复用）「琼正在编发，本季第 14 场婚礼造型」；`gallery-fade.webp`（复用，通过 `object-position` 呈现不同裁切）「低渐变配柔和侧分」；`tools-color.webp`（复用）「娜迪亚的周二调色工具箱」；`shave-tools.webp`（复用）「西奥每周打磨的修面工具」；`hero-salon.webp`（复用）「周六上午九点的店里」。每张图下方配 Karla 13px 暖灰图注。拼贴网格齐平对齐且间距均匀；渐变作品为后脑颈线特写，镜中不露出人脸；避免与发型师卡视觉雷同；全部作品统一深绿与黄铜影调。
+   布局：奶油白背景。桌面端 6 列拼贴：第 1、4 项跨 2 行（3:4），其余 1:1，间距 12px，圆角 10px。900px 以下转为 2 列 1:1（不设高图）。点击打开灯箱 `Lightbox`（交互与动效区规范一致）。
+7. **滚动短评跑马灯** — 森林深绿区块，一条连续滚动的浅黄铜 Bodoni 500 斜体 22px 精选短评带，句间以 SVG 绘制的四角星分隔：「“方圆三条街最利落的渐变。”」·「“娜迪亚简直是调色天才。”」·「“半夜预约，早上九点坐下开剪。”」·「“热毛巾修面舒服到像一场仪式。”」·「“他们甚至记得你喝茶的习惯。”」·「“只要提前说一声，就能安安静静剪完不闲聊。”」
+   布局：全宽区块，上下内边距 40px，`overflow: hidden`，复制内容实现无缝循环。上下边缘设 1px 浅黄铜 30% 不透明度边框。
+8. **熟客评价** — 眉标「邻里口碑」，H2「听听老客怎么说。」三张卡片白评价卡：1）「“马库斯花了整整四十分钟打磨别的店十分钟敷衍完的渐变。每一分钱都值，门口的队伍就是证明。”」— 德文·R.，自 2021 年起的常客。2）「“娜迪亚分两次救回了我自己盒装染发闯的祸，全程一句数落都没有。这就足够五星了。”」— 普里娅·S.，渐层染忠实客人。3）「“晚上十一点在线约了周六的位子，推门就坐下，不打电话不折腾。为什么不是每家店都这么省心？”」— 汤姆·W.，每三周来一次。每张卡片顶部配大号黄铜开引号（Bodoni 600 48px），引文 Bodoni 500 21px / 1.4，署名 Karla 600 13px 暖灰。
+   布局：燕麦背景。三等分列，间距 24px，卡片圆角 10px、1px 细线灰边框、内边距 32px，桌面端中间卡片向下错落 24px。860px 以下纵向堆叠并取消错落。
+9. **营业时间与到店指南** — 左侧：「本周营业」卡片（卡片白）内含 `OpenNowPill` 与营业时间表：周三至周五 9:00–19:00 / 周六 9:00–17:00 / 周日 10:00–15:00 / 周一、二 店休；当天所在行加粗并在左侧加 2px 黄铜竖线；附注「只要有空椅随时欢迎直接进店；提前预约免排队。」右侧：「如何抵达」三行带 Lucide 图标：`TrainFront`「公共交通」—「距桑树站步行两个街区；天气不好时乘绿线能离店更近。」；`Bike`「骑行」—「隔壁花店门口设有自行车架。」；`Car`「自驾」—「[STREET] 路边晚 6 点前计时收费；后巷留给送货车和潇洒离场。」下方通栏森林深绿 `CtaBand`：卡片白 H2「理发椅比外面的天气暖和得多。」配主按钮「预约理发椅」→ `./booking.html` 及卡片白 55% 说明「周三至周日营业 · $22 起 · 不到一分钟完成预约」。
+   布局：奶油白背景。营业时间卡占 5 列，交通指南占 6 列偏移 1 列、行间距 24px，图标置于 44px 燕麦圆角方块内。下方 `CtaBand` 全宽、上下内边距 96px、居中堆叠。
+10. **页脚（全站共用）** — 森林深绿背景。四列结构：1）文字标志「[BRAND]」（Bodoni 600 22px 卡片白）配「美发沙龙与理发店 · [CITY][STREET]」。2）「找到我们」：地址「[STREET] 118 号」、「[CITY]」、电话 `(312) 555-0166`、`hello@` + `emailDomain`。3）「营业时间」：精简时间表，附注「节假日营业时间用黄铜笔写在门贴上。」4）「店内导航」：「服务价目」→ `./index.html#services`、「发型师」→ `./index.html#stylists`、「预约理发椅」→ `./booking.html`、「门店须知」→ `./booking.html#policies`。1px 卡片白 15% 分隔线下方版权行：「© [BRAND]. 剪好每一刀，善待每一位。」文字卡片白 80%，链接卡片白配 `.link-draw`。
+    布局：上下内边距 72px，四等分列，底行距分隔线 40px。768px 以下转为两列，窄屏纵向堆叠。
 
-### Book a chair（`booking.html`）
-1. **Masthead（页首）** — 从一开始就是实心页头。Eyebrow 'Book a chair'，H1 'Four questions, one chair.' Lead（max-width 620px）：'Pick a service, a stylist, a slot and a name. Nothing is sent anywhere — your booking lives in this browser, and the reference card at the end is what you show at the door.'
-   布局：Cream 背景，容器对齐，垂直内边距顶部 136px（页头高度）+ 48px。H1 max-width 720px。Masthead 底部边框 1px Rule，位于文字下方 64px。
-2. **Booking flow（预约流程）** — 第 1 步 'Service' — 四个分组作为可折叠卡片（桌面端全部展开，移动端为手风琴），行内容：名称、时长 pill、Brass 价格、单选选中时整行填充 Oat 并带 Brass 左边框。第 2 步 'Stylist' — 四张紧凑卡片（56px 小圆头像、姓名、角色、pill、工作日）外加最前面的 'First available' 卡片（'We pick whoever is free — usually the right call for cuts'）。第 3 步 'Day & time' — 接下来 14 个可预约日的横向条带（休息日和所选造型师的休息日以 45% 不透明度禁用，并附说明原因的文字）；其下是所选日期的 30 分钟时段，从开门到仍能容纳服务时长的最后一个时段，已占用时段（按日期生成的固定种子模式，刷新后保持稳定）显示为删除线且不可点击。第 4 步 'Your details' — 姓名输入（必填）、电话输入（可选，placeholder 'Only if you want a reminder text'）、复选框 'I''ve read the 24-hour cancellation policy'（必填）。右侧每一步都有粘性摘要卡片：服务名称、时长、造型师、日期和时间、Bodoni 32px 总价（tabular-nums）、主按钮 'Confirm booking'（第 4 步有效前禁用）、说明文字 'Nothing is charged — pay at the chair.' 移动端步骤条显示步骤编号，仅活动步骤显示标签（或横向滚动）；标签在边缘不被裁切；页头保持一行。
-   布局：Oat 背景。两列：当前步骤（7 列）和粘性摘要（4 列，偏移 1，sticky top 100px）。上方步骤条：四个带编号的圆点与标签，由 1px Rule 线连接，已完成步骤填充 Sage，当前步骤 Brass。步骤切换滑动并交叉淡入淡出（Motion）。查询参数预选：?service=<id>、?stylist=<id>。低于 900px：单列，摘要作为固定底栏（service · slot · price · Confirm 按钮）。
-3. **Confirmation（确认）** — 确认后替换流程。卡片居中，max-width 560px：Forest 页头条带，'[BRAND]' 用 Card（Bodoni 600 20px），参考号（brandInitials + '-' + 四位数字，例如 'TJC-0247'）以 Brass Light 逐字符打出；主体在 Card 上：'Booked' 对勾圆圈（Sage，描边绘制）、'for [NAME]' 用 Bodoni 30px、详情行（Service + duration · Stylist + chair · Day · Time · Price）、虚线边框区块 'Show this at the door'，内含代码绘制的条形码（Ink 色条，高度随机，由参考号的种子哈希生成）、一行 'Pay at the chair · Running late? Call (312) 555-0166'、按钮 'Make another booking'（清除已存储的预约）和 'Back to the shop' → ./index.html。卡片下方说明文字：'Saved in this browser — take a screenshot if you''re the careful kind.' 确认信息持久保存在 localStorage 中。
-   布局：Oat 背景，居中堆叠。卡片 10px 圆角、1px Rule 边框，overflow hidden 以容纳页头条带。条形码 100% 宽 x 56px。按钮并排，低于 480px 堆叠。
-4. **Policies and FAQ（政策与常见问题）** — Section id='policies'。Eyebrow 'The fine print, in large print' 和 H2 'Policies & questions.' 四个手风琴：1) 'Cancellations' — 'Free until 24 hours before. Inside 24 hours we ask for half the service price — the chair sat empty, and the chair knows.' 2) 'Walk-ins' — 'Always welcome when a chair is free; bookings skip the wait. Saturdays the wait starts at the door around 10, so book.' 3) 'Kids & first cuts' — 'Under-12s before 4pm, Wednesday to Friday. First-cut certificates are real and frankly lovely.' 4) 'Products & allergies' — 'We use two product lines, both nut-free — tell your stylist about allergies, dye sensitivities and anything else; patch tests are free and take 15 minutes.'
-   布局：Cream 背景，手风琴行以 1px Rule 分隔，问题用 Bodoni 600 20px，答案 Karla 16px / 1.7 max-width 62ch，右侧 Plus 图标。容器 max-width 760px。位于 Footer 上方。
+### 预约理发椅（`booking.html`）
+1. **预约页头** — 初始即呈实底页眉。眉标「预约理发椅」，H1「四个问题，一张理发椅。」导语（最大宽度 620px）：「选好服务、发型师、时段，留下姓名即可。数据不会发往任何服务器——预约记录保存在当前浏览器，完成后出示凭证卡即可入座。」
+   布局：奶油白背景，容器对齐，上内边距 136px（含页眉高度）+ 下内边距 48px。H1 最大宽度 720px。文案下方 64px 处加 1px 细线灰底边。
+2. **预约流程** — 第 1 步「服务」：四组服务以可折叠卡片呈现（桌面端全部展开，移动端为手风琴），每行含名称、时长胶囊、黄铜价格，单选选中时该行填充燕麦底色并加左侧黄铜细线。第 2 步「发型师」：四张紧凑卡片（56px 圆形小图、姓名、职称、专长胶囊、出勤日），最前方加一张「首位空闲发型师」卡片（「由我们为你安排最先空闲的一位——常规剪发通常选这项就够了」）。第 3 步「日期与时间」：横向滑动条列出未来 14 个可约日期（店休日与所选发型师的休息日以 45% 不透明度禁用并注明原因）；下方生成所选日期从开门至能完整容纳服务时长的最后时段、间隔 30 分钟的时间芯片，已占用时段（基于日期的固定确定性种子，刷新不变）以删除线标注且不可点击。第 4 步「你的信息」：姓名输入框（必填）、电话输入框（选填，占位符「仅在需要短信提醒时填写」）、必选复选框「我已阅读 24 小时取消须知」。每一步右侧均固定粘性摘要卡：已选服务名称、时长、发型师、日期与时段、Bodoni 32px 总价（`tabular-nums`）、主按钮「确认预约」（第 4 步校验通过前禁用）及说明「无需预付——到椅结账。」移动端步骤条显示数字编号与当前激活标签（或横向滚动），边缘不裁切任何文字，页眉保持单行。
+   布局：燕麦背景。双栏布局：当前步骤占 7 列，粘性摘要占 4 列偏移 1 列（`sticky top: 100px`）。上方步骤条为四个带标签编号圆点配 1px 细线灰连线，已完成填充鼠尾草灰绿，当前步为黄铜色。步骤切换平滑滑动并交叉淡变（Motion）。支持查询参数预选：`?service=<id>`、`?stylist=<id>`。900px 以下转为单列，摘要变为底部固定条（服务 · 时段 · 价格 · 确认按钮）。
+3. **确认凭证** — 确认后替换整个预约流程。居中卡片最大宽度 560px：森林深绿顶栏左侧显示卡片白「[BRAND]」（Bodoni 600 20px），右侧浅黄铜色预约编号（`brandInitials` + `'-'` + 四位数字，如 `TJC-0247`）逐字符键入显现；卡片白正文区含鼠尾草灰绿「已预约」勾选圆章（描边动画绘出）、Bodoni 30px「预约人：[NAME]」、明细行（服务与时长 · 发型师与工位 · 日期 · 时间 · 价格）、虚线边框区「到店请出示此凭证」配代码生成的条形码（基于编号哈希生成不同高度的墨黑竖条）、提示行「到椅结账 · 若迟到请致电 (312) 555-0166」，以及按钮「再约一次」（清除已存预约）与「返回门店首页」→ `./index.html`。卡片下方小字：「已保存在当前浏览器——谨慎起见也可以截屏留存。」确认卡持久化存储于 `localStorage`。
+   布局：燕麦背景，居中堆叠。卡片圆角 10px，1px 细线灰边框，`overflow: hidden` 以裁切顶栏。条形码全宽 × 高 56px。按钮桌面端并排，480px 以下堆叠。
+4. **门店须知与常见问题** — 区块 `id='policies'`。眉标「小字条款，大字写明」，H2「门店须知与常见疑问。」四项手风琴：1）「取消与改期」—「预约前 24 小时以上可免费更改或取消。24 小时内取消将收取项目价格的一半——那张空着的理发椅心里有数。」2）「直接到店」—「只要有空椅随时欢迎；线上预约可直接免去排队。周六上午十点左右门口就会开始等位，建议提前预约。」3）「儿童与初次剪发」—「周三至周五下午四点前欢迎 12 岁以下小朋友。店里的初次剪发纪念卡货真价实，而且很可爱。」4）「洗护产品与过敏」—「我们只用两个均不含坚果成分的洗护系列——如有过敏史或染膏敏感请提前告知发型师；皮肤测试免费，只需 15 分钟。」
+   布局：奶油白背景，手风琴行以 1px 细线灰分隔，问题 Bodoni 600 20px，回答 Karla 16px / 1.7 最大宽度 62ch，右侧 `Plus` 图标。容器最大宽度 760px，位于页脚上方。
 
-## 资源
-- 图片：为本设计制作的模板照片（可随模板自由再分发）。用 curl -L -o 将每张图片下载到 public/images/：https://media.vibefather.ai/assets/56a9ef1d-16e1-4f84-b6f9-abc889e23747/hero-salon.webp → public/images/hero-salon.webp（首页主视觉、图库；object-position 50% 58%；alt 'Salon interior with deep green walls, brass-framed mirrors and leather chairs'）；https://media.vibefather.ai/assets/56a9ef1d-16e1-4f84-b6f9-abc889e23747/stylist-nadia.webp → public/images/stylist-nadia.webp（造型师卡片 Nadia、图库；alt 'Nadia coloring hair, a fictional stylist'）；https://media.vibefather.ai/assets/56a9ef1d-16e1-4f84-b6f9-abc889e23747/stylist-marcus.webp → public/images/stylist-marcus.webp（造型师卡片 Marcus、图库；alt 'Marcus fading a haircut, a fictional stylist'）；https://media.vibefather.ai/assets/56a9ef1d-16e1-4f84-b6f9-abc889e23747/stylist-june.webp → public/images/stylist-june.webp（造型师卡片 June、图库；alt 'June braiding long hair, a fictional stylist'）；https://media.vibefather.ai/assets/56a9ef1d-16e1-4f84-b6f9-abc889e23747/stylist-theo.webp → public/images/stylist-theo.webp（造型师卡片 Theo、图库；alt 'Theo at the hot-towel station, a fictional barber'）；https://media.vibefather.ai/assets/56a9ef1d-16e1-4f84-b6f9-abc889e23747/gallery-fade.webp → public/images/gallery-fade.webp（图库；alt 'Back of a head with a crisp skin fade, three weeks grown'）。共六个文件。
-- 图片：在项目根目录写入 ASSETS.md，包含一张表格：路径、来源 URL、作者、许可证——每张照片一行（来源 'media.vibefather.ai, made for this template'，作者 'VibeFather'，许可证 'Distributed with the template'），另加 @fontsource-variable/bodoni-moda 和 @fontsource/karla（OFL-1.1）以及 lucide-react（ISC）的行。绝不用图库网站（Unsplash、Pexels、Pixabay）或含人脸、手部或可辨识品牌标识的图片替换照片。
-- 图标：仅使用 lucide-react：Scissors、CalendarDays、Menu、X、Plus、Check、ArrowRight、ArrowLeft、MapPin、Phone、Mail、Clock、TrainFront、Bike、Car、Star、Sparkles、User、CreditCard。描边宽度 1.5，16–24px，颜色继承。public/favicon.svg 手写：viewBox 0 0 32 32，一个 32x32 的 rect，rx 8，填充 #24382B，一个 Card（#FFFEF9）剪刀字形，由两个圆和两条交叉线绘制。没有其他标志：沙龙名称始终以文字排版呈现。
-- 字体：安装 @fontsource-variable/bodoni-moda 和 @fontsource/karla，并在 src/fonts.ts 中按“设置”部分所列导入。Vite 会将 woff2 文件打包进 dist/。
-- 图片：在代码中绘制：时长和价格胶囊标签、营业中圆点、步骤圆点、确认条形码、对勾圆圈、跑马灯星形分隔符、分隔线和 favicon。没有其他位图，没有插画，没有地图瓦片。
+## 素材
+- 图像：为本设计定制的模板摄影（可随本模板免费再分发）。请使用 `curl -L -o` 逐一下载至 `public/images/`：https://media.vibefather.ai/assets/56a9ef1d-16e1-4f84-b6f9-abc889e23747/hero-salon.webp → `public/images/hero-salon.webp`（首页首屏、作品集；`object-position: 50% 58%`；alt「深绿墙面、黄铜边框镜子与皮革理发椅构成的沙龙室内空间」）；https://media.vibefather.ai/assets/56a9ef1d-16e1-4f84-b6f9-abc889e23747/stylist-nadia.webp → `public/images/stylist-nadia.webp`（发型师卡娜迪亚、作品集；alt「虚构发型师娜迪亚正在调配染发」）；https://media.vibefather.ai/assets/56a9ef1d-16e1-4f84-b6f9-abc889e23747/stylist-marcus.webp → `public/images/stylist-marcus.webp`（发型师卡马库斯、作品集；alt「虚构发型师马库斯正在修剪渐变发型」）；https://media.vibefather.ai/assets/56a9ef1d-16e1-4f84-b6f9-abc889e23747/stylist-june.webp → `public/images/stylist-june.webp`（发型师卡琼、作品集；alt「虚构发型师琼正在编织长发」）；https://media.vibefather.ai/assets/56a9ef1d-16e1-4f84-b6f9-abc889e23747/stylist-theo.webp → `public/images/stylist-theo.webp`（发型师卡西奥、作品集；alt「虚构理发师西奥在热毛巾工位前」）；https://media.vibefather.ai/assets/56a9ef1d-16e1-4f84-b6f9-abc889e23747/gallery-fade.webp → `public/images/gallery-fade.webp`（作品集；alt「修剪三周后依然利落的后脑渐变短发细节」）。共六张文件。
+- 图像：在项目根目录编写 `ASSETS.md`，以表格列出路径、来源 URL、作者与许可协议——每张照片占一行（来源 `media.vibefather.ai, made for this template`，作者 `VibeFather`，许可 `Distributed with the template`），并列出 `@fontsource-variable/bodoni-moda` 与 `@fontsource/karla`（OFL-1.1）及 `lucide-react`（ISC）。切勿替换为图库网站图片（Unsplash、Pexels、Pixabay）或带人脸、手部与可读品牌标识的图片。
+- 图标：仅使用 `lucide-react`：`Scissors`、`CalendarDays`、`Menu`、`X`、`Plus`、`Check`、`ArrowRight`、`ArrowLeft`、`MapPin`、`Phone`、`Mail`、`Clock`、`TrainFront`、`Bike`、`Car`、`Star`、`Sparkles`、`User`、`CreditCard`。描边宽度 1.5，尺寸 16–24px，颜色继承。手写 `public/favicon.svg`：`viewBox='0 0 32 32'`，32×32 `rx='8'` 填充 `#24382B` 的圆角矩形，内绘以两个圆环与两条交叉线段组成的卡片白（`#FFFEF9`）剪刀图形。不另设其他 Logo，沙龙名称始终以纯文字排版呈现。
+- 字体：按项目配置说明安装 `@fontsource-variable/bodoni-moda` 与 `@fontsource/karla` 并在 `src/fonts.ts` 中导入。Vite 会将 woff2 文件打包进 `dist/`。
+- 图像：以下图形用代码绘制：时长与价格胶囊、营业中圆点、步骤圆点、确认凭证条形码、勾选圆章、跑马灯星形分隔符、分隔线与网站图标。不引入其他位图、插画或地图瓦片。
 
-## 不要做
-- 不要后端，不要表单提交，不要向任何 API 发起 fetch：预约、其确认以及每一个选择都只存在于浏览器中（localStorage）；不收取任何费用，也不发送任何内容。
-- 每个内部链接都指向文件名（./index.html、./booking.html、./booking.html#policies、./index.html#services）——绝不指向裸目录。
-- 一切自托管：字体通过 Fontsource，图标以 npm 包或内联 SVG 形式提供，图片下载到 public/images/。不要 CDN 的 <script> 或 <link> 标签，不要 Google Fonts，不要分析统计。
-- 生产构建：压缩，不要 source map，不要把 src/ 复制进 dist/，用单条命令 npm run build，输出在 dist/ 下且小于 10 MB。
-- 不要真实的沙龙或连锁店名称，不要真实地址，不要地图瓦片或嵌入，造型师肖像为 AI 生成的虚构人物，用作占位；其他地方不要出现人脸、手或可读的品牌标识。
-- 除 'Est. [FOUNDED]' 和评价署名外，任何地方都不要出现日期或年份；网站绝不显示今天的日期。
-- 除可选的页脚署名链接外，绝不在网站内提及 VibeFather 或任何其他品牌；所有文案均为虚构的美式英语。
-- 在所有地方尊重 prefers-reduced-motion：禁用视差、跑马灯、数字递增、打字机效果和布局动画；保留颜色/边框的悬停效果。
-- 网站必须在 1440x900 桌面端和 390x844 移动端正常工作，控制台零错误；预约流程仅用键盘即可操作，每一步都有可见的焦点环，直接打开 booking.html 时从第 1 步开始且没有任何预选项，除非查询参数另有指定。
-- 保持文案具体：不要 lorem，不要填充内容，不要没有证据的夸张之词；价格、时长和营业时间始终来自 src/content.ts。
+## 禁忌事项
+- 严禁后端、真实表单提交或任何 API 请求：预约记录、确认凭证与每项选择仅存于浏览器本地（`localStorage`），不发生任何扣款或数据发送。
+- 所有站内链接均须指向具体文件名（`./index.html`、`./booking.html`、`./booking.html#policies`、`./index.html#services`），绝不指向裸目录。
+- 全部资源必须自托管：字体通过 Fontsource 引入，图标通过 npm 包或行内 SVG 引入，图片下载至 `public/images/`。严禁使用 CDN `<script>` 或 `<link>` 标签、Google Fonts 或统计分析。
+- 生产构建须经过压缩且不含 source map，不将 `src/` 复制到 `dist/`，通过单条命令 `npm run build` 输出至 `dist/` 且总体积小于 10 MB。
+- 严禁出现真实沙龙或连锁品牌名、真实地址、地图瓦片或地图嵌入；发型师照片为 AI 生成的虚构占位形象，站点其他位置不得出现人脸、手部或可读品牌标识。
+- 除「始于 `[FOUNDED]`」与评价署名外，全站不得出现其他日期或年份；网站绝不显示当天日期。
+- 除可选页脚署名链接外，站内任何位置不得提及 VibeFather 或其他品牌；全部文案均为原创简体中文。
+- 全局遵循 `prefers-reduced-motion`：禁用视差、跑马灯、数字计数、逐字键入与布局动画，保留悬停变色与边框变化。
+- 网站须在 1440×900 桌面端与 390×844 移动端以零控制台报错运行；预约流程须支持纯键盘操作，每一步均有清晰焦点环，直接打开 `booking.html` 时默认从第 1 步开始且无预选项（除非传入有效查询参数）。
+- 保持文案具体实在：严禁 lorem ipsum、敷衍填充或缺乏依据的空洞吹嘘；价格、时长与营业时间始终读取自 `src/content.ts`。
 
 ---
-— Prompt by VibeFather · https://vibefather.ai/t/hair-salon-and-barbershop-website · CC BY-NC 4.0 (non-commercial; commercial use needs a VibeFather Pro license) · Request removal: https://vibefather.ai/takedown
+— Prompt by VibeFather · https://vibefather.ai/t/hair-salon-and-barbershop-website · CC BY-NC 4.0（非商业用途；商业使用需获得 VibeFather Pro 授权）· 下架申请：https://vibefather.ai/takedown

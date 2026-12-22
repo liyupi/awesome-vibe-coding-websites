@@ -1,138 +1,139 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
-# 碳循环滚动讲解页
+# 碳循环滚动科普页
 
-完全按照以下描述构建此网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
+请严格按照以下说明构建本网站。将 [VARIABLES] 替换为你自己的内容，其余部分保持不变。
 
 ## 简介
-由 [BRAND]（一家小型独立科学讲解工作室）制作的单页图文滚动故事，主题为 [TOPIC]。一个大型代码绘制的 SVG 剖面图（天空、带森林和山脉的陆地、开阔海洋、带化石层的岩层）从第一帧起就在运动：发光的粒子沿曲线路径在四个储库（[RESERVOIRS]）之间流动，其速度和密度体现每个流量的大小（[FLOWS]）。当文字步骤滚动经过时，场景保持固定，镜头从一个储库平移到另一个储库并缩放。第四种由人类驱动的流动起初是一根细线，在工业时代逐渐变粗。随后是年度账目，然后是情景实验室：一个带三个档位的滑块（[SCENARIOS]），可平滑重绘 [OUTCOME] 的曲线，更新大型读数并改变天空色调。每个数字都标注为“示意性”，结尾的来源说明解释了四舍五入的处理。
+由小型独立科学科普工作室 [BRAND] 推出的单页插画滚动叙事页面，主题为 [TOPIC]。一个完全由代码绘制的大型 SVG 剖面场景（包含天空、森林与山脉构成的陆地、开阔海洋以及含化石煤层的岩层）自首帧即处于动态运行状态：发光粒子沿弧形路径在四个碳库（[RESERVOIRS]）之间流动，其速度与密度直观呈现各条通量（[FLOWS]）的规模。随着文字步骤依次向上滚动，场景保持固定，镜头在各个碳库之间平滑平移与缩放。第四条由人类活动驱动的通量最初仅为一缕细丝，并在工业时代步骤中显著加粗。随后是一份年度碳收支账本，最后进入情景实验室：一个包含三个档位（[SCENARIOS]）的滑块，可平滑重绘 [OUTCOME] 曲线、更新大号核心读数并同步改变天空色调。所有数值均标注「示意数据」，文末附有数据来源说明以解释取整方式。
 
-- 受众：高中和大学低年级课堂、有好奇心的成年读者，以及会链接或投影此页面的教师、博物馆教育工作者、非营利组织和新闻编辑室。
-- 目标：让读者在大约四分钟的滚动中理解一个系统故事，让读者在结论被陈述之前先感受到失衡，并以一个交互（情景滑块）收尾，使不同未来之间的选择变得可感。次要目标：便于在课堂上重复使用（打印按钮、讨论提示）。
-- 语气：平实、温暖且精确。短句、具体的整数、不危言耸听，也不拿主题开玩笑。海报般醒目的视觉，平静的文字。所有文案都按下述默认值撰写，并保存在 src/content.ts 中；如果变量发生变化，请重写每个标题、步骤、账目行、FAQ 回答和来源行，以适配新主题，并保持相同的长度和节奏。
+- 目标受众：高中及大学低年级课堂、富有好奇心的成年读者，以及会引用或投屏展示该页面的教师、博物馆科普教育者、非营利机构和新闻编辑室。
+- 目标：让读者在大约四分钟的滚动阅读中理解一个完整的系统故事，在数据揭晓之前先直观感受到系统失衡，并最终通过互动环节（情景滑块）让不同未来路径之间的选择变得可感可触。次要目标：便于课堂复用（提供打印按钮与课堂讨论题）。
+- 语调：平实、温和而精确。采用短句与具体的取整数值，不制造恐慌，也不对严肃议题开玩笑。海报般鲜明的视觉搭配沉静克制的文字。所有文案均按下方默认值撰写并集中存放在 src/content.ts 中；若变量发生变化，请以相同的篇幅与节奏重写每一条标题、步骤文案、账本行、常见问题解答及数据来源说明，使其完全契合新主题。
 
 ## 技术栈
 - 框架：Vite 5 + 原生 TypeScript
 - 样式：原生 CSS
-- 库：vite 5（MIT）、typescript 5（Apache-2.0）、gsap 3.12（核心 + ScrollTrigger）（GSAP 标准许可证（免费，允许商业使用））、lucide 0.4x（原生包）（ISC）、@fontsource-variable/bricolage-grotesque（OFL-1.1）、@fontsource/atkinson-hyperlegible（OFL-1.1）、@fontsource/jetbrains-mono（OFL-1.1）
-- 构建：`npm run build` → `dist/` 中的静态文件。无后端、无服务器代码、无外部 API。
-- 设置：
-  - 使用 Vite vanilla-ts 模板搭建脚手架；package.json 脚本：dev = vite，build = tsc && vite build，preview = vite preview。
-  - vite.config.ts：base './'，build.outDir 'dist'，build.sourcemap false，build.assetsInlineLimit 0。单一入口 index.html。
-  - 文件布局：src/main.ts（启动、字体、图标）、src/content.ts（页面上的每个字符串和数字，带类型）、src/scene.ts（构建内联 SVG 场景并暴露命名分组）、src/flows.ts（粒子时钟）、src/story.ts（ScrollTrigger 步骤和相机）、src/scenario.ts（滑块、曲线路径、读数、色调）、src/styles.css（令牌、布局、关键帧、减少动态效果和打印规则）。
-  - 在 main.ts 中导入 '@fontsource-variable/bricolage-grotesque'、'@fontsource/atkinson-hyperlegible/400.css'、'@fontsource/atkinson-hyperlegible/700.css'、'@fontsource/jetbrains-mono/500.css'。
+- 依赖库：vite 5 (MIT)、typescript 5 (Apache-2.0)、gsap 3.12（核心 + ScrollTrigger）(GSAP Standard License，免费且允许商用)、lucide 0.4x（原生包）(ISC)、@fontsource-variable/bricolage-grotesque (OFL-1.1)、@fontsource/atkinson-hyperlegible (OFL-1.1)、@fontsource/jetbrains-mono (OFL-1.1)
+- 构建：`npm run build` → 在 `dist/` 中输出静态文件。无后端、无服务端代码、无外部 API。
+- 项目配置：
+  - 使用 Vite 的 vanilla-ts 模板初始化项目；package.json 脚本为：dev = vite，build = tsc && vite build，preview = vite preview。
+  - vite.config.ts 配置：base 为 './'，build.outDir 为 'dist'，build.sourcemap 为 false，build.assetsInlineLimit 为 0。单入口 index.html。
+  - 文件结构：src/main.ts（启动入口、字体与图标加载）、src/content.ts（页面上所有文案与数值，带完整类型定义）、src/scene.ts（构建内联 SVG 场景并暴露命名分组）、src/flows.ts（粒子时钟驱动）、src/story.ts（ScrollTrigger 步骤与镜头控制）、src/scenario.ts（滑块、曲线路径、读数与天空色调）、src/styles.css（设计令牌、布局、关键帧、减少动态效果及打印规则）。
+  - 在 main.ts 中导入 '@fontsource-variable/bricolage-grotesque'、'@fontsource/atkinson-hyperlegible/400.css'、'@fontsource/atkinson-hyperlegible/700.css' 和 '@fontsource/jetbrains-mono/500.css'。
   - 注册 GSAP 一次：import { gsap } from 'gsap'; import { ScrollTrigger } from 'gsap/ScrollTrigger'; gsap.registerPlugin(ScrollTrigger)。
-  - 图标：仅从 'lucide' 导入所需图标，并在 DOM 构建后调用 createIcons({ icons: { Wind, Waves, Trees, Layers, Flame, Thermometer, Info, ArrowDown, Printer, Plus, Minus } })；元素使用 data-lucide 属性。
-  - 在 TypeScript（scene.ts）中根据 content.ts 数据构建场景 SVG，并将其注入 #scene；不要将其作为外部图像发布。viewBox 原点 0 0 1600 1000，preserveAspectRatio 'xMidYMid slice'。
-  - 在 styles.css 的 :root 中将所有颜色定义为 CSS 自定义属性，并尽可能通过 fill='var(--name)' 从 SVG 引用相同的值。
-  - <title> 为 '[BRAND] · [TOPIC], explained'。Favicon：public/favicon.svg，一个 32x32 靛蓝（#160F3D）圆角方块，带有两个弯曲箭头形成一个环，一个酸橙绿（#C6FF3D），一个熔岩橙（#FF6A1A）。
-  - 将所有动态效果限制在 window.matchMedia('(prefers-reduced-motion: reduce)') 下；减少动态效果的路径在 Design > motion 中描述。
+  - 图标：仅从 'lucide' 按需导入所需图标，并在 DOM 构建完成后调用 createIcons({ icons: { Wind, Waves, Trees, Layers, Flame, Thermometer, Info, ArrowDown, Printer, Plus, Minus } })；页面元素使用 data-lucide 属性。
+  - 在 TypeScript（scene.ts）中依据 content.ts 的数据动态构建场景 SVG 并注入 #scene 容器；不要将其作为外部图片文件分发。viewBox 起点为 0 0 1600 1000，preserveAspectRatio 为 'xMidYMid slice'。
+  - 在 styles.css 的 :root 中将所有颜色定义为 CSS 自定义属性，并在 SVG 中尽可能通过 fill='var(--name)' 引用相同色值。
+  - <title> 为 '[BRAND] · [TOPIC]图解'。网站图标为 public/favicon.svg，尺寸 32x32 的深靛蓝（#160F3D）圆角方形，内含两条首尾相接成环的弧形箭头，一条为酸柠绿（#C6FF3D），一条为熔岩橙（#FF6A1A）。
+  - 所有动效均需依据 window.matchMedia('(prefers-reduced-motion: reduce)') 进行判断；减少动态效果下的降级方案详见「设计规范 > 动效」。
 
 ## 变量
-- [BRAND] — 工作室或出版方名称（默认：“Lowtide Lab”）。即该解释性内容的发布者。用于页眉字标、标题和页脚。
-- [TOPIC] — 故事所解释的系统（默认：“The carbon cycle”）。任何在四个储存库之间转移某一数量的系统。
-- [RESERVOIRS] — 四个储存库，按故事顺序排列（默认：“Atmosphere, Land, Ocean, Fossil reserves”）。以逗号分隔，恰好四个。在场景中分别映射到天空、陆地、海洋和岩层。
-- [FLOWS] — 四个流动，按故事顺序排列（默认：“Photosynthesis, Respiration and decay, Ocean exchange, Fossil fuel burning”）。以逗号分隔，恰好四个。最后一个是由人类驱动的流动，在工业时代阶段会变粗。
-- [SCENARIOS] — 三个滑块档位，从最好到最差（默认：“Rapid cuts, Current path, High emissions”）。为自创的普通标签；绝不使用官方情景代码。
-- [OUTCOME] — 情景曲线所展示的内容（默认：“Warming by 2100, in °C”）。情景曲线的 Y 轴标签和读数单位。
-- [CREDIT] — 在页脚保留一个小型“Template by VibeFather”链接，指向 https://vibefather.ai/t/carbon-cycle-scroll-explainer（默认：是；删除此行即可移除）
+- [BRAND] — 工作室或出版机构名称（默认：「低潮实验室」）。科普页面的发布方，用于顶部文字标志、页面标题及页脚。
+- [TOPIC] — 叙事所解释的系统主题（默认：「碳循环」）。任何在四个储层之间迁移单一物理量的系统。
+- [RESERVOIRS] — 按叙事顺序排列的四个储层（默认：「大气、陆地、海洋、化石储层」）。用逗号分隔，严格为四项，分别映射到场景中的天空、陆地、海洋与岩层。
+- [FLOWS] — 按叙事顺序排列的四条通量（默认：「光合作用、呼吸与分解、海洋交换、化石燃料燃烧」）。用逗号分隔，严格为四项。最后一项为人类活动驱动的通量，会在工业时代步骤中显著变粗。
+- [SCENARIOS] — 由好至坏排列的三个滑块档位（默认：「快速减排、当前路径、高排放」）。通俗原创标签，切勿使用官方情景代号。
+- [OUTCOME] — 情景曲线展示的指标（默认：「至 2100 年升温幅度（°C）」）。情景曲线的 Y 轴标签及核心读数单位。
+- [CREDIT] — 在页脚保留一行小字「Template by VibeFather」并链接至 https://vibefather.ai/t/carbon-cycle-scroll-explainer（默认：yes；删除本行即可移除）
 
-“页面与区块”下的文案是按默认值撰写的。如果你的取值不同，请为它们重写每一个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块作为键，以便之后无需改动组件即可替换内容。
+「页面与区块」中的文案均针对默认值编写。如果你的变量值不同，请围绕新内容重写所有标题、段落、标签与画面表述，并保持相同的篇幅、语调与结构。布局、色彩、字体排版与动效保持原样。
+请将所有文案、图片路径与链接集中存放在同一个内容文件（例如 `src/content.ts`）中并按区块分键管理，以便日后无需改动组件即可直接替换内容。
 
-## 设计
-### 颜色
-- 夜靛蓝（Night Indigo）`#160F3D` — 页面背景、上层天空、卡片填充（在场景上以 90% 不透明度）
-- 暮紫（Dusk Violet）`#3B1F7A` — 中层天空渐变停靠点、区块色带、滑块轨道
-- 地平线余烬（Horizon Ember）`#FF8A3D` — 地平线上方的低空辉光带、太阳圆盘边缘
-- 深青（Deep Teal）`#06535F` — 海洋表层、账本区块背景
-- 深渊（Abyss）`#03252C` — 深海层、页脚背景
-- 熔橙（Molten Orange）`#FF6A1A` — 人类驱动的流动（化石燃料燃烧）粒子和描边、主 CTA 填充、高排放曲线
-- 酸橙（Acid Lime）`#C6FF3D` — 生物圈流动（光合作用）、滑块拇指、活动步骤标记、快速削减曲线、焦点环
-- 辉青（Glow Cyan）`#5CE1E6` — 海洋交换粒子、链接、当前路径曲线
-- 余烬粉（Ember Pink）`#FF3D7F` — 情景实验室中天空的变暖色调目标、净变化条上的警告高亮
-- 森林（Forest）`#0E6B4A` — 山丘和树体（树木使用 Forest 配 Acid Lime 树冠）
-- 地层锈（Strata Rust）`#7A3A1E` — 上层岩带
-- 地层赭（Strata Umber）`#4A2418` — 中层岩带
-- 煤黑（Coal Black）`#120B0A` — 化石层和下层岩带
-- 薄雾（Mist）`#F3EEFF` — 深色背景上的正文和标题文字（在 Night Indigo 和 Deep Teal 上达到 AA+）
-- 薰衣草灰（Lavender Gray）`#B9B0E0` — 次要文字、轴标签、说明文字（在 Night Indigo 上达到 AA）
+## 设计规范
+### 色彩
+- 午夜靛蓝 `#160F3D` — 页面背景、高空区域、卡片填充（悬浮于场景上时为 90% 不透明度）
+- 暮色紫罗兰 `#3B1F7A` — 天空渐变中段色标、区块色带、滑块轨道
+- 地平余晖橙 `#FF8A3D` — 地平线上方的低空光晕带、太阳圆盘边缘
+- 深海青 `#06535F` — 海洋表层、年度账本区块背景
+- 深渊暗青 `#03252C` — 深海层、页脚背景
+- 熔岩橙 `#FF6A1A` — 人类驱动通量（化石燃料燃烧）粒子与描边、主 CTA 按钮填充、高排放曲线
+- 酸柠绿 `#C6FF3D` — 生物圈通量（光合作用）、滑块手柄、当前步骤标记、快速减排曲线、焦点环
+- 莹亮青 `#5CE1E6` — 海洋交换粒子、链接、当前路径曲线
+- 余烬粉 `#FF3D7F` — 情景实验室中天空升温色调的目标色、净变化条的警示高亮
+- 森林绿 `#0E6B4A` — 山丘与树体（树木主体采用森林绿，树冠顶面点缀酸柠绿）
+- 岩层锈红 `#7A3A1E` — 上层岩带
+- 岩层赭棕 `#4A2418` — 中层岩带
+- 煤层炭黑 `#120B0A` — 化石煤层与底层岩带
+- 薄雾白 `#F3EEFF` — 深色背景上的正文与标题文字（在午夜靛蓝与深海青上达到 AA+ 对比度）
+- 薰衣草灰 `#B9B0E0` — 辅助文字、坐标轴标签、图注说明（在午夜靛蓝上达到 AA 对比度）
 
-### 排版
-- 展示字体：主视觉标题、步骤标题、区块标题、大号读数。紧凑字距 -0.02em，主视觉行高 0.95，其他 1.05。：Bricolage Grotesque（可变字体）（OFL），字重 700/800
-- 正文、卡片文案、FAQ、按钮。桌面 18px / 移动 17px，行高 1.55。：Atkinson Hyperlegible（OFL），字重 400/700
-- 数字、存量标签、年份计数器、Illustrative 标签、轴刻度。标签使用大写并带 0.08em 字距。：JetBrains Mono（OFL），字重 500
+### 字体排版
+- 展示字体：首屏主标题、步骤标题、区块大标题、核心大号读数。紧凑字距 -0.02em，首屏主标题行高 0.95，其余 1.05。：Bricolage Grotesque (variable) (OFL)，字重 700/800
+- 正文、卡片文案、常见问题、按钮。桌面端 18px / 移动端 17px，行高 1.55。：Atkinson Hyperlegible (OFL)，字重 400/700
+- 数值、储量标签、年份计数器、「示意数据」标签、坐标轴刻度。标签采用全大写并配 0.08em 字距。：JetBrains Mono (OFL)，字重 500
 
 ### 布局与动效
-- 间距：8px 基础网格。内容最大宽度 1200px，桌面侧边内边距 6vw，移动端间距 16px。区块间距为 160px（桌面）/ 96px（移动）。主视觉标题桌面 112px / 移动 52px（clamp(52px, 8vw, 112px)）；区块标题 clamp(36px, 5vw, 64px)；步骤标题桌面 40px / 移动 28px。
-- 圆角：卡片和步骤面板 20px；按钮和标签完全圆角（999px）；滑块轨道 999px；账本条 6px。场景本身为全出血，无圆角。
-- 动效：加载：场景从 Night Indigo 淡入，持续 600ms，然后主视觉标题行上升 24px 并以 90ms 交错淡入（power3.out，700ms）。粒子立即开始；没有静态首帧。
-- 动效：粒子时钟：flows.ts 中的一个 requestAnimationFrame 循环驱动所有流动。每条流动是一个 SVG 路径，在初始化时通过 getPointAtLength 采样一次为 240 个点（Float32Array）。流动的每个粒子 i 位于 u = (time * speed + i / count) mod 1，绘制为半径 2.5 到 4px 的圆，带柔和辉光（流动组上应用 feGaussianBlur stdDeviation 2 滤镜）。count = clamp(round(value / 3), 3, 44)；speed = 0.05 + value / 1500 周期每秒。每条引导路径也以 25% 不透明度、1.5px、虚线 2 6 描边。
-- 动效：当故事区块完全离开屏幕（IntersectionObserver）且 document.hidden 为 true 时，循环暂停。
-- 动效：相机：一个 GSAP 时间线沿故事轨道擦洗（scrub 0.6），通过每个步骤一个关键帧补间一个代理 {x, y, w, h}，并在 onUpdate 中写入场景的 viewBox。关键帧列在故事区块中。
-- 动效：步骤激活：每个步骤面板有一个 ScrollTrigger（start 'top 60%'，end 'bottom 40%'）；活动面板不透明度为 1，非活动面板为 0.3；场景中的活动储库获得 3px Acid Lime 轮廓辉光，在 400ms 内淡入，其在储库仪表中的行高亮。
-- 动效：工业时代：第二个擦洗补间在步骤 5 中驱动值 industry 从 0 到 1；化石燃烧流动的描边宽度从 1px 到 7px，其粒子数从 3 到 40，其速度 x3，年份计数器在 1850 到 2025 之间插值（四舍五入到整年）。
-- 动效：计数器：步骤 6 中的大气存量随滚动计数 600 到 900（擦洗，整数，tabular-nums）。
-- 动效：账本条在 900ms 内从 0 增长到其宽度（power2.out），当账本进入视口时以 120ms 交错（一次）。
-- 动效：情景曲线：拖动滑块在每个输入事件中在两个相邻情景点数组之间插值投影路径；释放时拇指吸附到最近的停靠点，路径在 500ms 内补间到该情景（power2.inOut），使用相同的插值。读数数字随之补间；天空色调变量 --heat（三个停靠点分别为 0、0.45、1）同步补间。
-- 动效：按钮：悬停上浮 2px 并增亮 8%；按下缩放 0.97。FAQ 项以 280ms 高度过渡展开，加号图标旋转 45 度。
-- 动效：prefers-reduced-motion：无相机补间且无擦洗。每个步骤在变为活动时立即将 viewBox 吸附到其关键帧（阶梯式静态场景）。粒子不动画：每条流动绘制为静态虚线描边带箭头，宽度按值缩放。计数器显示其最终值。滑块立即更新曲线而不补间。加载淡入被移除。
-- 图像：无照片且无位图图像。一切都在代码中绘制为扁平、分层的矢量形状，带有可见颗粒：一个 SVG feTurbulence（baseFrequency 0.9，numOctaves 2）噪声矩形覆盖整个场景，不透明度 9%，混合模式为 overlay，加上区块背景上的 CSS 颗粒叠加层，使用相同的 SVG 滤镜作为 data URL。形状为海报风格：粗犷剪影，无轮廓，每个对象最多三种色调，除天空和海洋深度外无渐变。图标为 Lucide 20px，描边 1.75，使用 Mist 或流动颜色。无吉祥物、无角色、无人物、无可识别地标或真实设施；工厂是一个带两个烟囱的通用方块。
+- 间距：以 8px 为基准网格。内容最大宽度 1200px，桌面端左右留白 6vw，移动端左右边距 16px。区块之间垂直间距为 160px（桌面端）/ 96px（移动端）。首屏主标题桌面端 112px / 移动端 52px（clamp(52px, 8vw, 112px)）；区块大标题 clamp(36px, 5vw, 64px)；步骤标题桌面端 40px / 移动端 28px。
+- 圆角：卡片与步骤面板 20px；按钮与胶囊标签全圆角（999px）；滑块轨道 999px；账本柱条 6px。场景本身全幅铺满，无圆角。
+- 动效：首屏加载：场景从午夜靛蓝在 600ms 内淡入，随后首屏主标题逐行上浮 24px 并淡入，行间错开 90ms（power3.out，700ms）。粒子从加载伊始即刻启动，不存在静止首帧。
+- 动效：粒子时钟：在 flows.ts 中由单个 requestAnimationFrame 循环统一驱动全部通量。每条通量路径在初始化时通过 getPointAtLength 一次性采样为 240 个点（Float32Array）。通量中第 i 个粒子位于 u = (time * speed + i / count) mod 1，渲染为半径 2.5 至 4px 的圆形并带有柔光效果（在通量分组上应用 feGaussianBlur stdDeviation 2 滤镜）。粒子数量 count = clamp(round(value / 3), 3, 44)；速度 speed = 0.05 + value / 1500（每周/秒）。每条引导路径同时以 25% 不透明度、1.5px 线宽、dash 2 6 虚线描边。
+- 动效：当叙事区块完全离开视口（IntersectionObserver 检测）或 document.hidden 为 true 时，自动暂停动画循环。
+- 动效：镜头调度：一条与叙事轨道绑定（scrub 0.6）的 GSAP 时间线驱动代理对象 {x, y, w, h} 在每一步的关键帧之间补间，并在 onUpdate 中写回场景的 viewBox。具体关键帧详见叙事区块说明。
+- 动效：步骤激活：每个步骤面板均绑定 ScrollTrigger（start 'top 60%'，end 'bottom 40%'）；当前激活面板不透明度为 1，非激活面板为 0.3；场景中对应的激活储层在 400ms 内淡入 3px 酸柠绿外发光描边，且储量仪表中对应行同步高亮。
+- 动效：工业时代过渡：第二条滚动联动补间在步骤 5 中将 industry 数值从 0 推进至 1；化石燃料燃烧通量的描边宽度由 1px 增至 7px，粒子数量由 3 增至 40，流速提升至 3 倍，同时年份计数器在 1850 至 2025 之间线性插值（取整为完整年份）。
+- 动效：滚动计数：步骤 6 中的大气碳储量随滚动从 600 递增至 900（滚动绑定、整数显示、使用 tabular-nums 等宽数字）。
+- 动效：当年度账本区块首次进入视口时（仅触发一次），各柱条在 900ms（power2.out）内从 0 增长至目标宽度，行间错开 120ms。
+- 动效：情景曲线：拖动滑块时，每次 input 事件都在相邻两个情景的数据点数组之间实时插值重绘预测路径；松手后手柄吸附至最近档位，曲线通过相同的插值逻辑在 500ms（power2.inOut）内平滑过渡到目标情景。核心读数同步补间更新；天空色调变量 --heat（三个档位分别为 0、0.45、1）同步渐变。
+- 动效：按钮交互：悬停时上移 2px 且亮度提升 8%；按下时缩放至 0.97。常见问题条目以 280ms 高度过渡展开，加号图标旋转 45 度。
+- 动效：prefers-reduced-motion 降级：禁用镜头补间与滚动联动。各步骤激活时，viewBox 直接瞬时切换至对应关键帧（分步静态画面）。粒子不做动态飞行，每条通量改以带箭头的静态虚线描边呈现，线宽按通量数值比例缩放。计数器直接显示终值。滑块即时刷新曲线且不做补间。移除加载淡入动画。
+- 图像与视觉风格：不使用任何照片或位图。全部画面均由代码绘制为带可见颗粒感的扁平分层矢量图形：在整个场景上方叠加一个 9% 不透明度、mix-blend-mode overlay 的 SVG feTurbulence（baseFrequency 0.9，numOctaves 2）噪点矩形，并在各区块背景中使用同一 SVG 滤镜的 data URL 叠加 CSS 颗粒纹理。图形具备海报质感：轮廓利落、无描边、每个物体最多使用三种色调，除天空与海洋深度外不使用渐变。图标选用 20px、线宽 1.75 的 Lucide 图标，着色为薄雾白或对应通量色。不出现吉祥物、卡通角色、人物、可辨认地标或真实工厂设施；工厂仅为带两根烟囱的通用几何方块。
 
 ## 页面与区块
-### [BRAND] · [TOPIC]，详解（`index.html`）
-1. **页头（共享，固定）** — 左侧：字标 'Lowtide Lab'，使用 Bricolage Grotesque 800，字号 20px，前面是一个 22px 的代码绘制环形标记（两条弯曲箭头，一条 Acid Lime，一条 Molten Orange）。中间（仅桌面端）：锚点链接 'Story'、'Ledger'、'Scenarios'、'Sources'，分别指向 #story、#ledger、#scenarios、#sources。右侧：一个带有 Lucide Info 图标的胶囊标签，等宽文本为 'ILLUSTRATIVE FIGURES'，点击时滚动到 #sources。
-   布局：固定顶栏，高度 64px，全宽，两侧内边距 6vw（移动端 16px）。在首屏上方透明；滚动 80px 后，获得 Night Indigo 背景，不透明度 85%，底部有 1px 边框 rgba(198,255,61,0.18)。移动端中间链接隐藏，胶囊标签缩小为图标加 'ILLUSTRATIVE'。
-   动效：当越过滚动阈值时，背景在 200ms 内淡入。
-2. **首屏 + 固定故事场景（#story）** — 场景在 scene.ts 中构建，画布 1600x1000：（1）天空 0-520：垂直渐变，从 Night Indigo（顶部）到 Dusk Violet（y 340）再到 Horizon Ember（y 515）；一个低垂的太阳圆盘 r=70，位于 (1190, 470)，颜色为 Molten Orange，带 Horizon Ember 边缘；三朵扁平云，颜色为 Dusk Violet 提亮 12%。（2）陆地，x 0-840：两个起伏的山丘剪影，颜色为 Forest 和更深的 Forest 色调；一条山脊位于 x 160 到 430 之间，峰值在 y 250，带 Mist 色山顶；18 棵三角形树木（Forest 树干，Acid Lime 树冠，高度 40-90px）分布在 x 440-760；一个小型通用工厂方块位于 (650, 470)，带两个烟囱。（3）海洋，x 820-1600，y 520-770：表层带 Deep Teal，深层带 Abyss，四条细波浪线为 Glow Cyan，不透明度 30%，一个倾斜的海床。（4）岩层 y 770-1000，横跨全宽：条带为 Strata Rust、Strata Umber、Coal Black，带有五个黑色透镜状化石层和一个位于 (420, 900) 的圆形油藏。（5）流动路径（三次曲线）：光合作用从天空 (500, 160) 向下进入森林树冠 (600, 440)，Acid Lime；呼吸作用和分解从土壤 (560, 520) 回到天空 (420, 180)，Acid Lime 不透明度 60%；海洋交换为两条平行弧线，位于天空 (1150, 200) 和海洋表面 (1250, 560) 之间，一条向下一条向上，Glow Cyan；化石燃料燃烧从油藏 (420, 900) 向上穿过工厂烟囱 (665, 430) 进入天空 (760, 140)，Molten Orange。流量值（Gt C/年，示意性）：120、120、每个方向 90，以及 1 上升到 10。（6）储库命中区域：每个储库使用不可见矩形用于活动轮廓。在场景上方，首屏文本（步骤 0）：眉标为等宽字体 'AN ILLUSTRATED STORY · 4 MIN'；标题 'Where the carbon goes.'；副标题 'Follow one atom of carbon through sky, sea, soil and stone, then choose the century it lands in.'；按钮 'Start the story'（Molten Orange 填充，Night Indigo 文字，Lucide ArrowDown）滚动到步骤 1，以及 'Jump to the scenarios'（轮廓，1.5px Mist 边框）滚动到 #scenarios。按钮下方，三个等宽胶囊标签：'4 RESERVOIRS'、'4 FLOWS'、'3 FUTURES'。
-   布局：该区块是一个 800svh 高的滚动轨道，包含一个粘性场景容器（position: sticky; top: 0; height: 100svh; 全宽），其中 SVG 宽度和高度均为 100%，以及一个包含七个步骤面板的覆盖列，随滚动覆盖在其上。首屏文本（步骤 0）位于左下角：left 6vw，bottom 12svh，max-width 640px，无面板背景，背后有 70% 的径向 Night Indigo 阴影，使文本保持 AA 对比度。移动端（<768px）：粘性场景高度为 58svh，步骤在下方流动（不覆盖），因此面板在粘性场景下方向上滚动；首屏文本则位于场景下方的第一个面板中。
-   动效：步骤 0 的相机关键帧为完整画布（0 0 1600 1000）。粒子从加载时开始运行。当步骤 1 接近时，首屏文本淡出（不透明度到 0，y -30px）。
-3. **故事步骤 1-6（位于 #story 内）** — 每个面板：带 Lucide 图标和储库的等宽标签、Bricolage 标题、2-3 句正文，以及一个小型 'ILLUSTRATIVE' 标签。步骤 1 大气（图标 Wind，标签 'ATMOSPHERE · ~900 GT C'）：标题 'The smallest vault.' 正文 'Of the four places that hold carbon, the air holds the least. That is exactly why it is sensitive: add a little, and its share changes fast.' 步骤 2 陆地（图标 Trees，标签 'LAND · ~2,000 GT C IN PLANTS AND SOIL'）：标题 'The forest breathes.' 正文 'Leaves pull about 120 billion tonnes of carbon out of the air each year. Roots, microbes and fires send about the same back. In, out, in, out, like a slow tide.' 步骤 3 海洋（图标 Waves，标签 'OCEAN · ~40,000 GT C'）：标题 'The quiet giant.' 正文 'The ocean holds more carbon than everything else combined. Its surface trades about 90 billion tonnes with the air each year, and slow currents carry some of it down to water that will not see the sky for centuries.' 步骤 4 化石储库（图标 Layers，标签 'FOSSIL RESERVES · ~5,000 GT C'）：标题 'The sealed basement.' 正文 'Coal, oil and gas are ancient plants and plankton, pressed for millions of years. Left alone, this vault leaks almost nothing: a thin thread from volcanoes and weathering rock.' 步骤 5 工业时代（图标 Flame，标签 'FOSSIL FUEL BURNING · 1 → 10 GT C / YR'）：标题 'Then we opened it.' 正文 'Burning fuel now moves about 10 billion tonnes a year from rock to air. That is small next to the forest and ocean trades. The difference is that it only flows one way.' 外加一个大型等宽年份计数器 'YEAR 1850'，运行到 'YEAR 2025'。步骤 6 失衡（图标 Thermometer，标签 'ATMOSPHERE · 600 → 900 GT C'）：标题 'Half stays up.' 正文 'Land and ocean soak up about half of what we add. The rest stays in the air, and the air is the vault that sets the temperature.' 外加一个大气储库存量的大型计数器和一个按钮 'See where it leads'，滚动到 #scenarios。储库仪表 HUD：四行（图标、储库名称、等宽存量、一个 120px 条形，按对数刻度缩放），活动行使用 Acid Lime。
-   布局：桌面端：面板宽 420px，left 6vw，每个位于自己的 100svh 槽位中，垂直居中；面板填充 Night Indigo 不透明度 90%，1px 边框 rgba(198,255,61,0.2)，圆角 20px，内边距 28px。储库仪表 HUD 固定在粘性容器内，top 96px，right 6vw，宽 260px，面板样式相同；在步骤 0 期间隐藏。年份计数器和大气计数器在其面板内以 72px 的 JetBrains Mono 渲染。移动端：面板全宽减去 16px 边距，最小高度 70svh 槽位，HUD 隐藏，替换为每个面板标签下方的一行等宽存量。
-   动效：相机关键帧（x y w h）：步骤 1 大气 300 0 1000 625；步骤 2 陆地 120 220 900 563；步骤 3 海洋 760 300 840 525；步骤 4 化石储库 120 375 1000 625（底边在 1000，岩层填充视图下半部分）；步骤 5 拉出到 200 60 1300 813，使烟囱、油藏和天空都可见；步骤 6 完整画布 0 0 1600 1000。步骤 5 驱动工业值 0 到 1；步骤 6 驱动大气计数器并略微加深天空（天空渐变顶部向 Dusk Violet 过渡，20%）。
-4. **年度账本（#ledger）** — 眉标 'THE YEARLY LEDGER'。标题 'Big trades, one leak.' 引言 'Each year carbon moves in four main streams. Three of them nearly balance. The fourth does not.' 四行：'Photosynthesis' Acid Lime 条形，'Air → land'，'120 Gt C / yr'；'Respiration and decay' Acid Lime 60% 条形，'Land → air'，'120 Gt C / yr'；'Ocean exchange' Glow Cyan 双条形，'Air ⇄ ocean'，'90 in · 90 out'；'Fossil fuel burning' Molten Orange 条形，'Rock → air'，'10 Gt C / yr, one way'。下方，一个净行，带 Ember Pink 条形：'Net change in the air'，'+5 Gt C every year'。每个值都带有一个小型等宽 'ILLUSTRATIVE' 上标标签。
-   布局：全宽条带，Deep Teal 背景，带颗粒叠加。内容最大宽度 1200px：标题块在左侧 4 列，行在右侧 8 列（桌面端 12 列网格，24px 间距）。每行：图标、名称（Atkinson 700，20px）、Lavender Gray 的方向标签、一个 100% 宽度的条形轨道，条形宽度与值成比例（120 = 100%）、值以等宽字体右对齐。净行由 1px Mist 20% 分隔线隔开。移动端：单列，行按名称、条形、值堆叠。
-   动效：条形在首次进入视图时增长（见设计动效）。化石条形每 2.4s 脉冲发光（不透明度 0.7 到 1）。
-5. **情景实验室（#scenarios）** — 眉题 'SCENARIO LAB'。标题 'Pick the century.'。引言 'Drag the slider to choose how fast emissions fall. Every curve starts from the same place: today.'。滑块带有三个带标签的停靠点 'Rapid cuts'、'Current path'、'High emissions'，并在当前激活的停靠点下方显示一行描述：Rapid cuts 'Emissions halve by 2040 and reach near zero by 2060.'；Current path 'Emissions plateau, then drift down slowly after 2050.'；High emissions 'Emissions keep rising until late in the century.'。大号读数：'+2.5 °C'（默认停靠点 Current path），配说明文字 'Warming by 2100 compared with the late 1800s · illustrative'。每个停靠点的读数：+1.5、+2.5、+4.0。图表：x 轴 1850-2100，每 50 年一个刻度；y 轴 0 到 5 °C，每 1 °C 一条网格线；一条实线 Mist 历史曲线 1850-2025，从 0.0 上升到 1.3（手工设定点：1850 0.0、1875 0.0、1900 0.1、1925 0.2、1950 0.3、1975 0.4、2000 0.8、2025 1.3）；一条垂直虚线 'Today' 标记位于 2025；以及一条 2025-2100 的预测路径，每 5 年一个点，共 16 个点。情景数组（2025 到 2100）：Rapid cuts 1.3,1.38,1.45,1.5,1.53,1.55,1.56,1.56,1.56,1.55,1.55,1.54,1.53,1.52,1.51,1.5；Current path 1.3,1.4,1.5,1.6,1.7,1.8,1.9,2.0,2.1,2.2,2.25,2.3,2.35,2.4,2.45,2.5；High emissions 1.3,1.42,1.55,1.7,1.85,2.0,2.2,2.4,2.6,2.8,3.0,3.2,3.4,3.6,3.8,4.0。预测描边颜色随滑块在 Acid Lime → Glow Cyan → Molten Orange 之间插值，曲线下方有同色的柔和 18% 填充。图表旁边是一条地平线横条：场景天空、太阳、山丘和海洋的 16:5 裁剪（复用符号），其天空渐变随 --heat 上升向 Ember Pink 和 Molten Orange 过渡。
-   布局：Night Indigo 背景。桌面端两列（7/5）：左侧是图表卡片（圆角 20px，Dusk Violet 35% 填充，内边距 32px，图表 SVG viewBox 0 0 800 400，响应式宽度），右侧是一组堆叠内容：读数（Bricolage 800，120px，颜色跟随曲线）、说明文字、停靠点描述和地平线横条（圆角 16px）。滑块横跨两列下方的整个内容宽度：10px 轨道为 Dusk Violet，已填充部分为曲线颜色，32px Acid Lime 滑块手柄带 4px Night Indigo 圆环，停靠点标签位于下方 0%、50%、100% 处，为可点击按钮。移动端：所有内容堆叠：读数、图表、滑块、描述、地平线横条；滑块手柄保持 32px 以便触摸。
-   动效：滑块是原生 input type range（min 0，max 100，step 1，默认 50），用 CSS 设置样式；位置 0-50 在 Rapid cuts→Current path 之间插值，50-100 在 Current path→High emissions 之间插值；change 时吸附；Left/Right 键移动 1，PageUp/PageDown 和点击停靠点标签在停靠点之间跳转。aria-valuetext 读作例如 'Current path, about 2.5 degrees of warming by 2100'。曲线路径每帧根据插值点重建为 Catmull-Rom 样条并转换为三次 Bezier 命令（张力 0.5），绝不使用插件做形变。
-6. **快速问答** — 标题 'Quick questions'。四个手风琴项。'If plants absorb carbon, can we just plant trees?' → 'Trees help, but the forest trade is a loop: what grows also decays or burns. Planting adds a one-time store; it cannot keep up with a one-way flow from rock that runs every year.' 'Will the ocean fill up?' → 'Not fill, but slow down. Warmer water holds less gas, and the extra carbon makes seawater more acidic, which is hard on shells and reefs.' 'How long does added carbon stay in the air?' → 'A large share moves into land and ocean within decades. A smaller share stays for centuries, and some for many thousands of years.' 'Why are all the numbers rounded?' → 'So the story stays readable. The sizes and directions are right; the exact values change from year to year and between studies. See the sources note below.'
-   布局：最大宽度 820px 居中。每一项是一个全宽按钮行（Atkinson 700，20px，Mist），右侧带 Lucide Plus 图标，1px 底边框 Mist 15%，内边距 22px 0。答案文字 Lavender Gray 18px，最大 64ch。
-   动效：高度过渡 280ms，打开时图标旋转 45deg。一次只打开一项。
-7. **课堂使用** — 眉题 'FOR TEACHERS'。标题 'Use it in class.'。三张卡片。卡片 1 '15-minute walkthrough'：有序列表 'Scroll steps 1-4 together (5 min)'、'Pause on step 5 and ask what changed (3 min)'、'Let pairs try each scenario and note the readout (5 min)'、'Close with one question from the list (2 min)'。卡片 2 'Three discussion prompts'：'Which flow surprised you most, and why?'、'Why does a small one-way flow matter more than a big two-way one?'、'What would have to change to move the slider left?'。卡片 3 'Print-friendly version'：文字 'A clean, one-column version with all steps, the ledger and all three curves.' 和一个按钮 'Print the story'，带 Lucide Printer 图标，调用 window.print()。
-   布局：桌面端三张等宽卡片一行排列，移动端堆叠，间距 24px。卡片填充 Dusk Violet 40%，1px 边框 Mist 12%，圆角 20px，内边距 28px；每张卡片顶部有一个 40px 图标块，使用其流程颜色（Acid Lime、Glow Cyan、Molten Orange）。@media print 样式表隐藏页头、滑块和场景，将每个故事步骤显示为纯文本，一次性渲染包含全部三条情景曲线的图表，并使用白底黑字。
-   动效：卡片进入时淡入上移 24px，100ms 交错（仅一次）。
-8. **来源说明（#sources）** — 眉题 'ILLUSTRATIVE FIGURES'。标题 'Where the numbers come from.'。段落：'Every figure on this page is illustrative and rounded so the story stays readable. The values sit in the range reported by recent global carbon budget syntheses and international physical-science assessments, but none is copied from a single chart, and the curves are hand-drawn shapes, not model output. Check the latest published assessments before you cite a number.'。列表：'Reservoir sizes: rounded to the nearest 100 or 1,000 Gt C.' 'Yearly flows: rounded to the nearest 10 Gt C, except the fossil flow.' 'Temperature curves: drawn to show direction and spread between futures.' 'Scenario names: plain labels written for this page, not official pathway names.'。署名行：'Story by Mara Okafor · Illustration and code by Teo Lindqvist · Science review by Dr. Inés Carvalho · Version 1.3'。更正说明：'Spotted an error? Tell us at corrections@lowtidelab.example'（纯文本，不是表单）。
-   布局：Abyss 背景带颗粒，最大宽度 820px 居中，垂直内边距 120px。等宽眉题用 Acid Lime，列表带 Lucide Info 图标用 Glow Cyan，署名用 Lavender Gray 15px。
-   动效：除共享的淡入上移外无其他动效。
-9. **页脚** — 字标 'Lowtide Lab' 和一行文字 'Small studio, big systems. Illustrated explainers for classrooms and curious people.'。链接回 '#story'、'#scenarios'、'#sources'。底行：'© Lowtide Lab · Figures are illustrative'，以及仅在提供时右对齐的可选 [CREDIT] 链接。
-   布局：Abyss 背景，1px 顶边框 Mist 10%，桌面端两列（字标 + 文字在左，链接在右），移动端堆叠，垂直内边距 64px。
+### [BRAND] · [TOPIC]图解 (`index.html`)
+1. **顶部导航栏（全局固定）** — 左侧：20px Bricolage Grotesque 800 字重的文字标志「低潮实验室」，前置一个 22px 代码绘制的环形徽标（两条弧形箭头，一条酸柠绿，一条熔岩橙）。中部（仅桌面端）：锚点链接「故事」、「账本」、「情景」、「来源」，分别指向 #story、#ledger、#scenarios、#sources。右侧：带 Lucide Info 图标与等宽字体文案「示意数据」的胶囊标签，点击后滚动至 #sources。
+   布局：顶部固定导航条，高度 64px，全宽，左右留白 6vw（移动端 16px）。在首屏区域保持透明；向下滚动超过 80px 后切换为 85% 不透明度的午夜靛蓝背景，底部加 1px rgba(198,255,61,0.18) 边框。移动端隐藏中部链接，右侧胶囊精简为图标加「示意」。
+   动效：越过滚动阈值时背景在 200ms 内淡入。
+2. **首屏与固定叙事场景（#story）** — 由 scene.ts 在 1600x1000 画布上构建的场景：（1）天空 y 0-520：垂直渐变自顶部午夜靛蓝过渡至暮色紫罗兰（y 340）再到地平余晖橙（y 515）；一轮位于 (1190, 470)、半径 r=70 的低垂太阳圆盘，主体为熔岩橙，边缘饰地平余晖橙；三朵以暮色紫罗兰提亮 12% 绘制的扁平云层。（2）陆地 x 0-840：两道起伏的森林绿与深森林绿山丘剪影；位于 x 160 至 430、峰顶高至 y 250 且带薄雾白雪冠的山脊；分布在 x 440-760 的 18 棵三角形树木（森林绿树干、酸柠绿树顶，高度 40-90px）；以及位于 (650, 470)、带两根烟囱的小型通用工厂方块。（3）海洋 x 820-1600、y 520-770：表层为深海青，深层为深渊暗青，四条 30% 不透明度的莹亮青细波纹线，以及倾斜的海床轮廓。（4）岩层 y 770-1000 横贯全宽：依次为岩层锈红、岩层赭棕与煤层炭黑带，内嵌五处黑色透镜状化石煤层，以及位于 (420, 900) 的一处圆角油气囊。（5）通量路径（三次贝塞尔曲线）：光合作用自天空 (500, 160) 向下流入森林树冠 (600, 440)，酸柠绿；呼吸与分解自土壤 (560, 520) 向上返回天空 (420, 180)，60% 酸柠绿；海洋交换为天空 (1150, 200) 与海面 (1250, 560) 之间一降一升两条平行弧线，莹亮青；化石燃料燃烧自油气囊 (420, 900) 向上穿过工厂烟囱 (665, 430) 升入天空 (760, 140)，熔岩橙。各通量示意数值（Gt C / 年）：120、120、双向各 90，以及由 1 攀升至 10。（6）储层热区：为每个储层设置透明矩形，用于承接激活时的外发光描边。场景上方呈现首屏文案（步骤 0）：等宽眉标「插画滚动科普 · 约 4 分钟」；主标题「碳去了哪里。」；副标题「追踪一枚碳原子穿过天空、海洋、土壤与岩石的旅程，再亲手选定它所步入的世纪。」；主按钮「开始阅读」（熔岩橙填充、午夜靛蓝文字、Lucide ArrowDown 图标）滚动至步骤 1，次按钮「直达情景模拟」（描边按钮，1.5px 薄雾白边框）滚动至 #scenarios。按钮下方排布三枚等宽标签：「4 大碳库」、「4 条通量」、「3 种未来」。
+   布局：该区块为总高 800svh 的滚动轨道，内含一个吸顶场景容器（position: sticky; top: 0; height: 100svh; 全宽）以 100% 宽高承载 SVG，以及一列覆盖其上、随页面滚动的七个步骤面板。首屏文案（步骤 0）置于左下角：left 6vw，bottom 12svh，最大宽度 640px，不加卡片底板，背后铺一层 70% 不透明度的午夜靛蓝径向暗角以确保文字满足 AA 对比度。移动端（<768px）：吸顶场景高度缩为 58svh，各步骤面板顺流排布于场景下方（不叠加覆盖），滚动时从吸顶场景底缘滑入；首屏文案作为首个面板位于场景下方。
+   动效：步骤 0 对应的镜头关键帧为完整画布（0 0 1600 1000）。粒子自加载起即刻运行。随着步骤 1 临近，首屏文案淡出（opacity 降至 0，y -30px）。
+3. **叙事步骤 1–6（位于 #story 内）** — 每个面板均包含：带 Lucide 图标与储量信息的等宽标签、Bricolage 标题、2–3 句正文，以及一枚小号「示意数据」标签。步骤 1 大气（图标 Wind，标签「大气 · 约 900 GT C」）：标题「最小的储库。」，正文「在储存碳的四个去处中，空气装得最少。也正因如此，它格外敏感：只要多加入一点，它的占比就会迅速改变。」。步骤 2 陆地（图标 Trees，标签「陆地 · 植被与土壤中约 2,000 GT C」）：标题「森林在呼吸。」，正文「叶片每年从空气中吸收约 1,200 亿吨碳。根系、微生物与野火又送回大致相等的分量。一呼一吸，如缓慢的潮汐。」。步骤 3 海洋（图标 Waves，标签「海洋 · 约 40,000 GT C」）：标题「沉默的巨人。」，正文「海洋储存的碳超过其余三者之和。表层海水每年与空气交换约 900 亿吨碳，缓慢的洋流还会把其中一部分带入数百年不见天日的深海。」。步骤 4 化石储层（图标 Layers，标签「化石储层 · 约 5,000 GT C」）：标题「封存的地下室。」，正文「煤炭、石油与天然气是远古植物和浮游生物历经数百万年压实而成的遗产。若不受打扰，这座地窖几乎滴水不漏——仅靠火山与岩石风化渗出极细一缕。」。步骤 5 工业时代（图标 Flame，标签「化石燃料燃烧 · 1 → 10 GT C / 年」）：标题「然后我们打开了它。」，正文「如今燃烧化石燃料每年将约 100 亿吨碳从岩层送入空气。与森林和海洋的庞大交换相比，这个数字看似不大。关键在于，它只进不出。」另附一个大号等宽年份计数器「YEAR 1850」，随滚动推进至「YEAR 2025」。步骤 6 失衡（图标 Thermometer，标签「大气 · 600 → 900 GT C」）：标题「一半留在了空中。」，正文「陆地与海洋吸收了人类新增排放的约一半。其余部分滞留在空气中，而决定地球温度的，正是这座空气储库。」另附大号大气碳储量计数器，以及滚动至 #scenarios 的按钮「看看它会通向何方」。储量仪表 HUD：共四行（图标、储层名称、等宽储量值、按对数刻度绘制的 120px 比例条），当前激活行以酸柠绿高亮。
+   布局：桌面端：面板宽 420px，left 6vw，每个面板独占 100svh 滚动槽位并垂直居中；面板填充 90% 不透明度午夜靛蓝，1px rgba(198,255,61,0.2) 边框，圆角 20px，内边距 28px。储量仪表 HUD 固定在吸顶容器右上角（top 96px，right 6vw，宽 260px，同款面板样式），在步骤 0 期间隐藏。年份计数器与大气储量计数器在各自面板内以 72px JetBrains Mono 渲染。移动端：面板占满减去 16px 边距后的宽度，每个槽位 min-height 70svh；隐藏右上角 HUD，改为在每个面板标签下方显示单行等宽储量值。
+   动效：镜头关键帧（x y w h）：步骤 1 大气 300 0 1000 625；步骤 2 陆地 120 220 900 563；步骤 3 海洋 760 300 840 525；步骤 4 化石储层 120 375 1000 625（底边贴合 1000，岩层占据画面下半部分）；步骤 5 拉远至 200 60 1300 813，使烟囱、油气囊与天空同框可见；步骤 6 回到完整画布 0 0 1600 1000。步骤 5 驱动 industry 数值由 0 升至 1；步骤 6 驱动大气储量计数器并让天空略微变暗（天空渐变顶部向暮色紫罗兰靠拢 20%）。
+4. **年度账本（#ledger）** — 眉标「年度碳账本」。主标题「巨额交换，一处渗漏。」导语「每年碳在四条主要通道中流转。其中三条基本收支相抵，唯有第四条并非如此。」四行数据：「光合作用」酸柠绿柱条、「空气 → 陆地」、「120 Gt C / 年」；「呼吸与分解」60% 酸柠绿柱条、「陆地 → 空气」、「120 Gt C / 年」；「海洋交换」莹亮青双柱条、「空气 ⇄ 海洋」、「入 90 · 出 90」；「化石燃料燃烧」熔岩橙柱条、「岩层 → 空气」、「10 Gt C / 年，单向」。下方附带一条带余烬粉柱条的净值行：「空气中每年净增」、「每年 +5 Gt C」。每项数值均附带一枚微小的等宽「示意数据」上标标签。
+   布局：深海青全宽色带，叠加颗粒纹理。内容最大宽度 1200px：桌面端 12 列网格（间距 24px），左侧 4 列放置标题区，右侧 8 列排列账本行。每行包含：图标、名称（Atkinson 700，20px）、薰衣草灰流向标注、100% 宽度轨道及按数值比例绘制的柱条（120 对应 100%），右侧右对齐显示等宽数值。净值行上方以 1px 20% 不透明度薄雾白细线分隔。移动端：单列排布，每行按名称、柱条、数值垂直堆叠。
+   动效：柱条在首次进入视口时展开（见「设计规范 > 动效」）。化石燃料燃烧柱条的光晕每 2.4 秒呼吸脉动一次（不透明度在 0.7 与 1 之间循环）。
+5. **情景实验室（#scenarios）** — 眉标「情景实验室」。主标题「选择这个世纪的走向。」导语「拖动滑块，决定排放下降的快慢。每条曲线都从同一个起点出发：今天。」滑块设有三个带标签档位「快速减排」、「当前路径」、「高排放」，当前档位下方显示一行说明：快速减排「排放量在 2040 年前减半，并在 2060 年前接近归零。」；当前路径「排放量先进入平台期，在 2050 年后缓慢回落。」；高排放「排放量持续攀升直至本世纪末。」大号核心读数：「+2.5 °C」（默认停在当前路径），配注脚「相较 19 世纪末的 2100 年升温幅度 · 示意数据」。三档对应读数分别为：+1.5、+2.5、+4.0。图表规格：X 轴 1850–2100，每 50 年一个刻度；Y 轴 0 至 5 °C，每 1 °C 一条网格线；1850–2025 为实线薄雾白历史曲线，自 0.0 升至 1.3（手绘控制点：1850 为 0.0，1875 为 0.0，1900 为 0.1，1925 为 0.2，1950 为 0.3，1975 为 0.4，2000 为 0.8，2025 为 1.3）；在 2025 处绘制垂直虚线标记「今天」；2025–2100 为一条含 16 个数据点（每 5 年一点）的预测曲线。三种情景数组（2025 至 2100）：快速减排 1.3,1.38,1.45,1.5,1.53,1.55,1.56,1.56,1.56,1.55,1.55,1.54,1.53,1.52,1.51,1.5；当前路径 1.3,1.4,1.5,1.6,1.7,1.8,1.9,2.0,2.1,2.2,2.25,2.3,2.35,2.4,2.45,2.5；高排放 1.3,1.42,1.55,1.7,1.85,2.0,2.2,2.4,2.6,2.8,3.0,3.2,3.4,3.6,3.8,4.0。预测曲线描边颜色随滑块位置在酸柠绿 → 莹亮青 → 熔岩橙之间平滑插值，曲线下方填充 18% 不透明度的同色柔光。图表旁配有一条地平线缩略带：复用主场景的天空、太阳、山丘与海洋图形裁切为 16:5 视窗，其天空渐变随 --heat 升高向余烬粉与熔岩橙过渡。
+   布局：午夜靛蓝背景。桌面端两列布局（7/5）：左侧为图表卡片（圆角 20px，35% 不透明度暮色紫罗兰填充，内边距 32px，图表 SVG viewBox 0 0 800 400，响应式宽度）；右侧纵向堆叠大号读数（Bricolage 800，120px，颜色跟随曲线）、注脚说明、档位描述以及地平线缩略带（圆角 16px）。滑块横跨两列下方的完整内容宽度：10px 暮色紫罗兰轨道搭配随曲线变色的已填充段，32px 酸柠绿手柄外圈带 4px 午夜靛蓝环，下方 0%、50%、100% 处放置可点击的档位标签按钮。移动端：按核心读数、图表、滑块、档位描述、地平线缩略带依次垂直堆叠；滑块手柄保持 32px 便于触控。
+   动效：滑块使用原生 input type range（min 0，max 100，step 1，默认 50）配合 CSS 美化；0–50 区间在快速减排与当前路径间插值，50–100 区间在当前路径与高排放间插值；change 事件触发档位吸附；方向键左/右每次步进 1，PageUp/PageDown 及点击档位标签可在档位间直接跳转。aria-valuetext 读作例如「当前路径，预计至 2100 年升温约 2.5 摄氏度」。曲线路径在每一帧都根据插值后的点集按 Catmull-Rom 样条转换为三次贝塞尔命令（tension 0.5）实时重建，不借助形变插件。
+6. **快问快答** — 标题「快问快答」。四组手风琴问答：「既然植物能吸收碳，多植树不就行了吗？」→「植树确实有帮助，但森林的碳交换是一个循环：长出来的树木最终也会腐烂或燃烧。造林增加的是一次性储量，无法长期抵消每年持续从岩层单向涌出的碳流。」；「海洋会被碳填满吗？」→「不会被彻底填满，但吸收速度会放慢。海水越暖，能溶解的气体越少；多余的碳还会让海水酸化，威胁贝类与珊瑚礁。」；「新增的碳会在空气里停留多久？」→「其中很大一部分会在数十年内进入陆地和海洋。较小一部分会停留数个世纪，还有一部分甚至会滞留数千年。」；「为什么页面里的数字全都是整数？」→「为了让整段故事更易读懂。数量级和流动方向都准确无误；具体数值本身会随年份与不同研究略有波动，详见下方数据来源说明。」
+   布局：最大宽度 820px 居中。每项为通栏按钮行（Atkinson 700，20px，薄雾白），右侧配 Lucide Plus 图标，底部 1px 15% 不透明度薄雾白分隔线，上下内边距 22px。答案文字采用薰衣草灰 18px，行宽不超过 64ch。
+   动效：高度过渡 280ms，展开时加号图标旋转 45deg。同一时间仅保持一项展开。
+7. **课堂应用** — 眉标「致教师」。主标题「在课堂上使用本页。」三张卡片。卡片 1「15 分钟课堂导读」：有序列表「一起滚动浏览步骤 1–4（5 分钟）」、「在步骤 5 暂停，请学生说出发生了什么变化（3 分钟）」、「两人一组尝试每个情景并记录读数（5 分钟）」、「用快问快答中的一题收尾（2 分钟）」。卡片 2「三个课堂讨论题」：「哪一条碳通量最出乎你的意料，为什么？」、「为什么一条规模很小的单向通量，比庞大的双向交换更关键？」、「需要发生哪些改变，才能把滑块向左推动？」。卡片 3「打印友好版」：说明文字「整洁的单栏排版，涵盖全部叙事步骤、年度账本与三条情景曲线。」，配带 Lucide Printer 图标的按钮「打印本页」，点击调用 window.print()。
+   布局：桌面端三张等宽卡片排成一行，移动端垂直堆叠，间距 24px。卡片填充 40% 不透明度暮色紫罗兰，1px 12% 不透明度薄雾白边框，圆角 20px，内边距 28px；每张卡片顶部配有 40px 图标色块，分别对应酸柠绿、莹亮青与熔岩橙。@media print 样式表隐藏导航栏、滑块与互动场景，以纯文本呈现全部步骤，在图表中同时绘出三条情景曲线，并采用白底黑字排版。
+   动效：进入视口时卡片上浮 24px 并淡入，依次错开 100ms（仅触发一次）。
+8. **数据来源说明（#sources）** — 眉标「示意数据」。主标题「数字从何而来。」说明段落：「本页面中的所有数值均为便于阅读而取整的示意数据。这些量级与近年来全球碳预算综合报告及国际气候物理科学评估区间吻合，但并未照搬任何单张图表，温度曲线亦为示意绘制形状，而非气候模型原始输出。如需正式引用数据，请查阅最新公开发表的科学评估报告。」列表条目：「储库规模：取整至百亿或千亿吨碳（Gt C）。」「年度通量：除化石燃料通量外，均取整至百亿吨碳。」「温度曲线：用于直观呈现不同未来路径的趋势与分化区间。」「情景名称：仅为本页面撰写的通俗标签，并非官方排放路径代号。」署名行：「文字策划 Mara Okafor · 插画与代码 Teo Lindqvist · 科学审校 Inés Carvalho 博士 · 版本 1.3」。勘误提示：「发现疏漏？欢迎来信告知 corrections@lowtidelab.example」（纯文本展示，不设表单）。
+   布局：深渊暗青背景叠加颗粒纹理，最大宽度 820px 居中，上下内边距 120px。等宽眉标为酸柠绿，列表使用莹亮青 Lucide Info 图标，署名采用 15px 薰衣草灰。
+   动效：除通用上浮淡入外无其他动效。
+9. **页脚** — 文字标志「低潮实验室」配简介语「小工作室，大系统。献给课堂与好奇者的插画科普。」。返回锚点链接指向 '#story'、'#scenarios'、'#sources'。底部一行显示「© 低潮实验室 · 页面数据均为示意」，若启用可选变量 [CREDIT]，则在最右侧对齐显示署名链接。
+   布局：深渊暗青背景，顶部 1px 10% 不透明度薄雾白边框，桌面端两列布局（左为文字标志与简介，右为链接），移动端垂直堆叠，上下内边距 64px。
    动效：无。
 
-## 资产
-- 图像：不使用位图图像。整个场景、地平线条带、图表、标志圆环标记和 favicon 均以代码绘制，作为在 TypeScript 中构建的内联 SVG（scene.ts、scenario.ts）以及 public/favicon.svg。颗粒效果来自 SVG feTurbulence 滤镜。不下载任何内容。
-- 图标：来自 npm 包 'lucide'（ISC）的 Lucide 图标：Wind、Trees、Waves、Layers、Flame、Thermometer、Info、ArrowDown、Printer、Plus、Minus。逐个导入并使用 createIcons 渲染。在 ASSETS.md 中列出 'lucide (ISC), https://lucide.dev'。
-- 字体：通过 Fontsource npm 包自托管：@fontsource-variable/bricolage-grotesque（OFL-1.1）、@fontsource/atkinson-hyperlegible 字重 400 和 700（OFL-1.1）、@fontsource/jetbrains-mono 字重 500（OFL-1.1）。在 ASSETS.md 中逐项列出并注明其许可证。
+## 素材
+- image：不使用任何位图图片。整幅剖面场景、地平线缩略带、情景图表、环形徽标及网站图标均通过 TypeScript（scene.ts、scenario.ts）代码生成内联 SVG 及 public/favicon.svg。颗粒质感来自 SVG feTurbulence 滤镜，无需下载外部图片。
+- icon：来自 npm 包 'lucide' (ISC) 的图标：Wind、Trees、Waves、Layers、Flame、Thermometer、Info、ArrowDown、Printer、Plus、Minus。按需逐个导入并用 createIcons 渲染。在 ASSETS.md 中注明 'lucide (ISC), https://lucide.dev'。
+- font：通过 Fontsource npm 包本地自托管：@fontsource-variable/bricolage-grotesque (OFL-1.1)、@fontsource/atkinson-hyperlegible 字重 400 与 700 (OFL-1.1)、@fontsource/jetbrains-mono 字重 500 (OFL-1.1)。在 ASSETS.md 中逐项列出及其开源协议。
 
-## 禁止事项
-- 无后端：没有服务器代码、API 路由、数据库、认证、分析、第三方 API，也没有任何会提交到某处的表单（更正地址为纯文本）。
-- 不使用 CDN 脚本或链接标签；每个字体、图标和脚本都本地打包。绝不从 fonts.googleapis.com、fonts.gstatic.com 或任何其他字体 CDN 加载字体；使用列出的 Fontsource 包。
-- 生产构建必须压缩，不生成 source map，不将 src/ 文件复制到 dist/；vite base 必须为 './'，以便所有资源路径都是相对路径。
-- 内部链接为页内锚点（#story、#ledger、#scenarios、#sources）或指向 ./index.html；绝不链接到裸目录。
-- 保持 dist/ 在 20 MB 以下；完全不用位图图像。
-- 必须在 1440x900 和 390x844 下正常工作，控制台零错误且无水平滚动；滑块必须完全可通过触摸和键盘使用。
-- 遵循 prefers-reduced-motion，使用设计（Design）中描述的阶梯式静态回退方案。
-- 不得复制任何真实报告或教科书中的图表或示意图，也不得将碳数据排布为已知的已发布循环图；所有数字均为标注为 Illustrative 的取整示意值。
-- 不得出现气候机构、航天机构、大学、新闻编辑室或能源公司的标志、印章或徽章，也不得出现任何类型的品牌标志。
-- 不使用 RCP、SSP 或其他官方情景名称或代码；滑块停靠点仅使用 [SCENARIOS] 中的纯标签。
-- 不得出现吉祥物、角色，或任何已知科学视频频道或滚动叙事出版物的标志性插画风格；保持此处描述的扁平分层海报风格。
-- 不得使用现有解释性内容中的文案、标题或数据标签；所有文本均为本提示词中虚构的文案，或针对新变量值重写。
-- 不得出现真实人物肖像（包括科学家和活动人士）、可识别地标和真实公司设施；工厂为通用的双烟囱方块。
-- 不使用商业字体，也不使用受限 UI 库（Aceternity UI、Tailwind Plus / Tailwind UI、购买的模板）的源代码；每个效果都从零构建。
-- 不添加框架（React、Vue、Svelte）或 CSS 框架；技术栈为 Vite + 原生 TypeScript + 原生 CSS + GSAP。
-- 除可选的 [CREDIT] 页脚链接外，网站上任何地方都不得提及 VibeFather。
-- 将所有字符串和数字保留在 src/content.ts 中；当变量变化时，为新主题重写所有文案和数据，而不是留下碳专属文本。
+## 禁忌事项
+- 不包含后端：无服务端代码、API 路由、数据库、用户认证、埋点统计、第三方 API，亦无任何可提交的表单（勘误邮箱仅为纯文本）。
+- 严禁使用 CDN script 或 link 标签；所有字体、图标与脚本必须本地打包。切勿从 fonts.googleapis.com、fonts.gstatic.com 或其他字体 CDN 加载字体，仅使用指定的 Fontsource 包。
+- 生产构建产物必须经过压缩，不生成 source map，不将 src/ 复制进 dist/；vite 的 base 必须为 './' 以保证全部资源使用相对路径。
+- 站内链接仅限页内锚点（#story、#ledger、#scenarios、#sources）或指向 ./index.html，切勿链接至裸目录路径。
+- 将 dist/ 体积控制在 20 MB 以内；完全不使用位图图像。
+- 必须在 1440x900 与 390x844 分辨率下正常运行，零控制台报错且无横向滚动条；情景滑块必须完整支持触控与键盘操作。
+- 遵循 prefers-reduced-motion，完整实现「设计规范」中定义的静态分步降级体验。
+- 不得复刻任何真实科学报告或教材中的原版图表，亦不得沿用知名出版物的碳循环图示版式；所有数值均须为取整示意值并标明「示意数据」。
+- 不得出现气候组织、航天机构、高校、媒体或能源公司的徽标、印章或任何商业品牌标识。
+- 不得使用 RCP、SSP 或其他官方排放情景代号；滑块档位仅使用 [SCENARIOS] 中定义的通俗标签。
+- 不得加入吉祥物、卡通人物，亦不得模仿知名科普视频频道或互动新闻媒体的招牌画风；保持本文所述的扁平分层海报风格。
+- 不得照搬现有科普页面的文案、标题或数据标签；所有文字均须采用本提示词中的原创文案，或根据新变量值重新撰写。
+- 不得描绘真实人物（含科学家与环保活动家）的肖像、可辨认地标或真实企业厂区；工厂仅作为带两根烟囱的通用方块绘制。
+- 不得使用商用字体，亦不得复制受限 UI 组件库源码（Aceternity UI、Tailwind Plus / Tailwind UI 或付费模板）；所有视觉与交互效果均从零实现。
+- 不要引入前端框架（React、Vue、Svelte）或 CSS 框架；技术栈严格限定为 Vite + 原生 TypeScript + 原生 CSS + GSAP。
+- 除可选的 [CREDIT] 页脚链接外，网站任何位置不得提及 VibeFather。
+- 将所有文案与数值集中维护在 src/content.ts 中；当变量变更时，须彻底重写所有文字与数据以适配新主题，切勿残留碳循环专属文案。
 
 ---
 — Prompt by VibeFather · https://vibefather.ai/t/carbon-cycle-scroll-explainer · CC BY-NC 4.0 (non-commercial; commercial use needs a VibeFather Pro license) · Request removal: https://vibefather.ai/takedown

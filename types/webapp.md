@@ -27,18 +27,18 @@
 <sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/multi-currency-treasury-cashflow-console?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/multi-currency-treasury-cashflow-console/prompt.md">Prompt</a></sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/multi-cloud-ai-gpu-finops-spend-console?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/multi-cloud-ai-gpu-finops-spend-console/dcfe9418-5f72-411f-8fb4-d1c2e4c81e46/shot_desktop.0d654ff582.webp" width="100%" alt="Multi-Cloud AI GPU FinOps Spend Console website template — live demo built by GPT-6.3 Astra and Gemini 4 Neon"></a><br>
-<b><a href="../templates/multi-cloud-ai-gpu-finops-spend-console">Multi-Cloud AI GPU FinOps Spend Console</a></b> <sup>PRO</sup><br>
-<sub>Daylight Swiss AI GPU FinOps workbench tracking cluster utilization, idle node waste, and live reserved vs spot savings.</sub><br>
-<sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/multi-cloud-ai-gpu-finops-spend-console?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/multi-cloud-ai-gpu-finops-spend-console/prompt.md">Prompt</a></sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/api-rate-limit-policy-burst-simulator?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/api-rate-limit-policy-burst-simulator/fdb4d1fa-9086-46b4-a020-92a2d2b9f60d/shot_desktop.72808801ad.webp" width="100%" alt="API Rate-Limit Policy &amp; Burst Simulator website template — live demo built by GPT-6.3 Astra and Gemini 4 Neon"></a><br>
 <b><a href="../templates/api-rate-limit-policy-burst-simulator">API Rate-Limit Policy &amp; Burst Simulator</a></b> <sup>PRO</sup><br>
 <sub>Daylight Swiss developer console comparing Token Bucket, Sliding Window, and Leaky Bucket rate limits with live burst charts.</sub><br>
 <sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/api-rate-limit-policy-burst-simulator?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/api-rate-limit-policy-burst-simulator/prompt.md">Prompt</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/multi-cloud-ai-gpu-finops-spend-console?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/multi-cloud-ai-gpu-finops-spend-console/dcfe9418-5f72-411f-8fb4-d1c2e4c81e46/shot_desktop.0d654ff582.webp" width="100%" alt="Multi-Cloud AI GPU FinOps Spend Console website template — live demo built by GPT-6.3 Astra and Gemini 4 Neon"></a><br>
+<b><a href="../templates/multi-cloud-ai-gpu-finops-spend-console">Multi-Cloud AI GPU FinOps Spend Console</a></b> <sup>PRO</sup><br>
+<sub>Daylight Swiss AI GPU FinOps workbench tracking cluster utilization, idle node waste, and live reserved vs spot savings.</sub><br>
+<sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/multi-cloud-ai-gpu-finops-spend-console?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/multi-cloud-ai-gpu-finops-spend-console/prompt.md">Prompt</a></sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/websocket-event-stream-debugger?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/websocket-event-stream-debugger/659dde21-5c45-4fa2-8e82-dd7e4036bcaf/shot_desktop.5a187b4b4e.webp" width="100%" alt="WebSocket Event Stream Debugger website template — live demo built by Gemini 4 Neon"></a><br>

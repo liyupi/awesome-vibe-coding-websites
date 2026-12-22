@@ -1,38 +1,39 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
-# 豪华酒店礼宾钥匙卡应用
+# 奢华酒店礼宾房卡 App
 
-请完全按照以下描述构建此网站。将 [VARIABLES] 替换为您自己的值；其余内容保持不变。
+请严格按照以下说明构建此网站。将其中的 [VARIABLES] 替换为你自己的值；其余内容保持不变。
 
 ## 简介
-构建一个宁静、极致触感的**精品高山酒店礼宾移动应用与 3D NFC 数字钥匙卡工作室**（'[HOTEL_NAME]'），迎接尊贵宾客 [GUEST_NAME] 入住 '[SUITE_NUMBER]'，礼宾留言为 '[WELCOME_NOTE]'。风格采用暖色洞石石灰岩、拉丝香槟黄铜与浓咖啡胡桃木（`#F3ECE1` 洞石画布、`#E8DEC9` 亚麻套房卡片、`#231A15` 深烘焙胡桃木墨色、`#C89B49` 拉丝缎面黄铜 NFC 钥匙卡、`#1D4234` 高山常青徽章、`#E58A3C` 炉火余烬辉光），架构 24+ 个模块化 TypeScript 文件：(1) **桌面奢华套房舞台 + 原生手感移动礼宾手持设备** —— 在 1440px 桌面端，左侧搭配一扇明亮的交互式**动画雪景高山套房窗户与可交互 3D 倾斜拉丝黄铜 NFC 钥匙卡**，右侧搭配一台纤薄、为拇指精心打造的**移动礼宾应用手持设备**（4 个清晰标签页：`Keycard`、`Suite`、`Concierge`、`Dining`）；在 390px 移动端，直接渲染为无缝的全屏移动应用！；(2) **指针响应式 3D 拉丝黄铜 NFC 钥匙卡与轻触解锁仪式** —— 精细拉丝的各向异性金属金色光泽随倾斜平滑流转，压印 `[HOTEL_NAME]` 徽章，镌刻 `[GUEST_NAME]` 与 `[SUITE_NUMBER]`，NFC 无线图标；按住/轻触 `Unlock Suite Door` 以发出同心金色 NFC 波纹 + 清脆的 **Web Audio 电子黄铜门闩解锁提示音**，状态从 `Ready to Tap` 切换为 `Suite Unlocked`；(3) **实时同步套房画布控件** —— 拖动 `Linen Curtains` 滑块可平滑拉开/合拢高挑薄纱窗帘，露出窗外雪顶山峰与轻柔飘雪；调节 `Warmth / Kelvin` 可将房间光晕从 2200K 烛光切换至清冽的 4200K 高山晨光；切换 `Fireplace` 可点燃闪烁的动画余烬与舒适的柴火噼啪声；`Concierge` 标签页可预订 Private Thermal Spa、Gondola Ski Pass 与 Airport Transfer，并附即时触感确认卡片；以及 (4) **个性化 VIP 宾客欢迎通行证（`#gift=`）、2x 收藏级黄铜钥匙卡 PNG 与应用演示 `.webm` 导出**！
+打造一款静谧且极具触感的 **高山精品酒店礼宾移动 App 与 3D NFC 数字房卡工作室**（「[HOTEL_NAME]」），迎接尊贵宾客 [GUEST_NAME] 下榻「[SUITE_NUMBER]」，并呈上礼宾致意「[WELCOME_NOTE]」。以温润洞石石灰岩、拉丝香槟黄铜与深焙胡桃木为核心色调（`#F3ECE1` 洞石日光画布、`#E8DEC9` 亚麻套房卡片、`#231A15` 深焙胡桃木墨字、`#C89B49` 缎面拉丝黄铜 NFC 房卡、`#1D4234` 高山常青松绿徽章、`#E58A3C` 壁炉余烬暖光），采用 24+ 个模块化 TypeScript 文件架构：(1) **桌面端奢华套房舞台 + 原生手感移动礼宾手持端** —— 在 1440px 桌面端，左侧呈现光影流转的交互式 **动态雪山套房全景窗与可 3D 倾斜拉丝黄铜 NFC 房卡**，右侧配以专为单手拇指打磨的 **移动礼宾 App 手持端**（4 个利落标签页：「房卡」、「套房」、「礼宾」、「餐饮」）；在 390px 移动端则直接无缝全屏呈现原生移动 App；(2) **指针响应 3D 拉丝黄铜 NFC 房卡与轻触开锁仪式感** —— 细腻的各向异性拉丝金属光泽随指针倾斜顺滑游移，卡面浮雕压印 `[HOTEL_NAME]` 徽章、镌刻 `[GUEST_NAME]` 与 `[SUITE_NUMBER]` 及 NFC 无线感应图标；按住/轻点「开启套房门锁」即刻荡出金色同心 NFC 波纹，并触发清脆的 **Web Audio 电子黄铜门栓开锁提示音**，状态由「准备感应」切换为「套房已解锁」；(3) **实时联动套房画布控制** —— 拖动「亚麻窗帘」滑块平滑拉开/合拢高挑轻纱窗帘，展现窗外雪峰与轻盈飘雪；调节「色温 / Kelvin」令室内光晕在 2200K 烛光暖调与 4200K 阿尔卑斯晨光间流转；开启「壁炉」即刻点亮跳动余烬与舒缓木柴噼啪声；「礼宾」标签页支持一键预约私人温泉水疗、缆车滑雪通行证与机场专车接送并即时生成质感确认卡；以及 (4) **个性化 VIP 宾客欢迎礼卡（`#gift=`）、2x 典藏黄铜房卡 PNG 与 App 演示 `.webm` 导出**！
 
-- 受众：移动应用设计师、酒店品牌、旅行爱好者，以及想要展示五星级奢华移动 UI 的创作者。
-- 目标：传递手持厚重黄铜酒店钥匙卡时那种毋庸置疑的触感精致，以及从口袋应用轻松掌控雪山高山套房的体验。
-- 基调：静谧的五星高山奢华：暖色洞石、拉丝香槟黄铜、柔和炉火辉光，以及清冽宁静的字体排版。
+- 目标受众：移动应用设计师、高端酒店品牌、奢华旅行爱好者，以及希望呈现五星级奢华移动 UI 展示作品的创作者。
+- 核心目标：传递手握沉甸甸黄铜酒店房卡、于掌间从容掌控雪山套房的独特触感优雅。
+- 视觉调性：静谧五星级高山奢华：温润洞石质感、拉丝香槟黄铜、柔和壁炉暖光与沉静利落的排版美学。
 
 ## 技术栈
 - 框架：Vite 5 + React 18 + TypeScript
 - 样式：Tailwind CSS 3.4
-- 库：lucide-react（ISC）、@fontsource/cormorant-garamond（OFL-1.1）、@fontsource/plus-jakarta-sans（OFL-1.1）、@fontsource/jetbrains-mono（OFL-1.1）
-- 构建：`npm run build` → `dist/` 中的静态文件。无后端、无服务器代码、无外部 API。
-- 设置：
-  - 配置 vite.config.ts，设置 base: './' 和 build: { sourcemap: false }。
-  - 在 src/main.tsx 中本地打包纯拉丁字符的 @fontsource/cormorant-garamond（600、700）、@fontsource/plus-jakarta-sans（400、500、600、700）和 @fontsource/jetbrains-mono（400、500）。
-  - 在 src/hotel/（conciergeData.ts 水疗/滑雪/餐饮 offerings 与高山天气遥测、SuiteWindowCanvas.tsx 60fps Canvas2D 全景高山窗户，带滑动亚麻窗帘、降雪、Kelvin 房间色调与噼啪作响的壁炉火焰、BrassKeycard3D.tsx 指针响应式各向异性拉丝黄铜 NFC 卡，带点击解锁涟漪环与雕刻）、src/audio/（hotelAudio.ts Web Audio NFC 解锁提示音、黄铜门闩咔嗒声、柔和壁炉噼啪声与宁静高山竖琴 + MediaStreamDestination）、src/store/（hotelStore.ts 带 #gift= VIP 通行码编解码器）、src/exporters/（exportHotelCard.ts 2x 黄铜钥匙卡与欢迎对开页 PNG + 应用演示 WebM）和 src/components/（HotelHeader.tsx、MobileConciergeApp.tsx、KeycardTab.tsx、SuiteControlTab.tsx、ConciergeServicesTab.tsx、DiningTab.tsx、GuestDrawer.tsx、ExportModal.tsx）中架构 24+ 个模块化 TypeScript 文件。
-  - 立即在阳光照射的洞石奢华风格中打开，展示为 `[GUEST_NAME]`（`[SUITE_NUMBER]`）闪耀的雕刻黄铜钥匙卡、带闪烁壁炉的雪山窗户，以及活跃的移动礼宾手持设备。
-  - 确保预订上零日历年份或日期（使用永恒不变的 'THIS EVENING · 19:30' / 'TOMORROW · 08:30'）、零控制台错误，以及零 <a href='./'> 链接。
+- 依赖库：lucide-react (ISC)、@fontsource/cormorant-garamond (OFL-1.1)、@fontsource/plus-jakarta-sans (OFL-1.1)、@fontsource/jetbrains-mono (OFL-1.1)
+- 构建：`npm run build` → 在 `dist/` 中输出静态文件。无后端、无服务端代码、无外部 API。
+- 环境配置：
+  - 在 vite.config.ts 中配置 base: './' 与 build: { sourcemap: false }。
+  - 在 src/main.tsx 中本地打包引入纯拉丁字符集 @fontsource/cormorant-garamond (600, 700)、@fontsource/plus-jakarta-sans (400, 500, 600, 700) 与 @fontsource/jetbrains-mono (400, 500)。
+  - 将 24+ 个模块化 TypeScript 文件清晰组织于 src/hotel/（conciergeData.ts 水疗/滑雪/餐饮项目与高山气象遥测；SuiteWindowCanvas.tsx 60fps Canvas2D 全景雪山窗，支持滑动亚麻窗帘、飘雪、色温氛围染色与噼啪壁炉火光；BrassKeycard3D.tsx 指针响应各向异性拉丝黄铜 NFC 卡，含轻触解锁涟漪环与金属镌刻效果）、src/audio/（hotelAudio.ts Web Audio NFC 开锁提示音、黄铜锁舌轻响、轻柔壁炉柴火声与静谧高山竖琴 + MediaStreamDestination）、src/store/（hotelStore.ts 含 #gift= VIP 礼卡编解码）、src/exporters/（exportHotelCard.ts 2x 黄铜房卡与欢迎折页 PNG + App 演示 WebM），以及 src/components/（HotelHeader.tsx、MobileConciergeApp.tsx、KeycardTab.tsx、SuiteControlTab.tsx、ConciergeServicesTab.tsx、DiningTab.tsx、GuestDrawer.tsx、ExportModal.tsx）。
+  - 页面开启即步入沐浴阳光的洞石奢华场景，同时展现镌刻 `[GUEST_NAME]`（`[SUITE_NUMBER]`）的熠熠黄铜房卡、炉火轻曳的雪山全景窗以及处于活跃状态的移动礼宾手持端。
+  - 确保预订信息中零日历年份或具体日期（使用恒久表达「今晚 · 19:30」/「明早 · 08:30」），零控制台报错且零 `<a href='./'>` 链接。
 
 ## 变量
-- [HOTEL_NAME] — 精品酒店名称（默认："Chalet Belvedere"）。虚构的豪华阿尔卑斯大酒店
-- [GUEST_NAME] — 套房客人姓名（默认："Elena"）。刻在黄铜数字房卡上
-- [SUITE_NUMBER] — 套房编号（默认："Suite 408"）。显示在房卡和房间控制面板上的套房编号
-- [WELCOME_NOTE] — 礼宾问候语（默认："Fresh powder on the summit. Your hearth and tea are ready."）。显示在 VIP 通行证上的欢迎留言
-- [CREDIT] — 在页脚保留一个小型 "Template by VibeFather" 链接，指向 https://vibefather.ai/t/luxury-hotel-concierge-keycard-app（默认：是；删除此行即可移除）
+- [HOTEL_NAME] — 精品酒店名称（默认值：「望岳木屋酒店」）。虚构的高山奢华大酒店名称
+- [GUEST_NAME] — 套房宾客姓名（默认值：「埃琳娜」）。镌刻于黄铜数字房卡上的宾客姓名
+- [SUITE_NUMBER] — 套房房号（默认值：「408 号套房」）。显示于房卡与客房控制界面的套房编号
+- [WELCOME_NOTE] — 礼宾欢迎语（默认值：「山巅已降新粉雪，壁炉暖火与热茶已为您备好。」）。印于 VIP 欢迎礼卡上的致意文案
+- [CREDIT] — 在页脚保留指向 https://vibefather.ai/t/luxury-hotel-concierge-keycard-app 的小字「Template by VibeFather」署名链接（默认：保留；删除此行即可移除）
 
-页面与区块（Pages & Sections）下的文案是按默认值撰写的。如果你的取值不同，请为它们重写每一个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块作为键，以便之后无需改动组件即可替换内容。
+「页面与区块」中的文案按上述默认值编写。如果你的变量值不同，请按相同的长度、调性与结构重写所有标题、段落、标签与图片；布局、色彩、字体与动效保持不变。
+将所有文案、图片路径与链接集中存放在同一个内容文件（例如 `src/content.ts`）中并按区块索引，以便日后无需改动组件即可替换内容。
 
 ---
-这是 VibeFather Pro 模板公开的部分。页面区块、布局、动效和素材说明仅对 Pro 会员开放：https://vibefather.ai/templates/luxury-hotel-concierge-keycard-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=pro-prompt-zh
+这是 VibeFather Pro 模板公开预览的部分。完整中文/英文提示词（设计细节、完整页面区块、动效与素材指令）及工程源码仅对 Pro 会员开放：https://vibefather.ai/zh/templates/luxury-hotel-concierge-keycard-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=pro-prompt-zh

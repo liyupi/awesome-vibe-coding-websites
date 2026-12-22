@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/consumer-electronics-store?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/consumer-electronics-store/f7de7bf0-6beb-4e23-b512-8b1c6c88e915/webp.396543e6f0.webp" width="100%" alt="Consumer Electronics Store — Modern Consumer Electronics &amp; Hardware Store built by GPT-6.2 Sol, Gemini 4 Neon and Kimi K3.1 Pro"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/consumer-electronics-store?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/consumer-electronics-store?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A sharp, industrial-design consumer electronics storefront showcasing brand-free invented devices photographed in one unified studio shoot. Navigate via an expandable category mega menu across Phones, Laptops, Audio, Cameras, and Smart Home; filter products by price, invented series names, screen size, battery endurance, and finish color; explore variant-driven product pages with specification tables and reviews; compare up to three gadgets side-by-side; add optional 2-Year Protection Plans inside the slide-over cart drawer; step through a multi-step mock checkout; look up order tracking codes; and browse limited-time deals.
 

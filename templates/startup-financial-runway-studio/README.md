@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/startup-financial-runway-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/startup-financial-runway-studio/3466c7c1-8538-4bd0-891e-e3f9df131da5/webp.f0ec87b321.webp" width="100%" alt="Startup Financial Runway Studio — 36-Month Startup Operating Model &amp; Runway built by MiniMax M4"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/startup-financial-runway-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/startup-financial-runway-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 An executive founder and CFO financial operating workbench that models 36 months of startup growth, headcount scaling, burn multiple, and cash runway in real time. Preloaded with four startup archetypes—Seed AI DevTool, Series A B2B SaaS, High-Growth PLG App, and Bootstrapped Studio—leaders drag start months on an interactive departmental hiring Gantt, tune GTM acquisition spend, CAC, ARPU, churn, and optional fundraising rounds, and watch simultaneous Base, Upside, and Downside cash-balance trajectories, Default-Alive profitability crossovers, and Burn Multiple gauges recalculate instantaneously. Includes a full 36-month P&L ledger table and offline CSV, JSON, and print-ready investor board pack exports.
 

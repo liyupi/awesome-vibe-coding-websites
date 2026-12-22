@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/twilight-coastal-train-anime-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/twilight-coastal-train-anime-studio/9b3fe76e-1054-4ae6-9fb6-f0a658ed8395/webp.781a08ceec.webp" width="100%" alt="Twilight Coastal Train Anime Studio — Painterly Coastal Anime Video Studio built by GPT-6.3 Astra"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/twilight-coastal-train-anime-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/twilight-coastal-train-anime-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A luminous painterly anime cinema studio rendered in real time on HTML5 Canvas. Sculpted sunlit cumulonimbus clouds tower above a shimmering coastal horizon as a vintage two-car seaside train glides past blinking railway crossing gates, swaying overhead power lines, and drifting breeze petals under a streaking twilight meteor. Scrub smoothly from golden sunset to starlit blue hour across five atmospheric scenes, cue train passages and shooting stars on a twenty-second storyboard timeline accompanied by warm procedural piano, ocean waves, and crossing chimes, and export playable WebM anime reels or 2x wallpapers.
 

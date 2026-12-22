@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/open-source-repo-social-preview-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/open-source-repo-social-preview-studio/2defd421-4f52-4b08-a822-c0532345702d/webp.90539c5459.webp" width="100%" alt="Open Source Repo Social Preview Studio — Offline 2x PNG Open Source Repo Banner Lab built by Gemini 4 Neon"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/open-source-repo-social-preview-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/open-source-repo-social-preview-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 An offline-first Open Graph repository social preview card and release banner designer built for open-source maintainers and developer tool makers. Pair a streamlined live editor (repo owner/name, tagline, CLI install snippet, stars/license/version/language badges, 8 crisp geometric SVG emblems, and 6 signature developer aesthetics) with an exact 2:1 (1280x640) live canvas stage, a social link-unfurl crop preview mode, genuine client-side 2x retina (2560x1280) HTML5 Canvas PNG export, Print-to-PDF support, and localStorage autosave.
 

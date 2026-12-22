@@ -1,142 +1,143 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
 # 讨论论坛网站
 
-完全按照以下描述构建此网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
+严格按照以下说明构建此网站。将 [VARIABLES] 替换为你自己的值；其余部分保持不变。
 
 ## 简介
-一个虚构爱好社区的社区论坛，一个业余天文俱乐部，不同于问答网站：带颜色的分类；按最新、热门和未回复排序的主题列表；带引用、回应和投票的嵌套回复；带信任徽章的用户个人资料；通知；带 Markdown 预览的编辑器；以及管理工具（置顶、锁定、举报队列）。预置 40 个真实主题。午夜色 #101935、星黄色 #FFD166 和星云粉 #EF476F，置于柔和的白色卡片上。
+为一个虚构的业余爱好社群——业余天文同好会——打造一座真正的社区讨论论坛（区别于问答网站）：带色彩标识的分区版块；支持按最新、热门与待回复排序的帖子列表；支持引用、表情回应与投票的嵌套回复；带信任徽章的成员主页；消息通知；支持 Markdown 实时预览的发帖编辑器；以及版务管理工具（置顶、锁帖与举报处理队列）。内置 40 条逼真的示例主题帖。以午夜蓝 #101935、星辉黄 #FFD166 与星云粉 #EF476F 搭配柔白卡片呈现。
 
-- 受众：希望有一个对话场所的俱乐部委员会和社区组织者，以及寻找可在此基础上构建的论坛界面的开发者。
-- 目标：从第一个屏幕起就感觉像一个活跃的俱乐部，然后让访客阅读一个主题、在投票中投票、回复或发起一个主题。
-- 语气：友好而具体，像由成员撰写的俱乐部通讯：真实的问题、真实的回答，没有企业式的社区腔调。
+- 目标受众：需要一方交流园地的社团理事会与社区组织者，以及寻找可二次开发论坛界面的开发者。
+- 核心目标：从第一屏就散发鲜活的同好会氛围，进而吸引访客点开帖子阅读、参与投票、发表回复或发起新话题。
+- 语调风格：亲切具体，宛如由会员亲笔撰写的社团月刊——真实提问、实在回答，摒弃空洞的企业社区黑话。
 
 ## 技术栈
 - 框架：Vite 6 + React 18 + TypeScript
 - 样式：Tailwind CSS 3.4
-- 库：motion（MIT）、lucide-react（ISC）、@fontsource-variable/epilogue（OFL-1.1）、@fontsource-variable/albert-sans（OFL-1.1）、@fontsource/dm-mono（OFL-1.1）
-- 构建：`npm run build` → `dist/` 中的静态文件。无后端、无服务器代码、无外部 API。
-- 设置：
-  - vite.config.ts：base './'，build.sourcemap false，src/ 中的任何内容都不会被复制到 dist/。
-  - tailwind.config.js：扩展颜色 midnight #101935、midnightSoft #1C2650、star #FFD166、pink #EF476F、ink #1B2140、muted #5B6280、card #FFFFFF、page #EEF1F8、line #DFE3EF、teal #118AB2、green #0E9F7A、violet #7B61FF、orange #E07A1F；fontFamily display 'Epilogue Variable'、sans 'Albert Sans Variable'、mono 'DM Mono'。
-  - 一个小型哈希路由器读取 location.hash：#/（首页）、#/category、#/category/<slug>、#/thread、#/thread/<slug>、#/users、#/users/<handle>、#/notifications、#/moderation；不带参数的路由显示第一项；路由变化时滚动到顶部。不使用路由器库。
-  - src/data/seed.ts 保存 40 个主题、14 名成员、分类、投票和举报队列；src/store/useForum.ts 是一个 reducer，包含所有操作（回复、反应、投票、将通知标记为已读、置顶、锁定、举报、隐藏帖子、警告、忽略），并将访客的更改持久化到 localStorage 中，键为 [BRAND_SLUG]-forum，其中 [BRAND_SLUG] 是 [BRAND] 转为小写并用连字符连接。
-  - src/lib/markdown.ts 是一个小型渲染器，用于 **bold**、*italic*、`code`、项目符号和编号列表、链接、> 引用和段落；输入中的所有 HTML 都会被转义。不使用 Markdown 库。
-  - 页眉的星图是由 src/lib/stars.ts 中固定的星坐标和星座线列表生成的内联 SVG；不使用图像文件。
-  - 所有界面文案、分类、主题文本、成员、徽章和举报原因都以类型化对象的形式位于 src/data/seed.ts 和 src/content.ts 中；组件从不硬编码文案。
+- 依赖库：motion (MIT), lucide-react (ISC), @fontsource-variable/epilogue (OFL-1.1), @fontsource-variable/albert-sans (OFL-1.1), @fontsource/dm-mono (OFL-1.1)
+- 构建：`npm run build` → 在 `dist/` 生成静态文件。无后端、无服务端代码、无外部 API。
+- 项目配置：
+  - vite.config.ts：base 设为 './'，build.sourcemap 设为 false，不得将 src/ 中的任何文件复制到 dist/。
+  - tailwind.config.js：扩展色彩 midnight #101935、midnightSoft #1C2650、star #FFD166、pink #EF476F、ink #1B2140、muted #5B6280、card #FFFFFF、page #EEF1F8、line #DFE3EF、teal #118AB2、green #0E9F7A、violet #7B61FF、orange #E07A1F；fontFamily 设为 display 'Epilogue Variable'、sans 'Albert Sans Variable'、mono 'DM Mono'。
+  - 自写轻量哈希路由读取 location.hash：#/（首页）、#/category、#/category/<slug>、#/thread、#/thread/<slug>、#/users、#/users/<handle>、#/notifications、#/moderation；未传参数的路由默认展示第一项内容；路由切换时自动滚回顶部。不引入第三方路由库。
+  - src/data/seed.ts 存放全部 40 个主题帖、14 位成员、分区版块、投票及举报队列；src/store/useForum.ts 为包含全部操作的 reducer（回复、回应、投票、通知标为已读、置顶、锁帖、举报、隐藏楼层、警告、忽略），并将访客操作持久化到 localStorage 键 [BRAND_SLUG]-forum（其中 [BRAND_SLUG] 为 [BRAND] 转小写并以连字符连接）。
+  - src/lib/markdown.ts 为自写迷你渲染器，支持 **加粗**、*斜体*、`行内代码`、无序/有序列表、链接、> 引用及段落；输入中的所有 HTML 须转义。不引入第三方 Markdown 库。
+  - 页头星图由 src/lib/stars.ts 中固定的星点坐标与星座连线生成内联 SVG，不使用图片文件。
+  - 所有界面文案、版块、帖子内容、成员、徽章与举报原因均以强类型对象存放在 src/data/seed.ts 与 src/content.ts 中，组件绝不硬编码文案。
 
 ## 变量
-- [BRAND] — 社区名称（默认：“Northfield Astronomical Society”）
-- [CITY] — 城镇或城市（默认：“Northfield”）
-- [FEATURED_THREAD] — 置顶欢迎帖的标题（默认：“Start here: how this forum works”）
-- [CREDIT] — 在页脚保留一个小型“Template by VibeFather”链接，指向 https://vibefather.ai/t/discussion-forum-website（默认：是；删除此行即可移除）
+- [BRAND] — 社区名称（默认：「北原天文同好会」）
+- [CITY] — 城镇或城市（默认：「北原」）
+- [FEATURED_THREAD] — 置顶欢迎帖标题（默认：「新手必看：本论坛使用指南」）
+- [CREDIT] — 在页脚保留一个轻量的「Template by VibeFather」链接，指向 https://vibefather.ai/t/discussion-forum-website（默认：保留；删除此行即可移除）
 
-“页面与区块”下的文案是按默认值撰写的。如果你的取值不同，请为它们重写每一个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块作为键，以便之后无需改动组件即可替换内容。
+「页面与区块」中的文案基于默认值编写。如果你的变量值不同，请按相同长度、语调与结构重写所有标题、段落、标签与配图说明。布局、配色、字体与动效保持原样。
+将所有文案、图片路径和链接集中存放在同一个内容文件（例如 `src/content.ts`）中并按区块索引，以便日后无需修改组件即可替换内容。
 
-## 设计
-### 颜色
-- midnight `#101935` — 页眉、发帖按钮文字、版主徽章、星黄色背景上的主文字
-- midnightSoft `#1C2650` — midnight 上的悬停行、页脚
-- star `#FFD166` — 星黄色：New thread 按钮、活动标签下划线、页眉图表中的星星、高亮；始终搭配 midnight 文字
-- pink `#EF476F` — 星云粉：铃铛上的未读圆点、举报原因、锁图标、管理操作
-- page `#EEF1F8` — 页面底色
-- card `#FFFFFF` — 柔和白色卡片
-- ink `#1B2140` — 文字
-- muted `#5B6280` — 次要文字和时间戳
-- line `#DFE3EF` — 卡片边框和分隔线
-- teal `#118AB2` — 分类颜色：Telescopes & gear；Verified observer 徽章
-- green `#0E9F7A` — 分类颜色：Observing reports
-- violet `#7B61FF` — 分类颜色：Astrophotography；Top contributor 徽章
-- orange `#E07A1F` — 分类颜色：Events & star parties；Event host 徽章
-- gold `#A37A00` — 黄色分类的分类文字和圆点（白底上满足 AA）
+## 设计规范
+### 色彩
+- 午夜蓝 `#101935` — 页头背景、发帖按钮文字、版主徽章以及星辉黄底上的主文字
+- 柔午夜 `#1C2650` — 午夜蓝上的悬停行与页脚背景
+- 星辉黄 `#FFD166` — 「发起新帖」按钮、激活标签下划线、页头星图星点与高亮强调；始终搭配午夜蓝文字
+- 星云粉 `#EF476F` — 铃铛未读红点、举报理由、锁帖图标及版务操作
+- 浅灰蓝底 `#EEF1F8` — 页面底层背景
+- 卡片白 `#FFFFFF` — 柔和白色卡片
+- 墨蓝 `#1B2140` — 正文与主文字
+- 静灰 `#5B6280` — 次要文字与时间戳
+- 细线灰 `#DFE3EF` — 卡片边框与分隔线
+- 湖蓝 `#118AB2` — 版块色：望远镜与器材；「认证观测员」徽章
+- 翠绿 `#0E9F7A` — 版块色：观测实录
+- 星紫 `#7B61FF` — 版块色：深空摄影；「高产贡献者」徽章
+- 暖橙 `#E07A1F` — 版块色：线下活动与观星派对；「活动发起人」徽章
+- 暗金 `#A37A00` — 黄色系版块的文字与圆点色（白底满足 AA 对比度）
 
-### 字体排印
-- 展示 / 标题和帖子标题：Epilogue Variable（OFL），字重 700/900
-- 正文 / UI 和帖子文字：Albert Sans Variable（OFL），字重 400/500/600
-- 等宽 / 时间戳、计数、用户名：DM Mono（OFL），字重 400/500
+### 字体排版
+- 展示 / 各级标题与帖子标题：Epilogue Variable (OFL)，字重 700/900
+- 正文 / 界面与帖子内容：Albert Sans Variable (OFL)，字重 400/500/600
+- 等宽 / 时间戳、计数与用户名：DM Mono (OFL)，字重 400/500
 
 ### 布局与动效
-- 间距：页面 max-w-[1200px] px-6；卡片 rounded-[14px]，带 1px line 边框和 p-5；列表行 py-4，带 1px line 分隔线；8px 节奏。
-- 圆角：卡片 14px；按钮 10px；标签和头像 rounded-full；输入框 10px。
-- 动效：首页滚动显现：分类卡片淡入上移 20px，历时 350ms，错开 40ms，仅一次；内容默认可见。
-- 动效：表情反应按下时缩放到 1.2 再恢复；计数立即更新。
-- 动效：投票后 300ms，投票条动画过渡到新宽度。
-- 动效：发帖标签和帖子排序标签以 150ms 淡入切换；移动端抽屉以 220ms 滑入。
-- 动效：prefers-reduced-motion：所有变化立即完成。
-- 图像：不使用照片或插画。头像是取自成员姓名的颜色圆形，配白色首字母；页眉带有一幅代码绘制的星图；图标来自 lucide。柔和白色卡片置于浅色页面之上、midnight 页眉之下，仅以星黄色和星云粉作为强烈点缀，外加每个分类一种颜色。
+- 间距：页面容器 max-w-[1200px] px-6；卡片圆角 rounded-[14px] 配 1px 细线边框与 p-5；列表行 py-4 配 1px 细线分隔；8px 节奏基准。
+- 圆角：卡片 14px；按钮 10px；标签芯片与头像 rounded-full；输入框 10px。
+- 动效：首页滚动显现：版块卡片向上淡入 20px，耗时 350ms，错峰 40ms，仅触发一次；内容默认可见。
+- 动效：回应按钮按下时缩放至 1.2 并回弹，计数立即更新。
+- 动效：投票后进度条在 300ms 内平滑过渡至新宽度。
+- 动效：编辑器标签页与帖子排序标签以 150ms 淡入切换；移动端抽屉以 220ms 滑入。
+- 动效：prefers-reduced-motion：所有状态变化即时完成。
+- 图像风格：不使用任何照片或插画。成员头像为按昵称派生的彩色圆形配白色首字母；页头承载代码绘制的星图；图标来自 lucide。浅灰蓝底色上铺陈柔白卡片与午夜蓝页头，星辉黄与星云粉作为唯二的强强调色，各版块配专属识别色。
 
 ## 页面与区块
 ### 首页（`index.html`）
-1. **页头（Header）** — 桌面端为一条 180px 高的午夜色横带，星空图横贯其上（约 90 颗星，三种大小，五条细星座线，星黄色，50% 不透明度）。顶行：字标 [BRAND]，Epilogue 900 20px 白色，带一个小黄色星形图标；导航：Categories、Latest、Members、Notifications（一个 lucide 铃铛，带粉色计数徽章 '3'）、Moderation；右侧：一个胶囊形按钮 'New thread'（星黄色填充，午夜色文字）。该行下方：H1 为 Epilogue 900 clamp(30px, 3.4vw, 48px) 白色 'Where [CITY] talks about the night sky.'，以及一行 white/70 的文字：'A friendly forum for telescope owners, naked-eye watchers and anyone who looks up.'
-   布局：横带内容 max-w-[1200px]；星空图位于文字后方，在该处较淡。在 390px 宽度下，横带高 150px，该行在同一行内放置字标、铃铛和一个 lucide 菜单按钮，导航移入抽屉，'New thread' 变为右下角的圆形黄色浮动按钮。
-   动效：星空图中的星星非常缓慢地闪烁（不透明度在 6 秒内从 0.6 到 1，错开进行）；在减少动效模式下为静态。
-2. **分类（Categories）** — H2 'Categories'。六张卡片：'Getting started'（粉色圆点，'First telescopes, first questions'，7 个主题，最新 'Which eyepiece first for an 8-inch Dob?'）；'Telescopes & gear'（青色，'Scopes, mounts, eyepieces and DIY fixes'，9 个主题，最新 'Replaced the focuser on my 102ED'）；'Observing reports'（绿色，'What you saw, and how the sky was'，8 个主题，最新 'Saturday at the dark-site'）；'Astrophotography'（紫色，'Capturing and processing the night sky'，8 个主题，最新 'First attempt at the Orion Nebula'）；'Events & star parties'（橙色，'Meet-ups, public nights and car pools'，5 个主题，最新 'Autumn star party — sign-up'）；'Off-topic & clubhouse'（金色，'Books, coffee and how the club is run'，3 个主题，最新 'What are you reading?'）。每张卡片链接到 #/category/<slug>。
-   布局：白色卡片上使用 Grid md:grid-cols-2 lg:grid-cols-3 gap-4；一个 10px 的彩色圆点，名称用 Epilogue 700 20px，描述 14px 弱化色，计数用等宽字体。
-   动效：卡片错开淡入上移；悬停时上浮 3px。
-3. **最新动态与侧边栏（Latest activity and sidebar）** — 左栏，H2 'Latest activity'：十个主题，最新的在前，每行包含分类圆点、标题（Epilogue 700 17px）、一行等宽字体显示作者 handle、'12 replies'、'184 views' 和 '8 minutes ago'，有未读回复的主题上带粉色 'NEW' 标签，置顶主题上带黄色图钉图标，锁定主题上带粉色锁图标。右栏，侧边栏：'Top contributors this month'，包含五位成员（头像、handle、等宽字体回复数、徽章）；'Coming up'，包含两个活动（'Autumn star party — Sat, sign-up open'、'Public night at the lake — volunteers needed'）；一行等宽字体统计 '1,280 members · 40 threads · 486 replies'。页头下方有一行文字：'You are signed in as Nova_Nate · moderator'。
-   布局：lg:grid-cols-[68%_32%] gap-6；移动端侧边栏堆叠在列表下方，且仅显示贡献者卡片。
-   动效：行悬停时显示浅色页面背景。
+1. **页头** — 桌面端高 180px 的午夜蓝横幅，背景铺展星图（约 90 颗三种尺寸的星点与五组 50% 不透明度星辉黄细星座连线）。顶行：白色 Epilogue 900 20px 字标 [BRAND] 配一枚小星辉黄星星图标；导航依次为「版块」「最新」「成员」「通知」（lucide 铃铛配星云粉角标 '3'）「版务」；右侧为星辉黄胶囊按钮「发起新帖」（午夜蓝文字）。顶行下方：白色 H1（Epilogue 900 clamp(30px, 3.4vw, 48px)）「[CITY]抬头看星的人，都在这里聊夜空。」及白色 70% 副标「属于望远镜玩家、肉眼观星者与每一位仰望星空者的友善论坛。」
+   布局：横幅内容区 max-w-[1200px]；星图置于文字后方并保持柔和低对比。390px 移动端横幅高 150px，顶行单行容纳字标、铃铛与 lucide 菜单按钮，导航收进抽屉，「发起新帖」变为右下角星辉黄圆形悬浮按钮。
+   动效：星图星点极缓慢闪烁（透明度 0.6 至 1 周期 6 秒，错峰起伏）；减弱动态效果模式下保持静止。
+2. **版块分区** — H2「全部版块」。六张卡片：「新手入门」（星云粉圆点，「第一台望远镜，第一个疑问」，7 个主题，最新「8 寸道布森第一支目镜怎么选？」）；「望远镜与器材」（湖蓝，「主镜、赤道仪、目镜与动手改装」，9 个主题，最新「给我的 102ED 换了调焦座」）；「观测实录」（翠绿，「你看到了什么，昨晚视宁度如何」，8 个主题，最新「周六暗夜点实录」）；「深空摄影」（星紫，「夜空拍摄与后期叠加」，8 个主题，最新「第一次拍猎户座大星云」）；「活动与观星派对」（暖橙，「线下聚会、路边科普夜与拼车」，5 个主题，最新「秋季观星派对——报名开启」）；「茶水间与社团事务」（暗金，「好书、咖啡与同好会日常」，3 个主题，最新「大家最近在看什么书？」）。每张卡片链接至 #/category/<slug>。
+   布局：白卡片网格 md:grid-cols-2 lg:grid-cols-3 gap-4；含 10px 彩色圆点、Epilogue 700 20px 版块名、14px 静灰简介与等宽数字统计。
+   动效：卡片错峰淡入上浮；悬停抬升 3px。
+3. **最新动态与侧边栏** — 左栏 H2「最新动态」：按最新排序展示十条主题帖，每行包含版块色点、标题（Epilogue 700 17px）、等宽信息行（作者 handle、「12 条回复」、「184 次浏览」与「8 分钟前」），有未读回复的帖子带星云粉「NEW」标签，置顶帖带星辉黄图钉图标，锁帖带星云粉锁头图标。右栏侧边栏：「本月活跃贡献者」展示五位成员（头像、handle、等宽回复数与徽章）；「近期活动」展示两项（「秋季观星派对——周六，开放报名」「湖畔公众观星夜——招募志愿者」）；等宽统计行「1,280 位成员 · 40 个主题 · 486 条回复」。页头下方提示行显示「当前登录身份：Nova_Nate · 版主」。
+   布局：lg:grid-cols-[68%_32%] gap-6；移动端侧边栏堆叠在列表下方，且仅保留贡献者卡片。
+   动效：列表行悬停时呈现浅灰蓝底高亮。
 
-### 分类页（`#/category`）
-1. **分类页头与排序标签（Category header and sort tabs）** — 显示 hash 中 slug 对应的分类；以 #/category 打开且无 slug 时显示第一个分类。一张白色卡片，带彩色圆点、Epilogue 900 36px 的名称、描述和一行等宽字体计数 '7 threads'。标签：Latest、Top、Unanswered；活动标签带 3px 星黄色下划线。Top 按回复数和反应数排序；Unanswered 显示无回复的主题（第一个分类中有两个，其他分类中有几个）。
-   布局：py-8；标签高 40px。
-   动效：切换标签时淡入淡出 150ms。
-2. **主题列表（Thread list）** — 行：标题；其下为作者头像和 handle、一行等宽字体显示回复数和浏览量、最后回复时间，以及分类标签的小标签（'eyepieces'、'beginner'、'planetary'、'dso'、'processing'、'star party'）。置顶主题排在最前，带黄色图钉；锁定主题带粉色锁且无回复操作。在 'Getting started' 中：[FEATURED_THREAD]（置顶，14 条回复）、'Which eyepiece first for an 8-inch Dob?'（9）、'Is a 70 mm refractor useless?'（21）、'How do you find anything without a GoTo mount?'（6）、'Collimation scares me — a walkthrough for beginners'（0）、'Light pollution: what can I actually see from a city?'（17）、'Best free planetarium app?'（0）。其余五个分类包含其列出的主题，总计最多 40 个，在种子数据中完整写出：Telescopes & gear（'Dobsonian vs. SCT for a small balcony'、'Replaced the focuser on my 102ED — photos inside'、'Is a coma corrector worth it on an f/5?'、'Filter drawer or filter wheel?'、'Show us your field cart'、'A cheap DIY dew heater that actually works'、'Mount recommendations under $800'、'Binocular viewing: 15×70 or 20×80?'、'Eyepiece focal lengths — fill the gaps in my set'）；Observing reports（'Saturday at the dark-site: Saturn and a meteor'、'First light report: Messier 13 was stunning'、'Lunar 100 — 62 down'、'The occultation I almost missed'、'Three comets in one night'、'Nova in Delphinus — anyone confirmed?'、'Aurora visible from town last night'、'Double stars on a hazy evening'）；Astrophotography（'First attempt at the Orion Nebula (unguided)'、'Back-focus hell with a Newtonian — solved'、'Stacking 30-second subs vs. 120-second'、'Dew, frost and a dead battery: lessons'、'A cheap narrowband filter — worth it?'、'Tracking error after a meridian flip'、'Processing the North America Nebula, step by step'、'Phone through the eyepiece — better than I expected'）；Events & star parties（'Autumn star party — sign-up and directions'、'Club public night at the lake — volunteers needed'、'Perseids watch: carpool thread'、'Loaner telescope slots for the star party'、'Indoor meeting: member astroimage night'）；Off-topic & clubhouse（'What are you reading?'、'Coffee at the observatory — a monthly thing'、'Forum questions and suggestions'，已锁定）。
-   布局：白色卡片；行 py-4，带 1px 分隔线；移动端计数换行到标题下方。
+### 版块页面（`#/category`）
+1. **版块头部与排序标签** — 按哈希中的 slug 展示对应版块；不带 slug 访问 #/category 时默认展示第一个版块。白色卡片呈现彩色圆点、Epilogue 900 36px 版块名、简介与等宽计数「7 个主题」。排序标签：最新、热门、待回复；激活项底部带 3px 星辉黄下划线。热门按回复与回应总数排序；待回复筛选 0 回复主题（第一个版块有两条，其余版块各有若干）。
+   布局：py-8；标签栏高 40px。
+   动效：标签切换以 150ms 淡入过渡。
+2. **主题列表** — 每行展示标题，其下为作者头像与 handle、等宽回复与浏览数、最后回复时间，以及小型标签芯片（'目镜'、'新手'、'行星'、'深空'、'后期'、'观星派对'）。置顶帖排在最前并带黄色图钉；锁帖带粉色锁头且无回复入口。「新手入门」含：[FEATURED_THREAD]（置顶，14 回复）、「8 寸道布森第一支目镜怎么选？」（9）、「70 mm 折射镜真的没用吗？」（21）、「不用寻星赤道仪怎么找天体？」（6）、「光轴校准好吓人——求新手保姆级教程」（0）、「城市光污染下到底能看到什么？」（17）、「最好用的免费星图软件是哪款？」（0）。其余五个版块的全部主题在种子数据中完整写入，合计 40 条：望远镜与器材（「小阳台选道布森还是施卡？」、「给我的 102ED 换了调焦座——附图」、「f/5 牛反配彗差修正镜值得吗？」、「滤镜抽屉还是滤镜轮？」、「晒晒你的外出器材推车」、「自制便宜又管用的除雾带」、「800 美元以内赤道仪推荐」、「双筒观星：选 15×70 还是 20×80？」、「目镜焦段规划——帮我补齐缺口」）；观测实录（「周六暗夜点实录：土星与一颗火流星」、「开光报告：M13 球状星团太震撼了」、「月球百景打卡——已完成 62 处」、「差点错过的掩星观测」、「一夜连看三颗彗星」、「海豚座新星——有人目视确认吗？」、「昨晚镇上肉眼可见极光」、「薄雾之夜看双星」）；深空摄影（「第一次拍猎户座大星云（无导星）」、「牛反后截距折磨记——已解决」、「单张 30 秒叠加 vs 120 秒」、「结露、结霜与电池告罄：踩坑总结」、「平价窄带滤镜值不值得入？」、「中天翻转后的导星漂移」、「北美洲星云后期分步教程」、「手机怼目镜拍月亮——比想象中好多了」）；活动与观星派对（「秋季观星派对——报名与路线指引」、「湖畔公众观星夜——招募志愿者」、「英仙座流星雨守候：拼车专帖」、「观星派对借用望远镜名额登记」、「室内例会：会员星野作品分享夜」）；茶水间与社团事务（「大家最近在看什么书？」、「天文台喝咖啡——每月固定小聚」、「论坛问题与改进建议」，已锁定）。
+   布局：白色卡片；行高 py-4 配 1px 细线分隔；移动端统计数字折行至标题下方。
    动效：除悬停外无其他动效。
 
-### 主题页面（`#/thread`）
-1. **主题页头部** — 显示该 slug 对应的主题；不带 slug 以 #/thread 打开时显示 [FEATURED_THREAD]。面包屑 'Home / Getting started' 为弱化色；H1 使用 Epilogue 900，字号 clamp(26px, 3vw, 40px)；一行等宽字体文本 'Started by StarSlewSara · moderator · 14 replies · 1.2k views'；一个 'Moderate' 菜单（lucide moreHorizontal），包含 'Pin thread' 或 'Unpin thread' 以及 'Lock thread' 或 'Unlock thread'，因访客是版主而显示。
-   布局：py-8；头部操作右对齐，移动端在标题下方换行。
-   动效：菜单以 150ms 淡入。
-2. **原帖与嵌套回复** — 原帖位于白色卡片上：头像、handle、徽章 chip、等宽时间（'3 months ago'），正文由 Markdown 渲染（标题、列表、引用）。在 [FEATURED_THREAD] 中，正文为：'Welcome to the forum. **Be curious and be kind.**'，后接四行列表（'Introduce yourself in Off-topic & clubhouse'、'Search before you ask — the answer is often already here'、'Post a report after an observing session, even a short one'、'Bring a friend to a star party'）以及引用 '> A telescope you actually use beats a better one in a box.'。回复最多嵌套两层，缩进使用 2px 的 line 颜色；引用其他回复的回复会在浅色块中显示引用内容及被引用的 handle。每个帖子都有以图标 chip 形式呈现的表态及计数 — lucide thumbsUp 'Helpful' 18、heart 'Thanks' 7、star 'Spot on' 4 — 以及一个 'Reply' 链接；点击表态会为访客切换该表态并改变计数。主题首屏显示原帖和至少三条回复，其中两条为嵌套回复，均在种子数据中完整写出。
-   布局：帖子正文 max-w-[720px]，16px，行高 1.65；嵌套回复 max-w-[560px]；移动端嵌套仅使用单条 16px 缩进线。
-   动效：表态按下时缩放 1.2；新回复以 200ms 淡入。
-3. **投票** — 帖子内的投票，显示在主题 'Eyepiece focal lengths — fill the gaps in my set' 中：问题 'Which focal length should I add next?'，四个选项各带投票条和等宽百分比 — '6 mm' 42%、'12 mm' 27%、'24 mm' 19%、'Something else' 12% — 以及一行 '73 votes · poll closes in 6 days'。投票前每个选项是一个按钮；投票后投票条显示访客的选择并带黄色对勾，计数包含该票。
-   布局：投票位于帖子内浅色页面底色面板上；投票条使用分类颜色，10px 高，rounded-full。
-   动效：投票条以 300ms 动画过渡到新宽度。
-4. **回复编辑器** — 位于底部：头像和 'Replying as Nova_Nate'，一个带等宽提示 'Markdown is supported' 的 textarea，以及 'Write' 和 'Preview' 标签页。Preview 使用项目自身的渲染器渲染 Markdown。'Post reply'（midnight 填充、白色文字）将回复作为嵌套回复追加到被回复的帖子并立即显示；'Cancel' 清空内容。锁定主题会显示粉色锁图标和 'This thread is locked.'，替代编辑器。
-   布局：白色卡片；标签页位于 textarea 上方；移动端全宽，按钮在下方。
-   动效：标签页切换以 150ms 淡入；新回复以 200ms 淡入。
+### 主题详情页（`#/thread`）
+1. **主题头部** — 按 slug 展示对应主题；不带 slug 访问 #/thread 时默认展示 [FEATURED_THREAD]。静灰面包屑「首页 / 新手入门」；H1（Epilogue 900 clamp(26px, 3vw, 40px)）；等宽信息行「由 StarSlewSara 发起 · 版主 · 14 条回复 · 1.2k 次浏览」；因当前访客为版主，右侧提供「版务操作」菜单（lucide moreHorizontal），包含「置顶主题/取消置顶」与「锁定主题/解锁主题」。
+   布局：py-8；操作按钮右对齐，移动端折行至标题下方。
+   动效：菜单以 150ms 淡入显现。
+2. **主楼与嵌套回复** — 主楼置于白色卡片内：头像、handle、徽章标签、等宽时间（「3 个月前」）与 Markdown 渲染正文（含标题、列表、引用）。[FEATURED_THREAD] 正文为：「欢迎来到论坛。**保持好奇，彼此友善。**」，随后四条清单（「先去茶水间与社团事务区自我介绍」、「提问前先搜索——答案常常已经在站里」、「每次观测后发篇简短记录，哪怕只有几行」、「下次观星派对带上一位朋友」）以及引用「> 真正搬出门用的小镜子，胜过躺在箱子里的顶级大炮。」回复最多嵌套两层，左侧配 2px 细线色缩进竖线；引用他人的回复以浅底色区块展示引文与被引用 handle。每层均带图标芯片式回应及计数——lucide thumbsUp「有帮助」18、heart「感谢」7、star「说得对」4——以及「回复」链接；点击回应可切换当前访客状态并即时更新计数。首屏需展示主楼及至少三条回复（其中两条为嵌套回复），全部在种子数据中完整撰写。
+   布局：正文最大宽度 max-w-[720px]，字号 16px 行高 1.65；嵌套回复 max-w-[560px]；移动端统一为单层 16px 缩进线。
+   动效：点击回应缩放 1.2；新发表的回复以 200ms 淡入。
+3. **帖子投票** — 嵌在「目镜焦段规划——帮我补齐缺口」一帖中的投票模块：问题「下一支目镜我该补哪个焦段？」，四个选项配进度条与等宽百分比——「6 mm」42%、「12 mm」27%、「24 mm」19%、「其他焦段」12%——底部一行「73 票 · 投票 6 天后截止」。投票前每个选项均可点击；投票后进度条以星辉黄勾选标出访客选择，并将该票计入总数与百分比。
+   布局：置于帖内浅灰蓝底面板上；进度条采用对应版块颜色，高 10px，rounded-full。
+   动效：进度条在 300ms 内平滑过渡至新宽度。
+4. **回复编辑器** — 位于底部：头像与「以 Nova_Nate 身份回复」、多行文本框配等宽提示「支持 Markdown 语法」，上方设「撰写」与「预览」标签页。「预览」调用项目自写渲染器即时渲染。点击「发表回复」（午夜蓝填充、白字）将回复作为嵌套回复追加至目标楼层下方并立即展示；「取消」则清空内容。已锁定的主题不显示编辑器，改为展示星云粉锁头图标与「此主题已锁定。」
+   布局：白色卡片；标签置于文本框上方；移动端全宽排布并将按钮置底。
+   动效：标签切换淡入 150ms；新回复淡入 200ms。
 
-### 成员资料（`#/users`）
-1. **资料** — 显示该 handle 对应的成员；不带 slug 以 #/users 打开时显示 StarSlewSara。头部卡片：72px 头像，handle 使用 Epilogue 900 32px，来自种子数据的真实风格显示名（'Sara Lindqvist'），徽章以 chip 形式呈现 — Moderator（midnight 配黄色星标）、Verified observer（teal 对勾）、Top contributor（violet）、Event host（orange）、New member（弱化色）— 以及一行等宽文本 'Joined 3 years ago · 412 posts · 1,860 reactions helped'。一段简短简介。右侧：'Activity' 列表，显示该成员最近五条帖子及指向其主题的链接。种子数据中有十四名成员，其中包括 OrionPete、Luna_Lena、DeepSkyDmitri、CometChaser、eyepiece_junkie、NorthfieldNick、TheDobDad、halation_hana 以及访客 Nova_Nate。
-   布局：lg:grid-cols-[40%_60%] gap-6；移动端堆叠。
-   动效：以 300ms 上浮淡入。
+### 成员主页（`#/users`）
+1. **个人资料** — 按 handle 展示对应成员；不带 slug 访问 #/users 时默认展示 StarSlewSara。头部卡片含 72px 头像、Epilogue 900 32px 的 handle、种子中的真实感显示名（如「萨拉·林德奎斯特」）、徽章芯片——版主（午夜蓝配星辉黄星标）、认证观测员（湖蓝勾选）、高产贡献者（星紫）、活动发起人（暖橙）、新成员（静灰）——以及等宽统计行「3 年前加入 · 412 条帖子 · 收获 1,860 次有帮助回应」，下方为简短个人简介。右侧「近期动态」列出该成员最近五条发帖并链接至对应主题。种子数据共 14 位成员，包括 OrionPete、Luna_Lena、DeepSkyDmitri、CometChaser、eyepiece_junkie、NorthfieldNick、TheDobDad、halation_hana 与当前访客 Nova_Nate。
+   布局：lg:grid-cols-[40%_60%] gap-6；移动端上下堆叠。
+   动效：300ms 向上淡入。
 
-### 通知（`#/notifications`）
-1. **通知列表** — H1 'Notifications'；一个 'Mark all as read' 按钮（midnight 描边）。三条未读带粉色圆点，两条已读，最新在前：'DeepSkyDmitri replied to your thread “First attempt at the Orion Nebula (unguided)” · 8 minutes ago'；'OrionPete reacted to your reply in “Perseids watch: carpool thread” · 1 hour ago'；'Luna_Lena mentioned you in “Stacking 30-second subs vs. 120-second” · yesterday'；'StarSlewSara pinned your thread · 2 days ago'（已读）；'TheDobDad replied to “Show us your field cart” · last week'（已读）。每条都链接到其主题；铃铛计数跟随未读数。
-   布局：白色卡片；行 py-4；未读行有浅黄色背景。
-   动效：标记已读后圆点立即清除。
+### 消息通知（`#/notifications`）
+1. **通知列表** — H1「消息通知」；右上角「全部标为已读」按钮（午夜蓝描边）。按最新排序列出三条未读（带星云粉圆点）与两条已读：「DeepSkyDmitri 回复了你的主题《第一次拍猎户座大星云（无导星）》 · 8 分钟前」；「OrionPete 回应了你在《英仙座流星雨守候：拼车专帖》的回复 · 1 小时前」；「Luna_Lena 在《单张 30 秒叠加 vs 120 秒》中提到了你 · 昨天」；「StarSlewSara 置顶了你的主题 · 2 天前」（已读）；「TheDobDad 回复了《晒晒你的外出器材推车》 · 上周」（已读）。每条均链接至对应主题；顶栏铃铛角标数字随未读数量实时同步。
+   布局：白色卡片；行高 py-4；未读行带浅淡星辉黄底色。
+   动效：标为已读时未读圆点立即消除。
 
-### 审核队列（`#/moderation`）
-1. **举报队列** — H1 'Moderation'；弱化色行 'You are moderating as Nova_Nate.'。一行等宽摘要：'3 open reports · 1 pinned · 1 locked'。三条被举报帖子以卡片形式呈现：帖子摘录、作者和主题、带原因的粉色 chip 和等宽计数 — 'Off-topic · 2 reports' 位于 'Perseids watch: carpool thread'，'Uncivil · 3 reports' 位于 'Dobsonian vs. SCT for a small balcony'，'Spam · 1 report' 位于 'Show us your field cart' — 每张卡片都有按钮 'Dismiss'（描边）、'Hide post'（粉色填充、白色文字）和 'Warn user'（描边）。Dismiss 会移除卡片；隐藏会移除卡片并将该帖子在其主题中替换为 'This post was hidden by a moderator.'；警告会移除卡片并在该成员资料下添加一条备注。
-   布局：卡片堆叠 max-w-[860px]；移动端按钮换行。
-   动效：执行操作时卡片以 200ms 淡出。
+### 版务队列（`#/moderation`）
+1. **举报队列** — H1「版务管理」；静灰副标「你正在以 Nova_Nate 身份执行版务操作。」等宽汇总行：「3 条待处理举报 · 1 个置顶 · 1 个已锁定」。三条被举报帖子以卡片呈现：摘录片段、作者与所属主题、带举报理由与等宽计数的星云粉标签——「偏离主题 · 2 次举报」（《英仙座流星雨守候：拼车专帖》）、「言语不友善 · 3 次举报」（《小阳台选道布森还是施卡？》）、「广告灌水 · 1 次举报」（《晒晒你的外出器材推车》）——每张卡片提供「忽略」（描边）、「隐藏楼层」（星云粉填充、白字）与「警告用户」（描边）三个按钮。忽略将移除卡片；隐藏将移除卡片并将原帖对应楼层替换为「该内容已被版主隐藏。」；警告将移除卡片并在该成员主页添加一条提醒记录。
+   布局：卡片纵向堆叠 max-w-[860px]；移动端按钮自动换行。
+   动效：执行操作后卡片在 200ms 内淡出。
 
-## 资源
-- 图片：无。没有照片或插图：头像为彩色圆圈中的首字母，图标来自 lucide-react，星图是代码生成的内联 SVG。
-- 图标：lucide-react npm 包（ISC）：menu、x、bell、plus、pin、lock、messageCircle、eye、thumbsUp、heart、star、check、chevronRight、chevronDown、moreHorizontal、flag、search、shield、users、calendar。不使用其他图标集，任何地方都不使用品牌标志。
-- 字体：Fontsource 包（OFL-1.1）：@fontsource-variable/epilogue、@fontsource-variable/albert-sans 和 @fontsource/dm-mono，在 main.tsx 中导入。不使用字体 CDN 链接。
+## 素材
+- 图片：无。不使用任何照片或插画——头像为彩色圆形内嵌姓名首字母，图标源自 lucide-react，星图为代码生成的内联 SVG。
+- 图标：lucide-react npm 包（ISC）：menu, x, bell, plus, pin, lock, messageCircle, eye, thumbsUp, heart, star, check, chevronRight, chevronDown, moreHorizontal, flag, search, shield, users, calendar。不混用其他图标集，无任何品牌 Logo。
+- 字体：Fontsource 字体包（OFL-1.1）：@fontsource-variable/epilogue、@fontsource-variable/albert-sans 与 @fontsource/dm-mono，在 main.tsx 中导入，不使用任何字体 CDN 链接。
 
-## 不要做
-- 无后端：没有服务器代码、API 路由、数据库、认证或对任何服务的请求。回复、反应、投票、通知和审核决定都保存在浏览器的 localStorage 中。
-- 俱乐部、其成员、用户名、帖子和活动都是虚构的示例内容；不得命名或模仿任何真实的俱乐部、社团、软件产品、网站或人物，也不得从现有社区复制帖子。
-- 这是一个对话论坛，不是问答网站：没有已采纳答案的勾选标记，也没有按投票排序的答案；排序标签只有 Latest、Top 和 Unanswered。
-- 不用 emoji 作为图标或反应；反应是带计数的 lucide 图标。
-- 不用渐变、玻璃面板或发光元素；使用扁平的午夜色（midnight）、星黄色（star yellow）、星云粉色（nebula pink）和柔和白色卡片，配 1px 线条。
-- 星黄色始终位于午夜色文字之后；白色上的星云粉色文字仅用于 12px 粗体或更大的标签（chip）。
-- Markdown 输入会被转义：帖子或回复中的原始 HTML 不会被渲染。
-- 一切自托管：字体通过 Fontsource 包引入，不用 CDN script 或 link 标签，不用 Google Fonts，不用分析工具。
-- Vite base 为 './'，使用相对资源路径；内部链接是锚点（#/category、#/thread、#/users）或真实文件名，绝不用裸目录；不带参数打开的路线显示第一项。
-- 生产构建压缩且不生成 source map；dist/ 小于 20 MB。
-- prefers-reduced-motion：无闪烁、显现、上浮或动画条；所有变化都是即时的。绝不在等待进入视口触发器时用 clip-path 或零不透明度隐藏整个元素。
-- 在 390×844 下，页眉将字标、铃铛和菜单按钮保持在一行，浮动的 New thread 按钮不遮挡最后一条回复的输入框。
-- Tailwind 不透明度工具类使用默认刻度（例如 /50、/70、/95）；自定义档位写成任意值。
-- 不做 SEO 工作：一个包含 [BRAND] 的普通 <title> 和一个 favicon 就足够了。
-- 不从任何参考网站复制代码、文案或字体；模板名称、slug、文案或 alt 文本中不得出现品牌名称。
+## 禁忌事项
+- 无后端：无服务端代码、API 路由、数据库、鉴权或外部网络请求。回复、回应、投票、通知与版务操作均保存在浏览器 localStorage 中。
+- 同好会、成员、handle、帖子与活动均为虚构示例内容；禁止出现或模仿真实社团、协会、软件产品、网站或真实人物，不得从现有社区搬运帖子。
+- 这是社区讨论论坛而非问答站点：不设「最佳答案」勾选标记，不按赞数重排回答；排序标签仅限最新、热门与待回复。
+- 禁止将 emoji 用作图标或回应按钮；所有回应均采用 lucide 图标配计数。
+- 禁用渐变、毛玻璃面板与发光特效；坚持扁平的午夜蓝、星辉黄、星云粉与带 1px 边框的柔白卡片。
+- 星辉黄底色上始终使用午夜蓝文字；白底上的星云粉文字仅用于 12px 加粗及以上的标签芯片。
+- Markdown 输入须严格转义 HTML，绝不直接渲染帖子或回复中的原始 HTML。
+- 全面自托管：字体通过 Fontsource 引入，无 CDN script 或 link 标签、无 Google Fonts、无统计脚本。
+- Vite base 设为 './' 并使用相对资源路径；站内链接均为哈希锚点（#/category、#/thread、#/users）或真实文件名，绝不使用裸目录；未带参数打开的路由须默认展示第一项。
+- 生产构建须压缩混淆且无 source maps；dist/ 总大小低于 20 MB。
+- prefers-reduced-motion：关闭星点闪烁、滚动显现、悬停抬升与进度条动画，所有变化即时完成；绝不使用 clip-path 或 opacity 0 隐藏整块内容等待触发。
+- 390×844 移动端下，页头须将字标、铃铛与菜单按钮保持在同一行，右下角悬浮「发起新帖」按钮不可遮挡最后一条回复的编辑器。
+- Tailwind 透明度工具类使用默认刻度（如 /50、/70、/95）；自定义步长须写成任意值。
+- 无需 SEO 配置：带 [BRAND] 的纯 `<title>` 与 favicon 即可。
+- 禁止复制任何参考站点的代码、文案或字体；模板名、slug、文案与 alt 文本中绝不出现真实品牌名。
 
 ---
 — Prompt by VibeFather · https://vibefather.ai/t/discussion-forum-website · CC BY-NC 4.0 (non-commercial; commercial use needs a VibeFather Pro license) · Request removal: https://vibefather.ai/takedown

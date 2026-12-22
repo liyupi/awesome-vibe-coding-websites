@@ -27,18 +27,18 @@
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/gpt-6-astra-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/liquid-glass-product-page/6645b66c-4c07-42a2-9872-e1ba2732fc0a/shot_desktop.04d5e58f67.webp" width="100%" alt="Liquid Glass Product Page built by MiniMax M4"></a><br><sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · MiniMax Code</sub></td>
 </tr>
 <tr>
-<td colspan="2"><b><a href="../templates/saas-app-dashboard-starter">SaaS App Dashboard Starter</a></b> — <sub>A working analytics app with onboarding, account tables, team settings, keys, and local billing flows.</sub></td>
-</tr>
-<tr>
-<td width="50%" valign="top"><a href="https://vibefather.ai/compare/gpt-6-astra-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/saas-app-dashboard-starter/aa4ad3fa-4a25-4da0-b2db-41b21e198663/shot_desktop.749b8fb899.webp" width="100%" alt="SaaS App Dashboard Starter built by GPT-6 Astra"></a><br><sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6 Astra · Codex</sub></td>
-<td width="50%" valign="top"><a href="https://vibefather.ai/compare/gpt-6-astra-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/saas-app-dashboard-starter/9f2fb2d1-0ca2-4fd6-9cd0-b57461042152/shot_desktop.6731bfa3d1.webp" width="100%" alt="SaaS App Dashboard Starter built by MiniMax M4"></a><br><sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · MiniMax Code</sub></td>
-</tr>
-<tr>
 <td colspan="2"><b><a href="../templates/boutique-hotel-website">Boutique Hotel Website</a></b> — <sub>A three-page boutique hotel site with real coastal photos, a rooms catalogue and a working booking widget.</sub></td>
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/gpt-6-astra-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/boutique-hotel-website/dda42e68-7c76-4f0a-9c76-cb41698e20e4/shot_desktop.76a7a80d1b.webp" width="100%" alt="Boutique Hotel Website built by GPT-6 Astra"></a><br><sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6 Astra · Codex</sub></td>
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/gpt-6-astra-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/boutique-hotel-website/ced17b8f-eb5c-4c84-aef9-a108e592ff1b/shot_desktop.f89c6fcfe7.webp" width="100%" alt="Boutique Hotel Website built by MiniMax M4"></a><br><sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · MiniMax Code</sub></td>
+</tr>
+<tr>
+<td colspan="2"><b><a href="../templates/saas-app-dashboard-starter">SaaS App Dashboard Starter</a></b> — <sub>A working analytics app with onboarding, account tables, team settings, keys, and local billing flows.</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://vibefather.ai/compare/gpt-6-astra-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/saas-app-dashboard-starter/aa4ad3fa-4a25-4da0-b2db-41b21e198663/shot_desktop.749b8fb899.webp" width="100%" alt="SaaS App Dashboard Starter built by GPT-6 Astra"></a><br><sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6 Astra · Codex</sub></td>
+<td width="50%" valign="top"><a href="https://vibefather.ai/compare/gpt-6-astra-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/saas-app-dashboard-starter/9f2fb2d1-0ca2-4fd6-9cd0-b57461042152/shot_desktop.6731bfa3d1.webp" width="100%" alt="SaaS App Dashboard Starter built by MiniMax M4"></a><br><sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · MiniMax Code</sub></td>
 </tr>
 <tr>
 <td colspan="2"><b><a href="../templates/ai-chat-app-interface">AI Chat App Interface</a></b> — <sub>A warm AI workspace with streaming replies, useful history, editable profiles, and local attachments.</sub></td>

@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/botanical-incense-apothecary-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/botanical-incense-apothecary-studio/c99f1220-a719-49e6-85e5-3b9738e8e0e7/webp.31ee048eb6.webp" width="100%" alt="Botanical Incense &amp; Apothecary Studio — Botanical Incense &amp; Copper Alembic Apothecary Store built by MiniMax M4, GLM-5.4, GPT-6.2 Sol and Kimi K3.1 Pro"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/botanical-incense-apothecary-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/botanical-incense-apothecary-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A poetic Kyoto-meets-Grasse botanical incense, wild hinoki oil, and copper-alembic hydrosol apothecary storefront grounded in volcanic charcoal smoke, ash limestone plaster, hammered copper alembic, and wild hinoki moss. Pairs six moody fine-art botanical and smoke photographs with a signature interactive Scent Accord Pyramid & Burn-Ritual Composer (blending Top, Heart, and Base wild-harvested botanicals while dynamically morphing a concentric SVG Atmospheric Diffusion Ring alongside burn duration, room volume match, and extraction yield), a filterable Botanical Editions Store synced to a localStorage Apothecary Bag, and a copper-still distillation ledger.
 

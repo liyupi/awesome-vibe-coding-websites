@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/contemporary-art-exhibition-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/contemporary-art-exhibition-deck/f7c11305-6ee5-4a38-a26e-381b4f982b4a/webp.78011f5fde.webp" width="100%" alt="Contemporary Art Exhibition Deck — Contemporary Art Museum 16:9 Curatorial Deck built by GPT-6.2 Sol and Gemini 4 Neon"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/contemporary-art-exhibition-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/contemporary-art-exhibition-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A luminous 12-slide 16:9 interactive curatorial proposal and cultural patronage deck crafted for museums, contemporary art galleries, architectural biennials, and cultural foundations. Built on a crisp white-cube Swiss grid accented with international ultramarine blue and anchored by 4 original museum-grade Nano Banana photographs, featuring an interactive clickable Exhibition Floorplan & Spatial Zoning explorer, patron sponsorship tiers, monograph catalog specs, audience reach metrics, full keyboard/touch navigation, G thumbnail grid, N speaker notes with timer, F fullscreen mode, and crisp 1-slide-per-page @media print PDF export.
 

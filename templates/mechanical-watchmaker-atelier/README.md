@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/mechanical-watchmaker-atelier?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/mechanical-watchmaker-atelier/2f975fa3-707b-4bd7-be76-3873ee0e2abb/webp.9eabd8cf32.webp" width="100%" alt="Mechanical Watchmaker Atelier — Independent Swiss Mechanical Watchmaker Flagship built by MiniMax M4, GLM-5.4, GPT-6.2 Sol and Kimi K3.1 Pro"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/mechanical-watchmaker-atelier?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/mechanical-watchmaker-atelier?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A museum-grade haute horlogerie flagship for an independent Swiss mechanical watchmaker in obsidian velvet, German silver, rose-gold brass, and sapphire blue. Pairs six macro studio horology photographs with an interactive SVG Caliber & Complication Explorer, interactive Dial & Strap Configurator, Collector Allocation Inquiry drawer, and finishing dossier.
 

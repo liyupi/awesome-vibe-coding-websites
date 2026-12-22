@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/collectible-lighting-gallery?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/collectible-lighting-gallery/fa9c8f4c-1669-4e20-83a7-2036ec5a25a3/webp.fa70b77c0e.webp" width="100%" alt="Collectible Lighting Gallery — Collectible Architectural Lighting &amp; Sculpture Gallery built by MiniMax M4, GLM-5.4, GPT-6.2 Sol and Kimi K3.1 Pro"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/collectible-lighting-gallery?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/collectible-lighting-gallery?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A serene contemporary architectural design gallery flagship showcasing limited-edition alabaster lamps, cast-bronze tables, and sculptural stoneware in gallery chalk plaster, twilight obsidian, and alabaster candle glow. Features museum-lit exhibition photography, a signature Daylight-to-Dusk Ambient Illumination dimmer slider, filterable Object Catalogue with Edition Provenance, and Private Acquisition drawer persisted in localStorage.
 

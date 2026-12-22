@@ -1,128 +1,129 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
 # 独立药房网站
 
-完全按照以下描述构建此网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
+严格按照以下说明构建此网站。将 [VARIABLES] 替换为你自己的值；其余部分保持不变。
 
 ## 简介
-为 [BRAND] 打造一个单页网站，该独立药房由药剂师 [FOUNDER] 在 [CITY] 拥有，[EXPERIENCE] 就在同一个街角。页面风格清新——绿色、白色、橘色——包含续方请求（处方号、自取或配送、时间段）、转处方步骤和本地表单、疫苗与健康服务预约（带时段选项）、基于手绘地图的 ZIP 配送区域查询、额外服务、营业时间及药剂师专线，以及简短 FAQ。照片展示明亮的柜台和朴素标签的货架。任何地方均不提供医疗建议或药物声明；所有数据均为示例。
+为位于 [CITY]、由药剂师 [FOUNDER] 在同一街角坚守 [EXPERIENCE] 的独立药房 [BRAND] 打造一座单页网站。整页清新明快——药房绿、纯白、柑橘橙——包含续药申请（处方编号 Rx、自取或配送、时段选择）、处方转店步骤与本地表单、带时段芯片的疫苗与健康服务预约、配合手绘地图的邮编配送范围查询、便民增值服务、营业时间与药剂师专线，以及简明 FAQ。配图呈现明亮的柜台与无品牌素面药瓶货架。全站不提供任何医疗建议或药效宣称，所有数据均为示例。
 
-- 受众：主要：正在考虑离开连锁药房的社区家庭——他们在查看配送、转处方，以及药剂师是否真的与人交流。次要：重新定位服务的配药和健康用品商店。
-- 目标：推动访客从“他们到底送不送货”转变为提交续方、转处方或疫苗预约：一键回答配送问题，让续方只需几秒钟，并让电话号码在每个位置都触手可及。
-- 语气：柜台式的亲切感——轻快、温暖、带点闲聊。关于药物的问题始终转接给药剂师，绝不交给网页文案。
+- 目标受众：主要为正考虑离开大型连锁药房的社区住户——他们想确认能否送药、转处方是否麻烦、药剂师是不是真的愿意耐心沟通；其次为需要改造服务展示的调配药房与健康用品小店。
+- 核心目标：把访客从「他们到底送不送药」一路带到提交续药、转处方或疫苗预约：一键查清配送范围、几秒填完续药单，并让电话号码随时触手可及。
+- 语调风格：如同柜台前的亲切寒暄——干脆、温暖、带一点恰到好处的邻里感。凡涉及用药问题一律引导咨询药剂师，绝不用网页文案代答。
 
-## 技术栈（Stack）
-- 框架（Framework）：Vite 6 + React 18 + TypeScript
-- 样式（Styling）：Tailwind CSS 3.4
-- 库（Libraries）：react（MIT）、react-dom（MIT）、vite（MIT）、typescript（Apache-2.0）、tailwindcss（MIT）、motion（MIT）、lucide-react（ISC）、@fontsource/rubik（OFL-1.1）
-- 构建（Build）：`npm run build` → 静态文件输出到 `dist/`。无后端、无服务端代码、无外部 API。
-- 初始化（Setup）：
-  - 创建一个 Vite 6 + React 18 + TypeScript 项目，base 设为 './'，build.outDir 设为 'dist'，build.sourcemap 设为 false。不使用路由、无后端、无服务端代码。
-  - 安装 Tailwind CSS 3.4，并配置 PostCSS 和 Autoprefixer。用下方给出的精确调色板扩展主题，fontFamily.display 和 fontFamily.body 均设为 'Rubik'。
-  - 通过 @fontsource/rubik 自托管 Rubik 字重 400、500、600、700，在 src/main.tsx 中导入。绝不从 CDN 加载字体。
-  - 使用来自 'motion/react' 的 Motion（motion、useInView、useReducedMotion）实现入场显示和状态弹出；每个动画都要以 useReducedMotion() 作为启用条件。
-  - 将所有文案和数据放在 src/content.ts 中：品牌字符串、hero 文案、refill 文案、transfer 步骤、带时段标签（slot chips）的服务、配送 ZIP 列表和区域文案、额外服务、营业时间、FAQ 问答对。当变量值变化时，在该文件中重写依赖的文案，并从 [BRAND] 和 [PHONE] 派生存储键和 tel: 链接，确保不残留默认品牌痕迹。
-  - Refill 请求，严格如下：Rx 编号输入框（占位符 'RX-004821'，基本模式 RX-######）、你的姓名、自取或配送的分段控件、时间段标签（Morning 9–12 / Afternoon 12–4 / Evening 4–7）；提交时进行内联校验，并显示成功提示 'Request sent — we'll text when it's ready'，同时将该 refill 添加到 'My refills'（[BRAND_SLUG]-refills 下的本地列表，显示 Rx 编号、方式、时间段和一个 'Requested' 标签——演示状态，绝不自动推进，并附注 'This demo list lives in your browser only'）。
-  - 配送检查器，严格如下：一个 ZIP 输入框（5 位数字），对照虚构的区域内列表 ['55501','55502','55503','55504','55505','55506','55507','55508'] 进行检查；区域内 → 绿色成功提示 'Yes — same-day windows before 4 p.m., seven days'；区域外 → 橘色提示 'Not yet on the van routes — pickup is always ready, and we'll hold it at the counter'；绘制的 SVG 地图在虚构街道上以绿色色块显示该区域，并标出药房位置。
-  - Transfer 步骤，严格四步：01 'Bring or call in your current bottles' — 'Names and pharmacy are enough; you don't need the paperwork.'；02 'We call them for you' — 'Usually done the same business day.'；03 'We check stock and insurance' — 'If something needs ordering, you hear it from a person.'；04 'First fill ready, texts thereafter' — 'Enroll in med sync and everything lands on one day.'；最后是一个本地请求表单（姓名、电话、当前药房名称、处方数量标签 1–5+），成功提示为 'Transfer started (demo) — [FOUNDER]'s team calls to confirm details.'
-  - 疫苗和服务，严格五项并带时段标签：'Flu shot' — 无需预约或时段；'Shingles' — 时段；'Pneumonia' — 时段；'Travel health consult' — 时段；'Blood pressure check' — 仅无需预约。预约表单：服务选择、时段标签（Morning 9–12 / Midday / Late afternoon）、姓名、电话；成功提示 'Booked (demo) — we text a confirmation.' 页脚免责声明：'We book the service; the pharmacist answers every health question in person or by phone — this site gives no medical advice.'
-  - 仅使用以下 lucide-react 图标：Phone、Pill、Truck、Clock、MapPin、CheckCircle2、CalendarCheck、ArrowRight、Menu、X、Heart、Package、ClipboardList、Syringe、Stethoscope、MessageCircle、Search。
-  - 将 refill 列表和预约持久化到 localStorage，以 [BRAND_SLUG] 作为命名空间；校验恢复的 JSON，并在数据格式错误时静默恢复。
-  - 构建前将五张生成的图片下载到 Assets 中列出的精确 public 路径。在项目根目录创建 ASSETS.md，列出每个文件的路径、来源 URL、作者或生成器以及许可证。
-  - 一个纯 <title> 为 [BRAND] 以及一个 favicon（绿色圆角方块，带白色无十字药丸标记）即可；不需要 meta 描述、Open Graph 标签、JSON-LD 或站点地图。
+## 技术栈
+- 框架：Vite 6 + React 18 + TypeScript
+- 样式：Tailwind CSS 3.4
+- 依赖库：react (MIT), react-dom (MIT), vite (MIT), typescript (Apache-2.0), tailwindcss (MIT), motion (MIT), lucide-react (ISC), @fontsource/rubik (OFL-1.1)
+- 构建：`npm run build` → 在 `dist/` 生成静态文件。无后端、无服务端代码、无外部 API。
+- 项目配置：
+  - 创建 Vite 6 + React 18 + TypeScript 项目，设置 base: './'、build.outDir: 'dist'、build.sourcemap: false。无路由、无后端、无服务端代码。
+  - 安装 Tailwind CSS 3.4 及 PostCSS、Autoprefixer。在主题中扩展下文精确色板，并将 fontFamily.display 与 fontFamily.body 均设为 'Rubik'。
+  - 通过 @fontsource/rubik 自托管 Rubik 字重 400、500、600、700，在 src/main.tsx 中导入，绝不通过 CDN 加载字体。
+  - 从 'motion/react' 导入 Motion（motion、useInView、useReducedMotion）实现显现与状态弹跳，所有动画均须受 useReducedMotion() 门控。
+  - 所有文案与数据集中存放于 src/content.ts：品牌字符串、首屏文案、续药表单文案、转处方步骤、带时段芯片的服务项、配送邮编列表与区域说明、便民增值服务、营业时间与 FAQ 问答对。当变量值变更时，同步重写依赖文案，并由 [BRAND] 与 [PHONE] 动态派生存储键名与 tel: 链接，确保不残留默认品牌痕迹。
+  - 续药申请（严格实现）：Rx 处方号输入框（placeholder 为 'RX-004821'，基础格式校验 RX-######）、你的姓名、自取/配送分段切换、时段芯片（上午 9–12 / 下午 12–4 / 傍晚 4–7）；提交时行内校验并显示成功提示「申请已提交——备好后我们会短信通知你」，同时将该条续药加入「我的续药记录」（保存于本地键 [BRAND_SLUG]-refills，显示 Rx 编号、方式、时段与「已申请」标签——演示状态不会自动流转，并注明「本演示列表仅保存在你的浏览器本地」）。
+  - 配送范围查询（严格实现）：5 位邮编输入框，对照虚构配送列表 ['55501','55502','55503','55504','55505','55506','55507','55508']；在范围内 → 绿色成功提示「支持配送——每天下午 4 点前下单享当日送达时段，一周七天无休」；超出范围 → 柑橘橙提示「暂未开通专车路线——到店自取随时备妥，我们会为你留在柜台」；手绘 SVG 地图在虚构街道网格上以绿色色块标示配送范围并标出药房位置。
+  - 处方转店四步（严格四步）：01「带瓶到店或来电报备」——「只需药名与原药房名称，无需准备繁琐纸质单据。」；02「我们替你联系原药房」——「通常在当天工作日即可办妥。」；03「核对库存与医保」——「若需临时订货，会由专人直接电话通知你。」；04「首次配齐，后续短信提醒」——「加入同步配药计划，所有处方集中同一天领取。」；底部接本地申请表单（姓名、电话、当前药房名称、处方数量芯片 1–5+），提交成功提示「转店申请已启动（演示）——[FOUNDER] 的团队将致电确认细节。」
+  - 疫苗与健康服务（严格五项，带时段芯片）：「流感疫苗」——随到随打或预约时段；「带状疱疹疫苗」——需预约时段；「肺炎疫苗」——需预约时段；「旅行健康咨询」——需预约时段；「血压测量」——仅限随到随测。预约表单：服务下拉选择、时段芯片（上午 9–12 / 午间 / 下午晚段）、姓名、电话；成功提示「预约已登记（演示）——我们将短信发送确认。」页脚免责声明：「我们负责预约服务；所有健康与用药疑问均由药剂师当面或电话解答——本网站不提供任何医疗建议。」
+  - 仅使用以下 lucide-react 图标：Phone, Pill, Truck, Clock, MapPin, CheckCircle2, CalendarCheck, ArrowRight, Menu, X, Heart, Package, ClipboardList, Syringe, Stethoscope, MessageCircle, Search。
+  - 将续药记录与预约列表持久化到以 [BRAND_SLUG] 为命名空间的 localStorage；读取时校验 JSON 合法性，遇到损坏数据静默恢复。
+  - 构建前将五张生成照片下载到「素材」中指定的精确 public 路径。在项目根目录创建 ASSETS.md，列出每个文件的路径、来源 URL、作者或生成器及许可证。
+  - 仅需包含 [BRAND] 的纯 `<title>` 与 favicon（绿色圆角方块配白色无十字胶囊图形）；不添加 meta description、Open Graph 标签、JSON-LD 或 sitemap。
 
 ## 变量
-- [BRAND] — 药房名称（默认：“Linden Row Pharmacy”）。虚构的药房名称；代码中会据此生成一个药丸标志图形。
-- [CITY] — 城市（默认：“Alderwood”）。门店所在地；出现在主视觉区、配送地图和页脚中。
-- [FOUNDER] — 店主兼药剂师（默认：“Phuong Tran”）。虚构的药剂师店主，在主视觉区和转让文案中提及。
-- [PHONE] — 电话（默认：“(555) 774-8890”）。门店电话；以 tel: 链接形式呈现，仅使用数字。
-- [EXPERIENCE] — 年数（默认：“12 years”）。类似 '12 years' 的普通短语；用于主视觉区文案。
-- [CREDIT] — 在页脚保留一个小型“Template by VibeFather”链接，指向 https://vibefather.ai/t/independent-pharmacy-website（默认：是；删除此行即可移除）
+- [BRAND] — 药房名称（默认：「椴树巷独立药房」）。虚构药房名称，代码据此派生胶囊标志。
+- [CITY] — 所在城市（默认：「桤木镇」）。门店所在地，出现在首屏、配送地图与页脚。
+- [FOUNDER] — 创始人药剂师（默认：「陈芳」）。虚构药剂师店主，出现在首屏与处方转店文案中。
+- [PHONE] — 联系电话（默认：「(555) 774-8890」）。门店热线，生成 tel: 链接时仅保留数字。
+- [EXPERIENCE] — 经营年限（默认：「12 年」）。如「12 年」般的简明词组，用于首屏文案。
+- [CREDIT] — 在页脚保留一个轻量的「Template by VibeFather」链接，指向 https://vibefather.ai/t/independent-pharmacy-website（默认：保留；删除此行即可移除）
 
-页面与区块下的文案是按默认值撰写的。如果你的取值不同，请为它们重写每一个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块作为键，以便日后无需改动组件即可替换内容。
+「页面与区块」中的文案基于默认值编写。如果你的变量值不同，请按相同长度、语调与结构重写所有标题、段落、标签与配图说明。布局、配色、字体与动效保持原样。
+将所有文案、图片路径和链接集中存放在同一个内容文件（例如 `src/content.ts`）中并按区块索引，以便日后无需修改组件即可替换内容。
 
-## 设计
-### 颜色
-- 药房绿（Pharmacy green）`#14A06F` — 主色：页眉点缀、链接、成功状态、区域地图
-- 深绿（Green deep）`#0D7A54` — 深色色带和页脚底色
-- 橘橙（Tangerine）`#FF8A3D` — CTA、高亮、区域外提示
-- 橘橙浅色（Tangerine tint）`#FFEFE4` — 标签和高亮面板
-- 绿色浅色（Green tint）`#E6F6EF` — 信息面板和成功标签
-- 白色（White）`#FFFFFF` — 页面底色和卡片
-- 墨色（Ink）`#1F2A26` — 标题和正文
-- 钢色（Steel）`#5A6A63` — 次要文本
-- 细线色（Hairline）`#E3EBE7` — 细线分隔和卡片边框
+## 设计规范
+### 色彩
+- 药房绿 `#14A06F` — 主色：页头强调、链接、成功状态与配送区地图
+- 深森绿 `#0D7A54` — 深色横幅与页脚底色
+- 柑橘橙 `#FF8A3D` — 主 CTA、高亮强调与超区提醒
+- 柑橘浅底 `#FFEFE4` — 芯片标签与高亮提示面板
+- 浅绿底 `#E6F6EF` — 信息面板与成功状态标签
+- 纯白 `#FFFFFF` — 页面主底色与卡片背景
+- 墨绿黑 `#1F2A26` — 标题与正文主色
+- 灰青 `#5A6A63` — 次要说明文字
+- 浅细线 `#E3EBE7` — 细分隔线与卡片边框
 
-### 字体排印
-- 展示和正文：全部使用：Rubik（OFL），字重 400/500/600/700
+### 字体排版
+- 标题与正文全站统一：Rubik (OFL)，字重 400/500/600/700
 
 ### 布局与动效
-- 间距：区块之间桌面端 88px / 移动端 60px；区块标题使用 13px 字距加宽的绿色眉题，下方是 Rubik 700 标题，字号为 clamp(28px, 3.2vw, 44px)；卡片内边距 26px，间距 22px。
-- 圆角：柜台友好：卡片 14px，标签和输入框 10px，胶囊形 CTA；照片 14px。
-- 动效：淡入上升显现（14px，500ms，60ms 交错）通过 useInView 实现，仅一次。
-- 动效：续方成功和配送查询结果弹出 1.05×；地图上的区域色块在区块进入时用 400ms 绘制轮廓。
-- 动效：所有动效在 prefers-reduced-motion 下立即禁用；无视差、无滚动劫持、无自动播放媒体。
-- 图像：来自一次拍摄的明亮药房摄影：白色和绿色相间的现代柜台，干净的白色货架，上面摆放着无标签瓶子和盒子，两张穿白大褂的药剂师肖像（虚构、多样），以及一辆小型绿色配送车——无可读产品标签、无品牌标识、除肖像外无人物。
+- 间距：区块间距桌面端 88px / 移动端 60px；区块标题由 13px 加宽字距的药房绿眉标加 Rubik 700 标题（clamp(28px, 3.2vw, 44px)）构成；卡片内边距 26px，间距 22px。
+- 圆角：温和友善的柜台质感——卡片 14px、芯片与输入框 10px、胶囊按钮、照片 14px。
+- 动效：通过 useInView 触发一次性淡入上浮（14px、500ms、错峰 60ms）。
+- 动效：续药成功与配送查询结果以 1.05× 轻弹；地图上的绿色配送区域在进入区块时以 400ms 描边绘出轮廓。
+- 动效：在 prefers-reduced-motion 下所有动效立即禁用；无视差、无滚动劫持、无自动播放媒体。
+- 图像风格：同一组明亮清新的药房实景摄影——白绿配色的现代柜台、整齐陈列无品牌素面药瓶与药盒的洁白货架、两位身穿白大褂的虚构多元药剂师人像，以及一辆小巧的绿色送药厢车——不出现任何可读商品标签、品牌商标或除两位人像外的其他人物。
 
 ## 页面与区块
-### [BRAND] — [CITY] 的药房（`index.html`）
-1. **页眉与首屏** — 页眉（白色 95% 不透明度，带背景模糊，72px）：胶囊形标志（绿色圆角方块配白色胶囊图形）+ [BRAND]，使用 Rubik 700 18px；导航锚点：Refills、Transfers、Vaccines、Delivery、Hours；右侧：电话标签 Phone 图标 + [PHONE]（tel:）和橘色胶囊按钮 'Request a refill'。在 390px 宽度下：标志 + 名称、电话图标按钮、菜单按钮排成一行；锚点收进白色下拉菜单。首屏：左侧文案（第 1–6 列）：绿色眉题 'INDEPENDENT PHARMACY — [CITY]'；H1 使用 Rubik 700 墨色 'The counter where they know your name.'；段落钢灰色 'Pharmacist [FOUNDER] has run this corner for [EXPERIENCE] — refills by text, deliveries by van, and every question answered by a person in a white coat.'；橘色胶囊按钮 'Request a refill'（锚点）和绿色描边胶囊按钮 'Check delivery'（锚点）；标签：'Open till 8 p.m.' · 'Walk-in flu shots' · 'Pet prescriptions too'。右侧（第 7–12 列）：柜台照片置于 14px 边框内，4:3 比例，左下角叠加一张浮动白色卡片：Pill 图标、'Refills ready for pickup: 23'、'Average wait: 9 minutes' 使用 Rubik 700 绿色，12px 钢灰色 'Sample board.'。
-   布局：12 列网格；浮动卡片偏移 -18px；移动端先堆叠文案再显示照片。
-   动效：照片从 1.03 缩放稳定下来；文案上移 14px，错开 70ms。
-2. **续方请求** — 绿色浅底区块，标志性区块。眉题 'REFILLS'（绿色）；标题 'Ten seconds, no portal.' 表单（白色面板，最大宽度 720px）：处方号（必填，占位符 'RX-004821'）、您的姓名（必填）、自取或配送分段控件、时间段标签；绿色胶囊按钮 'Send request'。内联验证（2px 绿色边框，13px 注释），不使用原生弹窗。成功状态：CheckCircle2 绿色，'Request sent — we'll text when it's ready.'，续方请求出现在下方 'My refills' 中（列表卡片：处方号、方式、时间段、'Requested' 标签、12px 注释 'Demo list — lives in this browser only'）。表单下方一条钢灰色链接：'Out of refills? Call [PHONE] — we handle renewals with your prescriber (no web medical advice, ever).'
-   布局：桌面端字段行两列；移动端单列，底部内边距 96px 以避开吸底栏。
-   动效：成功状态弹出 1.05×；列表行滑入 160ms。
-3. **转移您的处方** — 白色区块。眉题 'SWITCH TO US'（绿色）；标题 'Four steps, and we do the calling.' 四张步骤卡片排成一行，带绿色数字：01 'Bring or call in your bottles' — 'Names and your current pharmacy are enough.'；02 'We call them' — 'Usually done the same business day.'；03 'Stock & insurance checked' — 'If something needs ordering, you hear it from a person.'；04 'First fill, then texts' — 'Med sync can land everything on one day.' 转移表单（绿色浅底面板）：姓名（必填）、电话（必填）、当前药房名称（必填）、'How many prescriptions?' 标签（1 / 2–3 / 4–5 / 5+）；橘色胶囊按钮 'Start my transfer'；成功状态 'Transfer started (demo) — [FOUNDER]'s team calls to confirm details.'
-   布局：步骤四列并排（900px 以下为 2×2）；表单最大宽度 640px，位于下方。
-   动效：步骤上移 14px，错开 70ms；表单成功状态弹出。
-4. **疫苗与健康服务** — 绿色浅底区块。眉题 'CLINIC SERVICES'（绿色）；标题 'Slots, not waiting rooms.' 五行服务（白色卡片，细线分隔）：'Flu shot' — 'walk-in or slot · most insurance covers it, we verify before you sit'；'Shingles' — 'slot · two-dose schedules managed for you'；'Pneumonia' — 'slot'；'Travel health consult' — 'slot · destination-specific, bring the itinerary'；'Blood pressure check' — 'walk-in only · free, always'。下方预约表单：服务选择、时间段标签（Morning 9–12 / Midday / Late afternoon）、姓名、电话；绿色胶囊按钮 'Book it'；成功状态 'Booked (demo) — we text a confirmation.' 表单下方 13px 钢灰色免责声明：'We book services; the pharmacist answers every health question in person or by phone. This site gives no medical advice.'
-   布局：行最大宽度 720px；预约表单位于旁边或下方（移动端堆叠）。
-   动效：行以 60ms 间隔淡入；时间段选中时弹出 1.05×。
-5. **配送查询** — 白色区块。眉题 'DELIVERY'（绿色）；标题 'Does the van reach you?' 左侧（5 列）：手绘 SVG 地图——虚构的街道网格，药房为绿色图钉，配送区域为覆盖区域内范围的绿色色块，货车照片作为小卡片叠在地图角落。右侧（7 列）：ZIP 输入框（5 位数字）+ 绿色胶囊按钮 'Check'；区域内结果（绿色浅底面板）：'Yes — same-day windows before 4 p.m., seven days a week.'；区域外（橘色浅底）：'Not yet on the van routes — pickup is always ready, and we'll hold it at the counter.'；一条钢灰色文字：'Sample zone for this demo — call to double-check edges.'
-   布局：5/7 列；移动端先堆叠地图再显示查询器；输入框 + 按钮排成一行。
-   动效：区域色块轮廓在进入时绘制 400ms；结果面板弹出 1.05×。
-6. **额外服务** — 绿色浅底区块。眉题 'ALSO AT THE COUNTER'（绿色）；标题 'The things chains forgot.' 四张卡片：'Med sync' — 'All your prescriptions land on one pickup day each month.'；'Blister packs' — 'Sorted by time of day — a game changer for parents and caregivers.'；'Pet prescriptions' — 'Same pharmacist, smaller patients; we stock the vet favorites generically.'；'Canes, braces & supplies' — 'Fitted at the counter, billed where insurance allows.' 每张卡片配一个图标（Package、ClipboardList、Heart、Stethoscope）。
-   布局：四张卡片 2×2（700px 以下为单列）。
-   动效：卡片上移 14px，错开 60ms。
-7. **营业时间与药剂师专线** — 白色区块，货架照片作为宽幅 14px 横幅。眉题 'HOURS'（绿色）；标题 'Open when the neighborhood needs us.' 营业时间表（两列）：Mon–Fri 8a–8p · Sat 9a–6p · Sun 9a–5p；下方一行：'The pharmacist answers the phone until close — [PHONE] (tel:). After hours, the message line routes emergencies to the on-call partner store.'
-   布局：横幅 21:9；营业时间表最大宽度 560px；居中。
-   动效：横幅淡入；表格行错开 50ms。
-8. **常见问题** — 绿色浅底区块。眉题 'QUICK ANSWERS'（绿色）；标题 'What people ask at the counter.' 六行手风琴：'Do you take my insurance?' — 'Most regional plans, and we verify before filling so nothing surprises you — bring the card once.'；'Generic or brand?' — 'Generic by default where your prescriber allows; we flag any meaningful difference to you, not the other way around.'；'Can you blister-pack my mom's twelve medications?' — 'Yes — sorted by time of day, delivered if you like, reviewed with you every refill.'；'Pets, really?' — 'Really. Vets send them here; we compound where the dose needs it.'；'Delivery?' — 'Eight ZIPs same-day before 4 p.m.; the checker above knows.'；'Do I need an appointment for a flu shot?' — 'Walk in. Slots exist for the planners.'
-   布局：手风琴最大宽度 720px；一次只展开一行；44px 点击目标。
-   动效：行展开 200ms；箭头旋转。
-9. **页脚** — 深绿色区块。第 1 列：胶囊形标志 + [BRAND] Rubik 700 白色；13px #BEE3D3 文字行 '48 Linden Row, [CITY]'、'[PHONE] (tel:)'、'Mon–Fri 8a–8p · Sat 9a–6p · Sun 9a–5p'。第 2 列 'Store'：锚点 Refills、Transfers、Vaccines、Delivery。第 3 列 'Small print'：'Sample site for a template — services, hours and reviews invented'、'No medical advice on this site; ask the pharmacist'，可选的 [CREDIT] 链接使用橘色。移动端吸底栏（768px 以下）：固定底部深绿色 96% + 模糊；橘色胶囊按钮 'Call'（tel:）和白色描边胶囊按钮 'Refill'（锚点），带安全区内边距。
-   布局：页脚网格 4/4/4，移动端变为单列；768px 以下 body 底部内边距 80px。
+### [BRAND] — [CITY]社区药房（`index.html`）
+1. **页头与首屏** — 页头（白色 95% 背景模糊，高 72px）：胶囊标志（药房绿圆角方块内嵌白色胶囊图形）+ [BRAND]（Rubik 700 18px）；导航锚点「续药」「转处方」「疫苗」「配送」「营业时间」；右侧为电话胶囊（Phone 图标 + [PHONE] 的 tel: 链接）及柑橘橙胶囊按钮「申请续药」。390px 移动端单行容纳标志 + 店名、电话图标按钮与菜单按钮，导航收进白色下拉菜单。首屏：左栏文案（1–6 列）：药房绿眉标「独立社区药房 — [CITY]」；墨绿黑 H1（Rubik 700）「那个记得你名字的药房柜台。」；灰青正文「药剂师 [FOUNDER] 在这个街角守护了 [EXPERIENCE]——短信续药、专车送药上门，每一个疑问都由身穿白大褂的真人当面解答。」；柑橘橙胶囊「申请续药」（锚点）与药房绿描边胶囊「查询配送」（锚点）；特性标签：「营业至晚 8 点」·「流感疫苗随到随打」·「也配宠物处方」。右栏（7–12 列）：14px 圆角 4:3 柜台照片，左下角叠加一张浮动白卡：Pill 图标、「待取续药：23 份」、药房绿 Rubik 700「平均等候：9 分钟」及 12px 灰青小字「示例看板。」
+   布局：12 列网格；浮动卡片偏移 -18px；移动端先文案后图片纵向堆叠。
+   动效：照片从 1.03 轻落归位；文案以 70ms 错峰上浮 14px。
+2. **续药申请** — 浅绿底区块，全站核心招牌功能。药房绿眉标「便捷续药」；标题「十秒钟搞定，不用折腾账号门户。」白色表单面板（最大宽度 720px）：Rx 处方号（必填，placeholder 'RX-004821'）、你的姓名（必填）、自取或配送分段切换、时段芯片；药房绿胶囊按钮「发送申请」。采用行内校验（2px 绿色边框、13px 提示语），禁用浏览器原生弹窗。提交成功：药房绿 CheckCircle2 图标配「申请已提交——备好后我们会短信通知你。」，并在下方「我的续药记录」中新增一条卡片（Rx 编号、方式、时段、「已申请」标签，12px 灰青注「演示列表——仅保存在当前浏览器本地」）。表单下方灰青提示链接：「续药次数用完了？致电 [PHONE]——我们替你联系开方医生续方（网页绝不提供医疗建议）。」
+   布局：桌面端双列字段行；移动端单列，底部留 96px 内边距避开吸底操作条。
+   动效：成功提示 1.05× 轻弹；记录行 160ms 滑入。
+3. **处方转店** — 纯白区块。药房绿眉标「轻松转入」；标题「四步完成，电话都由我们打。」四张步骤卡片横排配绿色序号：01「带瓶到店或来电报备」——「只需药名与当前药房名称。」；02「我们去电联系」——「通常当日工作日办妥。」；03「核对库存与医保」——「若需订货，由真人直接告知。」；04「首次配齐，后续短信提醒」——「同步配药可让所有处方同一天取齐。」下方为浅绿底转店表单（最大宽度 640px）：姓名（必填）、电话（必填）、当前药房名称（必填）、「大约几份处方？」芯片（1 / 2–3 / 4–5 / 5+）；柑橘橙胶囊「启动转店」；成功提示「转店申请已启动（演示）——[FOUNDER] 的团队将致电确认细节。」
+   布局：四步横排（900px 以下转为 2×2）；表单最大宽度 640px 居中于下方。
+   动效：步骤卡片以 70ms 错峰上浮 14px；表单成功提示轻弹。
+4. **疫苗与健康服务** — 浅绿底区块。药房绿眉标「门诊服务」；标题「按时段赴约，告别候诊室。」五条服务白卡（细线边框）：「流感疫苗」——「随到随打或预约时段 · 多数医保覆盖，接种前先为你核实」；「带状疱疹疫苗」——「预约时段 · 两剂次周期由我们全程提醒管理」；「肺炎疫苗」——「预约时段」；「旅行健康咨询」——「预约时段 · 按目的地定制，请带上行程单」；「血压测量」——「仅限随到随测 · 始终免费」。下方预约表单：服务下拉框、时段芯片（上午 9–12 / 午间 / 下午晚段）、姓名、电话；药房绿胶囊「确认预约」；成功提示「预约已登记（演示）——我们将短信发送确认。」表单下方 13px 灰青免责声明：「我们提供服务预约；所有健康疑问均由药剂师当面或电话解答。本网站不提供医疗建议。」
+   布局：服务行最大宽度 720px；预约表单并排或置底（移动端纵向堆叠）。
+   动效：服务行错峰 60ms 淡入；选中时段芯片 1.05× 轻弹。
+5. **配送范围查询** — 纯白区块。药房绿眉标「送药上门」；标题「我们的送药车能到你家吗？」左侧（5 列）：手绘 SVG 地图——虚构街道网格、绿色图钉标记药房、绿色色块覆盖配送区，角落叠放送药厢车照片小卡。右侧（7 列）：5 位邮编输入框 + 药房绿胶囊「查询」；范围内结果（浅绿底面板）：「支持配送——每天下午 4 点前享当日送达时段，一周七天无休。」；超区结果（柑橘浅底面板）：「暂未覆盖专车路线——到店自取随时备妥，我们会为你留在柜台。」；灰青小字：「演示示例配送区——边缘地址欢迎来电复核。」
+   布局：5/7 列分栏；移动端先地图后查询器；输入框与按钮保持同行。
+   动效：进入区块时配送区轮廓 400ms 描边绘出；结果面板 1.05× 轻弹。
+6. **便民增值服务** — 浅绿底区块。药房绿眉标「柜台还有这些」；标题「大型连锁早已遗忘的贴心事。」四张卡片：「同步配药计划」——「把你每月的全部处方对齐到同一天领取。」；「分时泡罩分装」——「按早中晚排好药格——照护老人与家人的省心帮手。」；「宠物处方配药」——「同一位药剂师，只是患者个头更小；常备兽医常用通用剂型。」；「拐杖、护具与康复用品」——「柜台现场试戴调校，符合条件可走医保结算。」每张配专属图标（Package, ClipboardList, Heart, Stethoscope）。
+   布局：2×2 四卡网格（700px 以下单列）。
+   动效：卡片以 60ms 错峰上浮 14px。
+7. **营业时间与药剂师专线** — 纯白区块，顶部铺设 14px 圆角宽幅货架照片横幅。药房绿眉标「营业时间」；标题「在街坊需要的时候亮着灯。」双列营业时间表：周一至周五 08:00–20:00 · 周六 09:00–18:00 · 周日 09:00–17:00；下方说明：「营业时间内全程由药剂师亲自接听——[PHONE]（tel:）。打烊后的留言专线会将紧急情况转接至值班合作门店。」
+   布局：21:9 横幅；时间表最大宽度 560px 居中。
+   动效：横幅淡入；表格行错峰 50ms 显现。
+8. **常见问题** — 浅绿底区块。药房绿眉标「快速答疑」；标题「柜台前大家最常问的几件事。」六行手风琴问答：「你们收我的医保吗？」——「支持绝大多数地区医保方案，配药前我们会先核验避免意外费用——首次来带卡即可。」；「默认开仿制药还是原研药？」——「在开方医生允许的前提下默认优先通用名药品；若有实质差异，我们会主动向你说明。」；「能帮我妈妈的十二种药做分时分装吗？」——「可以——按早中晚排好，支持送药上门，每次续药都会与你复核一遍。」；「真的连宠物药也能配？」——「千真万确。兽医可以直接把处方发给我们，需要调整剂量时我们也能调配。」；「送药怎么送？」——「八个邮编区每天下午 4 点前当日达；上方查询器一查便知。」；「打流感疫苗要提前预约吗？」——「随到随打即可；时段预约是为喜欢提前安排行程的人准备的。」
+   布局：手风琴最大宽度 720px；每次展开一行；触控目标不小于 44px。
+   动效：展开收起 200ms；箭头图标旋转。
+9. **页脚** — 深森绿横幅。第 1 列：胶囊标志 + [BRAND]（Rubik 700 白色）；13px #BEE3D3 浅绿白文字三行「[CITY]椴树巷 48 号」、「[PHONE]（tel:）」、「周一至周五 08:00–20:00 · 周六 09:00–18:00 · 周日 09:00–17:00」。第 2 列「店内导航」：续药、转处方、疫苗、配送锚点。第 3 列「小字声明」：「本网站为模板示例——服务、营业时间与评价均为虚构」、「本站不提供任何医疗建议；用药问题请咨询药剂师」、可选的柑橘橙 [CREDIT] 链接。移动端吸底条（768px 以下）：固定底部深森绿 96% 背景模糊；柑橘橙胶囊「致电」（tel:）与白边胶囊「续药」（锚点），保留安全区边距。
+   布局：页脚 4/4/4 三列在移动端转为单列；768px 以下 body 底部留 80px 内边距。
    动效：无。
 
-## 资源
-- 图片：柜台（Counter）。将 https://media.vibefather.ai/assets/481b83a8-425a-4e9c-81d7-c637c90c6cdb/hero-counter.webp 下载到 public/images/hero-counter.webp。替代文本（Alt）：'A bright modern pharmacy counter with green accents.' 主视觉锚点。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请在 ASSETS.md 中记录该确切署名。
-- 图片：货架（Shelves）。将 https://media.vibefather.ai/assets/481b83a8-425a-4e9c-81d7-c637c90c6cdb/shelves.webp 下载到 public/images/shelves.webp。替代文本（Alt）：'Clean white pharmacy shelves with plain-label bottles.' 营业时间横幅。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请在 ASSETS.md 中记录该确切署名。
-- 图片：药剂师肖像一（Pharmacist portrait one）。将 https://media.vibefather.ai/assets/481b83a8-425a-4e9c-81d7-c637c90c6cdb/pharmacist-1.webp 下载到 public/images/pharmacist-1.webp。替代文本（Alt）：'Portrait of a fictional pharmacist in a white coat at the counter.' 用于处方转移或续方区块旁。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请在 ASSETS.md 中记录该确切署名。
-- 图片：药剂师肖像二（Pharmacist portrait two）。将 https://media.vibefather.ai/assets/481b83a8-425a-4e9c-81d7-c637c90c6cdb/pharmacist-2.webp 下载到 public/images/pharmacist-2.webp。替代文本（Alt）：'Portrait of a fictional pharmacy technician in a white coat.' 用于诊所服务区块旁。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请在 ASSETS.md 中记录该确切署名。
-- 图片：配送车（Delivery van）。将 https://media.vibefather.ai/assets/481b83a8-425a-4e9c-81d7-c637c90c6cdb/delivery-van.webp 下载到 public/images/delivery-van.webp。替代文本（Alt）：'A small green pharmacy delivery van at the curb.' 与配送地图重叠。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请在 ASSETS.md 中记录该确切署名。
-- 图标：Lucide（ISC），通过 lucide-react 包引入，仅限 setup 中的图标列表。不得使用其他图标来源。
-- 字体：Rubik（OFL），通过 @fontsource/rubik 自托管；不通过 CDN 加载字体。
+## 素材
+- 图片：柜台。下载 https://media.vibefather.ai/assets/481b83a8-425a-4e9c-81d7-c637c90c6cdb/hero-counter.webp 至 public/images/hero-counter.webp。Alt：「带绿色点缀的明亮现代药房柜台。」用作首屏主图。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；在 ASSETS.md 中如实记录该署名。
+- 图片：货架。下载 https://media.vibefather.ai/assets/481b83a8-425a-4e9c-81d7-c637c90c6cdb/shelves.webp 至 public/images/shelves.webp。Alt：「陈列素面药瓶的洁白药房货架。」用作营业时间横幅。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；在 ASSETS.md 中如实记录该署名。
+- 图片：药剂师人像一。下载 https://media.vibefather.ai/assets/481b83a8-425a-4e9c-81d7-c637c90c6cdb/pharmacist-1.webp 至 public/images/pharmacist-1.webp。Alt：「柜台前身穿白大褂的虚构药剂师肖像。」置于转处方或续药区块旁。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；在 ASSETS.md 中如实记录该署名。
+- 图片：药剂师人像二。下载 https://media.vibefather.ai/assets/481b83a8-425a-4e9c-81d7-c637c90c6cdb/pharmacist-2.webp 至 public/images/pharmacist-2.webp。Alt：「身穿白大褂的虚构药房技师肖像。」置于门诊服务区块旁。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；在 ASSETS.md 中如实记录该署名。
+- 图片：送药厢车。下载 https://media.vibefather.ai/assets/481b83a8-425a-4e9c-81d7-c637c90c6cdb/delivery-van.webp 至 public/images/delivery-van.webp。Alt：「停靠路边的小巧绿色药房送药厢车。」叠放于配送地图一角。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；在 ASSETS.md 中如实记录该署名。
+- 图标：通过 lucide-react 包引入 Lucide (ISC)，严格限定在「技术栈」列出的图标范围内，不引入其他图标源。
+- 字体：通过 @fontsource/rubik 自托管 Rubik (OFL)，不使用任何 CDN 字体加载。
 
-## 禁止事项
-- 页面任何位置都不得出现医疗建议、药物声明、剂量或相互作用指导——所有健康问题都引导至“ask the pharmacist”；免责声明须说明本站不提供医疗建议。
-- 文案、占位符或照片中不得出现真实或虚构的药物名称（品牌名或通用名）；Rx 编号为示例格式，药瓶为无标签样式。
-- 不得提及真实药房连锁、品牌、保险公司、折扣计划或疫苗生产商；所有内容均为通用且虚构的。
-- 照片仅展示柜台、货架、货车和人物肖像——不得出现可读的产品标签、包装文字或品牌标识；肖像为虚构的、多样化的人物。
-- 配送区域为虚构街道上的示例——不得使用真实地图瓦片，不得声称真实的 ZIP 与服务对应关系；页面须说明该区域为示例。
-- 续方、转移和预约流程均为本地演示，并须明确说明——绝不可暗示会传输至药房系统、处方医生或保险公司。
-- 不得出现与真实时钟绑定的日期：时间窗口为相对时间，不得有日历日期，不得有版权年份。
-- 表单仅为本地示例：不得提交至任何服务器，不得使用 API，不得使用分析工具。仅持久化到 localStorage，并对恢复的数据进行校验。
-- 不得有后端、服务器代码、数据库或认证。静态输出通过单一构建命令生成至 dist/，体积小于 20 MB，Vite 的 base 设为相对路径。
-- 仅通过 Fontsource 包自托管字体；绝不加载 Google Fonts、Adobe Fonts 或任何 CDN 样式表或脚本。
-- 生产环境不得有 source map，不得将 src/ 复制到 dist/。
-- 不得使用 Unsplash、Pexels、Pixabay、Google Images、占位图服务或热链接文件；仅使用五张生成的图片和代码绘制的 SVG 图形。
-- 不做 SEO 工作：不得有 meta 描述、Open Graph 标签、JSON-LD、站点地图或关键词堆砌的标题。一个包含 [BRAND] 的普通标题和一个 favicon 即可。
-- 不得有滚动劫持、页面视差、自定义光标或自动播放媒体；动效仅限于指定的 reveal、pop、slide 和区域绘制，且均须遵循 prefers-reduced-motion。
-- 移动端页头在 390px 下须保持单行，且粘性底栏绝不可遮挡续方表单的提交按钮。
-- 由 [BRAND] 和 [PHONE] 构建品牌派生字符串（存储键、tel: 链接），以便替换变量值后不会残留默认品牌痕迹。
-- 每个内部链接均为文件名或页内锚点，绝不可为裸目录；站点保持为单个 index.html。
+## 禁忌事项
+- 全站绝不提供任何医疗建议、药效宣称、剂量指导或药物相互作用说明——所有健康疑问一律引导「请咨询药剂师」；免责声明须明确表示本站不提供医疗建议。
+- 文案、占位符与照片中均不得出现真实或虚构的药品名称（无论是商品名还是通用名）；Rx 编号仅为示例格式，货架药瓶均为素面无字标签。
+- 禁止点名真实连锁药房、制药品牌、保险公司、折扣计划或疫苗厂商；一切均采用通用虚构表述。
+- 照片仅展示柜台、货架、送药车与人像——不得出现可读商品标签、包装文字或品牌标志；人像为多元虚构人物。
+- 配送范围是基于虚构街道的示例区域——不使用真实地图瓦片，不做真实邮编履约承诺，并在页面标明仅为示例区域。
+- 续药、转处方与预约流程均为本地演示并如实注明——绝不暗示已向真实药房系统、医生或医保机构传输信息。
+- 不绑定真实系统时钟日期：时段均为相对表述，不出现日历日期或版权年份。
+- 表单仅作本地示例：不向任何服务器提交、无 API、无统计脚本。仅持久化至 localStorage 并校验还原数据。
+- 无后端、无服务端代码、无数据库或鉴权。通过单条构建命令输出静态文件至 dist/，体积小于 20 MB，Vite base 使用相对路径。
+- 仅通过 Fontsource 包自托管字体，绝不加载 Google Fonts、Adobe Fonts 或任何 CDN 样式表/脚本。
+- 生产构建不含 source maps，且不得将 src/ 复制进 dist/。
+- 禁止使用 Unsplash、Pexels、Pixabay、Google Images、占位图服务或外链图片；仅使用上述五张生成照片与代码绘制的 SVG 图形。
+- 无需 SEO 配置：不写 meta description、Open Graph 标签、JSON-LD、sitemap 或堆砌关键词的标题，带 [BRAND] 的纯标题与 favicon 即可。
+- 禁止滚动劫持、页面视差、自定义光标或自动播放媒体；动效仅限于指定的淡入、轻弹、滑入与区域描边，全部遵循 prefers-reduced-motion。
+- 390px 移动端下页头保持单行不折行，底部吸底操作条绝不可遮挡续药表单的提交按钮。
+- 所有品牌派生字符串（存储键名、tel: 链接）均须基于 [BRAND] 与 [PHONE] 动态构建，替换变量值后不残留默认品牌痕迹。
+- 所有站内链接均须为具体文件名或页内锚点，绝不指向裸目录；全站保持单一 index.html。
 
 ---
 — Prompt by VibeFather · https://vibefather.ai/t/independent-pharmacy-website · CC BY-NC 4.0 (non-commercial; commercial use needs a VibeFather Pro license) · Request removal: https://vibefather.ai/takedown

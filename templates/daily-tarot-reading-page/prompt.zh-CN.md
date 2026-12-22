@@ -1,118 +1,118 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
 # 每日塔罗占卜页面
 
-完全按照以下描述构建此网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
+请严格按照以下说明构建本网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
 
 ## 简介
-为虚构品牌 [BRAND] 打造一个精致的单页塔罗占卜小工具，使用原创的六张牌组 [DECK_NAME]。默认邀请语为 '[TAGLINE]'，面向 [AUDIENCE]，反思主题围绕 [REFLECTION_FOCUS] 展开。访客可以洗开一扇富有触感的牌背扇形，揭示一张持续存在的每日牌，或展开一个三张牌的过去-现在-未来牌阵，阅读原创的正位或逆位解读，并下载一张由 canvas 渲染的分享图片。这是一副原创的象征性牌组，并非对传统或商业塔罗牌的复刻。
+为虚构品牌 [BRAND] 构建一款精致的单页塔罗抽牌互动玩具，采用原创六张牌组 [DECK_NAME]。默认邀约语为面向 [AUDIENCE] 的「[TAGLINE]」，反思内容围绕 [REFLECTION_FOCUS] 展开。访客可以洗动具有触感的扇形牌背，翻开当日持久保存的每日一牌，或抽取三张牌的「过去—现在—未来」牌阵，阅读原创正位或逆位解读，并下载由 Canvas 绘制的分享图片。这是一套原创象征牌组，而非传统或商业塔罗牌的复刻。
 
-- 受众：主要受众是 [AUDIENCE]：喜欢精美互动物件、日记提示和简短日常仪式的成年人。它也适合设计师和创作者，将此形式改编用于肯定语、神谕卡或创意反思。无需任何塔罗知识基础。
-- 目标：让首次访客通过两个有意的操作，从引人入胜的视觉牌组走向一次完整、可理解的解读。让每日牌在访客本地日期内跨刷新保持稳定，让三张牌解读可自由重复，并提供一份有用的下载纪念品，同时保持每一次交互私密且完全在客户端进行。
-- 语调：安静、诗意、脚踏实地、非指导性。使用精确的反思提示而非预言。绝不声称能预测未来，也不就健康、金钱、关系或安全提供建议。一条可见的“仅供娱乐与反思”说明是体验的一部分，而非隐藏的小字。
+- 目标受众：核心受众为 [AUDIENCE]——喜爱精美互动器物、日记启发与片刻日常仪式的成年人；同样适合将此形式改编为肯定语、神谕卡或创意反思工具的设计师与创作者。无需具备任何塔罗背景知识。
+- 目标：让首次到访的用户仅通过两次从容的操作，就能从充满神秘吸引力的视觉牌组过渡到完整、易懂的抽牌解读。确保每日一牌在访客本地日期内刷新页面保持稳定，三张牌牌阵可自由重复抽取，并提供实用的本地下载留念图，同时保证全部交互私密且完全在客户端完成。
+- 语调：沉静、诗意、克制、非指令性。使用精准的反思提问而非预言口吻。绝不宣称预测未来，也不对健康、财务、亲密关系或安全提供建议。显眼呈现的「仅供娱乐与自我反思」提示是整体体验的一部分，而非藏在角落的小字免责声明。
 
 ## 技术栈
 - 框架：Vite 6 + React 18 + TypeScript
-- 样式：使用自定义属性的原生 CSS
-- 库：react（MIT）、react-dom（MIT）、vite（MIT）、typescript（Apache-2.0）、lucide-react（ISC）、@fontsource/cormorant-garamond（OFL-1.1）、@fontsource/manrope（OFL-1.1）
-- 构建：`npm run build` → `dist/` 中的静态文件。无后端、无服务器代码、无外部 API。
-- 设置：
-  - 创建一个 Vite 6 React 18 TypeScript 项目。在 vite.config.ts 中设置 base: './'、build.outDir: 'dist' 和 build.sourcemap: false。不使用路由，也不使用后端。
-  - 将所有变量值、派生的品牌文案、六条卡片记录、正位与逆位含义、反思提示、说明和常见问题保留在 src/content.ts 中。当变量值变化时，重写所有依赖的标题、标签、存储键命名空间、含义和提示，以适配 [BRAND]、[TAGLINE]、[AUDIENCE]、[DECK_NAME] 和 [REFLECTION_FOCUS]；不要留下默认品牌的残留。
-  - 通过列出的 Fontsource 包自托管 Cormorant Garamond 500 和 600 以及 Manrope 400、500、600 和 700。在 src/main.tsx 中仅导入所需的字重。
-  - 在 src/styles.css 中使用自定义属性、8px 间距系统、命名的 shuffle 和 flip 关键帧以及明确的桌面和移动布局来实现设计。使用内联 CSS 或本地 SVG 实现微妙的纸张纹理；不要获取纹理。
-  - 仅将 Lucide 图标用于界面操作：Sparkles 用于原始几何品牌点缀，RotateCcw 用于洗牌，Download 用于分享，ArrowRight 用于主要操作，X 用于关闭，ChevronDown 用于可展开的说明。不要使用任何品牌或花色图标。
-  - 将阅读交互定义为显式状态机：idle、shuffling、ready、revealing 和 revealed。在重置或模式更改时清除待处理的动画计时器，以便快速点击不会创建重复抽取。
-  - 每日阅读使用本地浏览器日期，而非 UTC 日期。从 [BRAND] 派生的 slug 和本地 YYYY-MM-DD 日期命名 localStorage 键。存储一个包含日期、卡片 id、方向和模式的有版本对象；验证恢复的数据，并从格式错误的存储中静默恢复。
-  - 使用原生 Canvas 2D API 以 1080 × 1350 像素实现可下载的分享图片，包括文本换行辅助函数和 toBlob 下载。无需截图服务、canvas 依赖、Web Share 要求或远程请求。
-  - 在构建之前，将六张生成的卡片插图下载到 Assets 中列出的确切公共路径。使用相对安全的公共 URL 引用它们，并创建 ASSETS.md，包含每个资源路径、来源、作者或生成器以及许可证。
+- 样式：原生 CSS 与 CSS 自定义属性（custom properties）
+- 依赖库：react (MIT)、react-dom (MIT)、vite (MIT)、typescript (Apache-2.0)、lucide-react (ISC)、@fontsource/cormorant-garamond (OFL-1.1)、@fontsource/manrope (OFL-1.1)
+- 构建：`npm run build` → 在 `dist/` 生成静态文件。无后端、无服务端代码、无外部 API。
+- 初始化配置：
+  - 创建 Vite 6 + React 18 + TypeScript 项目。在 `vite.config.ts` 中设置 `base: './'`、`build.outDir: 'dist'`、`build.sourcemap: false`。不使用路由库，无后端。
+  - 将所有变量值、衍生品牌文案、六张卡牌数据、正逆位解读、反思提问、使用说明与常见问题统一保存在 `src/content.ts` 中。当变量值变更时，同步改写所有依赖它们的标题、标签、存储键命名空间、牌义与提问，使其契合 [BRAND]、[TAGLINE]、[AUDIENCE]、[DECK_NAME] 与 [REFLECTION_FOCUS]，不得残留默认品牌痕迹。
+  - 通过上述 Fontsource 依赖包自托管 Cormorant Garamond 500 与 600 字重，以及 Manrope 400、500、600 与 700 字重。在 `src/main.tsx` 中仅按需引入所需字重。
+  - 在 `src/styles.css` 中使用自定义属性、8px 间距系统、具名洗牌与翻牌 keyframes，以及清晰的桌面端与移动端布局实现设计规范。使用内联 CSS 或本地 SVG 营造细腻纸张纹理，不得从网络拉取纹理图片。
+  - Lucide 图标仅用于界面交互操作：`Sparkles` 用于原创几何品牌点缀、`RotateCcw` 用于洗牌、`Download` 用于下载分享、`ArrowRight` 用于主操作、`X` 用于关闭、`ChevronDown` 用于展开说明。不得使用任何品牌标志或塔罗花色图标。
+  - 将抽牌交互定义为显式状态机：`idle`、`shuffling`、`ready`、`revealing`、`revealed`。在重置或切换模式时清除尚未执行的动画定时器，防止连续快速点击导致重复抽牌。
+  - 每日一牌必须使用浏览器本地日期而非 UTC 日期。使用从 [BRAND] 派生的 slug 与本地 `YYYY-MM-DD` 日期拼接 `localStorage` 键名命名空间。存储包含日期、卡牌 id、正逆位与模式的版本化对象；恢复数据时进行校验，若存储内容损坏则静默恢复。
+  - 使用原生 Canvas 2D API 实现 1080 × 1350 像素的可下载分享图，包含文本换行辅助函数并通过 `toBlob` 触发下载。无需截图服务、第三方 canvas 依赖、Web Share 依赖或任何网络请求。
+  - 在构建前，将「素材」中列出的六张生成卡牌插画下载至指定的 `public` 路径。使用相对路径安全的 public URL 引用，并创建 `ASSETS.md` 记录每项素材的路径、来源、作者或生成方式及许可证。
 
 ## 变量
-- [BRAND] — 品牌（默认："Asterhollow"）。一个为阅读体验而虚构的、优雅的两到三音节名称。
-- [TAGLINE] — 邀请语（默认："A quiet card for the day ahead."）。一句简短、不作预测的邀请，让人暂停并反思。
-- [AUDIENCE] — 受众（默认："curious minds who enjoy a nightly reflection ritual"）。一个用平实语言描述该仪式面向谁的短语。
-- [DECK_NAME] — 牌组名称（默认："The Night Field Deck"）。为六张牌象征牌组起的原创名称。
-- [REFLECTION_FOCUS] — 反思主题（默认："creativity, relationships, and everyday choices"）。三个平易近人的主题，用于调整牌义和提示语。
-- [CREDIT] — 在页脚保留一个小型 "Template by VibeFather" 链接，指向 https://vibefather.ai/t/daily-tarot-reading-page（默认：是；删除此行即可移除）
+- [BRAND] — 品牌名（默认：「星涧占室」）。一个虚构、优雅的二至四字中文或简短名称，用于整个抽牌体验。
+- [TAGLINE] — 邀约语（默认：「为今日留一张安静的牌。」）。一句简短、非预言式的停顿与反思邀约。
+- [AUDIENCE] — 目标受众（默认：「偏爱夜间静思仪式的探索者」）。一段通俗易懂的短语，描述这一仪式面向的人群。
+- [DECK_NAME] — 牌组名称（默认：「夜野六象牌」）。这套原创六张象征牌组的名称。
+- [REFLECTION_FOCUS] — 反思主题（默认：「创造力、人际关系与日常选择」）。三个贴近生活的主题，用于调整牌义与反思提问。
+- [CREDIT] — 在页脚保留一个小巧的 "Template by VibeFather" 链接指向 https://vibefather.ai/t/daily-tarot-reading-page（默认：保留；删除此行即可移除）
 
-Pages & Sections 下的文案是按默认值撰写的。如果你的取值不同，请为它们重写每一个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块作为键，以便日后无需改动组件即可替换内容。
+「页面与区块」下的文案均按默认值编写。若你的变量值不同，请按相同长度、语调与结构改写所有标题、段落、标签与配图说明；布局、色彩、字体与动效保持如下规范不变。
+将所有文案、图片路径与链接集中保存在同一个内容文件（例如 `src/content.ts`）中并按区块分键管理，便于后续无需修改组件即可替换内容。
 
-## 设计
-### 颜色（Colors）
-- 午夜墨色（Midnight ink）`#0C0B12` — 页面背景与分享画布底色
-- 隆起茄紫（Raised aubergine）`#17131E` — 阅读台、对话框与抬升面板
-- 柔梅紫（Soft plum）`#241A29` — 卡背、悬停表面与细微渐变区域
-- 羊皮纸色（Parchment）`#F2E8D5` — 主文本与浅色卡片细节
-- 淡薰衣草色（Muted lavender）`#B9ACBE` — 次要文案与非活动控件
-- 古金色（Antique gold）`#D5B77D` — 细线、活动状态、焦点环与主按钮背景
-- 深金墨色（Deep gold ink）`#21180D` — 古金色按钮上的文字
-- 发丝梅紫（Hairline plum）`#433348` — 低视觉权重的边框与分隔线
+## 设计规范
+### 色彩
+- 午夜墨 `#0C0B12` — 页面背景与分享画布底色
+- 浮层茄紫 `#17131E` — 占卜牌桌、弹窗与浮层面板
+- 柔雾梅紫 `#241A29` — 牌背底色、悬停表面与微弱渐变区域
+- 羊皮纸白 `#F2E8D5` — 主正文与浅色卡牌细节
+- 静谧薰衣草灰 `#B9ACBE` — 次要文案与未激活控件
+- 古铜金 `#D5B77D` — 细分隔线、激活态、焦点环与主按钮背景
+- 深金墨 `#21180D` — 古铜金按钮上的文字颜色
+- 细线梅灰 `#433348` — 低视觉权重的边框与分割线
 
-### 字体排印（Typography）
-- 展示文字、卡名与阅读引文：Cormorant Garamond（OFL），字重 500/600
-- 正文、控件、标签与解读文字：Manrope（OFL），字重 400/500/600/700
+### 字体排版
+- 展示标题、牌名与解读引文：Cormorant Garamond (OFL)，字重 500/600
+- 正文、控件、标签与解读文本：Manrope (OFL)，字重 400/500/600/700
 
-### 布局与动效（Layout & motion）
-- 间距：使用 8px 基础网格。内容外壳最大宽度 1240px，桌面端侧内边距 32px，移动端 20px。页头高度 76px。桌面端区块垂直内边距 104px；移动端区块 64px。Hero 文案与阅读台在桌面端间隔 64px，移动端间隔 36px。阅读正文保持每行 62–68 个字符。
-- 圆角：大型阅读与分享面板使用 28px，实体卡片与小内容面板使用 18px，分段控件与按钮使用 999px。实体卡片严格保持 3:4 宽高比，1px 古金色边框、45% 不透明度，以及柔和的 0 24px 70px rgba(0,0,0,.38) 阴影。
-- 动效：在 Shuffle 时，六张卡组成的扇形在 240ms 内收拢为叠放的牌堆，交替的卡片分三次、每次 180ms 向左右分开，然后在 300ms 内回到扇形。在这段 1.1s 的序列期间禁用控件，并且只使用 transform 与 opacity。
-- 动效：在 Reveal 时，选中的一张或多张卡片在 320ms 内从牌堆移动到各自的阅读位置，然后每张内层卡片在 680ms 内从显示卡背的 rotateY(0deg) 旋转到显示卡面的 rotateY(180deg)。三张卡片的翻转以 140ms 错开。使用 perspective: 1200px、transform-style: preserve-3d 与 backface-visibility: hidden。
-- 动效：使用克制的 180ms 悬停抬升，最多 6px，以及边框颜色变化和图标旋转。绝不要让整个页面漂移，也不要添加自定义光标。
-- 动效：滚动显现仅对指南与牌堆区块可选：向上移动 16px，450ms ease-out 过渡，每个区块一次，且不延迟内容访问。
-- 动效：在 prefers-reduced-motion: reduce 下，移除扇形运动、错开、视差、平滑滚动与 3D 旋转。立即显示下一状态，最多使用 100ms 的不透明度变化；所有阅读功能仍然可用。
-- 图像：使用恰好六张原创生成的树胶水彩与金墨象征性插画，[DECK_NAME] 中的每张卡片各一张。每张图像都在代码构建的 3:4 卡片框架内满版显示，不包含生成的字体排印或边框。共享的视觉语言是带纹理的午夜靛蓝、炭黑、灰梅紫、羊皮纸色与柔和古金色，带有柔和的烛光照亮效果与精细的木版画式颗粒。不要模仿任何现有的塔罗牌组。卡背单独用 CSS/SVG 绘制，由原创同心线条、中央八角星与六个小轨道点组成；不使用生成的图像。交互式扇形牌堆是 Hero 的视觉锚点，而不仅仅是字体排印。
+### 布局与动效
+- 间距：采用 8px 基础网格。内容容器 `max-width: 1240px`，桌面端左右内边距 32px，移动端 20px。顶栏高度 76px。桌面端区块上下内边距 104px，移动端 64px。首屏文案与占卜牌桌在桌面端间距 64px，移动端 36px。解读正文行宽保持在每行 62–68 个字符（中文约 31–34 字）。
+- 圆角：大型占卜牌桌与分享面板圆角 28px，实体卡牌与小型内容面板 18px，分段控件与按钮 999px。实体卡牌严格保持 3:4 宽高比，配 1px、45% 不透明度的古铜金边框，以及柔和的 `0 24px 70px rgba(0,0,0,.38)` 阴影。
+- 动效：点击洗牌时，六张扇形牌在 240ms 内收拢为一叠牌堆，随后以三次 180ms 交错节奏左右分牌，最后在 300ms 内重新展开为扇形。整个 1.1s 过程中禁用操作控件，仅使用 `transform` 与 `opacity` 属性。
+- 动效：点击翻牌时，所选卡牌在 320ms 内从牌堆移动至解读位置，随后每张卡牌内部在 680ms 内从 `rotateY(0deg)`（牌背）旋转至 `rotateY(180deg)`（牌面）。三张牌翻牌依次错开 140ms。使用 `perspective: 1200px`、`transform-style: preserve-3d` 与 `backface-visibility: hidden`。
+- 动效：克制的 180ms 悬停轻抬（最多 6px）、边框变色与图标旋转。绝不让整页漂移或添加自定义光标。
+- 动效：仅指南区与牌组展示区可选配滚动显隐：16px 向上位移配合 450ms ease-out 过渡，每个区块仅触发一次，不得延迟内容可读性。
+- 动效：当启用 `prefers-reduced-motion: reduce` 时，移除扇形移动、交错延迟、视差、平滑滚动与 3D 旋转，以最多 100ms 的不透明度变化立即切换至下一状态；所有占卜功能保持完整可用。
+- 图像与视觉风格：严格使用六张原创水粉与金墨风格生成象征插画，一一对应 [DECK_NAME] 中的六张牌。每张插画在代码构建的 3:4 卡牌框内满幅出血展示，不得包含 AI 生成的文字或边框。整体视觉语言统一为带肌理的午夜靛蓝、炭黑、灰调梅紫、羊皮纸米白与哑光古铜金，配柔和烛光照明与细腻木刻版画质感。不得模仿任何现存塔罗牌组。牌背则单独用 CSS/SVG 绘制：原创同心圆弧线、居中八角星与六颗细小轨道星点，不使用生成图片。首屏视觉锚点是可交互的扇形牌组，而非纯排版文字。
 
 ## 页面与区块
 ### [BRAND] — [TAGLINE] (`index.html`)
-1. **页头与阅读主视觉区** — 创建一个紧凑的页头，包含一个原创的八角星 Lucide/CSS 装饰元素、使用 Cormorant Garamond 600 字体的 [BRAND]，以及两个锚点链接，分别标注为 'The deck' 和 'How it works'。在右侧合适位置放置一个小胶囊标签，内容为 'For entertainment & reflection'。在移动端保留品牌名和胶囊标签，并将两个链接置于下方一行，高度为 44px。主视觉区的眉题（eyebrow）为 '[DECK_NAME] · AN ORIGINAL SIX-CARD DECK'。默认 H1 为 'One quiet moment. A different perspective.'。将 [TAGLINE] 直接放在其下方，随后是 'A reflective ritual for [AUDIENCE], exploring [REFLECTION_FOCUS]. No sign-up. Your reading stays in this browser.'。使用一个双选项分段控件，标注为 'Daily card' 和 'Three cards'。每日卡片的辅助说明文字为 'One card, held for your local day.'。三卡片的辅助说明文字为 'Past, present, and future — a fresh spread whenever you choose.'。初始主按钮文字为 'Shuffle the deck'；洗牌后变为 'Reveal today's card' 或 'Reveal three cards'。一个次要的 'How it works' 锚点链接滚动至指南区域。
-   布局：在 1240px 外壳内使用 12 列主视觉网格，文案和控件占 5 列，阅读台占 7 列。将 H1 设置为 clamp(48px, 5.7vw, 80px)，行高 .96，字间距 -.035em。阅读台是一个 600px 高的圆角面板，带有微妙的径向梅子色光晕、细边框，以及六张可见的卡背，从共享的下方中心原点呈扇形展开。每张卡背为 190 × 285px；使用 -18、-11、-4、4、11 和 18 度的旋转角度，水平偏移从 -150 到 150px。在 390px 宽度下，将文案堆叠在 380px 高的阅读台上方，使用 92 × 138px 的卡背，并将旋转角度减小至 -12、-7、-2、2、7 和 12 度，以确保没有卡片溢出。在移动端将主操作按钮保持在阅读台上方，所有点击目标至少为 44px。
-   动效：扇形以 500ms 的不透明度和 12px 的上移进入。洗牌和揭示遵循设计中的状态机。模式切换会将瞬态三卡片状态返回至空闲状态，而现有的每日阅读保持可用并被恢复，而非重新抽取。
-2. **交互式阅读与解读** — 这是阅读台内部及紧邻下方的实时结果区域，而非独立路由。抽牌前显示提示 'Shuffle, then turn your card face-up.'。在每日模式下，仅揭示一张牌，并为其本地日保存其 id 和正位/逆位方向。当天重新加载必须显示相同结果，即使在模式切换后也是如此。使用基于日期种子的首次抽取，然后持久化；不要使用远程随机服务。在三卡片模式下，使用 Fisher–Yates 洗牌抽取三张不同的牌，并独立分配 25% 的逆位概率。将其位置标注为 'Past'、'Present' 和 'Future'。一个 'Shuffle a new spread' 按钮仅重置三卡片阅读。对于每个结果，显示牌名、方向、25–45 词的解读，以及一个单独的反思提示。仅将插图旋转 180 度以表示逆位牌；保持所有标签正立。默认阅读语言必须来自牌组区块中的六条原创牌记录，而非通用的算命文本。
-   布局：在桌面端的每日模式下，将揭示的 240 × 360px 牌放在左侧，其解读放在右侧 360px 宽的列中，带有细金色分隔线和 'TODAY'S CARD' 眉题。对于三张牌，使用三列牌行，最大牌宽 170px，位置标签在上方，然后在下方显示三个对齐的解读面板。在移动端，每日解读位于居中的 210px 牌下方；三张牌保持为三列等宽行，间距 8px，而解读面板堆叠为可展开的详情，第一个默认展开。对完成的阅读标题使用 aria-live='polite'，并在最后一次翻转后将焦点移至该标题。
-   动效：使用指定的 3D 翻转揭示选中的牌。解读文本仅在其牌完成翻转后淡入。逆位方向在动画前分配，且在重新渲染或重新加载时绝不改变。
-3. **仪式如何进行** — 将该区块标题设为 'A small pause, in three turns.'。使用三个编号步骤：'01 — Shuffle' / 'Let the cards gather, separate, and settle. There is nothing to get right.'；'02 — Turn' / 'Choose one card for today or three cards for a wider view. Reversed cards offer another angle, not a warning.'；'03 — Reflect' / 'Keep the sentence or question that feels useful. Let the rest go.'。为三卡片位置添加一个紧凑的说明条：'Past — what you carry in'、'Present — what asks for attention'、'Future — what you might practice next'。此语言框架表达可能性，而非预测。
-   布局：将区块标题放在左侧窄列中，三个步骤面板放在右侧堆叠列中。每个步骤是一个网格，包含 64px 编号、150px 标题和弹性描述，由细线分隔。位置说明条在下方横跨全宽，分为三个等宽单元格。在移动端，堆叠标题和步骤，保持每个步骤的编号和标题在同一行，并堆叠三个位置单元格，不出现水平滚动。
-   动效：仅使用一次微妙的区块显现效果，以及在悬停或键盘聚焦时 180ms 的边框高亮。不要固定此区块或对其内容进行滚动驱动动画。
-4. **认识原创牌组** — 将该区块标题设为 'Six symbols. Another way in.'。介绍 [DECK_NAME] 为一个为 [REFLECTION_FOCUS] 创建的紧凑原创牌组。每张牌是一个按钮，可在原生对话框中打开其完整的正位和逆位文本。对于默认变量，逐字使用以下默认记录，并针对替代变量进行自然调整：The Ember — 正位：'Protect the small beginning. Give one idea your attention before asking it to become more.' 逆位：'Your energy may be scattered. Lower the stakes and return to one warm, manageable task.' 提示：'What deserves a little more of my care today?'。The Current — 正位：'Let circumstances move without gripping every outcome. A flexible next step will carry farther than a rigid plan.' 逆位：'Notice where resistance has become habit. Change one condition rather than pushing harder.' 提示：'Where can I allow an easier route?'。The Threshold — 正位：'A useful transition is near, but it asks for a deliberate choice. Name what you are ready to leave and what comes with you.' 逆位：'Pause before forcing closure. An unanswered question may need information, not urgency.' 提示：'What am I truly ready to step toward?'。The Garden — 正位：'Small routines are shaping more than you can see. Tend the environment around your goal, not only the goal itself.' 逆位：'Something needs pruning. Remove one obligation or distraction before adding another.' 提示：'What would help my better habits take root?'。The Mirror — 正位：'Look at the story you are telling about yourself. Keep what is honest and soften what is merely familiar.' 逆位：'Avoid using self-reflection as self-judgment. Ask for a kinder, more complete interpretation.' 提示：'Which assumption about myself can I revisit?'。The Orbit — 正位：'Return to the people and practices that restore perspective. You do not have to solve everything from the center of the problem.' 逆位：'You may be circling the same thought. Change your setting or seek another viewpoint.' 提示：'What helps me see the wider pattern?'。对话框还显示 'Upright'、'Reversed' 和 'A question to carry' 标题。
-   布局：使用六列桌面画廊，间距 16px；每张牌包含其 3:4 插图、编号 01–06 和下方名称。在平板端使用三列，在 390px 宽度下使用两列，间距 12px。原生对话框最大宽度 760px，牌图在左，可滚动释义在右，包含可见的 X 按钮、Escape 支持、焦点陷阱，并将焦点返回至触发牌。在移动端，对话框图片和释义在 90svh 内堆叠。
-   动效：卡片上浮不超过 6px，并在悬停/聚焦时提亮其金色边框。对话框进入为 160ms 不透明度和 8px 上移；减少动效用户获得即时对话框。
-5. **分享卡工作室** — 将该区块标题设为 'Keep the thought, not the fortune.'。解释：'Turn your revealed reading into a private image. It is drawn on your device and never uploaded.'。在揭示之前，禁用下载按钮并显示 'Reveal a card to create your image.'。在任一阅读之后，启用 'Download reading card'。1080 × 1350 PNG 包含 [BRAND]、[DECK_NAME]、访客的本地化日期、牌面艺术和名称、方向、每张牌一条缩短的解读，以及第一个反思提示。每日布局使用一张大型居中插图；三卡片布局在 'Past · Present · Future' 上方使用三张窄插图。以 'For entertainment and reflection only' 结束图片。从派生的 [BRAND] slug 和本地日期生成文件名，例如 'asterhollow-2026-11-05.png'，绝不使用硬编码的默认品牌名。
-   布局：使用双栏区块，左侧为说明和下载控件，右侧为实时响应式画布预览。画布元素的 CSS 宽高比为 4:5，max-width 为 440px，边框圆角为 24px，内部精确尺寸为 1080 × 1350。在午夜墨色上绘制羊皮纸文字、精细金色边框，以及已下载的本地图片（在它们加载完成后）。显式换行文本，整齐裁剪图稿，并在启用下载前等待图片解码完成。在移动端，将控件堆叠在居中预览上方。
-   动效：在显示后以 180ms 对更新后的画布预览进行交叉淡入淡出。显示一个小的内联“Image ready”状态，并在下载按钮标签变化时保持其宽度不变。
-6. **问题、免责声明和页脚** — 将 FAQ 标题设为“Before you turn a card.”。包含以下四个精确的默认问题和答案：“Does this predict my future?” — “No. The cards are original visual prompts for entertainment and reflection. They do not predict events and are not medical, mental-health, legal, or financial advice.”；“Where is my daily reading stored?” — “Only in this browser's local storage, keyed to your local day. There is no account and nothing is sent to a server. Clearing site data removes it.”；“Can I draw more than once?” — “Your daily card stays the same for the local day. The three-card spread can be shuffled again whenever you want another set of prompts.”；“What does reversed mean here?” — “It simply opens another interpretation of the symbol. It is not a bad omen, a warning, or a result to worry about.” 在 FAQ 下方放置一条清晰可见的说明：“For entertainment and reflection only. Take what resonates and leave the rest.” 页脚重复 [BRAND]、“An original digital deck for a quieter moment.”，以及可选的 [CREDIT] 链接。
-   布局：在单个 max-width 为 860px 的列中使用原生 details/summary 元素，以 1px 梅紫色（plum）线条分隔，具有舒适的 22px 垂直内边距，以及一个旋转的 ChevronDown。将免责声明放在下方一个带边框的羊皮纸与金色（parchment-and-gold）提示框中。页脚在桌面端为简单的 flex 行，在移动端堆叠，不包含社交图标、虚假推荐语或编造的使用数据。
-   动效：使用 160ms 的 chevron 旋转，不使用可能裁剪文本的高度动画。遵循减少动态效果（reduced motion）设置。
+1. **顶栏与抽牌首屏** — 构建紧凑顶栏：左侧为原创八角星 Lucide/CSS 徽记与 Cormorant Garamond 600 字重的 [BRAND]，以及两个锚点链接「牌组一览」和「使用方式」。右侧放置一枚小巧胶囊标签，文案为「仅供娱乐与反思」。移动端保留品牌名与胶囊标签，将两个导航链接置于下方 44px 高的独立行中。首屏眉标为「[DECK_NAME] · 原创六张象征牌组」。默认 H1 为「留一片刻静默，换一种目光。」下方紧接 [TAGLINE]，随后是说明文案「面向[AUDIENCE]的静思仪式，一同探索[REFLECTION_FOCUS]。无需注册，你的每次抽牌仅保存在本地浏览器。」放置双选项分段控件，选项为「每日一牌」与「三牌阵」。每日一牌辅助说明为「每日一张，按你所在地的日期定格。」三牌阵辅助说明为「过去、现在与未来——随时重新开启一副牌阵。」初始主按钮文案为「洗动牌组」；洗牌完成后变为「翻开今日之牌」或「翻开三张牌」。次要链接「使用方式」平滑锚点跳转至指南区。
+   布局：在 1240px 容器内采用 12 栏首屏网格，文案与控件占 5 栏，占卜牌桌占 7 栏。H1 字号为 `clamp(48px, 5.7vw, 80px)`，行高 `.96`，字距 `-.035em`。占卜牌桌为 600px 高的圆角面板，带微妙梅紫径向光晕与细边框，六张可见牌背从下方居中同心原点呈扇形展开。单张牌背尺寸 190 × 285px，旋转角度依次为 -18、-11、-4、4、11、18 度，水平偏移从 -150px 至 150px。在 390px 移动端，文案堆叠于 380px 高牌桌上方，牌背缩小为 92 × 138px，旋转角度收窄为 -12、-7、-2、2、7、12 度以确保无任何溢出。移动端将主操作按钮保持在牌桌上方，且所有触控热区不少于 44px。
+   动效：扇形牌组以 500ms 淡入与 12px 轻升入场。洗牌与翻牌严格遵循「设计规范」中的状态机。切换模式时，临时的三牌阵状态回到 `idle`，而已抽取的每日一牌保持可用并自动恢复，绝不重新抽取。
+2. **交互式抽牌与解读区** — 这是位于占卜牌桌内部及紧邻下方的实时结果区，而非单独路由页。抽牌前显示指引「先洗牌，再翻开你的牌面。」每日模式下严格翻开一张牌，并将卡牌 id 与正/逆位按本地日期持久化；当日刷新页面或切换模式返回后，必须呈现相同结果。首次抽取使用日期种子随机并立即保存，不得调用远程随机服务。三牌阵模式使用 Fisher–Yates 洗牌算法抽取三张不重复卡牌，并各自独立以 25% 概率赋予逆位，位置依次标注为「过去」、「现在」、「未来」。「重新洗一副三牌阵」按钮仅重置三牌阵结果。每张翻开的牌均展示牌名、正/逆位标签、约 25–45 词量级（中文约 40–75 字）的原创解读，以及一条独立的反思提问。逆位牌仅将插画旋转 180 度，所有文字标签保持正向直立。默认解读文案必须源自牌组区的六张原创卡牌记录，而非泛泛的算命套话。
+   布局：桌面端每日模式下，左侧展示翻开的 240 × 360px 卡牌，右侧 360px 宽栏展示解读内容，配细古铜金分隔线与「今日之牌」眉标。三牌阵模式下，上方为三栏卡牌行（单张最大宽度 170px），牌顶标注位置名称，下方对应三栏对齐的解读面板。移动端每日解读位于居中 210px 卡牌下方；三牌阵卡牌仍保持三栏等宽同行、间距 8px，解读面板则纵向堆叠为可展开折叠项且默认展开第一张。为完成解读的标题设置 `aria-live='polite'`，并在最后一张翻牌结束后将焦点移至该标题。
+   动效：按规范的 3D 翻转呈现所选卡牌。解读文案仅在对应卡牌翻转完成后淡入显示。正逆位必须在动画开始前确定，且在重渲染或刷新后绝不改变。
+3. **仪式如何进行** — 区块标题为「片刻停顿，三步流转。」包含三个编号步骤：「01 — 洗牌」/「让牌组聚拢、分开、落定。这里没有必须做对的标准动作。」；「02 — 翻牌」/「选一张陪伴今日，或抽三张拓宽视野。逆位只是换一个角度看问题，并非警示。」；「03 — 反思」/「留下那句触动你的话或问题，其余的轻轻放下即可。」下方附一条紧凑的三牌阵位置说明带：「过去 — 你所携带来的脉络」、「现在 — 此刻需要留意之处」、「未来 — 接下来可以尝试的方向」。措辞始终强调可能性，绝不作宿命预测。
+   布局：左侧窄栏放置区块标题，右侧纵向堆叠三张步骤面板。每个步骤内部为 64px 编号、150px 标题与自适应说明文本的网格，以细线分隔。下方全宽三等分单元格呈现位置说明带。移动端将标题与步骤纵向堆叠，每个步骤的编号与标题保持同行，三个位置单元纵向排列且无横向滚动。
+   动效：仅使用一次性的轻柔区块入场显隐，以及悬停或键盘聚焦时的 180ms 边框高亮。不得固定钉住该区块或做滚动进度擦洗动画。
+4. **认识这套原创牌组** — 区块标题为「六重意象，另一扇入口。」介绍 [DECK_NAME] 是为探索 [REFLECTION_FOCUS] 而创作的精简原创牌组。每张牌都是一个按钮，点击后在原生弹窗（dialog）中查看完整正位与逆位牌义。使用默认变量时请严格采用以下六张卡牌内容（若变量变更则自然改写）：余烬（The Ember）——正位：「护住微小的起点。在要求一个念头长成气候之前，先给它一点专注的照料。」逆位：「精力或许有些分散。试着降低预期，先回到一件温暖而可控的小事。」提问：「今天有什么值得我多花一点心思去照料？」；流溪（The Current）——正位：「允许局势自然流动，不必紧攥每一个结果。灵活迈出下一步，往往比僵硬的计划走得更远。」逆位：「留意哪里已把抗拒变成了习惯。换一个前提条件，或许比继续硬推更有效。」提问：「在哪些地方，我可以允许自己走一条更顺畅的路？」；门廊（The Threshold）——正位：「一次有益的过渡近在眼前，但需要你做出清醒的选择。说清楚自己准备放下什么、又想带走什么。」逆位：「先停一停，别急着强求尘埃落定。悬而未决的问题也许需要更多信息，而不是仓促收尾。」提问：「我真正准备好迈向的是什么？」；静园（The Garden）——正位：「微小的日常习惯正在悄然塑造超出你视野的变化。不仅要盯着目标本身，也要悉心打理滋养目标的环境。」逆位：「有些枝叶需要修剪。在往生活里添新事项之前，先减掉一项多余的负担或干扰。」提问：「怎样的环境，能让我的好习惯真正扎根？」；明镜（The Mirror）——正位：「看看你正在对自己讲述的那个故事。留住诚实的部分，放软那些仅仅因为习惯而沿用的评判。」逆位：「别把自我反思变成自我苛责。试着为自己寻找一种更温和、也更完整的理解。」提问：「关于自己，哪一条旧假设可以重新审视？」；星轨（The Orbit）——正位：「回到能让你恢复视野的人与习惯之中。你不必孤身站在问题正中央独自解开所有结。」逆位：「思绪也许正在原地打转。换一个空间待一会儿，或听听另一种视角。」提问：「什么能帮我看清更广阔的全局？」弹窗内同步显示「正位」、「逆位」与「随身带走的问题」三个小标题。
+   布局：桌面端 6 栏画廊网格，间距 16px；每张卡片含 3:4 插画、编号 01–06 及下方牌名。平板端 3 栏，390px 移动端 2 栏、间距 12px。原生弹窗 `max-width: 760px`，左侧为卡牌插画，右侧为可滚动解读区，带清晰的 `X` 关闭按钮、Escape 键关闭、焦点锁定与关闭后焦点返回触发卡牌。移动端弹窗内插画与解读纵向堆叠，总高控制在 `90svh` 内。
+   动效：悬停或聚焦时卡牌上浮不超过 6px 并提亮古铜金边框。弹窗以 160ms 淡入及 8px 上升入场；减弱动效模式下立即出现。
+5. **分享卡片工坊** — 区块标题为「留住念头，而非宿命。」说明文案：「把已翻开的解读保存为私密留念图。图片完全在你的设备本地绘制，绝不上传。」翻牌前禁用下载按钮并显示「先翻开一张牌，即可生成专属留念图。」完成任一模式抽牌后，启用「下载解读卡片」按钮。1080 × 1350 PNG 包含 [BRAND]、[DECK_NAME]、访客本地化日期、卡牌插画与牌名、正/逆位、每张牌的精简解读，以及第一条反思提问。每日模式居中展示一张大图；三牌阵模式在「过去 · 现在 · 未来」上方并列三张窄幅插画。图片底部注明「仅供娱乐与自我反思」。下载文件名由 [BRAND] 派生的 slug 与本地日期拼接生成（如 `xingjian-2026-11-05.png`），绝不硬编码默认品牌名。
+   布局：左右两栏结构，左侧为说明与下载控件，右侧为实时响应式 Canvas 预览。Canvas 元素 CSS 宽高比 4:5、`max-width: 440px`、圆角 24px，内部精确像素尺寸 1080 × 1350。在午夜墨底色上绘制羊皮纸白文字、精致古铜金边框，并在本地卡牌图片解码完成后进行绘制与裁切，显式处理换行，确保图片就绪后再启用下载。移动端将控件堆叠在居中预览图上方。
+   动效：翻牌后 Canvas 预览以 180ms 交叉淡入更新。显示轻量的行内「图片已就绪」状态，并在按钮文案变化时保持按钮宽度稳定不抖动。
+6. **常见问题、免责声明与页脚** — 常见问题区标题为「翻牌之前。」包含以下四组默认问答：「这能预测我的未来吗？」——「不能。这些卡牌是用于娱乐与自我反思的原创视觉提示，既不预测事件，也不构成医疗、心理健康、法律或财务建议。」；「我的每日一牌保存在哪里？」——「仅保存在当前浏览器的本地存储（localStorage）中，并按你的本地日期索引。无需账号，也不会向任何服务器发送数据。清除网站数据即可删除。」；「我可以多次抽牌吗？」——「每日一牌在你所在的本地日期内保持不变；三牌阵则可以随时重新洗牌抽取，获取新一组反思启发。」；「这里的逆位是什么意思？」——「它只是为你打开同一象征的另一重解读角度，绝不是坏兆头、警告或需要担忧的结果。」问答下方放置醒目声明条：「仅供娱乐与自我反思。带走与你产生共鸣的，其余轻轻放下。」页脚重复呈现 [BRAND]、「献给片刻静默的原创数字牌组。」以及可选的 [CREDIT] 链接。
+   布局：在最大宽度 860px 的单栏中使用原生 `details/summary` 折叠元素，以 1px 细线梅灰分隔，上下内边距 22px，右侧配可旋转的 `ChevronDown` 图标。免责声明置于下方带羊皮纸白与古铜金边框的提示框内。页脚桌面端采用简洁单行 Flex 布局，移动端纵向堆叠，不放置社交图标、虚假证言或编造的使用人数。
+   动效：仅使用 160ms 箭头旋转动画，不使用可能导致文字裁切的高度过渡动画，并严格遵守减弱动效偏好。
 
-## 资源
+## 素材
+- 图像：余烬（The Ember）卡牌插画。将 https://media.vibefather.ai/assets/9a7129f3-3a18-444d-962a-8be79495c87b/ember.webp 下载至 `public/images/cards/ember.webp`。Alt：「一盏几何玻璃提灯在蜿蜒的午夜小径上方散发微光。」用于余烬卡牌、解读区、详情弹窗及抽中时的分享画布。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请在 `ASSETS.md` 中如实记录该署名。
+- 图像：流溪（The Current）卡牌插画。将 https://media.vibefather.ai/assets/9a7129f3-3a18-444d-962a-8be79495c87b/current.webp 下载至 `public/images/cards/current.webp`。Alt：「两道微光溪流在圆润的汀步石间蜿蜒交织。」用于流溪卡牌、解读区、详情弹窗及抽中时的分享画布。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请在 `ASSETS.md` 中如实记录该署名。
+- 图像：门廊（The Threshold）卡牌插画。将 https://media.vibefather.ai/assets/9a7129f3-3a18-444d-962a-8be79495c87b/threshold.webp 下载至 `public/images/cards/threshold.webp`。Alt：「一座敞开的石拱门，一把小巧黄铜钥匙与门外的晨曦。」用于门廊卡牌、解读区、详情弹窗及抽中时的分享画布。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请在 `ASSETS.md` 中如实记录该署名。
+- 图像：静园（The Garden）卡牌插画。将 https://media.vibefather.ai/assets/9a7129f3-3a18-444d-962a-8be79495c87b/garden.webp 下载至 `public/images/cards/garden.webp`。Alt：「夜开花卉环绕着一座小巧石质日晷。」用于静园卡牌、解读区、详情弹窗及抽中时的分享画布。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请在 `ASSETS.md` 中如实记录该署名。
+- 图像：明镜（The Mirror）卡牌插画。将 https://media.vibefather.ai/assets/9a7129f3-3a18-444d-962a-8be79495c87b/mirror.webp 下载至 `public/images/cards/mirror.webp`。Alt：「一面椭圆形手持镜映出抽象日出，画面中无人物。」用于明镜卡牌、解读区、详情弹窗及抽中时的分享画布。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请在 `ASSETS.md` 中如实记录该署名。
+- 图像：星轨（The Orbit）卡牌插画。将 https://media.vibefather.ai/assets/9a7129f3-3a18-444d-962a-8be79495c87b/orbit.webp 下载至 `public/images/cards/orbit.webp`。Alt：「一座小巧黄铜浑天仪在星空下勾勒出微光圆环。」用于星轨卡牌、解读区、详情弹窗及抽中时的分享画布。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请在 `ASSETS.md` 中如实记录该署名。
+- 图像：使用原创 CSS 或本地 SVG 绘制可复用的牌背图案：午夜梅紫底色、双层细古铜金矩形框、居中八角星、同心轨道线条与六颗圆点。不得抄袭任何现存牌组的对称图案、纹样或构图。用于全部六张牌背及未抽牌时的首屏扇形。
+- 图标：安装 `lucide-react`，仅将 `Sparkles`、`RotateCcw`、`Download`、`ArrowRight`、`X` 与 `ChevronDown` 用于界面交互操作。采用 ISC 许可证。不得绘制品牌 Logo 或商业花色图标。在 `ASSETS.md` 中记录依赖包与许可证。
+- 字体：通过 `@fontsource/cormorant-garamond` (OFL-1.1) 自托管 Cormorant Garamond 500 与 600 字重。在 `ASSETS.md` 中记录包名与许可证，不得使用字体 CDN。
+- 字体：通过 `@fontsource/manrope` (OFL-1.1) 自托管 Manrope 400、500、600 与 700 字重。在 `ASSETS.md` 中记录包名与许可证，不得使用字体 CDN。
 
-- image：The Ember 卡牌插画。将 https://media.vibefather.ai/assets/9a7129f3-3a18-444d-962a-8be79495c87b/ember.webp 下载到 public/images/cards/ember.webp。Alt：'A geometric glass lantern glowing above a winding midnight path.' 用于 The Ember 卡牌、其解读和对话框，以及抽到时的分享画布。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；在 ASSETS.md 中记录该确切署名。
-- image：The Current 卡牌插画。将 https://media.vibefather.ai/assets/9a7129f3-3a18-444d-962a-8be79495c87b/current.webp 下载到 public/images/cards/current.webp。Alt：'Two luminous streams weaving among smooth stepping stones.' 用于 The Current 卡牌、其解读和对话框，以及抽到时的分享画布。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；在 ASSETS.md 中记录该确切署名。
-- image：The Threshold 卡牌插画。将 https://media.vibefather.ai/assets/9a7129f3-3a18-444d-962a-8be79495c87b/threshold.webp 下载到 public/images/cards/threshold.webp。Alt：'An open stone archway with a small brass key and dawn beyond.' 用于 The Threshold 卡牌、其解读和对话框，以及抽到时的分享画布。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；在 ASSETS.md 中记录该确切署名。
-- image：The Garden 卡牌插画。将 https://media.vibefather.ai/assets/9a7129f3-3a18-444d-962a-8be79495c87b/garden.webp 下载到 public/images/cards/garden.webp。Alt：'Night-blooming flowers circling a small stone sundial.' 用于 The Garden 卡牌、其解读和对话框，以及抽到时的分享画布。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；在 ASSETS.md 中记录该确切署名。
-- image：The Mirror 卡牌插画。将 https://media.vibefather.ai/assets/9a7129f3-3a18-444d-962a-8be79495c87b/mirror.webp 下载到 public/images/cards/mirror.webp。Alt：'An oval hand mirror reflecting an abstract sunrise, with no person present.' 用于 The Mirror 卡牌、其解读和对话框，以及抽到时的分享画布。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；在 ASSETS.md 中记录该确切署名。
-- image：The Orbit 卡牌插画。将 https://media.vibefather.ai/assets/9a7129f3-3a18-444d-962a-8be79495c87b/orbit.webp 下载到 public/images/cards/orbit.webp。Alt：'A small brass orrery tracing luminous rings beneath a starry sky.' 用于 The Orbit 卡牌、其解读和对话框，以及抽到时的分享画布。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；在 ASSETS.md 中记录该确切署名。
-- image：用原生 CSS 或本地 SVG 绘制可复用的卡背：midnight-plum（午夜梅紫）底色、两个细长的 antique-gold（古金色）矩形边框、一个居中的八角星、同心轨道线，以及六个圆点。不要复制现有牌组的对称性、图案或构图。将其用于全部六个卡背和抽牌前的 hero 区域。
-- icon：安装 lucide-react，界面操作仅使用 Sparkles、RotateCcw、Download、ArrowRight、X 和 ChevronDown。ISC 许可证。不要绘制任何品牌标志或专有花色图标。在 ASSETS.md 中记录该包和许可证。
-- font：通过 @fontsource/cormorant-garamond（OFL-1.1）自托管 Cormorant Garamond 字重 500 和 600。在 ASSETS.md 中记录该包和许可证；不要使用字体 CDN。
-- font：通过 @fontsource/manrope（OFL-1.1）自托管 Manrope 字重 400、500、600 和 700。在 ASSETS.md 中记录该包和许可证；不要使用字体 CDN。
-
-## 不要做
-- 不要复制、描摹、重新上色或密切模仿任何现有的塔罗牌或神谕卡牌组，包括其牌面艺术、牌背图案、花色系统、标志性构图、指南手册段落、名称、包装或宣传语。保持这套六张牌组及其解读的原创性。
-- 不要使用真实人物的肖像、名人、虚构角色、品牌标志、专有神秘学标记或可识别的商业产品。插图中不得包含人物、文字、字母、数字、标志或水印。
-- 不要将解读呈现为预测、诊断、警告、指示或专业建议。绝不要生成令人不安的解读。在页眉、FAQ、分享图片和页脚区域保持娱乐与反思免责声明的可见性。
-- 不要添加账户、后端、API 路由、数据库、分析、远程随机性、外部表单、跟踪像素、社交小部件或任何网络提交。每日解读和分享图片保留在访客的设备上。
-- 不要使用 Unsplash、Pexels、Pixabay、Google Images、占位图服务、热链接文件或具有不明确、非商业或相同方式共享许可的资产。仅使用提供的六张生成图片和原创代码绘制的装饰。
-- 不要从 Google Fonts、Adobe Fonts 或任何 CDN 加载字体。仅使用指定的自托管 Fontsource 包，不要添加商业字体。
-- 不要添加 Three.js、物理引擎、截图包、状态管理库或其他动画框架。CSS transforms、React state 和原生 Canvas 2D 已足够。
-- 不要在 src/content.ts 之外硬编码 [BRAND]、[DECK_NAME]、默认存储命名空间、分享图片文件名、受众文案或反思主题。替换变量值必须生成一个连贯的网站，不残留默认品牌痕迹。
-- 不要在重新加载、模式切换、调整大小或重新渲染时重绘每日牌。使用访客的本地日历日并验证 localStorage 内容；仅三牌模式可以反复重新洗牌。
-- 不要允许重复点击或未完成的动画产生重复抽牌、计时器或不一致的牌面方向。在过渡期间禁用操作，并使整个流程可通过键盘和触摸访问。
-- 不要将牌义隐藏在悬停之后、为逆位牌旋转标签、使用微小低对比度文本，或让扇形展开产生水平溢出。在 1440 × 900 和 390 × 844 下验证完整体验，控制台零错误。
-- 不要使用滚动劫持、固定区块、自定义光标、自动播放音频、解读控件上的视差效果，或忽略 prefers-reduced-motion 的动画。
-- 不要输出 source maps、将 src/ 复制到 dist/、使用 CDN script 或 style 标签，或使 dist/ 超过 20 MB。保持 Vite base 相对路径，所有资产本地化。
-- 不要添加额外页面、裸目录链接、SEO 标记、结构化数据、虚假推荐语、虚构访客数量、定价、新闻订阅表单或购买实体牌组的号召。
+## 禁忌事项
+- 不得抄袭、临摹、换色或高度模仿任何现存塔罗牌或神谕卡，包括牌面画作、牌背纹样、花色体系、标志性构图、指南手册段落、牌名、包装或口号。保持本套六张牌及牌义完全原创。
+- 不得出现真实人物肖像、名人、虚构角色、品牌 Logo、专有神秘学徽记或可辨识的商业产品。卡牌插画内不得包含人物、文字、字母、数字、标识或水印。
+- 不得将解读表述为预言、诊断、警告、指令或专业建议。绝不生成令人恐慌的牌义。必须在顶栏、常见问题、分享图及页脚区域清晰保留「仅供娱乐与反思」声明。
+- 不得添加账号系统、后端、API 路由、数据库、数据统计、远程随机数接口、外部表单、追踪像素、社交挂件或任何网络提交行为。每日抽牌与分享图全部留在访客设备本地。
+- 不得使用 Unsplash、Pexels、Pixabay、Google Images、占位图服务、外链热图，或授权不明、仅限非商用、带相同方式共享条款的素材。仅使用提供的六张生成插画与代码绘制的原创装饰。
+- 不得从 Google Fonts、Adobe Fonts 或任何 CDN 加载字体。仅使用指定的自托管 Fontsource 依赖包，且不得引入商业字体。
+- 不得引入 Three.js、物理引擎、截图库、状态管理库或额外动画框架。原生 CSS transform、React 状态与 Canvas 2D 已完全满足需求。
+- 不得在 `src/content.ts` 之外硬编码 [BRAND]、[DECK_NAME]、默认存储命名空间、分享图文件名、受众文案或反思主题。替换变量值后必须生成前后一致的网站，且无任何默认品牌残留。
+- 不得在刷新页面、切换模式、调整窗口大小或组件重渲染时重新抽取每日一牌。必须严格依据访客本地日历日期并校验 `localStorage` 数据；仅三牌阵模式支持反复洗牌重抽。
+- 不得允许连续点击或未完成的动画触发重复抽牌、定时器冲突或正逆位错乱。在过渡动画期间禁用操作，并确保全流程支持键盘与触控无障碍访问。
+- 不得把牌义藏在悬停提示中、不得将逆位文字标签跟着倒转、不得使用过小或低对比度文字，也不得让扇形牌组造成横向溢出。需在 1440 × 900 与 390 × 844 视口下验证全流程零控制台报错。
+- 不得使用滚动劫持、吸顶固定区块、自定义光标、自动播放音频、控件视差，或忽略 `prefers-reduced-motion` 的动画。
+- 不得输出 source map、不得将 `src/` 复制到 `dist/`、不得使用 CDN 脚本或样式标签，且 `dist/` 总大小不得超过 20 MB。保持 Vite 相对路径与全部素材本地化。
+- 不得添加额外页面、裸目录链接、SEO 元信息堆砌、结构化数据、虚假用户证言、编造访客数、定价模块、邮件订阅表单或推销实体牌组的购买引导。
 
 ---
-— Prompt by VibeFather · https://vibefather.ai/t/daily-tarot-reading-page · CC BY-NC 4.0 (non-commercial; commercial use needs a VibeFather Pro license) · Request removal: https://vibefather.ai/takedown
+— 提示词由 VibeFather 提供 · https://vibefather.ai/t/daily-tarot-reading-page · CC BY-NC 4.0（非商业用途；商业用途需获得 VibeFather Pro 授权）· 申请下架：https://vibefather.ai/takedown

@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/workshop-training-course-slide-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/workshop-training-course-slide-deck/4dd1452c-92a7-4401-9209-8585bd4a9575/webp.bbb55dacf0.webp" width="100%" alt="Workshop Training Course Slide Deck — Interactive Engineering Workshop 16:9 Slide Deck built by MiniMax M4 and Gemini 4 Neon"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/workshop-training-course-slide-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/workshop-training-course-slide-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A crisp, hands-on 12-slide 16:9 technical workshop and corporate training presentation built for staff engineers, developer advocates, and engineering educators teaching system design and API reliability. Designed in a bright drafting-paper, blueprint-indigo, and signal-amber instructional aesthetic featuring interactive multiple-choice knowledge-check poll slides with instant reveal, a live in-slide Timed Breakout Exercise Countdown clock, an interactive Sync vs Queue vs Circuit Breaker reliability trade-off simulator, keyboard/touch controls, G thumbnail grid, N instructor notes with timer, F fullscreen, and clean 1-slide-per-page @media print takeaway handout.
 

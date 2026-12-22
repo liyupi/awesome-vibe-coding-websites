@@ -91,16 +91,16 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/pendulum-wave-polyrhythm-audio-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/pendulum-wave-polyrhythm-audio-lab/7c479e04-3b63-4774-8913-df1fdcc7249a/shot_desktop.3bbffdd392.webp" width="100%" alt="Pendulum Wave Polyrhythm Audio Lab website template — live demo built by GPT-6.3 Astra and Gemini 4 Neon"></a><br>
-<b><a href="../templates/pendulum-wave-polyrhythm-audio-lab">Pendulum Wave Polyrhythm Audio Lab</a></b> <sup>PRO</sup><br>
-<sub>Hypnotic 60fps Canvas 15-pendulum physics wave instrument triggering live Web Audio marimba and kalimba plucks across 5 musical scales.</sub><br>
-<sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/pendulum-wave-polyrhythm-audio-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/pendulum-wave-polyrhythm-audio-lab/prompt.md">Prompt</a></sub>
-</td>
-<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/guitar-chord-voicing-caged-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/guitar-chord-voicing-caged-lab/d03de651-69ad-4b4d-b858-244f446df599/shot_desktop.bfec1129c0.webp" width="100%" alt="Guitar Chord Voicing &amp; CAGED Lab website template — live demo built by Gemini 4 Neon"></a><br>
 <b><a href="../templates/guitar-chord-voicing-caged-lab">Guitar Chord Voicing &amp; CAGED Lab</a></b> <sup>PRO</sup><br>
 <sub>Tactile interactive rosewood fretboard with Web Audio Karplus-Strong nylon/steel guitar strum playback, CAGED zones, and voicing library.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/guitar-chord-voicing-caged-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/guitar-chord-voicing-caged-lab/prompt.md">Prompt</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/pendulum-wave-polyrhythm-audio-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/pendulum-wave-polyrhythm-audio-lab/7c479e04-3b63-4774-8913-df1fdcc7249a/shot_desktop.3bbffdd392.webp" width="100%" alt="Pendulum Wave Polyrhythm Audio Lab website template — live demo built by GPT-6.3 Astra and Gemini 4 Neon"></a><br>
+<b><a href="../templates/pendulum-wave-polyrhythm-audio-lab">Pendulum Wave Polyrhythm Audio Lab</a></b> <sup>PRO</sup><br>
+<sub>Hypnotic 60fps Canvas 15-pendulum physics wave instrument triggering live Web Audio marimba and kalimba plucks across 5 musical scales.</sub><br>
+<sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/pendulum-wave-polyrhythm-audio-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/pendulum-wave-polyrhythm-audio-lab/prompt.md">Prompt</a></sub>
 </td>
 </tr>
 <tr>

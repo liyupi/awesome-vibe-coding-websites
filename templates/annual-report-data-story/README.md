@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/annual-report-data-story?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/annual-report-data-story/10b957a6-9840-4103-a6ea-0647a5b74dda/webp.e5e1284e6e.webp" width="100%" alt="Annual Report Data Story — Scroll Data Story Annual Report with Charts built by Kimi K3.1 Pro, Claude Opus 5.5 and Claude Sonnet 5.5"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/annual-report-data-story?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/annual-report-data-story?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 This template turns a company's yearly results into a single scrolling page that reads like a magazine feature and behaves like a chart deck. It opens on a large photograph with the report year set in oversized serif numerals, then moves through seven chapters: the cover, the year in numbers, growth, revenue mix, global offices, a letter from the chief executive, and a download. Each chapter makes one point and says it plainly.
 

@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/ux-designer-case-study-portfolio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/ux-designer-case-study-portfolio/7f9033be-c460-4697-a408-120cfa226aca/webp.9608b0e241.webp" width="100%" alt="UX Designer Case Study Portfolio — UX Case Study Portfolio with Process built by Gemini 4 Neon, Kimi K3.1 Pro and DeepSeek V4.1 Flash"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/ux-designer-case-study-portfolio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/ux-designer-case-study-portfolio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 This portfolio is built for designers whose strongest work needs more explanation than a gallery card can provide. It pairs a concise project index with substantial case-study pages, giving each project room for the problem, research, decisions, wireframes, interface changes, and outcomes. The structure suits independent UX and product designers, researchers moving into design, and job seekers who want hiring managers to understand how they think.
 

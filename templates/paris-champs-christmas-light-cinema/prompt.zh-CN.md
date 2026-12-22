@@ -1,38 +1,39 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
-# Paris Champs Christmas Light Cinema
+# 巴黎香榭丽舍圣诞灯光影院
 
-完全按照以下描述构建此网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
+请严格按照以下说明构建此网站。将其中的 [VARIABLES] 替换为你自己的值；其余内容保持不变。
 
 ## 简介
-打造一个影院级、极具浪漫气息的 **Three.js 3D 雪中巴黎圣诞灯饰大道与电影工作室**（'[AVENUE_NAME]'），展示来自 [SENDER_NAME] 的发光巨型横幅 '[AVENUE_GREETING]'，并附上纪念便笺 '[CARD_WISH]'。配色唤起经典的巴黎冬日浪漫（`#080A14` 塞纳河暮色藏青、`#161826` 奥斯曼石板灰 HUD、`#C81E3A` 标志性香榭丽舍绯红灯饰、`#F6D27C` 暖香槟色石灰岩与金色瀑布 LED、`#FFF4DC` 小酒馆与糕点店橱窗暖光、`#8FC4FF` 湿鹅卵石倒影霜光），架构 24+ 个模块化 TypeScript 文件：(1) **宏伟对称的奥斯曼大道与纪念碑式泛光凯旋门** —— 华丽的新古典主义石灰岩立面配曼萨尔屋顶、锻铁阳台、发光的糕点店与精品店节日展示橱窗、红色天鹅绒咖啡馆遮阳篷、复古华莱士风格街灯，以及一座锚定灭点的纪念碑式雕塑泛光石灰岩凯旋门；(2) **18 个绯红与金色发光树冠与鲜活街道** —— 1,800+ 个实例化闪烁 LED 瀑布灯缠绕在 18 棵冬季树木上（`Crimson & Gold`、`Champagne Lumiere`、`Midnight Sapphire`），光泽湿鹅卵石大道上行驶着 8 辆动画复古欧式轿车，暖金色前灯与红宝石色尾灯在路面反射，漫步的巴黎行人，发光的头顶 `[AVENUE_GREETING]` 拱形横幅，以及 900+ 片飘落的 3D 雪花；(3) **5 个电影级相机机位与自动化 20s 导演剪辑** —— `Boulevard Triumphal Hero`、`Bistro Terrace POV`（越过温暖发光的咖啡馆烛光餐桌，径直望向雪中灯火通明的大道！）、`Classic Sedan Cruise`、`Patisserie Vitrine Dolly` 和 `Haussmann Aerial Drone`；(4) **程序化法国节日 Musette 手风琴与 Chanson 钢琴 Web Audio** + 实时 `Snowfall`、`Canopy Sparkle`、`Traffic Tempo` 和 `#gift=` 个性化横幅；以及 (5) **20s 60fps 巴黎冬日电影 `.webm` 与 2x 复古巴黎明信片 PNG 导出**！
+打造一座影院级、浪漫浓郁的 **Three.js 3D 雪夜巴黎圣诞灯光大道与影像工作室**（「[AVENUE_NAME]」），凌空悬垂来自 [SENDER_NAME] 的璀璨横幅「[AVENUE_GREETING]」，并附典藏祝愿「[CARD_WISH]」。整体配色致敬经典巴黎冬日浪漫（`#080A14` 塞纳河暮夜深蓝、`#161826` 奥斯曼板岩 HUD、`#C81E3A` 标志性香榭绯红灯光、`#F6D27C` 暖香槟石灰岩与流金级联 LED、`#FFF4DC` 小酒馆与甜品店暖窗微光、`#8FC4FF` 湿润石板路霜蓝倒影），采用 24+ 个模块化 TypeScript 文件架构：(1) **宏伟对称奥斯曼林荫大道与泛光凯旋门** —— 华丽的新古典主义石灰岩建筑立面与孟莎屋顶、锻铁雕花阳台、发光甜品店与精品橱窗节日陈列、绯红丝绒咖啡馆遮阳篷、复古华莱士风格路灯，以及坐镇视野尽头的纪念碑式泛光石灰岩凯旋门；(2) **18 棵绯红流金灯光树冠与鲜活街景** —— 1,800+ 颗实例化闪烁级联 LED 灯珠缠绕 18 棵冬日行道树（支持「绯红流金」、「香槟流光」、「午夜蓝宝石」三套灯饰配色），湿润泛光的鹅卵石大道上穿梭着 8 辆复古欧式轿车（暖金车头灯与宝石红尾灯倒映路面）、漫步街头的巴黎行人、凌空闪耀的 `[AVENUE_GREETING]` 跨街灯饰横幅，以及 900+ 片飘落的 3D 雪花；(3) **5 套电影级机位与 20 秒自动导演短片** —— 「凯旋大道主镜」、「小酒馆露台第一视角」（透过温暖烛光咖啡桌望向灯火璀璨的雪夜长街！）、「复古轿车巡游」、「甜品店橱窗推轨」与「奥斯曼空中航拍」；(4) **程序化法式节日缪塞特手风琴与香颂钢琴 Web Audio 合成音频** + 实时「降雪量」、「树冠星闪」、「车流节奏」调节与 `#gift=` 个性化横幅分享链接；以及 (5) **20 秒 60fps 巴黎冬日影院 `.webm` 视频与 2x 复古巴黎明信片 PNG 导出**！
 
-- 受众：旅行浪漫主义者、电影创作者、奢侈品牌，以及想要送出令人惊叹的雪中巴黎圣诞电影体验的赠礼者。
-- 目标：将观者直接带到雪中的巴黎鹅卵石路上，沿着发光的红宝石与金色树隧道望向灯火通明的凯旋门。
-- 基调：巴黎高级定制冬日浪漫：温暖的石灰岩光辉、天鹅绒般的绯红灯光、湿鹅卵石倒影，以及怀旧的手风琴和弦。
+- 目标受众：浪漫旅行爱好者、影像创作者、奢华品牌以及希望送出惊艳雪夜巴黎圣诞影院体验的赠礼者。
+- 核心目标：将观众瞬间带到飘雪的巴黎石板街头，沿着绯红与流金交织的发光树廊，遥望泛光璀璨的凯旋门。
+- 视觉调性：巴黎高定般的冬日浪漫：温润石灰岩泛光、天鹅绒绯红灯火、湿润石板倒影与怀旧手风琴和弦。
 
 ## 技术栈
 - 框架：Vite 5 + React 18 + TypeScript
 - 样式：Tailwind CSS 3.4
-- 库：three（MIT）、@types/three（MIT）、lucide-react（ISC）、@fontsource/cormorant-garamond（OFL-1.1）、@fontsource/inter（OFL-1.1）、@fontsource/jetbrains-mono（OFL-1.1）
-- 构建：`npm run build` → `dist/` 中的静态文件。无后端、无服务器代码、无外部 API。
-- 设置：
-  - 配置 vite.config.ts，设置 base: './' 和 build: { sourcemap: false }。将 three 拆分为独立的 vendor chunk。
-  - 在 src/main.tsx 中本地打包纯拉丁字符的 @fontsource/cormorant-garamond（600、700）、@fontsource/inter（400、500、600）和 @fontsource/jetbrains-mono（400、500）。
-  - 在 src/paris/ 下构建 24+ 个模块化 TypeScript 文件（haussmannAvenue.ts 石灰岩立面、孟莎式屋顶、咖啡馆遮阳篷、糕点店橱窗与湿润的鹅卵石大道，triumphalArch.ts 纪念碑式泛光石灰岩凯旋门，带雕刻饰带浮雕，champsTrees.ts 18 棵树，跨 3 套调色板的 1,800+ 实例化 LED 灯，parisTraffic.ts 复古轿车，带前灯/尾灯反射 + 漫步的冬季行人 + 900+ 雪花 + 实时 `[AVENUE_GREETING]` 横幅，parisEngine.ts Three.js 控制器，pixelRatio <= 1.5、OrbitControls、5 个电影摄像机 & 20s 自动导演剪辑），src/audio/（chansonAudio.ts Web Audio 法式 musette 手风琴、温暖 chanson 钢琴 & 远处钟声 + MediaStreamDestination），src/store/（parisStore.ts 带 #gift= 编码/解码），src/exporters/（exportParisFilm.ts 20s 60fps Cinema WebM + 2x Parisian Postcard PNG），以及 src/components/（ParisHeader.tsx、ParisViewport.tsx、DirectorDock.tsx、BannerGiftDrawer.tsx、ExportModal.tsx）。
-  - 立即以 'Crimson & Gold' 下的 'Boulevard Triumphal Hero' 打开，框住通向发光凯旋门的明亮对称树冠。
-  - 当 WebGL2 不可用时，包含丰富的插画式 Canvas2D 回退方案，零控制台错误、零日历年份、零 <a href='./'> 链接。
+- 依赖库：three (MIT)、@types/three (MIT)、lucide-react (ISC)、@fontsource/cormorant-garamond (OFL-1.1)、@fontsource/inter (OFL-1.1)、@fontsource/jetbrains-mono (OFL-1.1)
+- 构建：`npm run build` → 在 `dist/` 中输出静态文件。无后端、无服务端代码、无外部 API。
+- 环境配置：
+  - 在 vite.config.ts 中配置 base: './' 与 build: { sourcemap: false }，并将 three 拆分为独立 vendor chunk。
+  - 在 src/main.tsx 中本地打包引入纯拉丁字符集 @fontsource/cormorant-garamond (600, 700)、@fontsource/inter (400, 500, 600) 与 @fontsource/jetbrains-mono (400, 500)。
+  - 将 24+ 个模块化 TypeScript 文件清晰组织于 src/paris/（haussmannAvenue.ts 石灰岩立面、孟莎屋顶、咖啡馆遮阳篷、甜品店橱窗与湿润石板大道；triumphalArch.ts 带浅浮雕檐饰的纪念碑式泛光石灰岩凯旋门；champsTrees.ts 18 棵树配 1,800+ 颗三配色实例化 LED 灯珠；parisTraffic.ts 带车灯倒影的复古轿车 + 漫步冬日行人 + 900+ 雪花 + 实时 `[AVENUE_GREETING]` 横幅；parisEngine.ts Three.js 主控引擎，限制 pixelRatio <= 1.5、内置 OrbitControls、5 套电影机位与 20 秒自动导演短片）、src/audio/（chansonAudio.ts Web Audio 法式缪塞特手风琴、暖声香颂钢琴与远方钟声 + MediaStreamDestination）、src/store/（parisStore.ts 含 #gift= 编解码）、src/exporters/（exportParisFilm.ts 20 秒 60fps 影院 WebM 与 2x 巴黎明信片 PNG），以及 src/components/（ParisHeader.tsx、ParisViewport.tsx、DirectorDock.tsx、BannerGiftDrawer.tsx、ExportModal.tsx）。
+  - 页面载入即默认以「绯红流金」配色进入「凯旋大道主镜」，对称璀璨的发光树廊直指远方泛光凯旋门。
+  - 当 WebGL2 不可用时提供精美插画风 Canvas2D 降级画面，确保零控制台报错、零日历年份且零 `<a href='./'>` 链接。
 
 ## 变量
-- [AVENUE_NAME] — 巴黎大道标题（默认值："Avenue Lumiere"）。虚构的巴黎冬日林荫大道
-- [AVENUE_GREETING] — 发光街道横幅（默认值："JOYEUX NOEL · CAMILLE"）。渲染在巴黎林荫大道上方的发光横幅
-- [SENDER_NAME] — 明信片署名（默认值："Lucas & Claire"）。署名于纪念版巴黎节日明信片上
-- [CARD_WISH] — 节日明信片祝福语（默认值："Golden boulevards, quiet snow, and unforgettable winter evenings."）。印在导出的明信片上
-- [CREDIT] — 在页脚保留一个小型 "Template by VibeFather" 链接，指向 https://vibefather.ai/t/paris-champs-christmas-light-cinema（默认值：是；删除此行即可移除）
+- [AVENUE_NAME] — 巴黎大道名称（默认值：「流光大道」）。虚构的巴黎冬日林荫大道名称
+- [AVENUE_GREETING] — 发光跨街灯饰横幅（默认值：「圣诞快乐 · 卡米耶」）。悬挂于巴黎大道上空的发光横幅文案
+- [SENDER_NAME] — 明信片落款（默认值：「卢卡斯 & 克莱尔」）。印于典藏巴黎节日明信片上的寄件人署名
+- [CARD_WISH] — 节日明信片祝语（默认值：「金色林荫道、静谧飘雪，与难忘的冬日夜晚。」）。印于导出明信片上的祝福语
+- [CREDIT] — 在页脚保留指向 https://vibefather.ai/t/paris-champs-christmas-light-cinema 的小字「Template by VibeFather」署名链接（默认：保留；删除此行即可移除）
 
-页面与区块下的文案是为默认值编写的。如果你的取值不同，请为它们重写每一个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块作为键，以便之后无需改动组件即可替换内容。
+「页面与区块」中的文案按上述默认值编写。如果你的变量值不同，请按相同的长度、调性与结构重写所有标题、段落、标签与图片；布局、色彩、字体与动效保持不变。
+将所有文案、图片路径与链接集中存放在同一个内容文件（例如 `src/content.ts`）中并按区块索引，以便日后无需改动组件即可替换内容。
 
 ---
-这是 VibeFather Pro 模板公开的部分。页面区块、布局、动效和素材说明仅对 Pro 会员开放：https://vibefather.ai/templates/paris-champs-christmas-light-cinema?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=pro-prompt-zh
+这是 VibeFather Pro 模板公开预览的部分。完整中文/英文提示词（设计细节、完整页面区块、动效与素材指令）及工程源码仅对 Pro 会员开放：https://vibefather.ai/zh/templates/paris-champs-christmas-light-cinema?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=pro-prompt-zh

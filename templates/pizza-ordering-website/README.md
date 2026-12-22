@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/pizza-ordering-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/pizza-ordering-website/88827dac-ff0f-41b0-8fed-61e03c69adc1/webp.ad7cbdb8ec.webp" width="100%" alt="Pizza Ordering Website — Pizzeria Website with Live Pizza Builder built by Kimi K3.1 Pro and DeepSeek V4.1 Flash"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/pizza-ordering-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/pizza-ordering-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 Pizza Ordering Website is a complete, single-page storefront for an independent pizzeria that wants customers to browse, customize, and schedule an order without leaving the page. It suits neighborhood pizza shops, ghost kitchens, small restaurant groups, and developers building a polished hospitality demo. The default content follows Juniper & Crust, an invented wood-fired pizzeria, with named dishes, ingredient lists, prices, opening hours, a street address, and service details.
 

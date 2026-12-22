@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/dermatology-aesthetic-clinic-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/dermatology-aesthetic-clinic-website/9e0f036e-8454-46ba-acdc-08d401d239ca/webp.f0c9dd6685.webp" width="100%" alt="Dermatology Aesthetic Clinic Website — Serene Editorial Dermatology Clinic Website built by GLM-5.4 and Kimi K3.1 Pro"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/dermatology-aesthetic-clinic-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/dermatology-aesthetic-clinic-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A calm architectural skin-health sanctuary in deep botanical pine, warm alabaster, travertine sand, and muted terracotta clay. Combines sunlit clinic interior and still-life photography (zero close-up faces or sterile hospital clichés) with a concern-filterable treatment catalog, an interactive 4-step Consultation Prep Quiz, transparent fee schedule, board-certified specialist profiles, and an instant client-side consultation booking flow.
 

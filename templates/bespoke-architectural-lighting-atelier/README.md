@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/bespoke-architectural-lighting-atelier?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/bespoke-architectural-lighting-atelier/4a45b100-1188-4784-a37d-74990115cfc9/webp.a7db06a50b.webp" width="100%" alt="Bespoke Architectural Lighting Atelier — Architectural Alabaster &amp; Brass Lighting Atelier built by MiniMax M4 and Gemini 4 Neon"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/bespoke-architectural-lighting-atelier?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/bespoke-architectural-lighting-atelier?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A gallery-grade sculptural lighting and architectural luminaire foundry website anchored by 4 original Nano Banana photographs. Crafted in twilight charcoal plaster, translucent warm alabaster, honed travertine, and unlacquered brushed brass, featuring an interactive 2200K-4000K Kelvin Dimming & Shadow Atmosphere simulator, live fixture finish/drop configurator with trade pricing, printable architectural specification tear-sheet modal, and showroom consultation booking drawer persisted in localStorage.
 

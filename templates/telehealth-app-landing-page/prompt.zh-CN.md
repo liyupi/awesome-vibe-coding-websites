@@ -1,111 +1,112 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
-# 远程医疗应用落地页
+# 远程医疗 App 落地页
 
-完全按照以下描述构建此网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
+请严格按照以下说明构建此网站。将 [VARIABLES] 替换为你自己的值，其余内容保持不变。
 
 ## 简介
-为 [BRAND] 构建一个精致的单页落地网站，[BRAND] 是一款虚构的 [CARE_FOCUS] 应用，面向 [AUDIENCE]。将可交互的预约手机和视频问诊手机与护理主题浏览、三步产品演示、自费和保险定价示例、诚实的静态演示隐私部分、常见问题解答以及通用移动端下载操作搭配在一起。
+为虚构的 [CARE_FOCUS] 应用 [BRAND] 构建一个精致的单页落地网站，面向 [AUDIENCE]。页面将一台可交互的预约演示手机与一台视频问诊演示手机并列呈现，并配以问诊主题浏览、三步产品引导演示、自费与医保示例价格对比、坦诚说明纯前端静态属性的隐私安全区块、常见问题解答以及通用移动端下载操作。
 
-- 受众：寻求非紧急 [CARE_FOCUS] 的人群，以及向 [AUDIENCE] 展示清晰、可信的移动护理服务的创始人和产品团队。
-- 目标：帮助访客了解产品、尝试逼真的预约和视频问诊交互、比较示例性费用，并预览移动端下载路径，而不提交信息或暗示医疗结果。
-- 语气：温暖、精确、平静且直白。令人安心，但不使用基于恐惧的紧迫感、诊断、治疗承诺、保险保证或缺乏支持的信任声明。重写所有护理角色、主题、界面文案和常见问题解答，以契合所提供的变量。
+- 目标受众：寻求非紧急 [CARE_FOCUS] 的普通用户，以及希望向 [AUDIENCE] 清晰、可信地展示移动医疗服务的创始人与产品团队。
+- 核心目标：帮助访客直观理解产品形态，亲自体验逼真的预约与视频问诊交互，对比示意费用，并预览移动端下载路径，同时全程不提交任何个人信息、不暗示任何诊疗结果。
+- 语调风格：温暖、精准、从容、直白。给予安心感而不制造焦虑紧迫感，不作医疗诊断、疗效承诺、医保报销保证或缺乏依据的信任背书。请根据传入的变量重写所有医疗角色、问诊主题、界面文案与 FAQ。
 
 ## 技术栈
 - 框架：Vite 5 + React 18 + TypeScript
 - 样式：Tailwind CSS 3.4
-- 库：@fontsource-variable/fraunces (OFL)、@fontsource-variable/inter (OFL)
-- 构建：`npm run build` → `dist/` 中的静态文件。无后端、无服务器代码、无外部 API。
-- 设置：
-  - 使用 Vite，base: './'、React、TypeScript 和 Tailwind CSS；将所有文案和示例数据放在 src/content.ts 中，并从提供的变量值派生。
-  - 在 src/main.tsx 中导入 @fontsource-variable/fraunces 和 @fontsource-variable/inter；在 src/index.css 中定义颜色令牌、共享组件类和关键帧。
-  - 使用 React state 处理预约、视频控制、护理主题选择、三步预览、定价、FAQ、移动端导航和下载提示；不要添加状态管理库。
-  - 创建原创内联 SVG 图标作为小型 React 组件，并使用语义化 HTML 和 CSS 构建所有手机和产品视觉元素。
-  - 使用 sourcemap: false 配置生产构建并输出到 dist/；保持每个资源和内部路径为相对路径。
-  - 从 [BRAND] 设置纯文档标题和原创内联 SVG favicon；不要添加其他元数据。
+- 依赖库：@fontsource-variable/fraunces (OFL)、@fontsource-variable/inter (OFL)
+- 构建：`npm run build` → 在 `dist/` 中输出静态文件。无后端、无服务端代码、无外部 API。
+- 环境搭建：
+  - 使用 Vite（`base: './'`）、React、TypeScript 与 Tailwind CSS；将所有文案与示例数据统一存放在 `src/content.ts` 中，并根据传入的变量值动态派生。
+  - 在 `src/main.tsx` 中导入 `@fontsource-variable/fraunces` 与 `@fontsource-variable/inter`；在 `src/index.css` 中定义色彩变量、共享组件样式与 `@keyframes` 关键帧。
+  - 仅使用 React 原生 state 管理预约选择、视频控制开关、问诊主题选中、三步引导预览、价格路径切换、FAQ 展开、移动端导航与下载提示条（toast）；不引入额外状态管理库。
+  - 将原创内联 SVG 图标编写为轻量 React 组件，并使用语义化 HTML 与 CSS 构建全部手机外观及产品界面。
+  - 生产构建配置 `sourcemap: false` 并输出至 `dist/`；确保全部静态资源与站内路径均采用相对路径。
+  - 仅设置基于 `[BRAND]` 的简洁文档标题与原创内联 SVG `favicon`；不添加其他冗余元数据。
 
 ## 变量
-- [BRAND] — 品牌（默认：“Avelune Health”）。一个虚构的虚拟护理品牌，用于页眉、产品界面、文案和页脚。
-- [AUDIENCE] — 受众（默认：“adults managing everyday health needs”）。该服务所面向的人群；为他们重写示例和界面文案。
-- [CARE_FOCUS] — 护理重点（默认：“everyday primary care”）。应用所呈现的非急诊护理类别。
-- [VISIT_PRICE] — 自费就诊价格（默认：“$39”）。一个示例性的每次就诊价格，包含货币符号。
-- [CREDIT] — 在页脚保留一个小的“Template by VibeFather”链接，指向 https://vibefather.ai/t/telehealth-app-landing-page（默认：是；删除此行即可移除）
+- [BRAND] — 品牌名称（默认：「安禾健康」）。虚构的线上医疗服务品牌，用于顶栏、产品演示屏、正文文案与页脚。
+- [AUDIENCE] — 目标受众（默认：「需要管理日常健康需求的成年人」）。该服务所面向的人群；请据此重写示例与界面文案。
+- [CARE_FOCUS] — 问诊方向（默认：「日常基础问诊」）。应用所呈现的非紧急医疗照护类别。
+- [VISIT_PRICE] — 自费单次问诊价（默认：「$39」）。包含货币符号的示意单次问诊费用。
+- [CREDIT] — 在页脚保留一枚小巧的「Template by VibeFather」链接，指向 https://vibefather.ai/t/telehealth-app-landing-page（默认：yes；删除此行即可移除）。
 
-“页面与区块”下的文案是按默认值编写的。如果你的值不同，请为它们重写每一个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块作为键，以便之后无需改动组件即可替换内容。
+「页面与区块」下的文案按默认值编写。如果你的变量值不同，请按相同长度、语调与结构重写每一句标题、段落、标签与配图描述。布局、色彩、字体与动效严格按规范保持不变。
+请将所有文案、图片路径与链接集中存放在单个内容文件（例如 `src/content.ts`）中，并按区块键值组织，便于日后无需修改组件即可替换内容。
 
-## 设计
-### 颜色
-- 画布（Canvas）`#F4F7F3` — 温暖的米白色页面背景和安静区块。
-- 表面（Surface）`#FFFFFF` — 卡片、手机屏幕、输入行和手风琴面板。
-- 墨色（Ink）`#15332F` — 标题、主要文本和深色图标描边。
-- 柔和色（Muted）`#566C66` — 次要文案和元数据，具有可读的对比度。
-- 青绿色（Teal）`#176B5E` — 主要按钮、选中控件、链接和活动进度。
-- 薄荷色（Mint）`#DCEFE7` — 柔和面板、选中标签和下载 CTA。
-- 珊瑚色（Coral）`#E9846B` — 仅用于小型装饰点缀和活动状态点，绝不用于正文文本。
-- 夜色（Night）`#102D2A` — 隐私区块背景和视频通话界面。
-- 线条色（Line）`#CFDED7` — 一像素边框、分隔线和点状主视觉网格。
+## 设计规范
+### 色彩
+- 画布暖白 `#F4F7F3` — 柔和偏暖的浅灰白全页背景与静谧区块底色。
+- 界面纯白 `#FFFFFF` — 卡片、手机屏幕、表单行与手风琴面板底面。
+- 深墨青 `#15332F` — 主副标题、正文主文字与深色图标描边。
+- 柔灰青 `#566C66` — 兼顾清晰对比度的次要文案与元信息。
+- 松石青 `#176B5E` — 主按钮、选中态控件、链接与当前进度条。
+- 薄荷浅绿 `#DCEFE7` — 柔和面板底色、已选胶囊与下载区主面板。
+- 珊瑚橘 `#E9846B` — 仅用于细小装饰点缀与活跃状态圆点，绝不用于正文文字。
+- 静夜深青 `#102D2A` — 隐私安全区块底色与视频问诊窗口外壳。
+- 细线青灰 `#CFDED7` — 1px 边框、分割线与首屏点阵底纹。
 
 ### 排版
-- 展示和区块标题；H1 桌面端 72px / 移动端 46px，行高 0.98，H2 48px / 36px，行高 1.05，字距 -0.035em：Fraunces Variable (OFL)，字重 500/600
-- 正文 16–18px，行高 1.6，导航和 UI 标签 13–15px，按钮 15px 半粗体：Inter Variable (OFL)，字重 400/500/600/700
+- 展示与区块标题；H1 桌面端 `72px` / 移动端 `46px`（行高 `0.98`），H2 `48px` / `36px`（行高 `1.05`），字距 `-0.035em`：Fraunces Variable (OFL)，字重 500/600
+- 正文 `16–18px`（行高 `1.6`），导航与界面标签 `13–15px`，按钮 `15px` 半粗体：Inter Variable (OFL)，字重 400/500/600/700
 
 ### 布局与动效
-- 间距：使用 8px 基础比例，最大内容宽度 1180px，桌面端 32px 和移动端 20px 的边距，桌面端 104px 和移动端 72px 的区块内边距，24px 卡片内边距，以及 44px 最小点击目标。
-- 圆角：手机外壳使用 44px，大型功能面板使用 30px，卡片使用 20px，输入和 UI 行使用 14px，标签和主要按钮使用完全圆角；边框保持清晰的 1px。
-- 动效：初始加载时，主视觉文案在 450ms 内淡入并上移 16px，然后两部手机在 550ms 内上移 22px，错开 100ms；绝不无限期隐藏内容。
-- 动效：使用 IntersectionObserver 让主要区块以不透明度和 translateY(16px) 在 400ms 内显示一次，不劫持滚动或固定场景。
-- 动效：切换手机屏幕或引导步骤时，使用 180ms 的不透明度和 translateX(8px) 过渡；选中标签和定价使用 160ms 的颜色或阴影过渡。
-- 动效：FAQ 答案以 200ms 的 grid-row 展开并旋转箭头；下载提示以 180ms 淡入淡出。
-- 动效：在 prefers-reduced-motion 下，移除显示动画、旋转、平滑滚动和过渡，同时保留每个状态变化和所有可见内容。
-- 图像：不使用栅格图像或外部素材。视觉锚点是一对丰富的 CSS 手机模型，具有可信的界面行、由原创几何 SVG 形状制成的通用无脸线条头像、点状背景场和本地数据隐私图。所有图标都是简单的原创内联 SVG 描边；没有应用商店标记、第三方标志或可识别的人物。
+- 间距：以 `8px` 为基准体系，内容区最大宽度 `1180px`，桌面端左右槽宽 `32px`、移动端 `20px`，区块上下内边距桌面端 `104px`、移动端 `72px`，卡片内边距 `24px`，最小可点击触控区 `44px`。
+- 圆角：手机机身外壳 `44px`，大型功能面板 `30px`，卡片 `20px`，输入框与界面行 `14px`，标签胶囊与主按钮采用全圆角；所有边框保持 `1px` 利落线条。
+- 动效：首次加载时，首屏文案以 `450ms` 淡入并上浮 `16px`，随后两台演示手机以 `550ms`、`100ms` 错峰淡入并上浮 `22px`；严禁无限期隐藏内容。
+- 动效：主要区块通过 `IntersectionObserver` 在首次入屏时以 `400ms` 执行透明度与 `translateY(16px)` 单次显现，严禁劫持滚动或钉住场景。
+- 动效：切换手机界面或三步引导步骤时采用 `180ms` 透明度与 `translateX(8px)` 过渡；选中胶囊与价格卡片切换采用 `160ms` 色彩或阴影过渡。
+- 动效：FAQ 展开收起使用 `200ms` 网格行高过渡并同步旋转箭头图标；下载提示条（toast）进出场采用 `180ms` 动效。
+- 动效：在 `prefers-reduced-motion` 下移除所有显现、旋转、平滑滚动与过渡动效，同时完整保留所有状态切换与可见内容。
+- 图像风格：不使用任何位图或外部素材。全站视觉核心由一对精细的 CSS 手机模型（内含逼真交互行）、纯几何原创 SVG 线条无面孔通用头像、点阵背景网格以及本地数据隐私流向图构成。全部图标均为简洁原创内联 SVG 线条；严禁应用商店官方徽章、第三方品牌标志或可辨识真人形象。
 
 ## 页面与区块
-### 远程医疗产品落地页与交互式应用预览（`index.html`）
-1. **页眉与导航** — 用四个圆角矩形围绕一个小中心点，创建一个原创抽象品牌标志，绝不能是医疗十字，置于 [BRAND] 旁边。导航项为 Care topics、How it works、Pricing 和 Privacy。右侧按钮文字为 Try the demo，点击后将焦点移至手机演示。移动端上，Menu 按钮打开一个紧凑面板，包含相同的锚点，选择后关闭。
-   布局：粘性 76px 页眉，半透明 Canvas 背景，轻微模糊，底部 Line 边框。使用共享的 1180px 容器，品牌居左，桌面导航居中，CTA 居右。移动端显示品牌和一个 44px 菜单按钮。每个锚点使用 ./index.html#care、./index.html#how、./index.html#pricing 或 ./index.html#privacy。
-2. **英雄区，含预约与视频手机** — 默认眉标：'[CARE_FOCUS] · Non-emergency video visits'。H1：'Care that fits into real life.'。正文：'Book a video visit, see what to expect, and stay clear on costs with [BRAND]. Designed for [AUDIENCE], with sample screens you can explore before you download.'。主 CTA：Explore the demo；次 CTA：See pricing。添加 'Static product preview · No personal or health information required'。在手机上方，Booking / Video visit 分段控件改变强调并选择移动端可见的手机。预约手机显示 Book a visit 和 What would you like to discuss?。包含原因标签 Cold symptoms、Skin question 和 Allergy follow-up；日期标签 Today、Tomorrow 和 Friday；时间按钮 9:30 AM、11:00 AM 和 2:15 PM。选择每一项会更新摘要，例如 Skin question · Tomorrow · 11:00 AM。Review sample visit 会显示内联确认：Sample visit ready — no information was sent。视频手机显示 Video visit、Mara Ellison · Care clinician、示例 08:24 计时器、通用无面部线条头像，以及三行笔记：Discuss symptoms、Ask questions、Agree on next steps。麦克风和摄像头按钮切换其本地激活图标；Visit notes 展开笔记面板。不要请求真实设备访问权限。当变量变化时，调整专业角色和每个主题。
-   布局：使用两栏英雄区，0.9fr 文案和 1.1fr 产品舞台，垂直居中，顶部内边距 64px，底部内边距 80px。H1 最大宽度设为 560px，正文设为 520px。产品舞台高 620px，带柔和 Mint 径向光晕、一个小 Coral 球体和微妙的点状网格。渲染一个 278×560px 的预约手机，旋转 -3 度，以及一个 258×528px 的视频手机，旋转 4 度，重叠 32px，白色屏幕、深色 9px 外壳、柔和分层阴影、扬声器槽和 home 指示条。两者在桌面端均保持可见；移动端堆叠文案，仅显示选中的 250×500px 手机，无旋转或水平溢出。
-   动效：使用指定的英雄区入场动画。切换分段屏幕时，活动手机交叉淡入淡出并向前移动 12px；选中的原因、日期和时间填充 Mint 并带 Teal 边框。绝不自动播放通话或计时器。
-3. **保障条** — 三组简洁的保障配对：Clear before you book / Sample prices shown up front；Private by default / No form submissions in this demo；Clear boundaries / Not for emergencies — contact local emergency services。
-   布局：全宽条带，顶部和底部 Line 边框，三列共享容器。每个单元格有一个小的原创 SVG 图标、一个半粗体标题和一行弱化文字；移动端堆叠单元格并带分隔线。
-4. **护理主题** — 眉标：Care topics。H2：Start with what you need today。引言：Use these examples to choose a conversation, not to self-diagnose。六张可选卡片：Cold & sinus / Talk through symptoms and everyday next steps；Skin questions / Share what you have noticed in a video conversation；Allergies / Discuss triggers, history, and questions to raise；Digestive concerns / Describe changes and decide what to discuss；Medication questions / Review the information you want to ask about；General wellness / Make time for routine, non-emergency guidance。选择卡片会标记一个勾选，并显示 Selected: [topic] 以及一个 Open sample booking 按钮。该按钮将主题应用到预约手机并滚动到它。为 [CARE_FOCUS] 调整所有六个主题。
-   布局：为此区块设置 id=care。将标题和引言放在窄左栏，右侧放一个小型选中主题状态，然后使用三列两行的卡片网格，间距 16px。卡片为白色，20px 圆角，原创 24px 线条图标，文字间距宽松。平板宽度使用两列，移动端一列。
-   动效：悬停时，卡片上浮 3px 并加强边框；选择时，以 180ms 描边过渡绘制勾选。减少动效时移除上浮和绘制动画。
-5. **三步产品导览** — 眉标：How it works。H2：From question to conversation in three steps。步骤 01 Share what is on your mind / Choose a sample topic and answer a short, non-sensitive prompt。步骤 02 Pick a time / Compare example slots and review the illustrative cost。步骤 03 Join from your device / Open the video screen and explore the visit controls。每个步骤是一个按钮，在紧凑主题表单、日程列表和视频 UI 之间切换相邻的产品面板。包含进度标签 Step 1 of 3 以及 Previous / Next 按钮，并具有正确的禁用状态。所有内容均为源自变量的虚构示例数据。
-   布局：为此区块设置 id=how。在白色 30px 圆角面板内使用 5/7 列网格。步骤位于左侧，带有大号弱化数字和小型垂直连接线；右侧是 520px 高的 Mint 工作区，包含一个详细的代码绘制应用窗口。保持活动步骤和活动屏幕对齐。移动端上，将步骤作为水平三项选择器放在 440px 工作区上方。
-   动效：使用指定的 180ms 交叉淡入淡出切换工作区，并更新一条细 Teal 进度条。不要自动播放步骤。
-6. **自费和保险定价** — 眉标：Sample pricing。H2：Know the example cost before the visit。引言：Compare two fictional pricing paths. These figures are illustrative, not quotes or coverage guarantees。Self-pay / With insurance 切换会改变强调的卡片和摘要。自费卡片：[VISIT_PRICE] per video visit、No membership required、Illustrative price for this demo、Review before confirming。保险卡片：$15 sample estimated copay、Actual coverage varies by plan、Eligibility would need verification、Estimate is not a guarantee。卡片下方，动态注释显示 Self-pay selected: one sample price with no membership，或 Insurance selected: a fictional copay that would require plan verification。绝不要提及真实保险公司或编造折扣。
-   布局：为此区块设置 id=pricing。居中标题和切换，然后在 760px 宽的两列网格中显示两张等宽的白色卡片。活动卡片有 2px Teal 边框和一个小型 Selected 标签；非活动卡片保持可读。将价格放在同一强基线上，并使用三行紧凑的详情行和原创勾选图标。移动端堆叠卡片，同时保留切换。
-   动效：定价选择变化时，使用 160ms 的边框和阴影变化；不要动画数字或隐藏任一价格。
-7. **隐私与信任** — 眉标：Privacy in this preview。H2：Explore without handing over personal information。正文：Try every screen without entering a name, email, symptom, or payment detail. This static demo does not request camera or microphone access and sends nothing to a server。三点：Nothing submitted / Buttons update only this browser preview；No device access / Video and microphone controls are visual demonstrations；Clear boundaries / For emergencies, contact local emergency services instead。包含一个小型示意图，标注 Your device → Local preview → No upload。不要添加安全认证、合规印章、加密声明或未经支持的保证。
-   布局：为此区块设置 id=privacy。使用 Night 30px 圆角面板，白色标题、浅 Mint 正文，两栏布局。三点堆叠在左侧；右侧包含一个大型 Surface/10 卡片，带三个连接的示意图节点、虚线，以及 No upload 前的原创停止图标。移动端上，堆叠内容并使示意图垂直。
-   动效：以小幅交错显示三点。示意图保持静态，以便其不上传信息始终清晰可读。
-8. **常见问题** — H2：探索之前，先给你直截了当的答案。手风琴项：我可以在紧急情况下使用 [BRAND] 吗？/ 不可以。此概念仅适用于非紧急就诊主题。如需紧急帮助，请联系当地急救服务。预约演示会创建真实预约吗？/ 不会。它只会更改你浏览器中的屏幕，不会存储或发送任何预约数据。我的保险会覆盖一次就诊吗？/ $15 共付额是虚构的示例内容，并非保障范围估算。真实服务必须在报价前核实你的保险计划。该应用能诊断或治疗疾病吗？/ 此演示不提供任何医疗建议、诊断或治疗。它只展示访客可能如何浏览一个虚拟护理应用。当我选择下载按钮时会发生什么？/ 会有一条消息说明这只是静态预览。不会打开应用商店，也不会下载任何文件。围绕替代护理重点重写答案，同时不削弱这些边界。
-   布局：使用两栏布局，左侧放置标题和一条简短的“仅限非紧急护理”说明，右侧放置五行白色手风琴行。初始展开第一项，只允许一项展开，并提供 aria-expanded 以及可用键盘操作的按钮。
-9. **下载预览和页脚** — H2：随身携带更从容的护理体验。正文：预览 [BRAND] 的 iOS 和 Android 下载路径。使用两个原创按钮，分别标注为 Download for iOS / App preview 和 Get the Android app / App preview，并使用通用智能手机和下载 SVG 图标，而不是平台徽章。任一按钮都会打开一个可关闭的 toast：Static preview: no download is available。页脚：[BRAND]，非紧急虚拟护理概念。所有名称、价格和屏幕均为虚构示例。重复四个导航锚点，并包含可选的 [CREDIT] 链接。
-   布局：将 CTA 居中放置在一个 Mint 色、30px 圆角的面板中，桌面端内边距为 64px，移动端为 40px。将两个深色胶囊按钮并排放置，并在移动端全宽堆叠。将 toast 放在底部居中、安全区域偏移之上。最后以简单的页脚行收尾，左侧为品牌和免责声明，右侧为导航，信用信息位于下方。
-   动效：toast 以 180ms 淡入并上浮，除非被关闭，否则保持可见四秒，并且绝不跳转离开或发起下载。
+### 远程医疗产品落地页与交互式应用预览 (`index.html`)
+1. **顶栏与导航（Header and navigation）** — 在 `[BRAND]` 旁创作一枚由四个圆角矩形环绕中心小圆点组成的原创抽象品牌标志（绝不使用医疗十字标志）。导航项依次为「问诊主题」、「使用流程」、「参考费用」、「隐私说明」。右侧按钮文字为「体验演示」，点击将焦点平稳移至首屏手机演示区。移动端提供「菜单」按钮，点击展开紧凑导航面板并在选中任意锚点后自动收起。
+   布局：吸顶 `76px` 顶栏，采用半透明画布暖白底色、轻柔毛玻璃模糊与细线青灰底边。复用 `1180px` 共享容器，品牌居左、桌面端导航居中、行动按钮居右。移动端仅展示品牌与 `44px` 菜单按钮。所有导航锚点均采用 `./index.html#care`、`./index.html#how`、`./index.html#pricing`、`./index.html#privacy`。
+2. **首屏与预约/视频双演示手机（Hero with booking and video phones）** — 默认眉标：「[CARE_FOCUS] · 非紧急视频问诊」。H1 主标题：「融入日常生活的从容照护。」正文：「通过 [BRAND] 预约视频问诊，提前了解流程与透明参考费用。专为 [AUDIENCE] 设计，下载前即可在线试玩示例界面。」主按钮：「体验在线演示」；次按钮：「查看参考费用」。下方补充一行说明：「静态产品预览 · 无需填写任何个人或健康信息」。双手机上方设「预约挂号 / 视频问诊」分段切换控件，在桌面端切换视觉重心，在移动端切换当前展示的手机屏。预约手机屏幕标题为「预约一次问诊」与「您今天想咨询什么？」，包含三枚事由胶囊（「感冒症状」、「皮肤疑问」、「过敏随访」）、三枚日期胶囊（「今天」、「明天」、「周五」）以及三枚时段按钮（「上午 9:30」、「上午 11:00」、「下午 2:15」）。每次点选实时更新汇总行（例如「皮肤疑问 · 明天 · 上午 11:00」）。点击「核对示例预约」后在屏内展开确认条：「示例预约已就绪——未发送任何信息。」视频手机屏幕显示「视频问诊」、「玛拉·埃利森 · 接诊医师」、静态示例计时「08:24」、无面孔几何线条头像，以及三条问诊提纲行：「沟通症状表现」、「提出关注问题」、「确认后续建议」。麦克风与摄像头按钮可在本地切换启用/静音图标状态；点击「问诊笔记」可展开/收起笔记面板。严禁请求真实设备权限。当变量值变更时，同步改写专业角色与全部问诊主题。
+   布局：双栏首屏，文案占 `0.9fr`、产品演示舞台占 `1.1fr`，垂直居中，顶部内边距 `64px`、底部 `80px`。H1 最大宽度 `560px`，正文最大宽度 `520px`。产品舞台高度 `620px`，衬以柔和薄荷浅绿径向光晕、一枚小巧珊瑚橘光球与细腻点阵底纹。桌面端并排渲染一台逆时针旋转 `-3deg` 的 `278×560px` 预约手机与一台顺时针旋转 `4deg` 的 `258×528px` 视频手机，两者交叠 `32px`，采用纯白屏幕、深色 `9px` 边框机身、多层柔和阴影、听筒槽与底部指示条，两台手机在桌面端均完整可见；移动端纵向堆叠文案区，且仅水平居中展示当前选中的一台 `250×500px` 手机，取消旋转且绝不横向溢出。
+   动效：沿用既定首屏入场动效。切换分段控件时，当前手机屏交叉淡入并向前轻移 `12px`；选中的事由、日期与时段采用薄荷浅绿填充配松石青边框。严禁自动播放通话或计时器。
+3. **安心保障条（Assurance strip）** — 三组简明安心承诺：「预约前心中有数 / 事前透明展示示例费用」；「默认本地隐私 / 本演示不提交任何表单」；「清晰服务边界 / 非紧急问诊——如遇急症请联系当地急救服务」。
+   布局：通栏横带，上下加细线青灰边框，内部为 `1180px` 共享容器三列排布。每列包含一枚小巧原创 SVG 图标、半粗体标题与一行柔灰青说明；移动端带分割线纵向堆叠。
+4. **问诊主题（Care topics）** — 眉标：「问诊主题」。H2：「从您今天的需求开始。」导语：「借助这些常见示例选定沟通方向，而非用于自我诊断。」六张可选卡片：「感冒与鼻窦不适 / 梳理日常症状与居家照护步骤」；「皮肤疑问 / 在视频沟通中描述观察到的变化」；「过敏咨询 / 讨论常见诱因、既往情况与想问的问题」；「消化道不适 / 整理近期变化并明确待沟通重点」；「用药疑问 / 梳理希望向专业人士咨询的用药信息」；「日常健康管理 / 预留时间获取常规非紧急健康指导」。点击选中任一卡片后显示勾选标志，并更新「已选：对应主题」状态条及「在预约演示中打开」按钮；点击该按钮将所选主题同步填入首屏预约手机并平滑滚动至演示区。若 `[CARE_FOCUS]` 变更，同步重写全部六项主题。
+   布局：区块设置 `id=care`。上方左侧放标题与导语，右侧展示紧凑的已选主题状态；下方为 3 列 × 2 行卡片网格，间距 `16px`。卡片为纯白底、`20px` 圆角、配 `24px` 原创线条图标与充裕文字留白。平板端为 2 列，移动端为 1 列。
+   动效：卡片悬停上浮 `3px` 并加深边框；选中时以 `180ms` 描边过渡画出勾选图标。减少动态效果模式下移除上浮与描边绘制。
+5. **三步产品引导演示（Three-step product walkthrough）** — 眉标：「使用流程」。H2：「从疑问到对话，只需三步。」步骤 01「说说您的关注点 / 挑选一个示例主题并回答简短的非敏感引导」；步骤 02「选择合适时段 / 对比示例可约时间并预览示意费用」；步骤 03「用手机加入问诊 / 打开视频屏幕，熟悉各项问诊控制功能」。每一步本身都是可点击按钮，用于将右侧产品面板在紧凑主题表单、时段列表与视频问诊界面间切换。附带「第 1 / 3 步」进度提示以及带正确禁用态的「上一步 / 下一步」按钮。全部内容均为源自变量的虚构示例数据。
+   布局：区块设置 `id=how`。在纯白 `30px` 圆角大面板内采用 5/7 列分栏。左侧放置三步按钮、大号柔灰青步骤编号与纤细纵向连接线；右侧为高 `520px` 的薄荷浅绿工作区，内嵌一个精细的代码绘制应用窗口，始终保持当前步骤与右侧画面一致。移动端将三步改为横向三项选择器置于 `440px` 高的工作区上方。
+   动效：右侧工作区按既定 `180ms` 交叉淡化切换，并同步更新细长松石青进度条。严禁自动轮播步骤。
+6. **自费与医保示例费用（Self-pay and insurance pricing）** — 眉标：「参考费用」。H2：「问诊前，先看清示例价格。」导语：「对比两条虚构费用路径。以下金额仅供示例参考，不构成正式报价或医保报销承诺。」顶部「自费问诊 / 配合医保」切换开关用于切换重点高亮卡片与下方说明。自费卡片：「[VISIT_PRICE] / 次视频问诊」·「无需开通会员」·「本演示示意价格」·「确认预约前清晰可见」。医保卡片：「$15 示例预估自付额」·「实际覆盖范围因方案而异」·「具体资格需由服务方核验」·「预估金额不构成报销保证」。两卡下方动态显示一行总结：「当前已选：自费问诊——单次示例明码标价，无需会员」或「当前已选：配合医保——虚构自付额示例，实际需核验保障方案」。严禁提及真实保险公司名称或虚构折扣。
+   布局：区块设置 `id=pricing`。标题与切换开关居中，下方在 `760px` 宽双列网格中并排呈现两张等高纯白卡片。当前选中卡片配 `2px` 松石青边框与小巧「当前选中」标签；另一张卡片依然保持清晰可读。金额置于醒目统一基线，下方为三条带原创勾选图标的紧凑说明行。移动端纵向堆叠卡片并保留切换开关。
+   动效：切换路径时边框与阴影执行 `160ms` 过渡；不对数字做滚动动画，也不隐藏任一价格。
+7. **隐私与透明说明（Privacy and trust）** — 眉标：「本预览的隐私边界」。H2：「无需交出个人信息，即可完整体验。」正文：「无需输入姓名、邮箱、真实症状或支付信息，即可试用全部界面。本静态演示不会请求摄像头或麦克风权限，也不会向服务器发送任何数据。」三条核心说明：「零数据提交 / 所有按钮仅更新当前浏览器内的本地预览」；「不调用硬件权限 / 视频与麦克风开关仅为视觉交互示范」；「明确服务边界 / 遇紧急医疗状况请直接联系当地急救服务」。配一幅简洁流向示意图，标注「您的设备 → 本地预览 → 不上传数据」。严禁添加安全认证徽章、合规印章、加密宣传或缺乏依据的担保话术。
+   布局：区块设置 `id=privacy`。采用静夜深青 `30px` 圆角面板，纯白标题、淡薄荷绿正文，双栏排布。左侧纵向列出三条说明；右侧为一块 10% 透明纯白底卡片，呈现三个互联节点、虚线连接以及位于「不上传数据」前的原创停止图标。移动端纵向堆叠内容，并将流向图转为竖向排列。
+   动效：三条说明以轻微小错峰显现。流向图保持完全静止，确保「不上传数据」信息时刻一目了然。
+8. **常见问题（Frequently asked questions）** — H2：「体验前，先把关键问题说清楚。」五条手风琴问答：「紧急情况可以使用 [BRAND] 吗？ / 不可以。本产品概念仅面向非紧急问诊主题。如遇紧急状况，请立即联系当地急救服务。」；「预约演示会生成真实挂号吗？ / 不会。它仅在当前浏览器中切换预览状态，不会保存或发送任何预约数据。」；「我的保险能报销问诊费吗？ / 页面中的 $15 自付额纯属虚构示例，并非实际报销估算。真实服务须在报价前核验您的具体保障方案。」；「这款应用能诊断或治疗疾病吗？ / 本演示不提供任何医疗建议、诊断或治疗，仅用于展示访客如何浏览一款远程医疗应用。」；「点击下载按钮会发生什么？ / 页面会弹出提示，说明这是静态产品预览。不会跳转任何应用商店，也不会下载文件。」当问诊方向变化时同步改写答案，但绝不削弱上述边界声明。
+   布局：双栏布局，左侧放标题与简短的「仅限非紧急健康咨询」说明，右侧放五条纯白手风琴折叠项。默认展开第一项、同时仅展开一项，为按钮提供 `aria-expanded` 与完整键盘操作支持。
+9. **下载预览与页脚（Download preview and footer）** — H2：「把更从容的问诊体验装进口袋。」正文：「预览 [BRAND] 的 iOS 与 Android 下载入口。」两枚原创深色胶囊按钮，分别标为「下载 iOS 版 / 应用预览」与「获取 Android 版 / 应用预览」，配通用智能手机与下载原创 SVG 图标（绝不使用官方商店徽章）。点击任一按钮均弹出可手动关闭的提示条（toast）：「静态预览：当前暂无可下载安装包。」页脚：`[BRAND]`、「非紧急远程医疗产品概念。所有姓名、价格与界面均为虚构示例。」重复四条顶栏导航锚点，并包含可选的 [CREDIT] 链接。
+   布局：下载区居中置于薄荷浅绿 `30px` 圆角面板中，桌面端内边距 `64px`、移动端 `40px`。两枚深色胶囊按钮桌面端并排居中、移动端通栏纵向堆叠。提示条固定于视口底部居中并留出安全区偏移。页脚采用简洁横排结构，左侧品牌与免责说明、右侧导航链接、下方致谢信息。
+   动效：提示条以 `180ms` 淡入并上浮，除非用户手动关闭，停留四秒后自动收起；严禁跳转外部页面或触发实际文件下载。
 
-## 资产
-- 图片：不要使用位图或下载的图片。用 React、CSS 和原创内联 SVG 绘制两部手机、每个应用界面、通用无脸头像、装饰性字段和隐私示意图。将这些作为原创代码绘制视觉素材记录在 ASSETS.md 中。
-- 图标：将所有界面图标绘制为 React 组件内的原创内联 SVG 描边；不要使用品牌标识、应用商店徽章、第三方图标包或外部图标文件。在 ASSETS.md 中记录原创 SVG 图形。
-- 字体：通过 @fontsource-variable/fraunces 和 @fontsource-variable/inter 自托管 Fraunces Variable 和 Inter Variable。在 ASSETS.md 中列出两个包名、https://www.npmjs.com/package/@fontsource-variable/fraunces 和 https://www.npmjs.com/package/@fontsource-variable/inter、作为包作者的 Fontsource，以及字体的 OFL-1.1。
+## 素材
+- 图片：不使用任何位图或外部下载图片。两台手机模型、全部应用屏幕、通用无面孔线条头像、装饰点阵与隐私流向图均使用 React、CSS 与原创内联 SVG 绘制，并在 `ASSETS.md` 中记录为原创代码绘制视觉资产。
+- 图标：全部界面图标在 React 组件中以原创内联 SVG 线条绘制；严禁使用品牌标志、应用商店官方徽章、第三方图标/Logo 包或外部图标文件。在 `ASSETS.md` 中记录这些原创 SVG 图形。
+- 字体：通过 `@fontsource-variable/fraunces` 与 `@fontsource-variable/inter` 本地自托管 Fraunces Variable 与 Inter Variable。在 `ASSETS.md` 中列出两个包名、https://www.npmjs.com/package/@fontsource-variable/fraunces 与 https://www.npmjs.com/package/@fontsource-variable/inter、包作者 Fontsource 以及字体许可证 OFL-1.1。
 
-## 禁止事项
-- 不得复制或引用任何现有的远程医疗产品、品牌名称、标志、标语、文案、专有应用界面或标志性插画。
-- 不得使用官方应用商店徽章、Apple 或 Google 标志、真实保险公司名称、第三方标志包、商业字体或受限素材；只能使用指定的原创 SVG 图标和自托管的 OFL 字体。
-- 不得作出诊断、治疗或疗效声明、效果承诺、保险保证、急救承诺，或缺乏支持的安全性、隐私、认证或合规声明。
-- 不得使用真实患者或临床医生的身份、照片、肖像、证言、资质、评分、下载量或使用数据；所有示例人物和内容必须为虚构且不可识别。
-- 不得请求、收集、传输或持久化真实姓名、联系方式、健康信息、支付详情、摄像头数据或麦克风数据；所有交互均为本地静态演示状态。
-- 不得添加后端、服务器代码、API 路由、数据库、身份验证、真实预约、真实视频通话、外部表单提交、第三方 API、分析或实际下载。
-- 不得使用图库照片、位图素材、占位图服务、热链接资源、CDN 脚本、CDN 样式表、外部字体 URL，或渲染演示中的任何网络依赖。
-- 不得留下无效控件：原因、日期、时间、评价、视频开关、护理主题、步骤导航、定价、FAQ、移动端菜单、下载按钮和 toast 关闭都必须产生指定的本地响应。
-- 不得使用裸目录内部链接；将单页保持在 index.html，并使用指定的 ./index.html#... 锚点链接和相对资源路径。
-- 不得发布 source map、将 src/ 复制到 dist/、使 dist/ 超过 20 MB，或更改固定构建命令 npm run build。
-- 不得添加 SEO 元数据、Open Graph 标签、JSON-LD、站点地图或关键词堆砌的标题；只能使用纯 [BRAND] 文档标题和原创 favicon。
-- 不得在 1440×900 和 390×844 下出现水平溢出或控制台错误；保持 44px 点击目标、可读对比度、键盘焦点和 prefers-reduced-motion 行为。
+## 禁忌事项
+- 严禁抄袭或影射任何现有远程医疗产品、品牌名、标志、口号、文案、专有应用界面或标志性插画。
+- 严禁使用官方应用商店徽章、Apple 或 Google 商标、真实保险机构名称、第三方图标包、商业付费字体或受限素材；仅使用指定的原创 SVG 图标与本地自托管 OFL 字体。
+- 严禁作出医疗诊断、治疗或疗效承诺、有效率宣称、医保报销保证、急诊救治承诺，或缺乏依据的安全、隐私、认证及合规宣称。
+- 严禁使用真实患者或医生身份、照片、肖像、证言、执业编号、评分、下载量或使用人次；所有示例人物与内容均须为虚构且不可辨识。
+- 严禁请求、收集、传输或持久化真实姓名、联系方式、健康信息、支付信息、摄像头数据或麦克风数据；所有交互均为纯前端本地静态演示状态。
+- 严禁添加后端、服务端代码、API 路由、数据库、身份认证、真实挂号预约、真实视频通话、外部表单提交、第三方 API、统计脚本或真实文件下载。
+- 严禁使用图库照片、位图插画、占位图服务、外链热加载资源、CDN 脚本、CDN 样式表、外部字体链接或任何渲染期网络依赖。
+- 严禁留存死按钮或无效控件：事由、日期、时段、核对预约、视频开关、问诊主题、步骤切换、价格切换、FAQ、移动端菜单、下载按钮与提示条关闭均须产生规范定义的本地响应。
+- 严禁使用裸目录站内链接；保持单页 `index.html` 结构并使用 `./index.html#...` 锚点链接及相对资源路径。
+- 严禁输出 source maps、严禁将 `src/` 复制到 `dist/`、确保 `dist/` 不超过 20 MB，且不得更改固定构建命令 `npm run build`。
+- 严禁堆砌 SEO 元数据、Open Graph 标签、JSON-LD、站点地图或关键词堆砌标题；仅保留简洁的 `[BRAND]` 文档标题与原创 favicon。
+- 严禁在 1440×900 与 390×844 下出现横向溢出或控制台报错；保持 `44px` 最小触控区、可读对比度、清晰键盘焦点与完整的 `prefers-reduced-motion` 支持。
 
 ---
-— Prompt by VibeFather · https://vibefather.ai/t/telehealth-app-landing-page · CC BY-NC 4.0 (non-commercial; commercial use needs a VibeFather Pro license) · Request removal: https://vibefather.ai/takedown
+— Prompt by VibeFather · https://vibefather.ai/t/telehealth-app-landing-page · CC BY-NC 4.0（非商业用途；商业使用需购买 VibeFather Pro 授权） · 移除申请：https://vibefather.ai/takedown

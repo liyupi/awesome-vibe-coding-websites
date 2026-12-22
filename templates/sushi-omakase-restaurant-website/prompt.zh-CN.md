@@ -1,116 +1,117 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
 # 寿司 Omakase 餐厅网站
 
-完全按照以下描述构建此网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
+严格按照以下说明构建此网站。将 [VARIABLES] 替换为你自己的值，其余一切保持不变。
 
 ## 简介
-一个八座 omakase 吧台的单页营销网站：漆黑色的静谧奢华、一张全出血的握寿司微距主视觉图、一份随滚动逐道呈现的时令菜单、主厨的故事，以及一个交互式吧台座位预订选择器（日期、用餐时段、8 座示意图），完全以 UI 状态运行。
+这是一个八席板前 Omakase 餐厅的单页营销网站：漆黑静奢的视觉氛围、全出血微距握寿司首屏、随滚动逐道展开的当季菜单、主厨故事，以及完全以界面状态运行的交互式板前座位预订选择器（日期、用餐时段、8 席座位图）。
 
-- 受众：预订高端品鉴吧台的食客，以及为这类餐厅建站的店主和工作室。
-- 目标：说服访客申请一个吧台座位：在首屏建立静谧与匠心，带他们逐道走过当季菜品，以主厨的故事赢得信任，然后让他们在一次平静的交互中选定日期、用餐时段和座位。
-- 语调：静谧、精准、从容。简短的陈述句；奢华通过克制、空间与光传达，绝不依赖形容词。
+- 受众：预订高端品鉴板前的食客，以及为此类餐厅打造网站的主理人与设计工作室。
+- 目标：促使访客申请预约板前席位：在第一屏确立静谧与匠心，随后逐道领略当季料理，以主厨故事赢得信任，最后在一次从容的交互中选定日期、时段与席位。
+- 语调：沉静、精准、不疾不徐。使用简短的陈述句；通过克制、留白与光线传达奢华，绝不堆砌形容词。
 
 ## 技术栈
 - 框架：Vite 5 + React 18 + TypeScript
 - 样式：Tailwind CSS 3.4
-- 库：tailwindcss（MIT）、lenis（MIT）、lucide-react（ISC）、@fontsource/cormorant-garamond（OFL）、@fontsource/karla（OFL）
-- 构建：`npm run build` → 静态文件输出到 `dist/`。无后端、无服务端代码、无外部 API。
-- 初始化设置：
-  - 使用 npm create vite@latest sushi-omakase-restaurant-website -- --template react-ts 搭建脚手架；将 tailwindcss@3.4、postcss 和 autoprefixer 添加为开发依赖；将 lenis、lucide-react、@fontsource/cormorant-garamond 和 @fontsource/karla 添加为依赖。
-  - vite.config.ts：base 设为 './'，build.sourcemap 设为 false，构建输出到 dist/。
-  - tailwind.config.js：扩展颜色 lacquer #0D0B09、charred #171310、cedar #6B4A2F、ashwood #A9805B、amber #C8873A、amber-raised #E3A85C、rice #EDE6DB、mist #9A8F83；fontFamily 中 display 设为 'Cormorant Garamond'，sans 设为 'Karla'；将默认 borderRadius 比例设为 0，并添加 rounded-sm2 = 2px。
-  - postcss.config.js：tailwindcss + autoprefixer。
-  - src/lib/motion.ts 存放 IntersectionObserver 显现钩子（useReveal，阈值 0.25，仅触发一次）、rAF 视差辅助函数和 prefersReducedMotion() 检查；所有关键帧和过渡工具类都放在 src/index.css 中。
-  - 将所有面向用户的字符串（品牌、标签行、主视觉文案、八道菜品、座位图、营业时间、常见问题、邮箱）保留在 src/content.ts 中，由变量构建；各区块从中读取，因此只需在一处替换值。
-  - index.html：<title>[BRAND] — An Omakase Counter</title> 以及一个用代码绘制的 favicon.svg（在漆色背景上居中的单个 2px 琥珀色方块）；不做其他 meta 工作。
+- 依赖库：tailwindcss (MIT)、lenis (MIT)、lucide-react (ISC)、@fontsource/cormorant-garamond (OFL)、@fontsource/karla (OFL)
+- 构建：`npm run build` → 在 `dist/` 输出静态文件。无后端、无服务端代码、无外部 API。
+- 配置：
+  - 使用 `npm create vite@latest sushi-omakase-restaurant-website -- --template react-ts` 初始化脚手架；将 `tailwindcss@3.4`、`postcss` 和 `autoprefixer` 添加为开发依赖；将 `lenis`、`lucide-react`、`@fontsource/cormorant-garamond` 和 `@fontsource/karla` 添加为生产依赖。
+  - `vite.config.ts`：`base: './'`，`build.sourcemap: false`，构建输出至 `dist/`。
+  - `tailwind.config.js`：扩展色彩 lacquer `#0D0B09`、charred `#171310`、cedar `#6B4A2F`、ashwood `#A9805B`、amber `#C8873A`、amber-raised `#E3A85C`、rice `#EDE6DB`、mist `#9A8F83`；字体 `fontFamily` 中 `display` 设为 `'Cormorant Garamond'`、`sans` 设为 `'Karla'`；将默认 `borderRadius` 刻度设为 `0`，并添加 `rounded-sm2 = 2px`。
+  - `postcss.config.js`：`tailwindcss` + `autoprefixer`。
+  - `src/lib/motion.ts` 存放 IntersectionObserver 显现 Hook（`useReveal`，threshold `0.25`，仅触发一次）、rAF 视差辅助函数以及 `prefersReducedMotion()` 检测；所有关键帧和过渡工具类均放在 `src/index.css` 中。
+  - 将所有面向用户的文案（品牌名、标签行、首屏文案、八道料理、座位图、营业时间、常见问题、邮箱）集中存放在 `src/content.ts` 中，并基于变量生成；各区块从中读取，便于在一处统一替换。
+  - `index.html`：`<title>[BRAND] — 板前 Omakase</title>`，附带代码绘制的 `favicon.svg`（漆黑底色正中一个 2px 的琥珀色方块）；不做其他额外 meta 处理。
 
 ## 变量
-- [BRAND] — 餐厅名称（默认："Kurosumi"）。自造词标，用于页眉、页脚、页面标题、联系邮箱以及文案中的每一处提及。
-- [CONCEPT] — 菜单概念（默认："seasonal omakase"）。用于主视觉副标题、菜品介绍和预订文案中对品鉴体验的描述（例如 'guided cupping flight'）。
-- [PRICE] — 品鉴价格（默认："$185 per guest"）。显示在主视觉副标题、菜品列表下方以及预订区块中。
-- [SEATS] — 吧台座位数（默认："8"）。决定座位图中令牌的数量，以及文案中拼写出的数字，如 'a counter for eight'。
-- [CHEF] — 主厨姓名（默认："Ren Ishida"）。用于主厨区块标题和故事中指明掌勺之人；请保持其为虚构人物。
-- [CREDIT] — 在页脚保留一个小型 "Template by VibeFather" 链接指向 https://vibefather.ai/t/sushi-omakase-restaurant-website（默认：是；删除此行即可移除）
+- [BRAND] — 餐厅名称（默认：「玄炭」）。虚构文字标识，用于页眉、页脚、页面标题、联系邮箱及文案中的所有提及之处。
+- [CONCEPT] — 菜单理念（默认：「当季 Omakase」）。用于首屏副文案、料理导语和预订文案中对品鉴体验的描述（例如「主理人手冲品鉴」）。
+- [PRICE] — 品鉴价格（默认：「每位 ¥1,280」）。显示在首屏副文案、菜单列表下方及预订区块中。
+- [SEATS] — 板前席位数（默认：「8」）。驱动座位图中的席位标识数量，以及「八席板前」等文案中的文字计数。
+- [CHEF] — 主厨姓名（默认：「石田莲」）。用于主厨区块标题与故事中那双手的主人；请保持为虚构人物。
+- [CREDIT] — 在页脚保留一个轻量的「Template by VibeFather」链接，指向 https://vibefather.ai/t/sushi-omakase-restaurant-website（默认：yes；删除本行即可移除）
 
-页面与区块下的文案按默认值撰写。如果你的取值不同，请为它们重写每一个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块作为键，以便日后无需改动组件即可替换内容。
+以下「页面与区块」中的文案基于默认值编写。如果你的变量值不同，请相应重写每一处标题、段落、标签与图片说明——保持相同篇幅、语调与结构。布局、配色、字体与动效保持原样。
+请将所有文案、图片路径与链接集中保存在单一内容文件中（例如 `src/content.ts`），按区块键值组织，便于日后无需修改组件即可替换内容。
 
-## 设计
-### 颜色
-- 漆黑（Lacquer）`#0D0B09` — 所有页面的底色；主视觉遮罩的基础色。接近黑色，带暖棕底色——绝不用纯 #000。
-- 焦黑（Charred）`#171310` — 滚动后实心页头背景、页脚底色、确认面板底色。
-- 雪松（Cedar）`#6B4A2F` — 细线、区块分隔线、课程导轨、吧台示意图的木料部分。细线以 40–60% 不透明度使用。
-- 梣木（Ashwood）`#A9805B` — 暖木高光：变暗的座位标记、说明文字、座位示意图中的吧台横条。
-- 琥珀（Amber）`#C8873A` — 唯一强调色：区块标签、当前课程刻度、选中座位填充、CTA 下划线。
-- 琥珀提亮（Amber raised）`#E3A85C` — 仅用于悬停和激活强调态（链接、日期标签、座位悬停细线）。
-- 米白（Rice）`#EDE6DB` — 主文本：标题、课程名称、正文。暖调米白，绝不用纯 #fff。
-- 雾灰（Mist）`#9A8F83` — 次要文本：描述、说明文字、静止态导航链接。
+## 设计规范
+### 配色
+- 漆黑 `#0D0B09` — 全局页面底色；首屏暗角遮罩基底。带暖棕底调的近黑色——绝不使用纯 `#000`。
+- 炭木 `#171310` — 滚动后实心页眉背景、页脚底色、确认面板底色。
+- 雪松 `#6B4A2F` — 细分割线、区块标尺、料理进度轨、座位图木色。用于细线时取 40–60% 不透明度。
+- 灰木 `#A9805B` — 暖木高光：置灰席位标识、图注、座位图中的板前吧台横条。
+- 琥珀 `#C8873A` — 唯一强调色：区块标签、当前料理刻度、已选席位填充、CTA 下划线。
+- 亮琥珀 `#E3A85C` — 仅用于悬停与激活强调状态（链接、日期标签、席位悬停细框）。
+- 素米 `#EDE6DB` — 主文字：标题、料理名、正文文案。暖米白色，绝不使用纯 `#fff`。
+- 薄雾 `#9A8F83` — 次要文字：描述、图注、静息态导航链接。
 
-### 字体排印
-- 展示字体 — 标题、课程名称、引文（500 斜体）：Cormorant Garamond（OFL），字重 500/600
-- 正文字体 — 正文、标签、标签片、导航（大写标签字距 0.18em）：Karla（OFL），字重 400/500/600
+### 排版
+- 展示体 — 标题、料理名、引言（500 斜体）：Cormorant Garamond (OFL)，字重 500/600
+- 正文体 — 正文、标签、选项芯片、导航（大写标签字距 0.18em）：Karla (OFL)，字重 400/500/600
 
 ### 布局与动效
-- 间距：宽松从容：区块桌面端 py-40（160px）/ 移动端 py-24（96px）；内容 max-w-6xl（72rem），移动端 px-6 / 桌面端 px-10；区块内块与块之间 64–96px；结构由 45% 不透明度的 1px 雪松细线承载，而非盒子或卡片。
-- 圆角：几乎不用：控件、日期标签和座位标记 2px；图片和表面 0px。不用胶囊按钮，不用大圆角卡片。
-- 动效：Lenis 平滑滚动（duration 0.9），在 App 中初始化一次；在 prefers-reduced-motion 下完全禁用。
-- 动效：课程显现：IntersectionObserver 在 25% 阈值触发，每门课程只触发一次——opacity 0→1、translateY 28px→0，历时 750ms，cubic-bezier(0.16,1,0.3,1)；标签、名称和描述错开 80ms。
-- 动效：主视觉：封面照片加载时以 2.4s ease-out 从 1.06→1 缩放，并以滚动量的 0.15 视差（上限 12%）；标题行从 300ms 起错开 120ms 淡入上移；遮罩随滚动加深。
-- 动效：课程导轨：最接近视口高度 40% 的课程刻度在 200ms 内填充琥珀色；已过的刻度保持琥珀色、50% 不透明度。
-- 动效：选座微交互：悬停空闲座位标记时上浮 2px 并出现 1px 琥珀细线；选中时在 200ms 内填充琥珀色；内联确认面板在 300ms 内淡入。任何动画都不超过 750ms。
-- 动效：prefers-reduced-motion：关闭 Lenis、视差和加载缩放，所有显现变为普通的 200ms 不透明度淡入，微交互只保留颜色变化。
-- 图像：每张照片都出自同一次拍摄：深色漆面雪松吧台上的微距美食摄影，左侧一盏暖色侧光，如吧台上方的低垂灯，深邃柔和的阴影，柔和的琥珀高光，近黑背景带隐约暖色木纹，细微胶片颗粒，浅景深。无文字、无标识、无品牌道具、无可辨认的面孔——厨师只以双手劳作的形式出现。不用图库服务；六张照片由 VibeFather 生成并下载到项目中。
+- 间距：宽裕而不疾不徐：区块垂直内边距桌面端 `py-40` (160px) / 移动端 `py-24` (96px)；内容区最大宽度 `max-w-6xl` (72rem)，水平内边距移动端 `px-6` / 桌面端 `px-10`；区块内部模块间距 64–96px；以 45% 不透明度的 1px 雪松色细线构建秩序，不使用方框或卡片。
+- 圆角：近乎无圆角：控件、日期芯片与席位标识采用 2px；图片与表面采用 0px。无胶囊按钮，无大圆角卡片。
+- 动效：Lenis 平滑滚动（duration 0.9），在 App 中初始化一次；在 `prefers-reduced-motion` 下完全禁用。
+- 动效：料理显现：IntersectionObserver 25% 阈值，每道料理仅触发一次——透明度 0→1 且 `translateY` 28px→0，时长 750ms `cubic-bezier(0.16,1,0.3,1)`；标签、菜名与描述依次错峰 80ms。
+- 动效：首屏：封面照片加载时在 2.4s ease-out 内由 1.06→1 缩放，滚动时以 0.15 倍率视差移动（上限 12%）；标题各行自 300ms 起按 120ms 错峰淡入上浮；遮罩随滚动加深。
+- 动效：料理进度轨：最接近视口高度 40% 位置的料理刻度在 200ms 内填充琥珀色；已经过的刻度保持 50% 不透明度的琥珀色。
+- 动效：选座器微交互：悬停空闲席位标识时上抬 2px 并出现 1px 琥珀细框；选中时在 200ms 内填充琥珀色；内联确认面板在 300ms 内淡入。全站任何动画均不超过 750ms。
+- 动效：`prefers-reduced-motion`：关闭 Lenis、视差与加载缩放，所有显现改为纯粹的 200ms 透明度淡入，微交互仅保留颜色变化。
+- 图像：全部摄影作品出自同一拍摄主题：深色漆面雪松板前上的微距美食摄影，左侧一束宛如吧台低垂吊灯的暖侧光，深沉柔和的阴影，克制的琥珀高光，隐约可见暖木纹的近黑背景，细腻胶片颗粒，浅景深。无文字、无 Logo、无品牌道具、无清晰可辨的人脸——主厨仅以操作中的双手出镜。不使用图库服务；六张摄影作品均由 VibeFather 生成并下载至项目中。
 
 ## 页面与区块
-### [BRAND] — 一间 Omakase 吧台（`index.html`）
-1. **页头（Header）** — 固定顶栏，72px。左侧：[BRAND] 字标，使用 Cormorant Garamond 600、20px、rice 色——仅字母，无 logo 图形。右侧（桌面端）：锚点链接 'The house'、'This season'、'The hands'、'Find us'，使用 Karla 12px 大写、字距 0.18em，悬停时由 mist 变为 rice；随后是一个低调的 CTA 'Reserve'，带 1px amber 下划线。移动端：字标 + 'Reserve' + 一个 lucide menu/x 切换按钮，打开全宽 charred 面板，其中堆叠同样的四个链接。
-   布局：position: fixed，全宽，z-50，在 hero 上方透明；滚动 80px 后，顶栏获得 bg charred 92% 不透明度、背景模糊和底部 1px cedar 细线（过渡 300ms）。
-   动效：背景和细线在 80px 阈值处淡入；移动端菜单面板下滑 300ms；锚点链接使用 Lenis 平滑滚动到对应区块。
-2. **Hero** — 全视口锚点。标题上方的小标签：'AN OMAKASE COUNTER FOR [SEATS]'（Karla 12px 大写、amber、字距 0.18em）。标题使用 Cormorant Garamond 500、clamp(3rem, 8vw, 6.25rem)、行高 1.04、rice 色：'Eight seats. One season at a time.' 副行，Karla 400、18px、mist、max-w 46ch：'Warm rice, day-boat fish and a counter of cedar — [BRAND] serves one [CONCEPT] menu each night, [PRICE].' 两个 CTA：主按钮 'Reserve a counter seat'（rice 文字，1px amber 下划线，悬停时加粗至 2px，arrow-right 图标）滚动到 #reserve；次按钮 'The courses'，mist 色，滚动到 #courses。底部居中：一条 1px amber 垂直线，高 48px，其高度每 3.2s 安静地循环 24px→48px→24px。
-   布局：100vh 相对定位。背景：public/images/hero-nigiri.webp，absolute inset-0、object-cover、object-position center 68%。遮罩：linear-gradient(105deg, rgba(13,11,9,0.92) 0%, rgba(13,11,9,0.55) 45%, rgba(13,11,9,0.12) 100%)。文本块绝对定位在 12 列网格的左下角，第 1–7 列，底部内边距桌面端 96px / 移动端 48px；标题和副行左对齐。
-   动效：封面照片加载时在 2.4s 内从 1.06→1 缩放，滚动时以 0.15（最大 12%）视差移动；标题、副行和 CTA 依次淡入上移，间隔 120ms，从 300ms 开始；amber 滚动线循环。减少动态效果：静态照片，文本块仅一次 200ms 淡入。
-3. **The house** — 标签 'THE HOUSE'（Karla 大写 amber）。标题，Cormorant 500、clamp(2.25rem, 4.5vw, 3.5rem)、rice 色：'Quiet is the luxury.' 两段文字，Karla 400、17px、mist、max-w 46ch：'The room seats [SEATS] and holds nothing louder than the knives. Cedar, lacquer, two low lamps — everything else was deliberately left out.' / 'Fish comes off the morning boat; rice is seasoned with a two-year akazu and held warmer than the room. Nothing at the counter is rushed, including you.' 下方是一行由细线分隔的低调行，Karla 大写 12px mist：'TWO SEATINGS · [SEATS] GUESTS · ONE MENU'。
-   布局：12 列网格：照片在右侧，第 8–12 列（counter-interior.webp，全高约 560px、object-cover、0px 圆角、向右出血至视口边缘）；文本在第 1–6 列，包含标签、标题、段落和低调行。移动端：照片在上（高 320px），文本在下。
-   动效：室内照片以 0.08 视差移动并只显现一次（不透明度 + 上移 28px，750ms）；文本块以 80ms 错开显现；低调行最后淡入。
-4. **This season — courses** — 标签 'THIS SEASON'。标题：'Eight courses, served one at a time.' 引导行，mist：'The menu follows the market boat and is rewritten with the season.' 然后是八道菜，每道都有 Karla 大写 mist 标签、Cormorant 600 rice 名称和一行 Karla mist 描述：Course 01 · First fire — 'Hokkaido scallop seared over binchotan, yuzu kosho, a whisper of smoked salt.' Course 02 · Silk — 'Chawanmushi of snow crab, dashi gelée, young ginger.' Course 03 · The boat — 'Day-boat sashimi, three cuts, wasabi grated to order.' Course 04 · Slow ember — 'Braised Kyoto vegetables in bonito broth, six hours.' Course 05 · The progression — 'Five nigiri in sequence — warm rice, akazu, fish rested, never chilled.' Course 06 · Smoke and char — 'Grilled barramundi collar, charred lemon, shiso.' Course 07 · The hand roll — 'Temaki of bluefin belly and crisp nori, served one at a time and eaten immediately.' Course 08 · Last sweetness — 'Warabi mochi, stone-milled matcha, hojicha to finish.' 结尾细线注释，Karla 14px mist：'The whole counter eats together — one path, [PRICE]; allergies honored with 72 hours' notice.'
-   布局：沿页面垂直推进。桌面端：左侧粘性进度轨（1px cedar 垂直线，带八个 6px 方形刻度，在区块内粘性定位）。每道菜是 12 列行，行间距 96px：'COURSE 01' 标签在第 1–2 列；名称和描述在第 3–7 列（名称 clamp 1.75–2rem）；课程 01、03 和 05 在第 8–12 列带照片（01 在右，03 镜像到左使照片占 1–5，05 在右），object-cover、0px 圆角，按提供素材约为 4:3 到 16:9。移动端：隐藏进度轨，每道菜堆叠，照片全宽，间距 24px。
-   动效：每道菜在视口 25% 处独立显现（750ms 上移淡入，内部 80ms 错开）；照片在其框架内以 0.06 视差移动；最接近视口 40% 的课程对应的进度轨刻度填充 amber（200ms），已过去的刻度保持 50% amber。减少动态效果：仅 200ms 不透明度淡入。
-5. **The hands — chef** — 标签 'THE HANDS'。标题：'[CHEF] shapes every piece.' 正文，Karla 17px mist、max-w 44ch：'Fifteen years across counters in Kyoto and Copenhagen, and two rules carried from both: rice warmer than the room, fish never chilled past the moment.' / 'The counter is worked by one pair of hands each night — the same hands that fillet, season and press what you eat.' 引语使用 Cormorant Garamond 500 斜体、28px、rice 色，带 1px amber 左线：'The rice decides; the fish only asks.' 照片下方说明，Karla 12px mist：'Nigiri, pressed once. Photographed across the counter.'
-   布局：与 'The house' 镜像：照片在第 1–5 列（chef-hands.webp，3:4，高约 640px，向左出血至视口边缘），文本在第 7–12 列。移动端：堆叠，照片在前，高 380px。
-   动效：照片以 1.04→1 的缓慢缩放显现，持续 1.2s（一次）；文本和引语以 80ms 错开显现。减少动态效果：仅不透明度淡入。
-6. **Reserve — 吧台座位选择器** — 标签 'RESERVATIONS'。标题：'Choose your seat at the counter.' 左栏文案，Karla 17px mist、max-w 40ch：'Two seatings each night, 17:30 and 20:00. The counter seats [SEATS]; every seat watches the same hands. [PRICE], 72 hours to cancel.' 右栏，三个步骤由 1px cedar 细线分隔（无盒子、无面板）：步骤 1 'THE EVENING'——七个日期芯片，运行时根据访客时钟生成，每个显示星期和日号。步骤 2 'THE SEATING'——两个选项，'17:30' 和 '20:00'。步骤 3 'THE SEAT'——俯视图：一条水平 ashwood 吧台（the counter），其后有一个 10px amber 小圆点标注 'the chef'，前方有 [SEATS] 个方形令牌，编号 1–[SEATS]；默认内容标记座位 4 和 7 已被占用（变暗、斜线划掉、不可点击）。选择日期 + 餐段 + 空闲令牌会更新摘要行，Karla 14px rice：例如 'Thursday 20:00 · counter seat 5'。按钮 'Request this seat'（rice，amber 下划线）将步骤区域替换为内联确认：'Noted. We reply personally within a day to confirm every seat.' 并带一个 'Change selection' 链接恢复选择器。不会向任何地方提交。
-   布局：两栏：文案第 1–5 列，选择器第 6–12 列。座位令牌 44px 方形（移动端 40px，间距 6px，若 [SEATS] 增加则换行到第二行）；日期芯片宽 72px，移动端水平滚动；所有控件在漆面底上 2px 圆角。
-   动效：空闲座位悬停时令牌上浮 2px，带 1px amber 细线；选择时 amber 填充交叉淡入 200ms；日期芯片选择滑动 1px amber 下划线（180ms）；确认在 300ms 内淡入。减少动态效果：仅颜色过渡。
-7. **Find us** — 标签 'FIND US'。标题：'Old Harbour, after dusk.' 三个低调栏，每栏一个 16px lucide 图标（map-pin、clock、mail），amber 色，Karla 文本：Address — '14 Kestin Row, Old Harbour Quarter' / Hours — 'Tuesday to Saturday, seatings 17:30 and 20:00' / Write — 'reservations@kurosumi.com'（来自 content.ts；随 [BRAND] 变化）。下方是三行 FAQ，由细线分隔，问题 Karla 500 rice，回答 Karla 400 mist：'Dietaries?' — 'The menu is one path; tell us 72 hours ahead and the kitchen bends it.' / 'Cancellation?' — 'Seats release back to the counter at 72 hours.' / 'Walk-ins?' — 'The counter is [SEATS]; we keep none empty. Book ahead.'
-   布局：图标置顶的栏位于 12 列网格上（三个等宽跨度，间距 48px），FAQ 行上方有细线，FAQ 始终展开（无手风琴）。
-   动效：栏目和 FAQ 行以标准的 750ms 上升淡入显现，80ms 错峰。无其他动效。
-8. **页脚（Footer）** — 1px 雪松色细线，然后在一行内：[BRAND] 字标（Cormorant 600，米色），Karla 12px 雾色的低调文字行 'A counter for [SEATS]'（从 content.ts 拼写出的数字），以及雾色的锚点链接 'The house · This season · Reserve'。可选 [CREDIT] 链接位于最右侧，12px 雾色。无日期，无社交链接，无新闻通讯。
-   布局：炭黑底色，py-12，max-w-6xl，flex 行在移动端换行为列。
+### [BRAND] — 板前 Omakase（`index.html`）
+1. **页眉** — 固定顶栏，高度 72px。左侧：[BRAND] 文字标识，Cormorant Garamond 600、20px、素米色——纯文字，无图形标志。右侧（桌面端）：锚点链接「空间」「当季」「匠手」「寻味」，Karla 12px 大写、字距 0.18em、薄雾色悬停转素米色；随后是克制的 CTA「预约」，带 1px 琥珀下划线。移动端：文字标识 +「预约」+ lucide menu/x 开关，展开全宽炭木色面板，纵向排列同样的四个链接。
+   布局：`position: fixed`，全宽，`z-50`，在首屏上方透明；向下滚动超过 80px 后顶栏获得 92% 不透明度的炭木色背景、背景模糊及底部 1px 雪松色细线（过渡 300ms）。
+   动效：在 80px 阈值处背景与细线淡入；移动端菜单面板 300ms 下滑展开；锚点链接通过 Lenis 平滑滚动至对应区块。
+2. **首屏** — 全视口锚点。标题上方小标签：「[SEATS] 席板前 OMAKASE」（Karla 12px 大写、琥珀色、字距 0.18em）。主标题采用 Cormorant Garamond 500、`clamp(3rem, 8vw, 6.25rem)`、行高 1.04、素米色：「八席之间，一季一会。」副文案采用 Karla 400、18px、薄雾色、`max-w 46ch`：「温热舍利、晨捕鲜鱼与一方雪松板前——[BRAND] 每晚仅呈献一套[CONCEPT]菜单，[PRICE]。」两个 CTA：主按钮「预约板前席位」（素米色文字，1px 琥珀下划线且悬停加粗至 2px，附 arrow-right 图标）滚动至 `#reserve`；次按钮「当季菜单」薄雾色滚动至 `#courses`。底部居中：一条 1px 宽、48px 高的琥珀色竖线，每 3.2s 静静在 24px→48px→24px 间循环伸缩。
+   布局：`100vh` 相对定位。背景：`public/images/hero-nigiri.webp`，`absolute inset-0`，`object-cover`，`object-position center 68%`。暗角遮罩：`linear-gradient(105deg, rgba(13,11,9,0.92) 0%, rgba(13,11,9,0.55) 45%, rgba(13,11,9,0.12) 100%)`。文字块绝对定位于 12 列网格左下角，占第 1–7 列，底部内边距桌面端 96px / 移动端 48px；主标题与副文案左对齐。
+   动效：封面照片加载时在 2.4s 内从 1.06→1 缩放，滚动时以 0.15 倍率视差（上限 12%）；主标题、副文案与 CTA 自 300ms 起按 120ms 间隔依次淡入上浮；琥珀色滚动引导线循环伸缩。减弱动态效果：静态照片，文字块整体 200ms 淡入。
+3. **空间** — 标签「空间」（Karla 大写琥珀色）。标题采用 Cormorant 500、`clamp(2.25rem, 4.5vw, 3.5rem)`、素米色：「静谧，即是奢华。」两段正文，Karla 400、17px、薄雾色、`max-w 46ch`：「店内仅设 [SEATS] 席，室内最响的声音只有刀锋起落。雪松、生漆、两盏低垂暖灯——其余一切皆刻意留白。」/「鲜鱼取自晨间渔船；舍利以二年熟成赤醋调味，温度略高于室温。板前一切皆不催促，包括你。」下方是一行由细线分隔的静谧摘要，Karla 大写 12px 薄雾色：「每晚两场 · [SEATS] 位宾客 · 一套菜单」。
+   布局：12 列网格：右侧照片占第 8–12 列（`counter-interior.webp`，全高约 560px，`object-cover`，0px 圆角，出血延伸至右视口边缘）；左侧文字占第 1–6 列，放置标签、标题、段落与静谧摘要行。移动端：照片置顶（高 320px），文字在下。
+   动效：室内照片以 0.08 倍率视差移动并仅显现一次（透明度 + 28px 上浮，750ms）；文字模块以 80ms 错峰显现；静谧摘要行最后淡入。
+4. **当季 — 料理序章** — 标签「当季」。标题：「八道料理，逐一呈上。」导语行，薄雾色：「菜单随每日渔获流转，随时令重写。」随后呈现八道料理，每道均含 Karla 大写薄雾色标签、Cormorant 600 素米色菜名及一行 Karla 薄雾色描述：第 01 道 · 初火 —「备长炭轻炙北海道帆立贝，佐柚子胡椒与一缕烟熏海盐。」第 02 道 · 凝脂 —「松叶蟹茶碗蒸，昆布高汤冻，嫩姜丝。」第 03 道 · 晨舟 —「当令鲜鱼刺身三品，现磨本山葵。」第 04 道 · 慢煨 —「鲣鱼高汤慢炖京野菜，历时六小时。」第 05 道 · 序贯 —「五贯握寿司依序呈上——温热赤醋舍利，熟成鲜鱼绝不过冷。」第 06 道 · 烟炭 —「炭烤金目鲷鱼领，焦香柠檬与紫苏。」第 07 道 · 手卷 —「蓝鳍金枪鱼大腹与脆海苔手卷，逐贯亲手递上，即刻赏味。」第 08 道 · 余韵 —「蕨饼配石磨抹茶，以焙茶收尾。」收尾细线说明，Karla 14px 薄雾色：「全席同节奏开席——仅此一套菜单，[PRICE]；如有忌口请提前 72 小时告知。」
+   布局：纵向顺页面推进。桌面端：左侧设有吸顶进度轨（1px 雪松色竖线配八枚 6px 方形刻度，在区块内吸顶）。每道料理占一行 12 列网格，行距 96px：「第 01 道」标签占第 1–2 列；菜名与描述占第 3–7 列（菜名 `clamp` 1.75–2rem）；第 01、03、05 道配图占第 8–12 列（01 在右，03 左右镜像使照片占第 1–5 列，05 在右），`object-cover`，0px 圆角，按素材原比例约为 4:3 至 16:9。移动端：隐藏进度轨，每道料理纵向堆叠，图片全宽，间距 24px。
+   动效：每道料理在进入视口 25% 时独立显现（750ms 上浮淡入，内部元素 80ms 错峰）；照片在画框内以 0.06 倍率视差微动；最接近视口 40% 位置的料理刻度填充琥珀色（200ms），已经过的刻度停留在 50% 琥珀色。减弱动态效果：纯粹 200ms 透明度淡入。
+5. **匠手 — 主厨** — 标签「匠手」。标题：「每一贯，皆由[CHEF]亲手捏制。」正文，Karla 17px 薄雾色、`max-w 44ch`：「十五年历练于京都与哥本哈根板前，两地沉淀下唯二铁律：米温须高于室温，鱼鲜绝不过度冰镇。」/「每晚整座板前仅由同一双手执掌——开鱼、调味与握制，皆系于此。」引言采用 Cormorant Garamond 500 斜体、28px、素米色，左侧配 1px 琥珀色竖线：「舍利定基调，鱼鲜仅作问候。」照片下方图注，Karla 12px 薄雾色：「一握成形。摄于板前彼端。」
+   布局：与「空间」区块镜像：照片占第 1–5 列（`chef-hands.webp`，3:4，高约 640px，出血延伸至左视口边缘），文字占第 7–12 列。移动端：纵向堆叠，照片置顶，高 380px。
+   动效：照片在 1.2s 内缓慢由 1.04→1 缩放显现（仅一次）；正文与引言以 80ms 错峰显现。减弱动态效果：仅保留透明度淡入。
+6. **预约 — 板前选座器** — 标签「席位预约」。标题：「择定你的板前之席。」左列文案，Karla 17px 薄雾色、`max-w 40ch`：「每晚两场，17:30 与 20:00 开席。板前共设 [SEATS] 席，每一席皆直面同一双手。[PRICE]，提前 72 小时可取消。」右列以 1px 雪松细线分隔三步操作（无方框、无面板）：第一步「选择日期」—— 运行时根据访客本地时钟生成七枚日期芯片，显示星期与日期数字。第二步「选择场次」—— 两个选项「17:30」与「20:00」。第三步「选择席位」—— 俯视平面图：一条灰木色横向吧台条，后方标有一枚 10px 琥珀圆点注明「主厨」，前方排列编号 1–[SEATS] 的方形席位标识；默认内容将 4 号与 7 号席位标记为已订（置灰、斜线划除、不可点击）。选定日期 + 场次 + 空闲席位后，更新摘要行（Karla 14px 素米色）：例如「周四 20:00 · 板前 5 号席」。按钮「申请预约此席」（素米色文字，琥珀下划线）点击后将步骤区切换为内联确认提示：「已记下你的意向。我们将在一日内亲自回复以确认席位。」，并附「修改选择」链接以恢复选座器。全程不向任何地方提交数据。
+   布局：双列结构：文案占第 1–5 列，选座器占第 6–12 列。席位标识为 44px 正方形（移动端 40px，间距 6px，若 [SEATS] 增加则自动折至第二行）；日期芯片宽 72px，移动端可横向滚动；所有控件在漆黑底色上采用 2px 圆角。
+   动效：悬停空闲席位上抬 2px 并显现 1px 琥珀细框；选中时在 200ms 内交叉淡入琥珀色填充；日期芯片选中时滑动 1px 琥珀下划线（180ms）；确认提示在 300ms 内淡入。减弱动态效果：仅保留色彩过渡。
+7. **寻味** — 标签「寻味」。标题：「暮色后的旧港巷弄。」三列静谧信息，每列顶部配一枚 16px 琥珀色 lucide 图标（map-pin、clock、mail）与 Karla 文字：地址 —「旧港区凯斯廷巷 14 号」/ 营业时间 —「周二至周六，17:30 与 20:00 两场开席」/ 联络 —「reservations@kurosumi.com」（来自 `content.ts`，随 [BRAND] 变化）。下方以细线分隔三行常见问题，问题为 Karla 500 素米色，回答为 Karla 400 薄雾色：「饮食忌口？」—「全席同品一套菜单；请提前 72 小时告知，厨房将为你微调。」/「取消政策？」—「开席前 72 小时释放席位回板前。」/「接受现场候位吗？」—「板前仅 [SEATS] 席，不设空位留存，请务必提前预约。」
+   布局：12 列网格上的三等分图标列（间距 48px），上方细线分隔常见问题行，问答默认全部展开（不使用手风琴折叠）。
+   动效：信息列与问答行采用标准 750ms 上浮淡入，80ms 错峰。无其他动效。
+8. **页脚** — 顶部 1px 雪松色细线，随后单行排布：[BRAND] 文字标识（Cormorant 600，素米色）、静谧说明「[SEATS] 席板前」（Karla 12px 薄雾色，文字数字源自 `content.ts`）以及薄雾色锚点链接「空间 · 当季 · 预约」。最右侧放置可选的 [CREDIT] 链接（12px 薄雾色）。无日期、无社交链接、无邮件订阅。
+   布局：炭木色底色，`py-12`，`max-w-6xl`，桌面端 flex 横排，移动端折为纵列。
    动效：无。
 
-## 资产
-- 图片：将 https://media.vibefather.ai/assets/58784ade-8566-4083-9c76-e82c638662a5/hero-nigiri.webp 下载到 public/images/hero-nigiri.webp。替代文本：'Two pieces of nigiri on a dark lacquered cedar counter under a single warm light.' 用作全出血的 hero 锚点（16:9）。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发。
-- 图片：将 https://media.vibefather.ai/assets/58784ade-8566-4083-9c76-e82c638662a5/course-appetizer.webp 下载到 public/images/course-appetizer.webp。替代文本：'A charcoal-seared scallop in a small dark ceramic dish on cedar.' 用于 Course 01 旁边（3:4）。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发。
-- 图片：将 https://media.vibefather.ai/assets/58784ade-8566-4083-9c76-e82c638662a5/course-sashimi.webp 下载到 public/images/course-sashimi.webp。替代文本：'Three cuts of day-boat sashimi fanned on dark slate over the cedar counter.' 用于 Course 03 旁边（4:3）。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发。
-- 图片：将 https://media.vibefather.ai/assets/58784ade-8566-4083-9c76-e82c638662a5/course-nigiri-set.webp 下载到 public/images/course-nigiri-set.webp。替代文本：'Five pieces of nigiri in a row on a long dark serving board.' 用于 Course 05 旁边（16:9）。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发。
-- 图片：将 https://media.vibefather.ai/assets/58784ade-8566-4083-9c76-e82c638662a5/chef-hands.webp 下载到 public/images/chef-hands.webp。替代文本：'A chef's hands pressing a piece of nigiri over the cedar counter.' 用于 'The hands' 区块（3:4）；仅手部与前臂，不出现面部。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发。
-- 图片：将 https://media.vibefather.ai/assets/58784ade-8566-4083-9c76-e82c638662a5/counter-interior.webp 下载到 public/images/counter-interior.webp。替代文本：'The empty eight-seat cedar counter at dusk, lit by two low lamps.' 用于 'The house' 区块（16:9）。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发。
-- 图标：lucide-react（ISC）通过 npm 引入——hero CTA 和 seat-request 按钮中的 arrow-right；'Find us' 各栏中的 map-pin、clock 和 mail；移动端页眉中的 menu 和 x。不使用其他图标：无 emoji、无 logo 标记、无装饰性图标行。
-- 字体：@fontsource/cormorant-garamond（OFL，字重 500 和 600 以及 500 斜体）和 @fontsource/karla（OFL，字重 400、500、600），在 src/main.tsx 中导入；绝不从 fonts.googleapis.com 或任何 CDN 加载。在项目根目录的 ASSETS.md 中列出这两个字体家族和全部六张照片：路径、来源、作者或生成器、许可证。
+## 素材
+- 图片：下载 https://media.vibefather.ai/assets/58784ade-8566-4083-9c76-e82c638662a5/hero-nigiri.webp 至 `public/images/hero-nigiri.webp`。Alt：「一盏暖灯下深色漆面雪松板前上的两贯握寿司。」全出血用于首屏视觉锚点（16:9）。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发。
+- 图片：下载 https://media.vibefather.ai/assets/58784ade-8566-4083-9c76-e82c638662a5/course-appetizer.webp 至 `public/images/course-appetizer.webp`。Alt：「置于雪松板前深色陶碟中的炭炙帆立贝。」用于第 01 道料理旁（3:4）。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发。
+- 图片：下载 https://media.vibefather.ai/assets/58784ade-8566-4083-9c76-e82c638662a5/course-sashimi.webp 至 `public/images/course-sashimi.webp`。Alt：「雪松板前深色石盘上扇形排布的三品晨捕刺身。」用于第 03 道料理旁（4:3）。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发。
+- 图片：下载 https://media.vibefather.ai/assets/58784ade-8566-4083-9c76-e82c638662a5/course-nigiri-set.webp 至 `public/images/course-nigiri-set.webp`。Alt：「长条深色木盘上一字排开的五贯握寿司。」用于第 05 道料理旁（16:9）。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发。
+- 图片：下载 https://media.vibefather.ai/assets/58784ade-8566-4083-9c76-e82c638662a5/chef-hands.webp 至 `public/images/chef-hands.webp`。Alt：「主厨在雪松板前上方亲手握制一贯寿司的双手。」用于「匠手」区块（3:4）；仅呈现双手与前臂，不出现人脸。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发。
+- 图片：下载 https://media.vibefather.ai/assets/58784ade-8566-4083-9c76-e82c638662a5/counter-interior.webp 至 `public/images/counter-interior.webp`。Alt：「暮色下两盏低垂暖灯映照着的空无一人八席雪松板前。」用于「空间」区块（16:9）。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发。
+- 图标：通过 npm 安装 `lucide-react` (ISC) —— 首屏 CTA 与申请预约按钮使用 `arrow-right`；「寻味」三列使用 `map-pin`、`clock` 与 `mail`；移动端页眉使用 `menu` 与 `x`。不再使用任何其他图标：无 emoji、无图形 Logo、无装饰性图标行。
+- 字体：`@fontsource/cormorant-garamond`（OFL，字重 500、600 及 500 斜体）与 `@fontsource/karla`（OFL，字重 400、500、600），在 `src/main.tsx` 中导入；绝不从 `fonts.googleapis.com` 或任何 CDN 加载。在项目根目录的 `ASSETS.md` 中列出两套字体与全部六张摄影作品：路径、来源、作者或生成器、许可协议。
 
-## 不要做
-- 无后端、无 API 调用、无分析统计；预订选择器仅为本地 UI 状态，绝不提交到任何地方——'Request this seat' 只显示内联确认面板，别无其他。
-- 不使用任何 CDN：字体通过 Fontsource 包提供，图标来自 lucide-react，照片来自 public/images；绝不外链，绝不使用 Unsplash/Pexels/Pixabay 或占位图服务。
-- 生产构建：单条命令、压缩、无 source map、输出中不含 src/、相对路径（Vite base './'）；每张照片压缩为 ≤ 350 KB 的 WebP，使 dist/ 保持在 20 MB 以下。
-- 单页面，仅锚点导航；必须在 1440×900 和 390×844 下干净渲染，控制台零错误，并遵循 prefers-reduced-motion。
-- 不使用真实餐厅、厨师或品牌名称，不使用米其林星级或奖项徽章，不使用书法痕迹、印章或汉字标识——字标为 [BRAND]，使用 Cormorant Garamond 字体，菜品用普通数字编号。
-- 任何地方都不出现可辨认的面孔；厨师仅以照片中工作的双手出现。
-- 避免通用的 SaaS 外观：无白色或浅色背景，无圆角卡片，无胶囊按钮，无蓝紫渐变，无玻璃拟态面板——结构来自漆色底上的细线、留白和字体。
-- 任何地方都不出现内容日期（无 'Est.' 年份，无发布日期）；预订日期标签在运行时根据访客的时钟生成。
-- 所有文案、标签、示例数据和 alt 文本均使用美式英语；每个字符串都位于 src/content.ts 中；当 [BRAND]、[CONCEPT]、[CHEF] 或 [SEATS] 变化时，重写本季的菜品名称、故事和拼写出的数量以匹配新值，而不是在不同品牌下保留寿司文案。
-- 在项目根目录的 ASSETS.md 中列出每个第三方文件（两个字体家族、lucide 图标、六张照片）：路径、来源、许可证。
+## 禁忌事项
+- 无后端、无 API 请求、无统计分析；选座预约器仅为本地界面状态，绝不向任何地址提交——点击「申请预约此席」仅展示内联确认面板，不做其他操作。
+- 严禁任何 CDN 资源：字体通过 Fontsource 包内置，图标来自 `lucide-react`，照片存放在 `public/images`；严禁外链盗链，严禁使用 Unsplash/Pexels/Pixabay 或占位图服务。
+- 生产构建：单条命令、代码压缩、无 source map、构建产物中不含 `src/`、使用相对路径（Vite `base: './'`）；将每张照片压缩为 ≤ 350 KB 的 WebP，使 `dist/` 总大小控制在 20 MB 以内。
+- 仅限单页加锚点导航；必须在 1440×900 与 390×844 下干净渲染且零控制台报错，并遵循 `prefers-reduced-motion`。
+- 严禁出现真实餐厅、主厨或品牌名称，严禁米其林星级或奖项徽章，严禁书法印章、落款章或汉字印记 Logo——标识仅以 Cormorant Garamond 排版呈现 [BRAND]，料理以普通阿拉伯数字编号。
+- 全站不出现可辨识的人脸；主厨在照片中仅以操作中的双手出镜。
+- 远离泛滥的 SaaS 模板观感：无白色或浅色背景、无圆角卡片、无胶囊按钮、无蓝紫渐变、无毛玻璃面板——所有层次秩序均由漆黑底色上的细线、留白与排版建立。
+- 任何位置均不出现内容日期（无「始于某年」、无发布日期）；预约日期芯片必须在运行时依据访客本地时钟动态生成。
+- 所有文案、标签、示例数据与 alt 文本均使用统一地道简体中文并存放于 `src/content.ts`；当 [BRAND]、[CONCEPT]、[CHEF] 或 [SEATS] 变更时，需同步重写当季菜名、主厨故事与文字席位数，避免更换品牌后仍残留寿司文案。
+- 在项目根目录的 `ASSETS.md` 中列出每一个第三方文件（两套字体、lucide 图标、六张摄影作品）：路径、来源、许可协议。
 
 ---
-— Prompt by VibeFather · https://vibefather.ai/t/sushi-omakase-restaurant-website · CC BY-NC 4.0 (non-commercial; commercial use needs a VibeFather Pro license) · Request removal: https://vibefather.ai/takedown
+— Prompt by VibeFather · https://vibefather.ai/t/sushi-omakase-restaurant-website · CC BY-NC 4.0（非商业使用；商业用途需 VibeFather Pro 许可） · 申请下架：https://vibefather.ai/takedown

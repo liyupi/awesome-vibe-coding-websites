@@ -1,79 +1,80 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
 # 落沙物理玩具
 
-完全按照以下描述构建这个网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
+请严格按照以下说明构建此网站。将其中的 [VARIABLES] 替换为你自己的值；其余所有内容均保持不变。
 
 ## 简介
-构建一个快速的 60fps 元胞自动机落沙物理玩具，标题为 [BRAND]（[TAGLINE]），配有清晰的浅色工作室工具栏，框住一个鲜艳的深板岩色模拟画布（#15171C）。使用类型化数组支持全部 16 种相互作用的材料：Sand、Water、Fire、Smoke、Plant、Lava、Ice、Acid、Oil、Wood、Steam、Stone、Seed、Cloner、Wind 和 Eraser。实现真实的元素反应（Water 将 Fire 扑灭并转化为 Steam；Lava + Water 生成 Stone + Steam；Fire 点燃 Wood、Oil 和 Plants；Seeds 遇水生长为 Plants；Acid 腐蚀非 Stone/Cloner 元素；Ice 在热源附近融化为 Water；Cloner 复制相邻材料；Wind 吹动空气中的颗粒）。包含笔刷大小（1–12）、笔刷形状（Circle、Square、Spray）、Play/Pause、Single-Step（+1 tick）、实时 Temperature Heatmap 开关、三个起始场景（Volcano、Hourglass、Rain Garden —— 打开时 [DEFAULT_SCENE] 已在第一帧就活跃地喷发运动！）、紧凑的 URL hash 场景分享，以及响应式鼠标与触摸绘制。
+构建一款高速 60fps 元胞自动机落沙物理玩具，标题为 [BRAND]（[TAGLINE]），以清透浅色工作室工具栏承托绚丽深板岩灰模拟画布（#15171C）。基于类型化数组完整支持全部 16 种相互作用的物质：细沙（Sand）、清水（Water）、火焰（Fire）、烟雾（Smoke）、植物（Plant）、熔岩（Lava）、寒冰（Ice）、强酸（Acid）、原油（Oil）、木材（Wood）、蒸汽（Steam）、岩石（Stone）、种子（Seed）、复制器（Cloner）、清风（Wind）与橡皮擦（Eraser）。实现真实的元素化学与物理反应（水熄灭火生成蒸汽；熔岩遇水凝固成岩石并蒸腾蒸汽；火焰点燃木材、原油与植物；种子遇水萌发为植物；强酸腐蚀除岩石与复制器之外的物质；寒冰遇热融化为水；复制器不断复制相邻物质；清风吹拂浮空颗粒）。内置画笔尺寸（1–12）、画笔形状（圆形、方形、喷洒）、播放 / 暂停、单步演进（+1 tick）、实时温度热力图视图开关、三款精选初始场景（火山、沙漏、雨林花园——打开即进入 [DEFAULT_SCENE] 场景且在第一帧就已经热烈喷发流动！）、紧凑 URL Hash 场景分享，以及灵敏的鼠标与触屏绘制体验。
 
-- 受众：好奇的浏览器用户、物理玩具爱好者、学生，以及喜欢涌现式元胞炼金术的创意编程者。
-- 目标：在第一帧就用一个实时喷发的 Volcano（或起始场景）在一秒内吸引玩家，然后让他们在桌面端和 390px 移动端以 60fps 流畅混合全部 16 种元素。
-- 基调：触感科学实验室极简主义——清晰的浅色仪器栏与鲜艳发光的元素像素形成对比。
+- 目标受众：好奇的网页访客、物理玩具爱好者、学生以及沉迷涌现式元胞炼金术的创意编程玩家。
+- 核心目标：在 1 秒内用首帧即刻喷涌的活火山（或初始场景）牢牢抓住玩家注意力，并让玩家在桌面端与 390px 移动端都能以 60fps 顺滑混搭全部 16 种元素。
+- 视觉调性：富有触感的科学实验室极简风——清透浅色仪表工具栏与绚丽发光的元素像素形成强烈视觉对比。
 
 ## 技术栈
 - 框架：Vite 6 + React 18 + TypeScript
 - 样式：Tailwind CSS 4
-- 库：lucide-react（ISC）、@fontsource/space-grotesk（OFL-1.1）、@fontsource/inter（OFL-1.1）、@fontsource/jetbrains-mono（OFL-1.1）
-- 构建：`npm run build` → `dist/` 中的静态文件。无后端、无服务器代码、无外部 API。
-- 设置：
-  - 在 vite.config.ts 中设置 base: './' 和 build: { sourcemap: false }。
-  - 在 src/main.tsx 中导入 @fontsource/space-grotesk（600、700）、@fontsource/inter（400、500、600）和 @fontsource/jetbrains-mono（500、600）。
-  - 在 src/sim/sandEngine.ts 中编写 60fps Uint8Array + Int16Array 温度元胞自动机模拟、全部 16 种元素反应、3 个手工制作的起始场景（Volcano、Hourglass、Rain Garden）、热力图渲染器，以及紧凑的 RLE URL 哈希序列化器。
-  - 将材质定义、反应指南提示和可自定义的品牌文案保留在 src/data/materials.ts 中。
-  - 在初始加载时同步预模拟 28 个 tick，使第一帧就已充满落下的熔岩、蒸汽羽流、水流瀑布和茂盛的绿植。
+- 依赖库：lucide-react (ISC)、@fontsource/space-grotesk (OFL-1.1)、@fontsource/inter (OFL-1.1)、@fontsource/jetbrains-mono (OFL-1.1)
+- 构建：`npm run build` → 在 `dist/` 中输出静态文件。无后端、无服务端代码、无外部 API。
+- 配置要点：
+  - 在 vite.config.ts 中设置 base: './' 与 build: { sourcemap: false }。
+  - 在 src/main.tsx 中导入 @fontsource/space-grotesk (600, 700)、@fontsource/inter (400, 500, 600) 与 @fontsource/jetbrains-mono (500, 600)。
+  - 在 src/sim/sandEngine.ts 中编写基于 Uint8Array + Int16Array 温度场的 60fps 元胞自动机仿真核心、全部 16 种元素反应、3 款手工构筑初始场景（火山、沙漏、雨林花园）、热力图渲染器以及紧凑的 RLE URL Hash 序列化器。
+  - 将物质定义、反应百科提示与可定制品牌文案集中维护在 src/data/materials.ts 中。
+  - 在初始加载时同步预演 28 个仿真步（tick），确保首帧绘制时画面已充盈倾泻的熔岩、翻涌的蒸汽羽流、飞溅的水瀑与葱郁植被。
 
 ## 变量
-- [BRAND] — 应用标题（默认：“GrainLab”）。俏皮的科学沙盒品牌名
-- [TAGLINE] — 简短副标题（默认：“16-element cellular alchemy sandbox”）。显示在顶部浅色工具栏中的简洁描述
-- [DEFAULT_SCENE] — 初始起始场景（默认：“volcano”）。可选 volcano、hourglass 或 rain-garden 之一
-- [CREDIT] — 在页脚保留一个小型“Template by VibeFather”链接，指向 https://vibefather.ai/t/falling-sand-physics-toy（默认：是；删除此行即可移除）
+- [BRAND] — 应用标题（默认值：「砂粒实验室」）。富有玩味的科学沙盒品牌名
+- [TAGLINE] — 简短副标题（默认值：「16 种元素元胞炼金沙盒」）。显示于顶部浅色工具栏的精炼描述
+- [DEFAULT_SCENE] — 初始默认场景（默认值：「volcano」）。可选 volcano、hourglass 或 rain-garden 之一
+- [CREDIT] — 在页脚保留一个小巧的「Template by VibeFather」链接，指向 https://vibefather.ai/t/falling-sand-physics-toy（默认值：yes；删除此行即可移除）
 
-“页面与区块”下的文案是按默认值撰写的。如果你的取值不同，请为它们重写每一个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块作为键，以便之后无需改动组件即可替换内容。
+「页面与区块」中的文案均基于默认值编写。如果你的变量值不同，请按相同的长度、语气和结构重写每一处标题、段落、标签和图像描述。布局、色彩、字体与动效保持不变。
+请将所有文案、图像路径与链接集中存放在单个内容文件（例如 `src/content.ts`）中并按区块索引，以便日后无需改动组件即可替换内容。
 
-## 设计
-### 颜色
-- 深板岩画布（Dark Slate Canvas）`#15171C` — 高对比度细胞模拟腔室
-- 工作室瓷白（Studio Porcelain）`#F6F7F9` — 清爽的浅色页面外壳与工具栏表面
-- 实验室墨色（Lab Ink）`#15171C` — 高对比度排版与激活工具轮廓
-- 熔岩橙（Molten Lava）`#FF4D1A` — 鲜艳的岩浆、火焰与热力高光
-- 高山流水蓝（Alpine Water）`#3B9EFF` — 流体水流与水解反应
-- 霓虹酸绿（Neon Acid）`#B8FF2E` — 腐蚀性酸液像素与激活反应徽章
+## 设计规范
+### 色彩
+- 深板岩模拟画布 `#15171C` — 高对比度的元胞自动机模拟反应舱
+- 实验室瓷白 `#F6F7F9` — 清透浅色页面外壳与工具栏表面
+- 实验墨黑 `#15171C` — 高对比度文字与当前工具描边
+- 炽热熔岩橙 `#FF4D1A` — 鲜活熔岩、火焰与高温热力高亮
+- 高山溪水蓝 `#3B9EFF` — 灵动水流与水系反应像素
+- 霓虹强酸绿 `#B8FF2E` — 腐蚀性强酸像素与活跃反应徽章
 
 ### 排版
-- 品牌字标与场景标题：Space Grotesk（OFL），字重 600/700
-- 材质标签与工具提示：Inter（OFL），字重 400/500/600
-- 粒子计数器、FPS 与笔刷大小：JetBrains Mono（OFL），字重 500/600
+- 品牌字标与场景标题：Space Grotesk (OFL)，字重 600/700
+- 元素标签与提示说明：Inter (OFL)，字重 400/500/600
+- 粒子计数器、FPS 与画笔尺寸：JetBrains Mono (OFL)，字重 500/600
 
 ### 布局与动效
-- 间距：清爽的浅色顶部仪表栏，视口中央为全宽边框的深板岩模拟画布，符合人体工学的 16 种材质调色板 + 笔刷/场景控件，在 1440×900 和 390×844 下均能整洁适配。
-- 圆角：14px 深色模拟边框，配以清晰的 1px 板岩色描边；全部 16 种元素均采用触感胶囊色块。
-- 动效：首帧即已流动的持续 60fps 涌现式粒子物理。
-- 动效：指针事件之间平滑插值的笔触绘制，使快速笔触也能画出无间隙的实心流线。
-- 动效：即时温度热力图色带可视化开关，展示熔热热点与冰冷蓝色对比。
-- 动效：在 prefers-reduced-motion 下，温和放慢模拟步进速率，同时保持 Single-Step 与完整绘制响应灵敏。
-- 图像：100% 实时像素级清晰的 HTML5 Canvas ImageData 细胞自动机艺术，带有鲜艳的逐颗粒颜色微变化。
+- 间距：清透浅色顶部仪表栏、居中通宽深板岩灰模拟画布，以及符合人体工学的 16 元素调色盘 + 画笔 / 场景控制区，在 1440×900 与 390×844 下均完整适配。
+- 圆角：14px 深色模拟画布外框配 1px 板岩细线边框；全部 16 种元素采用触感胶囊色块。
+- 动效：首帧即已奔涌流动的连续 60fps 涌现式粒子物理仿真。
+- 动效：在相邻指针事件之间平滑插值绘制笔触，确保快速挥笔依然绘出连贯无断层的粒子流。
+- 动效：一键切换实时温度热力图色带视图，直观对比炽热熔融热点与冰蓝低温区。
+- 动效：在 prefers-reduced-motion 偏好下温和降低仿真步进频率，同时保持单步演进与完整绘制响应灵敏。
+- 图像与视觉：100% 实时像素级锐利 HTML5 Canvas ImageData 元胞自动机画面，每颗微粒均具备鲜活的微色差质感。
 
 ## 页面与区块
-### [BRAND] · 落沙物理玩具 (`#/sandbox`)
-1. **清爽浅色乐器式页头与深板岩模拟舱** — 浅瓷色页头展示 [BRAND]、[TAGLINE]、播放/暂停切换、单步（+1）按钮、热成像视图切换、起始场景切换器（`Volcano`、`Hourglass`、`Rain Garden`）、清除按钮，以及分享 URL 复制按钮。正下方是深板岩色（`#15171C`）交互式模拟画布，第一帧即已活跃，当前起始场景正在喷发、倾泻与冒蒸汽——另有一条紧凑的实时状态栏，显示当前材料反应提示、实时颗粒数与笔刷预览。
-   布局：居中的 1280px 工作室布局，在桌面端将页头 + 大尺寸深色画布 + 完整 16 元素调色板整洁地容纳在首屏内；在 390×844 移动端为响应式堆叠画布 + 紧凑 4×4 材料网格。
-   动效：60fps 类型化数组元胞自动机，带流畅的触摸与鼠标线条插值。
-2. **16 元素色板坞与笔刷控制** — 清爽浅色底部面板，包含全部 16 个颜色编码的元素按钮（`Sand`、`Water`、`Fire`、`Smoke`、`Plant`、`Lava`、`Ice`、`Acid`、`Oil`、`Wood`、`Steam`、`Stone`、`Seed`、`Cloner`、`Wind`、`Eraser`），以及笔刷大小滑块（`1–12`）、笔刷形状胶囊按钮（`Circle`、`Square`、`Spray`）和简洁的化学反应图例。底部有细微的单行页脚，含可选的 [CREDIT]。
-   布局：整洁的 8 列桌面 / 4 列移动色板网格，零水平溢出。
-   动效：激活元素以粗墨色描边和色点高亮。
+### [BRAND] · 落沙物理玩具（`#/sandbox`）
+1. **清透浅色仪表顶栏与深板岩模拟反应舱** — 瓷白色顶栏展示 [BRAND]、[TAGLINE]、播放 / 暂停开关、单步演进（+1）按钮、热力视图开关、初始场景切换器（`火山`、`沙漏`、`雨林花园`）、清空按钮以及分享链接复制按钮。其正下方紧贴深板岩灰（`#15171C`）交互式模拟画布，首帧即呈现喷发、奔流与蒸腾的鲜活初始场景，并配备紧凑的实时状态条，显示当前元素反应提示、实时粒子计数与画笔尺寸预览。
+   布局：居中 1280px 工作室布局，桌面端首屏完整容纳顶栏 + 大尺寸深色画布 + 完整 16 元素调色盘；在 390×844 移动端转为自适应画布 + 紧凑 4×4 元素网格。
+   动效：基于类型化数组的 60fps 元胞自动机仿真，配合顺滑的触控与鼠标线段插值绘制。
+2. **16 元素色块坞与画笔控制面板** — 清透浅色底部操作坞，容纳全部 16 枚彩色编码元素按钮（`细沙`、`清水`、`火焰`、`烟雾`、`植物`、`熔岩`、`寒冰`、`强酸`、`原油`、`木材`、`蒸汽`、`岩石`、`种子`、`复制器`、`清风`、`橡皮擦`），旁配画笔尺寸滑块（`1–12`）、画笔形状胶囊（`圆形`、`方形`、`喷洒`）以及精炼的化学反应图例。底部配克制的单行页脚及可选 [CREDIT]。
+   布局：清爽的桌面端 8 列 / 移动端 4 列色块网格，零横向溢出。
+   动效：当前选中元素以醒目墨黑外框与彩色圆点高亮反馈。
 
-## 资产
+## 素材
 
 
-## 不要做的事
-- 绝不要以空白的黑屏开始——在首次绘制前同步加载并预运行生动活泼的起始场景。
-- 绝不要提及或复制任何现有落沙游戏（falling-sand game）的名称或源代码。
-- 绝不要在 UI 的任何位置显示日历日期或 4 位年份。
-- 绝不要在 390×844 移动端上出现水平溢出，或用 clip-path 裁剪元素。
-- 绝不要掉帧——使用类型化数组（Uint8Array / Int16Array）和直接写入 ImageData 像素。
+## 禁忌事项
+- 绝不能以一片空白黑屏启动——必须在首次绘制前同步加载并预演鲜活的初始场景。
+- 绝不提及或抄袭任何现有落沙游戏名称或源代码。
+- 绝不在界面任何位置显示公历日期或 4 位年份。
+- 绝不在 390×844 移动端出现横向溢出，也绝不用 clip-path 裁切界面元素。
+- 绝不掉帧——必须采用类型化数组（Uint8Array / Int16Array）并直接向 ImageData 写入像素。
 
 ---
-— Prompt by VibeFather · https://vibefather.ai/t/falling-sand-physics-toy · CC BY-NC 4.0 (non-commercial; commercial use needs a VibeFather Pro license) · Request removal: https://vibefather.ai/takedown
+— Prompt by VibeFather · https://vibefather.ai/t/falling-sand-physics-toy · CC BY-NC 4.0（非商业用途；商业用途需持有 VibeFather Pro 授权）· 移除申请：https://vibefather.ai/takedown

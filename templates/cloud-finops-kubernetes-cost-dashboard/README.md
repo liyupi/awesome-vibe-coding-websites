@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/cloud-finops-kubernetes-cost-dashboard?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/cloud-finops-kubernetes-cost-dashboard/2ebcd8f7-be25-4945-842d-56ccc8561869/webp.982f066707.webp" width="100%" alt="Cloud FinOps Kubernetes Cost Dashboard — Interactive Kubernetes FinOps Cost Console built by GPT-6.2 Sol and Gemini 4 Neon"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/cloud-finops-kubernetes-cost-dashboard?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/cloud-finops-kubernetes-cost-dashboard?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A crisp B2B DevOps FinOps and Kubernetes cluster cost optimization console built for platform engineering and cloud finance teams. Styled in an authoritative light financial-cloud palette of Alabaster Ledger, Deep FinOps Indigo, Savings Emerald, Idle Waste Coral, and Compute Cobalt, it pairs an interactive SVG Cluster & Namespace Cost-vs-Waste Treemap with a real-time Node Right-Sizing & Spot/Reserved Commitment Simulator, a 30-day actual-vs-optimized burn-rate curve, and an actionable Waste Elimination Queue with one-click 'Simulate Apply' state persisted in localStorage.
 

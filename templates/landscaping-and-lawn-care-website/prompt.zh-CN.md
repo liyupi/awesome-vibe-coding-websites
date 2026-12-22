@@ -1,138 +1,139 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
 # 园林绿化与草坪养护网站
 
-完全按照以下描述构建此网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
+请严格按照以下说明构建此网站。用你自己的内容替换 [VARIABLES] 中的变量值，其余部分保持不变。
 
 ## 简介
-为 [BRAND] 打造一个单页网站，这是一家由 [FOUNDER] 创立的景观设计与草坪养护公司，总部位于 [CITY]，拥有 [EXPERIENCE] 的设计与养护经验。页面以花园摄影作品打动人心——精心设计的花坛、石径、黄昏灯光——并通过草坪方案生成器赢得潜在客户：该工具根据地块面积、养护频率和附加服务，为月度养护方案报价，每一项费用都清晰可见。可筛选的画廊、五步设计时间线、逐月季节日历、简洁明确的保障承诺以及实地考察预约表单，共同构成完整页面。所有价格、项目和客户均为虚构的示例数据。
+为由 [FOUNDER] 创立、扎根 [CITY]、拥有 [EXPERIENCE] 设计与养护经验的园林绿化与草坪养护公司 [BRAND] 构建一个单页网站。页面以精美的庭院摄影——错落花境、石板小径、黄昏灯光——打动访客，并依靠一款「草坪养护方案估算器」赢取咨询线索：按院落面积、服务频次与增值项实时测算月度养护费用，每一行明细公开透明。整页辅以可筛选的作品画廊、五步庭院营造流程轴、按月排布的四季养护日历、修剪品质承诺以及现场勘查预约表单。所有价格、案例与客户均为虚构示例数据。
 
-- 目标受众：主要受众：[CITY] 周边希望拥有更美庭院但不愿亲自动手的房主——他们正在一次性设计服务和持续养护方案之间做选择。次要受众：花园设计师、泳池及物业养护公司，他们希望借鉴方案生成器的表格结构。
-- 目标：引导访客从“我们的院子也可以变成那样”转变为预约实地考察：用一屏摄影作品激发灵感，用方案生成器回答费用问题，用日历和保障承诺证明可靠性，最后通过简短的考察预约表单完成转化。
-- 语调：温暖、专业、从容不迫——像一位热爱解释庭院为何呈现如此面貌的园艺师。具体的植物、具体的月份，没有企业套话。
+- 目标受众：主要面向 [CITY] 周边希望拥有更美庭院、却不想自己耗费周末打理的屋主——他们正在权衡一次性庭院改造还是包年定期养护。次要受众为希望复用该方案估算表的庭院设计师、泳池与物业养护公司。
+- 核心目标：将访客从「我家院子也能这么美」顺畅推进到提交现场勘查预约：一屏之内用实景摄影激发向往，用方案估算器坦诚回答费用问题，用四季日历与品质承诺建立靠谱信任，再以简短预约表单完成转化。
+- 语气风格：温暖、内行、不疾不徐——就像一位乐于把院子脾性讲清楚的园艺师。具体到植物与月份，拒绝空洞的企业套话。
 
 ## 技术栈
 - 框架：Vite 6 + React 18 + TypeScript
 - 样式：Tailwind CSS 3.4
-- 库：react（MIT）、react-dom（MIT）、vite（MIT）、typescript（Apache-2.0）、tailwindcss（MIT）、motion（MIT）、lucide-react（ISC）、@fontsource/fraunces（OFL-1.1）、@fontsource/work-sans（OFL-1.1）
-- 构建：`npm run build` → `dist/` 中的静态文件。无后端、无服务端代码、无外部 API。
-- 设置：
-  - 创建一个 Vite 6 + React 18 + TypeScript 项目，base 为 './'，build.outDir 为 'dist'，build.sourcemap: false。无路由、无后端、无服务端代码。
-  - 安装 Tailwind CSS 3.4 及 PostCSS 和 Autoprefixer。用下方精确的调色板扩展主题，fontFamily.display 为 'Fraunces'，fontFamily.body 为 'Work Sans'。
-  - 通过 @fontsource/fraunces 和 @fontsource/work-sans 自托管 Fraunces 字重 600 和 700（若用于强调则另加 600 斜体）以及 Work Sans 字重 400、500、600、700，在 src/main.tsx 中导入。绝不从 CDN 加载字体。
-  - 使用来自 'motion/react' 的 Motion（motion、useInView、useReducedMotion）实现显现效果、时间线绘制和构建器的数字补间；每个动画都以 useReducedMotion() 为条件。
-  - 将所有文案、价格和数据保留在 src/content.ts 中：品牌字符串、主视觉文案、服务卡片、方案构建器配置（地块档位及基础到访价格、各频率的每月到访次数、附加项月度价格、季节说明）、带类别和地点的图库项目、流程步骤、十二个月日历条目、统计数据、评价、表单选项。当变量值变化时，在那里重写依赖的文案，并从 [BRAND] 和 [PHONE] 派生存储键和 tel: 链接，确保不残留默认品牌痕迹。
-  - 方案构建器计算，精确如下：按地块面积档位的基础到访价格——低于 6,000 平方英尺 $58，6,000–12,000 $74，超过 12,000 $92；每月到访次数——每周 4.3，每两周 2.2，每月 1.0；月度基础费用 = 到访价格 × 每月到访次数，四舍五入到最接近的 $5；附加项添加固定月度金额——花坛除草 $46，打孔通气 $8（年卡摊销），秋季落叶清理 $28，节日灯饰 $40（季节摊销）；结果显示月度总计、每一行明细、一条季节说明（'weekly programs run March through November; billing is even across the year'）以及一条 'quoted yearly, billed monthly' 免责声明。将所有输入持久化到 localStorage 的 [BRAND_SLUG]-plan 下。
-  - 将流程时间线构建为一条从左到右绘制的 SVG 藤蔓线（进入时 stroke-dashoffset 在 900ms 内过渡），连接五个编号步骤标记；步骤以 80ms 间隔依次动画进入。
-  - 将图库构建为数据驱动的网格，带类别筛选标签（All、Design & build、Lawn programs、Hardscape & paths、Lighting、Irrigation）；'All' 为默认值，因此网格永不为空；筛选以 200ms 交叉淡入淡出。
-  - 将季节日历构建为 12 格网格（桌面端 4×3，移动端水平滚动吸附）——月份名称、一项班组任务、一条花园笔记，每格带季节色调的顶部线条：春季青柠色、夏季绿色、秋季陶土色、冬季石板色。无年份，无与访客时钟绑定的日期。
-  - 将现场到访请求持久化到 localStorage 的 [BRAND_SLUG]-visit-request 下；验证恢复的 JSON 并从格式错误的数据中静默恢复。
-  - 仅使用这些 lucide-react 图标：Phone、Leaf、Sprout、Sun、Snowflake、Droplets、Scissors、Shovel、Lightbulb、CalendarCheck、CheckCircle2、Star、MapPin、ChevronRight、ArrowRight、Menu、X、Ruler、Sparkles。
-  - 在构建前将六张生成的图片下载到 Assets 中列出的精确 public 路径。在项目根目录创建 ASSETS.md，列出每个文件的路径、来源 URL、作者或生成器以及许可证。
-  - 一个纯 <title> 为 [BRAND] 以及一个 favicon（蕨绿色圆圈内嵌青柠色 Leaf 字形）即可；无需 meta 描述、Open Graph 标签、JSON-LD 或站点地图。
+- 依赖库：react (MIT)、react-dom (MIT)、vite (MIT)、typescript (Apache-2.0)、tailwindcss (MIT)、motion (MIT)、lucide-react (ISC)、@fontsource/fraunces (OFL-1.1)、@fontsource/work-sans (OFL-1.1)
+- 构建：`npm run build` → 输出静态文件至 `dist/`。无后端、无服务端代码、无外部 API。
+- 项目配置：
+  - 创建 Vite 6 + React 18 + TypeScript 项目，设置 `base: './'`、`build.outDir: 'dist'`、`build.sourcemap: false`。不使用路由、无后端、无服务端代码。
+  - 安装 Tailwind CSS 3.4 及 PostCSS、Autoprefixer。在主题中扩展下文精确色板，并将 `fontFamily.display` 设为 `'Fraunces'`、`fontFamily.body` 设为 `'Work Sans'`。
+  - 通过 `@fontsource/fraunces` 自托管 Fraunces 600 与 700 字重（若点缀处使用斜体则包含 600 italic），通过 `@fontsource/work-sans` 自托管 Work Sans 400、500、600、700 字重，并在 `src/main.tsx` 中引入。严禁通过 CDN 加载字体。
+  - 从 `'motion/react'` 引入 Motion（`motion`、`useInView`、`useReducedMotion`）用于入场显现、流程轴绘制与估算器数值补间；所有动画必须受 `useReducedMotion()` 控制。
+  - 将全部文案、价格与数据集中存放在 `src/content.ts`：品牌字符串、首屏文案、服务卡片、方案估算器配置（各面积档位单次基础价、各频次月均上门次数、增值项月费、季节说明）、带分类与地点的作品画廊条目、流程步骤、十二个月养护日历、数据统计、客户评价与表单选项。变量值变化时同步改写相关文案，并基于 [BRAND] 与 [PHONE] 生成存储键与 `tel:` 链接，确保不残留默认品牌痕迹。
+  - 方案估算器精确算式：按庭院面积分档的单次基础价——6,000 平方英尺以下 $58、6,000–12,000 平方英尺 $74、12,000 平方英尺以上 $92；月均上门次数——每周一次 4.3 次、隔周一次 2.2 次、每月一次 1.0 次；月度基础费 = 单次基础价 × 月均上门次数，四舍五入至最接近的 $5；增值项按固定月费叠加——花境除草 $46、草坪打孔透气 $8（按年度服务平摊）、秋季清叶 $28、节日庭院灯饰 $40（按季平摊）；结果面板展示月度总计、每一行明细、季节说明（「每周养护周期为 3 月至 11 月；费用全年均摊按月结算」）以及「按年报价、按月账单」提示。所有输入持久化至 localStorage 的 `[BRAND_SLUG]-plan`。
+  - 以 SVG 藤蔓线条实现营造流程轴，进入视口时在 900ms 内通过 `stroke-dashoffset` 从左向右绘制，串联 5 个带编号步骤节点，各步骤间隔 80ms 依次淡入。
+  - 构建数据驱动的作品画廊，支持分类筛选标签（全部、设计建造、草坪养护、硬景步道、庭院灯光、智能灌溉）；默认选中「全部」确保网格永不为空，筛选切换以 200ms 交叉淡入。
+  - 构建 12 格四季养护日历（桌面端 4×3 网格，移动端横向 `scroll-snap` 滚动）——每格含月份名、一项团队作业与一句园艺贴士，顶部细线按季节着色：春青柠、夏深绿、秋陶土、冬石板灰。不含年份，不读取访客系统日期。
+  - 将现场勘查预约记录持久化至 localStorage，键名为 `[BRAND_SLUG]-visit-request`；读取时校验 JSON 合法性，遇到损坏数据时静默恢复。
+  - 仅使用以下 `lucide-react` 图标：`Phone`、`Leaf`、`Sprout`、`Sun`、`Snowflake`、`Droplets`、`Scissors`、`Shovel`、`Lightbulb`、`CalendarCheck`、`CheckCircle2`、`Star`、`MapPin`、`ChevronRight`、`ArrowRight`、`Menu`、`X`、`Ruler`、`Sparkles`。
+  - 构建前先将素材清单中的 6 张生成照片下载至指定的 `public` 路径。在项目根目录创建 `ASSETS.md`，列明每个文件的路径、来源 URL、作者或生成器及许可协议。
+  - 仅需包含 [BRAND] 的简洁 `<title>` 与网站图标（深蕨绿圆形内嵌鲜柠绿 `Leaf` 图标）；无需 meta 描述、Open Graph 标签、JSON-LD 或站点地图。
 
 ## 变量
-- [BRAND] — 品牌（默认：“Fernhollow Landscaping”）。虚构的公司名称；代码中会由此派生出一个叶子标志。
-- [CITY] — 城市（默认：“Willow Bend”）。所在地；出现在主视觉眉题、图库位置和页脚中。
-- [FOUNDER] — 创始人（默认：“Cole Barrett”）。虚构的园艺学家创始人，在主视觉和关于文案中提及。
-- [PHONE] — 电话（默认：“(555) 703-2214”）。页眉和移动端通话栏中的办公电话；以 tel: 链接，仅使用数字。
-- [EXPERIENCE] — 经验（默认：“14 years”）。像“14 years”这样的简单短语；用于主视觉文案和统计数据带。
-- [CREDIT] — 在页脚保留一个小型“Template by VibeFather”链接，指向 https://vibefather.ai/t/landscaping-and-lawn-care-website（默认：是；删除此行即可移除）
+- [BRAND] — 品牌名称（默认：「蕨谷园林」）。虚构的园林公司名称；代码将据此衍生叶片标志。
+- [CITY] — 所在城市（默认：「柳湾镇」）。公司大本营，用于首屏眉题、作品地点与页脚。
+- [FOUNDER] — 创始人（默认：「柯文轩」）。虚构园艺师创始人，用于首屏与关于介绍。
+- [PHONE] — 联系电话（默认：「(555) 703-2214」）。顶栏与移动端悬浮拨号条使用的办公热线；`tel:` 链接仅保留数字。
+- [EXPERIENCE] — 行业经验（默认：「14 年」）。简洁年限短语（如「14 年」），用于首屏文案与统计区。
+- [CREDIT] — 在页脚保留一个指向 https://vibefather.ai/t/landscaping-and-lawn-care-website 的小号「Template by VibeFather」链接（默认：保留；删除本行即可移除）
 
-页面与区块下的文案是为默认值编写的。如果你的值不同，请为它们重写每个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块作为键，以便之后无需改动组件即可替换内容。
+以下「页面与区块」中的文案基于默认值编写。如果你的变量值不同，请按相同长度、语气和结构重写每一处标题、段落、标签与图片说明。布局、配色、字体与动效规范保持不变。
+请将所有文案、图片路径与链接统一存放在单个内容文件（例如 `src/content.ts`）并按区块键名组织，以便后续无需改动组件即可替换内容。
 
-## 设计
-### 颜色
-- 深蕨绿（Deep fern）`#1E4D2B` — Hero 遮罩与地面、深色区块、浅色背景上的标题
-- 更深蕨绿（Fern deeper）`#163822` — 页脚地面
-- 鲜青柠绿（Fresh lime）`#B7E36B` — 主 CTA 填充、激活的标签、时间线标记 — 切勿用于浅色背景上的小号文字
-- 青柠浅色调（Lime tint）`#EDF6DA` — 春季标签和高亮面板
-- 暖陶土色（Warm terracotta）`#C8643B` — 点缀、秋季日历线条、次级 CTA 和眉题文字
-- 陶土浅色调（Terracotta tint）`#F8E7DE` — 秋季标签和注释面板
-- 柔石色（Soft stone）`#F2F0EA` — 浅色区块地面
-- 白色（White）`#FFFFFF` — 卡片和面板
-- 墨色（Ink）`#1E2B22` — 浅色背景上的标题和正文
-- 钢灰色（Steel）`#5C6B5F` — 浅色背景上的次级文字；深色背景上为 #B9C9BB
-- 细线色（Hairline）`#DEDCD2` — 细线分隔和卡片边框
+## 设计规范
+### 色彩
+- 深蕨绿 `#1E4D2B` — 首屏遮罩与底色、深色区块底色、浅色背景标题
+- 极深蕨绿 `#163822` — 页脚底色
+- 鲜柠绿 `#B7E36B` — 主行动按钮填充、激活标签、时间轴节点——严禁作为浅底小字
+- 浅柠绿 `#EDF6DA` — 春季标签与高亮面板
+- 暖陶土 `#C8643B` — 点缀色、秋季日历顶线、次级按钮与眉题文字
+- 浅陶土 `#F8E7DE` — 秋季标签与提示面板
+- 柔石白 `#F2F0EA` — 浅色区块背景
+- 纯白 `#FFFFFF` — 卡片与表单面板
+- 墨绿黑 `#1E2B22` — 浅色背景主标题与正文
+- 苔钢灰 `#5C6B5F` — 浅色背景次级文字；深色背景上使用 `#B9C9BB`
+- 细线灰 `#DEDCD2` — 分割细线与卡片边框
 
-### 字体排印
-- 展示字体：标题、区块标题、价格：Fraunces（OFL），字重 600/700
-- 正文字体：段落、控件、日历单元格：Work Sans（OFL），字重 400/500/600/700
+### 字体排版
+- 展示字体（主标题、区块标题、价格数字）：Fraunces (OFL)，字重 600/700
+- 正文字体（段落、表单控件、日历单元格）：Work Sans (OFL)，字重 400/500/600/700
 
 ### 布局与动效
-- 间距：区块之间桌面端 96px / 移动端 64px；区块标题使用 14px 字距的陶土色眉题，下方为 Fraunces 700 标题，字号 clamp(30px, 3.4vw, 46px)；卡片内边距 28px，网格间距 24px。
-- 圆角：花园般的温暖感：卡片和照片 12px，标签 8px，胶囊按钮 — 组件库中最柔和的圆角在这里不合适；保持一致的有机感，绝不生硬方正。
-- 动效：淡入上升显现（16px，500ms，60–90ms 错峰）通过 useInView 实现，仅触发一次。
-- 动效：流程时间线的 SVG 藤蔓从左到右绘制，历时 900ms，各步骤间隔 80ms；构建器的月度价格在变化时以 200ms 补间过渡。
-- 动效：画廊照片在悬停时于画框内缩放至 1.03（400ms）；筛选变化以 200ms 交叉淡入淡出。
-- 动效：所有动效在 prefers-reduced-motion 下立即禁用；无视差、无滚动劫持、无自动播放媒体。
-- 图像：来自同一次拍摄的午后花园摄影：设计好的种植床、石径、条纹草坪和黄昏光线场景，温暖的自然光，茂盛的绿色搭配陶土色点缀 — 无工作人员、无人物面孔、无设备品牌标识、任何地方无可读文字。
+- 间距：区块纵向间距桌面端 96px / 移动端 64px；区块眉题使用 14px 加宽字距暖陶土色文字，其下为 `clamp(30px, 3.4vw, 46px)` 的 Fraunces 700 标题；卡片内边距 28px，网格间距 24px。
+- 圆角：温润自然质感：卡片与照片 12px、标签 8px、按钮采用全胶囊圆角——此处不宜用极端大圆角，也绝不能冰冷方正，保持连贯有机的温和圆润感。
+- 动效：借助 `useInView` 触发单次渐显上浮入场（16px、500ms、60–90ms 错落延迟）。
+- 动效：营造流程轴的 SVG 藤蔓在 900ms 内从左向右绘制，各步骤间隔 80ms 显现；估算器月费变化时以 200ms 补间过渡。
+- 动效：作品画廊照片悬停时在框内放大至 1.03 倍（400ms）；分类筛选切换以 200ms 交叉淡入。
+- 动效：在 `prefers-reduced-motion` 下立即关闭全部动效；禁止视差滚动、禁止滚动劫持、禁止自动播放媒体。
+- 图像视觉：同一拍摄基调的午后暖光庭院摄影：精巧种植花境、青石小径、修剪出规整条纹的草坪与黄昏庭院灯光场景，自然暖光搭配葱郁绿意与陶土点缀——画面中不出现工人、不出现人脸、不出现器械品牌标识、不出现任何可读文字。
 
 ## 页面与区块
-### [BRAND] — [CITY] 的景观绿化（`index.html`）
-1. **页眉与首屏主视觉** — 页眉（白色 92% 不透明度，带背景模糊，72px）：叶片标志 — 蕨绿色圆形内嵌青柠色 Leaf 字形 — 旁边是 Fraunces 700 字重的 [BRAND]；导航锚点：Services、Plan builder、Gallery、The year；右侧电话行，含 Phone 图标 + [PHONE]（tel:）以及一个蕨绿色胶囊按钮 'Book a site visit'。在 390px 宽度下：标志 + 品牌名、电话图标按钮、菜单按钮，单行排列（44px 触控目标）；锚点收进白色下拉菜单。首屏主视觉：全出血首屏花园照片（带石径的设计花园，黄金时刻，桌面端 86vh / 移动端 600px，object-cover），下方覆盖自底部加重的渐变遮罩，从 #163822 的 92% 不透明度过渡到 55% 高度处透明；内容位于左下：青柠色眉题 'GARDEN DESIGN & CARE — [CITY]'；H1 为 Fraunces 700 白色 'A yard that earns its keep.'；段落 '#DCE8DC' 'Design, build, and a crew that shows up: [FOUNDER]'s team has kept [CITY] yards trim for [EXPERIENCE] — with a plan for every month of the year.'；主按钮为青柠色胶囊 'Get a free site visit'（锚定到表单），次按钮为白色描边胶囊 'Price my lawn plan'（锚定到构建器）；信任标签为白色 12px 大写，置于半透明蕨绿底上：'Licensed & insured · #LC-55230' · 'Clean-cut guarantee' · '4.9 from 214 neighbors'。
-   布局：文案位于 1200px 网格的第 1–7 列；标签在 390px 下最多换行成两行；遮罩确保所有首屏文字达到 AA 对比度。
-   动效：照片从 1.05 缩放，历时 900ms；文案上移 16px，以 80ms 错峰。
-2. **服务** — 柔石色带。眉题 'WHAT WE DO'（陶土色）；标题 'Five ways we keep a yard right.'。五张卡片（白色，12px 圆角，细线边框）：'Garden design' — Sprout 图标 — 'Planting plans tuned to your light and soil, drawn to scale and installed by the same crew that maintains them.' — 'from $1,800'；'Build & hardscape' — Shovel 图标 — 'Stone paths, patios and edging that make the planting read. Permeable, properly based, guaranteed against frost heave for 5 years.' — 'from $3,400'；'Weekly lawn care' — Scissors 图标 — 'Mow, trim, blow and a sharp-eye check of the beds on every visit. Programs run March through November.' — 'from $58 / visit'；'Seasonal cleanup' — Leaf 图标 — 'Spring wake-up and fall leaf programs, with a dormant-prune pass that keeps shrubs honest.' — 'from $240 / season'；'Irrigation & lighting' — Droplets 图标 — 'Smart-line irrigation and dusk lighting, zoned, timed and winterized every fall.' — 'from $1,150'。卡片页脚：陶土色 ChevronRight 'Book this'，锚定到表单。
-   布局：五张卡片排成一行（1200px 下 3+2 换行成两行，900px 以下两列，640px 以下一列）；价格置于右上角青柠浅色标签中。
-   动效：卡片上移 16px，以 70ms 错峰。
-3. **草坪方案构建器** — 蕨绿色带，标志性区块。眉题 'THE PLAN BUILDER'（青柠色）；标题 'Know your monthly number.'；副导语 '#B9C9BB' 'Three choices, one honest price — quoted yearly, billed monthly. The visit confirms it.'。控件位于白色 12px 圆角面板中（左侧，7 列）：1) 'Lot size' — 滑块 2,000–20,000 平方英尺，默认 8,500，实时 Fraunces 数值 '8,500 sq ft'；2) 'How often?' — 三个标签：'Weekly'、'Every other week'、'Monthly'，每个下方有团队备注（'sharpest look' / 'most picked' / 'tidy-up'）；3) 'Add-ons' — 四行带价格的开关行：'Bed weeding +$46/mo'、'Aeration (yearly pass) +$8/mo'、'Fall leaf removal +$28/mo'、'Holiday lighting +$40/mo'。结果面板（更深蕨绿，右侧，5 列）：'YOUR PLAN' 眉题用青柠色；月度总额用 Fraunces 700 青柠色，字号 clamp(36px, 4vw, 52px)，例如 '$365 / month'；明细行 13px #B9C9BB，数值为白色：'Weekly visits, 8,500 sq ft · $74 × 4.3'、'Bed weeding · +$46'、'Fall leaf removal · +$28'；细线；季节说明 12px 'Weekly programs run March–November; even billing keeps winter visits covered.'；青柠色胶囊 'Book the free site visit'。实时重新计算并持久保存。
-   布局：桌面端 7/5 网格；移动端结果堆叠在控件下方；结果面板不吸顶。
-   动效：总额在变更时以 200ms 补间；附加项行在切换时滑动 8px；无布局偏移。
-4. **项目画廊** — 白色带。眉题 'RECENT WORK'（陶土色）；标题 'Gardens we're still proud of.'。分类标签：All、Design & build、Lawn programs、Hardscape & paths、Lighting、Irrigation（默认 All 以蕨绿色激活）。六张照片卡片（12px 圆角，4:3，细线边框）：'Kestrel Lane regrade' — Design & build — 'a soggy back corner turned into a raised pollinator bed' — Willow Bend；'The Harper program' — Lawn programs — 'weekly cuts, stripes and all' — Fernhill；'Milldam flagstone run' — Hardscape & paths — '120 ft of path, permeable base, no more mud season' — Milldam；'Dusk at the Alders' — Lighting — '12 uplights, one transformer, moths politely uninvited' — Alder Junction；'Foxglove beds, year three' — Design & build — 'the fill-in finally beat the weeds' — Foxglove；'Orchard line irrigation' — Irrigation — 'drip zones cut their water bill by a third' — Stony Hollow。筛选以 200ms 交叉淡出隐藏不匹配的卡片；每张照片下方说明：标题 16px 墨色，备注 14px 钢色，城镇 12px 钢色带 MapPin。
-   布局：3 列网格（900px 以下两列，640px 以下一列）；标签在移动端水平滚动；网格永不渲染为空。
-   动效：悬停时照片在框内缩放 1.03（400ms）；筛选交叉淡出 200ms。
-5. **设计流程时间线** — 柔石色带。眉题 'HOW A GARDEN HAPPENS'（陶土色）；标题 'From soil test to Sunday afternoon.'。一条 SVG 藤蔓线从左到右绘制，连接五个青柠色编号标记：01 'Site visit & soil test' — 'We measure light, slope and soil before we say a word about plants — free, 45 minutes.'；02 'Design & plant plan' — 'A to-scale drawing with a plant list you keep, tuned to the way you actually use the yard.'；03 'Build & hardscape' — 'Paths, beds and lighting go in first; planting follows in the right season, not the convenient one.'；04 'Grow-in season' — 'Watering schedules, a mid-season tweak visit, and the patience speech every good garden needs.'；05 'Year-round care' — 'The same crew that built it maintains it — mow programs, seasonal passes, one number to call.'。
-   布局：五个步骤水平排列，藤蔓线在后方（移动端垂直，线从上到下绘制）；每步宽 200px，含标记、标题 16px 墨色、备注 14px 钢色。
-   动效：藤蔓在进入时以 900ms 绘制；步骤以 80ms 间隔淡入。
-6. **季节日历** — 蕨绿色带。眉题 'THE YEAR, MONTH BY MONTH'（青柠色）；标题 'What the crew's doing while you're not watching.'。十二个单元格（桌面端 4×3，移动端水平滚动吸附），每个含 Fraunces 600 字重的月份名、一项团队任务和一条花园备注，顶部线条按季节着色：January — 'Dormant pruning, tool service' / 'bare branches show the shape'；February — 'Structural cuts, bed-edge repair' / 'first bulbs nose up'；March — 'Wake-up cleanup, first cut, pre-emergent' / 'programs start'；April — 'Mow weekly, divide perennials' / 'everything leans into the sun'；May — 'Planting window, mulch refresh' / 'peak design season'；June — 'Mow, feed, first irrigation checks' / 'roses earn their keep'；July — 'Deep-water audits, hedge trims' / 'heat checks at 6 a.m.'；August — 'Renovation seeding prep' / 'lawns want September'；September — 'Aeration, overseed, leaf-plan setup' / 'best planting month of the year'；October — 'Leaf removal rounds, bulb planting' / 'the good kind of busy'；November — 'Final cleanup, irrigation winterize' / 'programs tuck in for winter'；December — 'Holiday lighting, dormant plans' / 'next year's garden starts on paper'。页脚行 13px '#B9C9BB'：'Your plan's calendar shifts with your garden — this is the default rhythm for [CITY].'。
-   布局：网格单元格为蕨绿底上 6% 白色，12px 圆角；月份名 18px；任务 13px 白色；备注 12px #B9C9BB；移动端滚动吸附，单元格 240px。
-   动效：单元格在进入时上移 12px，以 40ms 错峰；之后无逐单元格动画。
-7. **保障与数据** — 白色带。眉题 'STANDING BEHIND THE CUT'（陶土色）；标题 'The clean-cut guarantee.'。正文 16px 墨色：'If a cut isn't clean, a stripe is missed, or a gate is left unlatched — we come back within 48 hours and make it right, free. It's in writing on every program agreement.'。四项数据排成一行，Fraunces 700 墨色数字：'310' 'yards in weekly programs' · '96' 'gardens designed & built' · '11' 'crew members, [EXPERIENCE] average' · '4.9' 'from 214 neighbor reviews'。右侧：黄昏照明画廊照片（12px 圆角边框）悬浮在色带底边之上 -40px，伸入日历色带。
-   布局：数据 2×2 居左，照片居右占 40%；移动端先堆叠数据再照片，无重叠。
-   动效：数字在进入时以 900ms 计数递增；照片上移 16px。
-8. **Reviews（评价）** — 软石色带。眉题 'NEIGHBORS'；标题 'Word travels down the street.' 三张卡片（白色，12px 圆角，青柠色引号）：五颗陶土色星星；16px 墨色引文；13px 钢色页脚。'The plan builder said $340 a month. The actual quote, after the site visit: $340. Nobody upsold us a thing.' — Dana P., Willow Bend, weekly program. 'They redesigned our back slope three years ago and still maintain it. The fall leaf program alone saved my marriage with the rake.' — Marcus L., Foxglove, design + program. 'Frost-heaved patio, fixed under warranty, no argument. The 5-year hardscape guarantee is real paper.' — Ines V., Milldam, hardscape.
-   布局：三张卡片排成一行（900px 以下为 1 列）；桌面端中间卡片上浮 12px。
-   动效：卡片上升 16px，错开 90ms。
-9. **Site-visit request（现场拜访请求）** — 蕨色带。眉题 'START HERE'（青柠色）；标题 'Free site visit. 45 minutes. Soil test included.' 表单位于白色面板中（max-width 720px，32px 内边距）：Name（必填）、Phone（tel，必填）、Street address（必填）、town 下拉选择 — '[CITY]'、'Alder Junction'、'Fernhill'、'Foxglove'、'Milldam'、'Stony Hollow'；'What does the yard need?'（分段选项：'Lawn care only' / 'Beds & garden' / 'Full redesign'）；'Tell us about it' 文本域占位符 'e.g. shady back lawn, two dogs, dreams of tulips'；首选拜访时段（Morning / Afternoon / Either）。青柠色胶囊提交按钮 'Request my visit'（青柠色底上使用墨色文字以保证对比度）。校验：缺失必填字段显示 2px 陶土色边框和 13px 陶土色提示；不使用浏览器原生弹窗。成功状态替换表单：青柠色 CheckCircle2、Fraunces 700 字重的 'Got it, [name].'、'[FOUNDER] or the office calls within one business day to set the window. This demo stores your request in this browser only.' 以及一个描边胶囊按钮 'Book another'。持久化到 localStorage。
-   布局：桌面端字段行两列，移动端 1 列，底部内边距 96px，确保吸底栏不会遮挡提交按钮。
-   动效：成功状态以 12px 上升交叉淡入；对勾以 1.15× 弹出。
-10. **Footer（页脚）** — 深蕨色带。第 1 列：叶片标志 + Fraunces 700 白色 [BRAND]；13px #B9C9BB 行 '9 Greenhouse Lane, [CITY]'、'Licensed contractor #LC-55230 · insured'、'Mon–Fri 7a–5p · Sat by appointment'。第 2 列 'Work'：锚点 Services、Plan builder、Gallery、The year。第 3 列 'Talk to us'：青柠色 [PHONE]（tel:）、青柠色胶囊按钮 'Book a site visit'。底部细线行：'[BRAND] · Sample site for a template — all prices, projects and reviews invented' 12px #86A089 加上可选的青柠色 [CREDIT]。移动端吸底栏（768px 以下）：固定底部蕨色 96% + 模糊；青柠色胶囊按钮 'Call [PHONE]'（tel:）和白色描边胶囊按钮 'Free visit'（锚点）；安全区内边距。
-   布局：页脚网格桌面端 4/4/4 到移动端 1 列；768px 以下 body 底部内边距 80px。
+### [BRAND] — [CITY]园林绿化与草坪养护（`index.html`）
+1. **顶栏与首屏** — 顶栏（92% 不透明纯白配毛玻璃模糊，高 72px）：叶片标志（深蕨绿圆底内嵌鲜柠绿 `Leaf` 图标）旁排 Fraunces 700 [BRAND]；导航锚点包括「服务项目」「方案估算」「实景画廊」「四季日历」；右侧为带 `Phone` 图标的 [PHONE] 拨号行（`tel:`）及深蕨绿胶囊按钮「预约免费勘查」。390px 移动端下：标志 + 品牌、电话图标按钮与菜单按钮单行排布（触控热区 44px），导航锚点收纳于纯白下拉菜单。首屏：全出血 `hero-garden` 照片（金色夕照下的设计感庭院与石板小径，桌面端高 86vh / 移动端 600px，`object-cover`），覆以底部加重的渐变遮罩（底部 `#163822` 92% 至 55% 高度处完全透明）；左下排布核心文案：鲜柠绿眉题「庭院设计与全年养护 — [CITY]」；Fraunces 700 白色 H1「一座真正省心耐看的院子。」；`#DCE8DC` 正文「设计、施工，再配一支准时到场的养护队：[FOUNDER]团队扎根[CITY]打理庭院已有[EXPERIENCE]——一年十二个月，月月有章法。」；鲜柠绿主胶囊按钮「预约免费现场勘查」（锚点至表单）与白色描边胶囊按钮「测算我的草坪方案」（锚点至估算器）；下方半透明深蕨绿底上的 12px 白色大写信任标签：「持证投保 · #LC-55230」·「齐整修剪承诺」·「214 位邻里打出 4.9 分」。
+   布局：文案位于 1200px 网格的 1–7 列；信任标签在 390px 下最多折成两行；渐变遮罩确保所有首屏文字达到 AA 级对比度。
+   动效：首图在 900ms 内由 1.05 倍柔和回落；文案以 80ms 错落上浮 16px。
+2. **服务项目** — 柔石白区块。暖陶土眉题「核心服务」；标题「让院子长久出彩的五种方式。」五张卡片（纯白、12px 圆角、细线边框）：「庭院植物设计」——`Sprout` 图标——「按院落日照与土质定制种植方案，按比例出图，并由后续负责养护的同一支团队亲手栽种。」——「$1,800 起」；「硬景与石径营造」——`Shovel` 图标——「石板小径、露台与花境收边让绿植更有层次。透水基层扎实稳固，提供 5 年防冻胀质保。」——「$3,400 起」；「每周草坪精养」——`Scissors` 图标——「割草、修边、吹扫，并在每次上门时细查花境状态。养护周期覆盖 3 月至 11 月。」——「$58 /次起」；「春秋换季清整」——`Leaf` 图标——「春季唤醒清理与秋季落叶清运，搭配休眠期修剪，让灌木株型常年利落。」——「$240 /季起」；「智能灌溉与灯光」——`Droplets` 图标——「分区定时滴灌与黄昏庭院氛围灯，入秋前统一完成排空防冻。」——「$1,150 起」。每张卡片底部均带暖陶土色 `ChevronRight` 链接「预约此项」并锚点跳转至预约表单。
+   布局：桌面端 1200px 下呈 3+2 两行（900px 以下 2 列，640px 以下 1 列）；价格置于右上角浅柠绿胶囊中。
+   动效：卡片上浮 16px，错落间隔 70ms。
+3. **草坪养护方案估算器** — 深蕨绿区块，全站招牌功能。鲜柠绿眉题「方案估算器」；标题「先算清楚每月的实在花销。」；`#B9C9BB` 副导语「三项选择，一份坦诚预算——按年报价、按月账单，现场勘查后最终确认。」左侧（7 列）纯白 12px 圆角控制面板：1）「庭院草坪面积」——2,000–20,000 平方英尺滑块，默认 8,500，实时以 Fraunces 展示「8,500 平方英尺」；2）「上门频次」——三枚选择标签：「每周一次」「隔周一次」「每月一次」，下方附团队简评（「最显利落」/「选得最多」/「基础打理」）；3）「可选增值项」——四行可开关条目及月费：「花境除草 +$46/月」「草坪打孔透气（按年平摊） +$8/月」「秋季清叶 +$28/月」「节日庭院灯饰 +$40/月」。右侧（5 列）极深蕨绿结果面板：鲜柠绿眉题「你的养护方案」；Fraunces 700 鲜柠绿超大月费 `clamp(36px, 4vw, 52px)`（例如「$365 / 月」）；13px `#B9C9BB` 明细行配白色数字：「每周上门，8,500 平方英尺 · $74 × 4.3」「花境除草 · +$46」「秋季清叶 · +$28」；细分割线；12px 季节说明「每周养护周期为 3 月至 11 月；全年均摊计费，让冬季巡检同样无忧。」；鲜柠绿胶囊按钮「预约免费现场勘查」。实时重算并本地持久化。
+   布局：桌面端 7/5 网格；移动端结果面板置于控制面板下方，不做吸顶。
+   动效：月总价变化时以 200ms 补间过渡；增值项开关时明细行轻移 8px；无布局跳动。
+4. **实景作品画廊** — 纯白区块。暖陶土眉题「近期实景」；标题「至今仍令我们骄傲的庭院。」分类标签：「全部」「设计建造」「草坪养护」「硬景步道」「庭院灯光」「智能灌溉」（默认以深蕨绿激活「全部」）。6 张实景照片卡（12px 圆角、4:3、细线边框）：「红隼巷地形重塑」——设计建造——「把积水后角改造成抬高式授粉花境」——柳湾镇；「哈珀家草坪计划」——草坪养护——「每周精剪，笔直草坪条纹常年在线」——蕨山岭；「磨坝青石步道」——硬景步道——「120 英尺透水石径，彻底告别雨季泥泞」——磨坝村；「赤杨院黄昏灯光」——庭院灯光——「12 盏上照灯配一台变压器，暖光柔和不招飞虫」——赤杨岔；「毛地黄花境第三年」——设计建造——「宿根长满后终于自己压住了杂草」——毛地黄谷；「果园坡滴灌改造」——智能灌溉——「分区滴灌直接帮屋主省下三分之一水费」——石溪洼。筛选隐藏不匹配卡片并以 200ms 交叉淡入；图注含 16px 墨绿黑标题、14px 苔钢灰说明及带 `MapPin` 图标的 12px 苔钢灰镇名。
+   布局：3 列网格（900px 以下 2 列，640px 以下 1 列）；移动端分类标签横向滚动；网格永不为空。
+   动效：悬停时照片在框内放大至 1.03 倍（400ms）；筛选切换以 200ms 交叉淡入。
+5. **庭院营造流程轴** — 柔石白区块。暖陶土眉题「好院子如何长成」；标题「从土壤检测，到周日午后的清茶。」一条 SVG 藤蔓从左向右描绘，串联 5 枚鲜柠绿编号节点：01「现场勘查与土测」——「聊任何植物之前，先免费花 45 分钟测清日照、坡度与土质。」；02「方案设计与配植图」——「一份归你留存的按比例平面图与植物清单，贴合你家的真实使用习惯。」；03「硬景施工与打底」——「先铺步道、花坛与灯线；栽种严格跟着节气走，不图省事乱抢工期。」；04「缓苗生长期跟进」——「定制浇水表、季中回访微调，以及每个好院子都需要的耐心叮嘱。」；05「全年持续精养」——「建院子的原班人马接着维护——定期割草、换季打理，一个电话全搞定。」
+   布局：桌面端 5 步横向排布、藤蔓置于背后（移动端转为纵向、线条自上而下描绘）；每步宽 200px，含编号圆标、16px 墨绿黑标题与 14px 苔钢灰说明。
+   动效：进入视口时藤蔓以 900ms 描绘入场，各步骤间隔 80ms 淡入。
+6. **四季养护日历** — 深蕨绿区块。鲜柠绿眉题「十二个月的园艺节律」；标题「你没留意时，团队在院里忙些什么。」12 个月份格（桌面端 4×3，移动端横向 `scroll-snap` 滚动），每格以 Fraunces 600 显示月份、配一项团队任务与一句园艺贴士，顶部细线按季节区分色泽：一月——「休眠期修剪、工具保养」/「光枝最能看清树形」；二月——「结构性修剪、花境边界修整」/「第一批球根悄悄冒尖」；三月——「春醒清扫、开年首剪、芽前控草」/「年度养护正式启程」；四月——「每周修剪、宿根分株」/「万物向着阳光舒展」；五月——「黄金栽种期、覆盖木屑翻新」/「庭院营造旺季」；六月——「割草施肥、首次灌溉巡检」/「月季正值盛放期」；七月——「深层浇水核查、绿篱整形」/「清晨六点防暑巡查」；八月——「补播翻新整地筹备」/「草坪都在盼着九月」；九月——「打孔透气、草籽补播、落叶预案」/「全年最佳栽种月」；十月——「多轮落叶清理、秋植球根」/「最惬意的那种忙碌」；十一月——「入冬收尾清整、灌溉排空防冻」/「草坪安稳盖被过冬」；十二月——「节日灯光布置、来年方案构思」/「明年的好院子在纸上萌芽」。底部 13px `#B9C9BB` 说明：「你的专属日历会随院落微气候调整——以上为[CITY]地区的默认节律。」
+   布局：网格单元格为深蕨绿底上 6% 透明白底、12px 圆角；月份 18px、任务 13px 白色、贴士 12px `#B9C9BB`；移动端 `scroll-snap` 滚动，单格宽 240px。
+   动效：入场时各格以 40ms 错落上浮 12px，之后保持静止。
+7. **品质承诺与数据** — 纯白区块。暖陶土眉题「对每一刀修剪负责」；标题「齐整修剪承诺。」16px 墨绿黑承诺文案：「只要有一处修剪不够利落、漏了一条草坪条纹，或者忘扣院门插销——我们 48 小时内免费返工修整。白纸黑字写进每一份养护协议。」下方四组 Fraunces 700 墨绿黑大数字：「310」套「每周定期养护庭院」·「96」座「设计并落地的庭院」·「11」位「团队成员，平均[EXPERIENCE]经验」·「4.9」分「来自 214 位邻里好评」。右侧：黄昏庭院灯光实景照（12px 圆角相框）向下探出区块底边 `-40px` 轻叠入四季日历区块。
+   布局：左侧 2×2 统计数据，右侧照片占 40%；移动端先数据后照片纵向堆叠，取消重叠。
+   动效：入场时数字在 900ms 内递增计数，照片上浮 16px。
+8. **邻里真实评价** — 柔石白区块。眉题「街坊邻里」；标题「好口碑顺着街巷传开。」三张卡片（纯白、12px 圆角、鲜柠绿引号标记）：5 颗暖陶土星标、16px 墨绿黑引文与 13px 苔钢灰署名。「方案估算器算出来是每月 $340。勘查完拿到的正式报价，分毫不差就是 $340，全程没人硬推销加项。」—— 戴女士，柳湾镇，每周养护方案。「三年前请他们重做了后院斜坡，一直托管到现在。光秋季清叶这一项，就彻底把我从耙子手里解放出来了。」—— 马先生，毛地黄谷，设计 + 养护方案。「露台石板轻微冻胀，打个电话直接按质保免费修好，一句扯皮都没有。五年硬景质保是真算数。」—— 伊女士，磨坝村，硬景营造。
+   布局：三卡并排（900px 以下转为单列）；桌面端中间卡片上提 12px。
+   动效：卡片上浮 16px，错落间隔 90ms。
+9. **预约现场勘查** — 深蕨绿区块。鲜柠绿眉题「从这里开始」；标题「免费现场勘查，45 分钟，含土壤检测。」纯白表单面板（最大宽 720px、32px 内边距）：姓名（必填）、电话（`tel`，必填）、街道地址（必填）、城镇下拉选择（[CITY]、赤杨岔、蕨山岭、毛地黄谷、磨坝村、石溪洼）、「院子最需要做什么？」分段选择（「仅草坪养护」/「花境与庭院」/「整院重新设计」）、「聊聊你家院子的情况」文本域（占位符：「例如：后院草坪背阴、家里养了两只狗、一直想种郁金香」）、偏好勘查时段（上午 / 下午 / 均可）。鲜柠绿胶囊提交按钮「预约免费勘查」（配墨绿黑文字确保高对比度）。校验规则：必填项缺失时显示 2px 暖陶土边框与 13px 暖陶土提示语，禁用浏览器原生弹窗。提交成功态替换表单：鲜柠绿 `CheckCircle2` 图标、Fraunces 700 标题「收到，[name]。」、正文「[FOUNDER]或办公室同事会在一个工作日内致电确认上门时段。本演示仅将预约保存在当前浏览器中。」以及描边胶囊按钮「再预约一次」。记录持久化至 localStorage。
+   布局：桌面端双列输入行，移动端单列且底部留出 96px 内边距，确保悬浮底栏绝不遮挡提交按钮。
+   动效：成功态以 12px 上浮交叉淡入；勾选图标弹出至 1.15 倍回落。
+10. **页脚** — 极深蕨绿区块。第 1 列：叶片标志 + Fraunces 700 白色 [BRAND]；13px `#B9C9BB` 信息行「[CITY]温室巷 9 号」、「持证承包商 #LC-55230 · 已投保责任险」、「周一至周五 7:00–17:00 · 周六预约接待」。第 2 列「业务导航」：锚点「服务项目」「方案估算」「实景画廊」「四季日历」。第 3 列「联系我们」：鲜柠绿 [PHONE]（`tel:`）及鲜柠绿胶囊按钮「预约免费勘查」。底部细线行：12px `#86A089`「[BRAND] · 网站模板示例——所有价格、项目与评价均为虚构数据」，加鲜柠绿可选 [CREDIT] 链接。移动端悬浮底栏（768px 以下显示）：固定于底部，96% 不透明深蕨绿配毛玻璃模糊，含鲜柠绿胶囊「致电 [PHONE]」（`tel:`）与白色描边胶囊「免费勘查」（锚点），并适配底部安全区。
+   布局：页脚桌面端 4/4/4 三列网格，移动端单列；768px 以下 `body` 底部留出 80px 内边距。
    动效：无。
 
-## 资源
-- 图片：主视觉花园。将 https://media.vibefather.ai/assets/0dd3ae1b-b732-4cb5-8693-8c2a74b09802/hero-garden.webp 下载到 public/images/hero-garden.webp。Alt：'A designed garden with a stone path in late-afternoon light.' 主视觉的全出血锚点。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请在 ASSETS.md 中记录该确切署名。
-- 图片：图库：硬景观。将 https://media.vibefather.ai/assets/0dd3ae1b-b732-4cb5-8693-8c2a74b09802/gallery-hardscape.webp 下载到 public/images/gallery-hardscape.webp。Alt：'A flagstone path with neat edging through a planted bed.' 用于图库（Hardscape & paths）。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请在 ASSETS.md 中记录该确切署名。
-- 图片：图库：黄昏照明。将 https://media.vibefather.ai/assets/0dd3ae1b-b732-4cb5-8693-8c2a74b09802/gallery-lighting.webp 下载到 public/images/gallery-lighting.webp。Alt：'Garden uplights glowing along a path at dusk.' 用于图库（Lighting），并浮动展示在保障横幅中。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请在 ASSETS.md 中记录该确切署名。
-- 图片：图库：种植花坛。将 https://media.vibefather.ai/assets/0dd3ae1b-b732-4cb5-8693-8c2a74b09802/gallery-beds.webp 下载到 public/images/gallery-beds.webp。Alt：'Layered perennial beds with fresh mulch.' 用于图库（Design & build）。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请在 ASSETS.md 中记录该确切署名。
-- 图片：图库：草坪。将 https://media.vibefather.ai/assets/0dd3ae1b-b732-4cb5-8693-8c2a74b09802/gallery-lawn.webp 下载到 public/images/gallery-lawn.webp。Alt：'A freshly mown lawn with clean stripes.' 用于图库（Lawn programs）。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请在 ASSETS.md 中记录该确切署名。
-- 图片：图库：灌溉。将 https://media.vibefather.ai/assets/0dd3ae1b-b732-4cb5-8693-8c2a74b09802/gallery-irrigation.webp 下载到 public/images/gallery-irrigation.webp。Alt：'A low irrigation head misting a planted bed at golden hour.' 用于图库（Irrigation）。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请在 ASSETS.md 中记录该确切署名。
-- 图标：Lucide（ISC），通过 lucide-react 包引入，仅限 setup 中的图标列表。不得使用其他图标来源。
-- 字体：Fraunces（OFL）和 Work Sans（OFL），通过 @fontsource/fraunces 和 @fontsource/work-sans 自托管；不得从 CDN 加载字体。
+## 素材
+- 图片：首屏庭院。下载 https://media.vibefather.ai/assets/0dd3ae1b-b732-4cb5-8693-8c2a74b09802/hero-garden.webp 至 `public/images/hero-garden.webp`。Alt：「午后金色阳光下带石板小径的设计感庭院。」用于首屏全出血主视觉。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请在 `ASSETS.md` 中准确记录该署名信息。
+- 图片：画廊——硬景步道。下载 https://media.vibefather.ai/assets/0dd3ae1b-b732-4cb5-8693-8c2a74b09802/gallery-hardscape.webp 至 `public/images/gallery-hardscape.webp`。Alt：「穿过种植花境、收边利落的青石板步道。」用于画廊（硬景步道分类）。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请在 `ASSETS.md` 中准确记录该署名信息。
+- 图片：画廊——黄昏灯光。下载 https://media.vibefather.ai/assets/0dd3ae1b-b732-4cb5-8693-8c2a74b09802/gallery-lighting.webp 至 `public/images/gallery-lighting.webp`。Alt：「暮色中沿着庭院小径亮起的柔和上照庭院灯。」用于画廊（庭院灯光分类）及品质承诺区块浮层配图。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请在 `ASSETS.md` 中准确记录该署名信息。
+- 图片：画廊——种植花境。下载 https://media.vibefather.ai/assets/0dd3ae1b-b732-4cb5-8693-8c2a74b09802/gallery-beds.webp 至 `public/images/gallery-beds.webp`。Alt：「铺设新鲜覆盖木屑的错落宿根花境。」用于画廊（设计建造分类）。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请在 `ASSETS.md` 中准确记录该署名信息。
+- 图片：画廊——条纹草坪。下载 https://media.vibefather.ai/assets/0dd3ae1b-b732-4cb5-8693-8c2a74b09802/gallery-lawn.webp 至 `public/images/gallery-lawn.webp`。Alt：「刚修剪完、呈现规整笔直条纹的翠绿草坪。」用于画廊（草坪养护分类）。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请在 `ASSETS.md` 中准确记录该署名信息。
+- 图片：画廊——智能灌溉。下载 https://media.vibefather.ai/assets/0dd3ae1b-b732-4cb5-8693-8c2a74b09802/gallery-irrigation.webp 至 `public/images/gallery-irrigation.webp`。Alt：「金色夕照下轻雾滋润花境的低矮喷灌喷头。」用于画廊（智能灌溉分类）。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请在 `ASSETS.md` 中准确记录该署名信息。
+- 图标：通过 `lucide-react` 引入 Lucide (ISC)，严格限定在配置章节列出的图标清单内，不得引入其他图标源。
+- 字体：通过 `@fontsource/fraunces` 与 `@fontsource/work-sans` 自托管 Fraunces (OFL) 与 Work Sans (OFL)；严禁通过 CDN 加载字体。
 
-## 不要做
-- 不使用真实园林绿化品牌、连锁店、苗圃或植物商标；植物仅以通用名称出现。
-- 不使用可辨认的真实花园、庄园或地标；所有拍摄的花园均为虚构且通用的。
-- 不使用真实客户或地址；[BRAND]、许可证号 #LC-55230、项目、城镇和评价均为虚构的示例数据。
-- 照片仅展示花园、草坪、小径和照明——不出现工人、不出现人脸、不出现设备品牌标识、任何位置不出现可读文字或标牌。
-- 所有价格均为示例数据；建造者的估价必须始终标注为估价（'the site visit confirms it'），绝不可作为锁定报价。
-- 不将日期与真实时钟绑定：日历仅显示月份名称，不显示年份、不使用当天日期逻辑、不设倒计时；页脚不包含版权年份。
-- 表单仅为本地示例：不向任何服务器提交、不使用 API、不进行分析、不使用电子邮件或日历服务。仅持久化到 localStorage，并验证恢复的数据。
-- 不使用后端、服务器代码、数据库或认证。通过单一构建命令在 dist/ 中输出静态文件，小于 20 MB，Vite 的 base 使用相对路径。
-- 仅通过 Fontsource 包自托管字体；绝不加载 Google Fonts、Adobe Fonts 或任何 CDN 样式表或脚本。
-- 生产环境不生成 source map，不将 src/ 复制到 dist/。
-- 不使用 Unsplash、Pexels、Pixabay、Google Images、占位图服务或热链接文件；仅使用六张生成的图片和代码绘制的 SVG 图形。
-- 不做 SEO 工作：不写 meta 描述、Open Graph 标签、JSON-LD、站点地图或堆砌关键词的标题。一个包含 [BRAND] 的普通标题和一个 favicon 就足够了。
-- 方案构建器绝不能静默猜测：将价格表保留在 content.ts 中，并在屏幕上显示每一行。
-- 图库筛选绝不能留下空白网格；'All' 恢复六张卡片。
-- 仅将 lime 用于填充、标签和大号数字——绝不用作浅色背景上的小号正文；正文保持 AA 对比度。
-- 不使用滚动劫持、页面视差、自定义光标或自动播放媒体；动效仅限于指定的显现效果、藤蔓绘制、数字递增、补间动画和悬停缩放，且均遵循 prefers-reduced-motion。
-- 在 390px 宽度下保持移动端页眉单行显示，绝不让粘性底栏遮挡参观表单的提交按钮。
-- 从 [BRAND] 和 [PHONE] 构建品牌派生字符串（存储键、tel: 链接），以便替换变量值后绝不残留默认品牌痕迹。
-- 每个内部链接都是文件名或页内锚点，绝不是裸目录；网站保持为单个 index.html。
+## 禁忌事项
+- 严禁出现真实园林品牌、连锁机构、苗圃商号或植物注册商标；所有植物仅以常见俗名出现。
+- 严禁出现可辨识的真实名园、庄园或地标；所有拍摄庭院均为虚构通用场景。
+- 严禁出现真实客户或地址；[BRAND]、执照号 `#LC-55230`、案例项目、城镇名与评价均为虚构示例数据。
+- 照片仅呈现庭院、草坪、步道与灯光——画面中不得出现工人、人脸、器械品牌标识或任何可读文字标牌。
+- 所有价格均为示例数据；方案估算结果必须明确标注为估算（「现场勘查后最终确认」），绝不可暗示为锁定合同价。
+- 严禁出现绑定现实系统时钟的日期：四季日历仅显示月份名，不含年份、不含今日日期逻辑、不含倒计时；页脚不含版权年份。
+- 所有表单均为本地示例：禁止向服务器提交数据、无 API、无统计埋点、无邮件或日历服务。仅持久化至 localStorage 且读取时校验数据。
+- 无后端、无服务端代码、无数据库或鉴权。通过单条构建命令输出静态文件至 `dist/`，体积小于 20 MB，Vite `base` 保持相对路径。
+- 仅通过指定 Fontsource 包自托管字体；严禁加载 Google Fonts、Adobe Fonts 或任何 CDN 样式表与脚本。
+- 生产环境禁止生成 source map，禁止将 `src/` 拷贝进 `dist/`。
+- 严禁使用 Unsplash、Pexels、Pixabay、Google Images、占位图服务或外链热图；仅使用指定的 6 张生成照片与代码绘制的 SVG 图形。
+- 无需 SEO 堆砌：不写 meta 描述、Open Graph 标签、JSON-LD、站点地图或关键词堆砌标题。仅需含 [BRAND] 的简洁标题与 favicon。
+- 方案估算器绝不能暗箱计算：价格表须集中存放在 `content.ts`，并在界面上逐行透明呈现明细。
+- 画廊筛选绝不可出现空白网格；点击「全部」始终恢复全部 6 张卡片。
+- 鲜柠绿仅用于填充底色、标签与大号数字——严禁在浅色背景上用于小字号正文；所有正文必须满足 AA 对比度标准。
+- 禁止滚动劫持、页面视差、自定义光标或自动播放媒体；动效严格限定于规范中的入场渐显、藤蔓描绘、数字递增、价格补间与悬停缩放，且全部遵循 `prefers-reduced-motion`。
+- 390px 宽度下移动端顶栏必须保持单行排布，底部悬浮条绝不可遮挡预约表单提交按钮。
+- 所有品牌派生字符串（如存储键、`tel:` 链接）必须由 [BRAND] 与 [PHONE] 动态生成，确保替换变量值后不留默认品牌残余。
+- 所有内部链接必须为文件名或页内锚点，禁止裸目录链接；整站保持单个 `index.html`。
 
 ---
 — Prompt by VibeFather · https://vibefather.ai/t/landscaping-and-lawn-care-website · CC BY-NC 4.0 (non-commercial; commercial use needs a VibeFather Pro license) · Request removal: https://vibefather.ai/takedown

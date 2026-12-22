@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/voice-ai-contact-center-pitch-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/voice-ai-contact-center-pitch-deck/12c5f5c2-1f9a-4628-b0f4-f5f6b7924f8b/webp.882192f7b2.webp" width="100%" alt="Voice AI Contact Center Pitch Deck — Interactive 16:9 Voice AI Operations Deck built by MiniMax M4 and Gemini 4 Neon"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/voice-ai-contact-center-pitch-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/voice-ai-contact-center-pitch-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A 10-slide 16:9 Series A/B investor deck crafted for ultra-low-latency autonomous Voice AI customer operations platforms. Styled in a rich sonic-studio dark palette of Deep Acoustic Obsidian, Electric Violet, Waveform Cyan, and Signal Amber, it goes far beyond static slides with an interactive SVG Voice Turn-Taking Latency Waterfall Simulator, a clickable Multi-Language Routing & Compliance Guardrail Architecture, and a live Contact-Center Deflection & Cost-Per-Call ROI Calculator, alongside full keyboard controls, speaker notes timer, overview grid, fullscreen mode, and 16:9 PDF print export.
 

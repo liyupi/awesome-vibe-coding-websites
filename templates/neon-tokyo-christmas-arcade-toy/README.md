@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/neon-tokyo-christmas-arcade-toy?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/neon-tokyo-christmas-arcade-toy/bea9ef4a-e2b8-4f64-aea0-5e882f5c4cec/webp.7c252ec870.webp" width="100%" alt="Neon Tokyo Christmas Arcade Toy — Neon Synthwave Christmas Gachapon Gift Arcade built by GPT-6.3 Astra and MiniMax M4"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/neon-tokyo-christmas-arcade-toy?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/neon-tokyo-christmas-arcade-toy?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A retro-futuristic Neon Tokyo Christmas Gachapon Arcade built for playful, unforgettable holiday gifting. Set on a snow-dusted cyber-Shibuya corner glowing in electric magenta, winter cyan, and warm arcade gold, recipients drop virtual holiday tokens, crank the tactile illuminated dial to tumble glossy capsules inside the glass dome, and crack open glowing surprise spheres revealing six collectible holographic winter charms paired with personalized real-world gift vouchers. Groove to four procedural synthwave Christmas tracks with juicy arcade sound effects, customize all six secret capsule gifts in the Creator Deck, share a #gift= arcade link, or export a 2x holographic gift ticket PNG and capsule-reveal WebM.
 

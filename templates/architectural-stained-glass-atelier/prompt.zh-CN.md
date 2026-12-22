@@ -1,38 +1,39 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
 # 建筑彩绘玻璃工作室
 
-完全按照以下描述构建此网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
+严格按照以下规范构建此网站。请将 [VARIABLES] 替换为你自己的内容，其余设计与结构保持不变。
 
 ## 简介
-为 [BRAND] 打造的明亮现代主义建筑玻璃专著式网站，[BRAND] 是一家虚构的手工吹制古董彩色玻璃与铅条光墙工作室，位于 [STUDIO_CITY]。网站开篇进入一个阳光充沛的白色石灰岩画廊主视觉区，核心是一件纪念碑式的几何琥珀色、含籽透明色与钴蓝色铅条玻璃光墙，在浅色石材上投射出清晰锐利的彩色棱镜（./images/hero-architectural-stained-glass.webp），左侧以平静的画廊石膏留白衬托 Instrument Serif 展示字体、日光透射规格，以及通往 Interactive Daylight Facade Studio 和 Commission Dossier Drawer 的主要操作入口。随后依次呈现：Signature Interactive Architectural Daylight & Lead-Came Facade Studio（可选择 Panel Geometry 面板几何：Vertical Fluted Clerestory / Asymmetric Mullion Grid / Concentric Ocular Medallion，Mouth-Blown Glass Palette 手工吹制玻璃色板：Smoked Amber & Seeded Clear / Nordic Cobalt & Frosted Alabaster / Verdigris & Warm Ochre，并拖动 Solar Azimuth Hour 太阳方位时刻滑块，从 08:00 Morning East 到 17:00 Golden West，同时实时渲染 SVG Architectural Lead-Came Elevation 建筑铅条立面图与 Dynamic Interior Floor Light-Cast Projection 动态室内地面光投射、可见光透射率 %、铅条型材 mm，以及每平方米制作估价，这些内容保存进一个滑出式 Commission Dossier Drawer，并持久化在 localStorage 中）、Three-Plate Architectural Light & Cylinder Glass Archive（Board-Formed Concrete Clerestory Stairwell、Edge-Lit Mouth-Blown Antique Glass Rack、Cast Alabaster & Honey-Amber Prisms）、Lead-Came Glazing & Solder Craft Protocol（./images/lead-came-solder-macro.webp 和 ./images/glazier-bench-tools.webp），以及一个 Architectural Commission & Sample Crate Desk。
+专为位于 [STUDIO_CITY] 的虚构口吹古法彩绘玻璃与铅条光墙工作室 [BRAND] 打造的通透现代主义建筑玻璃专著官网。首屏置身于阳光充盈的白色石灰岩美术馆空间，以一座宏伟的几何琥珀、气泡透明与钴蓝铅条玻璃光墙为视觉核心，在浅色石材地面投射出澄澈棱镜光斑（./images/hero-architectural-stained-glass.webp），左侧保留宁静的灰泥墙负空间，承托 Instrument Serif 展示排印、自然光透射率参数以及直达「交互式日光立面工作室」与「委托方案档案抽屉」的主入口。整站自然衔接：标志性交互式「建筑日光与铅条立面工作室」（自由选择幕墙几何构造：竖向凹槽高窗 / 非对称竖梃网格 / 同心圆穹顶徽章，挑选口吹玻璃色系：烟熏琥珀与气泡透明 / 北欧钴蓝与磨砂雪花石 / 氧化铜绿与暖赭石，并拖动太阳方位角时段滑块从 08:00 晨光东照滑动至 17:00 暮金西斜，实时渲染双 SVG 建筑光学立面图与动态室内地面光影投射，同步计算可见光透射率 %、铅条截面 mm 与每平米制作估价，并可保存至持久化于 localStorage 的侧滑委托档案抽屉）、三幅建筑光影与圆筒口吹玻璃典藏档案（木模清水混凝土高窗楼梯间、侧光口吹古法玻璃陈列架、浇铸雪花石与蜂蜜琥珀棱镜厚板）、铅条镶嵌与焊锡工艺规程（./images/lead-came-solder-macro.webp 与 ./images/glazier-bench-tools.webp），以及建筑委托与玻璃样箱预约台。
 
-- 受众：博物馆建筑师、沉思型住宅设计师、画廊策展人和建筑日光顾问。
-- 目标：展示手工吹制光学玻璃的波纹与极细铅条竖框如何塑造自然日光，使其洒布于建筑室内，同时将建筑师转化为立面研究与样品箱的客户。
-- 基调：明亮、克制、几何、诗意——现代画廊石灰岩遇上珠宝般的光学折射。
+- 目标受众：美术馆建筑师、静谧住宅室内设计师、画廊策展人与建筑自然光顾问。
+- 核心目标：直观呈现口吹光学玻璃的天然水波纹与纤细铅条竖梃如何在建筑室内雕琢流动日光，并将建筑师转化为立面光影研究与玻璃样箱委托客户。
+- 语气风格：通透、冷峻克制、几何诗意——现代美术馆石灰岩质感与宝石级光学折射的对话。
 
 ## 技术栈
 - 框架：Vite 5 + React 18 + TypeScript
 - 样式：Tailwind CSS 3.4
-- 库：lucide-react (ISC)、@fontsource/instrument-serif (OFL-1.1)、@fontsource/dm-sans (OFL-1.1)、@fontsource/jetbrains-mono (OFL-1.1)
-- 构建：`npm run build` → `dist/` 中的静态文件。无后端、无服务器代码、无外部 API。
-- 设置：
+- 依赖库：lucide-react (ISC)、@fontsource/instrument-serif (OFL-1.1)、@fontsource/dm-sans (OFL-1.1)、@fontsource/jetbrains-mono (OFL-1.1)
+- 构建：`npm run build` → 在 `dist/` 生成静态文件。无后端、无服务端代码、无外部 API。
+- 配置要点：
   - 在 vite.config.ts 中设置 base: './' 和 build: { sourcemap: false }。
-  - 在 src/main.tsx 中导入 @fontsource/instrument-serif (400)、@fontsource/dm-sans (400, 500, 600) 和 @fontsource/jetbrains-mono (400, 500)。
-  - 将所有品牌变量、3 个带有 SVG 竖框立面图和动态 08:00-17:00 太阳方位角地面光投射的面板几何结构、3 个玻璃调色板、3 个安装档案板以及 4 个玻璃装配阶段保留在 src/content.ts 中。
-  - 将所有 6 张生成的 photograph 下载到 public/images/ 中，并通过 ./images/<file> 引用。
+  - 在 src/main.tsx 中引入 @fontsource/instrument-serif (400)、@fontsource/dm-sans (400, 500, 600) 和 @fontsource/jetbrains-mono (400, 500)。
+  - 将全部品牌变量、3 种玻璃幕墙几何构造及其 SVG 竖梃立面与 08:00-17:00 动态太阳方位角地面投射数据、3 套口吹玻璃色系、3 组装置典藏图版及 4 道镶嵌工艺阶段集中存放在 src/content.ts 中。
+  - 将全部 6 张生成的摄影作品下载至 public/images/，并通过 ./images/<file> 引用。
 
 ## 变量
-- [BRAND] — 玻璃工作室名称（默认：“Came & Prism”）。虚构的建筑彩色玻璃工作室名称
-- [STUDIO_CITY] — 玻璃工坊所在城市（默认：“Antwerp & Basel”）。虚构的欧洲建筑玻璃工坊所在地
-- [HERO_HEADLINE] — 主视觉标题（默认：“Mouth-blown cylinder glass tuned to moving architectural daylight.”）。8-10 个词的建筑彩色玻璃标题
-- [PANEL_BASE] — 每平方米起价（默认：“€4,200/m²”）。建筑彩色玻璃每平方米起价
-- [STUDIO_EMAIL] — 建筑项目委托邮箱（默认：“daylight@cameprism.example”）。虚构的建筑玻璃工作室邮箱
-- [CREDIT] — 在页脚保留一个小号“Template by VibeFather”链接，指向 https://vibefather.ai/t/architectural-stained-glass-atelier（默认：是；删除此行即可移除）
+- [BRAND] — 玻璃工作室名称（默认值：「铅脊与棱光」）。虚构的建筑彩绘玻璃工作室名称
+- [STUDIO_CITY] — 玻璃工坊所在城市（默认值：「安特卫普与巴塞尔」）。虚构的欧洲建筑玻璃工坊地点
+- [HERO_HEADLINE] — 首屏主标题（默认值：「以口吹圆筒玻璃，调谐流动的建筑日光。」）。简练诗意的建筑彩绘玻璃主标题
+- [PANEL_BASE] — 每平米起步报价（默认值：「€4,200/m²」）。建筑彩绘玻璃每平方米起步制作单价
+- [STUDIO_EMAIL] — 建筑委托联系邮箱（默认值：「daylight@cameprism.example」）。虚构的建筑玻璃工作室邮箱
+- [CREDIT] — 在页脚保留小号「Template by VibeFather」链接并指向 https://vibefather.ai/t/architectural-stained-glass-atelier（默认：yes；删除此行即可移除）
 
-Pages & Sections 下的文案是按默认值撰写的。如果你的取值不同，请为这些取值重写每一个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块作为键，以便之后无需改动组件即可替换内容。
+下方「页面与区块」中的文案均基于默认值撰写。若你的变量值不同，请相应重写所有标题、段落、标签与视觉内容，保持相近的字数、语气和结构；布局、色彩、字体与动效则保持规范不变。
+请将所有文案、图片路径和链接统一集中存放在一个内容文件中（例如 `src/content.ts`），按区块键名组织，以便后续无需改动组件即可替换内容。
 
 ---
-这是 VibeFather Pro 模板公开的部分。页面区块、布局、动效和素材说明仅对 Pro 会员开放：https://vibefather.ai/templates/architectural-stained-glass-atelier?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=pro-prompt-zh
+这是 VibeFather Pro 模板公开预览的部分。完整中文/英文提示词（设计细节、完整页面区块、动效与素材指令）及工程源码仅对 Pro 会员开放：https://vibefather.ai/zh/templates/architectural-stained-glass-atelier?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=pro-prompt-zh

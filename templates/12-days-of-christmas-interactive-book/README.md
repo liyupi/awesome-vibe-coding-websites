@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/12-days-of-christmas-interactive-book?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/12-days-of-christmas-interactive-book/d2f26f42-6912-4ce4-bf64-cf7cd2e04331/webp.e7b965ac75.webp" width="100%" alt="12 Days of Christmas Interactive Book — Illuminated 12 Days of Christmas Interactive Musical Storybook built by Claude Fable 5.2"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/12-days-of-christmas-interactive-book?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/12-days-of-christmas-interactive-book?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 Open a museum-grade illuminated parchment and gold-leaf Christmas storybook designed like a treasured heirloom folio. Turn through all twelve iconic days—from the Partridge in a Pear Tree and Five Golden Rings to Swans a-Swimming and Drummers Drumming—each rendered as its own living botanical-woodcut animated tableau paired with illuminated verse. Click figures on any page to spark gold-leaf animations and trigger a cumulative procedural Web Audio harpsichord, flute, harp, and drum carol symphony, personalize the Ex Libris frontispiece via a shareable #gift= link, or export any day as a 2x printable keepsake plate PNG.
 

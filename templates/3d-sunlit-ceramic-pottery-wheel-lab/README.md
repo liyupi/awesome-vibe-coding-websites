@@ -2,9 +2,9 @@
 
 > Sunlit editorial Three.js 3D pottery wheel & kiln studio: sculpt spinning wet clay directly with your cursor, fire & glaze in 6 stoneware.
 
-<a href="https://vibefather.ai/templates/3d-sunlit-ceramic-pottery-wheel-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-sunlit-ceramic-pottery-wheel-lab/3aa1b0b8-478c-448f-b4f2-e393bd8d85b0/webp.4164167530.webp" width="100%" alt="3D Sunlit Ceramic Pottery Wheel Lab — 3D Interactive Ceramic Pottery Wheel &amp; Kiln Glaze Studio built by GPT-6.3 Astra and Claude Fable 5.2"></a>
+<a href="https://vibefather.ai/templates/3d-sunlit-ceramic-pottery-wheel-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-sunlit-ceramic-pottery-wheel-lab/34e23f2b-f077-498d-b87a-cf53a33797bb/webp.4e15e5c987.webp" width="100%" alt="3D Sunlit Ceramic Pottery Wheel Lab — 3D Interactive Ceramic Pottery Wheel &amp; Kiln Glaze Studio built by Claude Opus 5.6, GPT-6.3 Astra and Claude Fable 5.2"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-sunlit-ceramic-pottery-wheel-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-sunlit-ceramic-pottery-wheel-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 Step up to a sunlit ceramicist's wheel in real-time Three.js 3D. Drag directly across a spinning wet clay cylinder to widen the belly, narrow the neck, flare the lip, or pull taller with silky Gaussian-smoothed lathe sculpting—or start from five classic studio silhouettes. Fire your vessel in a glowing reduction kiln, coat it in six authentic reactive glazes from Celadon Crackle to Tenmoku Iron and Speckled Oat, stamp a custom maker's mark onto the foot ring via a shareable #gift= link, tap to hear resonant stoneware tone, and export a 2x studio portrait PNG or 360-degree turntable film.
 
@@ -16,7 +16,7 @@ Step up to a sunlit ceramicist's wheel in real-time Three.js 3D. Drag directly a
 | Effects | 3D / WebGL, Tactile Sound, Generative / Canvas |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + three + lucide-react |
 | Pages | 1 |
-| Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.3 Astra](../../models/gpt-6-3-astra.md) in Codex, <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Fable 5.2](../../models/claude-fable-5-2.md) in Claude Code |
+| Built with | <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Opus 5.6](../../models/claude-opus-5-6.md) in Cursor, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.3 Astra](../../models/gpt-6-3-astra.md) in Codex, <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Fable 5.2](../../models/claude-fable-5-2.md) in Claude Code |
 | Access | Pro — brief, stack and variables are public; [full prompt with VibeFather Pro](https://vibefather.ai/templates/3d-sunlit-ceramic-pottery-wheel-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
 
 ## Live demos
@@ -24,10 +24,17 @@ Step up to a sunlit ceramicist's wheel in real-time Three.js 3D. Drag directly a
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/3d-sunlit-ceramic-pottery-wheel-lab?case=34e23f2b-f077-498d-b87a-cf53a33797bb&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/3d-sunlit-ceramic-pottery-wheel-lab/34e23f2b-f077-498d-b87a-cf53a33797bb/shot_desktop.63c09a724b.webp" width="100%" alt="3D Sunlit Ceramic Pottery Wheel Lab — Atelier Kiln — Speckled Oat Vase thrown for Clara, built by Claude Opus 5.6 in Cursor"></a><br>
+<b>Atelier Kiln — Speckled Oat Vase thrown for Clara</b><br>
+<sub>Built by <img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 in Cursor · <a href="https://vibefather.ai/templates/3d-sunlit-ceramic-pottery-wheel-lab?case=34e23f2b-f077-498d-b87a-cf53a33797bb&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
+<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/3d-sunlit-ceramic-pottery-wheel-lab?case=3aa1b0b8-478c-448f-b4f2-e393bd8d85b0&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/3d-sunlit-ceramic-pottery-wheel-lab/3aa1b0b8-478c-448f-b4f2-e393bd8d85b0/shot_desktop.d15d69ae54.webp" width="100%" alt="3D Sunlit Ceramic Pottery Wheel Lab — Clay &amp; Sun Studio — Celadon Bowl thrown for Noah, built by GPT-6.3 Astra in Codex"></a><br>
 <b>Clay &amp; Sun Studio — Celadon Bowl thrown for Noah</b><br>
 <sub>Built by <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra in Codex · <a href="https://vibefather.ai/templates/3d-sunlit-ceramic-pottery-wheel-lab?case=3aa1b0b8-478c-448f-b4f2-e393bd8d85b0&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/3d-sunlit-ceramic-pottery-wheel-lab?case=77e274b8-f981-4f03-8674-c654e70484ab&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/3d-sunlit-ceramic-pottery-wheel-lab/77e274b8-f981-4f03-8674-c654e70484ab/shot_desktop.dbd4106a8d.webp" width="100%" alt="3D Sunlit Ceramic Pottery Wheel Lab — Atelier Kiln — Speckled Oat Vase thrown for Clara, built by Claude Fable 5.2 in Claude Code"></a><br>
 <b>Atelier Kiln — Speckled Oat Vase thrown for Clara</b><br>
@@ -55,33 +62,33 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A working ceramic studio: set STUDIO_NAME to your atelier, MAKER_MARK to your potter's stamp, and link the #gift= share to your commission enquiry page.
-- A wedding or anniversary gift maker: set RECIPIENT_NAME and VESSEL_NOTE per couple, choose a glaze that matches their palette, and export the 2x portrait PNG as the card.
-- A design portfolio or tactile toy: keep the Amphora Vase preset and Celadon Crackle glaze as the opening state, then swap the studio copy for your own craft experiments.
-- A product launch page for a homeware line: name each of the five silhouettes after real products, map the six glazes to your finishes, and use the turntable .webm as the launch film.
+- A working potter's studio: set STUDIO_NAME to your atelier, MAKER_MARK to your real stamp and link the #gift= share to your commission enquiries.
+- A wedding or anniversary gift maker: put the couple's names in RECIPIENT_NAME and a personal line in VESSEL_NOTE, then export the 2x portrait PNG as the card.
+- A ceramics class or workshop: use the five master silhouettes and Smooth Rib controls as a teaching demo, and set MAKER_MARK to the class studio stamp.
+- A gallery or craft shop launch: keep the Fire & Glaze Showcase mode as the product view, name each of the six glazes for your range and share turntable films.
 
 ## FAQ
 
-### How do I sculpt the spinning clay vessel with my cursor in this pottery template?
-The 3D Sunlit Ceramic Pottery Wheel Lab template lets you drag directly across the spinning wet clay cylinder to shape it. Drag inward to narrow the neck or waist, outward to widen the belly or flare the lip, and vertically to pull the vessel taller. Gaussian-smoothed spline weights keep every gesture graceful, and you can adjust Brush Width, Smooth Rib, Undo and Wheel Speed while throwing.
+### How do I make a pottery studio website with an interactive 3D clay wheel?
+Start from the 3D Sunlit Ceramic Pottery Wheel Lab prompt on VibeFather and give it to an AI coding agent such as Claude Code, Codex or Cursor. The prompt builds a sunlit Three.js studio with a spinning clay vessel you sculpt by dragging, a kiln firing transition, six reactive glazes and a shareable #gift= link. Replace the STUDIO_NAME, RECIPIENT_NAME, MAKER_MARK and VESSEL_NOTE variables with your own studio and gift details.
 
-### What are the five instant vessel silhouettes and six glazes included?
-The 3D Sunlit Ceramic Pottery Wheel Lab template starts you from five classic studio silhouettes: Tea Bowl, Amphora Vase, Bottle Carafe, Fluted Planter and Wide Platter. After throwing, switch to Fire and Glaze Showcase to coat the vessel in six reactive glazes: Celadon Crackle, Tenmoku Iron, Speckled Oat, Cobalt Ash, Copper Oxblood and Matte Terracotta, each with procedural Canvas2D texture, dripping rim fade and clearcoat sheen.
+### Can visitors actually sculpt the clay vessel with their cursor or finger?
+Yes. The 3D Sunlit Ceramic Pottery Wheel Lab lets a visitor drag directly across the spinning clay to push inward for a narrow neck, pull outward to widen the belly or flare the rim, or drag vertically to pull the vessel taller. Gaussian-smoothed spline weights keep the shape graceful, and Brush Width, Smooth Rib, Undo and Wheel Speed controls sit alongside five starting silhouettes: Tea Bowl, Amphora Vase, Bottle Carafe, Fluted Planter and Wide Platter.
 
-### How does the shareable #gift= link preserve a custom sculpted vessel?
-The 3D Sunlit Ceramic Pottery Wheel Lab template encodes your exact sculpted profile and chosen glaze into a shareable #gift= URL. Anyone opening that link sees the same vessel shape and glaze, stamped with the MAKER_MARK and FOR RECIPIENT_NAME foot-ring details. The same page can export a 2x studio portrait PNG or a 360-degree turntable .webm film.
+### What glazes and firing effects does the pottery wheel template include?
+The 3D Sunlit Ceramic Pottery Wheel Lab switches between a Throw Wet Clay mode and a Fire & Glaze Showcase mode with an animated amber kiln glow. The fired stoneware can take six procedural reactive glazes: Celadon Crackle, Tenmoku Iron, Speckled Oat, Cobalt Ash, Copper Oxblood and Matte Terracotta, each with drips at the rim and a clearcoat sheen. The foot ring carries the MAKER_MARK stamp and the recipient's name.
 
-### Can I use this pottery wheel template for a real ceramic studio or client project?
-The 3D Sunlit Ceramic Pottery Wheel Lab template is a Pro template, so commercial and client use is covered by Pro membership. You can set STUDIO_NAME, MAKER_MARK, RECIPIENT_NAME and VESSEL_NOTE to a real studio, maker or gift recipient, then rewrite the headlines and labels to match. The template ships as a single-page static site with no backend.
+### Can I send someone a link to the exact vessel I sculpted?
+The 3D Sunlit Ceramic Pottery Wheel Lab saves your sculpted profile and chosen glaze into a shareable #gift= URL, so whoever opens the link sees the same vessel. From there you can also export a 2x studio portrait PNG or a 360-degree turntable .webm film, and the fired vessel plays a volume-reactive stoneware ring when tapped. Set RECIPIENT_NAME and VESSEL_NOTE to make the gift card read for the person receiving it.
 
-### How do I change the studio name, maker's mark and gift recipient in the template?
-The 3D Sunlit Ceramic Pottery Wheel Lab template uses four variables: STUDIO_NAME for the ceramic atelier title, MAKER_MARK for the foot-ring stamp, RECIPIENT_NAME for the gift card recipient and VESSEL_NOTE for the collector card note. Replace them in the prompt before building, or edit the content file afterward so every headline, stamp and card updates together.
+### What should I change first to use this template for my own ceramic studio?
+Set STUDIO_NAME to your atelier name, MAKER_MARK to your potter's stamp, RECIPIENT_NAME to the gift recipient and VESSEL_NOTE to your collector card line, then rewrite the headlines and labels to match. The 3D Sunlit Ceramic Pottery Wheel Lab keeps all copy in one content file, so the swap does not touch the Three.js studio, the six glazes or the kiln firing animation. The demo builds were made with Claude Fable 5.2, GPT-6.3 Astra and Claude Opus 5.6.
 
 ### How do I build a 3D sunlit ceramic pottery wheel lab website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add 3d-sunlit-ceramic-pottery-wheel-lab, replace [STUDIO_NAME], [RECIPIENT_NAME], [MAKER_MARK] and [VESSEL_NOTE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
 ### Which AI model built the 3D Sunlit Ceramic Pottery Wheel Lab website template demo?
-The Clay & Sun Studio — Celadon Bowl thrown for Noah case was built by GPT-6.3 Astra in Codex; the Atelier Kiln — Speckled Oat Vase thrown for Clara case was built by Claude Fable 5.2 in Claude Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
+The Atelier Kiln — Speckled Oat Vase thrown for Clara case was built by Claude Opus 5.6 in Cursor; the Clay & Sun Studio — Celadon Bowl thrown for Noah case was built by GPT-6.3 Astra in Codex; the Atelier Kiln — Speckled Oat Vase thrown for Clara case was built by Claude Fable 5.2 in Claude Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the 3D Sunlit Ceramic Pottery Wheel Lab website template use?
 3D Sunlit Ceramic Pottery Wheel Lab is a single-page website template tailored for showcasing work and product launches, built with React, Three.js and Tailwind CSS and 3d / webgl, tactile sound and generative / canvas. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.

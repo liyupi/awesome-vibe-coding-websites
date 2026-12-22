@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/particle-morph-3d-landing-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/particle-morph-3d-landing-page/abc2cbe9-f726-47c1-bd32-8272071d1bb8/webp.bc068b9bef.webp" width="100%" alt="Particle Morph 3D Landing Page — 3D Particle Morph Landing Page for Audio built by GPT-6.2 Sol and Gemini 4 Neon"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/particle-morph-3d-landing-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/particle-morph-3d-landing-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A flagship 3D product landing page for an original spatial-audio headset powered by Three.js and custom GLSL vertex/fragment shaders. As visitors scroll, tens of thousands of glowing GPU particles morph across five procedurally sampled 3D shapes—Nebula, Headset, Sound Wave, Listener Globe, and Brand Emblem—reacting gently to cursor repulsion and shifting color per section. Includes interactive Pricing with a live color picker that recolors the 3D particles, technical specifications, listener reviews, FAQ, and a local demo pre-order flow.
 

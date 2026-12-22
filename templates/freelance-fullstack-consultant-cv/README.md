@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/freelance-fullstack-consultant-cv?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/freelance-fullstack-consultant-cv/6caaaeab-a4ee-40b0-9a22-140edf0687da/webp.4929fb4fd6.webp" width="100%" alt="Freelance Fullstack Consultant CV — Full-Stack Consultant Dual-Mode CV &amp; Brief built by MiniMax M4 and Gemini 4 Neon"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/freelance-fullstack-consultant-cv?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/freelance-fullstack-consultant-cv?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A sharp dual-mode online CV and client-booking capability sheet engineered for independent full-stack engineers and fractional CTO consultants. Centralizes all profile, sprint packages, and outcome data in src/content.ts, pairing an interactive web booking brief (4-window sprint availability matrix, Day-Rate vs Fixed-Sprint Package switcher, interactive Scope & Sprint Estimator, filterable Client Outcome cards with latency/conversion gains, and verified stack badges) with a razor-sharp ATS-compliant @media print A4/US Letter contractor sheet.
 

@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/3d-miniature-train-set-diorama-builder?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-miniature-train-set-diorama-builder/7ce09f50-e81f-4428-8d8f-0c575dab7995/webp.a30a64a520.webp" width="100%" alt="3D Miniature Train Set Diorama Builder — 3D Miniature Alpine Train Diorama Builder built by GPT-6.3 Astra"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-miniature-train-set-diorama-builder?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-miniature-train-set-diorama-builder?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A delightfully cozy Three.js HO-scale alpine miniature railway diorama and short-film builder resting on a beveled walnut model-railroad table. Swap between three scenic track loops, click modular diorama tiles to place alpine timber chalets, pine groves, rotating windmills, lakeside stations, and river trestles, and drive an articulated steam locomotive with spinning drive rods, glowing headlamp, and rhythmic puffing smoke clouds across mountain tunnels and bridges. Jump into Locomotive Cab POV, shift from morning alpine mist to starlit snowy dusk with authentic steam-chug and brass whistle audio, and export 20-second miniature WebM films.
 

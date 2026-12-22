@@ -1,122 +1,122 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
-# 露营地与房车公园网站
+# 露营地和房车公园网站
 
-完全按照以下描述构建此网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
+请严格按照以下说明构建本网站。将 [VARIABLES] 替换为你自己的内容，其余部分保持不变。
 
 ## 简介
-为 [BRAND] 打造一个精致的单页网站，[BRAND] 是位于 [LOCATION] 的 [PARK_TYPE]。以 '[TAGLINE]' 这句话和一张风景优美的园区照片作为开场，然后让访客比较帐篷、房车和小木屋住宿，查看一张原创的 SVG 营地地图，按日期和设施筛选示例可用性，并准备一份客户端预订请求。面向 [AUDIENCE] 撰写，并使用 [CONTACT_EMAIL] 作为虚构的联系方式。
+为位于 [LOCATION] 的 [PARK_TYPE] [BRAND] 打造一款精致的单页官网。首屏以主标语「[TAGLINE]」与营地实景风光照领衔，随后引导访客对比帐篷营位、房车营位与木屋住宿，浏览原创 SVG 营地平面图，按入住日期与设施条件筛选示例可订营位，并在前端生成一份完整的预订申请单。文案面向 [AUDIENCE]，虚构联系邮箱使用 [CONTACT_EMAIL]。
 
-- 受众：主要访客是 [AUDIENCE]。该模板也面向独立业主和小型酒店团队，他们需要一个适应性强的网站，能够清晰地回答关于住宿、抵达、设施、步道和政策的问题。
-- 目标：帮助访客选择合适的住宿类型，在抵达前了解园区，找到特定日期可用的示例营位，并最终获得一份完整的预订请求，无需后端即可复制或下载。
-- 语气：温暖、踏实、务实，且沉稳自信。使用关于营位、水电接口、步道和日常安排的具体细节，而不是含糊的逃离式语言、紧迫感、最高级形容词或未经证实的酒店服务声明。
+- 目标受众：主要访客为 [AUDIENCE]。同时面向独立营地主理人与小型文旅接待团队，提供一套能够清晰解答住宿类型、抵达指引、配套设施、周边步道与营地守则的高适配官网模板。
+- 目标：帮助访客选定合适的入住方式，在抵达前全面了解营地布局，按具体日期查找到可用的示例营位，并在无需后端的情况下带走一份可一键复制或下载的完整预订申请单。
+- 语调：温暖、踏实、务实且从容笃定。聚焦营位尺寸、水电接驳、步道信息与日常节奏等具体细节，不使用空洞的「逃离喧嚣」套话、倒计时催单、绝对化夸张修辞或未经证实的接待承诺。
 
 ## 技术栈
 - 框架：Vite 5 + React 18 + TypeScript
 - 样式：Tailwind CSS 3.4
-- 库：motion（MIT）、lucide-react（ISC）、@fontsource-variable/fraunces（OFL）、@fontsource-variable/inter（OFL）
-- 构建：`npm run build` → `dist/` 中的静态文件。无后端、无服务器代码、无外部 API。
-- 设置：
-  - 将 vite.config.ts 设置为使用 React，base: './'，build.outDir: 'dist'，以及 build.sourcemap: false。
-  - 配置 tailwind.config.ts，content 包含 index.html 和 src/**/*.{ts,tsx}；将列出的颜色、间距和字体族定义为主题令牌。
-  - 在 src/main.tsx 中导入自托管字体包，并在 src/index.css 中导入 Tailwind 指令以及少量全局焦点和减少动效规则。
-  - 将每个标题、段落、标签、场地记录、封锁区间、设施、步道、规则、FAQ、联系方式、链接和图片路径按区块放入 src/content.ts；从提供的值中派生依赖变量的文案和品牌派生的联系方式。
-  - 构建小型区块组件，并将快速搜索、地图筛选、选中场地、手风琴、移动菜单、预订抽屉和请求确认状态保留在 React 中；仅对指定的显现和过渡使用 Motion。
-  - 将每个封锁区间表示为相对于访客当前本地日期的非负到达和离开天数偏移，离开按退房不含当日处理；快速搜索默认到达为 14 天后、离开为 17 天后，使用原生日期输入，并以美式英语格式化日期，不使用外部日期 API。
-  - 为公园示意图使用原创内联 SVG viewBox='0 0 960 600'，每个场地几何形状和标签都在 content.ts 中定义；不要添加地图库、地图瓦片、地理编码或真实地理声明。
+- 依赖库：motion (MIT)、lucide-react (ISC)、@fontsource-variable/fraunces (OFL)、@fontsource-variable/inter (OFL)
+- 构建：`npm run build` → 在 `dist/` 中输出静态文件。无后端、无服务端代码、无外部 API。
+- 项目配置：
+  - 配置 vite.config.ts 启用 React 插件，设置 base: './'、build.outDir: 'dist' 以及 build.sourcemap: false。
+  - 配置 tailwind.config.ts 的 content 覆盖 index.html 与 src/**/*.{ts,tsx}，将下文列出的色彩、间距与字体家族注册为主题令牌。
+  - 在 src/main.tsx 中导入本地自托管字体包，在 src/index.css 中引入 Tailwind 指令以及精简的全局焦点环与减少动态效果规则。
+  - 将所有标题、段落、标签、营位档案、不可订日期区间、配套设施、步道、规则、常见问题、联系方式、链接与图片路径集中存放在 src/content.ts 并按区块分键管理；依据传入变量动态派生相关文案与品牌联系方式。
+  - 拆分为精炼的区块组件，并在 React 中管理快速查询、地图筛选、已选营位、手风琴展开、移动端菜单、预订申请抽屉及确认页状态；仅在规定的入场显现与交互过渡处使用 Motion。
+  - 每段不可订区间均表示为相对于访客当前本地日期的非负入住与离店天偏移量，且离店日按「退房日不占晚」处理；快速查询默认设为 14 天后入住、17 天后离店，采用原生日期选择器，无需外部日期 API 即可完成清晰日期格式化。
+  - 使用原创内联 SVG（viewBox='0 0 960 600'）绘制营地示意图，每个营位的几何坐标与标签均定义在 content.ts 中；切勿引入地图库、瓦片底图、地理编码服务或真实地理坐标宣称。
 
 ## 变量
-- [BRAND] — 营地名称（默认："Moss & Meadow"）。使用虚构的露营地或房车营地名称，不得包含地点品牌或真实商业身份。
-- [PARK_TYPE] — 营地描述（默认："woodland campground and RV park"）。一段简短的小写描述，用于眉题、介绍和页脚。
-- [LOCATION] — 营地位置（默认："Fern Hollow, Oregon"）。使用可信的虚构地点，并相应地调整区域、地址和抵达文案。
-- [TAGLINE] — 主视觉标题（默认："Find your patch of quiet."）。一句简洁的原创户外欢迎语，适合作为主视觉大标题。
-- [AUDIENCE] — 主要客群（默认："weekend campers, RV travelers, and families planning an easy cabin stay"）。一个小写受众短语，用于完整句子中，并在住宿文案中体现。
-- [CONTACT_EMAIL] — 预订邮箱（默认："stay@mossandmeadow.example"）。为虚构营地使用一个虚构的 .example 地址。
-- [CREDIT] — 在页脚保留一个小型 "Template by VibeFather" 链接，指向 https://vibefather.ai/t/campground-and-rv-park-website（默认：是；删除此行即可移除）
+- [BRAND] — 营地名称（默认：「苔原林境」）。使用原创虚构的露营地或房车公园名称，不含真实地名品牌或现实企业身份。
+- [PARK_TYPE] — 营地类型描述（默认：「林间露营地与房车公园」）。简短的类型描述，用于眉标、简介及页脚。
+- [LOCATION] — 营地位置（默认：「蕨谷镇，清溪林区」）。使用自然可信的虚构地名，并保持区域、地址与抵达说明前后一致。
+- [TAGLINE] — 首屏主标题（默认：「寻一隅林间静谧。」）。凝练原创的户外迎宾主标语，适配大号首屏展示。
+- [AUDIENCE] — 主要客群（默认：「周末露营爱好者、房车自驾旅人与计划轻松木屋假期的家庭」）。融入完整句子并贯穿各住宿介绍文案的目标客群描述。
+- [CONTACT_EMAIL] — 预订咨询邮箱（默认：「stay@mossandmeadow.example」）。使用以 .example 结尾的虚构营地联系邮箱。
+- [CREDIT] — 在页脚保留一行小字「Template by VibeFather」并链接至 https://vibefather.ai/t/campground-and-rv-park-website（默认：yes；删除本行即可移除）
 
-页面与区块下的文案按默认值撰写。如果你的值不同，请为它们重写每一个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块作为键，以便之后无需改动组件即可替换内容。
+「页面与区块」中的文案均针对默认值编写。如果你的变量值不同，请围绕新内容重写所有标题、段落、标签与画面表述，并保持相同的篇幅、语调与结构。布局、色彩、字体排版与动效保持原样。
+请将所有文案、图片路径与链接集中存放在同一个内容文件（例如 `src/content.ts`）中并按区块分键管理，以便日后无需改动组件即可直接替换内容。
 
-## 设计
-### 颜色
-- 燕麦色（Oat）`#F3EFE4` — 页面主背景、深色图像上的浅色文字，以及安静的表单表面
-- 云杉绿（Spruce）`#18372B` — 标题、正文、主按钮、页脚，以及深色区块背景
-- 苔藓绿（Moss）`#526B4D` — 次级强调、可用营地填充、图标，以及激活的筛选状态
-- 陶土红（Clay）`#B95F3F` — 小型编辑性强调、浅色表面上的链接，以及步道难度标记
-- 蜂蜜黄（Honey）`#E2B85B` — 选中的地图营地、关键高亮，以及配深色文字的焦点强调
-- 地衣绿（Lichen）`#DCE3D2` — 交替面板、地图空地、选中的卡片，以及柔和的状态背景
-- 河水蓝（River）`#9BBBC0` — 原始公园地图中绘制的溪流与湖泊
-- 石灰灰（Stone）`#C9C5B8` — 边框、不可用营地、表单轮廓，以及细微分隔线
+## 设计规范
+### 色彩
+- 燕麦米白 `#F3EFE4` — 主页面背景、深色摄影图上的浅色文字以及素雅表单底面
+- 云杉深绿 `#18372B` — 标题、正文、主按钮、页脚与深色区块背景
+- 苔藓绿 `#526B4D` — 次级强调色、可订营位填充、图标与激活态筛选按钮
+- 陶土棕 `#B95F3F` — 局部编辑感点缀、浅色表面链接及步道难度标记
+- 蜂蜜金 `#E2B85B` — 地图选中营位、重点高亮及深色文字焦点强调
+- 地衣浅绿 `#DCE3D2` — 交替色带面板、地图草地空场、已选卡片与柔和状态底色
+- 溪水蓝 `#9BBBC0` — 原创营地地图中的蜿蜒溪流与湖泊
+- 卵石灰 `#C9C5B8` — 边框线、不可订营位、表单轮廓与细腻分隔线
 
-### 字体排印
-- 展示字体：Fraunces Variable（OFL），字重 500/600/700
-- 正文与界面：Inter Variable（OFL），字重 400/500/600/700
+### 字体排版
+- 展示标题：Fraunces Variable (OFL)，字重 500/600/700
+- 正文与界面文字：Inter Variable (OFL)，字重 400/500/600/700
 
 ### 布局与动效
-- 间距：使用 8px 基础网格，内容最大宽度 1320px，桌面端边距 40px，移动端边距 20px。区块在桌面端有 104px 垂直内边距，移动端为 68px。桌面端使用 12 列网格，列间距 24px，表单字段间距 16px，主要标题与内容之间 56–72px。正文行宽保持在约 68 个字符。
-- 圆角：照片和主要卡片使用 18px 圆角，地图和预订面板使用 12px，输入框和营地按钮使用 8px，仅小型筛选标签和状态标签使用全圆角。避免嵌套圆角卡片、大型浮动气泡和厚重阴影。
-- 动效：首次加载时，主视觉文案在 600ms 内向上淡入 18px，同时照片在 1000ms 内从 scale 1.035 稳定到 1；眉题、标题、段落和操作按钮以 70ms 间隔依次错开。
-- 动效：区块标题和照片卡片进入视口时，以 20px 上移和透明度过渡在 500ms 内显现，仅触发一次，不劫持滚动。
-- 动效：地图营地、筛选控件和住宿卡片操作在填充、边框或颜色上给予 160ms 响应；结果计数和可用性立即更新，不做数字滚动动画。
-- 动效：预订抽屉以 240ms 透明度和 24px 水平过渡打开，锁定焦点，按 Escape 和点击背景关闭，并将焦点返回触发控件。
-- 动效：手风琴以高度和透明度在 200ms 内展开，仅在未请求减少动效时使用平滑锚点滚动。
-- 动效：在 prefers-reduced-motion 下禁用非必要变换、错开显现、平滑滚动和抽屉移动；绝不延迟表单错误、营地详情或可用性文本。
-- 图像：将提供的六张生成图像作为一组连贯的编辑性户外拍摄使用：一张宽幅公园主视觉、每种住宿类型各一张照片、一个公共篝火区，以及一条林地步道。它们共享温暖的午后晚些时候光线、高大的松树、自然材质、深绿与蜂蜜色调，以及一种未经摆拍的空间感。使用 object-fit: cover 裁剪，并保持主视觉场景开阔。添加原始 SVG 营地地图和小型代码绘制的步道海拔剖面作为信息图形。不要添加可识别的人物、车辆或设备品牌、可读的标牌、标志或可辨识的地标。
+- 间距：采用 8px 基准网格，内容最大宽度 1320px，桌面端左右留白 40px，移动端 20px。区块垂直内边距桌面端 104px、移动端 68px。桌面端使用 12 列网格（列距 24px），表单字段间距 16px，主标题与正文内容间距 56–72px。正文行宽控制在约 68 字符以内。
+- 圆角：摄影大图与主卡片使用 18px 圆角，营地地图与预订面板 12px，输入框与营位按钮 8px，全圆角仅用于小型筛选胶囊与状态标签。避免多层嵌套圆角卡片、大型悬浮气泡或厚重阴影。
+- 动效：首次加载时，首屏文案在 600ms 内上浮 18px 并淡入，同时背景照片在 1000ms 内由缩放 1.035 缓落至 1；眉标、主标题、段落与按钮依次错开 70ms。
+- 动效：区块标题与摄影卡片首次进入视口时在 500ms 内上浮 20px 并淡入（仅触发一次），严禁滚动劫持。
+- 动效：地图营位、筛选控件与住宿卡片操作均具备 160ms 的填充、边框或文字色彩响应；筛选结果数量与可订状态即时刷新，不做数字滚动特效。
+- 动效：预订申请抽屉以 240ms 不透明度与 24px 水平位移滑入打开，锁定键盘焦点，支持按 Escape 或点击遮罩关闭，并在关闭后将焦点归还至触发控件。
+- 动效：手风琴条目以 200ms 高度与不透明度过渡展开；仅在未开启减少动态效果时启用平滑锚点滚动。
+- 动效：在 prefers-reduced-motion 下关闭非必要位移、错峰入场、平滑滚动与抽屉位移动画；任何情况下不得延迟表单报错、营位详情或可订状态文案的显示。
+- 图像与视觉风格：将提供的六张生成摄影图作为同一套户外纪实拍摄呈现——包含全景营地主图、三类住宿各一张实景图、公共篝火聚落以及林间步道。整体共享暖调午后斜阳、高大松林、天然木石材质、深绿与蜂蜜暖金色调以及松弛自然的空间感。图片采用 object-fit: cover 裁剪并保留首屏画面呼吸感。搭配原创 SVG 营地平面图与代码绘制的轻量步道海拔剖面作为信息图表。画面中不出现可辨认人物、汽车或装备品牌标识、可读文字招牌、商业 Logo 或真实知名地标。
 
 ## 页面与区块
-### [BRAND] — [LOCATION] 的露营地与房车公园（`index.html`）
-1. **页眉、摄影主视觉与快速空位查询** — 创建一条 34px 的 Spruce（云杉色）实用信息条，文字为 'CAMP HOST ON SITE · 8 AM–8 PM' 和 '[LOCATION]'；其后是 76px 的 Oat（燕麦色）页眉，包含文字标识 '[BRAND]'、锚点链接 'Stay'、'Site map'、'Amenities'、'Trails' 和 'Good to know'，以及一个 Spruce 色的 'Check availability' 按钮。移动端使用 Menu 图标和可访问的下拉菜单。在主视觉照片上放置眉题 '[PARK_TYPE] · [LOCATION]'、展示标题 '[TAGLINE]'，以及辅助文案 'Twelve wooded sites for tents, RVs, and cabin weekends, with hot showers, trailheads, and a camp host who knows the place. Made for [AUDIENCE].'。使用一个指向住宿区块的浅色描边操作 'Explore the sites'，以及一行小字 'Open April through October · Sample park content'。叠加一个标题为 'Start with your dates' 的快速空位查询面板，包含原生 Arrival 和 Departure 输入框、1–6 的 Guests 选择器、住宿选项 All sites、Tent、RV 和 Cabin，以及一个 Honey（蜂蜜色）的 'Show available sites' 按钮。包含 'Sample availability · No payment collected'。提交后将筛选条件应用到地图，滚动到地图标题处，并将键盘焦点移到那里。
-   布局：将实用信息条和导航保持在照片之外。在页面边距内使用全宽主视觉，在 1440×900 下至少 650px 高，hero.webp 覆盖整个框架，并使用从左到右的 Spruce 渐变以保证浅色文字清晰可读。将文案放在第 1–7 列靠近左下方，标题设为 76px/0.98，最多五行但目标为两行，并将快速空位查询面板横跨底部放置，桌面端使用五列控件网格。移动端将控件堆叠为两列，按钮设为全宽，标题使用 46px，主视觉最小高度 600px，并避免用不必要的徽章遮挡照片焦点。
-   动效：主视觉入场动画只运行一次，并让照片轻柔落定。移动端菜单在 180ms 内淡入并向下滑动 8px。不要添加视差或自动播放媒体。
-2. **选择你的大本营** — 眉题：'THREE WAYS TO STAY'。标题：'Pick your kind of outside.'。引言：'From a simple tent pad to a full-hookup pull-through or a cabin with a real door, every option keeps the practical details in view.'。创建恰好三张摄影卡片。帐篷营位使用 tent.webp、'From $38 / night'、'4 sites · 2–6 guests'，以及特色 'Level tent pad'、'Picnic table and fire ring'、'Drinking water nearby'，操作为 'Show tent sites'。房车营位使用 rv.webp、'From $62 / night'、'4 sites · up to 45 ft rigs'，以及特色 '30/50 amp options'、'Water and sewer on full-hookup sites'、'Pull-through and back-in pads'，操作为 'Show RV sites'。小木屋使用 cabin.webp、'From $118 / night'、'4 cabins · 2–6 guests'，以及特色 'Real beds and heating'、'Kitchenette and dining nook'、'Bathhouse or private bathroom by cabin'，操作为 'Show cabins'。每个操作都会设置对应的地图筛选条件、保留有效日期、滚动到地图，并聚焦其结果计数。将所有价格标注为 'illustrative sample rates'。
-   布局：在三张等宽卡片上方使用 4 列区块标题。每张卡片包含一张 4:3 图片、一个小号类型标签、一个 30px 的 Fraunces 标题、一行价格、一行简短元数据、三个 Lucide Check 详情，以及一个文字箭头操作。使用细 Stone（石色）边框，不使用浮动阴影。移动端堆叠卡片，并将图片保持为 16:10，以免内容变得过长。
-   动效：以 70ms 的间隔依次显示卡片。仅在悬停时将内部照片放大到 1.025，并在 240ms 内恢复；对减少动态效果和仅键盘导航禁用该效果。
-3. **交互式营位地图与空位规划器** — 眉题：'THE SITE MAP'。标题：'See your spot before you arrive.'。引言：'Choose dates, compare features, and select a site on the original illustrated map. Availability and prices are sample data for this fictional park.'。重复同步的 Arrival、Departure、Guests 和 Accommodation 控件，然后添加特色复选框 'Full hookups'、'Pull-through'、'Lake view' 和 'Step-free access'，以及 'Clear filters'。验证离店日期晚于到店日期，无效时显示内联错误而不是结果。定义恰好 12 条记录：T01 Fern Tent / tent / 2 guests / $38 / shaded, near bathhouse / blocked 0–4；T02 Creek Tent / tent / 4 / $44 / creekside, water nearby / no blocked dates；T03 Meadow Tent / tent / 6 / $48 / step-free access, sunny clearing / blocked 14–17 and 28–31；T04 Ridge Tent / tent / 4 / $42 / lake view, fire ring / blocked 7–10。R01 Alder Pull-Through / RV / 4 / $64 / up to 40 ft, full hookups, pull-through / no blocked dates；R02 Creek Back-In / RV / 6 / $68 / up to 35 ft, full hookups, creekside / blocked 14–18；R03 Meadow Pull-Through / RV / 6 / $72 / up to 45 ft, full hookups, pull-through, lake view, step-free access / no blocked dates；R04 Ridge Back-In / RV / 4 / $62 / up to 30 ft, 30 amp and water, lake view / blocked 3–7。C01 Fern Cabin / cabin / 2 / $118 / queen bed, kitchenette, nearby bathhouse / no blocked dates；C02 Creek Cabin / cabin / 4 / $146 / queen and bunks, kitchenette, private bathroom / blocked 14–17；C03 Meadow Cabin / cabin / 6 / $168 / two queens and bunks, kitchenette, private bathroom, step-free access / no blocked dates；C04 Ridge Cabin / cabin / 4 / $152 / queen and loft, kitchenette, private bathroom, lake view / blocked 21–24。封锁偏移量使用不含离店日的区间，当 arrivalOffset < blockedDeparture 且 departureOffset > blockedArrival 时与请求的住宿重叠。因此默认的 14–17 日搜索有 9 个可用营位。将特色不兼容的营位变暗，对不可用的营位加斜线阴影，并显示随输入变化的实时计数 '9 of 12 sites available'。绘制一条蜿蜒的 River 溪流、浅色内部道路、一间小屋、一间浴室、四块帐篷空地、四块矩形房车营位和四个小木屋轮廓，并标注营位代码。可用营位为 Lichen（地衣色）配 Spruce 描边；选中的营位为 Honey 配 3px Spruce 轮廓。每个营位都可通过 Enter 或 Space 键盘操作，并具有包含代码、类型、价格和状态的可访问名称。同时为移动端和辅助技术提供所有匹配营位的同步列表视图。初始选中 R01；如果后续筛选使其不兼容，则清除选择并显示有用的提示。详情面板显示所选记录、每项特色、每晚价格、所选日期、晚数、预计住宿小计、'Taxes not included in this demo'，以及一个 'Prepare reservation request' 按钮。当没有营位匹配时，显示 'No sites fit those dates and features' 和一个重置操作。
-   布局：将筛选控件放在 Oat 面板中，包含一行五列的主行和一行可换行的特色行。下方在 12 列布局中使用 8 列 SVG 地图和 4 列粘性详情面板。地图保持 960:600 的宽高比，桌面比例下标签至少 13px；包含一个用于 Available、Selected、Unavailable 和 Filtered out 的小图例。详情面板保持在地图旁边，而不是变成模态框。低于 800px 时堆叠地图、列表视图切换和详情；提供列表作为等效的非微小交互，而不是强制水平滚动或捏合缩放。
-   动效：使用即时状态变化，配合 160ms 的颜色过渡。当地图进入视口时，以 600ms 的描边显现一次性绘制溪流和道路，但在减少动态效果下立即显示完成的几何图形。永远不要对封锁区间做动画，也不要在筛选时重新排列地图。
-4. **设施与日常节奏** — 眉题：'AT THE PARK'。标题：'The useful things are already here.'。文案：'Arrive with the basics and settle in quickly. The camp host is at the lodge from 8 AM to 8 PM, with clear arrival instructions for later check-ins.'。使用 gathering.webp，alt 为 'Woodland campfire circle with timber benches and a simple picnic shelter.'。添加八个紧凑的 Lucide 图标设施：'Hot showers' / 'Bathhouse open 6 AM–10 PM'；'Dishwashing station' / 'Warm water beside the lodge'；'Drinking water' / 'Refill points in every camping loop'；'RV dump station' / 'Included with full-hookup stays'；'Camp store basics' / 'Ice, kindling, coffee, and toiletries'；'Wi-Fi at the lodge' / 'Porch seating, no streaming promise'；'Dog-friendly loop' / 'Leashed pets welcome on Fern Loop'；'Recycling and waste' / 'Sorted bins at the main entrance'。添加一条小注 'Amenities and hours are illustrative sample content for this fictional park.'。
-   布局：使用 6 列 4:3 照片和 6 列内容区域。将八个设施排列为 2×4 网格，使用细顶线、20px 图标、简洁标签和单行说明，而不是单独的卡片。移动端先排列标题和文案，然后是图片，最后是两列设施网格，在低于 360px 时折叠为一列。
-   动效：照片使用标准的视口显现效果，设施网格使用一个组合显现效果。图标保持静止；链接和焦点状态使用简单的颜色变化。
-5. **附近步道** — 眉题：'FROM THE TRAILHEAD'。标题：'Three ways into the woods.' 引言：'Start from the north gate or drive to a nearby trailhead. Distances and conditions below are sample guide content, not live safety information.' 特色图片 trail.webp，替代文本为 'Fern-lined woodland trail leading through tall pines toward a quiet lake.' 定义三行步道，使用原始数据驱动的 SVG 海拔剖面图：Fern Loop / Easy / 1.8 mi / 180 ft gain / about 45 min / starts behind the lodge / leashed dogs welcome；Creekline Ramble / Moderate / 3.6 mi / 520 ft gain / about 2 hr / north gate trailhead / rocky after rain；North Ridge Climb / Hard / 5.2 mi / 1,240 ft gain / about 3 hr / 6-minute drive / carry water and an offline map。添加一条实用提示 'Check local conditions before setting out. Tell someone your route and expected return.'
-   布局：使用 5 列粘性图片和 7 列列表。每行步道包含名称和难度、一个四统计网格、一个 96px 高的海拔剖面图（绘制为简单的 Moss 区域和 Spruce 线条）以及步道备注。使用行分隔符而非卡片。在移动端移除粘性行为，将照片放在最前，并保持每个统计网格为两列。
-   动效：三个步道剖面图一起以 500ms 描边和透明度入场一次；当请求减少动效时，渲染最终路径且无动画。不要暗示实时 GPS 追踪。
-6. **到达信息和公园规则** — 眉题：'GOOD TO KNOW'。标题：'A smoother arrival starts here.' 创建两个信息面板。'Before you arrive' 列出 Check-in 2 PM–8 PM、Checkout by 11 AM、Gate code provided with a confirmed real-world booking、Camp host at the lodge 8 AM–8 PM，以及 Late arrivals follow the envelope instructions at the lodge。添加 'This demo never issues a gate code or confirms a stay.' 'Good neighbors make great camps' 列出 Quiet hours 10 PM–7 AM、Fires only in provided rings and never during a burn ban、Maximum two vehicles per site、Pets on a leash no longer than 6 ft，以及 Use local firewood to protect the forest。随后是一个可访问的五项 FAQ：'Is my reservation confirmed when I prepare a request?' / 'No. This static demo creates a request summary only. It does not contact a park, hold a site, or take payment.'；'What is included in the nightly estimate?' / 'The estimate multiplies the sample nightly rate by the number of nights. Taxes and optional extras are not included.'；'Can I bring my dog?' / 'The fictional park allows leashed dogs on tent and RV sites and on Fern Loop. The sample cabins do not accept pets.'；'What happens if my rig is longer than 40 ft?' / 'Choose R03 Meadow Pull-Through for the sample 45 ft capacity, then include the exact rig length in your request note.'；'Can I change my dates after preparing a request?' / 'Yes. Close the confirmation, change the dates, and prepare a new summary. Nothing has been sent or booked.' 一次只保持一个 FAQ 项打开。
-   布局：使用 5 列到达面板（Lichen 背景）和 7 列规则列表（Oat 背景），后跟一个全宽手风琴，带有强烈的顶部和底部规则线。问题使用 18px medium Inter，答案使用 16px/1.7。在移动端堆叠所有面板，并保持规则和答案无水平滚动。
-   动效：以 200ms 高度和透明度过渡展开和折叠答案，将 Plus 图标旋转 45 度；在减少动效时保持内容立即可用。
-7. **预订请求抽屉** — 从所选营地打开 'Prepare reservation request' 会启动一个带标签的对话框，标题为 'Prepare your stay request'。在紧凑摘要中显示所选营地、日期、客人数量、每晚价格和估计小计。包括可编辑的原生 Arrival 和 Departure 输入（与规划器同步）、Guests 限制为营地容量、必填的 Name 和 Email 字段、可选的 Phone 和 Note 字段，以及一个必填复选框，内容为 'I understand this is a request, not a confirmed booking.' 主要操作是 'Prepare request'。内联验证日期、必填字段、电子邮件格式、容量和复选框，然后将焦点移到第一个无效字段。包含持久提示 'Demo only: nothing is sent, no site is held, and no payment is collected.' 成功后仅在内存中保留个人字段，并用 'Your request is ready'、完整的纯文本摘要、'Copy request'、'Download .txt' 和 'Make another request' 操作替换表单。复制使用 Clipboard API 并提供可见回退；下载创建本地文本文件。绝不要声称已发送电子邮件或已确认预订。
-   布局：在桌面上使用右侧抽屉，宽 520px，Oat 背景，Spruce 文本，一个清晰的关闭按钮，以及可滚动的表单区域。在移动端使其成为全屏对话框。将住宿摘要保持在顶部，在每个字段上方使用可见标签和 48px 最小控件，并使电话和备注全宽。打开时防止背景滚动而不引起布局偏移。
-   动效：使用指定的 240ms 抽屉过渡和 180ms 表单到确认的交叉淡入淡出。立即显示验证错误，在错误后保留所有值，尊重减少动效，并在关闭时恢复焦点。
-8. **结尾行动号召和页脚** — 使用 Spruce 结尾面板，眉题为 'YOUR NEXT WEEKEND'，标题为 'The right site is waiting on the map.'，文案为 'Compare the clearings, pads, and cabins for your dates, then prepare a request when you are ready.'，以及一个 Honey 色的 'Find your site' 按钮，用于聚焦地图控件。在页脚中重复 '[BRAND]'、'[PARK_TYPE] in [LOCATION]'，以及虚构地址 '1840 Fern Hollow Road, Fern Hollow, Oregon 97400'。显示 '[CONTACT_EMAIL]'、'Camp host · 8 AM–8 PM'，以及锚点链接 Stay、Site map、Amenities、Trails 和 Good to know。最后以 'Fictional park demonstration. Sites, prices, availability, trails, policies, and contact details are sample content.' 结束。将可选的 [CREDIT] 链接在最后一行保持小尺寸。
-   布局：将结尾文案放在 7 列块中，操作放在全宽深色面板的右侧。下方的页脚使用 5 列品牌、4 列联系和 3 列导航块，在细则上方有一条低透明度的 Stone 规则线。在移动端堆叠所有块，安全地换行电子邮件和地址，并确保地图操作不会打开空的预订表单。
-   动效：页脚无入场动画。使用简单的下划线和颜色悬停状态，并带有清晰的焦点可见轮廓；结尾面板可以使用标准的单视口显现效果。
+### [BRAND] — 位于 [LOCATION] 的露营地与房车公园 (`index.html`)
+1. **顶部导航、摄影首屏与快速查房栏** — 顶部先设一条 34px 高的云杉深绿信息条，显示「驻场营长值守 · 08:00–20:00」与「[LOCATION]」；其下为 76px 高的燕麦米白主导航栏，包含文字标志「[BRAND]」，锚点链接「住宿方式」、「营地地图」、「营地设施」、「周边步道」、「行前须知」，以及云杉深绿「查询可订营位」按钮。移动端使用 Menu 图标与无障碍下拉菜单。首屏摄影图上方排布眉标「[PARK_TYPE] · [LOCATION]」、展示大标题「[TAGLINE]」，以及辅助介绍「十二处掩映在松林间的帐篷、房车与木屋营位，配热水淋浴、步道入口与熟知每一处风景的驻场营长。专为 [AUDIENCE] 打造。」。配一枚浅色描边按钮「浏览营位类型」锚向住宿区，以及一行小字「四月至十月开放 · 虚构营地演示内容」。首屏底部叠加标题为「先选好出行日期」的快速查房面板，内含原生「入住日期」与「离店日期」输入框、1–6 位「同行人数」下拉框、住宿类型选项（全部营位、帐篷、房车、木屋）以及蜂蜜金「查看可订营位」按钮，并附注「示例房态 · 无需付款」。提交后将筛选条件同步至营地地图、平滑滚动至地图标题并将键盘焦点移至该处。
+   布局：顶部信息条与导航栏均位于首屏照片之外。摄影首屏置于页面左右留白内，1440×900 下最小高度 650px，hero.webp 铺满画框并叠加从左至右的云杉深绿渐变遮罩确保浅色文字清晰可读。文案落在左下第 1–7 列，主标题字号 76px / 行高 0.98（上限五行，理想为两行），快速查房面板横跨首屏底部并以桌面端五列控件网格排布。移动端将表单控件分为两列、按钮通栏、主标题调至 46px、首屏最小高度 600px，避免用多余徽章遮挡照片视觉焦点。
+   动效：仅在首次进入时运行规定首屏入场动画并令背景图轻柔定格。移动端菜单在 180ms 内淡入并下滑 8px。严禁视差滚动或自动播放音视频。
+2. **选择你的林间营地** — 眉标：「三种入住方式」。主标题：「选一种你喜欢的户外住法。」导语：「从平整清净的帐篷地台，到全接驳直通房车位，再到带独立房门的温馨木屋，每一处都把实用细节摊开在眼前。」精准制作三张摄影卡片：帐篷营位使用 tent.webp、「$38 / 晚起」、「4 个营位 · 2–6 人」，亮点「平整木质/碎石帐篷台」、「野餐桌与防火篝火圈」、「近旁直饮水龙头」，操作按钮「查看帐篷营位」；房车营位使用 rv.webp、「$62 / 晚起」、「4 个营位 · 支持最长 45 英尺房车」，亮点「30/50 安培电源接口」、「全接驳营位含给水与排污」、「提供直通式与倒车入位地台」，操作按钮「查看房车营位」；林间木屋使用 cabin.webp、「$118 / 晚起」、「4 栋木屋 · 2–6 人」，亮点「独立床铺与室内暖气」、「简易料理台与用餐角」、「按房型配公共卫浴或独立卫浴」，操作按钮「查看林间木屋」。点击任一卡片操作即应用对应地图筛选、保留有效日期、滚动至地图并聚焦结果计数。所有价格均标明「示例参考价」。
+   布局：上方为占 4 列的区块标题区，下方三张等宽卡片并排。每张卡片包含 4:3 照片、小型类型标签、30px Fraunces 标题、价格行、简短规格元数据、三条带 Lucide Check 图标的细节以及带箭头文本按钮。采用精致的卵石灰细边框，无悬浮阴影。移动端垂直堆叠卡片，图片比例调为 16:10 避免页面过长。
+   动效：卡片以 70ms 间隔依次显现。悬停时仅内部照片轻放至 1.025 并在 240ms 内还原；在减少动态效果与纯键盘导航模式下关闭缩放。
+3. **交互式营地地图与房态规划器** — 眉标：「营地平面图」。主标题：「出发前先挑好你的那块地。」导语：「选择日期、对比配置，并在原创手绘营地图上点选营位。所有房态与价格均为该虚构营地的示例数据。」同步呈现入住日期、离店日期、人数与住宿类型控件，并追加设施复选框「全套水电排污」、「直通车位」、「临湖景观」、「无障碍通道」及「清空筛选」按钮。校验离店日期必须晚于入住日期，若不合法则在结果区就地显示行内错误提示。严格定义以下 12 个营位档案：T01 蕨影帐篷位 / 帐篷 / 2 人 / $38 / 浓荫遮蔽、近淋浴房 / 不可订偏移 0–4；T02 溪畔帐篷位 / 帐篷 / 4 人 / $44 / 临溪、近水源 / 全时段可订；T03 草甸帐篷位 / 帐篷 / 6 人 / $48 / 无障碍通道、向阳开阔地 / 不可订偏移 14–17 及 28–31；T04 山脊帐篷位 / 帐篷 / 4 人 / $42 / 临湖景观、篝火圈 / 不可订偏移 7–10；R01 桤木直通房车位 / 房车 / 4 人 / $64 / 支持 40 英尺、全套水电排污、直通车位 / 全时段可订；R02 溪畔倒车房车位 / 房车 / 6 人 / $68 / 支持 35 英尺、全套水电排污、临溪 / 不可订偏移 14–18；R03 草甸直通房车位 / 房车 / 6 人 / $72 / 支持 45 英尺、全套水电排污、直通车位、临湖景观、无障碍通道 / 全时段可订；R04 山脊倒车房车位 / 房车 / 4 人 / $62 / 支持 30 英尺、30 安培电源与给水、临湖景观 / 不可订偏移 3–7；C01 蕨影木屋 / 木屋 / 2 人 / $118 / 大号双人床、简易料理台、近淋浴房 / 全时段可订；C02 溪畔木屋 / 木屋 / 4 人 / $146 / 大床与上下铺、简易料理台、独立卫浴 / 不可订偏移 14–17；C03 草甸木屋 / 木屋 / 6 人 / $168 / 两张大床与上下铺、简易料理台、独立卫浴、无障碍通道 / 全时段可订；C04 山脊木屋 / 木屋 / 4 人 / $152 / 大床与阁楼床、简易料理台、独立卫浴、临湖景观 / 不可订偏移 21–24。不可订区间按退房日不占晚计算，当 arrivalOffset < blockedDeparture 且 departureOffset > blockedArrival 时视为与所选行程冲突。因此默认的第 14–17 天查询结果恰好有 9 个营位可订。不符合设施筛选的营位变暗，不可订营位叠加斜线阴影，并实时显示随输入更新的「12 个营位中当前 9 个可订」计数。在 SVG 地图中绘制蜿蜒的溪水蓝小溪、浅色园内车行道、接待木屋、公共淋浴房、四个帐篷空场、四个矩形房车位以及四栋木屋轮廓与编号。可订营位为地衣浅绿填充配云杉深绿描边；当前选中营位为蜂蜜金填充配 3px 云杉深绿外框。每个营位均支持键盘焦点与 Enter/Space 选中，且具备包含编号、类型、价格与状态的完整无障碍名称。同时为移动端与辅助技术提供完全同步的匹配营位列表视图。页面初始默认选中 R01；若后续筛选使其不再匹配，则清空当前选择并给出清晰提示。右侧详情面板展示选中营位详情、全部配置亮点、每晚价格、已选日期、入住晚数、预估房费小计、「本演示不含税费」说明，以及「生成预订申请」按钮。当筛选结果为空时，展示「当前日期与条件暂无匹配营位」及一键重置按钮。
+   布局：筛选控件置于燕麦米白面板内，主行占五列，下方为自动换行的设施复选行。其下采用 12 列网格：左侧 8 列为 SVG 营地地图，右侧 4 列为吸顶详情面板。地图保持 960:600 宽高比，桌面端标签字号不小于 13px，并附带「可订」、「已选」、「不可订」、「已筛除」四色图例。详情面板常驻地图旁，不做成弹窗。视口低于 800px 时依次垂直排布地图、列表视图切换开关与详情面板，以舒适易点的列表视图作为对等交互，无需横向滚动或双指缩放。
+   动效：状态变更即时生效并附带 160ms 色彩过渡。地图首次进入视口时，溪流与园内道路以 600ms 描边显现动画绘制一次；减少动态效果下直接呈现完整图形。筛选时绝不对不可订区间加动画，亦不打乱地图排布。
+4. **营地设施与日常节奏** — 眉标：「营地配套」。主标题：「用得上的东西，都已备妥。」说明：「带上随身装备即可轻松安顿。驻场营长每日 08:00 至 20:00 在接待木屋值守，晚间抵达亦备有清晰明了的自助入住指引。」配图 gathering.webp，替代文本「林间篝火圆场，环绕原木长凳与简约野餐凉亭。」。列出八项精简的 Lucide 图标配套：「热水淋浴」/「公共卫浴 06:00–22:00 开放」；「餐具清洗台」/「接待木屋旁常备温水」；「直饮水源」/「每条露营环路均设接水点」；「房车排污站」/「全接驳房车位免费使用」；「营地小铺补给」/「冰块、引火木、咖啡与日用品」；「接待木屋 Wi-Fi」/「门廊可供办公查阅，不承诺流畅追剧」；「宠物友好环路」/「蕨影环路欢迎牵绳爱宠同行」；「分类回收站」/「主入口处设有分类垃圾与回收箱」。文末附小字提示：「营地设施与开放时间均为本虚构营地的示例内容。」。
+   布局：左侧 6 列为 4:3 照片，右侧 6 列为内容区。八项设施以 2×4 网格排列，顶部辅以精致细线、20px 图标、凝练标题与一行说明，不拆成零碎卡片。移动端按标题与简介、照片、两列设施网格的顺序排布（低于 360px 时收为单列）。
+   动效：照片使用标准视口显现动效，设施网格整体触发一次联合显现。图标保持静止，链接与焦点态仅作简洁变色。
+5. **周边步道** — 眉标：「从步道口出发」。主标题：「三条走入林海的路线。」导语：「从营地北门直接起步，或短途驾车前往邻近登山口。以下里程与路况均为示例向导内容，并非实时安全播报。」配图 trail.webp，替代文本「蕨类夹道的林间小径穿过高大松林通向静谧湖畔。」。定义三条附带原创数据驱动 SVG 海拔剖面图的步道行：「蕨影环线」/ 轻松 / 1.8 英里 / 爬升 180 英尺 / 约 45 分钟 / 起点位于接待木屋后方 / 欢迎牵绳宠物同行；「溪岸漫步」/ 中等 / 3.6 英里 / 爬升 520 英尺 / 约 2 小时 / 北门步道口出发 / 雨后石阶略滑；「北脊登高」/ 挑战 / 5.2 英里 / 爬升 1,240 英尺 / 约 3 小时 / 驾车 6 分钟抵达起点 / 请携带足量饮水与离线地图。附实用提示：「出行前请核实当地天气与路况，并告知亲友你的路线与预计返回时间。」。
+   布局：左侧 5 列吸顶照片，右侧 7 列步道列表。每条步道行包含路线名称与难度标记、四项指标网格、96px 高的海拔剖面图（苔藓绿面积填充配云杉深绿折线）以及路线贴士。行间用细分隔线而非独立卡片。移动端取消吸顶，照片置顶，每条路线的指标网格保持两列。
+   动效：三条海拔剖面图共同触发一次 500ms 描边与不透明度入场；减少动态效果下直接渲染最终路径。绝不暗示存在实时 GPS 定位追踪。
+6. **抵达指引与营地守则** — 眉标：「行前须知」。主标题：「顺畅的假期，从清楚的抵达开始。」设置两块信息面板。「抵达前了解」列出：入住时间 14:00–20:00、退房截止 11:00、真实预订确认后方提供门禁密码、营长每日 08:00–20:00 于接待木屋值班、晚间抵达请按接待木屋门廊信封指引自助入营，并附注「本演示站从不签发门禁密码，亦不构成实际预订确认。」。「好邻居成就好营地」列出：夜间静音时段 22:00–次日 07:00、仅限在指定篝火圈内用火且禁火期严禁生火、每个营位最多停放两辆车、宠物全程须系不超过 6 英尺牵引绳、请使用本地合规木柴以保护林区生态。下方紧跟五组无障碍常见问题手风琴：「生成预订申请后，我的营位就算订好了吗？」/「不是。本静态演示仅为您整理申请摘要，不会联系任何真实营地、锁留营位或收取费用。」；「每晚预估费用包含哪些项目？」/「预估总额由示例每晚单价乘以入住晚数得出，不含税费及可选附加项目。」；「可以带狗狗同行吗？」/「本虚构营地的帐篷与房车营位以及蕨影环路均欢迎牵绳爱宠；示例木屋暂不接待宠物。」；「如果我的房车长度超过 40 英尺怎么办？」/「请选择支持 45 英尺车长的 R03 草甸直通房车位，并在申请备注中写明实际车长。」；「生成申请单后还能修改日期吗？」/「可以。关闭确认面板、重新选择日期并生成新的摘要即可，全过程未发送任何请求或产生订单。」。手风琴同时仅展开一项。
+   布局：上方为 5 列地衣浅绿底「抵达前了解」面板配 7 列燕麦米白底「营地守则」清单，下方为带醒目上下分隔线的通栏常见问题手风琴。问题采用 18px Medium Inter，答案采用 16px / 1.7 行高。移动端所有面板垂直堆叠，守则与问答均无横向溢出。
+   动效：答案以 200ms 高度与不透明度过渡展开与收起，Plus 图标顺时针旋转 45 度；减少动态效果下内容即时展开。
+7. **预订申请抽屉** — 点击已选营位处的「生成预订申请」后，弹出带无障碍标题「整理你的入住申请」的对话框。顶部以精炼摘要展示已选营位、入离日期、同行人数、每晚单价与预估小计。表单包含与规划器保持同步的可编辑原生入住/离店日期输入框、受营位容量限制的人数选择、必填的「姓名」与「联系邮箱」、选填的「联系电话」与「行程备注」，以及必选勾选框「我知晓此项仅为示例申请单，并非已确认的实际预订。」。主提交按钮为「生成申请单」。行内校验日期合法性、必填项、邮箱格式、人数上限与勾选框，校验失败时将键盘焦点自动移至首个错误字段。常驻提示语：「仅供演示：不会发送任何数据、不会锁留营位，亦不收取费用。」。提交成功后个人表单数据仅保留在内存中，并将表单替换为「你的申请单已整理就绪」、完整纯文本申请摘要，以及「复制申请内容」、「下载 .txt 文件」、「重新填写一份」三个操作按钮。复制功能采用 Clipboard API 并附带可见降级方案；下载功能在本地生成文本文件。绝不宣称已发送邮件或已确认预订。
+   布局：桌面端为宽 520px 的右侧抽屉，采用燕麦米白背景、云杉深绿文字、清晰的关闭按钮与可滚动表单区；移动端转为全屏对话框。入住摘要置顶，每个字段上方配可见标签，控件最小高度 48px，电话与备注通栏排布。打开时锁定底层页面滚动且不引发版面抖动。
+   动效：应用规定的 240ms 抽屉滑入过渡以及 180ms 表单至确认页淡换。校验错误即时显现并保留已填内容；遵循减少动态效果，关闭抽屉后将焦点归还触发按钮。
+8. **底部行动召唤与页脚** — 云杉深绿收尾面板，包含眉标「下一次周末出行」、主标题「合心意的营位，就在地图上等你。」、导语「对照你的出行日期比较空场、车位与木屋，准备好之后随时整理申请单。」，以及蜂蜜金按钮「去地图挑营位」（点击后跳转并聚焦地图筛选控件）。下方页脚复述「[BRAND]」、「位于 [LOCATION] 的 [PARK_TYPE]」以及虚构地址「蕨谷镇清溪林道 1840 号，邮编 97400」，展示「[CONTACT_EMAIL]」、「驻场营长 · 08:00–20:00」与锚点链接「住宿方式」、「营地地图」、「营地设施」、「周边步道」、「行前须知」。底行注明「虚构营地演示站点。所有营位、价格、房态、步道、政策与联系方式均为示例内容。」。若有可选的 [CREDIT] 链接，以小字排在末行。
+   布局：深色通栏收尾面板内，左侧 7 列放置文案，右侧放置按钮。下方页脚按 5 列品牌区、4 列联系区、3 列导航区划分，底行说明上方以一条低不透明度卵石灰细线分隔。移动端所有区块垂直堆叠，邮箱与地址安全换行，确保「去地图挑营位」按钮不会直接打开空白预订表单。
+   动效：页脚无入场动画。悬停采用简洁的下划线与变色状态并配清晰 focus-visible 焦点框；收尾面板可沿用标准单次视口显现。
 
-## 资源
+## 素材
+- image：hero.webp — 下载 https://media.vibefather.ai/assets/48eca278-1530-440c-b7dd-c6a0d71e893e/hero.webp 至 public/images/hero.webp。替代文本：「静谧湖畔的开阔林间露营地，暖色傍晚光影下分布着帐篷、无品牌房车与原木小屋。」用作首屏摄影大图。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；在 ASSETS.md 中记录本地路径、源 URL、署名与许可说明。
+- image：tent.webp — 下载 https://media.vibefather.ai/assets/48eca278-1530-440c-b7dd-c6a0d71e893e/tent.webp 至 public/images/tent.webp。替代文本：「宽敞的林间帐篷营位，配有简约帐篷、野餐桌与未点燃的篝火圈。」用于帐篷住宿卡片。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；记录于 ASSETS.md。
+- image：rv.webp — 下载 https://media.vibefather.ai/assets/48eca278-1530-440c-b7dd-c6a0d71e893e/rv.webp 至 public/images/rv.webp。替代文本：「高大松林间平整的碎石房车地台，停放着一辆通用无品牌拖挂房车。」用于房车住宿卡片。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；记录于 ASSETS.md。
+- image：cabin.webp — 下载 https://media.vibefather.ai/assets/48eca278-1530-440c-b7dd-c6a0d71e893e/cabin.webp 至 public/images/cabin.webp。替代文本：「松林空地间带遮雨门廊与暖色灯窗的小型原木小屋。」用于木屋住宿卡片。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；记录于 ASSETS.md。
+- image：gathering.webp — 下载 https://media.vibefather.ai/assets/48eca278-1530-440c-b7dd-c6a0d71e893e/gathering.webp 至 public/images/gathering.webp。替代文本：「林间篝火圆场，环绕原木长凳与简约野餐凉亭。」用于营地设施区块。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；记录于 ASSETS.md。
+- image：trail.webp — 下载 https://media.vibefather.ai/assets/48eca278-1530-440c-b7dd-c6a0d71e893e/trail.webp 至 public/images/trail.webp。替代文本：「蕨类夹道的林间小径穿过高大松林通向静谧湖畔。」用于周边步道区块。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；记录于 ASSETS.md。
+- icon：界面与设施图标仅使用 lucide-react (ISC)，包括 ArrowUpRight、ArrowRight、CalendarDays、MapPin、TentTree、Caravan、House、Users、Check、Menu、X、Plus、ShowerHead、Droplets、Store、Wifi、Dog、Recycle、Flame、Clock、Copy 与 Download。营地平面图与三条步道海拔剖面均手写原创内联 SVG；严禁使用商业品牌图标、外部地图瓦片或拷贝地图几何路径。
+- font：通过 @fontsource-variable/fraunces (OFL) 本地自托管 Fraunces Variable 500/600/700 用于展示标题；在 ASSETS.md 中列出包名与协议。
+- font：通过 @fontsource-variable/inter (OFL) 本地自托管 Inter Variable 400/500/600/700 用于正文与界面文字；在 ASSETS.md 中列出包名与协议。
 
-- 图片：hero.webp — 下载 https://media.vibefather.ai/assets/48eca278-1530-440c-b7dd-c6a0d71e893e/hero.webp 到 public/images/hero.webp。Alt：'Wide woodland campground beside a quiet lake with tents, unbranded RVs, and timber cabins in warm evening light.' 用作摄影主视觉。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；在 ASSETS.md 中记录路径、来源 URL、署名和许可说明。
-- 图片：tent.webp — 下载 https://media.vibefather.ai/assets/48eca278-1530-440c-b7dd-c6a0d71e893e/tent.webp 到 public/images/tent.webp。Alt：'Spacious woodland tent site with a simple tent, picnic table, and unlit fire ring.' 用于帐篷住宿卡片。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；在 ASSETS.md 中记录。
-- 图片：rv.webp — 下载 https://media.vibefather.ai/assets/48eca278-1530-440c-b7dd-c6a0d71e893e/rv.webp 到 public/images/rv.webp。Alt：'Level gravel RV pad with a generic unbranded travel trailer among tall pines.' 用于房车住宿卡片。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；在 ASSETS.md 中记录。
-- 图片：cabin.webp — 下载 https://media.vibefather.ai/assets/48eca278-1530-440c-b7dd-c6a0d71e893e/cabin.webp 到 public/images/cabin.webp。Alt：'Small timber cabin with a covered porch and warm windows in a pine clearing.' 用于木屋住宿卡片。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；在 ASSETS.md 中记录。
-- 图片：gathering.webp — 下载 https://media.vibefather.ai/assets/48eca278-1530-440c-b7dd-c6a0d71e893e/gathering.webp 到 public/images/gathering.webp。Alt：'Woodland campfire circle with timber benches and a simple picnic shelter.' 用于设施区块。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；在 ASSETS.md 中记录。
-- 图片：trail.webp — 下载 https://media.vibefather.ai/assets/48eca278-1530-440c-b7dd-c6a0d71e893e/trail.webp 到 public/images/trail.webp。Alt：'Fern-lined woodland trail leading through tall pines toward a quiet lake.' 用于附近步道区块。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；在 ASSETS.md 中记录。
-- 图标：界面和设施图标仅使用 lucide-react（ISC），包括 ArrowUpRight、ArrowRight、CalendarDays、MapPin、TentTree、Caravan、House、Users、Check、Menu、X、Plus、ShowerHead、Droplets、Store、Wifi、Dog、Recycle、Flame、Clock、Copy 和 Download。将场地地图和三条步道海拔剖面图绘制为原创内联 SVG；不要使用品牌图标、外部地图瓦片或复制的 map geometry。
-- 字体：Fraunces Variable 500/600/700，通过 @fontsource-variable/fraunces（OFL）引入，通过 npm 包自托管，用于展示标题；在 ASSETS.md 中列出包和许可。
-- 字体：Inter Variable 400/500/600/700，通过 @fontsource-variable/inter（OFL）引入，通过 npm 包自托管，用于正文和界面文本；在 ASSETS.md 中列出包和许可。
-
-## 不要做
-- 不要添加后端、服务器代码、API 路由、身份验证、数据库、第三方 API、外部地图服务、分析、支付收集或真实表单传输；预订请求保留在设备上，并明确标注为演示。
-- 不要热链图片、字体、图标、脚本、样式、地图或任何其他运行时资源。将提供的六张生成图片下载到 public/images，并使用相对路径在本地提供所有内容。
-- 不要使用 Unsplash、Pexels、Pixabay、Google Images、CC BY-NC 或 CC BY-SA 资产、占位图服务、真实露营地摄影，或带有可读标志、徽标、可识别人员、品牌车辆或设备、或可识别地标的图片。
-- 不要使用真实露营地名称、徽标、口号、吉祥物、场地地图、推荐语、客人身份、预订记录或品牌调色板。默认和备用园区、SVG 地理信息以及所有场地和步道数据都必须保持虚构。
-- 不要复制网站代码、精确文案、标志性插图、受保护的步道艺术作品、自定义字体、独特图标体系或受限组件源代码；使用列出的宽松许可包从头实现视觉系统和交互。
-- 不要从 Google Fonts 或其他 CDN 加载字体，也不要使用商业字体；仅自托管指定的 OFL Fontsource 包。
-- 不要在组件中硬编码依赖变量的文案。将所有文案、价格、政策、库存、链接、图片路径和联系方式保留在 src/content.ts 中，并在变量值变化时连贯地重写它们，包括备用园区类型、位置、受众和电子邮件。
-- 不要将示例价格、可用性、设施、步道状况、政策或预订流程呈现为经过验证的实时服务；保留虚构园区和示例内容的说明。
-- 不要收集身份证件、支付详情、精确家庭住址或其他敏感客人信息。不要持久化个人表单字段，并且绝不要显示声称请求已发送、场地已保留、门禁码已发放或预订已确认的成功消息。
-- 不要使用裸目录链接、需要服务器回退的客户端路由、核心部分的外部导航、随机可用性，或没有重置的空状态。使用 ./index.html 锚点链接和确定性的基于本地偏移的可用性。
-- 不要让微小的 SVG 场地成为选择住宿的唯一方式。提供可用键盘操作的 SVG 控件、等效的可访问列表、可见焦点、有用的空状态，以及无水平滚动的移动布局。
-- 不要添加滚动劫持、自定义光标、自动播放媒体、重型 3D、连续视差、动画可用性数字，或忽略 prefers-reduced-motion 的动画。
-- 不要发布源映射、src/ 文件、远程依赖、控制台错误或超过 20 MB 的 dist/。生产站点必须在 1440×900 和 390×844 下正常工作，支持键盘导航、可访问的对话框语义、足够的对比度，并且零控制台错误。
+## 禁忌事项
+- 严禁加入后端、服务端代码、API 路由、用户认证、数据库、第三方 API、外部地图服务、埋点分析、支付收款或真实表单外发；预订申请仅留在本地设备并明确标注为演示。
+- 严禁外链图片、字体、图标、脚本、样式、地图或任何运行时资源。务必将六张随附生成图下载至 public/images，所有资源一律通过相对路径本地提供。
+- 严禁使用 Unsplash、Pexels、Pixabay、Google Images、CC BY-NC 或 CC BY-SA 第三方素材、占位图服务、真实营地实拍照片，或含可读文字招牌、Logo、可辨认人物、品牌车辆/装备及知名地标的图像。
+- 严禁使用真实营地名称、Logo、口号、吉祥物、营地图、住客评价、宾客身份、真实订单或品牌专属配色。默认与替换营地、SVG 地形及所有营位与步道数据均须保持虚构原创。
+- 严禁抄袭现有网站代码、原版文案、标志性插画、受版权保护的步道图示、定制字体、专有图标或受限组件源码；使用指定的宽松开源包从零实现视觉与交互系统。
+- 严禁从 Google Fonts 或其他 CDN 加载字体，亦不使用商用字体；仅本地自托管指定的 OFL Fontsource 字体包。
+- 不要将依赖变量的文案硬编码在组件内部。所有文案、价格、政策、营位库、链接、图片路径与联系方式均集中在 src/content.ts 中，变量值改变时应连贯重写对应营地类型、位置、客群与邮箱。
+- 切勿将示例价格、房态、配套、步道状况、守则或申请流程伪装成真实在线服务；务必保留虚构营地与示例内容声明。
+- 切勿收集证件号、支付卡信息、精确家庭住址等敏感宾客资料；不要持久化个人表单字段，绝不在成功提示中宣称申请已寄出、营位已锁留、门禁码已发放或预订已确认。
+- 严禁使用裸目录链接、依赖服务端回退的客户端路由、将核心区块外链至站外、随机化房态或缺少重置入口的空状态。一律使用 ./index.html 锚点链接及基于本地日期偏移量的确定性房态逻辑。
+- 切勿让微小的 SVG 营位成为选择住宿的唯一途径。务必提供键盘可操作的 SVG 控件、对等无障碍列表视图、清晰焦点态、友好的空状态提示，以及无横向滚动条的移动端布局。
+- 严禁加入滚动劫持、自定义鼠标光标、自动播放音视频、重型 3D、持续视差、房态数字滚动特效或无视 prefers-reduced-motion 的动画。
+- 严禁在生产产物中包含 source map、src/ 源码、远程依赖、控制台报错或超过 20 MB 的 dist/。生产站点必须在 1440×900 与 390×844 下完整通过键盘导航、无障碍对话框语义、对比度与零报错校验。
 
 ---
 — Prompt by VibeFather · https://vibefather.ai/t/campground-and-rv-park-website · CC BY-NC 4.0 (non-commercial; commercial use needs a VibeFather Pro license) · Request removal: https://vibefather.ai/takedown

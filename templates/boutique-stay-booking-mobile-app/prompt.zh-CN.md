@@ -1,39 +1,40 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
-# 精品民宿预订移动应用（Boutique Stay Booking Mobile App）
+# 精品民宿预订移动应用
 
-请完全按照以下描述构建此网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
+严格按照以下说明构建此网站。仅替换其中的 [VARIABLES] 为你自己的内容，其余细节全部保留。
 
 ## 简介
-一个真正响应式、移动优先的精品酒店、设计小屋与温泉别墅预订 Web 应用（PWA），服务于 [BRAND]，精选沿 [REGION] 的建筑风格住宿。严格禁止使用虚假的手机边框或设备外框——视口本身就是应用。在移动端（< 768px），展示清爽的日光感搜索头部、可滚动的建筑分类胶囊标签（All、Cabins、Coastal、Design Lofts、Hot Springs）、精选住宿信息流卡片（含 6 张独特的建筑摄影图），以及固定的 4 标签原生底部栏（Explore、Trips、Wishlist、Profile），触控目标 >= 44px。在平板/桌面端（>= 768px），转变为简洁的左侧导航栏 + 分屏视图，将精选住宿卡片与精心打造的交互式风格化 SVG 海岸地图（Coastal Map）并排呈现，地图上带有实时价格图钉（点击或悬停任意图钉即可高亮并聚焦该住宿！）。点击任意住宿会打开丰富的住宿详情抽屉/视图，包含完整摄影图、建筑亮点、设施网格、自定义 SVG 编辑风格房东肖像（绝不使用首字母圆圈）、交互式双日期入住/退房日历（含实时每晚房价 + 清洁费 + 海岸税计算器）、住客人数选择器，以及一个即时预订按钮，可将已确认行程保存至 localStorage，并显示可扫描的数字入住登机牌，包含门禁码、入住时间窗口和清晰的 SVG 二维码。
+为 [BRAND] 打造的真正响应式、移动优先的精品酒店、设计师木屋与温泉别墅预订 Web 应用（PWA），精选遍布 [REGION] 的建筑美学居所。严格禁止任何假手机边框或设备外壳——浏览器视口本身就是应用界面。在移动端（< 768px）呈现清透明亮的搜索顶栏、可横向滚动的建筑分类胶囊（全部、木屋、海岸、设计阁楼、温泉）、配备 6 张独特建筑实景摄影的精选房源信息流，以及固定底部的 4 标签原生导航栏（探索、行程、心愿单、我的），所有触控热区 >= 44px。在平板与桌面端（>= 768px）优雅切换为左侧精炼导航栏 + 分屏工作区，将精选房源卡片与手绘风格的交互式 SVG 海岸地形图（带实时房价图钉，悬停或点击任一图钉均可双向联动高亮并定位对应房源）并排呈现。点击任意房源可打开内容丰沛的房源详情抽屉/面板，涵盖大幅建筑摄影、建筑亮点、设施网格、原创定制 SVG 编辑风格房东肖像（绝不使用首字母圆圈）、带实时每晚房费 + 清洁费 + 海岸保育税核算的交互式双日期入离日历、入住人数选择器以及「立即预订」按钮；预订成功后自动持久化写入 localStorage，并生成可扫码核验的数字入住登机牌式通行证，包含智能门锁密码、入住时间窗与清晰的 SVG 二维码。
 
-- 受众：酒店业初创公司、精品别墅集合品牌、旅行领域创始人，以及正在发布精选预订应用或移动优先 PWA 的独立开发者。
-- 目标：在 390px 移动端和 1440px 桌面端均交付令人一眼难忘的建筑酒店体验，具备真正的端到端搜索、地图图钉同步、价格计算、心愿单持久化和数字入住通行证。
-- 基调：日光感、宁静、编辑式酒店美学，温暖而具建筑权威感。
+- 目标受众：精品旅宿创业团队、设计别墅集合品牌、旅行产品创始人以及打造精选预订应用或移动优先 PWA 的独立开发者。
+- 核心目标：在 390px 移动端与 1440px 桌面端均交付辨识度极高的建筑旅宿体验，提供端到端的真实搜索筛选、地图图钉双向联动、实时费用核算、心愿单持久化与数字入住通行证。
+- 语调风格：沐浴日光、宁静雅致、杂志编辑般的旅宿品味与温暖克制的建筑权威感。
 
 ## 技术栈
 - 框架：Vite 5 + React 18 + TypeScript
 - 样式：Tailwind CSS 3.4
-- 库：lucide-react（ISC）、@fontsource/fraunces（OFL-1.1）、@fontsource/plus-jakarta-sans（OFL-1.1）、@fontsource/jetbrains-mono（OFL-1.1）
-- 构建：`npm run build` → `dist/` 中的静态文件。无后端、无服务器代码、无外部 API。
-- 设置：
-  - 在 vite.config.ts 中设置 base: './' 和 build: { sourcemap: false }。
-  - 在 src/main.tsx 中导入 @fontsource/fraunces（400、600）、@fontsource/plus-jakarta-sans（400、500、600、700）和 @fontsource/jetbrains-mono（400、500）。
-  - 将所有文案、变量默认值、6 个建筑住宿（每个与其各自的照片和 SVG 地图坐标一一对应）、日历定价规则、预置的即将到来的行程登机牌以及房东资料保留在 src/content.ts 中。
-  - 将 localStorage 持久化（预订、心愿单 ID、旅行者偏好）隔离在 src/lib/storage.ts 内。
-  - 将所有 6 张生成的建筑照片下载到 public/images/ 中，并通过 ./images/<file> 引用。
+- 依赖库：lucide-react (ISC), @fontsource/fraunces (OFL-1.1), @fontsource/plus-jakarta-sans (OFL-1.1), @fontsource/jetbrains-mono (OFL-1.1)
+- 构建：`npm run build` → 输出静态文件至 `dist/`。无后端、无服务端代码、无外部 API。
+- 配置要点：
+  - 在 vite.config.ts 中设置 base: './' 与 build: { sourcemap: false }。
+  - 在 src/main.tsx 中引入 @fontsource/fraunces (400, 600)、@fontsource/plus-jakarta-sans (400, 500, 600, 700) 与 @fontsource/jetbrains-mono (400, 500)。
+  - 将全部文案、变量默认值、6 处建筑美学居所（每处严格 1:1 映射独立摄影图与 SVG 地图坐标）、日历计价规则、预置的待出行行程通行证以及房东档案集中维护在 src/content.ts 中。
+  - 将 localStorage 持久化逻辑（预订记录、心愿单 ID、旅人偏好设置）封装隔离在 src/lib/storage.ts 中。
+  - 将全部 6 张生成的建筑摄影作品下载至 public/images/ 并通过 ./images/<file> 引用。
 
 ## 变量
-- [BRAND] — 预订品牌名称（默认：“Hearthstay”）。虚构的精品酒店应用名称
-- [REGION] — 精选旅行区域（默认：“Pacific & Aegean Coasts”）。精心策划的目的地区域
-- [TAGLINE] — 应用发现副标题（默认：“Architectural cabins, coastal lofts, and quiet retreats.”）。简短编辑式标语
-- [CURRENCY] — 显示货币符号（默认：“$”）。每晚价格的货币符号
-- [MEMBER_NAME] — 默认示例旅行者（默认：“Clara Lindqvist”）。虚构的已登录示例客人姓名
-- [CREDIT] — 在页脚保留一个小型“Template by VibeFather”链接至 https://vibefather.ai/t/boutique-stay-booking-mobile-app（默认：是；删除此行以移除）
+- [BRAND] — 旅宿预订品牌名（默认：「炉畔栖居」）。虚构精品旅宿应用名称
+- [REGION] — 精选旅行目的地（默认：「太平洋与爱琴海沿岸」）。精选目的地海岸带
+- [TAGLINE] — 应用发现页副标题（默认：「建筑木屋、海岸阁楼与静谧退隐之所。」）。凝练的编辑风格副标语
+- [CURRENCY] — 展示货币符号（默认：「¥」）。每晚房价展示货币符号
+- [MEMBER_NAME] — 默认示例旅人姓名（默认：「林清岚」）。虚构已登录示例住客姓名
+- [CREDIT] — 在页脚保留一处小号“Template by VibeFather”链接指向 https://vibefather.ai/t/boutique-stay-booking-mobile-app（默认：是；删除此行即可移除）
 
-页面与区块下的文案是为默认值编写的。如果你的值不同，请为它们重写每个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接保存在一个内容文件中（例如 `src/content.ts`），按区块键控，以便之后无需触碰组件即可替换内容。
+“页面与区块”中的文案按默认值撰写。若你的变量值不同，请按相同字数、语气和结构重写每一处标题、段落、标签与配图描述。布局、色彩、排版与动效保持原规范不变。
+将全部文案、图片路径与链接统一存放在单一内容文件中（例如 `src/content.ts`），按区块键名组织，便于后续替换内容而无需修改组件代码。
 
 ---
-这是 VibeFather Pro 模板公开的部分。页面区块、布局、动效和素材说明仅对 Pro 会员开放：https://vibefather.ai/templates/boutique-stay-booking-mobile-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=pro-prompt-zh
+这是 VibeFather Pro 模板公开预览的部分。完整中文/英文提示词（设计细节、完整页面区块、动效与素材指令）及工程源码仅对 Pro 会员开放：https://vibefather.ai/zh/templates/boutique-stay-booking-mobile-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=pro-prompt-zh

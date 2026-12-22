@@ -1,123 +1,123 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
 # 冲浪学校网站
 
-完全按照下面的描述构建这个网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
+严格按照以下说明构建此网站。将 [VARIABLES] 替换为你自己的内容，其余部分保持不变。
 
 ## 简介
-一个冲浪学校的单页营销网站：一个被阳光晒褪色的胶片颗粒感品牌形象（褪色的海洋蓝、沙滩中性色、覆盖在所有内容上的温暖颗粒叠加层）、一个全出血的褪色海浪主视觉区、一条用 SVG 绘制的五日样本预报条、三个课程级别、以编辑式行布局呈现的营地和套餐、带有抓拍背影照的教练卡片、一个客户端预订表单，以及一条风格化的海岸线地图条。
+为冲浪学校打造的单页营销网站：采用日晒褪色胶片颗粒视觉风格（泛白海蓝、沙滩中性色，整页覆盖温暖的胶片颗粒层），包含满幅褪色海浪首屏、SVG 绘制的五日示例浪况预报条、三档进阶课程、杂志编辑风营地与套餐行、抓拍背影的教练卡片、纯前端预约表单以及风格化海岸线地图条。
 
-- 受众：冲浪、风筝冲浪、SUP 及其他海滩学校，以及为他们建站的设计师。
-- 目标：先卖出感觉——薄雾、温暖颗粒、空荡的海浪——再让预订变得轻松：理解级别、信任教练、查看样本预报，并留下一个已保存的预订请求。
-- 语调：轻松温暖，带点冷幽默；短句听起来像是眯着眼迎着阳光说出来的；能力通过具体细节展现，而非形容词。
+- 目标受众：冲浪、风筝冲浪、桨板等海滩教学机构，以及为这类机构建站的设计师。
+- 核心目标：先兜售那份海边氛围——薄雾、暖颗粒、空旷海浪——再让预约变得毫不费力：看懂分级课程、信任本地教练、扫一眼示例浪况，最后留下一条本地保存的预约请求。
+- 语气风格：松弛温暖且带着冷幽默；短句如同眯眼望着烈日脱口而出；专业实力通过具体细节展现，而非堆砌形容词。
 
 ## 技术栈
 - 框架：Vite 5 + React 18 + TypeScript
 - 样式：Tailwind CSS 3.4
-- 库：tailwindcss（MIT）、motion（MIT）、lucide-react（ISC）、@fontsource/bricolage-grotesque（OFL）、@fontsource/archivo（OFL）、@fontsource/space-mono（OFL）
-- 构建：`npm run build` → 静态文件输出到 `dist/`。无后端、无服务端代码、无外部 API。
-- 设置：
-  - 使用 npm create vite@latest surf-school-website -- --template react-ts 搭建脚手架；将 tailwindcss@3.4、postcss 和 autoprefixer 添加为开发依赖；将 motion、lucide-react、@fontsource/bricolage-grotesque、@fontsource/archivo 和 @fontsource/space-mono 添加为依赖。
-  - vite.config.ts：base './'，build.sourcemap false，构建输出 dist/。
-  - tailwind.config.js：扩展颜色 sand #F4EDE3、dune #E7DCCC、driftwood #B9A88F、fadedblue #8FB4C2、deeptide #3E6474、ink #2E3438、fog #6E7A78、sunbleach #DFA95C；fontFamily display 'Bricolage Grotesque'、sans 'Archivo'、mono 'Space Mono'。
-  - postcss.config.js：tailwindcss + autoprefixer。
-  - 胶片颗粒叠加层：在 src/index.css 中定义 .grain-overlay 为固定定位、inset-0、pointer-events-none 的图层，透明度 0.06，mix-blend-mode 为 multiply，背景图使用内联 SVG data URI（feTurbulence 类型 fractalNoise，baseFrequency 0.9，300px 平铺）重复构建；在 App 中于每个页面和照片之上渲染一次——这种温暖的颗粒感是整个网站的签名特征。
-  - src/components/forecast.tsx：三个纯 SVG 组件，从 content.ts 取值——WaveArc（一条平滑弧线路径，其振幅随浪高缩放）、WindArrow（一条带箭头的线，旋转至风向）和 TideCurve（一条正弦路径，带一个定位点）；src/components/BeachMap.tsx：用代码绘制的风格化海岸线地图——fadedblue 的海面、dune 形状的沙地多边形、一条防波堤线、一个 sunbleach 图钉。
-  - src/lib/motion.ts：共享的 Motion 变体——fadeUp（opacity 0→1，y 20→0，600ms ease-out，80ms stagger，whileInView once）、hoverLift（y -2px，200ms）——配合 useReducedMotion 回退为普通的 200ms 透明度淡入。
-  - 将所有面向用户的字符串（品牌、海滩、价格、预报示例行、级别、营地、教练、预订文案、地址、营业时间）保留在 src/content.ts 中；各区块从中读取，以便在一处替换值。
-  - index.html：<title>[BRAND] — Surf School at [BEACH]</title> 加上一个用代码绘制的 favicon.svg（sand 底色上的单个 fadedblue 波浪弧）；无其他 meta 工作。
+- 依赖库：tailwindcss (MIT), motion (MIT), lucide-react (ISC), @fontsource/bricolage-grotesque (OFL), @fontsource/archivo (OFL), @fontsource/space-mono (OFL)
+- 构建：`npm run build` → 在 `dist/` 生成静态文件。无后端、无服务端代码、无外部 API。
+- 配置与实现要点：
+  - 使用 `npm create vite@latest surf-school-website -- --template react-ts` 初始化项目；安装 `tailwindcss@3.4`、`postcss`、`autoprefixer` 作为开发依赖；安装 `motion`、`lucide-react`、`@fontsource/bricolage-grotesque`、`@fontsource/archivo`、`@fontsource/space-mono` 作为运行依赖。
+  - `vite.config.ts`：设置 `base: './'`、`build.sourcemap: false`，构建输出至 `dist/`。
+  - `tailwind.config.js`：扩展色彩 `sand` `#F4EDE3`、`dune` `#E7DCCC`、`driftwood` `#B9A88F`、`fadedblue` `#8FB4C2`、`deeptide` `#3E6474`、`ink` `#2E3438`、`fog` `#6E7A78`、`sunbleach` `#DFA95C`；配置 `fontFamily`：`display` 为 `'Bricolage Grotesque'`，`sans` 为 `'Archivo'`，`mono` 为 `'Space Mono'`。
+  - `postcss.config.js`：启用 `tailwindcss` 与 `autoprefixer`。
+  - 胶片颗粒叠层：在 `src/index.css` 中定义 `.grain-overlay`，设为 `fixed`、`inset-0`、`pointer-events-none`，不透明度 `0.06`、`mix-blend-mode: multiply`，并以行内 SVG Data URI（`feTurbulence type='fractalNoise'`、`baseFrequency='0.9'`、300px 平铺）作为重复背景图；在 `App` 中全局渲染一次并覆盖所有区块与照片之上——这层温暖颗粒是全站的标志性气质。
+  - `src/components/forecast.tsx`：三个纯 SVG 组件并从 `content.ts` 读取数值——`WaveArc`（振幅随浪高变化的平滑弧线路径）、`WindArrow`（按风向旋转的带箭头线段）与 `TideCurve`（带定位圆点的正弦曲线）；`src/components/BeachMap.tsx`：纯代码绘制的风格化海岸线地图——浅褪蓝海域、沙丘形态的沙滩多边形、一条防波堤线以及一枚日晒金定位图钉。
+  - `src/lib/motion.ts`：共享 Motion 动效预设——`fadeUp`（opacity `0→1`，y `20→0`，600ms ease-out，80ms 交错，`whileInView` 仅触发一次）、`hoverLift`（y `-2px`，200ms），并通过 `useReducedMotion` 在减弱动态偏好下回退为纯 200ms 透明度淡入。
+  - 所有面向用户的文本与数据（品牌、海滩、价格、示例浪况行、课程分级、营地套餐、教练资料、预约文案、地址、营业时间）统一存于 `src/content.ts`，各区块从中读取以便一处替换。
+  - `index.html`：设置 `<title>[BRAND] — [BEACH] 冲浪学校</title>` 及代码绘制的 `favicon.svg`（沙滩底色上一道浅褪蓝浪弧）；不做其他 meta 配置。
 
 ## 变量
-- [BRAND] — 学校名称（默认："Driftline"）。用于字标、页面标题、联系邮箱（hello@driftline.surf，来自 content.ts）以及文案中每一处提及的虚构名称。
-- [BEACH] — 海滩名称（默认："Sanderling Bay"）。虚构的主场地点：主视觉标签、预报介绍、地图图钉说明以及"找到我们"的路线指引。
-- [PRICE_LESSON] — 入门课程价格（默认："$55"）。新手级别的价格（"from [PRICE_LESSON]"）以及任何"课程起价"文案。
-- [CLASS_SIZE] — 最大团体人数（默认："6"）。主视觉副标题中的小班承诺以及预订表单的同行人数上限。
-- [CREDIT] — 在页脚保留一个小的"Template by VibeFather"链接，指向 https://vibefather.ai/t/surf-school-website（默认：是；删除此行即可移除）
+- [BRAND] — 学校名称（默认：「漂流线冲浪」）。虚构名称，用于文字标志、页面标题、联系邮箱（`hello@driftline.surf`，来自 `content.ts`）以及全文所有品牌提及。
+- [BEACH] — 海滩名称（默认：「白鹬湾」）。虚构的驻地浪点：用于首屏标签、浪况导语、地图图钉说明及「找到我们」指路文案。
+- [PRICE_LESSON] — 入门课价格（默认：「$55」）。零基础档课程起价（如「[PRICE_LESSON] 起」）及所有「课程起价」文案。
+- [CLASS_SIZE] — 小班上限人数（默认：「6」）。用于首屏副标题中的小班承诺以及预约表单同行人数上限。
+- [CREDIT] — 在页脚保留一个低调的「Template by VibeFather」链接，指向 https://vibefather.ai/t/surf-school-website（默认：是；删除本行即可移除）
 
-页面与区块下的文案是按默认值撰写的。如果你的取值不同，请为它们重写每一个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块作为键，以便日后无需改动组件即可替换内容。
+下方「页面与区块」中的文案均针对默认值编写。如果你的变量值不同，请按相同的篇幅、语气与结构重写每一条标题、段落、标签与图片说明；布局、色彩、字体与动效保持不变。
+请将所有文案、图片路径与链接统一存放在单个内容文件（例如 `src/content.ts`）中并按区块索引，便于后续无需修改组件即可替换内容。
 
-## 设计
-### 颜色
-- 沙色（Sand）`#F4EDE3` — 所有页面的底色；主视觉照片通过底部渐变融入其中。
-- 沙丘色（Dune）`#E7DCCC` — 凸起的表面：等级卡片、教练卡片、预报单元格、页脚区域。
-- 浮木色（Driftwood）`#B9A88F` — 细线、卡片边框、分隔线；悬停时加深。
-- 褪色蓝（Faded blue）`#8FB4C2` — 主要的褪色海洋强调色：链接、激活的标签、波浪弧线、预报高亮、地图的海面。
-- 深潮色（Deep tide）`#3E6474` — 强强调色：主按钮、等级卡片标题、地图图钉轮廓。
-- 墨色（Ink）`#2E3438` — 主要文本 — 带有蓝色底调的柔和近黑色，绝不使用纯 #000。
-- 雾色（Fog）`#6E7A78` — 次要文本：介绍语、元信息行、说明文字、示例数据标签。
-- 日晒色（Sunbleach）`#DFA95C` — 唯一的暖色高亮：地图图钉填充、下划线强调、潮汐圆点 — 谨慎使用。
+## 设计规范
+### 色彩
+- 暖沙白 `#F4EDE3` — 全局页面底色；首屏照片底部以渐变融入此色。
+- 沙丘米 `#E7DCCC` — 抬升表面：课程卡片、教练卡片、浪况格与页脚通栏。
+- 漂木灰 `#B9A88F` — 细分割线、卡片边框与标线；悬停时加深。
+- 褪色海蓝 `#8FB4C2` — 主褪色海洋强调色：链接、选中标签、浪弧、预报高亮与地图海域。
+- 深潮蓝 `#3E6474` — 强强调色：主按钮、课程卡片标题与地图图钉描边。
+- 海墨灰 `#2E3438` — 主文字色——带微蓝底调的柔和近黑，绝不使用纯 `#000`。
+- 海雾灰 `#6E7A78` — 次要文字色：导语、元信息行、图片说明与示例数据标注。
+- 日晒金 `#DFA95C` — 唯一的暖色点睛：地图图钉填充、下划线强调与潮汐圆点——克制使用。
 
-### 字体排印
-- 展示字体 — 标题、营地名称、教练姓名（轻松、略带俏皮）：Bricolage Grotesque（OFL），字重 600/700/800
-- 文本字体 — 正文、列表、表单标签：Archivo（OFL），字重 400/500/600
-- 等宽字体 — 预报读数、小型大写标签、价格：Space Mono（OFL），字重 400/700
+### 排版
+- 展示字体 — 标题、营地名、教练名（松弛略带俏皮）：Bricolage Grotesque (OFL)，字重 600/700/800
+- 正文字体 — 正文、列表、表单标签：Archivo (OFL)，字重 400/500/600
+- 等宽字体 — 浪况读数、小号大写标签、价格：Space Mono (OFL)，字重 400/700
 
 ### 布局与动效
-- 间距：宽松而不慌不忙：桌面端区块 py-28（112px）/ 移动端 py-20（80px）；内容 max-w-6xl px-6/px-10；卡片以 28px 内边距呼吸；细线（1px 浮木色）承载结构，而非阴影。
-- 圆角：柔和但非胶囊形：卡片和照片 12px，按钮和输入框 8px，仅微型标签使用 999px；没有更锐利的，也没有完全圆形的。
-- 动效：显现：区块和卡片向上淡入（y 20→0，600ms ease-out），通过 Motion 的 whileInView 以 80ms 错峰触发，仅触发一次。
-- 动效：主视觉：波浪照片在加载时从 1.05→1 缩放，历时 3s，并以 0.1 的滚动速率视差移动；标题在照片稳定后 120ms 升起；底部的沙色渐变保持融入页面的效果为静态。
-- 动效：预报条：每条波浪弧线以 4s ease-in-out 循环漂移（translateY ±3px），每个单元格错峰 200ms；风向箭头在显现时从 0° 缓动到其旋转角度（400ms）。
-- 动效：卡片和行悬停时上浮 2px，并将浮木色细线加深为 fadedblue（200ms）；标签填充沙丘色，标签文字切换为 Space Mono 700。
-- 动效：海滩地图图钉在区块进入时弹出（scale 0→1，300ms 弹簧）；地图本身为静态。
-- 动效：颗粒叠加层从不做动画 — 它是页面的常量。
-- 动效：prefers-reduced-motion：视差、加载缩放和所有循环关闭；显现变为普通的 200ms 透明度淡入；悬停效果仅变为颜色变化。
-- 图像：一卷胶片：35mm 照片，采用日晒褪色的彩色负片风格 — 褪色的海洋蓝和沙色中性色，温暖可见的颗粒，朦胧柔和的高光，略微抬起的黑场。空荡的波浪、沙滩上的冲浪板，人物仅在画面中很小或从背后拍摄且面部不可辨认。画面中无文字，无标志，无可辨认的浪点或地标。六张照片由 VibeFather 生成，下载到 public/images，全站暖色颗粒叠加层也覆盖在其上。
+- 间距：舒展从容：各区块垂直内边距桌面端 `py-28`（112px）/ 移动端 `py-20`（80px）；内容容器 `max-w-6xl`、`px-6/px-10`；卡片内边距 28px；以 1px 漂木灰细线撑起结构而非阴影。
+- 圆角：柔和而不圆钝：卡片与照片 12px，按钮与输入框 8px，仅极小标签使用 999px；不做更尖锐也不做纯正圆处理。
+- 动效：入场显现——区块与卡片通过 Motion `whileInView` 淡入上浮（y `20→0`，600ms ease-out，80ms 交错，仅触发一次）。
+- 动效：首屏——海浪照片在加载时用 3s 从 `1.05→1` 缓缩，并随滚动以 `0.1` 系数轻微视差；标题在照片落定后 120ms 浮起；底部暖沙渐变保持静止以自然融于页面。
+- 动效：浪况条——每条浪弧在 4s `ease-in-out` 循环中轻柔起伏（`translateY ±3px`），各格交错 200ms；风向箭头在显现时于 400ms 内从 `0°` 旋转至目标角度。
+- 动效：卡片与列表行悬停上浮 2px，并将漂木灰细线加深为褪色海蓝（200ms）；标签填充沙丘米，文字切换为 Space Mono 700。
+- 动效：海滩地图图钉在区块进入视野时弹性弹出（scale `0→1`，300ms spring）；地图底图保持静止。
+- 动效：胶片颗粒叠层永不移动——它是贯穿整页的恒定底纹。
+- 动效：`prefers-reduced-motion` 下关闭视差、加载缩放与所有循环动画；入场显现降级为纯 200ms 透明度淡入；悬停仅保留色彩变化。
+- 视觉与图像：同一卷胶片的质感：日晒褪色彩色负片 35mm 摄影——泛白海蓝与暖沙中性色调、清晰温暖的胶片颗粒、柔和朦胧高光、微微提亮的暗部。画面为空旷海浪、立在沙滩上的冲浪板，人物仅以远景小人或背影入镜且不可辨识面部。画面中无任何文字、Logo 或可辨识的真实浪点与地标。六张照片由 VibeFather 生成并下载至 `public/images`，全站暖色颗粒叠层同样覆于其上。
 
 ## 页面与区块
 ### [BRAND] — [BEACH] 冲浪学校（`index.html`）
-1. **页眉** — 固定顶栏，72px，在首屏上方透明。左侧：[BRAND] 字标，Bricolage Grotesque 700，24px，小写（'driftline' 感觉），滚动后为沙地上的墨色 / 照片上方为沙色。右侧（桌面端）：锚点链接 'Lessons'、'Camps'、'Coaches'、'Find us'，Archivo 15px；然后是一个低调按钮 'Book a lesson'（深潮色底，沙色文字，8px 圆角）。移动端：字标 + 按钮 + lucide menu/x 切换，打开一个沙色面板，四个链接堆叠。
-   布局：position fixed，z-40；滚动 80px 后，栏获得 94% 不透明度的沙色底、1px 浮木色底部细线和轻微背景模糊（300ms）。
-   动效：底色和细线在 80px 阈值处淡入；移动端面板下滑 250ms；链接悬停时以日晒色下划线。
-2. **首屏** — 全出血褪色海浪照片（public/images/hero-wave.webp）位于颗粒叠加层下。标题上方标签，Space Mono 12px 大写，日晒色：'SURF SCHOOL AT [BEACH]'。标题 Bricolage Grotesque 700，clamp(3rem, 7vw, 5.5rem)，行高 1.05，沙色 #F4EDE3：'The ocean sets the schedule.' 副行，Archivo 400 18px，沙色 92%，max-w 48ch：'Surf lessons, weekend camps and private coaching at [BEACH] — soft boards, groups of [CLASS_SIZE] max, and coaches who grew up on this sand.' CTA：'Book a lesson'（深潮色底，沙色文字）→ #book；'See the levels'（幽灵按钮，沙色文字，日晒色下划线）→ #lessons。
-   布局：min-h 92vh，relative；照片 absolute inset-0 object-cover object-center；底部渐变从透明沙色到纯色 #F4EDE3，覆盖最后 180px，使照片融入页面；文本块在 12 列网格的左下（第 1–8 列，padding-bottom 120px）。
-   动效：照片加载时 3s 内从 1.05→1 缩放，并以 0.1 的滚动视差移动；标签、标题、副行和 CTA 依次淡入上移（80ms 错开，从 400ms 开始）；减少动态：静态照片，单次 200ms 淡入。
-3. **预报条** — 小标题行：'The mood out back'，Bricolage 600 20px 墨色，加上一个 Space Mono 11px 大写芯片，沙丘色底，雾色文字：'SAMPLE FORECAST'。五个工作日单元格（周一至周五，来自 content.ts 的静态示例行）：每个单元格显示工作日，Space Mono 12px 雾色；一个按涌浪大小调整的 WaveArc，高度用 Space Mono 14px 墨色（'2 ft'）；一个 WindArrow 带方向标签（'Offshore 6 kn'，Archivo 13px 雾色）；以及一个 TideCurve，带日晒色圆点和标签（'low tide morning'）。示例行：Mon 2 ft Offshore 6 kn low tide morning · Tue 3 ft Offshore 8 kn high tide midday · Wed 4 ft Cross-shore 11 kn low tide morning · Thu 3 ft Offshore 9 kn high tide midday · Fri 2 ft Glassy 4 kn low tide evening。脚注，Archivo 13px 雾色：'Sample forecast for the demo — the real one is chalked on the shop door every morning.'
-   布局：首屏正下方一条沙丘色带（py-10）：五个单元格等宽网格，1px 浮木色细线分隔；移动端单元格堆叠，之间用细线。
-   动效：波浪弧线以 4s 循环漂移 ±3px，每个单元格错开 200ms；风向箭头在显现时旋转进入；示例芯片从不动画。减少动态：全部静态。
-4. **课程 — 三个级别** — id=lessons。标题 Bricolage 700 clamp(2rem, 4vw, 3.25rem) 墨色：'Three levels, one beach.' 介绍 Archivo 雾色 max-w 52ch：'Nobody gets thrown in the deep end. You start where the water is kind and move out when you're ready.' 三张级别卡片，沙丘色底，28px 内边距，12px 圆角，浮木色细线：卡片 1 'First timer' — 标签行 'Waist-deep white water'（Space Mono 12px 褪蓝）— 你将学到：'Beach safety, and where not to paddle'；'The pop-up — on the sand first, always'；'Riding broken waves all the way back to the sand'。元信息行 Space Mono 13px 雾色：'90 MIN · GEAR INCLUDED · FROM [PRICE_LESSON]'。卡片 2 'Improver' — 'Out the back' — 'Paddling through the impact zone without drama'；'Catching unbroken green waves'；'Trimming along the wave face'。'2 HRS · SMALL GROUPS · $75'。卡片 3 'Advanced' — 'The whole line-up' — 'Bottom turns that hold their line'；'Cutbacks that use the whole wave'；'Positioning when it's crowded'。'2 HRS · VIDEO FEEDBACK · $95'。每张卡片以文本链接 'Book this level →'（深潮色）结尾，指向 #book。
-   布局：3 列网格（移动端 1 列，堆叠），28px 间距；卡片顶部对齐，标签在名称上方。
-   动效：卡片以 100ms 错开淡入上移；悬停上浮 2px 并将细线变为褪蓝；链接悬停时箭头轻推 2px。
-5. **营队和套餐** — 标题：'Stay longer, surf better.' 三个编辑式行，由 1px 浮木色细线分隔（非卡片）：行 1 'Weekend Camp' — 'Two days, four sessions, one very good tired.' 包含（Archivo 15px，点分隔）：'4 lessons · board & wetsuit hire · breakfast at the surf house · Sunday video debrief' — 价格 Space Mono 700 20px '$290'。行 2 'Surf & Stay Week' — 'Seven mornings in the water, evenings on the deck.' — '10 sessions · 7 nights at the surf house · daily forecast briefing · airport pickup' — '$1,150'。行 3 'Private Coaching' — 'One coach, one surfer, one focus.' — '1:1 session · video analysis · a drill plan to take home' — '$140 / session'。每行以 'Book this →' 结尾，指向 #book。行旁（桌面端），surfer-small.webp 作为竖版氛围照片：一个孤独冲浪者在画面中很小，黎明时划出去。
-   布局：12 列网格：行在第 1–8 列（每行是 2 列内部网格：名称+行左，包含+价格+链接右），照片在第 9–12 列（全节高度，object-cover，12px 圆角，3:4 裁剪）。移动端：照片在前（280px），然后行堆叠。
-   动效：行在滚动时以 100ms 错开淡入上移；照片获得 0.06 的轻微视差；价格在其行后 80ms 滑入。
-6. **教练** — 标题：'Coached by locals.' 介绍：'Between them: forty seasons on this beach, two ex-lifeguards, and one judge who will take your takeoff apart frame by frame.' 三张教练卡片：照片（3:4，从背后，无可识别面孔），名字 Bricolage 700 20px 墨色，角色 Space Mono 12px 褪蓝，一行 Archivo 雾色，一个专长芯片（沙丘色药丸，Space Mono 11px）。Mara Quinn — Head coach — 'Twelve seasons on this sand; reads the rip like a paperback.' — 芯片 'Whitewater'。Tomas Ferreira — Improver lead — 'Ex-lifeguard, endlessly patient, allergic to egos.' — 芯片 'Green waves'。Jun Park — Advanced coach — 'Contest judge by winter; breaks your takeoff down frame by frame.' — 芯片 'Video analysis'。照片下方说明，Archivo 12px 雾色：'Watching the line-up'、'First push into the white water'、'Off to check the point'。
-   布局：3 列网格，28px 间距；照片 3:4，12px 圆角，上面有颗粒叠加层；卡片无边框 — 照片锚定每张卡片。
-   动效：卡片以 120ms 错开淡入上移；照片在显现时以 1s 缓慢从 1.02→1 缩小；悬停时提升专长芯片的下划线。
-7. **预订课程** — id=book。标题：'Book a lesson.' 介绍：'Tell us what fits and we'll hold a slot — or just come by the shop.' 左列，联系块在沙丘色底（12px 圆角）：lucide map-pin '12 Dock Road, [BEACH]'；clock 'Shop daily 8:00–17:00 · lessons dawn to mid-morning'；phone '(555) 014-8890'；mail 'hello@driftline.surf'（来自 content.ts，随 [BRAND] 变化）。右列，表单（标签 Archivo 600 13px 墨色，输入沙色底，浮木色边框，8px 圆角）：姓名、邮箱、级别芯片（First timer / Improver / Advanced，单选）、时间芯片（'Weekday dawn'、'Weekday mid-morning'、'Weekend mornings'，单选）、冲浪者步进器 1–[CLASS_SIZE]（减/加按钮和 Space Mono 计数）。按钮 'Save my request'（深潮色）。点击时：将选择保存到 localStorage 键 'bookingRequest'，并显示内联提示（沙丘色面板，300ms 淡入）：'Saved on this device only — this demo form sends nothing. Call or email us to confirm.' 不提交到任何地方。
-   布局：12 列网格：联系第 1–4 列，表单第 6–12 列；移动端联系堆叠在表单上方。
-   动效：芯片切换为深潮色底沙色文字（200ms）；步进器计数以小 y 弹跳跳动；保存提示淡入；减少动态保持仅颜色过渡。
-8. **找到我们 — 地图条** — 标题：'Find us.' 一个全宽风格化海岸线地图，用代码绘制（BeachMap.tsx）：褪蓝海面，带两条微妙波浪弧线，沙丘色陆地形状，一条伸入水中的码头线，以及北端一个日晒色图钉，带深潮色轮廓。地图旁/下方：Archivo 16px 墨色 'Northern end of [BEACH], beside the old jetty. Park on Dock Road — the shop is the blue container with the boards out front.' 以及 boards-sand.webp 作为 3:4 照片（冲浪板立在沙中），说明 'The fleet, ready for the morning session.'
-   布局：地图条 320px 高，全出血宽度（SVG 缩放，viewBox 0 0 1440 320）；文本和照片在下方 2 列行中（照片第 1–4 列，3:4，文本第 6–12 列自居中）。
-   动效：当该区块进入时，图钉弹入（scale 0→1，300ms spring）；地图和照片其余部分保持静止；照片淡入上浮。
-9. **页脚（Footer）** — 沙丘色带，顶部有一条浮木色细线。左侧：[BRAND] 字标和一行 Archivo 雾色文字 'See you at dawn.'。右侧：墨色锚点链接 'Lessons · Camps · Coaches · Book'；联系方式 'hello@driftline.surf · (555) 014-8890'。可选的 [CREDIT] 链接以雾色呈现。不显示日期，不设社交行。
-   布局：py-12，max-w-6xl，flex 行布局，在移动端换行成列。
+1. **顶栏** — 顶部固定导航栏，高 72px，位于首屏之上呈透明态。左侧：[BRAND] 文字标志（Bricolage Grotesque 700，24px，小写松弛感，滚动后暖沙底配海墨灰 / 照片之上呈暖沙白）。右侧（桌面端）：Archivo 15px 锚点链接「课程分级」「营地套餐」「教练团队」「找到我们」，后接克制风格按钮「预约课程」（深潮蓝底、暖沙白字、8px 圆角）。移动端：文字标志 + 按钮 + Lucide `menu`/`x` 开关，点击展开暖沙底面板纵向排列四个链接。
+   布局：`position: fixed`、`z-40`；向下滚动超过 80px 后顶栏转为 94% 不透明度暖沙白底、底部 1px 漂木灰细线并附轻微背景模糊（300ms 过渡）。
+   动效：80px 阈值处底色与细线淡入；移动端面板 250ms 下滑展开；链接悬停浮现日晒金下划线。
+2. **首屏** — 胶片颗粒叠层之下的满幅褪色海浪照片（`public/images/hero-wave.webp`）。主标题上方为 Space Mono 12px 大写日晒金眉标：「[BEACH] 冲浪学校」。主标题采用 Bricolage Grotesque 700、`clamp(3rem, 7vw, 5.5rem)`、行高 `1.05`、暖沙白 `#F4EDE3`：「大海来排课表。」副标题为 Archivo 400 18px、92% 暖沙白、最大宽度 `48ch`：「在 [BEACH] 提供冲浪课程、周末营与私教指导——软顶练习板、每班最多 [CLASS_SIZE] 人，以及在这片沙滩长大的本地教练。」操作按钮：「预约课程」（深潮蓝底、暖沙白字）→ `#book`；「查看分级」（幽灵按钮、暖沙白字、日晒金下划线）→ `#lessons`。
+   布局：`min-h: 92vh`，`relative`；照片 `absolute inset-0 object-cover object-center`；底部最后 180px 叠加由透明暖沙至纯 `#F4EDE3` 的渐变，使照片自然溶入页面；文字块位于 12 列网格左下方（第 1–8 列，底部内边距 120px）。
+   动效：照片加载时 3s 从 `1.05→1` 缩放并以 `0.1` 系数随滚动视差；眉标、主标题、副标题与按钮自 400ms 起以 80ms 交错淡入上浮；减弱动态模式下照片静止，仅作单次 200ms 淡入。
+3. **浪况预报条** — 小型标题行：Bricolage 600 20px 海墨灰「外海今日脾气」，配 Space Mono 11px 大写沙丘米底海雾灰标签：「示例浪况」。周一至周五共五格（读取 `content.ts` 静态示例数据）：每格显示 Space Mono 12px 海雾灰星期、按浪高缩放的 `WaveArc` 及 Space Mono 14px 海墨灰浪高（「2 ft」）、带风向风速说明的 `WindArrow`（Archivo 13px 海雾灰「离岸风 6 节」），以及带日晒金圆点与文字的 `TideCurve`（「清晨低潮」）。示例数据行：周一 2 ft 离岸风 6 节 清晨低潮 · 周二 3 ft 离岸风 8 节 午间高潮 · 周三 4 ft 侧岸风 11 节 清晨低潮 · 周四 3 ft 离岸风 9 节 午间高潮 · 周五 2 ft 镜面微风 4 节 傍晚低潮。底部附 Archivo 13px 海雾灰注释：「本演示采用示例浪况——真实浪况每天清晨用粉笔写在店门黑板上。」
+   布局：紧贴首屏下方的单条沙丘米通栏（`py-10`）：五格等宽网格并以 1px 漂木灰细线分隔；移动端纵向堆叠并以细线隔开。
+   动效：浪弧按 4s 循环起伏 ±3px 且各格交错 200ms；风向箭头显现时旋转到位；示例标签保持静止。减弱动态模式下全静态。
+4. **课程分级 — 三档水平** — `id='lessons'`。标题 Bricolage 700 `clamp(2rem, 4vw, 3.25rem)` 海墨灰：「三档课程，同一片海滩。」导语 Archivo 海雾灰最大宽度 `52ch`：「没人会被直接扔进深水区。你从温柔的浅水起步，准备好了再往外划。」三张沙丘米卡片，内边距 28px、圆角 12px、漂木灰细线边框：卡片 1「零基础入门」— 副标签「齐腰深白花浪」（Space Mono 12px 褪色海蓝）— 你将学会：「海滩安全守则，以及哪里千万别划过去」；「起乘动作——永远先在沙滩上练熟」；「驾着白花浪一路滑回岸边」。元信息行 Space Mono 13px 海雾灰：「90 分钟 · 含装备 · [PRICE_LESSON] 起」。卡片 2「进阶提升」—「外海等浪区」—「不狼狈地划过碎浪区」；「捕捉未破碎的绿浪」；「顺着浪壁稳稳走板」。元信息：「2 小时 · 小班教学 · `$75`」。卡片 3「高阶精进」—「全浪区掌控」—「站得住线的底转」；「用尽整道浪壁的回切」；「浪点人多时的卡位技巧」。元信息：「2 小时 · 视频复盘 · `$95`」。每张卡片末尾带深潮蓝文字链接「预约该级别 →」指向 `#book`。
+   布局：3 列网格（移动端 1 列堆叠），间距 28px；卡片顶部对齐，副标签位于级别名上方。
+   动效：卡片以 100ms 交错淡入上浮；悬停上浮 2px 且边框转为褪色海蓝；悬停链接时箭头右移 2px。
+5. **营地与套餐** — 标题：「多住几天，冲得更顺。」三条杂志编辑风横向列表，以 1px 漂木灰细线分隔（非卡片样式）：第 1 行「周末冲浪营」—「两天、四堂下水课、一场酣畅淋漓的疲惫。」包含项目（Archivo 15px，中点分隔）：「4 节课程 · 冲浪板与湿衣租借 · 冲浪小屋早餐 · 周日视频复盘」— 价格 Space Mono 700 20px「`$290`」。第 2 行「七日冲浪旅居周」—「七个泡在海里的清晨，七个吹着风的露台傍晚。」—「10 堂课程 · 冲浪小屋 7 晚住宿 · 每日浪况简报 · 机场接送」—「`$1,150`」。第 3 行「一对一私教」—「一位教练，一位浪人，只盯一件事。」—「1 对 1 教学 · 视频动作拆解 · 可带回家的训练计划」—「`$140` / 节」。每行末尾附「预约此项 →」指向 `#book`。桌面端右侧配 `surfer-small.webp` 竖幅氛围照：破晓时分画面中微小的独行浪人正向外划水。
+   布局：12 列网格：第 1–8 列放列表行（每行内部 2 列网格：左侧名称 + 简介，右侧包含项目 + 价格 + 链接），第 9–12 列放满区块高度照片（`object-cover`，12px 圆角，3:4 裁切）。移动端先展示照片（高 280px），下方堆叠列表行。
+   动效：列表行随滚动以 100ms 交错淡入上浮；照片带轻微 `0.06` 视差；价格在其所在行出现 80ms 后滑入。
+6. **教练团队** — 标题：「本地人带你下水。」导语：「加起来在这片海滩泡了四十个浪季，两位前救生员，外加一位会把你起乘动作逐帧拆解的裁判。」三张教练卡片：3:4 背影照（不可辨识面部）、Bricolage 700 20px 海墨灰姓名、Space Mono 12px 褪色海蓝头衔、Archivo 海雾灰一句话简介、一枚专长标签（沙丘米胶囊，Space Mono 11px）。林玛拉 — 主教练 —「在这片沙滩待了十二个浪季，读离岸流像翻平装书一样轻松。」— 标签「白花浪启蒙」。陈托马 — 进阶主带 —「前海岸救生员，耐心无限，对装酷过敏。」— 标签「绿浪技巧」。朴俊 — 高阶教练 —「冬天当赛事裁判，把你的起乘逐帧拆开讲透。」— 标签「视频复盘」。照片下方配 Archivo 12px 海雾灰图注：「盯着外海浪线」「第一把推入白花浪」「拎板去探礁角浪点」。
+   布局：3 列网格，间距 28px；照片 3:4、12px 圆角并覆盖颗粒层；卡片无边框，由照片本身作为视觉锚点。
+   动效：卡片以 120ms 交错淡入上浮；照片显现时在 1s 内缓慢由 `1.02→1` 缓缩一次；悬停时专长标签下划线微微上抬。
+7. **预约课程** — `id='book'`。标题：「预约一堂课。」导语：「告诉我们合适的时间，我们替你留位——或者直接来店里聊聊。」左列为沙丘米底联系块（12px 圆角）：Lucide `map-pin`「[BEACH] 码头路 12 号」；`clock`「门店每日 8:00–17:00 · 课程为破晓至上午中段」；`phone`「(555) 014-8890」；`mail`「`hello@driftline.surf`」（来自 `content.ts`，随 [BRAND] 变更）。右列为表单（标签 Archivo 600 13px 海墨灰，输入框暖沙白底、漂木灰边框、8px 圆角）：姓名、邮箱、级别标签（零基础入门 / 进阶提升 / 高阶精进，单选）、时段标签（「工作日破晓」「工作日上午」「周末清晨」，单选）、人数步进器 `1–[CLASS_SIZE]`（加减按钮配 Space Mono 数字）。按钮「保存我的预约」（深潮蓝）。点击后将所选内容存入 `localStorage` 的 `bookingRequest` 键，并淡入一条沙丘米内联提示（300ms）：「仅保存于当前设备——本演示表单不会发送数据。请致电或发邮件与我们确认。」绝不向任何地址提交。
+   布局：12 列网格：联系块占第 1–4 列，表单占第 6–12 列；移动端联系块堆叠在表单上方。
+   动效：标签选中切换为深潮蓝底暖沙白字（200ms）；步进器数字带轻微纵向弹跳；保存提示淡入；减弱动态模式下仅保留色彩变化。
+8. **找到我们 — 地图条** — 标题：「找到我们。」全宽风格化海岸线代码地图（`BeachMap.tsx`）：褪色海蓝海域配两条柔和浪弧线、沙丘米色陆地轮廓、一道探入海中的防波堤线，以及北端一枚带深潮蓝描边的日晒金图钉。地图下方/旁侧：Archivo 16px 海墨灰文案「[BEACH] 北端，紧邻老防波堤。车停码头路——门口竖着一排冲浪板的蓝色集装箱就是我们店。」并配 3:4 照片 `boards-sand.webp`（立在沙滩上的冲浪板）及图注「整队板阵，静候清晨下水。」
+   布局：地图条高 320px、全宽自适应（SVG 缩放，`viewBox='0 0 1440 320'`）；下方文字与照片两列排布（照片占第 1–4 列 3:4，文字占第 6–12 列垂直居中）。
+   动效：图钉在区块进入视野时弹性弹出（scale `0→1`，300ms spring）；地图与照片其余部分静止，照片淡入上浮。
+9. **页脚** — 沙丘米通栏配顶部漂木灰细线。左侧：[BRAND] 文字标志及一行 Archivo 海雾灰「破晓海边见。」右侧：海墨灰锚点链接「课程分级 · 营地套餐 · 教练团队 · 预约」；联系方式「`hello@driftline.surf` · `(555) 014-8890`」。可选的海雾灰 [CREDIT] 链接。无日期、无社交媒体图标栏。
+   布局：`py-12`、`max-w-6xl`，弹性横排在移动端折行竖排。
    动效：无。
 
-## 资源
+## 素材
+- 图片：下载 https://media.vibefather.ai/assets/57a81e6a-056a-40ad-9286-45f1c8694f6a/hero-wave.webp 到 `public/images/hero-wave.webp`。Alt：「柔和晨光下沿着沙滩角缓缓卷落的空旷海浪。」满幅首屏主图（16:9）。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发。
+- 图片：下载 https://media.vibefather.ai/assets/57a81e6a-056a-40ad-9286-45f1c8694f6a/surfer-small.webp 到 `public/images/surfer-small.webp`。Alt：「破晓镜面海面上，画面中微小的独行冲浪者正划向远海。」用作营地氛围照（3:4 裁切）。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发。
+- 图片：下载 https://media.vibefather.ai/assets/57a81e6a-056a-40ad-9286-45f1c8694f6a/coach-lineup.webp 到 `public/images/coach-lineup.webp`。Alt：「身穿湿衣的教练背影，站在齐腰深海水中观察浪线。」教练卡片 1（3:4）。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发。
+- 图片：下载 https://media.vibefather.ai/assets/57a81e6a-056a-40ad-9286-45f1c8694f6a/coach-push.webp 到 `public/images/coach-push.webp`。Alt：「从背后拍摄，教练稳住初学者的冲浪板推入白花浪。」教练卡片 2（3:4）。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发。
+- 图片：下载 https://media.vibefather.ai/assets/57a81e6a-056a-40ad-9286-45f1c8694f6a/coach-walk.webp 到 `public/images/coach-walk.webp`。Alt：「臂夹冲浪板沿沙滩远去的教练背影。」教练卡片 3（3:4）。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发。
+- 图片：下载 https://media.vibefather.ai/assets/57a81e6a-056a-40ad-9286-45f1c8694f6a/boards-sand.webp 到 `public/images/boards-sand.webp`。Alt：「竖直插在沙滩上的素面软顶冲浪板。」用于「找到我们」区块（3:4）。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发。
+- 图标：通过 npm 使用 `lucide-react` (ISC)——链接与 CTA 中的 `arrow-right`，联系块中的 `map-pin`、`clock`、`phone`、`mail`，人数步进器中的 `plus` 与 `minus`，移动端顶栏中的 `menu` 与 `x`。不使用其他任何图标：无 emoji、无海浪 Logo、无品牌图形标志。
+- 字体：在 `src/main.tsx` 中引入 `@fontsource/bricolage-grotesque` (OFL，字重 600、700、800)、`@fontsource/archivo` (OFL，字重 400、500、600) 和 `@fontsource/space-mono` (OFL，字重 400、700)；严禁从 `fonts.googleapis.com` 或任何 CDN 加载。在项目根目录 `ASSETS.md` 中列出全部三套字体与六张照片：路径、来源、生成工具或作者、许可协议。
 
-- 图片：将 https://media.vibefather.ai/assets/57a81e6a-056a-40ad-9286-45f1c8694f6a/hero-wave.webp 下载到 public/images/hero-wave.webp。Alt：'An empty wave peeling down a sandy point at soft morning light.' 用作全出血的 hero 锚点图（16:9）。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发。
-- 图片：将 https://media.vibefather.ai/assets/57a81e6a-056a-40ad-9286-45f1c8694f6a/surfer-small.webp 下载到 public/images/surfer-small.webp。Alt：'A lone surfer, tiny in the frame, paddling out over glassy water at dawn.' 用作冲浪营氛围照片（3:4 裁剪）。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发。
-- 图片：将 https://media.vibefather.ai/assets/57a81e6a-056a-40ad-9286-45f1c8694f6a/coach-lineup.webp 下载到 public/images/coach-lineup.webp。Alt：'A coach in a wetsuit seen from behind, standing in waist-deep water and watching the line-up.' 教练卡片 1（3:4）。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发。
-- 图片：将 https://media.vibefather.ai/assets/57a81e6a-056a-40ad-9286-45f1c8694f6a/coach-push.webp 下载到 public/images/coach-push.webp。Alt：'From behind, a coach steadying a beginner's board into the white water.' 教练卡片 2（3:4）。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发。
-- 图片：将 https://media.vibefather.ai/assets/57a81e6a-056a-40ad-9286-45f1c8694f6a/coach-walk.webp 下载到 public/images/coach-walk.webp。Alt：'A coach walking away down the beach with a surfboard under one arm, seen from behind.' 教练卡片 3（3:4）。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发。
-- 图片：将 https://media.vibefather.ai/assets/57a81e6a-056a-40ad-9286-45f1c8694f6a/boards-sand.webp 下载到 public/images/boards-sand.webp。Alt：'Plain soft-top surfboards standing upright in the sand.' 用于“Find us”条带（3:4）。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发。
-- 图标：lucide-react（ISC）通过 npm 引入——链接和 CTA 中的 arrow-right，联系区块中的 map-pin、clock、phone 和 mail，以及 party-size 步进器中的 plus 和 minus，移动端页眉中的 menu 和 x。不使用其他图标：不用 emoji，不用波浪 logo，不用品牌标识。
-- 字体：@fontsource/bricolage-grotesque（OFL，字重 600、700、800）、@fontsource/archivo（OFL，字重 400、500、600）和 @fontsource/space-mono（OFL，字重 400、700），在 src/main.tsx 中导入；绝不从 fonts.googleapis.com 或任何 CDN 加载。在项目根目录的 ASSETS.md 中列出全部三个字体家族和六张照片：路径、来源、生成器或作者、许可证。
-
-## 不要做
-- 不要后端、不要网络请求、不要分析统计、不要天气 API：预报条是来自 src/content.ts 的虚构示例数据，并带有可见的 SAMPLE FORECAST 标签；预约表单只保存到 localStorage，并附有内联说明——任何表单都不会提交。
-- 不要任何 CDN：字体通过 Fontsource 包提供，图标来自 lucide-react，照片来自 public/images；绝不外链，绝不使用 Unsplash/Pexels/Pixabay 或占位图服务。
-- 生产构建：单条命令，压缩，无 source map，输出中不含 src/，使用相对路径（Vite base './'）；每张照片压缩为 ≤ 350 KB 的 WebP，使 dist/ 保持在 20 MB 以下。
-- 单页，仅锚点导航；必须在 1440×900 和 390×844 下干净渲染，控制台零报错，并遵循 prefers-reduced-motion（视差、缩放和预报循环关闭；仅保留淡入淡出）。
-- 不要真实冲浪学校、冲浪品牌、冲浪板标志或可辨认的浪点：学校、教练、地点和街道均为虚构，凡是出现名称的地方都使用 [BRAND]。
-- 照片不得带有可读文字或标志，任何人物在画面中都要很小、背对镜头或以其他方式无法辨认——绝不要肖像式正脸照；如果生成的图像出现面部或文字，请替换。
-- 不要使用真实时钟的日期：预报是静态的周一至周五示例，课程时间是工作日模式，任何地方都不出现发布日期或年份。
-- 保持日晒褪色方向不变：沙地和沙丘底色、褪色海洋蓝、深潮色和一个温暖的日晒高光、柔和墨色文字，以及覆盖整个页面（包括照片）的暖色颗粒叠加层；不要饱和青色、不要霓虹、不要深色模式、不要玻璃拟态。
-- 所有文案、标签、示例数据和 alt 文本均使用美式英语，存放在 src/content.ts 中；当 [BRAND]、[BEACH]、[PRICE_LESSON] 或 [CLASS_SIZE] 变化时，重写教练姓名、地点细节和运动专属文案以适配新学校，而不是把冲浪文案留在另一项运动的品牌下。
-- 在项目根目录的 ASSETS.md 中列出每个第三方文件（三个 Fontsource 字体家族、lucide 图标、六张照片）：路径、来源、许可证。
+## 禁忌事项
+- 无后端、无网络请求、无统计埋点、无天气 API：浪况预报条采用 `src/content.ts` 中的虚构示例数据并显著标注「示例浪况」，预约表单仅保存到 `localStorage` 并以内联提示说明——绝不提交表单。
+- 禁止任何 CDN 资源：字体通过 Fontsource 包内置、图标来自 `lucide-react`、照片存于 `public/images`；严禁外链，严禁使用 Unsplash/Pexels/Pixabay 或占位图服务。
+- 生产构建：单条命令、代码压缩、无 source map、输出不含 `src/`、采用相对路径（Vite `base: './'`）；每张照片压缩至 ≤ 350 KB WebP，使 `dist/` 总大小控制在 20 MB 以内。
+- 仅限单页锚点导航；须在 1440×900 与 390×844 下干净渲染且零控制台报错，遵循 `prefers-reduced-motion`（关闭视差、缩放与浪况循环，仅保留淡入）。
+- 严禁出现真实冲浪学校、冲浪品牌、板面 Logo 或可辨识的真实浪点：学校、教练、浪点与街道均须虚构，所有名称提及均使用 [BRAND]。
+- 照片不得包含可读文字或 Logo，画面人物须为远景小人、背影或其他不可辨识面部的构图——绝不使用正面人像特写；若生成图出现清晰人脸或文字必须替换。
+- 禁止出现真实时钟日期：预报为静态周一至周五示例，上课时段为平日规律描述，整站不得出现发布日期或年份。
+- 锁定日晒褪色视觉方向：暖沙与沙丘底色、褪色海蓝、深潮蓝与一抹日晒金点缀、柔和海墨灰文字，以及覆盖整页含照片的温暖颗粒层；禁止高饱和青色、霓虹色、深色模式或毛玻璃风格。
+- 所有文案、标签、示例数据与 alt 文本均统一存放于 `src/content.ts`；当 [BRAND]、[BEACH]、[PRICE_LESSON] 或 [CLASS_SIZE] 变更时，同步改写教练姓名、浪点细节及运动专属文案以匹配新机构，避免在新品牌下残留原冲浪示例文案。
+- 在项目根目录 `ASSETS.md` 中完整列出每一项第三方资产（三套 Fontsource 字体、Lucide 图标、六张照片）：路径、来源与许可协议。
 
 ---
-— Prompt by VibeFather · https://vibefather.ai/t/surf-school-website · CC BY-NC 4.0 (non-commercial; commercial use needs a VibeFather Pro license) · Request removal: https://vibefather.ai/takedown
+— Prompt by VibeFather · https://vibefather.ai/t/surf-school-website · CC BY-NC 4.0（非商业使用；商业用途需 VibeFather Pro 许可） · 撤除申请：https://vibefather.ai/takedown

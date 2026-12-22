@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/ecommerce-brand-strategy-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/ecommerce-brand-strategy-deck/f0adaf11-1c79-4038-82fe-799ea776ed12/webp.a8b08d1eb4.webp" width="100%" alt="Ecommerce Brand Strategy Deck — DTC Coffee Brand Strategy Interactive Deck built by GPT-6.2 Sol and Kimi K3.1 Pro"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/ecommerce-brand-strategy-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/ecommerce-brand-strategy-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 An executive 11-slide 16:9 brand growth & omnichannel strategy deck for a fictional specialty home-coffee equipment brand in deep espresso walnut, warm crema oat, and roasted terracotta amber. Combines six museum-grade hardware and packaging photographs with a live Channel-Mix Revenue & LTV/CAC simulator slide, customer persona split, retail expansion map, full keyboard/G-grid/N-notes/F-fullscreen controls, and crisp 16:9 @media print PDF export.
 

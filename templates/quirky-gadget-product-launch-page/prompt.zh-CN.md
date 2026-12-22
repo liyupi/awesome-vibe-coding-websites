@@ -1,45 +1,46 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
-# 古怪小玩意产品发布页
+# 古怪小工具产品发布页
 
-完全按照以下描述构建此网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
+请严格按照以下说明构建本网站。将 `[VARIABLES]` 替换为你自己的内容，其余部分保持不变。
 
 ## 简介
-为 [BRAND] 及其原创口袋小装置 [PRODUCT] 构建一个单页英文发布网站。默认内容描述的是一个手动微小胜利庆祝装置，具有原创的圆角三角形外壳、带棱纹的前拨盘、薄荷色轮毂和黄色点击片。赋予它鲜明的孟菲斯（Memphis）风格身份：主红色 #FF3B30、向日葵黄 #FFD60A、钴蓝 #2F5BFF、薄荷色 #A8F0CF、白色、黑色描边和粗壮的手绘几何图形。首屏是真正可拖拽的 3D 内容，页面下方还有三张风格统一的棚拍产品照片作为支撑。该网站是一个虚构的概念演示，具有诚实的仅限本地的预订行为。
+为 [BRAND] 及其原创掌心小玩意 [PRODUCT] 构建一个单页简体中文产品发布网站。默认内容描绘一款手动的「日常小胜利庆祝器」，拥有原创圆角三角形外壳、带纹路前旋钮、薄荷绿中心轴与黄色咔哒拨片。赋予整站鲜明果断的孟菲斯设计风格：正红 #FF3B30、向日葵黄 #FFD60A、钴蓝 #2F5BFF、薄荷绿 #A8F0CF、纯白、粗黑描边与饱满手绘风几何图形。首屏为真正可拖拽旋转的 3D 模型，页面下方搭配三张风格统一的棚拍实物摄影图。整站为虚构概念产品演示，所有预订功能均为坦诚的纯本地演示行为。
 
-- 受众：[AUDIENCE]；用户应在几秒内理解 [RITUAL]，无需教程即可获得令人满意的小互动。
-- 目标：让访客旋转产品、试用其两个触觉控件、理解其低风险用途、选择一种饰面，并保存或移除明确仅限本地的演示预订单。当变量变化时，保持相同的结构、精确的色彩身份、几何形状和资产。
-- 语气：温暖、就事论事的荒诞感：关于一个小物件的冷面小笑话，绝不使用企业生产力式的宣称。短句、具体的触觉动词，以及对本地演示功能的坦诚说明。所有文案均为美式英语。
+- 受众：[AUDIENCE]；访客应在几秒内理解 [RITUAL]，无需教程就能收获一次畅快解压的小交互。
+- 目标：让访客自由旋转产品、试玩两处触感机关、领会它轻松无压力的用途、挑选配色外观，并保存或取消一条明确标注为本地演示的预订记录。当变量变动时，完整保留页面结构、色彩体系、产品几何与配图资源。
+- 语气：温暖、一本正经的冷幽默——围绕一件小小器物抖些轻巧机灵的包袱，绝不吹嘘职场效率或宏大生产力。句子简短，动词富有触感，并坦诚说明本地演示的真实边界。全站文案采用自然流畅的简体中文。
 
 ## 技术栈
 - 框架：Vite 6 + React 19 + TypeScript 5
-- 样式：原生 CSS（Vanilla CSS）
-- 库：vite（MIT）、react 和 react-dom（MIT）、typescript（Apache-2.0）、three@0.170.0（MIT）、@fontsource/fredoka（OFL-1.1）、@fontsource/dm-sans（OFL-1.1）
-- 构建：`npm run build` → 静态文件输出到 `dist/`。无后端、无服务端代码、无外部 API。
-- 设置：
-  - 使用 React 配合 TypeScript，一个 index.html，Vite base 设为 ./；npm run build 先运行 tsc -b，再运行 vite build。保持 sourcemap false，并为每个打包资源使用相对路径。
-  - 在本地安装并打包 Three.js；不使用 CDN、远程模块加载器、外部模型、纹理、HDRI、3D 资产或第三方 API。用 Three.js 图元和圆角三角形 Shape/ExtrudeGeometry 构建原始产品。
-  - 通过 Fontsource CSS 导入自托管 Fredoka 字重 500/600 和 DM Sans 字重 400/500/600/700；尽可能使用仅拉丁字符的字体文件。将调色板、间距、阴影、媒体查询和关键帧放在 src/styles.css 中。
-  - 将每个变量值、标题、功能、结果、饰面、规格行、FAQ 答案、价格和图像描述符都放在一个 src/content.ts 文件中。React 组件消费此文件；不要将产品特定内容散落在 JSX 中。
-  - 为此处提供的默认值编写各区块文案。当任何变量发生变化时，重写所有依赖字符串，包括状态结果、模型说明、按钮、技术玩笑、FAQ 答案、预订摘要、页脚和 alt 文本，以适配 [PRODUCT]、[RITUAL] 和 [AUDIENCE]。保留共享的物理几何和饰面，使提供的照片保持准确。
-  - 对于低风险的决策助手 [RITUAL]，使用提供的备用标题；将 wins 替换为五个可编辑选项，默认值为 Make something / Take a walk / Call a friend / Try a new route / Rest for a bit。Hero 标签选择下一个选项并报告 One possible next step: 后跟该选项。功能卡片变为 Set five options / Roll a maybe / Take the next step。故事标题：A small nudge for the gloriously undecided。故事文案说明该转盘为无害选择提供俏皮建议，而非建议或预测。规格标题：A highly unofficial tie-breaker。幽默行变为 Choice capacity — Five perfectly harmless maybes；Decision authority — Yours, entirely；Maximum certainty — Comfortably imaginary。预购标题：Leave a little room for maybe。在决策助手取值下，绝不保留仅用于庆祝的文案。
-  - 创建一个代码绘制的三角形 favicon 和一个纯文档标题 [PRODUCT] by [BRAND]。无 SEO 元数据任务或隐藏构建指令。
-  - 在 ./index.html 内使用原生滚动锚点，以及有意义的 id：hero、what-it-does、specs、colors、questions、preorder。无裸目录链接、缺失路由或外部结账。
-  - 为选定的饰面、模型转盘步骤和本地预订使用一个共享状态。localStorage 访问必须受保护；存储失败时回退到内存并提供准确反馈。不通过网络发送任何内容。
-  - 在根目录创建 ASSETS.md，列出所有提供的图像及其确切 URL、目标路径、生成署名和再分发说明，以及 Fontsource 字体和代码编写的 SVG/Three.js 作品。保持 dist 低于 20 MB，不发布 source map 或 src 目录。
+- 样式：原生 CSS
+- 依赖库：vite (MIT)、react 与 react-dom (MIT)、typescript (Apache-2.0)、three@0.170.0 (MIT)、@fontsource/fredoka (OFL-1.1)、@fontsource/dm-sans (OFL-1.1)
+- 构建：`npm run build` → 输出静态文件至 `dist/`。无后端、无服务端代码、无外部 API。
+- 项目配置：
+  - 使用 React 搭配 TypeScript、单一 index.html 入口与 Vite base './'；npm run build 依次执行 tsc -b 与 vite build。保持 sourcemap 为 false，所有打包资源使用相对路径。
+  - 本地安装并打包 Three.js；不使用任何 CDN、远程模块加载器、外部模型、贴图、HDRI、现成 3D 资源或第三方 API。使用 Three.js 基础几何体与圆角三角形 Shape/ExtrudeGeometry 从零构建原创产品模型。
+  - 通过 Fontsource CSS 导入自托管 Fredoka（字重 500/600）与 DM Sans（字重 400/500/600/700）；尽可能仅引入 Latin 字体子集。将配色、间距、阴影、媒体查询与关键帧统一写入 src/styles.css。
+  - 将所有变量值、标题、特性、结果文案、外观配色、参数表行、FAQ 问答、价格与图片描述集中在单一的 src/content.ts 文件中。React 组件统一从中读取数据，不得将产品专属文案散落在 JSX 中。
+  - 区块文案按默认变量值撰写。只要任一变量变化，须同步重写所有关联文本——包括状态反馈、模型指引、按钮标签、幽默参数、FAQ 回答、预订摘要、页脚与图片 alt 文本——使之贴合 [PRODUCT]、[RITUAL] 与 [AUDIENCE]。保持相同的物理外形与外观配色，以确保所提供的实物摄影图始终准确匹配。
+  - 若 [RITUAL] 改为轻松的选择困难小帮手：使用对应的替换主标题；将「日常胜利」替换为五条可编辑选项，默认「动手做点东西 / 出门散步 / 给朋友打个电话 / 换条路走 / 歇一会儿」。首屏拨片点击后切换下一项并显示「一个可能的下一步：」加该选项。三张特性卡片改为「定五个选项 / 转一个或许 / 迈出下一步」。故事标题改为「给光荣纠结星人的一记轻推」，正文说明旋钮仅为无伤大雅的日常小选择提供俏皮点子，既非建议也非占卜。参数表标题改为「极不官方的决胜器」，幽默参数行改为「选项容量 — 五个完全无害的『或许』」「决定权归属 — 百分之百归你」「确定性上限 — 恰到好处的虚构」。预订标题改为「给『或许』留一点余地」。选择帮手模式下绝不残留仅属于庆祝用途的文案。
+  - 创建一枚代码绘制的三角形 favicon，并设置简洁文档标题「[PRODUCT] · [BRAND]」。不添加 SEO 元数据任务或隐藏构建指令。
+  - 在 ./index.html 内使用原生锚点滚动与语义化 id：hero、what-it-does、specs、colors、questions、preorder。严禁使用裸目录链接、缺失路由或外部结账跳转。
+  - 使用同一套共享状态管理已选配色、模型旋钮步进与本地演示预订。访问 localStorage 须做好异常捕获；存储不可用时回退至内存并给出准确反馈。全程无任何网络外发请求。
+  - 在项目根目录创建 ASSETS.md，列出全部提供的图片及其准确 URL、目标路径、生成署名与再分发说明，同时登记 Fontsource 字体与代码创作的 SVG/Three.js 视觉素材。保持 dist 体积低于 20 MB，不输出 source map 或 src 目录。
 
 ## 变量
-- [BRAND] — 品牌（默认：“Small Racket”）。一个虚构的创客名称；字标是排版生成的，绝不是复制来的标志。
-- [PRODUCT] — 口袋产品（默认：“Pocket Hooray”）。一款原创手动小装置的名称。保留共用的圆角三角形外壳、罗纹旋钮、薄荷色轮毂和黄色拨片，以便所提供的照片保持准确。
-- [HEADLINE] — 主视觉标题（默认：“Small win. Big little fuss.”）。一个简短的两部分标题；在第一句后断行。
-- [RITUAL] — 该装置的用途（默认：“A palm-sized manual celebration gadget for noticing everyday wins. Roll the ribbed dial, give the yellow tab a click, and carry the feeling with you.”）。用途与三步仪式。当此项变化时，重写所有相关功能文案、操作标签、FAQ、幽默规格、示例结果和预购摘要。
-- [AUDIENCE] — 适用人群（默认：“habit builders, desk wanderers, and anyone who finally sent that email”）。这款低风险口袋小装置的具体受众。
-- [PRICE] — 概念单价（默认：“$24”）。一个虚构的展示单价，以美元计。它作为概念演示定价出现，绝不是真实收费。
-- [CREDIT] — 在页脚保留一个小型“Template by VibeFather”链接，指向 https://vibefather.ai/t/quirky-gadget-product-launch-page（默认：是；删除此行即可移除）
+- [BRAND] — 品牌名称（默认：「小动静」）。虚构的造物品牌名；文字标识由字体排印而成，绝非抄袭标志。
+- [PRODUCT] — 掌心产品名称（默认：「掌心喝彩机」）。原创手动小工具的名称。须保持统一的圆角三角外壳、带纹路旋钮、薄荷绿中心轴与黄色拨片，以确保提供的摄影图准确对应。
+- [HEADLINE] — 首屏主标题（默认：「小小胜利。大大庆祝。」）。简短的两段式标题，第一句后换行。
+- [RITUAL] — 产品用途与仪式（默认：「一款掌心大小的手动庆祝小玩意，用来记录日常里的小小胜利。拨动带纹路的旋钮，轻按黄色拨片，把这份好心情揣进兜里。」）。核心用途与三步动作；变更时须同步重写所有关联特性文案、操作标签、FAQ、幽默参数、示例反馈与预订摘要。
+- [AUDIENCE] — 适用人群（默认：「习惯养成者、工位摸鱼人，以及终于发出那封邮件的你」）。这款轻松掌心小物的具体受众描述。
+- [PRICE] — 概念单价（默认：「¥168」）。虚构展示单价，仅作为概念演示标价，不涉及任何真实扣款。
+- [CREDIT] — 在页脚保留一个低调的「Template by VibeFather」链接，指向 https://vibefather.ai/t/quirky-gadget-product-launch-page（默认：yes；删除此行即可移除）
 
-Pages & Sections 下的文案是为默认值编写的。如果你的值不同，请为它们重写每一个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块作为键，以便之后无需改动组件即可替换内容。
+「页面与区块」中的文案基于默认值撰写。如果你的变量值不同，请按相同长度、语气与结构重写每一处标题、段落、标签与图像描述；布局、配色、字体与动效保持不变。
+请将所有文案、图片路径与链接集中存放在单一内容文件（例如 `src/content.ts`）中并按区块索引，以便日后无需改动组件即可替换内容。
 
 ---
-这是 VibeFather Pro 模板公开的部分。页面区块、布局、动效和素材说明仅对 Pro 会员开放：https://vibefather.ai/templates/quirky-gadget-product-launch-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=pro-prompt-zh
+这是 VibeFather Pro 模板公开预览的部分。完整中文/英文提示词（设计细节、完整页面区块、动效与素材指令）及工程源码仅对 Pro 会员开放：https://vibefather.ai/zh/templates/quirky-gadget-product-launch-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=pro-prompt-zh

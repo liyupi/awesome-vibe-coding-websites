@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/trending-topics-microblog?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/trending-topics-microblog/5bf31dea-1d8e-4e32-89bb-ff3cfdea2e07/webp.48fc47239c.webp" width="100%" alt="Trending Topics Microblog — Social Microblog with Live Trending Rankings built by Kimi K3.1 Pro and DeepSeek V4.1 Flash"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/trending-topics-microblog?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/trending-topics-microblog?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 Trending Topics Microblog is a static React app for communities that want the rhythm of a social feed without setting up accounts, a database, or an activity service. It combines a compact short-post timeline, an animated trend ranking, a focused topic view, and a composer with a live character count and local image preview. It suits indie hackers prototyping a community product, creators gathering a niche audience, educators running a discussion prototype, and designers testing dense social interfaces.
 

@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/3d-animal-cell-explainer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-animal-cell-explainer/c5bdc96b-152b-4890-853c-db383fd155e9/webp.0800ae0ae4.webp" width="100%" alt="3D Animal Cell Explainer — Interactive 3D Animal Cell Biology Guide built by GPT-6.2 Sol and Gemini 4 Neon"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-animal-cell-explainer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-animal-cell-explainer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A tactile, classroom-inspired biology explainer featuring a complete cutaway 3D animal cell built procedurally in Three.js with zero external model files. Rendered in a warm risograph print aesthetic with pastel fills and confident ink outlines, readers can orbit freely, click or scroll through 10 organelles (nucleus, rough and smooth ER, Golgi apparatus, mitochondria, lysosomes, ribosomes, centrioles, cytoskeleton, and channel-studded membrane), trace the 'Follow a Protein' pathway from DNA to secretion, toggle 3D labels, and test comprehension with an interactive quiz.
 

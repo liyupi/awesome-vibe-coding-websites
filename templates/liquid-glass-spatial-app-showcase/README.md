@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/liquid-glass-spatial-app-showcase?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/liquid-glass-spatial-app-showcase/81857d7c-bd4f-4f28-9ddd-68a6e828843b/webp.f94659987f.webp" width="100%" alt="Liquid Glass Spatial App Showcase — Liquid Glass Spatial OS Productivity Showcase built by MiniMax M4 and Gemini 4 Neon"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/liquid-glass-spatial-app-showcase?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/liquid-glass-spatial-app-showcase?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A tactile spatial-OS productivity suite showcase designed for next-generation desktop and vision-computing software launches. Built with multi-layered refractive frosted glass panels that shift specular rim lighting with cursor angle, a floating bottom dock featuring spring-physics magnification, draggable layered spatial window demos rendered purely in code, a live interactive Glass Blur, Refraction & Ambient Tint playground, optional Web Audio crystalline UI detents with visible mute toggle, pricing tiers, early-access modal, and crisp reduced-motion translucent fallbacks.
 

@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/product-review-blog?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/product-review-blog/a92f24f9-c4c0-4342-95b0-06dc830b03c6/webp.29450f7665.webp" width="100%" alt="Product Review Blog — Review Blog with Compare Table built by DeepSeek V4.1 Flash and GLM-5.3"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/product-review-blog?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/product-review-blog?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 Product Review Blog is a trusted-editorial template for an invented review publication, built around one honest job: helping a reader choose. The first screen stacks the best-of cards like a shortlist on a desk — the top pick's product photo, a circular green score badge, a ribbon — under a serif headline that names the category, with the demo disclosure sitting right beneath it.
 

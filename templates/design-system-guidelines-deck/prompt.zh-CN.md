@@ -1,38 +1,39 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
-# 设计系统指南演示文稿
+# 设计系统规范演示文稿
 
-完全按照以下描述构建此网站。将 [VARIABLES] 替换为您自己的值；其余内容保持不变。
+请严格按照以下说明构建此网站。将其中的 [VARIABLES] 替换为你自己的值；其余内容保持不变。
 
 ## 简介
-一份 12 页 16:9 的建筑式瑞士视觉识别与 UI 设计系统演示文稿，面向 [BRAND]（[SYSTEM_VERSION]），作者为 [LEAD_AUTHOR]。幻灯片内包含实时交互式样本：点击即可复制的颜色令牌及 WCAG 对比度、实时字号比例切换、间距/圆角标尺、交互式组件状态、SVG 动效时序曲线，以及“该做与不该做”对比，另有键盘/滑动导航、G 网格、N 演讲者备注 + 计时器、F 全屏，以及打印 CSS。
+面向 [BRAND]（[SYSTEM_VERSION]）的 12 页 16:9 瑞士建筑风视觉识别与 UI 设计系统演示文稿，由 [LEAD_AUTHOR] 执笔。幻灯片内嵌实时可交互的设计标本：点击即复制的色彩 Token 及实时 WCAG 对比度读数、实时字阶字重切换器、间距/圆角标尺、交互式组件状态展示、SVG 动效缓动曲线，以及「推荐 vs 忌用」对照案例，并配备键盘/滑动导航、G 键总览网格、N 键讲稿备注与计时器、F 键全屏以及横版打印 CSS。
 
-- 受众：设计师、前端工程师，以及展示和评审 UI 基础规范的品牌团队。
-- 目标：将设计系统讲解转化为一份实时、可触的规范演示文稿，让每个令牌和状态都能被直接查看。
-- 基调：建筑感、瑞士理性主义、极致锐利的精确度。
+- 受众：宣讲与评审 UI 基础规范的设计师、前端工程师及品牌团队。
+- 目标：将设计系统宣讲会转化为一份可实时触碰检视的规格演示文稿，让每一项 Token 与组件状态都一目了然。
+- 语调：建筑感、瑞士理性主义、锋利精准。
 
 ## 技术栈
 - 框架：Vite 5 + React 18 + TypeScript
 - 样式：Tailwind CSS 3.4
-- 库：lucide-react（ISC）、@fontsource/space-grotesk（OFL）、@fontsource/inter（OFL）、@fontsource/jetbrains-mono（OFL）
-- 构建：`npm run build` → `dist/` 中的静态文件。无后端、无服务器代码、无外部 API。
-- 设置：
-  - 在 vite.config.ts 中设置 base: './' 和 build: { sourcemap: false }。
-  - 在 src/main.tsx 中本地导入 @fontsource/space-grotesk（500、600、700）、@fontsource/inter（400、500、600、700）和 @fontsource/jetbrains-mono（400、500、600）。
-  - 在颜色令牌色块上实现剪贴板十六进制复制，并带有优雅的视觉“Copied”确认，以及实时 WCAG AA/AAA 对比度读数。
-  - 支持 ArrowLeft/ArrowRight/Space/Home/End 导航、触摸滑动、G 概览网格模态框、N 演讲者备注 + 计时器、F 全屏，以及 @media print 横向 PDF 导出。
+- 依赖库：lucide-react (ISC)、@fontsource/space-grotesk (OFL)、@fontsource/inter (OFL)、@fontsource/jetbrains-mono (OFL)
+- 构建：`npm run build` → 静态文件输出至 `dist/`。无后端、无服务端代码、无外部 API。
+- 配置：
+  - 在 vite.config.ts 中设置 base: './' 与 build: { sourcemap: false }。
+  - 在 src/main.tsx 中本地导入 @fontsource/space-grotesk (500, 600, 700)、@fontsource/inter (400, 500, 600, 700) 和 @fontsource/jetbrains-mono (400, 500, 600)。
+  - 为色彩 Token 色块实现点击复制十六进制色值功能，附带优雅的「已复制」视觉确认提示与实时 WCAG AA/AAA 对比度读数。
+  - 支持 ArrowLeft/ArrowRight/Space/Home/End 键盘导航、触摸滑动、G 键总览网格弹窗、N 键讲稿备注与计时器、F 键全屏，以及 @media print 横版 PDF 导出。
 
 ## 变量
-- [BRAND] — 设计系统名称（默认："Forma Grid"）。虚构的设计系统标题
-- [SYSTEM_VERSION] — 规范版本徽章（默认："v2.4 · Core Foundations"）。显示在封面上
-- [LEAD_AUTHOR] — 作者署名（默认："Nadia Kowalski, Principal Systems Designer"）。演讲者署名
-- [MANIFESTO] — 指导原则（默认："Precision in geometry, warmth in restraint."）。主视觉宣言语句
-- [TOKEN_PREFIX] — CSS 变量前缀（默认："--fg-"）。显示在 token 卡片上的前缀
-- [CREDIT] — 在页脚保留一个小型 "Template by VibeFather" 链接，指向 https://vibefather.ai/t/design-system-guidelines-deck（默认：是；删除此行即可移除）
+- [BRAND] — 设计系统名称（默认值：「格构设计系统」）。虚构的设计系统标题
+- [SYSTEM_VERSION] — 规范版本徽章（默认值：「v2.4 · 核心基础规范」）。展示于封面
+- [LEAD_AUTHOR] — 作者署名（默认值：「娜迪亚·科瓦尔斯基，首席系统设计师」）。主讲人署名
+- [MANIFESTO] — 核心宣言（默认值：「几何见精准，克制显温情。」）。封面宣言语句
+- [TOKEN_PREFIX] — CSS 变量前缀（默认值：「--fg-」）。展示于 Token 卡片上的变量前缀
+- [CREDIT] — 在页脚保留一个指向 https://vibefather.ai/t/design-system-guidelines-deck 的小号「Template by VibeFather」链接（默认：是；删除此行即可移除）
 
-页面与区块（Pages & Sections）下的文案是按默认值撰写的。如果你的取值不同，请为它们重写每一个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块作为键，以便之后无需改动组件即可替换内容。
+「页面与区块」中的文案均按默认值编写。如果你的变量值不同，请按相同长度、语调和结构重写每一处标题、段落、标签与图像说明。布局、配色、排版与动效保持原样。
+请将所有文案、图像路径和链接集中在同一个内容文件（例如 `src/content.ts`）中并按区块索引，以便后续替换内容时无需修改组件。
 
 ---
-这是 VibeFather Pro 模板公开的部分。页面区块、布局、动效和素材说明仅对 Pro 会员开放：https://vibefather.ai/templates/design-system-guidelines-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=pro-prompt-zh
+这是 VibeFather Pro 模板公开预览的部分。完整中文/英文提示词（设计细节、完整页面区块、动效与素材指令）及工程源码仅对 Pro 会员开放：https://vibefather.ai/zh/templates/design-system-guidelines-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=pro-prompt-zh

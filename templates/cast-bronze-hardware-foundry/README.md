@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/cast-bronze-hardware-foundry?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/cast-bronze-hardware-foundry/9733b1ed-79b4-43d4-bd9d-c64b2db35cbf/webp.5e0055cfe4.webp" width="100%" alt="Cast-Bronze Hardware Foundry — Architectural Sand-Cast Silicon Bronze Hardware Foundry Website built by MiniMax M4, GLM-5.4, GPT-6.2 Sol and Kimi K3.1 Pro"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/cast-bronze-hardware-foundry?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/cast-bronze-hardware-foundry?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A monumental Architectural Digest flagship for a fictional sand-cast architectural hardware foundry crafting solid silicon-bronze door pulls, weighted mortise levers, and living-patina handrails. Grounded in foundry charcoal iron, honed limestone plaster, burnished silicon bronze, and aged coastal verdigris, the site pairs six sculptural foundry plates with a signature interactive Living Patina Aging Timeline & Hardware Specifier (scrubbing 0–25 years of living oxidation across three architectural hardware forms, four bronze patinas, and three door substrates while updating a live SVG door-elevation & oxidation spectrum preview saved to localStorage).
 

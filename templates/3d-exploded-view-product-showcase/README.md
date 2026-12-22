@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/3d-exploded-view-product-showcase?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-exploded-view-product-showcase/a70cbf88-cb2b-41df-9908-73b7cf525547/webp.77a0e4e0cc.webp" width="100%" alt="3D Exploded View Product Showcase — Interactive 3D Gearbox Exploded View built by Gemini 4 Neon, Kimi K3.1 Pro and DeepSeek V4.1 Flash"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-exploded-view-product-showcase?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-exploded-view-product-showcase?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 3D Exploded View Product Showcase is a single-page product site built around a procedural Three.js assembly rather than a photograph or downloaded model. The default case presents Korven Industrial's HX-42 helical gearbox. It suits industrial marketers, product designers, technical educators, and engineering teams that need to explain how a mechanical product fits together without asking visitors to open CAD software or watch a long video.
 

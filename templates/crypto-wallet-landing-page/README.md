@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/crypto-wallet-landing-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/crypto-wallet-landing-page/95592897-de2f-4a96-8a6b-d33becfd542f/webp.2a7c4160a4.webp" width="100%" alt="Crypto Wallet Landing Page — Crypto Wallet Page with CSS Device Mockups built by Kimi K3.1 Pro and DeepSeek V4.1 Flash"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/crypto-wallet-landing-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/crypto-wallet-landing-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 Crypto Wallet Landing Page is a single-page product site for a fictional self-custody wallet, built around two detailed interface mockups rather than stock imagery. The hero places an interactive phone over a browser-extension window, giving visitors an immediate view of balances, network activity, and a readable approval request. A porcelain canvas, midnight surfaces, lavender accents, fine dividers, and precise type create a technical but approachable visual system. On smaller screens, the overlapping devices reorganize into a compact, legible composition.
 

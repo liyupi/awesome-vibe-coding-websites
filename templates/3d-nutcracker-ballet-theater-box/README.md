@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/3d-nutcracker-ballet-theater-box?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-nutcracker-ballet-theater-box/9c14cf9d-00be-4388-912e-d8f80d74aa74/webp.a79eae149e.webp" width="100%" alt="3D Nutcracker Ballet Theater Box — 3D Nutcracker Christmas Ballet Opera Theater Diorama built by GPT-6.3 Astra and MiniMax M4"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-nutcracker-ballet-theater-box?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-nutcracker-ballet-theater-box?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 Step inside a gilded crimson-velvet holiday opera box built in real-time Three.js 3D. Part the pleated velvet stage curtains to experience three choreographed Nutcracker ballet tableaux on a revolving wooden stage—March of the Toy Soldiers, Waltz of the Snowflakes, and Palace of the Sugar Plum—complete with articulated dancing figures, warm brass footlights, color-tunable follow spotlights, and a procedural Web Audio celesta-and-strings orchestra pit. Dedicate an embossed gilded Playbill to someone special via a shareable #gift= link, or capture a 20-second stage performance film.
 

@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/3d-aurora-igloo-christmas-sanctuary?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-aurora-igloo-christmas-sanctuary/1f19fe5e-45af-4a2a-a65b-d287d40cad34/webp.f53c754e3b.webp" width="100%" alt="3D Aurora Igloo Christmas Sanctuary — 3D Arctic Glass Igloo &amp; Northern Lights Christmas Sanctuary built by GPT-6.3 Astra and MiniMax M4"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-aurora-igloo-christmas-sanctuary?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-aurora-igloo-christmas-sanctuary?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 Escape to a serene Arctic glass-dome Christmas sanctuary beneath sweeping custom GLSL Northern Lights in Three.js 3D. Glide effortlessly between Exterior Snow-Village Orbit—where warm golden glass igloos glow like lanterns among frosted Lapland pines—and Cozy Inside-Dome Stargazing POV, looking straight up through geodesic glass struts past a crackling cast-iron stove and miniature lit spruce tree at dancing emerald-and-violet aurora curtains. Write holiday wishes that float upward as glowing sky-lanterns and crystallize into named constellation stars via a shareable #gift= link, accompanied by glacial glass-harp audio and 20-second film export.
 

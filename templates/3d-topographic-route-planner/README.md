@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/3d-topographic-route-planner?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-topographic-route-planner/12123f0d-133b-467f-9974-c45a2e94ae7f/webp.2ded03e5ec.webp" width="100%" alt="3D Topographic Route Planner — Interactive 3D Terrain &amp; Trail Route Map built by GPT-6.3 Astra and Claude Fable 5.2"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-topographic-route-planner?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-topographic-route-planner?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A sunlit Swiss-cartography Three.js 3D topographic terrain and outdoor route planner built for trail runners, alpine hikers, bikepackers, and outdoor platforms. Explore four procedural high-resolution 3D mountain massifs with razor-sharp contour bands and optional slope-grade heatmaps, place or reorder route waypoints directly draped across the 3D ridgelines, scrub a synchronized SVG elevation profile linked to a glowing 3D trail beacon, slide solar time-of-day shadows from Dawn to Night Contour, and export crisp high-DPI 3D topographic route posters (PNG) or real GPX route files offline.
 

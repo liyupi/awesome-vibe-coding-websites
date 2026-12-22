@@ -1,125 +1,126 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
-# 家庭服务报价落地页
+# 家政服务报价落地页
 
-完全按照以下描述构建此网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
+请严格按照以下说明构建本网站。将 `[VARIABLES]` 替换为你自己的内容；其余所有规范均保持不变。
 
 ## 简介
-为 [BRAND] 打造的单页获客网站，[BRAND] 是一家服务 [CITY] 的 [TRADE] 公司，全天候 24/7 可通过 [PHONE] 联系。它必须像真实的行业落地页一样实现转化：一条在滚动时始终可见的紧急呼叫栏、首屏内的即时报价估算器（工种、房屋面积、紧急程度），可实时计算价格区间、六张带有固定起步价的服务卡片、一个带有虚构社区列表的服务区域 ZIP 查询器、一条保障承诺带、业主评价、一条四步流程带，以及最后的立即致电收尾。单页：index.html。一切都在浏览器中运行；不会向任何地方提交数据。
+为 [BRAND] 构建一个单页获客落地页，这是一家服务于 [CITY] 的 [TRADE] 公司，全天候 24/7 热线为 [PHONE]。页面必须具备真实上门维修落地页的转化效率：随滚动常驻的紧急呼叫顶条、首屏即用的实时估价器（按故障类型、房屋面积与紧急程度动态计算价格区间）、六张标明一口价起步价的服务卡片、带虚构社区列表的服务区邮编查询器、服务保障条、房主评价、四步服务流程以及立即来电收尾表单。全站仅一个页面：`index.html`。全部功能均在浏览器本地运行，不向任何服务器提交数据。
 
-- 受众：深夜 9 点在手机上搜索的紧急情况业主（爆管、锅炉故障、无热水），以及比较装修报价的规划者。年龄偏 35–70 岁，对价格敏感但被紧迫感驱动；他们想要一个价格区间、电话那头真实的人，以及公司持牌且本地的证明。
-- 目标：产生电话呼叫和预约估价上门。访客应在十秒内看到紧急联系电话、到达承诺和估算器的开头；在两分钟内，看到其工种的价格区间。
-- 语气：平实、快速、诚实，像一位优秀的调度员。简短陈述句，具体数字（分钟、美元、年），不用感叹号，不用没有具体细节的“家族经营”陈词滥调。
+- 受众：晚上九点拿着手机焦急求助的突发故障房主（爆管、锅炉罢工、没热水），以及正在比价的翻新规划业主。年龄偏 35–70 岁，对价格敏感但又迫切需要解决；他们想立刻看到价格区间、打通真人的电话，以及公司持证且就在本地的证明。
+- 目标：促成来电咨询与预约上门估价。访客应在十秒内看到紧急电话、到场时效承诺与估价器入口；在两分钟内拿到符合自家情况的价格区间。
+- 语气：朴实、干脆、坦诚，像一位靠谱的调度员。多用简短陈述句与具体数字（分钟、金额、年限），不用感叹号，不空喊缺乏细节的「家族经营」套话。
 
 ## 技术栈
 - 框架：Vite 5 + React 18 + TypeScript
 - 样式：Tailwind CSS 3.4
-- 库：react（MIT）、react-dom（MIT）、motion（motion.dev，从 'motion/react' 导入）（MIT）、lucide-react（ISC）、tailwindcss（MIT）、postcss（MIT）、autoprefixer（MIT）、vite（MIT）、@vitejs/plugin-react（MIT）、typescript（Apache-2.0）、@fontsource/barlow-condensed（OFL-1.1）、@fontsource/barlow（OFL-1.1）
-- 构建：`npm run build` → 静态文件输出到 `dist/`。无后端、无服务端代码、无外部 API。
-- 设置：
-  - 使用 react-ts 模板通过 npm create vite@latest 搭建脚手架。项目根目录下有一个 HTML 页面：index.html（入口 src/main.tsx）。
-  - vite.config.ts：base './'，plugins [react()]，build { outDir 'dist', sourcemap false, assetsInlineLimit 0 }。不要将 src/ 复制到 dist/ 中。
-  - 通过 PostCSS 使用 Tailwind 3.4（tailwindcss + postcss + autoprefixer），content ['./index.html', './src/**/*.{ts,tsx}']。在 tailwind.config.ts 中，将 Design 下的每种颜色以 kebab-case 键添加到 theme.extend.colors（paper、mist、navy、navy-soft、ink、slate-blue、rule、orange、orange-deep、orange-pale、good），并设置 fontFamily display ['Barlow Condensed', 'Arial Narrow', 'sans-serif']、sans ['Barlow', 'system-ui', 'sans-serif']。将 borderRadius DEFAULT 设为 10px，并添加 maxWidth { container: '1200px' }。
-  - 在 src/fonts.ts 中导入 '@fontsource/barlow-condensed/600.css'、'@fontsource/barlow-condensed/700.css' 以及 '@fontsource/barlow/400.css'、'@fontsource/barlow/600.css'；从入口文件导入 src/fonts.ts 和 src/index.css。
-  - 文件布局：src/content.ts（每个字符串、数字、服务、价格区间、ZIP、街区、评价、步骤和 FAQ 答案，均带类型），src/lib/brand.ts（brandSlug = [BRAND] 转为小写，并将每一段连续的非字母数字字符替换为 '-'，phoneDigits = [PHONE] 仅保留数字用于 tel: 链接，emailDomain = brandSlug 去掉连字符 + '.com'），src/lib/storage.ts（安全的 localStorage get/set，包裹在 try/catch 中，键以 brandSlug + ':' 为前缀），src/lib/estimate.ts（纯函数 estimate(jobType, homeSize, urgency) → { low, high, minutes }，基于 content.ts 中的价格区间）。
-  - 状态：src/store/lead.ts 是一个小型外部 store（useSyncExternalStore），保存估算器选项 { jobType, homeSize, urgency }、ZIP 输入和结果，以及最终表单后的已保存线索 { name, phone, problem }，持久化到 localStorage 键 brandSlug + ':lead'。
-  - 组件位于 src/components/：EmergencyBar.tsx（sticky）、Header.tsx、MobileMenu.tsx、Reveal.tsx（Motion whileInView 包装器）、Eyebrow.tsx、Footer.tsx；Hero.tsx（带估算器卡片）、Estimator.tsx（JobPicker.tsx、SizePicker.tsx、UrgencyPicker.tsx、EstimateResult.tsx）、Guarantees.tsx（BadgeShape.tsx）、Services.tsx（ServiceCard.tsx）、ZipChecker.tsx、AreaMap.tsx（内联 SVG）、Reviews.tsx、Process.tsx、LeadForm.tsx、Faq.tsx。src/pages/Home.tsx 将它们与 Header 和 Footer 组合在一起。
-  - 在首次构建之前，使用 curl -L -o 将 Assets 下列出的每张图片下载到 public/images/ 中，并使用给定的确切文件名。构建本身从不获取任何内容。
-  - public/favicon.svg 如 Assets 下所述。index.html：lang en，<meta name='theme-color' content='#13293F'>，<link rel='icon' href='./favicon.svg' type='image/svg+xml'>，<title>[BRAND] — [TRADE] in [CITY] · 24/7</title>。
-  - 在项目根目录下按 Assets 下所述编写 ASSETS.md。
-  - dist/ 包含 index.html、带哈希的 JS/CSS、woff2 字体、favicon.svg 和六张图片。保持在 10 MB 以下。
+- 依赖库：react (MIT)、react-dom (MIT)、motion（motion.dev，从 `'motion/react'` 导入）(MIT)、lucide-react (ISC)、tailwindcss (MIT)、postcss (MIT)、autoprefixer (MIT)、vite (MIT)、@vitejs/plugin-react (MIT)、typescript (Apache-2.0)、@fontsource/barlow-condensed (OFL-1.1)、@fontsource/barlow (OFL-1.1)
+- 构建：`npm run build` → 输出静态文件至 `dist/`。无后端、无服务端代码、无外部 API。
+- 项目配置：
+  - 使用 `npm create vite@latest` 搭配 `react-ts` 模板初始化项目。根目录仅设一个 HTML 页面：`index.html`（入口为 `src/main.tsx`）。
+  - `vite.config.ts`：`base: './'`、`plugins: [react()]`、`build: { outDir: 'dist', sourcemap: false, assetsInlineLimit: 0 }`。不得将 `src/` 复制到 `dist/`。
+  - 通过 PostCSS 集成 Tailwind 3.4（tailwindcss + postcss + autoprefixer），`content: ['./index.html', './src/**/*.{ts,tsx}']`。在 `tailwind.config.ts` 的 `theme.extend.colors` 中以短横线键名添加下方设计规范中的所有颜色（`paper`、`mist`、`navy`、`navy-soft`、`ink`、`slate-blue`、`rule`、`orange`、`orange-deep`、`orange-pale`、`good`），并配置 `fontFamily`：`display: ['Barlow Condensed', 'Arial Narrow', 'sans-serif']`、`sans: ['Barlow', 'system-ui', 'sans-serif']`。将默认 `borderRadius.DEFAULT` 设为 `10px`，并扩展 `maxWidth: { container: '1200px' }`。
+  - 在 `src/fonts.ts` 中导入 `'@fontsource/barlow-condensed/600.css'`、`'@fontsource/barlow-condensed/700.css'`、`'@fontsource/barlow/400.css'` 与 `'@fontsource/barlow/600.css'`；在入口文件中引入 `src/fonts.ts` 与 `src/index.css`。
+  - 文件组织：`src/content.ts`（带类型的全部文案、数字、服务项目、价格区间、邮编、社区、评价、流程步骤与常见问题解答）、`src/lib/brand.ts`（`brandSlug` 为将 [BRAND] 转为小写并把非字母数字连续字符替换为 `'-'`，`phoneDigits` 为仅提取 [PHONE] 中的数字用于 `tel:` 链接，`emailDomain` 为去掉连字符的 `brandSlug + '.com'`）、`src/lib/storage.ts`（带 `try/catch` 保护的安全 `localStorage` 读写封装，键名统一以 `brandSlug + ':'` 为前缀）、`src/lib/estimate.ts`（纯函数 `estimate(jobType, homeSize, urgency) → { low, high, minutes }`，依据 `content.ts` 中的价格基准表计算）。
+  - 状态管理：`src/store/lead.ts` 使用轻量外部状态源（`useSyncExternalStore`），存储估价器选项 `{ jobType, homeSize, urgency }`、邮编输入与查询结果，以及最终表单提交后保存的线索 `{ name, phone, problem }`，并持久化至 `localStorage` 键 `brandSlug + ':lead'`。
+  - `src/components/` 中的组件：`EmergencyBar.tsx`（吸顶）、`Header.tsx`、`MobileMenu.tsx`、`Reveal.tsx`（Motion `whileInView` 封装）、`Eyebrow.tsx`、`Footer.tsx`、`Hero.tsx`（含估价器卡片）、`Estimator.tsx`（`JobPicker.tsx`、`SizePicker.tsx`、`UrgencyPicker.tsx`、`EstimateResult.tsx`）、`Guarantees.tsx`（`BadgeShape.tsx`）、`Services.tsx`（`ServiceCard.tsx`）、`ZipChecker.tsx`、`AreaMap.tsx`（内联 SVG）、`Reviews.tsx`、`Process.tsx`、`LeadForm.tsx`、`Faq.tsx`。`src/pages/Home.tsx` 组合上述区块及页头页脚。
+  - 首次构建前，使用 `curl -L -o` 按「素材」中所列确切文件名将全部图片下载至 `public/images/`。构建过程本身不发起任何网络请求。
+  - 按「素材」说明编写 `public/favicon.svg`。`index.html` 配置：`lang="zh-CN"`、`<meta name='theme-color' content='#13293F'>`、`<link rel='icon' href='./favicon.svg' type='image/svg+xml'>`、`<title>[BRAND] — [CITY][TRADE] · 24/7</title>`。
+  - 按「素材」要求在项目根目录创建 `ASSETS.md`。
+  - `dist/` 包含 `index.html`、带哈希的 JS/CSS、woff2 字体、`favicon.svg` 与六张图片，总体积控制在 10 MB 以内。
 
 ## 变量
-- [BRAND] — 公司名称（默认：“Trueflow Plumbing & Heating”）。虚构的行业公司名称。用于字标、标题标签、页脚、电子邮件（dispatch@ + 不含连字符的 brandSlug + .com）和 localStorage 键。绝不是真实加盟商或公司。
-- [TRADE] — 行业（默认：“Plumbing & Heating”）。公司从事的业务。驱动六张服务卡片、估算器的工种列表、流程条文案和 FAQ。保持相同数量：6 项服务、8 种工种、3 种规模、3 种紧急程度。
-- [CITY] — 城市（默认：“Columbus, Ohio”）。公司服务的地区。用于标题、主视觉、区域地图标签和页脚。街区和 ZIP 前缀保持虚构感；只有城市可以是真实的。
-- [PHONE] — 电话（默认：“(614) 555-0184”）。24/7 热线，格式为带 555 交换局的本地号码。用于紧急栏、主视觉、CTA 按钮（由数字构建的 tel: 链接）和页脚。
-- [CREDIT] — 在页脚保留一个小型“Template by VibeFather”链接，指向 https://vibefather.ai/t/home-services-quote-landing-page（默认：是；删除此行即可移除）
+- [BRAND] — 公司名称（默认值：「澄流管暖维修」）。虚构的上门维修公司名称，用于文字标志、标题标签、页脚、邮箱（`dispatch@` + 去除连字符的 `brandSlug` + `.com`）及 `localStorage` 键名。切勿使用真实连锁或企业名称。
+- [TRADE] — 服务工种（默认值：「管道与暖通维修」）。公司主营业务，决定六张服务卡片、估价器故障列表、流程措辞与常见问题。保持相同数量：6 项服务、8 类故障、3 种面积、3 档紧急度。
+- [CITY] — 服务城市（默认值：「俄亥俄州哥伦布市」）。公司服务区域，用于页面标题、首屏、区域地图标注与页脚。社区名称与邮编前缀保持虚构感；城市本身可以为真实城市。
+- [PHONE] — 联系电话（默认值：「(614) 555-0184」）。采用 555 号段的本地格式 24/7 热线，用于紧急顶条、首屏、行动按钮（由纯数字拼接 `tel:` 链接）与页脚。
+- [CREDIT] — 在页脚保留一行小字「Template by VibeFather」链接至 https://vibefather.ai/t/home-services-quote-landing-page（默认保留；删除本行即可移除）
 
-页面与区块下的文案是为默认值编写的。如果你的值不同，请为它们重写每个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块作为键，以便之后无需改动组件即可替换内容。
+以下「页面与区块」中的文案均按默认值编写。如果你的变量值不同，请按相同长度、语气与结构改写所有标题、段落、标签和配图文案；布局、色彩、字体与动效规范保持不变。
+请将所有文案、图片路径与链接集中存放在同一内容文件（例如 `src/content.ts`）中并按区块索引，便于后续替换内容而无需修改组件代码。
 
-## 设计
-### 颜色（Colors）
-- Paper `#FFFFFF` — 页面背景、卡片、估价器面板。
-- Mist `#F1F4F8` — 交替区块背景（Services、Process）、输入框填充、标签。
-- Navy `#13293F` — Hero 背景、页头表面、页脚、紧急条文字、照片叠加层（以 rgba(19,41,63,x) 形式）。
-- Navy Soft `#1D3A57` — Navy 上的悬停表面、估价器选中步骤填充、深色边框。
-- Ink `#17222E` — 浅色背景上的标题和正文文字、图标颜色。
-- Slate `#5B6B7B` — 次要文字、说明文字、眉题、禁用状态（45% 不透明度）。
-- Rule `#DCE2EA` — 1px 细线、卡片边框、输入框边框、地图等高线。
-- Orange `#E8622A` — 唯一强调色：紧急条背景、主 CTA、价格数字、选中标签、焦点环、地图图钉。
-- Orange Deep `#C94E1D` — 主按钮悬停和按下状态。
-- Orange Pale `#FBE3D6` — 估价结果背景、徽章填充、服务卡片悬停色调。
-- Good `#2E7D5B` — 成功状态：ZIP 覆盖勾选、表单已保存勾选、保证勾选标记。
+## 设计规范
+### 色彩
+- 纸白 Paper `#FFFFFF` — 页面主背景、卡片与估价器面板。
+- 浅雾 Mist `#F1F4F8` — 交替区块背景（服务、流程）、输入框填充与选项标签。
+- 深海蓝 Navy `#13293F` — 首屏背景、顶栏表面、页脚、紧急条文字及照片叠加层（以 `rgba(19,41,63,x)` 使用）。
+- 柔海蓝 Navy Soft `#1D3A57` — 深海蓝底色上的悬停面、估价器已选步骤填充与深色边框。
+- 墨色 Ink `#17222E` — 浅色背景上的标题、正文与图标颜色。
+- 岩灰蓝 Slate `#5B6B7B` — 次要文本、图注、眉标与禁用态（45% 不透明度）。
+- 细线灰 Rule `#DCE2EA` — 1px 细分割线、卡片边框、输入框边框与地图等高线。
+- 工程橙 Orange `#E8622A` — 唯一主点缀色：紧急顶条背景、主行动按钮、价格数字、选中标签、焦点轮廓与地图图钉。
+- 深橙 Orange Deep `#C94E1D` — 主按钮悬停与按压态。
+- 浅橙 Orange Pale `#FBE3D6` — 估价结果面板背景、徽章填充与服务卡片悬停着色。
+- 确认绿 Good `#2E7D5B` — 成功状态：邮编覆盖打勾、表单已保存打勾与保障勾选标记。
 
-### 排版（Typography）
-- Display：H1、H2、H3、服务名称、价格数字、字标、大尺寸电话号码：Barlow Condensed（OFL），字重 600/700
-- Text and UI：正文、眉题、按钮、导航、表单字段、说明文字、数字（价格和估价使用 font-variant-numeric tabular-nums）：Barlow（OFL），字重 400/600
+### 字体排版
+- 展示字体（H1、H2、H3、服务名称、价格数字、文字标志、大号电话号码）：Barlow Condensed（OFL），字重 600/700
+- 正文与界面字体（正文、眉标、按钮、导航、表单字段、图注与数字，价格和估价启用 `font-variant-numeric: tabular-nums`）：Barlow（OFL），字重 400/600
 
-### 布局与动效（Layout & motion）
-- 间距：8px 基准单位。容器最大宽度 1200px，居中，侧边内边距桌面端 48px、平板端 32px、640px 以下 20px。12 列网格，列间距 24px。区块垂直内边距桌面端 104px、1024px 以下 80px、640px 以下 64px。字号比例：H1 clamp(46px, 7vw, 96px) Barlow Condensed 700，行高 0.98，大写，字距 0.005em；H2 clamp(34px, 4.4vw, 58px) Barlow Condensed 700 大写；H3 24px Barlow Condensed 700；导语 Barlow 400 18px / 1.65；正文 Barlow 400 16px / 1.7（最大宽度 64ch）；眉题 Barlow 600 12px 大写 字距 0.16em Slate，前面有一条 24px x 2px Orange 线，间隔 12px；说明文字 Barlow 400 13px Slate。按钮：高度 54px，内边距 0 28px，Barlow 600 15px 大写 字距 0.08em。主按钮：Orange 填充，Paper 文字。次按钮：1px Ink 边框，Ink 文字（在 Navy 上：1px Paper 边框，Paper 文字）。小按钮高 40px。输入框：高度 52px，1px Rule 边框，Mist 填充，16px Barlow，焦点边框 Orange。电话链接：Barlow Condensed 700 26px，tabular-nums。全局焦点环：2px Orange 轮廓，偏移 3px。
-- 圆角：卡片、按钮、输入框、标签、照片和估价器面板为 10px。仅标签、徽章和脉冲点为 999px。
-- 动效：缓动：--ease-out cubic-bezier(0.22, 0.61, 0.36, 1) 用于显现和结果变化；--ease-io cubic-bezier(0.65, 0, 0.35, 1) 用于手风琴和选择器切换。自信，绝不轻佻。
-- 动效：显现：包裹在 <Reveal> 中的区块从 opacity 0、translateY(16px) 开始，在 15% 可见时（Motion whileInView，viewport once）以 600ms --ease-out 动画到静止状态。同级元素错开 70ms（index prop）。
-- 动效：紧急条：'24/7' 旁有一个小的 Orange 脉冲点（scale 1 到 1.3，1400ms 循环，在减少动效下暂停）；条本身在加载后 300ms 向下滑入 100% 到位。
-- 动效：估价器：每个选择器选项在 120ms 内填充标签，并将估价面板的数字滑动到新范围——价格在旧值和新值之间以 500ms --ease-io 计数，分钟徽章交叉淡入淡出。切换步骤时面板内容水平滑动 16px，260ms --ease-io（AnimatePresence mode 'wait'）。
-- 动效：ZIP 检查器：提交时，一个旋转器（绘制的 CSS 环）旋转固定 700ms，然后结果卡片向上滑动 12px——服务前缀显示 Good 勾选和 'Covered — [neighborhood]'，否则显示 Orange 'Call us' 卡片。
-- 动效：服务卡片：悬停时上浮 4px，价格上跳 2px；Orange 'from' 线从 0 增长到 24px 宽度。
-- 动效：区域地图：当滚动进入视图时，半径圆绘制（stroke-dashoffset 到 0）历时 900ms，然后货车图钉以 100ms 错开弹出；覆盖的 ZIP 点淡入。
-- 动效：评价：卡片悬停时上升 8px；星行在首次视图时以 400ms 从左到右填充 Orange。
-- 动效：页头：在 Navy hero 上透明，使用 Paper 文字；滚动 40px 后变为 Paper 96% 不透明度、Ink 文字、1px Rule 边框和一个小 Orange 'Call' 按钮，250ms 过渡。紧急条保持在其上方（两个堆叠的粘性行，紧急条在前）。
-- 动效：链接：.link-draw 在悬停和 focus-visible 时以 250ms --ease-out 从 0% 到 100% 宽度增长 1px currentColor 下划线。
-- 动效：prefers-reduced-motion: reduce — 禁用条滑动、脉冲、计数、绘制、错开图钉和布局动画（在静止状态渲染）。颜色和边框悬停变化保留。在 index.css 中使用 CSS @media，并在组件中使用 Motion 的 useReducedMotion。
-- 图像：仅使用真实摄影，纪实且务实，全部六张为这个模板以一致风格制作：自然日光、海军蓝和白色配橙色工具点缀、干净的工作现场、细腻颗粒。绝不出现人物：货车、工具、安装、零件和细节——没有面孔，没有手。货车、工具或零件上没有可读文字、标志或品牌。每张照片使用 object-fit cover，object-position 在 Assets 下给出，10px 圆角，无阴影；Mist 上的照片获得 1px Rule 轮廓。照片下方说明文字为 Barlow 13px Slate。代码绘制：favicon、字标（仅字体）、虚构的保证徽章（纯几何形状——盾牌、环、勾选、时钟——绝不是真实认证机构的标志）、区域地图、标签和估价器面板。图标：仅 lucide-react，描边宽度 1.75。
+### 布局与动效
+- 间距：8px 基准单位。容器最大宽度 1200px 居中，左右内边距桌面端 48px、平板 32px、640px 以下 20px。12 列网格，列间距 24px。区块垂直内边距桌面端 104px、1024px 以下 80px、640px 以下 64px。字号规范：H1 为 `clamp(46px, 7vw, 96px)` Barlow Condensed 700、行高 0.98、大写、字距 0.005em；H2 为 `clamp(34px, 4.4vw, 58px)` Barlow Condensed 700 大写；H3 为 24px Barlow Condensed 700；导语 Barlow 400 18px/1.65；正文 Barlow 400 16px/1.7（最大宽度 64ch）；眉标 Barlow 600 12px 大写、字距 0.16em 岩灰蓝，前方配 24px × 2px 工程橙短线及 12px 间距；图注 Barlow 400 13px 岩灰蓝。按钮：高 54px、左右内边距 28px、Barlow 600 15px 大写、字距 0.08em；主按钮工程橙底配纸白字；次按钮 1px 墨色边框配墨色字（在深海蓝背景上改为 1px 纸白边框配纸白字）；小按钮高 40px。输入框：高 52px、1px 细线灰边框、浅雾填充、16px Barlow，聚焦边框变工程橙。电话链接：Barlow Condensed 700 26px、`tabular-nums`。全局焦点环：2px 工程橙外轮廓加 3px 偏移。
+- 圆角：卡片、按钮、输入框、标签、照片与估价器面板统一 10px。仅药丸标签、徽章与脉动圆点使用 999px。
+- 动效：缓动曲线：`--ease-out` 为 `cubic-bezier(0.22, 0.61, 0.36, 1)`，用于显隐与结果更新；`--ease-io` 为 `cubic-bezier(0.65, 0, 0.35, 1)`，用于手风琴与选择器切换。沉稳果断，不轻浮。
+- 动效：入场显隐：被 `<Reveal>` 包裹的区块初始状态为 `opacity: 0`、`translateY(16px)`，进入视口 15% 时以 600ms `--ease-out` 归位（Motion `whileInView`，`viewport` 设为 `once`）。同级子元素按 `index` 错开 70ms。
+- 动效：紧急顶条：「24/7」旁配一枚工程橙脉动圆点（缩放 1 至 1.3，1400ms 循环，减弱动态下暂停）；顶条本体在页面加载 300ms 后向下 100% 滑入就位。
+- 动效：估价器：每次点击选择项，标签在 120ms 内完成填色，同时估价面板数字平滑过渡至新区间——价格在 500ms `--ease-io` 内于新旧值间计数变化，预计耗时徽章淡入淡出切换。切换步骤时面板内容水平滑动 16px，时长 260ms `--ease-io`（`AnimatePresence mode="wait"`）。
+- 动效：邮编查询器：提交后先展示代码绘制的 CSS 环形加载器旋转固定 700ms，随后结果卡片上移 12px 浮现——覆盖前缀显示确认绿打勾及「已覆盖 — 所属社区」，未覆盖则显示工程橙「请致电确认」卡片。
+- 动效：服务卡片：悬停上浮 4px，价格数字轻微上跳 2px；工程橙色的「起步价」横线宽度由 0 伸展至 24px。
+- 动效：服务区域图：滚动进入视口时，服务半径圆圈在 900ms 内沿描边绘制（`stroke-dashoffset` 归零），随后工程车图钉以 100ms 间隔依次弹出，已覆盖邮编圆点淡入。
+- 动效：客户评价：卡片悬停上移 8px；星级行在首次进入视口时于 400ms 内从左至右依次点亮为工程橙。
+- 动效：顶栏：位于深海蓝首屏上方时背景透明配纸白文字；向下滚动超过 40px 后切换为 96% 不透明度纸白底色、墨色文字、1px 细线灰底边框，并显现小号工程橙「拨打电话」按钮，过渡时长 250ms。紧急顶条始终固定在顶栏之上（两行吸顶堆叠，紧急条居首）。
+- 动效：文字链接：`.link-draw` 在悬停与 `focus-visible` 时于 250ms `--ease-out` 内将 1px `currentColor` 下划线宽度由 0% 延展至 100%。
+- 动效：`prefers-reduced-motion: reduce` 模式下禁用顶条滑入、脉动点、数字滚动、描边绘制、错峰图钉与布局动画（直接呈静止终态），仅保留颜色与边框悬停变化。需在 `index.css` 中使用 `@media` 并在组件中结合 Motion 的 `useReducedMotion`。
+- 图像与视觉：仅使用真实纪实风工地摄影，全部六张均为本模板统一风格拍摄：自然日光、深海蓝与白色主调搭配工程橙工具点缀、整洁的作业现场、细腻颗粒感。画面中不得出现任何人物、人脸或手部，仅拍摄服务车、工具、安装成品、管件与细节。车辆、工具及配件上不得出现可读文字、商标或品牌标识。所有照片均设置 `object-fit: cover` 并套用「素材」中指定的 `object-position`，10px 圆角、无阴影；浅雾背景上的照片加 1px 细线灰描边。照片下方图注使用 Barlow 13px 岩灰蓝。代码绘制元素包括：网站图标、文字标志（纯排印）、虚构保障徽章（简约几何图形——盾牌、圆环、对勾、时钟，绝不模仿任何真实认证机构徽标）、区域地图、选项标签与估价器面板。图标仅使用 `lucide-react`，线宽 1.75。
 
 ## 页面与区块
 ### 首页（`index.html`）
-1. **内容文件与文案规则** — 以下所有文案均按默认值编写（[BRAND] = Trueflow Plumbing & Heating，[TRADE] = Plumbing & Heating，[CITY] = Columbus, Ohio，[PHONE] = (614) 555-0184）。将每个字符串、数字和列表放入 src/content.ts 并从中渲染。如果任何变量值不同，请重写每个标题、服务、价格区间、工作列表、ZIP 列表、街区、评价、步骤和 FAQ 答案，使其对新行业具体且可信，同时保持相同的结构和数量（6 项服务、8 个估价器工作、3 种尺寸、3 种紧急程度、5 个 ZIP 前缀、3 条评价、4 个步骤、5 个 FAQ）。所有人物、价格、街道和数字均为虚构。全篇使用的公司事实：地址 2210 Foundry Road, [CITY]；电话 [PHONE]，24/7 由真人接听，而非菜单；平均紧急到达时间 47 分钟；12 名技术人员，6 辆货车；持牌并投保（虚构执照 'OH-88412'）；开工前报出统一费率价格；维修享 2 年保修；无加班、周末或节假日附加费；始于 2009 年。服务的 ZIP 前缀（虚构街区）：43012 Ashcroft、43054 Bellwood、43214 Foundry District、43219 Millrace、43230 Quarry North。最近可用时段：紧急 'today'，估价上门 'tomorrow 8am–10am'。
+1. **内容文件与文案规则** — 以下所有文案均按默认值撰写（[BRAND] = 澄流管暖维修，[TRADE] = 管道与暖通维修，[CITY] = 俄亥俄州哥伦布市，[PHONE] = (614) 555-0184）。请将所有字符串、数字与列表统一放入 `src/content.ts` 并由组件渲染。若变量值发生变化，请改写全部标题、服务项目、价格区间、故障列表、邮编列表、社区名、评价、流程步骤与常见问题解答，使其对新工种真实可信，同时保持相同结构与数量（6 项服务、8 类估价故障、3 种面积、3 档紧急度、5 个邮编前缀、3 条评价、4 步流程、5 个常见问题）。所有人物、价格、街道与数据均为虚构。全站统一使用的公司信息：地址「2210 Foundry Road, [CITY]」；电话 [PHONE]，24/7 真人接听，无语音转接菜单；应急平均到场时间 47 分钟；12 名技师、6 辆服务车；持证且投保（虚构执照号「OH-88412」）；动工前先报一口价；维修享 2 年质保；夜间、周末与节假日均不收加班附加费；始于 2009 年。已覆盖邮编前缀（虚构社区）：43012 阿什克罗夫特、43054 贝尔伍德、43214 铸造区、43219 磨坊溪、43230 采石场北区。最近可约档期：应急抢修「今日」，上门估价「明日上午 8:00–10:00」。
    布局：不适用
    动效：不适用
-2. **紧急栏（粘性）** — 橙色栏，最高优先级层（粘在页眉上方）。左侧：Lucide PhoneCall 16px 和 '24/7 emergency line — answered by a person'（Barlow 600 14px）。中/右：脉冲点和 '24/7' 徽章、电话 '[PHONE]' 作为 tel: 链接（Barlow Condensed 700 20px Paper）以及 'Average arrival: 47 min'（Barlow 400 13px Paper 85% 不透明度）。低于 640px：仅显示徽章、电话链接和到达说明，居中。
-   布局：Position sticky top 0，z-50，高度 44px，全宽。所有内部锚点（index.html#services 等）。
-3. **页眉** — 左侧：字标 '[BRAND]'（Barlow Condensed 700 22px 大写）带第二行 'Licensed & insured · [CITY]'（Barlow 600 10px 大写 letter-spacing 0.2em），链接到 ./index.html。中间导航（Barlow 600 14px）：'Services' → #services、'Pricing' → #pricing、'Estimate' → #estimate、'Reviews' → #reviews、'FAQ' → #faq。右侧：小橙色按钮 'Call [PHONE]'（tel: 链接）和汉堡菜单（Lucide Menu 22px，低于 820px）打开 MobileMenu：全屏海军蓝面板，链接为 Barlow Condensed 700 28px 大写 Paper，呼叫按钮在底部，关闭图标在右上角。
-   布局：Position sticky top 44px（紧急栏下方），高度 72px，容器对齐，在英雄区上方透明，滚动 40px 后变为 Paper。移动菜单覆盖视口，从右侧 300ms 滑入。
-4. **带估价器的英雄区** — 海军蓝背景。左侧（6 列）：眉题（橙色线）'Plumbing & Heating · [CITY]'，H1 'BURST PIPE? BOILER DOWN? *WE''RE ON THE WAY.*' 导语（Paper 85%，max-width 520px）：'Trueflow answers [PHONE] twenty-four hours a day — a dispatcher, not a menu. Flat-rate quotes before we touch a wrench, and a technician at your door in under an hour when it matters.' 三行信任信息带 Lucide 图标（ShieldCheck 'Licensed & insured, OH-88412'；Timer 'Average arrival 47 minutes'；BadgeCheck '2-year warranty on every repair'）。海军蓝上的次要按钮 'See flat-rate prices' → #pricing。右侧（5 列，偏移 1）：Paper 上的估价器卡片（见下一节）。英雄区底部的账本行：'12 technicians · 6 vans · 15 years on the road'（Barlow 600 14px Paper 75% 不透明度）。
-   布局：页眉下方顶部垂直内边距 128px，底部 96px。照片 hero-van.webp 作为全出血背景，在海军蓝上 18% 不透明度，带 linear-gradient(180deg, rgba(19,41,63,0.92), rgba(19,41,63,0.96))。低于 1024px：单列，估价器在信任行下方。
-5. **即时报价估价器** — Paper 卡片，id='estimate'。卡片头部：眉题 'Instant estimate' 和 H3 'What will it run me?' 配说明 'A honest range before anyone visits. Three questions, no email.' 卡片内的步骤芯片：1) 工作 — 8 个选项作为 2x4 芯片网格：'Burst pipe / leak'（紧急档）、'Blocked drain'、'Water heater'、'Boiler / furnace'、'Toilet or faucet'、'Radiators'、'Sump pump'、'Renovation quote'。2) 房屋尺寸 — 'Apartment'、'House up to 2,000 sq ft'、'House over 2,000 sq ft'。3) 紧急程度 — 'Emergency (now)'、'This week'、'Planning ahead'。结果面板在 Orange Pale 上（始终可见，实时更新）：'Estimated: $180 – $420'（Barlow Condensed 700 40px Ink，tabular-nums，变化之间计数），行 'Typical fix: 60–90 minutes at the house' 和 'Final flat rate confirmed before work starts.' 按钮：主按钮 'Book a visit' → #lead（将估价与线索一起存储）和幽灵按钮 'Or call [PHONE]'（tel:）。说明：'Ranges from 2,400 jobs in the last two years. Your wall stays closed until you agree the number.'
-   布局：Paper 卡片 10px 圆角，1px Rule 边框，32px 内边距。芯片：Mist 填充，1px Rule 边框，999px 圆角，选中填充海军蓝配 Paper 文字；悬停边框橙色。结果面板 20px 圆角，内边距 24px。估价数学（区间 × 尺寸乘数 1 / 1.15 / 1.3，紧急程度 +60% / +0% / −5%，四舍五入到 $10）位于 src/lib/estimate.ts，区间在 content.ts 中。
-6. **保证条** — Mist 带，四个虚构徽章形状（绘制 SVG，Orange 在 Orange Pale 上，绝非真实认证标志）：ShieldCheck 'Licensed & insured' — 'State license OH-88412, $2M coverage, both current.'；Receipt 'Flat-rate quotes' — 'The number we quote is the number you pay. No hourly meter running.'；Wrench '2-year warranty' — 'Repairs warranted two years, parts and labor, in writing.'；Clock 'No overtime rates' — 'Nights, weekends and holidays cost the same as Tuesday at noon.'
-   布局：四个等宽列，24px 间距，徽章 64px 圆形 + 标题 Barlow Condensed 700 20px + 两行正文 Barlow 14px。低于 768px：2x2，然后单列。
-7. **服务** — 区块 id='services'。眉题 'What we fix' 和 H2 'Six jobs, flat rates, no surprises.' 六张卡片，每张顶部有照片、名称（Barlow Condensed 700 24px）、一行描述，以及底部行 'from $89'（Barlow Condensed 700 24px Orange）+ 'Typical: 60–90 min'（Barlow 13px Slate）：1) 照片 tools-flat.webp — 'Emergency leaks & bursts' — 'Water where it shouldn''t be. We shut it off, dry it out and fix the line.' — from $129。2) 照片 boiler-install.webp — 'Boilers & furnaces' — 'Repairs, service and replacements, all makes we can still get parts for.' — from $210。3) 照片 pipe-work.webp — 'Drains & blockages' — 'Camera inspection first, so we fix the pipe, not a guess.' — from $99。4) 照片 kitchen-sink.webp — 'Kitchens & bathrooms' — 'Faucets, toilets, sinks and the pipes behind the walls.' — from $89。5) 照片 hero-van.webp（复用）— 'Water heaters' — 'Tank and tankless, same-day swaps when the shower goes cold.' — from $240。6) 照片 technician-belt.webp — 'Radiators & sump pumps' — 'Bleeding, balancing and the pump that keeps the basement dry.' — from $150。每张卡片按钮 'Get an estimate' → #estimate（向上滚动并预选匹配的工作芯片）。
-   布局：Paper 背景。3x2 网格（24px 间距），卡片在 Mist 上 10px 圆角，1px Rule 边框；照片宽高比 4:3，仅顶部圆角 10px。低于 900px：2 列，低于 640px：单列。
-8. **ZIP 检查器和区域地图** — 区块 id='pricing'。眉题 'Where we roll' 和 H2 'In [CITY] and forty minutes around it.' 左侧：ZIP 检查器 — 输入框（占位符 'Your ZIP code'），提交 'Check'；对于服务的后缀（43012、43054、43214、43219、43230）显示 Good 结果卡片：对勾图标、'Covered — that''s [neighborhood].' 和 'Next estimate slots: tomorrow 8am–10am. Emergencies: today.'；任何其他 5 位数字输入得到橙色卡片：'Not on our regular routes — but call [PHONE]; we cover most of the metro and we''ll tell you straight.'；无效输入显示内联提示 'Five digits, like 43214.' 右侧：AreaMap SVG — Rule 轮廓街道网格，中心橙色图钉标记 '[BRAND] HQ'，虚线橙色半径圆标记 '40 min'，五个 Good 圆点标记街区，一个小北箭头；说明 'Routes as the crow drives, not as the crow flies.'
-   布局：Mist 背景。两列：检查器 5 列，地图 6 列偏移 1。地图 SVG viewBox 0 0 720 520，宽度 100%。低于 900px：堆叠，检查器在前。
-9. **Reviews（评价）** — 区块 id='reviews'。眉题（Eyebrow）'Neighbors, quoted'，H2 'Three of 412 reviews.'。卡片：1）五颗 Orange（橙色）星 — '"Sunday night, water heater died, water everywhere. Trueflow answered on the second ring and the tech was pulling in at minute fifty-one. Quoted before he touched anything."' — Dana K., Foundry District — 'Emergency water heater swap'。2）五颗星 — '"The camera found the blockage was roots, not toys (two kids, both innocent). Flat rate, clean up better than they found it, warranty in writing."' — Marcus and Jo T., Quarry North — 'Drain line repair'。3）四星半（绘制半星）— '"Booked an estimate for a bathroom redo. The quote came in three parts — must, should, someday — which is the most honest document I''ve received from a trades company."' — Priya S., Bellwood — 'Renovation estimate'。
-   布局：Paper（纸白）背景。三个等宽列，24px 间距，卡片使用 Mist（雾灰）1px Rule（分隔线）边框、28px 内边距；引文 Barlow 400 16px / 1.7，署名 Barlow 600 13px Slate（石板灰），工种用 Orange（橙色）。低于 860px：堆叠。
-10. **Process and lead form（流程与线索表单）** — 区块 id='lead'。眉题 'How a visit goes'，H2 'Four steps, zero drama.'。步骤条：1）Phone 'You call [PHONE]; a dispatcher answers, asks three questions and books a window.' 2）ClipboardList 'The tech arrives, diagnoses and quotes a flat rate — before any tool leaves the van.' 3）Wrench 'You agree the number; the work happens; the old parts go in a box, not the wall.' 4）Sparkles 'We clean up, you get the warranty in writing, and the invoice matches the quote.'。下方，线索表单放在步骤条旁的 Paper（纸白）卡片上（右列）：姓名输入框、电话输入框、文本域 'What''s going on?'（可选）、主按钮 'Request my visit'，以及说明文字 'We call back within 15 minutes during the day. Nothing is sent anywhere — this demo keeps your details in your browser.'。提交时（姓名 + 有效电话为必填）：卡片切换为 Good（成功）确认 — 对勾圆圈、'Got it, [NAME].'、'A dispatcher will call [PHONE]. If it''s flooding, call now — don''t wait for us to click.'，以及已存储的估价行（如果存在）（'Your estimate: $180 – $420, Water heater, this week'）。
-   布局：Navy（深蓝）背景，Paper（纸白）文字。步骤条：四个步骤排成一行，编号的 Orange（橙色）圆圈由 1px Paper/25% 线条连接。表单占 5 列、右偏移 1；输入框 Paper（纸白）填充、Navy（深蓝）文字。低于 1024px：步骤条变为 2x2，表单在下方。
-11. **FAQ（常见问题）** — 区块 id='faq'。眉题 'Straight answers'，H2 'Asked at the door, answered here.'。五个手风琴项：1）'Do you charge extra at night or on weekends?' — 'No. Nights, weekends and holidays bill at the same flat rates as Tuesday at noon. The estimate you see is the estimate you pay.' 2）'Are you licensed and insured?' — 'State license OH-88412 and $2M liability coverage, both current; both numbers are on every invoice and every van.' 3）'What does the warranty cover?' — 'Repairs carry two years, parts and labor, in writing. Replacements carry the manufacturer''s term plus our first year of labor.' 4）'Can I supply my own parts or fixtures?' — 'Yes. We install customer-supplied parts; the labor warranty still applies, the part warranty passes to the maker.' 5）'What if the quote changes once you open the wall?' — 'It stops. Work pauses, you see photos of what we found, and nothing continues without a new number you agreed to.'
-   布局：Paper（纸白）背景，手风琴行之间用 1px Rule（分隔线）分隔，问题用 Barlow Condensed 700 22px 大写，答案 Barlow 16px / 1.7，最大宽度 66ch，右侧 Plus 图标。容器最大宽度 780px。
-12. **Footer（页脚）** — Navy（深蓝）背景。四列：1）文字标识 '[BRAND]'（Barlow Condensed 700 24px Paper）上方为 '[TRADE] · Est. 2009' 和 'OH-88412 · $2M insured'。2）'Reach us'：电话 tel: '[PHONE]' 24/7，dispatch@ + emailDomain，地址 2210 Foundry Road, [CITY]。3）'Hours'：'Phones: 24/7, humans only' / 'Office: Mon–Sat 7am–6pm' / 'Estimates: same week, usually tomorrow'。4）'This page'：锚点 Services、Pricing、Estimate、Reviews、FAQ。底线位于 1px Paper/15% 分隔线下方：'© [BRAND]. Fixed right, priced straight.'
-   布局：垂直内边距 72px，4 个等宽列，底线在分隔线下方 40px。低于 768px：两列，然后堆叠。
+2. **紧急呼叫顶条（吸顶）** — 工程橙通栏，位于最高层级（吸附于顶栏上方）。左侧：Lucide `PhoneCall` 16px 图标加「24/7 应急专线 — 真人直接接听」（Barlow 600 14px）。中右侧：脉动圆点加「24/7」徽章、可拨打的 `tel:` 电话链接「[PHONE]」（Barlow Condensed 700 20px 纸白）以及「平均到场：47 分钟」（Barlow 400 13px 85% 纸白）。640px 以下仅居中显示徽章、电话链接与到场提示。
+   布局：`position: sticky; top: 0; z-50`，高度 44px，通栏宽度。所有站内链接均为页内锚点（如 `index.html#services`）。
+3. **顶部导航栏** — 左侧：文字标志「[BRAND]」（Barlow Condensed 700 22px 大写），下方副行「持证投保 · [CITY]」（Barlow 600 10px 大写、字距 0.2em），链接至 `./index.html`。中间导航（Barlow 600 14px）：「服务项目」→ `#services`、「服务覆盖」→ `#pricing`、「即时估价」→ `#estimate`、「客户评价」→ `#reviews`、「常见问题」→ `#faq`。右侧：小号工程橙按钮「致电 [PHONE]」（`tel:` 链接）以及 820px 以下显示的汉堡按钮（Lucide `Menu` 22px），点击打开 `MobileMenu`：全屏深海蓝抽屉，链接使用 Barlow Condensed 700 28px 大写纸白，底部放拨号按钮，右上角放关闭图标。
+   布局：`position: sticky; top: 44px`（紧贴紧急顶条下方），高度 72px，容器对齐，首屏上透明并在滚动 40px 后转为纸白底。移动端菜单覆盖全视口，从右侧 300ms 滑入。
+4. **首屏与即时估价器** — 深海蓝背景。左侧（6 列）：眉标（工程橙短线）「[TRADE] · [CITY]」，主标题 H1「水管爆裂？锅炉罢工？*我们已在路上。*」，导语（85% 纸白，最大宽度 520px）：「[BRAND] 全天 24 小时真人接听 [PHONE]——直接对接调度员，不用听语音菜单。动扳手前先给一口价，紧急时刻一小时内技师上门。」三行信任要点配 Lucide 图标（`ShieldCheck`「持证投保，执照号 OH-88412」；`Timer`「平均 47 分钟到场」；`BadgeCheck`「每项维修享 2 年质保」）。深海蓝底次级按钮「查看一口价标准」→ `#pricing`。右侧（5 列，偏移 1 列）：纸白材质的估价器卡片（见下一区块）。首屏底栏汇总一行：「12 名技师 · 6 辆服务车 · 15 年一线经验」（Barlow 600 14px 75% 纸白）。
+   布局：顶栏下方上内边距 128px、下内边距 96px。背景铺满照片 `hero-van.webp`（18% 不透明度叠加在深海蓝上，并覆盖 `linear-gradient(180deg, rgba(19,41,63,0.92), rgba(19,41,63,0.96))`）。1024px 以下改为单栏，估价器置于信任要点下方。
+5. **即时报价估价器** — 纸白卡片，`id='estimate'`。卡片头部：眉标「即时估价」与 H3「大概需要多少钱？」，配说明「上门前先给你实在区间。三个问题，无需留邮箱。」卡片内含三组步骤选项标签：1）故障类型——2×4 网格共 8 项：「爆管 / 漏水」（应急档）、「下水堵塞」、「热水器故障」、「锅炉 / 暖炉」、「马桶或水龙头」、「暖气片」、「地下室集水泵」、「翻新改造估价」；2）房屋面积——「公寓」、「2,000 平方英尺以内住宅」、「2,000 平方英尺以上住宅」；3）紧急程度——「立即抢修（现在）」、「本周内」、「提前规划」。浅橙结果面板常驻可见并实时更新：「预计费用：$180 – $420」（Barlow Condensed 700 40px 墨色、`tabular-nums`，数值切换时平滑计数），下方显示「常规耗时：上门 60–90 分钟」与「开工前确认最终一口价。」操作按钮：主按钮「预约上门」→ `#lead`（自动携带当前估价结果），次级幽灵按钮「或致电 [PHONE]」（`tel:`）。底部注脚：「基于过去两年 2,400 单实录区间。未获您书面同意前，绝不破墙动工。」
+   布局：纸白卡片 10px 圆角配 1px 细线灰边框、32px 内边距。选项标签为浅雾底色、1px 细线灰边框、999px 圆角，选中变为深海蓝底配纸白字，悬停边框变工程橙。结果面板 20px 圆角、24px 内边距。估价算法（基准区间 × 面积系数 `1 / 1.15 / 1.3`，紧急系数 `+60% / +0% / -5%`，按 $10 取整）写入 `src/lib/estimate.ts`，基准区间数据存于 `content.ts`。
+6. **服务保障条** — 浅雾色通栏，包含四枚虚构几何徽章（代码绘制 SVG，工程橙图标配浅橙底，绝不使用真实认证标志）：`ShieldCheck`「持证投保」—「州级执照 OH-88412，200 万美元责任险均在有效期内。」；`Receipt`「先报一口价」—「谈定多少钱就付多少钱，绝不按小时跳表加价。」；`Wrench`「2 年书面质保」—「维修部件与人工均享两年书面质保。」；`Clock`「零加班附加费」—「深夜、周末与节假日收费与周二中午完全一致。」
+   布局：四等分列，间距 24px，64px 圆形徽章 + Barlow Condensed 700 20px 标题 + 两行 Barlow 14px 正文。768px 以下先转 2×2，窄屏转单栏。
+7. **六大服务项目** — 区块 `id='services'`。眉标「主修项目」，主标题 H2「六类常见活，一口价，无套路。」六张服务卡片顶部均配实拍照片，下方含服务名（Barlow Condensed 700 24px）、一句话说明，以及底行「$89 起」（Barlow Condensed 700 24px 工程橙）+「常规耗时：60–90 分钟」（Barlow 13px 岩灰蓝）：1）照片 `tools-flat.webp` —「紧急漏水与爆管」—「水出现在不该出现的地方。我们第一时间关阀、排水并修好管路。」— $129 起；2）照片 `boiler-install.webp` —「锅炉与暖炉维修」—「检修、保养与换新，市面有配件的主流品牌皆可处理。」— $210 起；3）照片 `pipe-work.webp` —「下水疏通与排堵」—「先上内窥镜定位堵点，对症修管不瞎猜。」— $99 起；4）照片 `kitchen-sink.webp` —「厨卫洁具与管路」—「水龙头、马桶、水槽以及墙后暗管一站解决。」— $89 起；5）复用照片 `hero-van.webp` —「热水器检修换新」—「储水式与即热式均可，热水一断当天换装。」— $240 起；6）照片 `technician-belt.webp` —「暖气片与集水泵」—「排气调平与地下室防涝水泵检修，安心过季。」— $150 起。每张卡片配有按钮「获取估价」→ `#estimate`（滚动至估价器并自动预选对应故障类型）。
+   布局：纸白背景。3×2 网格（间距 24px），浅雾卡片配 10px 圆角与 1px 细线灰边框；照片比例 4:3，仅上方两角设 10px 圆角。900px 以下转 2 列，640px 以下转 1 列。
+8. **邮编查询与服务区域图** — 区块 `id='pricing'`。眉标「出车范围」，H2「覆盖 [CITY] 及周边四十分钟车程。」左侧：邮编查询器——输入框（占位符「输入 5 位邮编」）、提交按钮「查询」；输入已覆盖前缀（43012、43054、43214、43219、43230）时展示确认绿卡片：打勾图标、「已覆盖 — 该片区为「社区名称」。」以及「最近上门估价：明日上午 8:00–10:00。应急抢修：今日可派。」；输入其他 5 位数字时展示工程橙卡片：「不在日常巡回线路上——但请致电 [PHONE]，大都会区大部分区域我们都能跑，电话里直接答复您。」；格式无效则行内提示「请输入五位数字，例如 43214。」右侧：`AreaMap` 内联 SVG——细线灰街道网格、居中工程橙图钉标注「[BRAND] 总部」、工程橙虚线服务半径圆标注「40 分钟」、五个确认绿圆点标注各虚构社区，以及一枚小巧指北针；图注「按实际行车路线计，而非直线距离。」
+   布局：浅雾背景。双栏布局：查询器占 5 列，地图占 6 列（偏移 1 列）。地图 SVG `viewBox="0 0 720 520"`，宽度 100%。900px 以下纵向堆叠，查询器居上。
+9. **房主真实评价** — 区块 `id='reviews'`。眉标「邻里口碑」，H2「412 条评价中的三条」。三张卡片：1）五星工程橙——「“周日晚上热水器坏了，流了一地水。澄流响了两声就接了，技师第 51 分钟开进院子。动工具前就报清了总价。”」— Dana K.，铸造区 —「紧急更换热水器」；2）五星——「“管道内窥镜查出堵住的是树根，不是玩具（家里俩娃终于洗清冤屈）。一口价结算，收拾得比来之前还干净，质保白纸黑字。”」— Marcus & Jo T.，采石场北区 —「主排水管维修」；3）四星半（代码绘制半星）——「“预约了浴室翻新估价。报价单分了三栏——必须做、建议做、以后再说——这是我从维修公司收到过最实在的一份单子。”」— Priya S.，贝尔伍德 —「翻新改造估价」。
+   布局：纸白背景。三等分列，间距 24px，浅雾卡片配 1px 细线灰边框与 28px 内边距；评语 Barlow 400 16px/1.7，署名 Barlow 600 13px 岩灰蓝，服务类型以工程橙高亮。860px 以下纵向堆叠。
+10. **四步流程与预约表单** — 区块 `id='lead'`。眉标「上门怎么走」，H2「四个步骤，绝不折腾。」四步流程条：1）`Phone`「您拨打 [PHONE]，真人调度员接听，问清三个问题并锁定时间窗。」2）`ClipboardList`「技师准时上门检测并报出一口价——工具下车前先把账算清。」3）`Wrench`「您认可报价后再动工；换下的旧件装盒给您看，绝不糊弄。」4）`Sparkles`「清理现场、递交书面质保单，最终账单与报价分毫不差。」流程下方搭配右侧纸白卡片上的预约表单：姓名输入框、电话输入框、选填多行文本域「哪里出了状况？」，主按钮「预约上门」，底部注脚「白天 15 分钟内回电。本演示不会发送任何数据，信息仅保存在当前浏览器中。」提交校验（姓名与有效电话必填）通过后，卡片切换为确认绿成功态：圆形勾选图标、「收到，[NAME]。」、「调度员将回电 [PHONE]。如果正在漏水，请直接拨打电话——别等我们回拨。」，若存在已保存的估价记录则一并回显（如「您刚才的估价：$180 – $420，热水器故障，本周内」）。
+   布局：深海蓝背景配纸白文字。流程条横向排列四步，以编号工程橙圆点搭配 1px 25% 纸白连线连接。表单占右侧 5 列（偏移 1 列）；输入框为纸白底配深海蓝字。1024px 以下流程条转 2×2，表单移至下方。
+11. **常见问题** — 区块 `id='faq'`。眉标「有问必答」，H2「上门常被问到的，这里先说清。」五个手风琴条目：1）「夜间或周末上门会加收费用吗？」—「不会。深夜、周末与节假日一律执行与周二中午相同的一口价标准。看到的报价就是实付金额。」2）「你们是否持证并购买了保险？」—「持有效州级执照 OH-88412 及 200 万美元商业责任险，两个编号印在每张发票与每辆服务车上。」3）「质保具体涵盖哪些范围？」—「维修项目享两年配件与人工书面质保；整机更换享原厂质保期外加我们首年人工质保。」4）「我可以自备配件或洁具吗？」—「可以。我们支持安装客户自备配件；人工质保照常有效，配件质保由原厂商提供。」5）「如果拆开墙体后发现报价需要变动怎么办？」—「立刻停工。我们暂停作业并拍照给您看实际情况，在您认可新报价前绝不继续施工。」
+   布局：纸白背景，手风琴条目以 1px 细线灰分隔，问题使用 Barlow Condensed 700 22px 大写，答案 Barlow 16px/1.7（最大宽度 66ch），右侧配 `Plus` 图标。容器最大宽度 780px。
+12. **页脚** — 深海蓝背景。四栏布局：1）文字标志「[BRAND]」（Barlow Condensed 700 24px 纸白），下方「[TRADE] · 始于 2009」及「OH-88412 · 200 万美元责任险」；2）「联系我们」：`tel:` 链接「[PHONE]」24/7、`dispatch@` + `emailDomain`、地址「2210 Foundry Road, [CITY]」；3）「服务时间」：「电话热线：24/7 全天候真人接听」/「办公室：周一至周六 7:00–18:00」/「上门估价：本周可约，通常次日上门」；4）「页面导航」：锚点链接 服务项目、服务覆盖、即时估价、客户评价、常见问题。底部 1px 15% 纸白分割线下显示：「© [BRAND]。修得妥帖，报得实在。」以及可选的 [CREDIT]。
+   布局：垂直内边距 72px，四等分列，底部文字距分割线 40px。768px 以下转两列，窄屏纵向堆叠。
 
-## 资产
-- 图片：为本设计制作的模板照片（可随模板自由再分发）。用 curl -L -o 将每张图片下载到 public/images/：https://media.vibefather.ai/assets/a0691ecf-c44e-4489-a4a2-9d11c6fc7a8c/hero-van.webp → public/images/hero-van.webp（Hero 背景，Navy 上 18% 不透明度，Services 卡片 5；alt 'A clean white service van parked on a quiet residential street'）；https://media.vibefather.ai/assets/a0691ecf-c44e-4489-a4a2-9d11c6fc7a8c/tools-flat.webp → public/images/tools-flat.webp（Services 卡片 1；alt 'Plumbing tools laid out neatly on a workbench'）；https://media.vibefather.ai/assets/a0691ecf-c44e-4489-a4a2-9d11c6fc7a8c/boiler-install.webp → public/images/boiler-install.webp（Services 卡片 2；alt 'A new wall-mounted boiler installed on a clean utility wall'）；https://media.vibefather.ai/assets/a0691ecf-c44e-4489-a4a2-9d11c6fc7a8c/pipe-work.webp → public/images/pipe-work.webp（Services 卡片 3；alt 'Copper pipe fittings and a valve arranged after a repair'）；https://media.vibefather.ai/assets/a0691ecf-c44e-4489-a4a2-9d11c6fc7a8c/kitchen-sink.webp → public/images/kitchen-sink.webp（Services 卡片 4；alt 'The cabinet under a kitchen sink with fresh white PVC trap and shutoff valves'）；https://media.vibefather.ai/assets/a0691ecf-c44e-4489-a4a2-9d11c6fc7a8c/technician-belt.webp → public/images/technician-belt.webp（Services 卡片 6；alt 'A loaded tool belt hung on a pegboard wall'）。共六个文件。
-- 图片：在项目根目录写入 ASSETS.md，包含一个表格：path、source URL、author、license——每张照片一行（source 'media.vibefather.ai, made for this template'，author 'VibeFather'，license 'Distributed with the template'），另加 @fontsource/barlow-condensed 和 @fontsource/barlow（OFL-1.1）以及 lucide-react（ISC）的行。绝不用图库网站（Unsplash、Pexels、Pixabay）或含人物、人脸或可读品牌标识的图片替换照片。
-- 图标：仅用 lucide-react：PhoneCall、Phone、Menu、X、Plus、Check、ShieldCheck、BadgeCheck、Timer、Clock、Receipt、Wrench、Sparkles、MapPin、Star、StarHalf、ClipboardList、ArrowRight。描边宽度 1.75，16–24px，颜色继承。public/favicon.svg 手写：viewBox 0 0 32 32，一个 32x32 的 rect，rx 7，填充 #E8622A，一个 Paper（#FFFFFF）扳手字形。无其他 logo：公司名称始终以文字排版呈现；保障徽章绘制为纯几何形状（盾牌、圆环、对勾、时钟），绝不模仿任何真实认证机构的标志。
-- 字体：安装 @fontsource/barlow-condensed 和 @fontsource/barlow，并在 src/fonts.ts 中按 Setup 所列导入。Vite 会将 woff2 文件打包进 dist/。
-- 图片：代码绘制：区域地图（内联 SVG 街道、半径圆、图钉和圆点）、虚构的保障徽章、标签、估价器结果面板、脉冲圆点、星星（包括半星）以及 favicon。无其他位图，无插画，无地图瓦片。
+## 素材
+- 图像：为本模板专属制作的摄影图片（可随模板自由分发）。使用 `curl -L -o` 逐一下载至 `public/images/`：https://media.vibefather.ai/assets/a0691ecf-c44e-4489-a4a2-9d11c6fc7a8c/hero-van.webp → `public/images/hero-van.webp`（首屏 18% 不透明度背景、服务卡片 5；alt：「一辆停在安静住宅街道上的整洁白色维修服务车」）；https://media.vibefather.ai/assets/a0691ecf-c44e-4489-a4a2-9d11c6fc7a8c/tools-flat.webp → `public/images/tools-flat.webp`（服务卡片 1；alt：「整齐排布在工作台上的管道维修工具」）；https://media.vibefather.ai/assets/a0691ecf-c44e-4489-a4a2-9d11c6fc7a8c/boiler-install.webp → `public/images/boiler-install.webp`（服务卡片 2；alt：「安装在整洁设备间墙面上的全新壁挂锅炉」）；https://media.vibefather.ai/assets/a0691ecf-c44e-4489-a4a2-9d11c6fc7a8c/pipe-work.webp → `public/images/pipe-work.webp`（服务卡片 3；alt：「维修完成后整理妥当的铜管接头与阀门」）；https://media.vibefather.ai/assets/a0691ecf-c44e-4489-a4a2-9d11c6fc7a8c/kitchen-sink.webp → `public/images/kitchen-sink.webp`（服务卡片 4；alt：「厨房水槽下方橱柜内崭新的白色 PVC 存水弯与角阀」）；https://media.vibefather.ai/assets/a0691ecf-c44e-4489-a4a2-9d11c6fc7a8c/technician-belt.webp → `public/images/technician-belt.webp`（服务卡片 6；alt：「悬挂在洞洞板墙面上装满工具的技师腰带」）。共计六个文件。
+- 图像：在项目根目录编写 `ASSETS.md`，用表格列出路径、来源 URL、作者与许可证——每张照片占一行（来源写「media.vibefather.ai，本模板专属制作」，作者写「VibeFather」，许可证写「随模板分发」），另加 `@fontsource/barlow-condensed`、`@fontsource/barlow`（OFL-1.1）与 `lucide-react`（ISC）三行。绝不可替换为图库网站照片（Unsplash、Pexels、Pixabay）或含人物、人脸与可读商标的图像。
+- 图标：仅使用 `lucide-react`：`PhoneCall`、`Phone`、`Menu`、`X`、`Plus`、`Check`、`ShieldCheck`、`BadgeCheck`、`Timer`、`Clock`、`Receipt`、`Wrench`、`Sparkles`、`MapPin`、`Star`、`StarHalf`、`ClipboardList`、`ArrowRight`。线宽 1.75，尺寸 16–24px，继承文本色。手写 `public/favicon.svg`：`viewBox="0 0 32 32"`，32×32 圆角矩形 `rx="7"` 填充 `#E8622A`，内绘纸白（`#FFFFFF`）扳手图形。不设其他 Logo：公司名称始终纯文字排印；保障徽章仅以简洁几何图形（盾牌、圆环、对勾、时钟）绘制，绝不仿造真实认证机构标识。
+- 字体：安装 `@fontsource/barlow-condensed` 与 `@fontsource/barlow` 并按「项目配置」在 `src/fonts.ts` 中引入，由 Vite 自动打包 woff2 字体至 `dist/`。
+- 图像：代码绘制元素：服务区域图（内联 SVG 街道、半径圆、图钉与社区点）、虚构保障徽章、选项标签、估价结果面板、脉动圆点、星级评分（含半星）与网站图标。不再添加其他位图、插画或在线地图瓦片。
 
-## 不要做
-- 不要后端、不要表单提交、不要向任何 API 发起 fetch 请求：估价器、ZIP 检查和线索表单都只在浏览器内解析（localStorage）；不向任何地方发送数据，表单中要说明这一点。
-- 这个单页上的所有链接都是锚点（./index.html#services、#pricing、#estimate、#reviews、#lead、#faq），外加由 [PHONE] 构建的 tel: 链接。
-- 一切资源自托管：字体通过 Fontsource，图标使用 npm 包或内联 SVG，图片下载到 public/images/。不要 CDN 的 <script> 或 <link> 标签，不要 Google Fonts，不要分析统计。
-- 生产构建：压缩、不生成 source map、不把 src/ 复制进 dist/、用单条命令 npm run build、输出在 dist/ 下且小于 10 MB。
-- 不要真实公司名或连锁品牌名，不要真实执照编号或认证机构（徽章形状是虚构的几何图形），不要地图瓦片或嵌入地图，不要含人脸、手、人物，或货车、工具、零件上有可辨识品牌标识的照片。
-- 除 'Est. 2009' 外，任何地方都不要出现日期或年份；网站永远不显示当天日期。
-- 除可选的页脚署名链接外，网站内绝不提及 VibeFather 或任何其他品牌；所有文案都是虚构的美式英语。
-- 在所有地方尊重 prefers-reduced-motion：禁用脉冲、数字递增、描边绘制、滑动和错落入场图钉；保留颜色/边框的悬停效果。
-- 网站必须在 1440x900 桌面端和 390x844 移动端正常工作，控制台零报错；估价器和 ZIP 检查器仅用键盘即可操作，每个交互元素都有可见的焦点环。
-- 文案保持具体：不要 lorem，不要填充内容，不要无法验证的最高级表述；每个价格、分钟数和保修条款都来自 src/content.ts。
+## 禁忌事项
+- 无后端、无表单远程提交、不向任何 API 发起请求：估价器、邮编查询与预约表单全部仅在浏览器本地（`localStorage`）完成，绝不向外发送数据，且表单文案须明确告知。
+- 本单页内所有站内链接均为页内锚点（`./index.html#services`、`#pricing`、`#estimate`、`#reviews`、`#lead`、`#faq`）以及由 [PHONE] 生成的 `tel:` 链接。
+- 全部资源本地自托管：字体经由 Fontsource、图标用 npm 包或内联 SVG、图片下载至 `public/images/`。禁止任何 CDN `<script>` 或 `<link>` 标签、禁止 Google Fonts、禁止统计分析脚本。
+- 生产构建须压缩、不生成 source map、不将 `src/` 复制到 `dist/`、仅需 `npm run build` 单条命令，且 `dist/` 体积小于 10 MB。
+- 禁用真实公司或连锁品牌名、真实执照号或认证机构名称（徽章仅用虚构几何形状）、在线地图瓦片或嵌入地图，以及出现人脸、手部、人物或车身/工具可读商标的照片。
+- 除「始于 2009」外，页面不得出现任何日期或年份；严禁显示当天日期。
+- 除可选页脚信用链接外，站点内绝不提及 VibeFather 或任何其他品牌；全部文案均为原创自然流畅的简体中文。
+- 全局遵循 `prefers-reduced-motion`：禁用脉动、数字滚动、描边绘制、滑入与错峰图钉动画，仅保留颜色/边框悬停态。
+- 页面须在 1440×900 桌面端与 390×844 移动端零控制台报错运行；估价器与邮编查询器支持纯键盘操作，每个交互元素均具备清晰可见的焦点环。
+- 文案力求具体扎实：禁止 lorem 占位文、禁止注水废话、禁止无法核实的最高级吹嘘；所有价格、时效与质保条款均出自 `src/content.ts`。
 
 ---
-— Prompt by VibeFather · https://vibefather.ai/t/home-services-quote-landing-page · CC BY-NC 4.0 (non-commercial; commercial use needs a VibeFather Pro license) · Request removal: https://vibefather.ai/takedown
+— Prompt by VibeFather · https://vibefather.ai/t/home-services-quote-landing-page · CC BY-NC 4.0（非商业用途；商业使用需购买 VibeFather Pro 许可）· 移除申请：https://vibefather.ai/takedown

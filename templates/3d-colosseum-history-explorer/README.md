@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/3d-colosseum-history-explorer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-colosseum-history-explorer/09136cc4-8a8c-4406-9fa3-b303960cdc35/webp.1ac3b96268.webp" width="100%" alt="3D Colosseum History Explorer — Interactive Roman Amphitheater Study built by MiniMax M4, Kimi K3.1 Pro and GPT-6.1 Sol"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-colosseum-history-explorer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-colosseum-history-explorer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 This history explorer presents the Colosseum as a structure you can take apart. A warm limestone model appears immediately, with open arcades, rising seats, an arena floor and a network of spaces below it. Drag to inspect the outer walls, zoom toward the center or choose a feature from the accompanying list. The model and interface are built from code, so the example does not depend on a downloaded architectural asset.
 

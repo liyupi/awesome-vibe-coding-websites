@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/racing-driver-personal-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/racing-driver-personal-website/0b4f34d2-c75f-4aaf-bef6-5e4a04f3c94d/webp.63a3d7e060.webp" width="100%" alt="Racing Driver Personal Website — Interactive 3D Helmet Racing Driver Site built by GPT-6.2 Sol, Gemini 4 Neon and Kimi K3.1 Pro"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/racing-driver-personal-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/racing-driver-personal-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 An editorial, gesture-driven personal brand website for a fictional young racing driver. Spin the sculpted Three.js 3D full-face helmet in the hero and watch it smoothly morph between three distinct season liveries as you scroll or switch editions. Explore the Season Dashboard (interactive code-drawn globe circuit calendar, round-by-round results table, and cumulative points chart), scrub a live lap replay around a Grand Prix circuit with real-time speed, gear, RPM, and G-force telemetry, inspect magnetic behind-the-scenes paddock cards, browse fictional partners, add replica helmets and merch to a local demo store cart, and generate a personalized digital Fan Club pass saved to localStorage.
 

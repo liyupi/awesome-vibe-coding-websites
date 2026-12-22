@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/stop-motion-clay-kitchen-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/stop-motion-clay-kitchen-studio/40e7af47-e3ad-46a5-a505-c2347ba36ee6/webp.895333f314.webp" width="100%" alt="Stop-Motion Clay Kitchen Studio — 3D Stop-Motion Clay Kitchen Film Studio built by GPT-6.3 Astra"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/stop-motion-clay-kitchen-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/stop-motion-clay-kitchen-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A delightfully tactile Three.js stop-motion claymation diorama and short-film director built entirely in procedural code. Explore a warm handcrafted miniature ramen and culinary counter sculpted from matte fingerprint-textured clay—complete with a simmering ceramic pot, coiled noodles, rising sculpted clay-puff steam, bamboo steamer, glowing paper lanterns, and an articulated miniature clay chef. Flip live between authentic 12fps stepped stop-motion and silky 60fps cinema, switch across three cozy bistro lighting moods, direct an eighteen-second animated cooking sequence synced to cozy marimba and kitchen foley audio, and export playable WebM shorts or 2x diorama stills.
 

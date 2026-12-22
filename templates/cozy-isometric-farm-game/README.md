@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/cozy-isometric-farm-game?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/cozy-isometric-farm-game/b7da2b77-755c-4009-88b1-d0c437cc2de6/webp.886fac82dd.webp" width="100%" alt="Cozy Isometric Farm Game — Cozy Isometric Farm Game with Day Cycle built by Kimi K3.1 Pro and DeepSeek V4.1 Flash"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/cozy-isometric-farm-game?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/cozy-isometric-farm-game?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 Cozy Isometric Farm Game is a complete, small-scale browser game built around a 6×6 field rather than a marketing page. The first screen is the playable farm: a warm SVG diorama with distinct soil states, animated crops, a changing sky, and compact controls for tools, seeds, coins, and the current day. Players till grass, plant seeds, water their crops, end the day to advance growth, and harvest ripe produce for coins. A tiny shop turns those coins back into seeds, creating a clear loop that works equally well with a mouse or a tap.
 

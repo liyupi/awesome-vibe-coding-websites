@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/single-estate-olive-oil-grove-mill?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/single-estate-olive-oil-grove-mill/6c86b48d-63d0-486c-9017-a201b4509d0a/webp.b735d5668c.webp" width="100%" alt="Single-Estate Olive Oil Grove &amp; Mill — Single-Estate Cold-Pressed Artisanal Olive Oil Mill Website built by MiniMax M4, GLM-5.4, GPT-6.2 Sol and Kimi K3.1 Pro"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/single-estate-olive-oil-grove-mill?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/single-estate-olive-oil-grove-mill?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A radiant Kinfolk and Cereal flagship for a fictional family-run Mediterranean olive grove and cold-press granite stone mill bottling early-harvest extra-virgin olive oils in UV-shielded handmade terracotta cruets. Grounded in warm travertine lime, deep grove olive, unfiltered emerald-gold, and sun-baked terracotta, the site pairs six sunlit estate plates with a signature interactive Harvest Cultivar & Polyphenol Sensory Explorer (switching Early-October Frantoio, Late-Autumn Picual, and Mountain Arbequina cultivars plus harvest window and vessel format while dynamically redrawing a live SVG 6-Axis Sensory Tasting Radar and seasonal allocation box saved to localStorage).
 

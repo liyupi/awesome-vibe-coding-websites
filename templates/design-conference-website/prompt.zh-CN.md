@@ -1,142 +1,143 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
-# 设计大会网站
+# 设计会议网站
 
-完全按照以下描述构建此网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
+请严格按照以下说明构建此网站。将其中的 [VARIABLES] 替换为你自己的内容，其余设计、结构与交互细节全部保持不变。
 
 ## 简介
-为 [BRAND] 打造的两页网站（主页和日程页）。[BRAND] 是一个小型独立的两日会议，主题为 [EVENT_TOPIC]，于 [EVENT_DATES] 在 [CITY] 举办。主页采用瑞士活动海报风格设计：纸白底色、近黑墨色、一抹朱红点缀、硬朗分隔线、编号区块，以及一个巨大的可变字体活动名称标题——当指针靠近时，字母会变得更粗更宽。页面涵盖关于、讲者（抽象代码生成肖像，悬停显示简介）、场地（手绘 SVG 地图）、含售罄档位的票务档位，以及 FAQ。日程页列出每一场会议，提供日期标签和轨道筛选，完全在浏览器端运行。所有内容均为虚构。
+为 [BRAND]（一场关于[EVENT_TOPIC]的小型独立双日设计大会，于 [EVENT_DATES] 在 [CITY] 举办）打造的双页网站（首页与日程页）。首页遵循瑞士平面活动海报的美学：纸张米白底色、近黑油墨文字、唯一朱红强调色、利落硬分隔线、带编号的章节结构，以及随光标靠近而逐字加粗加宽的巨型可变字体大会主标题。涵盖大会简介、讲者阵容（纯代码生成的抽象几何肖像，悬停/点按展开简介）、会场信息（手绘代码 SVG 街道地图）、含售罄档位的票务方案与常见问题。日程页完整列出每一场议程，内置纯前端运行的日期标签页与分会场筛选器。全站内容均为虚构原创。
 
-- 受众：[AUDIENCE]，正在决定是否购票的人，以及活动期间用手机查看日程的参会者。
-- 目标：让活动在五秒内显得值得参加，然后让访客无摩擦地到达票务档位或日程页。
-- 语调：自信、冷峻、略带主见，像设计师写给设计师的海报。短句、具体数字、不吹嘘、不用感叹号。
+- 目标受众：正在考虑购票的[AUDIENCE]，以及在会期通过手机随时查阅议程的参会者。
+- 核心目标：在五秒内传达这场大会值得奔赴的气质，再让访客毫无阻力地直达购票方案或完整日程。
+- 语气风格：自信、冷幽默且态度鲜明，仿佛设计师写给同行的印刷海报。短句干脆，给出具体数字，绝不堆砌吹捧热词，不使用感叹号。
 
 ## 技术栈
 - 框架：Vite 5 + React 18 + TypeScript
 - 样式：Tailwind CSS 3.4
-- 库：react (MIT)、react-dom (MIT)、motion (MIT)、lucide-react (ISC)、@fontsource-variable/anybody (OFL-1.1)、@fontsource-variable/inter (OFL-1.1)、@fontsource/jetbrains-mono (OFL-1.1)、vite (MIT)、@vitejs/plugin-react (MIT)、typescript (Apache-2.0)、tailwindcss (MIT)、postcss (MIT)、autoprefixer (MIT)
-- 构建：`npm run build` → 静态文件输出到 `dist/`。无后端、无服务端代码、无外部 API。
-- 初始化设置：
-  - 使用 Vite 的 react-ts 模板搭建脚手架；package.json 脚本："dev": "vite"，"build": "tsc -b && vite build"，"preview": "vite preview"。
-  - 项目根目录下有两个真实的 HTML 入口文件：index.html（挂载 src/home.tsx）和 schedule.html（挂载 src/schedule.tsx）。每个文件都包含 <title>[BRAND] — [EVENT_TOPIC] conference</title>（schedule 页面为：<title>Schedule — [BRAND]</title>）以及 <link rel="icon" href="./favicon.svg">。
-  - vite.config.ts：base: './'，plugins: [react()]，build: { sourcemap: false, rollupOptions: { input: { main: 'index.html', schedule: 'schedule.html' } } }。
-  - public/favicon.svg：一个 32×32 的朱红色 #FF4A1C 正方形，中心有一个半径为 9 的黑色 #141414 圆形，除此之外没有其他内容。
-  - 字体在 src/styles.css 中通过 src/fonts.ts 里的 JS 导入语句一次性引入：import '@fontsource-variable/anybody/wdth.css'（字体族 'Anybody Variable'，wght 100–900，wdth 50–150），import '@fontsource-variable/inter'（字体族 'Inter Variable'），import '@fontsource/jetbrains-mono/400.css' 和 '@fontsource/jetbrains-mono/700.css'（字体族 'JetBrains Mono'）。两个入口文件都导入 src/fonts.ts 和 src/styles.css。
-  - tailwind.config.ts：content ['./index.html','./schedule.html','./src/**/*.{ts,tsx}']；theme.extend.colors { paper: '#F3EFE6', shade: '#E7E1D4', ink: '#141414', mute: '#6E6A62', signal: '#FF4A1C', signaldeep: '#D93A12' }；fontFamily { display: ['"Anybody Variable"','sans-serif'], sans: ['"Inter Variable"','sans-serif'], mono: ['"JetBrains Mono"','monospace'] }；keyframes marquee（from translateX(0) to translateX(-50%)）和 pinpulse（0%: scale(1) opacity 0.6; 100%: scale(2.4) opacity 0），对应动画 marquee: 'marquee 40s linear infinite' 和 pinpulse: 'pinpulse 2s ease-out infinite'。
-  - src/styles.css：@tailwind base/components/utilities；body bg-paper text-ink font-sans antialiased；添加一个 .tabular 类，设置 font-variant-numeric: tabular-nums；添加一个全局 @media (prefers-reduced-motion: reduce) 块，对所有元素设置 animation: none 和 transition-duration: 0.01ms。
-  - 所有文案、演讲嘉宾、议程场次、票档、FAQ 条目、导航链接以及跑马灯条目都以带类型的导出形式存放在 src/content.ts 中（site、nav、hero、marquee、about、speakers、venue、tiers、faq、cta、footer、schedule）。组件只从中读取数据。
-  - 共享组件位于 src/components/：Header.tsx、PosterHeadline.tsx、Marquee.tsx、SectionHead.tsx、Portrait.tsx、VenueMap.tsx、TicketDialog.tsx、CtaBand.tsx、Footer.tsx。页面位于 src/pages/Home.tsx 和 src/pages/Schedule.tsx。
-  - src/lib/useReducedMotion.ts：封装 Motion 的 useReducedMotion；每个由 JS 驱动的动画（标题、地图绘制入场、议程列表、手风琴）都会检查它，当返回 true 时渲染最终的静态状态。
+- 依赖库：react (MIT)、react-dom (MIT)、motion (MIT)、lucide-react (ISC)、@fontsource-variable/anybody (OFL-1.1)、@fontsource-variable/inter (OFL-1.1)、@fontsource/jetbrains-mono (OFL-1.1)、vite (MIT)、@vitejs/plugin-react (MIT)、typescript (Apache-2.0)、tailwindcss (MIT)、postcss (MIT)、autoprefixer (MIT)
+- 构建：`npm run build` → 输出静态文件至 `dist/`。无后端、无服务端代码、无外部 API。
+- 项目配置：
+  - 使用 Vite 的 `react-ts` 模板初始化项目；`package.json` 脚本：`"dev": "vite"`、`"build": "tsc -b && vite build"`、`"preview": "vite preview"`。
+  - 项目根目录放置两个真实 HTML 入口文件：`index.html`（挂载 `src/home.tsx`）和 `schedule.html`（挂载 `src/schedule.tsx`）。页面标题分别为 `<title>[BRAND] — [EVENT_TOPIC]大会</title>` 与 `<title>议程 — [BRAND]</title>`，均引入 `<link rel="icon" href="./favicon.svg">`。
+  - `vite.config.ts`：`base: './'`、`plugins: [react()]`、`build: { sourcemap: false, rollupOptions: { input: { main: 'index.html', schedule: 'schedule.html' } } }`。
+  - `public/favicon.svg`：32×32 朱红 `#FF4A1C` 正方形，正中放置半径 9 的纯黑 `#141414` 圆形，再无其他元素。
+  - 字体在 `src/fonts.ts` 中通过 JS 统一导入：`import '@fontsource-variable/anybody/wdth.css'`（字体族 `'Anybody Variable'`，`wght 100–900`、`wdth 50–150`）、`import '@fontsource-variable/inter'`（字体族 `'Inter Variable'`）、`import '@fontsource/jetbrains-mono/400.css'` 与 `'@fontsource/jetbrains-mono/700.css'`（字体族 `'JetBrains Mono'`）。两个入口文件均引入 `src/fonts.ts` 与 `src/styles.css`。
+  - `tailwind.config.ts`：`content: ['./index.html','./schedule.html','./src/**/*.{ts,tsx}']`；`theme.extend.colors` 定义 `{ paper: '#F3EFE6', shade: '#E7E1D4', ink: '#141414', mute: '#6E6A62', signal: '#FF4A1C', signaldeep: '#D93A12' }`；`fontFamily` 定义 `{ display: ['"Anybody Variable"','sans-serif'], sans: ['"Inter Variable"','sans-serif'], mono: ['"JetBrains Mono"','monospace'] }`；`keyframes` 定义 `marquee`（从 `translateX(0)` 到 `translateX(-50%)`）和 `pinpulse`（`0%: scale(1) opacity 0.6`；`100%: scale(2.4) opacity 0`），对应 `animation: { marquee: 'marquee 40s linear infinite', pinpulse: 'pinpulse 2s ease-out infinite' }`。
+  - `src/styles.css`：引入 `@tailwind base/components/utilities`；body 设 `bg-paper text-ink font-sans antialiased`；添加 `.tabular` 类设置 `font-variant-numeric: tabular-nums`；添加全局 `@media (prefers-reduced-motion: reduce)` 规则将全部元素设为 `animation: none` 且 `transition-duration: 0.01ms`。
+  - 全部文案、讲者、议程、票档、FAQ、导航链接与跑马灯条目集中存放在 `src/content.ts` 中以强类型导出（`site`、`nav`、`hero`、`marquee`、`about`、`speakers`、`venue`、`tiers`、`faq`、`cta`、`footer`、`schedule`），组件仅从中读取。
+  - 共享组件位于 `src/components/`：`Header.tsx`、`PosterHeadline.tsx`、`Marquee.tsx`、`SectionHead.tsx`、`Portrait.tsx`、`VenueMap.tsx`、`TicketDialog.tsx`、`CtaBand.tsx`、`Footer.tsx`。页面位于 `src/pages/Home.tsx` 与 `src/pages/Schedule.tsx`。
+  - `src/lib/useReducedMotion.ts`：封装 Motion 的 `useReducedMotion`；所有 JS 驱动动画（可变字体标题、地图描边绘制、议程列表过渡、手风琴）均需检查该状态并在开启时直接渲染最终静态画面。
 
 ## 变量
-- [BRAND] — 活动名称（用作巨型海报标题）（默认："Kernfolk"）。5–10 个字母的单个单词最适合逐字母标题效果。
-- [EVENT_TOPIC] — 会议主题（默认："independent web design"）
-- [CITY] — 主办城市（虚构或真实均可，不使用真实场馆名称）（默认："Port Ellery"）
-- [EVENT_DATES] — 活动的两天（默认："June 11–12"）。日期标签显示为 'Day 1 — Thu 11 June' 和 'Day 2 — Fri 12 June'；请根据你的日期调整星期几。
-- [AUDIENCE] — 参会人群（默认："designers and front-end developers who still hand-build the web"）
-- [CREDIT] — 在页脚保留一个小型 "Template by VibeFather" 链接，指向 https://vibefather.ai/t/design-conference-website（默认：是；删除此行即可移除）
+- [BRAND] — 大会名称（用作巨型海报主标题）（默认值：「字距集」）。若使用 5–10 个英文字母词（如 Kernfolk），最能呈现 `Anybody Variable` 逐字字宽与字重的可变字体交互效果。
+- [EVENT_TOPIC] — 大会聚焦主题（默认值：「独立网页设计」）
+- [CITY] — 举办城市（虚构或真实城市均可，勿使用真实场馆名）（默认值：「海湾港」）
+- [EVENT_DATES] — 两天会期（默认值：「6 月 11–12 日」）。日程标签显示为「第一天 — 6 月 11 日 周四」与「第二天 — 6 月 12 日 周五」，请按你的日期相应调整星期。
+- [AUDIENCE] — 目标参会群体（默认值：「依然坚持亲手打磨网页的设计师与前端开发者」）
+- [CREDIT] — 在页脚保留一行小字「Template by VibeFather」并链接至 https://vibefather.ai/t/design-conference-website（默认值：yes；删除此行即可移除）
 
-Pages & Sections 下的文案是按默认值撰写的。如果你的取值不同，请为它们重写每一个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块作为键，以便之后无需改动组件即可替换内容。
+下方「页面与区块」中的示例文案均基于默认值编写。如果你的变量值不同，请按相同的长度、语气和结构重写每一处标题、段落、标签与配图说明；布局、配色、字体与动效保持原样。
+请将全部文案、图片路径与链接集中存放在单个内容文件（如 `src/content.ts`）中并按区块索引，方便日后无需改动组件即可替换内容。
 
-## 设计
-### 颜色
-- Paper `#F3EFE6` — 页面背景，除 Ink 色带外处处使用
-- Shade `#E7E1D4` — 肖像背景、日程中的分隔行、地图陆地、卡片悬停填充
-- Ink `#141414` — 所有文本、2px 线条和边框、跑马灯和页脚背景、活动标签填充
-- Mute `#6E6A62` — 次要文本：角色、元标签、时长、地图街道标签
-- Signal `#FF4A1C` — 唯一强调色：主按钮、主视觉圆盘（multiply）、区块编号、售罄印章、地图图钉、CTA 色带背景、焦点环
-- Signal Deep `#D93A12` — 仅 Signal 按钮的悬停状态
+## 设计规范
+### 色彩
+- 纸张米白 Paper `#F3EFE6` — 除油墨黑区块外全站页面背景色
+- 浅灰纸 Shade `#E7E1D4` — 讲者肖像底色、日程休息行底色、地图陆地与卡片悬停背景色
+- 油墨黑 Ink `#141414` — 全部文字、2px 分隔线与边框、跑马灯与页脚背景色、激活标签页背景色
+- 柔炭灰 Mute `#6E6A62` — 次要文字：头衔、元信息标签、时长与地图街名标注
+- 信号朱红 Signal `#FF4A1C` — 全站唯一强调色：主按钮、英雄区叠印圆盘（multiply）、区块编号、售罄印章、地图坐标点、CTA 色带背景与焦点环
+- 深朱红 Signal Deep `#D93A12` — 仅用于信号朱红按钮的悬停状态
 
-### 排版
-- Display（海报标题、区块标题、演讲者姓名、价格、大号时间）：Anybody Variable（OFL），字重 300/600/800/900
-- Body（段落、简介、FAQ 回答、按钮）：Inter Variable（OFL），字重 400/500/600
-- Mono（元信息行、标签、曲目名称、跑马灯、地图标签、移动端场次时间）：JetBrains Mono（OFL），字重 400/700
+### 字体排版
+- 展示字体（海报主标题、区块标题、讲者姓名、票价、大号起始时间）：Anybody Variable (OFL)，字重 300/600/800/900
+- 正文字体（段落、讲者简介、FAQ 回答、按钮）：Inter Variable (OFL)，字重 400/500/600
+- 等宽字体（元信息行、标签、分会场名、跑马灯、地图标注、移动端议程时间）：JetBrains Mono (OFL)，字重 400/700
 
 ### 布局与动效
-- 间距：12 列网格，最大宽度 1440px，桌面端侧边内边距 40px / 移动端 20px，列间距 24px。区块之间由全出血的 2px Ink 线条分隔，桌面端垂直内边距 120px / 移动端 72px。卡片内部使用 24px 内边距。每个区块以 SectionHead 开场：一行，编号为 Signal 色（Anybody 900，20px，例如 '02'），后接标题，使用 Anybody 800、font-stretch 85%、大写、clamp(40px, 6vw, 88px)、line-height 0.9，下方为 2px Ink 线条，间距 32px。
-- 圆角：处处为 0：按钮、卡片、标签、对话框和输入框均为直角。唯一圆形的元素是图形中的圆（主视觉圆盘、肖像、地图图钉）。
-- 动效：海报标题：每个字母为独立的 span；在 pointermove（桌面端）时，requestAnimationFrame 循环计算指针到每个字母中心的距离 d，并根据 t = 1 − smoothstep(0, 360px, d) 设置 font-variation-settings 的 'wght' 和 'wdth'：wght = 300 + 600·t，wdth = 60 + 80·t。当前值以每帧 0.14 的 lerp 系数缓动趋近目标值。当指针离开主视觉区域时，目标值回归静止状态（wght 300，wdth 60）。
-- 动效：在 (pointer: coarse) 或无指针移动达 4s 的设备上，一个位于标题垂直中心的虚拟指针从左到右再返回扫过该词，每 7s 完成一个完整周期（x = centre + sin(time) · half width）。
-- 动效：标题适配：在加载时和调整大小时，设置 font-size 使该词在每字母 wght 900 / wdth 140 下适配容器，上限为 300px。该词在任何指针位置下都不会换行或溢出。
-- 动效：区块显现：SectionHead 和每个区块的第一个块在 20% 可见时（Motion whileInView，once: true），以 600ms ease [0.2, 0.7, 0.2, 1] 淡入并上移 24px。
-- 动效：跑马灯：Ink 色带，内容在一个轨道中重复两次，translateX 0 → −50% 以 40s 线性无限循环；悬停时暂停。
-- 动效：按钮：悬停时背景变为 Signal Deep（或 Ink 按钮变为 Signal），标签的箭头右移 4px，150ms。Focus-visible：3px Signal 轮廓，偏移 3px。
-- 动效：减少动态效果：标题以 wght 800 / wdth 100 静态渲染，无指针跟踪，跑马灯静态并换行，无显现效果，地图完整绘制，日程和手风琴即时切换。
-- 图像：无照片、无位图。所有图形均以代码绘制：主视觉圆盘（CSS）、抽象演讲者肖像（SVG，由演讲者姓名的种子随机函数生成）、场地街道地图（内联 SVG）、favicon（SVG）。图标仅来自 lucide-react。叠印理念：Signal 形状位于 Ink 之上或之后，使用 mix-blend-mode: multiply，使重叠部分呈现更深的红黑色，如同两种油墨相互叠印。
+- 间距：12 栏网格，最大宽度 1440px，左右内边距桌面端 40px / 移动端 20px，栏间距 24px。各区块之间用全出血 2px 油墨黑细线分隔，上下内边距桌面端 120px / 移动端 72px。卡片内边距 24px。每个区块均以 `SectionHead` 开场：首行为信号朱红编号（Anybody 900，20px，如「02」）接 Anybody 800（`font-stretch: 85%`、全大写、`clamp(40px, 6vw, 88px)`、行高 0.9）区块标题，下方 32px 间距配 2px 油墨黑横线。
+- 圆角：全站 0px 直角——按钮、卡片、标签芯片、弹窗与输入框均为锐利直角。仅有的圆形元素出现在图形视觉中（英雄区圆盘、抽象肖像几何体、地图坐标点）。
+- 动效：海报主标题：每个字符独立包在 `<span>` 中；桌面端监听 `pointermove`，在 `requestAnimationFrame` 循环中计算光标到每个字符中心的距离 `d`，由 `t = 1 − smoothstep(0, 360px, d)` 算出目标 `font-variation-settings`：`wght = 300 + 600·t`、`wdth = 60 + 80·t`，每帧以线性插值系数 `0.14` 缓动逼近目标。光标离开英雄区后平滑回落至静止态（`wght 300, wdth 60`）。
+- 动效：在粗指针设备 `(pointer: coarse)` 或连续 4 秒无指针移动时，启用位于主标题垂直中线的虚拟光标左右往返扫描，每 7 秒完成一次完整周期（`x = centre + sin(time) · half width`）。
+- 动效：主标题自适应字号：页面加载与窗口缩放时计算 `font-size`，保证所有字符在 `wght 900 / wdth 140` 满宽状态下仍能严丝合缝适配容器宽度，字号上限 300px。无论光标移到何处，标题绝不折行或溢出。
+- 动效：区块显现：`SectionHead` 与各区块首个内容块在可见度达 20% 时（Motion `whileInView`，`once: true`）以 600ms 缓动 `[0.2, 0.7, 0.2, 1]` 上浮 24px 淡入。
+- 动效：跑马灯：油墨黑底色带，单条轨道内重复渲染两遍内容，40s `linear infinite` 从 `translateX(0)` 滚至 `translateX(-50%)`，悬停暂停。
+- 动效：按钮：悬停时背景切换为深朱红（油墨黑按钮切为信号朱红），文字旁箭头右移 4px，过渡 150ms。`focus-visible` 显示 3px 信号朱红外轮廓，偏移 3px。
+- 动效：减弱动态效果：主标题固定以 `wght 800 / wdth 100` 静态呈现并关闭光标追踪，跑马灯静止换行，关闭滚动显现，地图直接显示完整线稿，日程筛选与手风琴瞬时切换。
+- 图像与视觉风格：零照片、零位图。全部图形均由代码绘制：英雄区大圆盘（CSS）、基于讲者姓名随机种子的抽象几何肖像（SVG）、会场街道地图（内联 SVG）与 favicon（SVG）。图标仅来自 `lucide-react`。核心印刷叠印理念：朱红几何体与油墨黑文字之间应用 `mix-blend-mode: multiply`，使重叠处呈现出更深沉的暗红黑，宛如两版专色油墨套印。
 
 ## 页面与区块
-### 首页（`index.html`）
-1. **页眉** — 左侧字标：一个 14px 的 Signal 方块，后接 'KERNFOLK'，使用 Anybody 900 字体，font-stretch 120%，22px，letter-spacing 0.02em。中间链接：Speakers（./index.html#speakers）、Venue（./index.html#venue）、Tickets（./index.html#tickets）、FAQ（./index.html#faq）、Schedule（./schedule.html）。右侧：Signal 按钮 'Get tickets'，链接到 ./index.html#tickets。在日程页面上，Schedule 链接显示 3px 的 Signal 下划线。
-   布局：顶部粘性定位，高度 64px，Paper 背景，2px Ink 底部边框，链接使用 Inter 500 15px，间距 32px。低于 900px 时，中间链接和按钮折叠为一个 44px 的方形 Ink 按钮，内含 lucide Menu 图标；点击后打开全屏 Ink 覆盖层，五个链接以 Anybody 800 48px Paper 文字堆叠排列，底部有一个 Signal 'Get tickets' 按钮，以及一个 X 图标用于关闭。Escape 键可关闭；打开时焦点被限制在内部。
-   动效：覆盖层从顶部滑下，历时 300ms；链接以 40ms 间隔交错进入。
-2. **主视觉海报** — 元信息行使用 JetBrains Mono 400 13px 大写，三项之间以 2px Ink 竖线分隔：'N°01 — A conference on independent web design'、'June 11–12'、'Port Ellery'。标题：'KERNFOLK'（即 [BRAND] 值，大写）。其下为两列行：左侧为 Inter 500 22px 段落，最大 30ch：'Two days of talks, workshops and crits for designers and front-end developers who still hand-build the web.' 右侧：两个按钮，Signal 'Get tickets →'（./index.html#tickets）和 2px Ink 描边的 'See the schedule →'（./schedule.html）。底部统计行，四个单元格以 2px Ink 线分隔：'2' 天、'10' 场演讲、'4' 场工作坊、'3' 个分会场——数字使用 Anybody 900 64px 等宽数字，标签使用 Mono 13px 大写 Mute 色。
-   布局：高度 min(100vh − 64px, 900px)，内容按列布局，元信息行在顶部，标题在垂直居中位置横跨全部 12 列，段落/按钮行在其下方，统计行固定在底部并带 2px Ink 顶部边框。一个直径 42vw（最大 620px）的 Signal 圆形位于标题右半部分后方，其圆心在首屏的 72% x / 46% y 处，标题文字使用 mix-blend-mode: multiply，使重叠的墨色显得更深。标题使用 Anybody Variable，大写，line-height 0.82，居中，white-space nowrap。在移动端（390px）圆盘为 70vw，居中于最后三个字母后方，段落和按钮堆叠，按钮占满宽度，统计变为 2×2 网格。
-   动效：逐字母的指针响应式字重和字宽，如设计 → 动效中所述，触摸时自动扫过。加载时字母从 wght 100 / wdth 50 动画到静止状态，历时 900ms，每字母间隔 50ms，圆盘从 0.6 缩放到 1，历时 900ms。
-3. **事实跑马灯** — 项目使用 JetBrains Mono 700 18px 大写 Paper 色：'June 11–12'、'Port Ellery'、'10 talks'、'4 workshops'、'3 tracks'、'Poster night'、'No sponsors on stage'、'Coffee all day'。项目之间为 lucide Asterisk 图标 18px，Signal 色。
-   布局：全出血 Ink 色带，高度 56px，项目垂直居中，间距 32px，单行重复两次以实现无缝循环。
-   动效：持续向左滚动，每循环 40s，悬停时暂停；减少动效模式下为静态。
-4. **01 关于** — SectionHead '01' / 'About'。陈述：'Kernfolk is a small, independent conference for people who still hand-build the web. No sponsors on stage, no product demos — ten talks, four workshops and a lot of opinions about type.' 然后三列，每列有一个 Mono 13px 大写标签和一个 Inter 17px 段落：'Talks' — 'Forty-five minutes, one stage, no parallel keynotes. Every talk ends with ten minutes of real questions.'；'Workshops' — 'Twenty seats each, laptops open. You leave with code you wrote, not slides you photographed.'；'Crits' — 'Bring a homepage, get honest feedback from people who ship for a living. Kind, specific, fast.'
-   布局：陈述横跨第 3–12 列，使用 Anybody 600，font-stretch 100%，clamp(28px, 3.4vw, 48px)，line-height 1.1；第 1–2 列放置一个垂直 Mono 标签 'WHY COME'，旋转 −90°。三列位于下方，为 3 列网格，带 2px Ink 顶部边框，间距 48px。移动端：陈述占满宽度，垂直标签隐藏，列堆叠。
-   动效：陈述逐行显现（按句子拆分），每行向上淡入 16px，间隔 80ms。
-5. **02 演讲者** — SectionHead '02' / 'Speakers'。八张卡片（姓名 — 角色，工作室 — 演讲 — 简介）：1) Mara Okonkwo-Felt — Type designer, Halfmoon Type — 'Variable fonts as interface' — 'Draws typefaces for screens first and print second. Has opinions about optical sizes that she will share at length.' 2) Jun Arakawa-Penn — Front-end lead, Fernway — 'CSS that survives five redesigns' — 'Has maintained the same stylesheet through three rebrands and one acquisition. Writes about cascade layers.' 3) Sølvi Brandt — Creative director, Studio Lintel — 'Opening: Why the web still needs posters' — 'Runs a six-person studio that makes identities for cultural venues. Prints her own gig posters on weekends.' 4) Ravi Castellanos — Accessibility lead, Northgrid — 'Contrast is a layout decision' — 'Audits public-sector sites and teaches designers to read a screen reader transcript like a storyboard.' 5) Edda Quist — Illustrator and creative coder — 'Generative art without the gimmick' — 'Makes plotter drawings from code and code from plotter drawings. Teaches SVG to people who think they hate maths.' 6) Nnamdi Hale — Performance engineer, Lowtide — 'The 14 KB homepage' — 'Gets landing pages under one round trip for a living. Will audit your site in the hallway if you ask.' 7) Clio Marchetti-Sun — Design systems, independent — 'Tokens for small teams' — 'Builds design systems for teams of three to thirty. Believes most components should be deleted.' 8) Tove Lindqvist-Reyes — Motion designer, Paper Engine — 'Motion that respects the reader' — 'Animates interfaces for news sites and insists every transition must earn its 200 milliseconds.' 网格下方有一个链接 'Full schedule →' 指向 ./schedule.html。
-   布局：桌面端为 4 列网格，平板和移动端为 2 列，零间距，使用合并的 2px Ink 边框（每张卡片有右边框和下边框；网格有上边框和左边框）。每张卡片是一个 button 元素，带 aria-expanded：顶部为 4:5 宽高比的肖像 SVG，然后 20px 内边距，姓名使用 Anybody 800，font-stretch 90% 24px，角色和工作室使用 Inter 400 14px Mute 色，演讲标题使用 Mono 400 13px，带一个 10px Signal 方形项目符号。简介面板：绝对定位在肖像底部 55% 之上，Ink 背景，Paper Inter 15px 文字，20px 内边距。
-   动效：悬停或聚焦（桌面端）或轻触（触摸端，切换 aria-expanded）时，简介面板从 translateY(100%) 滑到 0，历时 240ms ease-out，每个肖像形状按各自预设角度（±8–20°）旋转，历时 400ms。悬停时卡片背景从 Paper 变为 Shade。
-6. **肖像生成器（演讲者使用的组件）** — Portrait.tsx 根据演讲者姓名渲染一个 240×300 的 SVG。种子 = 姓名的 FNV-1a 32 位哈希；随机 = mulberry32(seed)。背景矩形填充 Shade。绘制恰好三个形状，从 [完整圆形、半圆、四分之一圆、方形、三角形、3 条纹带] 中选取，每个形状在框架内随机位置（可能溢出边缘），大小 90–200px，旋转为 45° 的倍数。形状 1 为 Ink，形状 2 为 Signal 并带 mix-blend-mode multiply，形状 3 为 Paper。添加一条 2px Ink 框架线，内缩 12px。相同姓名始终生成相同肖像。
-   布局：填充每张演讲者卡片的肖像区域，preserveAspectRatio xMidYMid slice，aria-hidden，演讲者姓名由卡片文字提供。
-   动效：形状带有 CSS transition transform 400ms，以便卡片悬停时可以旋转它们。
-7. **03 场地** — SectionHead '03' / 'Venue'。左列：场地名称 'The Print Hall'，使用 Anybody 800 40px，地址 '14 Ropewalk Lane, Port Ellery' 使用 Mono 15px，一段文字 'A former print works by the river, now one big room, two workshop studios and a courtyard for poster night.' 然后三行，带 lucide 图标（24px，stroke 2）和 Inter 16px 文字：TrainFront — '8 minutes on foot from Harbour Station'；Bike — 'Covered bike racks at the north gate'；Accessibility — 'Step-free entrance, hearing loop in every room'。
-   布局：第 1–5 列文本，第 6–12 列地图。地图是内联 SVG viewBox 0 0 700 520，位于 2px Ink 边框中：Shade 陆地；一条河为 56px 宽的 Paper 色带，两侧各有一条 2px Ink 边缘，从 (0,430) 经 (350,380) 弯曲至 (700,450)；五条街道为 Ink 描边——Ropewalk Lane 水平位于 y=210（6px），Tanner Street 水平位于 y=110（3px），Quay Road 沿河在其上方 40px 处（6px），Mill Row 垂直位于 x=240（3px），Bell Street 垂直位于 x=470（3px）；一条铁路为 4px Ink 线，带 10px 白色虚线，从 (0,60) 到 (700,160)，以及一个 24×12 Ink 矩形，标注为 'HARBOUR STATION'，位于 (90,70)；街道之间的街区填充 45° Ink 斜线，不透明度 8%。街道标签使用 JetBrains Mono 400 11px 大写 Mute，沿街道排列。场地图钉位于 (470,210)：一个 Signal 圆 r=14，带 3px Ink 圆环，其后有一个脉冲环，右侧一个 Ink 标签上使用 Mono 700 12px 标签 'THE PRINT HALL'。一个小型指北针和 100 m 比例尺位于左下角。移动端：地图全宽位于文本上方。
-   动效：当地图进入视口 30% 时，每条街道和铁路使用 stroke-dashoffset 从全长到 0 绘制，持续 1200ms，错开 120ms；然后图钉从上方 20px 处落下，不透明度 0→1，持续 300ms；图钉的脉冲环持续运行 pinpulse 关键帧。
-8. **04 Tickets** — SectionHead '04' / 'Tickets'。三张档位卡片：1) 'Early Bird' — '€190' — 'Both days, all talks, poster night' — 状态 SOLD OUT。2) 'Regular' — '€290' — 标签 'Most picked' — 'Both days, all talks, one workshop seat, poster night, lunch both days' — 按钮 'Get Regular →'。3) 'Studio Pack' — '€1,240' — 'Five Regular tickets for one team. Swap names any time before the event.' — 按钮 'Get Studio Pack →'。卡片下方一行 Mono 13px：'Twenty free community tickets are held for students and people between jobs — see the FAQ.' 档位按钮打开 TicketDialog：一个原生 <dialog>，标题为 'Tickets open through our ticketing partner'，正文为 'This page is a static site and does not take payments. Link this button to your ticket provider.'，以及一个 'Close' 按钮。
-   布局：3 列网格，24px 间距，每张卡片 2px Ink 边框，32px 内边距：档位名称使用 Mono 700 14px 大写，价格使用 Anybody 900，font-stretch 110% 72px 等宽数字，一条 2px 分隔线，功能文本使用 Inter 16px，按钮固定在底部（全宽，56px 高）。Regular 卡片为反色：Ink 背景，Paper 文本，Signal 按钮，以及一个 Signal 'Most picked' 标签悬挂在顶部边框右侧上方。Early Bird 卡片显示售罄状态：价格被一条 4px Signal 线划掉，文本为 Mute，一个 'SOLD OUT' 印章使用 Anybody 900 32px Signal，带 3px Signal 边框，旋转 −12° 覆盖在卡片中心上方，以及一个禁用按钮 'Sold out'（aria-disabled，Shade 背景，不可点击）。移动端：卡片堆叠，Regular 在前。
-   动效：卡片在显现时淡入上移 24px，错开 100ms；印章在卡片之后以从 1.4 到 1 的缩放和不透明度 0→1 落下，持续 260ms。对话框淡入并从 0.96 缩放到 1，持续 180ms。
-9. **05 FAQ** — SectionHead '05' / 'FAQ'。六个问题和答案：'Is there a code of conduct?' — 'Yes. It applies to talks, workshops, poster night and every chat channel. Three named volunteers handle reports on site.'；'Are the talks recorded?' — 'Main stage talks are recorded and published a month later. Workshops and crits are not recorded.'；'Is the venue accessible?' — 'Step-free from the street, a hearing loop in every room, quiet room on the first floor, and reserved seats at the front.'；'Can I get a refund?' — 'Full refund up to 30 days before the event. After that you can transfer your ticket to someone else for free.'；'How do the community tickets work?' — 'Twenty free places for students and people between jobs. Write two sentences about what you build; we pick by lottery.'；'Is food included?' — 'Lunch and coffee both days on Regular and Studio Pack tickets. Vegetarian by default, vegan and gluten-free on request.'
-   布局：第 1–4 列：一条 Mono 13px 注释 'Still stuck? hello@kernfolk.example' 作为 mailto 链接。第 5–12 列：手风琴列表，每一项是一个按钮行，带 2px Ink 顶部分隔线（最后一项还有底部线），问题使用 Anybody 600，font-stretch 95% 28px（移动端 22px），右侧一个 lucide Plus 图标 28px；答案为 Inter 17px Mute，最大 60ch，24px 底部内边距。一次只打开一项；第一项默认打开。按钮具有 aria-expanded 和 aria-controls。
-   动效：答案高度从 0 → auto 动画，持续 240ms（Motion AnimatePresence 配合 height），Plus 旋转 45° 形成 X，打开的问题文本变为 Signal。
-10. **CTA 横幅** — 大字行：'Two days. One room full of people who care about type.' 按钮 'Get tickets →'（./index.html#tickets）和一个文本链接 'Read the schedule'（./schedule.html）。
-   布局：全出血 Signal 背景，120px 垂直内边距，行使用 Anybody 900，font-stretch 80% 大写，clamp(44px, 7vw, 120px)，行高 0.9，Ink 文本，最大 14ch；按钮为 Ink 配 Paper 文本，位于下方，链接在旁边。一个 30vw 的大 Ink 圆从右边缘半裁剪，使用 mix-blend-mode multiply。
-   动效：行逐词显现，每个词上升 30px，不透明度 0→1，间隔 60ms。
-11. **页脚** — 字标，然后是 'June 11–12 · The Print Hall · Port Ellery'。链接列：'Event'（Schedule、Speakers、Venue、Tickets、FAQ——文件名链接），'Contact'（hello@kernfolk.example，Code of conduct → ./index.html#faq）。底部行：'© Kernfolk. All names and content are fictional.'，右侧为保留时的署名链接。
-   布局：Ink 背景，Paper 文本，80px 顶部内边距。字标巨大：'KERNFOLK' 使用 Anybody 900，font-stretch 140%，宽度填满容器（使用与 hero 相同的 fit 函数适配），Paper，位于页脚最底部，基线处裁剪 12%。链接列在其上方，12 列网格（每列 3 列），Mono 13px 大写标题，Inter 15px 链接，Signal 悬停。底部行 Mono 12px Mute，带 1px Paper/20% 顶部分隔线。
+### 首页 (`index.html`)
+1. **顶部导航栏** — 左侧品牌标：14px 信号朱红小方块后接 Anybody 900（`font-stretch: 120%`，22px，字距 `0.02em`）的「[BRAND]」。中间导航链接：「讲者」（`./index.html#speakers`）、「会场」（`./index.html#venue`）、「票务」（`./index.html#tickets`）、「常见问题」（`./index.html#faq`）、「议程」（`./schedule.html`）。右侧：信号朱红按钮「获取门票」（链接 `./index.html#tickets`）。在日程页上，「议程」链接下方带有 3px 信号朱红下划线。
+   布局：顶部吸顶，高 64px，纸张米白底色，2px 油墨黑底边框，链接为 Inter 500 15px、间距 32px。900px 以下中间链接与购票按钮收起为 44px 方形油墨黑菜单按钮（Lucide `Menu` 图标），点击展开全屏油墨黑遮罩层：纵向堆叠五项 Anybody 800 48px 纸张白链接、底部置信号朱红「获取门票」按钮、右上配 `X` 关闭按钮。支持 `Escape` 关闭且打开时锁定焦点循环。
+   动效：全屏遮罩 300ms 自顶向下滑入，五项链接间隔 40ms 错峰入场。
+2. **海报英雄区** — 顶部元信息行（JetBrains Mono 400 13px 全大写），三段内容由 2px 油墨黑竖线分隔：「N°01 — 一场关于[EVENT_TOPIC]的大会」、「[EVENT_DATES]」、「[CITY]」。中央巨型主标题：「[BRAND]」（全大写显示）。下方双栏行：左侧为 Inter 500 22px（`max-width: 30ch`）导语：「两天的主题演讲、动手工作坊与作品评图，献给[AUDIENCE]。」右侧两枚按钮：信号朱红「获取门票 →」（`./index.html#tickets`）与 2px 油墨黑描边「查看完整议程 →」（`./schedule.html`）。底部数据行四格，由 2px 油墨黑竖线分隔：「2」天会期、「10」场演讲、「4」场工作坊、「3」条分会场——数字为 Anybody 900 64px 等宽数字（`.tabular`），标签为 Mono 13px 全大写柔炭灰。
+   布局：高度 `min(100vh − 64px, 900px)`，纵向弹性布局：元信息置顶、主标题垂直居中横跨全部 12 栏、导语与按钮行居下、数据行配 2px 油墨黑顶线贴底。直径 `42vw`（上限 620px）的信号朱红圆盘置于主标题右半后方，圆心位于英雄区 `72% x / 46% y`，主标题文字设 `mix-blend-mode: multiply` 呈现油墨叠印质感。主标题使用 Anybody Variable 全大写、行高 0.82、居中、`white-space: nowrap`。移动端（390px）圆盘为 `70vw` 居于末尾几字后方，导语与按钮纵向堆叠且按钮全宽，数据行变为 2×2 网格。
+   动效：按「设计规范 → 动效」实现逐字光标响应字重/字宽与触屏自动扫描。页面加载时各字以 50ms 错峰在 900ms 内从 `wght 100 / wdth 50` 舒展至静止态，圆盘同步在 900ms 内从 `scale 0.6` 放大至 `1`。
+3. **事实跑马灯** — JetBrains Mono 700 18px 全大写纸张米白条目：「[EVENT_DATES]」、「[CITY]」、「10 场演讲」、「4 场工作坊」、「3 条分会场」、「海报之夜」、「舞台零赞助商」、「全天现磨咖啡」。条目之间用 18px 信号朱红 Lucide `Asterisk` 图标隔开。
+   布局：全出血油墨黑区块，高 56px，条目垂直居中、间距 32px，单行重复两份无缝衔接。
+   动效：40s 每轮持续向左匀速滚动，悬停暂停；减弱动态效果下静止展示。
+4. **01 关于大会** — `SectionHead`「01」/「关于大会」。核心宣言：「[BRAND] 是一场写给依然坚持亲手打磨网页的人的小型独立大会。舞台没有赞助商，也没有产品推销会——只有十场真话演讲、四场动手工作坊，以及足够多关于字体的锋利观点。」下方三栏，每栏含 Mono 13px 全大写标签与 Inter 17px 段落：「主题演讲」—「每场四十五分钟，单一主舞台，不设并行演讲。每场结束留足十分钟真刀真枪的问答。」；「工作坊」—「每场限二十席，全场打开电脑实操。散场时你带走的是亲手写下的代码，而不是拍满手机的幻灯片。」；「作品评图」—「带一个首页来，听一群靠真实交付谋生的同行给出一针见血的反馈。友善、具体、不绕弯子。」
+   布局：宣言横跨 3–12 栏，采用 Anybody 600（`font-stretch: 100%`、`clamp(28px, 3.4vw, 48px)`、行高 1.1）；1–2 栏竖排旋转 `-90°` 的等宽标签「为何赴约」。下方三栏以 3 列网格排布，每栏顶部配 2px 油墨黑线，栏距 48px。移动端宣言占满全宽、隐藏竖排标签、三栏纵向堆叠。
+   动效：宣言按句拆分逐行显现，每句上浮 16px 淡入，间隔 80ms。
+5. **02 讲者阵容** — `SectionHead`「02」/「讲者阵容」。八张讲者卡片（姓名 — 职位，工作室 — 演讲题目 — 简介）：1) 玛拉·奥孔科沃-费尔特 — 字体设计师，半月字坊 —「把可变字体当作交互界面」—「先为屏幕再为纸面绘制字库。关于视觉字号她有一肚子独到见解，随时乐意详谈。」2) 荒川纯·佩恩 — 前端负责人，蕨径团队 —「扛过五次改版的 CSS 架构」—「在三次品牌重塑与一次并购中始终守住同一份样式表，常年撰文探讨级联层。」3) 索尔维·勃兰特 — 创意总监，门楣工作室 —「开幕演讲：为什么网页依然需要海报精神」—「主理六人工作室，为文化场馆设计视觉识别，周末在家亲手丝印演出海报。」4) 拉维·卡斯特利亚诺斯 — 无障碍负责人，北格设计 —「对比度本身就是布局决策」—「长期审计公共部门网站，教设计师像读分镜剧本一样阅读屏幕阅读器朗读稿。」5) 埃达·奎斯特 — 插画师兼创意编程者 —「褪去噱头的生成艺术」—「用代码驱动绘图仪作画，也把绘图仪纸稿反译成代码。擅长把 SVG 讲给自认讨厌数学的人听。」6) 恩南迪·黑尔 — 性能工程师，低潮实验室 —「14 KB 首页的诞生」—「靠把落地页压进单次往返传输内谋生。如果你在走廊拦住他，他会顺手帮你做现场性能审计。」7) 克莉奥·马尔凯蒂-孙 — 独立设计系统顾问 —「写给小团队的设计令牌」—「专为三到三十人团队搭建设计系统，坚信大多数组件其实都该删掉。」8) 托芙·林德奎斯特-雷耶斯 — 动效设计师，纸引擎 —「尊重读者的克制动效」—「为新闻媒体打磨界面动画，坚持每一处过渡都必须配得上它占用的 200 毫秒。」网格下方放链接「完整议程 →」指向 `./schedule.html`。
+   布局：桌面端 4 列、平板与移动端 2 列，零间隙并合并 2px 油墨黑边框（每卡保留右、下边框，外层网格补左、上边框）。每卡为带 `aria-expanded` 的 `<button>`：顶部 4:5 比例肖像 SVG，下方 20px 内边距依次排布 Anybody 800（`font-stretch: 90%`，24px）姓名、Inter 400 14px 柔炭灰职位与工作室，以及带 10px 信号朱红小方块的 Mono 400 13px 演讲题目。简介面板绝对定位于肖像区底部 55% 处，油墨黑背景、纸张米白 Inter 15px 文字、内边距 20px。
+   动效：桌面端悬停/聚焦或触屏点击（切换 `aria-expanded`）时，简介面板在 240ms `ease-out` 内从 `translateY(100%)` 上滑至 0，同时肖像内三个几何图形在 400ms 内各自旋转预设角度（±8–20°）。卡片背景悬停时由纸张米白切为浅灰纸。
+6. **抽象肖像生成器（讲者区块复用组件）** — `Portrait.tsx` 根据讲者姓名确定性生成 240×300 SVG：使用姓名字符串的 FNV-1a 32 位哈希作为种子，经 `mulberry32(seed)` 驱动伪随机数。背景矩形填浅灰纸 `#E7E1D4`。从 `[整圆、半圆、四分之一圆、正方形、三角形、三条纹带]` 中精准抽取三个形状，位置随机落在画幅内（允许出血裁切）、尺寸 90–200px、旋转角为 `45°` 的整数倍。图形 1 填油墨黑，图形 2 填信号朱红并设 `mix-blend-mode: multiply`，图形 3 填纸张米白。内缩 12px 处绘制一圈 2px 油墨黑细框线。同一姓名每次均生成完全一致的肖像。
+   布局：铺满讲者卡片肖像区，`preserveAspectRatio="xMidYMid slice"`，设 `aria-hidden="true"`（姓名由卡片文字承担语义）。
+   动效：各图形具备 400ms CSS `transform` 过渡，以响应卡片悬停旋转。
+7. **03 会场信息** — `SectionHead`「03」/「会场信息」。左栏：会场名「印艺大厅」（Anybody 800 40px）、地址「[CITY] 绳巷 14 号」（Mono 15px）、简介段落「由临河老印刷厂改造而成：一座开阔主厅、两间工作坊画室，外加一方举办海报之夜的露天中庭。」下方三行配 24px（`strokeWidth 2`）Lucide 图标与 Inter 16px 说明：`TrainFront` —「距海港火车站步行 8 分钟」；`Bike` —「北门入口设有遮雨单车架」；`Accessibility` —「全馆无障碍平层入口，每间厅室均配助听感应线圈」。
+   布局：1–5 栏文字、6–12 栏地图。地图为 2px 油墨黑边框内的内联 SVG（`viewBox="0 0 700 520"`）：浅灰纸陆地底色；一条 56px 宽纸张米白河道（双岸各带 2px 油墨黑描边）自 `(0,430)` 经 `(350,380)` 蜿蜒至 `(700,450)`；五条油墨黑街道——绳巷水平位于 `y=210`（6px）、制革街水平位于 `y=110`（3px）、码头路沿河岸上方 40px 弯曲并行（6px）、磨坊巷竖直位于 `x=240`（3px）、钟楼街竖直位于 `x=470`（3px）；铁路为自 `(0,60)` 至 `(700,160)` 的 4px 油墨黑线叠 10px 白色虚线，在 `(90,70)` 处绘制 `24×12` 油墨黑站块并标「海港站」；街区地块填充 8% 不透明度 `45°` 油墨黑斜纹。沿街标注 JetBrains Mono 400 11px 全大写柔炭灰街名。会场坐标点位于 `(470,210)`：半径 14 信号朱红圆外裹 3px 油墨黑环、底层叠加脉动光环，右侧配油墨黑底 Mono 700 12px 标签「印艺大厅」。左下角配迷你指北针与 100 m 比例尺。移动端地图全宽置于文字上方。
+   动效：地图进入视口 30% 时，各街道与铁路通过 `stroke-dashoffset` 从全长绘制至 0（时长 1200ms、逐条错开 120ms）；随后坐标点自上方 20px 落位并淡入（300ms），脉动光环持续执行 `pinpulse` 关键帧。
+8. **04 门票方案** — `SectionHead`「04」/「门票方案」。三张票档卡片：1)「早鸟票」—「€190」—「两天全部演讲与海报之夜」— 状态「已售罄」；2)「标准票」—「€290」— 推荐标签「最多人选」—「两天全部演讲、一场工作坊席位、海报之夜及两日午餐」— 按钮「购买标准票 →」；3)「团队套票」—「€1,240」—「五张标准票供同一团队使用，开会前随时免费更换参会人姓名。」— 按钮「购买团队套票 →」。卡片下方一行 Mono 13px 提示：「我们为在校学生与求职过渡期同行预留了 20 张免费社区票——详见常见问题。」点击可购票按钮打开 `TicketDialog`：原生 `<dialog>`，标题「门票通过合作票务平台发售」、正文「本页面为纯静态站点，不处理线上收款。请将此按钮链接至你的票务服务商。」与「关闭」按钮。
+   布局：3 列网格、间距 24px，每卡 2px 油墨黑边框、内边距 32px：票档名 Mono 700 14px 全大写、票价 Anybody 900（`font-stretch: 110%`，72px `.tabular`）、2px 横线、权益说明 Inter 16px、底部吸附全宽 56px 按钮。标准票采用反色高亮：油墨黑底、纸张米白字、信号朱红按钮，右上顶边悬挂信号朱红「最多人选」标签。早鸟票呈售罄态：票价被 4px 信号朱红斜/横线划去、文字变柔炭灰、卡片正中斜盖 `-12°` 的 Anybody 900 32px 信号朱红「已售罄」印章（3px 信号朱红框），底部为不可点击的禁用按钮「已售罄」（`aria-disabled`、浅灰纸底）。移动端纵向堆叠，标准票排首位。
+   动效：卡片以 100ms 错峰上浮 24px 显现；随后售罄印章在 260ms 内从 `scale 1.4` 砸落至 `1` 并淡入。弹窗在 180ms 内从 `scale 0.96` 淡入放大至 `1`。
+9. **05 常见问题** — `SectionHead`「05」/「常见问题」。六条问答：「大会有行为准则吗？」—「有的，适用于全部演讲、工作坊、海报之夜及所有线上讨论群。现场有三名实名志愿者专门受理反馈。」；「演讲会全程录播吗？」—「主舞台演讲均会录制并在会后一个月公开；工作坊与作品评图不录像，确保交流自在。」；「场馆无障碍条件如何？」—「从街道至展厅全程无台阶，每间厅室均配助听线圈，二楼设安静休息室，前排预留专用席位。」；「购票后可以退票吗？」—「会前 30 天内支持全额退款；逾期后可随时免费将门票转让给他人。」；「免费社区票如何申请？」—「面向学生与待业同行提供二十个免费名额。用两句话介绍你正在做的作品，我们以抽签方式发放。」；「门票包含餐饮吗？」—「标准票与团队套票均包含两日午餐与全天咖啡。默认提供蔬食，如需纯素或无麸质餐可提前备注。」
+   布局：1–4 栏放 Mono 13px 联系提示「还有疑问？hello@kernfolk.example」（`mailto:` 链接）。5–12 栏为手风琴列表：每项顶边 2px 油墨黑线（末项补底边），问题行用 Anybody 600（`font-stretch: 95%`，28px，移动端 22px）配右侧 28px Lucide `Plus` 图标；回答为 Inter 17px 柔炭灰、`max-width: 60ch`、下内边距 24px。同时仅展开一项，默认展开第一项；按钮具备 `aria-expanded` 与 `aria-controls`。
+   动效：回答通过 Motion `AnimatePresence` 在 240ms 内过渡高度 `0 → auto`，加号旋转 `45°` 变成叉号，展开项问题文字变为信号朱红。
+10. **行动号召色带** — 醒目大字：「两天时间。一屋子真正较真字体的人。」按钮「获取门票 →」（`./index.html#tickets`）及旁侧文字链接「浏览完整议程」（`./schedule.html`）。
+   布局：全出血信号朱红背景，上下内边距 120px，大字采用 Anybody 900（`font-stretch: 80%`、全大写、`clamp(44px, 7vw, 120px)`、行高 0.9、油墨黑文字、`max-width: 14ch`）；下方放油墨黑底纸张白字按钮与链接。右侧边缘半裁切一颗直径 `30vw` 的油墨黑大圆，设 `mix-blend-mode: multiply`。
+   动效：大字逐词/逐段上浮 30px 淡入，间隔 60ms。
+11. **页脚** — 品牌巨型字标与信息「[EVENT_DATES] · 印艺大厅 · [CITY]」。两列链接：「大会」（议程、讲者、会场、票务、常见问题——均指向具体文件名链接）、「联系」（`hello@kernfolk.example`、行为准则 → `./index.html#faq`）。底行：「© [BRAND]。全站姓名与内容均为虚构。」，右侧保留可选的 [CREDIT] 署名链接。
+   布局：油墨黑背景、纸张米白文字、上内边距 80px。页脚最底部放置撑满容器宽度的巨型纸张白字标「[BRAND]」（Anybody 900、`font-stretch: 140%`，采用与英雄区一致的字号自适应算法），并在基线处向下裁切 12%。上方 12 栏网格排布链接列（各占 3 栏），标题 Mono 13px 全大写，链接 Inter 15px（悬停转信号朱红）。底行 Mono 12px 柔炭灰，顶边加 1px 20% 透明纸张白细线。
 
-### 日程（`schedule.html`）
-1. **页头（Header）** — 与首页相同的 Header 组件，Schedule 链接标记为激活状态。
-   布局：与首页页头完全一致。
-2. **日程海报标题（Schedule poster title）** — Mono 13px 大写的元信息行：'Kernfolk'、'June 11–12'、'All times local'。标题 'SCHEDULE' 使用相同的 PosterHeadline 组件。一行 Inter 500 20px 的引言：'Ten talks, four workshops, two crits and one poster night across three tracks.'
-   布局：高度 60vh（最小 420px），标题按宽度适配，适配规则与 hero 相同但上限为 220px，无圆盘；取而代之的是一个 Signal 80px 的正方形位于标题框右上角，使用 mix-blend-mode multiply。底部有 2px Ink 分隔线。
-   动效：与首页 hero 相同的指针响应字母和自动扫过效果，相同的 reduced-motion 回退方案。
-3. **控制栏（Controls bar）** — 日期标签页：'Day 1 — Thu 11 June' 和 'Day 2 — Fri 12 June'。轨道标签（chips）：'All tracks'、'● Main Stage'、'■ Workshop Room'、'▲ Studio Talks'（符号以 10px SVG 形状绘制为 Ink 色，位于标签之前）。右侧计数：'Showing 11 of 11 sessions'（实时更新；休息行不计入）。
-   布局：吸附在页头下方（top 64px），Paper 背景，2px Ink 底边框，16px 垂直内边距。左侧：标签页作为分段控件（role=tablist，两个 role=tab 按钮，48px 高，Anybody 800，font-stretch 90% 18px；激活标签页为 Ink 背景 Paper 文字，未激活为透明加 2px Ink 边框）。中间：标签 36px 高，2px Ink 边框，Mono 400 13px 大写；激活标签为 Ink 背景 Paper 文字。未选择任何轨道时 'All tracks' 为激活状态；点击轨道可切换（多选），点击 'All tracks' 清除选择。右侧：计数为 Mono 13px Mute 色。移动端：标签页在第一行占满宽度，标签在第二行水平滚动，计数隐藏。激活的日期存储在 URL hash 中（#day-1 / #day-2）并在加载时恢复；方向键在标签页之间移动。
-   动效：激活标签页和标签的填充在 150ms 内交叉淡入淡出。
-4. **会话列表（Session list）** — 每个会话：时间范围、轨道、标题、演讲者。休息行（轨道为 'All'）无论筛选条件如何始终显示。Day 1：08:30–09:30 Doors and coffee（All）；09:30–10:15 Opening: Why the web still needs posters — Sølvi Brandt（Main Stage）；10:30–11:15 Variable fonts as interface — Mara Okonkwo-Felt（Main Stage）；10:30–12:30 Workshop: A type scale in CSS clamp() — Clio Marchetti-Sun（Workshop Room）；11:30–12:15 Contrast is a layout decision — Ravi Castellanos（Studio Talks）；12:30–14:00 Lunch in the courtyard（All）；14:00–14:45 CSS that survives five redesigns — Jun Arakawa-Penn（Main Stage）；14:00–16:00 Workshop: SVG maps by hand — Edda Quist（Workshop Room）；15:30–16:30 Open crits: bring a homepage — Kernfolk crew（Studio Talks）；17:00–17:45 Lightning talks, six × five minutes — Community（Main Stage）；19:00–22:00 Poster night at the Print Hall（All）。Day 2：09:00–09:30 Coffee（All）；09:30–10:15 The 14 KB homepage — Nnamdi Hale（Main Stage）；10:30–11:15 Tokens for small teams — Clio Marchetti-Sun（Studio Talks）；10:30–12:30 Workshop: Motion, reduced-motion first — Tove Lindqvist-Reyes（Workshop Room）；11:30–12:15 Generative art without the gimmick — Edda Quist（Main Stage）；12:30–14:00 Lunch in the courtyard（All）；14:00–14:45 Motion that respects the reader — Tove Lindqvist-Reyes（Main Stage）；14:00–16:00 Workshop: Variable font playground — Mara Okonkwo-Felt（Workshop Room）；15:30–16:30 Portfolio reviews — Sølvi Brandt and Ravi Castellanos（Studio Talks）；16:45–17:30 Closing panel: Small studios, long careers — Jun Arakawa-Penn and Nnamdi Hale（Main Stage）；17:30–19:00 Farewell drinks（All）。当筛选条件隐藏当天所有会话时的空状态：'Nothing on this track today.' 配一个描边按钮 'Show all tracks' 清除筛选。
-   布局：行列表，每行有 2px Ink 顶边框，24px 垂直内边距，基于 12 列网格：第 1–2 列为开始时间，Anybody 800，font-stretch 80% 40px 等宽数字，结束时间在下方以 Mono 13px Mute 色显示；第 3–4 列为轨道符号和名称，Mono 13px 大写；第 5–10 列为标题，Anybody 600，font-stretch 95% 26px，演讲者为 Inter 15px Mute 色；第 11–12 列为时长（'45 min'、'2 h'）右对齐，Mono 13px。工作坊标题上方有 Mono 11px 的 'WORKSHOP · 20 SEATS' 标签。休息行为 Shade 背景，单行：时间 Mono 15px，标签 Inter 500 16px，14px 垂直内边距。行悬停：左边缘出现 6px Signal 色条。移动端：时间和轨道在第一行（时间 Mono 700 15px），标题和演讲者在下方，时长隐藏。
-   动效：当日期或筛选条件变化时，行使用 Motion AnimatePresence 和 layout 动画：离开的行在 160ms 内淡出并上移 8px，进入的行在 200ms 内从下方 8px 处淡入，错开 25ms，剩余的行通过 layout 动画滑动到位。切换日期时整个列表淡出再淡入（180ms）。reduced motion 下为即时。
-5. **CTA 区块和页脚（CTA band and footer）** — 与首页相同的 CTA 区块和 Footer。
-   布局：与首页组件完全一致。
+### 议程页 (`schedule.html`)
+1. **顶部导航栏** — 复用首页的 `Header` 组件，且「议程」链接呈现激活态下划线。
+   布局：与首页导航栏完全一致。
+2. **议程海报页头** — Mono 13px 全大写元信息行：「[BRAND]」、「[EVENT_DATES]」、「均为当地时间」。采用同一 `PosterHeadline` 组件呈现巨型主标题「SCHEDULE」（或「大会议程」）。一行 Inter 500 20px 导语：「十场演讲、四场工作坊、两场作品评图与一场海报之夜，横跨三条分会场。」
+   布局：高度 `60vh`（最小 420px），标题按与英雄区相同的自适应规则撑满宽度但字号上限 220px，不放圆盘；改在标题框右上角叠印一枚 80px 信号朱红正方形（`mix-blend-mode: multiply`）。底部配 2px 油墨黑分隔线。
+   动效：与首页英雄区一致的逐字光标响应与触屏自动扫描，遵循相同的减弱动态效果回退规则。
+3. **筛选控制栏** — 日期标签：「第一天 — 6 月 11 日 周四」与「第二天 — 6 月 12 日 周五」。分会场筛选芯片：「全部会场」「● 主舞台」「■ 工作坊教室」「▲ 工作室分享」（几何符号为文字前 10px 油墨黑内联 SVG 形状）。右侧计数：「当前显示 11 / 11 场议程」（实时更新，不计入休息与社交时段）。
+   布局：紧贴导航栏下方吸顶（`top: 64px`），纸张米白底色、2px 油墨黑底边、上下内边距 16px。左侧为分段控件式标签栏（`role="tablist"`，两枚 `role="tab"` 按钮，高 48px，Anybody 800 `font-stretch: 90%` 18px；选中态油墨黑底纸张白字，未选中透明底 2px 油墨黑框）。中间为高 36px、2px 油墨黑框的 Mono 400 13px 全大写芯片，选中态油墨黑底纸张白字；未选具体会场时默认激活「全部会场」，点击分会场支持多选切换，点击「全部会场」清空多选。右侧 Mono 13px 柔炭灰计数。移动端首行标签全宽、次行芯片横向滚动、隐藏计数。当前日期存入 URL 哈希（`#day-1` / `#day-2`）并在加载时恢复；支持键盘左右方向键切换标签。
+   动效：选中标签与芯片背景色 150ms 平滑过渡。
+4. **议程列表** — 每条议程含时间段、分会场、题目与讲者；休息与社交行（会场标记为 `All`）不受筛选影响始终显示。第一天：`08:30–09:30` 签到与咖啡（全场）；`09:30–10:15` 开幕演讲：为什么网页依然需要海报精神 — 索尔维·勃兰特（主舞台）；`10:30–11:15` 把可变字体当作交互界面 — 玛拉·奥孔科沃-费尔特（主舞台）；`10:30–12:30` 工作坊：用 CSS `clamp()` 搭建字号阶梯 — 克莉奥·马尔凯蒂-孙（工作坊教室）；`11:30–12:15` 对比度本身就是布局决策 — 拉维·卡斯特利亚诺斯（工作室分享）；`12:30–14:00` 中庭午餐（全场）；`14:00–14:45` 扛过五次改版的 CSS 架构 — 荒川纯·佩恩（主舞台）；`14:00–16:00` 工作坊：手工编写 SVG 地图 — 埃达·奎斯特（工作坊教室）；`15:30–16:30` 开放评图：带一个首页来 — [BRAND] 筹备组（工作室分享）；`17:00–17:45` 闪电演讲（6 × 5 分钟） — 社区参会者（主舞台）；`19:00–22:00` 印艺大厅海报之夜（全场）。第二天：`09:00–09:30` 晨间咖啡（全场）；`09:30–10:15` 14 KB 首页的诞生 — 恩南迪·黑尔（主舞台）；`10:30–11:15` 写给小团队的设计令牌 — 克莉奥·马尔凯蒂-孙（工作室分享）；`10:30–12:30` 工作坊：以减弱动态效果优先的界面动效 — 托芙·林德奎斯特-雷耶斯（工作坊教室）；`11:30–12:15` 褪去噱头的生成艺术 — 埃达·奎斯特（主舞台）；`12:30–14:00` 中庭午餐（全场）；`14:00–14:45` 尊重读者的克制动效 — 托芙·林德奎斯特-雷耶斯（主舞台）；`14:00–16:00` 工作坊：可变字体实验场 — 玛拉·奥孔科沃-费尔特（工作坊教室）；`15:30–16:30` 作品集一对一复盘 — 索尔维·勃兰特 & 拉维·卡斯特利亚诺斯（工作室分享）；`16:45–17:30` 闭幕圆桌：小工作室与长职业生涯 — 荒川纯·佩恩 & 恩南迪·黑尔（主舞台）；`17:30–19:00` 告别酒会（全场）。若某天当前筛选无匹配议程，展示空状态：「当天该分会场暂无议程。」配描边按钮「显示全部会场」一键重置筛选。
+   布局：纵向列表，每行顶边 2px 油墨黑线、上下内边距 24px，按 12 栏网格排布：1–2 栏为 Anybody 800（`font-stretch: 80%`，40px `.tabular`）起始时间，下方接 Mono 13px 柔炭灰结束时间；3–4 栏为分会场符号与 Mono 13px 全大写名称；5–10 栏为 Anybody 600（`font-stretch: 95%`，26px）标题与 Inter 15px 柔炭灰讲者；11–12 栏右对齐 Mono 13px 时长（如「45 分钟」「2 小时」）。工作坊标题上方附 Mono 11px 标签「工作坊 · 限 20 席」。休息行采用浅灰纸背景单行排布：Mono 15px 时间与 Inter 500 16px 名称，上下内边距 14px。行悬停时左边缘显现 6px 信号朱红竖条。移动端首行展示时间（Mono 700 15px）与分会场，下方展示标题与讲者，隐藏时长。
+   动效：切换日期或筛选条件时使用 Motion `AnimatePresence` 与 `layout` 动画：离场行 160ms 上移 8px 淡出，入场行以 25ms 错峰在 200ms 内自下方 8px 淡入，保留行平滑布局滑动；切换日期时整表 180ms 淡出再淡入。减弱动态效果下瞬时切换。
+5. **行动号召色带与页脚** — 复用首页的 `CtaBand` 与 `Footer` 组件。
+   布局：与首页完全一致。
 
-## 资产
-- 字体：Anybody Variable（wdth + wght 轴）通过 @fontsource-variable/anybody/wdth.css 引入，Inter Variable 通过 @fontsource-variable/inter 引入，JetBrains Mono 400 和 700 通过 @fontsource/jetbrains-mono 引入。全部从 npm 安装并由 Vite 打包；不从字体 CDN 加载任何内容。
-- 图标：仅使用 lucide-react：Menu、X、Asterisk、ArrowRight、Plus、TrainFront、Bike、Accessibility。轨道符号（圆形、方形、三角形）是微小的内联 SVG 形状，不是图标。
-- 图像：不使用位图图像。主视觉圆盘由 CSS 实现，演讲者肖像为生成的 SVG（Portrait.tsx），场地地图为手写的内联 SVG（VenueMap.tsx），public/favicon.svg 为手绘。在项目根目录创建 ASSETS.md，列出三个字体包和 lucide-react 及其 npm URL、作者和许可证（OFL-1.1 / ISC），并注明所有图形均以代码绘制。
+## 素材
+- font：通过 `@fontsource-variable/anybody/wdth.css` 引入 Anybody Variable（含 `wdth` + `wght` 双轴）、`@fontsource-variable/inter` 引入 Inter Variable、`@fontsource/jetbrains-mono` 引入 JetBrains Mono 400 与 700。全部通过 npm 安装并由 Vite 打包，绝不从任何字体 CDN 加载。
+- icon：仅使用 `lucide-react`：`Menu`、`X`、`Asterisk`、`ArrowRight`、`Plus`、`TrainFront`、`Bike`、`Accessibility`。分会场符号（圆、方、三角）为极简内联 SVG 图形，非图标库图标。
+- image：不含任何位图。英雄区圆盘用 CSS 实现，讲者肖像由代码生成 SVG（`Portrait.tsx`），会场地图为手写内联 SVG（`VenueMap.tsx`），`public/favicon.svg` 为手写代码 SVG。在项目根目录编写 `ASSETS.md`，列出三款字体包与 `lucide-react` 的 npm URL、作者与许可证（OFL-1.1 / ISC），并说明所有图形均为纯代码绘制。
 
-## 不要做
-- 无后端：没有服务器代码、API 路由、数据库、认证、分析或第三方 API。票务按钮打开本地对话框；任何表单都不提交到任何地方。
-- 无结账、支付组件或嵌入式票务脚本。
-- 无 CDN <script> 或 <link> 标签。字体通过 Fontsource 包自托管；绝不加载 fonts.googleapis.com、fonts.gstatic.com 或任何其他字体 CDN。
-- 生产构建中无 source map，且不将 src/ 文件复制到 dist/。保持 dist/ 在 20 MB 以下。
-- 每个内部链接都指向文件名（./index.html、./index.html#tickets、./schedule.html），绝不指向裸目录或 /。使用相对资源路径（Vite base './'）。
-- 无人物照片，无真实肖像：演讲者头像仅为生成的抽象形状。
-- 无真实会议名称、标志、字标或口号；无真实演讲者姓名、场地、地址或赞助商。内容中的所有名称均为虚构。
-- 无任何地图提供商的地图瓦片或嵌入；场地地图仅为内联 SVG。
-- 无商业或自定义字体；仅使用列出的三个 OFL 字体家族。
-- 无赞助商标志条，无任何形式的品牌标志。
-- 无圆角、渐变、投影或玻璃拟态；仅平面纸张、墨色和一个强调色。不要添加第二个强调色。
-- 不要让海报标题在任何指针位置或视口宽度下换行或溢出。
-- 必须在 1440×900 和 390×844 下正常工作，零控制台错误，完整键盘访问（标签页、芯片、手风琴、演讲者卡片、对话框、移动菜单）和可见焦点环。
-- 遵守 Design → Motion 中描述的 prefers-reduced-motion。
-- 无 SEO 附加项：无 meta 描述、Open Graph 标签、JSON-LD 或站点地图。仅一个普通 <title> 和 SVG favicon。
+## 禁忌事项
+- 严禁后端：不得包含服务端代码、API 路由、数据库、身份认证、数据埋点或第三方 API；购票按钮仅打开本地弹窗，无任何向外提交的表单。
+- 禁止任何结账流程、支付挂件或第三方票务嵌入脚本。
+- 禁止任何 CDN `<script>` 或 `<link>` 标签；字体仅通过 Fontsource 自托管，绝不访问 `fonts.googleapis.com`、`fonts.gstatic.com` 或其他字体 CDN。
+- 生产构建关闭 sourcemap 且不得将 `src/` 复制进 `dist/`；`dist/` 体积控制在 20 MB 以内。
+- 所有站内链接必须指向明确文件名（`./index.html`、`./index.html#tickets`、`./schedule.html`），不得指向裸目录或 `/`；使用相对资源路径（Vite `base: './'`）。
+- 严禁使用真人照片或真实人物肖像：讲者头像仅限代码生成的抽象几何图形。
+- 禁止使用任何真实会议名称、Logo、字标或口号，禁止使用真实讲者姓名、场馆、地址或赞助商；全部内容须为原创虚构。
+- 禁止嵌入任何地图服务商的瓦片或框架；会场地图必须为纯内联 SVG。
+- 禁止引入商用或自定义字体；仅使用列出的三款 OFL 字体族。
+- 禁止放置赞助商 Logo 墙或任何商业品牌标志。
+- 严禁出现圆角、渐变、投影或毛玻璃效果；坚持纯粹的扁平纸感、油墨黑与唯一强调色，绝不新增第二种强调色。
+- 严禁海报主标题在任何光标位置或视口宽度下发生折行或横向溢出。
+- 在 1440×900 与 390×844 视口下保证零控制台报错，实现完整键盘可达性（标签页、筛选芯片、手风琴、讲者卡片、弹窗、移动菜单）与清晰焦点环。
+- 严格按「设计规范 → 动效」落实 `prefers-reduced-motion`。
+- 不添加额外 SEO 元标签：不写 meta description、Open Graph、JSON-LD 或 sitemap，仅保留简洁 `<title>` 与 SVG favicon。
 
 ---
-— Prompt by VibeFather · https://vibefather.ai/t/design-conference-website · CC BY-NC 4.0 (non-commercial; commercial use needs a VibeFather Pro license) · Request removal: https://vibefather.ai/takedown
+— VibeFather 原创提示词 · https://vibefather.ai/t/design-conference-website · CC BY-NC 4.0（个人非商用免费；商业与客户交付需 VibeFather Pro 授权） · 权利申诉：https://vibefather.ai/takedown

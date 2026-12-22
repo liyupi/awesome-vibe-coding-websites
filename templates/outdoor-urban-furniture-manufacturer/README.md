@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/outdoor-urban-furniture-manufacturer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/outdoor-urban-furniture-manufacturer/da0b351b-f916-4cdf-bfba-7982e2b99245/webp.c0af319908.webp" width="100%" alt="Outdoor Urban Furniture Manufacturer — Sustainable Street Furniture &amp; Park Planner built by GLM-5.4, GPT-6.2 Sol and Gemini 4 Neon"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/outdoor-urban-furniture-manufacturer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/outdoor-urban-furniture-manufacturer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 An editorial B2B civic-architecture flagship in architectural concrete, deep landscape moss, and weathered copper. Pairs sunlit public-plaza photography with a signature interactive top-down SVG Park Planner where landscape architects place benches, pergolas, bike racks, and wayfinding monoliths on a plaza grid to calculate live unit counts, recycled-material CO2 savings, and estimated project quotes, alongside downloadable CAD-style spec cards and municipal case studies.
 

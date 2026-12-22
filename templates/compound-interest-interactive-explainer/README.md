@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/compound-interest-interactive-explainer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/compound-interest-interactive-explainer/ef527a4d-234b-4c29-923d-6ef9bc1765f5/webp.d8f42df431.webp" width="100%" alt="Compound Interest Interactive Explainer — Compound Interest Explainer with Live Charts built by Claude Opus 5.5, Claude Sonnet 5.5 and DeepSeek V4.1 Flash"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/compound-interest-interactive-explainer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/compound-interest-interactive-explainer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 This is a single long-scroll page that teaches compound interest by letting the reader play with it. The first screen is the tool itself: three sliders for monthly deposit, annual rate and years sit beside a large stacked area chart that splits the balance into what you put in and what interest added. A balance counter tweens as you drag, a crosshair reads out any year, and a marker shows the year interest overtakes your deposits.
 

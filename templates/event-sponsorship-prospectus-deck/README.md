@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/event-sponsorship-prospectus-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/event-sponsorship-prospectus-deck/230c18f4-d181-42a5-b11b-e95720282be8/webp.69be604e78.webp" width="100%" alt="Event Sponsorship Prospectus Deck — High-Contrast Developer Conference Sponsorship Prospectus Interactive Slide Deck built by Gemini 4 Neon"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/event-sponsorship-prospectus-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/event-sponsorship-prospectus-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A kinetic high-contrast stage-brutalist 11-slide conference sponsorship and exhibitor prospectus presentation for a fictional developer and AI systems summit. Grounded in pitch-black mainstage obsidian, elevated carbon, electric acid-volt lime, and pure stage white, the deck includes complete 16:9 presenter ergonomics (keyboard/swipe navigation, G overview grid, N speaker notes + live timer, F fullscreen, and high-contrast @media print 16:9 PDF export) plus a signature interactive Sponsorship Tier & SVG Expo Hall Floorplan ROI Calculator modeling expected badge scans and cost-per-qualified-lead.
 

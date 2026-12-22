@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/spatial-audio-synth-patch-bay-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/spatial-audio-synth-patch-bay-lab/60c104d9-8549-4cc9-b734-b6862206e7c6/webp.8d14cdc2e7.webp" width="100%" alt="Spatial Audio Synth Patch Bay Lab — Web Audio Modular Eurorack Synth &amp; XY Lab built by GLM-5.4 and Gemini 4 Neon"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/spatial-audio-synth-patch-bay-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/spatial-audio-synth-patch-bay-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A tactile, playable modular Eurorack hardware synthesizer and 3D stereo-panning sound-design studio running 100% client-side on the browser Web Audio API. Engineered in dark brushed anodized aluminum, phosphor-amber oscilloscope glow, and brass-capped rotary knobs, it packs dual oscillators, a resonant low-pass filter, an LFO modulator, an interactive SVG Catenary Patch Bay where routing color-coded cables genuinely rewires modulation, a draggable 2D XY Stereo Spatial Panner radar, a live 60fps HTML Canvas oscilloscope, 6 playable factory presets, a 13-key synth strip, and an instant Mute/Power switch with zero external audio files.
 

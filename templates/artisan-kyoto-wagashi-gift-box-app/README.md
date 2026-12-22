@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/artisan-kyoto-wagashi-gift-box-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/artisan-kyoto-wagashi-gift-box-app/59363656-95a8-4022-9297-05c297d17e91/webp.19cad3f415.webp" width="100%" alt="Artisan Kyoto Wagashi Gift Box App — Interactive Kyoto Wagashi Boutique Mobile App &amp; 3D Gift Box built by Claude Fable 5.2"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/artisan-kyoto-wagashi-gift-box-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/artisan-kyoto-wagashi-gift-box-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 Curate a handcrafted box of seasonal Kyoto confections inside a serene mobile-first luxury boutique app. On desktop, pair an interactive 3D hinoki-lacquer wagashi gift box with a native-feel mobile ordering handset; on mobile, enjoy a seamless full-screen boutique experience. Swap six procedurally sculpted wagashi pieces into each compartment, trigger animated silk furoshiki cloth folding and mizuhiki cord tying, inscribe a vertical washi gift card via #gift=, listen to subtle koto and paper-fold Web Audio, and export a 2x keepsake folio PNG.
 

@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/boutique-hotel-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/boutique-hotel-website/ced17b8f-eb5c-4c84-aef9-a108e592ff1b/webp.872a440359.webp" width="100%" alt="Boutique Hotel Website — Boutique Hotel Website with Booking Widget built by MiniMax M4, GLM-5.4, Gemini 4 Carbon, Claude Opus 5.5, GPT-6 Astra and Claude Sonnet 5.5"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/boutique-hotel-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/boutique-hotel-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 Tidestone is a three-page website template for a small independent hotel: a home page, a rooms page and a local guide. It is built to look like a place that is open and taking guests tomorrow, not a mood board. The default content describes a 24-room hotel on a granite headland, with three room types, a dining room and bar, seasonal offers, guest reviews, an FAQ and a contact block with a hand-drawn map.
 

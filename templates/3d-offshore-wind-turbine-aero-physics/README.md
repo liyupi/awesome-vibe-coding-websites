@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/3d-offshore-wind-turbine-aero-physics?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-offshore-wind-turbine-aero-physics/a92a1aed-cc17-4024-a121-1c2c19beac71/webp.6ef1ffb0ee.webp" width="100%" alt="3D Offshore Wind Turbine Aero Physics — 3D Offshore Wind Turbine &amp; Aero Physics built by GPT-6.3 Astra"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-offshore-wind-turbine-aero-physics?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-offshore-wind-turbine-aero-physics?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 An engineering-grade Three.js 15-megawatt floating offshore wind turbine and aerodynamics laboratory anchored in animated North Sea swells. Slide seamlessly into a transparent nacelle cutaway revealing the direct-drive permanent-magnet generator, glowing copper stator coils, yaw ring, and hydraulic pitch hub. Adjust wind speed from calm cut-in through rated 15 MW output to storm cut-out feathering to watch sculpted airfoil blades physically pitch, helical 3D tip-vortex wake ribbons corkscrew downwind, and live Betz-limit Cp, Tip-Speed Ratio, and Power curves update alongside aerodynamic blade-whoosh audio and WebM/OBJ export.
 

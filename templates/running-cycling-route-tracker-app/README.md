@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/running-cycling-route-tracker-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/running-cycling-route-tracker-app/7a4910df-54ac-4da6-8d89-2e8a8ca850cc/webp.595b66b69c.webp" width="100%" alt="Running Cycling Route Tracker App — Mobile-First Running &amp; Cycling Route Tracker PWA built by MiniMax M4 and Gemini 4 Neon"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/running-cycling-route-tracker-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/running-cycling-route-tracker-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A kinetic, responsive mobile-first outdoor running and cycling telemetry PWA (strictly zero fake phone bezel — the viewport itself is the live app). Features a sticky 4-tab bottom bar on mobile and a left navigation rail + split topographic SVG map workspace on desktop, pre-populated with realistic trail and road workouts, an interactive simulated Live Activity Recorder (live pace, distance, split clock, cadence, and moving GPS beacon along a stylized SVG topographic route map that logs directly to Feed), elevation & split charts, personal record badges, shoe mileage gear tracker, and weekly training load persisted in localStorage.
 

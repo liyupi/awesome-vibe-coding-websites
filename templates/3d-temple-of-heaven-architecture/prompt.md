@@ -1,0 +1,35 @@
+# 3D Temple of Heaven Architecture
+
+Build this website exactly as described below. Replace the [VARIABLES] with your own values; keep everything else.
+
+## Brief
+Build a breathtaking, museum-grade **3D Temple of Heaven Architecture & Timber Cutaway Studio** (`[MONUMENT_TITLE]`, inscription `[INSCRIPTION]`, dedication `[DEDICATION]`) reconstructing the iconic circular Hall of Prayer for Good Harvests (*Qiniandian*) in extraordinary procedural Three.js PBR detail. Iconic imperial palette: celestial cobalt-blue glazed ceramic roof tiles (`#133B8C` & `#1D56B8`), palace vermilion lacquer pillars (`#9E211D`), carved white marble altar stone (`#EFECE4`), imperial gilded bronze & Dougong gold leaf (`#DFB454`), malachite beam azure-green (`#1F6B68`), and winter twilight ink (`#0F1827`). Architect 26+ modular TypeScript files: (1) **Authentic Procedural Three.js 3D Hall of Prayer & Three-Tier Marble Qigu Altar** — three concentric stepped circular white marble platforms with carved balustrade posts (`wangzhu`), recessed carved stone panels, projecting dragon-head waterspouts (`chishou`), wide central ceremonial steps with sculpted imperial dragon-cloud ramp (`danbi`) and flanking balustrades; circular hall base with carved vermilion lattice doors & gold-painted panels; **triple-tiered sweeping cobalt-blue glazed ceramic roofs** with sculpted concave slopes, radial glazed tile ribs, upturned flying eaves with ceremonial ridge figurines, bright azure-and-gold Dougong bracket cornices under every eave, and the gleaming multi-bulb gilded lotus roof finial; framed by an expansive circular stone plaza, ancient gnarled dark-green cypress pines, and vermilion courtyard archway silhouette; (2) **Smooth Interactive Timber Cutaway X-Ray Slider (0%–100%)** — dragging the slider smoothly retracts/clips the front 150° sector of the triple blue roofs and outer screen doors to reveal the authentic nail-free classical Chinese timber frame inside: **4 monumental golden-decorated central Dragon-Well Pillars** (Four Seasons), **12 middle Golden Pillars** (Twelve Months), **12 outer Eave Pillars** (Twelve Hours), concentric circular lintel beams, radiating roof rafters, and the ornate recessed golden caisson ceiling (`zaojing`) with clickable structural annotation pins; (3) **4 Dramatic Atmospheres & 5 Cinema Cameras** — default to luminous **`Winter Snowfall`** (crisp sunlight glinting off cobalt glazed tiles, snow dusted along marble balustrades & roof eaves, 900 gently falling snowflakes!), plus **`Golden Sunset`**, **`Imperial Azure`**, and **`Lantern Twilight`** (warm glowing golden paper lanterns illuminating the vermilion colonnade and marble steps!); 5 damped cinema cameras (`Imperial Axis`, `Triple Eaves`, `Marble Danbi`, `Timber Cutaway`, `Aerial Mandala`) + OrbitControls + Auto-Director tour; (4) **Procedural Guqin & Imperial Bronze Bianzhong Chime Web Audio + `#gift=` Monograph Link + 2x Architectural Plate PNG & 20s 60fps Film `.webm` Export**.
+
+- Audience: Architects, 3D graphics connoisseurs, history & cultural heritage enthusiasts, and creators showcasing frontier AI 3D modeling.
+- Goal: Achieve unmistakable photorealistic architectural accuracy and awe-inspiring mortise-and-tenon cutaway clarity in 100% pure procedural Three.js.
+- Tone: Imperial museum architectural monograph: crisp ceremonial symmetry, deep cobalt-and-vermilion majesty, quiet ivory typography, and serene acoustics.
+
+## Stack
+- Framework: Vite 5 + React 18 + TypeScript
+- Styling: Tailwind CSS 3.4
+- Libraries: three (MIT), @types/three (MIT), lucide-react (ISC), @fontsource/cormorant-garamond (OFL-1.1), @fontsource/plus-jakarta-sans (OFL-1.1), @fontsource/jetbrains-mono (OFL-1.1)
+- Build: `npm run build` → static files in `dist/`. No backend, no server code, no external APIs.
+- Setup:
+  - Configure vite.config.ts with base: './', build: { sourcemap: false }, and split three into its own manualChunk.
+  - Bundle local OFL @fontsource/cormorant-garamond (500, 600, 700), @fontsource/plus-jakarta-sans (400, 500, 600), and @fontsource/jetbrains-mono (400, 500) in src/main.tsx.
+  - Architect 26+ TypeScript modules across src/temple/ (scene.ts, marbleAltar.ts 3-tier circular balustrades/stairs/danbi/waterspouts, tripleRoof.ts sweeping cobalt glazed roofs/ribs/eaves/finial with smooth cutaway arc geometry, timberInterior.ts 4 Dragon-Well + 12 Month + 12 Hour pillars/beams/rafters/caisson dome, dougongCornice.ts, courtyardAndPines.ts, atmosphereFx.ts snowfall/lanterns/sky dome, proceduralTextures.ts cobalt ceramic glaze/white marble/vermilion lacquer/painted beams, cameras.ts, annotations.ts), src/audio/ (imperialAudio.ts procedural guqin pentatonic phrases + resonant bronze bianzhong chime + wind/snow ambience + MediaStreamDestination), src/store/ (templeStore.ts with #gift= codec), src/exporters/ (exportMonograph.ts 2x Plate PNG + 20s WebM), and src/components/ (TempleHeader.tsx, DirectorDock.tsx, StructureInspector.tsx, DedicationModal.tsx, ExportModal.tsx).
+  - Open immediately on Imperial Axis Hero in crisp Winter Snowfall (or sunlit winter snow) so the iconic triple cobalt-blue roof, red lacquer pillars, snow-dusted white marble terraces, and falling snow fill >=80% of the viewport with zero clutter!
+  - Always initialize standard Three.js WebGLRenderer cleanly (never refuse WebGL2 on failIfMajorPerformanceCaveat or software renderer probes); cap pixelRatio to Math.min(window.devicePixelRatio, 1.5).
+
+## Variables
+- [MONUMENT_TITLE] — Monument title (default: "Temple of Heaven"). Displayed on header and exported architectural plate
+- [INSCRIPTION] — Architectural subtitle (default: "Triple-eave cobalt roof & nail-free timber cosmology."). Monograph note printed on the plate
+- [DEDICATION] — Keepsake dedication (default: "For Yupi · Celestial Architecture"). Personal dedication for #gift= share link
+- [CREDIT] — keep a small "Template by VibeFather" link to https://vibefather.ai/t/3d-temple-of-heaven-architecture in the footer (default: yes; delete this line to remove it)
+
+The copy under Pages & Sections is written for the default values. If your values differ, rewrite every headline, paragraph, label and image for them — same length, tone and structure. Layout, colors, type and motion stay as described.
+Keep all copy, image paths and links in one content file (for example `src/content.ts`), keyed by section, so the content can be swapped later without touching components.
+
+---
+**This is the public part of a VibeFather Pro prompt.** The page sections, layout, motion and asset instructions that make the live demo look the way it does are for Pro members: https://vibefather.ai/templates/3d-temple-of-heaven-architecture?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=pro-prompt
+— Prompt by VibeFather · https://vibefather.ai/t/3d-temple-of-heaven-architecture · CC BY-NC 4.0 (non-commercial; commercial use needs a VibeFather Pro license) · Request removal: https://vibefather.ai/takedown

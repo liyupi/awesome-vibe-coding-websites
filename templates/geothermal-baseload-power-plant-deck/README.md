@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/geothermal-baseload-power-plant-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/geothermal-baseload-power-plant-deck/c90a5425-ac9a-4da9-a0af-ca37f43b2933/webp.5c0d3367ca.webp" width="100%" alt="Geothermal Baseload Power Plant Deck — 16:9 Enhanced Geothermal Energy Pitch Deck built by Gemini 4 Neon"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/geothermal-baseload-power-plant-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/geothermal-baseload-power-plant-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A 10-slide 16:9 industrial earth-energy monograph pitch deck for a next-generation closed-loop enhanced geothermal baseload power company serving 24/7 AI data-center campuses. Styled in Basalt Obsidian, Geothermal Magma Orange, Steam Alabaster, and Turbine Teal, it pairs bespoke geological strata cross-sections with an interactive 1km–7km Subsurface Well-Depth Thermal Explorer SVG, a 24/7 Baseload Capacity Factor vs Solar/Wind Duck-Curve Comparison SVG, and a live Data-Center PPA LCOE ($/MWh) & Project IRR Simulator, plus full keyboard navigation, speaker notes with elapsed timer, slide overview grid, fullscreen mode, and single-slide-per-page print PDF export.
 

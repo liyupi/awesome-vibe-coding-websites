@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/browser-multi-track-daw-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/browser-multi-track-daw-studio/df8a67a1-87b2-4d0d-9259-7b897a3cb214/webp.a3eeb0b38c.webp" width="100%" alt="Browser Multi-Track DAW Studio — Web Audio Multi-Track DAW &amp; Piano Roll built by GPT-6.3 Astra and GLM-5.4"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/browser-multi-track-daw-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/browser-multi-track-daw-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A full-featured browser digital audio workstation built entirely on procedural Web Audio synthesis with zero external audio files. Preloaded with five complete multi-bar musical sessions across six live synthesized instruments—Analog Bass, Poly Pad, FM Lead, 8-Voice Drum Machine, Pluck Arp, and Texture FX—producers draw, drag, resize, and sculpt MIDI notes and velocity lanes in an interactive piano roll, arrange patterns on a multi-track timeline, shape sound on a studio mixer with 3-band EQ, pan, and algorithmic convolution reverb and stereo delay sends, monitor real-time stereo VU and FFT spectrum analyzers, and bounce real mastered stereo WAV files completely offline.
 

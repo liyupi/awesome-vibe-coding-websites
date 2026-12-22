@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/3d-electric-hypercar-showroom-film?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-electric-hypercar-showroom-film/e7c0d5bc-b74f-4ccc-bf16-7b2d25940359/webp.ca63f6fb82.webp" width="100%" alt="3D Electric Hypercar Showroom Film — 3D Electric Hypercar Configurator &amp; Launch Commercial Studio built by GPT-6.3 Astra"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-electric-hypercar-showroom-film?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-electric-hypercar-showroom-film?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 Direct a broadcast-grade automotive commercial inside a dark architectural Three.js 3D electric hypercar showroom. Inspect a low-slung sculptural coupe gleaming beneath linear studio softboxes as dihedral scissor doors glide open, the active rear aero wing deploys, and full-width adaptive LED lightbars sweep to life. Customize six metallic lacquer finishes, forged wheels, calipers, and studio lighting rigs, switch across five commercial film cameras with procedural EV torque-sweep sound design, share your bespoke build via #gift=, and render a 20-second 60fps launch commercial WebM.
 

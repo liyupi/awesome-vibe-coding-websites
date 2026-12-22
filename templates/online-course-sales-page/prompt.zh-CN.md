@@ -1,44 +1,45 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
 # 在线课程销售页
 
-完全按照以下描述构建此网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
+请严格按照以下说明构建本网站。将 `[VARIABLES]` 替换为你自己的值；其余内容保持不变。
 
-## 简要说明
-为 [COURSE] 打造的单页销售页，这是一门教授 [TOPIC] 的在线课程，由 [INSTRUCTOR] 授课，定价 $[PRICE]，或分三次付款、每次约 $[PRICE]/3（具体分期计算以 content.ts 为准）。它必须在一次滚动中完成长页面的任务：承诺 + 视频框主视觉（占位模态框，诚实呈现）、样本成果条、六模块课程手风琴、讲师故事、三个样本成果、含内容清单的全额付款/三次付款定价、30 天保证，以及八问 FAQ。单页：index.html，包含各区块（#curriculum、#instructor、#results、#pricing、#faq）。一切都在浏览器中运行；不会向任何地方提交内容。
+## 简介
+为 [INSTRUCTOR] 主讲、教授「[TOPIC]」的在线课程 [COURSE] 打造一个单页销售着陆页，支持一次性支付 $[PRICE] 或分三期支付（约 $[PRICE]/3，具体方案金额精确维护于 `content.ts`）。页面须在一次纵向浏览中完成完整的长文案转化闭环：核心承诺 + 视频预告框首屏（诚实说明的占位弹窗）、学习成果条、六大模块课程大纲手风琴、讲师故事、三则学员成果示例、全款/三期分期定价及包含清单、30 天无忧退款保障，以及八个常见问答。单页结构：`index.html` 搭配锚点区块（`#curriculum`、`#instructor`、`#results`、`#pricing`、`#faq`）。全部交互在浏览器本地运行，不向任何服务器提交数据。
 
-- 受众：22–45 岁的爱好者和职业转型者，他们开着三个类似课程的标签页，还有一个装满弃坑项目的文件夹。当课程体系证明深度、成果显得诚实、保证消除最后一个借口时，他们就会购买。
-- 目标：卖出报名。访客在十秒内知道他们将做出什么，并且知道这门课适合初学者；在三分钟内，他们已经读完两个模块、一个成果和保证。
-- 语气：鼓励且具体，就像讲师发给学生的第一封邮件：具体成果（“你将发布一个 60 秒游戏”），零收入承诺，每屏一个温和的玩笑。
+- 受众：22–45 岁的业余爱好者与转行学习者，浏览器里往往同时开着三个同类课程标签页，硬盘里躺着一堆半途而废的项目文件夹。当课程大纲足够扎实、学员成果足够真诚、退款保障打消最后顾虑时，他们就会果断报名。
+- 目标：促成课程报名。访客在十秒内明白自己能做出什么作品且适合零基础；在三分钟内浏览完两个课程模块、一则成果案例以及退款保障。
+- 语气：鼓舞人心且具体务实，像讲师发给新学员的第一封邮件：给出具体可衡量的成果（「你将做出一款 60 秒可玩的小游戏」），绝不夸大收入承诺，每一屏穿插一句温暖幽默的小玩笑。
 
 ## 技术栈
 - 框架：Vite 5 + React 18 + TypeScript
 - 样式：Tailwind CSS 3.4
-- 库：react（MIT）、react-dom（MIT）、motion（motion.dev，从 'motion/react' 导入）（MIT）、lucide-react（MIT）、tailwindcss（MIT）、postcss（MIT）、autoprefixer（MIT）、vite（MIT）、@vitejs/plugin-react（MIT）、typescript（Apache-2.0）、@fontsource/domine（OFL-1.1）、@fontsource-variable/assistant（OFL-1.1）
-- 构建：`npm run build` → 静态文件输出到 `dist/`。无后端、无服务端代码、无外部 API。
-- 设置：
-  - 使用 npm create vite@latest 以 react-ts 模板搭建脚手架。项目根目录下有一个 HTML 页面：index.html（入口 src/main.tsx）。
-  - vite.config.ts：base './'，plugins [react()]，build { outDir 'dist', sourcemap false, assetsInlineLimit 0 }。不要将 src/ 复制到 dist/。
-  - 通过 PostCSS 使用 Tailwind 3.4，content ['./index.html', './src/**/*.{ts,tsx}']。在 tailwind.config.ts 中，将设计（Design）下的每种颜色以 kebab-case 键添加到 theme.extend.colors（cream、walnut、card、espresso、roast、marigold、marigold-deep、sage、rule），并设置 fontFamily display ['Domine', 'Georgia', 'serif']、sans ['Assistant Variable', 'system-ui', 'sans-serif']。将 borderRadius DEFAULT 设为 14px，并添加 maxWidth { container: '1080px' } —— 一个字母宽度的阅读宽度。
-  - 在 src/fonts.ts 中导入 '@fontsource/domine/500.css'、'@fontsource/domine/700.css' 和 '@fontsource-variable/assistant'；从入口文件导入 src/fonts.ts 和 src/index.css。
-  - 文件布局：src/content.ts（每个字符串、模块、课程、运行时间、结果、方案、包含项、FAQ 答案和图片路径，均带类型），src/lib/brand.ts（courseSlug = [COURSE] 转为小写，并将每一段非字母数字字符替换为 '-'，emailDomain = 'hello.' + instructorSlug + '.example' 风格的虚构地址：instructor@ + 去掉连字符的 courseSlug + '.com'），src/lib/storage.ts（安全的 localStorage get/set，包裹在 try/catch 中，键前缀为 courseSlug + ':'）。
-  - 状态：src/store/plan.ts 是一个小型外部 store（useSyncExternalStore），持有 { plan: 'full' | 'three' } 并持久化到 localStorage 键 courseSlug + ':plan'；定价卡片、粘性 CTA 和最终 CTA 都读取相同的方案价格。
-  - src/components/ 中的组件：Header.tsx（粘性，始终可见的 Enroll 按钮，读取实时方案价格）、Hero.tsx（VideoFrame.tsx —— 海报、播放图标、时长徽章；PlayModal.tsx —— 诚实的占位符）、OutcomeStrip.tsx、Curriculum.tsx（ModuleAccordion.tsx）、Instructor.tsx、Results.tsx（ResultCard.tsx）、Pricing.tsx（PlanToggle.tsx、IncludedList.tsx）、Guarantee.tsx、Faq.tsx、FinalCta.tsx、Footer.tsx、Reveal.tsx（Motion whileInView 包装器）、Eyebrow.tsx。src/pages/Home.tsx 组合它们。
-  - 在首次构建之前，使用 curl -L -o 将资源（Assets）下列出的每张图片下载到 public/images/，并使用给定的确切文件名。构建本身从不获取任何内容。
-  - public/favicon.svg 如资源（Assets）下所述。index.html：lang en，<meta name='theme-color' content='#FAF6EE'>，<link rel='icon' href='./favicon.svg' type='image/svg+xml'>，<title>[COURSE] — Learn [TOPIC] from zero</title>。
-  - 在项目根目录下按资源（Assets）下所述编写 ASSETS.md。
-  - dist/ 包含 index.html、带哈希的 JS/CSS、woff2 字体、favicon.svg 和六张图片。保持在 10 MB 以下。
+- 依赖库：react (MIT)、react-dom (MIT)、motion (motion.dev，从 `'motion/react'` 导入) (MIT)、lucide-react (MIT)、tailwindcss (MIT)、postcss (MIT)、autoprefixer (MIT)、vite (MIT)、@vitejs/plugin-react (MIT)、typescript (Apache-2.0)、@fontsource/domine (OFL-1.1)、@fontsource-variable/assistant (OFL-1.1)
+- 构建：`npm run build` → 在 `dist/` 目录生成静态文件。无后端、无服务端代码、无外部 API。
+- 项目配置：
+  - 使用 `npm create vite@latest` 的 `react-ts` 模板初始化项目。项目根目录仅设一个 HTML 页面：`index.html`（入口 `src/main.tsx`）。
+  - `vite.config.ts`：`base: './'`，`plugins: [react()]`，`build: { outDir: 'dist', sourcemap: false, assetsInlineLimit: 0 }`。不要将 `src/` 复制进 `dist/`。
+  - 通过 PostCSS 使用 Tailwind 3.4，`content: ['./index.html', './src/**/*.{ts,tsx}']`。在 `tailwind.config.ts` 中将「设计规范」下的全部颜色以 kebab-case 键名加入 `theme.extend.colors`（`cream`、`walnut`、`card`、`espresso`、`roast`、`marigold`、`marigold-deep`、`sage`、`rule`），并配置 `fontFamily`：`display: ['Domine', 'Georgia', 'serif']`、`sans: ['Assistant Variable', 'system-ui', 'sans-serif']`。将 `borderRadius.DEFAULT` 设为 `14px`，并设置 `maxWidth: { container: '1080px' }`——如信纸般舒适的阅读宽度。
+  - 在 `src/fonts.ts` 中导入 `'@fontsource/domine/500.css'`、`'@fontsource/domine/700.css'` 与 `'@fontsource-variable/assistant'`；在入口文件中导入 `src/fonts.ts` 和 `src/index.css`。
+  - 文件结构：`src/content.ts`（带完整类型定义的全部文案、模块、课时、时长、学员成果、价格方案、包含项、FAQ 回答与图片路径）、`src/lib/brand.ts`（`courseSlug` 为将 [COURSE] 转为小写并将每段连续非字母数字字符替换为 `'-'` 的结果；邮箱采用类似 `'hello.' + instructorSlug + '.example'` 风格的虚构地址：`instructor@` + 去除连字符的 `courseSlug` + `.com`）、`src/lib/storage.ts`（以 `try/catch` 封装的安全 `localStorage` 读写，键名以 `courseSlug + ':'` 为前缀）。
+  - 状态管理：`src/store/plan.ts` 是一个轻量外部状态库（基于 `useSyncExternalStore`），保存 `{ plan: 'full' | 'three' }` 并持久化到 `localStorage` 的 `courseSlug + ':plan'` 键中；定价卡片、吸顶报名按钮与页尾最终 CTA 共用同一方案价格。
+  - `src/components/` 中的组件：`Header.tsx`（吸顶导航，常驻读取实时方案价格的报名按钮）、`Hero.tsx`（`VideoFrame.tsx`——封面图、播放图标、时长角标；`PlayModal.tsx`——诚实说明的占位弹窗）、`OutcomeStrip.tsx`、`Curriculum.tsx`（`ModuleAccordion.tsx`）、`Instructor.tsx`、`Results.tsx`（`ResultCard.tsx`）、`Pricing.tsx`（`PlanToggle.tsx`、`IncludedList.tsx`）、`Guarantee.tsx`、`Faq.tsx`、`FinalCta.tsx`、`Footer.tsx`、`Reveal.tsx`（Motion `whileInView` 封装）、`Eyebrow.tsx`。由 `src/pages/Home.tsx` 组合拼装。
+  - 首次构建前，使用 `curl -L -o` 按指定文件名将「素材」下所列全部图片下载至 `public/images/`。构建过程本身绝不发起任何网络请求。
+  - 按「素材」章节说明编写 `public/favicon.svg`。`index.html` 设置 `lang="zh-CN"`、`<meta name='theme-color' content='#FAF6EE'>`、`<link rel='icon' href='./favicon.svg' type='image/svg+xml'>`、`<title>[COURSE] — 从零学会[TOPIC]</title>`。
+  - 按「素材」章节要求在项目根目录编写 `ASSETS.md`。
+  - `dist/` 目录包含 `index.html`、带哈希值的 JS/CSS、`woff2` 字体、`favicon.svg` 及六张图片，总体积控制在 10 MB 以内。
 
 ## 变量
-- [COURSE] — 课程名称（默认：“Tiny Games Workshop”）。虚构的课程标题。用于标题、主视觉区（hero）、页眉、页脚、localStorage 键以及报名按钮（'Enroll — $[PRICE]'）。绝非真实课程。
-- [TOPIC] — 课程所教的内容（默认：“making tiny 2D games from scratch”）。用一个全小写短语描述该技能。驱动主视觉区的承诺、模块标题、两项成果和三个 FAQ 答案。保持对初学者真实可信（无需任何先验经验）。
-- [INSTRUCTOR] — 讲师（默认：“Theo Marsh”）。虚构的教师姓名。用于个人简介、视频弹窗（'a note from [INSTRUCTOR]'）、成果的上下文以及页脚签名。绝非真实人物。
-- [PRICE] — 全价（默认：“149”）。以数字表示的全额付款价格。三期付款方案在默认值下恰好为 3 × $55（总计 $165，明确说明）；如果 [PRICE] 不同，方案价格会在 content.ts 中重新计算为四舍五入的三等分 + $16，并显示总额。驱动定价卡片、吸底 CTA 和最终 CTA。
-- [CREDIT] — 在页脚保留一个小型“Template by VibeFather”链接，指向 https://vibefather.ai/t/online-course-sales-page（默认：是；删除此行即可移除）
+- [COURSE] — 课程名称（默认："微游工坊"）。虚构课程标题，用于页面标题、首屏、页眉、页脚、`localStorage` 键名及报名按钮（「立即报名 — $[PRICE]」）。切勿使用真实课程名。
+- [TOPIC] — 课程教授内容（默认："从零亲手制作迷你 2D 小游戏"）。一句概括所学技能的简短表述，用于驱动首屏承诺、模块标题、两则学员成果与三个 FAQ 回答。须保持对零基础学习者真实友好（无需任何前置经验）。
+- [INSTRUCTOR] — 主讲人（默认："林致远"）。虚构讲师姓名，用于个人简介、视频弹窗（「来自[INSTRUCTOR]的一句话」）、学员成果背景以及页脚署名。切勿使用真实人物姓名。
+- [PRICE] — 一次性全款价格（默认："149"）。纯数字形式的全款价格。默认值对应的三期分期方案严格为 3 × $55（总计 $165，明码标示）；若 [PRICE] 变更，则在 `content.ts` 中按三分之一取整加 $16 重新计算分期价格并标明总额。该变量同步驱动定价卡片、吸顶 CTA 与页尾最终 CTA。
+- [CREDIT] — 在页脚保留一个低调的「Template by VibeFather」链接，指向 https://vibefather.ai/t/online-course-sales-page（默认：保留；删除此行即可移除）
 
-“页面与区块”（Pages & Sections）下的文案是按默认值撰写的。如果你的取值不同，请为它们重写每一个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块作为键，以便之后无需改动组件即可替换内容。
+「页面与区块」中的文案基于默认值编写。若你的变量值不同，请按相同字数、语气与结构重写每一处标题、段落、标签及配图说明；布局、色彩、字体与动效保持不变。
+将全部文案、图片路径与链接集中存放在同一内容文件中（例如 `src/content.ts`），按区块键名组织，以便后续无需修改组件即可替换内容。
 
 ---
-这是 VibeFather Pro 模板公开的部分。页面区块、布局、动效和素材说明仅对 Pro 会员开放：https://vibefather.ai/templates/online-course-sales-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=pro-prompt-zh
+这是 VibeFather Pro 模板公开预览的部分。完整中文/英文提示词（设计细节、完整页面区块、动效与素材指令）及工程源码仅对 Pro 会员开放：https://vibefather.ai/zh/templates/online-course-sales-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=pro-prompt-zh

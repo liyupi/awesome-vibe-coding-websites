@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/3d-parametric-gridshell-stress-cad?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-parametric-gridshell-stress-cad/b060281c-3b82-4bd3-a158-fbd5ae68916a/webp.dfa7d92068.webp" width="100%" alt="3D Parametric Gridshell Stress CAD — 3D Parametric Gridshell &amp; FEA Stress CAD built by GPT-6.3 Astra"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-parametric-gridshell-stress-cad?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-parametric-gridshell-stress-cad?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A computational architecture and structural engineering workstation built in Three.js and pure TypeScript. Sculpt diagrid vaults, hyperbolic paraboloid saddles, geodesic domes, and cantilevered timber canopies via live parametric geometry controls, then solve real 3D finite-element truss equilibrium under gravity, lateral wind, snow, and point load vectors. Watch axial compression and tension stress heatmaps and amplified structural deflections update at 60fps across steel, glulam timber, aluminum, and CFRP materials—complete with embodied-carbon BOMs, 18-second showcase WebM films, 3D OBJ meshes, and SVG blueprints.
 

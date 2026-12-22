@@ -1,132 +1,133 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
-# 家庭医疗诊所网站
+# 家庭诊所网站
 
-完全按照以下描述构建此网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
+请严格按照以下说明构建本网站。将 [VARIABLES] 替换为你自己的值，其余所有内容保持不变。
 
 ## 简介
-为 [BRAND] 构建一个单页网站，这是由 [FOUNDER] 在 [CITY] 领导的家庭医疗诊所，拥有 [EXPERIENCE] 经验，设有两个地点。页面温暖而平静——青绿色（teal）、珊瑚色（coral）、奶油色（cream）、圆润字体——且实用：可筛选的提供者目录、包含就诊类型和时段选项（slot chips）的预约请求、可搜索的保险列表、就诊携带物品清单、免预约候诊等待卡示例、两个地点的营业时间以及非工作时间指引。页面绝不做出医疗声明或治疗承诺；在紧急情况下，页面会提示拨打 911。所有提供者、保险计划和数字均为虚构的示例数据。
+为 [BRAND] 构建一个单页网站，这是一家由 [FOUNDER] 领衔、位于 [CITY]、已开设 [EXPERIENCE] 且拥有两处院区的家庭医疗诊所。页面氛围温暖沉静——青绿色、珊瑚橘、奶油白搭配圆润字体——并注重实用体验：可筛选的医师团队名录、含就诊类型与时段标签的预约申请表、可搜索的医保计划清单、初诊携带物品清单、示例免预约候诊时间卡、两处院区营业时间以及非营业时间指引。页面绝不作任何医疗功效宣称或治疗承诺；遇到紧急情况明确提示拨打 911。所有医师、保险计划与数字均为虚构示例数据。
 
-- 受众：主要：围绕 [CITY] 的家庭和个人，正在选择（或更换）初级保健之家——查看谁接受他们的保险、谁正在接收新患者，以及病假就诊有多快。次要：儿科、牙科和专科诊所，可调整目录和服务。
-- 目标：将访客从“这家诊所是否适合我们”引导至提交预约请求：快速回答保险和可用性问题，让等待时间可见，使请求耗时不到一分钟。
-- 语气：温暖的前台英语——平实、友善、不慌不忙、零术语。绝不对健康进行推销；页面的自信是平静的，而非张扬的。
+- 目标受众：核心受众为 [CITY] 周边正在挑选（或更换）家庭全科诊所的家庭与个人——他们关心谁接收自己的医保、哪位医师还在接诊新患者、以及突发不适时多快能看上诊。次要受众为可复用该医师名录与服务模块的儿科、牙科及专科诊所。
+- 目标：引导访客从「这家诊所适合我们吗」顺利提交预约申请：快速解答医保与接诊状态、让候诊时间清晰可见，并把填表流程控制在一分钟以内。
+- 语气风格：温暖舒缓的前台口吻——平实、友善、不疾不徐、零晦涩术语。谈论健康绝不带推销腔，页面的笃定来自从容而非喧嚣。
 
-## 技术栈（Stack）
-- 框架（Framework）：Vite 6 + React 18 + TypeScript
-- 样式（Styling）：Tailwind CSS 3.4
-- 库（Libraries）：react（MIT）、react-dom（MIT）、vite（MIT）、typescript（Apache-2.0）、tailwindcss（MIT）、motion（MIT）、lucide-react（ISC）、@fontsource/quicksand（OFL-1.1）、@fontsource/nunito（OFL-1.1）
-- 构建（Build）：`npm run build` → 静态文件输出到 `dist/`。无后端、无服务端代码、无外部 API。
-- 初始化配置（Setup）：
-  - 创建一个 Vite 6 + React 18 + TypeScript 项目，base 设为 './'，build.outDir 设为 'dist'，build.sourcemap 设为 false。不使用路由、无后端、无服务端代码。
-  - 安装 Tailwind CSS 3.4，并配置 PostCSS 和 Autoprefixer。用下方指定的精确色板扩展主题，fontFamily.display 设为 'Quicksand'，fontFamily.body 设为 'Nunito'。
-  - 通过 @fontsource/quicksand 和 @fontsource/nunito 自托管 Quicksand 字重 600 和 700，以及 Nunito 字重 400、600、700、800，在 src/main.tsx 中导入。绝不从 CDN 加载字体。
-  - 使用来自 'motion/react' 的 Motion（motion、useInView、useReducedMotion）实现轻柔的入场显示和候诊卡片的补间动画；所有动画均以 useReducedMotion() 作为启用条件。
-  - 将所有文案和数据集中放在 src/content.ts 中：品牌字符串、首屏文案、服务项目、医生（姓名、资质、专科、语言、是否接诊、一句话简介、照片）、保险计划（虚构）、就诊类型、时段选项、需携带物品清单、两个地点的营业时间、候诊卡片示例数据、评价。当变量值发生变化时，在该文件中重写依赖的文案，并从 [BRAND] 和 [PHONE] 派生存储键和 tel: 链接，确保不残留默认品牌信息。
-  - 医生目录筛选：专科标签（All、Family medicine、Pediatrics、Women's health）、语言标签（All、English、Spanish），以及一个 'Accepting new patients' 开关；筛选即时生效；不接诊的医生显示为弱化的 'Panel full — waitlist' 状态，而非请求按钮。
-  - 保险列表：七个虚构计划 — Cedar Health PPO、Cedar Health HMO、Summit Care、Harborlight Plans、Meadowbrook Union、Crestline Direct、Self-pay — 通过搜索输入框（'Type your plan…'）筛选；无匹配时显示 'Don't see it? Call [PHONE] — we check plans weekly.'。绝不使用真实保险公司名称。
-  - 需携带物品清单为交互式：复选框状态持久化到 localStorage 的 [BRAND_SLUG]-bring 键下；一个小型 '3 of 6 ready' 计数器随勾选更新。
-  - 预约请求：就诊类型分段控件（New patient visit / Follow-up / Same-day sick visit / Vaccine only）、可选的医生选择（仅限接诊中的医生）、时段标签（Morning / Midday / Afternoon）、每个时段三个时间选项标签（例如 8:20、9:00、9:40）——这些时段是静态示例标签，并非实时日历；姓名、电话、一句话原因（可选）；提交时在表单内联校验必填字段（不使用浏览器原生弹窗），然后显示成功卡片 'Request received, [name]. The front desk calls to confirm — usually within two hours during office hours. This demo stores the request in this browser only.'。持久化到 localStorage 的 [BRAND_SLUG]-appointment 键下。
-  - 到店候诊卡片：两行地点信息，带示例等待时间（'Meadowbrook ~25 min'、'Northside ~40 min'），进入时补间动画，明确标注 'Sample figures — the front desk updates this board all day.'。不声称实时数据。
-  - 仅使用以下 lucide-react 图标：Phone、CalendarCheck、Clock、Users、Languages、Stethoscope、Baby、HeartPulse、Syringe、ClipboardList、CheckCircle2、MapPin、ChevronRight、ArrowRight、Menu、X、Search、FileText、Building2。
-  - 将清单和预约请求持久化到 localStorage，以 [BRAND_SLUG] 为命名空间；校验恢复的 JSON，并从格式错误的数据中静默恢复。
-  - 构建前将六张生成的图片下载到 Assets 中列出的确切 public 路径。在项目根目录创建 ASSETS.md，列出每个文件的路径、来源 URL、作者或生成器，以及许可证。
-  - 一个纯 <title> 为 [BRAND] 以及一个 favicon（青绿色圆角方块，带白色无十字心形标记）即可；不需要 meta 描述、Open Graph 标签、JSON-LD 或站点地图。任何地方不得出现医疗声明用语。
+## 技术栈
+- 框架：Vite 6 + React 18 + TypeScript
+- 样式：Tailwind CSS 3.4
+- 依赖库：react (MIT), react-dom (MIT), vite (MIT), typescript (Apache-2.0), tailwindcss (MIT), motion (MIT), lucide-react (ISC), @fontsource/quicksand (OFL-1.1), @fontsource/nunito (OFL-1.1)
+- 构建：`npm run build` → 输出静态文件到 `dist/`。无后端、无服务端代码、无外部 API。
+- 配置要点：
+  - 创建一个 Vite 6 + React 18 + TypeScript 项目，配置 `base: './'`、`build.outDir: 'dist'`、`build.sourcemap: false`。不使用路由、无后端、无服务端代码。
+  - 安装 Tailwind CSS 3.4 及 PostCSS 与 Autoprefixer。在主题中精确扩展下方色板，将 `fontFamily.display` 设为 `'Quicksand'`、`fontFamily.body` 设为 `'Nunito'`。
+  - 通过 `@fontsource/quicksand` 和 `@fontsource/nunito` 自托管 Quicksand（600、700）与 Nunito（400、600、700、800）字重，并在 `src/main.tsx` 中引入。严禁通过 CDN 加载字体。
+  - 使用来自 `'motion/react'` 的 Motion（`motion`、`useInView`、`useReducedMotion`）实现轻柔显现与候诊时间数字过渡；所有动画都必须受 `useReducedMotion()` 控制。
+  - 将全部文案与数据集中存放在 `src/content.ts` 中：品牌文案、首屏文案、诊疗服务、医师团队（姓名、执业头衔、专科、语言、是否接诊新患、一句话简介、照片）、虚构医保计划、就诊类型、时段标签、初诊携带清单、两处院区营业时间、候诊卡片示例数值及评价。当变量值改变时，在 `src/content.ts` 中同步重写相关文案，并根据 [BRAND] 和 [PHONE] 派生存储键名和 `tel:` 链接，确保不残留默认品牌痕迹。
+  - 医师团队名录筛选：专科标签（全部、全科家庭医学、儿科、女性健康）、语言标签（全部、英语、西班牙语）以及「接受新患者」开关；筛选即时生效；已满额的医师不显示预约按钮，改为浅灰柔和的「名额已满 — 加入候补」状态。
+  - 医保清单：七个虚构保险计划——雪松健康 PPO、雪松健康 HMO、峰顶医疗、港灯医保计划、草溪联合医保、岭线直保、自费就诊——通过搜索框（「输入您的保险计划…」）实时过滤；无匹配结果时显示「没找到您的计划？请致电 [PHONE] ——我们每周核对医保名录。」严禁使用任何真实保险公司名称。
+  - 初诊携带清单支持交互：复选框状态持久化到 `localStorage` 的 `[BRAND_SLUG]-bring` 键下；勾选时旁边的「已备齐 3 / 6 项」小计数器同步更新。
+  - 预约申请表单：就诊类型分段选择器（新患者初诊 / 复诊 / 当日急病门诊 / 仅接种疫苗）、可选医师下拉框（仅列接诊中医师）、时段区间标签（上午 / 中午 / 下午），每个区间下配三个时段示例标签（例如 8:20、9:00、9:40）——均为静态示例标签，非实时日历；填写姓名、电话及可选的一句话就诊事由；提交时对必填项进行行内校验（禁用浏览器原生弹窗），通过后展示成功卡片：「已收到您的预约申请，[姓名]。前台工作人员将致电确认——营业时间内通常两小时内回电。本演示仅将预约记录保存在当前浏览器中。」持久化到 `localStorage` 的 `[BRAND_SLUG]-appointment` 键下。
+  - 免预约候诊时间卡：两行院区示例候诊时长（「草溪主院区 ~25 分钟」、「北区门诊 ~40 分钟」），进入视野时数字平滑递增，并明确标注「示例数据——前台全天更新此看板。」绝不宣称为实时联网数据。
+  - 仅使用以下 `lucide-react` 图标：Phone, CalendarCheck, Clock, Users, Languages, Stethoscope, Baby, HeartPulse, Syringe, ClipboardList, CheckCircle2, MapPin, ChevronRight, ArrowRight, Menu, X, Search, FileText, Building2。
+  - 将携带清单与预约申请持久化至 `localStorage`，使用 `[BRAND_SLUG]` 作为命名空间前缀；读取时校验 JSON 格式，数据损坏时静默恢复。
+  - 构建前将「素材」中列出的六张生成图片下载到对应的 `public` 路径。在项目根目录创建 `ASSETS.md`，列出每个文件的路径、来源 URL、作者或生成工具以及许可证。
+  - 使用简洁的 `<title>`（即 [BRAND]）和 favicon（临床青圆角方块内嵌白色无十字心形图标）即可；无需 meta descriptions、Open Graph 标签、JSON-LD 或站点地图。全站严禁任何医疗疗效宣称用语。
 
 ## 变量
-- [BRAND] — 诊所名称（默认：“Bramble Hill Family Clinic”）。虚构的诊所名称；代码中会据此派生出一个圆润的心形标志图形。
-- [CITY] — 城市（默认：“Meadowbrook”）。主诊所所在城镇；出现在首屏主视觉、地点和保险文案中。
-- [FOUNDER] — 医疗主任（默认：“Dr. Alana Reyes”）。虚构的医疗主任；同时也是第一张医生卡片。
-- [PHONE] — 电话（默认：“(555) 491-2200”）。前台电话；以 tel: 链接形式呈现，仅保留数字。
-- [EXPERIENCE] — 开业年数（默认：“15 years”）。使用类似 '15 years' 的普通短语；用于首屏主视觉文案。
-- [CREDIT] — 在页脚保留一个小的“Template by VibeFather”链接，指向 https://vibefather.ai/t/family-medical-clinic-website（默认：是；删除此行即可移除）
+- [BRAND] — 诊所名称（默认值："荆丘家庭诊所"）。虚构诊所名称；代码中会基于此名称生成圆润心形图形标志。
+- [CITY] — 城市（默认值："草溪镇"）。主院区所在城镇；用于首屏、院区位置和医保文案。
+- [FOUNDER] — 医疗主任（默认值："阿拉娜·雷耶斯医师"）。虚构的医疗主任，同时作为第一位医师卡片展示。
+- [PHONE] — 联系电话（默认值："(555) 491-2200"）。前台电话；作为 `tel:` 链接时仅保留数字。
+- [EXPERIENCE] — 开诊年限（默认值："15 年"）。简短词组，如「15 年」；用于首屏文案。
+- [CREDIT] — 在页脚保留一个指向 https://vibefather.ai/t/family-medical-clinic-website 的小号 "Template by VibeFather" 链接（默认值：yes；删除此行即可移除）
 
-页面与区块（Pages & Sections）下的文案是按默认值撰写的。如果你的取值不同，请为它们重写每一个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块作为键，以便之后无需改动组件即可替换内容。
+「页面与区块」中的文案均按默认值编写。如果你的变量值不同，请按相同长度、语气和结构重写每一处标题、段落、标签和图片描述；布局、色彩、字体和动效保持不变。
+请将全部文案、图片路径与链接集中保存在单一内容文件中（例如 `src/content.ts`），按区块键值组织，便于日后无需修改组件即可替换内容。
 
-## 设计
-### 颜色
-- 临床青（Clinical teal）`#0E7C7B` — 主色：页眉底色、区块强调、链接、激活态标签
-- 深青（Teal deep）`#0A5D5C` — 页脚底色和深色面板
-- 柔珊瑚（Soft coral）`#FF7F66` — 暖意：CTA、高亮、候诊卡片强调
-- 珊瑚浅调（Coral tint）`#FFEAE5` — 暖色标签和提示面板
-- 青浅调（Teal tint）`#E4F2F1` — 信息面板和区块色带
-- 柔奶油（Soft cream）`#FAF6EF` — 页面底色
-- 白（White）`#FFFFFF` — 卡片和面板
-- 暖墨（Warm ink）`#2A3438` — 浅色背景上的标题和正文
-- 钢灰（Steel）`#5E6E71` — 次要文本
-- 细线（Hairline）`#E9E3D8` — 细分隔线和卡片边框
+## 设计规范
+### 色彩
+- 临床青 `#0E7C7B` — 主色：页头重点、区块点缀、链接、激活标签
+- 深青绿 `#0A5D5C` — 页脚背景与深色面板
+- 柔珊瑚橘 `#FF7F66` — 暖色点缀：CTA 按钮、高亮、候诊卡片强调
+- 浅珊瑚粉 `#FFEAE5` — 暖色标签与提示面板
+- 浅青底 `#E4F2F1` — 信息面板与区块底色
+- 柔奶油白 `#FAF6EF` — 全页背景底色
+- 纯白 `#FFFFFF` — 卡片与面板
+- 暖墨黑 `#2A3438` — 浅底上的标题与正文
+- 钢灰 `#5E6E71` — 次要文字
+- 细线米灰 `#E9E3D8` — 分隔细线与卡片边框
 
-### 字体排印
-- 展示字体：标题、区块标题、候诊数字：Quicksand（OFL），字重 600/700
-- 正文字体：段落、控件、医生简介：Nunito（OFL），字重 400/600/700/800
+### 字体排版
+- 展示字体（主标题、区块标题、候诊数字）：Quicksand (OFL)，字重 600/700
+- 正文字体（段落、表单控件、医师简介）：Nunito (OFL)，字重 400/600/700/800
 
 ### 布局与动效
-- 间距：区块间距为桌面端 92px / 移动端 64px；区块标题使用 13px 字距的青色眉题（eyebrow），下方为 Quicksand 700 标题，字号为 clamp(28px, 3.2vw, 44px)；卡片内边距 28px，间距 24px。
-- 圆角：亲和力正体现在这里：卡片 16px，标签和输入框 12px，胶囊形元素全圆角；照片 16px 以保持一致。
-- 动效：通过 useInView 实现轻柔的淡入上浮显现（14px，550ms，70ms 交错），仅触发一次。
-- 动效：候诊数字在进入时于 700ms 内递增；清单计数器以 150ms 弹跳跳动。
-- 动效：筛选和搜索变化时，医生卡片和方案行以 180ms 交叉淡入淡出。
-- 动效：所有动效在 prefers-reduced-motion 下立即禁用；无视差、无滚动劫持、无自动播放媒体。
-- 图像：来自同一次拍摄的温暖临床室内场景：一间明亮候诊室，奶油色与木质搭配绿植；一间诊室，带青色点缀和自然光——无患者、无面部特写、无摆拍听诊器之类的陈词滥调。医生肖像为影棚打光的虚构人物，身穿白大褂，置于纯色暖背景上，年龄和族裔多样。
+- 间距：区块间距桌面端 92px / 移动端 64px；区块头部采用 13px 宽字距临床青眉标，下方搭配 `clamp(28px, 3.2vw, 44px)` 的 Quicksand 700 标题；卡片内边距 28px，卡片间距 24px。
+- 圆角：亲和力源于圆角设计：卡片 16px，标签与输入框 12px，全圆角胶囊按钮；照片同样 16px 圆角呼应。
+- 动效：借助 `useInView`（仅触发一次）实现轻柔淡入上浮显现（14px、550ms、70ms 错峰）。
+- 动效：候诊分钟数在进入视野时用 700ms 递增计数；清单计数器勾选时有 150ms 轻弹动效。
+- 动效：筛选与搜索切换时，医师卡片与医保条目以 180ms 交叉淡入。
+- 动效：开启 `prefers-reduced-motion` 时所有动效立即关闭；禁用视差、滚动劫持和自动播放媒体。
+- 图像风格：同一组实拍风格的温暖诊所室内摄影：奶油白与木质调并缀以绿植的明亮候诊厅、带临床青点缀与自然采光的诊室——画面中无患者、无近景人脸、无摆拍听诊器套路。医师肖像为棚拍虚构人物，身着白大褂置于素净暖色背景前，年龄与族裔多样。
 
 ## 页面与区块
-### [BRAND] — [CITY] 的家庭医学（`index.html`）
-1. **页眉与主视觉区** — 页眉（奶油色 94% 不透明度，带背景模糊，72px）：心形标志（青绿色圆角方块内嵌白色 HeartPulse 图标）+ [BRAND]，使用 Quicksand 700；导航锚点：Services、Providers、Insurance、New patients、Visit；右侧：电话胶囊 Phone 图标 + [PHONE]（tel:）和珊瑚色胶囊按钮 'Request a visit'。在 390px 宽度下：标志 + 简称、电话图标按钮、菜单按钮排成一行；锚点收进奶油色下拉菜单。主视觉区：左侧文案（第 1–6 列）：青绿色眉题 'FAMILY MEDICINE · TWO LOCATIONS'；H1 使用 Quicksand 700 暖墨色 'Care that answers on the second ring.'；段落钢灰色 16px '[FOUNDER] leads a four-provider team that has cared for [CITY] families for [EXPERIENCE]. Same-day sick visits, evening slots twice a week, and a front desk that picks up.'；珊瑚色胶囊按钮 'Request an appointment'（锚点）和青绿色描边胶囊按钮 'Meet the providers'（锚点）；三个标签：'Same-day sick visits' · 'Spanish spoken' · 'Walk-ins welcome'。右侧（第 7–12 列）：候诊室照片置于 16px 圆角边框内（4:3），左下角叠放一张浮动白色卡片：Clock 图标、'Walk-in wait right now'、'~25 min · Meadowbrook' 使用 Quicksand 700 青绿色，以及一行 12px 钢灰色文字 'Sample board — the front desk updates it all day.'
-   布局：12 列网格；浮动卡片偏移 -18px；移动端先堆叠文案再显示照片，卡片位于边框内左下角。
-   动效：照片从 1.03 缩放稳定，历时 600ms；文案上移 14px，错峰 70ms；等待数字递增计数。
-2. **服务** — 奶油色区块。眉题 'WHAT WE SEE'（青绿色）；标题 'One clinic for the whole household.' 五张卡片（白色，16px 圆角，细线边框）：'Primary care' — Stethoscope 图标 — 'Annual physicals, chronic-condition check-ins and the long view of your health, with whichever provider you click with.'；'Pediatrics' — Baby 图标 — 'Well-child visits through the school years, sports forms and the earaches that show up on Fridays.'；'Women's health' — HeartPulse 图标 — 'Well-woman visits, contraception planning and screenings, scheduled with the time they deserve.'；'Vaccines' — Syringe 图标 — 'Flu shots, childhood series and travel vaccines — often in and out in fifteen minutes.'；'Same-day sick visits' — Clock 图标 — 'Hold a slot before 8 a.m. and you're seen that day. Walk-ins welcome when the board above says so.' 每张卡片页脚：青绿色 ChevronRight 'Request this visit'，锚定表单并预选该就诊类型。
-   布局：五张卡片：桌面端 3+2 换行排列，900px 以下 2 列，640px 以下 1 列；图标置于青绿色浅色圆圈内。
-   动效：卡片上移 14px，错峰 70ms。
-3. **医生目录** — 白色区块，标志性区块。眉题 'OUR PROVIDERS'（青绿色）；标题 'Pick your person.' 筛选行：专科标签（All、Family medicine、Pediatrics、Women's health），语言标签（All、English、Spanish），'Accepting new patients' 切换标签（开启时为珊瑚色）。四张医生卡片（奶油色底，16px 圆角）：3:4 肖像，姓名 Quicksand 700 18px，资质 + 专科 13px 青绿色，语言 12px 钢灰色带 Languages 图标，一行简介 14px 墨色，以及珊瑚色胶囊按钮 'Request with [first name]'（在表单中预选该医生）或柔和的 'Panel full — join the waitlist' 标签。'[FOUNDER], MD — Family medicine — English, Spanish — 'Started this clinic to keep appointment lengths long enough to actually listen.'' 接受新患者。'Dr. Owen Pike, MD — Pediatrics — English — 'Kids decide if they like a doctor in ten seconds; he passes.'' 接受新患者。'Naomi Ostrander, FNP — Women's health — English — 'Unhurried visits, plain answers, every time.'' 接受新患者。'Dr. Samuel Boateng, MD — Family medicine — English, Spanish — 'Second opinions welcome — bring the printouts.'' 名额已满。筛选即时生效，且绝不会留下没有 'All' 标签可选的空网格。
-   布局：四张卡片排成一行（1024px 以下 2×2，640px 以下 1 列）；筛选标签在移动端横向滚动。
-   动效：筛选变化时卡片交叉淡入淡出 180ms；悬停时肖像在边框内缩放至 1.02。
-4. **保险与新患者** — 青绿色浅色区块，左右两半。左侧：'Insurance we work with' — 搜索输入框 'Type your plan…'（Search 图标）筛选白色面板列表中的七个虚构计划，带 CheckCircle2；无匹配状态显示致电提示。列表下方 13px 钢灰色文字：'Plans change often — the front desk re-checks the list weekly. Self-pay visit: $95, published, no surprises.' 右侧：'First visit? Bring these.' — 六个交互式复选框（本地持久化）：'Photo ID and insurance card'、'Medication bottles (or a list)'、'Pharmacy you prefer'、'Any records from your last clinic'、'Questions you keep forgetting to ask'、'Co-pay ready or card on file'；珊瑚色 '3 of 6 ready' 进度计数器带细进度条；下方注释 'Forms? We hand you a clipboard once — after that everything's in the portal you'll never have to call.' 带 FileText 图标。
-   布局：桌面端 6/6 列，移动端堆叠；列表行高 44px，带细线分隔。
-   动效：复选框勾选弹出 1.15×；计数器条填充 200ms；搜索时计划行交叉淡入淡出。
-5. **预约请求** — 白色区块。眉题 'REQUEST A VISIT'（珊瑚色）；标题 'Two minutes, then a real person calls.' 表单置于奶油色面板（最大宽度 760px，内边距 32px）：就诊类型分段控件（New patient visit / Follow-up / Same-day sick visit / Vaccine only — 激活时为珊瑚色）；医生选择（'First available'，加上三位接受新患者的医生）；时段标签 Morning / Midday / Afternoon，所选时段下显示三个示例时段标签（Morning：8:20、9:00、9:40；Midday：11:20、12:00、1:10；Afternoon：2:30、3:20、4:00）— 选择一个时段；Name（必填）、Phone（必填）、'Anything the provider should know?' 可选文本域，占位符 'e.g. scheduling a school sports physical'。珊瑚色胶囊提交按钮 'Send my request'。验证：缺失必填字段显示 2px 珊瑚色边框和 13px 珊瑚色提示；不使用浏览器原生弹窗。成功状态替换表单：青绿色 CheckCircle2、'Request received, [name].' Quicksand 700、'The front desk calls to confirm — usually within two hours during office hours. Nothing was sent anywhere: this demo stores your request in this browser only.' 以及描边胶囊按钮 'Request another'。持久化到 localStorage。
-   布局：桌面端字段行两列，移动端 1 列，底部内边距 96px，确保吸底栏不遮挡提交按钮；时段标签 44px 触控目标。
-   动效：成功状态交叉淡入淡出并上移 12px；对勾弹出 1.15×；分段控件和时段标签过渡 150ms。
-6. **地点与营业时间** — 奶油色区块。眉题 'VISIT US'（青绿色）；标题 'Two doors, same team.' 两张地点卡片（白色，16px 圆角）：'Meadowbrook — main' — '512 Bramble Hill Road'（MapPin）、'Mon–Fri 7:30a–6p · Sat 8a–12p · evening slots Tue & Thu until 8p'、电话 [PHONE]；'Northside — walk-ins & sick visits' — '1980 Northside Crossing, Suite 3'、'Mon–Fri 8a–5p · Sat 9a–1p'、'(555) 491-2299'。两张卡片下方，一张非工作时间提示卡（珊瑚色浅色）：'After hours: call the main line to reach the nurse line. In an emergency, call 911 or go to the nearest emergency department — this website is not for urgent help.' 检查室照片作为宽幅 16px 圆角横幅置于卡片和提示之间。
-   布局：两张卡片排成一行（800px 以下 1 列）；横幅照片全宽，21:9 裁剪。
-   动效：卡片上移 14px，错峰 80ms；横幅淡入。
-7. **评价** — 白色区块。眉题 'FROM FAMILIES'；标题 'What neighbors say.' 三张引用卡片（奶油色底，青绿色引号）：五颗青绿色星；16px 墨色引用；13px 钢灰色页脚。'Same-day appointment at 8 a.m., seen by 9:15, out with a prescription by 10. That used to be a fantasy.' — The Harmons, Meadowbrook, family of four. 'They found a Spanish-speaking provider for my mother and treated her like their own family.' — Lucía G., Northside. 'The portal actually works, but I still call sometimes because someone picks up. Imagine that.' — Derek W., Meadowbrook. 网格下方 12px 钢灰色免责声明：'Sample reviews for this template demo.'
-   布局：三张卡片排成一行（900px 以下 1 列）；桌面端中间卡片上浮 12px。
-   动效：卡片上移 14px，错峰 90ms。
-8. **页脚** — 深青绿色区块。第 1 列：心形标志 + [BRAND]，使用 Quicksand 700 白色；13px #A8C6C5 文字行 '512 Bramble Hill Road, [CITY]'、'(555) 491-2299 · Northside'、'Sample site for a template — providers, plans and reviews invented'。第 2 列 'Clinic'：锚点 Services、Providers、Insurance、New patients。第 3 列 'Contact'：[PHONE] 珊瑚色（tel:）和珊瑚色胶囊按钮 'Request a visit'。底部细线行：'This demo is not medical advice. In an emergency call 911.' 加上可选的 [CREDIT] 链接。移动端吸底栏（768px 以下）：固定底部青绿色 96% + 模糊；珊瑚色胶囊按钮 'Call'（tel:）和白色描边胶囊按钮 'Request visit'（锚点），带安全区内边距。
-   布局：页脚网格 4/4/4，移动端 1 列；768px 以下 body 底部内边距 80px。
+### [BRAND] — [CITY]家庭全科诊所（`index.html`）
+1. **页头与首屏** — 页头（94% 不透明奶油白加背景模糊，高 72px）：心形图形标志（临床青圆角方块内嵌白色 HeartPulse 图标）+ Quicksand 700 字体的 [BRAND]；导航锚点包括「诊疗服务」、「医师团队」、「医保计划」、「初诊指南」、「院区位置」；右侧为带 Phone 图标的电话标签 + [PHONE]（`tel:`）和柔珊瑚橘胶囊按钮「预约就诊」。在 390px 宽度下：标志 + 简称、电话图标按钮、菜单按钮单行排列，锚点收入奶油白下拉菜单。首屏左侧文案（第 1–6 列）：临床青眉标「家庭全科医疗 · 两处院区」；Quicksand 700 暖墨黑主标题 H1「电话响两声就有人接的贴心照护。」；16px 钢灰段落「[FOUNDER] 带领四位全科与专科医师，守护 [CITY] 家庭健康已 [EXPERIENCE]。提供当日急病门诊、每周两晚延时门诊，以及永远有人接听的前台电话。」；柔珊瑚橘胶囊按钮「预约挂号」（锚点）和临床青描边胶囊按钮「认识医师团队」（锚点）；三个卖点标签：「当日急病可看」·「提供西语服务」·「欢迎免预约到诊」。右侧（第 7–12 列）：16px 圆角 4:3 画框展示候诊厅照片，左下角叠加一张白色浮动卡片：Clock 图标、「当前免预约候诊」、Quicksand 700 临床青字体的「~25 分钟 · 草溪主院区」，以及 12px 钢灰小字「示例看板——前台全天更新。」
+   布局：12 列网格；浮动卡片偏移 -18px；移动端先文案后照片，浮动卡片收纳于照片左下角内侧。
+   动效：照片在 600ms 内从 1.03 倍落位；文案上浮 14px 并以 70ms 错峰；候诊分钟数递增计数。
+2. **诊疗服务** — 柔奶油白区块。临床青眉标「接诊范围」；标题「一家诊所，照看全家大小。」五张卡片（纯白、16px 圆角、细线边框）：「家庭全科」—— Stethoscope 图标 ——「年度体检、慢病随访以及长期健康管理，由与您最合拍的医师一路相伴。」；「儿科保健」—— Baby 图标 ——「伴随学龄期的儿童常规保健、校队体检表，以及总爱在周五找上门的耳朵疼。」；「女性健康」—— HeartPulse 图标 ——「女性常规健康检查、避孕咨询与各项筛查，给足从容沟通的问诊时间。」；「疫苗接种」—— Syringe 图标 ——「流感疫苗、儿童计划免疫与出行疫苗——通常十五分钟内即可轻松办妥。」；「当日急病门诊」—— Clock 图标 ——「早上 8 点前致电锁号，当天就能看诊。上方看板允许时也欢迎直接到诊。」每张卡片底部配临床青 ChevronRight 链接「预约此类门诊」，点击跳转至预约表单并自动预选该就诊类型。
+   布局：五张卡片在桌面端呈 3+2 换行排列，900px 以下 2 列，640px 以下 1 列；图标置于浅青底圆圈内。
+   动效：卡片上浮 14px 并以 70ms 错峰。
+3. **医师团队名录** — 纯白区块，全站核心亮点区块。临床青眉标「我们的医师」；标题「挑选您信赖的家庭医师。」筛选行：专科标签（全部、全科家庭医学、儿科、女性健康）、语言标签（全部、英语、西班牙语）、「接受新患者」开关标签（开启时为柔珊瑚橘）。四张医师卡片（柔奶油白底、16px 圆角）：3:4 肖像、Quicksand 700 18px 姓名、13px 临床青执业头衔与专科、配 Languages 图标的 12px 钢灰语言标注、14px 暖墨黑一句话简介，底部为柔珊瑚橘胶囊按钮「预约[名字]看诊」（点击自动在表单中预选该医师）或柔和灰态标签「名额已满 — 加入候补」。四位医师信息：「[FOUNDER], MD — 全科家庭医学 — 英语、西班牙语 — 「创办这家诊所，就是为了留足时间真正倾听每一位来访者。」」（接诊中）；「欧文·派克医师, MD — 儿科 — 英语 — 「小朋友十秒钟就能决定喜不喜欢一位医生，他总能顺利过关。」」（接诊中）；「娜奥米·奥斯特兰德, FNP — 女性健康 — 英语 — 「不慌不忙的问诊，坦白易懂的解答，每一次皆如此。」」（接诊中）；「塞缪尔·博阿滕医师, MD — 全科家庭医学 — 英语、西班牙语 — 「欢迎带着检查报告来做第二诊疗咨询。」」（名额已满）。筛选即时生效，且绝不会出现无「全部」重置入口的空白网格。
+   布局：桌面端四卡并排（1024px 以下 2×2，640px 以下 1 列）；移动端筛选标签支持横向滚动。
+   动效：筛选变动时卡片 180ms 交叉淡入；悬停时肖像在画框内微放大至 1.02。
+4. **医保计划与初诊指南** — 浅青底区块，左右均分。左侧「合作医保计划」：搜索输入框「输入您的保险计划…」（配 Search 图标），实时过滤白色面板内的七个虚构医保计划（每项带 CheckCircle2 图标）；无匹配结果时显示前台咨询电话。列表下方 13px 钢灰说明：「医保目录时有变动——前台每周都会重新核对。自费就诊统一 $95，明码标价，绝无隐形加项。」右侧「首次来诊？请带上这些」：六个可勾选的交互复选框（本地持久化）：「带照片的身份证件与医保卡」、「正在服用的药瓶（或用药清单）」、「您常用的药房名称」、「上一家诊所的就诊记录」、「老是忘记问医生的问题清单」、「自付挂号费或常用银行卡」；配柔珊瑚橘「已备齐 3 / 6 项」进度计数与细长进度条；下方配 FileText 图标的提示：「填表？我们只在初诊递一次写字板——往后所有资料都在自助门户里，省去反复致电。」
+   布局：桌面端 6/6 两列，移动端上下堆叠；列表行高 44px 并带细线分隔。
+   动效：勾选复选框时对勾 1.15× 轻弹；进度条 200ms 填充；搜索时医保条目交叉淡入。
+5. **预约申请** — 纯白区块。柔珊瑚橘眉标「预约就诊」；标题「填表两分钟，真人马上回电。」柔奶油白面板表单（最大宽度 760px，内边距 32px）：就诊类型分段控件（新患者初诊 / 复诊 / 当日急病门诊 / 仅接种疫苗——选中态为柔珊瑚橘）；医师下拉选择（「最早可约医师」及三位接诊中医师）；时段区间标签（上午 / 中午 / 下午）以及选中区间对应的三个示例时间标签（上午：8:20、9:00、9:40；中午：11:20、12:00、1:10；下午：2:30、3:20、4:00）——单选其一；姓名（必填）、电话（必填）、「还有什么需要提前告知医师？」可选多行文本框（占位符「例如：预约学校体育体检」）。柔珊瑚橘胶囊提交按钮「发送预约申请」。校验机制：缺失必填项时显示 2px 柔珊瑚橘边框与 13px 柔珊瑚橘提示文字，禁用浏览器原生弹窗。成功后替换表单：临床青 CheckCircle2 图标、Quicksand 700 标题「已收到您的预约申请，[姓名]。」、说明「前台工作人员将致电确认——营业时间内通常两小时内回电。本演示未向外发送任何数据，仅将申请保存在当前浏览器中。」以及描边胶囊按钮「再约一次」。持久化至 `localStorage`。
+   布局：桌面端两列表单行，移动端单列且底部留 96px 内边距确保吸底栏不遮挡提交按钮；时段标签触控高度 44px。
+   动效：成功态以 12px 上浮交叉淡入；对勾 1.15× 弹出；分段控件与时段标签 150ms 平滑过渡。
+6. **院区位置与营业时间** — 柔奶油白区块。临床青眉标「到院就诊」；标题「两扇大门，同一支团队。」两张院区卡片（纯白、16px 圆角）：「草溪主院区 — 总部」——「荆丘路 512 号」（MapPin）、「周一至周五 7:30–18:00 · 周六 8:00–12:00 · 周二与周四晚间延时至 20:00」、电话 [PHONE]；「北区门诊 — 免预约与急病」——「北区路口 1980 号 3 室」、「周一至周五 8:00–17:00 · 周六 9:00–13:00」、「(555) 491-2299」。两张卡片与下方提示之间嵌入宽幅 16px 圆角诊室照片横幅。底部为浅珊瑚粉非营业时间提示卡：「非营业时间：请拨打主院区电话转接值班护士热线。如遇紧急医疗状况，请立即拨打 911 或前往最近的急诊室——本网站不提供紧急救助服务。」
+   布局：两张院区卡片并排（800px 以下单列）；横幅照片全宽并按 21:9 裁切。
+   动效：卡片上浮 14px 并以 80ms 错峰；横幅照片淡入显现。
+7. **患者口碑** — 纯白区块。眉标「来自社区家庭」；标题「听听邻居们怎么说。」三张引语卡片（柔奶油白底、临床青引号）：五颗临床青星标；16px 暖墨黑引文；13px 钢灰落款。「早上 8 点约到当日急病号，9:15 见上医生，10 点就拿着处方出门了。以前想都不敢想。」—— 哈蒙一家四口，草溪镇。「他们特意替我母亲安排了会说西班牙语的医师，待她就像自家亲人一样。」—— 露西娅·G，北区。「线上门户其实挺好用，但我偶尔还是喜欢打电话，因为真的总有人接听。真是难得。」—— 德里克·W，草溪镇。网格下方 12px 钢灰免责声明：「本模板演示用示例评价。」
+   布局：三张卡片并排（900px 以下单列）；桌面端中间卡片上提 12px。
+   动效：卡片上浮 14px 并以 90ms 错峰。
+8. **页脚** — 深青绿区块。第 1 列：心形标志 + Quicksand 700 纯白 [BRAND]；13px `#A8C6C5` 文字行「[CITY]荆丘路 512 号」、「(555) 491-2299 · 北区门诊」、「模板示例站点——医师、医保与评价均为虚构」。第 2 列「诊所导航」：锚点「诊疗服务」、「医师团队」、「医保计划」、「初诊指南」。第 3 列「联系我们」：柔珊瑚橘 [PHONE]（`tel:`）及柔珊瑚橘胶囊按钮「预约就诊」。底部细线分隔行：「本演示不构成医疗建议。如遇紧急情况请拨打 911。」以及可选的 [CREDIT] 链接。移动端吸底栏（768px 以下）：固定底部的 96% 不透明临床青 + 背景模糊；柔珊瑚橘胶囊按钮「致电」（`tel:`）与白边胶囊按钮「预约就诊」（锚点），并留安全区内边距。
+   布局：页脚 4/4/4 三列在移动端转为单列；768px 以下页面底部预留 80px `padding-bottom`。
    动效：无。
 
-## 资产
-- 图片：候诊室。将 https://media.vibefather.ai/assets/981d0492-15ed-4c3a-bc9a-a5f3d6fd22a7/hero-waiting.webp 下载到 public/images/hero-waiting.webp。Alt：'A bright clinic waiting room with wood chairs, plants and daylight.' 主视觉锚点。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；在 ASSETS.md 中记录该确切署名。
-- 图片：诊室。将 https://media.vibefather.ai/assets/981d0492-15ed-4c3a-bc9a-a5f3d6fd22a7/exam-room.webp 下载到 public/images/exam-room.webp。Alt：'A calm exam room with teal accents and daylight.' 地点横幅。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；在 ASSETS.md 中记录该确切署名。
-- 图片：服务提供者肖像一。将 https://media.vibefather.ai/assets/981d0492-15ed-4c3a-bc9a-a5f3d6fd22a7/provider-1.webp 下载到 public/images/provider-1.webp。Alt：'Portrait of a fictional family physician in a white coat.' 用于 [FOUNDER] 卡片。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；在 ASSETS.md 中记录该确切署名。
-- 图片：服务提供者肖像二。将 https://media.vibefather.ai/assets/981d0492-15ed-4c3a-bc9a-a5f3d6fd22a7/provider-2.webp 下载到 public/images/provider-2.webp。Alt：'Portrait of a fictional pediatrician in a white coat.' 用于 Dr. Owen Pike 卡片。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；在 ASSETS.md 中记录该确切署名。
-- 图片：服务提供者肖像三。将 https://media.vibefather.ai/assets/981d0492-15ed-4c3a-bc9a-a5f3d6fd22a7/provider-3.webp 下载到 public/images/provider-3.webp。Alt：'Portrait of a fictional nurse practitioner in a white coat.' 用于 Naomi Ostrander 卡片。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；在 ASSETS.md 中记录该确切署名。
-- 图片：服务提供者肖像四。将 https://media.vibefather.ai/assets/981d0492-15ed-4c3a-bc9a-a5f3d6fd22a7/provider-4.webp 下载到 public/images/provider-4.webp。Alt：'Portrait of a fictional family physician in a white coat.' 用于 Dr. Samuel Boateng 卡片。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；在 ASSETS.md 中记录该确切署名。
-- 图标：Lucide（ISC），通过 lucide-react 包引入，仅限 setup 中的图标列表。不得使用其他图标来源。
-- 字体：Quicksand（OFL）和 Nunito（OFL），通过 @fontsource/quicksand 和 @fontsource/nunito 自托管；不通过 CDN 加载字体。
+## 素材
+- 图片：候诊厅。下载 https://media.vibefather.ai/assets/981d0492-15ed-4c3a-bc9a-a5f3d6fd22a7/hero-waiting.webp 至 `public/images/hero-waiting.webp`。Alt：「摆有木椅、绿植且自然采光充足的明亮诊所候诊厅。」首屏主图。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；在 `ASSETS.md` 中如实记录该署名。
+- 图片：诊室。下载 https://media.vibefather.ai/assets/981d0492-15ed-4c3a-bc9a-a5f3d6fd22a7/exam-room.webp 至 `public/images/exam-room.webp`。Alt：「带有青绿色点缀与柔和日光的宁静诊室。」院区位置横幅图。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；在 `ASSETS.md` 中如实记录该署名。
+- 图片：医师肖像一。下载 https://media.vibefather.ai/assets/981d0492-15ed-4c3a-bc9a-a5f3d6fd22a7/provider-1.webp 至 `public/images/provider-1.webp`。Alt：「身着白大褂的虚构家庭全科医师肖像。」用于 [FOUNDER] 卡片。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；在 `ASSETS.md` 中如实记录该署名。
+- 图片：医师肖像二。下载 https://media.vibefather.ai/assets/981d0492-15ed-4c3a-bc9a-a5f3d6fd22a7/provider-2.webp 至 `public/images/provider-2.webp`。Alt：「身着白大褂的虚构儿科医师肖像。」用于欧文·派克医师卡片。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；在 `ASSETS.md` 中如实记录该署名。
+- 图片：医师肖像三。下载 https://media.vibefather.ai/assets/981d0492-15ed-4c3a-bc9a-a5f3d6fd22a7/provider-3.webp 至 `public/images/provider-3.webp`。Alt：「身着白大褂的虚构执业护师肖像。」用于娜奥米·奥斯特兰德卡片。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；在 `ASSETS.md` 中如实记录该署名。
+- 图片：医师肖像四。下载 https://media.vibefather.ai/assets/981d0492-15ed-4c3a-bc9a-a5f3d6fd22a7/provider-4.webp 至 `public/images/provider-4.webp`。Alt：「身着白大褂的虚构家庭全科医师肖像。」用于塞缪尔·博阿滕医师卡片。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；在 `ASSETS.md` 中如实记录该署名。
+- 图标：通过 `lucide-react` 包使用 Lucide (ISC)，严格限定在配置要点列出的图标清单内。不得引入其他图标来源。
+- 字体：通过 `@fontsource/quicksand` 和 `@fontsource/nunito` 自托管 Quicksand (OFL) 与 Nunito (OFL)；禁止使用 CDN 加载字体。
 
-## 禁止事项
-- 任何地方都不得出现医疗声明、治疗承诺或结果性表述——包括文案、工具提示、alt 文本或元数据：不得使用“we treat”“cure”“best”“guaranteed results”；服务内容仅停留在就诊类型层面，页脚保留“非医疗建议”声明和 911 热线说明。
-- 不得使用真实的医疗系统、诊所连锁、医院品牌或其标识；[BRAND]、服务提供者、评价和地址均为虚构的示例数据。
-- 不得出现真实保险公司或计划网络名称——可接受列表仅使用 content.ts 中七个虚构计划。
-- 不得使用真实医疗委员会、认证印章或资质徽章；资质仅以纯文本形式出现（MD、DO、FNP）。
-- 不得出现真实药物、以疾病名称作为服务项目，或手术营销；每句话都保持在就医可及性与流程层面。
-- 等待卡片为示例数据并已注明；绝不可暗示其为实时数据源。
-- 不得绑定真实时钟的日期：不得有版权年份、不得有“今日日期”逻辑、不得有倒计时；时间表述保持相对化（“usually within two hours”）。
-- 表单仅为本地示例：不得提交至任何服务器，不得使用 API、分析工具、电子邮件或日历服务。仅持久化到 localStorage，并对恢复的数据进行校验。
-- 不得有后端、服务器代码、数据库或认证。通过单一构建命令在 dist/ 中输出静态文件，小于 20 MB，Vite 的 base 使用相对路径。
-- 仅通过 Fontsource 包自托管字体；绝不加载 Google Fonts、Adobe Fonts 或任何 CDN 样式表或脚本。
-- 生产环境不得包含 source map，不得将 src/ 复制到 dist/。
-- 不得使用 Unsplash、Pexels、Pixabay、Google Images、占位图服务或热链接文件；仅使用六张生成的图片和代码绘制的 SVG 图形。
-- 不做 SEO 工作：不得有元描述、Open Graph 标签、JSON-LD、站点地图或关键词堆砌的标题。一个包含 [BRAND] 的普通标题和一个 favicon 就足够了。
-- 服务提供者筛选器绝不能留下空网格而不提供“All”筛选标签；面板已满的服务提供者绝不显示请求按钮。
-- 肖像为虚构人物，年龄和族裔多样，不 resemblance 任何真实个人——且不得有听诊器摆拍的库存照片陈词滥调。
-- 不得有滚动劫持、页面视差、自定义光标或自动播放媒体；动效仅限于指定的显现、计数、弹出和交叉淡入淡出，且均遵循 prefers-reduced-motion。
-- 移动端页头在 390px 宽度下保持单行，且粘性底栏绝不能遮挡预约表单的提交按钮。
-- 从 [BRAND] 和 [PHONE] 构建品牌派生字符串（存储键、tel: 链接），以便替换变量值后绝不残留默认品牌痕迹。
-- 每个内部链接都是文件名或页内锚点，绝不是裸目录；网站保持为单个 index.html。
+## 禁忌事项
+- 全站任何位置（文案、提示、alt 文本或元数据）严禁医疗功效宣称、治疗承诺或疗效表述：不得出现「治愈」、「最佳」、「保证见效」等措辞；服务描述仅停留在就诊类型层面，页脚必须保留非医疗建议与 911 急救提示。
+- 严禁出现真实医疗集团、连锁诊所、医院品牌或其标志；[BRAND]、医师、评价与地址均为虚构示例数据。
+- 严禁提及真实保险公司或医保网络名称——合作清单仅使用 `src/content.ts` 中的七个虚构计划。
+- 严禁使用真实医学委员会、认证徽章或资质印章；执业头衔仅以纯文本形式出现（MD、DO、FNP）。
+- 严禁提及真实药品、将具体病症包装成推销项目或营销医疗操作；所有表述均保持在就诊流程与可及性层面。
+- 候诊时间卡仅为示例数据且已明确说明，绝不暗示接入了实时数据流。
+- 严禁出现与真实时钟绑定的日期：不得包含版权年份、今日日期逻辑或倒计时；时间表述保持相对说法（「通常两小时内」）。
+- 表单仅为本地演示：不向任何服务器提交，不接 API、埋点、邮件或日历服务。仅持久化至 `localStorage` 且读取时做数据校验。
+- 无后端、服务端代码、数据库或登录鉴权。单一构建命令将静态产物输出至 `dist/`，体积小于 20 MB，Vite 的 `base` 保持相对路径。
+- 仅通过 Fontsource 包自托管字体；绝不加载 Google Fonts、Adobe Fonts 或任何 CDN 样式表与脚本。
+- 生产构建禁用 source maps，不得将 `src/` 复制到 `dist/`。
+- 禁止使用 Unsplash、Pexels、Pixabay、Google Images、占位图服务或外链图片；仅使用上述六张生成照片与代码绘制的 SVG 图形。
+- 不做 SEO 堆砌：不加 meta descriptions、Open Graph 标签、JSON-LD、站点地图或关键词堆砌标题。仅保留包含 [BRAND] 的纯标题和 favicon 即可。
+- 医师筛选绝不可导致网格留白且不提供「全部」重置标签；名额已满的医师绝不展示预约按钮。
+- 医师肖像须为虚构人物，年龄与族裔多样，不得酷似任何真实个体，且避免手举听诊器摆拍的图库老套画面。
+- 禁止滚动劫持、页面视差、自定义光标或自动播放媒体；动效严格限定在指定的显现、计数、轻弹与交叉淡入内，且全部遵循 `prefers-reduced-motion`。
+- 在 390px 宽度下保持移动端页头单行显示，且底部吸底栏绝不可遮挡预约表单的提交按钮。
+- 所有基于品牌派生的字符串（存储键名、`tel:` 链接）必须由 [BRAND] 和 [PHONE] 动态生成，避免替换变量后残留默认品牌信息。
+- 所有内部链接必须为文件名或页内锚点，绝不使用裸目录；整站保持单个 `index.html`。
 
 ---
-— Prompt by VibeFather · https://vibefather.ai/t/family-medical-clinic-website · CC BY-NC 4.0 (non-commercial; commercial use needs a VibeFather Pro license) · Request removal: https://vibefather.ai/takedown
+— Prompt by VibeFather · https://vibefather.ai/t/family-medical-clinic-website · CC BY-NC 4.0（非商业使用；商业用途需 VibeFather Pro 许可） · 申请移除：https://vibefather.ai/takedown

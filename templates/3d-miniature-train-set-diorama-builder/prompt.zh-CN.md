@@ -1,38 +1,39 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
-# 3D 微缩火车模型立体场景构建器
+# 3D 微缩火车模型场景搭建器
 
-完全按照以下描述构建此网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
+请严格按照以下规范构建本网站。将 [VARIABLES] 替换为你自己的内容，其余全部保持不变。
 
 ## 简介
-为 [BRAND_NAME] 打造一个令人无法抗拒的魔法般、博物馆桌面风格的 3D 微缩火车模型立体场景建造器，开场展示 '[SET_TITLE]'（'[LOCO_SPEC]'、'[VIEW_TAG]'）。在倒角深胡桃木展示桌内框出一个精心雕琢的 HO 比例阿尔卑斯模型铁路立体场景（`#141210` 温暖的收藏家工坊背景、黄铜铭牌点缀 `#D4A455`、机车绯红 `#C83E32`、松林祖母绿 `#3D6B52`、发光木屋琥珀 `#FBBF24`）：(1) **3 种可切换的闭合样条阿尔卑斯轨道布局**（`Alpine Figure-8 Trestle`、`Twin-Loop Mountain Pass`、`Lakeside Switchback`），采用真实双钢轨、风化木枕木、碎石道砟路基、拱形石质山体隧道洞口、横跨波光粼粼动态阿尔卑斯河流的高耸多排木栈桥，以及闪烁的轨旁信号灯 + 动态铁路道口栏杆！；(2) **铰接式蒸汽机车与 3 节复古车厢，具备真实机械运动学** —— 精细的程序化深祖母绿/绯红/黄铜 2-6-0 蒸汽机车，包含圆柱形锅炉、黄铜蒸汽穹顶、排障器、旋转辐条驱动轮、**动态往复式侧连杆**、发光的火箱余烬、穿透暮色/雪景的体积感**锥形前灯光束**、**有节奏的白色烟囱喷烟云团**（其喷烟节奏与车轮速度精确匹配），牵引煤水车及 3 节平滑铰接的转向架客车/观光车厢，温暖点亮的内窗在每个样条曲线上优雅倾斜！；(3) **交互式点击建造立体场景景观面板（50 步撤销/重做）** —— 点击桌面网格上任意开放地形槽位，放置、旋转或替换手工微缩景观件（`Alpine Half-Timber Chalet`、`Stone Village Bell Tower`、`Rotating Wooden Windmill`、`Lakeside Station Canopy`、`Dense Pine Forest Cluster`、`Timber Lumber Mill`、`Grazing Meadow & Barn`、`Campfire Clearing`），配有迷人的弹簧式落入弹跳动画！；(4) **4 种迷人的桌面光照与天气氛围**（`Morning Alpine Mist`、`Golden Autumn Afternoon`、`Blue-Hour Illuminated Village`、`Starlit Snowy Winter Night`，含轻柔飘落的雪花粒子、积雪覆盖的屋顶/松树，以及每座木屋和火车车厢上温馨的金色发光窗户！）；(5) **4 种沉浸式摄像机与触感黄铜调速器** —— `Tabletop Collector Orbit`、**`Locomotive Cab POV`**（坐在前踏板上一路冲过石质隧道、飞越木栈桥！）、`Bridge Trackside Low-Angle` 和 `20s Cinema Miniature Film`，搭配触感旋转式黄铜变压器速度拨盘（`Reverse ← Stop → Slow Steam → Express`）、即时 **`Sound Brass Whistle`** 拉绳按钮和 **`Toggle Crossing Gate`**；(6) **温馨的程序化铁路拟音（Web Audio）** —— 有节奏的、与速度同步的蒸汽 `chug-chug-chug` 喷烟声、逼真的轨道接缝 `clickety-clack` 声、浑厚的多管黄铜蒸汽汽笛声（`Tooooot-toot!`）、轨旁道口铃声，以及柔和的八音盒/阿尔卑斯微风背景音（带静音开关）；以及 (7) **真实离线导出** —— 20 秒微缩铁路影院 `.webm` 影片（4 镜头环绕 + 过桥 + 出隧道 + 完整蒸汽与汽笛音频！）、2x 桌面收藏家 `.png`，以及立体场景布局 `.json` 保存/加载。
+为 [BRAND_NAME] 打造一款令人爱不释手、堪比博物馆展台水准的 3D 微缩火车模型场景搭建器，首屏默认加载「[SET_TITLE]」（「[LOCO_SPEC]」、「[VIEW_TAG]」）。在倒角深胡桃木陈列台框内精心铺设一套 HO 比例阿尔卑斯微缩铁道沙盘（`#141210` 暖调藏家工坊底色、黄铜铭牌点缀 `#D4A455`、机车绯红 `#C83E32`、冷杉松绿 `#3D6B52`、木屋暖窗琥珀光 `#FBBF24`）：（1）**3 套可切换闭合样条阿尔卑斯轨道布局**（`阿尔卑斯 8 字高架木桥`、`双环山口隘道`、`湖畔折返线`），内置逼真双股钢轨、做旧木枕、碎石道砟、石砌拱形山洞隧道口、横跨波光粼粼动态高山溪流的宏伟多层木质栈桥，以及闪烁的路旁信号灯与动画铁路道口栏杆！；（2）**具备真实机械运动学的铰接式蒸汽机车与 3 节复古车厢**——精细程序化深翡翠/绯红/黄铜涂装 2-6-0 蒸汽机车，配备圆筒锅炉、黄铜汽包、排障器、旋转辐条动轮、**往复联动的侧连杆机构**、炽热炉膛余烬、划破暮色与风雪的体积**圆锥形车头探照光束**，以及喷吐节律严格匹配车轮转速的**韵律白色烟囱蒸汽团**；后方牵引煤水车与 3 节顺畅铰接转向架客车/观景车厢，温暖透亮的客室车窗随每一道曲线优雅倾摆！；（3）**交互式点击建造沙盘微景素材板（支持 50 步撤销/重做）**——点击桌盘网格中任意空地槽位，即可放置、旋转或替换手工微缩景件（`阿尔卑斯半木结构木屋`、`石砌村庄钟楼`、`旋转木风车`、`湖畔车站雨棚`、`葱郁松林树丛`、`木造锯木厂`、`牧场草甸与谷仓`、`篝火林间空地`），并带有灵动的弹簧落位弹跳动效！；（4）**4 种迷人的桌盘光影与天气氛围**（`阿尔卑斯晨雾`、`金色秋日午后`、`蓝调时刻亮灯村庄`、`星夜飞雪冬夜`——伴随轻盈飘落雪花粒子、积雪覆盖的屋顶与松林，以及每一座木屋与列车车厢透出的温馨金光！）；（5）**4 组沉浸机位与高触感黄铜调速器**——`桌盘藏家环绕视角`、**`机车驾驶室第一视角（Cab POV）`**（直接立于车头踏板冲入石洞隧道、飞驰跃过木质高架栈桥！）、`桥畔轨道低角度` 与 `20 秒微缩电影模式`，搭配旋钮式黄铜变压器调速表盘（`倒车 ← 停车 → 慢速蒸汽 → 特快`）、一键**`拉响黄铜汽笛`**拉绳按钮与**`切换道口栏杆`**；（6）**温馨程序化铁路拟音（Web Audio）**——随车速同步的蒸汽 `哐哧-哐哧-哐哧` 喷气律动、逼真钢轨接缝 `咔哒-咔哒` 声、浑厚多管黄铜蒸汽汽笛（`呜——呜！`）、道口警示铃声与柔和八音盒/高山微风氛围铺底（带静音开关）；以及（7）**真正的离线导出**——20 秒微缩铁道电影 `.webm` 影片（4 镜环绕 + 过桥 + 出隧道 + 完整蒸汽与汽笛音轨！）、2x 桌盘藏家静帧 `.png` 以及沙盘布局 `.json` 存档与载入。
 
-- 受众：温馨游戏爱好者、模型铁路收藏家、3D 立体场景爱好者、创意技术专家和氛围视频制作者。
-- 目标：交付一个暖心、无限迷人的 3D 桌面阿尔卑斯蒸汽铁路沙盒，让用户塑造村庄、拉响黄铜汽笛、跳入驾驶室视角穿越木栈桥，并导出魔法般的 20 秒微缩 WebM 影片。
-- 基调：手工瑞士模型铁路传家宝：倒角胡桃木框架、发光的微缩木屋窗户、触感黄铜速度变压器。
+- 目标受众：治愈系游戏玩家、火车模型藏家、3D 微缩场景爱好者、创意技术开发者与氛围视频创作者。
+- 目标：打造一个温暖治愈、魅力无穷的 3D 桌面阿尔卑斯蒸汽铁道沙盒，让用户亲手搭建山间村庄、拉响黄铜汽笛、切入驾驶室第一视角飞跃木桥，并导出梦幻的 20 秒微缩 WebM 影片。
+- 语气风格：瑞士手工火车模型传家宝质感——倒角胡桃木外框、透出暖光的微缩木屋窗棂与富有阻尼触感的黄铜调速变压器。
 
 ## 技术栈
 - 框架：Vite 5 + React 18 + TypeScript
 - 样式：Tailwind CSS 3.4
-- 库：three（MIT）、@types/three（MIT）、lucide-react（ISC）、@fontsource/fraunces（OFL-1.1）、@fontsource/plus-jakarta-sans（OFL-1.1）、@fontsource/jetbrains-mono（OFL-1.1）
-- 构建：`npm run build` → 静态文件输出到 `dist/`。无后端、无服务端代码、无外部 API。
-- 设置：
-  - 配置 vite.config.ts，设置 base: './' 和 build: { sourcemap: false }。
-  - 在 src/main.tsx 中本地打包 @fontsource/fraunces（500、600、700）、@fontsource/plus-jakarta-sans（400、500、600、700）和 @fontsource/jetbrains-mono（400、500、600）。
-  - 在 src/railway/ 下架构 28–36+ 个清晰分离的 TypeScript 模块（layouts.ts：3 条闭合 Catmull-Rom 3D 高山样条轨道定义，含桥梁、山体隧道洞口与交叉坐标；sceneryCatalog.ts：8 个可点击的微缩高山建筑/磨坊/森林；dioramaStore.ts：可编辑瓦片放置网格 + 50 步撤销/重做 + 火车油门/情绪状态）、src/scene/（tabletopBase.ts：带黄铜铭牌的倒角深胡桃木展示盒、雕塑式层叠高山丘陵、动态溪流与雪/草季节材质混合；trackBuilder.ts：双钢轨、木枕木、碎石道砟、木栈桥桥墩、石砌隧道洞口与闪烁道口闸门；locomotive.ts：精细的 2-6-0 蒸汽机车，含旋转辐条车轮、往复黄铜连杆、前照灯光束、烟囱蒸汽粒子发射器与 3 节带铰接的发光客车车厢；sceneryPieces.ts：手工打造的高山木屋（窗户亮灯）、旋转木制风车、湖畔车站、钟楼与松树林；weatherParticles.ts：高山降雪与烟囱木烟；railwayEngine.ts：Three.js 60fps 循环、Cab POV / Trackside / Orbit / 20s Film 相机、瓦片点击射线检测器与 preserveDrawingBuffer）、src/audio/（steamAudio.ts：速度同步的蒸汽喷气合成器、黄铜多音蒸汽汽笛、铁轨咔嗒声与道口铃，使用 MediaStreamDestination）、src/exporters/（webmDioramaFilm.ts + layoutJson.ts）以及 src/components/（TopBar.tsx、DioramaViewport.tsx、SceneryDock.tsx、BrassController.tsx、FilmTimeline.tsx、ExportModal.tsx）。
-  - 以故事书般华丽的 Blue-Hour / Golden-Dusk 3/4 收藏级构图打开预合成画面：倒角胡桃木高山桌面，深红与黄铜色蒸汽机车喷着白烟，驶过波光粼粼河流上方高耸的木栈桥，四周环绕着发光的高山木屋、旋转木制风车与松树山脊！
-  - 在 1440x900、1920x1080 和 390x844 移动端上运行详尽的 Playwright 验证，测试全部 3 条轨道布局、点击桌面槽位放置/交换景物与撤销/重做、全部 4 种光照/降雪情绪、全部 4 种相机视图（包括 Cab POV！）、Brass Speed 旋钮、Whistle 按钮、20s Cinema Film 播放以及 Export 模态框，且控制台或 WebGL 零错误。
+- 依赖库：three (MIT), @types/three (MIT), lucide-react (ISC), @fontsource/fraunces (OFL-1.1), @fontsource/plus-jakarta-sans (OFL-1.1), @fontsource/jetbrains-mono (OFL-1.1)
+- 构建：`npm run build` → 输出静态文件至 `dist/`。无后端、无服务端代码、无外部 API。
+- 环境配置：
+  - 在 vite.config.ts 中配置 base: './' 与 build: { sourcemap: false }。
+  - 在 src/main.tsx 中本地打包 @fontsource/fraunces (500, 600, 700)、@fontsource/plus-jakarta-sans (400, 500, 600, 700) 与 @fontsource/jetbrains-mono (400, 500, 600)。
+  - 架构 28–36+ 个清晰拆分的 TypeScript 模块，覆盖 src/railway/（layouts.ts 3 条闭合 Catmull-Rom 3D 阿尔卑斯样条轨道定义含桥梁、山洞隧道口与道口坐标；sceneryCatalog.ts 8 款可点击微缩阿尔卑斯建筑/风车/森林；dioramaStore.ts 可编辑地块网格 + 50 步撤销重做 + 列车油门/氛围状态）、src/scene/（tabletopBase.ts 带黄铜铭牌的倒角深胡桃木展示箱、分层雕塑高山地形、动态溪流与雪地/草地季节材质混合；trackBuilder.ts 双股钢轨、木枕、碎石道砟、木质栈桥墩柱、石拱隧道口与闪烁道口栏杆；locomotive.ts 精细 2-6-0 蒸汽机车含旋转辐条轮、往复黄铜连杆、头灯光束、烟囱蒸汽粒子发射器及 3 节铰接发光客车；sceneryPieces.ts 带亮灯窗户的手工木屋、旋转木风车、湖畔车站、钟楼与松林；weatherParticles.ts 高山降雪与烟囱炊烟；railwayEngine.ts Three.js 60fps 主循环、驾驶室 POV / 轨旁 / 环绕 / 20 秒影片机位、地块点击射线拾取与 preserveDrawingBuffer）、src/audio/（steamAudio.ts 速度同步蒸汽喷气合成器、多音管黄铜汽笛、钢轨咔哒声与道口铃声含 MediaStreamDestination）、src/exporters/（webmDioramaFilm.ts + layoutJson.ts）以及 src/components/（TopBar.tsx, DioramaViewport.tsx, SceneryDock.tsx, BrassController.tsx, FilmTimeline.tsx, ExportModal.tsx）。
+  - 首屏默认构图定格在童话般迷人的蓝调/金暮 3/4 藏家视角：倒角胡桃木阿尔卑斯沙盘尽收眼底，绯红黄铜蒸汽机车正吞吐洁白蒸汽驶过横跨碧溪的高架木桥，四周点缀温暖亮灯的山间木屋、缓转的木风车与苍翠松岭！
+  - 在 1440x900、1920x1080 与 390x844 移动端运行全面的 Playwright 验证，测试全部 3 套轨道布局、点击沙盘地块放置/替换微景及撤销重做、全部 4 种光影/降雪氛围、全部 4 组机位（含驾驶室 POV！）、黄铜调速表盘、汽笛按钮、20 秒微缩影片播放及导出弹窗，全程零控制台或 WebGL 报错。
 
 ## 变量
-- [BRAND_NAME] — 模型铁路品牌（默认："GipfelBahn"）。虚构的阿尔卑斯模型铁路名称
-- [SET_TITLE] — 默认立体模型套装（默认："Alpine Trestle · HO Tabletop Set"）。初始加载的微缩模型套装
-- [LOCO_SPEC] — 机车徽章（默认："Steam 2-6-0 · 3 Vintage Coaches"）。机车车辆规格
-- [VIEW_TAG] — 功能亮点徽章（默认："Diorama Builder · Cab POV · 20s Film"）。交互能力标签
-- [CREDIT] — 在页脚保留一个小型 "Template by VibeFather" 链接，指向 https://vibefather.ai/t/3d-miniature-train-set-diorama-builder（默认：是；删除此行即可移除）
+- [BRAND_NAME] — 火车模型品牌（默认值：「峰轨工坊」）。虚构阿尔卑斯铁道模型品牌名
+- [SET_TITLE] — 默认微缩套装（默认值：「阿尔卑斯木桥 · HO 桌面套装」）。初始加载的微缩套装
+- [LOCO_SPEC] — 机车规格徽标（默认值：「2-6-0 蒸汽机车 · 3 节复古客厢」）。机车车辆规格
+- [VIEW_TAG] — 核心亮点徽标（默认值：「微景搭建 · 驾驶室视角 · 20 秒短片」）。交互能力标签
+- [CREDIT] — 在页脚保留指向 https://vibefather.ai/t/3d-miniature-train-set-diorama-builder 的小型「Template by VibeFather」署名链接（默认值：yes；删除此行即可移除）
 
-页面与区块下的文案是按默认值撰写的。如果你的取值不同，请为它们重写每一个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块作为键，以便之后无需改动组件即可替换内容。
+「页面与区块」中的文案均按默认值编写。若你使用了自定义变量值，请同步改写所有标题、段落、标签与画面文案——保持相近长度、语气与结构；布局、配色、字体与动效保持原规范不变。
+请将全部文案、图片路径与链接集中存放于单一内容文件（例如 `src/content.ts`），按区块键值索引，方便后续无需改动组件即可替换内容。
 
 ---
-这是 VibeFather Pro 模板公开的部分。页面区块、布局、动效和素材说明仅对 Pro 会员开放：https://vibefather.ai/templates/3d-miniature-train-set-diorama-builder?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=pro-prompt-zh
+这是 VibeFather Pro 模板公开预览的部分。完整中文/英文提示词（设计细节、完整页面区块、动效与素材指令）及工程源码仅对 Pro 会员开放：https://vibefather.ai/zh/templates/3d-miniature-train-set-diorama-builder?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=pro-prompt-zh

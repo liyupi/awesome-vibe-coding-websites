@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/ukiyo-e-winter-snowfall-greeting?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/ukiyo-e-winter-snowfall-greeting/c8304244-05ed-4075-bd5b-5403ce250fef/webp.e0b64d6602.webp" width="100%" alt="Ukiyo-e Winter Snowfall Greeting — Interactive Ukiyo-e Woodblock Winter Holiday Card built by MiniMax M4 and Claude Opus 5.5"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/ukiyo-e-winter-snowfall-greeting?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/ukiyo-e-winter-snowfall-greeting?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A serene museum-grade Japanese woodblock-print (Ukiyo-e) winter snowfall and Christmas greeting rendered live on fibrous handmade washi paper. Layered with classic bokashi indigo sky gradients, carved sumi-ink keyblocks, a snow-draped vermilion bridge, weeping winter pines, and lantern-lit river reflections, visitors sweep their cursor to swirl wind-borne snow, tap the river to release glowing wish lanterns downstream with soft pentatonic koto chimes, and shift between four seasonal woodblock color editions. Customize the vertical greeting cartouche, carved vermilion hanko stamp, and holiday dedication, send a shareable #gift= scroll link, or export a 2x gallery woodblock print PNG and tranquil snowfall WebM.
 

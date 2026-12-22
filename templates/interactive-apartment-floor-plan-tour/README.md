@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/interactive-apartment-floor-plan-tour?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/interactive-apartment-floor-plan-tour/00b22b59-af4c-4de3-8d73-1a3d8ca7c31c/webp.7a09574659.webp" width="100%" alt="Interactive Apartment Floor Plan Tour — Explorable 2D and 3D Apartment built by MiniMax M4, GLM-5.4, Kimi K3.1 Pro and GPT-6.1 Sol"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/interactive-apartment-floor-plan-tour?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/interactive-apartment-floor-plan-tour?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 Turn a floor plan into a place visitors can understand. This apartment tour pairs an architectural drawing with an original furnished model: the walls rise from the plan, furniture comes into view, and the camera settles above the rooms. Visitors can switch between the two views whenever they need to check how a room connects to the rest of the home.
 

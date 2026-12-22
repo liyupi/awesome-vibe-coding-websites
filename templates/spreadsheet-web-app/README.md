@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/spreadsheet-web-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/spreadsheet-web-app/34950370-0057-4e74-ae3b-25016cc752cd/webp.c23f27a281.webp" width="100%" alt="Spreadsheet Web App — Editable Bakery Spreadsheet Workbook built by GPT-6.2 Astra and Gemini 4 Neon"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/spreadsheet-web-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/spreadsheet-web-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A bakery can sell out of its best loaf and still miss its margin. This workbook brings sales and ingredient costs into the same file so the person closing the shop can follow a figure back to the quantity and price behind it. Open the sales sheet and the first twelve product lines are already filled in. Change the number of loaves sold, then switch to the summary to see what happened to revenue and gross margin.
 

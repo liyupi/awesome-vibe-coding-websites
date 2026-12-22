@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/3d-jet-engine-cutaway-turbine-physics?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-jet-engine-cutaway-turbine-physics/ec0b1c55-a038-4cdc-a494-77102064f91e/webp.199b0622ad.webp" width="100%" alt="3D Jet Engine Cutaway Turbine Physics — 3D Turbofan Jet Engine Cutaway &amp; Physics built by GPT-6.3 Astra"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-jet-engine-cutaway-turbine-physics?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-jet-engine-cutaway-turbine-physics?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 An aerospace-grade Three.js high-bypass turbofan cutaway and Brayton-cycle propulsion laboratory. Inspect sculpted wide-chord titanium fan blades, coaxial low- and high-pressure compressor spools, a GLSL plasma annular combustor, heat-glowing turbine stages, and an articulated exhaust nozzle through a clean 120-degree nacelle cutaway or smooth axial explosion. Push the throttle from Idle through Cruise to TOGA Afterburner across flight altitude and Mach regimes to watch N1/N2 RPMs, station temperature and pressure curves, 3D color-coded airflow streamlines, shock-diamond exhaust plumes, and procedural twin-spool turbine acoustics react at 60fps.
 

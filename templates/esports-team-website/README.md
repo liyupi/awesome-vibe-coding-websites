@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/esports-team-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/esports-team-website/127e7932-0288-40b9-b7eb-2e7ce690ceb9/webp.261a821168.webp" width="100%" alt="Esports Team Website — Dark Esports Team Website with Player Stats built by Kimi K3.1 Pro and DeepSeek V4.1 Flash"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/esports-team-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/esports-team-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 Esports Team Website is a dark, multi-page team site built around the information fans actually look for: who is playing, when the next match starts, how the last series ended, and where to find team stories and merchandise. It suits fictional esports organizations, gaming collectives, tournament teams, and creator squads that need a complete public home rather than a single promotional screen. The default content follows Static Vale, an invented tactical-arena team based in Rotterdam, with five players, a season schedule, match results, original sponsors, six products, and four news stories.
 

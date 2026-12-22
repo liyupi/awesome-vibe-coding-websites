@@ -1,116 +1,116 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
 # 创作者媒体资料页
 
-完全按照以下描述构建此网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
+请严格按照以下规范构建本网站。将文中的 [VARIABLES] 替换为你自己的内容，其余设计与结构均保持不变。
 
 ## 简介
-为 [BRAND] 打造一份精致的单页媒体资料包，[BRAND] 是一位在 [CREATOR_NICHE] 领域工作的独立创作者。面向 [AUDIENCE] 撰写，以 [MEDIA_KIT_TAGLINE] 作为主视觉信息，并将创作者设定在 [LOCATION]。页面必须结合个人介绍、受众分析示例、内容渠道契合度、虚构的合作案例、清晰的示例报价，以及仅限客户使用的赞助咨询草稿。
+为深耕 [CREATOR_NICHE] 领域的独立创作者 [BRAND] 打造精致的单页媒体资料页。面向 [AUDIENCE] 撰写文案，以 [MEDIA_KIT_TAGLINE] 作为首屏主旨，并将创作者常驻地设为 [LOCATION]。页面需有机融合个人简介、示例受众数据分析、内容渠道适配、虚构商业合作案例、清晰的示例报价单，以及仅在客户端运行、可一键复制的赞助合作意向草稿表单。
 
-- 受众：需要向赞助商展示自己作品的独立创作者和自由职业者，以及正在评估潜在合作的市场营销人员、创始人和小品牌团队。
-- 目标：帮助潜在赞助商了解创作者的受众，查看可用的内容形式和合作证据，比较套餐方案，并将他们的项目详情转化为可复制的咨询内容，同时不暗示任何信息已被发送。
-- 语气：温暖、自信、具体且具有编辑感；在商业上实用而不显得企业化，并对每一项示例性统计数据、成果、价格和仅限本地交互保持透明。
+- 目标受众：需要向品牌赞助方展示作品与影响力的独立创作者及自由职业者，以及正在评估合作潜力的市场营销人员、创始人与中小型品牌团队。
+- 目标：帮助潜在赞助方快速读懂创作者的受众画像，了解可合作的内容形式与案例佐证，直观对比合作套餐，并将需求整理为一份可复制的合作简报，同时明确不暗示任何数据已被发送。
+- 语调：温暖、笃定、具体且富有编辑刊物质感；具备商业实用价值却无刻板公关腔，并对所有示例统计数据、效果指标、参考报价与本地交互保持坦诚透明。
 
 ## 技术栈
 - 框架：Vite 5 + React 18 + TypeScript
 - 样式：Tailwind CSS 3.4
-- 库：React + ReactDOM（MIT）、Tailwind CSS（MIT）、lucide-react（ISC）
-- 构建：`npm run build` → `dist/` 中的静态文件。无后端、无服务器代码、无外部 API。
-- 设置：
-  - 将 vite.config.ts 配置为 base './' 和 build.sourcemap false，以实现单个 index.html 入口和自包含的静态构建。
-  - 使用精确的 Design 颜色和字体系列扩展 Tailwind 主题；将图表过渡、显现关键帧、focus-visible 环、展开状态和减少动态效果覆盖放入 src/index.css。
-  - 将每个标题、段落、示例指标、图表数据、渠道、案例研究、套餐、表单标签、图片路径、替代文本和链接都保留在 src/content.ts 中，按区块作为键。提供的文案用于默认变量值；每当值发生变化时，一致地重写每个依赖的专有名词、统计上下文、活动、套餐描述和图片替代文本，并移除所有仅适用于默认值的引用。
-  - 使用本地 React 组件和内联 SVG 构建所有图表；不使用任何图表包。为每个图表提供可见的标签和值、简洁的屏幕阅读器摘要，以及在工具提示可用时可键盘聚焦的数据点。
-  - 通过在 src/main.tsx 中导入指定的 Fontsource 包来自托管 Newsreader、Inter 和 IBM Plex Mono；绝不使用字体 CDN。
-  - 使用 Design 颜色创建一个原创的四瓣火花 SVG favicon，并仅设置一个包含 [BRAND] 和 'Media Kit' 的纯文档标题；除此之外不添加 SEO 元数据。
+- 依赖库：React + ReactDOM (MIT)、Tailwind CSS (MIT)、lucide-react (ISC)
+- 构建：`npm run build` → 输出静态文件至 `dist/`。无后端、无服务端代码、无外部 API。
+- 配置：
+  - 在 `vite.config.ts` 中配置 `base: './'` 与 `build.sourcemap: false`，仅保留单一 `index.html` 入口并生成完全自包含的静态构建产物。
+  - 在 Tailwind 主题中扩展「设计规范」所列的精确色彩与字体族；在 `src/index.css` 中定义图表过渡、入场关键帧、focus-visible 聚焦环、展开收起状态与减弱动态效果覆写。
+  - 将所有标题、段落、示例指标、图表数据、渠道卡片、合作案例、套餐详情、表单标签、图片路径、替代文本与链接集中保存在 `src/content.ts` 中并按区块分键管理。所提供文案对应默认变量值；一旦变量值更改，须连贯重写所有相关专有名词、数据背景、案例企划、套餐说明与图片 alt 文本，彻底清除默认残留。
+  - 所有图表均使用本地 React 组件与内联 SVG 手写实现，不引入任何图表库。每个图表均需提供可见标签与数值、简洁的屏幕阅读器摘要，并在含悬浮提示的数据点上支持键盘聚焦。
+  - 在 `src/main.tsx` 中通过指定 Fontsource 字体包本地自托管 Newsreader、Inter 与 IBM Plex Mono；严禁使用任何字体 CDN。
+  - 运用「设计规范」配色原创一枚四瓣星芒 SVG 网站图标，页面仅保留包含 [BRAND] 与「媒体资料」字样的简洁 `<title>`，不额外堆砌 SEO 元数据。
 
 ## 变量
-- [BRAND] — 创作者姓名或公开身份（默认：“Nora Vale”）。一个虚构的创作者身份，用于字标、个人简介、页脚、文档标题和咨询文案中。
-- [CREATOR_NICHE] — 创作者主题与内容领域（默认：“small-space gardening and mindful city living”）。一个简洁的领域短语，用于频道描述、受众兴趣和合作案例。
-- [AUDIENCE] — 主要内容受众（默认：“urban renters, first-time gardeners, and slow-living enthusiasts”）。创作者服务的社群；当此项变化时，需重写受众标签和合作契合度描述。
-- [LOCATION] — 创作者所在地（默认：“Portland, Oregon”）。一个简短的城市与地区标签，而非街道地址。
-- [MEDIA_KIT_TAGLINE] — 媒体资料包主视觉标语（默认：“Make room for a greener everyday.”）。一句表达创作者观点的原创短句。
-- [CREDIT] — 在页脚保留一个小型“Template by VibeFather”链接，指向 https://vibefather.ai/t/creator-media-kit-page（默认：是；删除此行即可移除）
+- [BRAND] — 创作者姓名或公开身份（默认：「林晚禾」）。用于文字徽标、个人简介、页脚、页面标题与合作意向文案的虚构创作者身份。
+- [CREATOR_NICHE] — 创作主题与细分领域（默认：「小空间阳台园艺与城市慢生活」）。简洁的垂直领域短语，决定渠道描述、受众兴趣分布与合作案例内容。
+- [AUDIENCE] — 核心内容受众（默认：「城市租房青年、园艺新手与慢生活爱好者」）。创作者所服务的社群群体；变更此项时须同步改写受众标签与合作契合点。
+- [LOCATION] — 创作者常驻地（默认：「杭州，浙江」）。简短的城市与地区标注，无需具体街道地址。
+- [MEDIA_KIT_TAGLINE] — 媒体资料页首屏主张（默认：「在方寸日常里，留出一片绿意。」）。传达创作者核心观点的原创短句。
+- [CREDIT] — 在页脚保留一个指向 https://vibefather.ai/t/creator-media-kit-page 的小号「Template by VibeFather」署名链接（默认：yes；删除此行即可移除）
 
-页面与区块下的文案均按默认值撰写。如果你的取值不同，请为它们重写每一个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块作为键，以便日后无需改动组件即可替换内容。
+「页面与区块」中的文案均按默认值编写。如你修改了变量值，请同步重写所有标题、段落、标签与图像说明，保持相同的篇幅、语调与结构；布局、配色、字体与动效规范保持不变。
+请将所有文案、图片路径与链接集中保存在单一内容文件中（例如 `src/content.ts`），按区块分键管理，便于后续替换内容而无需修改组件代码。
 
-## 设计
-### 颜色（Colors）
-- 画布（Canvas）`#F3F0E8` — 主暖色页面背景与充裕留白
-- 纸张（Paper）`#FFFCF6` — 图表、表单、费率卡与案例研究表面
-- 墨色（Ink）`#1E241F` — 主文本、深色按钮、页脚与强图表描边
-- 柔和墨色（Muted Ink）`#65675F` — 次要文案与元数据，保持可读对比度
-- 柿子色（Persimmon）`#E86A47` — 主图形强调色、图表高亮、选中标记与深色文本按钮填充
-- 柔和柿子色（Soft Persimmon）`#F4C9B9` — 次要图表区域、标签与低调高亮表面
-- 苔藓色（Moss）`#68775E` — 次要数据系列、植物细节与柔和装饰描边
+## 设计规范
+### 色彩
+- 画布米白（Canvas）`#F3F0E8` — 主暖调页面底色与充裕留白空间
+- 宣纸白（Paper）`#FFFCF6` — 图表、表单、报价卡与案例卡片表面
+- 墨黑（Ink）`#1E241F` — 主文字、深色按钮、页脚底色与图表主线条
+- 柔墨灰（Muted Ink）`#65675F` — 兼顾可读对比度的次要文案与元信息
+- 柿子橙（Persimmon）`#E86A47` — 主图形强调色、图表高亮、选中标记与深色文字按钮底色
+- 浅柿橙（Soft Persimmon）`#F4C9B9` — 次级图表填充区域、标签与柔和强调底面
+- 苔藓绿（Moss）`#68775E` — 次级数据系列、植物质感细节点缀与柔和装饰线条
 
-### 字体排印（Typography）
-- 展示标题、活动标题与大号引文：Newsreader Variable（OFL），字重 400/500/600
-- 正文、导航、按钮与表单控件：Inter Variable（OFL），字重 400/500/600/700
-- 统计数据、图表标签、套餐价格与眉题：IBM Plex Mono（OFL），字重 400/500
+### 字体排版
+- 展示主标题、合作案例标题与大号引言：Newsreader Variable (OFL)，字重 400/500/600
+- 正文文案、导航、按钮与表单控件：Inter Variable (OFL)，字重 400/500/600/700
+- 统计数字、图表标签、套餐价格与眉标：IBM Plex Mono (OFL)，字重 400/500
 
-### 布局与动效（Layout & motion）
-- 间距：使用 4px 基础单位，内容最大宽度 1320px，移动端 20px、桌面端 48px 边距，桌面端 12 列网格、24px 间隙。区块内边距移动端 72px、桌面端 112px，紧凑统计带间距 32px。卡片内边距 24–32px。阅读文案保持每行 62 字符，绝不让大号指标造成水平溢出。
-- 圆角：小标签使用 2px，按钮与输入框使用 10px，图表与案例卡片使用 20px，首屏照片与大号特色面板使用 28px。仅紧凑的类筛选标签使用 999px。边框为 1px Ink、14% 不透明度；阴影仅限于首屏与咨询面板上微妙的 0 12px 36px Ink、7% 不透明度。
-- 动效：使用 IntersectionObserver 让主要区块一次性显现：不透明度 0 到 1，translateY 18px 到 0，持续 450ms，同级元素之间错开 70ms，不劫持滚动。
-- 动效：当受众区块首次进入时，数值在 800ms 内从零计数到最终显示值，水平条从左侧缩放展开，折线图以 stroke-dashoffset 绘制；屏幕阅读器立即获得最终值。
-- 动效：按钮、活动披露、图表点与导航链接在 160–220ms 内响应，使用颜色、下划线、箭头位移 4px 或 chevron 旋转，而非弹跳。
-- 动效：选择费率套餐会更新咨询选择，并且仅在明确点击后才滚动到表单；目标字段获得可见的焦点指示，且不会意外提交表单。
-- 动效：在 prefers-reduced-motion 下，立即显示最终数字与完整图表，移除显现与平滑滚动，并保持每个披露、选择、工具提示与表单状态完全可用。
-- 图像：严格使用 Assets 中列出的两张协调的生成照片：一张宽敞的环境工作肖像作为首屏锚点，以及同一虚构创作者在工作台前双手的特写，用于合作区块。人物是虚构的，不与任何真实个人相似，仅从背后或仅以双手呈现，因此无法辨认面部。两张图像共享一个有人居住感的家庭工作室、苔藓色亚麻、羊皮纸色墙面、柿子色陶瓷、绿叶植物、柔和的晨间窗光与克制的编辑胶片颗粒。所有三张合作封面均在本地绘制为原创 SVG 构图，由叶子、弧线、网格、圆形与抽象包装形状组成，使用 Canvas、Persimmon、Soft Persimmon、Moss 与 Ink；虚构的合作方名称是唯一的文字。不要添加任何其他照片、人物、客户作品、外部标志或可识别的产品设计。
+### 布局与动效
+- 间距：采用 4px 基础单位，最大内容宽度 1320px，移动端 20px / 桌面端 48px 页边距，桌面端 12 列网格配 24px 栏间距。区块上下内边距移动端 72px、桌面端 112px，统计数据带采用紧凑的 32px 间距。卡片内边距 24–32px。正文单行阅读宽度控制在 62 字符以内，且绝不允许大号指标撑出横向溢出。
+- 圆角：小标签 2px、按钮与输入框 10px、图表与案例卡片 20px、首屏照片与大型特性面板 28px。仅紧凑筛选型标签使用 999px 全圆角。边框统一为 1px 14% 透明度墨黑；投影仅限首屏与合作意向面板上的克制阴影 `0 12px 36px`（7% 透明度墨黑）。
+- 动效：主要区块通过 IntersectionObserver 执行一次入场显影：opacity 由 0 至 1、translateY 由 18px 至 0，时长 450ms，同级元素错峰 70ms，禁止滚动劫持。
+- 动效：受众分析区块首次进入视口时，数值在 800ms 内从零递增至终值，水平条形图自左向右延展，折线图通过 stroke-dashoffset 描边绘出；屏幕阅读器即刻获取最终数值。
+- 动效：按钮、案例展开项、图表数据点与导航链接在 160–220ms 内以色彩变化、下划线、箭头位移 4px 或尖括号旋转响应，禁止弹跳动画。
+- 动效：选择报价套餐仅在明确点击后同步更新意向表单中的套餐选项并平滑滚动至表单，且目标字段呈现清晰聚焦提示，绝不意外触发表单提交。
+- 动效：在 `prefers-reduced-motion` 模式下，立即展示最终数字与完整图表，关闭入场动效与平滑滚动，同时确保所有展开收起、选项切换、提示框与表单状态完整可用。
+- 图像与视觉：严格使用「素材」中列出的两张风格统一的生成照片：一张开阔的环境工作照作为首屏锚点，一张同一虚构创作者在工作台前的手部特写用于合作流程区块。人物纯属虚构，不肖似任何真实个人，仅以背影或手部入镜以免露出可辨识面容。两张照片统一呈现富有生活气息的居家工作室、苔绿亚麻织物、羊皮纸色调墙面、柿红陶器、翠绿植栽、柔和晨间窗光与克制的编辑胶片颗粒。三张合作案例封面全部在本地以原创 SVG 绘制，由叶片、弧线、网格、圆形与抽象包装几何图形构成，配色限定画布米白、柿子橙、浅柿橙、苔藓绿与墨黑，画面中仅保留虚构合作品牌名文字。不得添加其他照片、人物、客户实拍图、外部徽标或可辨识的真实产品外观。
 
 ## 页面与区块
-### 创作者媒体资料包与赞助咨询（`index.html`）
-1. **共享页眉与页脚** — 页眉包含原有的四瓣火花标志、[BRAND]、文本链接 Audience（#audience）、Partnerships（#partnerships）和 Rates（#rates），以及一个链接到 #inquiry 的深色 'Start a partnership' 按钮。移动端 Menu 按钮会打开一个可访问的展开面板，包含相同的锚点链接，并在选择或按 Escape 后关闭。页脚重复 [BRAND] 和 [MEDIA_KIT_TAGLINE]、一行文字 'Independent creator · [LOCATION]'、相同的锚点导航，以及可选的 [CREDIT] 链接。
-   布局：顶部粘性页眉位于 Canvas 上，不透明度 92%，带背景模糊和细底边线，桌面端 72px、移动端 64px。桌面导航位于右侧；移动导航在页眉下方展开，不覆盖页面。页脚为 Ink 色带配 Canvas 文字，桌面端双栏布局，移动端内容堆叠。
-   动效：锚点链接悬停时从左侧出现下划线。移动端展开面板在 180ms 内淡入并下移 6px；页眉无动画缩放或滚动劫持。
-2. **创作者介绍主视觉** — 眉标：'CREATOR MEDIA KIT · [LOCATION]'。H1：'[MEDIA_KIT_TAGLINE]'。辅助文案：'I make [CREATOR_NICHE] content for [AUDIENCE]—and build thoughtful partnerships that feel native to the story.' 主 CTA 'Plan a partnership' 链接到 #inquiry；次 CTA 'Explore the audience' 链接到 #audience。添加一行小号等宽注释：'Independent creator · Video, short-form & newsletters'。使用 hero-creator.webp 及其指定的 alt 文本。图片上有一个紧凑的浮动说明文字：'Stories made at home, shared widely.'
-   布局：桌面端主视觉为 12 栏构图，文案位于第 1–6 栏，照片位于第 7–12 栏。H1 为 72–84px，行高 0.95，辅助文案每行最多 54 个字符，CTA 排成一行。照片采用 4:3 裁切，占据主视觉宽度的至少 44%；其说明文字位于左下边缘内侧。移动端依次堆叠眉标、48px 的 H1、文案、CTA，然后是完整照片，图片在前 844px 内开始出现，标题不被裁切且无水平溢出。
-   动效：主视觉文案和照片使用标准的一次性显现。主按钮箭头悬停时平移 4px；照片保持静止，无视差或自动播放。
-3. **示意性触达快照** — 在数字上方放置可见标签：'ILLUSTRATIVE AUDIENCE SNAPSHOT · SAMPLE DATA'。显示四个数字：'182K' 全渠道社区合计、'1.2M' 平均每月内容观看量、'4.8%' 平均互动率、'63%' 会收藏或分享的受众。辅助注释：'A realistic example profile for layout demonstration; replace with verified creator figures before publishing.'
-   布局：全宽 Ink 色带分为四个等宽栏，带细的 Canvas/20 垂直分隔线。数字使用 IBM Plex Mono，36–44px，下方为简短的 Canvas 标签。在 390px 时使用两行两列网格，数值不小、标签不被裁切；样本数据注释横跨色带下方全宽。
-   动效：色带进入视口时每个数值计数到最终数字，尊重减少动态效果设置。不循环计数，也不在虚假实时值之间做动画。
-4. **受众分析** — 锚点 id='audience'。眉标：'WHO IS LISTENING'。H2：'A community that grows together.' 引言：'Practical ideas bring people in; a shared pace keeps them coming back. Every figure below is sample data.' 构建三个协调的图表。年龄分布水平条形图：18–24 = 21%，25–34 = 46%，35–44 = 24%，45+ = 9%。六个近期发布周期 P1–P6 的内容观看量：0.72M、0.81M、0.88M、0.96M、1.08M、1.20M，渲染为折线和柔和面积图，每个点带圆点和精确值提示框。受众兴趣为三个堆叠水平分段并带图例：Practical how-tos 44%、Small-space inspiration 31%、Sustainable routines 25%。在图表旁附上简洁要点：'The core audience is 25–34, with the strongest response to useful, saveable tutorials.'
-   布局：区块标题跨第 1–6 栏，引言跨第 8–12 栏。下方年龄图表占据第 1–5 栏的 Paper 面板，较大的观看量图表跨第 6–12 栏。兴趣条和要点位于下方一条全宽 Paper 条带中，条形占 8 栏，要点占 4 栏。移动端按阅读顺序堆叠所有面板；每个轴标签、百分比和提示框都保持在其面板内，图表最小高度 220px。
-   动效：使用 Design 中的图表入场动画。悬停或用键盘聚焦条形或数据点时，在不会导致布局偏移的提示框中显示其精确值；无自动轮播或循环动画。
-5. **渠道与内容形式** — 眉标：'WHERE THE STORY LIVES'。H2：'One voice, three useful formats.' 引言：'Each channel has a distinct job, so a partnership can feel considered rather than repeated.' 展示三张渠道卡片，使用通用 Lucide 图标和示例指标：长视频 — '96K community · Weekly 8–12 minute videos' — 最适合 'Detailed tutorials, integrations, and searchable evergreen stories.'；短视频 — '68K community · Three posts each week' — 最适合 'Quick transformations, product rituals, and campaign teasers.'；每周通讯 — '18K readers · 46% sample open rate' — 最适合 'Personal notes, curated resources, and direct response.' 在网格下方添加小号页脚：'Channel figures are illustrative sample data.'
-   布局：三张等宽 Paper 卡片排成 12 栏一行，每张包含 48px 图标块、渠道标题、大号等宽指标、发布频率、分隔线和 'Best for' 文案。用小的 Persimmon、Moss 或 Ink 顶部线条区分卡片，而非无关颜色。移动端卡片全宽堆叠，间距 16px。
-   动效：卡片以标准交错方式显现。图标箭头和卡片边框在悬停时轻微响应；无 logo 跑马灯或浮动动画。
-6. **精选合作案例** — 锚点 id='partnerships'。眉标：'SELECTED PARTNERSHIPS · INVENTED EXAMPLES'。H2：'Useful stories, measurable by design.' 引言：'Three fictional campaigns show how a brief becomes audience-first content. All outcomes are illustrative sample data.' 案例 1：Fern & Fold，'The Balcony Growing Plan'，交付物 'Three-part container garden video series'，成果 '412K sample views · 5.6% sample engagement'，活动说明 'A seasonal plan moved from bare railing to first harvest, with one practical product step in each chapter.' 案例 2：Still Sunday，'A Slower Morning Ritual'，交付物 'Four-week newsletter residency and one long-form integration'，成果 '48% sample open rate · 2.8K sample clicks'，活动说明 'A recurring Sunday format paired a quiet personal ritual with a concise brewing guide.' 案例 3：Patio & Pollen，'Six Weeks to Herbs'，交付物 'Launch diary across long-form, short-form, and newsletter'，成果 '7.1K sample saves · 3.4% sample CTR'，活动说明 'A progress journal made the product part of an honest learning curve rather than a one-off reveal.' 每张卡片都有原创代码绘制的 SVG 封面、虚构合作方名称、项目标题、交付物、成果，以及一个 'Read campaign note' 展开面板。
-   布局：三张等宽垂直卡片，带 16:10 SVG 封面、24px 内边距和对齐的成果行。活动说明在交付物下方内联展开，不使用模态框，也不改变其他卡片。移动端堆叠卡片，保持完整封面比例和可读的 16px 正文。
-   动效：卡片以标准交错方式显现。展开面板的箭头旋转 90 度，说明内容在 200ms 内展开；减少动态效果时立即展开。
-7. **创作者方法与协作流程** — 使用 studio-hands.webp 及其指定的 alt 文本。眉标：'HOW WE WILL WORK'。H2：'A partner, not a placement.' 简介：'I am [BRAND], a creator focused on [CREATOR_NICHE]. From my [LOCATION] studio, I turn small experiments into clear, useful stories for [AUDIENCE].' 流程步骤：01 Align — 'We agree on the audience problem, deliverables, usage, and what success should mean.'；02 Make — 'I share a concept, create in my own voice, and include one structured revision.'；03 Review — 'You receive the agreed files and a simple results summary using verified campaign data.'
-   布局：一个大型 Paper 面板，16:9 照片跨第 1–7 栏，简介和三行编号流程位于第 8–12 栏。流程行使用细分隔线，而非独立的浮动卡片。移动端依次堆叠照片、简介、步骤；绝不在图片中裁掉手部。
-   动效：照片和流程行使用单次标准显现。无视差、视频处理或虚假播放按钮。
-8. **示例报价卡** — 锚点 id='rates'。眉题：'SAMPLE PARTNERSHIP RATES'。H2：'Clear ways to work together.'。引言：'Straightforward starting points for a fictional creator, with room to shape the right scope.'。套餐 1：Story Integration — '$1,200' — 'One 60–90 second integration in a long-form video'、'One concept revision'、'30-day organic usage'，按钮 'Select Story Integration'。套餐 2：Creator Series — '$2,800' — 'Three connected short-form videos'、'One long-form integration'、'30-day organic usage'，按钮 'Select Creator Series'；将此套餐标记为 'MOST VERSATILE'。套餐 3：Cross-Channel Campaign — '$4,600' — 'One dedicated long-form video'、'Three short-form videos and one newsletter feature'、'60-day organic usage'，按钮 'Select Cross-Channel Campaign'。脚注：'Sample rates in USD. Final scope, usage, and exclusivity are confirmed together.'。每次选择都会设置匹配的询价表单套餐，并将焦点移到该字段。
-   布局：三张等宽卡片顶部对齐，包含套餐名称、大号等宽字体价格、三项带勾选标记的包含内容，以及一个全宽选择按钮。中间卡片使用 Ink 配 Canvas 文字和 Persimmon 徽章；其他卡片使用 Paper。移动端按相同顺序堆叠卡片，没有横向价格表，也不会裁切套餐名称。
-   动效：标准交错显现。选择后按钮填充并显示 Check 图标，然后有意滚动到 #inquiry；没有价格切换开关，价格也不会变化。
-9. **赞助询价草稿** — 锚点 id='inquiry'。眉题：'START A CONVERSATION'。H2：'Tell me what you are planning.'。引言：'Shape the idea, the audience fit, and the practical scope. This demo creates a local brief you can copy; it does not send your details anywhere.'。构建一个带可见标签的验证表单，字段包括 Your name、Work email、Company or brand、Partnership package（一个下拉选择，包含 Story Integration、Creator Series、Cross-Channel Campaign 和 Custom scope）、Budget range（下拉选择 $1K–$3K、$3K–$5K、$5K–$10K、$10K+）以及 Project notes（文本域，占位符为 'What are you making, who is it for, and what would a useful partnership look like?'）。要求填写 name、有效 email 格式、company、package、budget，且 notes 至少 30 个字符。提交按钮：'Create inquiry summary'。验证通过提交后，仅将表单区域替换为 'Your inquiry draft is ready'、所输入值的可读摘要，以及明确文本 'Nothing has been sent. Copy this brief to start the conversation.'。提供一个可用的 'Copy inquiry' 按钮，使用剪贴板并提供回退选择方法，点击后变为 'Copied' 两秒，另有 'Edit details' 可返回保留的表单。不要将个人输入保存到 localStorage。
-   布局：一个 Ink 区块包含一个 Paper 面板。标题和引言占据第 1–4 列；表单占据第 6–12 列，采用两列网格，Project notes 占满整行。输入框最小高度 48px、圆角 10px、可见的 Ink/25 边框，以及通过 aria-describedby 关联的行内错误文本。摘要使用相同占位尺寸以避免布局偏移。移动端时，标题和单列表单堆叠，按钮全宽且无溢出。
-   动效：面板显现一次。行内错误在失焦或尝试提交后立即出现；摘要在 180ms 内交叉淡入，复制反馈保持可见两秒。减少动态效果时，两者均立即完成。
+### 创作者媒体资料与赞助合作意向（`index.html`）
+1. **共用顶栏与页脚** — 顶栏包含原创四瓣星芒徽标、[BRAND]、文字导航「受众画像」(`#audience`)、「合作案例」(`#partnerships`)、「参考报价」(`#rates`)，以及深色按钮「发起合作」指向 `#inquiry`。移动端「菜单」按钮打开无障碍展开面板，呈现相同锚点链接，点击选项或按下 Escape 键自动关闭。页脚重复展示 [BRAND] 与 [MEDIA_KIT_TAGLINE]、一行「独立创作者 · [LOCATION]」、相同锚点导航以及可选的 [CREDIT] 链接。
+   布局：吸顶顶栏采用 92% 不透明度画布米白配背景模糊与底部细线，桌面端高 72px、移动端 64px。桌面端导航居右；移动端导航在顶栏正下方自然展开，不遮挡页面。页脚为墨黑通栏配画布米白文字，桌面端双栏布局，移动端垂直堆叠。
+   动效：悬停时锚点链接自左向右展开下划线。移动端展开面板在 180ms 内淡入并下移 6px；禁止顶栏尺寸缩放动画或滚动劫持。
+2. **创作者简介首屏** — 眉标：「创作者媒体资料 · [LOCATION]」。H1：「[MEDIA_KIT_TAGLINE]」。辅助文案：「我为 [AUDIENCE] 创作关于 [CREATOR_NICHE] 的实用内容，并打造自然融入日常叙事的深度品牌合作。」主行动按钮「规划品牌合作」指向 `#inquiry`；次按钮「了解核心受众」指向 `#audience`。附一行小号等宽注记：「独立创作者 · 长视频、短视频与周刊通讯」。放置 `hero-creator.webp` 并填入指定替代文本，照片左下角内侧叠加简洁浮标说明：「生于居家的故事，走入更多人的日常。」
+   布局：桌面端 12 列构图，文案占第 1–6 列，照片占第 7–12 列。H1 字号 72–84px、行高 0.95，辅助文案每行不超过 54 字符，双 CTA 同行并排。照片采用 4:3 裁切，至少占据首屏宽度的 44%，浮标置于左下边缘内侧。移动端依次堆叠眉标、48px H1、文案、按钮与完整照片，确保图片在首屏 844px 内开始显现，无标题裁切或横向溢出。
+   动效：首屏文案与照片执行一次标准入场显影。主按钮箭头悬停右移 4px；照片保持静止，无视差或自动播放。
+3. **示例触达概览** — 在数据上方醒目标注：「示例受众概览 · 演示数据」。呈现四项核心数字：「182K」全渠道社群总人数、「1.2M」月均内容浏览量、「4.8%」平均互动率、「63%」收藏或分享受众占比。补充说明：「本组数据为排版演示用虚构档案，正式发布前请替换为经核验的创作者真实数据。」
+   布局：全宽墨黑通栏均分为四等列，列间以 20% 透明度画布米白细竖线分隔。数字使用 IBM Plex Mono 36–44px，下方配简洁画布米白标签。390px 移动端切换为 2×2 网格，确保数字清晰无缩水、标签无截断；示例数据声明通栏横跨于底部。
+   动效：区块进入视口时各数值依次计数至终值，并遵循减弱动态效果设置。禁止循环重复计数或在虚假实时数字间跳动。
+4. **受众数据分析** — 锚点 `id='audience'`。眉标：「谁在关注」。H2：「一同生长的同频社群。」导语：「实用灵感吸引大家驻足，从容步调让人愿意常来。以下各项指标均为示例数据。」构建三组协调图表。年龄分布横向条形图：18–24 岁 = 21%、25–34 岁 = 46%、35–44 岁 = 24%、45 岁及以上 = 9%。近六个发布周期 P1–P6 内容浏览量：0.72M、0.81M、0.88M、0.96M、1.08M、1.20M，渲染为折线加柔和面积图，每个数据点均配圆点与精确数值提示框。受众兴趣分布采用三段式堆叠横条配图例：实用动手教程 44%、小空间布置灵感 31%、可持续生活习惯 25%。图表旁附简明结论：「核心受众集中在 25–34 岁，对实用且值得收藏的实操教程反响最热烈。」
+   布局：区块标题占第 1–6 列，导语占第 8–12 列。下方年龄分布图置于第 1–5 列的宣纸白面板中，较大篇幅的浏览量趋势图横跨第 6–12 列。受众兴趣条与结论合置于下方全宽宣纸白通条中，兴趣条占 8 列、结论占 4 列。移动端按阅读顺序垂直堆叠所有面板；所有坐标标签、百分比与提示框均保持在面板边界之内，图表最小高度 220px。
+   动效：应用「设计规范」中的图表入场动效。鼠标悬停或键盘聚焦于柱条或数据点时，通过不引发布局抖动的提示框显示精确数值；无自动轮播或循环动效。
+5. **内容渠道与形式** — 眉标：「故事发生的地方」。H2：「一种声音，三种有效载体。」导语：「每个渠道各有侧重，让商业合作显得用心克制，而非生硬复读。」展示三张渠道卡片，配通用 Lucide 图标与示例指标：长视频 —— 「96K 关注者 · 每周 1 支 8–12 分钟视频」—— 适合「深度教程、原生植入与可长期搜索的长青内容。」；短视频 —— 「68K 关注者 · 每周发布 3 条」—— 适合「快速焕新对比、产品日常仪式感与活动预热。」；每周通讯 —— 「18K 订阅读者 · 46% 示例打开率」—— 适合「私密手记、精选好物清单与直接转化引导。」网格底部附小字注脚：「各渠道数据均为演示示例。」
+   布局：12 列单行内并排三张等宽宣纸白卡片，每张包含 48px 图标块、渠道名称、大号等宽指标、更新频率、分隔线与「适用场景」文案。卡片顶部仅以纤细的柿子橙、苔藓绿或墨黑顶边线区分，不引入无关杂色。移动端全宽垂直堆叠，间距 16px。
+   动效：卡片按标准节奏错峰入场。悬停时箭头图标与卡片边框轻微响应；无徽标跑马灯或漂浮动画。
+6. **精选商业合作案例** — 锚点 `id='partnerships'`。眉标：「精选合作 · 虚构示例」。H2：「好故事有温度，效果亦可衡量。」导语：「以下三则虚构企划展示了品牌需求如何转化为受众喜闻乐见的内容。所有数据成果均为演示示例。」案例 1：蕨与折（Fern & Fold），《阳台四季种植计划》，交付内容「三期容器园艺系列长视频」，示例成效「41.2 万示例播放 · 5.6% 示例互动率」，企划手记「顺应季节节奏，从空荡阳台护栏一路记录到首次采收，每一章自然融入一个实用产品步骤。」案例 2：静日星期天（Still Sunday），《慢下来的清晨仪式》，交付内容「四周通讯专栏冠名及一支长视频原生植入」，示例成效「48% 示例打开率 · 2.8K 示例点击」，企划手记「依托每周日固定栏目，将安静的个人清晨习惯与简明冲泡指南自然结合。」案例 3：露台与花粉（Patio & Pollen），《六周香草养成记》，交付内容「覆盖长视频、短视频与周刊的上市日记」，示例成效「7.1K 示例收藏 · 3.4% 示例点击率」，企划手记「以真实成长日志替代一次性开箱，让产品成为坦诚试错过程的一部分。」每张卡片包含本地原创代码绘制 SVG 封面、虚构合作品牌名、项目标题、交付物、示例成效，以及「展开企划手记」折叠控件。
+   布局：三张等宽竖向卡片，配 16:10 SVG 封面、24px 内边距与对齐的成效行。企划手记在交付物下方行内平滑展开，不弹窗也不影响其他卡片高度。移动端垂直堆叠，完整保留封面比例与易读的 16px 正文。
+   动效：卡片按标准错峰入场。展开控件尖括号旋转 90 度，手记内容在 200ms 内展开；减弱动态效果下即时切换。
+7. **创作理念与合作流程** — 放置 `studio-hands.webp` 并填入指定替代文本。眉标：「我们如何共创」。H2：「做内容伙伴，而非广告位。」个人简介：「我是 [BRAND]，专注于 [CREATOR_NICHE] 领域的内容创作。在 [LOCATION] 的工作室里，我把日常小实验化作清晰、好用的故事，分享给 [AUDIENCE]。」合作三步骤：01 对齐共识 —— 「共同明确受众痛点、交付形式、授权范围与清晰的成功标准。」；02 独立创作 —— 「我先提交创意提案，再以一贯个人口吻完成制作，并包含一次结构化修改。」；03 复盘交付 —— 「交付全部约定成片，并基于经核验的活动数据提供简明效果总结。」
+   布局：一块大型宣纸白面板，第 1–7 列展示 16:9 照片，第 8–12 列排布简介与三条带编号的流程行。流程行以细分隔线区隔，不拆成零碎浮卡。移动端依次堆叠照片、简介与步骤，确保画面绝不裁切手部主体。
+   动效：照片与流程行执行一次标准入场显影。无视差、无视频样式装饰或假播放按钮。
+8. **示例合作报价单** — 锚点 `id='rates'`。眉标：「示例合作报价」。H2：「清晰透明的合作方式。」导语：「以下为虚构创作者的起步方案参考，实际范围可按需求灵活定制。」套餐 1：故事原生植入 —— 「$1,200」—— 「单支长视频内 60–90 秒原生植入」「一次创意方案修改」「30 天自然流量授权」，按钮「选择故事原生植入」。套餐 2：创作者系列共创 —— 「$2,800」—— 「三支主题连贯的短视频」「一支长视频原生植入」「30 天自然流量授权」，按钮「选择创作者系列共创」，标注徽章「最受青睐」。套餐 3：全渠道整合企划 —— 「$4,600」—— 「一支定制专题长视频」「三支短视频及一期周刊专题推荐」「60 天自然流量授权」，按钮「选择全渠道整合企划」。底部注脚：「报价为美元示例参考。最终交付范围、素材授权与排他条款需双方确认。」点击任意选择按钮都会同步选中合作意向表单中的对应套餐，并将焦点移至该字段。
+   布局：三张等宽卡片顶部对齐，依次呈现套餐名、大号等宽价格、三条带勾选图标的包含项以及全宽选择按钮。中间卡片采用墨黑底色配画布米白文字与柿子橙徽章；两侧卡片采用宣纸白底色。移动端按相同顺序垂直堆叠，不出现横向滚动价目表或套餐名截断。
+   动效：标准错峰入场。选中后按钮填充并展示 Check 图标，随后有意识地平滑滚动至 `#inquiry`；无计费周期切换开关或动态变价。
+9. **赞助合作意向草稿** — 锚点 `id='inquiry'`。眉标：「开启对话」。H2：「聊聊你的合作计划。」导语：「梳理创意方向、受众契合点与可行范围。本演示仅在本地生成可复制的合作简报，不会将你的信息发送至任何地方。」构建带完整校验的表单，所有字段均配清晰可见标签：「你的姓名」、「工作邮箱」、「公司或品牌名称」、「合作套餐」（下拉包含：故事原生植入、创作者系列共创、全渠道整合企划、定制合作范围）、「预算区间」（下拉：$1K–$3K、$3K–$5K、$5K–$10K、$10K+）以及「项目说明」（多行文本框，占位提示「你在做什么产品、面向谁，以及理想中的合作会是什么样子？」）。校验要求：姓名、合法邮箱格式、公司名称、合作套餐、预算区间均必填，且项目说明至少 30 个字符。提交按钮：「生成合作意向摘要」。校验通过后，仅在表单区域原地替换为「你的合作意向草稿已就绪」，清晰汇总已填内容，并明确提示「尚未发送任何信息。复制以下简报即可开启沟通。」提供可用的「复制意向简报」按钮（优先调用剪贴板 API 并附选中回退方案），点击后切换为「已复制」并保持两秒，同时提供「修改详情」按钮返回并保留已填表单内容。严禁将个人输入写入 `localStorage`。
+   布局：墨黑底色区块内嵌一块宣纸白面板。标题与导语占第 1–4 列；表单占第 6–12 列并呈双列网格，其中「项目说明」通栏占满整行。输入框最小高度 48px、圆角 10px、可见 25% 墨黑边框，行内错误提示通过 `aria-describedby` 与控件关联。生成的摘要卡片保持相同尺寸占地，避免布局跳动。移动端将标题与单列表单垂直堆叠，按钮全宽，无横向溢出。
+   动效：面板入场显影一次。失焦或尝试提交后立即显现行内错误提示；摘要切换以 180ms 交叉淡入淡出，复制成功反馈持续两秒。减弱动态效果下两项切换均即时生效。
 
-## 资源
+## 素材
+- image：下载 https://media.vibefather.ai/assets/c0e27519-c367-4f98-9c1b-353d28ee3062/hero-creator.webp 至 `public/images/hero-creator.webp`。替代文本：「一位虚构创作者在洒满阳光的居家工作室桌边打理绿植。」用作首屏主视觉大幅照片。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请在 `ASSETS.md` 中如实记录署名与源 URL。
+- image：下载 https://media.vibefather.ai/assets/c0e27519-c367-4f98-9c1b-353d28ee3062/studio-hands.webp 至 `public/images/studio-hands.webp`。替代文本：「虚构创作者的双手在空白笔记本旁整理翠绿枝条。」用于创作理念与合作流程区块。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请在 `ASSETS.md` 中如实记录署名与源 URL。
+- icon：仅使用 `lucide-react` (ISC) 提供的通用界面与内容形式图标：Menu、X、ArrowRight、Play、Clapperboard、Mail、Check、ChevronDown、Copy 与 Sparkles。统一以 `currentColor` 渲染并配无障碍标签；严禁使用社交平台或合作品牌图标。在 `ASSETS.md` 中记录该依赖包与许可证。
+- font：安装并本地自托管 `@fontsource-variable/newsreader`、`@fontsource-variable/inter` 与 `@fontsource/ibm-plex-mono`（400 与 500），均为 OFL 许可。本地引入所需字重并在 `ASSETS.md` 中列出每个字体包及其许可证；严禁使用 Google Fonts 链接。
 
-- 图片：将 https://media.vibefather.ai/assets/c0e27519-c367-4f98-9c1b-353d28ee3062/hero-creator.webp 下载到 public/images/hero-creator.webp。替代文本：'A fictional creator working with plants at a sunlit home-studio table.' 用作首屏的大幅主视觉锚点。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；在 ASSETS.md 中记录相同的署名和来源 URL。
-- 图片：将 https://media.vibefather.ai/assets/c0e27519-c367-4f98-9c1b-353d28ee3062/studio-hands.webp 下载到 public/images/studio-hands.webp。替代文本：'A fictional creator's hands arranging green cuttings beside a blank notebook.' 用于创作者方法与协作部分。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；在 ASSETS.md 中记录相同的署名和来源 URL。
-- 图标：仅将 lucide-react（ISC）用于通用界面和格式图标：Menu、X、ArrowRight、Play、Clapperboard、Mail、Check、ChevronDown、Copy 和 Sparkles。使用 currentColor 和可访问标签进行渲染；不要使用社交网络或合作品牌图标。在 ASSETS.md 中记录该包和许可证。
-- 字体：安装并自托管 @fontsource-variable/newsreader、@fontsource-variable/inter 和 @fontsource/ibm-plex-mono（400 和 500），均为 OFL。在本地导入所需字重，并在 ASSETS.md 中列出每个包和许可证；不要使用 Google Fonts URL。
-
-## 不要做
-- 不要使用真实创作者姓名、可识别的人物、照搬的传记、真实受众数据、推荐语或效果声明。创作者和每一位合作方都必须是虚构的，所有指标、结果和价格都必须保留可见的示例数据标签。
-- 不要使用现有社交平台标志、合作方标志、品牌标识、口号、活动主视觉、专有界面截图或可识别的产品设计。请使用通用渠道名称、宽松许可的 Lucide 图标，以及指定的原创 SVG 活动封面。
-- 不要在成品网站中热链任何资源，不要使用占位图服务，也不要加入 Unsplash、Pexels、Pixabay、Google Images、CC BY-NC 或 CC BY-SA 素材。仅将提供的两张生成照片保留在本地，并在 ASSETS.md 中保留其署名信息。
-- 不要添加其他人物、肖像、面孔、品牌吉祥物、动漫或游戏角色、签名插画或外部 artwork。首屏和流程配图必须保持为指定的两张生成图片，且不得出现可识别的面孔。
-- 不要加载商业字体、fonts.googleapis.com、fonts.gstatic.com、Adobe Fonts、CDN 脚本、CDN 样式表、分析工具、实时受众服务、社交媒体 API 或任何第三方 API。所有字体、图标、图片和脚本都必须自托管。
-- 不要使用 Aceternity UI 源码、Tailwind Plus 或 Tailwind UI 源码、购买的模板、未获允许许可的软件包、受限组件源码或图表库；请将指定的图表实现为本地 SVG。
-- 不要添加后端、服务器代码、API 路由、数据库、身份验证、外部表单提交、真实电子邮件收集或咨询条目的持久化存储。验证、套餐选择、披露信息、工具提示和可复制的咨询草稿必须完全在浏览器中运行，并且绝不能声称咨询已发送。
-- 不要使用裸目录内部链接或需要重写的客户端路由。这是一个仅含文件锚点导航的单一 index.html 页面，每个 CTA 都必须到达其真实区块或执行其所述的本地操作。
-- 不要交付 source map、dist/ 中的源文件、超过 20 MB 总限制的资源、控制台错误、页面水平溢出、未标注的控件或不可访问的图表。请在 1440×900 和 390×844 下验证，并提供可见的焦点状态和可读的对比度。
-- 不要自动播放媒体、滚动劫持、循环计数动画、将关键数值隐藏在动效之后，或忽略 prefers-reduced-motion。所有最终统计数据和交互必须在禁用动效时仍然可用。
-- 不要添加 SEO 描述、Open Graph 标签、JSON-LD、站点地图、堆砌关键词的标题或装饰性发布日期；一个简单的 [BRAND] 媒体资料包标题和 favicon 就足够了。
-- 当变量变化时，不要保留默认名称、细分领域引用、受众描述、活动示例、套餐上下文或 alt 文本不变；所有依赖内容都必须基于 src/content.ts 连贯重写，同时布局和设计保持不变。
+## 禁忌事项
+- 严禁使用真实创作者姓名、可辨识真人、抄袭个人履历、真实受众数据、虚构背书感言或效果承诺。创作者与所有合作品牌必须纯属虚构，且所有指标、成效与报价均须保留清晰的「示例数据」标注。
+- 严禁使用现有社交平台徽标、真实合作品牌标志、商标图案、广告口号、实拍商业广告图、专有软件界面截图或可辨识的真实商品造型。统一使用通用渠道名称、合规 Lucide 图标以及规范指定的原创 SVG 案例封面。
+- 成品站点严禁盗链外部资源、使用占位图服务或混入 Unsplash、Pexels、Pixabay、Google Images、CC BY-NC 或 CC BY-SA 素材。仅保留提供的两张本地生成照片，并在 `ASSETS.md` 中完整保留其来源署名。
+- 严禁增添其他人物、肖像、正面人脸、品牌吉祥物、动漫或游戏角色、签名插画或外部艺术作品。首屏与流程配图须严格沿用指定的两张无清晰正脸生成照片。
+- 严禁加载商业收费字体、fonts.googleapis.com、fonts.gstatic.com、Adobe Fonts、CDN 脚本、CDN 样式表、统计分析、实时粉丝接口、社交媒体 API 或任何第三方 API。所有字体、图标、图片与脚本均须本地自托管。
+- 严禁使用 Aceternity UI 源码、Tailwind Plus 或 Tailwind UI 源码、商业付费模板、非许可协议依赖包、受限组件源码或第三方图表库；指定图表均须以本地 SVG 实现。
+- 严禁添加后端、服务端代码、API 路由、数据库、认证系统、外部表单提交、真实邮箱收集或对意向表单内容的持久化存储。表单校验、套餐联动、手记展开、数据提示与可复制简报必须完全在浏览器端完成，且绝不宣称意向已发出。
+- 严禁使用裸目录形式站内链接或依赖服务端重写的客户端路由。全站为单一 `index.html` 页面，仅使用页内锚点导航，且每个行动按钮均须准确抵达对应区块或执行所述本地操作。
+- 严禁输出 source maps、将源文件打入 `dist/`、超出 20 MB 资源总限额、产生控制台报错、出现页面横向溢出、遗漏控件标签或构建不可访问的图表。须在 1440×900 与 390×844 下验证，确保清晰聚焦态与可读对比度。
+- 严禁自动播放媒体、滚动劫持、循环播放数字增长动画、将关键数值隐藏于动画之后或无视 `prefers-reduced-motion`。关闭动画后，所有最终数据与交互仍须完整可用。
+- 严禁添加 SEO 描述标签、Open Graph 标签、JSON-LD、站点地图、堆砌关键词的标题或装饰性发布日期；仅保留简洁的 [BRAND] 媒体资料页标题与 favicon 即可。
+- 当变量值修改时，严禁残留默认名称、领域表述、受众描述、合作案例、套餐背景或图片 alt 文本；所有依赖内容均须在 `src/content.ts` 中保持连贯改写，而页面布局与视觉体系维持不变。
 
 ---
 — Prompt by VibeFather · https://vibefather.ai/t/creator-media-kit-page · CC BY-NC 4.0 (non-commercial; commercial use needs a VibeFather Pro license) · Request removal: https://vibefather.ai/takedown

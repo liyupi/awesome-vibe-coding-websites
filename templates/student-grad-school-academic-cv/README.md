@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/student-grad-school-academic-cv?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/student-grad-school-academic-cv/18a01447-b93a-410f-b597-c3cb4afd6379/webp.d7dc5adfc0.webp" width="100%" alt="Student Grad School Academic CV — Dual-Mode Grad School Academic CV &amp; Resume built by MiniMax M4 and Kimi K3.1 Pro"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/student-grad-school-academic-cv?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/student-grad-school-academic-cv?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A refined dual-mode academic CV and concise 1-page industry internship resume for a Computer Science graduate applicant in archival white, Oxford ink, scholarly cobalt, and burgundy. Toggles live between Full Academic CV (publications with one-click Copy-BibTeX, lab experience, grants, coursework) and Concise 1-Page Industry Resume, with clean A4/Letter @media print PDF export.
 

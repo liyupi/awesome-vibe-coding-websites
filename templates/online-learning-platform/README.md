@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/online-learning-platform?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/online-learning-platform/0b27d891-35e4-4b76-9efd-5eef9cdd3013/webp.c440ccd931.webp" width="100%" alt="Online Learning Platform — Interactive Online Learning &amp; Course Platform built by MiniMax M4, GPT-6.2 Sol, Gemini 4 Neon and Kimi K3.1 Pro"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/online-learning-platform?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/online-learning-platform?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A focused online learning workspace opening immediately on a learner's active mid-course dashboard—complete with a 12-day study streak, weekly focus tracker, active course progress bars, and one-click Resume Lesson. Explore a filterable catalog of three complete fictional courses (topic, level, length) with full syllabi, instructor bios, and learner reviews; launch an interactive Lesson Player where animated HTML5 Canvas diagrams stand in for video with chapter jumps, playback speed (1×–2×), toggleable live captions, localStorage per-lesson notes, and instant-feedback quizzes; and print a clean completion certificate.
 

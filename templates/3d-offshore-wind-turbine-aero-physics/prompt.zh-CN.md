@@ -1,38 +1,39 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
-# 3D 海上风力发电机空气动力学
+# 3D 海上风机气动物理模拟
 
-完全按照以下描述构建此网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
+请严格按照以下说明构建本网站。请将 [VARIABLES] 替换为你自己的内容，其余部分保持不变。
 
 ## 简介
-为 [BRAND_NAME] 构建一个标志性的北欧清洁技术 3D 海上风力发电机空气动力学模拟器，分析 '[TURBINE_MODEL]'（'[AERO_SPEC]'、'[WAKE_TAG]'）。将高耸的 15MW 漂浮式风力发电机置于生动起伏的北海海浪之中，地平线上是远处海上风电场阵列的剪影（`#0B131E` 海事 SCADA 界面外观、洁净的斯堪的纳维亚冰白色复合材料叶片 `#F4F7FA`、安全赭色 `#EAB308` 海上过渡平台、空气动力学流线青色 `#22D3EE`、发电量翠绿色 `#10B981`）：(1) **宏伟的程序化 15MW 漂浮式海上风力发电机 + 机舱剖切** —— 三柱式半潜式黄灰相间漂浮基础随 GLSL 北海海浪轻柔起伏/俯仰，悬链线海床系泊缆，运维船靠泊平台与直升机甲板，150m 锥形钢塔，流线型复合材料机舱配红色航空警示灯，以及 **3 片雕塑感扭转翼型 115m 复合材料叶片**，围绕其变桨轴干净利落地旋转（`0° Optimal → 90° Storm Feather`）！拖动 **`Nacelle Cutaway (0%–100%)`** 会让复合材料外壳渐变为幽灵玻璃，露出旋转的主转子轴、发光的径向 **永磁直驱铜定子发电机**、电磁通量环、电力电子变流器机架、偏航回转齿轮环，以及轮毂液压变桨油缸！；(2) **实时 3D 螺旋叶尖涡尾流丝带与来流风场** —— 可切换的发光青色→翠绿色 **3D 螺旋涡流流线**从三片叶尖干净剥离，并根据实时叶尖速比（`TSR`）与诱导因子（`a`）向下风向扩展/耗散，另有动态来流大气风切变矢量，显示轮毂高度（`150m`）处风速快于海面！；(3) **真实叶素动量（BEM）与 Betz 空气动力学求解器** —— 调节 `Wind Speed (0–30 m/s)`、`Wind Direction (0°–360°)`（观察机舱平滑偏航迎风！）、`Manual vs Auto Blade Pitch` 和 `Sea State`，实时计算 **功率输出（`0.0–15.0 MW`）**、转子转速（`RPM`）、叶尖速度（`m/s`）、叶尖速比（`TSR`）、功率系数（`Cp` 实时对照 `0.593` Betz 极限绘制！）、塔架推力载荷（`MN`）、年发电量（`GWh/yr`）、等效供电家庭数（`~18,500 homes`）和 CO₂ 减排量（`t/yr`）—— 绘制在实时 **SCADA 功率与 Cp 曲线 SVG 图表**上，带动态工作点十字准星！；(4) **4 种运行工况与 5 个航空航天相机** —— 工况（`Light Breeze 5 m/s`、`Rated Peak 11.5 m/s`、`High Wind Pitch-Regulated 18 m/s`、`North-Sea Storm Cut-Out 27 m/s` 自动将叶片顺桨至 90° 并锁定转子！），相机（`Offshore Aerial Hero`、`Nacelle Cutaway Drivetrain`、`Blade-Tip Vortex Chase`、`Sea-Level Transition Piece`、`20s Clean-Energy Cinema Orbit`）；(5) **程序化空气动力学与海事 Web 音频** —— 真实的低频叶片通过节奏性 `whoosh-whoosh` 随 RPM 缩放，微妙的直驱发电机谐波嗡鸣随 MW 输出缩放，以及北海海浪冲刷声（带静音开关）；以及 (6) **真实离线导出** —— 20s 清洁能源展示 `.webm` 视频（风速爬升 + 机舱剖切 + 螺旋涡流扫掠 + 音频！）、3D `.obj` 风力发电机网格，以及 2x SCADA 工程 `.png` 导出。
+为 [BRAND_NAME] 打造一款标志性的北欧清洁能源 3D 海上风机气动物理模拟器，深度解析「[TURBINE_MODEL]」（物理规格「[AERO_SPEC]」，视觉亮点「[WAKE_TAG]」）。将巍峨耸立的 15MW 漂浮式海上风力发电机置于动态起伏的北海波涛之中，远方海平面隐约矗立着海上风电场阵列剪影（`#0B131E` 海事 SCADA 控台边框、洁净斯堪的纳维亚冰白复合材料叶片 `#F4F7FA`、海工安全赭黄 `#EAB308` 过渡段平台、气动流场青蓝 `#22D3EE`、发电功率祖母绿 `#10B981`）：（1）**宏伟程序化 15MW 漂浮式海上风机 + 机舱透视剖面**——黄炭配色三立柱半潜式漂浮基础随 GLSL 北海涌浪轻柔升沉与纵摇，配备悬链线海底锚链、运维船靠泊登梯与直升机起降平台、150 米锥形钢塔筒、带红色航空障碍灯的流线型复合材料机舱，以及 **3 支经气动扭角雕琢的 115 米复合翼型叶片**，可绕桨距轴精准顺桨变桨（`0° 最佳攻角 → 90° 风暴顺桨停机`）！拖动 **`机舱剖视（0%–100%）`** 即可令机舱外壳渐变为半透明幽灵玻璃，清晰展露高速旋转的主传动轴、发光径向**永磁直驱铜绕组定子发电机**、电磁通量环、电力电子变流柜、偏航回转齿圈以及轮毂液压变桨油缸！（2）**实时 3D 螺旋叶尖涡尾流带与来流风场**——可开关的青蓝→翠绿发光 **3D 螺旋涡流流线** 自三支叶尖利落剥离，并依据实时叶尖速比（`TSR`）与轴向诱导因子（`a`）向下风向扩散耗散，同时呈现动态大气来流风切变矢量，直观展现高空轮毂高度（`150m`）相对海面的风速梯度！（3）**真实叶素动量（BEM）与贝茨气动求解器**——自由调节 `风速（0–30 m/s）`、`风向（0°–360°）`（观察机舱自动平滑偏航对风！）、`手动 vs 自动变桨` 与 `海况等级`，实时解算**发电功率（`0.0–15.0 MW`）**、叶轮转速（`RPM`）、叶尖线速度（`m/s`）、叶尖速比（`TSR`）、风能利用系数（`Cp` 实时对照 `0.593` 贝茨极限绘制！）、塔筒推力载荷（`MN`）、年发电量（`GWh/年`）、等效供电家庭户数（`约 18,500 户`）及年减排二氧化碳（`吨/年`）——全部汇聚于实时 **SCADA 功率与 Cp 曲线 SVG 图表**，附带动态运行工况十字准星！（4）**4 档风况工况与 5 组航空级机位**——风况预设（`微风 5 m/s`、`额定满发 11.5 m/s`、`大风变桨限功 18 m/s`、`北海风暴切出 27 m/s` 自动将叶片顺桨至 90° 并锁定叶轮！），机位预设（`海上航拍主视角`、`机舱剖视传动链`、`叶尖涡流追踪`、`海平面过渡段视角`、`20s 清洁能源电影环绕`）；（5）**程序化气动与海事 Web Audio 声景**——随 RPM 动态变化的真实低频叶片扫风节律 `呼啸-呼啸` 声、随 MW 功率变化的直驱发电机谐波低鸣，以及北海海浪拍岸白噪（带静音开关）；以及（6）**真正的离线导出能力**——20 秒清洁能源展示 `.webm` 视频（风速爬坡 + 机舱剖视 + 螺旋尾流全景 + 同步音轨！）、3D `.obj` 风机网格模型以及 2x SCADA 工程分析 `.png` 导出。
 
-- 受众：可再生能源工程师、航空航天/机械专业学生、气候科技创始人、STEM 教育工作者和 3D 模拟爱好者。
-- 目标：构建一个气势恢宏、数学上真实的 3D 海上风力发电机与空气动力学尾流实验室，以博物馆级的清晰度可视化清洁能源巨型结构。
-- 基调：北欧清洁能源的精准：利落的斯堪的纳维亚钢材与复合材料白、明亮的空气动力学流线、权威的 SCADA 仪表。
+- 目标受众：可再生能源工程师、航空航天与机械专业学生、气候科技创始人、STEM 教育者及 3D 物理仿真爱好者。
+- 核心目标：打造一座极具气势、数学严谨的 3D 海上风电与气动尾流实验室，以博物馆级清晰度诠释巨型清洁能源工程结构。
+- 语气风格：北欧清洁能源精密美学：利落的斯堪的纳维亚钢材与复合白、通透发光的气动流线、权威精准的 SCADA 工业仪表。
 
 ## 技术栈
 - 框架：Vite 5 + React 18 + TypeScript
 - 样式：Tailwind CSS 3.4
-- 库：three（MIT）、@types/three（MIT）、lucide-react（ISC）、@fontsource/space-grotesk（OFL-1.1）、@fontsource/inter（OFL-1.1）、@fontsource/jetbrains-mono（OFL-1.1）
-- 构建：`npm run build` → 静态文件输出到 `dist/`。无后端、无服务端代码、无外部 API。
-- 配置：
-  - 在 vite.config.ts 中配置 base: './' 和 build: { sourcemap: false }。
-  - 在 src/main.tsx 中本地打包 @fontsource/space-grotesk（500、600、700）、@fontsource/inter（400、500、600、700）和 @fontsource/jetbrains-mono（400、500、600）。
-  - 在 src/aero/ 下架构 28–36+ 个模块化 TypeScript 文件（bemSolver.ts 精确空气密度扫掠面积功率公式、Cp(TSR, pitch) 曲面、Betz 0.593 极限、>11.5m/s 自动桨距调节、>25m/s 风暴切出、推力 MN、GWh/yr 与 CO2 计算、regimes.ts 4 种天气/风力预设）、src/scene/（northSeaOcean.ts 自定义 GLSL 动画海浪 + 远处海上风电场剪影与北欧天空穹顶、floatingPlatform.ts 三柱半潜式黄色过渡段、系泊链与细微波浪浮力、turbineNacelle.ts 塔筒、偏航复合材料机舱、0–100% 透明剖切外壳露出旋转主轴、铜质永磁直驱线圈、发光磁通环与冷却堆、rotorBlades.ts 3 片雕塑感渐变弦长扭转翼型叶片，带真实纵向桨距旋转、helicalWake.ts 动画 3D 螺旋尖端涡尾流飘带与来流风切变矢量、windEngine.ts Three.js 60fps 循环、5 个相机、20s 电影导演与 preserveDrawingBuffer）、src/audio/（aeroAudio.ts 节奏化 RPM 同步低频叶片通过呼啸声、发电机嗡鸣与海浪声，使用 MediaStreamDestination）、src/exporters/（objExporter.ts + webmAeroFilm.ts）以及 src/components/（TopBar.tsx、OceanStage.tsx、ScadaPowerChart.tsx、AeroInspector.tsx、WindTimeline.tsx、ExportModal.tsx）。
-  - 以壮丽的海上空中英雄视角（Offshore Aerial Hero）打开预合成场景，采用清透的北欧金蓝色光线，处于额定峰值 11.5 m/s（15.0 MW！），50% 机舱剖切（Nacelle Cutaway）露出内部发光的铜质直驱发电机，以及旋转的 236m 复合材料叶片后方顺风螺旋向下的明亮青绿色 3D 螺旋尖端涡飘带！
-  - 在 1440x900、1920x1080 和 390x844 移动端上运行详尽的 Playwright 验证，测试全部 4 种风况（Wind Regimes）（包括风暴切出（Storm Cut-Out）自动 90° 叶片顺桨！）、风向（Wind Direction）偏航跟踪、剖切（Cutaway）0%→100%、螺旋涡（Helical Vortex）开关、5 个相机、SCADA 实时曲线跟踪，以及 OBJ/PNG/WebM 导出（Export）模态框，且控制台或 WebGL 零错误。
+- 依赖库：three (MIT)、@types/three (MIT)、lucide-react (ISC)、@fontsource/space-grotesk (OFL-1.1)、@fontsource/inter (OFL-1.1)、@fontsource/jetbrains-mono (OFL-1.1)
+- 构建：`npm run build` → 在 `dist/` 输出静态文件。无后端、无服务端代码、无外部 API。
+- 项目配置：
+  - 在 vite.config.ts 中配置 base: './' 与 build: { sourcemap: false }。
+  - 在 src/main.tsx 中本地打包 @fontsource/space-grotesk (500, 600, 700)、@fontsource/inter (400, 500, 600, 700) 与 @fontsource/jetbrains-mono (400, 500, 600)。
+  - 架构 28–36 个以上模块化 TypeScript 文件，分布于 src/aero/（bemSolver.ts 精确空气密度扫风面积功率公式、Cp(TSR, pitch) 曲面、0.593 贝茨极限、>11.5m/s 自动变桨限功、>25m/s 风暴切出、推力 MN、GWh/年与二氧化碳减排计算；regimes.ts 4 档气象/风况预设）、src/scene/（northSeaOcean.ts 定制 GLSL 动态海浪涌动 + 远景海上风场剪影与北欧穹顶天空；floatingPlatform.ts 三立柱半潜式黄色过渡段、海底锚链与柔波浮沉姿态；turbineNacelle.ts 塔筒、可偏航复合机舱、0–100% 透明剖视外壳展露旋转主轴、铜绕组永磁直驱线圈、发光磁通环与冷却堆栈；rotorBlades.ts 3 支变弦长扭角翼型雕琢叶片配真实纵向变桨旋转；helicalWake.ts 3D 动态螺旋叶尖涡尾流带与来流风切变矢量；windEngine.ts Three.js 60fps 主循环、5 组机位、20 秒电影导演轨迹与 preserveDrawingBuffer）、src/audio/（aeroAudio.ts RPM 同步低频扫风声、发电机谐波嗡鸣与海浪声 + MediaStreamDestination）、src/exporters/（objExporter.ts + webmAeroFilm.ts）与 src/components/（TopBar.tsx、OceanStage.tsx、ScadaPowerChart.tsx、AeroInspector.tsx、WindTimeline.tsx、ExportModal.tsx）。
+  - 开屏预置在北欧清冽蓝金晨光中的宏伟「海上航拍主视角」，默认处于「额定满发 11.5 m/s（15.0 MW！）」工况，开启 50% 机舱剖视清晰显露内部发光铜质直驱发电机，同时发光的青绿 3D 螺旋叶尖涡带在 236 米旋转复合叶片下风向凌空盘旋！
+  - 在 Playwright 中针对 1440x900、1920x1080 与 390x844 移动端全面测试全部 4 档风况（包含风暴切出自动 90° 顺桨制动！）、风向偏航追踪、0%→100% 机舱剖视、螺旋涡流开关、5 组机位、SCADA 实时曲线追踪以及 OBJ/PNG/WebM 导出弹窗，确保零控制台与 WebGL 报错。
 
 ## 变量
-- [BRAND_NAME] — 清洁技术品牌（默认值："NordWind Energy"）。虚构的海上能源品牌
-- [TURBINE_MODEL] — 风机型号（默认值："NW-15X · 15 MW Floating Offshore"）。海上风机类别
-- [AERO_SPEC] — 空气动力学徽章（默认值："236m Rotor · BEM & Betz Solver"）。物理模型徽章
-- [WAKE_TAG] — 视觉高亮徽章（默认值："3D Helical Tip Vortices · Cutaway"）。视觉能力徽章
-- [CREDIT] — 在页脚保留一个小的 "Template by VibeFather" 链接，指向 https://vibefather.ai/t/3d-offshore-wind-turbine-aero-physics（默认值：是；删除此行即可移除）
+- [BRAND_NAME] — 清洁能源品牌名（默认：「北欧风能」）。虚构海上风电能源品牌
+- [TURBINE_MODEL] — 风机型号标识（默认：「NW-15X · 15 MW 漂浮式海上风机」）。海上风电机组等级
+- [AERO_SPEC] — 气动物理徽章（默认：「236m 叶轮 · BEM 与贝茨求解器」）。物理求解模型标识
+- [WAKE_TAG] — 视觉亮点标识（默认：「3D 螺旋叶尖涡 · 机舱剖视」）。视觉能力徽章
+- [CREDIT] — 在页脚保留一个指向 https://vibefather.ai/t/3d-offshore-wind-turbine-aero-physics 的小号「Template by VibeFather」链接（默认：是；删除本行即可移除）
 
-Pages & Sections 下的文案是按默认值撰写的。如果你的取值不同，请为它们重写每一个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块作为键，以便之后无需改动组件即可替换内容。
+「页面与区块」下的文案均基于默认值编写。如果你的变量值不同，请按相同长度、语气与结构重写每一条标题、段落、标签与画面说明；布局、配色、字体与动效保持不变。
+请将全部文案、图片路径与链接集中存放在同一内容文件（例如 `src/content.ts`）中并按区块分键管理，以便后续无需改动组件即可替换内容。
 
 ---
-这是 VibeFather Pro 模板公开的部分。页面区块、布局、动效和素材说明仅对 Pro 会员开放：https://vibefather.ai/templates/3d-offshore-wind-turbine-aero-physics?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=pro-prompt-zh
+这是 VibeFather Pro 模板公开预览的部分。完整中文/英文提示词（设计细节、完整页面区块、动效与素材指令）及工程源码仅对 Pro 会员开放：https://vibefather.ai/zh/templates/3d-offshore-wind-turbine-aero-physics?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=pro-prompt-zh

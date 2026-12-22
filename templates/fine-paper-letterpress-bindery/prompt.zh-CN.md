@@ -1,38 +1,39 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
-# 精细纸张与活版印刷装订工坊
+# 精品纸张与活版印刷装订工坊
 
-请完全按照以下描述构建此网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
+严格按照以下说明构建此网站。将其中的 [VARIABLES] 替换为你自己的值，其余部分保持不变。
 
 ## 简介
-为 [BRAND] 打造的档案式编辑旗舰网站——这是一家虚构的植物棉破布纸造纸厂、铸铁活版印刷工坊与手工装订专著装订坊，位于 [PRESS_CITY]。网站以静谧的斜射光英雄区开场，展示厚实的手工毛边棉纸、亚麻专著，以及置于浅色橡木上的朱砂印章石（./images/hero-deckle-cotton-folio.webp），并以平静的未漂白亚麻色留白衬托 Fraunces 展示字体、棉破布档案指标，以及通往交互式版本配置器与样品色卡抽屉的主要操作。随后进入标志性的交互式纸张库存与活版印刷版本配置器（切换 3 种纸厂库存——600gsm 纯棉破布纸、240gsm 半透明楮皮桑皮纸、420gsm 亚麻毛边纸——选择 3 种压印工艺——420µm 深盲压凹、双色炭黑与朱砂、加热黄铜烫印——并选择 3 种装订针法——外露亚麻锁线装、四孔订装、档案式翻盖函套——外加 25 / 100 / 250 册的版本印量，同时观看清晰的触感式 SVG 对开页与压凹深度蓝图实时更新纸张纹理、毛边轮廓、以微米计的咬合深度、中性 pH 7.4 档案级耐久性、印刷机调试小时数，以及版本报价，并保存到滑入式色卡与印刷档案抽屉中，持久化于 localStorage）、三版印刷与装订档案（600gsm 盲压凹浮雕微距、铸铁压板活版印刷、外露锁线亚麻书脊）、纸厂到装订坊的工艺过程（搭配黄铜字匣（./images/brass-type-case.webp）与木质纸张晾晒阁楼（./images/paper-drying-loft.webp）），以及样品色卡对开页与专著委托横幅。
+为虚构的植物棉浆造纸坊、铸铁活版印刷工坊及手工锁线专著装订工作室 [BRAND]（位于 [PRESS_CITY]）打造的典藏级编辑风格旗舰网站。首屏以静谧的侧掠自然光呈现，展示淡色橡木桌上的厚重手工毛边棉纸、亚麻布面专著与朱砂印石（`./images/hero-deckle-cotton-folio.webp`），左侧保留舒缓的本色亚麻留白空间，承托 Fraunces 展示体排版、棉浆典藏指标以及直达交互式版次配置器与纸样抽屉的主操作按钮。页面依次展开：标志性交互式纸张材质与活版版次配置器（切换 3 种纸坊原纸——600gsm 纯棉破布浆纸、240gsm 半透明楮皮桑皮纸、420gsm 亚麻毛边纸；选择 3 种压印工艺——420µm 深层无墨盲压、碳黑与朱砂双色印、热压黄铜烫金；选择 3 种手工装订针法——裸脊亚麻锁线装、四孔线装、典藏蛤壳函套；并设定印数 25 / 100 / 250 册；同时实时联动精炼的触感 SVG 对开本与压痕深度蓝图，动态更新纸面纹理、毛边轮廓、微米级压印深度、pH 7.4 中性典藏保存年限、机台调校工时及版次报价，并可保存至基于 `localStorage` 持久化的侧滑纸样与印务档案抽屉）、三幅印刷与装订典藏画册（600gsm 盲压浮雕微距、铸铁平压活版印刷机、裸脊亚麻锁线书脊）、融合黄铜字盘（`./images/brass-type-case.webp`）与木梁晒纸阁楼（`./images/paper-drying-loft.webp`）的「从造纸到装订」工艺流程，以及纸样册申请与专著定制委托区块。
 
-- 受众：艺术印刷师、定制文具与专著出版商、建筑专著工作室、书籍装订师，以及委托制作触感印刷宣传品的奢华酒店品牌。
-- 目标：唤起活版印刷与手工书籍装订的物理重量、棉纤维纹理与节奏性的静谧，同时将出版商与设计师转化为配置印刷量与样品对开页请求的客户。
-- 语调：触感、档案式、静谧、书法般精准——京都和纸纸厂遇上意大利棉破布印刷坊。
+- 受众：艺术微喷与版画印刷师、高端定制文具与专著出版人、建筑专著工作室、手工装订师以及定制触感印刷品的奢华酒店与生活方式品牌。
+- 目标：唤起活版印刷与手工装订特有的纸张克重、棉纤维肌理与静谧节律，同时将出版人与设计师转化为版次定制报价与纸样册申请咨询。
+- 调性：具触感、典藏级、静谧克制、如书法般精准——京都和纸工坊与意大利棉浆印刷坊的交汇。
 
 ## 技术栈
 - 框架：Vite 5 + React 18 + TypeScript
 - 样式：Tailwind CSS 3.4
-- 库：lucide-react（ISC）、@fontsource/fraunces（OFL-1.1）、@fontsource/dm-sans（OFL-1.1）、@fontsource/jetbrains-mono（OFL-1.1）
-- 构建：`npm run build` → 静态文件输出到 `dist/`。无后端、无服务端代码、无外部 API。
-- 配置：
-  - 在 vite.config.ts 中设置 base: './' 和 build: { sourcemap: false }。
-  - 在 src/main.tsx 中导入 @fontsource/fraunces（400、500、600）、@fontsource/dm-sans（400、500、600）和 @fontsource/jetbrains-mono（400、500）。
-  - 将所有品牌变量、3 种纸张（含 gsm/pH/厚度规格）、3 种压印工艺（含微米咬合深度）、3 种手工装订针法、3 款精选典藏版本，以及 4 个从造纸厂到装订厂的阶段保留在 src/content.ts 中。
-  - 将全部 6 张生成的图片下载到 public/images/，并通过 ./images/<file> 引用。
+- 依赖库：lucide-react (ISC)、@fontsource/fraunces (OFL-1.1)、@fontsource/dm-sans (OFL-1.1)、@fontsource/jetbrains-mono (OFL-1.1)
+- 构建：`npm run build` → 在 `dist/` 生成静态文件。无后端、无服务端代码、无外部 API。
+- 配置要点：
+  - 在 `vite.config.ts` 中设置 `base: './'` 和 `build: { sourcemap: false }`。
+  - 在 `src/main.tsx` 中引入 `@fontsource/fraunces`（400、500、600）、`@fontsource/dm-sans`（400、500、600）与 `@fontsource/jetbrains-mono`（400、500）。
+  - 将全部品牌变量、3 种纸张材质（含 gsm 克重/pH 值/纸厚规格）、3 种压印工艺（含微米级压深）、3 种手工装订针法、3 件典藏版次作品以及 4 个造纸至装订阶段统一保存在 `src/content.ts` 中。
+  - 将全部 6 张生成摄影图下载至 `public/images/`，并通过 `./images/<file>` 引用。
 
 ## 变量
-- [BRAND] — 造纸厂与装订工坊名称（默认：“Karta & Platen”）。虚构的棉纸造纸厂与活版装订工坊名称
-- [PRESS_CITY] — 印刷工坊所在城市（默认：“Kyoto & Bologna”）。虚构的造纸厂与印刷工坊所在城市
-- [HERO_HEADLINE] — 主视觉标题（默认：“Hand-pulled cotton rag pressed with enduring iron relief.”）。6-10 个词、富有触感的编辑风格标题
-- [EDITION_BASE] — 起始版次价格（默认：“€1,450”）。25 册定制专著或请柬版次的起始价格
-- [PRESS_EMAIL] — 装订咨询邮箱（默认：“colophon@kartaplaten.example”）。虚构的印刷工坊邮箱
-- [CREDIT] — 在页脚保留一个小型“Template by VibeFather”链接，指向 https://vibefather.ai/t/fine-paper-letterpress-bindery（默认：是；删除此行即可移除）
+- [BRAND] — 纸坊与装订工坊名称（默认：「楮铁印社」）。虚构的棉纸工坊与活版装订工作室名称
+- [PRESS_CITY] — 印坊所在城市（默认：「京都与博洛尼亚」）。虚构的造纸坊与印刷工坊城市
+- [HERO_HEADLINE] — 首屏主标题（默认：「手工抄制纯棉纸，铸铁深压历久浮雕。」）。6–10 词或简练中文的触感编辑风格主标题
+- [EDITION_BASE] — 起订版次价格（默认：「€1,450」）。25 册起订的定制专著或请柬版次起始价
+- [PRESS_EMAIL] — 装订坊咨询邮箱（默认：「colophon@kartaplaten.example」）。虚构的印刷工坊邮箱
+- [CREDIT] — 在页脚保留一行小字「Template by VibeFather」并链接至 https://vibefather.ai/t/fine-paper-letterpress-bindery（默认：yes；删除此行即可移除）
 
-“页面与区块”下的文案是按默认值撰写的。如果你的取值不同，请为它们重写每一个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块作为键，以便之后无需改动组件即可替换内容。
+以下「页面与区块」中的文案基于默认值撰写。如果你的变量值不同，请按相应主题重写所有标题、段落、标签与图片说明——保持相同篇幅、调性与结构。布局、配色、字体与动效严格维持如下规范。
+请将所有文案、图片路径与链接集中保存在单一内容文件中（例如 `src/content.ts`），按区块键值组织，便于日后无需改动组件即可替换内容。
 
 ---
-这是 VibeFather Pro 模板公开的部分。页面区块、布局、动效和素材说明仅对 Pro 会员开放：https://vibefather.ai/templates/fine-paper-letterpress-bindery?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=pro-prompt-zh
+这是 VibeFather Pro 模板公开预览的部分。完整中文/英文提示词（设计细节、完整页面区块、动效与素材指令）及工程源码仅对 Pro 会员开放：https://vibefather.ai/zh/templates/fine-paper-letterpress-bindery?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=pro-prompt-zh

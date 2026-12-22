@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/open-source-devtool-growth-pitch-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/open-source-devtool-growth-pitch-deck/7a2231d3-add1-44cd-bff5-fcdf1bfae87b/webp.d543facbdc.webp" width="100%" alt="Open Source DevTool Growth Pitch Deck — Interactive 16:9 Open-Core DevTool Deck built by Gemini 4 Neon"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/open-source-devtool-growth-pitch-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/open-source-devtool-growth-pitch-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A 10-slide 16:9 Series A investor presentation crafted for open-core developer infrastructure and CLI cloud companies. Styled in an unmistakable Swiss-terminal light palette of Warm Drafting Paper, Terminal Ink, Terminal Emerald, Runtime Violet, and Signal Amber, it goes far beyond static decks with an interactive SVG Open-Core Bottom-Up PLG Conversion Funnel Simulator, a clickable Local-CLI to Enterprise-Cloud Boundary Schematic, and a live Developer Seat Expansion ARR Calculator, plus full keyboard navigation, speaker notes timer, overview grid, fullscreen mode, and single-slide-per-page PDF export.
 

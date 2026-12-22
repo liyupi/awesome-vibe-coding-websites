@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/b2b-wholesale-catalog-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/b2b-wholesale-catalog-website/b5aa96d7-8afc-45cd-adec-d0fa5915bdf7/webp.8ca3bfb567.webp" width="100%" alt="B2B Wholesale Catalog Website — Artisanal Ceramics B2B Wholesale Catalog built by GPT-6.2 Sol, Gemini 4 Neon and Kimi K3.1 Pro"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/b2b-wholesale-catalog-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/b2b-wholesale-catalog-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A tactile B2B hospitality wholesale trade platform for a fictional artisanal stoneware ceramics supplier in kiln charcoal, raw porcelain, ash celadon, and iron oxide rust. Pairs six cohesive studio pottery and hospitality tabletop photographs with MOQ case-pack volume pricing tiers, a rapid Quick-Order by SKU matrix, one-click Mock Trade Account sign-in unlocking Net-30 terms, a wholesale Request-a-Quote basket, and a crisp printable Line Sheet.
 

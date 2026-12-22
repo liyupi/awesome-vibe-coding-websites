@@ -1,81 +1,82 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
-# 活动赞助招商说明书演示文稿
+# 活动赞助招商方案演示文稿
 
-完全按照以下描述构建此网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
+请严格按照以下说明构建此网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
 
-## 简报
-为 [EVENT_NAME] 打造的高对比度舞台粗野主义风格 11 页 16:9 开发者峰会赞助与参展商招商书，峰会于 [HOST_CITY] 举办，预计迎来 [ATTENDEE_COUNT] 位工程领袖与构建者。风格采用主舞台黑曜石色（#0B0C0E）、抬升碳黑（#14161A）、电光酸性荧光绿（#C8F93C）、纯舞台白（#F8FAFC），以及清晰 1px 边框（#272B33），搭配粗体 Space Grotesk + DM Sans + JetBrains Mono 舞台字体排印。流畅贯穿 11 张极具冲击力的 16:9 幻灯片：(01) 主舞台海报封面（[EVENT_NAME]、[HOST_CITY]、[ATTENDEE_COUNT]、Edition IV、零日历年）；(02) 峰会规模与构建者动能记分卡（4,800 位现场构建者、28,000 位直播观众、64% 员工/VP/创始人级别、往届 NPS 4.9/5）；(03) 观众资历与购买决策权分布 SVG；(04) 工程角色与行业技术栈分布；(05) 四大主舞台 Track 与动手实践 Workshop 实验室；(06) 标志性互动幻灯片 — 赞助层级与 SVG 展馆平面图 ROI 计算器（选择层级：Title Partner $65K / Keynote Sponsor $38K / Prime Expo Booth $22K / Startup Pod $9.5K，或直接点击互动 SVG 展馆区域 — Mainstage Entrance、Coffee Bar Anchor、Workshop Corridor、Startup Alley — 以高亮展位位置并实时计算预期合格胸牌扫描数、预计管道机会与预估单线索成本）；(07) 交钥匙展位搭建与品牌休息区激活；(08) 数字、直播与会后内容触达；(09) 往届赞助商成果与合作伙伴证言（3 位虚构 DevTools CMO）；(10) 完整赞助权益对比矩阵；(11) 预订展位与赞助洽谈台（[SPONSOR_EMAIL]），附打印为 PDF 按钮。完整的演讲者人体工学：方向键/空格/Home/End 键、触摸滑动、酸性荧光绿底部进度轨、G 总览网格、N 演讲者备注 + 实时计时器、F 全屏，以及干净的 @media print 16:9 横向 PDF 导出。
+## 简介
+面向在 [HOST_CITY] 举办、汇聚 [ATTENDEE_COUNT] 工程领袖与一线构建者的开发者峰会 [EVENT_NAME]，打造高对比度舞台粗野主义风格的 11 页 16:9 赞助与参展招商方案演示文稿。整体以主舞台曜石黑（#0B0C0E）、悬浮碳灰（#14161A）、电感酸性荧光青绿（#C8F93C）、纯粹舞台白（#F8FAFC）与利落 1px 网格描边（#272B33）构筑视觉冲击，搭配极具张力的 Space Grotesk + DM Sans + JetBrains Mono 舞台排版。11 页极具感染力的 16:9 幻灯片层层递进：(01) 主舞台海报封面（[EVENT_NAME]、[HOST_CITY]、[ATTENDEE_COUNT]、第四届 / Edition IV，不出现任何公历年份）；(02) 峰会规模与构建者势能计分卡（4,800 位线下构建者、28,000 位直播观众、64% 为 Staff/VP/创始人级别、往届 NPS 4.9/5）；(03) 参会者职级分布与采购决策权 SVG 图解；(04) 工程角色与行业技术栈分布；(05) 四大主舞台议题专场与动手实战工作坊；(06) 招牌交互页——赞助档位与 SVG 展厅平面图 ROI 测算器（支持选择档位：首席冠名伙伴 $65K / 主题演讲赞助 $38K / 核心展区特装 $22K / 初创展示舱 $9.5K，或直接点击交互式 SVG 展厅区域——主舞台入口、咖啡吧核心区、工作坊长廊、初创长廊——即时高亮展位位置，并实时测算预期有效胸牌扫码量、预计商机管道数与预估单条线索成本 CPL）；(07) 拎包入驻展台搭建与品牌休闲区联动；(08) 线上直播、数字分发与会后内容长尾触达；(09) 往届赞助商实战成效与合作方证言（3 位虚构 DevTools 首席营销官）；(10) 完整赞助权益交付对比矩阵；(11) 展位预订与招商联络台（[SPONSOR_EMAIL]），内置“打印为 PDF”按钮。具备完整的演讲者人机交互体验：支持方向键 / Space / Home / End 翻页、移动端触摸滑动、底部酸性青绿进度条、G 键总览网格、N 键演讲备注与实时计时器、F 键全屏演示，以及规范的 `@media print` 16:9 横版 PDF 导出。
 
-- 受众：会议组织者、DevRel 负责人、活动机构，以及销售赞助套餐的社区峰会创始人。
-- 目标：为会议团队提供一份大胆、令人难忘的赞助招商书，其互动 SVG 展馆平面图与 ROI 估算器帮助赞助商在首次通话中选定层级。
-- 语调：电光感、大胆、具体、高信号 — 旗舰工程主题演讲舞台遇上硬核 B2B 管道数学。
+- 受众：大会主办方、DevRel 负责人、活动策划机构以及对外售卖赞助方案的社区峰会发起人。
+- 目标：为会务团队提供一份极具力量感、过目难忘的招商演示文稿，借助交互式 SVG 展厅平面图与 ROI 测算器，助力赞助商在首次沟通中便锁定档位。
+- 调性：电感澎湃、果敢锐利、数据扎实、高信息密度——旗舰级技术峰会主舞台气场与硬核 B2B 线索转化核算的结合。
 
 ## 技术栈
 - 框架：Vite 5 + React 18 + TypeScript
 - 样式：Tailwind CSS 3.4
-- 库：lucide-react (ISC)、@fontsource/space-grotesk (OFL-1.1)、@fontsource/dm-sans (OFL-1.1)、@fontsource/jetbrains-mono (OFL-1.1)
-- 构建：`npm run build` → `dist/` 中的静态文件。无后端、无服务器代码、无外部 API。
-- 设置：
-  - 在 vite.config.ts 中设置 base: './' 和 build: { sourcemap: false }。
-  - 在 src/main.tsx 中导入 @fontsource/space-grotesk（500、600、700）、@fontsource/dm-sans（400、500、600）和 @fontsource/jetbrains-mono（400、500）。
-  - 将所有 11 张幻灯片、赞助商层级套餐、交互式平面图区域遥测和演讲者备注集中到 src/content.ts 中。
-  - 包含一个专用的 @media print 样式表，将所有 11 张 16:9 幻灯片清晰地渲染为每张横向页面一张，并隐藏 UI 界面元素。
+- 依赖库：lucide-react (ISC)、@fontsource/space-grotesk (OFL-1.1)、@fontsource/dm-sans (OFL-1.1)、@fontsource/jetbrains-mono (OFL-1.1)
+- 构建：`npm run build` → 输出静态文件至 `dist/`。无后端、无服务端代码、无外部 API。
+- 配置要点：
+  - 在 `vite.config.ts` 中设置 `base: './'` 与 `build: { sourcemap: false }`。
+  - 在 `src/main.tsx` 中引入 @fontsource/space-grotesk (500, 600, 700)、@fontsource/dm-sans (400, 500, 600) 与 @fontsource/jetbrains-mono (400, 500)。
+  - 将全部 11 页幻灯片、赞助档位权益包、交互式展厅分区遥测参数与演讲者备注集中维护在 `src/content.ts` 中。
+  - 配备专用 `@media print` 样式表，隐藏界面操作栏，将全部 11 页 16:9 幻灯片以每页一张的方式清晰渲染为横版打印 PDF。
 
 ## 变量
-- [EVENT_NAME] — 会议或峰会名称（默认："SYNTAX // SUMMIT"）。虚构的开发者或科技会议名称
-- [HOST_CITY] — 活动主办城市与场地（默认："Berlin · Kraftwerk Hall"）。封面上显示的虚构活动地点
-- [ATTENDEE_COUNT] — 参会人数标题（默认："4,800 Senior Builders"）。标题中的参会人数
-- [TITLE_PRICE] — 最高赞助层级价格（默认："$65,000 Title Tier"）。最高赞助套餐价格
-- [SPONSOR_EMAIL] — 赞助事务联系邮箱（默认："partners@syntaxsummit.example"）。虚构的合作邮箱
-- [CREDIT] — 在页脚保留一个小型 "Template by VibeFather" 链接，指向 https://vibefather.ai/t/event-sponsorship-prospectus-deck（默认：是；删除此行即可移除）
+- [EVENT_NAME] — 峰会或大会名称（默认：“句法峰会 // SYNTAX”）。虚构的开发者或科技峰会名称
+- [HOST_CITY] — 举办城市与场馆（默认：“柏林 · 发电厂大厅”）。封面展示的虚构活动地点
+- [ATTENDEE_COUNT] — 参会规模主标题（默认：“4,800 位资深构建者”）。封面与核心数据中的参会人数口径
+- [TITLE_PRICE] — 最高赞助档位价格（默认：“$65,000 首席冠名档”）。顶级赞助方案报价
+- [SPONSOR_EMAIL] — 招商合作联系邮箱（默认：“partners@syntaxsummit.example”）。虚构的商务合作邮箱
+- [CREDIT] — 在页脚保留一个低调的“Template by VibeFather”链接指向 https://vibefather.ai/t/event-sponsorship-prospectus-deck（默认：保留；删除本行即可移除）
 
-页面与区块（Pages & Sections）下的文案是按默认值撰写的。如果你的取值不同，请为它们重写每一个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块作为键，以便之后无需改动组件即可替换内容。
+“页面与区块”下的文案均按默认值编写。如果你的变量值不同，请围绕你的设定重写每一处标题、段落、标签与配图——保持相近篇幅、语气与结构。布局、配色、字体与动效保持如下规范。
+请将所有文案、图片路径与链接集中存放在同一个内容文件中（例如 `src/content.ts`），按区块键名索引，以便日后无需改动组件即可替换内容。
 
-## 设计
-### 颜色
-- 主舞台沥青黑（Mainstage Pitch Obsidian）`#0B0C0E` — 主视觉粗体深色 16:9 舞台画布
-- 抬升舞台碳灰（Elevated Stage Carbon）`#14161A` — 赞助层级卡片、平面图框架与对比矩阵
-- 电光酸性荧光绿（Electric Acid-Volt Lime）`#C8F93C` — 主海报高亮、激活展区与进度条
-- 纯舞台白（Pure Stage White）`#F8FAFC` — 超大标题字体与高对比数字
-- 粗野主义网格边框（Brutalist Grid Border）`#272B33` — 清晰的 1px 结构框架线与矩阵分隔线
-- 低饱和舞台钢灰（Muted Stage Steel）`#94A3B8` — 次级描述、场地详情与说明文字
+## 设计规范
+### 色彩
+- 主舞台曜石黑 `#0B0C0E` — 高张力深色 16:9 主舞台画布
+- 悬浮舞台碳灰 `#14161A` — 赞助档位卡片、展厅平面图画框与权益对比矩阵
+- 电感酸性荧光青绿 `#C8F93C` — 海报主强调色、当前选中展区高亮与底部进度条
+- 纯粹舞台白 `#F8FAFC` — 超大号标题字形与高对比核心数据
+- 粗野主义网格描边 `#272B33` — 利落的 1px 结构外框线与矩阵分割线
+- 沉静舞台钢灰 `#94A3B8` — 次级说明文字、场馆信息与图注
 
 ### 字体排印
-- 超大粗野主义会议海报标题与统计数据：Space Grotesk（OFL），字重 500/600/700
-- 简洁的赞助商交付物、证言与演讲者备注：DM Sans（OFL），字重 400/500/600
-- 展位尺寸、层级定价 $、胸牌扫描 CPL 与幻灯片计数器：JetBrains Mono（OFL），字重 400/500
+- 超大号粗野主义大会海报标题与核心统计：Space Grotesk (OFL)，字重 500/600/700
+- 精炼赞助交付清单、客户证言与演讲者备注：DM Sans (OFL)，字重 400/500/600
+- 展位尺寸、档位美元报价、胸牌扫码单条线索成本与页码计数：JetBrains Mono (OFL)，字重 400/500
 
 ### 布局与动效
-- 间距：在 1440x900 下居中呈现 16:9 粗体海报舞台，配以锐利网格分割；在 390x844 下为简洁响应式布局。
-- 圆角：锐利的 2px-4px 粗野主义建筑感边角。
-- 动效：即时高对比 SVG 展位区高亮，以及 Slide 06 上的实时 ROI 重算，遵循 prefers-reduced-motion。
-- 图像：纯代码绘制的 SVG 交互式展会平面示意图、观众资历条形图，以及粗体动态字体海报构图——零外部照片。
+- 间距：1440x900 桌面端居中呈现 16:9 大胆海报舞台，配以锋利网格划分；390x844 移动端自适应清爽排版。
+- 圆角：硬朗的 2px-4px 粗野主义建筑转角。
+- 动效：第 06 页实现瞬时高对比 SVG 展位分区高亮与 ROI 实时重算，并严格遵循 `prefers-reduced-motion`。
+- 图像视觉：纯代码绘制的 SVG 交互式展厅平面示意图、参会者职级柱状图解与高冲击力动态字体海报构图——零外部摄影照片。
 
 ## 页面与区块
-### [EVENT_NAME] — 赞助招商说明书（`index.html`）
-1. **极简舞台演示器界面与快捷键** — 右上角控件（网格 'G'、备注 'N'、全屏 'F'、打印 PDF）+ 酸性荧光绿底部进度条，含上一页/下一页和 '01 / 11' 计数器。完整键盘支持（方向键/空格/Home/End/G/N/F）和移动端滑动支持。
-   布局：锐利的深色边框栏框住 16:9 海报画布。
-   动效：干脆利落的即时响应。
-2. **11 张高对比度 16:9 赞助幻灯片** — 十一张电光幻灯片：01 海报封面（[EVENT_NAME]、[HOST_CITY]、[ATTENDEE_COUNT]、Edition IV）、02 规模与势头记分卡、03 受众资历与预算权限 SVG、04 角色与栈构成、05 四大主题演讲轨道与工作坊实验室、06 标志性互动赞助层级与 SVG 展位平面图 ROI 计算器（点击层级胶囊或 SVG 平面图区域，实时模拟徽章扫描、销售管道商机和 CPL，起始价最高至 [TITLE_PRICE]）、07 交钥匙展位与品牌休息区、08 直播与数字内容触达、09 往届赞助商成果与引述、10 交付物对比矩阵、11 合作伙伴预订台（[SPONSOR_EMAIL]）+ 打印 PDF 操作。
-   布局：严格 16:9 舞台，在 1440x900 下整洁适配；在 390x844 下为干净的响应式布局。
-   动效：互动展位区域选择和 ROI 计数器更新。
-3. **概览网格（G）、演讲者备注（N）与打印 CSS** — 缩略幻灯片选择器网格、带实时通话计时器的合作备注控制台，以及专用的 @media print 16:9 横向样式表，将全部 11 张幻灯片每页一张干净打印。
-   布局：干净的覆盖层，Esc 关闭。
-   动效：微妙的淡入淡出。
+### [EVENT_NAME] — 活动赞助招商方案 (`index.html`)
+1. **极简舞台演讲控制栏与快捷键系统** — 右上角功能控件（总览网格 `G`、演讲备注 `N`、全屏 `F`、打印 PDF）搭配底部酸性青绿进度条、上一页/下一页按钮与 `01 / 11` 页码计数器。完整支持键盘（方向键 / Space / Home / End / G / N / F）与移动端滑动翻页。
+   布局：利落的深色外框操作栏，紧贴包裹 16:9 海报画布。
+   动效：干脆即时的交互响应。
+2. **11 页高对比 16:9 招商核心幻灯片** — 十一页高能演示内容：01 海报封面（[EVENT_NAME]、[HOST_CITY]、[ATTENDEE_COUNT]、第四届）、02 规模与势能计分卡、03 参会者职级与预算决策权 SVG、04 角色与技术栈构成、05 四大主题演讲专场与实战工作坊、06 招牌交互页——赞助档位与 SVG 展厅平面图 ROI 测算器（点击档位胶囊或 SVG 展区，实时模拟胸牌扫码量、商机管道数与单条线索成本，最高覆盖至 [TITLE_PRICE]）、07 拎包入驻展台与品牌休闲区、08 线上直播与数字内容长尾触达、09 往届赞助商成果与证言、10 权益交付对比矩阵、11 合作伙伴预订联络台（[SPONSOR_EMAIL]）与打印 PDF 操作。
+   布局：严格的 16:9 舞台比例，在 1440x900 下严丝合缝；在 390x844 移动端保持清爽自适应布局。
+   动效：交互式展位分区点选与 ROI 数值即时联动更新。
+3. **总览网格（G）、演讲备注（N）与打印专用 CSS** — 缩略图跳页网格、带实时通话计时器的商务招商备注控制台，以及专用 `@media print` 16:9 横版样式表，可将全部 11 页幻灯片以每页一张完整打印导出。
+   布局：整洁的悬浮覆盖层，支持按 Esc 快速关闭。
+   动效：克制的淡入淡出过渡。
 
-## 资产
-- 图像：以代码绘制（SVG）：交互式会议展会大厅平面图，包含可点击的展位区域、观众资历条形图和动态海报网格几何图形。
-- 图标：lucide-react（ISC），用于 zap、map-pin、users、award、radio、chevron-left、chevron-right、layout-grid、sticky-note、maximize、printer 和 x 图标。
-- 字体：通过 @fontsource/space-grotesk、@fontsource/dm-sans 和 @fontsource/jetbrains-mono 自托管（均为 OFL-1.1）。
+## 素材
+- 图像：代码绘制（SVG）：带可点击展区的交互式峰会展厅平面图、参会者职级分布条形图，以及动态海报网格几何装饰。
+- 图标：lucide-react (ISC)，使用 zap、map-pin、users、award、radio、chevron-left、chevron-right、layout-grid、sticky-note、maximize、printer 与 x 图标。
+- 字体：通过 @fontsource/space-grotesk、@fontsource/dm-sans 与 @fontsource/jetbrains-mono 自托管（均为 OFL-1.1 许可）。
 
-## 禁止事项
-- 不要引用真实的会议或科技品牌（例如 KubeCon、AWS re:Invent、GitHub Universe、Vercel Ship、Web Summit、Stripe Sessions、OpenAI、NVIDIA）。
-- 不要在幻灯片或页脚的任何位置显示具体年份——请使用 Edition IV / Annual Summit。
-- 不要在任何位置渲染 'Template by VibeFather' 或任何 VibeFather 水印。
-- 不要使用裸目录链接，如 href='./'——每个内部链接都必须是 '#section' 或 './index.html'。
+## 禁忌事项
+- 严禁提及真实大会或科技品牌（例如 KubeCon、AWS re:Invent、GitHub Universe、Vercel Ship、Web Summit、Stripe Sessions、OpenAI、NVIDIA）。
+- 严禁在幻灯片或页脚任何位置显示具体公历年份——请使用“第四届 / Edition IV / 年度峰会”。
+- 严禁在页面任何位置渲染“Template by VibeFather”或任何 VibeFather 水印。
+- 严禁使用裸目录链接如 `href='./'`——所有站内链接必须使用 `#section` 或 `./index.html`。
 
 ---
-— Prompt by VibeFather · https://vibefather.ai/t/event-sponsorship-prospectus-deck · CC BY-NC 4.0 (non-commercial; commercial use needs a VibeFather Pro license) · Request removal: https://vibefather.ai/takedown
+— Prompt by VibeFather · https://vibefather.ai/t/event-sponsorship-prospectus-deck · CC BY-NC 4.0（非商业用途；商业使用需持有 VibeFather Pro 许可）· 下架申请：https://vibefather.ai/takedown

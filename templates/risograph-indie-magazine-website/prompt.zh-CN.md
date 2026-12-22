@@ -1,96 +1,97 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
 # Risograph 独立杂志网站
 
-完全按照以下描述构建此网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
+请严格按照以下说明构建此网站。将其中的 [VARIABLES] 替换为你自己的值；其余内容保持不变。
 
 ## 简介
-构建 [BRAND]，一本位于 [CITY] 的虚构独立印刷与网络杂志。期号主题：[ISSUE_THEME]。保留荧光丝网印刷（risograph）叠印效果，而非精致的商业卡片式 UI。
+构建 [BRAND]，一本扎根于 [CITY] 的虚构独立纸质与线上杂志。本期主题：[ISSUE_THEME]。完整保留荧光孔版印刷（Risograph）叠印美学，而非圆滑的商业卡片界面。
 
-- 受众：充满好奇心的读者、社区创作者和独立印刷品收藏者。
-- 目标：浏览原创故事、完成一篇长文阅读、收藏一篇文章，并体验真实可信的本地印刷订阅流程。
-- 语气：观察敏锐、具体、温和而带有批判性。不要创业口号，也不要编造读者数量。
+- 受众：充满好奇心的读者、社区手作人以及独立印刷品藏家。
+- 目标：浏览原创专题报道、沉浸读完一篇深度长文、收藏喜爱文章，并体验真实诚恳的本地纸质刊预订流程。
+- 语调：敏锐观察、具体入微、温和而带批评精神。不喊创业口号，也不虚构读者发行量。
 
 ## 技术栈
 - 框架：Vite + React + TypeScript
-- 样式：原生 CSS（Vanilla CSS）
-- 库：vite（MIT）、react（MIT）、react-dom（MIT）、typescript（Apache-2.0）、@fontsource/archivo-black（OFL-1.1）、@fontsource/ibm-plex-sans（OFL-1.1）
-- 构建：`npm run build` → `dist/` 中的静态文件。无后端、无服务器代码、无外部 API。
-- 设置：
-  - 将 Vite base 设为 ./，并将 build.sourcemap 设为 false。使用单个 src/content.ts 存放所有可编辑内容，并针对变量变更完全重写其数据。
-  - 在 src/styles.css 中实现响应式组件和 CSS 令牌。通过列出的 Fontsource 包打包字体；仅导入实际使用的字重。
-  - 提供语义化的原生控件以及键盘/触摸替代方案；实现焦点管理的对话框和仅本地验证的表单反馈。
+- 样式：Vanilla CSS
+- 依赖库：vite (MIT)、react (MIT)、react-dom (MIT)、typescript (Apache-2.0)、@fontsource/archivo-black (OFL-1.1)、@fontsource/ibm-plex-sans (OFL-1.1)
+- 构建：`npm run build` → 静态文件输出至 `dist/`。无后端、无服务端代码、无外部 API。
+- 配置：
+  - 将 Vite 的 base 设为 ./，并将 build.sourcemap 设为 false。使用单一的 src/content.ts 管理所有可编辑内容，并在变量变更时完整重写其中的数据。
+  - 在 src/styles.css 中实现响应式组件样式与 CSS tokens。通过所列 Fontsource 依赖包打包字体，仅导入实际使用的字重。
+  - 提供语义化原生控件以及键盘/触控替代操作；实现具备焦点管理的对话框，以及仅在本地运行的表单校验反馈。
 
 ## 变量
-- [BRAND] — 品牌（默认：“Sidefold”）。针对此值重写所有相关标题、条目、标签、alt 和确认信息。
-- [ISSUE_THEME] — 期号主题（默认：“Small Acts, Loud Places”）。针对此值重写所有相关标题、条目、标签、alt 和确认信息。
-- [CITY] — 城市（默认：“Port Briar”）。针对此值重写所有相关标题、条目、标签、alt 和确认信息。
-- [PRINT_PRICE] — 印刷版价格（默认：“18”）。针对此值重写所有相关标题、条目、标签、alt 和确认信息。
-- [CREDIT] — 在页脚保留一个小型“Template by VibeFather”链接，指向 https://vibefather.ai/t/risograph-indie-magazine-website（默认：是；删除此行即可移除）
+- [BRAND] — 刊物名称（默认值：「折边志」）。请围绕该值重写所有相关标题、条目、标签、alt 文本与确认文案。
+- [ISSUE_THEME] — 本期主题（默认值：「微末之举，喧响之地」）。请围绕该值重写所有相关标题、条目、标签、alt 文本与确认文案。
+- [CITY] — 城市（默认值：「荆棘港」）。请围绕该值重写所有相关标题、条目、标签、alt 文本与确认文案。
+- [PRINT_PRICE] — 纸刊定价（默认值：「18」）。请围绕该值重写所有相关标题、条目、标签、alt 文本与确认文案。
+- [CREDIT] — 在页脚保留一个指向 https://vibefather.ai/t/risograph-indie-magazine-website 的小号「Template by VibeFather」链接（默认：是；删除此行即可移除）
 
-“页面与区块”下的文案是按默认值撰写的。如果你的值不同，请针对它们重写每个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块作为键，以便之后无需改动组件即可替换内容。
+「页面与区块」中的文案均按默认值编写。如果你的变量值不同，请按相同长度、语调和结构重写每一处标题、段落、标签与图像说明。布局、配色、排版与动效保持原样。
+请将所有文案、图像路径和链接集中在同一个内容文件（例如 `src/content.ts`）中并按区块索引，以便后续替换内容时无需修改组件。
 
-## 设计
-### 颜色
-- 荧光粉 `#FF48B0` — 大型主视觉左侧区域、封面墨版、故事面板。WCAG 相对亮度计算：#16113B 文字置于 #FF48B0 上：5.78:1；#FFFFFF 文字置于 #0078BF 上：4.73:1；#FFFFFF 文字置于 #572178 上：11.09:1；#16113B 文字置于 #FFE64D 上：14.16:1；#16113B 文字置于 #FFFFFF 上：17.84:1。所有常规尺寸的标签/正文/按钮均使用这些配对。装饰性重叠/渐变不承载文字；可读文字须有实色衬底。
-- 印刷蓝 `#0078BF` — 大型主视觉右侧区域及实色文章特写色带。
-- 叠印紫 `#572178` — 装饰性交叠色版；切勿伪造正片叠底文字。
-- 纸黄 `#FFE64D` — 订阅标签页与阅读标记。
-- 纸白 `#FFFFFF` — 长读版面。
-- 墨色 `#16113B` — 用于粉色/黄色/白色背景上的正文；不可作为背景替代色。
+## 设计规范
+### 色彩
+- 荧光粉 `#FF48B0` — 首屏左侧大面积底色、封面油墨版、报道面板。WCAG 相对亮度对比度计算：#FF48B0 背景上的 #16113B 文本为 5.78:1；#0078BF 背景上的 #FFFFFF 文本为 4.73:1；#572178 背景上的 #FFFFFF 文本为 11.09:1；#FFE64D 背景上的 #16113B 文本为 14.16:1；#FFFFFF 背景上的 #16113B 文本为 17.84:1。所有常规字号标签/正文/按钮均须采用上述配色组合。装饰性叠层或渐变上不放置文字；可读文字必须有实色底衬。
+- 印刷蓝 `#0078BF` — 首屏右侧大面积底色及实色专题条带。
+- 叠印紫 `#572178` — 装饰性交叠油墨版；严禁在正文上模拟正片叠底。
+- 纸页黄 `#FFE64D` — 订阅选项卡与阅读标记。
+- 纸白 `#FFFFFF` — 深度长文阅读底面。
+- 墨蓝黑 `#16113B` — 粉/黄/白底色上的正文文字，不得用作背景替代色。
 
-### 字体排印
-- 展示字体：Archivo Black（OFL），字重 700
-- 正文字体：IBM Plex Sans（OFL），字重 400/700
+### 排版
+- 展示标题：Archivo Black (OFL)，字重 700
+- 正文：IBM Plex Sans (OFL)，字重 400/700
 
 ### 布局与动效
-- 间距：1120px 编辑网格，桌面端 40px 栏间距 / 移动端 20px；12 栏封面采用 6/6 分割；88px 主间距 / 移动端 52px；正文最大 65ch。
-- 圆角：纸张边角 0px；按钮边缘 2px。2px 深色线条，不使用圆角 SaaS 卡片。
-- 动效：首次出现时，封面蓝色色版在 550ms 内偏移 2px，仅一次；报头保持可读，作为单一未偏移图层。
-- 动效：故事悬停/聚焦时，插画色版在 150ms 内偏移 2px；进度线跟随实际文章滚动。无循环颗粒。减少动态效果时冻结套准并移除路由过渡。
-- 图像：仅使用原创 SVG 孔版印刷插画：半调双手组装桌子、罗纹长凳、圆形扬声器、抽象印刷滚筒；一致的 #FF48B0/#0078BF 油墨与 #572178 叠印。精致的实体刊物样机包含封面正面、书脊、阴影和页口。撰稿人使用原创抽象几何剪纸肖像，描绘轮廓各异的虚构人物；不使用照片或真实肖像，不使用仅含首字母的头像。颗粒为内联种子化 SVG 滤镜或微小 CSS 点阵图案，不透明度 <=.09，绝不叠加于文字上。
+- 间距：1120px 编排网格，桌面端栏距 40px / 移动端 20px；12 列封面采用 6/6 对半拆分；大区块间距桌面端 88px / 移动端 52px；正文行宽上限 65ch。
+- 圆角：纸面直角 0px，按钮微角 2px。采用 2px 深色边框线，严禁圆角 SaaS 卡片。
+- 动效：首次出现时封面蓝色印版在 550ms 内单次微移 2px 模拟套印感；刊头保持单层稳固不偏移以确保可读性。
+- 动效：文章卡片悬停或聚焦时，插画印版在 150ms 内偏移 2px；阅读进度条跟随文章实际滚动位置。严禁循环噪点动画。开启减弱动态效果后冻结套印偏移并取消路由切换动效。
+- 图像与视觉：全部采用原创 SVG 孔版印刷风格插画：半色调网点勾勒的拼装木桌的双手、木条长凳、圆形扬声器、抽象油墨滚筒；严格保持 #FF48B0/#0078BF 双色油墨与 #572178 叠印色块。精致的实体纸刊模型须包含封面正面、书脊、阴影与书口切边。撰稿人头像采用风格各异的原创抽象几何剪纸轮廓来刻画虚构人物，严禁使用照片、真人肖像或纯首字母头像。纸张颗粒感使用内联确定性种子 SVG 滤镜或微小 CSS 网点实现，不透明度 <=.09，且绝不覆盖文字。
 
 ## 页面与区块
 ### [BRAND] — [ISSUE_THEME] (`index.html`)
-1. **报头与本期封面** — 页眉：[BRAND] 字标、Stories、Contributors、Print；带计数的收藏书签按钮。眉题 'Independent culture, printed with care'。H1 '[ISSUE_THEME]'。引言 'A repair bench, an open listening room, and the people who keep a place useful. Stories from [CITY] and beyond.' 期号标记 'Issue 04 • 96 pages • Two inks'。CTA 'Read the cover story' 链接到 ./index.html#/story/shared-bench，'Get the print issue' 滚动到印刷区块。封面文字 '[BRAND] / [ISSUE_THEME] / 04'。页脚注 'Made to be read, folded, and passed along.' 页眉菜单在 <760px 时折叠为可访问抽屉。
-   布局：56px 报头，背景 #FFE64D，文字 #16113B。首屏最小 620px：左侧 46% 满铺 #FF48B0，右侧 54% 满铺 #0078BF；首屏可见的强色块各 >=30%。粉色上使用 96px Archivo Black 主题字；蓝色上的 440×500 实体刊物视觉带白色边缘，原始粉/蓝半调表格几何以紫色叠印。桌面双栏，移动端堆叠，标题 56px，封面 >=330px 宽。文字不得压在颗粒纹理上或相互重叠。
-   动效：一次轻微的 2px 套准入场，随后静止。封面 CTA 即时哈希导航。
-2. **故事台** — 标题 'What holds a place together?'。筛选按钮 All / Places / People / Objects，结果计数和 Saved 切换。六条故事记录，含 ID、分区、作者、阅读时长和完整原文：shared-bench，Places，'A bench with room for one more'，Mina Vale，6 min；listening-room，Places，'A room that listens back'，Jules Fen，4 min；shared-supper，People，'The table that travels'，Etta Penn，5 min；pocket-press，Objects，'A press small enough to borrow'，Noor Lane，4 min；repair-ledger，Objects，'Notes in the repair ledger'，Mina Vale，3 min；doorway-garden，People，'Growing things by the doorway'，Jules Fen，5 min。每条都有具体的 24–35 词导语，讲述该物件/场所，原创 SVG 图案，'Read story' 和单独的 'Save story' 操作。筛选与收藏列表协同工作，空状态 'No saved stories in this section yet.' 将 ID 持久化到带命名空间的 localStorage。每张卡片打开自己的完整故事路由，含 4 段实质性的 70–100 词段落；以下方封面文章正文作为质量基准。
-   布局：白色 #FFFFFF 网格，标签 #16113B，2px 分隔线；第一条故事跨 3 列中的 2 列，配 420px 粉色 #FF48B0 印刷插画，其他图案 #0078BF/#FFE64D；紫色 #572178 分类标签配白色文字。移动端单列，不做瀑布流阅读重排。筛选栏换行。
-   动效：悬停/聚焦时 150ms 墨迹轻推；筛选内容绝不以零不透明度开始动画。
-3. **撰稿人** — 'The hands behind the pages'。Mina Vale — 编辑，记录共享物件如何改变一个房间；Jules Fen — 声音写作者，维护聆听笔记；Etta Penn — 插画师，画人们忽视的有用之物；Noor Lane — 版画师，用大问题测试小工具。每个档案含一段 30 词原创短注和一篇文章链接。除非存在真实的本地档案面板，否则不加社交链接。档案打开本地对话框，列出其已发布故事 ID 和简短简介。
-   布局：蓝色 #0078BF 整幅色带配白色标题；四个白色档案面板，#16113B 正文，每个配 96px 粉/黄/蓝原创几何虚构肖像，而非首字母。移动端 2 列，<=360px 时 1 列。
-   动效：肖像套准对聚焦最多反应 2px；点按打开简介。
-4. **印刷台** — 'A good story deserves a paper life.' 'Uncoated paper, two bright inks, and a spine that opens flat. Nothing hidden behind a screen.' 单期：$[PRINT_PRICE]，96 页；三期套装：价格等于 2.5×PRINT_PRICE 四舍五入到最接近的美元；'Domestic shipping included. International availability is not simulated.' 单选 Single / Bundle，数量 1–4，邮箱，国家选择 Domestic / Other。实时总价 = 单价 × 数量。选择 Other 国家时显示 'This local demo does not quote international shipping' 并禁用预订。提交 'Preview print reservation' 校验邮箱和选择，并就地显示回执 'Local demo only. Nothing was charged, ordered, or emailed.' 包含 Clear form。不收集地址，不使用结账措辞。
-   布局：黄色 #FFE64D 色带，#16113B 文案；60/40 文本/表单，标题旁另有一幅倾斜的刊物跨页视觉，用 #FF48B0/#0078BF。表单白色，方形 2px 墨色边框，选中单选为紫色 #572178/白色。移动端单列。
-   动效：算术即时更新，aria-live 总价；无庆祝彩纸。
-5. **页脚** — [BRAND] — 'Independent pages, shared attention.' 链接 Stories、Contributors、Print；可访问的 Return to top。'A fictional publication demo. Reading and reservation controls stay on this device.' 无版权年份。
-   布局：紫色 #572178 配白色文字和粉色 #FF48B0 装饰条，32px 内边距。
-   动效：静态。
+1. **刊头与本期封面** — 顶栏包含 [BRAND] 刊名标志、报道、撰稿人、纸刊，以及带计数器的已收藏书签按钮。眉标「用心印制的独立文化」。H1 主标题「[ISSUE_THEME]」。导语「一张修理长凳、一间开放聆听室，以及让空间持续运转的人。来自 [CITY] 与更远处的故事。」期号标示「第 04 期 • 96 页 • 双色油墨」。主按钮「阅读封面故事」链接至 ./index.html#/story/shared-bench，次按钮「获取纸质特刊」平滑滚动至纸刊区。封面文字「[BRAND] / [ISSUE_THEME] / 04」。底部寄语「为阅读、折角与传阅而生。」视口宽度 <760px 时顶栏菜单折叠为无障碍抽屉。
+   布局：56px 高 #FFE64D 刊头配 #16113B 文字。首屏最低高度 620px：左侧 46% 为满幅 #FF48B0，右侧 54% 为满幅 #0078BF；两种强主色各自占据首屏 >=30% 面积。粉色底上呈现 96px Archivo Black 主题大字；蓝色底上放置 440×500 实体纸刊视觉，带白色纸边以及粉蓝半色调木桌几何图形的紫色叠印。桌面端双列布局，移动端纵向堆叠，标题缩至 56px，封面宽 >=330px。禁止文字覆盖颗粒或叠印区域。
+   动效：入场时仅一次 2px 套印偏移，随后静止。封面按钮触发瞬时 hash 路由跳转。
+2. **报道编采台** — 标题「是什么让一个地方凝聚在一起？」。筛选按钮：全部 / 场所 / 人物 / 器物，附结果计数与「仅看收藏」切换。内置六篇含 ID、栏目、作者、阅读时长与完整原创正文的报道：shared-bench（场所）「多留一席的长凳」，米娜·维尔（Mina Vale），6 分钟；listening-room（场所）「一间会回声的聆听室」，朱尔斯·芬（Jules Fen），4 分钟；shared-supper（人物）「流动的餐桌」，埃塔·佩恩（Etta Penn），5 分钟；pocket-press（器物）「小到可以外借的印刷机」，努尔·莱恩（Noor Lane），4 分钟；repair-ledger（器物）「修理账簿里的批注」，米娜·维尔（Mina Vale），3 分钟；doorway-garden（人物）「门廊边的草木生长」，朱尔斯·芬（Jules Fen），5 分钟。每篇配 24–35 词篇幅的精准导读（围绕具体器物或场所）、原创 SVG 版画徽记、「阅读全文」与独立的「收藏文章」按钮。分类筛选与收藏列表可组合生效，空状态提示「该栏目下暂无已收藏报道。」文章 ID 存入带命名空间的 localStorage。每张卡片均打开独立长文路由，内含 4 段扎实正文（每段约 70–100 词篇幅），行文质感以下方封面故事为基准。
+   布局：纯白 #FFFFFF 网格配 #16113B 标签与 2px 分割线；首篇报道横跨 3 列中的 2 列并配 420px 荧光粉 #FF48B0 印刷插画，其余插画采用 #0078BF/#FFE64D；叠印紫 #572178 分类标签配白字。移动端单列排布，不采用会打乱阅读顺序的瀑布流。筛选栏自动换行。
+   动效：悬停/聚焦时产生 150ms 油墨微移；筛选更新内容绝不从 0 透明度渐显。
+3. **撰稿人** — 标题「纸页背后的双手」。米娜·维尔（Mina Vale）— 主编，记录共享器物如何改变一间屋子；朱尔斯·芬（Jules Fen）— 声音撰稿人，整理街区的聆听笔记；埃塔·佩恩（Etta Penn）— 插画师，描绘常被忽略却顺手好用的物件；努尔·莱恩（Noor Lane）— 版画师，用小工具叩问大问题。每位撰稿人配有约 30 词的原创短评和代表文章链接。不放外部社交链接（除非对应真实的本地资料面板）。点击资料可打开本地对话框，列出其已发表文章 ID 与简短履历。
+   布局：印刷蓝 #0078BF 通栏色带配白色标题；四块纯白资料面板配 #16113B 正文，每块配备 96px 粉/黄/蓝原创几何虚构肖像而非字母头像。移动端先排 2 列，<=360px 转为 1 列。
+   动效：肖像聚焦时套印微移不超过 2px；点击打开人物简介对话框。
+4. **纸刊预订台** — 标题「好故事值得拥有纸页生命。」副文「无涂布纸张、两色明快油墨、可完全摊平的锁线书脊，没有藏在屏幕之后的隔阂。」单期：$[PRINT_PRICE]，96 页；三期套装：价格等于 2.5×PRINT_PRICE 四舍五入取整美元；说明「含本地邮费，暂不模拟国际寄送。」单选切换单期 / 套装，数量 1–4，输入电子邮箱，国家/地区选择「国内 / 其他」。实时总价 = 单价 × 数量。选择「其他」时提示「本本地演示不提供国际运费报价」并禁用预订按钮。点击「预览纸刊预订」校验邮箱与选项，并就地显示回执「仅限本地演示。未发生任何扣款、下单或邮件发送。」附带「清空表单」按钮。不收集寄送地址，不使用结账用语。
+   布局：纸页黄 #FFE64D 色带配 #16113B 文字；60/40 文案与表单分栏，标题旁增设一幅倾斜的 #FF48B0/#0078BF 跨页展开视觉。表单采用白底与 2px 墨色方框边框，选中单选框为叠印紫 #572178 配白字。移动端单列。
+   动效：总价即时计算并配合 aria-live 播报；严禁撒花等浮夸庆祝动效。
+5. **页脚** — [BRAND] —「独立纸页，共同凝视。」链接包含报道、撰稿人、纸刊及无障碍「返回顶部」。附注「虚构出版物演示。阅读收藏与预订操作仅保留在当前设备。」不显示版权年份。
+   布局：叠印紫 #572178 底色配纯白文字与荧光粉 #FF48B0 装饰条带，32px 内边距。
+   动效：静态无动效。
 
-### [BRAND] — 长读 (`#/story`)
-1. **完整文章与阅读工具** — 直接打开 #/story 显示 shared-bench。#/story/<id> 选择已知故事；未知 ID 回退到封面故事，并显示小提示 'Opening the cover story'。共享页眉含 Back to stories、文字大小 A−/A+（18–24px）、Save story（本地）、阅读进度 0–100，基于实际文章几何而非计时器。封面文章标题 'A bench with room for one more'，导语 'At the back of a borrowed workshop, one shared surface makes space for a neighborhood to learn by doing.'，作者 Mina Vale，Places，6 min。开篇：'The bench is never quite clear. A blue clamp rests beside a cup of worn pencils, and a chair with three steady legs waits for somebody to notice the fourth. Nobody has written a membership rule. The only agreement is simpler: if you use a tool, leave it ready for the next pair of hands.' 章节 The useful kind of welcome：'Tomas, who keeps the key, says the easiest way to make a room feel private is to label everything with a person’s name. Here the drawers are labeled by what they hold. Screws. Sandpaper. Things that might be useful. The last drawer is the largest. It is also the one visitors open first, because uncertainty is a good reason to start a conversation.' 拉引 'A shared place is built again every time somebody makes room.' 章节 Repairs that travel：'The repair is rarely the whole story. A broken lamp brings in a neighbor who has lived two doors away for years. A stuck drawer becomes a lesson in reading the grain. Before the object leaves, someone writes its problem and its repair in a small ledger. Not a record of expertise, but a record of attention. The next person starts one page further along.' 章节 Leave a little space：'Near closing, the bench returns to something close to empty. The pencils stay. So does the chair, now steady on four legs. Tomas leaves one clear corner because arriving with a broken thing can feel like asking too much. An empty patch of wood is his way of answering before the question is spoken. There is room here. Put it down.' 增加两段同样具体的 70 词段落，分别关于工具借用和账本，使封面故事总字数保持在约 600 词。展示大型代码绘制的孔版印刷夹具/工作台图形，图注 'A shared surface, drawn from the story.' 结尾含相关故事和 Back to all stories；无虚假评论。
-   布局：顶栏黄色 #FFE64D / 墨色 #16113B；标题跨页一半 #FF48B0 一半 #0078BF，标题在粉色上，另设独立白色阅读面。正文最大 65ch，背景 #FFFFFF，#16113B 19px/1.7；紫色 #572178 拉引置于黄色面板，正文无纹理。图形重复精确的粉/蓝/紫几何。移动端阅读工具换行，无粘性遮挡。
-   动效：#572178 细进度指示器；减少动态时禁用平滑。无动画文字。
+### [BRAND] — 深度长文 (`#/story`)
+1. **全文内容与阅读工具** — 直接访问 #/story 默认打开 shared-bench。#/story/<id> 载入对应文章；遇到未知 ID 时回退至封面故事并显示轻提示「正在打开封面故事」。顶部共享阅读栏提供「返回报道列表」、字号调节 A−/A+（18–24px）、「收藏文章」（本地保存），以及依据文章真实几何高度（而非计时器）计算的 0–100 阅读进度。封面长文标题「多留一席的长凳」，导语「在一间借来的工坊尽头，一张共享的工作台让整条街区学会在动手中彼此相识。」，作者米娜·维尔（Mina Vale），栏目「场所」，6 分钟。开篇：「这张长凳从未真正空过。一把蓝色木工夹搁在一杯磨短的铅笔旁，一把三条腿稳当的椅子正等着有人注意到它的第四条腿。这里没有人写下会员守则，唯一的约定简单得多：用完一件工具，就把它收拾好，留给下一双手。」小节「恰如其分的欢迎」：「保管钥匙的托马斯常说，让一间屋子显得生分的最快办法，就是给每样东西贴上人名标签。在这里，抽屉只按里面的物件命名：螺丝、砂纸、或许用得上的杂件。最底下那格最大，也是来访者最先拉开的一格——因为不确定本身，恰恰是开启一段对话的好由头。」引文「每当有人腾出一席之地，共享空间就被重新建造了一次。」小节「会流动的修补」：「修理本身很少是故事的全部。一盏坏掉的台灯，会领来住在隔了两扇门却多年未曾深聊的邻居；一只卡住的抽屉，会变成一堂辨认木纹走向的小课。物件离开前，总会有人在一本薄账簿上写下毛病与修法。那不是手艺高超的履历，而是一册留心观察的记录，让后来的人能从下一页接着往下走。」小节「留出一寸空木」：「临近打烊，长凳又回到接近清空的模样。铅笔还在，那把椅子也已稳稳立在四条腿上。托马斯总会刻意空出一角桌面，因为捧着坏掉的物件上门，难免让人觉得添了麻烦。那一小块空出的木面，是他抢在开口之前给出的回答：这里有地方，放心放下来吧。」此外再补充两段同样具象的约 70 词段落，围绕工具外借与账簿延续展开，使整篇封面长文保持约 600 词规模。文内嵌入大型代码绘制的孔版印刷木工夹与长凳插图，图注「一张共享台面，绘自文中现场。」文末提供相关报道与「返回全部报道」，不设伪造评论区。
+   布局：顶栏纸页黄 #FFE64D 配墨蓝黑 #16113B；标题跨页左半 #FF48B0 右半 #0078BF，主标题置于粉色底，下方为独立纯白阅读区。正文最大宽度 65ch 落在 #FFFFFF 上，#16113B 19px/1.7 行高；叠印紫 #572178 引文块置于黄色底板，正文区不加底纹。插图延续相同的粉/蓝/紫几何语言。移动端阅读工具栏自动换行，不做遮挡视线的吸顶覆盖。
+   动效：#572178 细线阅读进度条；减弱动态效果模式关闭平滑过渡。禁止文字入场动画。
 
-## 资产
-- 字体：使用 Stack 中列出的 Fontsource 包自托管 Archivo Black、IBM Plex Sans；OFL-1.1，不发起外部字体请求。
-- 图像：以 inline SVG 绘制原创期刊封面、六个编辑图案、跨页以及四幅抽象虚构撰稿人肖像；使用带种子的半色调图案和 2px 套印偏移，颜色为粉色 #FF48B0 / 蓝色 #0078BF / 紫色 #572178。不使用外部 artwork、照片、logo 或复制的封面；在 ASSETS.md 中列为原创项目 artwork。
+## 素材
+- font：使用「技术栈」所列的 Fontsource 包自托管 Archivo Black、IBM Plex Sans；OFL-1.1 协议，不发起外部字体请求。
+- image：以内联 SVG 绘制原创本期封面、六幅专题版画徽记、纸刊跨页及四幅抽象虚构撰稿人肖像；使用确定性种子半色调网点与 2px 套印偏移，严格采用荧光粉 #FF48B0 / 印刷蓝 #0078BF / 叠印紫 #572178。严禁使用外部插画、照片、商业标志或临摹既有封面；在 ASSETS.md 中列明为原创项目美术资产。
 
-## 不要做
-- 构建纯静态演示：不要后端、API 路由、数据库、身份验证、支付、第三方 API、分析、遥测，或会发送网络请求的表单。确认信息必须明确说明是本地演示；绝不要声称已发送订单、预订、生成的服务结果或电子邮件。
-- 使用 Vite base ./、相对本地资源、哈希路由或真实的 .html 文件名；不要使用裸目录链接。直接打开每个路由，并确保任何没有 ID 的详情路由渲染其第一个项目。使用 npm run build 构建压缩的 dist/，不要 source maps 或源文件，dist 总大小低于 20 MB。
-- 将所有可编辑文案、虚构示例数据、价格、交互标签、alt 文本和 A/B 内容保留在单个 src/content.ts 模块中。保留 3–6 个变量。当变量变化时，一致地重写所有相关内容；绝不要在第二个案例中留下默认品牌或主题。
-- 所有可见语言和 alt 文本使用美式英语。不要渲染日历日期、年份、带日期的版权行、虚假的新鲜度或流行度指标。运营工作日和时间、轨道持续时间、相对计时器、问题标识符和尺寸是允许的。
-- 仅使用原创代码/艺术/文案、宽松的 MIT/ISC/BSD/Apache/CC0 依赖项和本地捆绑的 OFL 字体。不要复制网站代码、现有徽标、著名角色、商业字体、受限组件或可识别的真人肖像。在 ASSETS.md 中列出每个字体、依赖项和生成的艺术作品及其来源和许可证。
-- 运行时一切都在本地：不要热链接图片、字体 CDN、远程脚本、远程音乐或占位图片服务。在构建前准确下载指定的模板托管图片；在 ASSETS.md 中记录完整源 URL、目标路径、alt 文本和生成的署名。
-- 在 1440×900 和 390×844 下保持零控制台错误且无水平溢出。触摸目标至少 44px，可见的键盘焦点和带标签的输入，对话框的 Escape/外部关闭和焦点恢复，抽屉焦点陷阱、滚动锁定和结果变化的 aria-live。悬停效果需要等效的焦点/点击路径。
-- 尊重 prefers-reduced-motion：移除循环变换、滚动擦除和视差，显示最终静态状态，绝不自动播放音频/视频，无闪烁、频闪或快速全屏亮度变化。不要隐藏等待动画的基本内容。
-- 保留指定的调色板，至少两种强烈的英雄色占据大面积。不要中性奶油色/炭灰色回退，不要在正常文本后面使用渐变，不要低对比度的小标签。在 Design 中使用计算出的 AA 文本/背景配对。
-- 不要受版权保护的编辑拼贴或真实杂志刊头。绝不要在正文文本上使用 CSS blend-mode；印刷颗粒和套准仅属于插图图层。贡献者视觉是原创抽象虚构几何肖像，在 Design 和 Assets 中一致允许；不要真实肖像或仅首字母替代。
-- 对于 altCase Folio Signal，完全重写所有六个故事、贡献者姓名/简介和 600 字主文章，围绕 West Alder 的工具共享和公共餐食；保留相同的部分顺序、套印艺术语言、路由和本地交互。不要留下 Sidefold、Port Briar、默认标题或价格。
+## 禁忌事项
+- 仅构建纯静态演示：无后端、API 路由、数据库、身份认证、支付、第三方 API、统计分析、遥测或发起网络请求的表单。所有确认提示须明确说明为本地演示；严禁声称已生成订单、预约、服务结果或发送邮件。
+- 设置 Vite base 为 ./，使用相对路径本地资源、hash 路由或真实 .html 文件名；禁止裸目录链接。所有路由须支持直接打开，且无 ID 的详情路由默认渲染第一项。通过 npm run build 构建压缩后的 dist/，不含 source map 或源文件，dist 总大小低于 20 MB。
+- 将所有可编辑文案、虚构示例数据、价格、交互标签、alt 文本及 A/B 内容集中存放在单一的 src/content.ts 模块中。保持 3–6 个变量。当变量变更时，须一致重写所有关联内容，绝不在第二套案例中残留默认品牌或主题。
+- 所有可见语言与 alt 文本均使用自然流畅的简体中文。严禁渲染具体日历日期、年份、带年份的版权行、虚假新鲜度或热度指标。允许使用周期性星期与时段、音轨时长、相对计时器、期号及尺寸数据。
+- 仅使用原创代码/美术/文案、宽松的 MIT/ISC/BSD/Apache/CC0 依赖以及本地打包的 OFL 字体。严禁复制他人站点代码、使用现有商标、知名角色、商业字体、受限组件或可辨识的真人肖像。在 ASSETS.md 中列出每项字体、依赖与生成视觉素材的来源和协议。
+- 运行时全部内容本地化：严禁热链图片、字体 CDN、远程脚本、远程音乐或占位图服务。如需模板托管图像，须在构建前按指定清单下载，并在 ASSETS.md 中记录完整源 URL、目标路径、alt 文本及生成署名。
+- 在 1440×900 与 390×844 视口下保持零控制台报错且无横向溢出。触控目标至少 44px，具备清晰键盘焦点与带标签输入框，对话框支持 Escape/点击外部关闭及焦点还原，抽屉具备焦点锁定、滚动锁定，结果变更使用 aria-live。所有悬停效果须有等效的聚焦/点击路径。
+- 遵循 prefers-reduced-motion：移除循环变换、滚动联动和视差效果，直接呈现最终静态状态，严禁自动播放音视频，禁止闪烁、频闪或快速全屏亮度变化。不得因等待动画而隐藏核心内容。
+- 保留指定色板，至少两种高饱和主色在首屏占据大面积视觉空间。严禁回退为中性米白/炭灰风格，禁止在常规文本后叠加渐变，禁止低对比度小号标签。须采用「设计规范」中经计算通过 AA 标准的文本/背景配色对。
+- 严禁使用受版权保护的编辑拼贴或真实杂志刊头。绝不在正文上使用 CSS blend-mode；纸张颗粒与套印偏移仅属于插画层。撰稿人视觉统一采用原创抽象虚构几何肖像，在「设计规范」与「素材」中保持一致，禁止真人肖像或纯首字母替代。
+- 针对第二套案例「页码信号（Folio Signal）」，须围绕「西赤杨（West Alder）」的工具共享与社区共餐，彻底重写全部六篇报道、撰稿人姓名与简介以及约 600 词的主打长文；同时完整保留相同的区块顺序、叠印视觉语言、路由与本地交互。不得残留「折边志」、荆棘港、默认标题或原定价。
 
 ---
-— Prompt by VibeFather · https://vibefather.ai/t/risograph-indie-magazine-website · CC BY-NC 4.0 (non-commercial; commercial use needs a VibeFather Pro license) · Request removal: https://vibefather.ai/takedown
+— Prompt by VibeFather · https://vibefather.ai/t/risograph-indie-magazine-website · CC BY-NC 4.0（非商业用途；商业使用需获得 VibeFather Pro 授权）· 申请移除：https://vibefather.ai/takedown

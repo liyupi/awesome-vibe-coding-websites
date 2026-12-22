@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/custom-wooden-surfboard-shaper-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/custom-wooden-surfboard-shaper-studio/6740fda1-63c9-4b13-9415-d972d7c637df/webp.d9d4a150c6.webp" width="100%" alt="Custom Wooden Surfboard Shaper Studio — Coastal Hollow Wooden Surfboard Shaper Site built by GLM-5.4 and Gemini 4 Neon"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/custom-wooden-surfboard-shaper-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/custom-wooden-surfboard-shaper-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A sun-drenched coastal editorial website for a bespoke hollow paulownia and western red cedar wooden surfboard shaper studio. Anchored by 4 cohesive natural-light photographs (three hand-shaped hollow cedar surfboards against a whitewashed coastal wall, cedar plane shavings over internal timber stringer ribs, translucent ocean-teal resin glassing finish macro, dawn Pacific headland swell) styled in Salt Chalk, Deep Pacific Teal, Western Red Cedar, Sunlit Kelp Gold, and Wet Reef Slate, it features an interactive Board Outline & Liter-Volume Calculator with live orthographic SVG templates, a Hollow-Chamber Anatomy cutaway, and a Custom Shaping Bay commission estimator.
 

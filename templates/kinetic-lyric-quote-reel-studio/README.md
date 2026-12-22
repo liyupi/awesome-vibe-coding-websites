@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/kinetic-lyric-quote-reel-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/kinetic-lyric-quote-reel-studio/8377f703-680b-444b-a0be-0617778228dc/webp.128721a6c7.webp" width="100%" alt="Kinetic Lyric Quote Reel Studio — Beat-Synced Kinetic Lyric &amp; Quote Video built by GPT-6.3 Astra"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/kinetic-lyric-quote-reel-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/kinetic-lyric-quote-reel-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 An expressive beat-synced kinetic typography studio for turning original song lyrics, founder manifestos, and spoken quotes into magnetic vertical and widescreen videos. Edit timed phrases and mark emphasis words across five built-in scripts, animate every syllable with six precision word-entrance engines—including 3D Perspective Flip, Elastic Spring Stack, Split-Mask Curtain, and Cinematic Blur-Focus—dress frames in six editorial poster aesthetics synced to a procedural Web Audio backing groove, and export playable WebM reels or 2x typographic posters completely offline.
 

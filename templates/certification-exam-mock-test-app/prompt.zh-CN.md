@@ -1,79 +1,80 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
 # 认证考试模拟测试应用
 
-完全按照以下描述构建此网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
+请严格按照以下说明构建此网站。将其中的 [VARIABLES] 替换为你自己的值，其余所有内容保持不变。
 
 ## 简介
-一款锐利、无干扰的无边框移动优先认证考试模拟测试 PWA，包含 20 道原创的 4 域系统架构题目，可切换学习模式与计时考试模式，实时倒计时器，标记待复习题目导航网格，带内联 SVG 域掌握度条形图诊断分数报告，仅错题 Drill 模式，以及 localStorage 尝试历史记录。
+一款利落、零干扰、无边框的移动端优先认证考试模拟测试 PWA 应用，内置 20 道覆盖四大知识域的原创系统架构试题，支持「学习模式」与「限时模考模式」一键切换、实时倒计时器、可标记复查的答题卡导航网格、含内联 SVG 领域掌握度条形图的诊断成绩单、错题专练模式，以及基于 `localStorage` 的历史作答记录。
 
-- 受众：软件工程师、云架构师、训练营学习者，以及构建专注备考移动应用的 edtech 创始人。
-- 目标：提供真实、平静的考试日应试流程，并搭配可操作的域弱点诊断。
-- 基调：清晰的瑞士学术精确性——高可读性、答题过程中零杂乱，以及清晰有据的解析。
+- 目标受众：软件工程师、云架构师、训练营学员，以及正在构建专注备考移动应用的教育科技创业者。
+- 核心目标：还原真实、沉稳的考场答题心流，并结合可落地的知识域薄弱环节诊断分析。
+- 视觉调性：利落的瑞士学术精密感——超高可读性、作答过程中零杂乱干扰，以及有理有据的工程级解析。
 
 ## 技术栈
 - 框架：Vite 5 + React 18 + TypeScript
 - 样式：Tailwind CSS 3.4
-- 库：lucide-react（ISC）、@fontsource/space-grotesk（OFL-1.1）、@fontsource/inter（OFL-1.1）、@fontsource/jetbrains-mono（OFL-1.1）
-- 构建：`npm run build` → `dist` 中的静态文件。无后端、无服务器代码、无外部 API。
-- 安装：
-  - npm install
+- 依赖库：lucide-react (ISC)、@fontsource/space-grotesk (OFL-1.1)、@fontsource/inter (OFL-1.1)、@fontsource/jetbrains-mono (OFL-1.1)
+- 构建：`npm run build` → 输出静态文件至 `dist`。无后端、无服务端代码、无外部 API。
+- 配置要点：
+  - `npm install`
 
 ## 变量
-- [BRAND] — 备考应用名称（默认：“CertPulse”）。虚构的认证模拟考试 PWA 名称
-- [EXAM_TRACK] — 认证考试方向（默认：“Cloud Systems Architect · Track v4”）。虚构的技术认证方向名称
-- [PASS_THRESHOLD] — 目标及格分数（默认：“72%”）。成绩卡上显示的最低及格分数阈值
-- [TIMED_DURATION] — 限时模拟考试时长（默认：“20 min”）。限时考试模拟的倒计时时长
-- [CREDIT] — 在页脚保留一个小型“Template by VibeFather”链接，指向 https://vibefather.ai/t/certification-exam-mock-test-app（默认：是；删除此行即可移除）
+- [BRAND] — 备考应用名称（默认：「考脉模考」）。虚构的认证模拟考试 PWA 名称
+- [EXAM_TRACK] — 认证考试科目（默认：「云系统架构师认证 · v4 考纲」）。虚构的技术认证考试方向标题
+- [PASS_THRESHOLD] — 及格分数线（默认：「72%」）。成绩单上显示的最低通过率阈值
+- [TIMED_DURATION] — 限时模考时长（默认：「20 分钟」）。限时模拟考试的倒计时时长
+- [CREDIT] — 在页脚保留一个小巧的「Template by VibeFather」链接，指向 https://vibefather.ai/t/certification-exam-mock-test-app（默认：是；删除此行可移除）
 
-“页面与区块”下的文案是按默认值撰写的。如果你的取值不同，请为它们重写每一个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块作为键，以便之后无需改动组件即可替换内容。
+以下「页面与区块」中的文案均按默认值编写。如果你的变量值不同，请相应重写所有标题、段落、标签与配图描述——保持相同的篇幅、调性与结构；布局、配色、字体与动效严格按说明保持不变。
+请将所有文案、图片路径与链接集中存放在单个内容文件（例如 `src/content.ts`）中并按区块索引，以便后续替换内容而无需修改组件代码。
 
-## 设计
-### 颜色
-- exam-canvas `#F6F7F9` — 低疲劳、清爽的日光学习画布
-- sheet-white `#FFFFFF` — 题目卡片、答案选项与底部导航
-- slate-ink `#0F172A` — 高对比度题干与技术解析
-- muted-slate `#64748B` — 领域标签、题目计数与计时器元数据
-- focus-cobalt `#2563EB` — 选中选项边框、主 CTA 与活动标签页
-- pass-emerald `#059669` — 正确答案揭示与通过准备度徽章
-- flag-amber `#D97706` — 标记待复习指示器与警示领域
-- miss-crimson `#DC2626` — 错误选择指示器与薄弱领域提示
+## 设计规范
+### 色彩
+- 考场浅灰画布 `#F6F7F9` — 低视觉疲劳的明快日光学习画布
+- 试卷纯白 `#FFFFFF` — 题目卡片、选项行与底部导航栏
+- 板岩题干墨 `#0F172A` — 高对比度题干正文与技术解析
+- 沉稳板岩灰 `#64748B` — 领域标签、题号计数与计时器元数据
+- 专注钴蓝 `#2563EB` — 选中选项边框、主操作 CTA 与当前激活标签
+- 通过祖母绿 `#059669` — 正确答案揭晓与就绪通过徽标
+- 标记琥珀 `#D97706` — 标记待查指示与预警薄弱域
+- 失分绯红 `#DC2626` — 错选提示与低分知识域警示
 
 ### 排版
-- 应用页头、分数标题与章节标题：Space Grotesk (OFL)，字重 600/700
-- 题目场景、答案选项与解析：Inter (OFL)，字重 400/500/600
-- 倒计时时钟（19:42）、Q 04/20、分数百分比与领域权重：JetBrains Mono (OFL)，字重 400/500/600
+- 应用顶栏、分数主标题与分区标题：Space Grotesk (OFL)，字重 600/700
+- 试题场景描述、选项文本与详细解析：Inter (OFL)，字重 400/500/600
+- 倒计时（19:42）、题号 Q 04/20、得分百分比与领域权重：JetBrains Mono (OFL)，字重 400/500/600
 
 ### 布局与动效
-- 间距：零边框移动优先 PWA，在 390x844 上边到边铺满，并在 1440x900 桌面端以 max-w-[440px] 干净居中（不要伪造 iPhone 边框/刘海），选项行舒适且 >= 48px，固定 64px 底部导航。
-- 圆角：10px 利落答案卡片与导航器网格单元，14px 考试启动与诊断卡片。
-- 动效：利落的进度条步进与题目之间细微的滑动过渡
-- 动效：提交时平滑上滑的题目导航器面板与动画 SVG 分数准备度圆环
-- 图像：纯粹利落的学术 UI：动画 SVG 考试准备度圆环、内联 SVG 4-Domain Mastery 水平条形分解，以及利落的 4x5 题目导航器网格。零外部照片。
+- 间距：无边框移动端优先 PWA，在 390x844 移动端贴边铺满、在 1440x900 桌面端以 `max-w-[440px]` 居中优雅呈现（绝不绘制虚假 iPhone 边框/刘海），配备舒适的 ≥48px 选项行高与固定 64px 底部导航栏。
+- 圆角：利落 10px 选项卡片与答题卡方格，14px 考试启动与诊断报告卡片。
+- 动效：切题时的利落进度条步进与细腻滑动过渡
+- 动效：顺滑上拉的答题卡导航抽屉，以及交卷后带动画效果的 SVG 备考就绪度圆环
+- 视觉图像：纯粹利落的学术界面图形：动画 SVG 备考就绪度圆环、内联 SVG 四大知识域掌握度横向柱状图与 4x5 答题卡导航网格。零外部照片。
 
 ## 页面与区块
-### CertPulse — 云系统架构师模拟考试 PWA（`index.html`）
-1. **零边框应用外壳与 4 标签底部导航** — 简洁的顶部页头显示 [BRAND]、当前模式徽章，以及在限时考试进行中的实时倒计时时钟。固定底部 4 标签栏：`Home`、`Exam`、`Review` 和 `Readiness`。
-   布局：在 390x844 上采用边到边的移动端布局，在桌面端采用居中的 max-w-[440px] 外壳（零虚假手机边框）。
-2. **首页标签 — 赛道概览与启动模式选择器** — 赛道主卡片展示 [EXAM_TRACK]、根据已保存作答计算的就绪度评分环、通过阈值（[PASS_THRESHOLD]），以及 3 种即时启动模式：(1) `Timed Exam Simulation`（20 道题，[TIMED_DURATION]，提交后揭晓分数），(2) `Interactive Study Mode`（每题即时解析 + 领域筛选：All / Security & IAM / Networking / Storage / Observability），以及 (3) `Retry Missed Questions`（只要 localStorage 中存在错题项就动态解锁）。
-   布局：简洁的移动端操作堆栈，带有清晰的题数和时长徽章。
-3. **进行中的考试与学习运行器 + 上滑式题目导航网格** — 专注的单题舞台，显示领域胶囊标签、进度条（`Q 04 / 20`）、标记待复习按钮、逼真的多句架构场景题干、4 张可点击的 A/B/C/D 答案选项卡片（桌面端支持键盘快捷键 1-4！），以及上一题 / 导航网格 / 下一题（或提交考试）页脚。在学习模式中，选择答案会立即显示翠绿/深红状态，并附上一个简洁的技术理由框，解释正确选项为何胜出以及关键干扰项为何失败。上滑式导航网格以已作答 / 已标记 / 未查看的颜色编码显示全部 20 道题，并支持点击跳转。
-   布局：零干扰的阅读界面，舒适适配 390x844 移动端。
-4. **诊断分数报告、复习库与就绪度历史** — 提交考试后打开一份丰富的诊断报告：相对于 [PASS_THRESHOLD] 的通过/未通过判定、总分百分比、用时、内联 SVG 4 领域掌握度条形图并高亮最弱领域，以及 'Review All Answers' 筛选（`All` / `Incorrect` / `Flagged`），显示完整题干、用户选择与正确选择的对比，以及理由。就绪度标签绘制持久化在 localStorage 中的近期作答历史（`Attempt #3 · 2h ago` — 零日历年），并显示整体准确率趋势。
-   布局：清晰的移动端诊断卡片，带有清晰的表格化指标。
+### 考脉模考 — 云系统架构师模拟考试 PWA（`index.html`）
+1. **无边框应用外壳与底部 4 标签导航** — 简洁顶栏展示 [BRAND]、当前模式徽标，以及限时模考进行中的实时倒计时器。固定底部 4 标签栏：`首页`、`模考`、`错题复盘` 与 `就绪度`。
+   布局：390x844 移动端贴边全屏，桌面端居中 `max-w-[440px]` 外壳（零虚假手机边框）。
+2. **首页标签 — 科目总览与模式启动选择器** — 科目主卡片展示 [EXAM_TRACK]、根据历史记录计算的备考就绪度圆环、及格分数线（[PASS_THRESHOLD]），以及 3 种即时启动模式：(1) `限时仿真模考`（20 题，[TIMED_DURATION]，交卷统一出分），(2) `交互学习模式`（每题即时显示解析 + 知识域筛选：全部 / 安全与 IAM / 网络架构 / 存储系统 / 可观测性），以及 (3) `重练历史错题`（当 `localStorage` 中存在错题时动态解锁）。
+   布局：整洁的移动端操作卡片栈，附清晰的题量与时长徽标。
+3. **答题引擎与上拉式答题卡导航网格** — 专注的单题作答舞台，展示知识域胶囊、进度条（`Q 04 / 20`）、标记待查按钮、逼真的多句系统架构场景题干、4 张可点击 A/B/C/D 选项卡片（桌面端支持数字键 1–4 快捷选择！），以及底部 上一题 / 答题卡 / 下一题（或交卷）操作条。在学习模式下，选中选项立即以祖母绿/绯红呈现对错状态，并展开精炼的技术解析框，讲清正确方案为何胜出以及主要干扰项错在何处。上拉答题卡网格按 已答 / 已标记 / 未看 着色展示全部 20 题，点按即可跳转。
+   布局：在 390x844 移动端舒适阅读的零干扰答题界面。
+4. **诊断成绩报告、解析题库与备考就绪趋势** — 交卷后打开详尽的诊断报告：对比 [PASS_THRESHOLD] 给出通过/未通过判定、总分百分比、用时统计、标出最薄弱领域的内联 SVG 四大知识域掌握度条形图，以及「复盘全部题目」筛选器（`全部` / `错题` / `已标记`），完整展示题干、你的选择与正确答案对比及解析。「就绪度」标签页呈现持久化在 `localStorage` 中的近期模考历史（如 `第 3 次模考 · 2 小时前`——零公历年份）与整体正确率趋势。
+   布局：利落的移动端诊断卡片与清晰等宽数据指标。
 
-## 资产
-- 字体：通过 `src/main.tsx` 中的 npm 导入自托管 @fontsource/space-grotesk、@fontsource/inter 和 @fontsource/jetbrains-mono
-- 图标：使用 lucide-react 图标，包括 GraduationCap、Timer、Flag、Grid、CheckCircle2、XCircle、BookOpen、BarChart3、RotateCcw 和 ChevronRight
+## 素材
+- 字体：通过 npm 安装并在 `src/main.tsx` 中自托管导入 `@fontsource/space-grotesk`、`@fontsource/inter` 与 `@fontsource/jetbrains-mono`
+- 图标：使用 `lucide-react` 图标实现 GraduationCap、Timer、Flag、Grid、CheckCircle2、XCircle、BookOpen、BarChart3、RotateCcw 与 ChevronRight
 
-## 不要做
-- 始终在 vite.config.ts 中设置 base: './'，以便 dist/index.html 加载相对路径的 ./assets/... 脚本和样式表（绝不要使用绝对路径 /assets/...）。
-- 不要绘制假的 iPhone 边框、刘海或状态栏模型——构建一个真正的零边框移动优先 PWA。
-- 不要引用真实的认证供应商或考试代码（不要 AWS SAA-C03、Google Cloud PCA、Azure AZ-104、CompTIA、Cisco、Quizlet、Anki）。
-- 不要在尝试日志或赛道标题中显示具体的日历年（使用 'Track v4'、'Attempt #3 · 2h ago'）。
-- 不要在题目质量上偷工减料——编写全部 20 个独特、不重复的技术场景，配有准确的 4 选项选择和真正的工程解释。
+## 禁忌事项
+- 在 `vite.config.ts` 中始终设置 `base: './'`，确保 `dist/index.html` 加载相对路径 `./assets/...` 的脚本和样式表（绝不使用绝对路径 `/assets/...`）。
+- 切勿绘制虚假的 iPhone 外框、刘海或状态栏模型——务必构建纯粹无边框的移动端优先 PWA。
+- 切勿提及真实认证机构或考试代号（不得出现 AWS SAA-C03、Google Cloud PCA、Azure AZ-104、CompTIA、Cisco、Quizlet、Anki）。
+- 切勿在作答日志或科目名称中出现具体公历年份（请使用「v4 考纲」、「第 3 次模考 · 2 小时前」）。
+- 切勿在试题质量上偷工减料——务必原创编写全部 20 道互不重复的技术架构场景题，配齐准确的 4 选项与扎实可信的工程解析。
 
 ---
-— Prompt by VibeFather · https://vibefather.ai/t/certification-exam-mock-test-app · CC BY-NC 4.0 (non-commercial; commercial use needs a VibeFather Pro license) · Request removal: https://vibefather.ai/takedown
+— Prompt by VibeFather · https://vibefather.ai/t/certification-exam-mock-test-app · CC BY-NC 4.0（非商业用途；商业使用需获得 VibeFather Pro 授权） · 请求移除：https://vibefather.ai/takedown

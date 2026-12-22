@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/pathfinding-algorithms-visualizer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/pathfinding-algorithms-visualizer/9a20a83b-3e97-4a7a-bbf4-31e9cd6ca3b2/webp.19a079c484.webp" width="100%" alt="Pathfinding Algorithms Visualizer — Interactive Pathfinding Algorithms Visualizer built by GPT-6.2 Sol and Gemini 4 Neon"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/pathfinding-algorithms-visualizer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/pathfinding-algorithms-visualizer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 An interactive computer-science monograph and sandbox showing how maps and games find shortest paths. Paint Walls, Mud (cost 3), and Water (cost 6), toggle between Square Grid and Hex Grid, drag Start and Goal pins, and run BFS, Dijkstra, Greedy Best-First, and A* individually or side-by-side with step controls, frontier teal (#2BB3A3) and visited lavender (#B9A7FF) heatmaps, glowing orange paths (#FF7A1A), live explored-node and path-cost counters, and live line-highlighted pseudocode. Includes dedicated views for Heuristics Compared (Manhattan, Euclidean, Chebyshev), a Recursive Maze Generator, and Weighted Routing on a Code-Drawn City Road Map.
 

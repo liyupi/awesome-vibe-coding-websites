@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/christmas-cocoa-fireplace-cafe-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/christmas-cocoa-fireplace-cafe-app/2b9861d5-373f-4ac7-b8c8-07300a223d08/webp.191b7f664f.webp" width="100%" alt="Christmas Cocoa &amp; Fireplace Cafe App — Interactive Holiday Cocoa Barista Mobile App &amp; Gift Receipt built by GPT-6.3 Astra and GLM-5.4"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/christmas-cocoa-fireplace-cafe-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/christmas-cocoa-fireplace-cafe-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 Treat someone special to a handcrafted winter drink inside this hyper-tactile mobile-first holiday cocoa café app. Choose from four seasonal brews—Velvet Hot Cocoa, Peppermint Mocha, Spiced Gingerbread Chai, or Chestnut Matcha—pick a glazed ceramic mug, pour rising steamed milk foam, and drop bouncy mini marshmallows, candy canes, and cinnamon sticks with live fluid bobbing, curling steam wisps, and cozy hearth-fire Web Audio. Then print a serrated thermal-paper Holiday Gift Drink Receipt personalized with a shareable #gift= link so friends can watch their custom mug brewed fresh, or export a 2x gift card PNG and pour video.
 

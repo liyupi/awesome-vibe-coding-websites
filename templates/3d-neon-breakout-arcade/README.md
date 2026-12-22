@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/3d-neon-breakout-arcade?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-neon-breakout-arcade/e25b0cc9-2f60-46d8-998b-055a29c6175c/webp.489cceb3ed.webp" width="100%" alt="3D Neon Breakout Arcade — Neon Sci-Fi 3D Breakout Arena built by MiniMax M4 and Grok 4.7"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-neon-breakout-arcade?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-neon-breakout-arcade?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 3D Neon Breakout Arcade is a single-screen browser game in a lit court. The first view is the arena: a dark gridded floor, a cool teal sky dome, a bar near the camera, and a field of neon bricks farther down the court. A solid start card sits at the side and names the cabinet, the venue, and the controls. The arena stays visible beside it.
 

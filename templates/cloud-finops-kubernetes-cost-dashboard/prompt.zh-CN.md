@@ -1,37 +1,38 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
-# 云 FinOps Kubernetes 成本仪表盘
+# Cloud FinOps Kubernetes 成本仪表盘
 
-完全按照以下描述构建此网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
+严格按照以下说明构建此网站。将 [VARIABLES] 替换为你自己的值；其余部分保持不变。
 
 ## 简介
-一个名为 [BRAND] 的 B2B Kubernetes FinOps 与云支出优化仪表盘，监控 `[CLUSTER_NAME]`，服务于 [ORG_NAME]（[ENV_REGION]，基线 `[MONTHLY_BASE]/mo`）。让平台工程师在交互式 Cost-vs-Waste SVG Treemap（成本与浪费对比 SVG 矩形树图）中点击命名空间，实时调整 Right-Sizing（合理配置）、Spot Mix（Spot 实例占比）和 Savings Commitment（节省承诺）滑块，并一键应用具体的浪费优化建议，实时观察预计年度节省和集群效率的更新。
+一款名为 [BRAND] 的 B2B Kubernetes FinOps 与云支出优化仪表盘，为 [ORG_NAME] 监控集群 `[CLUSTER_NAME]`（[ENV_REGION]，基准月度支出 `[MONTHLY_BASE]/月`）。平台工程师可在交互式成本与浪费对比 SVG 矩形树图中点击命名空间，实时拖动规格调优（Right-Sizing）、竞价实例比例（Spot Mix）与预留节省承诺滑块，并一键模拟应用具体的浪费治理建议，即时查看预期年化节支与集群能效变化。
 
-- 受众：平台工程师、SRE 负责人、工程副总裁和云 FinOps 分析师，致力于削减 Kubernetes 空闲计算浪费。
-- 目标：将不透明的容器计费转化为即时、可量化的美元节省，且交互式演示无需任何云凭证设置。
-- 语气：瑞士式云财务清晰感——利落的表格数字、高对比度的节省与浪费视觉语义、零杂乱。
+- 目标受众：致力于削减 Kubernetes 闲置算力浪费的平台工程师、SRE 负责人、研发副总裁及云 FinOps 分析师。
+- 目标：将不透明的容器账单转化为即时、可量化的资金节约方案，在交互式演示中无需配置任何云凭证即可开箱体验。
+- 语气与调性：瑞士云财务级清晰度——锐利的等宽数字、高对比度的节支与浪费视觉语义，零多余干扰。
 
 ## 技术栈
 - 框架：Vite 5 + React 18 + TypeScript
 - 样式：Tailwind CSS 3.4
-- 库：lucide-react (ISC)、@fontsource/plus-jakarta-sans (OFL-1.1)、@fontsource/inter (OFL-1.1)、@fontsource/jetbrains-mono (OFL-1.1)
-- 构建：`npm run build` → `dist/` 中的静态文件。无后端、无服务器代码、无外部 API。
-- 设置：
-  - 在 vite.config.ts 中设置 base: './' 和 build.sourcemap: false，以便 dist/index.html 始终输出相对的 ./assets/... 路径
-  - 在 src/main.tsx 中导入 @fontsource/plus-jakarta-sans（500、600、700）、@fontsource/inter（400、500、600）和 @fontsource/jetbrains-mono（400、500、600）
-  - 在 src/content.ts 中预填充 6 个真实的 Kubernetes 命名空间、6 个具体的消除浪费操作、30 天燃烧遥测数据以及集群合理配置计算，以 [BRAND]、[CLUSTER_NAME]、[ORG_NAME]、[MONTHLY_BASE] 和 [ENV_REGION] 为键，并将已应用的优化和滑块预设持久化到 localStorage 中
+- 依赖库：lucide-react (ISC)、@fontsource/plus-jakarta-sans (OFL-1.1)、@fontsource/inter (OFL-1.1)、@fontsource/jetbrains-mono (OFL-1.1)
+- 构建：`npm run build` → 输出静态文件至 `dist/`。无后端、无服务端代码、无外部 API。
+- 环境配置：
+  - 在 vite.config.ts 中设置 base: './' 和 build.sourcemap: false，使 dist/index.html 始终输出相对路径 ./assets/... 资源引用
+  - 在 src/main.tsx 中导入 @fontsource/plus-jakarta-sans (500, 600, 700)、@fontsource/inter (400, 500, 600) 和 @fontsource/jetbrains-mono (400, 500, 600)
+  - 在 src/content.ts 中基于 [BRAND]、[CLUSTER_NAME]、[ORG_NAME]、[MONTHLY_BASE] 与 [ENV_REGION] 预置 6 个真实感 Kubernetes 命名空间、6 条具体浪费治理操作、30 天消耗遥测数据以及集群规格调优计算逻辑，并将已应用的优化项与滑块预设持久化至 localStorage
 
 ## 变量
-- [BRAND] — FinOps SaaS 产品名称（默认："KubeLedger"）。虚构的 FinOps 平台品牌
-- [CLUSTER_NAME] — 活跃的 Kubernetes 集群 ID（默认："prod-us-east-mesh-01"）。显示在集群切换器中
-- [ORG_NAME] — 组织名称（默认："Vektor Systems"）。显示在左侧栏页眉中
-- [MONTHLY_BASE] — 当前未优化的月度支出（默认："$98,400"）。基线月度集群账单
-- [ENV_REGION] — 集群规模摘要胶囊标签（默认："Production · 62 Worker Nodes"）。显示在顶部页眉中
-- [CREDIT] — 在页脚保留一个小型 "Template by VibeFather" 链接，指向 https://vibefather.ai/t/cloud-finops-kubernetes-cost-dashboard（默认：是；删除此行即可移除）
+- [BRAND] — FinOps SaaS 产品名称（默认：“云账立方”）。虚构的 FinOps 平台品牌
+- [CLUSTER_NAME] — 当前活跃的 Kubernetes 集群 ID（默认：“prod-us-east-mesh-01”）。显示在集群切换器中
+- [ORG_NAME] — 组织名称（默认：“矢量系统”）。显示在左侧导航栏顶部
+- [MONTHLY_BASE] — 当前未优化月度支出（默认：“$98,400”）。月度集群基准账单
+- [ENV_REGION] — 集群规模摘要胶囊（默认：“生产环境 · 62 个工作节点”）。显示在顶部导航栏
+- [CREDIT] — 在页脚保留一个精巧的“Template by VibeFather”链接指向 https://vibefather.ai/t/cloud-finops-kubernetes-cost-dashboard（默认：yes；删除此行即可移除）
 
-页面与区块下的文案是按默认值编写的。如果你的值不同，请为它们重写每一个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块作为键，以便之后无需改动组件即可替换内容。
+以下「页面与区块」中的文案均针对默认值编写。如果你的变量值不同，请按相同的长度、调性与结构改写每一处标题、段落、标签与配图。布局、色彩、字体与动效保持原样。
+将所有文案、图片路径与链接集中保存在单一内容文件中（例如 `src/content.ts`），按区块键值索引，以便后续替换内容而无需修改组件。
 
 ---
-这是 VibeFather Pro 模板公开的部分。页面区块、布局、动效和素材说明仅对 Pro 会员开放：https://vibefather.ai/templates/cloud-finops-kubernetes-cost-dashboard?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=pro-prompt-zh
+这是 VibeFather Pro 模板公开预览的部分。完整中文/英文提示词（设计细节、完整页面区块、动效与素材指令）及工程源码仅对 Pro 会员开放：https://vibefather.ai/zh/templates/cloud-finops-kubernetes-cost-dashboard?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=pro-prompt-zh

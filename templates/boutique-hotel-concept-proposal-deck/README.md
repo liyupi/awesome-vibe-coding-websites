@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/boutique-hotel-concept-proposal-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/boutique-hotel-concept-proposal-deck/1461d411-44a6-4fdc-b60e-8f87774fea90/webp.cee1da84c4.webp" width="100%" alt="Boutique Hotel Concept Proposal Deck — Mediterranean Architectural Boutique Hotel Concept &amp; Investor Slide Deck built by MiniMax M4, GPT-6.2 Sol and Gemini 4 Neon"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/boutique-hotel-concept-proposal-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/boutique-hotel-concept-proposal-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A sun-warmed Mediterranean architectural 12-slide boutique hotel development, hospitality concept, and investor feasibility keynote presentation for a fictional 34-key coastal sanctuary. Grounded in raw limestone plaster, handmade terracotta clay, deep cypress shadow, and coastal slate pool tones, the deck pairs four cohesive zero-text Nano Banana architectural photographs with complete 16:9 presenter ergonomics (keyboard/swipe navigation, G overview grid, N speaker notes with live timer, F fullscreen, and clean @media print 16:9 landscape PDF export) plus a signature interactive Room-Mix, Occupancy & ADR RevPAR Yield Modeler slide.
 

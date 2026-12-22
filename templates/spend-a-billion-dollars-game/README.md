@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/spend-a-billion-dollars-game?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/spend-a-billion-dollars-game/b93489a8-ce71-43bb-9a95-59cb23ad35eb/webp.85df461bd2.webp" width="100%" alt="Spend a Billion Dollars Game — Interactive $100B Spending &amp; Scale Game built by GPT-6.2 Sol and Gemini 4 Neon"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/spend-a-billion-dollars-game?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/spend-a-billion-dollars-game?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 Make unfathomable wealth tangible in a playful browser game. Inherit $100,000,000,000 from a fictional eccentric aunt and try to spend every last dollar across 60 original code-drawn flat-sticker items—from a $4 coffee to a $25B space station—with a sticky rolling balance counter, live itemized receipt, lifetime-earnings milestones, a 'How long to earn this' salary converter, downloadable Canvas receipt PNG, and a second 'Feel the Scale' tab visualizing $1M vs $1B vs $1T with animated stacks of bills and cubes.
 

@@ -1,150 +1,151 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
 # AI 工具目录网站
 
-完全按照以下描述构建此网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
+严格按照以下说明构建此网站。请将 [VARIABLES] 替换为你自己的值，其余内容保持不变。
 
 ## 简介
-构建 [BRAND]，一个完整的目录，收录 64 个为 [DIRECTORY_FOCUS] 虚构的工具，配有精致的青柠色与淡紫色（lime-and-lilac）目录、丰富的原创产品预览以及实用的浏览器持久化交互。目录本身就是首页，在首次加载时填充内容。
+构建 [BRAND]，一个收录 64 款虚构工具的完整目录网站，聚焦 [DIRECTORY_FOCUS]，配备精致的电光青柠与丁香紫深色目录界面、丰富的原创产品预览工作区，以及实用的浏览器本地持久化交互。目录本身即首页，首次加载即完整呈现丰富条目。
 
-- 受众：[AUDIENCE]，用于发现和比较实用工具；以及改编该网站的独立目录发布者。
-- 目标：让搜索、筛选、详细评估、收藏、比较和本地提交作为一个连贯的流程运作。通过单个可替换的适配器，提供诚实的本地新闻通讯和精选位置请求。
-- 语气：好奇、简洁且具编辑风格。用通俗英语描述每个工具的功能，并附上平衡的局限性和具体的示例用例。
+- 目标受众：寻找并对比实用工具的 [AUDIENCE]，以及希望复用该站点框架的独立目录运营者。
+- 核心目标：让搜索、筛选、详情评估、收藏、对比与本地提交顺畅衔接为一个整体流程；通过单一可替换适配器提供诚实的本地通讯订阅与精选展位申请交互。
+- 语气风格：充满好奇心、简洁且富有编辑感。用平实自然的中文讲清每款工具的用途，平衡呈现适用场景与局限性，并给出具体示例用例。
 
 ## 技术栈
 - 框架：Vite + React + TypeScript
 - 样式：Tailwind CSS 3.4
-- 库：react（MIT）、react-dom（MIT）、vite（MIT）、typescript（Apache-2.0）、tailwindcss（MIT）、lucide-react（ISC）、@fontsource/space-grotesk（OFL-1.1）、@fontsource/dm-sans（OFL-1.1）
-- 构建：`npm run build` → 静态文件输出到 `dist/`。无后端、无服务端代码、无外部 API。
-- 设置：
-  - 使用 Vite 搭配 React 和 TypeScript、Tailwind CSS 3.4、lucide-react 以及下面列出的两个 Fontsource 包。用 CSS 和项目内哈希路由实现动效；不要添加动画库或路由依赖。
-  - 将 Vite base 设为 './'，build.outDir 设为 'dist'，build.sourcemap 设为 false，并让 npm run build 先做类型检查再构建。所有资源本地安装并打包；以静态文件形式部署在任意 URL 子目录下。
-  - 将所有面向用户的字符串、变量值、预置工具记录、集合、价格和预览示例保留在 src/content.ts 中。从 BRAND 派生 BRAND_SLUG。默认值构建下面这个确切的世界；不同的变量值必须连贯地重写目录的用途、示例 UI 内容、集合名称和受众文案，而不改变布局或功能覆盖范围。两种情况下都保持恰好 64 个初始工具，每个分类八个。
-  - 为每个工具建模，包含 id、slug、name、tagline、description、category、pricingModel、monthlyPrice、platforms[]、useCases[]、baseVotes、addedOrder、featured、logoSeed、features[4]、pros[2]、cons[2]、previewKind 和 previewData。下面规定了每个预置名称和用途；为该用途写出独特的 55–85 词描述以及具体的功能和取舍，而不是重复的通用段落。价格和投票数是虚构的示例数据，绝不呈现为经审计的真实数据。
-  - 按列出的分类和条目顺序预置这个完整目录，分配 id 从 t01 到 t64，以及小写连字符名称 slug。这些是虚构示例，不是对现有产品的引用。写作：Quillnest | 将粗略笔记变成结构化的初稿；Promptpetal | 从写作样本构建可复用的品牌语气；Sentencegrove | 将密集句子改写成清晰的平实语言；Outlinefern | 在写作前组织长文章；Copyacorn | 从功能笔记起草聚焦的产品描述；Briefwillow | 将创意简报转化为三个活动方向；Editmoss | 发现重复短语和不均匀语气；Storybramble | 在可视化板上规划场景和角色弧线。
-设计：Frameplum | 从内容大纲探索落地页构图；Hueburrow | 从单个色样构建无障碍调色板；Gridpebble | 排列一组一致的社交图形；Shapeorchard | 创建可编辑的几何插画习作；Typecove | 搭配开放字体并预览字体比例；Mockfern | 将虚构界面放入干净的设备框架中；Vectorlilt | 将手绘形状细化为可编辑矢量路径；Layoutthistle | 检查跨屏幕尺寸的间距和对齐。
-编程：Patchfinch | 解释代码变更并提出聚焦测试；Testwren | 从函数签名起草测试用例；Querymoth | 将数据问题转化为可读查询；Dockitfern | 将已文档化的函数变成可浏览的参考；Regexbud | 构建并解释文本匹配模式；Refactorplum | 将长函数拆分为命名的更小片段；Traceacorn | 总结本地错误跟踪和可能原因；Schemaflock | 从示例记录起草类型化数据形状。
-音频：Hushreed | 从语音片段中去除稳定的房间噪声；Voicemallow | 以可调节节奏勾勒虚构旁白；Beatthicket | 编排原创打击乐循环；Chordfinch | 为旋律草图建议和弦进行；Transcriptcove | 从短语音笔记生成可搜索文本；Stemwillow | 将演示循环分离为乐器层；Audiobramble | 比较项目中各片段的响度；Soundpetal | 构建简单的界面声音调色板。
-视频：Cutgrove | 在长采访中找到简洁亮点；Captionfern | 为短片段设计可读字幕；Sceneburrow | 将脚本大纲转化为镜头板；Motionacorn | 用可复用动效预设为扁平形状制作动画；Reelwillow | 从片段列表组装竖版剪辑；Framehush | 稳定摇晃场景并预览其裁剪；Clipmoss | 标记并整理视频片段文件夹；Storyspindle | 在渲染前比较两种剪辑结构。
-研究：Notefinch | 将研究笔记分组为有用主题；Sourcewillow | 在主张旁跟踪来源摘录；Paperburrow | 总结论文并链接到提供的段落；Insightlilt | 按反复出现的需求聚类客户评论；Questionfern | 将宽泛主题转化为研究问题地图；Evidenceplum | 比较支持性和冲突性证据；Surveyacorn | 为小型调查起草中立问题；Readthicket | 构建带简洁注释的阅读队列。
-自动化：Flowquill | 将表单响应连接到审核队列；Taskmoth | 将传入请求分类为下一步行动；Routepetal | 使用可读规则树路由记录；Formgrove | 将结构化笔记转换为表单模式；Syncwillow | 匹配两个本地数据文件之间的列；Ruleburrow | 针对示例记录预览规则；Loopfinch | 从流程构建可重复清单；Handoffmoss | 为下一位队友打包任务上下文。
-生产力：Focuspebble | 将大任务分解为现实的专注时段；Planbramble | 在小型项目板上平衡工作；Meetfern | 将会议笔记转化为负责人和下一步；Inboxlilt | 将消息分组为清晰行动桶；Goalacorn | 通过具体里程碑跟踪目标；Boardwillow | 总结繁忙的项目板；Timeburrow | 使用小型可比任务估算工作量；Recallpetal | 在保存的个人笔记中找到想法。
-  - 对于从零开始的索引 i，addedOrder=i+1，baseVotes=83+((i*37)%421)；popular 按 baseVotes 加上用户的投票排序，然后按名称排序，而 newest 按 addedOrder 降序排序，不显示日期或时间戳。定价按 i 对 4 取模循环 Free、Freemium、Paid、Free trial，月价分别为 0、12+(i%5)*3、19+(i%5)*5、15+(i%5)*4。分别显示 Free；Free + from $N/mo；From $N/mo；或 Trial + $N/mo。将三条精选记录 Quillnest、Frameplum 和 Flowquill 标记为编辑精选；仅在展示位置预览中显示 Paid placement，不在这些编辑精选上显示。
-  - 对于每条记录，按 i 对 4 取模循环分配主要平台 Web app、Desktop、Browser extension、API；每第五条记录如果尚未列出，也支持 Web app。用例为 Writing、Editing、Design、Development、Research、Marketing、Operations、Planning。为每个分类赋予其明显的主要用例，并将 Editing 添加到 Writing/Audio/Video，将 Marketing 添加到 Design，将 Operations 添加到 Automation，将 Planning 添加到 Productivity。这些确切值填充下拉菜单；筛选值使用小写 slug。
-  - 在 src/demoAdapter.ts 中实现一个目录存储和适配器，用于 submitTool、subscribeNewsletter、requestPlacement 和本地产品预览操作。它们返回确定性的本地成功结果，绝不发起 fetch。localStorage 键为 BRAND_SLUG + ':directory:v1'；存储 version、savedIds、votedIds、compareIds、submissions、submissionDraft、newsletter 和 placementRequests。将解析和写入包裹在 try/catch 中；损坏的数据恢复默认值，被阻止的存储使用内存状态并显示一条小的 'Changes last for this visit' 消息。绝不保存 HTML；将用户字符串作为文本渲染。预置一次，重新加载时合并已保存的本地提交，并保留稳定的 id 和 slug。
-  - 路由器接受 #/、#/tool/<slug>、#/tool、#/collections、#/collection/<slug>、#/collection、#/saved、#/compare、#/submit 和 #/featured。列表查询参数属于哈希内部，例如 #/?q=draft&category=writing&pricing=freemium&platform=web-app&use=writing&sort=popular。使用 URLSearchParams 解析，省略默认值，编码每个值，保留无关筛选值，并在不重新加载的情况下更新。在 q 输入上，120ms 后使用 history.replaceState；离散选择使用 pushState。同时处理 hashchange 和 popstate，以便 Back 和 Forward 恢复控件和结果。无效值回退到默认值。缺少详情 slug 时显示第一个预置工具或集合；未知 slug 显示有用的本地未找到面板，并带有主页链接。
-  - 按照此目录的特别要求，每个工具路由将 document.title 设置为 tool.name + ' — ' + BRAND，并将一个 description meta 元素替换为工具的 tagline。其他路由恢复品牌标题和目录描述。不要添加任何其他 SEO 工作、社交元数据或生成的爬虫文件。
-  - 路由变化时，将焦点置于主 h1 并滚动至顶部，但返回目录时除外：恢复其先前的滚动偏移量和查询。所有链接均为哈希路由或显式本地文件名；绝不使用裸服务器路径。默认情况下唯一允许的外部链接是模板渲染器的可选署名。产品卡片使用本地 Open demo 预览，而非虚构的外链网站链接。
-  - 在 1440×900 和 390×844 下验证生产构建：64 条初始记录、实时搜索和所有筛选器、深链接重载和浏览器历史、切换投票持久化、刷新后保存的工具、第四个对比项拒绝、对比移除、全部 64 条详情路由、每个集合、三步验证/后退导航/草稿恢复、本地添加的第 65 个工具、newsletter 重复处理、placement 请求确认、阻止存储回退和零控制台错误。检查未引入任何可见日期或真实产品名称。
+- 依赖库：react (MIT), react-dom (MIT), vite (MIT), typescript (Apache-2.0), tailwindcss (MIT), lucide-react (ISC), @fontsource/space-grotesk (OFL-1.1), @fontsource/dm-sans (OFL-1.1)
+- 构建：`npm run build` → 输出静态文件至 `dist/`。无后端、无服务端代码、无外部 API。
+- 项目配置：
+  - 使用 Vite + React + TypeScript、Tailwind CSS 3.4、`lucide-react` 及下方列出的两个 Fontsource 字体包。动效完全使用 CSS 实现，路由采用项目内自建 Hash 路由器；不要额外安装动画库或路由依赖。
+  - 将 Vite 的 `base` 设为 `'./'`、`build.outDir` 设为 `'dist'`、`build.sourcemap` 设为 `false`，并让 `npm run build` 先执行类型检查再构建。全部资源本地打包，支持部署在任意 URL 子目录下作为纯静态站点运行。
+  - 将全部用户可见文案、变量值、种子工具数据、合集、价格与预览示例集中存放在 `src/content.ts`。从 `BRAND` 派生 `BRAND_SLUG`。使用默认值时构建下方描述的完整世界观；变量值改变时，连贯重写目录工具用途、界面示例文案、合集名称与受众话术，同时保持布局与功能覆盖不变。无论哪种情况，初始工具总数都严格保持为 64 款，8 个分类各 8 款。
+  - 每款工具数据模型包含 `id`、`slug`、`name`、`tagline`、`description`、`category`、`pricingModel`、`monthlyPrice`、`platforms[]`、`useCases[]`、`baseVotes`、`addedOrder`、`featured`、`logoSeed`、`features[4]`、`pros[2]`、`cons[2]`、`previewKind` 与 `previewData`。下方已指定每款种子工具的名称与用途，请为每款工具撰写一段独特的 55–85 字简介以及贴合该用途的具体亮点与权衡，切勿复读套话。价格与投票数均为虚构示例数据，绝不宣称为真实审计数据。
+  - 按以下分类与条目顺序初始化完整目录，分配 `id` 为 `t01` 至 `t64`，`slug` 采用对应英文名的小写连字符形式（括号内为路由 slug，工具展示名采用中文名或中英双名）。全部为虚构示例，不指代任何现实产品。写作（Writing）：羽巢 Quillnest（`quillnest`）| 将零散笔记整理为结构清晰的初稿；语瓣 Promptpetal（`promptpetal`）| 从历史样稿提炼可复用的品牌语调；句林 Sentencegrove（`sentencegrove`）| 把晦涩长句改写为明快通俗的表达；纲蕨 Outlinefern（`outlinefern`）| 动笔前先梳理长文结构提纲；文橡 Copyacorn（`copyacorn`）| 根据功能要点起草聚焦的产品文案；简柳 Briefwillow（`briefwillow`）| 将创意简报拆解为三条传播方向；修苔 Editmoss（`editmoss`）| 找出重复表达与不连贯的语气；叙荆 Storybramble（`storybramble`）| 在可视化看板上规划场景与人物弧光。
+设计（Design）：构李 Frameplum（`frameplum`）| 从内容大纲快速探索落地页版式；色穴 Hueburrow（`hueburrow`）| 基于单一色样生成无障碍配色方案；格砾 Gridpebble（`gridpebble`）| 编排风格一致的社媒视觉套图；形园 Shapeorchard（`shapeorchard`）| 创建可编辑的几何插画草稿；字湾 Typecove（`typecove`）| 搭配开源字体并预览字号阶梯；摹蕨 Mockfern（`mockfern`）| 将虚构界面装入整洁的设备样机；矢韵 Vectorlilt（`vectorlilt`）| 把手绘图形优化为可编辑矢量路径；版蓟 Layoutthistle（`layoutthistle`）| 跨屏幕尺寸检查间距与对齐精度。
+编程（Coding）：补雀 Patchfinch（`patchfinch`）| 解释代码改动并生成聚焦测试建议；测鹪 Testwren（`testwren`）| 根据函数签名起草单元测试用例；询蛾 Querymoth（`querymoth`）| 将数据问题转换为易读的查询语句；档蕨 Dockitfern（`dockitfern`）| 把带注释的函数转为可浏览接口文档；正芽 Regexbud（`regexbud`）| 构建并逐步拆解文本匹配正则；构梅 Refactorplum（`refactorplum`）| 将冗长函数拆分为命名清晰的小模块；迹橡 Traceacorn（`traceacorn`）| 归纳本地报错堆栈与可能根因；型群 Schemaflock（`schemaflock`）| 从示例数据推导强类型数据结构。
+音频（Audio）：静苇 Hushreed（`hushreed`）| 去除人声录音中的平稳环境底噪；声锦 Voicemallow（`voicemallow`）| 试排节奏可调的虚构旁白草稿；节丛 Beatthicket（`beatthicket`）| 编排原创打击乐循环节拍；和雀 Chordfinch（`chordfinch`）| 为旋律小样推荐和弦进行；录湾 Transcriptcove（`transcriptcove`）| 将简短语音备忘转为可检索文本；轨柳 Stemwillow（`stemwillow`）| 将演示循环音轨拆分为独立乐器分轨；响荆 Audiobramble（`audiobramble`）| 对比同一项目内多段音频的响度；音瓣 Soundpetal（`soundpetal`）| 搭建简约的界面交互音效组合。
+视频（Video）：剪林 Cutgrove（`cutgrove`）| 从长访谈中提炼紧凑精华片段；幕蕨 Captionfern（`captionfern`）| 为短视频设计清晰易读的字幕样式；景穴 Sceneburrow（`sceneburrow`）| 把脚本提纲转化为分镜板；动橡 Motionacorn（`motionacorn`）| 用可复用动效预设驱动扁平图形；卷柳 Reelwillow（`reelwillow`）| 按素材清单快速拼装竖屏剪辑；稳帧 Framehush（`framehush`）| 稳定抖动画面并预览裁切构图；片苔 Clipmoss（`clipmoss`）| 为本地视频片段文件夹打标签归档；叙轴 Storyspindle（`storyspindle`）| 渲染前并行对比两套剪辑结构。
+研究（Research）：记雀 Notefinch（`notefinch`）| 将零散调研笔记聚类为清晰主题；源柳 Sourcewillow（`sourcewillow`）| 在论点旁同步关联原始出处摘录；文穴 Paperburrow（`paperburrow`）| 结合指定原文段落生成论文摘要；察韵 Insightlilt（`insightlilt`）| 按高频诉求聚类用户反馈评论；问蕨 Questionfern（`questionfern`）| 将宽泛议题展开为研究问题图谱；证梅 Evidenceplum（`evidenceplum`）| 并排对照支持与反驳两方证据；卷橡 Surveyacorn（`surveyacorn`）| 为小规模问卷起草中立无偏问题；阅丛 Readthicket（`readthicket`）| 搭建附简明批注的稍后阅读队列。
+自动化（Automation）：流羽 Flowquill（`flowquill`）| 将表单回复自动接入审阅队列；任蛾 Taskmoth（`taskmoth`）| 把新进需求归类为清晰下一步动作；路瓣 Routepetal（`routepetal`）| 用易读规则树自动分派数据记录；表林 Formgrove（`formgrove`）| 将结构化笔记转为表单结构定义；同柳 Syncwillow（`syncwillow`）| 在两份本地数据表之间匹配字段列；规穴 Ruleburrow（`ruleburrow`）| 针对示例记录即时预览规则效果；环雀 Loopfinch（`loopfinch`）| 从既有流程生成可重复执行清单；交苔 Handoffmoss（`handoffmoss`）| 为下一位协作者打包任务上下文。
+效率（Productivity）：专砾 Focuspebble（`focuspebble`）| 把庞大任务拆解为可落地的专注时段；划荆 Planbramble（`planbramble`）| 在轻量化项目看板上平衡工作负载；会蕨 Meetfern（`meetfern`）| 将会议纪要转化为负责人与待办事项；箱韵 Inboxlilt（`inboxlilt`）| 将消息归类至清晰的行动收件桶；标橡 Goalacorn（`goalacorn`）| 借由具体里程碑稳步追踪目标；板柳 Boardwillow（`boardwillow`）| 一键归纳繁忙项目看板的当前态势；时穴 Timeburrow（`timeburrow`）| 参照相似小任务合理预估工时；忆瓣 Recallpetal（`recallpetal`）| 在已存个人笔记中快速找回灵感。
+  - 对于从 0 开始的索引 `i`：`addedOrder = i + 1`，`baseVotes = 83 + ((i * 37) % 421)`；按「热门」排序依据 `baseVotes` 加上用户自身投票数，同分再按名称排序；按「最新」排序依据 `addedOrder` 降序，且绝不展示任何日期或时间戳。定价模式按 `i % 4` 循环分配「免费（Free）」、「免费增值（Freemium）」、「付费（Paid）」、「免费试用（Free trial）」，对应月费分别为 `0`、`12 + (i % 5) * 3`、`19 + (i % 5) * 5`、`15 + (i % 5) * 4`。界面展示格式分别为「免费」、「免费 + $N/月起」、「$N/月起」和「试用 + $N/月」。将三条精选工具 `Quillnest`、`Frameplum` 与 `Flowquill` 标记为「编辑精选」；仅在精选展位预览中展示「付费展位」标识，切勿给这三条编辑精选打上付费标签。
+  - 为每条记录按 `i % 4` 循环分配主平台：「网页应用（Web app）」、「桌面端（Desktop）」、「浏览器扩展（Browser extension）」、「API」；每第 5 条记录若尚未包含「网页应用」，则额外追加支持「网页应用」。使用场景包括：写作（Writing）、编辑（Editing）、设计（Design）、开发（Development）、研究（Research）、营销（Marketing）、运营（Operations）、规划（Planning）。每个分类分配对应的主场景，同时为写作/音频/视频附加「编辑」、为设计附加「营销」、为自动化附加「运营」、为效率附加「规划」。下拉筛选器严格使用这些值，URL 筛选参数使用对应小写 slug。
+  - 在 `src/demoAdapter.ts` 中实现统一目录存储与本地适配器，涵盖 `submitTool`、`subscribeNewsletter`、`requestPlacement` 及本地产品预览动作。所有方法均返回确定性的本地成功结果，绝不发起 `fetch`。`localStorage` 键名为 `BRAND_SLUG + ':directory:v1'`，存储 `version`、`savedIds`、`votedIds`、`compareIds`、`submissions`、`submissionDraft`、`newsletter` 与 `placementRequests`。使用 `try/catch` 包裹读写与解析；数据损坏时恢复默认状态，存储受限时降级为内存状态并显示简短提示「当前更改仅在本次访问期间保留」。严禁存储原始 HTML，所有用户输入均按纯文本渲染。仅初始化一次种子数据，刷新时合并本地已提交条目并保持稳定的 `id` 与 `slug`。
+  - 路由器支持 `#/`、`#/tool/<slug>`、`#/tool`、`#/collections`、`#/collection/<slug>`、`#/collection`、`#/saved`、`#/compare`、`#/submit` 与 `#/featured`。列表查询参数放在 hash 内部，例如 `#/?q=draft&category=writing&pricing=freemium&platform=web-app&use=writing&sort=popular`。使用 `URLSearchParams` 解析，省略默认值，对每个参数编码，保留无关筛选值，并在不刷新页面的情况下更新。输入 `q` 120ms 后调用 `history.replaceState`；离散筛选操作调用 `pushState`。同时监听 `hashchange` 与 `popstate`，确保浏览器前进/后退能准确恢复控件与结果。无效参数回退至默认值。详情页缺少 slug 时默认展示首款种子工具或首个合集；未知 slug 显示实用的本地未找到面板并附返回首页链接。
+  - 按本目录特别要求，进入每款工具详情路由时，将 `document.title` 更新为 `tool.name + ' — ' + BRAND`，并将单个 `description` meta 标签内容替换为该工具的简介标语。切换回其他路由时恢复品牌标题与目录描述。除此之外不要添加其他 SEO 项、社交元数据或爬虫文件。
+  - 路由切换时将焦点移至主 `h1` 并滚动回顶部；但返回目录列表页时，需恢复此前的滚动位置与查询条件。所有链接均为 hash 路由或明确的本地文件名，严禁裸服务端路径。默认允许的唯一外链为模板渲染器可选的署名链接。产品卡片提供本地「打开交互预览」入口，而非虚构的外部官网链接。
+  - 在 1440×900 与 390×844 下完整验证生产构建：64 条初始记录、实时搜索与全部筛选器、深链刷新与浏览器历史记录、点赞切换持久化、刷新后收藏保留、第 4 个对比项拦截提示、对比移除、全部 64 条工具详情路由、每个合集页、三步提交校验/返回/草稿恢复、本地新增第 65 款工具、通讯订阅重复检测、展位申请回执、存储禁用降级与零控制台报错。核查界面无任何可见日期或真实产品名称。
 
 ## 变量
-- [BRAND] — 目录品牌（默认："Sprigstack"）。一个虚构的目录品牌；从该值派生其 slug、favicon 和存储命名空间。
-- [DIRECTORY_FOCUS] — 目录定位（默认："AI tools for independent work"）。重写主视觉、目录用途、合集和提交示例以契合该定位。
-- [AUDIENCE] — 主要受众（默认："independent makers and small teams"）。编辑指南和精选展示位面向的对象。
-- [NEWSLETTER_NAME] — 新闻通讯名称（默认："The Useful Stack"）。一个虚构的编辑类新闻通讯名称，用于注册和已保存偏好状态。
-- [FEATURED_PRICE] — 精选展示位价格（默认："39"）。单一展示位示例的整数美元；其他方案价格从该值派生。
-- [CREDIT] — 在页脚保留一个小型 "Template by VibeFather" 链接指向 https://vibefather.ai/t/ai-tools-directory-website（默认：是；删除该行即可移除）
+- [BRAND] — 目录品牌名（默认值：「青芽工具栈」）。虚构目录品牌名称；其 slug、favicon 与本地存储命名空间均由该值派生。
+- [DIRECTORY_FOCUS] — 目录聚焦领域（默认值：「适合独立创作与小团队的 AI 工具」）。据此重写首屏文案、工具用途、合集主题与提交示例。
+- [AUDIENCE] — 核心受众（默认值：「独立创造者与小型团队」）。编辑导览与精选展位方案所面向的读者群体。
+- [NEWSLETTER_NAME] — 通讯周刊名称（默认值：「实用工具简报」）。用于订阅表单与本地订阅状态展示的虚构编辑通讯名。
+- [FEATURED_PRICE] — 精选展位单价（默认值：「39」）。单项展位示例的整数美元价格，其他套餐价格据此倍数派生。
+- [CREDIT] — 在页脚保留一个指向 https://vibefather.ai/t/ai-tools-directory-website 的小号「Template by VibeFather」署名链接（默认：是；删除此行即可移除）
 
-页面与区块（Pages & Sections）下的文案按默认值撰写。如果你的值不同，请为它们重写每个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块作为键，以便之后无需改动组件即可替换内容。
+「页面与区块」中的文案均针对默认值编写。如果你的变量值不同，请据此重写每一条标题、段落、标签与图片说明——保持同等篇幅、语气与结构。布局、色彩、字体与动效保持不变。
+请将所有文案、图片路径和链接集中存放在单个内容文件（例如 `src/content.ts`）中并按区块索引，以便日后无需改动组件即可替换内容。
 
-## 设计
-### 颜色
-- 画布（Canvas）`#111214` — 页面画布和最深的控件。
-- 表面（Surface）`#1B1D20` — 普通工具卡片和详情面板。
-- 凸起（Raised）`#25282D` — 输入框、对话框和选中的深色控件。
-- 青柠（Lime）`#C8F560` — 主要操作、第一张精选卡片、标题强调和新闻通讯横幅；仅限深色文字。
-- 淡紫（Lilac）`#B9A6FF` — 主视觉预览、第二张精选卡片、合集插图和捆绑方案；仅限深色文字。
-- 主文字（Main text）`#F5F6F2` — 深色表面上的标题和主要文字。
-- 次要文字（Secondary text）`#B5B9C1` — 深色表面上可读的描述、标签和辅助文字。
-- 线条（Line）`#3D424A` — 边框和分隔线，交互表面上有更亮的聚焦环。
-- 墨色（Ink）`#17210D` — 青柠和淡紫上的文字与标记。
-- 错误（Error）`#FF9E9E` — 深色表面上的错误文字；同时显示图标和说明文字。
+## 设计规范
+### 色彩
+- 深黑画布 `#111214` — 页面底色与最深色控件
+- 卡片炭灰 `#1B1D20` — 常规工具卡片与详情面板
+- 浮层深灰 `#25282D` — 输入框、弹窗与选中态深色控件
+- 电光青柠 `#C8F560` — 主操作按钮、首张精选卡片、标题强调色与通讯横幅；仅搭配深色文字
+- 丁香淡紫 `#B9A6FF` — 首屏预览区、第二张精选卡片、合集视觉底板与组合套餐；仅搭配深色文字
+- 主文字白 `#F5F6F2` — 深色背景上的标题与主文本
+- 次文字灰 `#B5B9C1` — 深色背景上清晰可读的描述、标签与辅助提示
+- 分隔线灰 `#3D424A` — 边框与分割线，交互表面聚焦时使用更明亮的焦点环
+- 深墨绿 `#17210D` — 电光青柠与丁香淡紫底面上的文字及图形
+- 柔和警示红 `#FF9E9E` — 深色背景上的错误文字；必须同时配图标与说明文案
 
 ### 字体排印
-- 文字标识、标题、工具名称、价格：Space Grotesk（OFL），字重 500/600/700
-- 正文、控件、描述和微文案：DM Sans（OFL），字重 400/500/600/700
+- 文字标识、各级标题、工具名称与价格：Space Grotesk (OFL)，字重 500/600/700
+- 正文、控件、简介描述与微型提示文案：DM Sans (OFL)，字重 400/500/600/700
 
 ### 布局与动效
-- 间距：4px 基础节奏；页面边距桌面端 40px，平板端 24px，移动端 20px。内容最大宽度 1280px。主视觉间距 72px；区块间距 48px，绝不出现长时间空白屏。卡片内边距 24px，网格间距 20px。文字行高 1.55；可读正文 15–16px，辅助文案最小 12px。控件至少 44×44px，可见聚焦 2px 青柠色，偏移 3px。桌面端首屏必须包含真实的目录卡片，而不仅仅是标题。
-- 圆角：工具卡片和预览卡片 16px；控件 10px；胶囊 999px；内部 UI 面板 8px。圆角保持一致，绝不为整个区块使用气泡式巨大胶囊。
-- 动效：仅使用 140–180ms 的 CSS 过渡，用于控件颜色、阴影和适度的 2–3px 位移。
-- 动效：默认显示内容：没有初始透明度为零的区块、clip-path 揭示、永久跑马灯、视差或滚动劫持。
-- 动效：减少动效会移除变换、循环播放头和延迟状态更新，保留所有功能。
-- 动效：对话框和面板过渡绝不能延迟焦点、输入响应或路由导航。
-- 图像：所有视觉均为原创 SVG/CSS/HTML。使用类别形状家族和个体种子构建 64 个不同的确定性抽象标记：写作类用叶子，设计类用偏移矩形，编码类用括号，音频类用波形，视频类用画框，研究类用连接点，自动化类用路径，生产力类用瓷砖。不得以圆圈中的字母作为唯一标识，不得模仿产品标志。使用下文指定的八个详细产品工作区家族。大的青柠色和淡紫色视觉区域必须都出现在桌面端首屏中。无需栅格图像、肖像、网络资源或库存占位符。
+- 间距：4px 基础节律；页面左右留白在桌面端为 40px、平板 24px、移动端 20px。内容最大宽度 1280px。首屏列间距 72px；区块间距 48px，避免大段空屏。卡片内边距 24px，网格间距 20px。正文行高 1.55，可读正文 15–16px，最小辅助文字 12px。交互控件尺寸至少 44×44px，可见焦点为 2px 电光青柠外框（3px 偏移）。桌面端首屏必须露出真实目录卡片，不能只摆一句大标题。
+- 圆角：工具与预览卡片 16px；控件 10px；胶囊标签 999px；内部微界面面板 8px。圆角保持克制一致，切勿把整块大区做成巨大气泡胶囊。
+- 动效：仅使用 140–180ms 的 CSS 过渡处理控件变色、阴影与 2–3px 的轻度位移。
+- 动效：内容默认可见，不使用初始 `opacity: 0` 区块、`clip-path` 揭示、无限跑马灯、视差或滚动劫持。
+- 动效：开启减弱动态效果时移除位移变换、循环播放头与延迟状态更新，同时保留全部功能。
+- 动效：弹窗与抽屉过渡绝不得延迟焦点获取、输入响应或路由跳转。
+- 视觉与图像：所有视觉元素均由原创 SVG/CSS/HTML 构建。结合分类形状家族与独立随机种子生成 64 枚截然不同的确定性抽象标志：写作采用叶片、设计采用错位矩形、编程采用括号、音频采用波形、视频采用画框、研究采用连线圆点、自动化采用路径折线、效率采用拼块方格。绝不只用圆圈套字母糊弄，也不模仿现实产品标识。完整实现下方规定的八大产品工作区预览家族。桌面端首屏必须同时露出大面积的电光青柠与丁香淡紫视觉区块。无需任何位图照片、人像、外链资源或图库占位图。
 
 ## 页面与区块
 ### 探索工具（`#/`）
-1. **共享外壳与发现主视觉** — 页头：原始双叶几何标志、[BRAND] 字标、Explore、Collections、带实时计数的 Saved，以及一个描边的 'Submit a tool' 按钮。当前路由获得一条纤细的柠檬绿下划线。Logo 链接到 #/。主视觉眉题 'SMALL TOOLS. BETTER WORK.'；标题 'Find your next
-unfair advantage.'，其中 'unfair advantage.' 为柠檬绿色；正文 'A considered collection of [DIRECTORY_FOCUS]. Find the useful ones, compare the details, and build a stack that fits.' 显示一行低调的 '64 tools · 8 categories · Made for curious people'，计数由数据派生。右侧视觉上方显示 'EDITOR’S PICK' 和一个小箭头，链接到 #/tool/quillnest。大型淡紫色视觉卡片包含 Quillnest 的原始写作工作区：一个小型内容大纲栏、可读标题 'A clearer first draft'、四个句子块、一个三项 'Keep / Tighten / Rewrite' 工具栏，以及一张悬浮的柠檬绿摘要卡片 'Notes → Outline → Draft'。该模型是本地预览的视觉入口，而非伪造的视频播放器。其下方显示 Quillnest 及一句用途说明和 'Take a closer look ↗'。所有页面共享的页脚包含目录导航、一句 'Fictional tools. Local demo interactions.'、可用处的 newsletter 链接锚点以及可选的渲染器署名；无版权年份。移动端导航使用带标签的 Menu 按钮和一个焦点陷阱抽屉，支持 Escape 和点击外部关闭。
-   布局：近黑色画布；居中最大宽度 1280px。桌面端页头高度 76px，主视觉在其后 44px 开始，两列 1.05fr 1fr，间距 72px，视觉高度 324px。标题 64px/1.02 字重 700，紧凑字距；正文 16px/1.6 最大宽度 470px。视觉是一个 16px 圆角的淡紫色面板，内含丰富的白与深色微型界面，细微阴影，无浏览器边框。在 1440×900 下保持完整主视觉加分类栏和结果顶部可见。在 390px 下页头为 64px，主视觉标题 40px，预览高度 205px；堆叠间距 24px，保持搜索可见且无大块空白引导区。
-   动效：模型工具栏高亮在进入时移动一次，历时 350ms，然后停止。悬停预览时其小型柠檬绿摘要上浮 3px。内容在动效之前和减少动效模式下均可见。
-2. **搜索、分类与目录** — 宽输入框带 Search 图标和标签 'Search tools'；占位符 'What do you want to make?'；非空时显示可见的清除控件。搜索以不区分大小写方式匹配所有以空白分隔的 token，覆盖 name、tagline、category、features 和 useCases，以 AND 应用每个 token。轻量建议面板最多显示五个匹配工具，含代码标记、名称和分类；方向键、Enter 和 Escape 可用；无建议时按 Enter 保留筛选后的网格。输入框下方，分类芯片显示 All tools 和八个分类名称及派生计数。筛选行包含 Pricing、Platform、Use case、排序 Popular/Newest 和结果计数。筛选条件取交集。每个活动筛选显示一个可移除芯片，Clear all 将查询、分类、筛选和排序重置为默认值。无需侧边栏筛选。移动端使用水平滚动的分类药丸和一个 'Filters' 面板，含即时预览计数、Reset 和 Show results。筛选是真实的并通过设置规则与 URL 同步。网格初始显示 12 条记录，仅当无搜索/筛选活动且排序为 Popular 时精选记录优先；其余记录按所选排序跟随，无重复。'Show 12 more' 追加最多 12 条并显示 'Showing X of Y'。筛选或排序变化时将可见计数重置为 12。Saved tools 有独立路由。空状态显示 'No tools fit this combination.' 并提供 Clear filters 和一个可用的查询建议。
-   布局：搜索全宽 64px 高，填充 #202226，1px #3A3D43 边框，12px 圆角。桌面端分类栏和控件适配两行紧凑布局。结果标题 'Tools worth your attention' 居左带一个小火花标记；计数和排序居右。三列卡片网格，间距 20px，740–1099px 为 2 列，740px 以下为 1 列。第一张卡片为电光柠檬绿，第二张淡紫色，第三张深色。其他卡片为 #1B1D20 带细边框。精选卡片携带可读的深色文字。每张卡片：48px 原始标记、20px 工具名称、两行有用标语、分类/定价标签和底部操作。在首个桌面视口内至少六张卡片应基本可见。无垂直筛选侧边栏。
-   动效：搜索结果在 120ms 内更新。卡片上浮 3px 并在悬停时显示一个细微箭头；无倾斜。筛选芯片在 140ms 内改变填充。重新计算期间保留焦点，并在礼貌的实时区域播报结果计数。
-3. **目录卡片操作与对比托盘** — 每张卡片有一个标题链接打开 #/tool/<slug>、一个标记为 Save tool 或 Unsave tool 的书签按钮、一个带计数和 aria-pressed 的点赞按钮，以及一个 Add to compare 复选框。不要将整张卡片包裹在其操作按钮周围。投票为每个工具精确切换一个本地投票；每个位置反映相同计数，不制造额外投票。保存立即更新页头计数和已保存网格。对比持久化 id 并打开一个固定底部托盘，最多三个微型工具芯片、单独移除按钮、Clear 和 'Compare tools (N)'。当 N<2 时对比操作禁用并显示 'Choose at least two tools'；当 N=2 或 3 时路由到 #/compare?tools=<comma-separated-slugs>。尝试第四个工具时保持所有现有选择不变并播报 'Compare up to 3 tools. Remove one to add another.' 一个共享的 toast 区域确认 Save、Unsave 和复制操作。为卡片控件提供包含工具名称的特定无障碍标签。
-   布局：每张卡片页脚有分隔线和 44px 操作目标。投票居左在一个小型圆角描边控件中；书签和对比居右。工具卡片高 250–280px，文本和页脚对齐。托盘最大宽度 850px 居中，距视口底部 20px，深色抬升表面和柠檬绿 CTA；添加匹配的页面底部内边距，使其永不遮挡最后一张卡片。移动端托盘适配视口，含水平滚动的已选芯片和全宽 Compare 按钮。
-   动效：投票箭头上移 2px，计数变化无布局偏移。保存图标在 140ms 内填充。托盘在 180ms 内上滑 12px，减少动效时立即显示。
-4. **Collections 预告与 newsletter** — 在完整目录区域下方显示一个紧凑的 'A good stack starts here' 集合条，链接到三个编辑集合：'Make your first launch'、'Create without a big team'、'Research with a clear head'。每个显示一个由代码绘制的四个相关工具标记的构图和精确集合计数。Newsletter 区块标题 'Useful tools. Less noise.'；正文 'Join [NEWSLETTER_NAME] for thoughtful picks for [AUDIENCE].'；标签 Email address，占位符 'you@example.com'，CTA 'Join the list'。相邻辅助文字 'Demo: your sign-up stays on this device.' 验证邮箱，无效时聚焦内联错误，并将有效值传递给 demoAdapter。将订阅保存到 localStorage，不显示时间戳；成功后将表单替换为 'You’re on the local list.' 加上存储的邮箱、Change email 和 Remove subscription。重复相同邮箱返回已订阅消息，无重复。无伪造邮件发送或实时订阅者总数。
-   布局：Collections 使用三个水平编辑面板，带小型 2×2 图标构图和细边框，而非巨大的全屏区块。Newsletter 是一条电光柠檬绿带，黑色文字，32px 内边距，标题居左，双控件表单居右；移动端堆叠。页脚随后，36px 垂直内边距和 12px 柔和微文案。
-   动效：表单成功在 140ms 内交叉淡入；无彩带。集合标记仅在悬停时移动 2px。
+1. **共享外壳与探索首屏** — 页眉包含：原创双叶几何标志、[BRAND] 文字标识、「探索工具」、「精选合集」、「已收藏」（附实时数量），以及描边样式的「提交工具」按钮。当前激活路由下方加一条纤细电光青柠下划线。Logo 链接至 `#/`。首屏眉标「小巧工具，高效创作」；主标题「找到你的下一个
+效率优势。」，其中「效率优势。」以电光青柠 `#C8F560` 高亮；正文「精选收录 [DIRECTORY_FOCUS]。发现真正顺手的工具，细看功能差异，搭出契合自己的工具栈。」下方展示轻盈的统计行「64 款工具 · 8 大分类 · 献给爱折腾的探索者」（数字由数据动态派生）。右侧视觉卡片上方标注「编辑精选」并附小箭头链接至 `#/tool/quillnest`。大面积丁香淡紫视觉卡片内嵌羽巢（Quillnest）原创写作工作区：左侧迷你大纲栏、清晰标题「一份更利落的初稿」、四段句块、三项「保留 / 精简 / 改写」工具栏，以及一枚悬浮电光青柠摘要卡「笔记 → 大纲 → 初稿」。该画面为本地预览的视觉入口，而非虚假视频播放器。下方列出羽巢（Quillnest）名称、一句话用途及「深入了解 ↗」。全站共享页脚含目录导航、「虚构工具示例，交互仅保存在本地。」提示、通讯订阅锚点链接及可选渲染器署名，不出现版权年份。移动端导航使用带文字标签的「菜单」按钮与焦点锁定抽屉，支持按 Escape 和点击外部关闭。
+   布局：近黑画布 `#111214`，最大宽度 1280px 居中。桌面端页眉高 76px，下方 44px 进入首屏，双列比例 `1.05fr 1fr`、列间距 72px，右侧视觉区高 324px。主标题 64px/1.02 字重 700、紧凑字距；正文 16px/1.6、最大宽度 470px。右侧为 16px 圆角丁香淡紫面板，内嵌层次分明的白底与深灰微缩界面，配克制阴影且不画浏览器外壳。在 1440×900 下确保完整首屏、分类栏与首批结果卡片顶部均进入视口。390px 移动端页眉高 64px、标题 40px、预览区高 205px，垂直堆叠间距 24px，确保搜索框无需大段空白即可出现。
+   动效：微缩工具栏高亮条在入场时移动一次（350ms）即停止。悬停预览卡时，小号电光青柠摘要卡上浮 3px。内容在动效前及减弱动态模式下均立即可见。
+2. **搜索、分类与工具目录** — 宽幅搜索框配 `Search` 图标、标签「搜索工具」、占位提示「今天想做什么？」及非空时显示的清除按钮。搜索支持空格分词、忽略大小写，按逻辑与（AND）跨 `name`、`tagline`、`category`、`features` 和 `useCases` 全量匹配。输入时弹出轻量建议面板，最多显示 5 款匹配工具（含代码标志、名称与分类），支持上下方向键、Enter 与 Escape；未选中建议直接按 Enter 则保留筛选后的网格。搜索框下方为分类胶囊，含「全部工具」及 8 个分类（带动态计数）。筛选行包含定价、平台、使用场景、排序（热门/最新）以及结果计数，各条件取交集。每个生效筛选均生成可移除标签，点击「清除全部」可一键重置关键词、分类、筛选与排序。不设侧边栏筛选器。移动端提供可横向滚动的分类胶囊与「筛选」抽屉（含实时预估结果数、重置与查看结果按钮）。所有筛选均真实生效并与 URL 同步。网格默认首屏显示 12 条记录；仅在无搜索/筛选且排序为热门时，三条精选卡片排在最前，其余条目按所选排序依次呈现且不重复。底部「再加载 12 款」按钮每次追加最多 12 条并提示「当前显示 X / 共 Y 款」。筛选或排序变化时重置可见数为 12。收藏工具拥有独立路由。无匹配时展示空状态「当前组合下没有匹配工具」，提供「清除筛选」按钮及一个可用的推荐搜索词。
+   布局：搜索框通栏高 64px，填充 `#202226`、1px `#3A3D43` 边框、12px 圆角。桌面端分类栏与筛选控件紧凑排成两行。结果标题「值得关注的工具」居左并配小火花图标，数量与排序居右。桌面三列卡片网格（间距 20px），740–1099px 为两列，740px 以下为单列。首张卡片为电光青柠、第二张为丁香淡紫、第三张为深色；其余卡片为 `#1B1D20` 配细边框。高亮卡片采用高对比深墨绿文字。每张卡片包含 48px 原创标志、20px 工具名、两行实用标语、分类/定价标签及底部操作区。桌面首屏视口内至少实质性露出 6 张卡片。不设纵向筛选侧边栏。
+   动效：搜索结果在 120ms 内更新。卡片悬停上浮 3px 并显现轻柔箭头，不做倾斜。筛选胶囊在 140ms 内切换填充色。重新计算时保持输入框焦点，并通过礼貌 `aria-live` 区域播报结果数。
+3. **目录卡片操作与对比托盘** — 每张卡片拥有指向 `#/tool/<slug>` 的标题链接、收藏按钮（「收藏工具」/「取消收藏」）、带计数与 `aria-pressed` 的点赞按钮，以及「加入对比」复选框。切勿将整张卡片包裹在操作按钮外层导致嵌套交互。每款工具仅可切换本地 1 票，全站各处票数实时同步，不凭空伪造票数。收藏状态立即更新页眉计数与收藏页列表。勾选对比后持久化 `id` 并弹出底部固定托盘，展示最多 3 枚微缩工具标签、单项移除按钮、「清空」及「开始对比 (N)」。当 `N < 2` 时对比按钮禁用并提示「请至少选择两款工具」；当 `N` 为 2 或 3 时跳转至 `#/compare?tools=<逗号分隔slug>`。尝试勾选第 4 款工具时保持已有选择不变，并提示「最多同时对比 3 款工具，请先移除一项再添加。」通过统一提示条确认收藏、取消收藏与复制操作。每个卡片控件的无障碍标签均须包含具体工具名称。
+   布局：每张卡片底部含分隔线与 44px 触控热区。点赞控件居左（小圆角描边样式），收藏与对比居右。卡片高度 250–280px，文本与底栏齐整对齐。对比托盘最大宽度 850px，居中悬于视口底部上方 20px，深色浮层底配电光青柠主按钮；页面底部预留等高内边距，避免遮挡末行卡片。移动端托盘适配视口宽度，已选标签可横向滑动并配全宽对比按钮。
+   动效：点赞箭头轻弹上移 2px，数字更新无布局抖动。收藏图标 140ms 填充。托盘上滑 12px（180ms），减弱动态模式直接显示。
+4. **合集导览与通讯订阅** — 完整目录下方展示紧凑的「顺手工具栈，从这里搭起」合集条，链接至三个编辑合集：「完成你的首次发布」、「小团队也能高效创作」、「保持清醒做研究」。每张合集卡展示四枚关联工具标志的代码拼图与准确数量。通讯订阅横幅主标题「实用工具，告别喧嚣。」；正文「订阅 [NEWSLETTER_NAME]，获取面向 [AUDIENCE] 的精选工具推荐。」；标签「电子邮箱」，占位符 `you@example.com`，按钮「加入订阅名单」，旁注「本地演示：订阅信息仅保存在本机浏览器」。提交前校验邮箱格式，无效时聚焦行内报错，有效时调用 `demoAdapter` 写入 `localStorage`（不显示时间戳）；成功后原位切换为「你已加入本地订阅名单。」并展示已存邮箱、「更改邮箱」与「取消订阅」。重复提交相同邮箱时提示已订阅且不产生重复记录。不伪造发信或实时订阅人数。
+   布局：合集区为三张横向编辑面板，配小号 2×2 图标拼图与细边框，不拉成巨幅整屏。通讯订阅为通栏电光青柠横幅配深黑文字、32px 内边距，左侧标题右侧双控件表单，移动端垂直堆叠。页脚紧随其后，上下内边距 36px，配 12px 柔和微文案。
+   动效：表单成功态 140ms 淡入切换，无礼花。合集标志仅在悬停时轻移 2px。
 
 ### 工具详情（`#/tool`）
-1. **工具详情与本地产品预览** — 所有 #/tool/<slug> 路由共用此页面。#/tool 单独解析为 Quillnest。面包屑 'Explore / Writing / Quillnest' 使用真实哈希链接。主视觉区包含 72px 代码标记、名称、用途标语、定价/类别/平台徽章、Save、Upvote 和 Compare 控件。主按钮 'Open demo' 打开一个丰富的可访问本地预览对话框；次要按钮 'Copy link' 复制当前深链接，带可选中 URL 回退和诚实的提示状态。Quillnest 的精确标题为 'Turn rough notes into a structured first draft.'，开篇文案为 'Give your next piece a useful shape before you polish a sentence. Quillnest groups loose notes, proposes an outline, and keeps the original ideas within reach.' 页面下部包含 Overview、四个 Key features、两个具体的 Good for 要点、两个 Limitations、Pricing，以及三个 Similar tools（排除当前记录，按匹配类别再按共享用例排序）。Pricing 显示实际记录的定价模型和金额，并附清晰的本地演示说明。没有无效的访问网站 CTA。所有工具都有各自完整的数据和匹配的预览标签；按类别复用视觉语法，而不是每个产品都用完全相同的截图。工具路由按设置中的规定更新标题和描述。
-   布局：页头主视觉区最大宽度 1060px，带返回链接；标题桌面端 48px/移动端 34px。下方为 2fr/1fr 分栏：左侧 Overview 上方是 16:10 的精致代码界面预览；右侧为粘性 300px 事实/定价栏，直到页脚。预览面板按类别在淡紫（lilac）和青柠（lime）之间切换；内部工作区使用近黑色面板和可读的浅色文字。功能列表为 2×2 网格，带细分割线；优缺点为两栏。Similar tools 是真正的三卡片网格。移动端所有内容堆叠，详情侧面板不粘性。
-   动效：对话框以 160ms 内透明度加 8px 位移进入，锁定 body 滚动，捕获焦点，通过 Escape/背景/Close 关闭并恢复焦点。相似卡片悬停效果与目录一致。
-2. **八个原创产品工作区系列** — 按类别实现 previewKind，在 Open demo 内提供有意义、本地可用的控件。写作（Writing）：可编辑的粗略笔记 textarea 和 'Build outline'，从输入的名词生成三个确定性标题；默认输入 'Launch a simple waitlist. Explain the benefit. Ask one useful question.'，大纲为 'The promise / The first step / The feedback loop'。设计（Design）：三色板调色板和四个构图瓦片，'Try another palette' 按钮循环三个固定的可访问调色板并应用到预览画布。编程（Coding）：原创短伪代码、可读的 diff 和 'Run sample checks'，显示三个固定通过的检查，明确标注为 Sample checks。音频（Audio）：绘制的波形带修剪标记，Play preview 切换一个小型移动播放头但不发出声音；显示 'Silent waveform preview'。视频（Video）：三个彩色场景块和时间线，Next scene 更改选中的块和字幕。研究（Research）：四条原创笔记和证据地图，Group notes 切换到两个命名聚类。自动化（Automation）：三个连接块 Input → Review → Ready，Run sample 让一条样本记录经过三个状态并生成可见的完成卡片。效率（Productivity）：四卡片任务板，Complete next task 将卡片移到 Done 并更新派生的进度条。每个工具在其系列工作区内更改标签和样本用途。绝不模拟实际的远程模型调用，也不暗示生成的媒体已保存到外部。所有预览状态可通过 Reset preview 重置；模态关闭时停止计时器。
-   布局：工作区框架有窄功能工具栏、相关处 20% 导航栏、60% 中央内容和紧凑检查器。使用真实 SVG/CSS 矢量形状和可读的样本内容，避免 lorem ipsum 和无意义的条形行。桌面对话框最大宽度 940px、最大高度 88vh，内部滚动；移动端填满可用宽度，边距 16px，并重新排列预览面板。每个可见控件都有操作；微小的装饰性模拟控件不可交互并 aria-hidden。
-   动效：只有活动预览有动画。模拟运行最多 700ms；减少动效时状态即时更新。波形播放头在关闭时和减少动效下停止。
+1. **工具详情与本地产品预览** — 所有 `#/tool/<slug>` 路由共用此页；单独访问 `#/tool` 时默认展示羽巢（Quillnest）。面包屑「探索 / 写作 / 羽巢 Quillnest」全部使用真实 hash 链接。顶部包含 72px 代码标志、工具名称、用途标语、定价/分类/平台徽章以及收藏、点赞与对比控件。主按钮「打开交互预览」唤起无障碍本地预览弹窗；次按钮「复制链接」复制当前深链并提供可选中 URL 降级方案与诚实状态反馈。羽巢（Quillnest）专属标题「将零散笔记整理为结构清晰的初稿。」，导语「在逐字润色之前，先为下一篇文章搭好趁手的骨架。羽巢能归拢零碎想法、生成清晰提纲，并让原始灵感始终触手可及。」页面下方依次呈现概览、四项核心功能、两条具体适用场景、两条局限性说明、定价模块与三款相似工具（排除当前工具，按同分类优先、其次共享场景排序）。定价区展示该工具真实定价模式与金额，并附明确的本地演示说明。不设死链「访问官网」按钮。全部 64 款工具均拥有完整独立数据与对应预览标签；按分类复用视觉语法，而非所有工具共用一张死板截图。进入工具详情路由时按配置规则同步更新页面标题与描述。
+   布局：头部最大宽度 1060px 并带返回链接；标题桌面端 48px、移动端 34px。下方采用 `2fr/1fr` 分栏：左侧为 16:10 精致代码界面预览与下方概览，右侧为 300px 吸顶信息与定价栏（吸顶至页脚前）。预览面板底色按分类在丁香淡紫与电光青柠间切换，内部工作区采用近黑面板与高可读浅色文字。核心功能采用 2×2 细线分隔网格；优势与局限分两列排布。相似工具为标准三列卡片网格。移动端全部垂直堆叠，侧栏取消吸顶。
+   动效：弹窗以透明度与 8px 位移在 160ms 内进入，锁定背景滚动、捕获焦点，支持 Escape/遮罩点击/关闭按钮退出并归还焦点。相似工具卡片悬停与目录一致。
+2. **八大原创产品工作区预览家族** — 按分类实现 `previewKind`，在「打开交互预览」内提供真实可用的本地交互控件。写作（Writing）：可编辑的草稿笔记文本框与「生成提纲」按钮，根据输入关键词确定性生成三条标题；默认输入「筹备一个简洁的候补名单。讲清核心价值。提出一个有价值的问题。」，生成提纲「核心承诺 / 第一步行动 / 反馈闭环」。设计（Design）：三色色板与四块版式图块，点击「切换配色方案」可在三套固定无障碍配色间循环并即时应用到预览画布。编程（Coding）：原创简短伪代码、可读代码差异与「运行示例检查」按钮，展示三条固定通过项并明确标注「示例检查」。音频（Audio）：代码绘制波形图与裁切标记，「播放预览」切换小播放头沿波形移动但不发出声音，标注「静音波形预览」。视频（Video）：三块彩色分镜与时间轴，点击「下一镜头」切换选中分镜与说明字幕。研究（Research）：四条原创笔记与证据图谱，「聚类笔记」一键切换为两个命名主题簇。自动化（Automation）：三个互联节点「输入 → 审阅 → 就绪」，点击「运行示例」推动一条示例记录依次流经三态并生成完成卡片。效率（Productivity）：四张任务卡片看板，点击「完成下一项」将卡片移入「已完成」并更新派生进度条。同家族内每款工具会结合自身用途定制标签与示例内容。绝不伪装远程模型调用，也不暗示生成媒体已保存到外部。所有预览状态均可点击「重置预览」恢复，弹窗关闭时清除全部定时器。
+   布局：工作区框架包含窄功能工具栏、按需设置的 20% 导航栏、60% 中央工作画布与紧凑检查器。全部使用真实 SVG/CSS 矢量图形与可读示例内容，杜绝 lorem ipsum 与无意义灰条占位。桌面端弹窗最大宽度 940px、最大高度 88vh、内部滚动；移动端留 16px 边距铺满可用宽度并重排面板。每个可见控件均有真实作用；纯装饰微控件须不可交互并标记 `aria-hidden`。
+   动效：仅激活中的预览执行动画。单次模拟运行不超过 700ms；减弱动态模式直接切换至最终态。关闭弹窗及减弱动态模式下停止波形播放头。
 
-### 合集（`#/collections`）
-1. **编辑精选合集索引** — 标题 'Good tools work better together.'；正文 'Small, considered stacks for a specific job.' 展示四个合集，封面艺术由所含原创工具标记组合绘制，附编辑摘要、工具数量和 'Explore collection'。Make your first launch 包含 Quillnest、Frameplum、Copyacorn、Flowquill、Formgrove、Meetfern。Create without a big team 包含 Promptpetal、Gridpebble、Hushreed、Cutgrove、Captionfern、Motionacorn。Research with a clear head 包含 Notefinch、Sourcewillow、Paperburrow、Evidenceplum、Readthicket、Recallpetal。Keep the work moving 包含 Taskmoth、Routepetal、Syncwillow、Loopfinch、Planbramble、Boardwillow。路由由每个标题的 slug 派生。合集详情绝不链接到缺失的工具 id。
-   布局：四个 2 列横向编辑卡片，交替使用青柠（lime）、淡紫（lilac）和深色艺术区域，宽松的 24px 内边距和小的 6 项数量徽章。移动端折叠为一列。顶部页头紧凑，使四张卡片都在正常页面长度内开始。
+### 精选合集（`#/collections`）
+1. **编辑合集索引** — 主标题「好工具，搭配起来更顺手。」；导语「面向特定任务场景的小而美组合。」展示四个精选合集，每张卡片含所含原创工具标志拼图封面、编辑简介、收录数量与「查看合集」链接。「完成你的首次发布」收录：Quillnest、Frameplum、Copyacorn、Flowquill、Formgrove、Meetfern。「小团队也能高效创作」收录：Promptpetal、Gridpebble、Hushreed、Cutgrove、Captionfern、Motionacorn。「保持清醒做研究」收录：Notefinch、Sourcewillow、Paperburrow、Evidenceplum、Readthicket、Recallpetal。「让项目稳步推进」收录：Taskmoth、Routepetal、Syncwillow、Loopfinch、Planbramble、Boardwillow。合集路由采用稳定的英文短码 slug（如 `make-your-first-launch`）。合集详情绝不链接至不存在的工具 `id`。
+   布局：四张两列横向编辑卡片，交替采用电光青柠、丁香淡紫与深色视觉底板，24px 充裕内边距配小号「6 款工具」计数徽章。移动端收拢为单列。顶部页头紧凑，确保四张卡片在常规页面长度内完整呈现。
 
 ### 合集详情（`#/collection`）
-1. **合集故事与有序工具** — # /collection（无空格且无 slug）解析为 make-your-first-launch。主视觉标题 'Make your first launch'；副标题 'Six tools for turning an idea into a clear, useful first release.' 包含 90 词编辑介绍、一个 'Save all 6 tools' 按钮（与 savedIds 执行幂等并集，并宣布新保存的数量）和 Copy link 操作。按精选顺序展示六条实际记录，每条附具体的一句话 'Why it belongs' 说明和常规的保存/投票/比较操作。以 'Explore more collections' 链接到索引结束。其他三个合集各有自己的标题、介绍和每个工具的理由。
-   布局：淡紫（lilac）主视觉面板，右侧紧凑标记拼贴，左侧 42px 标题。有序卡片使用 36px 索引和 1fr/2fr 文本分栏；使用普通数字 01–06，绝不使用发布日期。移动端索引和标记位于标题旁，理由在下方换行。没有空白占位合集路由。
+1. **合集导读与有序工具列表** — 不带 slug 访问 `#/collection` 时默认解析至 `make-your-first-launch`（完成你的首次发布）。首屏标题「完成你的首次发布」；副标题「六款工具，陪你把脑中想法变成清晰可用的首个版本。」附一段约 90 字的编辑导读、「一键收藏全部 6 款」按钮（与 `savedIds` 执行幂等并集并播报本次新增收藏数量）以及「复制链接」操作。按精选顺序展示 6 条真实工具记录，每条附一句具体的「入选理由」以及常规的收藏、点赞与对比控件。底部以「探索更多合集」链接返回合集索引页。另外三个合集同样各自拥有专属标题、导读与逐项入选理由。
+   布局：丁香淡紫首屏面板，左侧 42px 标题、右侧紧凑标志拼图。有序卡片配 36px 序号列与 `1fr/2fr` 文本分栏；使用常规序号 01–06，绝不使用发布日期。移动端序号与标志紧邻标题，入选理由折行至下方。不留空白占位合集路由。
 
-### 已保存工具（`#/saved`）
-1. **已保存工具** — 标题 'Your useful little shortlist.'，附派生的已保存数量、Search saved tools 输入框，以及需要内联确认/取消提示的 Clear saved 操作。在已保存子集上复用相同的卡片和筛选匹配。状态持久化并与每张卡片和页头同步。初始状态仅可在此专用页面为空；显示原创代码绘制的书签构图、'Save the ones you want to come back to.' 和链接到首页的 'Explore tools'。移除最后一条记录后立即恢复此空状态。绝不代表用户静默预保存工具。
-   布局：紧凑页面介绍和常规三列卡片网格。空状态最大宽度 560px 居中，带 160px 青柠（lime）/淡紫（lilac）矢量插图；有用的浏览 CTA 在移动端保持可见。
+### 已收藏工具（`#/saved`）
+1. **已收藏工具** — 主标题「你的实用收藏夹。」并附动态收藏数、「搜索已收藏工具」输入框，以及需经行内确认/取消二次核验的「清空收藏」操作。复用标准工具卡片，在已收藏子集内实时过滤。收藏状态持久化并与全站卡片及页眉同步。仅此页面初始可为空，空状态展示原创代码绘制的书签矢量组合插画、「把想回来看的工具收藏在这里。」提示与指向首页的「去探索工具」按钮。移除最后一条收藏时立即恢复空状态。绝不替用户暗中预收藏工具。
+   布局：紧凑页面引导与常规三列卡片网格。空状态居中最大宽度 560px，配 160px 青柠/丁香紫矢量插画，移动端同样保持探索 CTA 清晰可见。
 
-### 比较工具（`#/compare`）
-1. **并排比较** — 从 tools 哈希查询中读取最多三个有效且唯一的工具 slug；如果未提供且无存储选择，则显示 Quillnest 和 Promptpetal 作为明确标注的 'Sample comparison'，不静默修改已保存或比较状态。如果恰好存在一个选中项，则显示该真实选择，附 Add a tool 选择器和明确的再选一个提示。列标题包含标记、标题链接、移除按钮和 Save。行比较用途、类别、定价模型、月度起价、平台、四个关键功能、两个优势、两个局限和推荐用例。'Only show differences' 隐藏所选工具间值相同的行。Add tool 控件是可搜索的本地选择器，达到三个时禁用并显示精确的限制消息。移除会更新 URL 和存储；替换工具会重新计算所有行。Copy comparison link 带可选中字段回退。绝不编造评分或获胜者。移除所有项后显式选择为空时，显示有用的 Add a tool 状态，而不是重新引入样本。
-   布局：主标题 'Find the right fit.' 和选中数量；表格位于自己的水平滚动区域内，第一标签列 180px，每个工具列最小宽度 250px。桌面端 2–3 个工具列居中，最大宽度 1280px。粘性表头和行标签单元格使用不透明近黑色填充。在 390px 时保持标签 116px、工具列 230px，显示不显眼的 'Swipe to compare' 提示，并将溢出限制在表格内；页面本身绝不溢出。交替使用微妙的行背景，青柠（lime）仅用于选中的操作，不用于暗示获胜产品。
+### 对比工具（`#/compare`）
+1. **并排功能对比** — 从 hash 的 `tools` 查询参数读取最多 3 个有效且不重复的工具 slug；若未提供且本地无已选记录，则展示羽巢（Quillnest）与语瓣（Promptpetal）作为明确标注「示例对比」的演示视图，且不暗中改动已选对比状态。若仅选中 1 款工具，则展示该真实工具并配「添加工具」选择器与清晰的「请再选一款开始对比」引导。表头列展示标志、详情标题链接、移除按钮与收藏按钮。对比行涵盖核心用途、所属分类、定价模式、起步月费、支持平台、四项核心功能、两条优势、两条局限与推荐场景。勾选「仅看差异项」隐藏所选工具完全一致的行。「添加工具」为可搜索的本地选择器，达 3 款上限时禁用并提示上限文案。移除工具同步更新 URL 与本地存储；替换工具即时重算所有行。「复制对比链接」带可选中文本框降级方案。绝不编造评分或评出「胜出者」。用户手动清空全部对比项后，展示「添加工具」空状态，而非重新塞回示例对比。
+   布局：主标题「挑出更合拍的那一款。」及已选数量；表格置于独立横向滚动容器内，首列标签宽 180px，每款工具列最小宽度 250px。桌面端 2–3 列居中置于 1280px 容器内。吸顶表头与左侧行标签单元格采用不透明近黑底色。390px 移动端首列缩为 116px、工具列 230px，显示轻盈的「左右滑动对比」提示，并将溢出限制在表格容器内部，页面整体绝不横向滚动。行背景采用细腻交替底色，仅将电光青柠用于交互动作，绝不用来暗示推荐赢家。
 
 ### 提交工具（`#/submit`）
-1. **三步提交，带实时卡片预览** — 标题 'Put something useful on the map.'；引言 'Show [AUDIENCE] what your tool helps them do.' 步骤为 1 基本信息、2 详情、3 审核。第 1 步要求工具名称 3–40 个字符、标语 15–110 个字符和一个分类；以不区分大小写的方式拒绝重名。第 2 步要求定价模式、非 Free 时填写非负的起始月价、至少一个平台和一个用例、描述 60–500 个字符以及三个以换行分隔的功能。可选的网站 URL 若填写则必须为 HTTPS；在提交记录中仅以文本形式呈现，绝不自动打开。第 3 步显示完整审核内容，并要求勾选 'I understand this submission stays in this browser.' 复选框。桌面端实时预览使用与目录完全相同的卡片组件，随字段变化更新，并带有生成的几何标记。下一步仅校验当前步骤的字段，将错误显示在标签旁，聚焦第一个无效输入，并在返回时保留所有值。250ms 后将草稿自动保存到 localStorage。重新加载会恢复步骤和字段；'Discard draft' 使用可见的确认/取消控件。最终点击 'Add to my directory' 时调用 demoAdapter，生成唯一 id 和 slug，设置 baseVotes=0、addedOrder 为最高值+1、featured=false 以及有意义的默认详情优缺点，将其追加到同一目录，移除草稿，显示 'Added to your local directory.' 和 View tool 链接。重复点击最终按钮不能创建重复项。目录计数变为 65，最新排序将此条目显示在首位。没有虚假的待审核状态、远程提交、文件上传或邮件确认。
-   布局：桌面端 7/5 双栏表单/预览布局，最大宽度 1120px；预览在 100px 处粘性固定，带有 'LIVE CARD PREVIEW' 标签，下方有紧凑的本地存储说明。步骤条是一条带有编号节点的细水平线；当前节点为 lime（青柠色）。表单使用 48px 高的输入框、8px 字段间距、20px 组间距、清晰的辅助文本和完整的错误文本。上一步和继续按钮位于底部；最终按钮为 lime（青柠色）。移动端预览以紧凑的真实卡片形式出现在表单上方，绝不隐藏，也绝不覆盖输入框。
-   动效：步骤条线条在 160ms 内填充；字段错误出现时不抖动。预览即时反映输入。成功时原地替换内容并聚焦确认信息。
+1. **带实时卡片预览的三步提交流程** — 主标题「让好工具被更多人看见。」；导语「向 [AUDIENCE] 介绍你的工具能帮他们完成什么。」步骤分为「1 基本信息」、「2 详细说明」、「3 核对提交」。步骤 1 必填：工具名称（3–40 字，忽略大小写拦截重名）、一句话标语（15–110 字）与单个分类。步骤 2 必填：定价模式、非免费时的非负起步月费、至少一个平台与一个使用场景、工具简介（60–500 字）以及换行分隔的三条核心功能。可选官网 URL 若填写必须以 `https://` 开头，提交后仅作纯文本展示，不自动打开。步骤 3 展示完整预览并须勾选「我已知晓此提交内容仅保存在当前浏览器中」。桌面端右侧实时预览直接复用真实目录卡片组件，随输入即时刷新并生成几何标志。点击「下一步」仅校验当前步骤字段，错误提示紧贴标签并聚焦首个无效项，点击「上一步」完整保留全部填写值。输入停止 250ms 后自动保存草稿至 `localStorage`，刷新页面可恢复当前步骤与字段；点击「丢弃草稿」须经可见的确认/取消操作。点击最终按钮「添加到我的本地目录」后调用 `demoAdapter`，生成唯一 `id` 与 `slug`，设置 `baseVotes = 0`、`addedOrder` 为当前最大值 + 1、`featured = false` 及有意义的默认优缺点，写入同一目录并清除草稿，原位显示「已添加到你的本地目录。」及「查看该工具」链接。连点最终按钮不得产生重复条目。目录总数增至 65，「最新」排序首位即为该新条目。不伪造「等待审核」、远程提交、文件上传或邮件确认。
+   布局：桌面端采用 7/5 双栏表单与预览布局（最大宽度 1120px）；右侧预览在 100px 处吸顶，标明「实时卡片预览」并在下方附简短本地存储说明。顶部步骤条为细横线配数字节点，当前节点电光青柠高亮。表单控件高 48px、字段间距 8px、分组间距 20px，配清晰辅助说明与完整错误文案。底部放置「上一步」与「继续」按钮，最终提交按钮为电光青柠。移动端将紧凑的真实卡片预览置于表单上方，绝不隐藏也不遮挡输入框。
+   动效：步骤进度线 160ms 填充；错误提示出现无抖动。预览即时响应输入。成功态原位替换内容并将焦点移至确认标题。
 
-### 精选展示位（`#/featured`）
-1. **精选展示位方案与本地请求** — 标题 'Give a useful tool a little more room.'；副标题 'Choose a placement for [AUDIENCE]. See exactly how it will look before you request it.' 三个方案：标准列表 $0，'A place in the searchable directory'，CTA 提交工具 链接到 #/submit；精选卡片 $[FEATURED_PRICE] 每个展示位，'One highlighted card in a focused category'，CTA 预览展示位；编辑精选套餐 $[FEATURED_PRICE multiplied by 3] 每套餐，'A highlighted card and a collection placement preview'，CTA 预览套餐。没有稀缺数量、受众触达承诺、日期、排名出售或实时结账。选择付费选项会打开一个无障碍抽屉，包含方案摘要、种子工具加已提交工具的选择器、必填联系邮箱以及该工具卡片的精确预览，并带有小的 'Paid placement' 标签。文案为 'Local preview only. No payment or placement is processed.' 确认按钮 'Save placement request' 进行校验，通过 adapter 存储唯一的本地请求，并显示包含方案、工具、价格和参考号（如 SP-0001，前缀从 BRAND 字母派生，不含时间戳）的本地收据。提供 Edit request 和 Close；绝不索取卡号。三个 FAQ 手风琴分别说明高亮的内容、编辑精选保持独立，以及此演示仅在设备上存储请求。
-   布局：紧凑的 3 列定价行，精选卡片为 lime（青柠色），标准为深色，编辑精选套餐为 lilac（淡紫色）。价格 48px，单位 14px；所有正文在亮色卡片上为深色。下方显示全宽的展示前后卡片位置预览，然后是三个低调的 FAQ 行。移动端方案堆叠；预览抽屉全宽最大 520px，内部滚动并尊重安全区域边距。
-   动效：方案选择在 140ms 内移动 2px 边框。FAQ 使用 160ms 的高度过渡并带 aria-expanded；抽屉具有标准的焦点和 Escape 行为。
+### 精选展位（`#/featured`）
+1. **精选展位方案与本地申请** — 主标题「给实用好工具多一点曝光空间。」；副标题「面向 [AUDIENCE] 选择合适的展示方式，申请前即可实时预览最终效果。」三档方案：标准收录 `$0`，「进入可检索的完整工具目录」，按钮「提交工具」链接至 `#/submit`；精选卡片 `$[FEATURED_PRICE]` / 次，「在聚焦分类中呈现一张高亮卡片」，按钮「预览展位」；编辑组合 `$` + `[FEATURED_PRICE]` 乘以 3 / 套，「包含一张高亮卡片与合集展位预览」，按钮「预览组合」。绝不使用稀缺库存数字、曝光量承诺、日期排期、付费买排名或真实支付结账。选择任意付费方案后打开无障碍抽屉，包含方案摘要、覆盖种子与本地提交工具的选择器、必填联系邮箱，以及带小号「付费展位」标记的真实工具卡片预览。明确提示「仅限本地预览，不会发起扣款或实际投放。」点击「保存展位申请」后校验表单，通过适配器存入一条唯一本地申请并展示回执，包含方案、工具、价格与形如 `SP-0001` 的参考编号（前缀由 BRAND 派生，不含时间戳）。提供「修改申请」与「关闭」按钮，绝不索取银行卡号。页面底部配三条 FAQ 折叠项，说明高亮展示范围、编辑精选与付费展位相互独立，以及本演示仅在本地设备留存申请记录。
+   布局：紧凑三列价格行，精选卡片为电光青柠底、标准收录为深色底、编辑组合为丁香淡紫底。价格 48px、单位 14px，亮色卡片全部采用深色文字。下方接通栏展位前后对比预览，随后为三条克制的 FAQ 行。移动端方案垂直堆叠；预览抽屉全宽（上限 520px）、内部滚动并兼顾安全区域边距。
+   动效：选中方案时 2px 边框 140ms 切换。FAQ 使用 160ms 高度过渡与 `aria-expanded`；抽屉具备标准焦点锁定与 Escape 关闭体验。
 
-## 资产（Assets）
-- 图像（image）：直接在本地 SVG/CSS/HTML 组件中创建全部 64 个工具标记、集合构图、主视觉工作区和八个预览系列。原创作品，专为本模板创作；不使用下载的图片或外部图片请求。装饰性图形设为 aria-hidden；有意义的工作区图形配以简洁的英文描述。
-- 图标（icon）：从 npm 包中打包 lucide-react 图标，遵循 ISC 许可：Search、ArrowUpRight、Bookmark、ChevronUp、SlidersHorizontal、Check、X、Plus、ArrowLeft、ChevronDown、Menu、Copy、ArrowRight 和 Sparkles。使用 18–20px、stroke-width 1.75；绝不使用品牌图标。在 ASSETS.md 中记录包名、来源 https://github.com/lucide-icons/lucide、作者 Lucide contributors 和 ISC 许可。
-- 字体（font）：通过 @fontsource/space-grotesk 自托管 Space Grotesk 字重 500/600/700，通过 @fontsource/dm-sans 自托管 DM Sans 字重 400/500/600/700。仅导入所需的拉丁子集。ASSETS.md 记录包文件路径、https://fontsource.org/fonts/space-grotesk 和 https://fontsource.org/fonts/dm-sans、其字体作者及 OFL-1.1。绝不加载远程字体样式表。
+## 素材
+- 图像：全部 64 枚工具标志、合集拼图、首屏工作区与八大预览家族均直接在本地 SVG/CSS/HTML 组件中代码绘制。本模板原创作品，无需下载外部图片或发起图片请求。纯装饰图形设 `aria-hidden`，有意义的工作区图示提供简洁准确的中文说明。
+- 图标：通过 npm 包打包 `lucide-react`（ISC 许可）：`Search`、`ArrowUpRight`、`Bookmark`、`ChevronUp`、`SlidersHorizontal`、`Check`、`X`、`Plus`、`ArrowLeft`、`ChevronDown`、`Menu`、`Copy`、`ArrowRight` 与 `Sparkles`。尺寸 18–20px，`stroke-width` 1.75；绝不使用品牌图标。在 `ASSETS.md` 中记录包名、来源 https://github.com/lucide-icons/lucide、作者 Lucide contributors 及 ISC 许可。
+- 字体：通过 `@fontsource/space-grotesk` 自托管 Space Grotesk 500/600/700 字重，通过 `@fontsource/dm-sans` 自托管 DM Sans 400/500/600/700 字重，仅导入所需拉丁子集。在 `ASSETS.md` 中记录包内文件路径、https://fontsource.org/fonts/space-grotesk 与 https://fontsource.org/fonts/dm-sans、字体作者及 OFL-1.1 许可。绝不加载远程字体样式表。
 
-## 禁止事项
-- 不要引入后端、API 路由、数据库、登录、分析、第三方 API、远程 AI 调用、外部表单提交或支付。所有类似服务的操作都通过 src/demoAdapter.ts 处理，并留在本设备上；绝不要声称电子邮件、支付、审核决定或展示位置已被实际处理。
-- 不要使用真实产品或平台名称、标志、复制的截图、名人肖像、借用口号、可识别的吉祥物、受限库代码或商业字体。所有目录条目和品牌均为虚构，所有视觉标记和 UI 场景均为原创。
-- 不要显示日历日期、时间戳、相对发布日期、发布年份、版权年份或基于时间的促销截止日期。Newest 仅使用内部序号。可以出现按展示位置计算的计划价格和虚构的投票数；不要声称实测触达或真实背书。
-- 不要将种子目录缩减到少于 64 条完整唯一记录，也不要发布重复的填充描述、空白详情或装饰性控件。每个列出的路由、筛选器、模态框、复选框、卡片操作、比较规则和提交步骤都必须按照此提示词正常工作。
-- 不要允许比较超过三个工具、重复计票、重复最终提交、未经确认删除已保存内容、在 localStorage 损坏时崩溃，或破坏哈希路由的后退/前进导航和重新加载。查询参数位于哈希内部，并使用 URLSearchParams 编码。
-- 不要创建裸目录链接或依赖服务器重写。使用哈希路由或真实 HTML 文件名、相对本地资源、Vite base ./，以及小于 20 MB 的静态 dist/。npm run build 必须生成压缩构建，且不包含 source map 或源文件夹。
-- 不要热链图片、字体、脚本或样式；所有资源都本地打包。不要使用 CDN 标签、占位符服务、库存照片、未经验证的下载 URL 或不兼容许可证的包。在 ASSETS.md 中列出第三方资源路径、作者、源链接和许可证。
-- 不要使初始目录为空，也不要用纯排版替代其视觉锚点。保留指定的近黑色、电光青柠色和淡紫色调色板、原创代码绘制的 hero 工作区和可见的已填充卡片。保持 AA 文本对比度，尤其是青柠色和淡紫色上的深色文本。
-- 不要将关键信息隐藏在悬停之后、使用嵌套交互控件、省略标签和键盘支持、将焦点困在关闭的对话框中，或在模拟界面中放置无操作的假按钮。工作表和对话框在打开时困住焦点，关闭时恢复焦点，并支持 Escape。使用 aria-live 提供结果和操作反馈。
-- 不要在 390×844 下允许页面级水平溢出或控件重叠。将比较溢出限制在其表格滚动容器内，使移动端筛选工作表可用，为固定托盘留出空间，并保持点击目标至少 44px。
-- 不要将内容置于介绍之后、使用滚动劫持、闪烁效果、持续背景运动或初始隐藏的区块。遵守 prefers-reduced-motion，并在关闭时停止预览计时器。控制台必须没有运行时错误。
-- 不要在内容文件之外硬编码默认品牌引用，或在变量更改后留下旧内容。将所有字符串、记录、示例和价格保留在 src/content.ts 中，派生存储命名空间和品牌 slug，并为替代值连贯地重写目录和集合文案。
-- 不要添加超出特别要求的每工具文档标题和描述、纯站点标题和原创 favicon 之外的 SEO 交付物。不要添加社交元数据、结构化数据、站点地图或关键词填充。
-- 不要将模板生产说明、模型名称、计划标识符、成本或内部文件路径放入渲染产品中。所有可见文案、字段错误、示例记录、可访问标签和替代文本必须为美式英语。唯一可选的模板库提及是渲染器提供的 credit。
+## 禁忌事项
+- 严禁引入后端、API 路由、数据库、登录、埋点分析、第三方 API、远程 AI 调用、外部表单提交或在线支付。所有类服务端操作均经由 `src/demoAdapter.ts` 在本机完成；绝不宣称邮件、付款、审核或展位投放已真实处理。
+- 严禁使用现实中的产品或平台名称、Logo、截图、名人肖像、现成口号、知名吉祥物、受限组件代码或商业字体。全部目录条目与品牌均为虚构，全部标志与界面场景均为原创。
+- 严禁展示日历日期、时间戳、相对发布时间、发布年份、版权年份或限时促销倒计时。「最新」排序仅使用内部序号。可展示虚构套餐价格与示例票数，但不得宣称真实触达数据或背书。
+- 严禁将种子目录缩减至 64 条以下，或塞入重复凑数的简介、空白详情页或无响应的装饰按钮。上述每条路由、筛选器、弹窗、复选框、卡片动作、对比规则与提交步骤均须按规范真实运行。
+- 严禁允许同时对比超过 3 款工具、重复计票、重复提交最终表单、未经确认清空收藏、因损坏的 `localStorage` 崩溃，或破坏 hash 路由的前进/后退与刷新恢复。查询参数必须位于 hash 内部并使用 `URLSearchParams` 编码。
+- 严禁使用裸目录链接或依赖服务端重写。统一使用 hash 路由或真实 HTML 文件名、相对本地资源路径、Vite `base: './'`，静态 `dist/` 体积控制在 20 MB 以内。`npm run build` 须产出无 source maps、不含源码目录的压缩产物。
+- 严禁外链图片、字体、脚本或样式，全部资源均本地打包。不得使用 CDN 标签、占位图服务、图库照片、未经核验的下载链接或含不兼容许可的依赖包。在 `ASSETS.md` 中完整列明第三方资源路径、作者、来源链接与许可。
+- 严禁让首屏目录为空或仅用纯文字替代视觉锚点。务必保留近黑、电光青柠与丁香淡紫配色体系、原创代码绘制的首屏工作区与首屏可见的填充卡片。保持 AA 级文字对比度，尤其是亮色青柠与丁香紫上的深色文字。
+- 严禁将核心信息藏在悬停态后、嵌套交互控件、省略无障碍标签与键盘支持、关闭弹窗后未释放焦点，或在模拟界面内放置点不动假按钮。抽屉与弹窗开启时锁定焦点、关闭时归还焦点并支持 Escape。结果与动作反馈使用 `aria-live`。
+- 严禁在 390×844 下出现页面级横向溢出或控件重叠。将对比表格横向滚动限制在表格自身容器内，确保移动端筛选抽屉顺手好用、为底部固定托盘留足空间，且所有触控目标至少 44px。
+- 严禁设置挡住内容的开场动画、滚动劫持、闪烁特效、永动背景动画或初始隐藏区块。完整响应 `prefers-reduced-motion` 并在关闭预览时停止定时器。控制台不得有任何运行时报错。
+- 严禁在内容文件之外硬编码默认品牌引用，或在变量修改后残留旧内容。将全部文案、记录、示例与价格集中在 `src/content.ts` 中，动态派生存储命名空间与品牌 slug，并在变量变更时连贯重写目录与合集文案。
+- 严禁在特别要求的单工具页面标题与描述、基础站点标题及原创 favicon 之外额外堆砌 SEO 产物，不添加社交元数据、结构化数据、站点地图或关键词填充。
+- 严禁在渲染成品中泄露模板生产指令、模型名称、计划编号、成本或内部文件路径。所有可见文案、表单报错、示例记录、无障碍标签与替代文本均使用自然流畅的简体中文。唯一允许的可选模板库提及仅限渲染器提供的页脚署名链接。
 
 ---
 — Prompt by VibeFather · https://vibefather.ai/t/ai-tools-directory-website · CC BY-NC 4.0 (non-commercial; commercial use needs a VibeFather Pro license) · Request removal: https://vibefather.ai/takedown

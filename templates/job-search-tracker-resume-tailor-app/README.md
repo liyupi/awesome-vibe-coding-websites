@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/job-search-tracker-resume-tailor-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/job-search-tracker-resume-tailor-app/b6a73544-d855-44db-a009-2813887021ef/webp.728a7f8d3d.webp" width="100%" alt="Job Search Tracker Resume Tailor App — Job Application Kanban &amp; ATS Resume Tailor App built by MiniMax M4 and Gemini 4 Neon"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/job-search-tracker-resume-tailor-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/job-search-tracker-resume-tailor-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A practical, high-conversion job-search command center combining a 4-stage application Kanban board (Wishlist, Applied, Interview, Offer) with a live Job Description Keyword Match Analyzer that compares pasted JDs against your saved resume bullets in real time, flags matched vs missing ATS keywords, lets you toggle tailored bullets per role, tracks interview prep checklists, and exports a crisp @media print ATS A4/US Letter tailored resume — all persisted cleanly in localStorage.
 

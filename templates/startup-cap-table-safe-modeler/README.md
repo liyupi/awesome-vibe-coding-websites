@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/startup-cap-table-safe-modeler?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/startup-cap-table-safe-modeler/cbec8a5c-d2a5-4ad0-8950-658fb8740b01/webp.ddca89f1ca.webp" width="100%" alt="Startup Cap Table &amp; SAFE Modeler — Startup Cap Table &amp; SAFE Dilution Tool built by GPT-6.3 Astra and Gemini 4 Neon"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/startup-cap-table-safe-modeler?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/startup-cap-table-safe-modeler?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A daylight Swiss financial precision console for venture-backed founders and seed investors to model startup equity ownership cleanly before signing a term sheet. Built in crisp Institutional Alabaster, Cobalt Ledger Ink, Emerald Ownership Mint, and Dilution Amber, it calculates exact YC-style Post-Money SAFE conversions (multiple stacked valuation caps & discount rates), Pre-Money vs Post-Money Option Pool Shuffle mechanics, Series A priced-round share price & new preferred issuance, interactive Dilution Waterfall SVG charts, an Exit Proceeds Simulator ($10M–$500M with 1x non-participating liquidation preference), scenario comparison snapshots saved in localStorage, and clean CSV / printable Term-Sheet Summary export.
 

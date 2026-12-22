@@ -1,88 +1,89 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
-# 绘制对战模拟器游戏
+# 绘画对战模拟器游戏
 
-完全按照以下描述构建此网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
+请严格按照以下说明构建此网站。将其中的 [VARIABLES] 替换为你自己的内容，其余部分保持不变。
 
 ## 简介
-构建一个欢快的卡通玩具战斗模拟器，标题为 [BRAND]，场景设在 [MAP_NAME]，玩家可以在阳光明媚的草地（#8BC34A）上、晴朗天空（#BEE3F8）下，通过拖拽线条来涂绘一排排小士兵——左侧是 [RED_TEAM]（#FF5A5F），右侧是 [BLUE_TEAM]（#3A86FF），然后按下 Fight，观看数百个单位以空间哈希群集（spatial-hash flocking）平滑交战，并伴随欢快的彩纸爆裂（零血腥）。包含 10 个原创代码绘制单位，各有独特优势与克制关系（Pikemen、Archers、Catapults、Shield Walls、Goat Cavalry、Orb Wizards（带弹跳法球）、Splitting Slimes、Giant Snowmen、Horn Drummers（为附近友军提供增益）和 Balloon Bombers），可涂绘的地形笔刷（River、Hills、Forest，可减速单位或提供射程/掩护）、慢动作（0.35×）、跟随动作镜头缩放、已绘制阵型的回放、12 个金币预算挑战谜题（“Win with 40 coins”）以及分享战斗 URL 编码。第一帧即开场，一场动画遭遇战已经在草地上冲锋。
+构建一款明快欢快的卡通玩具兵对战模拟器，名为 [BRAND]，战场设于 [MAP_NAME]。玩家在晴空（#BEE3F8）下的阳光草甸（#8BC34A）上通过拖拽线条排兵布阵——左侧绘制 [RED_TEAM]（#FF5A5F），右侧绘制 [BLUE_TEAM]（#3A86FF），随后按下「开战」即可观赏数百名玩具兵借助空间哈希集群算法流畅冲锋交锋，并在退场时绽放欢快的五彩纸屑（零血腥暴力）。内置 10 种纯代码绘制的原创兵种，各具独特能力与克制关系（长矛兵、弓箭手、投石车、盾墙兵、山羊骑兵、发射弹跳法球的法球巫师、分裂史莱姆、巨型雪人、为周围友军加速的号角鼓手，以及热气球轰炸手）、可自由绘制的地形画笔（可减速或提供射程/掩体加成的河流、山丘与森林）、慢动作模式（0.35×）、追踪战况镜头缩放、阵型重播、12 个金币预算策略挑战关卡（「用 40 金币取胜」），以及分享战局 URL 编码功能。首帧打开时草甸上便已展开一场热火朝天的冲锋混战。
 
-- 受众：浏览器游戏玩家、物理沙盒爱好者，以及喜欢即时绘制并观看玩具的休闲策略玩家。
-- 目标：在第一帧用一场充满活力的冲锋中玩具战斗在一秒内吸引玩家，然后让绘制军队、涂绘地形和解决 12 个战术金币谜题在桌面端和触屏设备上都轻松有趣。
-- 基调：阳光明媚、弹跳活泼、木制玩具盒般的奇思妙想——节日彩纸爆裂和欢快的单位剪影。
+- 目标受众：网页游戏玩家、物理沙盒爱好者，以及喜爱即画即看创意小玩具的休闲策略玩家。
+- 核心目标：第一秒即以生机勃勃的冲锋对决吸引玩家目光，随后让绘制大军、涂抹地形与攻克 12 道金币策略谜题在桌面端与触屏设备上同样轻松有趣。
+- 视觉调性：阳光明朗、轻快弹跳、木质玩具箱般的奇趣氛围——节日彩屑爆裂与俏皮生动的兵种剪影。
 
 ## 技术栈
 - 框架：Vite 6 + React 18 + TypeScript
 - 样式：Tailwind CSS 4
-- 库：lucide-react（ISC）、@fontsource/fredoka（OFL-1.1）、@fontsource/plus-jakarta-sans（OFL-1.1）、@fontsource/jetbrains-mono（OFL-1.1）
-- 构建：`npm run build` → `dist/` 中的静态文件。无后端、无服务端代码、无外部 API。
-- 设置：
-  - 在 vite.config.ts 中设置 base: './' 和 build: { sourcemap: false }。
-  - 在 src/main.tsx 中导入 @fontsource/fredoka（600、700）、@fontsource/plus-jakarta-sans（400、500、600、700）和 @fontsource/jetbrains-mono（400、500、600）。
-  - 在 src/sim/battleEngine.ts 中编写高性能空间哈希群集与战斗引擎，支持最多 1,000 个单位流畅运行，全部 10 种单位具有各自不同的行为（弹跳的巫师法球、史莱姆被击破时分裂、投石车溅射巨石、鼓手加速光环、盾墙减伤、河流/森林地形减速与丘陵射程加成，以及欢快的多彩纸屑爆裂）。
-  - 在 src/sim/puzzles.ts 中编写 12 个金币预算挑战谜题和紧凑的 URL hash 编码器/解码器，并将所有文案和单位元数据保留在 src/content.ts 中。
-  - 在第一帧同步渲染阳光明媚的草甸战场，处于冲锋中段，带有柔和的天空地平线、手绘风格的河流/森林/丘陵、清晰的卡通单位剪影、投射物和纸屑爆裂。
+- 依赖库：lucide-react (ISC)、@fontsource/fredoka (OFL-1.1)、@fontsource/plus-jakarta-sans (OFL-1.1)、@fontsource/jetbrains-mono (OFL-1.1)
+- 构建：`npm run build` → 输出静态文件至 `dist/`。无后端、无服务端代码、无外部 API。
+- 项目配置：
+  - 在 vite.config.ts 中设置 base: './' 与 build: { sourcemap: false }。
+  - 在 src/main.tsx 中引入 @fontsource/fredoka（字重 600、700）、@fontsource/plus-jakarta-sans（字重 400、500、600、700）与 @fontsource/jetbrains-mono（字重 400、500、600）。
+  - 在 src/sim/battleEngine.ts 中编写高性能空间哈希集群与战斗引擎，流畅支持多达 1,000 个单位同屏混战，并完整实现全部 10 种兵种的专属行为（弹跳巫师法球、史莱姆爆裂分裂、投石车范围巨石溅射、鼓手急速光环、盾墙减伤、河流/森林减速与山丘射程加成，以及绚丽多色纸屑爆发）。
+  - 在 src/sim/puzzles.ts 中编写 12 个金币预算挑战谜题与紧凑型 URL hash 编解码器，并将所有文案与兵种元数据统一维护在 src/content.ts 中。
+  - 首帧同步渲染激战正酣的阳光草甸战场，包含柔和晴空地平线、手绘河流/森林/山丘、清晰卡通兵种剪影、抛射物轨迹与漫天纸屑。
 
 ## 变量
-- [BRAND] — 游戏标题（默认：“Meadow Clash”）。俏皮卡通对战沙盒标题
-- [RED_TEAM] — 左方军队名称（默认：“Crimson Brigade”）。左侧红色玩具军队的名称
-- [BLUE_TEAM] — 右方军队名称（默认：“Cobalt Banner”）。右侧蓝色玩具军队的名称
-- [MAP_NAME] — 战场名称（默认：“Buttercup Field”）。阳光草甸竞技场标签
-- [CREDIT] — 在页脚保留一个小型“Template by VibeFather”链接，指向 https://vibefather.ai/t/draw-battle-simulator-game（默认：是；删除此行即可移除）
+- [BRAND] — 游戏名称（默认值：「草坪大乱斗」）。俏皮欢快的卡通对战沙盒名称
+- [RED_TEAM] — 左侧军团名（默认值：「绯红军团」）。左侧红方玩具军团名称
+- [BLUE_TEAM] — 右侧军团名（默认值：「钴蓝战旗」）。右侧蓝方玩具军团名称
+- [MAP_NAME] — 战场名称（默认值：「毛茛草甸」）。阳光草甸竞技场名称
+- [CREDIT] — 在页脚保留一个轻量的「Template by VibeFather」链接并指向 https://vibefather.ai/t/draw-battle-simulator-game（默认值：yes；删除此行即可移除）
 
-“页面与区块”下的文案是按默认值编写的。如果你的取值不同，请为它们重写每一个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块作为键，以便之后无需改动组件即可替换内容。
+下方「页面与区块」中的文案均针对默认值编写。如果你替换了变量值，请按相同篇幅、语气与结构重写每一处标题、段落、标签与视觉内容；布局、配色、字体与动效规范保持不变。
+请将所有文案、图片路径与链接集中保存在单一内容文件中（例如 `src/content.ts`）并按区块键名组织，方便后续无需改动组件代码即可替换内容。
 
-## 设计
-### 颜色
-- 阳光草地（Sunny Meadow）`#8BC34A` — 主要的草地玩具箱战场
-- 破晓天空（Daybreak Sky）`#BEE3F8` — 页面背景、顶部地平线云朵和绘制河流
-- 绯红队（Crimson Team）`#FF5A5F` — 左方军队束腰外衣、计数器和队伍旗帜
-- 钴蓝队（Cobalt Team）`#3A86FF` — 右方军队束腰外衣、计数器和队伍旗帜
-- 玩具箱奶油色（Toybox Cream）`#FFFDF7` — 清爽的 HUD 栏、单位调色板停靠区和拼图抽屉
-- 墨炭色（Ink Charcoal）`#1F2937` — 粗壮卡通边框、排版和阴影
+## 设计规范
+### 配色
+- 阳光草甸 `#8BC34A` — 玩具箱草地主战场底色
+- 破晓晴空 `#BEE3F8` — 页面背景、顶部地平线云朵与手绘河流色
+- 绯红阵营 `#FF5A5F` — 左侧军团战袍、兵力计数与阵营旗帜色
+- 钴蓝阵营 `#3A86FF` — 右侧军团战袍、兵力计数与阵营旗帜色
+- 玩具箱奶油白 `#FFFDF7` — 清晰 HUD 顶栏、兵种调色坞与关卡抽屉背景
+- 炭黑描边 `#1F2937` — 粗犷卡通边框、排版文字与实体投影色
 
-### 排版
-- 游戏标题与胜利横幅：Fredoka（OFL），字重 600/700
-- 单位提示与控件：Plus Jakarta Sans（OFL），字重 400/500/600/700
-- 单位计数、金币与速度：JetBrains Mono（OFL），字重 400/500/600
+### 字体排版
+- 游戏标题与胜利横幅：Fredoka (OFL)，字重 600/700
+- 兵种提示与界面控件：Plus Jakarta Sans (OFL)，字重 400/500/600/700
+- 兵力统计、金币与倍速读数：JetBrains Mono (OFL)，字重 400/500/600
 
 ### 布局与动效
-- 间距：紧凑的阳光顶部控制栏、占据视口核心的全宽带框草地战斗画布，以及触感十足的底部 10 单位 + 地形画笔停靠区，在 390px 移动端上可干净换行。
-- 圆角：草地舞台和拼图卡片使用 14px 圆角，配粗壮 2px 墨色边框；Fight、Slow-Mo、Follow Cam 和 Replay 使用全胶囊按钮。
-- 动效：第一帧即运行实时冲锋中的卡通战斗，带有跳跃行走循环、拱形箭矢、弹跳巫师法球，以及单位爆裂时的庆祝彩纸爆发。
-- 动效：平滑的线条草图预览轨迹，在手指或鼠标拖过草地时精确显示玩具士兵将生成的位置。
-- 动效：跟随动作相机平滑缩放和平移，朝向最密集的活跃前线冲突。
-- 动效：在 prefers-reduced-motion 下，缓慢动画温和减速并禁用相机抖动，同时保持完整可玩性。
-- 图像：100% 代码绘制的 HTML5 Canvas 2D 阳光草地地形（山丘、蜿蜒河流、蓬松卡通松树林）、10 种独特的玩具士兵原型、弹跳法球、投石机石块和彩纸粒子。
+- 间距：紧凑明快的顶部指挥栏，居于视口核心的通栏带框草甸战斗画布，以及底部极具触感的 10 兵种 + 地形画笔选择坞（在 390px 移动端优雅换行排布）。
+- 圆角：草甸舞台与谜题卡片采用 14px 圆角配 2px 粗黑卡通描边；「开战」「慢动作」「追踪镜头」与「重播」按钮采用全胶囊圆角。
+- 动效：首帧即上演生动的卡通兵团冲锋混战，伴随蹦跳行军步态、抛物线箭雨、弹跳巫师法球以及单位退场时的欢庆纸屑爆发。
+- 动效：手指或鼠标滑过草甸时呈现流畅的线条草图预览轨迹，精确标示玩具士兵即将生成的位置。
+- 动效：追踪战况镜头平滑缩放并平移聚焦至最激烈的前线交锋中心。
+- 动效：在 prefers-reduced-motion 下柔和放慢动画速度并关闭镜头抖动，同时保留完整可玩性。
+- 视觉与图像：100% 纯代码绘制的 HTML5 Canvas 2D 阳光草甸地形（起伏山丘、蜿蜒河流、蓬松卡通松树林）、10 款风格鲜明的玩具兵原型、弹跳法球、投石巨岩与绚丽纸屑粒子。
 
 ## 页面与区块
-### [BRAND] · 绘画对战模拟器（`#/battle`）
-1. **顶部命令栏与实时草地对战画布** — 俏皮的奶油色与墨色顶部栏，展示 [BRAND] 徽章、实时军队平衡条（[RED_TEAM] 数量 vs [BLUE_TEAM] 数量）、主 Fight / Pause 按钮、Slow-Mo（0.35×）切换、Follow Cam 切换、Replay 按钮、Clear 按钮、Puzzles（12）抽屉按钮，以及 Share URL 复制按钮。正下方是阳光明媚的 [MAP_NAME] Canvas 舞台，第一帧就已处于冲锋中（红蓝玩具军队碰撞，伴随箭矢、巫师法球和彩纸爆裂！）。在左半区拖动可沿你的笔画部署 [RED_TEAM] 单位；在右半区拖动可部署 [BLUE_TEAM] 单位（或在选中 Terrain Brush 时绘制 River、Hill 和 Forest 地形）。
-   布局：1280px 容器内全宽响应式战场（桌面端 min-h 460px / 移动端 330px），零溢出。
-   动效：实时 60fps 群集模拟，笔画到生成单位的放置平滑流畅。
-2. **10 单位玩具箱停靠栏与可绘制地形笔刷** — 触感十足的底部选择条，展示全部 10 个卡通单位，附金币成本、角色标签和悬停计数器提示：Pikeman（2g）、Archer（3g）、Shield Wall（3g）、Goat Cavalry（4g）、Splitting Slime（4g）、Horn Drummer（4g）、Orb Wizard（5g）、Balloon Bomber（6g）、Catapult（7g）和 Giant Snowman（8g）——外加 4 个 Terrain Brushes（`River — Slows 50%`、`Forest — Slows & Cover`、`Hill — +30% Range`、`Grass Eraser`）。
-   布局：桌面端为响应式水平 chip 停靠栏；390px 移动端为紧凑换行网格。
-   动效：激活的笔刷弹起，带有厚重的玩具箱墨影。
-3. **12 个金币预算挑战谜题与可分享对战链接** — 滑出式或模态抽屉，列出 12 个手工战术谜题（例如 '01: Shield Breaker · 32 Coins'、'04: Goat Charge · 40 Coins'、'08: River Crossing · 48 Coins'、'12: Snowman Siege · 70 Coins'），完成星级保存在 localStorage 中。加载谜题会生成固定的 [BLUE_TEAM] 防御，并在 [RED_TEAM] 一侧给玩家严格的金币预算。'Share URL' 将绘制的单位和地形序列化为紧凑的 hash 参数，因此打开链接即可重现完全相同的对战。底部有可选 [CREDIT] 链接的简洁页脚。
-   布局：整洁的 2 列谜题模态网格 + 分享确认 toast。
-   动效：胜利横幅爆出节日彩纸并标记谜题已解决。
+### [BRAND] · 绘画对战模拟器 (`#/battle`)
+1. **顶部指挥栏与实时草甸战场画布** — 俏皮的奶油白配炭黑描边顶栏，展示 [BRAND] 徽章、实时兵力对比条（[RED_TEAM] 人数 vs [BLUE_TEAM] 人数）、主「开战 / 暂停」按钮、「慢动作 (0.35×)」开关、「追踪镜头」开关、「重播」按钮、「清空」按钮、「挑战关卡 (12)」抽屉按钮以及「分享链接」复制按钮。正下方铺满阳光明媚的 [MAP_NAME] Canvas 舞台，首帧即激战正酣（红蓝两军交锋，箭矢、巫师法球与纸屑齐飞）。在左半场拖拽即可沿笔迹部署 [RED_TEAM] 兵力，在右半场拖拽部署 [BLUE_TEAM] 兵力（选中地形画笔后则可绘制河流、山丘与森林地形）。
+   布局：1280px 容器内全宽响应式战场（桌面端最小高度 460px / 移动端 330px），零横向溢出。
+   动效：60fps 实时集群对战模拟，配合流畅的划线布兵反馈。
+2. **10 兵种玩具箱选择坞与可绘地形画笔** — 底部触感交互选择条，完整呈现 10 款卡通兵种及其金币花费、定位标签与悬停克制提示：长矛兵（2 金币）、弓箭手（3 金币）、盾墙兵（3 金币）、山羊骑兵（4 金币）、分裂史莱姆（4 金币）、号角鼓手（4 金币）、法球巫师（5 金币）、气球轰炸手（6 金币）、投石车（7 金币）与巨型雪人（8 金币）——并附 4 款地形画笔（`河流 — 减速 50%`、`森林 — 减速与掩护`、`山丘 — 射程 +30%`、`草地橡皮擦`）。
+   布局：桌面端横向芯片选择坞；390px 移动端紧凑折行网格。
+   动效：当前选中画笔弹起并呈现粗犷的玩具箱炭黑阴影。
+3. **12 道金币预算挑战关卡与可分享战局链接** — 侧滑抽屉或居中弹窗列出 12 道手工打磨的策略谜题（如「01：破盾先锋 · 32 金币」「04：山羊奇袭 · 40 金币」「08：强渡河谷 · 48 金币」「12：雪人攻城 · 70 金币」），通关星级持久化保存至 localStorage。载入谜题后自动生成固定的 [BLUE_TEAM] 防线，并在 [RED_TEAM] 一侧给予玩家严格金币预算。「分享链接」将绘制的兵种与地形序列化写入紧凑 hash 参数，打开该链接即可精准复现同一场战役。轻巧页脚附带可选 [CREDIT] 链接。
+   布局：清爽的双列关卡弹窗网格 + 分享成功轻提示。
+   动效：获胜横幅绽放节日彩屑并将当前谜题标记为已通关。
 
-## 资源
-- 图标：安装 lucide-react（ISC），用于播放控制、地形笔刷、解谜奖杯、相机切换和分享操作。
-- 字体：安装 @fontsource/fredoka、@fontsource/plus-jakarta-sans 和 @fontsource/jetbrains-mono（OFL-1.1），并在 src/main.tsx 中直接导入。
-- 图像：在 src/sim/battleEngine.ts 内的 HTML5 Canvas 上直接绘制阳光草甸、河流、丘陵、森林、全部 10 种卡通单位原型、投射物和彩纸爆裂效果。
+## 素材
+- icon：安装 lucide-react (ISC) 提供播放控制、地形画笔、关卡奖杯、镜头开关与分享操作图标。
+- font：安装 @fontsource/fredoka、@fontsource/plus-jakarta-sans 与 @fontsource/jetbrains-mono (OFL-1.1) 并在 src/main.tsx 中直接引入。
+- image：在 src/sim/battleEngine.ts 中直接通过 HTML5 Canvas 绘制阳光草甸、河流、山丘、森林、全部 10 款卡通兵种原型、抛射物与彩屑爆发效果。
 
-## 不要做
-- 不要复制 Neal Agarwal 的 Battle Draw 中的代码、美术、声音文件或布局。
-- 不要出现血、血腥或写实暴力——被击败的玩具单位会爆成明亮的派对彩纸。
-- 渲染出的 UI 上任何地方都不要出现日历日期或四位年份。
-- 第一帧不要是空荡荡的战场——启动时立即呈现一场热闹的冲锋中遭遇战。
-- 不要用 clip-path 在滚动前隐藏区块。
-- 不要 CDN 脚本/字体，不要后端 API，生产构建中不要 source maps，并保持 dist/ 在 20 MB 以下。
-- 在 1440x900 桌面端或 390x844 移动端不要出现控制台错误或水平溢出。
+## 禁忌事项
+- 严禁抄袭 Neal Agarwal 作品 Battle Draw 的任何代码、美术素材、音效文件或版式。
+- 严禁出现血液、血腥或写实暴力——被击败的玩具兵一律化作明快的派对彩屑消散。
+- 严禁在渲染界面中的任何位置出现公历日期或四位年份。
+- 严禁首帧呈现空白战场——启动即需展开热火朝天的冲锋小规模混战。
+- 严禁使用 clip-path 在滚动前隐藏区块。
+- 严禁使用外部 CDN 脚本/字体、后端 API 或在生产构建中生成 source map；确保 dist/ 体积小于 20 MB。
+- 严禁在 1440x900 桌面端或 390x844 移动端出现控制台报错或横向溢出。
 
 ---
-Inspired by Draw-to-Deploy Cartoon Battle Sandbox by @nealagarwal — https://neal.fun/
-— Prompt by VibeFather · https://vibefather.ai/t/draw-battle-simulator-game · CC BY-NC 4.0 (non-commercial; commercial use needs a VibeFather Pro license) · Request removal: https://vibefather.ai/takedown
+灵感致敬 Draw-to-Deploy Cartoon Battle Sandbox by @nealagarwal — https://neal.fun/
+— Prompt by VibeFather · https://vibefather.ai/t/draw-battle-simulator-game · CC BY-NC 4.0（非商业用途；商业使用需获取 VibeFather Pro 授权）· 撤下申请：https://vibefather.ai/takedown

@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/ev-charging-route-companion-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/ev-charging-route-companion-app/09971c3f-8beb-4c20-b175-50df290f5705/webp.564d4c8e80.webp" width="100%" alt="EV Charging Route Companion App — Mobile-First EV Charging &amp; Route Planner PWA built by MiniMax M4 and Gemini 4 Neon"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/ev-charging-route-companion-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/ev-charging-route-companion-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A clean, responsive mobile-first electric vehicle charging station finder and road-trip range planner PWA (strictly zero fake phone bezel — the viewport itself is the live app). Features a sticky 4-tab bottom bar on mobile and an adaptive left navigation rail + split map/telemetry workspace on desktop, pre-populated with an interactive stylized SVG highway fast-charger map filterable by kW speed and connector type, a live simulated fast-charging session gauge (SoC % ring, kW tapering curve, session cost, target limit slider), a range-adjusted trip stop calculator, and saved vehicle battery settings persisted in localStorage.
 

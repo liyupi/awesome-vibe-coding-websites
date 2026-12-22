@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/quirky-gadget-product-launch-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/quirky-gadget-product-launch-page/689a12d9-5564-4018-9af1-6dbe4d6be6eb/webp.3bfff3542c.webp" width="100%" alt="Quirky Gadget Product Launch Page — Memphis Gadget Page with Draggable 3D built by Kimi K3.1 Pro, GPT-6.1 Sol and GLM-5.3"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/quirky-gadget-product-launch-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/quirky-gadget-product-launch-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A pocket gadget deserves a launch page with something to play with. This design turns an original manual object into a colorful product story, starting with a real 3D model visitors can rotate by dragging. Red and yellow fill the opening screen, a cobalt disk frames the object, and mint shapes punctuate a consistent Memphis vocabulary of dots, squiggles, outlines, and hard shadows. Rounded display lettering gives the page a friendly voice while clear body text keeps the details readable.
 

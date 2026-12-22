@@ -1,137 +1,137 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
 # 产品评测博客
 
-完全按照以下描述构建此网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
+请严格按照以下说明构建此网站。将 [VARIABLES] 替换为你自己的值；其余部分保持不变。
 
 ## 简介
-为 [BRAND] 构建一个两页的评测出版物，[BRAND] 是一个虚构的独立网站，为 [AUDIENCE] 评测 [CATEGORY]。其身份定位是值得信赖的编辑型媒体：干净的白色底色、墨色文字、一种专用于评分和精选的自信绿色、Newsreader 衬线标题、搭配等宽数字的宽松表格排版，以及用于条带的温暖纸张色调。首页以堆叠式最佳榜单卡片展示为核心——获胜产品的照片、圆形评分徽章和绶带——置于衬线标题之下，随后是披露条带、一个可排序的六产品对比表（带有最佳精选绶带，行可打开评测页面）、一个包含“我们如何评分”卡片的购买指南，以及一个本地新闻订阅框。评测页面包含四项子评分明细、优缺点，以及一个结论框。
+为 [BRAND] 构建一座双页独立产品评测刊物网站——这是一家面向 [AUDIENCE]、专评 [CATEGORY] 的虚构独立评测站点。视觉风格走可信的编辑刊物路线：洁净纸白底、深墨文字、仅留给评分与优选的笃定翠绿、Newsreader 衬线标题、搭配等宽数字的舒展对比表格，以及用于区块衬底的暖纸色调。首页以衬线大标题下的堆叠优选卡片（榜首产品照、圆形评分徽章与优选缎带）为锚点，依次衔接示例声明带、可排序的六款产品对比表（含最佳推荐缎带且整行可点击进入详情评测页）、附带评分机制卡片的选购指南，以及本地邮件订阅框。评测详情页完整呈现四项细分评分条、优缺点清单与终评结论框。
 
-- 受众：正在对该品类进行比价购物的 [AUDIENCE]，以及联盟出版商、小众评测博主，和将该格式适配到任意产品列表的创作者。
-- 目标：在两分钟内让持怀疑态度的人从标题走向自信的选择：通过前置的可见评分和方法证明严谨性，让他们按自己的方式排序表格，在一页内给出结论，并在本地捕获新闻订阅，而不假装任何内容已被发送。
-- 语气：冷静、具体且自知——一个恰好是虚构的消费者杂志测试台。用具体观察而非形容词，每个优点都配有诚实的缺点，并且始终可见地披露页面上的每个评分都是虚构的样本。
+- 受众：正在同类产品中横向比价挑选的 [AUDIENCE]，以及将该版式改版用于各类商品清单的垂直评测博主、联盟内容发布者与创作者。
+- 目标：在两分钟内让谨慎的读者从标题走向笃定选择：开篇即展示透明评分与测试方法以建立专业感，支持按个人偏好自由排序对比表，在一页内给出清晰终评，并在本地完成订阅留存而不伪装任何外发行为。
+- 语气：沉稳、具体、有分寸感——宛如一家坦诚虚构的消费杂志评测室。用具体观察代替空泛形容词，每列优点必配坦诚缺点，并始终清晰声明页面所有评分均为虚构示例。
 
 ## 技术栈
 - 框架：Vite 6 + React 18 + TypeScript
 - 样式：Tailwind CSS 3.4
-- 库：react（MIT）、react-dom（MIT）、vite（MIT）、typescript（Apache-2.0）、tailwindcss（MIT）、motion（MIT）、lucide-react（ISC）、@fontsource/newsreader（OFL-1.1）、@fontsource/figtree（OFL-1.1）、@fontsource/spline-sans-mono（OFL-1.1）
-- 构建：`npm run build` → 静态文件输出到 `dist/`。无后端、无服务端代码、无外部 API。
-- 设置：
-  - 创建一个 Vite 6 + React 18 + TypeScript 项目，base 设为 './'，build.outDir 设为 'dist'，build.sourcemap 设为 false。不使用路由、无后端、无服务端代码。
-  - 安装 Tailwind CSS 3.4，并配置 PostCSS 和 Autoprefixer。用下方精确的调色板扩展主题，并设置 fontFamily.display 为 'Newsreader'、fontFamily.body 为 'Figtree'、fontFamily.mono 为 'Spline Sans Mono'；在 CSS 中为 mono 字体族启用等宽数字（tabular numerals）。
-  - 通过 @fontsource 包在 src/main.tsx 中自托管 Newsreader 600 和 700 以及斜体 400、Figtree 400/500/600/700、Spline Sans Mono 500/700。绝不从 CDN 加载字体。
-  - 使用来自 'motion/react' 的 Motion（useReducedMotion、AnimatePresence）实现主视觉卡片落定、表格重新排序、条形填充和区块显现；所有动画都要以 useReducedMotion() 为条件。
-  - 将所有文案和数据放在 src/content.ts 中：出版物字符串、六条产品记录（id slug、名称、最适合标签、价格、照片路径、四个子评分、总分、两段评测文字、优点、缺点、结论）、指南步骤、评分权重、FAQ、新闻通讯文案。当变量值变化时，在该文件中重写依赖的文案；总分存储为精确数字，不重新计算。
-  - 存储以下精确的示例数据：Fernway Ceramic No. 2 冲泡 9.6 / 易用 9.2 / 做工 9.0 / 性价比 9.4 / 总分 9.4；Copperline Glass Cone 9.2 / 9.0 / 8.6 / 9.3 / 9.1；Halcyon Steel Dripper 8.8 / 8.6 / 9.4 / 8.1 / 8.7；Brewer & Oakes Classic 8.4 / 9.0 / 7.8 / 9.2 / 8.5；Northline Twin-Cup 8.4 / 8.0 / 8.6 / 7.5 / 8.2；Pinecrest Porcelain Tower 8.8 / 7.2 / 8.8 / 6.4 / 8.1。
-  - 使对比表格可排序：点击 Brew quality、Ease、Build、Value 或 Overall 会切换降序然后升序，重新排列行，并用填充为评分绿色的 ArrowUpDown 图标标记活动表头；Product 列永不排序。
-  - 通过 URLSearchParams 读取 ?id= 来路由 review.html，匹配产品 slug，并始终回退到第一个产品——绝不出现未找到状态。'Read the next review' 按表格顺序循环并回绕。
-  - 将新闻通讯注册持久化到 localStorage，键为 [BRAND_SLUG] + '-newsletter'；验证恢复的 JSON 并静默恢复。
-  - 在构建前将六张生成的产品照片下载到 Assets 中列出的精确 public 路径。在项目根目录创建 ASSETS.md，列出每个文件的路径、来源 URL、作者或生成器以及许可证。
-  - 仅使用这些 lucide-react 图标：Check、X、ArrowRight、ArrowUpDown、Info。
-  - 一个纯 <title> 为 '[BRAND] — [CATEGORY], scored' 和一个 favicon（一个带白色对勾的绿色圆圈）就足够了；不需要 meta 描述、Open Graph 标签、JSON-LD 或站点地图。
+- 依赖库：react (MIT), react-dom (MIT), vite (MIT), typescript (Apache-2.0), tailwindcss (MIT), motion (MIT), lucide-react (ISC), @fontsource/newsreader (OFL-1.1), @fontsource/figtree (OFL-1.1), @fontsource/spline-sans-mono (OFL-1.1)
+- 构建：`npm run build` → 在 `dist/` 中输出静态文件。无后端、无服务端代码、无外部 API。
+- 项目配置：
+  - 创建 Vite 6 + React 18 + TypeScript 项目，设置 base 为 './'，build.outDir 为 'dist'，build.sourcemap 为 false。不使用路由库、后端或服务端代码。
+  - 安装 Tailwind CSS 3.4、PostCSS 与 Autoprefixer。在主题中扩展以下精确色彩以及 fontFamily.display 为 'Newsreader'、fontFamily.body 为 'Figtree'、fontFamily.mono 为 'Spline Sans Mono'；在 CSS 中为等宽字体开启等宽数字（tabular numerals）。
+  - 通过 @fontsource 包在 src/main.tsx 中自托管 Newsreader（600、700 及 400 斜体）、Figtree（400/500/600/700）与 Spline Sans Mono（500/700）。严禁从 CDN 加载字体。
+  - 使用来自 'motion/react' 的 Motion（useReducedMotion、AnimatePresence）处理首屏叠卡落定、表格重排、评分条填充与区块显现；所有动画均受 useReducedMotion() 门控。
+  - 将全部文案与数据集中保存在 src/content.ts 中：刊物品牌字段、六款产品记录（id slug、名称、适用标签、价格、照片路径、四项分项分、总分、两段评测正文、优点、缺点、终评）、选购步骤、评分权重、常见问题与订阅文案。当变量值变更时同步改写相关依赖文案；总分以确切数值存储，不临时重算。
+  - 存储以下精确示例评分：Fernway 陶瓷 2 号（Fernway Ceramic No. 2）萃取 9.6 / 易用 9.2 / 做工 9.0 / 性价比 9.4 / 总分 9.4；Copperline 玻璃锥杯（Copperline Glass Cone）9.2 / 9.0 / 8.6 / 9.3 / 9.1；Halcyon 精钢滤杯（Halcyon Steel Dripper）8.8 / 8.6 / 9.4 / 8.1 / 8.7；Brewer & Oakes 经典款（Brewer & Oakes Classic）8.4 / 9.0 / 7.8 / 9.2 / 8.5；Northline 双杯滤架（Northline Twin-Cup）8.4 / 8.0 / 8.6 / 7.5 / 8.2；Pinecrest 瓷塔手冲架（Pinecrest Porcelain Tower）8.8 / 7.2 / 8.8 / 6.4 / 8.1。
+  - 让对比表支持点击排序：点击萃取表现、易用度、做工质感、性价比或总分表头时在降序与升序间切换，重新排列各行，并将当前激活表头的 ArrowUpDown 图标染为评分绿；「产品」列不参与排序。
+  - 在 review.html 中通过 URLSearchParams 读取 ?id= 匹配产品 slug，未命中或缺失时一律回退至第一款产品——绝不显示 404 状态。「阅读下一篇评测」按表格顺序循环浏览并在末尾回绕至首款。
+  - 将邮件订阅持久化至 localStorage，键名为 [BRAND_SLUG] + '-newsletter'；恢复 JSON 时进行校验并在异常时静默恢复。
+  - 构建前将六张生成的产品照片下载至「素材」中列明的精确 public 路径。在项目根目录创建 ASSETS.md，记录每个文件的路径、来源 URL、作者或生成器及许可协议。
+  - 仅使用以下 lucide-react 图标：Check、X、ArrowRight、ArrowUpDown、Info。
+  - 简洁的 `<title>`（如「[BRAND] — [CATEGORY] 实测评分」）与 favicon（绿圆内嵌白勾）即可；无需 meta descriptions、Open Graph 标签、JSON-LD 或站点地图。
 
 ## 变量
-- [BRAND] — 出版物名称（默认：“Morning Filter”）。虚构的评测出版物；报头、新闻通讯名称和存储键都由它派生。
-- [CATEGORY] — 评测品类（默认：“pour-over coffee makers”）。用平实词语表达的复数产品品类；驱动 H1、表格标题、评测文案和购买指南——用该品类重写这些内容。
-- [AUDIENCE] — 受众（默认：“home brewers upgrading their morning ritual”）。用平实语言描述评测服务对象的短语；出现在 hero dek 和 about 行中。
-- [MOTTO] — 格言（默认：“Scored by people who drink the results.”）。一行测试信条；出现在 hero dek 和页脚中。
-- [CREDIT] — 在页脚保留一个小的“Template by VibeFather”链接，指向 https://vibefather.ai/t/product-review-blog（默认：是；删除此行即可移除）
+- [BRAND] — 刊物名称（默认值：「晨间滤纸」）。虚构独立评测刊物名；刊头、简报名称与存储键均据此派生。
+- [CATEGORY] — 评测品类（默认值：「手冲咖啡滤杯」）。通俗易懂的评测商品品类；驱动 H1、对比表标题、评测正文与选购指南，替换时需同步重写。
+- [AUDIENCE] — 目标读者（默认值：「想升级晨间冲煮仪式的居家咖啡爱好者」）。通俗表述评测服务的人群，出现在首屏导语与关于行。
+- [MOTTO] — 刊物信条（默认值：「由亲口喝下结果的人打分。」）。一句评测宣言，出现在首屏导语与页脚。
+- [CREDIT] — 在页脚保留一个指向 https://vibefather.ai/t/product-review-blog 的小号「Template by VibeFather」链接（默认：保留；删除此行即可移除）
 
-Pages & Sections 下的文案是按默认值编写的。如果你的值不同，请为它们重写每个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块作为键，以便之后无需改动组件即可替换内容。
+「页面与区块」中的文案均按默认值编写。若你的变量值不同，请相应重写所有标题、段落、标签与图片说明——保持相同篇幅、语气与结构。布局、色彩、排版与动效均保持所述不变。
+将全部文案、图片路径与链接统一存放在单个内容文件（例如 `src/content.ts`）中并按区块分键，以便日后无需改动组件即可替换内容。
 
-## 设计
-### 颜色
-- 纸白（Paper white）`#FFFFFF` — 页面底色、卡片、表格
-- 暖色带（Warm band）`#F6F3EC` — 披露信息带、结论框、订阅卡片
-- 墨色（Ink）`#1B211D` — 标题、正文、表格线
-- 石板绿（Slate green）`#55605A` — 次要文本、元信息、脚注
-- 评分绿（Score green）`#0E7C4A` — 评分、最佳推荐绶带、优点勾选、主按钮
-- 绿色浅底（Green tint）`#E3F0E6` — 评分徽章填充和高亮行底色
-- 细线色（Hairline）`#E5E1D4` — 表格边框、分隔线、卡片边缘
-- 柔和红（Muted red）`#B0433B` — 仅用于缺点 X 图标，克制使用
+## 设计规范
+### 色彩
+- 纸白 `#FFFFFF` — 页面底色、卡片与表格
+- 暖纸带 `#F6F3EC` — 声明带、终评框与订阅卡片
+- 深墨 `#1B211D` — 标题、正文与表格分割线
+- 板岩绿灰 `#55605A` — 次要文字、元信息与脚注
+- 评分绿 `#0E7C4A` — 评分数字、最佳推荐缎带、优点勾号与主按钮
+- 浅绿底 `#E3F0E6` — 评分徽章填充与高亮行底色
+- 细线米灰 `#E5E1D4` — 表格边框、分隔线与卡片描边
+- 暗砖红 `#B0433B` — 仅用于缺点 X 图标，克制使用
 
-### 字体排印
-- 展示字体：标题、结论陈述：Newsreader（OFL），字重 400/600/700
-- 正文字体：段落、表格文本、按钮：Figtree（OFL），字重 400/500/600/700
-- 数字字体：评分、价格、眉题、元数据：Spline Sans Mono（OFL），字重 500/700
+### 字体排版
+- 展示字体：标题与终评宣言：Newsreader (OFL)，字重 400/600/700
+- 正文字体：段落、表格文字与按钮：Figtree (OFL)，字重 400/500/600/700
+- 数据字体：评分、价格、眉标与元信息：Spline Sans Mono (OFL)，字重 500/700
 
 ### 布局与动效
-- 间距：8px 基础网格。外壳最大宽度 1080px，桌面端两侧内边距 32px，移动端 20px。页头高 88px，底部有 1px 墨色分隔线。区块在桌面端垂直内边距 88px，移动端 64px。表格单元格垂直内边距 16px；正文每行最多 64 个字符。
-- 圆角：卡片、按钮、输入框和照片均为 2px — 接近方形的编辑风格。唯一的圆形是 64px 的圆形评分徽章；最佳推荐绶带是锐利的矩形。
-- 动效：首屏卡片堆叠在加载时从 6 度张开状态归位到静止旋转角度，历时 500ms；顶部卡片在悬停时上浮 4px。
-- 动效：表格排序时，行以 220ms 的淡入上升交错重新渲染；激活的表头下划线滑动 200ms。
-- 动效：当评测头部滚动进入视口时，子评分条在 600ms 内从 0 填充到其数值。
-- 动效：区块在滚动时一次性显现，上移 12px 并淡入 420ms，交错 60ms。
-- 动效：在 prefers-reduced-motion 下，上述所有动画都变为瞬时状态切换，无任何移动；所有交互保持完全可用。
-- 图像：一个影棚布景，六张照片，一种调色：无品牌通用产品居中放置在暖中性无缝背景（#EFEAE2）上，左侧柔和漫射日光，带有轻柔接触阴影，50mm 镜头，六张照片的缩放和裁切保持一致。任何产品上不得出现文字、字母、数字、标志或品牌标记；除自然散落的少量咖啡豆外，不得有其他道具；不得出现人物。
+- 间距：8px 基准网格。容器最大宽度 1080px，桌面端左右内边距 32px，移动端 20px。刊头高 88px 配底部 1px 深墨细线。区块上下内边距桌面端 88px，移动端 64px。表格单元格上下内边距 16px；正文每行不超过 64 字符。
+- 圆角：卡片、按钮、输入框与照片统一 2px 极微圆角——近方正的纸媒编辑气质。全站唯一圆形是 64px 评分徽章；最佳推荐缎带为利落直角矩形。
+- 动效：加载时首屏叠卡在 500ms 内从 6 度展开态落定至静止角度；顶层卡片悬停上浮 4px。
+- 动效：表格排序重渲染行项时以 220ms 淡入上移错峰呈现；激活表头下划线在 200ms 内滑动切换。
+- 动效：评测页头部滚入视口时，四条细分评分条在 600ms 内从 0 填充至对应分值。
+- 动效：区块随滚动仅显现一次，伴随 12px 上浮与 420ms 淡入，错峰 60ms。
+- 动效：在 prefers-reduced-motion 下上述所有动效转为无位移即时切换，全部交互保持完整可用。
+- 图像风格：单一影棚、六张实拍、统一调色：六款通用无品牌器物居中置于暖中性无缝背景纸（#EFEAE2）上，左侧柔光自然漫射、底部轻柔接触阴影、50mm 镜头、完全一致的比例与构图裁切。任何产品表面均无文字、字母、数字、标志或品牌印记；除必要处散落几颗咖啡豆外不加多余道具；不出现人物。
 
 ## 页面与区块
-### [BRAND] — [CATEGORY]，评分（`index.html`）
-1. **报头、主视觉与披露声明** — 报头（88px，白色，底部 1px 墨色分隔线）：[BRAND] 使用 Newsreader 700 字重，其下嵌入等宽小标题 'INDEPENDENT · UNPAID · SAMPLE DATA'；导航锚点 Compare、Guide、FAQ；右对齐的评分绿色按钮 'Subscribe'。主视觉：左栏 — Spline Sans Mono 小标题 'THE BEST-OF LIST'；H1 使用 Newsreader 700 字重 'The 6 best [CATEGORY] we've tested.'；导语 'Six products, forty rounds each, one green score that has to be earned. [MOTTO]' 按默认值撰写；按钮：绿色实心 'See the comparison table' 和文字链接 'How we score ↓'。右栏 — 精选卡片堆叠：三张卡片像候选名单一样扇形展开，最前面的卡片展示获胜产品的照片、名称 'Fernway Ceramic No. 2'、适用标签 'Best overall'，以及一个 64px 的圆形评分徽章，显示 9.4；后面两张卡片分别以 5 度和 -4 度倾斜露出，展示第二和第三产品的照片。披露声明带直接位于主视觉下方，置于暖色带上，带有一个 Info 图标：'Demo disclosure — [BRAND] is a fictional publication. The products, scores, verdicts and “tested” claims on this page are invented samples for a website template; buttons link nowhere and nothing is earned.'
-   布局：12 列网格：主视觉文案位于第 1–7 列，卡片堆叠位于第 8–12 列，最前面的卡片为 4:3 比例，后面两张向上偏移并旋转。报头内容与外壳共用。移动端：文案在前，然后卡片堆叠缩放至 78vw，仅最前面卡片的徽章与其顶部边缘重叠；按钮全宽堆叠，高度 48px。
-   动效：卡片堆叠在加载时从 6 度展开状态在 500ms 内归位；最前面的卡片悬停时上浮 4px；小标题、H1、导语和按钮以 60ms 的错峰上升 12px；披露声明带最后淡入。
-2. **对比表格** — Spline Sans Mono 小标题 'THE LINEUP'；Newsreader 标题 'Compare all six.'。列：产品（照片缩略图、名称、适用标签）、冲泡品质、易用性、做工、性价比、总分，以及末尾的 ArrowRight。按表格顺序排列的行：'Fernway Ceramic No. 2 — Best overall — $42'；'Copperline Glass Cone — Best for watching the bed — $34'；'Halcyon Steel Dripper — Best for travel — $38'；'Brewer & Oakes Classic — Best budget — $19'；'Northline Twin-Cup — Best for two — $44'；'Pinecrest Porcelain Tower — The splurge — $79'。每个评分单元格均为等宽字体，保留一位小数；Fernway 行带有绿色浅底填充、左边缘一个评分绿色的 'BEST PICK' 缎带标签，其总分单元格采用 64px 徽章样式。五个评分列在点击表头时排序；活动表头显示填充的 ArrowUpDown 和下划线。点击行内任意位置打开 ./review.html?id=fernway-ceramic-no-2（其他行对应匹配的 slug）。表格下方脚注：'Overall scores weight brew quality 50%, ease of use 20%, build 15%, value 15%. All figures and weights are invented samples.'
-   布局：全外壳表格，1px 细线分隔，16px 单元格内边距，表头行使用等宽大写、12px 字距。行悬停时提升为绿色浅底背景。低于 640px 时，相同数据渲染为堆叠卡片：照片和名称在左，五个评分作为等宽行，获胜者带缎带，点击卡片打开评测。
-   动效：排序时以 220ms 淡入上升错峰重新渲染行；活动表头下划线滑动 200ms；行在首次滚动时以 40ms 错峰显示一次。
-3. **购买指南与评分方法** — 小标题 'BEFORE YOU BUY'；Newsreader 标题 'Four questions before you spend.' 四个编号步骤，每个两行：'01 How many cups a morning? — One sleeper or a household of five changes the size and the price band.'；'02 Paper or cloth filters? — Rib depth and drain speed follow from the filter; decide before the dripper.'；'03 Where will it live? — Counter space, cabinet height, and whether it can stay out full-time.'；'04 What's your ceiling? — Set the budget first; this list proves the $19 cone is genuinely competitive.' 暖色带上的侧边卡片，小标题 'HOW WE SCORE'：四项标准及权重 — 'Brew quality 50% · Ease of use 20% · Build 15% · Value 15%' — 四条细示例条，以及文字 'Four sub-scores roll up to the overall. Weights and figures are invented samples for this template.'
-   布局：7/5 分割：步骤为单列编号行，使用等宽数字和细线分隔；评分卡片在桌面端粘性定位在列顶部。移动端：步骤在前，然后卡片。
-   动效：示例条在显示时以 600ms 填充至 50/20/15/15；步骤以 60ms 错峰显示。
-4. **新闻通讯** — 暖色带，居中卡片：Spline Sans Mono 小标题 'THE DISPATCH'；Newsreader 标题 'One email a month. Zero hype.'；文案 'New [CATEGORY] scores, price drops worth knowing, and the occasional retraction — from [BRAND], for [AUDIENCE].' 电子邮件输入框和绿色 'Subscribe' 按钮。提交时，本地验证地址并将表单替换为 'Saved in your browser — this demo doesn't send email.'，带 Check 图标和 'Change address' 链接，点击后恢复预填的表单。
-   布局：卡片最大宽度 560px，2px 圆角，1px 细线边框，32px 内边距；桌面端输入框和按钮内联，移动端堆叠；确认信息为 aria-live='polite'。
-   动效：确认信息以 240ms 交叉淡入；按钮点击时下压 1px；其他无动效。
-5. **FAQ 与页脚** — FAQ 'Asked before buying.' 作为四个 details/summary 项：'Do companies pay for placement?' — 'No. This is a fictional demo publication; scores, verdicts and “tested” claims are invented samples, and no button earns a cent.'；'Why one decimal place?' — 'The overall is a weighted roll-up of the four sub-scores shown in the table note — all sample math.'；'Do you keep review samples?' — 'In the demo's story, everything goes back. In reality there is no story: the products are invented.'；'How often does the table change?' — 'This demo has no schedule and shows no dates — whoever deploys the template rewrites the copy.' 页脚为白色，顶部 1px 墨色分隔线：[BRAND] 使用 Newsreader 700 字重，下方为格言 '[MOTTO]'，导航锚点（Compare、Guide、FAQ、Subscribe），文字 'A fictional review publication built as a website template. Every score on this site is an invented sample.'，'© [BRAND]' 不含年份，以及可选的 [CREDIT] 链接。
-   布局：FAQ 单列最大宽度 760px，带 1px 细线分隔和切换时的加号/减号旋转；页脚分两行 — 品牌块在左，导航在右 — 移动端堆叠。
-   动效：FAQ 切换时 160ms 的箭头旋转，无可能裁剪文本的高度动画；页脚静态。
+### [BRAND] — [CATEGORY] 实测评分（`index.html`）
+1. **刊头、首屏与示例声明** — 刊头（88px 高，纯白底，底部 1px 深墨线）：左侧为 Newsreader 700 排印的 [BRAND]，下方紧贴等宽眉标「独立评测 · 无赞助 · 示例数据」；导航锚点为「横向对比」「选购指南」「常见问题」；右侧为评分绿按钮「订阅简报」。首屏：左栏——Spline Sans Mono 眉标「年度优选榜单」；Newsreader 700 主标题「我们实测过的 6 款最佳 [CATEGORY]。」；导语「六款器物、每款四十轮冲煮、一枚靠实力挣来的绿色高分。[MOTTO]」（按默认值编写）；按钮为实心评分绿「查看对比表」与文字链接「了解评分方法 ↓」。右栏——优选叠卡展示：三张卡片如入围清单般呈扇形错落，最前方卡片展示冠军产品照、名称「Fernway 陶瓷 2 号」、标签「综合最佳」及读数为 9.4 的 64px 圆形评分徽章；后方两张分别以 5 度与 -4 度探出第二、三名产品照片。首屏正下方紧接暖纸带示例声明栏（带 Info 图标）：「演示声明——[BRAND] 为虚构评测刊物。本页产品、评分、终评与『实测』表述均为网站模板虚构示例；按钮不产生外跳亦无任何佣金收益。」
+   布局：12 列网格：首屏文案占第 1–7 列，叠卡占第 8–12 列，前卡采用 4:3 比例，后两张略微上偏并旋转。刊头内容与主体共用容器宽度。移动端：文案置顶，随后叠卡按 78vw 缩放展示且仅前卡徽章叠于顶边；按钮全宽纵向堆叠，高 48px。
+   动效：加载时叠卡 500ms 内自 6 度展开落定；前卡悬停上浮 4px；眉标、H1、导语与按钮上浮 12px 错峰 60ms；声明带最后淡入。
+2. **横向对比表** — Spline Sans Mono 眉标「参评阵容」；Newsreader 标题「六款同台对比。」表格列为：产品（缩略图、名称、适用标签）、萃取表现、易用度、做工质感、性价比、总分，以及尾列 ArrowRight。按默认表序展示六行：「Fernway 陶瓷 2 号 — 综合最佳 — $42」；「Copperline 玻璃锥杯 — 观粉最佳 — $34」；「Halcyon 精钢滤杯 — 差旅首选 — $38」；「Brewer & Oakes 经典款 — 高性价比 — $19」；「Northline 双杯滤架 — 双人共享 — $44」；「Pinecrest 瓷塔手冲架 — 进阶奢选 — $79」。每个分值格使用等宽字体保留一位小数；Fernway 行填充浅绿底、左侧边缘嵌评分绿「最佳推荐」缎带标签，且总分格沿用 64px 圆形徽章样式。五个分值列点击表头即可排序；激活列显示着色 ArrowUpDown 与下划线。点击任意行均可打开 ./review.html?id=fernway-ceramic-no-2（其余对应各自 slug）。表下注脚：「总分按萃取表现 50%、易用度 20%、做工质感 15%、性价比 15% 加权计算。所有分值与权重均为虚构示例。」
+   布局：全容器宽表格配 1px 细线米灰边框、16px 单元格内边距，表头采用 12px 大写加宽字距等宽字。行悬停泛起浅绿底。低于 640px 时同一数据渲染为堆叠卡片：左侧照片与名称，五项评分排成等宽横排，冠军卡带推荐缎带，点击整卡进入评测页。
+   动效：排序时行项以 220ms 淡入上移错峰重排；激活表头下划线滑动 200ms；首次滚入视口时各行以 40ms 错峰显现一次。
+3. **选购指南与评分方法** — 眉标「下单之前」；Newsreader 标题「掏钱前先问自己四个问题。」四条编号步骤（每条两行）：「01 每天早上冲几杯？— 独享一杯还是全家五口，直接决定滤杯口径与预算区间。」；「02 用滤纸还是法兰绒？— 肋骨深度与下水流速都跟着滤材走，先定滤材再挑滤杯。」；「03 它平时摆在哪里？— 衡量台面空间、吊柜高度，以及是否打算常驻台面。」；「04 你的预算上限是多少？— 先划好预算红线；这份榜单足以证明 $19 的入门锥杯同样能打。」侧边暖纸带卡片，眉标「评分机制」：列出四项维度与权重——「萃取表现 50% · 易用度 20% · 做工质感 15% · 性价比 15%」——配四条纤细示意进度条及说明「四项细分得分汇总为总分。权重与数据均为本模板虚构示例。」
+   布局：7/5 分栏：左侧编号步骤单列排布，配等宽序号与细线分隔；右侧评分卡片在桌面端吸顶固定。移动端先展示步骤，再展示评分卡片。
+   动效：显现时四条示意进度条在 600ms 内分别填充至 50/20/15/15；步骤以 60ms 错峰显现。
+4. **简报订阅** — 暖纸带居中卡片：Spline Sans Mono 眉标「每月通讯」；Newsreader 标题「每月一封，零噱头。」；文案「全新 [CATEGORY] 实测评分、值得留意的降价动态，以及偶尔的更正勘误——来自 [BRAND]，写给 [AUDIENCE]。」配邮箱输入框与评分绿「订阅」按钮。提交时本地校验邮箱格式，成功后将表单替换为带 Check 图标的「已保存在你的浏览器中——本演示不会发送邮件。」及「更换邮箱」链接（点击恢复已预填表单）。
+   布局：卡片最大宽度 560px、2px 圆角、1px 细线边框、32px 内边距；桌面端输入框与按钮同行排列，移动端纵向堆叠；确认区域设置 aria-live='polite'。
+   动效：确认态 240ms 内交叉淡入；按钮点击下压 1px；其余元素保持静止。
+5. **常见问题与页脚** — 常见问题「购买前常被问到。」包含四个 details/summary 折叠项：「品牌方可以付费上榜吗？」—「不可以。这是一家虚构演示评测刊物；评分、终评与『实测』表述皆为虚构示例，任何按钮都不赚取分文。」；「为什么总分保留一位小数？」—「总分是由表格注脚所示的四项细分得分加权汇总而来——全部为示例算式。」；「评测样机会留下来吗？」—「在演示设定里，样机悉数退回。现实中并无样机，这些产品均属虚构。」；「榜单多久更新一次？」—「本演示不设更新排期，也不显示任何日期——部署本模板的人可按需改写全部内容。」纯白底页脚配顶部 1px 深墨线：Newsreader 700 排印 [BRAND] 下方附信条「[MOTTO]」、导航锚点（横向对比、选购指南、常见问题、订阅简报）、说明行「作为网站模板打造的虚构评测刊物。本站所有评分均为虚构示例。」、不带年份的「© [BRAND]」以及可选 [CREDIT] 链接。
+   布局：常见问题单列最大宽度 760px，1px 细线分隔，切换时加减号/箭头旋转；页脚分两行——左为刊头块、右为导航，移动端纵向堆叠。
+   动效：折叠切换时箭头旋转 160ms，不做可能裁切文字的高度动画；页脚保持静止。
 
-### 评测 — [BRAND] (`review.html`)
-1. **评测页头部** — 读取 ?id=，若缺失则回退到第一个产品；页面标题变为产品名称。面包屑链接 '← All [CATEGORY]' 指向 ./index.html#compare。左侧：产品照片以 4:3 比例置于细线边框中。右侧：绿色调的 best-for 标签芯片；产品名用 Newsreader 700（默认产品为 'Fernway Ceramic No. 2'）；价格用等宽字体（'$42 · sample'）；64px 圆形评分徽章显示 Overall 9.4；四条子评分条——Brew quality 9.6、Ease of use 9.2、Build 9.0、Value 9.4——每条均为细线轨道配 score-green 填充、等宽标签和等宽数值；以及一个文本链接 'Read the verdict ↓' 向下锚定。
-   布局：12 列网格：照片占第 1–5 列，评分占第 6–12 列。评分条高 8px，数值右对齐；徽章位于名称右上角。移动端：照片优先全宽显示，然后是评分区块。
-   动效：当头部进入视口时，评分条在 600ms 内从 0 填充到其数值；照片从 scale 1.02 归位；徽章在 400ms 内计数一次——在减少动态效果模式下全部即时呈现。
-2. **评测正文** — 每个产品两段，为默认产品撰写并存储在 content.ts 中。Fernway Ceramic No. 2——第一段：'Forty brews in, the Fernway's thick walls still hold heat like a kiln. The spiral ribs sit high, so the bed drains evenly even on a fast pour, and the throat fits both the bundled carafe and most mugs we tried. It drank a fifteen-second pour window without stalling once.' 第二段：'It is not the cheapest cone on the shelf, and the matte glaze shows water spots if you air-dry it. But five brews in a row landed within half a point of each other on the cupping table — no other cone here came close to that consistency.' 对于其余五条记录，在 content.ts 中撰写两段同等具体度的文字（Copperline 的可见性、Halcyon 的可收纳性、Oakes 的价格诚实度、Twin-Cup 的双出水口、Pinecrest 的香气）。
-   布局：单列最大宽度 680px，每行 64 字符，每段第一句用 Newsreader 400 斜体作为导语效果，段落之间用细线分隔。
-   动效：标准的每次滚动显现，上移 12px。
-3. **优缺点** — 两列，中间用细线分隔。优点在 score-green 的 Check 图标下，每个产品四条——Fernway 的为：'Even extraction across pour speeds'；'Heat-holding thick ceramic'；'Fits most carafes and mugs'；'Consistent cup to cup'。缺点在柔和红色的 X 图标下，每个产品两条——'Premium price'；'Matte glaze shows water spots'。在 content.ts 中按此密度为每条记录存储四条优点和两条缺点。
-   布局：桌面端两等列，移动端堆叠且优点在前；列表行间距 16px；无卡片外框，仅用分隔线。
-   动效：显现时图标以 1.1 缩放弹出，40ms 交错。
-4. **结论框与下一篇评测** — 暖色带卡片：Spline Sans Mono 眉题 'THE VERDICT'；两句话用 Newsreader 600——Fernway 的为：'The cone we'd buy with our own money: forgiving, consistent, and built to outlast the counter it sits on. Best for brewers who want one dripper that makes every morning boring in the best way.' 每个产品存储一条结论。下方一行：一个绿色描边的 'Check price — demo' 锚点指向 '#'，以及一个文本链接 'Read the next review →' 按表格顺序循环到下一个产品并回绕到第一个。
-   布局：卡片最大宽度 680px，2px 圆角，1px 细线边框，32px 内边距；锚点下方 12px 处的小型大写演示说明 'sample link, goes nowhere'。
-   动效：卡片以标准上移动效显现；下一篇评测链接仅在悬停时显示下划线。
-5. **页脚** — 首页的共享页脚逐字重复：带座右铭的报头区块、导航锚点、虚构出版物声明、不带年份的 '© [BRAND]'，以及可选的 [CREDIT] 链接。
-   布局：与首页页脚完全相同。
-   动效：静态。
+### 评测详情 — [BRAND]（`review.html`）
+1. **评测页头部** — 读取 ?id= 并默认回退至第一款产品；页面标题切换为对应产品名称。面包屑链接「← 全部 [CATEGORY]」指向 ./index.html#compare。左侧：细线框内的 4:3 产品照片。右侧：浅绿底适用标签胶囊；Newsreader 700 产品名（默认「Fernway 陶瓷 2 号」）；等宽价格「$42 · 示例」；展示总分 9.4 的 64px 圆形评分徽章；四条细分评分条——萃取表现 9.6、易用度 9.2、做工质感 9.0、性价比 9.4——每条均为细线轨道配评分绿填充、等宽标签与等宽数值；以及向下跳转的文字链接「直达终评 ↓」。
+   布局：12 列网格：照片占第 1–5 列，评分块占第 6–12 列。评分条高 8px、数值右对齐；圆形徽章位于产品名右上方。移动端照片全宽置顶，下方接评分块。
+   动效：头部进入视口时，评分条在 600ms 内自 0 填充至分值；照片从 scale 1.02 落定；徽章数字 400ms 递增一次——减弱动态下全部即时呈现。
+2. **评测正文** — 每款产品配两段正文，按默认值编写并存入 content.ts。Fernway 陶瓷 2 号——第一段：「冲煮四十轮之后，Fernway 厚实的瓷壁依然像窑炉一样锁温。螺旋肋骨位置偏高，即便注水偏快粉床也能均匀下水，底孔尺寸既贴合自带分享壶，也稳坐我们试过的大多数马克杯。面对十五秒宽幅注水窗口，它从未堵塞。」第二段：「它绝非货架上最便宜的滤杯，哑光釉面自然晾干后也容易留下水渍。但连续五杯盲测在杯测桌上分差不到半分——同场没有另一只滤杯能接近这种稳定性。」其余五款在 content.ts 中同样撰写两段同等细致度的评测（Copperline 的可视粉床、Halcyon 的便携收纳、Oakes 的实在定价、Twin-Cup 的双流嘴设计、Pinecrest 的香气聚拢）。
+   布局：单列最大宽度 680px、每行约 64 字符，每段首句采用 Newsreader 400 斜体作导语视觉强调，两段之间以细线分隔。
+   动效：标准随滚动单次显现，伴随 12px 上浮。
+3. **优点与缺点** — 双列布局，中间以细线分隔。优点列于评分绿 Check 图标下，每款四条——Fernway 为：「不同注水流速下萃取均匀」「厚陶瓷杯壁保温出色」「兼容多数分享壶与马克杯」「杯杯出品高度稳定」。缺点列于暗砖红 X 图标下，每款两条——「定价偏高」「哑光釉面易显水渍」。在 content.ts 中按同等密度为每款产品保存四条优点与两条缺点。
+   布局：桌面端双列等宽，移动端优点在前纵向堆叠；列表行间距 16px；不加卡片外框，仅靠分隔线区隔。
+   动效：显现时图标以 40ms 错峰轻弹至 1.1 倍缩放。
+4. **终评框与下一篇评测** — 暖纸带卡片：Spline Sans Mono 眉标「编辑终评」；Newsreader 600 两句总结——Fernway 为：「这是我们会自掏腰包买回家的滤杯：容错高、出品稳，耐用得足以陪伴厨房台面多年。最适合只想买一只滤杯、让每个清晨以最美好方式稳稳重复的居家冲煮者。」为每款产品存储专属终评。下方一行放置评分绿描边「查看价格 — 演示」锚点（链接至 '#'）及文字链接「阅读下一篇评测 →」（按表格顺序切换至下一款并在末尾循环回首款）。
+   布局：卡片最大宽度 680px、2px 圆角、1px 细线边框、32px 内边距；锚点下方以 12px 小字注明「示例链接，无跳转」。
+   动效：卡片采用标准上浮显现；下一篇评测链接仅在悬停时显现下划线。
+5. **页脚** — 完整复用首页共享页脚：刊头与信条块、导航锚点、虚构刊物声明行、不带年份的「© [BRAND]」，以及可选的 [CREDIT] 链接。
+   布局：与首页页脚完全一致。
+   动效：静止。
 
-## 资产
+## 素材
+- image：榜首产品照。下载 https://media.vibefather.ai/assets/80f9cd3d-d998-4ace-b2f8-75426c69a114/fernway-ceramic.webp 至 public/images/fernway-ceramic.webp。Alt：「暖中性背景前置于玻璃分享壶上的哑光象牙白陶瓷手冲滤杯。」用于首屏叠卡前卡、对比表及 Fernway 评测页。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；在 ASSETS.md 中如实记录该署名。
+- image：第二款产品照。下载 https://media.vibefather.ai/assets/80f9cd3d-d998-4ace-b2f8-75426c69a114/copperline-glass.webp 至 public/images/copperline-glass.webp。Alt：「配纤细铜环、置于分享壶上的透明玻璃手冲滤杯。」用于首屏叠卡后卡、对比表行及 Copperline 评测页。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；在 ASSETS.md 中如实记录该署名。
+- image：第三款产品照。下载 https://media.vibefather.ai/assets/80f9cd3d-d998-4ace-b2f8-75426c69a114/halcyon-steel.webp 至 public/images/halcyon-steel.webp。Alt：「架在小号不锈钢杯上的拉丝不锈钢折叠手冲滤杯。」用于首屏叠卡后卡、对比表行及 Halcyon 评测页。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；在 ASSETS.md 中如实记录该署名。
+- image：第四款产品照。下载 https://media.vibefather.ai/assets/80f9cd3d-d998-4ace-b2f8-75426c69a114/brewer-oakes.webp 至 public/images/brewer-oakes.webp。Alt：「置于玻璃分享壶上的燕麦色斑点炻瓷手冲滤杯。」用于对比表行及 Brewer & Oakes 评测页。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；在 ASSETS.md 中如实记录该署名。
+- image：第五款产品照。下载 https://media.vibefather.ai/assets/80f9cd3d-d998-4ace-b2f8-75426c69a114/northline-twin.webp 至 public/images/northline-twin.webp。Alt：「横架在两只小陶瓷杯上的宽口双流陶瓷滤杯。」用于对比表行及 Northline 评测页。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；在 ASSETS.md 中如实记录该署名。
+- image：第六款产品照。下载 https://media.vibefather.ai/assets/80f9cd3d-d998-4ace-b2f8-75426c69a114/pinecrest-tower.webp 至 public/images/pinecrest-tower.webp。Alt：「配车旋胡桃木底座的高身白瓷手冲滤塔。」用于对比表行及 Pinecrest 评测页。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；在 ASSETS.md 中如实记录该署名。
+- icon：安装 lucide-react (ISC) 并仅使用 Check、X、ArrowRight、ArrowUpDown 与 Info。不绘制品牌标志；圆形评分徽章仅为圆框内的文字排版而非图标。在 ASSETS.md 中记录包名与许可。
+- font：通过 @fontsource/newsreader (OFL-1.1) 自托管 Newsreader 400（含斜体）、600 与 700。在 ASSETS.md 中记录包名与许可；禁止使用字体 CDN。
+- font：通过 @fontsource/figtree (OFL-1.1) 自托管 Figtree 400/500/600/700。在 ASSETS.md 中记录包名与许可；禁止使用字体 CDN。
+- font：通过 @fontsource/spline-sans-mono (OFL-1.1) 自托管 Spline Sans Mono 500/700 并为评分列开启等宽数字。在 ASSETS.md 中记录包名与许可；禁止使用字体 CDN。
 
-- 图片：Winner 的产品照片。将 https://media.vibefather.ai/assets/80f9cd3d-d998-4ace-b2f8-75426c69a114/fernway-ceramic.webp 下载到 public/images/fernway-ceramic.webp。Alt：'A matte ivory ceramic pour-over dripper on a glass carafe against a warm neutral backdrop.' 用于 hero 堆叠的前卡、对比表格和 Fernway 评测页。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请在 ASSETS.md 中记录该确切署名。
-- 图片：第二张产品照片。将 https://media.vibefather.ai/assets/80f9cd3d-d998-4ace-b2f8-75426c69a114/copperline-glass.webp 下载到 public/images/copperline-glass.webp。Alt：'A clear glass pour-over dripper with a slim copper ring resting on a carafe.' 用于 hero 堆叠的后卡、表格行和 Copperline 评测。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请在 ASSETS.md 中记录该确切署名。
-- 图片：第三张产品照片。将 https://media.vibefather.ai/assets/80f9cd3d-d998-4ace-b2f8-75426c69a114/halcyon-steel.webp 下载到 public/images/halcyon-steel.webp。Alt：'A brushed stainless-steel folding pour-over dripper standing on a small steel mug.' 用于 hero 堆叠的后卡、表格行和 Halcyon 评测。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请在 ASSETS.md 中记录该确切署名。
-- 图片：第四张产品照片。将 https://media.vibefather.ai/assets/80f9cd3d-d998-4ace-b2f8-75426c69a114/brewer-oakes.webp 下载到 public/images/brewer-oakes.webp。Alt：'A speckled stoneware pour-over dripper in an oatmeal glaze on a glass carafe.' 用于表格行和 Brewer & Oakes 评测。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请在 ASSETS.md 中记录该确切署名。
-- 图片：第五张产品照片。将 https://media.vibefather.ai/assets/80f9cd3d-d998-4ace-b2f8-75426c69a114/northline-twin.webp 下载到 public/images/northline-twin.webp。Alt：'A wide double ceramic dripper resting over two small ceramic cups.' 用于表格行和 Northline 评测。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请在 ASSETS.md 中记录该确切署名。
-- 图片：第六张产品照片。将 https://media.vibefather.ai/assets/80f9cd3d-d998-4ace-b2f8-75426c69a114/pinecrest-tower.webp 下载到 public/images/pinecrest-tower.webp。Alt：'A tall porcelain pour-over tower on a turned walnut base.' 用于表格行和 Pinecrest 评测。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请在 ASSETS.md 中记录该确切署名。
-- 图标：安装 lucide-react（ISC），仅使用 Check、X、ArrowRight、ArrowUpDown 和 Info。不要绘制任何品牌标志；评分徽章是圆圈中的文字，不是图标。请在 ASSETS.md 中记录该包和许可证。
-- 字体：通过 @fontsource/newsreader（OFL-1.1）自托管 Newsreader 400（含斜体）、600 和 700。请在 ASSETS.md 中记录该包和许可证；不要使用字体 CDN。
-- 字体：通过 @fontsource/figtree（OFL-1.1）自托管 Figtree 400/500/600/700。请在 ASSETS.md 中记录该包和许可证；不要使用字体 CDN。
-- 字体：通过 @fontsource/spline-sans-mono（OFL-1.1）自托管 Spline Sans Mono 500/700，并为评分列启用等宽数字。请在 ASSETS.md 中记录该包和许可证；不要使用字体 CDN。
-
-## 不要做
-- 不使用真实产品、品牌、评测出版物或商店：每个产品名称、价格、评分、结论和“实测”声明都是虚构的，披露条和页脚会显著说明这一点。
-- 产品照片是 AI 生成的中性背景通用物件，无可读的品牌、标签、文字或标志；六张照片必须共用同一套影棚设置——相同无缝背景、相同光线、相同比例。
-- 任何地方都不出现日期或年份：没有“更新”时间戳、没有发布日期、没有版权年份、没有基于访客时钟的相对时间逻辑。
-- 订阅通讯仅限本地：表单不提交到任何地方，无服务、无 API、无分析；持久化到 localStorage 并校验恢复的数据。
-- “Check price”和票券式锚点仅链接到“#”，并明确标注为演示；绝不伪造真实店面或联盟重定向。
-- 无后端、服务器代码、数据库、认证或外部请求。静态输出在 dist/ 中，由单一构建命令生成，使用相对路径。
-- 仅通过列出的 Fontsource 包自托管字体；绝不加载 Google Fonts、Adobe Fonts 或任何 CDN 样式表或脚本。
-- 生产环境无 source map，不将 src/ 复制到 dist/，保持 dist/ 在 20 MB 以下，并保持 Vite 的 base 为相对路径。
-- 不使用 Unsplash、Pexels、Pixabay、Google Images、占位图服务或热链接文件；仅使用六张生成的图片。
-- 每个内部链接都是文件名（./index.html#compare、./review.html?id=…）或页内锚点，绝不用裸目录；不带 id 打开 review.html 时显示第一个产品，绝不显示未找到状态。
-- 绿色仅保留给评分、推荐和优点——绝不用于通用装饰；缺点仅使用柔和的红色图标。
-- 对比表必须保持键盘和屏幕阅读器可用：可排序表头是带 aria-sort 的按钮，行是可聚焦链接，重新排序绝不困住焦点。
-- 尊重 prefers-reduced-motion：条形填充、徽章计数和行重新排序变为即时状态变化；每个交互保持功能正常。
-- 所有文案保持美式英语，并从 [BRAND] 和 [BRAND_SLUG] 派生订阅通讯存储键和 slug，以便替代变量值绝不留下默认品牌残留。
-- 不做 SEO 工作：无 meta 描述、Open Graph 标签、JSON-LD、站点地图或关键词堆砌标题。带 [BRAND] 的普通标题和 favicon 就足够。
-- 网站必须在 1440×900 和 390×844 下渲染，控制台零错误，包括查询路由的评测页面和表格的移动端卡片布局。
+## 禁忌事项
+- 禁止出现真实产品、品牌、评测媒体或电商平台：所有产品名、价格、评分、终评与「实测」表述皆为虚构，且声明带与页脚须醒目告知。
+- 产品照片须为中性背景上的 AI 生成通用器物，不含可读品牌、标签、文字或标志；全部六张须共享同一影棚布景——相同无缝背景、光线与比例。
+- 全站任何位置不得出现日期或年份：无「更新于」时间戳、无发布日期、无版权年份、无基于访客时钟的相对时间逻辑。
+- 简报订阅仅限本地：不向任何地址提交表单，无外部服务、API 或埋点统计；仅持久化至 localStorage 并校验恢复数据。
+- 「查看价格」及购买类锚点仅链接至 '#' 并明确标注为演示；绝不伪造真实商城或返利跳转。
+- 无后端、服务端代码、数据库、登录认证或外部请求。通过单一构建命令在 dist/ 输出使用相对路径的静态文件。
+- 仅通过列明的 Fontsource 包自托管字体；严禁加载 Google Fonts、Adobe Fonts 或任何 CDN 样式表与脚本。
+- 生产环境不输出 source maps，不将 src/ 复制进 dist/，保持 dist/ 体积小于 20 MB，并保持 Vite 相对路径 base。
+- 禁止使用 Unsplash、Pexels、Pixabay、Google Images、占位图服务或外链热图；仅使用指定的六张生成照片。
+- 所有站内链接须为文件名（./index.html#compare、./review.html?id=…）或页内锚点，绝不使用裸目录链接；无 id 参数打开 review.html 时直接展示第一款产品，绝不出现未找到页面。
+- 评分绿仅专用于评分、优选与优点——绝不拿来泛用装饰；缺点仅在 X 图标上使用暗砖红。
+- 对比表必须保持完整的键盘与屏幕阅读器可用性：可排序表头须为带 aria-sort 的按钮，表格行为可聚焦链接，重排时不得陷入焦点陷阱。
+- 遵循 prefers-reduced-motion：评分条填充、徽章计数与行重排均转为即时状态切换，全部交互保持完整可用。
+- 保持全站文案自然一致，并从 [BRAND] 与 [BRAND_SLUG] 派生订阅存储键与 slug，确保替换变量后不残留任何默认品牌痕迹。
+- 不做 SEO 堆砌：无需 meta descriptions、Open Graph 标签、JSON-LD、站点地图或关键词堆砌标题。含 [BRAND] 的简洁 title 与 favicon 即可。
+- 站点须在 1440×900 与 390×844 下零控制台报错正常渲染，包括查询参数路由的评测详情页与对比表的移动端卡片布局。
 
 ---
-— Prompt by VibeFather · https://vibefather.ai/t/product-review-blog · CC BY-NC 4.0 (non-commercial; commercial use needs a VibeFather Pro license) · Request removal: https://vibefather.ai/takedown
+— Prompt by VibeFather · https://vibefather.ai/t/product-review-blog · CC BY-NC 4.0（非商业使用；商业用途需 VibeFather Pro 许可）· 申请下架：https://vibefather.ai/takedown

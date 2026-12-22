@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/christmas-website-decorator-kit?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/christmas-website-decorator-kit/c4474750-46ff-451c-abc6-252ab48a8b20/webp.3740153dfc.webp" width="100%" alt="Christmas Website Decorator Kit — Universal Website Christmas Decorator &amp; Overlay Studio built by GPT-6.3 Astra"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/christmas-website-decorator-kit?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/christmas-website-decorator-kit?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A universal interactive studio for transforming any website into a high-craft Christmas experience without breaking layout, contrast, or performance. Test 8 composable holiday overlay modules—including multi-layer physics snowfall, twinkling overhead string-light garlands, frosted snow-cap card rims, cursor stardust, flying Santa sleigh Easter eggs, holiday promo ribbons, interactive pop-baubles, and subtle sleigh-chime audio—across four realistic live preview templates (SaaS, Docs, Shop, and Portfolio) with your own brand name and a Before/After split slider. Then export clean, ready-to-paste zero-dependency JavaScript, pure CSS, React component code, or a 15-second transformation promo video.
 

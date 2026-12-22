@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/3d-holiday-tree-ornament-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-holiday-tree-ornament-studio/38be69db-b97d-4aa0-a0e7-2dd25a80cfd7/webp.cb2dd5d03b.webp" width="100%" alt="3D Holiday Tree &amp; Ornament Studio — Interactive 3D Christmas Tree &amp; Gift Decorator built by GPT-6.3 Astra and GLM-5.4"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-holiday-tree-ornament-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-holiday-tree-ornament-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 An ultra-polished Three.js 3D Christmas tree decorating studio and sendable holiday gift experience. Standing in a candlelit evergreen salon, the lush multi-tiered fir tree glows with golden ribbon garlands, 180 twinkling bokeh fairy lights, and a crystal star topper. Click directly on any branch to hang hand-blown glass baubles, faceted crystal snowflakes, burnished brass bells, velvet bows, or personalized wish medallions—each swaying softly with a delicate glass-chime and harp sparkle—then tuck custom unwrappable gift boxes beneath the tree. Switch across five curated lighting moods, send your exact decorated tree via a #gift= link, or export a 360-degree turntable WebM greeting and 2x keepsake card PNG.
 

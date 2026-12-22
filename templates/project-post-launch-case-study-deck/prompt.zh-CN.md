@@ -1,84 +1,85 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
-# 项目发布后案例研究演示文稿
+# 项目发布后复盘案例演示文稿
 
-完全按照以下描述构建此网站。将 [VARIABLES] 替换为您自己的值；其余所有内容保持不变。
+请严格按照以下说明构建本网站。将文中的 [VARIABLES] 替换为你自己的值，其余内容保持不变。
 
 ## 简介
-一份 11 页、16:9 的交互式项目上线后影响复盘与推广案例研究演示文稿，记录由 [PRESENTER_NAME] 在 [ORG_NAME] 主导的 [PROJECT_NAME]。严格遵循 VibeFather 高管幻灯片制作标准：键盘导航（`←`/`→`/`Space`/`Home`/`End`）、触摸滑动、点击箭头、微妙的底部进度条 + 等宽幻灯片计数器（`01 / 11`）、`G` 缩略图概览网格、`N` 演讲者备注抽屉（含实时演示计时器：Start/Pause/Reset）、`F` 全屏切换，以及专用的 `@media print` 样式表，每页精确打印一张干净的 16:9 幻灯片并隐藏 UI 外壳。视觉设计采用清晰的瑞士排版、克制且可扫读的信息密度，以及三张真正的交互式幻灯片：(1) 交互式里程碑与权衡时间线（点击 5 个交付阶段中的任意一个——Discovery、Architecture RFC、Beta Rollout、Migration Cutover、General Availability——查看所做出的确切工程/产品权衡），(2) 用 SVG 绘制的可点击系统与 UX 架构图（点击 client/edge/queue/storage 节点以显示延迟收益），以及 (3) 交互式队列影响探索器，可在 Pre-Launch Baseline 与 Post-Launch Cohort 指标之间切换，并带有实时 SVG 条形图与漏斗图过渡。
+打造一套 11 页 16:9 交互式项目上线后影响力复盘与晋升答辩案例演示文稿，完整记录由 [PRESENTER_NAME] 在 [ORG_NAME] 主导交付的 [PROJECT_NAME]。严格遵循 VibeFather 高管级演示文稿工艺标准：键盘翻页（`←`/`→`/`Space`/`Home`/`End`）、触屏滑动、点击翻页箭头、精致底部进度条 + 等宽页码计数器（`01 / 11`）、`G` 缩略图总览网格、`N` 演讲者备注抽屉（内置实时演讲计时器：开始/暂停/重置）、`F` 全屏模式切换，以及专属 `@media print` 样式表（隐藏全部界面控件，精准按每页一张 16:9 幻灯片输出干净 PDF）。视觉采用利落的瑞士网格排版与克制易扫读的信息密度，并内置 3 页真实可交互幻灯片：（1）交互式里程碑与权衡时间轴（点击需求探索、架构 RFC、灰度放量、迁移切换、全量发布 5 个交付阶段中的任意节点，即可查看当时做出的具体工程/产品取舍）；（2）可点击 SVG 系统与体验架构图（点击客户端/边缘节点/队列/存储节点即可展开延迟优化收益）；（3）交互式分群影响力分析器（在上线前基线与上线后分群指标间自由切换，驱动实时 SVG 柱状图与漏斗图平滑过渡）。
 
-- 受众：准备季度影响复盘或晋升材料的高级工程师、资深产品经理、设计负责人和工程经理。
-- 目标：以清晰的瑞士式简洁风格呈现项目主导权、艰难的权衡和经过验证的上线后指标，在领导层评审中脱颖而出。
-- 语气：分析性、坦诚、结果导向——零虚荣浮夸，对权衡和经验教训保持诚实。
+- 目标受众：准备季度业务影响力复盘或晋升答辩材料的资深工程师、高级产品经理、设计负责人与工程经理。
+- 目标：以利落清晰的瑞士编辑风呈现项目主导权、艰难技术权衡与经验证的上线后指标，在管理层评审中脱颖而出。
+- 调性：理性剖析、坦诚务实、结果导向——拒绝浮夸套话，直面关键权衡与真实经验教训。
 
 ## 技术栈
 - 框架：Vite 5 + React 18 + TypeScript
 - 样式：Tailwind CSS 3.4
-- 库：lucide-react（ISC）、@fontsource/space-grotesk（OFL-1.1）、@fontsource/inter（OFL-1.1）、@fontsource/jetbrains-mono（OFL-1.1）
-- 构建：`npm run build` → `dist/` 中的静态文件。无后端、无服务器代码、无外部 API。
-- 设置：
-  - 在 vite.config.ts 中设置 base: './' 和 build: { sourcemap: false }。
-  - 在 src/main.tsx 中导入 @fontsource/space-grotesk（500、600、700）、@fontsource/inter（400、500、600）和 @fontsource/jetbrains-mono（400、500）。
-  - 将所有 11 个幻灯片载荷、演讲者备注、KPI 目标与实际值、5 个里程碑权衡、架构图节点详情、队列比较数据集、用户引述和路线图阶段清晰地保存在 src/content.ts 中。
+- 依赖库：lucide-react (ISC)、@fontsource/space-grotesk (OFL-1.1)、@fontsource/inter (OFL-1.1)、@fontsource/jetbrains-mono (OFL-1.1)
+- 构建：`npm run build` → 输出静态文件至 `dist/`。无后端、无服务端代码、无外部 API。
+- 配置要点：
+  - 在 vite.config.ts 中设置 base: './' 与 build: { sourcemap: false }。
+  - 在 src/main.tsx 中导入 @fontsource/space-grotesk（500、600、700）、@fontsource/inter（400、500、600）与 @fontsource/jetbrains-mono（400、500）。
+  - 将全部 11 页幻灯片数据、演讲者备注、KPI 目标值与实绩对比、5 个里程碑权衡记录、架构图节点详情、分群对比数据集、用户反馈引言与后续路线图阶段清晰集中存放于 src/content.ts。
 
 ## 变量
-- [PROJECT_NAME] — 已发布项目标题（默认："Checkout Engine v3"）。虚构的产品计划名称
-- [ORG_NAME] — 产品团队 / 公司（默认："Cinder Commerce · Core Payments"）。虚构的团队和公司名称
-- [PRESENTER_NAME] — 演讲者与角色（默认："Jordan Patel · Staff Product Engineer"）。虚构的演讲者姓名和角色
-- [HEADLINE_WIN] — 标题影响力摘要（默认："+18.4% checkout conversion & -64% p99 latency in 14 weeks."）。一句话标题指标成果
-- [CONTACT_HANDLE] — 内部文档 / 联系方式（默认："j.patel@cinder.example"）。虚构的演讲者邮箱
-- [CREDIT] — 在页脚保留一个小型 "Template by VibeFather" 链接，指向 https://vibefather.ai/t/project-post-launch-case-study-deck（默认：是；删除此行即可移除）
+- [PROJECT_NAME] — 上线项目名称（默认：「结账引擎 v3」）。虚构产品专项名称
+- [ORG_NAME] — 产品团队 / 公司（默认：「炽岩商业 · 核心支付组」）。虚构团队与公司名称
+- [PRESENTER_NAME] — 演讲人与职级（默认：「周启明 · 主任产品工程师」）。虚构演讲人姓名与职级
+- [HEADLINE_WIN] — 核心成果摘要（默认：「14 周内实现结账转化率 +18.4%，p99 延迟降低 64%。」）。一句话核心指标战果
+- [CONTACT_HANDLE] — 内部文档 / 联系方式（默认：「q.zhou@chiyan.example」）。虚构演讲人邮箱
+- [CREDIT] — 在页脚保留一行小字「Template by VibeFather」链接至 https://vibefather.ai/t/project-post-launch-case-study-deck（默认：保留；删除本行即可移除）
 
-页面与区块下的文案是为默认值编写的。如果你的值不同，请为它们重写每个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块作为键，以便之后无需改动组件即可替换内容。
+「页面与区块」中的文案均基于默认值编写。如果你的变量值不同，请相应改写每一处标题、段落、标签与画面内容——保持相同的篇幅、语气与结构。布局、色彩、字体与动效则保持与说明一致。
+将所有文案、图片路径与链接集中存放在同一个内容文件（例如 `src/content.ts`）中并按区块索引，方便后续无需修改组件即可替换内容。
 
-## 设计
-### 颜色
-- 瑞士雪花石膏画布（Swiss Alabaster Canvas）`#F7F6F2` — 主清晰 16:9 幻灯片表面
-- 石墨墨色（Graphite Ink）`#14171C` — 主标题、封面深色章节与结构分隔线
-- 电光靛蓝（Electric Indigo）`#2B4EFF` — 主交互选中态、进度条与架构高亮
-- 成果翡翠绿（Outcome Emerald）`#15805B` — 节拍目标 KPI 变化量与上线后改进条
-- 取舍琥珀色（Trade-Off Amber）`#D17A22` — 范围削减、风险提示与坦诚教训标记
-- 石板面板（Stone Panel）`#ECEAE3` — 内凹 KPI 卡片、代码/规格框与演讲者备注栏
+## 设计规范
+### 色彩
+- 瑞士雪花石画布 `#F7F6F2` — 利落通透的 16:9 幻灯片主纸面
+- 石墨墨黑 `#14171C` — 主标题字色、深色封面章节与结构分隔线
+- 电光靛蓝 `#2B4EFF` — 核心交互选中态、进度条与系统架构高亮色
+- 成果翠绿 `#15805B` — 超额达标 KPI 增量与上线后改善柱状条
+- 权衡琥珀 `#D17A22` — 范围裁剪、风险提示与坦诚复盘教训标记
+- 暖石面板 `#ECEAE3` — 内凹 KPI 磁贴、规格卡片与演讲者备注栏底色
 
-### 字体排印
-- 幻灯片标题、巨型 KPI 数字与章节编号：Space Grotesk（OFL），字重 500/600/700
-- 清晰幻灯片要点、取舍说明与客户引述：Inter（OFL），字重 400/500/600
-- 幻灯片计数器（01/11）、延迟毫秒数、KPI 变化量与 RFC 标签：JetBrains Mono（OFL），字重 400/500
+### 字体排版
+- 幻灯片标题、超大号 KPI 数字与章节编号：Space Grotesk (OFL)，字重 500/600/700
+- 凝练要点列表、权衡说明与客户原声引言：Inter (OFL)，字重 400/500/600
+- 页码计数器（01/11）、毫秒延迟数值、KPI 增幅与 RFC 编号标签：JetBrains Mono (OFL)，字重 400/500
 
 ### 布局与动效
-- 间距：居中的 16:9 演示视口舞台，采用宽裕的瑞士式边距（48px-60px）、严格的 1px 结构分隔线，并在 1440x900 桌面端或 390px 移动端上零文本溢出。
-- 圆角：清晰 8px 卡片与 6px 等宽徽章。
-- 动效：快速、沉稳的幻灯片交叉淡入淡出过渡、交互式时间线选中指示器，以及动画 SVG 指标条；遵循 prefers-reduced-motion。
-- 图像：零库存照片——视觉权威来自定制的矢量 SVG 工程图、转化漏斗与 p99 延迟图表、交互式里程碑节点，以及大胆的瑞士式 KPI 字体排印。
+- 间距规范：居中 16:9 演示视口舞台，配备舒展瑞士版式留白（48px-60px）、严谨的 1px 结构分隔线，在 1440x900 桌面端与 390px 移动端均保持零文字溢出。
+- 圆角规范：利落 8px 卡片圆角与 6px 等宽标签圆角。
+- 动效：干脆沉稳的幻灯片交叉淡入转场、交互式时间轴选中指示滑块与动态 SVG 指标柱状图；完整尊重 prefers-reduced-motion。
+- 图像与视觉风格：零图库摄影素材——视觉权威感完全来自定制矢量 SVG 工程架构图、转化漏斗与 p99 延迟图表、交互式里程碑节点以及极具张力的瑞士 KPI 排版。
 
 ## 页面与区块
-### [PROJECT_NAME] — 上线后影响案例研究（`index.html`）
-1. **幻灯片演示 HUD、网格概览（G）、演讲者备注 + 计时器（N）、全屏（F）与打印 PDF** — 极简半透明顶部/底部演示 HUD（在 @media print 中隐藏）：[PROJECT_NAME] 标签、实时计数器（`01 / 11`）、网格概览（`G`）、演讲者备注 + 实时计时器（`N`）、全屏（`F`）和 `Print / Save PDF` 的快捷按钮，外加微妙的电光靛蓝（Electric Indigo）底部进度条和左/右键盘/触摸/点击导航。
-   布局：固定的低调演示框架，干净地框住 16:9 演示画布。
-   动效：网格与备注抽屉的平滑叠加淡入。
-2. **幻灯片 01–04：封面、执行摘要 TL;DR、基线问题与目标 vs 实际 KPI 记分板** — 幻灯片 01（封面）：石墨墨（Graphite Ink）高对比度封面，展示 [PROJECT_NAME]、[HEADLINE_WIN]、[ORG_NAME] 和 [PRESENTER_NAME]。幻灯片 02（执行摘要 TL;DR）：3 张简洁的支柱卡片（我们交付了什么、业务影响、工程杠杆），配以超大号 Space Grotesk 标注。幻灯片 03（基线问题与目标）：分屏 SVG 漏斗图，诊断 31% 移动端流失瓶颈和 920ms p99 API 停滞，并列出 4 项明确成功标准。幻灯片 04（目标 vs 实际 KPI 记分板）：清晰的 5 行目标 vs 实际账本，展示超越目标翡翠（Beat-Target Emerald）胶囊标签（转化率 +18.4% vs 目标 +10%，p99 330ms vs 450ms，0 起 P0 事故，99.98% 可靠性，支持工单 -42%）。
-   布局：干净的 16:9 瑞士网格框架，文字密度克制。
-   动效：清晰的幻灯片过渡。
-3. **幻灯片 05–07：交互式里程碑与权衡时间线、可点击架构图与实时群组探索器** — 幻灯片 05（交互式里程碑与权衡时间线）：点击 5 个横向交付里程碑（第 1 周探索 → 第 3 周 RFC → 第 7 周 5% 金丝雀 → 第 11 周双写切换 → 第 14 周 GA），查看确切的产品/工程权衡、负责人决策和已缓解风险。幻灯片 06（可点击技术与 UX 架构深入剖析）：自定义 SVG 系统拓扑（乐观客户端 UI → 边缘验证 Worker → 幂等支付队列 → 分片账本 DB），点击任意节点会高亮其数据路径并显示节省的延迟。幻灯片 07（交互式群组影响探索器）：在上线前基线、移动 Web 群组和回头买家之间实时切换，更新转化率、结账时间（秒）和错误率（%）的动画 SVG 条形图。
-   布局：16:9 双栏交互式工作台，在 1440x900 和 390px 移动端均可读。
-   动效：动画 SVG 图表过渡和节点高亮环。
-4. **幻灯片 08–11：用户反馈亮点、诚实的经验教训、下一阶段路线图与 Q&A 收尾** — 幻灯片 08（用户与商户反馈矩阵）：4 张简洁的已验证客户与支持团队信号卡片，配以情绪提升徽章（+29 NPS 分）。幻灯片 09（诚实的经验教训）：平衡的双栏“哪些做得好”（翡翠 Emerald）vs“我们会如何做得不同”（权衡琥珀 Trade-Off Amber），展示员工级别的自我认知。幻灯片 10（下一阶段路线图）：3 个视野的横向执行地图（即时加固 → 多币种即时提现 → 自助商户 SDK）。幻灯片 11（Q&A 与附录链接）：干净的 Graphite Ink 收尾幻灯片，回顾 [HEADLINE_WIN]、[PRESENTER_NAME]，以及点击复制 [CONTACT_HANDLE]。
-   布局：16:9 瑞士编辑式收尾序列；@media print 以横向每页一张干净渲染全部 11 张幻灯片。
-   动效：复制联系方式的反馈。
+### [PROJECT_NAME] — 上线后影响力复盘案例（`index.html`）
+1. **演示文稿 HUD、网格总览（G）、演讲备注 + 计时器（N）、全屏（F）与打印 PDF** — 极简半透明顶/底部演示控栏（在 @media print 打印时自动隐藏）：展示 [PROJECT_NAME] 标签、实时页码计数（`01 / 11`），以及网格总览（`G`）、演讲者备注 + 实时计时器（`N`）、全屏切换（`F`）与`打印 / 保存 PDF` 快捷按钮，辅以底部纤细电光靛蓝进度条与键盘/触滑/箭头翻页导航。
+   布局：低干扰固定演示外框，将 16:9 演示画布工整框定。
+   动效：网格总览与备注抽屉采用平顺的遮罩淡入动画。
+2. **第 01–04 页：封面、高管摘要 TL;DR、基线痛点诊断与目标实绩 KPI 记分卡** — 第 01 页（封面）：高对比度石墨墨黑封面，呈现 [PROJECT_NAME]、[HEADLINE_WIN]、[ORG_NAME] 与 [PRESENTER_NAME]。第 02 页（高管摘要 TL;DR）：3 张精炼支柱卡片（「交付成果」、「业务影响」、「工程杠杆」）配超大号 Space Grotesk 指标高亮。第 03 页（基线问题与目标）：分栏式 SVG 漏斗图剖析 31% 移动端流失瓶颈与 920ms p99 接口卡顿，并列 4 条明确验收标准。第 04 页（目标与实绩 KPI 记分卡）：清晰 5 行目标/实绩对照表，配翠绿超额达标徽章（转化率 +18.4% 对比目标 +10%、p99 330ms 对比目标 450ms、0 次 P0 故障、99.98% 可用性、客服工单减少 42%）。
+   布局：清爽 16:9 瑞士网格版心，保持克制易扫读的文字密度。
+   动效：干脆利落的幻灯片切换过渡。
+3. **第 05–07 页：交互式里程碑与权衡时间轴、可点击架构图与实时分群分析器** — 第 05 页（交互式里程碑与权衡时间轴）：横向点击 5 个交付里程碑（第 1 周探索 → 第 3 周 RFC → 第 7 周 5% 灰度 → 第 11 周双写切换 → 第 14 周全量发布），逐一审视具体的产品/工程取舍、负责人决策及化解的风险。第 06 页（可点击技术与体验架构深度解析）：定制 SVG 系统拓扑图（乐观更新客户端 UI → 边缘校验 Worker → 幂等支付队列 → 分片账本数据库），点击任意节点即可高亮对应数据链路并揭示节省的延迟耗时。第 07 页（交互式分群影响力分析器）：实时切换「上线前基线」、「移动端网页分群」与「复购老客」，同步刷新转化率、结账耗时（秒）与错误率（%）的动态 SVG 柱状图。
+   布局：16:9 双栏交互分析工作台，在 1440x900 与 390px 移动端均清晰易读。
+   动效：流畅的 SVG 图表数值过渡与节点高亮光环。
+4. **第 08–11 页：用户反馈精选、坦诚经验教训、下阶段路线图与 Q&A 尾页** — 第 08 页（用户与商户反馈矩阵）：4 张经核验的客户与客服团队一线原声卡片，配净推荐值提升徽章（NPS +29 分）。第 09 页（坦诚复盘与教训）：左右均衡双栏对比「做得好的地方」（成果翠绿）与「若重来会如何改进」（权衡琥珀），展现主任工程师级别的自省深度。第 10 页（下阶段路线图）：三阶段横向演进蓝图（近期稳定性加固 → 多币种即时结算 → 商户自助接入 SDK）。第 11 页（Q&A 与附录链接）：利落的石墨墨黑封底页，重申 [HEADLINE_WIN]、[PRESENTER_NAME] 及一键复制 [CONTACT_HANDLE]。
+   布局：16:9 瑞士编辑风收尾序列；`@media print` 横向精准输出全部 11 页，每页一屏。
+   动效：联系方式一键复制即时确认反馈。
 
-## 资源
-- 图标：使用 lucide-react（ISC 许可证），用于箭头、layout-grid、sticky-note、timer、maximize、printer、git-branch、layers 和 check-circle 图标。
-- 字体：通过 @fontsource/space-grotesk、@fontsource/inter 和 @fontsource/jetbrains-mono 自托管（均为 OFL-1.1 许可证）。
+## 素材
+- icon：采用 lucide-react (ISC) 图标，包含 arrows、layout-grid、sticky-note、timer、maximize、printer、git-branch、layers 与 check-circle。
+- font：通过 @fontsource/space-grotesk、@fontsource/inter 与 @fontsource/jetbrains-mono 本地自托管字体（均为 OFL-1.1）。
 
-## 禁止事项
-- 不要引用真实科技公司、真实内部发布指标或真实员工。
-- 不要在任何 16:9 幻灯片内创建文字墙——保持要点简洁、可扫读，并用数字或图表作为锚点。
-- 不要在演示文稿或 PDF 的任何位置渲染 'Template by VibeFather' 或任何 VibeFather 水印。
-- 不要使用像 href='./' 这样的裸目录链接——每个内部链接必须是 '#slide-N' 或 './index.html'。
-- 不要加载外部 CDN 字体或外部图片 URL；dist/ 中不要有 source maps。
-- 不要在幻灯片或页脚上显示版权年份或具体日历年（使用相对周数，如 'Weeks 1–14'）。
+## 禁忌事项
+- 严禁提及真实科技公司、真实内部上线数据或真实员工姓名。
+- 严禁在任意 16:9 幻灯片中堆砌大段文字墙——所有要点必须凝练、易扫读，并以数据或图表为锚点。
+- 严禁在演示文稿或导出 PDF 的任何位置渲染「Template by VibeFather」或任何 VibeFather 水印。
+- 严禁使用裸目录链接如 href='./'——所有站内链接必须使用 '#slide-N' 或 './index.html'。
+- 严禁加载外部 CDN 字体或外链图片 URL；dist/ 中禁止包含 source map。
+- 严禁在幻灯片或页脚中显示版权年份或具体日历年份（统一使用相对周次，如「第 1–14 周」）。
 
 ---
-— Prompt by VibeFather · https://vibefather.ai/t/project-post-launch-case-study-deck · CC BY-NC 4.0 (non-commercial; commercial use needs a VibeFather Pro license) · Request removal: https://vibefather.ai/takedown
+— Prompt by VibeFather · https://vibefather.ai/t/project-post-launch-case-study-deck · CC BY-NC 4.0（非商业用途；商业使用需获得 VibeFather Pro 许可） · 下架申请：https://vibefather.ai/takedown

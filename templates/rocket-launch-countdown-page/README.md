@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/rocket-launch-countdown-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/rocket-launch-countdown-page/d25a1a29-74fb-4e13-8257-db4ddba80a89/webp.71e6f3ccdf.webp" width="100%" alt="Rocket Launch Countdown Page — Live Countdown and 3D Launch Sim built by MiniMax M4 and Grok 4.7"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/rocket-launch-countdown-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/rocket-launch-countdown-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 Rocket Launch Countdown Page is a single-page event site for a fictional flight. The first screen is a night pad drawn in WebGL: a two-stage rocket and an open tower on a concrete square, lit by warm sodium lamps against a near-black sky. Condensed numerals count down to a date you set. Dragging the canvas orbits the vehicle, and a slow idle spin stops at the first touch.
 

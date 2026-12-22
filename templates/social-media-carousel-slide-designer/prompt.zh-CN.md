@@ -1,38 +1,39 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
-# 社交媒体轮播图幻灯片设计器
+# 社交媒体轮播图设计器
 
-完全按照以下描述构建此网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
+严格按照以下说明构建此网站。将 [VARIABLES] 替换为你自己的值；其余部分保持不变。
 
 ## 简介
-一个快速、离线优先的视觉轮播图创作工作室，名为 [BRAND]，预载了一套由 [AUTHOR_NAME]（[AUTHOR_HANDLE]）围绕“[DECK_TOPIC]”精心制作的 6 页轮播图。让创作者可以编辑幻灯片文案、在 6 种各具特色的设计师调色板和 5 种结构化幻灯片布局之间切换、在 4:5 与 1:1 尺寸之间切换，并完全在浏览器中通过 HTML5 Canvas 导出清晰的 2x PNG 文件。
+一款疾速、离线优先的可视化轮播图创作工作室 [BRAND]，预置一套由 [AUTHOR_NAME]（[AUTHOR_HANDLE]）创作、主题为“[DECK_TOPIC]”的精致 6 页轮播卡片。创作者可自由编辑每页文案、在 6 套风格鲜明的设计师配色方案与 5 种结构化版式间随心切换、一键切换 4:5 与 1:1 画幅，并通过纯浏览器 HTML5 Canvas 离线导出锐利的 2x 高清 PNG 图片。
 
-- 受众：创始人、独立开发者、开发者关系倡导者、B2B 营销人员和新闻通讯作者，他们在发布视觉轮播图时不想为臃肿的云端设计工具付费。
-- 目标：让创作者从原始想法出发，在不到两分钟内完全离线地制作出清晰、可直接发布的 1080x1350（4:5）或 1080x1080（1:1）轮播图 PNG。
-- 基调：利落的 studio utility（工作室实用工具）——触感十足的创意工具美学，作品舞台占据视觉中心。
+- 目标受众：创业者、独立开发者、开发者布道师、B2B 营销人员与专栏作者——希望无需为臃肿的云端设计工具付费，即可高效产出高质感图文轮播。
+- 目标：完全离线状态下，让创作者在两分钟内从原始想法快速产出可直接发布的 1080x1350（4:5）或 1080x1080（1:1）出版级轮播 PNG。
+- 语气与调性：利落的工作室实用美学——富有触感的创意工具质感，让中央画面舞台牢牢占据视觉焦点。
 
 ## 技术栈
 - 框架：Vite 5 + React 18 + TypeScript
 - 样式：Tailwind CSS 3.4
-- 库：lucide-react (ISC)、@fontsource/bricolage-grotesque (OFL-1.1)、@fontsource/inter (OFL-1.1)、@fontsource/jetbrains-mono (OFL-1.1)
-- 构建：`npm run build` → `dist/` 中的静态文件。无后端、无服务器代码、无外部 API。
-- 设置：
-  - 在 vite.config.ts 中设置 base: './' 和 build.sourcemap: false，使 dist/index.html 始终输出相对的 ./assets/... 路径
-  - 在 src/main.tsx 中导入 @fontsource/bricolage-grotesque（500、600、700、800）、@fontsource/inter（400、500、600、700）和 @fontsource/jetbrains-mono（400、500、600），以便 canvas 字体渲染 100% 在本地运行且不会污染
-  - 在 src/canvasExporter.ts 中实现一个专用的纯 HTML5 2D Canvas 幻灯片渲染器，以精确的 1080x1350（4:5）或 1080x1080（1:1）分辨率忠实绘制每个幻灯片布局（Cover Hook、Big Stat、Split Comparison、Code Snippet、Closing CTA）、主题背景、装饰网格/点缀、换行排版、幻灯片计数器和作者页脚，并通过 canvas.toBlob() 下载真实的 .png
-  - 在 src/content.ts 中存储基于 [BRAND]、[AUTHOR_NAME]、[AUTHOR_HANDLE]、[DECK_TOPIC] 和 [CTA_LABEL] 的初始 6 张幻灯片轮播 deck 和 6 个主题定义，并在 src/storage.ts 中实现 localStorage 草稿持久化
+- 依赖库：lucide-react (ISC)、@fontsource/bricolage-grotesque (OFL-1.1)、@fontsource/inter (OFL-1.1)、@fontsource/jetbrains-mono (OFL-1.1)
+- 构建：`npm run build` → 输出静态文件至 `dist/`。无后端、无服务端代码、无外部 API。
+- 环境配置：
+  - 在 vite.config.ts 中设置 base: './' 和 build.sourcemap: false，使 dist/index.html 始终输出相对路径 ./assets/... 资源引用
+  - 在 src/main.tsx 中导入 @fontsource/bricolage-grotesque (500, 600, 700, 800)、@fontsource/inter (400, 500, 600, 700) 和 @fontsource/jetbrains-mono (400, 500, 600)，确保 Canvas 字体渲染 100% 本地完成且绝不触发跨域画布污染
+  - 在 src/canvasExporter.ts 中实现专属纯 HTML5 2D Canvas 幻灯片渲染器，精准还原每一种版式（封面吸睛钩子、核心大数字、前后对比分栏、代码/框架卡片、收尾行动号召）、主题背景、装饰网格/点缀、自动换行排版、页码计数及作者页脚，严格按 1080x1350（4:5）或 1080x1080（1:1）分辨率渲染，并通过 canvas.toBlob() 下载真实 .png 文件
+  - 在 src/content.ts 中基于 [BRAND]、[AUTHOR_NAME]、[AUTHOR_HANDLE]、[DECK_TOPIC] 与 [CTA_LABEL] 存放初始 6 页轮播图组与 6 套主题定义，并在 src/storage.ts 中实现 localStorage 草稿自动持久化
 
 ## 变量
-- [BRAND] — Studio 应用名称（默认："SwipeCraft"）。虚构的轮播图工作室品牌
-- [AUTHOR_NAME] — 创作者显示名称（默认："Maya Lin"）。显示在幻灯片页脚
-- [AUTHOR_HANDLE] — 创作者账号名（默认："@mayabuilds"）。显示在幻灯片页脚
-- [DECK_TOPIC] — 默认第 1 张幻灯片标题（默认："7 Pricing Page Tweaks That Doubled Conversions"）。预加载的封面幻灯片标题
-- [CTA_LABEL] — 结尾幻灯片 CTA 文本（默认："Save this playbook & share with a founder"）。显示在最后的 CTA 幻灯片上
-- [CREDIT] — 在页脚保留一个小型 "Template by VibeFather" 链接，指向 https://vibefather.ai/t/social-media-carousel-slide-designer（默认：是；删除此行即可移除）
+- [BRAND] — 工作室应用名称（默认：“滑卡工坊”）。虚构的轮播图工作室品牌
+- [AUTHOR_NAME] — 创作者显示名称（默认：“林玛雅”）。显示在每页底部作者栏
+- [AUTHOR_HANDLE] — 创作者账号标识（默认：“@mayabuilds”）。显示在每页底部作者栏
+- [DECK_TOPIC] — 默认第 1 页封面标题（默认：“让转化率翻倍的 7 个定价页微调”）。预加载封面页标题
+- [CTA_LABEL] — 尾页行动号召文案（默认：“收藏这份增长手册并转发给创业伙伴”）。显示在最终 CTA 页
+- [CREDIT] — 在页脚保留一个精巧的“Template by VibeFather”链接指向 https://vibefather.ai/t/social-media-carousel-slide-designer（默认：yes；删除此行即可移除）
 
-Pages & Sections 下的文案是按默认值编写的。如果你的值不同，请为它们重写每一个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块作为键，以便之后无需改动组件即可替换内容。
+以下「页面与区块」中的文案均针对默认值编写。如果你的变量值不同，请按相同的长度、调性与结构改写每一处标题、段落、标签与配图。布局、色彩、字体与动效保持原样。
+将所有文案、图片路径与链接集中保存在单一内容文件中（例如 `src/content.ts`），按区块键值索引，以便后续替换内容而无需修改组件。
 
 ---
-这是 VibeFather Pro 模板公开的部分。页面区块、布局、动效和素材说明仅对 Pro 会员开放：https://vibefather.ai/templates/social-media-carousel-slide-designer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=pro-prompt-zh
+这是 VibeFather Pro 模板公开预览的部分。完整中文/英文提示词（设计细节、完整页面区块、动效与素材指令）及工程源码仅对 Pro 会员开放：https://vibefather.ai/zh/templates/social-media-carousel-slide-designer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=pro-prompt-zh

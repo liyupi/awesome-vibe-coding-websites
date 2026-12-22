@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/webgl-shader-art-wallpaper-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/webgl-shader-art-wallpaper-studio/0b384611-a8fd-4185-99a0-48590aa16f8f/webp.e6c9479daf.webp" width="100%" alt="WebGL Shader Art Wallpaper Studio — Live GLSL Shader Art &amp; 4K PNG Generator built by GPT-6.3 Astra and Claude Fable 5.2"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/webgl-shader-art-wallpaper-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/webgl-shader-art-wallpaper-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A sleek obsidian creative-coding Three.js GLSL fragment shader art and high-resolution wallpaper studio built for designers, creative coders, and brand teams. Switch live among six hand-authored GPU fragment shader engines (Liquid Chrome Ripples, Chromatic Aurora Silk, Glass Caustics, Kinetic Halftone Matrix, Iridescent Soap Film, Voronoi Crystal Prism), perturb fluid waves directly with pointer velocity, tune Turbulence, Chromatic Dispersion, Film Grain, Motion Speed, Scale, and 6 curated 4-stop color palettes, frame output ratios (16:9 4K Desktop, 4:5 Poster, 1:1 Album Cover, 9:16 Phone), inspect & copy the live GLSL snippet, and export crisp high-DPI PNG artwork offline.
 

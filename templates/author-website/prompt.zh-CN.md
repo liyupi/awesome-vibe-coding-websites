@@ -1,175 +1,175 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
 # 作者网站
 
-完全按照以下描述构建此网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
+请严格按照以下说明构建本网站。将 `[VARIABLES]` 替换为你自己的内容，其余部分保持不变。
 
 ## 简介
-为 [BRAND] 构建一个完整的英文网站，[BRAND] 是一位虚构的 [GENRE] 作家，常驻 [LOCATION]。将 [FEATURED_BOOK] 呈现为最新作品，包含四个原创的代码绘制书籍封面、一个数据驱动的书籍页面（含摘录和占位购买控件）、三场虚构活动、一篇文学传记、一个本地演示的 [NEWSLETTER_NAME] 注册，以及一套实用的媒体资料包。
+为虚构的[GENRE]作家 [BRAND]（现居[LOCATION]）构建一个完整的简体中文作家官网。以 [FEATURED_BOOK] 作为最新力作重点呈现，包含四幅原创代码绘制的书封、数据驱动的书籍详情页（含开篇节选与占位购买控件）、三场虚构活动、一篇文学传记、一个本地演示版的 [NEWSLETTER_NAME] 通讯订阅表单，以及一份实用的媒体资料包。
 
-- 受众：正在探索一部新小说的读者、寻找活动或读书会材料的现有读者，以及需要可靠作者信息和可下载资料的书商、节展组织者和记者。
-- 目标：让精选书籍立即令人产生兴趣，让访客自然地从封面浏览到摘录和购买占位控件，并为每位读者、组织者或记者提供清晰的下一步行动，且无需后端支持。
-- 语调：温暖、敏锐、睿智且安静亲密。使用精确的感官细节和简短的编辑式句子，绝不使用令人窒息的营销话术、虚构的赞誉、泛泛的励志语言或文学陈词滥调。
+- 受众：正在寻找新小说的读者、关注线下活动或读书会资料的老读者，以及需要可靠作者资料与可下载素材的书店从业者、文学节策划人与媒体记者。
+- 目标：让主打新书在第一时间激发阅读兴趣，引导访客自然地从封面过渡到正文节选与占位购买入口，并为每位读者、活动策划人或记者提供清晰的下一步行动，且无需任何后端服务。
+- 语气：温暖、敏锐、克制而带有静谧的亲密感。运用精准的感官细节与凝练的编辑体短句，绝不使用浮夸的营销口吻、杜撰的媒体赞誉、泛泛的鸡汤励志语或陈腐的文学套话。
 
 ## 技术栈
 - 框架：Vite 5 + React 18 + TypeScript 5
 - 样式：Tailwind CSS 3.4
-- 库：Motion 11（MIT）、lucide-react（ISC）、@fontsource-variable/fraunces（OFL）、@fontsource/source-sans-3（OFL）
-- 构建：`npm run build` → `dist/` 中的静态文件。无后端、无服务器代码、无外部 API。
-- 设置：
-  - 配置 Vite，base 设为 './'，build.sourcemap 设为 false，并为 index.html、book.html、events.html、about.html 和 press.html 配置 Rollup HTML 输入，使每个页面都能直接从 dist/ 打开。
-  - 在每个 HTML 入口挂载一个共享的 React 应用，根据入口文件名选择页面，而不是引入路由器；使用共享的 Header、Footer、BookCover、NewsletterForm 和 Reveal 组件。
-  - 将所有作者事实、书籍、摘录、活动、传记、链接和图片路径保存在 src/content.ts 中；用一个 slugify 函数派生书籍 id，并在链接和查询中一致使用这些 id。
-  - 在 Tailwind 主题和 src/index.css 中定义调色板、排版、间距和关键帧；包含一个仅用 CSS 渐变制作的极低不透明度的小纸张纹理。
-  - 从列出的 Fontsource 包中导入 Fraunces 和 Source Sans 3，并提供系统衬线字体和无衬线字体作为回退；将所有字体文件本地打包。
-  - 创建一个简单的原创打开书本线条 favicon 作为本地 SVG，并为每个 HTML 入口设置一个包含 [BRAND] 及其页面名称的纯文档标题；不要添加 SEO 元数据。
-  - 使用 Motion 实现入场变换，使用 AnimatePresence 实现菜单、手风琴和 toast 反馈；使用原生 IntersectionObserver 实现一次性区块显现，并在所有地方尊重 prefers-reduced-motion。
+- 依赖库：Motion 11 (MIT)、lucide-react (ISC)、@fontsource-variable/fraunces (OFL)、@fontsource/source-sans-3 (OFL)
+- 构建：`npm run build` → 输出静态文件至 `dist/`。无后端、无服务端代码、无外部 API。
+- 项目配置：
+  - 在 Vite 中将 base 设为 './'，build.sourcemap 设为 false，并为 index.html、book.html、events.html、about.html 与 press.html 配置 Rollup HTML 多页入口，使每个页面都可直接从 dist/ 打开。
+  - 在每个 HTML 入口挂载共享的 React 应用，根据入口文件名选择对应页面，而非引入前端路由；复用共享的 Header、Footer、BookCover、NewsletterForm 与 Reveal 组件。
+  - 将所有作者信息、书目、节选、活动、传记、链接与图片路径集中存放在 src/content.ts；使用同一个 slugify 函数生成书籍 ID，并在所有链接与查询参数中保持一致。
+  - 在 Tailwind 主题与 src/index.css 中定义配色、排版、间距与关键帧；仅使用极低透明度的 CSS 渐变制作细腻的纸张肌理质感。
+  - 从上述 Fontsource 包导入 Fraunces 与 Source Sans 3，搭配系统衬线体与无衬线体回退方案；所有字体文件均本地打包。
+  - 用本地 SVG 绘制一枚简洁原创的翻开书本线条图标作为 favicon，并为每个 HTML 入口设置包含 [BRAND] 与页面名称的简洁文档标题；不添加 SEO 元数据。
+  - 使用 Motion 实现入场位移动效，使用 AnimatePresence 处理菜单、手风琴与轻提示反馈；使用原生 IntersectionObserver 实现区块单次显现，并在全局遵循 prefers-reduced-motion。
 
 ## 变量
-- [BRAND] — 作者姓名（默认：“Mara Ellison”）。在文字标识、个人简介、图片替代文本、书籍封面和联系方式中全程使用一个虚构的笔名。
-- [GENRE] — 类型描述词（默认：“Literary mysteries”）。一个简短的类型标签，可用于介绍作者并指导改写后的文案。
-- [FEATURED_BOOK] — 精选书籍标题（默认：“The Cartographer of Low Tides”）。内容集合中的第一本书，也是 book.html 没有有效 id 时的默认值。
-- [LOCATION] — 作者所在地（默认：“Portland, Maine”）。用于个人简介和活动上下文的城市与地区，不是可识别的商家或场馆。
-- [NEWSLETTER_NAME] — 新闻通讯名称（默认：“Notes from the Margin”）。用于订阅标题、本地存储键和确认文案。
-- [CONTACT_EMAIL] — 公开联系邮箱（默认：“hello@maraellison.example”）。演示中使用保留的 .example 域名；mailto 链接由此值派生。
-- [CREDIT] — 在页脚保留一个小型“Template by VibeFather”链接指向 https://vibefather.ai/t/author-website（默认：是；删除此行即可移除）
+- [BRAND] — 作者姓名（默认：「林语澜」）。在文字标识、传记、图片替代文本、书封及联系方式中全程使用虚构笔名。
+- [GENRE] — 题材标签（默认：「文学悬疑小说」）。用于介绍作者并指导文案改写的简短题材描述。
+- [FEATURED_BOOK] — 主打书名（默认：「低潮制图师」）。作品集中的第一本书，也是 book.html 缺少有效 id 参数时的默认展示书目。
+- [LOCATION] — 作者所在地（默认：「东海青港」）。用于传记与活动背景的城市与地区，不得指向可识别的真实商家或场馆。
+- [NEWSLETTER_NAME] — 读者来信名称（默认：「页边拾记」）。用于订阅标题、localStorage 键名及确认提示文案。
+- [CONTACT_EMAIL] — 公开联系邮箱（默认：「hello@linyulan.example」）。演示中使用保留域名 .example；所有 mailto 链接均由此变量派生。
+- [CREDIT] — 在页脚保留一个低调的「Template by VibeFather」链接，指向 https://vibefather.ai/t/author-website（默认：yes；删除此行即可移除）
 
-Pages & Sections 下的文案是按默认值编写的。如果你的取值不同，请为它们重写每一个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块作为键，以便之后无需改动组件即可替换内容。
+「页面与区块」中的文案基于默认值撰写。如果你的变量值不同，请按相同长度、语气与结构重写每一处标题、段落、标签与图像描述；布局、配色、字体与动效保持不变。
+请将所有文案、图片路径与链接集中存放在单一内容文件（例如 `src/content.ts`）中并按区块索引，以便日后无需改动组件即可替换内容。
 
-## 设计
-### 颜色（Colors）
-- Vellum `#F2EDE3` — 主页面背景和充裕的留白
-- Paper `#FBF8F1` — 阅读区域、页眉和交替的编辑版块
-- Ink `#1E2A26` — 主文本、深色页脚和主按钮
-- Muted Ink `#626A62` — 元数据、说明文字和次要文案
-- Oxblood `#873F38` — 链接、活动分隔线、小标签和主强调色
-- Moss `#87957F` — 次要书籍封面几何图形和低调的插画细节
-- Hairline `#D6CCBC` — 一像素边框、分隔线和输入框轮廓
-- Faded Ochre `#C4A46A` — 仅用于稀疏的封面点缀，绝不用于正文或大面积背景
+## 设计规范
+### 色彩
+- 羊皮纸 `#F2EDE3` — 主页面背景与舒展留白
+- 书页白 `#FBF8F1` — 阅读表面、页眉及交替编辑色带
+- 墨绿黑 `#1E2A26` — 主正文文字、深色页脚与主操作按钮
+- 淡墨灰 `#626A62` — 元数据、图注与次要说明文字
+- 牛血红 `#873F38` — 链接、激活态分割线、小标签与主强调色
+- 苔藓绿 `#87957F` — 次要书封几何图形与克制的装饰细节
+- 细线灰 `#D6CCBC` — 1px 边框、分割线与输入框描边
+- 褪色赭 `#C4A46A` — 仅用于书封稀疏点缀，绝不用于正文或大面积背景
 
-### 字体排印（Typography）
-- 展示字体和文学引文：Fraunces Variable（OFL），字重 400/500/600
-- 正文、导航、表单和元数据：Source Sans 3（OFL），字重 400/500/600/700
+### 排版
+- 展示标题与文学引语：Fraunces Variable (OFL)，字重 400/500/600
+- 正文、导航、表单与元数据：Source Sans 3 (OFL)，字重 400/500/600/700
 
-### 布局与动效（Layout & motion）
-- 间距：使用 8px 基础比例，内容最大宽度 1280px，桌面端边距 48px，移动端边距 20px。主要区块在桌面端有 112px 垂直内边距，移动端为 72px。正文保持在 62ch 到 68ch 之间，使用 1px 分隔线组织密集信息，交互控件之间至少保持 16px 间距。
-- 圆角：页面边缘和书籍封面使用直角，按钮、输入框和肖像框使用 2px 圆角，仅微小的类型或格式标签使用全圆角。避免浮动胶囊形卡片和大面积柔和阴影。
-- 动效：在首页主视觉区，眉题、标题、文案和操作按钮以 90ms 的间隔依次显现，总时长 600ms，同时肖像从 scale 1.025 稳定到 1；当 JavaScript 不可用时，内容必须保持可见。
-- 动效：主要区块在进入视口时显现一次，从 opacity 0 和 translateY 20px 过渡到正常状态，时长 500ms；绝不在观察器触发前隐藏整个页面。
-- 动效：为书籍封面添加克制的指针倾斜效果，最大 4 度，translateY(-6px)，以及窄纸边高光，时长 180ms；指针离开时重置，触摸设备上禁用倾斜。
-- 动效：使用原生滚动位置更新摘录阅读进度线，手风琴和移动端导航在 160–220ms 内动画过渡，并在打开或关闭时正确移动焦点。
-- 动效：仅在 prefers-reduced-motion: no-preference 下使用平滑锚点滚动；在 reduce 下，移除显现、倾斜、视差和非必要过渡，但不禁用阅读进度或控件。
-- 图像：使用一张提供的、专业打光的编辑照片作为主视觉、关于页面和媒体资料包的肖像，照片中是一位完全虚构的作家在写作桌前。它是一个可复用的占位符：在不同变量情况下保留提供的本地文件，并将其 alt 文本更新为 [BRAND]。所有四个书籍护封都是原创的内联 SVG 构图，由几何线条、轮廓路径、圆形和排版标题/作者文字构成；每个都有自己的调色板和母题，但相同的裁切比例和精细纸张纹理。不要添加其他照片、可识别的人物、现有封面艺术、零售商标记或装饰性库存插画。
+### 布局与动效
+- 间距：采用 8px 基础网格，最大内容宽度 1280px，桌面端边距 48px，移动端边距 20px。主要区块纵向内边距在桌面端为 112px，移动端为 72px。正文行宽保持在 62ch 至 68ch 之间，使用 1px 细线组织密集信息，交互控件之间至少保持 16px 间距。
+- 圆角：页面边缘与书封保持直角，按钮、输入框与肖像边框使用 2px 圆角，仅在微小的题材或版本标签上使用全圆角。避免悬浮胶囊卡片与大面积柔和投影。
+- 动效：首页首屏中，眉标、主标题、正文与操作按钮在 600ms 内以 90ms 交错依次显现，同时作者肖像由 scale 1.025 平滑收敛至 1；在禁用 JavaScript 时内容必须保持可见。
+- 动效：主要区块进入视口时仅显现一次，在 500ms 内从 opacity 0 与 translateY 20px 过渡到位；绝不在观察器触发前隐藏整个页面。
+- 动效：书封悬停时呈现克制的指针微倾（不超过 4 度）、translateY(-6px) 以及 180ms 纸边高光；指针移出时复原，并在触控设备上禁用倾斜效果。
+- 动效：依据原生滚动位置更新节选阅读进度细线；手风琴与移动端导航在 160–220ms 内完成过渡，并在展开或收起时正确管理焦点。
+- 动效：仅在 prefers-reduced-motion: no-preference 下启用平滑锚点滚动；在 reduce 模式下移除显现动画、倾斜、视差与非必要过渡，但不影响阅读进度条或控件功能。
+- 图像与视觉：在首页首屏、关于页与媒体资料包中复用一张提供的、专业布光的编辑风肖像照，画面为一位完全虚构的作家坐在书桌前。该图为可复用占位素材：在不同变量配置下均保留同一本地文件，仅将其 alt 文本更新为 [BRAND]。全部四幅书封均为原创内联 SVG 构图，由几何线条、等高线路径、圆形与排版书名/作者名组成，各自拥有独立配色与母题，但保持统一开本比例与细腻纸纹。不得添加其他照片、可识别人物、既有书籍封面、零售商标志或装饰性图库插画。
 
 ## 页面与区块
-### 首页 — 精选小说与完整书目（`index.html`）
-1. **共享外壳** — 在所有五个页面上使用此外壳。字标为 [BRAND]。桌面导航为 Books（./index.html#books）、Events（./events.html）、About（./about.html）、Press Kit（./press.html），后跟一个紧凑的 Join the letter 按钮，链接至 ./index.html#newsletter。添加一个聚焦时可见的 Skip to content 链接。页脚使用 Ink 背景配 Paper 文字，重复导航，显示 For readings, rights and press: [CONTACT_EMAIL] 作为 mailto 链接，列出 [LOCATION]，并将可选的 [CREDIT] 行保持小号且不显眼。
-   布局：将页眉固定在顶部，桌面高度 76px、移动端 64px，Paper 背景 96% 不透明度，底部 Hairline 边框。将其内容对齐到 1280px 网格。在移动端，用带标签的 Menu 按钮替换导航，并在页眉下方打开一个全宽 Paper 面板，链接高度 48px，支持焦点捕获和 Escape 关闭。桌面使用三列页脚，移动端使用一列。
-   动效：移动面板在 180ms 内淡入并平移 8px；关闭时将焦点返回 Menu 按钮。
-2. **肖像主导的英雄区** — 眉题：[GENRE] · [LOCATION]。H1：Stories for the hours when the world goes quiet。正文：[BRAND] writes layered fiction about memory, place, and the secrets families keep. The new novel, [FEATURED_BOOK], follows a retired mapmaker back to the island she once erased from every atlas。主 CTA：Read the opening，链接至 ./book.html#excerpt。次 CTA：Explore the books，链接至 ./index.html#books。在肖像旁放置一个小号 Latest novel 标签，并将 [FEATURED_BOOK] 的原创 SVG 封面重叠在其左下角。
-   布局：使用两列 7/5 网格，间距 72px，顶部内边距 64px，底部内边距 80px。标题设为 72px/0.98，最大宽度 11ch，正文 20px/1.55。肖像为大型 3:4 编辑框，桌面至少 480px 宽，书籍封面约 210px 宽。在 390px 屏幕上使用单列：眉题、46px 标题、280px 高的肖像/封面视觉、正文，然后两个全宽 CTA，使视觉锚点出现在首屏内。
-   动效：应用英雄区入场序列和克制的封面倾斜；不要使用自动播放视频、轮播或大型动画背景。
-3. **精选小说** — 标签：The latest novel。标题：[FEATURED_BOOK]。导语：A missing survey. A causeway open for six hours. A family history waiting at low tide。简介：When cartographer Nell Arden returns to Gannet Island to sell her father's house, she finds a hand-drawn survey tucked inside his tide tables. Its unfamiliar contour leads through the salt marsh to a cottage omitted from every official map—and to the sister her family insisted had left the island thirty years earlier。元数据：368 pages · Literary mystery · May 2027。引语：Every coastline is an argument with the past。CTA：Discover the book，链接至精选书籍的 ./book.html?id=… URL。
-   布局：使用 Paper 色带，顶部和底部有 Hairline 边框。内部创建 5/7 网格：左侧为 280px 宽的代码绘制封面，右侧为文字，标题 52px，引语在简介之后以 26px Fraunces 斜体呈现。元数据对齐在一行换行排列，用细竖线分隔。移动端使用 180px 封面左对齐于文字上方，标题 40px。
-   动效：将封面和文案作为一个区块一起显示；封面可以悬停倾斜，但简介永不独立移动。
-4. **书籍书目** — 标题：Four books. Four ways home。引言：Novels about the places that remember us, from a tidal island to the last tram before a blizzard。包括 [FEATURED_BOOK]（2027）、The Orchard After Dark（2024）、A House for Returning Birds（2022）和 The Winter Tram（2019）。它们各自的母题是层叠的潮汐等高线、五条拱形的果园树枝、三只几何化的归鸟和两条汇聚的电车线路。每个标题链接至 ./book.html?id=its-slug。旧作简介：The Orchard After Dark 讲述两姐妹发现一本记录从未发生过的收获的账本；A House for Returning Birds 讲述一位建筑师继承了一座悬崖房屋，其中的房间面向不同的家族年代；The Winter Tram 在暴风雪前的最后一班电车上给五位陌生人带来了同一封未寄出的信。
-   布局：将标题和引言以 7/5 分割置于四列封面网格上方。每个项目是一个无边框组合：2:3 SVG 封面、24px Fraunces 标题，然后是年份和类型元数据，用 Hairline 分隔。移动端使用两列，间距 12px，并使整个封面加标题成为可访问链接。不要为仅四本书添加筛选药丸或轮播。
-   动效：封面入场错开不超过 60ms，并应用共享的封面悬停行为。
-5. **活动预览** — 标题：Meet the author。引言：Readings, conversations and book-club evenings, with time to stay and talk afterward。显示与 events.html 相同的三条活动记录：An Evening of Coastal Mysteries 于 2027 年 4 月 15 日星期四晚上 7:00 在 The Reading Room, 48 Alder Street, Portland, Maine；Maps, Memory & Fiction 于 2027 年 4 月 24 日星期六下午 2:00 在 Hall Library, 16 Harbor Lane, Portsmouth, New Hampshire；Spring Book Festival 于 2027 年 5 月 9 日星期日上午 11:30 在 Cedar Hall, 9 Garden Street, Boston, Massachusetts。CTA：View all event details，链接至 ./events.html。
-   布局：使用三个全宽编辑行，用 Hairline 分隔。桌面每行为 140px 日期列、灵活的标题/场地列和右对齐的城市列。移动端将日期放在标题上方，城市放在其下方。不要将行包裹在单独的圆角卡片中。
-   动效：行一起显示；悬停时仅将标题向右移动 4px 并加深 Oxblood 规则线。
-6. **关于作者** — 标签：About [BRAND]。标题：Writing toward the things we almost say。文案：[BRAND] writes novels rooted in coastal towns, old houses and the complicated loyalty of families. Before turning to fiction full-time, [BRAND] restored architectural drawings and learned that every erased line leaves a shadow. That attention to what remains runs through all four books。添加三个紧凑事实：Four novels；Drafts at 5:30 AM；Based in [LOCATION]。CTA：Read the full story，链接至 ./about.html。
-   布局：使用 4/8 网格，标签和事实在窄列，52px 标题加 20px 文案在宽列。用 Hairline 分隔事实，而非统计卡片。移动端将标题放在最前，然后是文案和三个事实在一行中换行排列。
-   动效：一个安静的区域显示；无动画计数器。
-7. **新闻通讯注册** — 使用 id newsletter。眉题：[NEWSLETTER_NAME]。标题：A letter for readers who linger。正文：On the first Sunday of each month, receive a craft note, a short reading list and an early glimpse of the work in progress. No more than twelve letters a year。字段：Email address 和 Join the letter 提交按钮。在提交前包含此可见说明：Static demo: your address is saved only in this browser and is not sent to a mailing service。验证常规电子邮件模式，然后将地址存储在从 [NEWSLETTER_NAME] 派生的键下，并显示诚实的确认：Saved in this browser. Connect your mailing service before publishing。
-   布局：使用 Ink 全出血色带配 Paper 文字。在 1280px 网格内，将标题和正文放在 7 列区域，表单放在 5 列区域。输入框具有透明背景、Paper 文字、可见的 Paper 边框和 Faded Ochre 的无 Oxblood 焦点轮廓。移动端堆叠所有元素，字段和按钮最小高度 48px。
-   动效：在表单和确认之间使用 180ms 不透明度过渡，不删除说明性注释。
+### 首页 — 主打新作与完整作品目录（`index.html`）
+1. **共享页面框架** — 五个页面共用此框架。文字标识为 [BRAND]。桌面端导航依次为「作品」（./index.html#books）、「活动」（./events.html）、「关于」（./about.html）、「媒体资料」（./press.html），末尾配一枚紧凑的「订阅来信」按钮，指向 ./index.html#newsletter。添加聚焦时可见的「跳至正文」链接。页脚采用墨绿黑背景配书页白文字，重复导航链接，展示「朗读活动、版权及媒体垂询：[CONTACT_EMAIL]」（带 mailto 链接），注明 [LOCATION]，并将可选的 [CREDIT] 保持低调不突兀。
+   布局：页眉吸顶，桌面端高 76px、移动端高 64px，使用 96% 不透明度的书页白背景与细线灰底边，内容对齐 1280px 网格。移动端将导航替换为带文字标签的「菜单」按钮，点击后在页眉下方展开全宽书页白面板，内置 48px 高的链接，支持焦点锁定与按 Escape 关闭。页脚桌面端采用三列布局，移动端采用单列布局。
+   动效：移动端面板在 180ms 内淡入并位移 8px；关闭时将焦点交还给「菜单」按钮。
+2. **肖像主导首屏** — 眉标：[GENRE] · [LOCATION]。H1：写给世界安静下来的时分。正文：[BRAND] 擅长书写关于记忆、地域与家族隐秘的层次丰富的小说。新作《[FEATURED_BOOK]》讲述一位退休制图师重返那座曾被她亲手从所有地图册中抹去的潮汐孤岛。主 CTA：「阅读开篇节选」，链接至 ./book.html#excerpt。次 CTA：「浏览全部作品」，链接至 ./index.html#books。在肖像旁放置小号「最新长篇」标签，并将《[FEATURED_BOOK]》的原创 SVG 书封叠置于肖像左下角。
+   布局：采用 7/5 两列网格，列间距 72px，上内边距 64px、下内边距 80px。主标题 72px/0.98，最大宽度 11ch；正文 20px/1.55。肖像为大型 3:4 编辑画框，桌面端宽度不小于 480px，书封宽约 210px。在 390px 屏幕上切换为单列，顺序为眉标、46px 主标题、280px 高的肖像/书封组合视觉、正文，随后是两枚全宽 CTA，确保视觉锚点出现在首屏视口内。
+   动效：应用首屏入场序列与克制的书封微倾；不使用自动播放视频、轮播图或大型动态背景。
+3. **主打新作** — 标签：最新长篇。书名：[FEATURED_BOOK]。导语：一份失踪的勘测图。一条仅开放六小时的潮汐堤道。一段在退潮时分静候的家族往事。简介：制图师林宁回到白鲣岛变卖父亲留下的老宅时，在潮汐表里发现了一张父亲手绘的勘测图。陌生的等高线穿过盐沼，指向一间从未出现在任何官方地图上的小屋——以及家人坚称三十年前便已离岛的姐姐。元数据：368 页 · 文学悬疑 · 2027 年 5 月。摘句：「每一条海岸线，都是与过往的一场争辩。」CTA：「深入了解本书」，链接至主打新作对应的 ./book.html?id=… 地址。
+   布局：采用带细线灰上下边框的书页白色带。内部为 5/7 网格：左侧为 280px 宽的代码绘制书封，右侧为文字区，书名 52px，简介下方接 26px Fraunces 斜体摘句。元数据排成单行（可换行），以细竖线分隔。移动端采用 180px 书封左对齐置于文字上方，书名 40px。
+   动效：书封与文案作为整体一同显现；书封支持悬停微倾，简介文字绝不单独移动。
+4. **作品书目** — 标题：四本书。四条归途。导语：关于那些铭记着我们的地方的小说——从潮汐孤岛到暴雪前的末班电车。收录《[FEATURED_BOOK]》（2027）、《入夜后的果园》（2024）、《候鸟归巢之屋》（2022）与《冬日末班电车》（2019）。四幅书封母题依次为：层叠潮汐等高线、五道拱形果园枝桠、三只几何归鸟与两条交汇电车轨道。每本书均链接至 ./book.html?id=对应-slug。旧作梗概：《入夜后的果园》写一对姐妹发现一本记录着从未发生过的丰收账簿；《候鸟归巢之屋》写一位建筑师继承悬崖老宅，屋中各房间仿佛面向家族不同的年代；《冬日末班电车》写暴雪前的末班电车上，五名陌生人收到了同一封未寄出的信。
+   布局：标题与导语以 7/5 拆分布于四列书封网格上方。每个书目项均为无框构图：2:3 比例 SVG 书封、24px Fraunces 书名，下方以细线灰分隔年份与题材元数据。移动端采用两列、12px 间距，并将整个书封与书名作为一个无障碍可点击链接。仅有四本书，不添加筛选胶囊或轮播组件。
+   动效：书封入场交错不超过 60ms，并复用统一的封面悬停交互。
+5. **活动预告** — 标题：与作者面对面。导语：朗读会、对谈与读书会之夜，散场后留有充裕时间交流签售。展示与 events.html 相同的三条活动记录：「海岸悬疑之夜」，2027 年 4 月 15 日（周四）19:00，东海青港赤杨街 48 号阅读室书店；「地图、记忆与小说」，2027 年 4 月 24 日（周六）14:00，松湾镇海港巷 16 号霍尔图书馆；「春日图书节」，2027 年 5 月 9 日（周日）11:30，临海市花园街 9 号雪松礼堂。CTA：「查看全部活动详情」，链接至 ./events.html。
+   布局：三条全宽编辑行，以细线灰分隔。桌面端每行包含 140px 日期列、弹性标题/场馆列与右对齐城市列。移动端将日期置于标题上方、城市置于标题下方。不要将各行包裹在独立圆角卡片中。
+   动效：三行同时显现；悬停时仅标题右移 4px，并加深牛血红底线。
+6. **关于作者** — 标签：关于 [BRAND]。标题：写向那些欲言又止的角落。正文：[BRAND] 的小说扎根于海滨小城、老宅屋宇以及家族间复杂而绵长的羁绊。在成为全职作家之前，[BRAND] 从事建筑图纸修复工作，从中懂得了每一道被擦去的线条都会留下淡淡的影迹。这种对「留存之物」的凝视，贯穿于全部四部作品之中。附三条精炼事实：四部长篇小说；清晨 5:30 开始初稿；现居[LOCATION]。CTA：「阅读完整故事」，链接至 ./about.html。
+   布局：采用 4/8 网格，窄列放标签与三条事实，宽列放 52px 标题与 20px 正文。事实之间以细线灰分隔，而非数据卡片。移动端先排标题，再排正文，三条事实排成单行并允许文字折行。
+   动效：一次安静的区块显现；不使用数字滚动动画。
+7. **通讯订阅** — 使用 id newsletter。眉标：[NEWSLETTER_NAME]。标题：写给愿意多停留片刻的读者。正文：每月第一个周日寄出，含一篇创作手记、一份简短书单，以及正在打磨中的新作片段。一年不超过十二封。字段：电子邮箱输入框与「订阅来信」提交按钮。在提交前清晰展示说明：「静态演示：你的邮箱仅保存在当前浏览器本地，不会发送至任何邮件服务。」校验常规邮箱格式后，将地址保存在由 [NEWSLETTER_NAME] 派生的本地存储键下，并显示坦诚的确认文案：「已保存在当前浏览器本地。正式上线前请接入你的邮件服务。」
+   布局：采用墨绿黑全宽色带与书页白文字。在 1280px 网格内，标题与正文占 7 列，表单占 5 列。输入框透明背景、书页白文字与清晰书页白边框，聚焦描边使用褪色赭（不含牛血红）。移动端全部堆叠排列，输入框与按钮高度不低于 48px。
+   动效：表单与确认态之间采用 180ms 透明度过渡，且始终保留说明提示。
 
-### 图书详情——内容简介、节选和购买占位符（`book.html`）
-1. **数据驱动的图书概览**——读取 id 查询参数，并在 src/content.ts 中查找匹配的图书。当没有 id、id 为空或 id 未知时，将 [FEATURED_BOOK] 作为第一项显示，绝不显示空状态或未找到状态。精选视图显示面包屑导航：Books / [FEATURED_BOOK]；标签 A novel；标题 [FEATURED_BOOK]；来自首页的内容简介；元数据 368 pages · May 2027 · [GENRE]；以及带有层叠潮汐轮廓的护封。往期书目视图使用各自原有的内容简介、年份、页数（The Orchard After Dark 为 320 页，A House for Returning Birds 为 288 页，The Winter Tram 为 256 页）、母题，以及与其设定一致的三段式原创开篇节选。
-   布局：使用共享外壳和 5/7 概览网格，顶部内边距为 96px。左栏放置宽 340px 的护封，右栏放置面包屑导航、标题、内容简介和元数据。标题设为 64px/1.02，内容简介设为 20px/1.6。在移动端，将面包屑导航和 44px 的标题放在居中的 220px 护封之前，然后是内容简介和元数据。
-   动效：加载时立即显示所选图书，并根据其数据更新文档标题；不要为整页加载状态添加动画。
-2. **开篇节选**——使用 id excerpt。标签：From chapter one。标题：The road back。对于 [FEATURED_BOOK]，逐字使用以下原创节选：At low tide, the road to Gannet Island surfaced beneath the rain. Nell parked where the asphalt ended and watched water loosen its hold on the stones. For six hours, perhaps seven if the wind stayed west, there would be a way home.
+### 书籍详情 — 简介、节选与占位购买控件（`book.html`）
+1. **数据驱动书籍概览** — 读取查询参数 id 并在 src/content.ts 中查找对应书目。若无 id、id 为空或无法匹配，始终展示第一本书 [FEATURED_BOOK]，绝不出现空白页或 404 状态。主打书视图包含面包屑：「作品 / [FEATURED_BOOK]」；标签「长篇小说」；书名 [FEATURED_BOOK]；首页同款简介；元数据「368 页 · 2027 年 5 月 · [GENRE]」；以及层叠潮汐等高线书封。其余三部旧作展示各自原创的简介、出版年份、页数（《入夜后的果园》320 页、《候鸟归巢之屋》288 页、《冬日末班电车》256 页）、封面母题，以及与其故事梗概相符的原创三段开篇节选。
+   布局：沿用共享框架，采用 5/7 概览网格，上内边距 96px。左列为 340px 宽书封，右列为面包屑、书名、简介与元数据。书名 64px/1.02，简介 20px/1.6。移动端先排面包屑与 44px 书名，再居中展示 220px 书封，随后是简介与元数据。
+   动效：页面加载即立刻展示所选书目，并根据书籍数据更新文档标题；不播放整页加载动画。
+2. **开篇节选** — 使用 id excerpt。标签：第一章节选。标题：归途。对于 [FEATURED_BOOK]，请完整呈现以下原创节选：「退潮时分，通往白鲣岛的堤道在雨幕下缓缓浮出水面。林宁把车停在柏油路尽头，看着海水一点点松开对石块的紧握。接下来的六个小时——倘若风一直往西吹，或许能有七个小时——这条回家的路都向她敞开。
 
-Her father's tide tables lay open on the passenger seat. Inside the back cover she had found a survey drawn in his narrow hand: no roads, no house names, only a line that crossed the marsh and stopped at a small black square. Beside it he had written, Ask June who remembers.
+父亲的潮汐表摊开在副驾驶座上。在封底内页里，她找到一张他用细瘦笔迹绘就的勘测图：没有公路，没有屋名，只有一条穿过盐沼的细线，止于一个小小的黑方块。旁边的批注写着：去问阿珺，她还记得。
 
-Nell had spent twenty-two years correcting other people's maps. She knew how a clean border could conceal a disputed field, how a blank patch might be more truthful than a name. Still, she had never seen her father leave anything unlabeled.
+林宁花了二十二年修正别人画的地图。她深知一道利落的边界如何掩盖一片有争议的田地，也深知一块空白有时比地名更接近真相。可她从未见过父亲留下任何不加标注的地方。
 
-At the far side of the causeway, a figure lifted an umbrella. The island had already noticed her. Nell folded the survey once, against its original crease, and stepped into the rain.对于往期书目，渲染 content.ts 中它们各自的原创节选，而不是重复这段文本。添加一条细阅读进度线，标注 Reading progress，并带有可访问的百分比。
-   布局：使用 Paper 阅读带。将节选放在居中的 680px 栏中，使用 22px/1.8 的 Source Sans 3，第一段使用 72px 的 Fraunces 首字下沉，段落间距为 28px。将标签和标题放在栏上方，并仅在此部分可见时，将 2px 的进度线紧贴在粘性页眉下方。移动端正文为 19px/1.75，左右边距为 20px。
-   动效：根据节选的实际滚动范围，让进度线从左向右增长；不要更改文本或逐段显示段落。
-3. **格式和占位购买控件**——标题：Choose your edition。显示三行：Hardcover · $28.00 · jacket and deckled edges；Paperback · $18.00 · French flaps；Ebook · $9.99 · EPUB and PDF。每行都有一个 Buy 占位按钮。这些按钮有意不是可用的零售商链接：点击其中一个会显示一个非阻塞式 toast，内容为 Retailer link placeholder — add your own URL in content.ts。不要导航离开、启动结账流程或暗示已发生销售。
-   布局：将标题放在 4 列左栏中，将版本行放在 8 列右区域中。每行使用 Hairline 顶部边框、格式/描述组、表格价格列和 120px 按钮。在移动端，将格式、描述、价格和全宽按钮堆叠排列，间距为 16px。
-   动效：Toast 从底部中央进入，向上移动 8px，并保持可读四秒；同一时间只显示一个 toast。
-4. **阅读小组笔记**——标题：After the last page。引言：Three questions for the conversation that follows [FEATURED_BOOK]。问题：How does the causeway's timetable shape Nell's choices? Which maps in the novel protect, and which ones accuse? What might the final blank contour make possible? 对于往期书目，将其替换为根据各自情节衍生出的三个问题。添加一个 Copy discussion questions 按钮，用于复制可见问题并显示 Copied 两秒。
-   布局：使用三个编号列，带有 Oxblood 色的大号 01、02 和 03 标记，桌面端由垂直 Hairline 分隔，移动端由水平分隔线分隔。将复制操作放在列上方，桌面端右对齐，移动端全宽。
-   动效：同时显示三个问题，并为复制按钮提供简短的纯文本确认。
-5. **更多图书**——标题：Continue through the bibliography。显示另外三本书及其护封、标题和年份，每本都链接到各自的 ./book.html?id=… URL。保留共享页脚。
-   布局：桌面端使用三列网格，移动端使用两列，最后一项既不跨列也不拉伸其封面。保持与首页书目相同的封面比例和排版。
-   动效：使用共享的封面悬停效果，不使用轮播或自动移动。
+堤道彼端，一个身影撑起了伞。这座岛早已察觉她的到来。林宁顺着相反的方向把勘测图对折了一次，迈步走入雨中。」其余旧作则渲染 content.ts 中各自的原创节选，不重复上述正文。添加一条标为「阅读进度」的细进度条，并附带无障碍百分比提示。
+   布局：采用书页白阅读色带。节选正文置于居中 680px 栏宽内，使用 22px/1.8 Source Sans 3 排版，首段配 72px Fraunces 首字下沉，段落间距 28px。标签与标题置于栏上方；仅在该区块位于视口内时，将 2px 进度细线固定贴合在吸顶页眉正下方。移动端正文为 19px/1.75，边距 20px。
+   动效：依据节选区块的实际滚动范围使进度条自左向右延伸；不对正文文本做改动，也不逐段淡入。
+3. **版本与占位购买控件** — 标题：选择版本。展示三行：精装版 · ¥68.00 · 护封毛边装帧；平装版 · ¥45.00 · 法式勒口；电子书 · ¥22.00 · EPUB 与 PDF。每行配一枚「购买占位」按钮。这些按钮刻意不指向真实电商：点击后弹出非阻塞轻提示，文字为「零售链接占位提示——请在 content.ts 中填入你的购买链接。」不跳转页面、不进入结账流程，也不暗示发生了真实购买。
+   布局：标题置于左侧 4 列，版本行置于右侧 8 列。每行带细线灰顶边，包含版本/说明组、等宽数字价格列与 120px 宽按钮。移动端按版本、说明、价格与全宽按钮纵向堆叠，间距 16px。
+   动效：轻提示自底部居中上移 8px 出现，持续 4 秒保持可读；同一时间仅显示一条轻提示。
+4. **读书会讨论题** — 标题：合上最后一页之后。导语：供《[FEATURED_BOOK]》读后交流的三个问题。问题：堤道的涨落时刻表如何牵动着林宁的选择？小说里哪些地图在保护秘密，哪些又在提出控诉？结尾那道空白等高线让怎样的未来成为可能？旧作页面替换为源自各自剧情的三个问题。添加「复制讨论题」按钮，点击后复制当前可见问题并显示「已复制」2 秒。
+   布局：三列编号布局，配大号牛血红 01、02、03 序号，桌面端以细竖线分隔，移动端以横线分隔。复制按钮位于三列上方，桌面端右对齐，移动端全宽。
+   动效：三个问题一同显现，复制按钮仅提供简短的纯文字状态确认。
+5. **更多作品** — 标题：继续翻阅全部书目。展示其余三本书的封面、书名与年份，每本链接至各自的 ./book.html?id=… 地址。保留共享页脚。
+   布局：桌面端三列网格，移动端两列网格，末尾项不跨列也不拉伸封面。封面比例与排版与首页书目一致。
+   动效：复用共享封面悬停动效，不使用轮播或自动滚动。
 
-### 活动——朗读与对话（`events.html`）
-1. **活动介绍**——眉题：Readings & conversations。H1：Bring your questions. Stay for the story。正文：[BRAND] visits libraries, independent venues and community festivals for short readings followed by generous audience conversations. Every listing below includes local time, venue details and a calendar download。
-   布局：使用 7/5 分栏，左侧为 64px 标题，右侧为底部对齐的 20px 正文。在该部分下方添加一条 Hairline。移动端标题为 46px，正文位于下方。
-   动效：使用一次安静的入场效果。
-2. **即将举行的活动列表**——渲染 content.ts 中的三条记录。An Evening of Coastal Mysteries：April 15, 2027, 7:00–8:30 PM, The Reading Room, 48 Alder Street, Portland, Maine；20 分钟朗读、观众问答和签售，6:30 PM 开门，无台阶入口。Maps, Memory & Fiction：April 24, 2027, 2:00–3:15 PM, Hall Library, 16 Harbor Lane, Portsmouth, New Hampshire；关于背景设定与研究的对话，配有辅助听力系统和图书馆后方无障碍停车位。Spring Book Festival：May 9, 2027, 11:30 AM–12:30 PM, Cedar Hall, 9 Garden Street, Boston, Massachusetts；小组讨论后进行签售，提供预留过道座位。每行都有 Details 和 Add to calendar 按钮。Details 展开描述和无障碍信息。Add to calendar 生成一个本地 .ics 文件，包含正确的标题、地址、开始和结束时间；它不调用任何日历服务。
-   布局：使用全宽行，包含 150px 日期块、灵活的活动信息区和 190px 操作列。月份和日期使用 Fraunces 显示，年份和当地时间使用 Source Sans 3 显示。展开的详情占据信息列，不会将操作移出屏幕。在移动端，使用单列，仅当 Details 和 Add to calendar 按钮都能放下时，才将 48px 高的两个按钮并排；否则将它们全宽堆叠。
-   动效：在 200ms 内展开详情，更新 aria-expanded，并且不移动焦点或滚动位置。
-3. **活动策划说明**——标题：Planning a reading or festival? 文案：The press kit includes biographies, a portrait, discussion themes and a printable fact sheet. For availability, format and accessibility requirements, write directly to [CONTACT_EMAIL]。操作：Open the press kit（./press.html）和 Email the author（由 [CONTACT_EMAIL] 生成的 mailto）。
-   布局：使用 Ink 色带，采用 7/5 的文本与操作网格。按钮为 Paper 描边样式，具有清晰的焦点状态，并在移动端堆叠。
-   动效：除共享的部分入场效果和按钮悬停状态外，无其他动画。
+### 活动 — 朗读会与对谈（`events.html`）
+1. **活动引言** — 眉标：朗读与对谈。H1：带上你的问题，留下来听故事。正文：[BRAND] 定期走访图书馆、独立空间与社区文学节，带来简短朗读以及充裕的读者交流时间。以下每场日程均提供当地时间、场馆信息与日历下载。
+   布局：采用 7/5 拆分，左侧为 64px 主标题，右侧底部对齐 20px 正文，区块下方配细线灰分割线。移动端标题 46px，正文紧随其下。
+   动效：单次安静入场。
+2. **近期活动列表** — 渲染 content.ts 中的三条记录。「海岸悬疑之夜」：2027 年 4 月 15 日 19:00–20:30，东海青港赤杨街 48 号阅读室书店；20 分钟朗读、读者问答与签售，18:30 入场，无障碍平层入口。「地图、记忆与小说」：2027 年 4 月 24 日 14:00–15:15，松湾镇海港巷 16 号霍尔图书馆；围绕场景设定与田野考据的对谈，配备助听辅助系统，馆后设无障碍车位。「春日图书节」：2027 年 5 月 9 日 11:30–12:30，临海市花园街 9 号雪松礼堂；圆桌对谈及签售，可预留过道座位。每行均设「详情」与「加入日历」按钮。点击「详情」展开介绍与无障碍设施说明；点击「加入日历」在本地生成包含准确标题、地址及起止时间的 .ics 文件，不调用任何外部日历服务。
+   布局：全宽行结构，包含 150px 日期块、弹性活动信息列与 190px 操作列。月日以 Fraunces 排版，年份与当地时间以 Source Sans 3 排版。展开的详情内容仅占用信息列，不将操作按钮挤出屏幕。移动端采用单列，48px 高的「详情」与「加入日历」按钮在空间足够时并排，否则全宽堆叠。
+   动效：详情在 200ms 内展开，更新 aria-expanded，且不改变焦点或滚动位置。
+3. **活动邀约说明** — 标题：正在筹备朗读会或文学节？正文：媒体资料包内含作者简介、高清肖像、对谈议题与可打印资料单。如需咨询档期、活动形式及无障碍需求，请直接致信 [CONTACT_EMAIL]。操作按钮：「打开媒体资料包」（./press.html）与「致信作者」（由 [CONTACT_EMAIL] 派生的 mailto 链接）。
+   布局：采用墨绿黑色带与 7/5 文案加按钮网格。按钮采用书页白描边与清晰聚焦态，移动端纵向堆叠。
+   动效：除共享区块显现与按钮悬停态外不添加额外动画。
 
-### 关于 — 个人简介与写作实践（`about.html`）
-1. **传记肖像与介绍** — 眉题：About [BRAND]。H1：Looking for the story beneath the official version。传记：[BRAND] 是四部小说的作者，包括 [FEATURED_BOOK]。作品穿行于沿海小镇、继承的房屋，以及学会大声说出真相的家庭之间。在转向小说创作之前，[BRAND] 花了十年时间修复建筑图纸、编目修订版本，并发现刻意的抹除能揭示多少东西。如今，写作在 [LOCATION] 的日出之前开始，通常伴随着一张纸质地图、一支铅笔，以及比答案更多的问题。
-   布局：使用 5/7 网格，左侧放置提供的作者肖像，右侧放置文字。肖像保持其自然的 3:4 比例，并配有小字说明：Writing in [LOCATION]。标题设为 58px，传记设为 21px/1.65。在移动端，先放眉题和 44px 标题，其次放肖像，最后放传记。
-   动效：使用主视觉肖像的落定效果和文案显现效果，不再叠加其他封面重叠效果。
-2. **一个工作日** — 标题：A writing life, in four margins。时间线：5:30 AM — 手写初稿，趁屋子还未醒来；8:30 AM — 不戴耳机散步，用天气检验当天的场景；1:00 PM — 打字、删改，并大声朗读新写的页面；4:00 PM — 回复读者来信，然后为明天留下一句诚实的笔记。结尾句：The routine is ordinary. That is what makes it reliable。
-   布局：将标题放在 4 列轨道中，时间线放在 8 列区域中。每个条目是一个两列的时间/描述行，用 Hairlines 分隔。在移动端，时间保持 96px 宽，允许描述换行而不缩小文字。
-   动效：各行一起显现；不要模拟打字或动画时钟。
-3. **读者提问** — 标题：Questions readers ask。手风琴：Do I need to read the books in order? 回答：No. Each novel stands alone, though attentive readers will notice a few shared streets and objects. Where do the settings come from? 回答：They are invented composites, drawn from climate, architecture and oral histories rather than copied from one real town. Can our book club request discussion questions? 回答：Yes. Every book page includes questions to copy, and the press kit lists additional themes. What are you writing now? 回答：A novel about an abandoned weather station and the person who has kept its records long after the last transmission。
-   布局：使用 4/8 网格，标题在左，四个手风琴行在右。问题使用 24px Fraunces，回答使用 18px/1.65 Source Sans 3，每个触发器横跨整行，带一个 Plus 图标，打开时旋转 45 度。初始时第一个回答展开，并允许多个回答同时保持展开。
-   动效：在 200ms 内动画回答的高度和透明度，保留键盘焦点并尊重减少动效设置。
-4. **通讯邀请** — 复用 index.html 上定义的 [NEWSLETTER_NAME] 内容、验证、诚实的本地存储行为和确认；不要创建第二个表单实现。
-   布局：复用 id 为 newsletter 的 Ink 通讯横幅，以及相同的桌面和移动端网格。
-   动效：使用相同的 180ms 确认过渡。
+### 关于 — 作者传记与写作日常（`about.html`）
+1. **作者肖像与传记导言** — 眉标：关于 [BRAND]。H1：寻找官方版本之下的故事。传记：[BRAND] 著有包括《[FEATURED_BOOK]》在内的四部长篇小说。笔下世界穿梭于海滨小城、世代承继的老宅，以及学着把真相说出口的家庭。转向写作之前，[BRAND] 曾用十年时间修复建筑图纸，归档历次改动，并发现一处刻意抹去的痕迹往往透露出最多秘密。如今，写作始于[LOCATION]的破晓之前，案头常伴一张纸质地图、一支铅笔，以及比答案多得多的问题。
+   布局：采用 5/7 网格，左侧为提供的作者肖像，右侧为文字区。肖像保持自然 3:4 比例，配小号图注：「写作于[LOCATION]」。标题 58px，传记正文 21px/1.65。移动端顺序为眉标与 44px 标题、肖像、传记正文。
+   动效：复用首屏肖像收敛与文字显现效果，不再叠加书封。
+2. **写作的一天** — 标题：四道页边里的写作日常。时间线：05:30 — 趁屋子尚未苏醒，手写初稿；08:30 — 不戴耳机出门散步，把当天的场景放进真实天气里检验；13:00 — 录入、删改，并大声朗读新写的几页；16:00 — 回复读者来信，再为明天留下一条坦诚的备忘。结语：这套作息平淡无奇，却正因如此而可靠。
+   布局：标题置于左侧 4 列，时间线置于右侧 8 列。每条记录为两列时间/描述行，以细线灰分隔。移动端保持时间列宽 96px，允许描述文字自然折行而不缩小字号。
+   动效：各行一同显现；不模拟打字机效果，也不做时钟动画。
+3. **读者常问** — 标题：读者常问的几个问题。手风琴问答：「这些书需要按顺序读吗？」答：「不必。每部小说都独立成篇，不过细心的读者会认出几条反复出现的街道与器物。」「书里的地名都是真实存在的吗？」答：「都是虚构的复合场景，取材于气候、建筑风貌与口述历史，而非照搬某座真实小镇。」「我们的读书会可以索取讨论题吗？」答：「可以。每本作品的详情页都提供一键复制的讨论题，媒体资料包里还列出了延伸议题。」「目前正在写什么新作？」答：「一部关于废弃气象站的小说，讲述那位在最后一次电报中断后仍坚持记录气象日志的人。」
+   布局：采用 4/8 网格，左侧放标题，右侧放四行手风琴。问题使用 24px Fraunces，回答使用 18px/1.65 Source Sans 3；每个触发器覆盖整行，右侧 Plus 图标在展开时旋转 45 度。默认展开第一项，且允许同时展开多项。
+   动效：回答区域的高度与透明度在 200ms 内过渡，保留键盘焦点并遵循减少动态效果偏好。
+4. **通讯订阅邀请** — 直接复用 index.html 中定义的 [NEWSLETTER_NAME] 内容、校验逻辑、坦诚的 localStorage 本地存储行为与确认提示；不得另写一套表单实现。
+   布局：复用带 id newsletter 的墨绿黑订阅色带，保持一致的桌面端与移动端网格。
+   动效：沿用相同的 180ms 确认态过渡。
 
-### 媒体资料包 — 传记、下载和访谈主题（`press.html`）
-1. **媒体介绍** — 眉题：Press & event resources。H1：Everything you need, ready to quote。正文：Approved biographies, the author portrait, original book jackets and practical details for journalists, booksellers, librarians and festival teams. For corrections or interview requests, contact [CONTACT_EMAIL]。
-   布局：使用 7/5 分割，60px 标题，右对齐正文，下方一条 Hairline。移动端标题为 44px。
-   动效：一次安静的区域显现。
-2. **可复制的传记** — 提供两个版本，带 Copy short bio 和 Copy long bio 按钮。短传记：[BRAND] writes [GENRE] about memory, place and family loyalty. The latest novel is [FEATURED_BOOK]. Before writing fiction full-time, [BRAND] restored architectural drawings. [BRAND] now lives and writes in [LOCATION]. 长传记：[BRAND] is the author of four novels, including [FEATURED_BOOK]. The books explore inherited houses, changing landscapes and the stories families preserve—or revise—to protect one another. Before turning to fiction, [BRAND] spent a decade restoring architectural drawings, an experience that continues to shape an interest in erased lines and unofficial histories. [BRAND] writes in [LOCATION], leads occasional community workshops and meets readers at libraries, book clubs and festivals。
-   布局：使用两个相邻的无框列，由一条垂直 Hairline 分隔，每列有一个 28px Fraunces 标签、一个 18px/1.7 文本块和一个底部对齐的轮廓按钮。移动端堆叠。确认显示在按钮中为 Copied，并通过 aria-live 区域呈现，不重复可见的 toast。
-   动效：使用纯文本复制确认，持续两秒；不要动画传记文本。
-3. **可下载资源** — 标题：Images and fact sheet。提供 Author portrait（WebP，3:4），对本地 public/images/author-portrait.webp 文件使用 download 属性；每本书一个 Download SVG 操作，将该书的内联 SVG 序列化为本地 Blob 下载；以及 Download fact sheet，创建一个 UTF-8 文本文件，包含 [BRAND]、[GENRE]、[LOCATION]、[FEATURED_BOOK]、[CONTACT_EMAIL]、短传记和所有活动记录。将必需的资源生成署名保留在 ASSETS.md 中，而不是可见的页面文案中。按钮执行真实的本地下载，不显示虚假的上传或处理状态。
-   布局：使用 4/8 网格。左侧包含一个 160px 宽的肖像缩略图及其下载操作；右侧包含四个紧凑的书封下载行，随后是事实表行。所有行都有 Hairline 分隔符和清晰的文件类型标签。在移动端，将肖像居中，并将下载操作堆叠，最小高度 48px。
-   动效：无进度动画；仅在浏览器下载开始时提供即时的文件名特定反馈。
-4. **事实与对话主题** — 事实一览：作者 — [BRAND]；类型 — [GENRE]；所在地 — [LOCATION]；书籍 — Four standalone novels；最新 — [FEATURED_BOOK]；联系方式 — [CONTACT_EMAIL]。访谈主题：How maps decide what deserves to be seen；Why family secrets change shape between generations；The difference between research and invention；What architectural restoration teaches about revision；Building a sustainable writing routine before sunrise。
-   布局：使用 5/7 网格，事实在左列，主题在右列。事实使用堆叠的标签/值行；主题使用五行编号行，而非卡片。添加一个最终的 Paper 横幅，文字为 Need a detail that is not listed here?，以及一个标注为 Contact the author 的 mailto 按钮。
-   动效：仅使用共享的显现效果和普通的按钮悬停状态。
+### 媒体资料包 — 传记、素材下载与访谈议题（`press.html`）
+1. **媒体资料引言** — 眉标：媒体与活动资源。H1：所需资料，随时可引。正文：为媒体记者、书店、图书馆及文学节团队准备的授权作者简介、肖像照、原创书封与实用信息。如需勘误或预约访谈，请联系 [CONTACT_EMAIL]。
+   布局：采用 7/5 拆分，60px 主标题配右对齐正文，下方加细线灰分割线。移动端主标题 44px。
+   动效：单次安静区块显现。
+2. **可复制作者简介** — 提供长短两个版本，分别配「复制短版简介」与「复制长版简介」按钮。短版简介：[BRAND] 专注[GENRE]创作，书写记忆、地域与家族羁绊，最新长篇为《[FEATURED_BOOK]》。全职写作前曾从事建筑图纸修复工作，现居[LOCATION]写作。长版简介：[BRAND] 著有四部长篇小说，包括新作《[FEATURED_BOOK]》。作品聚焦家族老宅、变迁的地理风貌，以及家人为彼此守护而留存——或改写——的往事。投身小说创作前，[BRAND] 曾修复建筑图纸长达十年，这段经历至今仍影响着对被擦除线条与非官方历史的迷恋。[BRAND] 现居[LOCATION]，偶尔主持社区写作工坊，并常在图书馆、读书会与文学节上与读者见面。
+   布局：两列相邻的无框栏，以细竖线分隔，每列含 28px Fraunces 标题、18px/1.7 正文块与底部对齐的描边按钮。移动端纵向堆叠。复制成功后在按钮内显示「已复制」，并通过 aria-live 区域播报，不重复弹出可见轻提示。
+   动效：2 秒纯文字复制确认；不对简介正文做动画处理。
+3. **可下载素材** — 标题：图片与资料单。提供「作者肖像（WebP，3:4）」，对本地文件 public/images/author-portrait.webp 使用 download 属性；每本书配一项「下载 SVG」，通过序列化该书内联 SVG 创建本地 Blob 下载；以及「下载资料单」，本地生成 UTF-8 文本文件，包含 [BRAND]、[GENRE]、[LOCATION]、[FEATURED_BOOK]、[CONTACT_EMAIL]、短版简介与全部活动记录。将所需的素材生成署名记录在 ASSETS.md 中，而非页面可见文案中。按钮执行真实本地下载，不显示虚假的上传或处理中状态。
+   布局：采用 4/8 网格。左侧放置 160px 宽肖像缩略图及其下载按钮；右侧放置四条紧凑的书封下载行，其后接资料单下载行。所有行均以细线灰分隔并清晰标明文件类型。移动端肖像居中，下载操作纵向堆叠且最小高度 48px。
+   动效：无进度条动画；仅在浏览器触发下载时给出包含文件名的即时反馈。
+4. **核心信息与对谈议题** — 速览信息：作者 — [BRAND]；题材 — [GENRE]；常驻 — [LOCATION]；作品 — 四部独立长篇小说；新作 — 《[FEATURED_BOOK]》；联系 — [CONTACT_EMAIL]。访谈议题：地图如何决定什么值得被看见；家族秘密如何在代际之间变形；田野考据与文学虚构的边界；建筑图纸修复带给小说改稿的启示；如何在破晓前建立可持续的写作节律。
+   布局：采用 5/7 网格，左列展示速览信息（堆叠标签/数值行），右列以五条编号行呈现议题（不使用卡片）。末尾增设一条书页白色带，文案为「还有未列出的信息需要确认？」，配一枚标签为「联系作者」的 mailto 按钮。
+   动效：仅使用共享区块显现与常规按钮悬停态。
 
-## 资源
+## 素材
+- 图像：下载 https://media.vibefather.ai/assets/02d06fce-e5c2-4cf5-89b4-6fa75d35254e/author-portrait.webp 至 public/images/author-portrait.webp。Alt 文本：「虚构作家 [BRAND] 在窗边书桌前写作」。用于首页首屏、关于页传记与媒体资料下载。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发。请在 ASSETS.md 中记录本地路径、准确来源 URL、alt 文本、使用位置及此署名说明。
+- 图像：全部四幅书封均以 2:3 开本比例绘制为原创内联 SVG，采用页面中指定的母题、配色与排版。媒体资料包下载通过 XMLSerializer 与 Blob 在本地生成。不得拉取外部封面图或添加任何其他位图素材。
+- 图标：仅从 lucide-react 按需引入所需图标（ArrowUpRight、ArrowRight、Menu、X、Plus、Download、Copy、Check、CalendarPlus 与 Mail），经 tree-shaking 打包至本地；在 ASSETS.md 中记录该包及 ISC 许可证。
+- 字体：通过 @fontsource-variable/fraunces 自托管 Fraunces Variable，通过 @fontsource/source-sans-3 自托管 Source Sans 3，两者均为 OFL 许可。将 woff2 文件本地打包，并在 ASSETS.md 中列出两个包名、许可证与本地用途。
 
-- 图片：将 https://media.vibefather.ai/assets/02d06fce-e5c2-4cf5-89b4-6fa75d35254e/author-portrait.webp 下载到 public/images/author-portrait.webp。替代文本：[BRAND]，一位虚构作者，在窗边写作。将其用于首页主视觉区、关于页作者简介和媒体资料下载。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发。在 ASSETS.md 中记录本地路径、确切源 URL、替代文本、用途和本条署名。
-- 图片：以 2:3 裁切比例，使用各页面指定的图案、配色和字体排版，将所有四本书的封面绘制为原创内联 SVG。使用 XMLSerializer 和 Blob 在本地生成它们的媒体资料下载文件。不要获取封面图片，也不要添加任何其他位图 artwork。
-- 图标：仅使用 lucide-react 中所需的 Lucide 图标（ArrowUpRight、ArrowRight、Menu、X、Plus、Download、Copy、Check、CalendarPlus 和 Mail），通过 tree-shaking 纳入本地 bundle；在 ASSETS.md 中记录该包和 ISC 许可证。
-- 字体：通过 @fontsource-variable/fraunces 自托管 Fraunces Variable，并通过 @fontsource/source-sans-3 自托管 Source Sans 3，二者均为 OFL。将 woff2 文件打包到本地，并在 ASSETS.md 中列出这两个包、许可证和本地用途。
-
-## 禁止事项
-- 不得使用真实作者、可识别的人物、名人肖像、真实传记、现有书名、已发表摘录、评论引语、封面艺术，或任何参考网站的代码或逐字复制内容。
-- 不得使用真实出版商、书商、零售商、节庆、奖项或媒体的名称和标识。Buy 控件仅为占位符；不得有真实结账、交易或外部零售商跳转。
-- 不得使用商业字体、字体 CDN、Unsplash、Pexels、Pixabay、图库照片外链、占位图服务、品牌图标包或额外的人物图片。
-- 不得添加后端、服务器操作、API 路由、身份验证、分析、第三方表单端点、日历 API、新闻订阅请求或模拟成功的在线提交。
-- 不得隐藏演示限制：新闻订阅地址仅保留在 localStorage 中，购买操作需标明自身为占位符，日历、传记、封面和资料表操作均在本地运行。
-- 不得在各组件中硬编码作者专属文案。将所有内容和链接保留在 src/content.ts 中，一致地应用全部六个变量，并从当前内容派生 mailto 链接、书籍 id、存储键、图片 alt 文本和下载内容。
-- 不得用首字母缩写或其他图片替换提供的虚构肖像。保持其本地化并可在各变量场景中复用，且不得暗示其描绘真实个人。
-- 不得使用裸目录链接或仅客户端路由。每个导航项都指向一个真实 HTML 文件，可带可选查询或片段，且无有效 id 的 book.html 始终显示精选的第一本书。
-- 不得使用远程脚本、远程样式表、CDN 资源、source map 或复制的 src 目录。在 dist/ 中输出压缩的、相对路径的静态文件，保持 dist/ 在 20 MB 以下并产生零控制台错误。
-- 不得引入通用 AI 视觉套路：不得使用紫色渐变、玻璃拟态、超大发光球体、浮动圆角卡片墙、用于小规模收藏的轮播、无意义计数器或过度阴影。
-- 不得损害可读性或键盘访问。保持可见焦点、语义化按钮、带标签的字段、足够的颜色对比度、44px 最小触摸目标、390px 下零水平溢出以及完整的 prefers-reduced-motion 支持。
-- 不得添加 SEO 元数据、Open Graph 标签、JSON-LD、站点地图或关键词堆砌文案。仅使用纯 [BRAND] 页面标题和本地 favicon。
-- 每个可见标签、传记、摘录、活动、下载和 alt 文本均用自然的美国英语书写；不得在网站中暴露实现注释或隐藏指令。
+## 禁忌事项
+- 严禁使用真实作家、可识别人物、名人肖像、真实传记、现有书名、已出版节选、真实书评引语、现成封面，或任何参考网站的代码与原句文案。
+- 严禁使用真实出版社、书店、零售商、文学节、奖项或媒体名称与标志。版本购买控件仅为占位演示，不得接入真实结账、交易或外部零售商跳转。
+- 严禁使用商业字体、字体 CDN、Unsplash、Pexels、Pixabay、图库外链、占位图服务、品牌图标包或额外的人物照片。
+- 严禁添加后端、服务端操作、API 路由、身份验证、统计埋点、第三方表单端点、日历 API、通讯请求或伪造的线上提交成功反馈。
+- 严禁掩盖演示局限：订阅邮箱仅存于 localStorage，购买操作明确标示为占位符，日历、简介复制、封面与资料单下载均在本地完成。
+- 严禁在组件中硬编码特定作者文案。将所有内容与链接集中于 src/content.ts，统一应用全部六个变量，并从当前内容动态派生 mailto 链接、书籍 ID、存储键、图片 alt 文本与下载内容。
+- 严禁将提供的虚构作家肖像替换为姓名首字母或其他图片。保留其本地复用机制，且不得暗示照片描绘的是真实人物。
+- 严禁使用裸目录链接或纯客户端路由。每项导航都必须指向真实 HTML 文件（可附查询参数或锚点），且 book.html 在缺少有效 id 时始终展示主打第一本书。
+- 严禁使用远程脚本、远程样式表、CDN 资源、source map 或复制 src 目录。输出至 dist/ 的压缩静态文件必须使用相对路径，总大小控制在 20 MB 以内，且控制台零报错。
+- 严禁套用常见 AI 视觉套路：不要紫色渐变、毛玻璃、巨大发光球体、悬浮圆角卡片墙、为少量藏书强加轮播图、无意义数字计数器或过度阴影。
+- 严禁牺牲可读性与键盘可访问性。确保清晰可见的聚焦环、语义化按钮、带标签的表单控件、达标的色彩对比度、至少 44px 的触控目标、390px 视口零横向溢出以及完整的 prefers-reduced-motion 支持。
+- 严禁添加 SEO 元数据、Open Graph 标签、JSON-LD、站点地图或堆砌关键词的文案。仅保留简洁的 [BRAND] 页面标题与本地 favicon。
+- 所有可见标签、传记、节选、活动、下载内容与 alt 文本均须使用自然流畅的简体中文；不得在页面中暴露实现注释或隐藏构建指令。
 
 ---
 — Prompt by VibeFather · https://vibefather.ai/t/author-website · CC BY-NC 4.0 (non-commercial; commercial use needs a VibeFather Pro license) · Request removal: https://vibefather.ai/takedown

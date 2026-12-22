@@ -1,124 +1,125 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
 # 加密钱包落地页
 
-完全按照以下描述构建此网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
+请严格按照以下说明构建此网站。请将 [VARIABLES] 替换为你自己的内容；其余所有规范均保持不变。
 
 ## 简介
-为 [BRAND] 构建一个精致的单页落地站点，[BRAND] 是一款为 [AUDIENCE] 打造的虚构 [PRODUCT_TYPE]。通过一个大型、分层的 CSS 手机与浏览器扩展组合，在首屏就让产品变得可感知，而不是仅靠摄影或排版。只使用虚构的网络身份、资产、余额和地址；每一个产品交互都是本地界面演示。
+为面向 [AUDIENCE] 的虚构 [PRODUCT_TYPE] [BRAND] 构建一个精致的单页产品落地页。首屏通过一组大尺寸、富有层次感的纯 CSS 手机与浏览器扩展界面组合让产品触手可及，而非仅靠摄影或纯文字排版。仅使用虚构的网络名称、资产、余额与地址；页面中每一项产品交互均为本地界面演示。
 
-- 受众：站点面向 [AUDIENCE] 发声，并次要吸引正在评估钱包概念的产品创始人和开发者。假设访客可能理解数字资产，但不希望看到密集的协议术语。
-- 目标：用平实的语言解释自托管，展示手机与浏览器体验，让安全控制易于理解，并引导访客下载特定平台的演示版本，同时不暗示存在真实钱包服务。
-- 语气：冷静、精确、令人安心，但不做保证。使用短句、具体的界面标签和透明的演示披露。避免交易语言、炒作、恐惧和技术炫耀。
+- 目标受众：主要面向 [AUDIENCE]，同时兼顾评估钱包概念的产品创始人与开发者。假设访客对数字资产有基本概念，但不希望面对晦涩难懂的底层协议术语。
+- 核心目标：用平实易懂的语言讲清自托管理念，直观展示移动端与浏览器扩展体验，让安全控制机制清晰可感，并引导访客前往分平台的本地演示清单下载，且绝不暗示存在真实钱包服务。
+- 语气风格：沉着、精准、令人安心但不作空头担保。使用简短句式、具体的界面标签与透明的演示声明。避免炒币话术、情绪煽动、制造焦虑与炫耀式技术堆砌。
 
 ## 技术栈
 - 框架：Vite 6 + React 19 + TypeScript 5.7
 - 样式：Tailwind CSS 4
-- 库：Vite 6（MIT）、React 19 + React DOM 19（MIT）、TypeScript 5.7（Apache-2.0）、Tailwind CSS 4 + @tailwindcss/vite 4（MIT）、Motion 12（motion/react）（MIT）、lucide-react（ISC）、@fontsource-variable/space-grotesk（OFL-1.1）、@fontsource-variable/manrope（OFL-1.1）、@fontsource/ibm-plex-mono（OFL-1.1）
-- 构建：`npm run build` → `dist/` 中的静态文件。无后端、无服务器代码、无外部 API。
-- 设置：
-  - 将 npm 构建脚本设置为 tsc -b && vite build。配置 vite.config.ts，设置 base: './' 和 build.sourcemap: false；可部署的输出仅为 dist/。
-  - 通过 @tailwindcss/vite 使用 Tailwind CSS 4。在 src/index.css 中定义调色板、字体族、间距令牌、阴影和关键帧；不要添加第二套样式系统。
-  - 从 motion/react 安装并导入 Motion，用于入场和界面过渡；lucide-react 仅用于通用界面图标。不要在此技术栈之外添加动画、轮播、图标或组件库。
-  - 通过列出的 Fontsource 包自托管 Space Grotesk Variable、Manrope Variable 和 IBM Plex Mono。仅从本地 node_modules 导入所需的子集和字重；不使用字体 CDN。
-  - 将每个标题、段落、导航标签、按钮标签、网络名称、余额、地址、FAQ 和示例数据保存在 src/content.ts 中，按区块键控。从 BRAND、PRODUCT_TYPE、AUDIENCE、PRIMARY_CTA 和 NETWORK_NAMES 派生所有默认产品文案，并在这些值变化时重写文案。
-  - 在代码中为演示主机名和下载的检查清单文件名派生小写连字符品牌 slug。对任何显示的演示主机名使用保留的 .example 后缀，并且永远不要导航到它。
-  - 将实现划分为 Header、HeroDevices、NetworkExplorer、ProductSurfaceDemo、SecurityExplorer、SetupSteps、DownloadPanel、FaqAccordion 和 Footer 组件。将设备屏幕和原始网络符号保留为本地 React/HTML/CSS/内联 SVG，而不是图像文件。
-  - 仅将 React 状态用于演示交互。不需要持久化；重新加载时重置示例 UI 状态。提供语义化按钮、可见的键盘焦点、aria-pressed 或 aria-selected 状态、带标签的图标按钮，以及可通过 Escape 关闭的移动菜单和对话框。
+- 依赖库：Vite 6 (MIT)、React 19 + React DOM 19 (MIT)、TypeScript 5.7 (Apache-2.0)、Tailwind CSS 4 + @tailwindcss/vite 4 (MIT)、Motion 12 (motion/react) (MIT)、lucide-react (ISC)、@fontsource-variable/space-grotesk (OFL-1.1)、@fontsource-variable/manrope (OFL-1.1)、@fontsource/ibm-plex-mono (OFL-1.1)
+- 构建：`npm run build` → 输出静态文件至 `dist/`。无后端、无服务端代码、无外部 API。
+- 项目配置：
+  - 将 npm build 脚本设为 tsc -b && vite build。在 vite.config.ts 中配置 base: './' 与 build.sourcemap: false；可部署产物仅为 dist/ 目录。
+  - 通过 @tailwindcss/vite 使用 Tailwind CSS 4。在 src/index.css 中统一定义色板、字体族、间距变量、阴影与关键帧动画；切勿引入第二套样式系统。
+  - 安装并从 motion/react 导入 Motion 以实现入场与界面过渡动画，仅使用 lucide-react 提供通用界面图标。切勿超出此技术栈额外引入动画库、轮播库、图标库或组件库。
+  - 通过上述 Fontsource 包自托管 Space Grotesk Variable、Manrope Variable 与 IBM Plex Mono。仅从本地 node_modules 导入所需的字符子集与字重；禁用任何字体 CDN。
+  - 将每一处标题、段落、导航标签、按钮文案、网络名称、余额、地址、常见问题与示例数据集中存放在 src/content.ts 中，并按区块键名组织。所有默认产品文案均由 BRAND、PRODUCT_TYPE、AUDIENCE、PRIMARY_CTA 和 NETWORK_NAMES 派生，当变量变化时同步重写。
+  - 在代码中派生小写连字符形式的品牌 slug，用于演示域名与下载的清单文件名。任何展示出来的演示域名都须使用保留后缀 .example，且绝不可点击跳转。
+  - 将实现拆分为 Header、HeroDevices、NetworkExplorer、ProductSurfaceDemo、SecurityExplorer、SetupSteps、DownloadPanel、FaqAccordion 与 Footer 组件。设备屏幕与原创网络符号均以本地 React/HTML/CSS/内联 SVG 实现，不使用图片文件。
+  - 仅用 React state 管理演示交互，无需持久化；刷新页面后重置示例状态。提供语义化按钮、清晰可见的键盘焦点、aria-pressed 或 aria-selected 状态、带无障碍标签的图标按钮，以及支持按 Escape 关闭的移动端菜单与弹窗。
 
 ## 变量
-- [BRAND] — 虚构的钱包品牌（默认："Velmora"）。使用一个简短的自创名称，不得与任何真实钱包或金融品牌相同。更新字标、文案、演示主机名和清单文件名。
-- [PRODUCT_TYPE] — 产品描述（默认："self-custody crypto wallet"）。一个简短的小写短语，可在句子中跟在品牌名之后。
-- [AUDIENCE] — 主要受众（默认："curious collectors and everyday crypto users"）。一个通俗易懂的受众短语；针对该群体重写功能重点和示例。
-- [PRIMARY_CTA] — 主要操作标签（默认："Get the wallet"）。一个简洁的按钮标签，用于页眉和主视觉区；点击后滚动到本地下载面板。
-- [NETWORK_NAMES] — 六个虚构的网络名称（默认："Nivora, Elarin, Tessera, Kavio, Orren, Mirelle"）。按展示顺序提供恰好六个以逗号分隔的自创名称。为它们生成原创的几何标志；绝不替换为真实网络名称或标志。
-- [CREDIT] — 在页脚保留一个小型"Template by VibeFather"链接，指向 https://vibefather.ai/t/crypto-wallet-landing-page（默认：是；删除此行即可移除）
+- [BRAND] — 虚构钱包品牌名（默认值：「微墨钱包」）。简短原创名称，不与任何真实钱包或金融机构重名。同步更新字标、文案、演示域名与清单文件名。
+- [PRODUCT_TYPE] — 产品定位描述（默认值：「自托管加密钱包」）。可自然衔接在品牌名后的简短产品类型短语。
+- [AUDIENCE] — 核心受众（默认值：「富有好奇心的收藏者与日常加密资产用户」）。通俗易懂的受众描述；据此重写功能侧重点与示例场景。
+- [PRIMARY_CTA] — 主行动按钮文案（默认值：「获取钱包」）。用于顶部栏与首屏的简短按钮标签，点击后滚动至本地下载面板。
+- [NETWORK_NAMES] — 六个虚构网络名称（默认值：「星澜, 岚川, 叠石, 栖舟, 曜林, 汐羽」）。按展示顺序提供恰好六个逗号分隔的原创名称，并为其绘制原创几何图形标识；严禁替换为真实区块链网络名称或徽标。
+- [CREDIT] — 在页脚保留一个小巧的「Template by VibeFather」链接，指向 https://vibefather.ai/t/crypto-wallet-landing-page（默认值：yes；删除此行即可移除）
 
-页面与区块下的文案是按默认值编写的。如果你的取值不同，请为它们重写每一个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块作为键，以便日后无需改动组件即可替换内容。
+「页面与区块」中的文案均按默认值编写。如果你的变量值不同，请按相同长度、语气和结构重写每一处标题、段落、标签和视觉内容。布局、色彩、字体和动效保持不变。
+请将所有文案、图片路径和链接统一存放在单一内容文件中（例如 `src/content.ts`），并按区块作为键名组织，以便日后无需改动组件即可替换内容。
 
-## 设计
-### 颜色
-- Porcelain（瓷白）`#F3F1EB` — 主页面画布和安静的负空间。
-- Paper（纸白）`#FCFBF8` — 卡片、设备屏幕、导航和凸起表面。
-- Ink（墨色）`#121326` — 主文本、深色按钮和高对比度细节。
-- Slate（石板灰）`#626577` — 次要文案和元数据；在带色背景上，绝不要用于小于 14px 的文本。
-- Line（线条色）`#D9D7E1` — 一像素边框、网格线和非活动控件。
-- Midnight（午夜色）`#191A30` — 安全区块、浏览器外框和深色设备细节。
-- Iris（鸢尾紫）`#6C4FE0` — 用于选中状态、关键线条、链接和小高亮的主强调色；在实心 Iris 上使用白色文本。
-- Iris Mist（鸢尾薄雾）`#E9E3FF` — 柔和强调区域、图标容器和下载面板光晕。
+## 设计规范
+### 色彩
+- 瓷白画布 `#F3F1EB` — 页面主背景与安静的负空间。
+- 纸白表面 `#FCFBF8` — 卡片、设备屏幕、导航栏与浮起表面。
+- 曜石墨 `#121326` — 主文本、深色按钮与高对比度细节。
+- 岩板灰 `#626577` — 辅助说明与元数据；在浅色底上绝不用于小于 14px 的文字。
+- 细线灰 `#D9D7E1` — 1px 边框、网格辅助线与未激活控件。
+- 午夜紫黑 `#191A30` — 安全专区、浏览器外框与深色设备细节。
+- 鸢尾紫 `#6C4FE0` — 选中状态、关键描边、链接与小幅高亮的主强调色；实心鸢尾紫底上配纯白文字。
+- 鸢尾浅雾 `#E9E3FF` — 柔和强调底色、图标容器与下载面板光晕。
 
-### 字体排印
-- 展示和标题：Space Grotesk Variable (OFL)，字重 500/600/700
-- 正文和界面：Manrope Variable (OFL)，字重 400/500/600/700
-- 数字和技术标签：IBM Plex Mono (OFL)，字重 400/500
+### 排版
+- 展示与各级标题：Space Grotesk Variable (OFL)，字重 500/600/700
+- 正文与界面文案：Manrope Variable (OFL)，字重 400/500/600/700
+- 数字与技术标签：IBM Plex Mono (OFL)，字重 400/500
 
 ### 布局与动效
-- 间距：使用 8px 基础网格和 12 列桌面布局，位于 1280px 最大宽度容器内，两侧留 32px 边距。页眉高度为 76px。标准区块有 112px 垂直内边距；hero 顶部为 72px，底部为 88px。在 390px 时使用 20px 边距、68px 区块内边距、24px 卡片内边距和单列流。在可行的情况下，正文行宽保持在 58–66 个字符，标题行宽保持在每行 11–13 个字符。
-- 圆角：按钮和小标签使用 999px 胶囊形，输入框和紧凑控件使用 10px，标准卡片使用 16px，功能面板使用 28px，浏览器框架使用 20px，手机机身使用 38px。边框为 1px solid Line。设备阴影：0 32px 80px rgba(18,19,38,0.16), 0 8px 24px rgba(18,19,38,0.08)；普通卡片没有重阴影。
-- 动效：初始加载时，hero 的眉题、标题、正文和操作按钮以 70ms 错开，在 480ms 内透明度 0→1、y 16→0。浏览器从 y 24 和旋转 -2deg、手机从 y 36 和旋转 4deg 进入最终位置，历时 700ms；仅播放一次。
-- 动效：使用 IntersectionObserver 和 Motion 在 20% 可见度时显示每个区块的标题和直接子元素，使用 y 18→0、透明度 0→1、480ms 时长和 60ms 子元素错开。当 JavaScript 不可用时，绝不要隐藏内容。
-- 动效：手机/浏览器和网络/安全选项切换使用 220ms 透明度和 8px 垂直过渡。保持组件尺寸，使页面不跳动。手风琴高度动画历时 240ms，箭头旋转 180 度。
-- 动效：仅在支持指针的设备上，让 hero 设备组向指针方向最多平移 6px，并以 250ms ease-out 返回。不要添加持续浮动、自动旋转轮播、跑马灯或滚动劫持。
-- 动效：在 prefers-reduced-motion: reduce 下，禁用指针响应、平滑滚动、入场变换和动画过渡；立即显示所有内容并保留所有交互。
-- 图像：不使用栅格图像。视觉锚点是一个精心分层的手机和浏览器扩展界面，用 HTML、CSS 和内联 SVG 绘制。使用微妙的 CSS 网格线、两个模糊的 Iris Mist 径向场和柔和阴影来营造深度。网络身份是六个原创几何 SVG 构图，不是改编的代币标志。通用 Lucide 图标支持复制、锁定、勾选、箭头和下载等操作；它们绝不代替网络或平台标志。
+- 间距：采用 8px 基础网格，在 1280px 最大宽度容器内构建 12 列桌面布局，两侧栏距 32px。顶栏高度 76px。常规区块上下内边距 112px；首屏上内边距 72px、下内边距 88px。在 390px 移动端使用 20px 边距、68px 区块内边距、24px 卡片内边距与单列排布。正文行宽保持在 58–66 字符，大标题尽量保持紧凑的每行字数节奏。
+- 圆角：按钮与小标签使用 999px 全圆角胶囊，输入框与紧凑控件使用 10px，标准卡片使用 16px，特性面板使用 28px，浏览器窗口外框使用 20px，手机机身使用 38px。边框统一为 1px solid 细线灰。设备模型阴影为 0 32px 80px rgba(18,19,38,0.16), 0 8px 24px rgba(18,19,38,0.08)；普通卡片不加厚重阴影。
+- 动效：首次加载时，首屏眉标、主标题、正文与按钮按 70ms 交错入场，在 480ms 内完成不透明度 0→1 与 y 16→0 的过渡。浏览器窗口从 y 24、rotate -2deg，手机从 y 36、rotate 4deg，在 700ms 内平稳落定至最终位置；仅播放一次。
+- 动效：通过 IntersectionObserver 与 Motion 在区块露出 20% 时触发标题与直接子元素入场，执行 y 18→0、不透明度 0→1、时长 480ms、子项交错 60ms 的显现动画。若 JavaScript 不可用，绝不隐藏内容。
+- 动效：切换手机/浏览器视角与网络/安全选项卡时，使用 220ms 的不透明度与 8px 纵向过渡。保持容器尺寸稳定，防止页面跳动。手风琴高度在 240ms 内过渡，折叠箭头旋转 180 度。
+- 动效：仅在支持精细指针的设备上，使首屏设备组合朝指针方向最多平移 6px，松开后以 250ms ease-out 复位。严禁添加持续漂浮、自动轮播、跑马灯或滚动劫持。
+- 动效：在 prefers-reduced-motion: reduce 环境下，禁用指针跟随、平滑滚动、入场位移与动画过渡；立即展示全部内容并保留全部交互功能。
+- 视觉图像：不使用任何位图。核心视觉锚点是以 HTML、CSS 与内联 SVG 精细分层绘制的手机与浏览器扩展界面。通过细腻的 CSS 网格线、两处柔和羽化的鸢尾浅雾径向光晕与轻柔阴影营造纵深感。六个网络身份均为原创几何 SVG 图形组合，绝非改编现有代币徽标。通用 Lucide 图标仅用于复制、锁定、勾选、箭头与下载等操作，绝不充当网络或平台标志。
 
 ## 页面与区块
 ### 钱包落地页（`index.html`）
-1. **页眉与导航** — 创建一个原创的 [BRAND] 文字标识：一个 28px 的正方形，内含四条圆角描边，围绕中心的小菱形，后面跟着 Space Grotesk 600 字体的品牌名。默认导航为 Wallet、Networks、Security 和 How it works，分别链接到 ./index.html#wallet、./index.html#networks、./index.html#security 和 ./index.html#how-it-works。右侧按钮使用 [PRIMARY_CTA]，默认为 'Get the wallet'，链接到 ./index.html#download。在文字标识旁包含一个小号 'DEMO' 等宽标签。
-   布局：使用粘性顶栏，Paper/92 背景、底部 Line 边框和微妙的背景模糊。1280px 容器水平对齐。桌面端显示所有链接和 CTA；移动端显示文字标识、作为紧凑箭头按钮的 CTA（带无障碍标签）以及菜单按钮。移动端菜单在页眉下方打开一个全宽 Paper 面板，四个链接以 48px 行高堆叠；选择后、按 Escape 键和点击外部时关闭。
-   动效：滚动 16px 后页眉背景变得更不透明。移动端链接在 180ms 内淡入并向下平移 6px；粘性页眉不做动画缩放。
-2. **带双设备模型的主视觉** — 眉题：'SELF-CUSTODY, MADE LEGIBLE'。H1：'Your keys. Your assets. Clear by design.' 默认正文：'Velmora is a self-custody crypto wallet for curious collectors and everyday crypto users. See what you hold, understand every request, and move between phone and browser without losing context.' 使用 [PRIMARY_CTA] 作为实心 Ink 主按钮，'Explore the demo' 作为带箭头的文字次要按钮，分别指向 ./index.html#download 和 ./index.html#wallet。下方放置注释 'Concept demo · No real accounts, assets, or transactions'。手机中显示 'Demo portfolio'、'$12,480.62'、Overview 和 Activity 标签页，以及前三项 [NETWORK_NAMES] 的三行，分别为 42.80、18.20 和 6.40 单位。Activity 包含 'Added to vault'、'Received on Nivora' 和 'Recovery check complete'，不显示日期。扩展窗口中，使用派生的默认主机 app.velmora.example，来自 gallery.example 的 'Review request' 面板，操作为 'Show 2 collectibles'，详情为 'No asset transfer'，按钮为 Dismiss 和 Approve demo。批准仅改变本地状态并显示 'Demo approved — nothing was signed'；Dismiss 重置面板。添加 'Demo address demo:7A42…19F2' 及可用的复制按钮和本地 'Fictional address copied' 提示。
-   布局：桌面端主视觉为 5/7 列分割，垂直居中，包含内边距后最小高度 700px。左侧 H1 为 68px/0.98，最大宽度 570px；正文为 18px/1.65，操作按钮位于下方 32px。右侧视觉舞台约 650×610px。在后部右上方绘制一个 500×350px 的浏览器窗口，在前部左下方绘制一个 250×520px 的手机，重叠 70px。手机旋转 -4deg，浏览器旋转 +2deg。包含可见的浏览器红绿灯形状（不复制任何操作系统）、详细的扩展弹窗、手机状态栏、余额、资产行和底部导航。在 390px 宽度下，文字堆叠在 350×410px 舞台上方，设备按比例缩放，保留所有关键屏幕标签，两个 CTA 均全宽。无水平溢出，文字不被手机遮挡。
-   动效：使用指定的主视觉入场和微妙的指针深度效果。Overview/Activity 和批准状态在 180ms 内交叉淡入淡出。复制提示从 y 8 进入，2.4 秒后消失；通过礼貌的实时区域保持可访问。
-3. **支持网络浏览器** — 眉题：'SUPPORTED NETWORKS'。H2：'One calm view across your networks.' 正文：'Explore six fictional networks through original symbols and a single consistent asset hierarchy.' 从 [NETWORK_NAMES] 中精确解析六个名称。按顺序分配用途描述：'Everyday transfers'、'Collectibles and media'、'Identity and credentials'、'Apps and games'、'Shared accounts'、'Experimental assets'。默认选中详情：'Nivora · Everyday transfers · Demo support only.' 选择其他网络时，将此详情条更新为对应的名称和用途。包含可见脚注 'All network names and marks are invented sample content.'
-   布局：为此区块设置 id=networks，Paper 背景，顶部和底部 Line 边框。将标题和正文放在 5/7 分割中，位于六列网络网格上方。每个 176×144px 按钮包含一个 44px 原创 SVG 标记、网络名称和两位索引 01–06。用不同的基本图形绘制六个标记：带点的裁剪六边形、分割圆、交叉弧线、阶梯方形、倾斜轨道和三根上升条。仅使用 Ink 和 Iris。网格下方，一个全宽 Iris Mist 详情条包含所选描述和一个通用箭头图标。移动端使用两列，间距 16px，详情条位于下方；不要做成水平轮播。
-   动效：选中的网络磁贴获得 Iris 边框，44px 图标在 180ms 内旋转不超过 6deg。详情文字交叉淡入淡出，不改变条的高度。
-4. **手机与浏览器产品导览** — 眉题：'PHONE + BROWSER'。H2：'The same clear wallet, wherever you open it.' 默认正文：'Check a balance on your phone. Review a request in your browser. Velmora keeps the same plain-language hierarchy in both.' 一个标记为 Mobile wallet 和 Browser extension 的分段控件切换详细模型及其支持文案。移动端文案：'Balances without the noise' — 'One total, a short asset list, and no flashing prices.' 浏览器文案：'Approvals you can read' — 'See the requesting site, requested permissions, and what stays untouched.' 共享底部注释：'A shared visual language' — 'The same networks, labels, and controls carry across both views.' 使用主视觉中建立的相同示例数据；不要引入价格或回报百分比。
-   布局：在此 Porcelain 区块上设置 id=wallet。使用 5/7 网格：左侧包含眉题、48px 的 H2、正文、分段控件和活动功能文案；右侧包含一个 620×500px 的 Midnight 舞台，带有细网格线和一个大设备。移动钱包显示手机直立，250×500px；浏览器扩展显示 540×360px 的浏览器，请求面板停靠在右侧。切换视图时，此处绝不重复显示两个设备。在移动端，先放置控件和功能文案，然后是缩放至适合的 350×390px 舞台。所有控件保持为实际按钮，并具有选中状态。
-   动效：活动设备和文案在 220ms 内交叉淡入淡出，最大位移 8px。保持舞台尺寸固定，并尊重减少动效设置。
-5. **安全浏览器** — 眉题：'SECURITY, IN PLAIN LANGUAGE'。H2：'Self-custody, explained without fine print.' 引言：'Four interface patterns make the fictional Velmora experience easier to inspect.' 功能按钮及精确文案：'Local lock' — 'Set an auto-lock timer in the demo and see the vault state change instantly.' 'Readable requests' — 'Permissions appear before any approval control; no blind-signing pattern.' 'Recovery checklist' — 'A three-item checklist explains offline backups without asking for a recovery phrase.' 'Address controls' — 'Copy a fictional demo address and confirm it with a clear, local toast.' 选择功能时，将图表中心更新为其标签和一行状态：Local lock 'Vault preview unlocked'、Readable requests '2 permissions visible'、Recovery checklist '3 offline steps'、Address controls 'Demo address only'。添加披露声明 'Illustrative product copy, not a security audit or guarantee.'
-   布局：使用 id=security，全出血 Midnight 背景，Paper 文字，112px 垂直内边距。页眉跨 7 列。下方，7/5 分割将 560×430px 图表舞台放在左侧，四个堆叠的功能按钮放在右侧。图表为原创内联 SVG：三个同心圆角方形轮廓、四个由细线连接的小型轨道节点、一个中心通用钥匙图标和一张 Paper 标签卡。选中的连接线和节点变为 Iris Mist；未选中的线条为 white/18。功能行具有 20px 垂直内边距、编号、标题和可展开正文，由 white/14 分隔线隔开。在移动端，将按钮堆叠在 350×310px 图表之前，正文保持 16px 以提高可读性。
-   动效：功能选择使用 stroke-dashoffset 在 360ms 内绘制活动连接线，并交叉淡入淡出中心卡片。减少动效时立即显示最终选中状态。
-6. **三步设置** — 眉题（Eyebrow）：'HOW IT WORKS'。H2：'From download to demo in three steps.'。步骤 01，'Choose your surface'：'Download for macOS or Windows, or open the browser-extension preview.'。步骤 02，'Create a local vault'：'Follow the fictional setup flow. Never enter a real password or recovery phrase.'。步骤 03，'Explore with sample assets'：'Use the preloaded networks and balances; nothing connects to a blockchain.'。点击某个步骤会更新相邻的紧凑预览：步骤 1 显示平台卡片，步骤 2 显示三个空白的清单勾选标记，步骤 3 显示六个网络符号。这些是说明性标签页，不是引导表单。
-   布局：在 Paper 区块上设置 id=how-it-works。使用 5/7 网格，左侧是三个 112px 高的编号步骤按钮，右侧是 600×360px 的 Porcelain 预览面板。每个步骤包含 IBM Plex Mono 编号、Space Grotesk 标题和 Manrope 正文。活动步骤有 Ink 编号圆盘和 Iris 左侧竖线；非活动步骤使用 Line。预览面板有 28px 圆角和 32px 内边距。移动端堆叠三个紧凑卡片，并将预览放在下方，全宽，最小高度 300px。
-   动效：活动预览在 220ms 内淡入并上移 8px。步骤 2 中的清单勾选标记以 70ms 的间隔依次出现，但没有无限动画。
-7. **平台下载面板** — 眉题（Eyebrow）：'LOCAL DEMO DOWNLOAD'。H2：'Ready for a clearer wallet?'。默认正文：'Pick a platform to preview the Velmora setup. This static concept provides a checklist, not a wallet installer.'。按钮：'Download for macOS'、'Download for Windows' 和 'Preview browser extension'。前两个按钮使用 Blob 和派生的品牌 slug 在本地生成并保存纯文本设置清单，默认文件名分别为 velmora-macos-setup.txt 和 velmora-windows-setup.txt。清单文本说明该概念是演示，列出三个设置步骤，并警告切勿输入真实恢复短语。扩展按钮会关闭面板对话框（如果已打开），在产品导览中选择 Browser extension，并滚动到 ./index.html#wallet。按钮下方显示 'No accounts. No installers. Just the interface demo.'。下载清单后，在礼貌的实时区域中播报 'Setup checklist saved'。
-   布局：设置 id=download。在标准容器内，使用 Iris 背景面板，28px 圆角，白色文字，桌面端 64px 内边距，右侧有一个超大的 Iris Mist 径向轮廓。左侧放置眉题、48px H2 和正文；右侧放置三个全宽操作按钮，前两个为 Paper 配 Ink 文字，第三个为透明配 white/45 边框。添加通用的 Lucide download 和 panels 图标，绝不使用操作系统或浏览器标志。移动端使用 24px 内边距，文本和按钮堆叠，文案后方无装饰元素。
-   动效：按钮在悬停时上移 2px，并显示一个小的下载图标移动，持续 160ms。实时区域确认信息淡出，不引起布局偏移。
-8. **FAQ 手风琴** — H2：'Before you explore.'。使用五个手风琴项，包含以下确切的默认问题和答案。1. 'Is Velmora a real wallet?' — 'No. Velmora is an invented product used to demonstrate this landing page. The interface uses sample data and does not create accounts or sign transactions.'。2. 'Are these real networks and balances?' — 'No. Every network name, symbol, address, asset and balance is fictional demo content.'。3. 'Does the demo store a recovery phrase?' — 'No. It never asks for one. Do not enter real credentials or recovery information.'。4. 'What do the download buttons do?' — 'They save a plain-text setup checklist for the selected platform. No application binary or browser extension is installed.'。5. 'Can I adapt this for another wallet concept?' — 'Yes. Change the content variables to rewrite the brand, product type, audience, call to action and network names. Keep the demo-only disclosures.'。当变量变化时，重写品牌相关的问题和答案，同时保留这些披露信息。
-   布局：使用 Porcelain 区块，采用 4/8 网格：桌面端粘性 H2 在左，手风琴在右。每个问题是一个全宽按钮，24px 垂直内边距，Space Grotesk 600 字号 20px，带一个加号图标。答案最大宽度为 62 个字符，Slate 文字 16px/1.7，底部内边距 24px。第一项默认展开。移动端移除粘性定位，将标题堆叠在手风琴上方。
-   动效：答案高度和加号到叉号的旋转在 240ms 内动画。允许多项同时展开，以免丢失对比；减少动效时立即展开。
-9. **页脚** — 显示 [BRAND] 标记、'A clearer home for digital assets.' 这一行以及两个链接组。产品链接：Wallet、Networks 和 Security。探索链接：How it works、Download 和 FAQ。全部指向对应的 ./index.html#section 锚点。添加披露信息 'Invented product and sample data. Not financial advice. No wallet services are provided.'。不要添加社交链接、版权年份或虚假公司信息。仅在渲染器提供时包含可选的 [CREDIT] 页脚链接。
-   布局：使用 Ink 背景配 Paper 文字。1280px 容器采用 6/3/3 桌面网格，64px 垂直内边距，披露行上方有 white/15 顶部分隔线。链接为 14px，行高 36px，焦点可见。移动端使用单列，32px 间距，披露信息保持 13px/1.6 的可读性。
-   动效：仅在悬停/聚焦时改变链接颜色和箭头位移；没有大型动画字标。
+1. **顶栏与导航** — 绘制原创 [BRAND] 字标：一个 28px 正方形内含围绕中心小菱形的四段圆角折角线，右侧紧跟 Space Grotesk 600 字重的品牌名，并在旁配一个小巧的等宽标签「演示」。默认导航为「钱包界面」「支持网络」「安全机制」与「使用方式」，分别链接至 ./index.html#wallet、./index.html#networks、./index.html#security 与 ./index.html#how-it-works。右侧主按钮文案取自 [PRIMARY_CTA]（默认「获取钱包」），链接至 ./index.html#download。
+   布局：采用吸顶导航栏，纸白 92% 不透明度背景、细线灰底边与轻度背景模糊。在 1280px 容器内水平对齐。桌面端展示全部链接与主按钮；移动端展示字标、紧凑的带无障碍标签箭头形态主按钮以及菜单按钮。移动端菜单在顶栏下方展开全宽纸白面板，四个链接以 48px 行高纵向排布；选择链接、按 Escape 键或点击外部区域时关闭。
+   动效：滚动超过 16px 后顶栏背景略微加深。移动端菜单链接在 180ms 内淡入并下移 6px；不对吸顶顶栏高度做动画缩放。
+2. **双设备模型首屏** — 眉标：「清晰可读的自托管体验」。H1 标题：「私钥归你。资产归你。清晰本该如此。」默认正文：「微墨钱包是一款面向富有好奇心的收藏者与日常加密资产用户的自托管加密钱包。看清你所持有的资产、读懂每一次授权请求，并在手机与浏览器之间无缝衔接上下文。」实心曜石墨主按钮使用 [PRIMARY_CTA]，文字加箭头次按钮为「探索交互演示」，分别指向 ./index.html#download 与 ./index.html#wallet。下方附说明：「概念演示 · 无真实账号、资产或链上交易」。手机屏幕内展示「演示资产总览」、「$12,480.62」、「概览」与「动态」标签页，以及前三项 [NETWORK_NAMES] 对应的资产行（分别为 42.80、18.20 与 6.40 单位）。「动态」中包含「已加入金库」「星澜网络已收款」与「恢复清单核验完成」，不显示任何日期。浏览器扩展窗口中展示派生自品牌的默认域名 app.weimo.example、来自 gallery.example 的「审核请求」面板、操作说明「展示 2 件藏品」、详情「不涉及资产转移」，以及「忽略」与「演示批准」按钮。点击批准仅更新本地状态并显示「演示已批准 —— 未执行任何真实签名」；点击忽略重置面板。附上「演示地址 demo:7A42…19F2」与可用的复制按钮，点击后弹出本地轻提示「已复制虚构演示地址」。
+   布局：桌面端首屏采用 5/7 分栏并垂直居中，含内边距总高至少 700px。左侧 H1 为 68px/0.98 行高、最大宽度 570px；正文 18px/1.65，操作按钮位于其下方 32px。右侧视觉舞台约 650×610px：右上方后景绘制 500×350px 浏览器窗口，左下方前景绘制 250×520px 手机机身，二者交叠 70px；手机旋转 -4deg、浏览器旋转 +2deg。包含抽象浏览器窗口圆点（切勿仿制特定操作系统）、精细的扩展弹窗、手机状态栏、余额、资产行与底部导航。在 390px 移动端，文字堆叠于 350×410px 等比缩放的设备舞台之上，完整保留关键屏幕标签，两个行动按钮均为全宽。确保无横向溢出且无文字被手机遮挡。
+   动效：应用规定的首屏入场动效与细腻的指针景深。概览/动态与批准状态在 180ms 内交叉淡入淡出。复制轻提示从 y 8 浮现并在 2.4 秒后消失，同时通过 aria-live="polite" 区域保持无障碍播报。
+3. **支持网络浏览器** — 眉标：「支持网络」。H2 标题：「跨网络资产，尽收一处清朗视野。」正文：「通过原创几何标识与统一清晰的资产层级，浏览六个虚构网络。」从 [NETWORK_NAMES] 精确解析六个名称，按顺序分配用途描述：「日常转账」「藏品与媒体」「身份与凭证」「应用与游戏」「共享账户」「实验性资产」。默认选中详情条显示：「星澜 · 日常转账 · 仅限演示支持。」选择其他网络时，详情条实时更新为对应名称与用途。底部附清晰脚注：「所有网络名称与图形标识均为虚构示例内容。」
+   布局：本区块设 id=networks，采用纸白背景与上下细线灰边框。上方以 5/7 分栏排布标题与正文，下方呈现六列网络网格。每个 176×144px 按钮内含 44px 原创 SVG 标识、网络名称与两位序号 01–06。六个标识分别由截然不同的几何基元绘制：切角六边形配圆点、对分圆、交叉弧线、阶梯方块、倾斜轨道与三道上升立柱，仅使用曜石墨与鸢尾紫两色。网格下方是一条全宽鸢尾浅雾详情条，展示选中说明与通用箭头图标。移动端采用两列网格（间距 16px）与下方详情条，切勿做成横向轮播。
+   动效：选中网络卡片时边框变为鸢尾紫，44px 图标在 180ms 内轻转不超过 6deg。详情文字交叉淡入淡出，且不改变详情条高度。
+4. **手机与浏览器产品导览** — 眉标：「手机端 + 浏览器端」。H2 标题：「无论在哪打开，都是同样清晰的钱包。」默认正文：「在手机上查看余额，在浏览器中审核请求。微墨钱包在两端始终延续同一套直白易懂的信息层级。」提供标注为「移动钱包」与「浏览器扩展」的分段切换控件，同步切换精细设备模型与说明文案。移动端文案：「远离噪音的余额视图」—「一个总览数字、一份精简资产清单，没有闪烁跳动的行情报价。」浏览器端文案：「一眼读懂的授权审核」—「清楚标明发起请求的站点、申请的权限，以及哪些资产完全不受影响。」底部共用说明：「一脉相承的视觉语言」—「相同的网络结构、标签体系与操作逻辑贯穿两端视图。」沿用首屏确立的示例数据，切勿引入币价涨跌或收益率。
+   布局：本瓷白区块设 id=wallet。采用 5/7 网格：左侧放置眉标、48px H2、正文、分段切换控件与当前特性说明；右侧为 620×500px 午夜紫黑舞台，配精细网格线并仅展示一台大尺寸设备。选中「移动钱包」时竖直呈现 250×500px 手机；选中「浏览器扩展」时展示 540×360px 浏览器与靠右停靠的请求弹窗。此处切换时绝不同时显示两台设备。移动端先展示切换控件与特性说明，再展示等比缩放的 350×390px 舞台。所有切换项均为真实语义按钮并具备选中状态。
+   动效：当前设备与说明文案在 220ms 内交叉淡入淡出，位移不超过 8px。舞台尺寸保持固定，并遵循减弱动态效果偏好。
+5. **安全机制浏览器** — 眉标：「直白易懂的安全设计」。H2 标题：「自托管安全，不藏在细小免责条款里。」导语：「四项清晰的界面设计模式，让虚构的微墨钱包体验一目了然。」四个功能按钮及对应文案：「本地自动锁定」—「在演示中设置自动锁定计时器，即时观察金库状态变化。」「可读授权请求」—「任何批准操作前均先呈现完整权限清单，拒绝盲签模式。」「恢复备份清单」—「三项离线的备份核对步骤，清晰讲清原理而不索取真实助记词。」「地址核验控制」—「一键复制虚构演示地址，并通过清晰的本地提示完成确认。」选中任意一项时，图示中心更新为该功能名称与一行状态文字：本地自动锁定对应「金库预览已解锁」，可读授权请求对应「2 项权限清晰可见」，恢复备份清单对应「3 项离线核对步骤」，地址核验控制对应「仅限演示地址」。同时附上说明：「以上仅为演示性产品说明，不构成安全审计或安全担保。」
+   布局：本区块设 id=security，采用全宽午夜紫黑背景、纸白文字与 112px 上下内边距。标题区跨 7 列。下方以 7/5 分栏将 560×430px 图示舞台置于左侧，四个纵向堆叠的功能按钮置于右侧。图示为原创内联 SVG：三层同心圆角方框轮廓、四个由细线连接的外围节点、中心一枚通用钥匙图标与纸白标签卡片。选中项的连接线与节点切换为鸢尾浅雾，未选中连线为 18% 不透明度白色。功能行上下内边距 20px，含编号、标题与可展开说明，行间以 14% 不透明度白线分隔。移动端将四个按钮置于 350×310px 图示上方，并保持正文 16px 以确保易读性。
+   动效：选中功能时，激活连接线在 360ms 内通过 stroke-dashoffset 描边绘制，中心卡片同步淡入淡出。开启减弱动态效果时直接呈现最终选中态。
+6. **三步上手指南** — 眉标：「使用方式」。H2 标题：「从下载清单到体验演示，仅需三步。」步骤 01「选择使用端」：「下载 macOS 或 Windows 配置清单，或直接预览浏览器扩展。」步骤 02「创建本地金库」：「按虚构引导流程完成设置，切勿输入任何真实密码或助记词。」步骤 03「用示例资产探索」：「浏览预置网络与余额；全过程不连接任何真实区块链。」点击任意步骤同步更新右侧紧凑预览区：步骤 1 展示平台卡片，步骤 2 展示三项空白核对清单标记，步骤 3 展示六个原创网络符号。此处为说明型标签页，而非真实注册引导表单。
+   布局：本纸白区块设 id=how-it-works。采用 5/7 网格，左侧排布三个高 112px 的编号步骤按钮，右侧放置 600×360px 瓷白预览面板。每一步骤包含 IBM Plex Mono 编号、Space Grotesk 标题与 Manrope 说明。激活步骤使用曜石墨数字圆徽与鸢尾紫左侧竖线，未激活步骤使用细线灰。预览面板采用 28px 圆角与 32px 内边距。移动端纵向堆叠三张紧凑卡片，下方全宽展示不低于 300px 高的预览区。
+   动效：当前预览在 220ms 内淡入并上移 8px。步骤 2 中的三项核对标记以 70ms 交错显现，无无限循环动画。
+7. **分平台下载面板** — 眉标：「本地演示下载」。H2 标题：「准备好体验更清晰的钱包了吗？」默认正文：「选择一个平台预览微墨钱包配置步骤。本静态概念页提供的是纯文本配置清单，而非真实安装程序。」三个按钮：「下载 macOS 清单」「下载 Windows 清单」与「预览浏览器扩展」。前两个按钮使用 Blob 结合派生品牌 slug 在本地生成并保存纯文本配置清单，默认文件名为 weimo-macos-setup.txt 与 weimo-windows-setup.txt（或派生自英文 slug）。清单内容明确标注本品为概念演示、列出三步配置流程，并提醒切勿输入真实助记词。点击「预览浏览器扩展」若弹窗打开则关闭弹窗，在产品导览区自动切换至「浏览器扩展」视角并滚动至 ./index.html#wallet。按钮下方注明：「无需账号。无需安装包。纯粹的界面体验演示。」下载清单后，通过 aria-live="polite" 区域播报「配置清单已保存」。
+   布局：本区块设 id=download。在标准容器内构建 28px 圆角的鸢尾紫背景面板，配纯白文字、64px 桌面内边距与右侧硕大的鸢尾浅雾径向轮廓装饰。左侧排布眉标、48px H2 与正文；右侧排布三个全宽操作按钮，前两个为纸白底配曜石墨字，第三个为透明底配 45% 白色边框。搭配通用 Lucide 下载与窗口图标，严禁使用操作系统或浏览器厂商徽标。移动端采用 24px 内边距、上下堆叠文案与按钮，且文案背后不放装饰图形。
+   动效：按钮悬停时上移 2px，下载图标在 160ms 内轻幅位移。无障碍提示语淡入显现且不引起布局跳动。
+8. **常见问题手风琴** — H2 标题：「探索之前。」采用以下五条默认问答：1.「微墨钱包是真实存在的钱包吗？」—「不是。微墨钱包是用于演示本落地页的虚构产品。页面使用示例数据，不会创建真实账户，也不会签署任何交易。」2.「这些网络与余额都是真实的吗？」—「不是。页面中的所有网络名称、图形符号、地址、资产与余额均为虚构演示内容。」3.「这个演示会保存助记词吗？」—「不会，且绝不会向你索要助记词。请勿在此输入任何真实凭据或助记词信息。」4.「下载按钮实际会做什么？」—「点击后会为所选平台保存一份纯文本配置清单，不会安装任何桌面程序或浏览器扩展。」5.「我可以把它改用于另一个钱包概念吗？」—「可以。只需修改内容变量即可重写品牌名、产品定位、受众、行动按钮与网络名称，并请继续保留纯演示声明。」变量变化时同步重写与品牌相关的问答，同时始终保留上述演示声明。
+   布局：瓷白区块采用 4/8 网格：桌面端左侧 H2 吸顶固定，右侧放置手风琴列表。每道问题为全宽按钮，上下内边距 24px、Space Grotesk 600 20px 字号并配加号图标。回答区域最大宽度 62 字符、岩板灰 16px/1.7 行高、底部内边距 24px。默认展开第一项。移动端取消吸顶，标题堆叠于手风琴上方。
+   动效：回答高度与加号变叉号在 240ms 内平滑过渡。允许同时展开多项以便对照阅读；开启减弱动态效果时即时展开。
+9. **页脚** — 展示 [BRAND] 标志、标语「更清晰的数字资产之家。」与两组链接。「产品」链接：钱包界面、支持网络、安全机制；「探索」链接：使用方式、下载清单、常见问题，均指向对应的 ./index.html#section 锚点。附上声明：「虚构产品与示例数据，不构成任何投资建议，亦不提供真实钱包服务。」不得添加社交链接、版权年份或虚假公司信息。仅按渲染器提供的方式保留可选 [CREDIT] 页脚链接。
+   布局：采用曜石墨深色背景配纸白文字。1280px 容器内以 6/3/3 桌面网格排布，上下内边距 64px，声明行上方以 15% 不透明度白线分隔。链接字号 14px、行高 36px 并带清晰焦点环。移动端采用单列排布与 32px 间距，确保底部声明以 13px/1.6 清晰可读。
+   动效：仅在悬停/聚焦时执行链接变色与箭头轻移，不设置大型动画字标。
 
-## 资产
-- 图像：不使用任何栅格图像或生成图像。将主视觉区和所有产品视觉元素构建为本地 HTML/CSS 加原创内联 SVG。不要请求提供的资产基础 URL，也不要使用占位图服务。
-- 图标：安装 lucide-react（ISC），并且仅使用通用界面图标来表示箭头、复制、勾选、锁、钥匙、下载、菜单、加号和面板。在本项目中将六个网络标记和品牌标记绘制为原创内联 SVG。在 ASSETS.md 中记录 Lucide React、其包 URL 和 ISC 许可证；不得使用代币、应用商店、操作系统或浏览器徽标。
-- 字体：从 @fontsource-variable/space-grotesk（OFL-1.1）自托管 Space Grotesk Variable，字重 500/600/700，用于展示。导入本地包文件，并在 ASSETS.md 中记录包、来源、作者和 OFL 许可证。
-- 字体：从 @fontsource-variable/manrope（OFL-1.1）自托管 Manrope Variable，字重 400/500/600/700，用于正文和 UI。导入本地包文件，并在 ASSETS.md 中记录包、来源、作者和 OFL 许可证。
-- 字体：从 @fontsource/ibm-plex-mono（OFL-1.1）自托管 IBM Plex Mono，字重 400/500，用于余额、索引和技术标签。导入本地包文件，并在 ASSETS.md 中记录包、来源、作者和 OFL 许可证。
+## 素材
+- 图像：不使用任何位图或生成图片。首屏与全部产品视觉均由本地 HTML/CSS 与原创内联 SVG 构建。切勿请求任何素材基址 URL，也不使用占位图服务。
+- 图标：安装 lucide-react (ISC)，仅使用箭头、复制、勾选、锁定、钥匙、下载、菜单、加号与面板等通用界面图标。六个网络标识与品牌标志均在本项目内以原创内联 SVG 绘制。在 ASSETS.md 中记录 Lucide React、其 npm 包地址与 ISC 许可证；严禁使用任何代币、应用商店、操作系统或浏览器徽标。
+- 字体：通过 @fontsource-variable/space-grotesk (OFL-1.1) 自托管 Space Grotesk Variable（字重 500/600/700）用于展示标题。导入本地包文件，并在 ASSETS.md 中记录包名、来源、作者与 OFL 许可证。
+- 字体：通过 @fontsource-variable/manrope (OFL-1.1) 自托管 Manrope Variable（字重 400/500/600/700）用于正文与界面。导入本地包文件，并在 ASSETS.md 中记录包名、来源、作者与 OFL 许可证。
+- 字体：通过 @fontsource/ibm-plex-mono (OFL-1.1) 自托管 IBM Plex Mono（字重 400/500）用于余额、序号与技术标签。导入本地包文件，并在 ASSETS.md 中记录包名、来源、作者与 OFL 许可证。
 
-## 不要做
-- 不要使用真实钱包、区块链、代币、交易所或应用商店的名称和标志。六个网络名称和每一个符号都必须保持虚构，平台按钮只使用通用图标。
-- 不要复制现有钱包或网站的产品界面、品牌配色、标语、插图、代码或营销文案。每一个设备屏幕和几何标记都要依据本规范构建。
-- 不要添加实时钱包连接、助记词收集、账户创建、交易签名、价格推送、区块链 RPC 调用、外部 API 或真实安装包下载。
-- 不要做出投资回报承诺、显示收益百分比或实时价格、编造采用数据，或声称产品经过审计、不可破解、保证安全或具有财务收益。
-- 不要将示例余额、地址、网络名称、请求批准或下载清单呈现为真实服务。保持演示披露信息可见，绝不索取真实凭证或恢复信息。
-- 不要使用自定义商业字体、与现有加密产品关联的标志性图标、品牌吉祥物、可识别的人物、代币艺术或任何第三方标志。
-- 不要使用图库照片、生成的人像、外链图片、占位图服务、Unsplash、Pexels、Pixabay、Google Images 或受限许可的素材；本设计不需要任何栅格图像。
-- 不要从 CDN 加载字体、脚本、样式、图标或其他素材。自行托管指定的 Fontsource 字体，并将所有依赖本地打包。
-- 不要添加后端、服务器代码、API 路由、数据库、身份验证、远程表单提交、分析、跟踪 Cookie 或第三方嵌入。所有交互和下载都必须在浏览器本地运行。
-- 不要添加平滑滚动劫持、永久跑马灯、自动播放轮播、过度视差、闪烁的市场动效或无视 prefers-reduced-motion 的动画。
-- 除带有相对素材路径的静态 dist/ 构建外，不要产出任何其他内容。保持 dist/ 在 20 MB 以下、经过压缩、不含 source map，且不将 src/ 目录复制进去。
-- 不要使用裸目录链接、外部演示主机链接或空的 href 占位符。内部导航必须使用 ./index.html#section 目标；演示主机名仅为文本，并使用保留的 .example 后缀。
-- 不要添加 SEO 元数据块、Open Graph、JSON-LD、站点地图代码或堆砌关键词的标题。一个由 [BRAND] 派生的普通文档标题和一个原创的本地 favicon 就足够了。
-- 不要显示日期、活动时间戳、版权年份、虚假用户评价、虚假客户数量或虚假公司地址。
-- 不要在可复用组件中硬编码 Velmora 或默认网络列表。将所有文案和示例数据保留在 src/content.ts 中，并在 BRAND、PRODUCT_TYPE、AUDIENCE、PRIMARY_CTA 或 NETWORK_NAMES 变化时重写产品特定文案。
-- 除可选的 [CREDIT] 页脚链接外，不要在网站中提及 VibeFather。所有可见文案、标签、示例数据和可访问名称都必须使用美式英语。
-- 不要交付存在水平溢出、仅可点击的不可访问 div、键盘陷阱或控制台错误的版本。在 1440×900 和 390×844 下验证完整体验，包括菜单、标签页、手风琴、复制反馈和清单下载。
+## 禁忌事项
+- 严禁使用真实钱包、公链、代币、交易所或应用商店的名称与徽标。六个网络名称及每一个符号都必须保持原创虚构，平台按钮仅允许使用通用图标。
+- 严禁复制现有钱包或网站的产品界面、品牌色板、口号、插画、代码或营销文案。每一帧设备屏幕与几何标识都须依据本规范原创构建。
+- 严禁接入真实钱包连接、助记词采集、账号创建、交易签名、实时行情接口、区块链 RPC 调用、外部 API 或真实安装包下载。
+- 严禁作出投资收益承诺、展示涨跌收益率或实时币价、编造用户规模数据，或宣称产品已经过审计、无法攻破、绝对安全或具有财务收益。
+- 严禁将示例余额、地址、网络名、授权批准或下载清单冒充真实服务。务必保持演示声明清晰可见，且绝不索取任何真实凭据或恢复信息。
+- 严禁使用定制商业字体、与既有加密产品关联的标志性图标、品牌吉祥物、可辨认人物、代币艺术图或任何第三方徽标。
+- 严禁使用图库摄影、AI 生成肖像、外链图片、占位图服务、Unsplash、Pexels、Pixabay、Google Images 或受限许可素材；本设计无需任何位图。
+- 严禁从 CDN 加载字体、脚本、样式、图标或其他资源。必须自托管指定的 Fontsource 字体并将全部依赖本地打包。
+- 严禁添加后端、服务端代码、API 路由、数据库、身份认证、远程表单提交、统计分析、追踪 Cookie 或第三方嵌入。所有交互与清单下载均须在浏览器本地运行。
+- 严禁添加平滑滚动劫持、无限循环跑马灯、自动轮播、过度视差、闪烁的行情动效或忽略 prefers-reduced-motion 的动画。
+- 严禁输出除带相对资源路径的静态 dist/ 之外的任何产物。保持 dist/ 体积小于 20 MB、代码已压缩、无 source map 且不将 src/ 复制进 dist/。
+- 严禁使用裸目录链接、可点击的外部演示域名链接或空 href 占位。站内导航须使用 ./index.html#section 锚点；演示域名仅作纯文本展示且须使用保留后缀 .example。
+- 严禁添加 SEO 元数据块、Open Graph、JSON-LD、站点地图代码或堆砌关键词的标题。仅保留由 [BRAND] 派生的简洁页面标题与原创本地 favicon 即可。
+- 严禁展示日历日期、动态时间戳、版权年份、虚假用户评价、虚假客户数量或虚假公司地址。
+- 严禁在可复用组件内硬编码默认品牌名或默认网络列表。所有文案与示例数据均须集中放在 src/content.ts 中，当 BRAND、PRODUCT_TYPE、AUDIENCE、PRIMARY_CTA 或 NETWORK_NAMES 变化时同步重写产品专属文案。
+- 除可选的 [CREDIT] 页脚链接外，严禁在站点内提及 VibeFather。所有可见文案、标签、示例数据与无障碍名称均须使用自然流畅的简体中文。
+- 严禁出现横向溢出、不可键盘访问的纯点击 div、焦点陷阱或控制台错误。须在 1440×900 与 390×844 视口下验证菜单、标签页、手风琴、复制反馈与清单下载的完整体验。
 
 ---
-— Prompt by VibeFather · https://vibefather.ai/t/crypto-wallet-landing-page · CC BY-NC 4.0 (non-commercial; commercial use needs a VibeFather Pro license) · Request removal: https://vibefather.ai/takedown
+— 提示词由 VibeFather 提供 · https://vibefather.ai/t/crypto-wallet-landing-page · CC BY-NC 4.0（非商业用途；商业用途需 VibeFather Pro 许可） · 申请移除：https://vibefather.ai/takedown

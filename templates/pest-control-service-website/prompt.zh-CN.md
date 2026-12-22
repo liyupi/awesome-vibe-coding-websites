@@ -1,136 +1,136 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
 # 害虫防治服务网站
 
-完全按照以下描述构建此网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
+请严格按照以下规范构建本网站。将文中的 [VARIABLES] 替换为你自己的内容，其余设计与结构均保持不变。
 
 ## 简介
-为 [BRAND] 构建一个单页网站，这是一家由昆虫学家 [FOUNDER] 在 [CITY] 创立的害虫防治公司，拥有 [EXPERIENCE] 的行业经验。页面风格平静而令人安心——绿色与墨色搭配琥珀色警示，害虫图标以代码绘制，不使用令人不适的实拍照片——并以一个识别测验作为页面开头（你看到了什么、在哪里、什么时候 → 可能的害虫、置信度说明、推荐方案）。方案对比诚实透明，安全部分专门回答宠物与儿童的问题，季节性日历展示每月活跃的害虫，具体的保证条款为其背书，免费检查预约作为页面收尾，且测验结果可附带提交。所有价格、害虫样本和评价均为虚构。
+为昆虫学家 [FOUNDER] 在 [CITY] 创立、深耕行业 [EXPERIENCE] 的害虫防治公司 [BRAND] 构建单页官网。全站风格沉着安心——以鲜绿与深墨蓝为主调、琥珀色作温和警示，害虫图标全由代码手绘，杜绝任何令人不适的写实照片——并以害虫自测识别器开篇（看到了什么、在哪里、什么时间 → 推测虫害、置信提示与推荐方案）。方案对比坦诚直白，安全说明直面宠物与儿童居家顾虑，四季虫害日历按月梳理高发虫情，辅以明确的服务保障，最后以可附带识别结果的免费上门勘察预约表单收束全页。所有价格、示例虫情与邻里评价均为虚构演示数据。
 
-- 受众：主要：[CITY] 周边刚看到什么东西、想知道它是什么以及是否危险的房主——常常是在夜间，家中往往有孩子或宠物。次要：正在改编该测验和方案的草坪护理与野生动物服务商。
-- 目标：推动访客从“这到底是什么”走向预约免费检查：通过三次点击诚实地识别害虫，在安全疑虑被提出之前就予以回答，然后让测验结果一路带入预约表单。
-- 语气：平静、专业、略带温暖幽默——一位喜欢虫子但讨厌虫害的昆虫学家邻居。先解释事物是什么，再推销该怎么做。
+- 目标受众：核心受众为 [CITY] 周边刚在家中发现不明虫迹、急于弄清「这是什么、有没有危险」的住户——往往发生在深夜，且家中有孩童或宠物。次级受众为希望复用这套识别问卷与方案结构的草坪养护及野生动物驱离服务商。
+- 目标：引导访客从「这到底是什么」顺畅走向预约免费勘察：三步点击诚实研判可能虫害，先于开口解答居家安全疑虑，再把测算结果直接带入预约表单。
+- 语调：沉着专业、略带温暖幽默——仿佛一位爱研究昆虫、却绝不容忍虫害泛滥的昆虫学家邻居。先讲清楚是什么，再谈怎么处理。
 
 ## 技术栈
 - 框架：Vite 6 + React 18 + TypeScript
 - 样式：Tailwind CSS 3.4
-- 库：react (MIT)、react-dom (MIT)、vite (MIT)、typescript (Apache-2.0)、tailwindcss (MIT)、motion (MIT)、lucide-react (ISC)、@fontsource/nunito-sans (OFL-1.1)
-- 构建：`npm run build` → 静态文件输出到 `dist/`。无后端、无服务端代码、无外部 API。
-- 设置：
-  - 创建一个 Vite 6 + React 18 + TypeScript 项目，base 设为 './'，build.outDir 设为 'dist'，build.sourcemap: false。不使用路由、无后端、无服务端代码。
-  - 安装 Tailwind CSS 3.4，搭配 PostCSS 和 Autoprefixer。用下方精确的调色板扩展主题，fontFamily.display 和 fontFamily.body 均设为 'Nunito Sans'。
-  - 通过 @fontsource/nunito-sans 自托管 Nunito Sans 字重 400、600、700、800，在 src/main.tsx 中导入。绝不从 CDN 加载字体。
-  - 使用来自 'motion/react' 的 Motion（motion、AnimatePresence、useInView、useReducedMotion）实现测验步骤和揭示动画；每个动画都要以 useReducedMotion() 为条件。
-  - 将所有文案和数据放在 src/content.ts 中：品牌字符串、hero 文案、服务、测验问题和完整的结果表、套餐及包含项、安全卡片、日历月份、保证、评价、表单选项。当变量值变化时，在那里重写依赖的文案，并从 [BRAND] 和 [PHONE] 派生存储键和 tel: 链接，确保不残留默认品牌痕迹。
-  - 在代码中以内联扁平 SVG 图标绘制七个害虫标记——蚂蚁、臭虫、白蚁（有翅）、老鼠、跳蚤、黄蜂、蜘蛛——每个都是友好的两色或三色剪影，置于绿色调圆圈中，40px，可识别但绝不恶心；页面上任何地方都不得出现照片级害虫图像。
-  - 测验逻辑，精确如下：三个问题，每个答案携带指向七个结果的权重映射——Q1 'What did you see?'（六张卡片配绘制图标：'A marching line of ants' / 'Tiny dark specks on sheets or mattress seams' / 'Winged swarmers by the window' / 'Droppings or scratching at night' / 'Jumping specks on the pet' / 'Paper nests under the eaves'）；Q2 'Where?'（Kitchen or bath / Bedroom / Basement or crawl / Yard and foundation）；Q3 'When?'（Daytime / After dark / Dawn and dusk / After rain）。content.ts 中的结果表按害虫汇总权重；最高分者胜出，附带其置信度行（领先第二名 3+ 权重时为 'very likely'，否则为 'most likely'）、两句平实语言描述，以及推荐的套餐层级（One-time / Quarterly / Home Shield）。将最后结果存储到 localStorage 的 [BRAND_SLUG]-quiz 下；在预订表单上以琥珀色标签显示（'Identifier: Ant colony — most likely'），带一个 X 可移除。
-  - 套餐及包含项，精确如下：One-time treatment $189——单次上门、针对性处理、45 天复处理窗口；Quarterly Guard $39/mo（按年计费 $468）——四次预约上门、上门之间无限免费复处理、外部蛛网和巢穴清扫；Home Shield $59/mo——包含 Quarterly 的所有内容，外加四角白蚁监测器和年度排除检查（门底扫条、 weep holes、管道穿孔）。
-  - 季节日历为 12 格网格（月份名称、活跃害虫及其绘制图标、一条预防提示），高峰月份带琥珀色顶部线条（5–8 月黄蜂，3–6 月蚂蚁，9–11 月寻找温暖的啮齿动物）；无年份、无与时钟绑定的日期。
-  - 仅使用这些 lucide-react 图标：Phone、ShieldCheck、Baby、Dog、Clock、CalendarCheck、CheckCircle2、Star、MapPin、ChevronRight、ArrowRight、Menu、X、Search、Home、Droplets、ClipboardCheck、Sparkles。
-  - 将测验结果和检查请求持久化到 localStorage，以 [BRAND_SLUG] 为命名空间；验证恢复的 JSON，并从格式错误的数据中静默恢复。
-  - 构建前将五张生成的图片下载到 Assets 中列出的精确公共路径。在项目根目录创建 ASSETS.md，列出每个文件的路径、来源 URL、作者或生成器，以及许可证。
-  - 一个纯 <title> 为 [BRAND] 和一个 favicon（带白色盾牌和虫子标记的绿色圆圈）就足够了；不要 meta 描述、Open Graph 标签、JSON-LD 或站点地图。
+- 依赖库：react (MIT)、react-dom (MIT)、vite (MIT)、typescript (Apache-2.0)、tailwindcss (MIT)、motion (MIT)、lucide-react (ISC)、@fontsource/nunito-sans (OFL-1.1)
+- 构建：`npm run build` → 输出静态文件至 `dist/`。无后端、无服务端代码、无外部 API。
+- 配置：
+  - 创建 Vite 6 + React 18 + TypeScript 项目，配置 `base: './'`、`build.outDir: 'dist'`、`build.sourcemap: false`。无路由、无后端、无服务端代码。
+  - 安装 Tailwind CSS 3.4 及 PostCSS、Autoprefixer。在主题中扩展下文精确色板，并将 `fontFamily.display` 与 `fontFamily.body` 均设为 `'Nunito Sans'`。
+  - 通过 `@fontsource/nunito-sans` 本地自托管 Nunito Sans 字重 400、600、700、800，并在 `src/main.tsx` 中引入。严禁从 CDN 加载字体。
+  - 使用 `motion/react` 中的 Motion（motion、AnimatePresence、useInView、useReducedMotion）实现问卷切步与入场显影；所有动画均受 `useReducedMotion()` 门控。
+  - 将全部文案与数据集中保存在 `src/content.ts`：品牌文本、首屏文案、服务项、识别器问题与完整结果权重表、方案与权益、安全卡片、月份日历、保障条款、邻里评价、表单选项。当变量值变化时，同步重写其中关联文案，并基于 [BRAND] 与 [PHONE] 派生存储键名与 `tel:` 链接，确保无默认品牌残留。
+  - 用代码手绘七枚内联扁平 SVG 虫害标志——蚂蚁、臭虫、有翅白蚁、老鼠、跳蚤、胡蜂、蜘蛛——每枚均为置于浅绿圆形内的 40px 友善双色或三色剪影，易于辨认但绝不恶心；全页严禁出现任何写实害虫照片。
+  - 识别器逻辑须严格如下：共三个问题，每个选项携带指向七类结果的权重映射——问题 1「你看到了什么？」（六张配手绘图标卡片：「成队行进的蚂蚁」/「床单或床垫缝隙的微小黑点」/「窗边聚集的带翅飞虫」/「夜间鼠粪或抓挠声」/「宠物身上跳动的小黑点」/「屋檐下的纸质蜂巢」）；问题 2「出现在哪里？」（厨房或卫生间 / 卧室 / 地下室或夹层 / 庭院与地基周边）；问题 3「什么时候发现？」（白天 / 入夜后 / 清晨与黄昏 / 雨后）。`content.ts` 中的结果表累加各虫害得分，最高分胜出并给出置信标签（领先第二名 3 分及以上显示「极有可能」，否则显示「最有可能」）、两句通俗说明及推荐方案档位（单次处理 / 季度守护 / 全屋盾牌）。将最近一次结果存入 `localStorage` 的 `[BRAND_SLUG]-quiz` 键中，并在预约表单顶部以琥珀色标签展示（「识别结果：蚁群 — 最有可能」），附带 `×` 按钮可随时移除。
+  - 方案与权益须严格如下：单次精准处理 $189 —— 单次上门、靶向防治、含 45 天复发免费复治窗口；季度守护 $39/月（按年计费 $468）—— 全年四次定期上门、间隔期内不限次数免费复治、每次外墙清网除巢；全屋盾牌 $59/月 —— 包含季度守护全部内容，另加四角白蚁监测站与年度防入侵封堵巡检（门底密封条、排水孔、穿墙管口）。
+  - 季节虫害日历为 12 格网格（月份名称、当月活跃虫害及手绘图标、一条预防贴士），高发月份顶部加饰琥珀色细线（5–8 月胡蜂、3–6 月蚂蚁、9–11 月入室避寒鼠类）；不出现年份或与当前时钟绑定的日期。
+  - 仅限使用以下 `lucide-react` 图标：Phone、ShieldCheck、Baby、Dog、Clock、CalendarCheck、CheckCircle2、Star、MapPin、ChevronRight、ArrowRight、Menu、X、Search、Home、Droplets、ClipboardCheck、Sparkles。
+  - 将识别结果与勘察预约请求持久化至以 `[BRAND_SLUG]` 为命名空间的 `localStorage`；恢复数据时须校验 JSON 合法性，遇损坏数据静默降级恢复。
+  - 构建前先将「素材」所列五张生成照片下载至指定 `public` 路径。在项目根目录编写 `ASSETS.md`，列明每个文件的路径、来源 URL、作者或生成工具及许可证。
+  - 仅需包含 [BRAND] 的简洁 `<title>` 与一枚 favicon（绿色圆底配白色盾牌加小虫符号）即可；无需 meta 描述、Open Graph 标签、JSON-LD 或站点地图。
 
 ## 变量
-- [BRAND] — 公司名称（默认："Kindguard Pest Solutions"）。虚构的公司名称；代码中会据此生成一个盾牌与虫子组合的标志图形。
-- [CITY] — 城市（默认："Briarfield"）。服务基地；出现在首屏、日历文案和页脚中。
-- [FOUNDER] — 创始人（默认："Nadia Okonkwo"）。虚构的昆虫学家创始人，在首屏和安全相关文案中提及。
-- [PHONE] — 电话（默认："(555) 471-3320"）。办公电话；以 tel: 链接形式呈现，仅使用数字。
-- [EXPERIENCE] — 经验（默认："12 years"）。类似 '12 years' 的简单短语；用于首屏和保障文案。
-- [CREDIT] — 在页脚保留一个小型 "Template by VibeFather" 链接，指向 https://vibefather.ai/t/pest-control-service-website（默认：是；删除此行即可移除）
+- [BRAND] — 公司名称（默认：「安盾虫害防治」）。虚构公司名；代码据此派生盾牌小虫标识。
+- [CITY] — 服务城市（默认：「青桐镇」）。服务根据地，出现在首屏、日历说明与页脚中。
+- [FOUNDER] — 创始人（默认：「林舒仪」）。虚构昆虫学家创始人，在首屏与安全说明中提及。
+- [PHONE] — 联系电话（默认：「(555) 471-3320」）。办公室电话；`tel:` 链接仅提取纯数字。
+- [EXPERIENCE] — 从业年限（默认：「12 年」）。如「12 年」般的简洁短语，用于首屏与保障文案。
+- [CREDIT] — 在页脚保留一个指向 https://vibefather.ai/t/pest-control-service-website 的小号「Template by VibeFather」署名链接（默认：yes；删除此行即可移除）
 
-页面与区块下的文案是按默认值撰写的。如果你的取值不同，请为它们重写每一个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块作为键，以便日后无需改动组件即可替换内容。
+「页面与区块」中的文案均按默认值编写。如你修改了变量值，请同步重写所有标题、段落、标签与图像说明，保持相同的篇幅、语调与结构；布局、配色、字体与动效规范保持不变。
+请将所有文案、图片路径与链接集中保存在单一内容文件中（例如 `src/content.ts`），按区块分键管理，便于后续替换内容而无需修改组件代码。
 
-## 设计
-### 颜色
-- 清新绿 `#1BA35A` — 品牌色：页眉点缀、CTA、图标、链接
-- 深绿 `#0F7A42` — 深色区块底色、图标圆形
-- 深墨 `#11242B` — Hero 区底色、标题、页脚底色
-- 更深墨 `#0C1B21` — 页脚最深面板
-- 琥珀 `#FFB020` — 警告、旺季规则、测验结果标签
-- 琥珀浅色 `#FFF3D9` — 警告面板和结果标签
-- 绿色浅色 `#E7F6EE` — 信息面板和图标圆形
-- 云白 `#F6F8F9` — 浅色区块底色
-- 白色 `#FFFFFF` — 卡片和面板
-- 钢灰 `#56656D` — 次要文本；深色背景上为 #A3B4BC
-- 细线 `#E0E5E8` — 细线分隔和卡片边框
+## 设计规范
+### 色彩
+- 鲜草绿（Fresh green）`#1BA35A` — 品牌主色：顶栏点缀、主按钮、图标、链接
+- 深森绿（Green deep）`#0F7A42` — 深色区块底色、图标圆底
+- 深墨蓝（Deep ink）`#11242B` — 首屏压暗底色、标题文字、页脚主底色
+- 极深墨蓝（Ink deeper）`#0C1B21` — 页脚最深层底板
+- 琥珀黄（Amber）`#FFB020` — 警示、高发季顶边线、识别结果标签
+- 浅琥珀（Amber tint）`#FFF3D9` — 提示面板与识别结果标签底色
+- 浅草绿（Green tint）`#E7F6EE` — 信息面板与图标圆形底色
+- 云灰白（Cloud）`#F6F8F9` — 浅色区块底色
+- 纯白（White）`#FFFFFF` — 卡片与面板底面
+- 钢灰（Steel）`#56656D` — 次要文字；深色背景上采用 `#A3B4BC`
+- 细线灰（Hairline）`#E0E5E8` — 细分隔线与卡片边框
 
-### 字体排印
-- 展示和正文：全部：Nunito Sans（OFL），字重 400/600/700/800
+### 字体排版
+- 标题与正文全站统一：Nunito Sans (OFL)，字重 400/600/700/800
 
 ### 布局与动效
-- 间距：桌面端区块间距 92px / 移动端 64px；区块标题使用 13px 字距的绿色眉题，下方为 800 字重标题，字号 clamp(28px, 3.2vw, 44px)；卡片内边距 26px，间距 22px。
-- 圆角：友好而平静：卡片 14px，标签和输入框 10px，胶囊形 CTA；照片 14px。
-- 动效：通过 useInView 实现淡入上升显现（14px，500ms，60ms 交错），仅一次。
-- 动效：测验步骤通过 AnimatePresence 水平滑动 240ms；答案卡片选中时弹至 1.04×；判定卡片以 250ms 高度缓动展开。
-- 动效：日历单元格交错 40ms；统计数据计数上升 800ms。
-- 动效：所有动效在 prefers-reduced-motion 下立即禁用；无视差、无滚动劫持、无自动播放媒体。
-- 图像：来自同一次拍摄的干净晨光家居摄影：整洁的郊区住宅外观配绿色草坪、明亮的厨房一角、整洁的卧室、摆放整齐的技术人员工具包（手套、喷雾器、诱饵站——无标识），以及铺有新覆盖物的地基周边。无人物、无害虫、无恶心图像、无可读文字。
+- 间距：区块垂直间距桌面端 92px / 移动端 64px；区块头部采用 13px 宽字距鲜草绿眉标配 800 字重标题（`clamp(28px, 3.2vw, 44px)`）；卡片内边距 26px，卡片间距 22px。
+- 圆角：温和友善：卡片 14px，标签与输入框 10px，胶囊形行动按钮；照片圆角 14px。
+- 动效：通过 `useInView` 执行一次性淡入上浮显影（14px、500ms、错峰 60ms）。
+- 动效：识别器步骤借助 `AnimatePresence` 横向滑动 240ms；选项卡片选中时轻弹放大 1.04×；结论卡以 250ms 缓动展开高度。
+- 动效：日历单元格错峰 40ms；统计数字计数递增 800ms。
+- 动效：在 `prefers-reduced-motion` 下立即停用一切动效；严禁视差滚动、滚动劫持与媒体自动播放。
+- 图像与视觉：出自同一组拍摄的清新晨光居家摄影：带翠绿草坪的整洁郊区住宅外景、明亮厨房一角、整洁卧室、摆放井然的技师工具包（手套、喷壶、防误触诱饵站——无任何品牌标识），以及铺设新覆盖物的房屋地基边缘。画面无人物、无害虫、无不适视觉、无可辨识文字。
 
 ## 页面与区块
-### [BRAND] — [CITY] 的害虫防治（`index.html`）
-1. **页眉与首屏** — 页眉（白色 94% 不透明度，带背景模糊，72px）：盾牌与虫子组合标志（绿色圆形，白色盾牌内含一个小虫图形）+ [BRAND]，Nunito Sans 800 18px 墨色；导航锚点：识别器、方案、安全、年度；右侧：电话胶囊 Phone 图标 + [PHONE]（tel:）和绿色胶囊按钮 'Free inspection'。在 390px 宽度下：标志 + 名称、电话图标按钮、菜单按钮排成一行；锚点收进白色下拉菜单。首屏：全出血整洁家居照片（晨光、绿色草坪，桌面端 80vh / 移动端 560px），下方覆盖从左下角开始的渐变遮罩，墨色 #11242B 94% 在 55% 处渐隐至透明；内容位于左下角：绿色眉题 'PEST CONTROL — [CITY] & 25 MILES AROUND'；H1 800 白色 'Know what it is. Then decide.'；段落 '#C9D6DB' 'Entomologist [FOUNDER] runs [BRAND] — [EXPERIENCE] of identifying first and treating second. Most of what people find at midnight isn't an emergency; the quiz below tells you which kind yours is.'；绿色胶囊按钮 'Take the 60-second quiz'（锚点）和白色描边胶囊按钮 'See plans & prices'（锚点）；半透明墨色底上的白色 12px 标签：'Licensed · #PC-71288' · 'Pet- & kid-conscious products' · 'Re-treat free between visits'。
-   布局：文案占第 1–7 列；标签在 390px 下最多换行两行；遮罩保证 AA 对比度。
-   动效：照片从 1.04 缩放至 1，历时 800ms；文案上移 14px，错开 70ms。
-2. **害虫识别器测验** — 白色区块，标志性区块。眉题 'IDENTIFIER QUIZ'（绿色）；标题 'Three questions. No guessing.' 测验卡片（白色，14px 圆角，最大宽度 860px）：步骤圆点 1–2–3 及标签（What · Where · When）。第 1 步 — 六张答案卡片排成 3×2 网格，每张带绘制的害虫图标和标签（'A marching line of ants'、'Tiny dark specks on sheets or mattress seams'、'Winged swarmers by the window'、'Droppings or scratching at night'、'Jumping specks on the pet'、'Paper nests under the eaves'）。第 2 步 — 四个区域标签，带 Home 风格图标（Kitchen or bath / Bedroom / Basement or crawl / Yard and foundation）。第 3 步 — 四个时间标签（Daytime / After dark / Dawn and dusk / After rain）。返回和继续按钮；答案可按任意顺序选择。第 3 步后显示判定卡片（绿色调背景）：害虫绘制图标放大，名称 800 字重（'Ant colony'），琥珀色置信度标签（'most likely' / 'very likely'），两句平实描述（'Odorous house ants trail along moisture lines. They're a nuisance pest, not a health emergency — and treatable in one visit.'），'Recommended: One-time treatment · $189 sample' 配绿色胶囊按钮 'Book the free inspection'，点击滚动至表单并附带结果，以及钢色链接 'Not it? Retake the quiz'。结果会保留，并在预约表单上以琥珀色标签显示，带 X 可移除。
-   布局：步骤水平滑动 240ms；答案卡片 3×2 网格（700px 以下 2 列，480px 以下 1 列）；判定卡片展开 250ms。
-   动效：选中卡片弹至 1.04× 并带绿色描边；步骤滑动 240ms；判定卡片上移 12px。
-3. **服务** — 云色区块。眉题 'WHAT WE TREAT'（绿色）；标题 'The usual suspects, handled calmly.' 五张卡片带绘制图标：'Ants & roaches' — 'Gel baits in wall voids plus a perimeter band — kitchens stay usable the same day.'；'Wasps & hornets' — 'Nest removal at dawn when the colony is home, then a preventive eave treatment.'；'Rodents' — 'Exclusion first (we find the gap), snap or station second, never bait in the house with kids or pets.'；'Termites' — 'Monitors at four corners and treatment only when evidence says so.'；'Fleas & ticks' — 'Two-step pet-home program timed to the life cycle, coordinated with your vet's treatment.' 每张卡片页脚：绿色链接 'Ask about this →' 锚定至表单。
-   布局：五张卡片：3+2 换行排列（900px 以下 2 列，640px 以下 1 列）。
-   动效：卡片上移 14px，错开 70ms。
-4. **方案对比** — 白色区块。眉题 'PLANS'（绿色）；标题 'Three ways in, no contracts.' 三张方案卡片（云色底，细线边框；中间卡片绿色配白色文字和琥珀色 'MOST CHOSEN' 标签）：'One-time treatment' — '$189' — 'Targeted visit for one identified pest. 45-day re-treat window included.'；'Quarterly Guard' — '$39 / mo' — 'Four scheduled visits, unlimited free re-treats between them, exterior web-and-nest sweep every trip.'；'Home Shield' — '$59 / mo' — 'Quarterly everything plus termite monitors at four corners and an annual exclusion inspection.' 卡片下方为包含项矩阵（行：每年访问次数 1 / 4 / 4，免费重处理 45 天窗口 / 无限 / 无限，外部清扫 — / 勾 / 勾，白蚁监测 — / — / 勾，排除检查 — / — / 勾；勾选为绿色 CheckCircle2）。13px 钢色注释：'Sample prices for this demo. Annual billing shown monthly; cancel any time — plans are agreements, not contracts.'
-   布局：三张卡片一行（900px 以下 1 列）；矩阵在 700px 以下水平滚动。
-   动效：中间卡片上浮 12px；勾选在进入时错开 50ms 弹出。
-5. **宠物与儿童安全** — 深绿色区块。眉题 'SAFETY FIRST, ACTUALLY'（琥珀色）；标题 'What we use, and when it's dry.' 四张卡片位于半透明白色面板上：'Dry in 30–45 minutes' — Clock 图标 — 'Sprays go to cracks and voids, not surfaces people touch. Once dry, treated areas are back in service.'；'Tamper-resistant stations' — ShieldCheck 图标 — 'Any bait lives inside locked stations anchored out of reach — pets and toddlers can't get into them, pests can.'；'Product classes, in plain words' — ClipboardCheck 图标 — 'We use pyrethroid-family sprays and borate or ant-coagulant baits — the class matters more than the brand, and we'll name what we used.'；'Prep that actually matters' — Baby 图标 — 'Fish tanks covered and pumps off, pet food up, crib mattresses washed — a two-line checklist texted before every visit.' 网格下方一行 #CFE8DA 文字：'Every visit ends with the product label sheet on your counter. Keep it. [FOUNDER] answers questions about it on the phone, too.'
-   布局：四张卡片 2×2（800px 以下 1 列）；图标位于琥珀色调圆形中。
-   动效：卡片上移 14px，错开 80ms。
-6. **季节日历** — 白色区块。眉题 'THE PEST YEAR'（绿色）；标题 'What's active, month by month.' 十二个单元格（桌面端 4×3，移动端水平滚动吸附），每个包含 700 字重月份名、小型绘制害虫图标和一条预防提示；高峰月份带琥珀色顶部线条：一月 'Rodents — check the garage door seal'；二月 'Rodents — inspect weep holes'；三月 'Ants — trim branches off the siding'；四月 'Ants — fix the dripping spigot'；五月 'Wasps — knock down golf-ball nests early'（琥珀色）；六月 'Wasps, mosquitoes — dump standing water'（琥珀色）；七月 'Wasps, mosquitoes — eave check at dusk'（琥珀色）；八月 'Wasps — keep trash lids tight'（琥珀色）；九月 'Rodents return — door sweeps on order'（琥珀色）；十月 'Rodents — seal the dryer vent gap'；十一月 'Spiders — sweep webs before eggs hatch'；十二月 'Rodents — a quiet attic is a warm attic'。页脚 13px 钢色文字：'Temperate-zone defaults for [CITY] — your inspection gets a version tuned to your property.'
-   布局：单元格为云色底上的白色，14px 圆角；移动端 240px 单元格带滚动吸附。
-   动效：单元格错开 40ms；琥珀色线条在进入后 300ms 绘制。
-7. **保证与数据** — 墨色区块。眉题 'THE GUARANTEE'（绿色）；标题 'Activity between visits? We come back free.' 文案 '#C9D6DB' 16px：'If you see live activity between scheduled visits on any plan, we re-treat within 48 hours at no charge — no deducting visits, no fine print about 'new' activity. It's the whole point of a plan.' 四项绿色 800 字重计数数据：'1,900' 'homes under care' · '48 hr' 're-treat promise' · '92%' 'one-visit ant clearances' · '4.9' 'from 241 reviews'。
-   布局：数据 2×2 网格（桌面端 4 列并排）；上方居中文案。
-   动效：数字在进入时计数 800ms。
-8. **评价** — 云色区块。眉题 'NEIGHBORS'；标题 'Calm is the review theme.' 三张卡片（白色，绿色引号）：五颗绿色星星；16px 墨色引文；13px 钢色页脚。'The quiz said ants, the inspection said ants, one visit later — no ants. The label sheet on the counter was a nice touch.' — Dana P.，厨房蚁道。'They found the gap behind the dryer vent before setting a single trap. Three weeks, zero activity, no bait anywhere my toddler reaches.' — The Okafors，啮齿动物。'I called in a panic about bed bugs at 11 p.m. The owner texted back: probably carpet beetles, here's a photo comparison, sleep fine. It was carpet beetles.' — Marisol V.，不是臭虫。12px 钢色免责声明：'Sample reviews for this template demo.'
-   布局：三张卡片一行（900px 以下 1 列）；中间卡片上浮 12px。
-   动效：卡片上移 14px，错开 80ms。
-9. **免费检查预约** — 白色区块。眉题 'FREE INSPECTION'（绿色）；标题 'We look first. You decide after.' 表单置于云面板中（max-width 720px）：如果存在测验结果，顶部显示琥珀色标签 'Identifier: Ant colony — most likely ×'（X 可移除）；姓名（必填）、电话（必填）、街道地址（必填）；害虫关注下拉选择（Ants & roaches / Wasps & hornets / Rodents / Termites / Fleas & ticks / Something else — 测验结果会预选）；'What did you see?' 文本域可选；首选时间段标签（Morning / Afternoon / Either）。绿色胶囊按钮提交 'Book my inspection'。内联验证（2px 绿色边框，13px 注释），无原生弹窗。成功后替换表单：CheckCircle2 绿色，'Got it, [name].' 800 字重，'The office calls within one business day — the inspection takes 30 minutes and ends with a written quote you can think about. This demo stores your request in this browser only.' 以及一个描边胶囊按钮 'Book another'。持久化到 localStorage。
-   布局：桌面端两列字段行，移动端单列，底部内边距 96px 以避开粘性栏。
-   动效：成功状态交叉淡入并上浮 12px；对勾弹出 1.15×。
-10. **页脚** — 更深墨色区块。第 1 列：盾牌与虫子标志 + [BRAND] 800 白色；13px #A3B4BC 行 '77 Juniper Lane, Suite 2, [CITY]'、'Licensed applicator #PC-71288 · insured'、'Mon–Fri 8a–6p · Sat 9a–1p'。第 2 列 'Company'：锚点 Identifier、Plans、Safety、The year。第 3 列 'Talk to us'：[PHONE] 绿色（tel:）、绿色胶囊按钮 'Free inspection'，以及 12px 钢色文字 'Text photos of the bug — really.'。底部细线行：'Sample site for a template — prices, pests-as-listed and reviews invented' 加上可选的 [CREDIT] 链接（绿色）。移动端粘性栏（768px 以下）：固定底部墨色 96% + 模糊；绿色胶囊按钮 'Call'（tel:）和白色描边胶囊按钮 'Free inspection'（锚点），安全区内边距。
-   布局：页脚网格 4/4/4 到移动端单列；768px 以下 body 底部内边距 80px。
+### [BRAND] — [CITY] 专业害虫防治（`index.html`）
+1. **顶栏与首屏** — 顶栏（94% 纯白配背景模糊，高 72px）：盾牌小虫标识（绿底白盾内置极简小虫图标）+ Nunito Sans 800 18px 深墨蓝 [BRAND]；导航锚点「虫害识别」「服务方案」「居家安全」「四季日历」；右侧：带 Phone 图标的电话标签 [PHONE]（`tel:` 链接）及绿色胶囊按钮「免费上门勘察」。390px 移动端：标识+品牌名、电话图标按钮、菜单按钮排成单行，锚点收纳于白色下拉菜单。首屏：全出血整洁住宅晨光外景照（桌面端 80vh / 移动端 560px），叠加自左下角 `#11242B` 94% 渐隐至 55% 处完全透明的渐变遮罩；左下内容区：绿色眉标「害虫防治 — [CITY] 及周边 25 英里」；800 字重白色 H1「先认清是什么，再决定怎么做。」；`#C9D6DB` 段落「昆虫学家 [FOUNDER] 主理 [BRAND]——深耕 [EXPERIENCE]，坚持先识别、后防治。半夜在家撞见的小虫大多算不上紧急险情；下面这份自测问卷能帮你立刻分清轻重。」；绿色胶囊按钮「60 秒快速自测」（锚点）与白色描边胶囊「查看方案与报价」（锚点）；深墨蓝半透明底白色 12px 信任标签：「持证施工 · #PC-71288」·「兼顾宠物与幼童的用药方案」·「间隔期内免费复治」。
+   布局：文案占第 1–7 列；390px 移动端标签最多折成两行；遮罩确保对比度达 AA 标准。
+   动效：照片在 800ms 内自 1.04 缩至 1；文案以 70ms 错峰上浮 14px。
+2. **害虫识别自测器** — 纯白区块，全页核心亮点。眉标「虫害自测器」（鲜草绿）；标题「三个问题，不必瞎猜。」识别卡片（纯白、14px 圆角、最大宽度 860px）：步骤圆点 1–2–3 配标签（特征 · 位置 · 时段）。第 1 步——3×2 网格六张选项卡，各配手绘虫害图标与标签（「成队行进的蚂蚁」「床单或床垫缝隙的微小黑点」「窗边聚集的带翅飞虫」「夜间鼠粪或抓挠声」「宠物身上跳动的小黑点」「屋檐下的纸质蜂巢」）。第 2 步——四枚带居家图标的区域标签（厨房或卫生间 / 卧室 / 地下室或夹层 / 庭院与地基周边）。第 3 步——四枚时段标签（白天 / 入夜后 / 清晨与黄昏 / 雨后）。提供「返回」与「继续」按钮，支持自由回溯修改。完成第 3 步后展开浅草绿底结论卡：大号手绘虫害图标、800 字重名称（「蚁群」）、琥珀色置信标签（「最有可能」/「极有可能」）、两句大白话解析（「气味家蚁习惯沿着潮湿缝隙成群觅食。它们属于滋扰型害虫而非健康急症，通常单次处理即可见效。」）、「推荐方案：单次精准处理 · 示例价 $189」、绿色胶囊按钮「预约免费勘察」（点击滚动至表单并自动附带识别结果），以及钢灰色链接「不太像？重新测试」。结果持久保存，并在预约表单顶部显示为带 `×` 移除按钮的琥珀色标签。
+   布局：步骤横向滑动 240ms；选项卡 3×2 网格（700px 以下 2 列，480px 以下 1 列）；结论卡 250ms 展开。
+   动效：选中卡片放大 1.04× 并亮起绿框；切步滑动 240ms；结论卡上浮 12px。
+3. **核心防治服务** — 云灰白区块。眉标「防治范围」（鲜草绿）；标题「常见居家虫患，从容化解。」五张配手绘图标的卡片：「蚂蚁与蟑螂」——「墙体缝隙点施胶饵配合外围隔离带，厨房当天即可照常使用。」；「胡蜂与马蜂」——「趁清晨蜂群归巢时安全摘除蜂巢，并对屋檐进行预防性处理。」；「鼠类防制」——「封堵通道为先（先找入口缝隙），机械捕鼠或密闭诱饵站为辅，家有孩童或宠物绝不裸投鼠药。」；「白蚁防控」——「建筑四角布设监测站，仅在发现确凿活动迹象时启动针对性施治。」；「跳蚤与蜱虫」——「按虫卵孵化周期分两步居家消杀，并与兽医驱虫方案同步衔接。」每张卡片底部附鲜草绿链接「咨询此项 →」锚点直达预约表单。
+   布局：五张卡片以 3+2 折行排布（900px 以下 2 列，640px 以下 1 列）。
+   动效：卡片以 70ms 错峰上浮 14px。
+4. **方案对比** — 纯白区块。眉标「服务方案」（鲜草绿）；标题「三种起步方式，绝无长期捆绑。」三张方案卡片（云灰白底、细线边框；中间卡片深鲜草绿底配白字与琥珀色「最多人选」标签）：「单次精准处理」——「$189」——「针对单一已确认虫害的上门施治，含 45 天复发免费复治保障。」；「季度守护」——「$39 / 月」——「全年四次定期巡护，间隔期内不限次数免费复治，每次附带外墙清网除巢。」；「全屋盾牌」——「$59 / 月」——「涵盖季度守护全部服务，额外增配四角白蚁监测站与年度防入侵封堵巡检。」卡片下方为权益对比矩阵（行项：年度上门次数 1 / 4 / 4、免费复治 45 天窗口 / 不限次 / 不限次、外墙清网除巢 — / 勾选 / 勾选、白蚁监测站 — / — / 勾选、防入侵封堵巡检 — / — / 勾选；勾选均用绿色 CheckCircle2 图标）。底部 13px 钢灰说明：「演示示例价格。年付方案折合月费展示；随时可取消——我们的方案是服务约定，而非捆绑合同。」
+   布局：三卡并排一行（900px 以下单列）；700px 以下权益矩阵支持横向滑动。
+   动效：中间主推卡片抬升 12px；勾选图标入屏时以 50ms 错峰弹出。
+5. **宠物与儿童安全说明** — 深森绿区块。眉标「安全不是口号」（琥珀黄）；标题「用了什么药，多久干透，一目了然。」四张半透明白色面板卡片：「30–45 分钟即干」—— Clock 图标 ——「药液仅点施于缝隙与空腔，不喷洒人体高频接触表面。彻底干燥后即可恢复正常活动。」；「防误触锁闭诱饵站」—— ShieldCheck 图标 ——「所有诱饵均封存于上锁固定的诱饵站内并置于隐蔽处——宠物和幼童碰不到，害虫却躲不开。」；「药剂类别，大白话讲清」—— ClipboardCheck 图标 ——「我们采用拟除虫菊酯类喷剂及硼酸盐或抗凝血饵剂——药剂类别比商标名更重要，每次施工都会如实告知具体成分。」；「真正需要配合的准备」—— Baby 图标 ——「盖好鱼缸并关闭气泵、收起宠物食盆、清洗婴儿床垫——每次上门前都会短信发你两行极简清单。」网格下方以 `#CFE8DA` 呈现一行说明：「每次服务结束后，我们都会把药剂标签说明书留在你家台面上，请放心留存。有任何疑问，[FOUNDER] 本人也会接电话为你解答。」
+   布局：四张卡片 2×2 排布（800px 以下单列）；图标置于浅琥珀圆形底内。
+   动效：卡片以 80ms 错峰上浮 14px。
+6. **四季虫害日历** — 纯白区块。眉标「虫害年历」（鲜草绿）；标题「每月活跃什么，早做防备。」十二个单元格（桌面端 4×3 网格，移动端横向吸附滚动），每格含 700 字重月份名、小号手绘虫害图标与一条防虫贴士；高发月份顶部饰琥珀细线：一月「鼠类 —— 检查车库门底密封胶条」；二月「鼠类 —— 巡查外墙排水透气孔」；三月「蚂蚁 —— 修剪贴近外墙的树枝」；四月「蚂蚁 —— 修好滴水的户外水龙头」；五月「胡蜂 —— 趁蜂巢只有高尔夫球大小时及早清理」（琥珀）；六月「胡蜂、蚊虫 —— 倒空庭院积水容器」（琥珀）；七月「胡蜂、蚊虫 —— 黄昏时分巡查屋檐角落」（琥珀）；八月「胡蜂 —— 保持户外垃圾桶盖紧闭」（琥珀）；九月「鼠类回流 —— 提前检查并更换门底密封条」（琥珀）；十月「鼠类 —— 封严烘干机排风口缝隙」；十一月「蜘蛛 —— 趁卵囊孵化前清扫蛛网」；十二月「鼠类 —— 安静的阁楼就是它们眼中的暖房」。底部 13px 钢灰说明：「基于 [CITY] 温带气候默认排布——上门勘察后，我们会按你家房屋结构定制专属年历。」
+   布局：云灰白底上的纯白 14px 圆角单元格；移动端单格宽 240px 横向 scroll-snap 滑动。
+   动效：单元格错峰 40ms；琥珀顶边线在入屏 300ms 后绘出。
+7. **服务保障与核心数据** — 深墨蓝区块。眉标「我们的承诺」（鲜草绿）；标题「两次巡护之间又见虫影？免费返工。」`#C9D6DB` 16px 正文：「只要你在任一服务方案周期内发现活虫活动，我们在 48 小时内免费上门复治——不扣减年度次数，也不拿『新入侵虫种』当借口推诿。这就是定期守护的意义所在。」下方四组鲜草绿 800 字重递增数字：「1,900」「长期守护家庭」·「48 小时」「免费复治响应」·「92%」「蚁患单次清除率」·「4.9」「源自 241 条邻里评价」。
+   布局：统计栏 2×2 网格（桌面端 4 列横排）；上方文字居中排布。
+   动效：入屏时数字以 800ms 递增计数。
+8. **邻里评价** — 云灰白区块。眉标「左邻右舍」；标题「让人安心，是大家提得最多的词。」三张纯白卡片配绿色引号：五颗鲜草绿星标、16px 深墨蓝引文、13px 钢灰署名。「自测说是蚂蚁，上门一看果然是蚂蚁，处理完一次就没再见踪影。临走留在台面上的药剂说明单特别贴心。」—— 丹娜 P.，厨房蚁路。「他们连一个捕鼠夹都没急着放，先帮我找出了烘干机排风管后面的墙缝。三周过去了零动静，而且全屋没有任何娃能碰到的鼠药。」—— 奥卡福一家，鼠患防制。「夜里十一点以为家里闹臭虫，慌得打去电话。创始人直接回短信说多半是皮蠹，还发来对比图让我安心睡觉。第二天一看果然是皮蠹。」—— 玛丽索 V.，虚惊一场。底部 12px 钢灰声明：「本模板演示用示例评价。」
+   布局：三卡横排（900px 以下单列）；中间卡片抬升 12px。
+   动效：卡片以 80ms 错峰上浮 14px。
+9. **免费上门勘察预约** — 纯白区块。眉标「免费勘察」（鲜草绿）；标题「我们先看现场，你再从容决定。」云灰白面板表单（最大宽度 720px）：若存在自测结果，顶部展示琥珀标签「识别结果：蚁群 — 最有可能 ×」（点击 × 可移除）；姓名（必填）、电话（必填）、街道地址（必填）；虫害困扰下拉（蚂蚁与蟑螂 / 胡蜂与马蜂 / 鼠类 / 白蚁 / 跳蚤与蜱虫 / 其他情况——有识别结果时自动预选）；「你看到了什么？」选填多行文本框；偏好时段标签（上午 / 下午 / 均可）。绿色胶囊提交按钮「预约免费勘察」。行内校验（2px 鲜草绿边框与 13px 提示文案），不使用浏览器原生弹窗。提交成功后原地替换表单：鲜草绿 CheckCircle2 图标、800 字重标题「收到了，[name]。」、正文「办公室会在一个工作日内致电确认——勘察约需 30 分钟，结束后提供书面报价供你慢慢考虑。本演示仅将你的预约保存在当前浏览器中。」以及描边胶囊按钮「再约一次」。数据持久保存至 `localStorage`。
+   布局：桌面端双列字段行，移动端单列并保留 96px 底部内边距以避开底部吸底栏。
+   动效：成功态以 12px 上浮交叉淡入；对勾图标轻弹放大 1.15×。
+10. **页脚** — 极深墨蓝区块。第 1 列：盾牌小虫标识 + 800 字重白色 [BRAND]；三行 13px `#A3B4BC` 信息「[CITY] 杜松巷 77 号 2 室」、「持证消杀资质 #PC-71288 · 已投保责任险」、「周一至周五 8:00–18:00 · 周六 9:00–13:00」。第 2 列「快速导航」：锚点虫害识别、服务方案、居家安全、四季日历。第 3 列「联系我们」：鲜草绿 [PHONE]（`tel:` 链接）、绿色胶囊「免费上门勘察」及 12px 钢灰小字「拍到虫子照片直接发短信过来——真的管用。」底部细线行：「网站模板演示示例——价格、虫情清单与评价均为虚构」及可选鲜草绿 [CREDIT] 链接。移动端底部吸底栏（768px 以下）：固定于底部的 96% 深墨蓝配模糊底条，内含鲜草绿胶囊「致电」（`tel:`）与白色描边胶囊「免费勘察」（锚点），预留安全区底部内边距。
+   布局：页脚 4/4/4 网格在移动端转为单列；768px 以下 body 设 80px 底部内边距。
    动效：无。
 
-## 资源
+## 素材
+- image：整洁住宅外景。下载 https://media.vibefather.ai/assets/a61f5c2d-0352-4e0b-9f66-a9072dbe9ba9/hero-home.webp 至 `public/images/hero-home.webp`。替代文本：「沐浴在晨光中、草坪整洁的郊区住宅外观。」用作首屏主图。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请在 `ASSETS.md` 中如实记录该署名。
+- image：厨房一角。下载 https://media.vibefather.ai/assets/a61f5c2d-0352-4e0b-9f66-a9072dbe9ba9/kitchen-clean.webp 至 `public/images/kitchen-clean.webp`。替代文本：「台面密封整洁、光线明亮的厨房一角。」配用于核心服务或方案区块旁。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请在 `ASSETS.md` 中如实记录该署名。
+- image：整洁卧室。下载 https://media.vibefather.ai/assets/a61f5c2d-0352-4e0b-9f66-a9072dbe9ba9/bedroom-tidy.webp 至 `public/images/bedroom-tidy.webp`。替代文本：「铺着洁净白色床品的宁静整洁卧室。」用作自测器或安全区块辅助配图。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请在 `ASSETS.md` 中如实记录该署名。
+- image：技师工具包。下载 https://media.vibefather.ai/assets/a61f5c2d-0352-4e0b-9f66-a9072dbe9ba9/tech-kit.webp 至 `public/images/tech-kit.webp`。替代文本：「摆放整齐的害虫防治装备：手套、喷壶与带锁诱饵站。」用于居家安全区块。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请在 `ASSETS.md` 中如实记录该署名。
+- image：房屋地基边缘。下载 https://media.vibefather.ai/assets/a61f5c2d-0352-4e0b-9f66-a9072dbe9ba9/foundation.webp 至 `public/images/foundation.webp`。替代文本：「铺设新鲜覆盖物且修剪规整的住宅地基外缘。」用于四季虫害日历区块附近。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请在 `ASSETS.md` 中如实记录该署名。
+- icon：通过 `lucide-react` 包使用 Lucide (ISC) 界面图标，另以代码手绘七枚原创扁平 SVG 害虫标志（蚂蚁、臭虫、白蚁、老鼠、跳蚤、胡蜂、蜘蛛）。严禁使用写实照片或第三方害虫插画。
+- font：通过 `@fontsource/nunito-sans` 本地自托管 Nunito Sans (OFL)；严禁从 CDN 加载字体。
 
-- 图片：整洁的房屋外观。下载 https://media.vibefather.ai/assets/a61f5c2d-0352-4e0b-9f66-a9072dbe9ba9/hero-home.webp 到 public/images/hero-home.webp。Alt：'A tidy suburban home with a green lawn in morning light.' 主视觉锚点。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；在 ASSETS.md 中记录该确切署名。
-- 图片：厨房一角。下载 https://media.vibefather.ai/assets/a61f5c2d-0352-4e0b-9f66-a9072dbe9ba9/kitchen-clean.webp 到 public/images/kitchen-clean.webp。Alt：'A bright, tidy kitchen corner with sealed counters.' 用于服务或方案区块旁。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；在 ASSETS.md 中记录该确切署名。
-- 图片：卧室。下载 https://media.vibefather.ai/assets/a61f5c2d-0352-4e0b-9f66-a9072dbe9ba9/bedroom-tidy.webp 到 public/images/bedroom-tidy.webp。Alt：'A calm, tidy bedroom with fresh white bedding.' 用于测验或安全区块附近的辅助图片。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；在 ASSETS.md 中记录该确切署名。
-- 图片：技术员工具包。下载 https://media.vibefather.ai/assets/a61f5c2d-0352-4e0b-9f66-a9072dbe9ba9/tech-kit.webp 到 public/images/tech-kit.webp。Alt：'A neatly organized pest-control kit: gloves, sprayer and locked bait stations.' 用于安全区块。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；在 ASSETS.md 中记录该确切署名。
-- 图片：地基周边。下载 https://media.vibefather.ai/assets/a61f5c2d-0352-4e0b-9f66-a9072dbe9ba9/foundation.webp 到 public/images/foundation.webp。Alt：'A home foundation edge with fresh mulch and trimmed plants.' 用于季节性日历附近。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；在 ASSETS.md 中记录该确切署名。
-- 图标：Lucide（ISC）通过 lucide-react 包用于 UI 图标，另加七个用代码绘制的原创扁平 SVG 害虫标记（ant、bed bug、termite、mouse、flea、wasp、spider）。无照片或第三方害虫艺术图。
-- 字体：Nunito Sans（OFL）通过 @fontsource/nunito-sans 自托管；无 CDN 字体加载。
-
-## 不要做
-- 任何地方都不要出现粗俗或血腥的图像：不要有害虫侵扰特写、死害虫、粪便照片或叮咬——害虫只以友好的代码绘制扁平图标形式出现。
-- 不要绝对安全声明：绝不要出现“无毒”、“100% 安全”或“无化学物质”——安全文案保持具体（干燥时间、诱饵站、产品类别），并且绝不提供医疗或兽医建议。
-- 不要真实害虫防治品牌、特许经营商、产品名称或农药商标；处理方式按类型和类别描述，演示公司、许可证号 #PC-71288 和评论均为虚构。
-- 不要真实认证或协会印章；资质仅以纯文本呈现。
-- 测验绝不声称 AI 或确定性：结果表述为“最可能”/“很可能”，表格在 content.ts 中可见，结论始终提供免费检查，而不是自我诊断结论。
-- 所有价格均为标注为示例数据的样本数据；方案是“协议，不是合同”，页面须如此说明。
-- 不要与真实时钟绑定的日期：日历仅显示月份名称，不显示版权年份，不包含今日日期逻辑。
-- 表单仅为本地样本：不向任何服务器提交，无 API，无分析。仅持久化到 localStorage 并验证恢复的数据。
-- 无后端、服务器代码、数据库或认证。静态输出在 dist/ 中，来自单一构建命令，小于 20 MB，Vite 的 base 为相对路径。
-- 仅通过 Fontsource 包自托管字体；绝不加载 Google Fonts、Adobe Fonts 或任何 CDN 样式表或脚本。
-- 生产环境无 source map，且不将 src/ 复制到 dist/。
-- 不要 Unsplash、Pexels、Pixabay、Google Images、占位图服务或热链接文件；仅使用五张生成的图片和代码绘制的 SVG 艺术。
-- 不做 SEO 工作：无 meta 描述、Open Graph 标签、JSON-LD、站点地图或关键词堆砌的标题。一个包含 [BRAND] 的普通标题和一个 favicon 就足够了。
-- 测验步骤必须可逆，绝不困住访客；结论始终提供“重做测验”。
-- 无滚动劫持、页面视差、自定义光标或自动播放媒体；动效仅限于指定的显现、步骤滑动、弹出和计数动画，全部尊重 prefers-reduced-motion。
-- 在 390px 宽度下保持移动端页眉单行显示，且绝不让粘性底栏覆盖预订表单的提交按钮。
-- 从 [BRAND] 和 [PHONE] 构建品牌派生字符串（存储键、tel: 链接），以便备用变量值绝不会留下默认品牌残留。
-- 每个内部链接都是文件名或页内锚点，绝不是裸目录；网站保持为单个 index.html。
+## 禁忌事项
+- 全站严禁出现任何令人不适或重口味图像：无虫害特写、死虫、排泄物照片或叮咬红肿图——害虫仅能以友善的代码手绘扁平图标呈现。
+- 严禁作出绝对化安全宣称：绝不出现「无毒」「100% 安全」或「零化学成分」等字眼——安全文案必须言之有物（干燥时长、锁闭诱饵站、药剂类别），且不得提供医疗或兽医建议。
+- 严禁出现真实害虫防治品牌、连锁机构、市售产品名或农药商标；防治手段仅按类别说明，示例公司、资质号 `#PC-71288` 与邻里评价均须虚构。
+- 严禁使用真实行业认证或协会徽章；资质信息仅以纯文本展示。
+- 识别自测器绝不宣称使用 AI 或给出绝对诊断：结果须标注「最有可能」/「极有可能」，权重表在 `content.ts` 中公开透明，且结论始终引导预约免费勘察而非自行定性。
+- 所有价格均须标明为演示示例；明确声明方案属于「服务约定，而非捆绑合同」。
+- 严禁出现与真实时钟绑定的日期：日历仅列月份名称，无版权年份、无基于「今天」的日期计算逻辑。
+- 表单均为本地演示：不向任何服务器提交数据，无 API、无统计埋点。仅持久化至 `localStorage` 并校验恢复数据。
+- 无后端、服务端代码、数据库或登录认证。单一构建命令产出静态文件至 `dist/`，总大小控制在 20 MB 以内，且 Vite `base` 保持相对路径。
+- 仅通过 Fontsource 包本地自托管字体；严禁加载 Google Fonts、Adobe Fonts 或任何 CDN 样式表与脚本。
+- 生产环境禁用 source maps，不得将 `src/` 复制进 `dist/`。
+- 严禁使用 Unsplash、Pexels、Pixabay、Google Images、占位图服务或外部盗链文件；仅使用上述五张生成照片与代码手绘 SVG 图形。
+- 不做额外 SEO 堆砌：无 meta 描述、Open Graph 标签、JSON-LD、站点地图或关键词堆砌标题。简洁的 [BRAND] 标题与 favicon 即可。
+- 识别器步骤必须可自由回退且绝不困住访客；结论页始终提供「重新测试」入口。
+- 严禁滚动劫持、页面视差、自定义光标或自动播放媒体；动效仅限规范所述的入场显影、步骤滑动、轻弹与数字递增，且全部遵循 `prefers-reduced-motion`。
+- 390px 移动端顶栏须保持单行排布，底部吸底栏绝不可遮挡预约表单的提交按钮。
+- 基于 [BRAND] 与 [PHONE] 动态派生品牌关联字符串（存储键名、`tel:` 链接），确保更换变量值后不残留默认品牌痕迹。
+- 所有站内链接均须为文件名或页内锚点，严禁使用裸目录路径；全站保持单一 `index.html`。
 
 ---
 — Prompt by VibeFather · https://vibefather.ai/t/pest-control-service-website · CC BY-NC 4.0 (non-commercial; commercial use needs a VibeFather Pro license) · Request removal: https://vibefather.ai/takedown

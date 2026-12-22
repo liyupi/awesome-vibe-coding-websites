@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/nordic-timber-sauna-bathhouse?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/nordic-timber-sauna-bathhouse/80f67754-a16b-4444-ba75-a508052ff01d/webp.b64400e1d3.webp" width="100%" alt="Nordic Timber Sauna Bathhouse — Nordic Cedar Sauna &amp; Cold-Plunge Bathhouse built by GPT-6.2 Sol and Gemini 4 Neon"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/nordic-timber-sauna-bathhouse?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/nordic-timber-sauna-bathhouse?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A deeply restorative architectural sauna and cold-plunge thermal bathhouse flagship anchored by 4 original Nano Banana Nordic photographs. Built in wet fjord basalt, warm red cedar, misty slate-blue, and raw oatmeal linen, featuring an interactive Contrast-Therapy Heat & Cold Circuit Planner with live SVG thermal cycle curves, private pavilion & public bath session specifications, seasonal herbal infusion rituals, and a persistent localStorage thermal session reservation drawer.
 

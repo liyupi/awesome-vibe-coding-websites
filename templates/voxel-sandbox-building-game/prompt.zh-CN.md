@@ -1,83 +1,84 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
 # 体素沙盒建造游戏
 
-请完全按照以下描述构建此网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
+请严格按照以下说明构建此网站。用你的内容替换 [VARIABLES]，其余部分保持不变。
 
 ## 简介
-构建一个原创的 Three.js 粉彩糖果体素沙盒游戏，名为 [BRAND]，以 [VILLAGE_NAME] 为中心（默认地形种子 [WORLD_SEED]）。功能包括：带顶点环境光遮蔽的分块面剔除地形、山丘、绿松石色湖泊、花树、山坡洞穴，以及一个在第 1 帧日落时分即可见、预先建好的湖畔村庄；第一人称行走/跳跃/飞行控制；12 材质快捷栏，包括半透明玻璃、夜间发光灯笼和局部蔓延的水；昼/日落/夜循环；复制/粘贴区域建造模式；带种子重新生成的 localStorage 世界保存/加载；桌面指针锁定；以及移动端触摸控制。
+使用 Three.js 打造一款原创粉彩糖果风体素沙盒建造游戏 [BRAND]，场景围绕 [VILLAGE_NAME]（默认地形种子 [WORLD_SEED]）展开。具备带顶点环境光遮蔽的分块面剔除地形、连绵山丘、碧绿湖泊、繁花树木、山坡洞穴以及首帧即映入眼帘的日落湖畔预建村落；支持第一人称行走/跳跃/飞行操控；配备 12 种材质快捷栏（含半透明玻璃、夜间照明发光灯笼与可向局部低洼蔓延的水体）；具备日间/日落/夜晚光影循环、区域复制/粘贴建造模式、支持重新生成种子的 localStorage 世界保存/读取功能、桌面端鼠标指针锁定以及移动端触控操作。
 
-- 受众：创意开发者、3D 网页爱好者，以及在浏览器中探索趣味程序化世界的休闲沙盒建造者。
-- 目标：打开后立即呈现一个宜人、明亮照明的日落粉彩村庄，旁边是波光粼粼的湖泊，同时提供清晰的 60fps 方块编辑、区域复制粘贴和动态夜间灯笼照明。
-- 基调：俏皮、可触摸、建筑模型般的温暖感——柔和的黏土色彩、清晰的等宽字体工具栏，以及轻松自如的创作流。
+- 受众：创意开发者、3D Web 爱好者以及在浏览器中探索趣味程序化世界的休闲沙盒建造玩家。
+- 目标：首帧即刻呈现微风拂湖、沐浴暖阳的粉彩日落村落，同时提供丝滑的 60fps 方块编辑、区域复制粘贴与动态夜间灯笼光影体验。
+- 调性：轻快、富有触感的建筑微缩模型暖意——柔和黏土色系、利落的等宽工具栏与毫不费力的创作心流。
 
 ## 技术栈
 - 框架：Vite 6 + React 18 + TypeScript
 - 样式：Tailwind CSS 4
-- 库：three（MIT）、@types/three（MIT）、lucide-react（ISC）、@fontsource/fredoka（OFL-1.1）、@fontsource/jetbrains-mono（OFL-1.1）
-- 构建：`npm run build` → `dist/` 中的静态文件。无后端、无服务器代码、无外部 API。
-- 设置：
-  - 在 vite.config.ts 中设置 base: './' 和 build: { sourcemap: false }。
-  - 在 src/main.tsx 中导入 @fontsource/fredoka（500、600、700）和 @fontsource/jetbrains-mono（400、500、600）。
-  - 初始化 THREE.WebGLRenderer，设置 antialias: true、preserveDrawingBuffer: true，以及自适应 pixelRatio（移动端上限为 1.5，桌面端为 2）。
-  - 在 src/voxel/voxelEngine.ts 中实现分块的面剔除网格化（chunked face-culled meshing），并带有逐顶点环境光遮蔽（per-vertex ambient occlusion）（为清晰渲染和低绘制调用，分别使用不透明、半透明玻璃/水，以及自发光灯笼缓冲区）。
-  - 从 [WORLD_SEED] 确定性地播种地形生成器，并为 [VILLAGE_NAME] 雕刻出湖畔盆地、丘陵、洞穴入口、花树、人行桥和粉彩灯笼照亮的村舍。
+- 依赖库：three (MIT)、@types/three (MIT)、lucide-react (ISC)、@fontsource/fredoka (OFL-1.1)、@fontsource/jetbrains-mono (OFL-1.1)
+- 构建：`npm run build` → 生成静态文件至 `dist/`。无后端、无服务端代码、无外部 API。
+- 配置要点：
+  - 在 vite.config.ts 中设置 base: './' 与 build: { sourcemap: false }。
+  - 在 src/main.tsx 中导入 @fontsource/fredoka（500、600、700）与 @fontsource/jetbrains-mono（400、500、600）。
+  - 初始化 THREE.WebGLRenderer 时开启 antialias: true、preserveDrawingBuffer: true 与自适应 pixelRatio（移动端上限 1.5，桌面端上限 2）。
+  - 在 src/voxel/voxelEngine.ts 中实现带逐顶点环境光遮蔽的分块面剔除网格构建（分离不透明方块、半透明玻璃/水体与自发光灯笼缓冲区，以实现清晰渲染与低绘制调用开销）。
+  - 基于 [WORLD_SEED] 确定性地初始化地形生成器，雕刻出湖畔盆地、山丘、洞穴入口、繁花树木、木质人行桥，以及带有发光灯笼的 [VILLAGE_NAME] 粉彩小屋群。
 
 ## 变量
-- [BRAND] — 沙盒世界标题（默认：“Sugarblock Basin”）。虚构的体素沙盒名称
-- [VILLAGE_NAME] — 湖畔村庄名称（默认：“Peachtide Village”）。预置日落村庄的名称
-- [WORLD_SEED] — 默认数字种子（默认：“4821”）。用于确定性地形生成的种子整数
-- [CREDIT] — 在页脚保留一个小的“Template by VibeFather”链接，指向 https://vibefather.ai/t/voxel-sandbox-building-game（默认：是；删除此行即可移除）
+- [BRAND] — 沙盒世界标题（默认值：「糖块盆地」）。虚构的体素沙盒名称
+- [VILLAGE_NAME] — 湖畔村落名称（默认值：「桃汐村」）。种子生成的日落村落名
+- [WORLD_SEED] — 默认数字种子（默认值：「4821」）。用于确定性地形生成的整数种子
+- [CREDIT] — 在页脚保留一个轻巧的「Template by VibeFather」链接指向 https://vibefather.ai/t/voxel-sandbox-building-game（默认值：yes；删除此行即可移除）
 
-页面与区块下的文案是按默认值编写的。如果你的值不同，请为它们重写每一个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块作为键，以便之后无需改动组件即可替换内容。
+「页面与区块」中的文案基于默认值撰写。如果你的变量值不同，请按相同的篇幅、语气与结构重写每一条标题、段落、标签和配图说明；布局、色彩、字体和动效保持不变。
+将所有文案、图片路径和链接统一存放在单个内容文件（例如 `src/content.ts`）中并按区块索引，以便后续无需修改组件即可替换内容。
 
-## 设计
-### 颜色
-- 薄荷草坪（Mint Turf）`#86E3CE` — 起伏的柔和草地方块
-- 蜜桃沙地（Peach Sand）`#FFD3B6` — 湖畔沙滩方块与温暖日落天空辉光
-- 珊瑚瓦片（Coral Tile）`#FF8B94` — 小屋坡屋顶与主激活快捷栏描边
-- 奶油灰泥（Buttercream Plaster）`#FFF3C4` — 小屋墙壁与明亮柔和的小径
-- 薰衣草石（Lavender Stone）`#C9B6F2` — 悬崖、洞穴拱门与梯田式石砌结构
-- 辉光灯笼（Glow Lantern）`#FFE066` — 自发光方块，搭配动态 Three.js PointLights 照亮夜景
-- 泻湖水（Lagoon Water）`#6ED3FF` — 半透明水方块，会局部蔓延至相邻的低处空气单元
-- 梅紫 HUD（Plum HUD）`#1F1A2E` — 半透明深梅紫 HUD 胶囊（rgba(31,26,46,0.82)），配以清爽的白色与蜜桃色点缀
+## 设计规范
+### 色彩
+- 薄荷草皮绿 `#86E3CE` — 起伏柔和的粉彩草方块
+- 蜜桃沙滩橙 `#FFD3B6` — 湖畔沙滩方块与温暖日落天光
+- 珊瑚屋瓦红 `#FF8B94` — 小屋斜屋顶与底部快捷栏当前选中描边
+- 奶油灰泥黄 `#FFF3C4` — 小屋外墙与明亮粉彩小径
+- 薰衣草石紫 `#C9B6F2` — 崖壁、洞穴拱门与阶梯石砌结构
+- 暖光灯笼黄 `#FFE066` — 配合动态 Three.js PointLights 在夜晚点亮场景的自发光方块
+- 潟湖水波蓝 `#6ED3FF` — 可向相邻低处空气格局部流动的半透明水方块
+- 梅子深紫 HUD `#1F1A2E` — 半透明深梅子色 HUD 胶囊（rgba(31,26,46,0.82)），搭配洁白与蜜桃色点缀
 
 ### 字体排印
-- 标题与工具标签：Fredoka（OFL），字重 500/600/700
-- 坐标、种子与快捷键：JetBrains Mono（OFL），字重 400/500/600
+- 标题与工具标签：Fredoka (OFL)，字重 500/600/700
+- 坐标、种子与快捷键：JetBrains Mono (OFL)，字重 400/500/600
 
 ### 布局与动效
-- 间距：全出血 100vw × 100dvh 3D 画布，配以简洁顶栏、底部 12 格糖果材质快捷栏，以及可选的可折叠 World / Region Build 弹出面板。
-- 圆角：HUD 胶囊、快捷栏材质芯片与 World Seed 抽屉均为 10px。
-- 动效：流畅的第一人称行走/跳跃重力与自由飞行移动，配以清脆的方块放置/破坏反馈。
-- 动效：动态日落/白天/夜晚天空穹顶与方向光过渡，夜间辉光灯笼会变亮。
-- 动效：遵循 prefers-reduced-motion，禁用细微的待机镜头晃动。
-- 图像：100% 程序化 Three.js 柔和体素几何，采用面剔除区块、顶点烘焙的角落环境光遮蔽、柔和温暖的日落雾、半透明水体与天空玻璃材质，以及发光的村舍灯笼——零外部纹理。
+- 间距：全屏 100vw × 100dvh 3D 画布，搭配利落的顶部栏、底部 12 格糖果材质快捷栏以及可折叠的世界/区域建造浮层。
+- 圆角：HUD 胶囊、快捷栏材质块与世界种子抽屉统一采用 10px 圆角。
+- 动效：顺滑的第一人称行走/跳跃重力与自由飞行移动，伴随清脆的方块放置/破坏反馈。
+- 动效：动态日落/日间/夜晚天空穹顶与平行光过渡，夜晚时发光灯笼自动提亮照耀村落。
+- 动效：遵循 prefers-reduced-motion 偏好，禁用细微的待机镜头晃动。
+- 图像风格：100% 程序化生成的 Three.js 粉彩体素几何体，包含面剔除区块、顶点烘焙拐角环境光遮蔽、柔和暖调日落雾效、半透明水体与天空玻璃材质，以及发光小屋灯笼——零外部贴图。
 
 ## 页面与区块
 ### [BRAND] · [VILLAGE_NAME] 体素沙盒（`#/world`）
-1. **全视口日落湖畔村庄画布** — 首帧即为阳光照耀的 3D 场景，位于一处风景优美的露台上，俯瞰日落时分清澈柔和湖面旁的 [VILLAGE_NAME]：4 座手工打造的柔和色调小屋，配珊瑚色屋顶和发光的灯笼窗；一座横跨湖面的木制人行桥；粉色花树；起伏的薄荷色山丘；以及一处雕刻的薰衣草石洞穴入口。点击画布可启用桌面指针锁定（`ESC` 释放），带有中心准星和清晰的线框方块目标高亮；左键破坏、右键放置所选快捷栏方块。
-   布局：全视口固定画布（`100vw × 100dvh`），带不阻塞操作的角落 HUD 小组件。
-2. **顶栏：品牌、飞行/行走模式、光照循环、区域构建与世界保存/加载** — 左上角胶囊标签显示 [BRAND] · [VILLAGE_NAME] 及实时玩家 XYZ 坐标。右上角控件：行走/飞行切换（`F`）、白天/日落/夜晚循环按钮（演示夜晚时发光灯笼方块点亮黑暗村庄）、区域复制/粘贴弹出层（`Mark A`、`Mark B`、`Copy Selection`、`Paste Ahead`，带体素数量反馈），以及世界保存/加载弹出层（可编辑的数字 Seed 字段，默认 [WORLD_SEED]，`Generate Seed`、`Save World` 保存至 localStorage、`Load Saved`、`Reset Village`）。
-   布局：弹性换行的半透明深梅色顶部 HUD 栏，在 390px 移动端无水平溢出。
-3. **底部 12 种材质糖果快捷栏与移动端触控** — 底部居中的简洁 12 槽材质快捷栏（1–9、0、-、= 键或点击/轻触），带各不相同的柔和色块和材质提示：Mint Turf、Peach Sand、Coral Tile、Cream Plaster、Lavender Stone、Berry Brick、Timber、Blossom Leaves、Sky Glass、Glow Lantern、Water（局部蔓延至相邻较低地块）、Cloud Puff。在移动端（`<768px`），显示整洁的屏幕移动按钮（Forward/Back/Turn + Up/Jump + Break/Place），整齐地置于可滚动的快捷栏上方，另在右下角提供可选的 [CREDIT] 链接。
+1. **全视口日落湖畔村落画布** — 首帧即刻定格于俯瞰日落湖畔 [VILLAGE_NAME] 的观景露台：4 座珊瑚红屋顶并亮着暖光灯笼窗的手工粉彩小屋、横跨清澈粉彩湖面的木质人行桥、粉色繁花树木、连绵薄荷山丘与雕琢而成的薰衣草石洞穴入口。点击画布即可进入桌面端鼠标指针锁定模式（按 `ESC` 释放），屏幕中央显示准星与清晰的线框目标方块高亮；左键破坏方块，右键放置当前快捷栏选中的方块。
+   布局：全视口固定画布（`100vw × 100dvh`）搭配非遮挡式角落 HUD 控件。
+2. **顶部栏：品牌、飞行/行走模式、光影循环、区域建造与世界存读档** — 左上角胶囊显示 [BRAND] · [VILLAGE_NAME] 与实时玩家 XYZ 坐标。右上角控制区提供：行走/飞行切换（`F`）、日间/日落/夜晚循环按钮（在夜晚清晰展现发光灯笼点亮静谧村落的效果）、区域复制/粘贴浮层（`标记 A`、`标记 B`、`复制选区`、`前方粘贴`并附带体素数量反馈），以及世界存读档浮层（默认值为 [WORLD_SEED] 的可编辑数字种子框、`生成新种子`、`保存世界`至 localStorage、`读取存档`、`重置村落`）。
+   布局：支持自动换行的半透明深梅子色顶部 HUD 栏，在移动端 390px 下零横向溢出。
+3. **底部 12 种材质糖果快捷栏与移动端触控按键** — 底部居中呈现精致的 12 格材质快捷栏（支持 1–9、0、-、= 快捷键或点击/点按），每种材质均配有辨识度鲜明的粉彩色块与悬浮提示：薄荷草皮、蜜桃沙滩、珊瑚屋瓦、奶油灰泥、薰衣草石、浆果砖、原木、繁花枝叶、天空玻璃、暖光灯笼、水体（向相邻低处局部蔓延）与蓬松云团。在移动端（`<768px`）下，于可横向滚动的快捷栏上方清爽排布屏幕移动按键（前进/后退/转向 + 上升/跳跃 + 破坏/放置），并在右下角保留可选的 [CREDIT] 链接。
    布局：底部居中快捷栏（`max-w-[96vw] overflow-x-auto`），移动端控件零重叠。
 
-## 资产
-- 图标：安装 lucide-react（ISC）用于 HUD 切换（太阳/月亮、羽毛飞行模式、复制/粘贴区域、保存/加载、镐/方块）。
-- 字体：安装 @fontsource/fredoka 和 @fontsource/jetbrains-mono（OFL），并在 src/main.tsx 中直接导入。
-- 图像：所有体素区块、环境光遮蔽着色、湖畔村庄、树木、天空穹顶以及半透明的水/玻璃均在 Three.js 中程序化生成。
+## 素材
+- icon：安装 lucide-react (ISC) 用于 HUD 切换图标（太阳/月亮、羽毛飞行模式、区域复制/粘贴、保存/读取、镐子/方块）。
+- font：安装 @fontsource/fredoka 与 @fontsource/jetbrains-mono (OFL) 并在 src/main.tsx 中直接导入。
+- image：所有体素区块、环境光遮蔽着色、湖畔村落、树木、天空穹顶及半透明水体/玻璃均在 Three.js 中通过程序化方式生成。
 
-## 不要做
-- 不要使用任何类似 Minecraft 或任何现有体素游戏品牌的纹理、方块角色、生物、UI 槽位或品牌标识。
-- 不要使用深色加载屏幕或阻塞式模态框，以致第一帧就遮住日落湖畔村庄。
-- 不要使用外部 3D 模型、纹理文件或 CDN 脚本/字体。
-- 不要创建未剔除的逐体素 Mesh；请使用分块面剔除的 BufferGeometry，以便笔记本电脑和无头浏览器都能流畅渲染。
-- 界面任何位置都不要出现日历日期。
-- 生产构建中不要包含 source maps（build.sourcemap: false），并将 dist/ 保持在 20 MB 以下。
-- 在 1440x900 桌面端或 390x844 移动端，不要出现水平页面溢出或控制台错误。
+## 禁忌事项
+- 严禁出现任何酷似 Minecraft 或其他既有体素系列的贴图、方块人角色、生物怪物、UI 格子或品牌元素。
+- 严禁使用黑色加载屏或阻塞式弹窗遮挡首帧日落湖畔村落画面。
+- 严禁引入外部 3D 模型、贴图文件或 CDN 脚本/字体。
+- 严禁逐个方块创建未剔除的独立 Mesh；必须使用分块面剔除 BufferGeometry，确保笔记本与无头浏览器均流畅渲染。
+- 界面任何位置均不得出现日历日期。
+- 生产构建禁用源码映射（build.sourcemap: false），并将 dist/ 体积控制在 20 MB 以内。
+- 桌面端 1440x900 与移动端 390x844 下均不得出现水平页面溢出或控制台报错。
 
 ---
-— Prompt by VibeFather · https://vibefather.ai/t/voxel-sandbox-building-game · CC BY-NC 4.0 (non-commercial; commercial use needs a VibeFather Pro license) · Request removal: https://vibefather.ai/takedown
+— Prompt by VibeFather · https://vibefather.ai/t/voxel-sandbox-building-game · CC BY-NC 4.0（非商业使用；商业用途需获得 VibeFather Pro 许可） · 申请下架：https://vibefather.ai/takedown

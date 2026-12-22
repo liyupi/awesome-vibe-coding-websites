@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/social-media-carousel-slide-designer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/social-media-carousel-slide-designer/f2584341-702f-4627-9a86-9c4cbc85d624/webp.cd18487910.webp" width="100%" alt="Social Media Carousel Slide Designer — Offline 4:5 &amp; 1:1 Social Carousel PNG Studio built by MiniMax M4 and Gemini 4 Neon"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/social-media-carousel-slide-designer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/social-media-carousel-slide-designer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 An offline-first visual asset creation studio built for founders, technical writers, and creators designing swipeable multi-slide carousels for LinkedIn, X, and Instagram. Features a pre-populated 6-slide editorial carousel, 6 unmistakable designer theme presets (Swiss Paper, Midnight Neon, Warm Ochre, Bauhaus Primary, Acid Ink, Obsidian Gold), 5 specialized slide layouts (Cover Hook, Big Stat, Split Comparison, Code Snippet, Closing CTA), 4:5 Portrait and 1:1 Square aspect toggles, localStorage autosave, genuine client-side high-DPI 2x HTML5 Canvas PNG export, and print-to-PDF support.
 

@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/freelance-time-invoice-mobile-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/freelance-time-invoice-mobile-app/550b57d3-0c47-4909-a843-7bc450405449/webp.d25a856936.webp" width="100%" alt="Freelance Time Invoice Mobile App — Mobile-First Freelance Timer &amp; Invoice PWA built by MiniMax M4 and Gemini 4 Neon"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/freelance-time-invoice-mobile-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/freelance-time-invoice-mobile-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A crisp, responsive mobile-first billable time tracker and instant invoice generator PWA crafted for independent consultants, engineers, and designers (strictly zero fake phone bezel — the viewport itself is the live app). Features a sticky 4-tab bottom bar on mobile and an adaptive left navigation rail + split workspace on desktop, pre-populated with realistic client projects, a live ticking Start/Pause/Log timer, manual session entry, client hourly rates, one-tap conversion of unbilled hours into numbered printable invoices with dedicated @media print receipt styling, interactive monthly revenue SVG charts, and full localStorage persistence.
 

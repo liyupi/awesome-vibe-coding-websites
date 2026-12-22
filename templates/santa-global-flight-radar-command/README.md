@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/santa-global-flight-radar-command?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/santa-global-flight-radar-command/ab25d019-d728-43ae-9933-e9b194c466e6/webp.8578965b73.webp" width="100%" alt="Santa Global Flight Radar Command — 3D Santa Global Flight Tracker &amp; Mission Control Radar built by GPT-6.3 Astra and MiniMax M4"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/santa-global-flight-radar-command?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/santa-global-flight-radar-command?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 Take command of Northstar Flight Control—an interactive Three.js 3D Night-Earth globe and retro-aerospace mission dashboard tracking Santa's supersonic sleigh across twenty illuminated winter cities. Follow glowing great-circle flight arcs, switch to live Sleigh Chase Cam, watch gift deliveries climb alongside Mach velocity and radar CRT sweeps, and schedule a custom Golden Priority Stop with any friend or child's name, city, and wish via a shareable #gift= tracking URL. Includes procedural radio-chime and sleigh-bell audio plus an Official Flight Certificate PNG and 20-second intercept video.
 

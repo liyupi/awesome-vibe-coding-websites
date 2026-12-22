@@ -1,35 +1,36 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
-# 轨道地球观测任务演示文稿
+# 轨道对地观测任务演示模板
 
-完全按照以下描述构建此网站。将 [VARIABLES] 替换为您自己的值；其余内容保持不变。
+严格按照以下说明构建本网站。将 `[VARIABLES]` 替换为你自己的内容；其余所有规范保持不变。
 
 ## 简介
-一个 10 页 16:9 深色航空航天编辑风格的 Earth observation & hyperspectral satellite mission 演示文稿，以三张轨道与洁净室光学照片为锚点，支持键盘/触摸/网格导航、可折叠的演讲者备注、一个交互式 SVG Orbital Swath & Revisit Cadence Explorer 幻灯片、一个 Hyperspectral Band Comparator 幻灯片，以及横向 PDF 打印导出。
+打造一套 10 页 16:9 深色航天编辑风对地观测与高光谱卫星任务演示文稿，以三张真实感轨道摄影与洁净室光学载荷摄影为核心视觉锚点，配备键盘/触控/网格总览导航、可折叠演讲者备注抽屉、交互式 SVG 轨道幅宽与重访周期探索页、高光谱波段对比分析页，以及横向 PDF 打印导出功能。
 
-- 受众：深科技风险投资合伙人、气候监测机构、海事与农业数据买家，以及航空航天任务评审委员会。
-- 目标：交付一份权威、电影感的任务简报演示文稿，将真实的航空航天摄影与实时轨道星座遥测相结合。
-- 基调：任务控制般的精准——克制、深度技术化、在深空黑曜石背景上熠熠生辉，且不落科幻俗套。
+- 目标受众：硬科技风险投资合伙人、气候监测机构、海事与农业遥感数据买家，以及航天任务评审委员会。
+- 目标：交付一套极具权威感与电影级质感的航天任务简报演示，将真实感航空航天摄影与动态轨道星座遥测数据融为一体。
+- 语气与格调：航天测控中心级精密感——凝练克制、技术深厚、在深空黑曜底色上熠熠生辉，彻底摒弃俗套科幻浮夸风。
 
 ## 技术栈
 - 框架：Vite 5 + React 18 + TypeScript
 - 样式：Tailwind CSS 3.4
-- 库：lucide-react（ISC）、@fontsource/space-grotesk（OFL-1.1）、@fontsource/inter（OFL-1.1）、@fontsource/jetbrains-mono（OFL-1.1）
-- 构建：`npm run build` → `dist` 中的静态文件。无后端、无服务器代码、无外部 API。
-- 安装：
+- 依赖库：lucide-react (ISC)、@fontsource/space-grotesk (OFL-1.1)、@fontsource/inter (OFL-1.1)、@fontsource/jetbrains-mono (OFL-1.1)
+- 构建：`npm run build` → 在 `dist` 输出静态文件。无后端、无服务端代码、无外部 API。
+- 环境配置：
   - npm install
 
 ## 变量
-- [BRAND] — 航空航天公司名称（默认：“Vespera Orbital”）。虚构的地球观测卫星运营商
-- [MISSION_NAME] — 任务代号（默认：“Heliosphere-04 Hyperspectral Mission”）。旗舰卫星星座任务名称
-- [CHIEF_ENGINEER] — 任务首席工程师（默认：“Dr. Nadia Okafor, Mission Systems Lead”）。虚构的首席航空航天工程师姓名与头衔
-- [ORBIT_ALTITUDE] — 目标轨道壳层（默认：“540 km Sun-Synchronous LEO”）。标称轨道高度与倾角
-- [MISSION_PHASE] — 就绪阶段引导语（默认：“Flight Unit 04 · Critical Design Review”）。不标注具体年份的航空航天评审里程碑
-- [CREDIT] — 在页脚保留一个小型“Template by VibeFather”链接，指向 https://vibefather.ai/t/orbital-earth-observation-mission-deck（默认：是；删除此行即可移除）
+- [BRAND] — 航天科技公司名称（默认：「微光轨道航天」）。虚构的对地观测卫星运营商
+- [MISSION_NAME] — 任务代号名称（默认：「日球四号高光谱观测任务」）。旗舰卫星星座任务标题
+- [CHIEF_ENGINEER] — 任务总工程师姓名与头衔（默认：「纳迪亚·奥卡福博士，任务系统总师」）。虚构的航天总师姓名与头衔
+- [ORBIT_ALTITUDE] — 目标轨道壳层（默认：「540 km 太阳同步低地轨道」）。标称轨道高度与倾角
+- [MISSION_PHASE] — 任务就绪阶段眉标（默认：「四号飞行星 · 关键设计评审」）。无具体年份的经典航天评审里程碑（不出现公历年份）
+- [CREDIT] — 在页脚保留一处小巧的「Template by VibeFather」链接，指向 https://vibefather.ai/t/orbital-earth-observation-mission-deck（默认：是；删除此行即可移除）
 
-“页面与区块”下的文案是按默认值撰写的。如果你的取值不同，请为它们重写每一个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接集中放在一个内容文件中（例如 `src/content.ts`），按区块作为键，以便日后无需改动组件即可替换内容。
+「页面与区块」下的文案按上述默认值撰写。如果你的变量值不同，请相应重写所有标题、段落、标签与图片说明——保持相近长度、语气与结构；布局、色彩、字体与动效严格按规范保留。
+将所有文案、图片路径与链接集中存放在同一内容文件中（例如 `src/content.ts`），按区块键值索引，方便后续无需改动组件即可替换内容。
 
 ---
-这是 VibeFather Pro 模板公开的部分。页面区块、布局、动效和素材说明仅对 Pro 会员开放：https://vibefather.ai/templates/orbital-earth-observation-mission-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=pro-prompt-zh
+这是 VibeFather Pro 模板公开预览的部分。完整中文/英文提示词（设计细节、完整页面区块、动效与素材指令）及工程源码仅对 Pro 会员开放：https://vibefather.ai/zh/templates/orbital-earth-observation-mission-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=pro-prompt-zh

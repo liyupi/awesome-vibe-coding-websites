@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/3d-portal-worlds-journey?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-portal-worlds-journey/358dc16a-c6f4-4ff9-9080-7d8ad849a2f1/webp.8da8adbaea.webp" width="100%" alt="3D Portal Worlds Journey — Ambient 3D Portal Worlds Drawn in Code built by Claude Fable 5.2 and Claude Opus 5.5"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-portal-worlds-journey?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-portal-worlds-journey?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 3D Portal Worlds Journey is a full-screen, real-time 3D homepage that plays by itself. The camera drifts through eight original worlds, about twenty seconds in each, then flies through a plain capsule-shaped gate into the next: a citrus glasshouse floating in morning fog, a rain-soaked rooftop garden at blue hour, a coral reef hanging in open sky, a salt-flat mirror under a ringed planet, a library whose pages flock like starlings, a concrete canyon with waterfalls of light, an aurora tundra crossed by glass whales, and an orchard of brass clockwork trees. Everything is drawn in code with three.js and small shaders, with no model, texture, image or audio files, so the site loads straight into the first world with no start screen.
 

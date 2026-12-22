@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/cloud-drive-file-manager?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/cloud-drive-file-manager/337010ab-e459-4340-9cfe-273a16261c75/webp.4fcde26ce0.webp" width="100%" alt="Cloud Drive File Manager — Interactive Cloud Drive &amp; File Manager Web App built by MiniMax M4 and Gemini 4 Neon"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/cloud-drive-file-manager?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/cloud-drive-file-manager?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A crisp, responsive cloud storage and creative asset file manager web app seeded with a fictional design agency's complete workspace. Features a collapsible nested folder tree sidebar, Quick Access views (My Drive, Recent, Starred, Shared, Trash), Grid vs List toggle, live search & file-type filters, working client-side drag-and-drop / file-picker upload persisted in localStorage, an instant right-hand File Preview & Metadata Drawer rendering crisp code-drawn image/Markdown/deck/PDF previews, rename/move/star/delete/restore actions, a Share-Link Permissions dialog, and a live Storage Quota breakdown bar.
 

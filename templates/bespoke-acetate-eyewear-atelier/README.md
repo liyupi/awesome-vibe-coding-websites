@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/bespoke-acetate-eyewear-atelier?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/bespoke-acetate-eyewear-atelier/70c149dc-7392-4a80-9495-9c57ab0b0d63/webp.7db4ea7828.webp" width="100%" alt="Bespoke Acetate Eyewear Atelier — Handcrafted Cellulose-Acetate Optical Eyewear &amp; Sun-Tint Atelier Website built by MiniMax M4, GPT-6.2 Sol and Gemini 4 Neon"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/bespoke-acetate-eyewear-atelier?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/bespoke-acetate-eyewear-atelier?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A tactile Japanese-Italian handcrafted cellulose-acetate optical eyewear atelier monograph celebrating seasoned 8mm cotton-acetate slabs, hand-riveted solid gold five-barrel hinges, filigree titanium core wires, and custom mineral glass sun tints. Grounded in honed travertine ivory, espresso tortoiseshell obsidian, Havana amber, bottle-green mineral glass, and brushed optical brass, the flagship pairs five zero-text Nano Banana optical craft plates with a signature interactive Optical Bridge, Lens-Width & Spectral Sun-Tint Fit Studio plotting live millimeter frame geometry and visible light transmission curves saved into a Bespoke Fitting Dossier in localStorage.
 

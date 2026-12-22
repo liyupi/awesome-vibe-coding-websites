@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/3d-christmas-champagne-gala-invite?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-christmas-champagne-gala-invite/46cfc596-0047-403d-b8d1-970fbaf2e04f/webp.2cfff9e35d.webp" width="100%" alt="3D Christmas Champagne Gala Invite — 3D Art Deco Christmas Champagne Gala &amp; VIP Invitation built by GPT-6.3 Astra and MiniMax M4"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-christmas-champagne-gala-invite?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-christmas-champagne-gala-invite?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 Host an unforgettable holiday evening inside a glamorous Art Deco obsidian-and-gold Three.js 3D penthouse ballroom. Beneath a rotating crystal holiday chandelier and arched windows framing gentle midnight snowfall, pop a gilded champagne bottle to launch its cork and cascade golden effervescent bubbles down a four-tier crystal coupe pyramid. Enjoy a spinning brass phonograph playing procedural 1920s holiday swing jazz, customize an embossed Art Deco Gold-Foil VIP Gala Invitation with an interactive RSVP stamp via a shareable #gift= link, and export a 2x invitation card PNG or 20-second toast video.
 

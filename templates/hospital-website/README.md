@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/hospital-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/hospital-website/bac74a33-fde2-49bb-abca-d0e259eb59e3/webp.8f81715787.webp" width="100%" alt="Hospital Website — Modern Regional Hospital &amp; Care Portal built by GPT-6.2 Sol and Gemini 4 Neon"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/hospital-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/hospital-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A calm, accessible regional hospital website built around big readable typography, high contrast, and immediate clarity under stress. Features a clear top emergency banner with sample ER wait times, dedicated Department & Service pages, a filterable Find a Doctor directory (specialty, campus location, spoken language, accepting new patients) with full clinician profiles, campus Locations & Directions, a guided Appointment Request flow, Patient & Visitor practical information (parking, visiting hours, what to bring), an interactive mock Patient Portal preview (Lab Results, Care Messages, Billing Statements), a Health Library with plain-English wellness articles, Careers listings, and a Foundation Giving page—paired with sunlit architectural and clinical photography from one cohesive shoot.
 

@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/ux-research-findings-insights-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/ux-research-findings-insights-deck/061846e4-9aa6-4d03-84c8-8352e17d25c3/webp.fb352ff503.webp" width="100%" alt="UX Research Findings Insights Deck — Interactive UX Research Synthesis &amp; Usability Testing Readout Slide Deck built by Gemini 4 Neon"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/ux-research-findings-insights-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/ux-research-findings-insights-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A warm, inviting research-lab synthesis 11-slide user research and usability testing readout presentation for a fictional mobile-and-desktop checkout redesign study. Grounded in warm studio cream, crisp white synthesis cards, graphite ink, friction terracotta, success teal, and insight ochre, the presentation delivers complete 16:9 slide ergonomics (keyboard/swipe navigation, G overview grid, N speaker notes with live timer, F fullscreen, and clean @media print 16:9 landscape PDF export) plus a signature interactive Checkout Usability Funnel & Friction Severity Explorer slide pairing segment filters with verbatim participant evidence.
 

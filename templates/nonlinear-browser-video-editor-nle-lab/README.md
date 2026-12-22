@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/nonlinear-browser-video-editor-nle-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/nonlinear-browser-video-editor-nle-lab/7285153f-60c1-4719-b27f-57b18ff590f1/webp.a9cd868db5.webp" width="100%" alt="Nonlinear Browser Video Editor NLE Lab — Multi-Track Browser Video Editor &amp; Grader built by GPT-6.3 Astra"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/nonlinear-browser-video-editor-nle-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/nonlinear-browser-video-editor-nle-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A full-featured multi-track nonlinear video editor and color-grading suite running completely offline in the browser. Arrange six rich live-rendered procedural cinema clips—or import your own local images and video files—across dual video tracks, kinetic title overlays, and multi-stem procedural audio tracks. Cut clips cleanly with the razor tool, drag to trim or reorder with frame snapping, bridge edits with six transitions, dial film LUTs and color grading while watching live RGB Parade and Luma Waveform scopes react in real time, and render playable 60fps WebM master exports.
 

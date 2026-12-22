@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/3d-secret-santa-gift-exchange-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-secret-santa-gift-exchange-studio/ce027437-d47f-4404-b47c-6c3390fc8dc8/webp.27a0ee3915.webp" width="100%" alt="3D Secret Santa Gift Exchange Studio — 3D Interactive Secret Santa Raffle Drum &amp; Gift Draw Studio built by GPT-6.3 Astra and MiniMax M4"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-secret-santa-gift-exchange-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-secret-santa-gift-exchange-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 Upgrade your office, family, or friend-group Secret Santa from a boring spreadsheet into a gleaming Three.js 3D parlor game show. Load 3 to 24 participants with budget limits, wishlist hints, and exclusion pairs so couples never draw each other, then pull the tactile 3D brass lever to tumble shimmering glass ornaments inside the spinning raffle drum with procedural brass-rattle and fanfare audio. Generate zero-spoiler individual #gift= links where each guest cracks open their sealed 3D bauble to uncover ONLY their secret match, or export a party certificate PNG and 3D spin highlight video.
 

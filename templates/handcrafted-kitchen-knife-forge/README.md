@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/handcrafted-kitchen-knife-forge?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/handcrafted-kitchen-knife-forge/43f6f865-4ea2-4b2f-b9bb-e0f9ae644929/webp.4766d95bba.webp" width="100%" alt="Handcrafted Kitchen Knife Forge — Dark Forge Culinary Knife Blacksmith Atelier built by GLM-5.4 and Gemini 4 Neon"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/handcrafted-kitchen-knife-forge?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/handcrafted-kitchen-knife-forge?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A museum-grade dark-forge editorial craft showcase for a master culinary knife blacksmith atelier. Anchored by 4 dramatic real studio photographs (hammered Damascus carbon-steel gyuto on dark slate, glowing charcoal forge anvil, octagonal charred-oak handle & brass bolster macro, natural waterstone honing bench) in Forge Soot, Iron Plate, Live Ember Copper, Burnished Brass, and Honing Parchment, it features an interactive Culinary Blade Profile & Steel-Core Configurator with live orthographic SVG geometry, an interactive Rockwell Hardness & Waterstone Grit Progression guide, and a client-side Commission Waitlist estimator.
 

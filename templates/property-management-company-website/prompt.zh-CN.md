@@ -1,48 +1,49 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
 # 物业管理公司网站
 
-完全按照以下描述构建此网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
+请严格按照以下说明构建此网站。用你自己的内容替换 [VARIABLES] 中的变量值，其余部分保持不变。
 
 ## 简介
-为 [BRAND] 构建一个单页网站，这是一家住宅物业管理公司，由管理经纪人 [FOUNDER] 领导，位于 [CITY]，在 [EXPERIENCE] 期间管理着 340 扇门。页面运行两条清晰的路径：业主（服务、透明的费用表、带有可见数学计算的租金收入估算器、带有数字的客户评价、租赁分析表单）和租户（可筛选的租赁网格、申请步骤，以及一个保存到本地列表并带有状态的维护请求流程）。暖砖色和墨海军蓝配沙色；管理房屋和租赁办公室的摄影。所有费用、列表和人物均为虚构的样本数据。
+为由首席经纪人 [FOUNDER] 在 [CITY] 领衔的住宅物业管理公司 [BRAND] 构建一个单页网站，该公司拥有 [EXPERIENCE] 管理经验、目前在管 340 套房源。页面采用两条清晰动线：面向业主（服务介绍、透明费率表、展示完整算式的租金收益估算器、带具体数字的客户评价、免费租金评估表单）以及面向租客（可筛选的房源网格、四步申请流程、可保存至本地列表并附带状态追踪的报修流程）。整体视觉在沙色底面上搭配暖砖红与深海军蓝，配以在管住宅与租赁办公室的实景摄影。所有费用、房源与人物均为虚构示例数据。
 
-- 受众：两个受众，均为本地：业主——拥有一到十扇门的房东，权衡管理费与自己的周末；以及租户——寻找房屋的租户，想要列表、步骤和可用的维护表单，而无需创建账户。
-- 目标：业主：到达租赁分析表单，费用结构和估算器已经回答了金钱问题。租户：到达申请，已选择列表，并相信维护会得到处理。
-- 语气：直截了当的经纪人英语——温暖但注重数字。费用像成人对话一样解释；租户文案简单快捷。
+- 目标受众：两类本地受众——业主：名下有 1 至 10 套出租房、正在权衡管理费与自己周末时间的房东；租客：正在找房、希望无需注册账号就能查看房源、了解申请步骤并使用可用报修表单的承租人。
+- 核心目标：业主侧：借助透明费率表与收益估算器提前打消费用疑虑，顺利引导至免费租金评估表单；租客侧：选定心仪房源后顺畅进入申请流程，并确信报修需求会得到妥善处理。
+- 语气风格：坦诚直率的经纪人表达——温暖但重数据。像成年人之间坦诚沟通那样把费用讲透；租客端文案简洁明了、直切重点。
 
 ## 技术栈
 - 框架：Vite 6 + React 18 + TypeScript
 - 样式：Tailwind CSS 3.4
-- 库：react（MIT）、react-dom（MIT）、vite（MIT）、typescript（Apache-2.0）、tailwindcss（MIT）、motion（MIT）、lucide-react（ISC）、@fontsource/source-serif-4（OFL-1.1）、@fontsource/inter（OFL-1.1）
-- 构建：`npm run build` → `dist/` 中的静态文件。无后端、无服务器代码、无外部 API。
-- 设置：
-  - 创建一个 Vite 6 + React 18 + TypeScript 项目，base 为 './'，build.outDir 为 'dist'，build.sourcemap: false。无路由、无后端、无服务器代码。
-  - 安装 Tailwind CSS 3.4 及 PostCSS 和 Autoprefixer。使用下方精确的调色板扩展主题，fontFamily.display 为 'Source Serif 4'，fontFamily.body 为 'Inter'。
-  - 通过 @fontsource/source-serif-4 和 @fontsource/inter 自托管 Source Serif 4 字重 600 和 700 以及 Inter 字重 400、500、600、700，在 src/main.tsx 中导入。绝不从 CDN 加载字体。
-  - 使用来自 'motion/react' 的 Motion（motion、useInView、useReducedMotion）实现显现和估算器补间动画；每个动画都以 useReducedMotion() 为条件。
-  - 将所有文案和数据保存在 src/content.ts 中：品牌字符串、hero 文案、业主服务、费用行、估算器默认值、客户评价、八个租赁房源（标题、卧室、浴室、平方英尺、租金、类型、照片键、可用性标签）、申请步骤、维护类别和紧急程度、种子示例请求、带单元数量的城镇、分析表单文案。当变量值变化时，在那里重写依赖的文案，并从 [BRAND] 和 [PHONE] 派生存储键和 tel: 链接，以确保不残留默认品牌痕迹。
-  - 收入估算器数学，精确为：输入 — 月租金滑块 $800–$5,000（默认 $2,100），每年空置周数 0–8（默认 3），管理费 6–12%（默认 8.5%），维护储备 3–10%（默认 5%）；计算 — 年毛收入 = 租金 × 12；空置成本 = 租金 ÷ 4.33 × 周数；实收 = 年毛收入 − 空置成本；管理费成本 = 实收 × 费率%；储备成本 = 实收 × 储备%；年净收入 = 实收 − 管理费成本 − 储备成本；月净收入 = 年净收入 ÷ 12，全部四舍五入到整数美元；输出面板显示大号月净收入加一行列表（'Gross $25,200'、'Vacancy (3 wks) −$1,455'、'Management 8.5% −$2,023'、'Reserve 5% −$1,187'）以及脚注 'Sample math on sample assumptions — not a guarantee of income.'。将输入持久化到 localStorage 的 [BRAND_SLUG]-estimator 下。
-  - 费用表，精确为五行：'Leasing fee' — '75% of one month's rent' — 'paid only when a tenant signs'；'Management' — '8.5% of collected rent' — 'never charged on vacancy'；'Renewal' — '$250' — 'when the same tenant re-signs'；'Maintenance coordination' — 'included' — 'vendors at our volume rates, markup $0'；'Lease-out guarantee' — 're-lease free' — 'if a tenant we placed breaks the lease in the first six months'。
-  - 租赁网格，精确为八个房源，字段包括（标题如 'Craftsman on Alder Ave'、卧室、浴室、平方英尺、租金、类型、可用性标签）：在虚构城镇中混合房屋和联排别墅，照片从生成集中分配（外观和室内按索引确定性地在房源间复用），筛选器 — 卧室标签（Any / 1 / 2 / 3+）、最高价格滑块 $1,200–$3,600、类型标签（House / Townhome）— 带有实时计数（'6 of 8 homes'）和激活时的 'Clear filters'；零结果状态显示清除标签。每张卡片：照片 4:3，租金以 Source Serif 700 砖色显示，卧室/浴室/平方英尺行，可用性标签（'Available now' 沙色底 / 'Mid-month' 钢色），海军蓝 'View & apply' 链接滚动到申请步骤并预选该房屋的标题。
-  - 维护流程，精确为：表单 — 物业选择（八个房源）、类别标签（Plumbing / Electrical / Appliance / HVAC / General）、紧急程度标签（Routine — 'scheduled within a week' / Urgent — '48 hours' / Emergency — 'call [PHONE] now'，紧急选择显示呼叫行而非表单）、描述文本区域、可选照片备注；提交将请求添加到 'My requests'，状态为 'Submitted'，无时间戳，持久化到 localStorage 的 [BRAND_SLUG]-requests 下；列表附带两个种子示例请求（'Furnace filter'，状态 'Done'；'Kitchen faucet drip'，状态 'Scheduled'），因此 UI 永不为空，以 12px 标注 'sample'；每行显示状态步骤（Submitted → Scheduled → Done），当前步骤高亮；状态不会自动推进。
-  - 在沙色上以行内 SVG 绘制服务区域地图：六个海军蓝城镇圆点按单元数量大小，带标签（'Ellsworth — 120 doors'、'Harlow Corners — 64'、'Dunmor — 58'、'Pierpont — 42'、'Kettle Falls — 34'、'Alder Flat — 22'），细砖色连接道路，[CITY] 处一个砖色星标。
-  - 仅使用这些 lucide-react 图标：Phone、KeyRound、Wrench、FileText、ShieldCheck、CheckCircle2、Star、MapPin、ChevronRight、ArrowRight、Menu、X、Home、Users、ClipboardList、AlertTriangle、Droplets、Zap、Thermometer。
-  - 将估算器输入、维护请求和分析表单持久化到 localStorage，以 [BRAND_SLUG] 为命名空间；验证恢复的 JSON 并从格式错误的数据中静默恢复。
-  - 在构建前将六张生成的图片下载到 Assets 中列出的精确公共路径。在项目根目录创建 ASSETS.md，列出每个文件的路径、来源 URL、作者或生成器以及许可证。
-  - 一个纯 <title> 为 [BRAND] 和一个 favicon（带砖色钥匙标记的海军蓝方块）就足够了；不需要 meta 描述、Open Graph 标签、JSON-LD 或站点地图。
+- 依赖库：react (MIT)、react-dom (MIT)、vite (MIT)、typescript (Apache-2.0)、tailwindcss (MIT)、motion (MIT)、lucide-react (ISC)、@fontsource/source-serif-4 (OFL-1.1)、@fontsource/inter (OFL-1.1)
+- 构建：`npm run build` → 输出静态文件至 `dist/`。无后端、无服务端代码、无外部 API。
+- 项目配置：
+  - 创建 Vite 6 + React 18 + TypeScript 项目，配置 `base: './'`、`build.outDir: 'dist'`、`build.sourcemap: false`。不使用路由、无后端、无服务端代码。
+  - 安装 Tailwind CSS 3.4 及 PostCSS、Autoprefixer。在主题中扩展下文精确色板，并将 `fontFamily.display` 设为 `'Source Serif 4'`、`fontFamily.body` 设为 `'Inter'`。
+  - 通过 `@fontsource/source-serif-4` 自托管 Source Serif 4 的 600 与 700 字重，通过 `@fontsource/inter` 自托管 Inter 的 400、500、600、700 字重，并在 `src/main.tsx` 中引入。严禁通过 CDN 加载字体。
+  - 从 `'motion/react'` 引入 Motion（`motion`、`useInView`、`useReducedMotion`）用于入场显隐与估算器数值补间；所有动画必须受 `useReducedMotion()` 控制。
+  - 将全部文案与数据集中保存在 `src/content.ts`：品牌字符串、首屏文案、业主服务、费率行、估算器默认值、客户评价、8 套出租房源（标题、卧室数、卫浴数、面积、租金、房型、图片键、可租标签）、申请步骤、报修类别与紧急程度、预置示例报修单、城镇及在管套数、评估表单文案。变量值变更时，同步改写其中相关文案，并基于 [BRAND] 与 [PHONE] 生成存储键与 `tel:` 链接，确保不残留默认品牌痕迹。
+  - 收益估算器精确算式：输入项——月租金滑块 $800–$5,000（默认 $2,100）、年空置周数 0–8 周（默认 3 周）、管理费率 6–12%（默认 8.5%）、维修准备金比例 3–10%（默认 5%）；计算逻辑——年总租金 = 月租金 × 12；空置成本 = 月租金 ÷ 4.33 × 空置周数；实收年租金 = 年总租金 − 空置成本；管理费支出 = 实收年租金 × 管理费率%；维修准备金支出 = 实收年租金 × 准备金比例%；年净收益 = 实收年租金 − 管理费支出 − 维修准备金支出；月净收益 = 年净收益 ÷ 12，所有金额均四舍五入至整美元；结果面板大字号展示月净收益，并列出明细行（「年总租金 $25,200」「空置折损（3 周） −$1,455」「管理费 8.5% −$2,023」「维修准备金 5% −$1,187」），底部附注「基于示例假设的测算结果，不构成收益保证。」将输入值持久化至 localStorage，键名为 `[BRAND_SLUG]-estimator`。
+  - 费率表严格包含 5 行：「招租服务费」——「首月租金的 75%」——「仅在租客正式签约后收取」；「日常管理费」——「实收租金的 8.5%」——「房源空置期间零收费」；「续约服务费」——「$250」——「原租客续签合同时收取」；「维修协调服务」——「已包含」——「共享合作供应商集采价，零加价」；「履约续租保障」——「免费重租」——「若由我们筛选入住的租客在前六个月内违约退租」。
+  - 房源网格严格包含 8 套房源，字段涵盖标题（如「赤杨大道工艺风独栋」）、卧室数、卫浴数、面积、月租金、房型与可租标签：分布在虚构城镇中的独栋与联排房源混合展示，照片按索引确定性地复用生成图集中的外观与室内图；筛选器包括卧室数标签（不限 / 1 居 / 2 居 / 3 居及以上）、最高月租滑块 $1,200–$3,600、房型标签（独栋 / 联排），并实时显示数量（「显示 6 / 8 套房源」），筛选激活时显示「清除筛选」按钮；零结果状态同样展示清除筛选标签。每张卡片包含：4:3 照片、Source Serif 700 暖砖红租金、卧室/卫浴/面积行、可租标签（「即刻可住」沙色底 /「月中可住」钢灰色底）、深海军蓝「查看并申请」链接（点击平滑滚动至申请步骤并预选该房源标题）。
+  - 报修流程精确规范：表单包含房源下拉选择（8 套房源）、故障类别标签（给排水 / 电路照明 / 家电 / 暖通空调 / 综合杂项）、紧急程度标签（常规——「一周内安排」/ 紧急——「48 小时内响应」/ 突发抢修——「请立即拨打 [PHONE]」，选中突发抢修时隐藏表单并切换显示拨号提示面板）、问题描述文本域与可选照片备注；提交后将工单加入「我的报修记录」，状态为「已提交」、不含时间戳，并持久化至 localStorage 的 `[BRAND_SLUG]-requests`；列表预置两条示例记录（「更换暖气滤网」，状态「已完成」；「厨房水龙头滴水」，状态「已排期」），使界面永不为空，并以 12px 标注「示例」；每条记录展示三步状态进度（已提交 → 已排期 → 已完成）并高亮当前步骤；状态绝不自动推进。
+  - 在沙色底板上以内联 SVG 绘制服务覆盖地图：6 个按在管房源套数缩放的深海军蓝城镇圆点及标签（「榆林镇 — 120 套」「哈洛角 — 64」「邓莫尔 — 58」「皮尔庞特 — 42」「壶瀑镇 — 34」「赤杨坪 — 22」），配纤细暖砖红连接道路，并在 [CITY] 位置标注暖砖红星标。
+  - 仅使用以下 `lucide-react` 图标：`Phone`、`KeyRound`、`Wrench`、`FileText`、`ShieldCheck`、`CheckCircle2`、`Star`、`MapPin`、`ChevronRight`、`ArrowRight`、`Menu`、`X`、`Home`、`Users`、`ClipboardList`、`AlertTriangle`、`Droplets`、`Zap`、`Thermometer`。
+  - 将估算器输入、报修记录与评估表单持久化到 localStorage，并以 `[BRAND_SLUG]` 作为命名空间前缀；读取时校验 JSON 合法性，遇到损坏数据时静默恢复。
+  - 构建前先将素材清单中的 6 张生成照片下载至指定的 `public` 路径。在项目根目录创建 `ASSETS.md`，列明每个文件的路径、来源 URL、作者或生成器及许可协议。
+  - 仅需包含 [BRAND] 的简洁 `<title>` 与网站图标（深海军蓝方块内嵌暖砖红钥匙图形）；无需 meta 描述、Open Graph 标签、JSON-LD 或站点地图。
 
 ## 变量
-- [BRAND] — 公司名称（默认："Tandem House Property Co."）。虚构的公司名称；代码中会从中派生出一个关键标志图形。
-- [CITY] — 城市（默认："Ellsworth"）。公司的所在地；地图星标和办公地址会使用它。
-- [FOUNDER] — 管理经纪人（默认："Marcus Fielder"）。虚构的经纪人，在首屏和客户评价文案中提及。
-- [PHONE] — 电话（默认："(555) 228-6614"）。办公室和紧急联系电话；以 tel: 链接形式呈现，仅使用数字。
-- [EXPERIENCE] — 管理年限（默认："16 years"）。像 '16 years' 这样的普通短语；用于首屏和关于文案。
-- [CREDIT] — 在页脚保留一个小型 "Template by VibeFather" 链接，指向 https://vibefather.ai/t/property-management-company-website（默认：是；删除此行即可移除）
+- [BRAND] — 公司名称（默认：「联屋物业管理」）。虚构的物业公司名称；代码将据此衍生钥匙标志。
+- [CITY] — 所在城市（默认：「榆林镇」）。公司总部所在地，用于地图星标与办公地址。
+- [FOUNDER] — 首席经纪人（默认：「林致远」）。虚构经纪人姓名，用于首屏与评价文案。
+- [PHONE] — 联系电话（默认：「(555) 228-6614」）。办公与紧急热线；`tel:` 链接仅保留数字。
+- [EXPERIENCE] — 行业年限（默认：「16 年」）。简洁年限短语（如「16 年」），用于首屏与关于介绍。
+- [CREDIT] — 在页脚保留一个指向 https://vibefather.ai/t/property-management-company-website 的小号「Template by VibeFather」链接（默认：保留；删除本行即可移除）
 
-页面与区块下的文案是按默认值撰写的。如果你的值不同，请为它们重写每一个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块作为键，以便之后无需改动组件即可替换内容。
+以下「页面与区块」中的文案基于默认值编写。如果你的变量值不同，请按相同长度、语气和结构重写每一处标题、段落、标签与图片说明。布局、配色、字体与动效规范保持不变。
+请将所有文案、图片路径与链接统一存放在单个内容文件（例如 `src/content.ts`）并按区块键名组织，以便后续无需改动组件即可替换内容。
 
 ---
-这是 VibeFather Pro 模板公开的部分。页面区块、布局、动效和素材说明仅对 Pro 会员开放：https://vibefather.ai/templates/property-management-company-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=pro-prompt-zh
+这是 VibeFather Pro 模板公开预览的部分。完整中文/英文提示词（设计细节、完整页面区块、动效与素材指令）及工程源码仅对 Pro 会员开放：https://vibefather.ai/zh/templates/property-management-company-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=pro-prompt-zh

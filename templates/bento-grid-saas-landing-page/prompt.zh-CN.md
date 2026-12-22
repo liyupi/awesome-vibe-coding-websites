@@ -1,139 +1,140 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
-# Bento Grid SaaS 落地页
+# Bento 网格 SaaS 落地页
 
-完全按照以下描述构建此网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
+请严格按照以下说明构建本网站。将 `[VARIABLES]` 替换为你自己的值，其余内容保持不变。
 
 ## 简介
-为 [BRAND] 打造的单页主页，[BRAND] 是一款为 [AUDIENCE] 虚构的 [PRODUCT] 产品。整体观感温暖明亮：奶油色背景、带细边框和大圆角的白色卡片、墨色文字，并且恰好只有一处焦橙色点缀。核心是一个非对称的 12 列便当网格（bento grid），其中的磁贴包含可用的微交互：递增计数的数字、悬停时重绘的 SVG 迷你折线图、范围标签页、可切换的开关、一个目标环、带提示框的柱状图，以及一个用 Cmd/Ctrl+K 打开的模拟命令面板。接着是无 logo 的社会认同（大号统计数据加上带首字母头像的引言墙）、带动态月付/年付切换的定价、手风琴式 FAQ、深色收尾 CTA 横幅和一个简洁页脚。
+为面向 [AUDIENCE] 的虚构 [PRODUCT] 产品 [BRAND] 打造的单页官网。视觉基调温润明快：奶油白底色、带极细边框与大圆角的纯白卡片、墨炭文字，以及唯一一抹焦糖橙强调色。页面核心是一组非对称 12 列 Bento 便当盒网格，每块磁贴均内置可交互微动效：自动跳涨的数字计数器、悬停重绘的 SVG 迷你折线图、时间范围切换标签、可拨动的开关、目标进度圆环、带悬停提示的柱状图，以及支持 Cmd/Ctrl+K 呼出的演示级命令面板。其后依次是无客户 Logo 的社会认同区（核心大数字配带姓名缩写头像的评价墙）、带滑动切换动画的月付/年付定价区、手风琴常见问题、深色收尾行动号召色带与简洁页脚。
 
-- 受众：正在评估 [BRAND] 的访客：[AUDIENCE] 以及为购买拍板的人。他们会快速浏览、试用交互磁贴，并希望快速看到价格和隐私方面的答案。
-- 目标：通过让访客在功能磁贴内亲自操作，展示产品沉稳、可信且实用，然后引导他们前往首屏、定价和收尾横幅中的 [PRIMARY_CTA] 按钮。
-- 语气：沉稳、平实、略带温度。短句、具体数字，不用炒作词汇，不用感叹号。感觉像一本做工精良的笔记本，而不是驾驶舱。
+- 目标受众：正在评估 [BRAND] 的访客——包括 [AUDIENCE] 以及采购决策人。他们倾向快速浏览，顺手试玩可交互功能磁贴，并希望迅速了解定价与隐私保护政策。
+- 核心目标：让访客在功能磁贴里亲手体验产品的克制、可靠与实用，随后自然引导至首屏、定价与收尾色带中的 [PRIMARY_CTA] 按钮。
+- 语气风格：从容、朴实而略带温度。短句表达、给出具体数字、不堆砌浮夸词汇、不使用感叹号。读起来像一本做工考究的笔记本，而不是喧闹的驾驶舱。
 
 ## 技术栈
 - 框架：Vite 5 + React 18 + TypeScript
 - 样式：Tailwind CSS 3.4
-- 库：react、react-dom 18（MIT）、motion（motion.dev，从 motion/react 导入）（MIT）、lucide-react（ISC）、@fontsource-variable/fraunces（OFL-1.1）、@fontsource-variable/inter（OFL-1.1）、@fontsource/geist-mono（OFL-1.1）、tailwindcss 3.4、postcss、autoprefixer（MIT）、vite 5、@vitejs/plugin-react、typescript（MIT / Apache-2.0）
-- 构建：`npm run build` → 静态文件输出到 `dist/`。无后端、无服务端代码、无外部 API。
-- 安装配置：
-  - 使用 npm create vite@5 以 react-ts 模板搭建脚手架，然后安装 motion、lucide-react、@fontsource-variable/fraunces、@fontsource-variable/inter、@fontsource/geist-mono，以及作为开发依赖的 tailwindcss@3.4、postcss、autoprefixer。
-  - vite.config.ts：plugins [react()]，base './'，build.outDir 'dist'，build.sourcemap false。保留默认压缩配置。
-  - tailwind.config.js content：['./index.html','./src/**/*.{ts,tsx}']。扩展 colors：cream #F6F2EA、sand #EFE8DC、line #E4DCCD、line-strong #D8CDB9、ink #1D1B17、muted #6B6459、accent #E8590C、accent-deep #C94A08、accent-tint #FCE6D9，以及 tint-oat #EADFCB、tint-clay #F0DCCF、tint-sage #DDE3D3、tint-stone #E1DDD6。
-  - tailwind.config.js fontFamily：display ['Fraunces Variable','Georgia','serif']、sans ['Inter Variable','system-ui','sans-serif']、mono ['Geist Mono','ui-monospace','monospace']。borderRadius：card 28px、inner 16px、band 36px。boxShadow：card '0 1px 0 rgba(29,27,23,0.04), 0 1px 2px rgba(29,27,23,0.05)'、lift '0 18px 40px -18px rgba(29,27,23,0.22)'、panel '0 30px 80px -20px rgba(29,27,23,0.35)'。
-  - src/main.tsx 导入 '@fontsource-variable/fraunces'、'@fontsource-variable/inter'、'@fontsource/geist-mono/400.css'、'@fontsource/geist-mono/500.css' 和 './index.css'。
-  - src/index.css：Tailwind 指令；html scroll-behavior smooth（在 prefers-reduced-motion 下为 auto）；body bg-cream text-ink font-sans antialiased；::selection bg accent-tint；:focus-visible outline 2px solid #E8590C，偏移 2px；.tabular {font-variant-numeric: tabular-nums}；一个 @media (prefers-reduced-motion: reduce) 块，将动画和过渡时长设为 0.01ms。
-  - 所有文案、套餐、引述、FAQ 条目、色板条目和图表数据数组都放在 src/content.ts 中。本提示词中的文案是按默认变量值编写的。如果变量值不同，请重写每个标题、卡片标签、统计数据、引述、套餐功能、FAQ 回答和色板条目，以适配新的品牌和产品。每个字符串的长度保持在原文的约 20% 以内，以保证布局稳定。
-  - src/components 中的组件：Nav、Hero、GlimpseRow、BentoGrid（每个卡片一个文件）、CommandPalette、CountUp、Sparkline、Toggle、SocialProof、Pricing、Faq、ClosingBand、Footer、Toast、Reveal。App.tsx 按页面顺序渲染它们。
-  - 共享 hooks：usePrefersReducedMotion（封装 Motion 的 useReducedMotion）和 useCommandPalette（一个带有 open/close 状态的 context，以及一个监听 Meta+K / Ctrl+K 并调用 preventDefault 的全局 keydown 监听器）。
-  - index.html：<title>[BRAND] — [PRODUCT] for [AUDIENCE]</title> 和 <link rel="icon" href="./favicon.svg" type="image/svg+xml">。public/favicon.svg 是用代码绘制的 logo 标记。
+- 依赖库：react、react-dom 18 (MIT)、motion（motion.dev，从 `motion/react` 引入）(MIT)、lucide-react (ISC)、@fontsource-variable/fraunces (OFL-1.1)、@fontsource-variable/inter (OFL-1.1)、@fontsource/geist-mono (OFL-1.1)、tailwindcss 3.4、postcss、autoprefixer (MIT)、vite 5、@vitejs/plugin-react、typescript (MIT / Apache-2.0)
+- 构建：`npm run build` → 输出静态文件至 `dist/`。无后端、无服务端代码、无外部 API。
+- 项目配置：
+  - 使用 `npm create vite@5` 的 `react-ts` 模板初始化，随后安装 `motion`、`lucide-react`、`@fontsource-variable/fraunces`、`@fontsource-variable/inter`、`@fontsource/geist-mono`，并将 `tailwindcss@3.4`、`postcss`、`autoprefixer` 作为开发依赖安装。
+  - `vite.config.ts`：`plugins: [react()]`、`base: './'`、`build.outDir: 'dist'`、`build.sourcemap: false`，保留默认压缩。
+  - `tailwind.config.js`：`content: ['./index.html','./src/**/*.{ts,tsx}']`。扩展颜色：`cream: #F6F2EA`、`sand: #EFE8DC`、`line: #E4DCCD`、`line-strong: #D8CDB9`、`ink: #1D1B17`、`muted: #6B6459`、`accent: #E8590C`、`accent-deep: #C94A08`、`accent-tint: #FCE6D9`，以及 `tint-oat: #EADFCB`、`tint-clay: #F0DCCF`、`tint-sage: #DDE3D3`、`tint-stone: #E1DDD6`。
+  - `tailwind.config.js` 字体：`display: ['Fraunces Variable','Georgia','serif']`、`sans: ['Inter Variable','system-ui','sans-serif']`、`mono: ['Geist Mono','ui-monospace','monospace']`。圆角：`card: 28px`、`inner: 16px`、`band: 36px`。阴影：`card: '0 1px 0 rgba(29,27,23,0.04), 0 1px 2px rgba(29,27,23,0.05)'`、`lift: '0 18px 40px -18px rgba(29,27,23,0.22)'`、`panel: '0 30px 80px -20px rgba(29,27,23,0.35)'`。
+  - `src/main.tsx` 引入 `'@fontsource-variable/fraunces'`、`'@fontsource-variable/inter'`、`'@fontsource/geist-mono/400.css'`、`'@fontsource/geist-mono/500.css'` 与 `'./index.css'`。
+  - `src/index.css`：包含 Tailwind 指令；`html` 设置 `scroll-behavior: smooth`（在 `prefers-reduced-motion` 下设为 `auto`）；`body` 使用 `bg-cream text-ink font-sans antialiased`；`::selection` 背景为 `accent-tint`；`:focus-visible` 轮廓为 `2px solid #E8590C` 且偏移 2px；`.tabular` 设置 `font-variant-numeric: tabular-nums`；在 `@media (prefers-reduced-motion: reduce)` 中将动画与过渡时长设为 `0.01ms`。
+  - 所有文案、方案、用户评价、常见问题、命令面板条目与图表数组统一存放在 `src/content.ts`。本文档文案均基于默认变量值编写；若变量值变更，请改写全部标题、磁贴标签、统计数字、评价、方案特性、问答与命令条目以贴合新品牌与新产品，并将每条文本长度控制在原文的 ±20% 内以维持版式稳定。
+  - `src/components` 组件列表：`Nav`、`Hero`、`GlimpseRow`、`BentoGrid`（每块磁贴独立成文件）、`CommandPalette`、`CountUp`、`Sparkline`、`Toggle`、`SocialProof`、`Pricing`、`Faq`、`ClosingBand`、`Footer`、`Toast`、`Reveal`。`App.tsx` 按页面顺序渲染。
+  - 共享 Hooks：`usePrefersReducedMotion`（封装 Motion 的 `useReducedMotion`）与 `useCommandPalette`（含开关状态的 Context 及监听全局 `Meta+K` / `Ctrl+K` 并调用 `preventDefault` 的键盘事件监听器）。
+  - `index.html`：设置 `<title>[BRAND] — 面向[AUDIENCE]的[PRODUCT]</title>` 及 `<link rel="icon" href="./favicon.svg" type="image/svg+xml">`。`public/favicon.svg` 为代码绘制的品牌徽标。
 
 ## 变量
-- [BRAND] — 品牌名称（默认："Brindle"）。虚构的产品名称，一到两个词
-- [PRODUCT] — 产品类别（默认："team analytics"）。产品是什么，小写，1–3 个词
-- [AUDIENCE] — 目标受众（默认："product and engineering teams"）。面向谁，复数名词短语
-- [HEADLINE] — 主视觉标题（默认："See how your team really works."）。短衬线标题，4–8 个词，以句号结尾
-- [PRIMARY_CTA] — 主行动号召（默认："Start free for 14 days"）。按钮标签，2–5 个词
-- [CREDIT] — 在页脚保留一个小型 "Template by VibeFather" 链接，指向 https://vibefather.ai/t/bento-grid-saas-landing-page（默认：是；删除此行即可移除）
+- [BRAND] — 品牌名称（默认值："禾序"）。虚构产品名称，一至两个词
+- [PRODUCT] — 产品品类（默认值："团队效能分析"）。产品定位描述，简短词组
+- [AUDIENCE] — 目标受众（默认值："产品与研发团队"）。适用人群，复数名词短语
+- [HEADLINE] — 首屏主标题（默认值："看清团队真正的工作节奏。"）。简短衬线体大标题，以句号结尾
+- [PRIMARY_CTA] — 主行动按钮文案（默认值："免费试用 14 天"）。简洁的按钮号召语
+- [CREDIT] — 在页脚保留一行小字「Template by VibeFather」并链接至 https://vibefather.ai/t/bento-grid-saas-landing-page（默认：保留；删除此行即可移除）
 
-页面与区块（Pages & Sections）下的文案是按默认值撰写的。如果你的取值不同，请为它们重写每一个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块作为键，以便之后无需改动组件即可替换内容。
+「页面与区块」中的文案均基于默认值编写。如果你的变量值不同，请相应改写所有标题、段落、标签与图示内容——保持相近的篇幅、语气与结构。布局、配色、排版与动效均保持不变。
+请将所有文案、图片路径与链接集中在同一个内容文件（例如 `src/content.ts`）中并按区块组织，以便日后在不修改组件代码的前提下替换内容。
 
-## 设计
-### 颜色
-- 奶油色（Cream）`#F6F2EA` — 页面背景
-- 白色（White）`#FFFFFF` — 卡片和磁贴表面、调色板面板
-- 沙色（Sand）`#EFE8DC` — 次级表面：hero 预览框、非活动胶囊轨道、磁贴内嵌区域、kbd 标签
-- 线条色（Line）`#E4DCCD` — 卡片、分隔线、图表网格线上的 1px 细边框
-- 强线条色（Line strong）`#D8CDB9` — 悬停时的卡片边框、开关关闭状态轨道
-- 墨色（Ink）`#1D1B17` — 主文本、高亮定价卡片、收尾带背景、toast
-- 柔和色（Muted）`#6B6459` — 次级文本、说明文字、坐标轴标签
-- 焦橙色（Burnt orange）`#E8590C` — 唯一强调色：主按钮、开启状态的开关、迷你折线描边、活动数据点、焦点环、一个高亮统计数据。绝不用于大面积背景。
-- 深焦橙色（Burnt orange deep）`#C94A08` — 主按钮悬停和按下状态
-- 强调色调（Accent tint）`#FCE6D9` — 眉标圆点光晕、高亮调色板行、精选引言卡片、迷你折线区域填充顶部
-- 头像色调（Avatar tints）`#EADFCB / #F0DCCF / #DDE3D3 / #E1DDD6` — 引言墙中首字母背后的背景圆，按该顺序轮换。首字母以墨色绘制。
+## 设计规范
+### 色彩
+- 奶油底色 Cream `#F6F2EA` — 页面主背景
+- 纯白 White `#FFFFFF` — 卡片、功能磁贴与命令面板表面
+- 暖沙色 Sand `#EFE8DC` — 次级承托面：首屏预览画框、未激活胶囊轨道、磁贴内嵌槽、快捷键徽标
+- 细线灰米 Line `#E4DCCD` — 卡片 1px 极细边框、分隔线、图表网格线
+- 加强细线 Line strong `#D8CDB9` — 卡片悬停边框、开关关闭态轨道
+- 墨炭 Ink `#1D1B17` — 主文字、高亮定价卡片底色、收尾色带背景、轻提示气泡
+- 柔和灰褐 Muted `#6B6459` — 次要文字、说明图注、坐标轴标签
+- 焦糖橙 Burnt orange `#E8590C` — 唯一强调色：主按钮、开启态开关、折线描边、高亮数据点、焦点环、首个高亮统计数字。绝不用于大面积背景。
+- 深焦糖橙 Burnt orange deep `#C94A08` — 主按钮悬停与按下状态
+- 浅橙晕色 Accent tint `#FCE6D9` — 眉标圆点光晕、命令面板高亮行、精选评价卡底色、折线面积填充顶部
+- 头像柔彩 Avatar tints `#EADFCB / #F0DCCF / #DDE3D3 / #E1DDD6` — 评价墙首字母头像圆底色，按此顺序循环使用，首字母采用墨炭色绘制。
 
 ### 排版
-- 展示字体：hero 标题、章节标题、套餐价格、收尾带标题：Fraunces Variable（OFL），字重 400/500/600
-- 文本字体：正文、导航、按钮、磁贴标签、FAQ：Inter Variable（OFL），字重 400/500/600
-- 数字字体：计数器、统计数据、图表数值、kbd 提示、价格的分和单位：Geist Mono（OFL），字重 400/500
+- 展示标题：首屏主标题、区块大标题、方案价格、收尾色带标题：Fraunces Variable (OFL)，字重 400/500/600
+- 正文文本：正文、导航、按钮、磁贴标签、常见问题：Inter Variable (OFL)，字重 400/500/600
+- 数字与代码：计数器、统计数据、图表数值、快捷键提示、价格小数与单位：Geist Mono (OFL)，字重 400/500
 
 ### 布局与动效
-- 间距：8px 基准单位。容器最大宽度 1200px，居中，水平内边距 24px（640px 以下为 20px）。章节垂直内边距桌面端 128px，平板端 96px，移动端 72px。章节标题到内容间距 56px。Bento 间距 16px。卡片内边距 28px（移动端 22px）。标题：hero 桌面端 76px/1.02，平板端 56px，移动端 42px，Fraunces 500，letter-spacing -0.02em，font-variation-settings 'opsz' 144。章节 h2 桌面端 52px/1.05，移动端 36px，Fraunces 500。正文 17px/1.6 Inter 400；磁贴标签 15px Inter 600；说明文字 13px Inter 500 柔和色。眉标 12px Inter 600 大写，0.08em 字距，柔和色。
-- 圆角：卡片和磁贴统一 28px（每个磁贴、引言卡片和定价卡片使用相同值）。内部元素如图表槽、调色板行和输入框为 16px。收尾带和 hero 预览框为 36px。按钮、胶囊、开关、标签页和头像为全圆角。
-- 动效：滚动显现：每个章节的直接子元素淡入上移（opacity 0→1，y 16→0），持续 0.5s，缓动 [0.22,1,0.36,1]，交错 0.06s。当 20% 进入视口时触发一次，使用 Motion 的 whileInView 和 viewport once。
-- 动效：数字递增：当元素 50% 进入视口时（一次），数字在 1.4s 内以 easeOut 从 0 动画到目标值，使用 Motion 的 animate()，用 Intl.NumberFormat 和等宽数字格式化，使宽度永不抖动。
-- 动效：迷你折线：进入视口时以及每次 pointerenter 时，描边通过将 stroke-dashoffset 从路径长度动画到 0 来重绘，持续 0.9s easeOut，区域填充在 0.6s 内从 0 淡入到 1。
-- 动效：磁贴：悬停时 translateY(-2px)，边框从 #E4DCCD 变为 #D8CDB9，阴影从 card 变为 lift，持续 0.25s。
-- 动效：按钮：主按钮悬停时变暗为 accent-deep，按下时缩放至 0.98。主按钮中的 ArrowRight 图标悬停时右移 3px。
-- 动效：开关：滑块以 Motion 弹簧（stiffness 500，damping 32）滑动，轨道颜色在 0.2s 内交叉淡入淡出。
-- 动效：定价切换：活动胶囊背景使用共享的 Motion layoutId 在选项之间滑动。每个价格滚动：旧值向上退出（y 0→-14，opacity →0），新值从下方进入（y 14→0），持续 0.3s，使用 AnimatePresence mode popLayout。
-- 动效：手风琴：高度在 0.32s 内以缓动 [0.22,1,0.36,1] 从 0 动画到 auto，内容淡入。加号图标旋转 45° 变为 ×。
-- 动效：命令面板：背景在 0.15s 内淡入，面板在 0.18s 内从 scale 0.96、y 8 变为 scale 1、y 0。关闭时反向。
-- 动效：导航：滚动 8px 后，背景从透明变为 80% 不透明度的奶油色，带 backdrop-blur 12px，并获得细线底部边框，过渡 0.2s。
-- 动效：prefers-reduced-motion：无显现或交错，计数器立即显示最终值，迷你折线完整绘制渲染，价格变化不滚动，手风琴和面板立即打开，集成高亮循环停止。
-- 图像：无照片或位图。所有视觉元素均以代码绘制：内联 SVG 迷你折线、条形图、进度环和淡点网格图案，以及 1.75 描边宽度的 Lucide 图标。标志图形是一个 24px 墨色圆角方块（半径 7），内含三根垂直奶油色条，高度分别为 8、12 和 16px；最高的条为焦橙色。它位于 Fraunces 600、21px 的文字标志 [BRAND] 旁边。头像是色调圆圈中的首字母。收尾带在 22% 不透明度下有焦橙色的抽象同心四分之一圆弧。没有吉祥物、人物插图或标志。
+- 间距：以 8px 为基准单位。容器最大宽度 1200px，居中对齐，左右内边距 24px（640px 以下为 20px）。区块上下内边距：桌面端 128px、平板端 96px、移动端 72px。区块标题与正文内容间距 56px。Bento 网格间距 16px。卡片内边距 28px（移动端 22px）。字号规范：首屏标题桌面端 76px/1.02、平板端 56px、移动端 42px，Fraunces 500，字距 -0.02em，`font-variation-settings: 'opsz' 144`；区块 H2 桌面端 52px/1.05、移动端 36px，Fraunces 500；正文 17px/1.6 Inter 400；磁贴标题 15px Inter 600；图注 13px Inter 500 `muted`；眉标 12px Inter 600 大写、字距 0.08em、`muted`。
+- 圆角：所有卡片与磁贴统一使用 28px（每块功能磁贴、评价卡与定价卡完全一致）。内部元素如图表槽、命令面板行与输入框为 16px。收尾色带与首屏预览框为 36px。按钮、胶囊标签、开关、选项卡与头像采用全圆角。
+- 动效：滚动显现：各区块直接子元素在 0.5s 内以缓动 `[0.22,1,0.36,1]` 上浮淡入（`opacity 0→1, y 16→0`），交错 0.06s；使用 Motion `whileInView` 配 `viewport once`，进入视口 20% 时仅触发一次。
+- 动效：数字递增：元素 50% 进入视口时触发一次，通过 Motion 的 `animate()` 在 1.4s `easeOut` 内从 0 滚动至目标值，配合 `Intl.NumberFormat` 与等宽数字防止宽度抖动。
+- 动效：迷你折线图：进入视口及每次 `pointerenter` 悬停时，线条通过 `stroke-dashoffset` 从路径全长过渡至 0 重绘（0.9s `easeOut`），面积填充在 0.6s 内由 0 淡入至 1。
+- 动效：功能磁贴：悬停时 0.25s 内 `translateY(-2px)`，边框由 `#E4DCCD` 过渡至 `#D8CDB9`，阴影由 `card` 升至 `lift`。
+- 动效：按钮：主按钮悬停加深为 `accent-deep`，按下缩放至 0.98；主按钮内的 `ArrowRight` 图标悬停向右微移 3px。
+- 动效：开关：滑块使用 Motion 弹簧动画（`stiffness 500, damping 32`），轨道颜色在 0.2s 内交叉淡变。
+- 动效：定价切换：激活态胶囊背景通过共享 Motion `layoutId` 在选项间滑动；价格数字采用 `AnimatePresence mode="popLayout"` 纵向滚动切换，旧值上滑淡出（`y 0→-14, opacity →0`），新值自下而上滑入（`y 14→0`），时长 0.3s。
+- 动效：手风琴：高度在 0.32s 内以缓动 `[0.22,1,0.36,1]` 从 0 展开至 `auto` 并淡入内容，加号图标旋转 45° 变为 ×。
+- 动效：命令面板：遮罩 0.15s 淡入，面板在 0.18s 内从 `scale 0.96, y 8` 过渡至 `scale 1, y 0`，关闭时反向执行。
+- 动效：导航栏：页面滚动超过 8px 后，背景在 0.2s 内由透明过渡为 80% 不透明度的奶油底色加 `backdrop-blur 12px`，并浮现底部极细边框。
+- 动效：`prefers-reduced-motion`：关闭显现与交错动画，计数器直接显示终值，折线图直接完整绘制，价格切换不滚动，手风琴与命令面板瞬间开合，集成图标轮播高亮停止。
+- 图像与视觉：不使用任何照片或位图。全部图形以代码绘制：内联 SVG 折线图、柱状图、进度圆环与浅色点阵背景，搭配 1.75 描边宽度的 Lucide 图标。品牌徽标为一枚 24px 墨炭色圆角方形（圆角 7），内置三根高度依次为 8、12、16px 的奶油白竖柱，其中最高一根为焦糖橙；徽标右侧接 Fraunces 600 21px 的 `[BRAND]` 字标。头像为彩色柔底圆圈内的姓名缩写。收尾色带右侧装饰抽象的焦糖橙同心四分之一圆弧（22% 不透明度）。全站不含吉祥物、人物插画或第三方品牌 Logo。
 
 ## 页面与区块
-### 首页（`index.html`）
-1. **导航（Nav）** — 左侧：logo 标记加文字标识 '[BRAND]'，链接到 ./index.html#top。中间链接：Features（#features）、Customers（#customers）、Pricing（#pricing）、FAQ（#faq），写作 ./index.html#features 等。右侧：一个文本链接 'Sign in'（./index.html#top）和一个带 ArrowRight 图标的小型主色胶囊按钮 'Get started'，链接到 #pricing。
-   布局：Sticky top-0，z-40，高度 68px，容器宽度。Flex 布局，space-between。链接为 15px Inter 500，muted 色，悬停时变为 ink 色。900px 以下时，中间链接和 Sign in 隐藏，出现一个 40px 圆形 Menu 图标按钮。点击后打开导航下方的全宽面板：白色，圆角 28px，距边缘 16px，链接以 20px 堆叠，并有一个全宽主色按钮。点击链接即关闭。
-   动效：滚动状态如 Design motion 中所述。移动端面板以 0.2s 淡入并向下滑动 8px。
-2. **Hero** — 眉标胶囊：一个 6px 焦橙色圆点，带 accent-tint 光晕，然后是 'New · Weekly focus reports'。标题：'[HEADLINE]'。副文案：'[BRAND] turns commits, tickets and calendars into a calm weekly read for [AUDIENCE]. No surveillance, no spreadsheets, no extra meetings.' 按钮：主色 '[PRIMARY_CTA]' 带 ArrowRight（链接到 #pricing），以及次要按钮 'Take the 2-minute tour' 带 PlayCircle 图标（链接到 #features）。下方小字：'No credit card. Connects in under five minutes.'
-   布局：居中文本列，max-width 760px，padding-top 桌面端 96px / 移动端 56px。眉标为白色胶囊，带细线边框，13px，padding 6px 14px，标题上方 24px。标题居中，桌面端 max-width 13ch。副文案 19px，muted 色，max-width 560px，下方 24px。按钮高 48px，水平 padding 22px，间距 12px，副文案下方 36px。主色按钮为 accent 配白字；次要按钮为白色配细线边框和 ink 文字。480px 以下时全宽堆叠。Hero 背后是一个绝对定位的 SVG 点阵网格（点 1.2px，间距 22px，颜色 #D8CDB9），带从中心向外淡出的径向遮罩，不透明度 70%。
-   动效：眉标、标题、副文案、按钮和小字在页面加载时以 0.08s 错峰淡入上移，不随滚动触发。
-3. **产品预览行（Product glimpse row）** — 框架内三个迷你卡片。卡片 A 'Focus hours this week'：大计数器 '31.4 h' 和说明 '+3.2 h vs last week'，其中 '+3.2 h' 为 accent 色，下方一条 24 点 sparkline。卡片 B 'Review wait time'：数值 '6.1 h median' 和 7 根竖条，标注 M T W T F S S，其中周四的条为 accent 色，其余为 #D8CDB9。卡片 C 'Today'：三行，每行一个状态点和文本：'Sprint 42 on track'（accent 点）、'3 reviews waiting'（muted 点）、'Planning at 14:00'（muted 点）。
-   布局：Hero 按钮下方 64px。一个 sand（#EFE8DC）框架，圆角 36px，padding 12px。其左上角有一条 28px 高的条带，内含三个 8px 圆点，颜色 #D8CDB9，间距 6px。内部为 12 列网格，间距 12px：A 跨 5 列，B 跨 4 列，C 跨 3 列。三者均为白色卡片，圆角 28px，padding 24px，高度 200px。平板端 A 和 B 各跨 6 列，C 隐藏。移动端 A 在上，B 在下，C 隐藏。
-   动效：框架在 Hero 文案之后 0.3s 淡入上移。卡片以 0.08s 错峰进入。计数器在加载时递增，sparkline 在加载时绘制。
-4. **Bento 功能（#features）** — 眉标 'What you get'。H2 'Everything your team ships, measured gently.' 副标题：'Seven small tools that answer the questions you'd otherwise ask in a meeting.' 卡片：（T1）'Live pulse' — 'Activity across repos, tickets and calendars, updated every minute.' 一个计数器 '12,480' 带标签 'events today'，范围标签页 24h / 7d / 30d（每个标签页切换各自的硬编码 24 点数组和计数器目标值：12,480 / 81,204 / 342,915），以及一条带面积填充的大 sparkline。（T2）'Command palette' — 'Jump to any metric, report or action without leaving the keyboard.' 一个假搜索框 'Search metrics, reports, actions…'，带一个 kbd 小标签，Mac 上显示 '⌘ K'，其他平台显示 'Ctrl K'（通过 navigator.userAgent 检测）。下方三个静态建议标签：'Cycle time'、'Focus hours'、'Weekly report'。（T3）'Nudges, not noise' — 三个可用的开关：'Chat digest'（开）、'Weekly email'（关）、'Anomaly alerts'（开）。底部一行显示 'You'll get 2 updates a week'，并根据开关重新计算（digest = 1，email = 1，alerts = 'as needed'）。（T4）'Quarter goal' — 一个 112px 的 SVG 圆环，8px 描边，轨道 #EFE8DC，accent 进度计数到 72%，中心数字为 Geist Mono 28px，说明文字 'Deploys reviewed within a day'。（T5）'Cycle time' — '4.8 days median, down from 7.1'。一个 7 条柱状图，周值 [7.1, 6.6, 6.2, 5.9, 5.4, 5.1, 4.8]；最后一根柱为 accent 色，其余为 #D8CDB9。悬停某根柱时显示一个小型 ink 提示框，数值用 mono 字体，并将该柱变为 accent 色。（T6）'Private by design' — 一个 40px sand 圆形内的 Lock 图标，文本 'Team-level views by default. No keystroke logging, no screenshots, ever.' 以及一个可用开关 'Anonymize individuals'（开）。（T7）'Plays well with your stack' — 一个 4×2 网格的 44px sand 方块，每个内含一个 Lucide 图标：GitBranch、Ticket、Calendar、MessageSquare、FileText、Bell、Database、Workflow。说明文字 '40+ connectors, set up in minutes'。
-   布局：左对齐标题，h2 max-width 18ch，副标题为 muted 色 18px。网格：桌面端（≥1024px）12 列，grid-auto-rows 232px，间距 16px。T1 col-span-6 row-span-2；T2 col-span-6；T3 col-span-3；T4 col-span-3；T5、T6 和 T7 各 col-span-4。位置：第 1 行为 T1 和 T2；第 2 行为 T1（延续）、T3 和 T4；第 3 行为 T5、T6 和 T7。平板端（640–1023px）：6 列，自动行高 232px。T1 跨 6 列，row-span 2；T2 跨 6 列；T3 跨 3 列；T4 跨 3 列；T5 跨 6 列；T6 跨 3 列；T7 跨 3 列。移动端：1 列，自动高度，T1 min-height 420px。每张卡片均为白色卡片，圆角 28px，padding 28px，1px #E4DCCD 边框和卡片阴影，采用 flex 列布局：标签（15px Inter 600）、描述（14px muted 色，最多 2 行），然后是视觉元素，填充剩余空间并推到底部。T1 的 sparkline 填充卡片底部 55%，带 3 条水平虚线网格线，颜色 #E4DCCD。指针悬停其上时显示一条垂直细线、一个 7px accent 圆点带 2px 白色圆环，以及一个小型 ink 提示框，数值用 mono 字体，全部吸附到最近的点。T1 的标签页为 sand 胶囊轨道，带一个白色滑动激活胶囊（共享 layoutId）。点击 T2 的假输入框，或在任意位置按 Cmd/Ctrl+K，打开 Command palette。
-   动效：卡片以 0.06s 错峰显现。T1 计数器在进入视口时递增，标签页切换时重新计数（从旧值到新值）。T1 路径通过在 0.5s 内动画 d 属性在数据集之间变形；悬停时的重绘如 Design motion 中所述。T4 圆环的 stroke-dashoffset 与其计数器同步动画。T5 柱状图从 scaleY 0（原点底部）生长，进入视口时以 0.05s 错峰。T7 中，accent-tint 高亮每 1.2s 循环一个图标方块（图标变为 accent 色）。在减少动效模式下停止，卡片悬停时暂停。
-5. **Command palette（覆盖层）** — 输入框占位符 'Type a command or search…'。分组与条目：Metrics — Cycle time、Focus hours、Review wait time、Deploy frequency；Reports — Weekly focus report、Sprint retro summary、Quarter goals；Actions — Create a goal、Invite a teammate、Toggle anomaly alerts、Export as CSV。每个条目有一个 Lucide 图标（Timer、Clock、Hourglass、Rocket、FileText、NotebookPen、Target、Plus、UserPlus、BellRing、Download）。空状态：'No results for “{query}”.' 底部提示：'↑↓ to navigate'、'↵ to open'、'esc to close'，mono 12px。
-   布局：一个固定覆盖层，ink 色 30% 不透明度，backdrop-blur 4px。面板宽 560px（移动端 calc(100% − 32px)），距顶部 18vh，白色，圆角 20px，面板阴影。一个 56px 输入行带 Search 图标，下方有细线分隔。列表 max-height 340px 可滚动，分组标签为 11px 大写 muted 色。行高 44px，圆角 12px；高亮行有 accent-tint 背景和 accent 图标。底部为 40px sand 条带。过滤为对标签进行不区分大小写的子串匹配。方向键移动高亮并循环。Enter 或点击执行条目：面板关闭，Toast 显示 'Opened “Cycle time” — demo only'。'Toggle anomaly alerts' 会真正切换 T3 的开关。Escape 或点击背景关闭。打开时输入框聚焦，关闭时焦点返回触发元素。打开时锁定 body 滚动。role=dialog 带 aria-modal。
-   动效：如 Design motion 中所述。高亮在行之间移动，带共享 layoutId 背景。
-6. **Toast（全局）** — 由触发它的任何内容传入的简短状态文本。
-   布局：固定底部居中，距底部 24px。一个 ink 胶囊，cream 色 14px 文字，padding 10px 18px，带一个 accent 色的 Check 图标。一次一个 toast；2.4s 后自动消失。aria-live polite。
-   动效：从 y 12 进入，透明度 0，持续 0.2s，退出时反向。
-7. **社会证明（#customers）** — 眉题 'Customers'。H2 'Teams that stopped guessing.' 统计行：'38%' 'fewer status meetings'、'4.2 h' 'focus time regained per person, weekly'、'2,100+' 'teams on [BRAND]'、'11 min' 'median setup time'。第一个统计数字为强调色；其余为墨色。引言墙，六张卡片：1) 'We cancelled two standing meetings in the first week. The Monday report says everything they used to.' — Maren Okafor, Engineering Manager, Northfold。2) 'It's the first metrics tool my team didn't ask me to switch off.' — Ilya Brandt, Head of Product, Quaywise。3) 'Cycle time went from nine days to five once we could see where reviews were waiting.' — Priya Velasco, Staff Engineer, Tinmouth Labs。4) 'Setup took less time than writing this quote.' — Jonah Ekwueme, CTO, Saltgrass。5) 'The anonymized team view is what got our works council to say yes.' — Lotte Haugen, People Ops Lead, Fernhall。6) 'I open the command palette more often than our wiki.' — Dev Ramaswamy, Product Designer, Kestrel & Co. 所有姓名和公司均为虚构。
-   布局：居中标题。统计行是一个 4 列网格（移动端 2×2），位于一张白色卡片内，圆角 28px，由 1px #E4DCCD 垂直分隔线分隔（移动端为水平和垂直分隔线）。每个单元格内边距 32px，数字使用 Geist Mono 500、56px（移动端 40px），等宽数字，标签在下方 14px 弱化色。下方 56px 处是引言墙：CSS 多列，桌面端 3 列，平板 2 列，移动端 1 列，column-gap 16px。卡片使用 break-inside avoid 和 margin-bottom 16px。每张卡片为白色，圆角 28px，内边距 28px，引言使用 Fraunces 400、21px/1.4、墨色，然后是一行：40px 首字母圆形（Inter 600 14px，色调轮换 oat、clay、sage、stone）和姓名（15px 600）及职位 · 公司（13px 弱化色）堆叠。卡片 3 为特色卡片：强调色浅底背景、1px #F5C9AE 边框和 26px 引言。
-   动效：统计数字在进入视口时递增（38、4.2 保留一位小数、2100 显示为 2,100+、11）。引言卡片以 0.06s 错峰显现。
-8. **定价（#pricing）** — 眉题 'Pricing'。H2 'Simple pricing that grows with the team.' 切换：'Monthly' | 'Yearly'，Yearly 旁有一个小的强调色浅底徽章 'Save 20%'。方案：Starter — 两个周期均为 $0，'per seat / month'，'For small teams getting a first read.'，功能：Up to 5 seats；30 days of history；Weekly focus report；Chat digest。CTA 'Start free'。Team（高亮，徽章 'Most popular'）— $12 月付 / $10 年付，'per seat / month'，'For teams that want goals and alerts.'，功能：Everything in Starter；Unlimited history；Goals and anomaly alerts；Command palette and saved views；Anonymized team view。CTA '[PRIMARY_CTA]'。Business — $24 月付 / $19 年付，'per seat / month'，'For larger orgs with security reviews.'，功能：Everything in Team；SSO and SCIM；Custom data retention；Dedicated success manager；99.9% uptime SLA。CTA 'Talk to us'。当 Yearly 激活时，每个付费价格下方的行显示 'billed yearly'；当 Monthly 时，显示 'billed monthly'。细则：'Prices in USD, excluding tax. Change plans any time.'
-   布局：居中标题。切换控件在其下方 32px 居中：一个沙色胶囊轨道，内缩 4px，两个 40px 分段，14px Inter 600，激活分段为白色胶囊带卡片阴影，使用 role=radiogroup。方案网格为 3 列，间距 16px，移动端堆叠且 Team 在前。卡片圆角 28px，内边距 32px。Starter 和 Business 为白色带细线边框。Team 为墨色（#1D1B17）卡片，奶油色文字，桌面端上移 12px（translateY -12px），'Most popular' 徽章为强调色胶囊位于其右上角。价格为 Fraunces 500、56px，'$' 为 28px，顶部对齐，单位行为 Geist Mono 13px 弱化色（墨色卡片上为 #B8AFA2）。描述为 15px。CTA 为全宽 48px 按钮：Team 上为强调色，其他为白色带细线边框。功能列在细线下方，带 16px 对勾图标（Team 上为强调色，其他为墨色），15px，行间距 12px。
-   动效：胶囊在分段间滑动，价格如设计动效中滚动。卡片以错峰显现。
-9. **FAQ（#faq）** — 左侧：H2 'Questions, answered.' 和一行 'Still curious? Write to hello@[brand].example and a person will reply within a day.' 作为纯文本，不是链接。手风琴项：1) 'Does [BRAND] track individual people?' — 'No. Everything is reported at team level by default, and the anonymize switch hides names even from admins. We never record keystrokes or screens.' 2) 'Which tools does it connect to?' — 'Your code host, issue tracker, calendar and team chat, plus a CSV import for anything else. Most teams connect four sources in the first session.' 3) 'How long does setup take?' — 'The median is eleven minutes. You connect sources, pick a team and the first weekly report arrives the next Monday.' 4) 'Can we try it before paying?' — 'Yes. Starter is free for up to five seats, and Team has a 14-day trial with every feature switched on.' 5) 'How does yearly billing work?' — 'You pay for twelve months up front at the yearly rate and can add seats any time; extra seats are prorated.' 6) 'Where is our data stored?' — 'In the region you choose at signup, encrypted at rest and in transit. You can export or delete it from settings at any time.'
-   布局：桌面端 12 列网格：左列跨 4 列，在 top 120px 处粘性定位；右列跨 8 列。移动端堆叠。项位于一张白色卡片内，圆角 28px，由 1px #E4DCCD 分隔线分隔。每个触发器为全宽按钮，最小高度 72px，水平内边距 24px，问题为 17px Inter 600，右侧为 32px 沙色圆形中的 Plus 图标。答案为 16px 弱化色，内边距 24px，max-width 62ch。一次只打开一项，项 1 默认打开。触发器使用 aria-expanded 和 aria-controls。
-   动效：高度和图标动画如设计动效中所述。
-10. **结尾 CTA 横幅** — 标题：'Give your team its afternoons back.' 副标题：'Connect your tools today and read your first weekly report on Monday.' 一个静态邮箱输入框（占位符 'you@company.com'）带主按钮 '[PRIMARY_CTA]'。点击按钮（type=button，无 form 元素）显示 Toast 'Demo only — nothing was sent.' 下方小字：'Free for up to 5 seats · Cancel any time'。
-   布局：在容器内，一个全宽墨色（#1D1B17）块，圆角 36px，内边距桌面端 80px / 移动端 48px 24px，overflow hidden。文字左对齐，max-width 620px。标题为 Fraunces 500、56px（移动端 36px）、奶油色；副标题为 18px、#B8AFA2。输入行为 56px 高：#2A2722 输入框带 1px #3A362F 边框和奶油色文字，按钮在其旁（移动端堆叠），合计 max-width 480px。在右边缘，一个绝对定位的 SVG，由 5 个同心四分之一圆弧组成（半径 80–400px，步长 80，1.5px 描边，焦橙色 22% 不透明度），锚定在右下角。
-   动效：横幅通过淡入上移显现。圆弧通过 stroke-dashoffset 一次性绘制，持续 1.2s，错峰 0.1s，或在减少动效下为静态。
-11. **页脚** — 标志标记加 '[BRAND]' 和一行 'Calm [PRODUCT] for [AUDIENCE].' 列：Product（Features → ./index.html#features，Pricing → ./index.html#pricing，Changelog）、Company（About、Careers、Contact）、Resources（Docs、Privacy、Terms）。没有真实区块的链接指向 ./index.html#top。底行：左侧 '© 2026 [BRAND] Inc.'，右侧为 Credit 部分提供的可选署名链接（如提供）。
-   布局：padding-top 96px 和 padding-bottom 40px。12 列网格：品牌块跨 6 列，每个链接列跨 2 列。移动端品牌块在顶部，各列形成 3 列行。列标题为 13px Inter 600 墨色；链接为 14px 弱化色，悬停时变为墨色。1px #E4DCCD 分隔线位于下方 64px 处，然后底行为 13px 弱化色，space-between。
-   动效：除区块显现外无其他动效。
+### 首页 (`index.html`)
+1. **导航栏** — 左侧：品牌徽标加字标「[BRAND]」，链接至 `./index.html#top`。中间链接：功能特性（`./index.html#features`）、客户案例（`./index.html#customers`）、方案定价（`./index.html#pricing`）、常见问题（`./index.html#faq`）。右侧：文字链接「登录」（`./index.html#top`）与带 `ArrowRight` 图标的小号主胶囊按钮「立即开始」（链接至 `#pricing`）。
+   布局：`sticky top-0`，`z-40`，高 68px，容器宽度，两端对齐。链接为 15px Inter 500 `muted`，悬停变为 `ink`。900px 以下隐藏中间链接与「登录」，改为 40px 圆形 `Menu` 图标按钮，点击在导航栏下方弹出通宽白底卡片（圆角 28px，距边缘 16px），纵向排列 20px 链接与通宽主按钮，点击任一链接自动收起。
+   动效：滚动吸附态见「设计规范 > 布局与动效」；移动端面板在 0.2s 内淡入并下滑 8px。
+2. **首屏** — 眉标胶囊：一枚 6px 焦糖橙圆点配浅橙晕环，接文案「上新 · 每周专注度报告」。主标题：「[HEADLINE]」。副文案：「[BRAND] 将代码提交、工单与日程转化为面向 [AUDIENCE] 的从容周报。无监控打扰，无繁琐表格，无多余例会。」按钮：主按钮「[PRIMARY_CTA]」配 `ArrowRight`（链接至 `#pricing`），次按钮「2 分钟快速导览」配 `PlayCircle` 图标（链接至 `#features`）。下方小字：「无需绑定信用卡，五分钟内完成接入。」
+   布局：居中文本栏，最大宽度 760px，顶部内边距桌面端 96px / 移动端 56px。眉标为白底细边胶囊，13px，内边距 `6px 14px`，位于主标题上方 24px。主标题居中且桌面端最大宽度 13ch。副文案 19px `muted`，最大宽度 560px，位于标题下方 24px。按钮高 48px、左右内边距 22px、间距 12px，位于副文案下方 36px；主按钮为焦糖橙底白字，次按钮为白底细边墨炭字；480px 以下通宽堆叠。首屏背后绝对定位一张 SVG 点阵网格（圆点 1.2px、间距 22px、颜色 `#D8CDB9`），以径向遮罩自中心向外渐隐，不透明度 70%。
+   动效：眉标、主标题、副文案、按钮与小字在页面加载时以 0.08s 交错上浮淡入，而非依赖滚动触发。
+3. **产品速览行** — 外框内含三块迷你磁贴。磁贴 A「本周专注时长」：大号数字计数器「31.4 h」与说明「较上周 +3.2 h」（「+3.2 h」用焦糖橙高亮），下方配 24 点迷你折线图。磁贴 B「代码评审等待」：数值「中位数 6.1 h」配 7 根标有「一 二 三 四 五 六 日」的竖向柱条，其中周四为焦糖橙，其余为 `#D8CDB9`。磁贴 C「今日动态」：三行状态点加文案——「第 42 迭代按计划推进」（焦糖橙点）、「3 项评审待处理」（柔和灰点）、「14:00 迭代规划会」（柔和灰点）。
+   布局：位于首屏按钮下方 64px。外层为暖沙色（`#EFE8DC`）画框，圆角 36px、内边距 12px，左上角留 28px 高条带排布三枚间隔 6px 的 8px `#D8CDB9` 圆点。内部为 12 列网格、间距 12px：A 占 5 列、B 占 4 列、C 占 3 列。三者均为圆角 28px、内边距 24px、高 200px 的白色卡片。平板端 A 与 B 各占 6 列并隐藏 C；移动端 A 上 B 下并隐藏 C。
+   动效：画框在首屏文案后 0.3s 上浮淡入，三块磁贴以 0.08s 交错显现；数字计数器与折线图在加载后即刻播放动画。
+4. **Bento 功能网格（#features）** — 眉标「核心能力」。H2「团队每一次交付，都被温柔度量。」副标题「七件称手小工具，把原本要开会才能问清的答案摆在眼前。」七块磁贴：（T1）「实时脉搏」——「聚合代码仓库、工单与日历动态，每分钟刷新。」计数器「12,480」配标签「今日事件数」，附 `24h / 7d / 30d` 范围选项卡（每档对应各自硬编码的 24 点数组与目标数值：12,480 / 81,204 / 342,915），以及带面积填充的大号折线图。（T2）「命令面板」——「双手不离键盘，一键直达任意指标、报告或操作。」模拟搜索栏「搜索指标、报告或快捷操作…」，右侧快捷键徽标在 Mac 上显示「⌘ K」、其他系统显示「Ctrl K」（通过 `navigator.userAgent` 判断）；下方附三个静态推荐标签：「交付周期」、「专注时长」、「每周报告」。（T3）「轻提醒，不打扰」——三个真实可拨动的开关：「群聊摘要」（开）、「每周邮件」（关）、「异常波动提醒」（开）；底部动态计算文案「你每周将收到 2 次推送」（群聊摘要 = 1，每周邮件 = 1，异常提醒按需补充）。（T4）「季度目标」——112px SVG 圆环，描边 8px、轨道 `#EFE8DC`，焦糖橙进度增长至 72%，中心以 Geist Mono 28px 显示数值，下方配注「一天内完成评审的发布占比」。（T5）「交付周期」——「中位数 4.8 天，较 7.1 天显著缩短。」7 根周度柱状图 `[7.1, 6.6, 6.2, 5.9, 5.4, 5.1, 4.8]`，最后一根为焦糖橙、其余为 `#D8CDB9`；悬停任一柱条即高亮为焦糖橙并弹出等宽数值墨炭气泡提示。（T6）「隐私优先设计」——40px 暖沙圆圈内含 `Lock` 图标，文案「默认仅提供团队级视图。永不记录键盘敲击，永不截屏。」配真实可切换开关「匿名化个人姓名」（默认开）。（T7）「无缝融入现有工具栈」——4×2 网格排布八个 44px 暖沙方块，内含 Lucide 图标：`GitBranch`、`Ticket`、`Calendar`、`MessageSquare`、`FileText`、`Bell`、`Database`、`Workflow`；配注「支持 40+ 工具连接器，几分钟即可就绪」。
+   布局：区块头部左对齐，H2 最大宽度 18ch，副标题 18px `muted`。网格：桌面端（≥1024px）12 列，`grid-auto-rows: 232px`，间距 16px；T1 `col-span-6 row-span-2`，T2 `col-span-6`，T3 `col-span-3`，T4 `col-span-3`，T5/T6/T7 各 `col-span-4`（第 1 行 T1+T2，第 2 行 T1 续+T3+T4，第 3 行 T5+T6+T7）。平板端（640–1023px）：6 列，自动行高 232px，T1 占 6 列跨 2 行，T2 占 6 列，T3 占 3 列，T4 占 3 列，T5 占 6 列，T6 与 T7 各占 3 列。移动端：1 列、高度自适应，T1 最小高度 420px。每块磁贴均为白底圆角 28px 卡片，内边距 28px，1px `#E4DCCD` 边框配卡片阴影，纵向 Flex 布局：标签（15px Inter 600）、简介（14px `muted`，最多 2 行），下方视觉区撑满剩余空间并贴底。T1 折线图占磁贴底部 55%，内置 3 条 `#E4DCCD` 水平虚线网格；指针划过时吸附最近数据点，显示竖向细线、带 2px 白环的 7px 焦糖橙圆点及等宽数值墨炭提示气泡。T1 选项卡为暖沙胶囊轨道配白色滑动激活态（共享 `layoutId`）。点击 T2 模拟搜索框或在页面任意处按 Cmd/Ctrl+K 均可呼出命令面板。
+   动效：磁贴以 0.06s 交错显现。T1 计数器进入视口后递增，切换时间范围时从旧数值平滑跳变至新数值；T1 折线路径通过 0.5s 动画变形 `d` 属性切换数据集，悬停重绘见「设计规范 > 布局与动效」。T4 圆环 `stroke-dashoffset` 与计数器同步推进。T5 柱条进入视口时以底端为原点从 `scaleY 0` 按 0.05s 交错生长。T7 中浅橙晕色高亮每 1.2s 轮流点亮一个图标方块（图标变为焦糖橙），悬停该磁贴时暂停，减弱动态效果下关闭。
+5. **命令面板（浮层）** — 输入框占位符「输入命令或搜索…」。分组与条目：核心指标——交付周期、专注时长、评审等待时间、发布频率；周期报告——每周专注度报告、迭代复盘摘要、季度目标；快捷操作——新建目标、邀请协作成员、切换异常波动提醒、导出为 CSV。每项配对应 Lucide 图标（`Timer`、`Clock`、`Hourglass`、`Rocket`、`FileText`、`NotebookPen`、`Target`、`Plus`、`UserPlus`、`BellRing`、`Download`）。无匹配空态：「未找到与“{query}”相关的结果。」底部等宽 12px 快捷键提示：「↑↓ 移动选择」、「↵ 打开」、「esc 关闭」。
+   布局：固定全屏遮罩，30% 不透明度墨炭底加 `backdrop-blur 4px`。面板宽 560px（移动端 `calc(100% − 32px)`），距顶部 `18vh`，白底、圆角 20px、应用 `panel` 阴影。顶部 56px 输入行带 `Search` 图标及底部分隔细线；列表最大高度 340px 可滚动，分组标题为 11px 大写 `muted`，每行高 44px、圆角 12px，高亮行使用浅橙晕色背景与焦糖橙图标；底部为 40px 暖沙提示条。支持不区分大小写的子串过滤；上下方向键循环切换高亮项；按 Enter 或点击执行后关闭面板并弹出轻提示「已打开“交付周期”——仅作演示」，其中「切换异常波动提醒」会真实同步翻转 T3 中的开关状态。按 Escape 或点击遮罩关闭面板；打开时自动聚焦输入框，关闭时焦点归还触发元素；打开期间锁定页面滚动。设置 `role="dialog"` 与 `aria-modal`。
+   动效：面板进出见「设计规范 > 布局与动效」；行高亮背景通过共享 `layoutId` 平滑跟随。
+6. **全局轻提示（Toast）** — 显示由触发源传入的简短状态文本。
+   布局：固定底部居中，距底 24px。墨炭胶囊底、奶油白 14px 文字、内边距 `10px 18px`，左侧配焦糖橙 `Check` 图标。同时仅显示一条，2.4s 后自动消失；设置 `aria-live="polite"`。
+   动效：0.2s 内自 `y 12, opacity 0` 淡入上浮，退出时反向执行。
+7. **社会认同（#customers）** — 眉标「客户见证」。H2「不再靠猜的团队。」统计数据行：「38%」「进度同步会减少」、「4.2 h」「人均每周重获专注时间」、「2,100+」「团队正在使用 [BRAND]」、「11 分钟」「接入配置中位数耗时」。首项数字用焦糖橙，其余用墨炭色。六张用户评价卡：1）「第一周我们就取消了两个周例会。周一自动发来的简报把原先会上要讲的都说清楚了。」——林婉清，工程经理，北折科技。2）「这是第一款团队没有要求我关掉的效能分析工具。」——周明远，产品负责人，渡口智行。3）「看清代码评审究竟卡在哪里之后，我们的交付周期从九天降到了五天。」——许嘉宁，主任工程师，锡口实验室。4）「整个接入配置花的时间，比我写完这段评价还短。」——陈景川，CTO，盐草数据。5）「默认匿名化的团队视角，正是让员工代表会爽快点头的关键。」——沈若溪，人力运营负责人，蕨厅网络。6）「现在我打开命令面板的次数，比翻内部 Wiki 还勤。」——顾彦文，产品设计师，隼羽设计。所有人名与公司名均为虚构。
+   布局：头部居中。统计数据行置于一张通宽白底圆角 28px 卡片内，桌面端 4 列（移动端 2×2），以 1px `#E4DCCD` 细线分隔。每格内边距 32px，数值用 Geist Mono 500 56px（移动端 40px）等宽数字，下方说明为 14px `muted`。其下 56px 处为评价墙：CSS 多列瀑布流，桌面端 3 列、平板 2 列、移动端 1 列，列距 16px。卡片设置 `break-inside: avoid` 与 `margin-bottom: 16px`，白底、圆角 28px、内边距 28px，引文用 Fraunces 400 21px/1.4 墨炭色，下方为 40px 首字母圆头像（Inter 600 14px，按燕麦、陶土、鼠尾草、暖石四色循环）与姓名（15px 600）、职位 · 公司（13px `muted`）。第 3 张卡片设为精选强调卡：浅橙晕色背景、1px `#F5C9AE` 边框与 26px 引文。
+   动效：统计数字进入视口后递增（38、保留一位小数的 4.2、显示为 2,100+ 的 2100、11）。评价卡以 0.06s 交错显现。
+8. **方案定价（#pricing）** — 眉标「方案定价」。H2「伴随团队成长的透明定价。」计费切换：「按月付费」|「按年付费」，年付旁配一枚浅橙晕色小徽章「省 20%」。三档方案：入门版（Starter）——月付/年付均为 ¥0，「每席位 / 月」，「适合刚开始了解团队节奏的小型团队。」，权益：最多 5 个席位；30 天历史数据；每周专注度报告；群聊摘要；按钮「免费开始」。团队版（Team，高亮主推，右上徽章「最受欢迎」）——月付 ¥88 / 年付 ¥70（或等价美元 $12 / $10），「每席位 / 月」，「适合需要目标追踪与异常提醒的成长团队。」，权益：包含入门版全部能力；不限时长历史记录；目标管理与异常波动提醒；命令面板与自定义保存视图；匿名化团队视角；按钮「[PRIMARY_CTA]」。企业版（Business）——月付 ¥168 / 年付 ¥135（或等价 $24 / $19），「每席位 / 月」，「适合需要安全合规审查的中大型组织。」，权益：包含团队版全部能力；SSO 单点登录与 SCIM；自定义数据留存周期；专属客户成功经理；99.9% 可用性 SLA；按钮「联系我们」。选中年付时付费方案价格下方显示「按年计费」，选中月付时显示「按月计费」。底部小字：「价格不含税费，可随时升级或取消方案。」
+   布局：头部居中。切换器位于下方 32px 并居中：暖沙胶囊轨道内缩 4px，两段各高 40px、14px Inter 600，激活段为带卡片阴影的白底胶囊，设置 `role="radiogroup"`。三列方案网格间距 16px，移动端堆叠并将团队版排在最前。卡片圆角 28px、内边距 32px；入门版与企业版为白底细边，团队版为墨炭（`#1D1B17`）底奶油白字，桌面端上提 12px（`translateY(-12px)`），右上角置焦糖橙胶囊「最受欢迎」。价格数字用 Fraunces 500 56px，货币符号 28px 顶对齐，单位行为 Geist Mono 13px `muted`（墨炭卡片上用 `#B8AFA2`）。描述 15px。行动按钮通宽 48px 高：团队版用焦糖橙底白字，其余为白底细边。分隔细线下方列出权益项，配 16px `Check` 图标（团队版焦糖橙，其余墨炭），15px 字号，行距 12px。
+   动效：胶囊滑动与价格滚动切换见「设计规范 > 布局与动效」；卡片交错显现。
+9. **常见问题（#faq）** — 左栏：H2「常见问题解答。」以及一行纯文本（非链接）「还有疑问？欢迎致信 hello@[brand].example，真人团队将在一天内回复。」六条手风琴问答：1）「[BRAND] 会监控员工个人吗？」——「不会。所有报表默认均以团队维度聚合呈现，开启匿名化开关后连管理员也看不到个人姓名。我们永不记录敲键或截取屏幕。」2）「支持连接哪些常用工具？」——「支持代码托管平台、工单系统、团队日历与即时通讯软件，其他数据源可通过 CSV 导入。大多数团队首次上手就能接入四个数据源。」3）「完成部署接入需要多久？」——「中位数耗时仅十一分钟。连接数据源、选定团队后，第一份周报会在下周一准时送达。」4）「付费前可以先试用吗？」——「可以。入门版支持 5 人以内永久免费，团队版提供 14 天全功能免费试用。」5）「按年付费如何计费与增减席位？」——「按年付折扣一次性支付十二个月费用，期间可随时增购席位，新增席位按剩余天数折算。」6）「我们的数据存放在哪里？」——「存放在注册时所选的数据区域，传输与静态存储全程加密。你可随时在设置中一键导出或彻底删除。」
+   布局：桌面端 12 列网格：左栏占 4 列且在 `top: 120px` 处吸顶，右栏占 8 列；移动端上下堆叠。所有问答置于同一张圆角 28px 白底卡片内，各项间以 1px `#E4DCCD` 细线隔开。每条触发器为通宽按钮，最小高度 72px、左右内边距 24px，问题用 17px Inter 600，右侧 32px 暖沙圆圈内置 `Plus` 图标。答案 16px `muted`、内边距 24px、最大宽度 62ch。同一时间仅展开一项，默认展开第 1 项；触发器配置 `aria-expanded` 与 `aria-controls`。
+   动效：展开高度与加号旋转遵循「设计规范 > 布局与动效」。
+10. **收尾行动号召色带** — 标题：「把安静的下午还给团队。」副标题：「今天接入现有工具，下周一就能读到第一份从容周报。」一个静态邮箱输入框（占位符「you@company.com」）配主按钮「[PRIMARY_CTA]」。点击按钮（`type="button"`，无 `<form>`）触发轻提示「仅作演示——未发送任何数据。」下方小字：「5 人以内免费 · 随时可取消」。
+   布局：置于容器内部，通宽墨炭（`#1D1B17`）区块，圆角 36px，内边距桌面端 80px / 移动端 `48px 24px`，`overflow: hidden`。文案左对齐，最大宽度 620px。标题 Fraunces 500 56px（移动端 36px）奶油白，副标题 18px `#B8AFA2`。输入行高 56px：`#2A2722` 输入框配 1px `#3A362F` 边框与奶油白文字，按钮并排其侧（移动端堆叠），整体最大宽度 480px。右侧边缘以绝对定位放置一组 SVG 装饰：锚定于右下角的 5 条同心四分之一圆弧（半径 80–400px，步进 80，描边 1.5px，22% 不透明度焦糖橙）。
+   动效：色带上浮淡入；圆弧通过 `stroke-dashoffset` 在 1.2s 内以 0.1s 交错绘制一次，减弱动态效果下直接静态展示。
+11. **页脚** — 品牌徽标加「[BRAND]」与一行简介「面向 [AUDIENCE] 的从容 [PRODUCT]。」三列链接：产品（功能特性 → `./index.html#features`、方案定价 → `./index.html#pricing`、更新日志）、公司（关于我们、加入我们、联系我们）、资源（使用文档、隐私政策、服务条款）；无对应锚点的链接均指向 `./index.html#top`。底行左侧「© 2026 [BRAND] Inc.」，右侧按需显示可选署名链接。
+   布局：`padding-top: 96px`，`padding-bottom: 40px`。12 列网格：品牌块占 6 列，三列链接各占 2 列；移动端品牌块居顶，三列链接横向排成 3 列。列标题 13px Inter 600 `ink`，链接 14px `muted` 悬停变 `ink`。下方 64px 处加 1px `#E4DCCD` 分隔线，底行 13px `muted` 两端对齐。
+   动效：除区块显现外无其他动画。
 
-## 资产
-- 字体：Fraunces Variable、Inter Variable 和 Geist Mono（400、500），均为 OFL 授权，以 Fontsource npm 包形式安装并由 Vite 打包。在 ASSETS.md 中逐一列出每个字体，注明其包名、来源（fontsource.org）、作者和 OFL-1.1 授权。
-- 图标：来自 lucide-react 包（ISC）的 Lucide 图标，描边宽度 1.75：ArrowRight、PlayCircle、Menu、X、Search、Lock、Check、Plus、GitBranch、Ticket、Calendar、MessageSquare、FileText、Bell、Database、Workflow、Timer、Clock、Hourglass、Rocket、NotebookPen、Target、UserPlus、BellRing、Download。在 ASSETS.md 中注明 lucide-react（ISC）。
-- 图像：不使用位图图像。标志图形、favicon（public/favicon.svg）、点阵背景、迷你趋势线、条形、进度环、收尾带弧线和首字母头像，全部为内联 SVG 或由代码绘制的 CSS。
+## 素材
+- font：`Fraunces Variable`、`Inter Variable` 与 `Geist Mono`（400、500），均为 OFL 许可，以 Fontsource npm 包安装并由 Vite 打包。请在 `ASSETS.md` 中逐一列出包名、来源（`fontsource.org`）、作者及 OFL-1.1 许可证。
+- icon：`lucide-react` (ISC) 图标，描边宽度 1.75：`ArrowRight`、`PlayCircle`、`Menu`、`X`、`Search`、`Lock`、`Check`、`Plus`、`GitBranch`、`Ticket`、`Calendar`、`MessageSquare`、`FileText`、`Bell`、`Database`、`Workflow`、`Timer`、`Clock`、`Hourglass`、`Rocket`、`NotebookPen`、`Target`、`UserPlus`、`BellRing`、`Download`。请在 `ASSETS.md` 中注明 `lucide-react` (ISC)。
+- image：不使用任何位图文件。品牌徽标、站点图标（`public/favicon.svg`）、点阵背景、迷你折线图、柱状图、目标进度圆环、收尾色带圆弧与首字母头像均以代码绘制为内联 SVG 或 CSS。
 
-## 不要做
-- 不要任何形式的后端：不要服务器代码、API 路由、数据库、认证或第三方 API。每个图表数值、引语和调色板条目都硬编码在 src/content.ts 中。
-- 不要任何会提交到某处的 <form>。邮箱字段和所有 CTA 都是静态的；收尾横幅的按钮只显示一个 'Demo only' 提示。
-- 不要真实品牌 logo 或客户 logo。社会证明只使用虚构的人物、虚构的公司和绘制的首字母。
-- 不要真实人物的照片或肖像。头像使用带色圆圈中的首字母。
-- 不要任何真实分析工具的文案、口号、产品名称或 UI 复刻。集成磁贴使用通用 Lucide 图标，绝不使用供应商的 logo 或名称。
-- 不要吉祥物或标志性插画。只使用抽象的代码绘制 SVG。
-- 不要来自 Aceternity UI、Tailwind Plus / Tailwind UI 或任何付费模板套件的代码或组件。每个效果都从零构建。
-- 不要商业字体，也不要字体 CDN（fonts.googleapis.com、fonts.gstatic.com、Adobe Fonts）。通过 Fontsource 自托管 Fraunces、Inter 和 Geist Mono。
-- 不要 CDN <script> 或 <link> 标签，不要热链接文件，不要分析统计。所有内容都打包在 dist/ 内。
-- 生产构建中不要 source map，也不要将 src/ 文件夹复制到 dist/ 中。
-- 使用相对资源路径（Vite base './'）。内部链接指向文件名，例如 ./index.html#pricing，绝不指向裸目录或 '/'。
-- 不要将强调色用于大面积背景区域。焦橙色（Burnt orange）仅用于关键操作、开关、数据高亮和焦点环。
-- 不要混用卡片圆角或内边距。每个磁贴、引语卡片和定价卡片都使用 28px 圆角和相同的内边距。
-- 不要添加深色模式、额外页面、cookie 横幅、SEO meta 标签或 JSON-LD。
-- 在 1440×900 或 390×844 下不要有控制台错误，移动端不要有水平滚动。
-- 不要忽略 prefers-reduced-motion。所有显现、计数递增、重绘、滚动和循环高亮在其下必须被禁用或立即完成。
-- 保持 dist/ 在 20 MB 以下。除非用户要求，不要更改技术栈。
+## 禁忌事项
+- 不得包含任何形式的后端：无服务端代码、API 路由、数据库、鉴权或第三方 API。所有图表数据、用户评价与命令面板条目均硬编码于 `src/content.ts`。
+- 禁止向外提交的 `<form>`。邮箱输入框与所有行动按钮均为静态演示；收尾色带按钮仅触发「仅作演示」轻提示。
+- 禁止使用任何真实品牌 Logo 或真实客户 Logo。社会认同区仅使用虚构人物、虚构公司与代码绘制的首字母头像。
+- 禁止使用真实人物照片或肖像，头像一律为彩色圆底首字母。
+- 禁止照搬任何真实数据分析产品的文案、口号、名称或界面复刻。集成磁贴仅使用通用 Lucide 图标，绝不出现真实供应商商标或名称。
+- 禁止吉祥物或人物插画，仅使用抽象的代码绘制 SVG 图形。
+- 禁止借用 Aceternity UI、Tailwind Plus / Tailwind UI 或任何付费模板套件的代码与组件，所有交互效果从零构建。
+- 禁止使用商业字体或字体 CDN（`fonts.googleapis.com`、`fonts.gstatic.com`、Adobe Fonts）；请通过 Fontsource 自托管 Fraunces、Inter 与 Geist Mono。
+- 禁止 CDN `<script>` / `<link>` 标签、外部热链文件与统计分析脚本，所有资源均随 `dist/` 打包交付。
+- 生产构建禁止输出 source map，禁止将 `src/` 目录复制进 `dist/`。
+- 统一使用相对资源路径（Vite `base: './'`）；站内链接须指向具体文件名如 `./index.html#pricing`，绝不指向裸目录或 `'/'`。
+- 禁止将强调色用于大面积背景。焦糖橙仅用于关键行动按钮、开启态开关、数据高亮与焦点环。
+- 禁止混用卡片圆角或内边距。每一块磁贴、评价卡与定价卡均严格统一为 28px 圆角与一致内边距。
+- 禁止擅自添加深色模式、额外子页、Cookie 横幅、SEO meta 标签或 JSON-LD。
+- 在 1440×900 与 390×844 下零控制台报错，且移动端无横向滚动条。
+- 严禁忽略 `prefers-reduced-motion`：其下所有显现、数字递增、折线重绘、价格滚动与图标轮播高亮均须禁用或瞬间完成。
+- 保持 `dist/` 体积小于 20 MB；除非用户明确要求，否则不要擅自更换技术栈。
 
 ---
-— Prompt by VibeFather · https://vibefather.ai/t/bento-grid-saas-landing-page · CC BY-NC 4.0 (non-commercial; commercial use needs a VibeFather Pro license) · Request removal: https://vibefather.ai/takedown
+— Prompt by VibeFather · https://vibefather.ai/t/bento-grid-saas-landing-page · CC BY-NC 4.0（非商业用途；商业使用需获得 VibeFather Pro 授权）· 申请下架：https://vibefather.ai/takedown

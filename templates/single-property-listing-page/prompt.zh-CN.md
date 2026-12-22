@@ -1,122 +1,122 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
-# 单一房源详情页
+# 单套房产详情页
 
-完全按照以下描述构建此网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
+请严格按照以下说明构建此网站。将其中的 [VARIABLES] 替换为你自己的内容，其余部分保持不变。
 
 ## 简介
-为 [PROPERTY_NAME] 构建一个原创的单页房源网站，该房源为位于 [PROPERTY_LOCATION] 的 [PROPERTY_TYPE]，由 [BRAND] 呈现，挂牌价为 [PRICE]。整合沉浸式五图房源画廊、精确的购房信息、原创交互式 SVG 户型图、示意性本地指南、实时按揭估算、开放参观 RSVP 以及直接联系经纪人。网站必须感觉像一个完整、正在运营的房源，同时保持完全静态，并如实说明表单仅在本地运行的行为。
+为由 [BRAND] 代理、挂牌价 [PRICE]、坐落于 [PROPERTY_LOCATION] 的 [PROPERTY_TYPE]——[PROPERTY_NAME] 构建一套原创单页房产展示网站。页面融合五张沉浸式房源摄影图库、清晰准确的购房核心参数、原创交互式 SVG 户型平面图、周边生活手绘示意地图、实时按揭月供测算器、开放日看房预约，以及顾问直联模块。整体呈现出完整可运作的精品房源官网体验，同时保持纯静态运行并坦诚标明表单仅保存在本地。
 
-- 受众：独立房地产经纪人、精品经纪公司、房产营销人员以及需要为一套住宅房源打造精致专属网站的个人卖家；访客是潜在购房者，正在将一次看房与其他房源进行比较。
-- 目标：帮助购房者从视觉上理解房屋、评估实际成本与位置、选择开放参观场次，并联系 [AGENT_NAME]，而无需跳转到房源门户网站。
-- 语调：低调奢华、精准、温暖且值得信赖。使用具体的房产细节和直白的解释，而非销售压力、夸张辞藻或泛泛的生活方式宣称。所有网站文案、标签、示例数据和替代文本均为美式英语。
+- 目标受众：独立房产经纪人、精品房产经纪机构、地产营销人员及个人业主，需要为单套住宅房源打造精致专属页面；访客为正在比选多套房源、考虑实地看房的意向买家。
+- 核心目标：帮助买家直观了解住宅空间、评估实际持有成本与周边配套、预约开放日看房场次，并直接联系 [AGENT_NAME]，无需跳转离开去往第三方房产门户。
+- 语气风格：低调奢雅、精准、温暖且值得信赖。用具体详实的房屋信息和平实说明取代推销施压、浮夸最高级或空洞的生活方式口号。全站文案、标签、示例数据与 alt 文本均使用地道简体中文。
 
 ## 技术栈
 - 框架：Vite 5 + React 18 + TypeScript
 - 样式：Tailwind CSS 3.4
-- 库：motion（MIT）、lucide-react（ISC）、@fontsource/cormorant-garamond（OFL）、@fontsource-variable/manrope（OFL）
-- 构建：`npm run build` → `dist/` 中的静态文件。无后端、无服务器代码、无外部 API。
-- 设置：
-  - 将 Vite 配置为 base: './' 和 build.sourcemap: false；npm run build 必须只将生产站点输出到 dist/。
-  - 在 Tailwind 配置和全局 CSS 中定义所列调色板、Cormorant Garamond 展示字体、Manrope 正文字体、间距和关键帧；通过两个 Fontsource 包自托管字体。
-  - 将每个标题、段落、房产事实、房间、设施、画廊说明、计算器默认值、开放参观选项和联系详情保留在 src/content.ts 中，由六个变量填充；当值变化时，重写所有依赖文案和派生值，而不是保留仅默认值的措辞。
-  - 为画廊、灯箱、移动菜单、平面图选择、计算器、FAQ、RSVP 和咨询预览使用 React state。仅对明确标记的设备端 RSVP 草稿使用 localStorage；无网络持久化。
-  - 将平面图和街区示意图创建为具有语义化 React 控件的原创内联 SVG；通过 npm 包使用 Lucide 图标，而不是绘制的品牌标记或外部 SVG 文件。
-  - 在 1440×900 和 390×844 下使用响应式布局和无障碍控件，包括可见的焦点状态、键盘画廊和灯箱操作、带标签的输入以及减少动态效果的路径。
+- 依赖库：motion (MIT)、lucide-react (ISC)、@fontsource/cormorant-garamond (OFL)、@fontsource-variable/manrope (OFL)
+- 构建：`npm run build` → 静态文件输出至 `dist/`。无后端、无服务端代码、无外部 API。
+- 配置要点：
+  - 将 Vite 的 `base` 设为 `'./'`，`build.sourcemap` 设为 `false`；`npm run build` 须仅向 `dist/` 输出生产环境静态文件。
+  - 在 Tailwind 配置与全局 CSS 中定义所列调色板、Cormorant Garamond 展示字体、Manrope 正文字体、间距与关键帧；通过两个 Fontsource 包本地托管字体。
+  - 将所有标题、段落、房源核心参数、房间信息、周边配套、图库说明、测算器默认值、开放日场次与联系方式统一存放在 `src/content.ts` 中并由六个变量填充；当变量变更时，同步重写全部依赖文案及派生数值，不得残留默认措辞。
+  - 使用 React 状态管理画廊、灯箱、移动端菜单、户型图选中项、按揭测算器、常见问题、看房预约与咨询预览。仅使用 `localStorage` 保存明确标示的「本机看房预约草稿」，不进行任何网络持久化。
+  - 户型平面图与周边示意图采用带语义化 React 控件的原创内联 SVG 绘制；图标通过 npm 包使用 Lucide，不手绘品牌标识或加载外部 SVG 文件。
+  - 在 1440×900 与 390×844 下均保持良好响应式布局与无障碍交互，包含清晰可见的焦点状态、键盘操控画廊与灯箱、完整标注的表单输入框，以及减弱动态路径。
 
 ## 变量
-- [BRAND] — 机构品牌（默认：“Juniper & Vale”）。虚构的精品机构名称，用于页眉、联系信息和页脚。
-- [PROPERTY_NAME] — 房产名称（默认：“Alder House”）。为这套独立住宅虚构的简短名称。
-- [PROPERTY_LOCATION] — 房产位置（默认：“18 Willow Lane, Austin, Texas”）。虚构的街道地址，含城市和州；请根据它改写社区细节。
-- [PRICE] — 挂牌价（默认：“$1,285,000”）。要价，也是抵押贷款计算器的初始房产价值。
-- [PROPERTY_TYPE] — 房产类型（默认：“Single-story courtyard home”）。简短的描述性住宅类别，用于事实信息和介绍。
-- [AGENT_NAME] — 挂牌经纪人（默认：“Elena Marlow”）。虚构的挂牌经纪人，用于个人简介、RSVP 和咨询操作。
-- [CREDIT] — 在页脚保留一个小型“Template by VibeFather”链接，指向 https://vibefather.ai/t/single-property-listing-page（默认：是；删除此行即可移除）
+- [BRAND] — 经纪机构品牌（默认：「松溪置业」）。虚构的精品房产机构名称，用于导航栏、联系方式与页脚。
+- [PROPERTY_NAME] — 房源名称（默认：「赤杨居」）。单套住宅的简短虚构名称。
+- [PROPERTY_LOCATION] — 房源地址（默认：「得克萨斯州奥斯汀市柳荫巷 18 号」）。虚构街道地址含城市与州；变更时须同步改写周边配套细节。
+- [PRICE] — 挂牌价格（默认：「$1,285,000」）。挂牌要价及按揭测算器的初始房价。
+- [PROPERTY_TYPE] — 房源类型（默认：「单层庭院独栋住宅」）。简短的住宅类别描述，用于核心参数与介绍文案。
+- [AGENT_NAME] — 挂牌顾问（默认：「埃琳娜·马洛」）。虚构房产顾问姓名，用于个人简介、看房预约与咨询操作。
+- [CREDIT] — 在页脚保留一行小号「Template by VibeFather」链接，指向 https://vibefather.ai/t/single-property-listing-page（默认：yes；删除此行可移除）
 
-页面与区块下的文案是按默认值撰写的。如果你的取值不同，请为它们改写每一个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块作为键，以便之后无需改动组件即可替换内容。
+下方「页面与区块」中的文案均针对默认值编写。如果你的变量值不同，请按相同的篇幅、语气与结构重写每一处标题、段落、标签和图片描述；布局、色彩、字体与动效保持不变。
+请将所有文案、图片路径与链接集中在同一个内容文件（例如 `src/content.ts`）中并按区块分组，便于后续替换内容而无需修改组件代码。
 
-## 设计
-### 颜色
-- Chalk `#F4F1EA` — 页面主背景与平静的留白
-- Paper `#FFFEFA` — 表单、房间详情与计算器表面
-- Ink `#1C2420` — 主文本与深色页脚背景
-- Moss `#354A3D` — 主按钮、选中热点与关键强调
-- Limestone `#D8D1C4` — 细线边框、平面图墙体与非活动轨道
-- Clay `#A65338` — 小型状态强调与错误状态，绝不用于大面积填充
+## 设计规范
+### 色彩
+- 粉笔米灰 `#F4F1EA` — 页面主背景与克制的负空间留白
+- 宣纸暖白 `#FFFEFA` — 表单、房间详情与按揭测算器表面
+- 松墨深黑 `#1C2420` — 主文字色与深色页脚背景
+- 苔原深绿 `#354A3D` — 主按钮、选中热点与关键强调色
+- 石灰岩灰 `#D8D1C4` — 细分隔线、户型图墙体与未激活滑轨
+- 陶土砖红 `#A65338` — 小范围状态强调与报错提示，绝不用于大面积填充
 
-### 字体排印
-- 展示标题、房源名称与大号价格：Cormorant Garamond（OFL），字重 400/500/600
-- 正文、导航、表单、事实信息与控件：Manrope Variable（OFL），字重 400/500/600/700
+### 字体排版
+- 展示标题、房源名称与大号价格：Cormorant Garamond (OFL)，字重 400/500/600
+- 正文、导航、表单、参数与控件：Manrope Variable (OFL)，字重 400/500/600/700
 
 ### 布局与动效
-- 间距：使用 8px 基础网格，12 列内容网格上限 1320px，桌面端 64px 边距、移动端 20px 边距。主要区块桌面端垂直内边距 112px、移动端 72px。阅读行宽保持在约 62 个字符，事实标签保持紧凑。
-- 圆角：按钮、输入框与图片框架使用利落的 2px 圆角；999px 仅用于画廊计数器与小型状态胶囊。避免满页圆角卡片与厚重阴影。
-- 动效：首屏照片以 700ms 交叉淡入，并伴随 1.02 到 1 的细微缩放落定；每 6 秒切换一次，悬停或聚焦时暂停，当设置 prefers-reduced-motion 时停止自动播放。
-- 动效：主要区块标题与媒体使用 Motion 的 whileInView 只揭示一次，向上位移 24px，时长 600ms，错峰 80ms；无动画时内容保持可见，减少动效时移除变换。
-- 动效：平面图选择与房间详情以 180ms 的填充与不透明度变化进行动画；绝不为等待动画而延迟实际选中状态。
-- 动效：按钮、画廊控件、手风琴行与导航链接给予 160ms 的颜色或下划线反馈，无弹性运动或滚动劫持。
-- 图像：使用六张生成并本地存储的图片，作为同一虚构当代浅色砖庭院住宅的一组连贯编辑拍摄：温暖的午后日光、白橡木、石灰岩、橄榄种植、克制的自然色彩与真实的建筑比例。五张房源照片锚定首屏、画廊与房间详情；一张虚构经纪人肖像仅出现在联系区块。首屏绝不使用该肖像。平面图、街区地图、图标与图表均以代码绘制。
+- 间距：采用 8px 基础网格、最大宽度 1320px 的 12 栏内容网格，桌面端左右留白 64px，移动端 20px。主要区块上下内边距桌面端 112px、移动端 72px。正文阅读行宽保持在约 62 字符，参数标签力求紧凑。
+- 圆角：按钮、输入框与图片画框采用利落的 2px 微圆角；仅画廊计数器与小状态胶囊使用 999px 全圆角。避免满屏圆角卡片与厚重阴影。
+- 动效：首屏摄影图以 700ms 交叉淡变切换并伴随柔和的 1.02→1 缩放落位；每 6 秒自动轮播，悬停或聚焦时暂停；开启 `prefers-reduced-motion` 时停止自动轮播。
+- 动效：主要区块标题与媒体通过 Motion `whileInView` 仅显现一次，上移 24px、时长 600ms、交错 80ms；无动画时内容依然可见，减弱动态模式下移除位移变换。
+- 动效：户型图房间选中与详情切换使用 180ms 填充与透明度过渡；绝不因等待动画而延迟实际选中状态。
+- 动效：按钮、画廊控件、手风琴行与导航链接提供 160ms 色彩或下划线反馈，无弹跳动效与滚动劫持。
+- 图像与视觉：六张本地存储的生成图片构成同一座虚构现代浅砖庭院住宅的统一编辑级实拍风格：温暖午后日光、白橡木、石灰岩、橄榄树植栽、克制自然的色调以及真实的建筑比例。五张房源实景图支撑首屏、画廊与房间详情；一张虚构顾问肖像仅出现在顾问联系区块，首屏绝不使用人物肖像。户型图、周边示意地图、图标与图表均由代码绘制。
 
 ## 页面与区块
-### [PROPERTY_NAME] · [BRAND] (`index.html`)
-1. **页头与全屏画廊** — 固定页头以纯文字字标形式展示 [BRAND]，包含 Residence、Floor Plan、Neighborhood 和 Estimate 的锚点链接，以及一个指向 #open-house 的 Book a Tour 按钮。主视觉眉题（eyebrow）为 Just listed · [PROPERTY_TYPE]。H1 为 [PROPERTY_NAME]，其后依次是 [PROPERTY_LOCATION]、[PRICE]，以及 4 beds · 3 baths · 2,680 sq ft。主 CTA Explore the Residence 指向 #residence；次 CTA View Open House 指向 #open-house。将全部五张房源图片用作幻灯片，配以简洁的房间说明文字、01 / 05 计数器、上一张和下一张按钮，以及五个带标签的缩略圆点。移动端菜单展示相同的锚点，且不遮挡画廊控件。
-   布局：主视觉占满 100svh，桌面端最小高度 720px，移动端最小高度 680px。摄影图全出血显示，使用 object-fit: cover，并叠加一层克制的自下而上深色渐变，以保证白色文字可读。将标题和 CTA 放在左下角的内容网格中，画廊控件放在右下角，并在页头下方左上角放置一条细长的 For sale 状态标识。页头初始在摄影图上透明，滚动 24px 后获得 Chalk 背景、Ink 文字和细线边框。
-   动效：按规格自动播放并交叉淡入淡出五张幻灯片；箭头和缩略圆点立即更新，画廊获得焦点时键盘左右方向键可用，页头背景变化时长为 180ms。
-2. **关键信息** — 创建一个便于扫读的信息清单，包含 Offered at [PRICE]、4 bedrooms、3 bathrooms、2,680 sq ft interior、0.31-acre lot 和 Built 2019。添加一行简短说明：[PROPERTY_TYPE] with a private courtyard, two-car garage, and no HOA。使用精确标签，而非仅用图标。
-   布局：紧接主视觉下方的一条六列横带，桌面端使用 Limestone 垂直分隔线，移动端为两列网格并带水平分隔线。价格占据第一个较宽的列；数字使用 Cormorant Garamond 40px，标签使用 Manrope 12px 大写并带字间距。
-   动效：信息清单作为一个整体一次性显现；不使用数字递增动画。
-3. **住宅故事** — 区块眉题为 The Residence。默认标题：Light, privacy, and room to breathe。默认正文：At [PROPERTY_NAME], pale brick, white oak, and deep-set windows soften the line between indoors and out. The main living spaces gather around a planted courtyard, giving every day a quiet center. 第二段说明厨房设有 10 英尺石灰岩中岛，主套房通向私人花园，灵活的第四间卧室可用作书房。添加六项具体设施：white-oak floors、custom limestone island、zoned HVAC、built-in storage、two-car garage 和 drought-tolerant landscaping。
-   布局：双栏编辑式开篇，标题跨五列，正文跨四列。下方使用 living-room.webp 跨八列，紧凑的设施列表跨四列，并附一个小型平面图预告链接。保留充裕的留白，而不是把文案放进浮动卡片中。
-   动效：标题、图片和设施按此顺序显现；可选的极轻微图片缩放沉降效果，在减少动态效果模式下禁用。
-4. **编辑式画廊** — 标题：Every room, considered。展示 living-room.webp、kitchen.webp、primary-bedroom.webp 和 courtyard.webp，说明文字分别为 Living room · courtyard aspect、Kitchen · 10-foot limestone island、Primary suite · garden access 和 Courtyard · evening shade。每个图片按钮打开一个无障碍灯箱，其中包含全部五张房源照片、说明文字、计数器、上一张和下一张控件以及 Close；按 Escape 关闭，焦点返回触发它的缩略图。
-   布局：使用非对称 12 列马赛克：一张宽 7 列的图片、一张高 5 列的图片，然后两张均衡的 6 列图片。移动端使用单列，统一 4:3 裁切，不使用水平轮播。灯箱为全屏 Ink 遮罩，图片居中收束显示，控件位于图片边界之外。
-   动效：灯箱在 180ms 内淡入，幻灯片切换在 250ms 内交叉淡入淡出；打开时锁定焦点，阻止背景滚动，并遵循减少动态效果设置。
-5. **交互式平面图** — 标题：Walk the plan before you visit。为所描述的单层住宅构建一张原创的、带尺寸标注的内联 SVG，而非描摹平面图。包含 Living Room 22 × 18 ft、Kitchen 16 × 14 ft、Primary Suite 15 × 13 ft、Bedroom Two 12 × 11 ft、Bedroom Three 12 × 11 ft、Bedroom Four / Study 11 × 10 ft、三间浴室、入口、双车位车库和 Courtyard 20 × 16 ft。选择房间时更新相邻的详情面板，显示其尺寸、一条具体的饰面说明，以及可用的相关房源图片。默认选中 Living Room，配 white-oak floors 和面向庭院的玻璃墙；Kitchen 设有 10-foot limestone island；Primary Suite 有花园通道和步入式衣橱。为屏幕阅读器和移动端用户提供相同的房间选项，以语义化按钮列表呈现。
-   布局：区块背景为 Paper。桌面端将 SVG 放在八列中，粘性房间详情面板放在四列中；移动端在房间按钮和详情面板上方堆叠一张清晰可读的 4:3 平面图。使用 2px Ink 墙体、Limestone 填充、SVG 内的房间标签，以及具有无障碍对比度的 Moss 选中填充。添加一个小型指北针和标签 Illustrative plan · not to scale。
-   动效：选中的房间获得 Moss 填充，并有一个小圆点脉冲一次；详情文字在 180ms 内交叉淡入淡出。键盘焦点可见，选择绝不依赖悬停。
-6. **社区指南** — 眉题 Around [PROPERTY_NAME]；标题：Daily essentials, a little closer。对于默认的 Austin 房源，虚构并列出 Juniper Coffee · 4-minute walk、Alder Grove Market · 6-minute walk、Willow Creek Trail · 8-minute bike ride 和 Eastside Arts Park · 5-minute drive。添加一段简短文字，介绍安静的住宅街道、早晨咖啡和日常购物便利，但不要虚构学校评分或投资声明。当 [PROPERTY_LOCATION] 变化时，重写地点名称和出行说明。
-   布局：将五列的设施清单与七列的原创示意 SVG 地图配对。地图使用抽象的地方街道、一个 Moss 房源图钉、四个带编号的设施图钉和一个小型图例；它不是地理或导航服务。在清单中选择设施时，高亮其图钉和说明。
-   动效：设施选择使用 160ms 的图钉填充和下划线变化。不要加载地图瓦片，也不要持续动画化街道路径。
-7. **按揭估算器** — 标题：Plan the monthly picture。房屋价格初始化为 [PRICE]，首付为 20%，利率为 6.25%，贷款期限为 30 年，年度房产税率 1.6%，年度房屋保险 $2,400。为首付和利率提供同步的数值和范围控件，提供 15 / 20 / 30 年期限选择，以及可编辑的税费和保险金额。使用标准固定利率摊还公式计算本金和利息，然后加上每月税费和保险得出总额。显示标注清晰的分项：本金和利息、房产税、保险，以及贷款金额和首付金额。始终显示：Illustrative estimate only, not a loan offer. Excludes PMI, HOA dues, and other costs.
-   布局：使用 Paper 区块，五列控制面板和七列结果面板。结果包含一个大的每月总额、三行明细，以及一个无障碍的 CSS conic-gradient 或 SVG 环形图，其分段与分项对应。移动端将控件堆叠在结果之前，并保持输入框至少 44px 高。所有更新均在本地完成，不发起 API 请求。
-   动效：数字和图表在输入有效时立即更新；仅对变化的总计使用 120ms 的轻微高亮。对零值、空值和无效值使用内联消息处理，而不是 NaN 或损坏的图表。
-8. **开放日 RSVP** — 区块 id 为 open-house。眉题 See it in person；标题：Choose your open house。提供 Saturday · 1:00–3:00 PM、Sunday · 11:00 AM–1:00 PM 和 Private tour · request a time。RSVP 表单要求填写场次、姓名、邮箱和 1 至 4 人的随行人数，并带内联验证。提交时，将明确标注的 RSVP 草稿保存到 localStorage，并显示：Your RSVP draft is saved on this device. Email [AGENT_NAME] to confirm your visit. 提供一个 Email to Confirm 按钮，打开预填的 mailto 草稿，以及一个 Start Over 操作，清除本地草稿；绝不声称请求已发送。包含直接电话和邮箱备选联系方式。
-   布局：一个 Moss 区块配白色文字，左侧包含三个紧凑的场次选项，右侧为 Paper 表单面板。移动端将场次选项水平堆叠（无需滚动），然后是表单。通过本地草稿在刷新后保留已输入的值，并通过 aria-live 区域暴露状态消息。
-   动效：场次选择和验证反馈使用即时颜色变化；确认信息在 180ms 内淡入，不使用彩带或虚假的成功动画。
-9. **Agent contact** — 在眉题 Your Listing Agent、H2 [AGENT_NAME] 和角色 Principal Broker · [BRAND] 旁边使用 agent-portrait.webp。默认简介：Elena combines careful property presentation with clear, practical guidance from first tour to final offer. She knows the craftsmanship and small details that make [PROPERTY_NAME] easy to call home. 为另一位经纪人的价值重写简介。显示一个由 [BRAND] 派生的虚构 .example 邮箱，默认 hello@juniperandvale.example，以及虚构电话 (512) 555-0147，并带有 Call 和 Email 操作。添加一个简短的咨询表单，包含姓名、邮箱和留言；提交后打开本地预览，带有 Copy Inquiry 和 Email Agent 操作，而不是发送任何内容。
-   布局：使用 12 列网格，其中 4 列 3:4 肖像、3 列经纪人详情和 5 列咨询表单。在移动端保持肖像自然且不裁切面部。咨询预览仅在输入有效后替换表单，并包含 Edit 操作。
-   动效：Copy Inquiry 将其标签改为 Copied 持续 1.5 秒，并礼貌地播报该状态；没有其他装饰性动效。
-10. **Property notes and footer** — 添加四个可访问的手风琴问题：What is included with the home? 回答厨房电器、洗衣机和固定窗遮阳帘均包含在内；Is there an HOA? 回答 No HOA dues for this listing；Can I arrange a private tour? 回答 Yes, select Private tour or contact [AGENT_NAME] directly；How accurate is the mortgage estimate? 回答其为示意性内容，买家应向其服务提供商确认税费、保险和融资。页脚重复 [BRAND]、[PROPERTY_NAME]、[PRICE]、锚点导航、经纪人直接联系方式和一行小字 Independent fictional listing presentation。以不显眼的方式包含可选的 [CREDIT] 链接。
-   布局：FAQ 行横跨中间八列，带有细线分隔线和展开时旋转的加号图标。页脚为 Ink 配 Chalk 文本，桌面端三列布局，移动端堆叠布局。一次只需打开一个 FAQ，但所有答案仍可供键盘用户访问。
-   动效：手风琴高度和透明度在 180ms 内动画过渡，且不向辅助技术隐藏内容；减少动效时展开立即完成。
+### [PROPERTY_NAME] · [BRAND]（`index.html`）
+1. **导航栏与全屏摄影画廊** — 固定导航栏左侧展示简洁纯文本字标 [BRAND]，中间为「住宅介绍」「户型平面」「周边生活」「月供测算」锚点，右侧为跳转 `#open-house` 的「预约看房」按钮。首屏眉标为「新近挂牌 · [PROPERTY_TYPE]」。H1 为 [PROPERTY_NAME]，下方紧跟 [PROPERTY_LOCATION]、[PRICE] 以及「4 卧 · 3 卫 · 2,680 平方英尺」。主 CTA「探索住宅」跳转 `#residence`；次 CTA「查看开放日」跳转 `#open-house`。将全部五张房源照片作为轮播图，附简洁房间说明、`01 / 05` 计数器、上一张/下一张按钮与五个带标签的缩略圆点。移动端菜单展示相同锚点且不遮挡画廊控件。
+   布局：首屏铺满 `100svh`，桌面端最小高度 720px，移动端最小高度 680px。照片全出血采用 `object-fit: cover`，叠加克制的自下而上深色渐变以保障白色文案清晰可读。标题与 CTA 置于左下内容网格，画廊控件置于右下，导航栏下方左上角放置一条简洁的「在售」状态标签。导航栏初始透明叠于摄影图之上，滚动超过 24px 后转为粉笔米灰背景、松墨深黑文字与底部细线。
+   动效：按规范自动轮播并交叉淡变五张幻灯片；箭头与缩略圆点即时响应，画廊获得焦点时支持键盘左右键切换，导航栏背景变化耗时 180ms。
+2. **核心参数账单** — 构建一目了然的参数条：挂牌价 [PRICE]、4 间卧室、3 间浴室、2,680 平方英尺室内面积、0.31 英亩占地面积、2019 年建成。附一行简述：「[PROPERTY_TYPE]，带私密中庭、双车位车库，无物业费（HOA）。」采用精准文字标签，而非仅放图标。
+   布局：紧贴首屏下方的六栏条带，桌面端以石灰岩灰竖线分隔，移动端为两栏网格配横向分隔线。价格占首栏较宽区域；数值采用 Cormorant Garamond 40px，标签采用 Manrope 12px 全大写加字距。
+   动效：作为整体单次显隐，不做数字递增动画。
+3. **住宅故事** — 区块眉标「住宅空间」。默认标题：「光线、私密感，与舒展的呼吸空间。」默认正文第一段：「在 [PROPERTY_NAME]，浅色砖墙、白橡木与深凹窗洞柔和了室内与户外的界线。主要起居空间环绕着植栽中庭展开，为每一天留出一处静谧中心。」第二段说明厨房配备 10 英尺石灰岩中岛、主卧套房直通私家花园，以及可兼作书房的灵活第四卧室。列出六项具体配置：白橡木地板、定制石灰岩中岛、分区中央空调、嵌入式收纳柜、双车位车库、耐旱景观庭院。
+   布局：两栏杂志式开篇，标题占 5 栏、正文占 4 栏。下方以 8 栏展示 `living-room.webp`，右侧 4 栏放置紧凑配置清单与指向户型图的小链接。保留充足留白，不把文字塞进悬浮卡片。
+   动效：按标题、图片、配置清单的顺序显现；可选极轻微的图片缩放落位，减弱动态模式下关闭。
+4. **编辑画廊** — 标题：「每一间房，皆经细细考量。」展示 `living-room.webp`、`kitchen.webp`、`primary-bedroom.webp` 与 `courtyard.webp`，图注分别为「客厅 · 中庭景观面」「厨房 · 10 英尺石灰岩中岛」「主卧套房 · 直通花园」「庭院 · 午后树影」。点击任意图片按钮可打开无障碍灯箱，浏览全部五张房源照片、图注、计数器、上一张/下一张与关闭按钮；按 Escape 关闭并将焦点归还至触发缩略图。
+   布局：采用不对称 12 栏拼贴：先是一张宽 7 栏大图与一张高 5 栏竖图，再接两张均衡的 6 栏图片。移动端改为单栏统一 4:3 裁切，不使用横向轮播。灯箱为全屏松墨深黑遮罩，中央完整自适应展示图片，控件置于图片边界之外。
+   动效：灯箱 180ms 淡入，切图 250ms 交叉淡变；开启时锁定焦点、禁止底层滚动，并遵守减弱动态偏好。
+5. **交互式户型平面图** — 标题：「实地探访前，先漫步平面。」为上述单层住宅绘制原创带尺寸标注的内联 SVG（非描摹现有图纸）。包含：客厅 22 × 18 英尺、厨房 16 × 14 英尺、主卧套房 15 × 13 英尺、次卧二 12 × 11 英尺、次卧三 12 × 11 英尺、次卧四 / 书房 11 × 10 英尺、三间浴室、玄关、双车位车库及中庭 20 × 16 英尺。选中任意房间后，右侧详情面板同步更新其尺寸、一条具体饰面说明及对应实景照片（如有）。默认选中客厅（白橡木地板与面向中庭的整面玻璃墙）；厨房配 10 英尺石灰岩中岛；主卧套房直通花园并配步入式衣帽间。同时提供语义化房间按钮列表，便于屏幕阅读器与移动端用户操作。
+   布局：宣纸暖白区块底色。桌面端左侧 8 栏放 SVG 平面图，右侧 4 栏为吸顶房间详情面板；移动端先展示清晰易读的 4:3 平面图，再依次排布房间按钮与详情面板。使用 2px 松墨深黑墙体、石灰岩灰填充、SVG 内置房间标注，选中房间填充苔原深绿并保证无障碍对比度。附小型指北针与「示意平面图 · 非按精确比例绘制」标注。
+   动效：选中房间转为苔原深绿填充并触发一次轻点脉冲；详情文字以 180ms 交叉淡变。键盘焦点清晰可见，选中状态绝不依赖悬停。
+6. **周边生活指南** — 眉标「[PROPERTY_NAME] 周边」；标题：「日常所需，咫尺可得。」针对默认奥斯汀房源虚构并列出：「松果咖啡 · 步行 4 分钟」「赤杨林市集 · 步行 6 分钟」「柳溪绿道 · 骑行 8 分钟」「东岸艺术公园 · 车程 5 分钟」。配一段简短文字介绍安静的住宅街道、晨间咖啡与日常采买便利性，不虚构学区评分或投资回报承诺。当 [PROPERTY_LOCATION] 更改时重写地点名称与通勤说明。
+   布局：左侧 5 栏为周边配套清单，右侧 7 栏为原创手绘示意 SVG 地图。地图呈现抽象街区路网、1 枚苔原深绿房源定位针、4 枚编号配套定位针及简洁图例，并非真实地理或导航服务。点击清单中的任意地点会高亮对应定位针及说明。
+   动效：切换地点时定位针填充与下划线以 160ms 过渡。不加载真实地图瓦片，也不让街道线条持续动画。
+7. **按揭月供测算器** — 标题：「提前规划月度账单。」初始房价取自 [PRICE]，首付比例 20%，年利率 6.25%，贷款期限 30 年，年房产税率 1.6%，年房屋保险 $2,400。为首付比例与利率提供同步联动的数字输入框与滑块，提供 15 / 20 / 30 年期限选择，并支持编辑税率与保险金额。按标准等额本息固定利率公式计算本金与利息，再加上月度房产税与保险得出月供总额。清晰分项展示本金与利息、房产税、房屋保险，以及贷款总额与首付金额。始终展示声明：「仅作示意估算，不构成贷款要约。不含私贷保险（PMI）、物业费（HOA）及其他费用。」
+   布局：宣纸暖白区块，左侧 5 栏控制面板，右侧 7 栏结果面板。结果区包含大号月供总额、三行费用明细，以及分片比例与明细一致的无障碍 CSS `conic-gradient` 或 SVG 环形图。移动端控制区在上、结果区在下，所有输入框高度不低于 44px。全部计算在本地即时完成，无 API 请求。
+   动效：有效输入即时刷新数字与图表，仅在变化后的总额上做 120ms 柔和提示高亮。对 0、空值及非法输入给出行内提示，绝不出现 NaN 或图表崩坏。
+8. **开放日看房预约** — 区块 `id='open-house'`。眉标「亲临品鉴」；标题：「选择你的开放日场次。」提供三个场次选项：「周六 · 13:00–15:00」「周日 · 11:00–13:00」「私人专属看房 · 预约时间」。表单包含场次、姓名、邮箱与随行人数（1 至 4 人）及行内校验。提交后，将明确标注的预约草稿保存至 `localStorage`，并提示：「你的看房预约草稿已保存至本设备。请发邮件联系 [AGENT_NAME] 以确认行程。」提供打开预填 `mailto` 邮件的「发送邮件确认」按钮，以及清除本地草稿的「重新填写」操作；绝不宣称请求已发送至服务器。同时列出直拨电话与邮箱。
+   布局：苔原深绿背景配白色文字，左侧为三枚紧凑场次选项，右侧为宣纸暖白表单面板。移动端纵向无横向滚动地堆叠场次与表单。刷新页面后通过本地草稿保留已填内容，状态提示置于 `aria-live` 区域。
+   动效：场次选择与校验反馈即时变色；确认态以 180ms 淡入，无彩带或虚假提交成功动画。
+9. **顾问联系** — 左侧展示 `agent-portrait.webp`，配眉标「挂牌顾问」、H2 [AGENT_NAME] 与头衔「首席经纪人 · [BRAND]」。默认简介：「埃琳娜擅长以细致考究的房源呈现和坦诚务实的专业建议，陪伴买家从初次看房一路走到最终出价。她熟知每一处工艺与生活细节，让 [PROPERTY_NAME] 成为一眼安心的家。」更换顾问姓名时须同步改写简介。展示基于 [BRAND] 派生的虚构 `.example` 邮箱（默认 `hello@juniperandvale.example`）与虚构电话 `(512) 555-0147`，配「致电」与「发邮件」按钮。附带包含姓名、邮箱与留言的简短咨询表单；提交后在本地打开咨询预览，提供「复制咨询内容」与「邮件发送给顾问」操作，而非实际上传发送。
+   布局：12 栏网格——4 栏 3:4 肖像、3 栏顾问详情、5 栏咨询表单。移动端保持肖像自然完整，不裁切人物面部。仅在输入有效后以咨询预览替换表单，并保留「返回编辑」操作。
+   动效：「复制咨询内容」点击后 1.5 秒内变为「已复制」并以礼貌播报提示状态，无其他装饰动效。
+10. **房源说明与页脚** — 添加四道无障碍手风琴问答：「房屋交付包含哪些物品？」答：包含厨房电器、洗衣烘干设备及定制窗帘；「这套房源有物业费（HOA）吗？」答：本房源无 HOA 物业费；「可以安排私人看房吗？」答：可以，选择「私人专属看房」或直接联系 [AGENT_NAME]；「按揭月供测算准确吗？」答：该数据仅为示意估算，买家应与金融机构及保险服务商核实具体税费、保费与贷款方案。页脚重申 [BRAND]、[PROPERTY_NAME]、[PRICE]、页内导航锚点、顾问直联信息，以及一行小字「独立虚构房源展示页面」，低调附带可选的 [CREDIT] 链接。
+   布局：常见问题占据居中 8 栏，行间配细分隔线，展开时加号图标旋转。页脚采用松墨深黑背景配粉笔米灰文字，桌面端三栏排布，移动端堆叠。同一时间可仅展开一项问答，但所有答案均对键盘用户无障碍可达。
+   动效：手风琴高度与透明度以 180ms 过渡，且不对辅助技术隐藏内容；减弱动态模式下即时展开。
 
-## 资源
+## 素材
+- image：下载 https://media.vibefather.ai/assets/ebbe606a-6b91-4d3d-9356-a59b9b089526/hero-exterior.webp 至 `public/images/hero-exterior.webp`；alt：「温暖午后阳光下被橄榄树环绕的浅砖庭院住宅外观」；用作首屏幻灯片 1 与外观灯箱大图。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发。
+- image：下载 https://media.vibefather.ai/assets/ebbe606a-6b91-4d3d-9356-a59b9b089526/living-room.webp 至 `public/images/living-room.webp`；alt：「通向植栽中庭的白橡木客厅空间」；用作首屏幻灯片 2、住宅故事配图、画廊图与客厅详情图。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发。
+- image：下载 https://media.vibefather.ai/assets/ebbe606a-6b91-4d3d-9356-a59b9b089526/kitchen.webp 至 `public/images/kitchen.webp`；alt：「配备长条石灰岩中岛的暖色调现代厨房」；用作首屏幻灯片 3、画廊图与厨房详情图。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发。
+- image：下载 https://media.vibefather.ai/assets/ebbe606a-6b91-4d3d-9356-a59b9b089526/primary-bedroom.webp 至 `public/images/primary-bedroom.webp`；alt：「配有白橡木木作与花园落地门的静谧主卧」；用作首屏幻灯片 4、画廊图与主卧套房详情图。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发。
+- image：下载 https://media.vibefather.ai/assets/ebbe606a-6b91-4d3d-9356-a59b9b089526/courtyard.webp 至 `public/images/courtyard.webp`；alt：「橄榄树掩映、午后光影柔和的私密石灰岩庭院」；用作首屏幻灯片 5 与画廊图。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发。
+- image：下载 https://media.vibefather.ai/assets/ebbe606a-6b91-4d3d-9356-a59b9b089526/agent-portrait.webp 至 `public/images/agent-portrait.webp`；alt：「立于明亮现代住宅室内的虚构房产挂牌顾问肖像」；仅用于顾问联系区块。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发。
+- icon：使用 `lucide-react` 渲染箭头、画廊控制、菜单、关闭、电话、邮件、勾选、复制与加号图标；不使用品牌图标。该包本地安装并按 ISC 许可记录。
+- font：通过 `@fontsource/cormorant-garamond` 与 `@fontsource-variable/manrope` 本地托管 Cormorant Garamond 与 Manrope Variable，两者均为 OFL 许可；在 `ASSETS.md` 中列出已安装的字体文件与包名。
+- image：户型平面图、周边示意地图、房源定位针、配套定位针与按揭图表全部以原创内联 SVG 或 CSS 直接绘制；不使用外部地图瓦片、图表图片或占位图服务。在 `ASSETS.md` 中记录全部六张生成图片、Lucide 及 Fontsource 包的来源/生成署名与许可证。
 
-- 图片：将 https://media.vibefather.ai/assets/ebbe606a-6b91-4d3d-9356-a59b9b089526/hero-exterior.webp 下载到 public/images/hero-exterior.webp；alt：暖色午后光线中，橄榄树环绕的浅色砖砌庭院住宅；用作 hero 幻灯片 1 和外观灯箱图框。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发。
-- 图片：将 https://media.vibefather.ai/assets/ebbe606a-6b91-4d3d-9356-a59b9b089526/living-room.webp 下载到 public/images/living-room.webp；alt：白橡木客厅，通向绿植庭院；用作 hero 幻灯片 2、住宅图片、画廊图片和 Living Room 详情图。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发。
-- 图片：将 https://media.vibefather.ai/assets/ebbe606a-6b91-4d3d-9356-a59b9b089526/kitchen.webp 下载到 public/images/kitchen.webp；alt：温暖现代厨房，配有长条石灰岩岛台；用作 hero 幻灯片 3、画廊图片和 Kitchen 详情图。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发。
-- 图片：将 https://media.vibefather.ai/assets/ebbe606a-6b91-4d3d-9356-a59b9b089526/primary-bedroom.webp 下载到 public/images/primary-bedroom.webp；alt：宁静主卧，配有白橡木细木作和花园门；用作 hero 幻灯片 4、画廊图片和 Primary Suite 详情图。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发。
-- 图片：将 https://media.vibefather.ai/assets/ebbe606a-6b91-4d3d-9356-a59b9b089526/courtyard.webp 下载到 public/images/courtyard.webp；alt：私密石灰岩庭院，有橄榄树和柔和午后光影；用作 hero 幻灯片 5 和画廊图片。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发。
-- 图片：将 https://media.vibefather.ai/assets/ebbe606a-6b91-4d3d-9356-a59b9b089526/agent-portrait.webp 下载到 public/images/agent-portrait.webp；alt：虚构房源经纪人站在明亮的现代住宅内；仅用于经纪人联系区块。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发。
-- 图标：箭头、画廊控件、菜单、关闭、电话、邮件、勾选、复制和加号图标使用 lucide-react；不使用品牌图标。该包已本地安装，并在 ISC 下列出。
-- 字体：使用 @fontsource/cormorant-garamond 和 @fontsource-variable/manrope 自托管 Cormorant Garamond 和 Manrope Variable，二者均为 OFL；在 ASSETS.md 中列出已安装的字体文件和包。
-- 图片：直接以原创内联 SVG 或 CSS 创建户型图、社区示意图、房源图钉、配套设施图钉和抵押贷款图表；不使用外部地图瓦片、图表图片或占位服务。在 ASSETS.md 中记录全部六张生成图片、Lucide 和 Fontsource 包及其来源或生成署名与许可证。
-
-## 不要做
-- 不要添加后端、无服务器函数、API 路由、数据库、身份验证、分析、第三方 API、地图瓦片、地理编码或任何网络表单提交。
-- 不要声称 RSVP 或咨询已发送；将 RSVP 草稿保留在设备上，并使用明确的文案或 mailto 操作进行联系。
-- 不要将抵押贷款结果呈现为报价、财务建议、可负担性决定或贷款要约；保留示例性估算免责声明和输入验证。
-- 不要使用真实机构品牌、真实代理人身份、真实房源文案、真实房产地址、可识别的房产或地标、受版权保护的房源照片、徽标或品牌图标。
-- 不要使用商业字体、fonts.googleapis.com、fonts.gstatic.com、Adobe Fonts、图标 CDN、库存照片服务、热链接资源、占位图服务或具有限制性许可证的资源。
-- 不要在首屏使用代理人肖像、可识别的真实人物、名人肖像或姓名首字母来代替提供的虚构代理人肖像。
-- 不要复制或描摹现有建筑平面图；绘制指定的原创 SVG，并标注其为示意性且不按比例。
-- 不要在 src/content.ts 之外硬编码仅默认值的文案；当变量变化时，重新生成房产名称、位置特定文案、联系方式、价格和所有派生值。
-- 不要添加 SEO 元数据、Open Graph 标签、JSON-LD、站点地图工作、关键词堆砌的标题或标题层级说明；一个普通标题和 favicon 就足够了。
-- 不要在站点内提及 VibeFather，除了可选的 [CREDIT] 页脚链接，并且不要添加日期、市场声明、学校评分或投资回报承诺。
-- 不要使用裸目录链接、损坏的锚点、绝对构建资源路径、CDN 脚本或样式、源映射，或将 src/ 复制到 dist/；保持 dist/ 在 20 MB 以下并使用 Vite base './'。
-- 不要在动画后隐藏重要内容、在减少动态效果下自动播放、滚动劫持、依赖悬停进行房间选择，或在 1440×900 或 390×844 下出现控制台错误。
+## 禁忌事项
+- 禁止添加后端、无服务器函数、API 路由、数据库、身份认证、统计分析、第三方 API、地图瓦片、地理编码或任何网络表单提交。
+- 禁止宣称预约或咨询已成功发送；将预约草稿保留在本机，并通过明确的复制或 `mailto` 操作完成联系。
+- 禁止将按揭测算结果包装为正式报价、财务建议、购房资质判定或贷款要约；务必保留示意估算免责声明与输入校验。
+- 禁止使用真实房产经纪品牌、真实顾问身份、真实房源文案、真实房产地址、可辨识的现实建筑或地标、受版权保护的房源照片、Logo 或品牌图标。
+- 禁止使用商业收费字体、`fonts.googleapis.com`、`fonts.gstatic.com`、Adobe Fonts、图标 CDN、图库服务、外链资源、占位图服务或受限许可资源。
+- 禁止在首屏使用顾问肖像，禁止出现可辨识的真人、名人肖像，也不得以姓名首字母头像替代提供的虚构顾问肖像。
+- 禁止复制或描摹现有建筑图纸；须绘制指定的原创 SVG 并注明「示意平面图 · 非按比例绘制」。
+- 禁止在 `src/content.ts` 之外硬编码默认专属文案；变量变更时必须同步重生成房源名称、地段文案、联系方式、价格及所有派生数值。
+- 禁止添加 SEO 元数据、Open Graph 标签、JSON-LD、站点地图、关键词堆砌标题或标题层级指令；简洁标题与本地 favicon 即可。
+- 除可选的 [CREDIT] 页脚链接外，站内不得提及 VibeFather，也不得添加日历日期、行情预测、学区评分或投资收益承诺。
+- 禁止使用裸目录链接、失效锚点、绝对构建资源路径、CDN 脚本或样式、source map，或将 `src/` 复制到 `dist/`；`dist/` 体积须小于 20 MB 且 Vite `base` 设为 `'./'`。
+- 禁止将关键内容隐藏在动画之后、在减弱动态模式下自动轮播、滚动劫持、依赖悬停来选择房间，或在 1440×900 及 390×844 下输出控制台报错。
 
 ---
-— Prompt by VibeFather · https://vibefather.ai/t/single-property-listing-page · CC BY-NC 4.0 (non-commercial; commercial use needs a VibeFather Pro license) · Request removal: https://vibefather.ai/takedown
+— 提示词由 VibeFather 提供 · https://vibefather.ai/t/single-property-listing-page · CC BY-NC 4.0（非商业使用；商业用途需 VibeFather Pro 许可）· 移除申请：https://vibefather.ai/takedown

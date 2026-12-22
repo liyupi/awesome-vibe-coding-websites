@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/spatial-computing-os-keynote-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/spatial-computing-os-keynote-deck/a1a283e8-62c2-440f-90c2-29817ebacff1/webp.b2df3c7997.webp" width="100%" alt="Spatial Computing OS Keynote Deck — 16:9 Interactive Spatial OS Product Keynote built by GPT-6.2 Sol and Gemini 4 Neon"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/spatial-computing-os-keynote-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/spatial-computing-os-keynote-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A 10-slide 16:9 spatial computing hardware and operating system product keynote deck crafted in Deep Optical Obsidian, Arctic Titanium Glass, Spectral Cyan, and Warm Amber Laser. Designed for hardware founders, AR/MR teams, and product designers, it features an interactive 3-Layer Spatial Window Depth Explorer with live tilt & focal-plane focus toggle, a live PPD/FOV Visual Acuity & Gesture-Latency Telemetry Explorer, an interactive multi-layer Optical Pancake Stack & Acoustic Raytracing SVG schematic, SDK roadmap, pricing tier matrix, keyboard navigation, speaker notes with live timer, overview grid, fullscreen mode, and single-slide-per-page print PDF export.
 

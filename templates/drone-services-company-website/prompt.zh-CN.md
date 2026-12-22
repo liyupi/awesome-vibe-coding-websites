@@ -1,129 +1,129 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
 # 无人机服务公司网站
 
-完全按照以下描述构建此网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
+请严格按照以下说明构建本网站。将 `[VARIABLES]` 替换为你自己的值，其余内容保持不变。
 
 ## 简介
-为 [BRAND] 打造的一页式、清爽白色服务网站，[BRAND] 是一家飞行于 [SERVICE_REGION] 的航拍无人机服务公司。首屏是一张全出血的俯拍航拍照片，配以白色字体和等宽遥测标签，在微妙的视差效果中漂浮。接着是：三张服务卡片，配有照片和交付物标签（巡检、测绘与勘测、拍摄与进度）；前后对比测绘滑块——一个场景、一个可拖拽的分隔条，处理过的一侧在 canvas 中实时绘制（测绘网格、等高线、伪彩色着色、橙色航点）；一条三步飞行日条带；一行行业展示，配四条实证文案；一个六张照片的画廊，配等宽字体说明文字；以及一个客户端报价表单。全部本地化，全部静态。
+为在 [SERVICE_REGION] 开展航拍与航测业务的无人机服务公司 [BRAND] 打造的单页清爽白底服务官网。首屏采用通栏正射航拍大图，叠加白色标题排版与等宽遥测数据标签，并随滚动产生细腻视差。随后依次为：三张带实景图与交付物标签的服务卡片（巡检、航测与成图、航拍与进度记录）；测绘前后对比滑块——同一场景配可拖拽分割线，处理后一侧由 Canvas 实时绘制（测绘网格、等高线、伪彩色调与橙色航点）；三步飞行作业流程条；附带四条量化实绩的行业应用区；带等宽图注的六图航拍画廊；以及纯前端询价表单。全站本地静态部署。
 
-- 受众：[AUDIENCE]，他们需要可测量的航拍数据或影像，此外还有无人机操作员、测量师和现场服务企业，他们正将该模板改编用于自己的业务手册。
-- 目标：在一次滚动中证明工作质量——首屏照片、交付物标签、交互式地图滑块和画廊——并通过报价表单转化项目简报。
-- 语气：平实且可测量。短句，测量师词汇（GSD、正射影像、等高线），具体的虚构数字。没有冒险运动式语言，没有法规话题，没有炒作。
+- 目标受众：需要可量化航测数据或航拍素材的 [AUDIENCE]，以及希望复用本模板打造自家作品集的无人机飞手、测绘机构与外业服务商。
+- 核心目标：在一次连贯滚动中证明专业交付水准——首屏实景、交付物标签、交互式测绘对比滑块与项目画廊——并通过询价表单高效转化项目需求。
+- 语气风格：直白务实、注重可量化表达。使用短句、测绘专业术语（GSD、正射影像、等高线）与具体的虚构数据；不讲极限冒险口号，不谈空域法规，不浮夸吹捧。
 
 ## 技术栈
 - 框架：Vite 5 + React 18 + TypeScript
 - 样式：Tailwind CSS 3.4
-- 库：react（MIT）、react-dom（MIT）、motion（motion.dev，从 motion/react 导入）（MIT）、lucide-react（ISC）、tailwindcss（MIT）、postcss（MIT）、autoprefixer（MIT）、vite（MIT）、@vitejs/plugin-react（MIT）、typescript（Apache-2.0）、@fontsource-variable/space-grotesk（OFL-1.1）、@fontsource-variable/archivo（OFL-1.1）、@fontsource/ibm-plex-mono（OFL-1.1）
-- 构建：`npm run build` → 静态文件输出到 `dist/`。无后端、无服务端代码、无外部 API。
-- 设置：
-  - 使用 react-ts 模板通过 npm create vite@latest 搭建脚手架。单页面：项目根目录的 index.html，入口为 src/main.tsx。package.json 脚本：dev 'vite'、build 'tsc -b && vite build'、preview 'vite preview'。
-  - vite.config.ts：base './'，plugins [react()]，build { outDir 'dist'，sourcemap false，assetsInlineLimit 0 }。图片放在 public/images/ 下，以 './images/<file>' 引用，以便在任何子路径下都能正常工作。保持 dist/ 在 6 MB 以内。
-  - 通过 PostCSS 使用 Tailwind 3.4，content ['./index.html', './src/**/*.{ts,tsx}']。在 tailwind.config.ts 中扩展 colors（cloud、skywash、mist、line、ink、slate、faint、sky、signal、signal-deep、signal-tint），fontFamily display ['Space Grotesk Variable', 'system-ui', 'sans-serif']、sans ['Archivo Variable', 'system-ui', 'sans-serif']、mono ['IBM Plex Mono', 'ui-monospace', 'monospace']，maxWidth { container: '1200px' }，borderRadius { card: '14px'，chip: '6px'，frame: '16px' }。
-  - src/fonts.ts 导入 @fontsource-variable/space-grotesk（500、600、700）、@fontsource-variable/archivo（400、500、600）和 @fontsource/ibm-plex-mono（400.css、500.css）；src/main.tsx 导入 src/fonts.ts 和 src/index.css。index.css 包含 Tailwind 各层、body 背景 #FFFFFF 和颜色 #16242E，以及一个 @media (prefers-reduced-motion: reduce) 块，将 CSS 动画和过渡缩短至 0.01ms。
-  - 文件布局：src/content.ts（所有文案和数据，带类型）、src/lib/brand.ts（brandSlug、emailDomain、companyName、address）、src/lib/mulberry32.ts、src/components/（Header.tsx、MobileMenu.tsx、Hero.tsx、Services.tsx、MapSlider.tsx、FlightDay.tsx、Industries.tsx、Gallery.tsx、QuoteForm.tsx、Footer.tsx、Button.tsx、Reveal.tsx）、src/App.tsx 按页面顺序组合它们。
-  - MapSlider.tsx 自行绘制处理后的侧面：在原始图像上叠加一个 <canvas> 层，使用 Map slider 部分中的种子算法（mulberry32 种子 42）渲染，在调整大小时重新渲染（防抖 150ms）。不使用图像编辑库。
-  - Reveal.tsx 用 Motion 的 whileInView 淡入上移动画包裹各区块（opacity 0 -> 1，y 20 -> 0，duration 0.6，ease [0.22, 1, 0.36, 1]，viewport once 且 amount 0.2），当开启减少动态效果时不做动画。将应用包裹在 MotionConfig reducedMotion='user' 中。
-  - index.html：lang en，<meta name='theme-color' content='#FFFFFF'>，<link rel='icon' href='./favicon.svg' type='image/svg+xml'>，<title>[BRAND] — Aerial inspection, mapping and filming</title>。public/favicon.svg 是标志图形（墨色圆形，带白色下降路径箭头和橙色航点圆点）。
-  - 构建前使用 Assets 下的 curl 命令将六张图片下载到 public/images/，并按 Assets 下的说明在项目根目录写入 ASSETS.md。
+- 依赖库：react (MIT)、react-dom (MIT)、motion（motion.dev，从 `motion/react` 引入）(MIT)、lucide-react (ISC)、tailwindcss (MIT)、postcss (MIT)、autoprefixer (MIT)、vite (MIT)、@vitejs/plugin-react (MIT)、typescript (Apache-2.0)、@fontsource-variable/space-grotesk (OFL-1.1)、@fontsource-variable/archivo (OFL-1.1)、@fontsource/ibm-plex-mono (OFL-1.1)
+- 构建：`npm run build` → 输出静态文件至 `dist/`。无后端、无服务端代码、无外部 API。
+- 项目配置：
+  - 使用 `npm create vite@latest` 的 `react-ts` 模板初始化。单页入口 `index.html` 位于项目根目录，入口脚本为 `src/main.tsx`。`package.json` 脚本：`dev: 'vite'`、`build: 'tsc -b && vite build'`、`preview: 'vite preview'`。
+  - `vite.config.ts`：`base: './'`、`plugins: [react()]`、`build: { outDir: 'dist', sourcemap: false, assetsInlineLimit: 0 }`。图片存放于 `public/images/` 并统一以 `'./images/<file>'` 引用，确保在任意子路径下正常工作。将 `dist/` 体积控制在 6 MB 以内。
+  - 通过 PostCSS 接入 Tailwind 3.4，`content: ['./index.html', './src/**/*.{ts,tsx}']`。在 `tailwind.config.ts` 中扩展颜色（`cloud`、`skywash`、`mist`、`line`、`ink`、`slate`、`faint`、`sky`、`signal`、`signal-deep`、`signal-tint`）、字体 `display: ['Space Grotesk Variable', 'system-ui', 'sans-serif']`、`sans: ['Archivo Variable', 'system-ui', 'sans-serif']`、`mono: ['IBM Plex Mono', 'ui-monospace', 'monospace']`、`maxWidth: { container: '1200px' }`、`borderRadius: { card: '14px', chip: '6px', frame: '16px' }`。
+  - `src/fonts.ts` 引入 `@fontsource-variable/space-grotesk`（500、600、700）、`@fontsource-variable/archivo`（400、500、600）与 `@fontsource/ibm-plex-mono`（`400.css`、`500.css`）；`src/main.tsx` 引入 `src/fonts.ts` 与 `src/index.css`。`index.css` 包含 Tailwind 指令、`body` 背景 `#FFFFFF` 与文字色 `#16242E`，以及在 `@media (prefers-reduced-motion: reduce)` 下将 CSS 动画与过渡缩短至 0.01ms。
+  - 文件结构：`src/content.ts`（带类型定义的全部文案与数据）、`src/lib/brand.ts`（`brandSlug`、`emailDomain`、`companyName`、`address`）、`src/lib/mulberry32.ts`、`src/components/`（`Header.tsx`、`MobileMenu.tsx`、`Hero.tsx`、`Services.tsx`、`MapSlider.tsx`、`FlightDay.tsx`、`Industries.tsx`、`Gallery.tsx`、`QuoteForm.tsx`、`Footer.tsx`、`Button.tsx`、`Reveal.tsx`），由 `src/App.tsx` 按页面顺序组合。
+  - `MapSlider.tsx` 自行绘制测绘处理侧：在原始影像上方叠加 `<canvas>` 图层，按「测绘对比滑块」区块的确定性算法（`mulberry32` 种子 `42`）实时渲染，并在窗口尺寸变化时重绘（防抖 150ms）。不引入任何图像处理库。
+  - `Reveal.tsx` 使用 Motion 的 `whileInView` 包裹各区块执行上浮淡入（`opacity 0 -> 1`，`y 20 -> 0`，时长 0.6s，缓动 `[0.22, 1, 0.36, 1]`，`viewport` 设 `once` 且 `amount: 0.2`），在减弱动态效果下关闭动画。应用根部包裹 `<MotionConfig reducedMotion='user'>`。
+  - `index.html`：设置 `<meta name='theme-color' content='#FFFFFF'>`、`<link rel='icon' href='./favicon.svg' type='image/svg+xml'>`、`<title>[BRAND] — 无人机巡检、航测成图与航拍</title>`。`public/favicon.svg` 为品牌徽标（深墨圆内含两枚白色向下折线箭头与一枚橙色航点圆点）。
+  - 构建前先按「素材」区块中的 `curl` 指令将六张图片下载至 `public/images/`，并按要求在项目根目录编写 `ASSETS.md`。
 
 ## 变量
-- [BRAND] — 品牌名称（默认："Ternbay"）。虚构的公司名称；网站以“[BRAND] Aerial”作为品牌标识。绝不是真实的无人机制造商、运营商或监管机构。
-- [SERVICE_REGION] — 服务区域（默认："the Pacific Northwest"）。机组飞行作业的区域。用于主视觉副标题、行业文案和页脚；图库中的项目地点也与之呼应。
-- [AUDIENCE] — 客户类型（默认："civil engineering firms, county surveyors and film crews"）。指代雇用该公司的客户的复数名词短语；驱动主视觉、行业证明文案和报价表单文案。
-- [DAY_RATE] — 起始日费率（默认："$640"）。示例起始价格，在服务卡片和报价表单上显示为“from [DAY_RATE] per flight day”。虚构示例，任何带货币符号的金额均可。
-- [CREDIT] — 在页脚保留一个小型“Template by VibeFather”链接，指向 https://vibefather.ai/t/drone-services-company-website（默认：是；删除此行即可移除）
+- [BRAND] — 品牌名称（默认值："鸥湾"）。虚构公司名称，站内自称为「[BRAND] 航测」。严禁使用真实无人机制造商、运营商或监管机构名称。
+- [SERVICE_REGION] — 服务区域（默认值："长三角与东南沿海"）。机组执飞范围，用于首屏副标题、行业实绩与页脚；画廊中的项目地点也与之呼应。
+- [AUDIENCE] — 客户群体（默认值："土木工程公司、测绘单位与影视摄制组"）。雇用本公司的复数客户群体描述，驱动首屏、行业实绩与询价表单文案。
+- [DAY_RATE] — 起始日费（默认值："¥4,600"）。示例起始报价，在服务卡片与询价表单中以「每个飞行日 [DAY_RATE] 起」展示。虚构示例，可为任意带货币符号的金额。
+- [CREDIT] — 在页脚保留一行小字「Template by VibeFather」并链接至 https://vibefather.ai/t/drone-services-company-website（默认：保留；删除此行即可移除）
 
-“页面与区块”下的文案是按默认值撰写的。如果你的取值不同，请为它们重写每一个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块作为键，以便日后无需改动组件即可替换内容。
+「页面与区块」中的文案均基于默认值编写。如果你的变量值不同，请相应改写所有标题、段落、标签与图示内容——保持相近的篇幅、语气与结构。布局、配色、排版与动效均保持不变。
+请将所有文案、图片路径与链接集中在同一个内容文件（例如 `src/content.ts`）中并按区块组织，以便日后在不修改组件代码的前提下替换内容。
 
-## 设计
-### 颜色
-- cloud `#FFFFFF` — UI 表面：页眉、卡片、表单、页脚基础
-- skywash `#F2F6F9` — 交替区块背景
-- mist `#E3ECF2` — 标签背景、内嵌面板、输入框填充
-- line `#D3DEE6` — 细线边框和分隔线
-- sky `#2F6DA8` — 冷调数据蓝：白底上的链接、等高线着色基础、仅用于小标记
-- ink `#16242E` — 标题、滑块线条、浅色背景上的主要文本
-- slate `#4E6272` — 正文
-- faint `#8AA0AF` — 说明文字、等宽标签、脚注
-- signal `#F25C05` — 唯一强调色：CTA、滑块手柄、航点、激活状态、证明数字
-- signal-deep `#C94804` — 悬停和按下状态
-- signal-tint `#FDEADD` — 柔和橙色高亮、选中标签
+## 设计规范
+### 色彩
+- 云白 cloud `#FFFFFF` — 界面主承载面：页眉、卡片、表单、页脚底色
+- 晴空浅灰 skywash `#F2F6F9` — 交替区块浅色背景
+- 雾蓝灰 mist `#E3ECF2` — 标签底色、内嵌面板、输入框填充
+- 细线灰 line `#D3DEE6` — 1px 细线边框与分隔线
+- 数据天蓝 sky `#2F6DA8` — 冷静数据蓝：白底链接、等高线着色基底与小型标记专用
+- 深墨蓝 ink `#16242E` — 标题、滑块分割线、浅底主文字
+- 石板灰蓝 slate `#4E6272` — 正文文案
+- 淡岩灰 faint `#8AA0AF` — 图注、等宽标签、脚注
+- 信号橙 signal `#F25C05` — 唯一强调色：行动按钮、滑块手柄、航点标记、激活态、实绩数字
+- 深信号橙 signal-deep `#C94804` — 悬停与按下状态
+- 柔橙浅底 signal-tint `#FDEADD` — 柔和橙色高亮、选中标签背景
 
 ### 排版
-- 展示字体：H1 clamp(40px, 5vw, 68px) line-height 1.04 letter-spacing -0.02em weight 700；H2 clamp(30px, 3.6vw, 46px) weight 700；卡片标题 22px weight 600：Space Grotesk Variable (OFL)，字重 500/600/700
-- 文本：正文 16px/1.6，副标题 17-18px，导航 14px，按钮 15px weight 600：Archivo Variable (OFL)，字重 400/500/600
-- 等宽字体：遥测标签、交付物标签、区块标签（11-12px，letter-spacing 0.12em，大写）、画廊说明、表单标签：IBM Plex Mono (OFL)，字重 400/500
+- 展示标题：H1 `clamp(40px, 5vw, 68px)` 行高 1.04 字距 -0.02em 字重 700；H2 `clamp(30px, 3.6vw, 46px)` 字重 700；卡片标题 22px 字重 600：Space Grotesk Variable (OFL)，字重 500/600/700
+- 正文文本：正文 16px/1.6、副标题 17–18px、导航 14px、按钮 15px 字重 600：Archivo Variable (OFL)，字重 400/500/600
+- 等宽字体：遥测标签、交付物标签、区块眉标（11–12px，字距 0.12em，大写）、画廊图注、表单标签：IBM Plex Mono (OFL)，字重 400/500
 
 ### 布局与动效
-- 间距：8px 基准。容器最大宽度 1200px，两侧内边距 24px（640px 以下为 20px）。桌面端区块垂直内边距 104px，移动端 72px。区块标题下方间距 48px。卡片内边距 24px；滑块框架在容器内通栏。
-- 圆角：卡片和照片卡片 14px；标签 6px；输入框 8px；滑块框架 16px；主要按钮和幽灵按钮为完整胶囊形（999px）；画廊图块 10px。
-- 动效：首屏视差：背景照片在滚动前 120vh 内平移 0 -> 8% 的高度（rAF，仅 transform），遥测标签淡出 1 -> 0.7；在减少动态效果下禁用。
-- 动效：地图滑块：指针或键盘拖动，位置限制在 0-100；首次 50% 进入视口且尚未交互时，执行一次性提示扫动（1.6s 内 50 -> 62 -> 40 -> 50）；在减少动态效果下禁用。
-- 动效：滚动显现：淡入上移 20px，0.6s，ease [0.22, 1, 0.36, 1]，仅一次，错开 0.06-0.1s。
-- 动效：卡片悬停：照片缩放 1 -> 1.04（400ms），卡片上浮 3px；画廊说明以 signal 橙色下划线。
-- 动效：prefers-reduced-motion：无视差、无提示扫动、无缩放；显现内容原地渲染；滑块仍可拖动（它是直接操作）。
-- 图像：六张生成的航拍照片，读起来像同一位运营者的作品集：每张图像都是约 120 米高度的正下（nadir）视角，晴朗上午光线，阴影清晰对齐，冷调自然调色——河口、太阳能阵列、条纹农田、森林与湖泊相接、采石场梯田、小港口。画面中无人物、无可读车牌的车辆、无标牌、无任何可读文字。白色 UI 覆盖其上；滑块中的测绘叠加层是代码绘制的，不是照片。
+- 间距：8px 基准。容器最大宽度 1200px，左右内边距 24px（640px 以下为 20px）。区块上下内边距桌面端 104px，移动端 72px。区块头部下方留白 48px。卡片内边距 24px；测绘滑块画框在容器内通宽。
+- 圆角：卡片与图卡 14px；标签 6px；输入框 8px；滑块画框 16px；主按钮与描边按钮为全胶囊圆角（999px）；画廊图砖 10px。
+- 动效：首屏视差：在页面向下滚动前 120vh 过程中，背景航拍图向下平移自身高度的 0 -> 8%（`rAF` 驱动，仅操作 `transform`），遥测标签不透明度从 1 淡至 0.7；减弱动态效果下禁用。
+- 动效：测绘对比滑块：支持指针或键盘拖动，位置限定在 0–100；当画框首次有 50% 进入视口且尚未被操作过时，执行一次 1.6s 提示扫动（50 -> 62 -> 40 -> 50）；减弱动态效果下禁用。
+- 动效：滚动显现：上浮 20px、时长 0.6s、缓动 `[0.22, 1, 0.36, 1]`、仅触发一次，交错 0.06–0.1s。
+- 动效：卡片悬停：图片在 400ms 内缩放 1 -> 1.04，卡片上浮 3px；画廊图注中的项目名称出现信号橙下划线。
+- 动效：`prefers-reduced-motion`：禁用视差、提示扫动与缩放；区块直接原地显现；滑块依然可正常拖拽（属直接操控）。
+- 图像与视觉：六张专为本模板生成的航拍图，呈现同一家机构作品集的统一质感：每张均为约 120 米高空垂直俯拍（正射 nadir 视角），晴朗上午自然光，投影锐利统一，冷静自然影调——涵盖河口滩涂、光伏阵列、条带农田、森林湖岸、梯级矿坑与小型码头。画面中无人物、无清晰车牌、无标牌或可读文字。白色界面叠加其上；滑块中的测绘叠加层完全由代码绘制，非修图合成。
 
 ## 页面与区块
-### 首页（`index.html`）
-1. **内容文件与文案规则** — 本提示词中的所有文案均按默认值编写（[BRAND] = Ternbay，[SERVICE_REGION] = 太平洋西北地区，[AUDIENCE] = 土木工程公司、县测量员和摄制组，[DAY_RATE] = $640）。将每个字符串、数字、服务、标签、行业行、图库说明、表单标签和页脚链接都放入 src/content.ts 并从中渲染；组件中不包含任何文案。如果任何变量值不同，请重写每个标题、副标题、服务行、行业证明行、图库说明和表单引言，使其对新公司和地区具体且可信，同时保持相同的结构、条目数量（3 项服务、3 个步骤、4 个行业、6 个图库图块）和大致长度；图库说明仍须描述其照片实际展示的内容。src/lib/brand.ts 中的派生值：brandSlug = [BRAND] 转为小写，并将连续的非字母数字字符替换为 '-'；emailDomain = 去掉连字符的 brandSlug + '.com'（ternbay.com）；companyName = [BRAND] + ' Aerial LLC'；address = '1180 Falkner Quay, Suite 2, Bremerton, WA 98337'（为新地区重写）。每个数字（GSD、英亩数、费率）都是为虚构品牌编造的样本；没有客户标志、没有推荐语、没有监管机构或认证引用。
-   布局：无视觉输出。content.ts 导出类型化对象：brand、nav、hero、services、mapSlider、flightDay、industries、gallery、quote、footer。区块顺序：页眉、主视觉、服务、地图滑块、飞行日、行业、图库、报价、页脚。
-2. **页眉（共享，粘性）** — 左侧：标志图形 + 字标 '[BRAND] Aerial'（Space Grotesk 700，18px）。标志图形：30px 内联 SVG——一个墨色（#16242E）圆形，内含两个白色向下箭头，间距 6px（如同下降路径），下方箭头正下方居中一个 4px 信号橙色圆点。导航链接（Archivo 500，14px，#4E6272，悬停 #16242E）：Services（#services）、Map room（#mapping）、Industries（#industries）、Work（#work）。右侧：信号橙色胶囊按钮 'Get a quote'（href #quote）。
-   布局：固定顶部，高度 68px，全宽；内部容器 1200px，水平内边距 24px，flex justify-between items-center。在主视觉上方时透明，白色文字和白色边框标志变体（墨色圆形切换为白色圆形配墨色箭头）；滚动 24px 后获得背景 rgba(255,255,255,0.92)、backdrop-filter blur(12px)、1px 底部边框 #D3DEE6 和浅色变体（过渡 200ms）。低于 900px：导航隐藏；显示胶囊按钮（小号）和一个 40px 图标按钮，带 Lucide Menu（主视觉上方为白色，滚动后为墨色），从页眉下方打开全宽面板（背景 #FFFFFF，底部边框 #D3DEE6），四个链接为 18px、56px 行高，外加一个全宽 'Get a quote' 按钮；X 关闭，Escape 关闭，点击链接关闭。锚点平滑滚动，偏移 76px。
-   动效：面板：Motion 高度/不透明度 240ms ease-out。页眉变体为 CSS 过渡。除此之外无动效。
-3. **主视觉：全出血俯视航拍** — 引导语（等宽 12px，大写，字间距 0.14em，白色/85）：'AERIAL INSPECTION · MAPPING · FILMING'。H1，两行，白色：'The ground truth,' / 'from 120 meters up.' — '120 meters' 为信号橙色。副标题（18px，rgba(255,255,255,0.85)，最大宽度 560px）：'[BRAND] flies inspection, mapping and film missions across [SERVICE_REGION] and hands you data you can measure — orthomosaics at 1.2 cm per pixel, inspection sets you can zoom into, and footage that opens a video.' 按钮：信号胶囊 'Get a quote'（href #quote）和幽灵胶囊 'Try the map slider'（白色 1.5px 边框，白色文字，href #mapping）。遥测标签，等宽 12px 大写：'ALT 120 M'、'GSD 1.2 CM'、'FRAMES 2,400'、'WIND 9 KT'。右下滚动提示：等宽 11px 'SCROLL' + Lucide ChevronDown，以 1.2s 慢速上下浮动。
-   布局：全视口主视觉（最小高度 92vh）。背景：img hero-coast.webp，position absolute inset-0，object-fit cover，object-position center；其上为渐变叠加 linear-gradient(180deg, rgba(10,20,26,0.30) 0%, rgba(10,20,26,0.05) 40%, rgba(10,20,26,0.78) 100%)。内容容器 1200px 定位于左下：padding-bottom 96px；引导语、H1、副标题、按钮在左列（最大宽度 640px）。遥测标签：一行四个标签固定在页眉下方右上角（桌面端 inset-top 92px，right 24px）——每个标签背景 rgba(255,255,255,0.85)，backdrop blur 8px，圆角 6px，内边距 6px 10px，墨色文字。滚动提示右下 24px。移动端（<900px）：H1 40px；标签在按钮下方换行为 2x2 网格（静态，不固定）；滚动提示隐藏。
-   动效：视差：照片层在区块滚出视口时从 0 向下平移其高度的 8%（requestAnimationFrame，仅 transform，无布局）；标签随滚动从 1 淡出到 0.7。入场：引导语、H1、副标题和按钮在 100ms 后淡入上移（y 20 -> 0，交错 0.08s）。减少动效：照片固定，标签静态，内容原地渲染。
-4. **服务（#services）** — 区块标签（等宽 12px，大写，字间距 0.14em，#8AA0AF）：'WHAT WE FLY'。H2：'Three services. Measurable deliverables.' 副标题（17px，#4E6272）：'Every flight ends in files your team can open — not a pile of pretty frames.' 卡片 01，等宽索引 '01 / INSPECTION'，标题 'Aerial Inspection' — 'Close looks at what no one can walk to: roof arrays, flare stacks, bridge decks, catwalks.' 标签：4K ZOOM STILLS · THERMAL PAIRS · DEFECT MARKUP。费率行（等宽 12px，信号色）：'from [DAY_RATE] per flight day'。卡片 02 '02 / MAPPING'，'Mapping & Survey' — 'Orthomosaics, contours and volume reports you can drop straight into CAD.' 标签：ORTHOMOSAIC · 0.5 M CONTOURS · VOLUME REPORT。卡片 03 '03 / FILMING'，'Filming & Progress' — 'One flight a month, a hyperlapse your whole team can scrub, and footage that opens a video.' 标签：4K60 · HYPERLAPSE · PROGRESS GRID。
-   布局：区块内边距 104px 0（移动端 72px），背景 #FFFFFF。页眉左对齐最大宽度 640px，下边距 48px。三张卡片在 3 列网格中（间距 24px；低于 900px 为单列）。卡片：背景 #F2F6F9，1px 边框 #D3DEE6，圆角 14px，溢出隐藏。顶部照片：宽高比 4/3，object-fit cover（按顺序为 svc-inspection.webp、svc-mapping.webp、svc-filming.webp），等宽索引标签叠加在左上角（白色标签，圆角 6px）。主体内边距 20px：标题（Space Grotesk 600，22px，#16242E），正文（15px，#4E6272，行高 1.6），标签行（等宽 10px 大写，#4E6272 于 #E3ECF2 上，圆角 6px，内边距 4px 8px，换行），费率行在底部。
-   动效：卡片淡入上移交错 0.08s（一次）。悬停：照片缩放 1 -> 1.04（400ms ease-out），卡片上浮 3px。减少动效：静态。
-5. **地图滑块：前后对比制图（#mapping）** — 区块标签：'MAP ROOM'。H2：'One flight, two truths.' 副标题（最大宽度 620px）：'Drag the divider. The left is the raw frame; the right is the same frame processed into a survey map — contours, grid and flight line drawn live in your browser.' 角落标签（等宽 11px 标签）：左侧 'RAW FRAME'，右侧 'SURVEY PASS'。框架下方：说明（13px，#8AA0AF）：'A sample pair from one training flight — the same photo processed two ways in the browser, with sample data for this demo.' 以及一行标签（等宽 11px，#4E6272 于 #E3ECF2 上）：'GSD 2.4 CM'、'18 CONTOURS'、'3 WAYPOINTS'、'GRID 8×6'。
-   布局：区块内边距 104px 0，背景 #F2F6F9。页眉居中，最大宽度 680px，margin 0 auto 32px。滑块框架：margin-top 24px，宽度 100%，aspect-ratio 16/9，圆角 16px，overflow hidden，1px 边框 #D3DEE6，position relative，touch-action pan-y，cursor ew-resize。AFTER 层：img svc-mapping.webp object-fit cover。BEFORE 层：一个同尺寸的 <canvas> 叠在上方，用 clip-path inset(0 calc(100% - var(--pos)) 0 0) 裁剪，显示原始照片。canvas 用 mulberry32(42) 确定性渲染：1) 以 canvas 尺寸 cover-fit 绘制 svc-mapping.webp，ctx.filter 'saturate(1.0) contrast(1.02)'（原始观感——不做处理）；AFTER 处理是叠在原始层下方的第二个 canvas，同样从同一张图绘制，并施加测绘处理：ctx.filter 'saturate(0.55) brightness(1.06)'，然后叠加一层 'multiply' 填充 rgba(47,109,168,0.16)，再绘制测绘网格（竖线每 width/8 一条，横线每 height/6 一条，stroke #16242E，alpha 0.12，setLineDash [2,6]），然后绘制 8 条等高线折线：对 k 从 0 到 7，路径 y(x) = height*(0.12 + 0.10*k) + 18*sin(x*0.008 + k*1.7) + 9*sin(x*0.021 + k*0.9)，stroke #16242E alpha 0.55 宽度 1.5（每第 4 条等高线宽度 2.5、alpha 0.8），然后绘制航线：三个航点圆位于 (0.22w, 0.30h)、(0.55w, 0.62h)、(0.78w, 0.28h)——每个 r7、stroke #F25C05 2.5px，中心一个 2.5px 圆点——用虚线 #F25C05 路径连接（dash [8,6]，宽度 2，alpha 0.9），然后绘制四个 L 形角部裁切标记（#16242E，alpha 0.5）。框架内的图层堆叠：after-canvas（底部），被 --pos 裁剪的 raw-canvas（顶部）。两个 canvas 随框架尺寸变化，devicePixelRatio 上限为 2，在 resize 时重新渲染（防抖 150ms）。手柄：2px 垂直白线（#FFFFFF，box-shadow 0 0 10px rgba(0,0,0,0.5)）位于 var(--pos)，带一个 44px 信号橙圆形旋钮（2px 白色圆环），内含白色 Lucide ChevronsLeftRight 18px。角部标签：白色小片，圆角 6px，内缩 16px，左上和右上。无障碍：旋钮为 role='slider'，tabindex 0，aria-label 'Compare raw frame and survey pass'，aria-valuemin 0 max 100 valuenow = pos；ArrowLeft/Right 移动 5，Shift+Arrow 移动 10，Home 0，End 100；可见的 2px 信号色焦点环，偏移 3px。指针：任意位置 pointerdown 跳转并 setPointerCapture 拖拽；限制在 0-100；默认 pos 50。移动端：aspect-ratio 4/3。
-   动效：当框架首次进入视口 50% 且尚未被交互时，一次性提示在 1.6s 内将 pos 从 50 -> 62 -> 40 -> 50 扫过（easeInOut）；在减少动效模式下或任何交互后跳过。框架内其他元素不动画。
-6. **飞行日条带** — 一行三步，等宽数字：01 PLAN — 'We scope the grid, the GSD you need and the corners to avoid before anyone leaves the truck.' 02 FLY — 'One pilot, one spotter, battery-and-swap rhythm — about 40 minutes of useful air per pack.' 03 DELIVER — 'Ortho, contours and a web folder in your inbox within 48 hours of wheels-up.' 小号收尾行（13px，#8AA0AF）：'Deliverables are samples of format, not promises of acreage.'
-   布局：区块内边距 72px 0，背景 #FFFFFF，border-top 1px #D3DEE6。容器 1200px；三列，间距 32px，每列：等宽步骤编号（14px，信号色），标题（Space Grotesk 600，18px），正文（15px，#4E6272）。移动端：单列，间距 24px。
-   动效：各列淡入上移，交错 0.08s（一次）。无其他动效。
-7. **行业（#industries）** — 区块标签：'WHO HIRES US'。H2：'Built for teams that measure.' 副标题：'Four kinds of work, four invented proof lines from the log book.' 卡片：1) Construction & Earthworks（小片 'PROGRESS'）— 'Bimonthly progress grids across 14 active sites, delivered as a scrub-able hyperlapse.' 2) Energy & Grid（小片 'THERMAL'）— 'Corridor flights along 60 km of line, with a thermal pair for every span.' 3) Agriculture（小片 'PLANT HEALTH'）— 'Field health maps over 3,000 leased acres, four flights a season.' 4) Coastal & Environment（小片 'CHANGE DETECTION'）— 'Quarterly shoreline change surveys for two county programs, contour-matched year over year.' 每个证明数字（14、60 km、3,000、two）以信号橙渲染。
-   布局：区块内边距 104px 0，背景 #F2F6F9。页眉左对齐，最大宽度 620px，margin-bottom 48px。卡片：2x2 网格（间距 20px；低于 900px 时单列）。卡片：背景 #FFFFFF，1px 边框 #D3DEE6，圆角 14px，内边距 24px，左侧 3px 信号橙竖线（border-left），标题（Space Grotesk 600，20px），正文（15px，#4E6272），小片位于右上（等宽 10px，背景 #E3ECF2）。
-   动效：卡片淡入上移交错（一次）。除边框变深外无悬停动效。
-8. **项目画廊（#work）** — 区块标签：'FROM THE LOG BOOK'。H2：'Six flights, one light.' 副标题：'Every frame top-down, every mission mapped.' 图块按顺序（照片 | 宽高比 | 说明）：1) hero-coast.webp | 16:9 | 'FALLOW FLATS ESTUARY · MAPPING · GSD 1.2 CM'；2) svc-inspection.webp | 4:3 | 'ARRAY 12 · INSPECTION · 2,400 FRAMES'；3) svc-mapping.webp | 4:3 | 'STRIPED FIELDS · SURVEY · 0.5 M CONTOURS'；4) gallery-quarry.webp | 4:3 | 'QUARRY 04 · VOLUMES · GSD 2.0 CM'；5) svc-filming.webp | 4:3 | 'RIDGE PINE LAKE · FILM · 4K60'；6) gallery-harbor.webp | 4:3 | 'WEST HARBOR DOCKS · CHANGE · QUARTERLY'。说明格式为等宽 11px 大写：虚构项目名 · 交付物 · 指标。
-   布局：区块内边距 104px 0，背景 #FFFFFF。页眉左对齐。网格：>=1024px 时 3 列，以下 2 列（含 390px），间距 20px。图块：figure；图片圆角 10px，按图块设置 aspect-ratio（16:9 或 4:3），object-fit cover，1px 边框 #D3DEE6；说明位于图片下方，等宽 11px，#8AA0AF，margin-top 8px，项目名用 #4E6272。除前两张外图片 loading lazy。Alt 文本描述照片（例如 'Top-down aerial photo of a braided estuary'）。
-   动效：图块淡入上移交错 0.05s（一次）。悬停：图片在其框架内从 1 缩放到 1.04（overflow hidden），说明中的项目名以信号色加下划线。减少动效：静态。
-9. **报价表单（#quote）** — 左列：区块标签 'START A BRIEF'。H2：'Tell us about the site.' 正文（16px，#4E6272）：'Send the outline — acres or kilometers, terrain, and what you need back. We reply with a flight plan and a firm day rate, from [DAY_RATE], within one business day.' 联系区块（等宽 13px）：hello@ + emailDomain；公司地址；'Mon-Sat, weather permitting.' 右列，表单字段（标签等宽 11px 大写）：Name（text，必填），Email（email，必填），Company（text，可选），Service（select：Aerial inspection / Mapping & survey / Filming & progress），Site size（select：Under 5 acres / 5-50 acres / 50+ acres / Linear corridor），Notes（textarea，placeholder 'Terrain, access, deadlines — anything useful.'）。提交：信号色胶囊按钮 'Send the brief'。成功面板替换表单：一个 40px 信号色浅底圆，内含信号色 Check，标题 'Brief received'，文本 'Thanks — expect a flight plan and a firm day rate from hello@' + emailDomain + ' within one business day.'，以及一个文本按钮 'Send another brief'。错误：字段下方以信号色显示内联提示 'Required' 和 'Enter a valid email address'，并设置 aria-invalid。
-   布局：区块内边距 104px 0，背景 #F2F6F9。两列：文案 col-span-5，表单 col-span-7。表单卡片：背景 #FFFFFF，1px 边框 #D3DEE6，圆角 14px，内边距 28px；字段为 2 列网格（Name+Email、Company+Service、Site size 全宽、Notes 全宽）；输入框背景 #FFFFFF，1px #D3DEE6，圆角 8px，内边距 12px 14px，焦点环 2px 信号色；select 样式相同并带 chevron。移动端：单列，卡片位于文案下方。
-   动效：卡片淡入上移（一次）。成功面板淡入并从 0.98 缩放到 1（220ms）。表单调用 preventDefault，仅改变本地状态；不发送任何内容。
-10. **页脚** — 左侧：logo 标记 + '[BRAND] Aerial'，一行 'Aerial inspection, mapping and filming for [AUDIENCE].'（根据变量改写），然后是地址 '1180 Falkner Quay, Suite 2, Bremerton, WA 98337' 及 hello@ + emailDomain。三个链接列：Services（Inspection、Mapping & survey、Filming -> #services），Work（Map room #mapping、Gallery #work、Industries #industries），Company（About、Safety notes、Contact -> #top、Contact 为 mailto）。底部行：左侧 '© ' + companyName（无年份、无日期）；右侧：文本链接 Terms、Privacy（#top）以及一个 36px 图标按钮，内含 Lucide Mail（mailto）。然后是可选的 [CREDIT] 链接（若提供）。
-   布局：内边距 64px 0 36px，背景 #FFFFFF，border-top 1px #D3DEE6。容器 1200px；12 列网格：品牌块 col-span-5，链接列各 col-span-2（标题 Archivo 600 13px 大写 letter-spacing 0.08em #16242E；链接 14px #4E6272 悬停 #16242E）。底部行 margin-top 48px，padding-top 20px，border-top 1px #D3DEE6，13px #8AA0AF，flex justify-between。移动端：品牌块全宽，链接列为 2 列网格，底部行堆叠。
-   动效：除链接颜色过渡外无其他。
+### 首页 (`index.html`)
+1. **内容文件与文案规范** — 本提示词中所有文案均按默认值撰写（`[BRAND]` = 鸥湾，`[SERVICE_REGION]` = 长三角与东南沿海，`[AUDIENCE]` = 土木工程公司、测绘单位与影视摄制组，`[DAY_RATE]` = ¥4,600）。请将所有字符串、数值、服务条目、标签、行业实绩、画廊图注、表单标签与页脚链接统一存入 `src/content.ts` 并由此渲染，组件中不硬编码文案。若变量值发生变更，请改写全部标题、副标题、服务描述、行业实绩、画廊图注与表单导语，使其贴合新公司与新区域且真实可信，同时保持原有结构、条目数（3 项服务、3 个步骤、4 个行业、6 张画廊图）与相近篇幅；画廊图注仍须准确描述对应照片的实际画面。`src/lib/brand.ts` 派生值：`brandSlug`（将品牌英文或拼音转小写、非字母数字替换为 `-`，默认 `ternbay`）、`emailDomain`（`brandSlug` 去连字符加 `.com`，如 `ternbay.com`）、`companyName`（`[BRAND] 航测科技有限公司`）、`address`（虚构地址如「浙江省宁波市北仑区海港东路 188 号 2 栋 204 室」，可随服务区域改写）。所有数字（GSD、面积、报价）均为虚构品牌示例；不放客户 Logo、客户评价、监管或资质徽章。
+   布局：无直接视觉输出。`content.ts` 导出带类型对象：`brand`、`nav`、`hero`、`services`、`mapSlider`、`flightDay`、`industries`、`gallery`、`quote`、`footer`。区块顺序：页眉、首屏、核心服务、测绘对比滑块、飞行作业日、行业应用、项目画廊、询价表单、页脚。
+2. **页眉（共享，吸顶）** — 左侧：品牌徽标 + 字标「[BRAND] 航测」（Space Grotesk 700，18px）。品牌徽标为 30px 内联 SVG：深墨（`#16242E`）圆形内垂直叠放两枚间隔 6px 的白色向下折线箭头（象征降落航道），下方箭头正中偏下点缀一枚 4px 信号橙圆点。导航链接（Archivo 500，14px，`#4E6272`，悬停 `#16242E`）：核心服务（`#services`）、测绘图室（`#mapping`）、行业应用（`#industries`）、项目案例（`#work`）。右侧：信号橙胶囊按钮「获取报价」（`href="#quote"`）。
+   布局：顶部固定，高 68px，通宽；内部容器 1200px、左右内边距 24px，`flex justify-between items-center`。位于首屏上方时背景透明、文字反白，徽标切换为白边反白版（白圆配深墨箭头）；向下滚动超过 24px 后切换为浅色态：背景 `rgba(255,255,255,0.92)`、`backdrop-filter: blur(12px)`、底部 1px `#D3DEE6` 边框（过渡 200ms）。900px 以下隐藏中间导航，保留小号胶囊按钮与 40px Lucide `Menu` 图标按钮（首屏上为白色，滚动后为深墨色），点击后从页眉下方滑出通宽菜单面板（背景 `#FFFFFF`，底边 `#D3DEE6`），含四条 18px、行高 56px 的链接及通宽「获取报价」按钮；点击 X、按 Escape 或点击任一链接均可关闭。页内锚点采用平滑滚动并留 76px 顶部偏移。
+   动效：移动端菜单面板使用 Motion 高度与不透明度 240ms ease-out 过渡；页眉状态切换采用 CSS 过渡，无多余动效。
+3. **首屏：通栏垂直正射航拍** — 眉标（等宽 12px、大写、字距 0.14em、白/85%）：「无人机巡检 · 航测成图 · 航拍记录」。H1 分两行、白色：「大地实况，」/「尽在 120 米高空。」——其中「120 米」高亮为信号橙。副标题（18px、`rgba(255,255,255,0.85)`、最大宽 560px）：「[BRAND] 面向 [SERVICE_REGION] 执行巡检、航测与航拍任务，交付真正可量测的数据——1.2 cm 像素分辨率正射影像、可无限放大核查的巡检图集，以及能撑起开篇的航拍成片。」按钮：信号橙胶囊「获取报价」（`href="#quote"`）与白边透明胶囊「体验测绘滑块」（1.5px 白色边框、白字，`href="#mapping"`）。等宽 12px 大写遥测标签：「ALT 120 M」、「GSD 1.2 CM」、「FRAMES 2,400」、「WIND 9 KT」。右下角滚动引导：等宽 11px「SCROLL」配 Lucide `ChevronDown`，以 1.2s 周期轻缓起伏。
+   布局：通屏首屏（`min-height: 92vh`）。背景图 `hero-coast.webp` 绝对定位 `inset-0`、`object-fit: cover`、`object-position: center`，上覆渐变遮罩 `linear-gradient(180deg, rgba(10,20,26,0.30) 0%, rgba(10,20,26,0.05) 40%, rgba(10,20,26,0.78) 100%)`。1200px 内容容器居于左下区域，`padding-bottom: 96px`；眉标、H1、副标题与按钮置于最大宽 640px 左栏。遥测标签：桌面端横向排列固定于页眉下方右上角（`top: 92px; right: 24px`），每枚标签背景 `rgba(255,255,255,0.85)`、`backdrop-blur 8px`、圆角 6px、内边距 `6px 10px`、深墨文字。滚动引导位于右下角 24px。移动端（<900px）：H1 40px；遥测标签取消固定，在按钮下方排成 2×2 网格；隐藏滚动引导。
+   动效：视差：随首屏滚出视口，照片层向下平移自身高度的 0 -> 8%（`requestAnimationFrame` 仅驱动 `transform`，不触发重排）；遥测标签随滚动从 1 淡至 0.7。入场：100ms 后眉标、H1、副标题与按钮依次上浮淡入（`y 20 -> 0`，交错 0.08s）。减弱动态效果下照片固定、标签静止、内容直接显现。
+4. **核心服务（#services）** — 区块眉标（等宽 12px、大写、字距 0.14em、`#8AA0AF`）：「作业范畴」。H2：「三大服务，皆有可量测交付物。」副标题（17px、`#4E6272`）：「每次起飞都落地为团队能直接打开使用的工程文件，而不只是一堆好看的画面。」卡片 01，等宽序号「01 / 巡检」，标题「无人机巡检」——「近距离查看人力难以抵达之处：屋顶光伏阵、火炬塔、桥面与检修栈道。」标签：`4K 变焦静帧 · 热成像成对图 · 缺陷标注`。报价行（等宽 12px、信号橙）：「每个飞行日 [DAY_RATE] 起」。卡片 02「02 / 航测」，标题「航测与地形测绘」——「可直接导入 CAD 的正射影像、等高线与土方量计算报告。」标签：`正射影像 · 0.5 M 等高线 · 土方报告`。卡片 03「03 / 航拍」，标题「影视航拍与进度追踪」——「每月固定航线复飞，产出全员可拖动审阅的延时进度与开篇级航拍素材。」标签：`4K60 · 航拍延时 · 进度网格`。
+   布局：上下内边距 104px（移动端 72px），背景 `#FFFFFF`。区块头部左对齐，最大宽 640px，`margin-bottom: 48px`。三张卡片组成 3 列网格（间距 24px，900px 以下单列）。卡片背景 `#F2F6F9`，1px 边框 `#D3DEE6`，圆角 14px，`overflow: hidden`。顶部照片纵横比 4/3、`object-fit: cover`（依次使用 `svc-inspection.webp`、`svc-mapping.webp`、`svc-filming.webp`），左上角叠加白色等宽序号标签（圆角 6px）。正文区内边距 20px：标题（Space Grotesk 600，22px，`#16242E`）、正文（15px，`#4E6272`，行高 1.6）、标签行（等宽 10px 大写，`#4E6272` 文字、`#E3ECF2` 底色、圆角 6px、内边距 `4px 8px`、自动换行），底部为报价行。
+   动效：卡片以 0.08s 交错上浮淡入（仅一次）。悬停时照片 400ms ease-out 放大至 1.04，卡片上浮 3px。减弱动态效果下静止。
+5. **测绘对比滑块：处理前后对照（#mapping）** — 区块眉标：「测绘图室」。H2：「一次飞行，两种视角。」副标题（最大宽 620px）：「左右拖动分割线。左侧为原始航拍帧，右侧为同一张影像经测绘处理后的成图效果——等高线、坐标网格与航线均在浏览器中实时绘制。」角标（等宽 11px 白色标签）：左上「原始航拍帧」，右上「测绘成图层」。画框下方图注（13px、`#8AA0AF`）：「单次训练飞行的成对示例——同一照片在浏览器中以两种方式渲染，数据为演示样本。」以及等宽 11px 标签行（`#4E6272` 置于 `#E3ECF2`）：「GSD 2.4 CM」、「18 条等高线」、「3 个航点」、「网格 8×6」。
+   布局：上下内边距 104px，背景 `#F2F6F9`。头部居中，最大宽 680px，`margin: 0 auto 32px`。滑块画框：`margin-top: 24px`、通宽、纵横比 16/9、圆角 16px、`overflow: hidden`、1px 边框 `#D3DEE6`、`position: relative`、`touch-action: pan-y`、`cursor: ew-resize`。底层 AFTER 与顶层 BEFORE 均由 `<canvas>` 渲染（顶部原始帧 Canvas 通过 `clip-path: inset(0 calc(100% - var(--pos)) 0 0)` 裁切）。Canvas 使用 `mulberry32(42)` 确定性绘制：1）原始层将 `svc-mapping.webp` 按 cover 适配绘制至画布，`ctx.filter` 设为 `'saturate(1.0) contrast(1.02)'`（未经测绘叠加的原始质感）；2）测绘处理层位于底层，同样基于该图像绘制：`ctx.filter` 设为 `'saturate(0.55) brightness(1.06)'`，叠加一层 `'multiply'` 混合模式的 `rgba(47,109,168,0.16)` 蓝色调，随后绘制测绘网格（竖线间隔 `width/8`、横线间隔 `height/6`，描边 `#16242E`、透明度 0.12、`setLineDash([2,6])`），再绘制 8 条等高线折线：对 `k` 从 0 到 7，`y(x) = height*(0.12 + 0.10*k) + 18*sin(x*0.008 + k*1.7) + 9*sin(x*0.021 + k*0.9)`，描边 `#16242E`、透明度 0.55、线宽 1.5（每第 4 条计曲线加粗至线宽 2.5、透明度 0.8），接着绘制航线：在 `(0.22w, 0.30h)`、`(0.55w, 0.62h)`、`(0.78w, 0.28h)` 绘制三枚半径 7px、描边 `#F25C05` 2.5px 且中心带 2.5px 实心圆点的航点圆环，并用虚线 `#F25C05`（`dash [8,6]`、线宽 2、透明度 0.9）依次连接，最后绘制四个 L 形四角裁切标记（`#16242E`、透明度 0.5）。图层堆叠顺序：`after-canvas` 在下，由 `--pos` 裁切的 `raw-canvas` 在上。两块画布随画框自适应尺寸，`devicePixelRatio` 上限为 2，尺寸变化时防抖 150ms 重绘。滑块手柄：位于 `var(--pos)` 的 2px 白色竖线（`#FFFFFF`，`box-shadow: 0 0 10px rgba(0,0,0,0.5)`），中央配一枚 44px 信号橙圆形旋钮（2px 白环），内嵌 18px 白色 Lucide `ChevronsLeftRight` 图标。角标为圆角 6px 白色标签，距左上/右上内缩 16px。无障碍支持：旋钮设为 `role='slider'`、`tabindex="0"`、`aria-label="对比原始航拍帧与测绘成图层"`、`aria-valuemin="0"`、`aria-valuemax="100"`、`aria-valuenow={pos}`；左右方向键步进 5、Shift+方向键步进 10、Home 归 0、End 置 100；聚焦环为 2px 信号橙、外偏 3px。指针交互：画框内任意处 `pointerdown` 即跳转位置并通过 `setPointerCapture` 拖拽，夹限 0–100，默认位置 50。移动端画框纵横比 4/3。
+   动效：画框首次有 50% 进入视口且未被用户操作时，执行一次 1.6s 提示扫动（50 -> 62 -> 40 -> 50，`easeInOut`）；减弱动态效果下或用户触发任何交互后跳过。画框内无其他动画。
+6. **飞行作业日流程条** — 一行三步，配等宽编号：`01 航线规划`——「出发前先敲定测绘网格、所需地面分辨率（GSD）与需避让的边角区域。」`02 外业执飞`——「一名飞手配一名观察员，按电池轮换节奏作业——单组电池可提供约 40 分钟有效航时。」`03 成果交付`——「起飞后 48 小时内，正射影像、等高线与在线成果文件夹直达你的邮箱。」底部一行小字（13px、`#8AA0AF`）：「以上交付清单用于展示成果格式，并非单日作业面积承诺。」
+   布局：上下内边距 72px，背景 `#FFFFFF`，顶部 1px `#D3DEE6` 边框。1200px 容器内三列布局、列距 32px，每列包含等宽步骤编号（14px，信号橙）、标题（Space Grotesk 600，18px）与正文（15px，`#4E6272`）。移动端单列、行距 24px。
+   动效：三列以 0.08s 交错上浮淡入（仅一次），无其他动画。
+7. **行业应用（#industries）** — 区块眉标：「谁在委托我们」。H2：「专为看重数据的团队而设。」副标题：「四类典型任务，四条来自飞行日志的虚构实绩。」四张卡片：1）工程建设与土方（标签「进度追踪」）——「覆盖 14 个在建工地的双月进度网格，交付可逐帧拖动对比的延时影像。」2）能源与输电廊道（标签「热成像」）——「沿 60 km 输电廊道连续巡检，为每一档线路成对留存可见光与热成像图。」3）现代农业（标签「长势监测」）——「覆盖 3,000 亩流转农田的作物长势图，每季固定四次复飞。」4）海岸带与生态（标签「变化监测」）——「服务两项县级岸线监测计划的季度地形测绘，跨年度等高线精准套合。」每条实绩中的数字（`14`、`60 km`、`3,000`、`两项`）以信号橙高亮。
+   布局：上下内边距 104px，背景 `#F2F6F9`。头部左对齐、最大宽 620px、`margin-bottom: 48px`。2×2 卡片网格（间距 20px，900px 以下单列）。卡片背景 `#FFFFFF`、1px `#D3DEE6` 边框、圆角 14px、内边距 24px、左侧 3px 信号橙竖条（`border-left`），含标题（Space Grotesk 600，20px）、正文（15px，`#4E6272`）及右上角等宽 10px `#E3ECF2` 标签。
+   动效：卡片交错上浮淡入（仅一次）；悬停仅轻微加深边框，无位移。
+8. **项目画廊（#work）** — 区块眉标：「飞行日志精选」。H2：「六次任务，同一种光影。」副标题：「每一帧皆垂直俯拍，每一次飞行皆可量测。」六张图砖顺序（图片 | 纵横比 | 图注）：1）`hero-coast.webp` | 16:9 | 「浅滩河口 · 航测成图 · GSD 1.2 CM」；2）`svc-inspection.webp` | 4:3 | 「12 号光伏阵 · 巡检 · 2,400 帧」；3）`svc-mapping.webp` | 4:3 | 「条带农田 · 地形测绘 · 0.5 M 等高线」；4）`gallery-quarry.webp` | 4:3 | 「04 号矿坑 · 土方量测 · GSD 2.0 CM」；5）`svc-filming.webp` | 4:3 | 「松岭湖畔 · 航拍成片 · 4K60」；6）`gallery-harbor.webp` | 4:3 | 「西港码头 · 岸线变化 · 季度复飞」。图注格式为等宽 11px 大写：虚构项目名 · 交付类型 · 关键指标。
+   布局：上下内边距 104px，背景 `#FFFFFF`。头部左对齐。网格：>=1024px 为 3 列，以下（含 390px）为 2 列，间距 20px。每块图砖为 `figure`，图片圆角 10px、按条目设纵横比（16:9 或 4:3）、`object-fit: cover`、1px `#D3DEE6` 边框；图注置于图下，等宽 11px、`#8AA0AF`、`margin-top: 8px`，其中项目名使用 `#4E6272`。除前两张外其余图片均启用 `loading="lazy"`。为每张图片编写准确描述画面的 `alt` 文本（例如「辫状海岸河口垂直俯拍航拍图」）。
+   动效：图砖 0.05s 交错上浮淡入（仅一次）。悬停时图片在框内（`overflow: hidden`）放大 1 -> 1.04，图注项目名出现信号橙下划线。减弱动态效果下静止。
+9. **询价表单（#quote）** — 左栏：区块眉标「发起需求」。H2：「告诉我们场地情况。」正文（16px，`#4E6272`）：「发来项目概要——面积或里程、地形特征以及所需交付物。我们会在一个工作日内回复航线方案与明确日费报价，[DAY_RATE] 起。」联系信息块（等宽 13px）：`hello@` + `emailDomain`、公司虚构地址、「周一至周六，视气象条件执飞。」右栏表单字段（标签为等宽 11px 大写）：姓名（text，必填）、邮箱（email，必填）、公司/单位（text，选填）、所需服务（下拉选择：无人机巡检 / 航测与地形测绘 / 影视航拍与进度追踪）、场地规模（下拉选择：30 亩以下 / 30–300 亩 / 300 亩以上 / 线性廊道）、补充说明（textarea，占位符「地形条件、进场方式、截止日期——任何有用信息均可。」）。提交按钮：信号橙胶囊「发送需求概要」。提交成功后用确认面板替换表单：40px 柔橙浅底圆圈内含信号橙 `Check` 图标、标题「需求已收到」、文案「感谢来信——我们将在一个工作日内通过 `hello@` + `emailDomain` 回复航线方案与明确日费报价。」以及文字按钮「继续发送新需求」。校验提示：字段下方以信号橙显示行内提示「请填写此项」与「请输入有效的电子邮箱」，并设置 `aria-invalid`。
+   布局：上下内边距 104px，背景 `#F2F6F9`。两栏布局：文案占 5 列，表单占 7 列。表单卡片背景 `#FFFFFF`、1px `#D3DEE6` 边框、圆角 14px、内边距 28px；字段按 2 列网格排布（姓名+邮箱、公司+所需服务、场地规模通宽、补充说明通宽）；输入框白底、1px `#D3DEE6` 边框、圆角 8px、内边距 `12px 14px`、2px 信号橙聚焦环；下拉框样式一致并配下拉箭头。移动端单列，卡片置于文案下方。
+   动效：卡片上浮淡入（仅一次）。成功面板以 220ms 淡入并从 `scale 0.98` 过渡至 `1`。表单调用 `preventDefault` 仅切换本地状态，不向外发送任何请求。
+10. **页脚** — 左侧：品牌徽标 +「[BRAND] 航测」，一行简介「面向 [AUDIENCE] 的无人机巡检、航测成图与航拍服务。」（随变量同步改写），随后列出虚构地址与 `hello@` + `emailDomain`。三列链接：核心服务（无人机巡检、航测与成图、影视航拍 -> `#services`）、项目与工具（测绘图室 `#mapping`、项目画廊 `#work`、行业应用 `#industries`）、关于公司（关于我们、安全说明、联系我们 -> `#top`，联系我们为 `mailto:`）。底行左侧为「© 」+ `companyName`（不带年份、不带日期）；右侧为「服务条款」、「隐私政策」（`#top`）文字链接与一枚 36px Lucide `Mail` 图标按钮（`mailto:`）；若启用则附上可选 `[CREDIT]` 链接。
+   布局：内边距 `64px 0 36px`，背景 `#FFFFFF`，顶部 1px `#D3DEE6` 边框。1200px 容器内 12 列网格：品牌块占 5 列，三个链接列各占 2 列（列标题 Archivo 600 13px 大写、字距 0.08em、`#16242E`；链接 14px `#4E6272`，悬停 `#16242E`）。底行 `margin-top: 48px`、`padding-top: 20px`、顶部 1px `#D3DEE6` 边框、13px `#8AA0AF`、`flex justify-between`。移动端品牌块通宽、链接列排为 2 列网格、底行纵向堆叠。
+   动效：除链接颜色过渡外无其他动画。
 
-## 资源
+## 素材
+- image：六张为本设计专属生成的模板图片（由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发），风格高度统一：垂直俯拍航拍图、晴朗上午自然光、冷静自然影调、无人物、无可读文字与标志。请用 `curl -L -o` 逐一下载至 `public/images/` 并以 `'./images/<file>'` 引用：https://media.vibefather.ai/assets/6a046743-4fa8-4fa2-bd23-d0d4074eb7c6/hero-coast.webp -> `public/images/hero-coast.webp`（首屏背景与画廊第 1 项；`alt`「辫状海岸河口垂直俯拍航拍图」）；https://media.vibefather.ai/assets/6a046743-4fa8-4fa2-bd23-d0d4074eb7c6/svc-inspection.webp -> `public/images/svc-inspection.webp`（服务卡 01、画廊第 2 项；`alt`「整齐排布的光伏面板阵列垂直俯拍航拍图」）；https://media.vibefather.ai/assets/6a046743-4fa8-4fa2-bd23-d0d4074eb7c6/svc-mapping.webp -> `public/images/svc-mapping.webp`（服务卡 02、测绘滑块双层底图、画廊第 3 项；`alt`「条带状耕作农田垂直俯拍航拍图」）；https://media.vibefather.ai/assets/6a046743-4fa8-4fa2-bd23-d0d4074eb7c6/svc-filming.webp -> `public/images/svc-filming.webp`（服务卡 03、画廊第 5 项；`alt`「松林与湖泊交界处垂直俯拍航拍图」）；https://media.vibefather.ai/assets/6a046743-4fa8-4fa2-bd23-d0d4074eb7c6/gallery-quarry.webp -> `public/images/gallery-quarry.webp`（画廊第 4 项；`alt`「带碧绿积水的梯级矿坑垂直俯拍航拍图」）；https://media.vibefather.ai/assets/6a046743-4fa8-4fa2-bd23-d0d4074eb7c6/gallery-harbor.webp -> `public/images/gallery-harbor.webp`（画廊第 6 项；`alt`「带平行泊位的小型码头垂直俯拍航拍图」）。共计六个文件，请勿替换为其他图片。
+- image：纯代码绘制，无位图：品牌徽标与 `public/favicon.svg`（深墨圆、白色下降折线箭头、橙色航点圆点）、测绘滑块中的 Canvas 成图叠加层（网格、等高线、浅蓝着色、航线、角标——采用「测绘对比滑块」区块给出的确定性算法），以及所有界面标签。
+- icon：`lucide-react` (ISC)，按需引入：`ChevronDown`、`ChevronsLeftRight`、`Search`、`Map`、`Film`、`Timer`、`Check`、`Menu`、`X`、`Mail`、`ArrowRight`、`MapPin`。禁止使用品牌标志或 Simple Icons。
+- font：安装 `@fontsource-variable/space-grotesk`、`@fontsource-variable/archivo` 与 `@fontsource/ibm-plex-mono`（均为 OFL-1.1）并在 `src/fonts.ts` 中引入，由 Vite 将 woff2 文件打包进 `dist/`。
+- image：在项目根目录编写 `ASSETS.md`，以表格列出（路径、来源 URL、作者、许可证）：`public/images/` 下六张图片各占一行，附上对应的 `media.vibefather.ai` URL、作者「VibeFather」、许可证「Generated by VibeFather with qwen-image-3.0-pro, redistributable with this template」；三个 Fontsource 字体包（OFL-1.1，https://fontsource.org）与 `lucide-react`（Lucide contributors，ISC，https://lucide.dev）；并注明品牌徽标、favicon 与测绘叠加层均为本项目以代码绘制。
 
-- 图片：为本设计生成了六张模板图片（由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发），风格统一：俯视航拍照片，清晰的上午中段光线，冷色调自然调色，无人物，无可读文字，无标识。用 curl -L -o 将每张图片下载到 public/images/，并以 './images/<file>' 引用：https://media.vibefather.ai/assets/6a046743-4fa8-4fa2-bd23-d0d4074eb7c6/hero-coast.webp -> public/images/hero-coast.webp（hero 背景和画廊图块 1；alt 'Top-down aerial photo of a braided coastal estuary'）；https://media.vibefather.ai/assets/6a046743-4fa8-4fa2-bd23-d0d4074eb7c6/svc-inspection.webp -> public/images/svc-inspection.webp（服务卡片 01，画廊图块 2；alt 'Top-down aerial photo of a solar panel array in ordered rows'）；https://media.vibefather.ai/assets/6a046743-4fa8-4fa2-bd23-d0d4074eb7c6/svc-mapping.webp -> public/images/svc-mapping.webp（服务卡片 02，地图滑块的上下两层，画廊图块 3；alt 'Top-down aerial photo of striped plowed farmland'）；https://media.vibefather.ai/assets/6a046743-4fa8-4fa2-bd23-d0d4074eb7c6/svc-filming.webp -> public/images/svc-filming.webp（服务卡片 03，画廊图块 5；alt 'Top-down aerial photo of a pine forest meeting a lake'）；https://media.vibefather.ai/assets/6a046743-4fa8-4fa2-bd23-d0d4074eb7c6/gallery-quarry.webp -> public/images/gallery-quarry.webp（画廊图块 4；alt 'Top-down aerial photo of terraced quarry benches with turquoise water'）；https://media.vibefather.ai/assets/6a046743-4fa8-4fa2-bd23-d0d4074eb7c6/gallery-harbor.webp -> public/images/gallery-harbor.webp（画廊图块 6；alt 'Top-down aerial photo of a small harbor with parallel docks'）。共六个文件；不要替换为其他图片。
-- 图片：用代码绘制，不使用位图：logo 标记和 public/favicon.svg（墨色圆形、白色下降箭头、橙色航点圆点）、地图滑块中的测线扫描画布叠加层（网格、等高线、着色、飞行线、裁切标记——在 Map slider 部分中的种子算法），以及所有 UI 标签。
-- 图标：lucide-react（ISC），按图标逐个导入：ChevronDown、ChevronsLeftRight、Search、Map、Film、Timer、Check、Menu、X、Mail、ArrowRight、MapPin。不使用品牌 logo，不使用 Simple Icons。
-- 字体：安装 @fontsource-variable/space-grotesk、@fontsource-variable/archivo 和 @fontsource/ibm-plex-mono（均为 OFL-1.1），并在 src/fonts.ts 中导入它们。Vite 会将 woff2 文件打包进 dist/。
-- 图片：在项目根目录写入 ASSETS.md，包含一个表格（路径、来源 URL、作者、许可证）：public/images/ 中的每张图片占一行，附其 media.vibefather.ai URL，作者为 'VibeFather'，许可证为 'Generated by VibeFather with qwen-image-3.0-pro, redistributable with this template'；为三个 Fontsource 包（OFL-1.1，https://fontsource.org）和 lucide-react（Lucide contributors，ISC，https://lucide.dev）各写一行；再加一行说明 logo、favicon 和测线叠加层是为本项目用代码绘制的。
-
-## 不要做
-- 任何形式的后端都不要：不要服务器代码、API 路由、数据库、认证、邮件服务、分析或第三方 API。报价表单调用 preventDefault，只改变本地 UI 状态；不提交也不发送任何内容。
-- 不要真实的无人机制造商、运营商、监管机构或认证名称（不要制造商或机构商标，不要执照等级徽章或规则引用）；公司、项目、客户和飞行都是虚构的。
-- 文案或标签中不得出现任何空域、法规、认证或保险方面的声明。
-- 航拍照片中不得包含可识别的人物、可读文字、标牌、标识，也不得将地标用作品牌——只使用列出的六个文件，不得用图库照片或占位图服务补充。
-- 前后对比图是同一场景的两种处理方式，其中测绘一侧按所述在 canvas 中实时绘制；在滑块下方保留诚实的示例说明，绝不可将处理后的画面呈现为真实的客户交付成果。
-- 不要从 fonts.googleapis.com、fonts.gstatic.com、Adobe Fonts 或任何 CDN 加载字体。仅通过三个 Fontsource 包自托管。不要商业字体。
-- 不要 CDN 脚本或链接标签；每个脚本、样式、字体、图标和图像都安装或下载到项目中并打包进 dist/。运行时绝不要热链 media.vibefather.ai 的 URL；先下载它们。
-- 生产构建中不要 source map（build.sourcemap false），且 src/ 不会复制到 dist/。
-- 使用相对资源路径（Vite base './'，图像为 ./images/<file>）。内部链接是哈希锚点（#services、#mapping、#industries、#work、#quote、#top）或 ./index.html，绝不要裸目录或前导斜杠。
-- 网站上任何地方都不要出现日期或年份：不要版权年份，不要飞行日期，不要绑定到日历的季节。页脚版权行只包含 companyName。
-- 费率和指标是为虚构公司编造的示例值；不要将其呈现为市场数据或报价。
-- 滑块、视差或揭示效果不要使用 Aceternity UI、Tailwind Plus / Tailwind UI 或任何购买模板的代码或组件。按此处所述重新实现一切。
-- 尊重 prefers-reduced-motion：不要视差、提示扫过、缩放或揭示；直接操作（滑块拖动、表单）保持可用。
-- 在 HTML 元素上只对 transform 和 opacity 做动画；绝不要直接对 width、height、top 或 left 做动画。
-- 必须在 1440x900 和 390x844 下正常工作，零控制台错误且无水平滚动；移动端主视觉照片不得裁切标题。
-- 网站上任何地方都不要提及 VibeFather，除了可选的 [CREDIT] 页脚链接。
+## 禁忌事项
+- 不得包含任何形式的后端：无服务端代码、API 路由、数据库、鉴权、邮件服务、统计分析或第三方 API。询价表单仅调用 `preventDefault` 改变本地界面状态，不提交或发送任何数据。
+- 禁止出现真实无人机制造商、运营商、监管机构或资质认证名称（不得使用厂商或机构商标、执照等级徽章或法规条款）；公司、项目、客户与飞行记录均为虚构。
+- 文案与标签中禁止出现任何空域审批、法规、资质认证或保险理赔声明。
+- 航拍照片不得出现可识别人物、可读文字、标牌、Logo 或带品牌属性的标志性地标——请严格使用上述六个文件，不得以图库照片或占位图服务替代补充。
+- 测绘对比滑块必须是同一场景的两种处理方式，其中测绘侧由 Canvas 按规格实时绘制；保留画框下方的如实演示说明，绝不将演示处理图冒充为真实客户交付成果。
+- 禁止从 `fonts.googleapis.com`、`fonts.gstatic.com`、Adobe Fonts 或任何 CDN 加载字体；仅通过上述三个 Fontsource 包自托管，禁用商业字体。
+- 禁止任何 CDN `<script>` 或 `<link>` 标签；所有脚本、样式、字体、图标与图片必须预先安装或下载至项目并打包入 `dist/`。运行时绝不热链 `media.vibefather.ai` URL，必须先下载到本地。
+- 生产构建不输出 source map（`build.sourcemap: false`），且不得将 `src/` 复制进 `dist/`。
+- 统一使用相对资源路径（Vite `base: './'`，图片路径 `./images/<file>`）。站内链接仅限哈希锚点（`#services`、`#mapping`、`#industries`、`#work`、`#quote`、`#top`）或 `./index.html`，绝不使用裸目录或前导斜杠。
+- 站点任意位置不得出现具体日期或年份：无版权年份、无飞行日期、无绑定年份的季节描述。页脚版权行仅保留 `companyName`。
+- 报价与指标均为虚构公司的示例数值，不得表述为市场行情或正式报价承诺。
+- 滑块、视差与滚动显现不得借用 Aceternity UI、Tailwind Plus / Tailwind UI 或任何付费模板的代码或组件，须按本文档规范自行实现。
+- 严格尊重 `prefers-reduced-motion`：禁用视差、提示扫动、悬停缩放与显现动画；直接操控类交互（滑块拖拽、表单填写）保持可用。
+- HTML 元素动画仅限操作 `transform` 与 `opacity`，绝不直接对 `width`、`height`、`top` 或 `left` 做动画。
+- 在 1440×900 与 390×844 下均须零控制台报错且无横向滚动条；移动端首屏照片不得裁切遮挡主标题。
+- 除页脚可选的 `[CREDIT]` 链接外，站点任何位置不得提及 VibeFather。
 
 ---
-— Prompt by VibeFather · https://vibefather.ai/t/drone-services-company-website · CC BY-NC 4.0 (non-commercial; commercial use needs a VibeFather Pro license) · Request removal: https://vibefather.ai/takedown
+— Prompt by VibeFather · https://vibefather.ai/t/drone-services-company-website · CC BY-NC 4.0（非商业用途；商业使用需获得 VibeFather Pro 授权）· 申请下架：https://vibefather.ai/takedown

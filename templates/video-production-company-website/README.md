@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/video-production-company-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/video-production-company-website/a6af2d8b-246e-4ca8-be1e-7c2d5aa72d8a/webp.e38a87199b.webp" width="100%" alt="Video Production Company Website — Cinematic Studio Website with Project Filters built by MiniMax M4, GLM-5.4, Kimi K3.1 Pro and DeepSeek V4.1 Flash"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/video-production-company-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/video-production-company-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 Video Production Company Website is a multi-page portfolio for studios that want the work to lead and the inquiry process to feel straightforward. It suits commercial directors, small production companies, documentary teams, event filmmakers, and post-production studios. The structure moves from a full-screen reel to selected projects, services, production approach, and a detailed brief, with a separate work archive and query-driven case studies.
 

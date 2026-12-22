@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/artisanal-sourdough-bakery-mill-house?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/artisanal-sourdough-bakery-mill-house/9659af5d-7892-4ce7-89d1-80b1db2a786d/webp.864f42461e.webp" width="100%" alt="Artisanal Sourdough Bakery Mill House — Editorial Stone-Milled Sourdough Bakery Site built by GPT-6.2 Sol and Gemini 4 Neon"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/artisanal-sourdough-bakery-mill-house?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/artisanal-sourdough-bakery-mill-house?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A warm sunlit editorial website for a heritage stone-milled grain sourdough bakery and morning bakehouse. Anchored by 4 cohesive daylight photographs (blistered country sourdough crumb, heritage wheat sheaves beside stone mill and levain jars, sunlit limestone bakery counter, laminated morning pastries) in Flour Linen, Crust Terracotta, Stone-Mill Charcoal, Heritage Wheat Gold, and Rye Sage, it features an interactive Hourly Fresh-Out-of-the-Oven Bake Schedule, a Heritage Grain & Hydration Explorer, and an interactive Morning Pickup & Cafe Wholesale Box Builder persisted in localStorage.
 

@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/personal-chef-service-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/personal-chef-service-website/bd5566ab-41a5-42a2-b9bd-7e9ceb2fc98f/webp.78363c27a5.webp" width="100%" alt="Personal Chef Service Website — Personal Chef with Price Calculator built by DeepSeek V4.1 Flash and GLM-5.3"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/personal-chef-service-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/personal-chef-service-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 Personal Chef Service Website is an intimate, candlelit template for an invented private chef. The first screen anchors on a moody macro of a plated dish in candlelight, the chef's name set in an elegant serif, and one quiet promise — then the page walks a client through everything they need to book: sample menus, how a dinner actually runs, what kinds of gatherings work, and what it costs.
 

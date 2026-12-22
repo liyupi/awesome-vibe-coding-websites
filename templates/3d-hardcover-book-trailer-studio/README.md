@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/3d-hardcover-book-trailer-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-hardcover-book-trailer-studio/32cd47c6-f43a-410f-a566-05d6d6019a4b/webp.3d43e35956.webp" width="100%" alt="3D Hardcover Book Trailer Studio — 3D Hardcover Book Trailer &amp; Mockup Studio built by GPT-6.3 Astra"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-hardcover-book-trailer-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-hardcover-book-trailer-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A luxury Three.js 3D book trailer and editorial mockup studio for authors, design studios, and independent publishers. Customize an embossed cloth-bound hardcover monograph staged on a sunlit architectural travertine plinth—editing cover titles, author credits, linen cloth hues, and metallic gold, silver, or copper foil stamping in real time—then direct an eighteen-second commercial trailer where the cover lifts smoothly open and realistically curved 3D interior pages turn across custom editorial spreads to tactile paper-rustle and warm piano audio, exporting playable WebM trailers or 2x studio mockup PNGs.
 

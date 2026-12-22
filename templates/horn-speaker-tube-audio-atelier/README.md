@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/horn-speaker-tube-audio-atelier?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/horn-speaker-tube-audio-atelier/0a480d8f-50b4-4384-8271-dd8e69da4f41/webp.d63b05720a.webp" width="100%" alt="Horn Speaker &amp; Tube Audio Atelier — Bespoke Acoustic Horn Loudspeaker &amp; 300B Tube Amplifier Website built by MiniMax M4, GLM-5.4, GPT-6.2 Sol and Kimi K3.1 Pro"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/horn-speaker-tube-audio-atelier?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/horn-speaker-tube-audio-atelier?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A hushed Monocle and Architectural Digest flagship for a fictional Japanese-Danish acoustic craft atelier building hand-laminated Baltic birch tractrix horn loudspeakers and single-ended 300B vacuum-tube amplifiers. Grounded in smoked walnut dark, unbleached cedar cream, 300B triode amber, and brushed champagne brass, the site pairs six warm audiophile photographs with a signature interactive Listening Room Acoustics & Tube Pairing Configurator (adjusting room area 18–65 m², horn architecture, vacuum-tube topology, and timber veneer while dynamically plotting a live SVG 28Hz–22kHz frequency-response & dispersion curve saved to localStorage).
 

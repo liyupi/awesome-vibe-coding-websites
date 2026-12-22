@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/bento-grid-saas-landing-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/bento-grid-saas-landing-page/83055d14-8919-423e-a3c8-8dbca3b1f008/webp.6ada78aae7.webp" width="100%" alt="Bento Grid SaaS Landing Page — Light Warm-Neutral SaaS Landing Page with Interactive Bento Grid built by Gemini 4 Carbon and Claude Opus 5.5"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/bento-grid-saas-landing-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/bento-grid-saas-landing-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 Oatmeal is a single-page SaaS homepage built around a bento feature grid where the tiles actually do things. It is set on a cream background with white cards, ink text and one burnt-orange accent. The default content is for an invented team analytics product, so the tiles show counters, charts and settings: a large live-pulse chart with range tabs and a hover crosshair, numbers that count up when they scroll into view, a goal ring, a bar chart with tooltips, toggles you can switch, and a fake command palette. The palette opens with Cmd or Ctrl+K, filters a hardcoded list and works with the keyboard.
 

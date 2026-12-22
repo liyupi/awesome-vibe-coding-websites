@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/saas-product-walkthrough-video-maker?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/saas-product-walkthrough-video-maker/fd9700a4-12ed-44f8-9526-2db3225b3966/webp.5d2901ae6a.webp" width="100%" alt="SaaS Product Walkthrough Video Maker — SaaS Launch Demo &amp; Smart-Zoom Video Maker built by GPT-6.3 Astra"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/saas-product-walkthrough-video-maker?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/saas-product-walkthrough-video-maker?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A screen-studio-caliber SaaS product launch and feature walkthrough video maker running completely in the browser. Preloaded with four animated product demo stories—AI Workspace Command Flow, Analytics Dashboard Deep-Dive, Billing & Conversion Upgrade, and Developer Deploy Pipeline—creators drop zoom-pan focus keyframes and cursor click waypoints onto live interactive SaaS mockups or uploaded product screenshots. Features buttery spring-damped cursor motion, concentric click ripples, dynamic 2.2× smart camera zoom with subtle 3D tilt, animated feature caption pills, curated editorial and mesh studio backdrops, crisp Web Audio click and whoosh foley, and genuine 60fps WebM video and 2x keyframe PNG exports offline.
 

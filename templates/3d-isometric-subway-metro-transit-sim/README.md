@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/3d-isometric-subway-metro-transit-sim?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-isometric-subway-metro-transit-sim/c4e337d2-e805-4611-9d48-368bc5fc1b6e/webp.926197af1b.webp" width="100%" alt="3D Isometric Subway Metro Transit Sim — 3D Isometric Metro Transit Network Sim built by GPT-6.3 Astra"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-isometric-subway-metro-transit-sim?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-isometric-subway-metro-transit-sim?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 An irresistibly tactile Three.js 3D isometric city transit network designer and real-time commuter flow simulator. Route four color-coded elevated and river-crossing metro lines across procedural downtown skylines, parks, and bridges, dispatch articulated glowing three-car trains, and manage live commuter boarding, multi-line transfers, and Rush-Hour congestion surges across three distinct city maps. Switch seamlessly from daylight to illuminated twilight transit with authentic station arrival chimes, inspect live ridership and headway telemetry, and export 20-second aerial WebM flyovers or crisp Swiss schematic SVG transit maps.
 

@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/specialty-fragrance-maison-launch-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/specialty-fragrance-maison-launch-deck/0e654781-3881-4839-858f-dac9992a482d/webp.91d0afc7c1.webp" width="100%" alt="Specialty Fragrance Maison Launch Deck — Real-Photo 16:9 Luxury Fragrance Brand Deck built by GLM-5.4 and Gemini 4 Neon"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/specialty-fragrance-maison-launch-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/specialty-fragrance-maison-launch-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A 10-slide 16:9 luxury fragrance maison launch and flagship retail expansion presentation. Anchored by 4 cohesive gallery-grade studio photographs (sculptural fluted glass perfume flacon in raking sunlight, raw botanical resin & bergamot still life, limestone flagship boutique counter, frosted apothecary scent organ) styled in Limestone Chalk, Obsidian Flacon, Amber Resin, and Deep Cypress, it pairs haute-parfumerie visual restraint with an interactive Olfactory Pyramid Note Explorer, a live Flagship vs Wholesale Gross Margin Simulator, full keyboard controls, speaker notes timer, overview grid, fullscreen mode, and single-slide-per-page PDF export.
 

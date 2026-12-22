@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/ai-biotech-drug-discovery-pitch-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/ai-biotech-drug-discovery-pitch-deck/a80095b3-0d44-4d7c-872d-aa7e3ddb740b/webp.975d2b87f0.webp" width="100%" alt="AI Biotech Drug Discovery Pitch Deck — Interactive 16:9 AI Biotech Investor Deck built by MiniMax M4 and Gemini 4 Neon"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/ai-biotech-drug-discovery-pitch-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/ai-biotech-drug-discovery-pitch-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A 10-slide 16:9 Series A/B investor pitch deck crafted for generative protein-engineering and computational drug discovery companies. Styled in an authoritative clinical light palette of Alabaster Lab, Deep Genomics Indigo, Bio-Teal, and Coral Assay, it pairs clean scientific typography with three genuinely interactive slides — an SVG Protein-Ligand Binding Affinity Explorer, a clickable Clinical Pipeline Stage-Gate Tracker, and a live Target-to-IND Capital Efficiency Simulator — plus full keyboard navigation, overview grid, speaker notes with timer, fullscreen toggle, and 16:9 Print-to-PDF export.
 

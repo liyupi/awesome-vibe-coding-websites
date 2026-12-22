@@ -1,131 +1,132 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
 # 自助仓储设施网站
 
-完全按照以下描述构建此网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
+请严格按照以下说明构建本网站。将 [VARIABLES] 替换为你自己的值，其余所有内容保持不变。
 
 ## 简介
-为 [BRAND] 打造一个单页网站。[BRAND] 是由经理 [FOUNDER] 在 [CITY] 经营的自助仓储设施，营业时间为 [EXPERIENCE]。页面以按比例绘制的尺寸指南开场（选择你要存放的物品，即可看到用箱体轮廓绘制的单元以及推荐尺寸），随后是可筛选的单元网格、三步预订流程（采用相对入住时间且无需付款）、具体的安全与出入事实、用品商店预告、手绘位置地图和评价。大胆的皇家蓝（royal blue）与向日葵黄（sunflower）配白色；走廊和卷帘门的明亮照片，无可读标识。所有单元、价格和评价均为虚构的示例数据。
+为 [BRAND] 构建一个单页网站，这是一家位于 [CITY]、由经理 [FOUNDER] 运营、已开业 [EXPERIENCE] 的自助仓储设施。页面开篇提供按比例绘制的仓型尺码指南（选择你要存放的物品，即可看到带有纸箱轮廓的仓间平面图及推荐尺寸），随后是可筛选的仓间列表、采用相对入住时间且无需付款的三步预订流程、具体的安防与出入说明、搬家耗材店预告、手绘位置地图以及用户评价。整体采用白底配皇家蓝与向日葵黄的大胆配色；配图选用明亮的走廊与卷帘门实景照片，不含任何可读标识。所有仓间、价格与评价均为虚构示例数据。
 
-- 受众：主要：[CITY] 周边正在比较仓储方案的租户、搬家人士和小企业主——他们不确定自己需要多大尺寸，并且担心在看到单元之前就要付款。次要：房车/船只仓储和邮箱业务，用于改编单元表格。
-- 目标：让访客从“我到底需要多大尺寸”转变为持有预订：在一个屏幕内以视觉方式回答尺寸问题，展示感觉真实的月租价格和可用性，然后让他们无需付款即可保留一个单元。
-- 语气：欢快的柜台英语——平实、有帮助、对搬家的混乱略带幽默。数字清晰可见，没有小字陷阱。
+- 目标受众：核心受众为 [CITY] 周边正在比选仓储空间的租客、搬家者和小企业主——他们不确定自己需要多大尺寸，也顾虑在看到仓间之前就付款。次要受众为可复用该仓间列表的房车/游艇寄存和信箱服务商家。
+- 目标：引导访客从「我到底需要多大的仓」顺畅完成仓间预留：在一屏内直观解答尺寸疑问，展示真实感十足的月租价格与空仓情况，并支持免付款锁定仓间。
+- 语气风格：亲切明快的前台口吻——平实、乐于助人，对搬家的兵荒马乱带点温和幽默。数字公开透明，没有藏在小字里的套路。
 
 ## 技术栈
 - 框架：Vite 6 + React 18 + TypeScript
 - 样式：Tailwind CSS 3.4
-- 库：react（MIT）、react-dom（MIT）、vite（MIT）、typescript（Apache-2.0）、tailwindcss（MIT）、motion（MIT）、lucide-react（ISC）、@fontsource/sora（OFL-1.1）
-- 构建：`npm run build` → `dist/` 中的静态文件。无后端、无服务器代码、无外部 API。
-- 设置：
-  - 创建一个 Vite 6 + React 18 + TypeScript 项目，base 为 './'，build.outDir 为 'dist'，build.sourcemap: false。无路由、无后端、无服务器代码。
-  - 安装 Tailwind CSS 3.4 及 PostCSS 和 Autoprefixer。使用下方精确的调色板扩展主题，fontFamily.display 和 fontFamily.body 均为 'Sora'。
-  - 通过 @fontsource/sora 自托管 Sora 字重 400、600、700、800，在 src/main.tsx 中导入。绝不从 CDN 加载字体。
-  - 使用来自 'motion/react' 的 Motion（motion、useInView、useReducedMotion）实现显现效果、尺寸指南绘制和预订步骤器；每个动画都以 useReducedMotion() 为条件。
-  - 将所有文案和数据保留在 src/content.ts 中：品牌字符串、主视觉文案、尺寸指南预设（标签、单位尺寸、带英尺占位面积的物品、适配结论）、单元类型（id、尺寸、尺寸标注、平方英尺、月价、气候、直入、备注、样本可用性）、安保项目、用品项目、路线文字、评价、预订文案。当变量值变化时，在那里重写依赖的文案，并从 [BRAND] 和 [PHONE] 派生存储键和 tel: 链接，确保不残留默认品牌痕迹。
-  - 尺寸指南，精确要求：每个预设使用一个 22 px 每英尺的 SVG 比例；单元轮廓绘制为蓝色矩形并带有尺寸标注（例如 10×20）；内部物品为圆角向日葵色调矩形，带有 12px 标签——Studio 5×10：大号床垫 5×7、6 个箱子 2×2、自行车 6×2（适配：'snug but honest'）；1-bed 10×10：床垫 5×7、沙发 7×3、餐桌椅套装 6×4、10 个箱子（适配：'room to spare'）；2-bed home 10×20：以上所有加上洗衣机和烘干机各 3×3、20 个箱子、梳妆台 4×2（适配：'the garage, relocated'）；Garage/stock 10×30：两个托盘 4×4、货架排 10×1.5、工作台 6×2、30 个箱子（适配：'a small warehouse'）。物品在轮廓之后以 120ms 交错绘制；推荐尺寸徽章（向日葵色标签）和适配结论最后出现，带有 'See 10×20 units →' 链接，该链接将网格筛选到该尺寸。
-  - 单元网格，精确九个单元：5×5 $39 室内；5×10 $62 室内；5×10 $78 气候控制；10×10 $98 室内；10×10 $124 气候控制；10×15 $139 直入；10×20 $176 直入；10×20 $215 气候控制；10×30 $248 直入。筛选器：尺寸标签（Small ≤5×10 / Medium 10×10–10×15 / Large 10×20 / XL 10×30）、气候控制开关、直入开关、最高价格滑块 $30–$260；实时结果计数（'7 of 9 units'）；按价格从低到高或从高到低排序；任何激活的筛选器显示 'Clear filters' 标签；零结果状态显示清除标签，绝不显示空页面。每张卡片：尺寸标注使用 Sora 700、平方英尺、月价大号显示、Climate / Drive-up 标签、可用性标签（'3 open' / 'Waitlist'）、向日葵色 'Reserve' 按钮。
-  - 预订流程，精确要求：第 1 步显示所选单元（如果从导航进入则为 'first available 10×10'）及月度总计；第 2 步入住时间标签——'As soon as possible' / 'In 2–4 weeks' / 'Next month' / 'Just pricing for now'（最后一个将 CTA 切换为 'Ask a question' 行为，但保持本地）；第 3 步姓名、电话、邮箱，带内联验证，然后成功：一个类似 'RSV-8241' 的代码，使用 Sora 800，'Held for 48 hours — the manager calls to confirm. No payment is taken in this demo; this reservation lives in this browser only.' 将预订持久化到 localStorage 中的 [BRAND_SLUG]-reservation。
-  - 将位置绘制为内联 SVG 地图：设施区块为皇家蓝，带有卷帘门刻度线、通道、两个虚构地标标注（'Route 9 interchange'、'the grain elevator'）以及虚线接近路径；旁边的驾驶文案：'From the Route 9 interchange, two lights past the grain elevator, turn into the blue row — the office is the second door.' 15 英尺卡车说明：'Drive-up lanes fit a 15-foot box truck with room to drop ramp.'
-  - 仅使用这些 lucide-react 图标：Phone、Box、Boxes、Warehouse、Thermometer、Truck、Camera、Lightbulb、Clock、ShieldCheck、KeyRound、MapPin、ChevronRight、ChevronLeft、ArrowRight、Menu、X、CheckCircle2、Star、Lock、CalendarCheck、Search。
-  - 将尺寸指南选择和预订持久化到 localStorage，以 [BRAND_SLUG] 为命名空间；验证恢复的 JSON，并从格式错误的数据中静默恢复。
-  - 在构建前将六张生成的照片下载到 Assets 中列出的精确公共路径。在项目根目录创建 ASSETS.md，列出每个文件的路径、源 URL、作者或生成器以及许可证。
-  - 一个纯 <title> 为 [BRAND] 和一个 favicon（带有向日葵卷帘门标记的皇家蓝方块）就足够了；不需要 meta 描述、Open Graph 标签、JSON-LD 或站点地图。
+- 依赖库：react (MIT), react-dom (MIT), vite (MIT), typescript (Apache-2.0), tailwindcss (MIT), motion (MIT), lucide-react (ISC), @fontsource/sora (OFL-1.1)
+- 构建：`npm run build` → 输出静态文件到 `dist/`。无后端、无服务端代码、无外部 API。
+- 配置要点：
+  - 创建一个 Vite 6 + React 18 + TypeScript 项目，配置 `base: './'`、`build.outDir: 'dist'`、`build.sourcemap: false`。不使用路由、无后端、无服务端代码。
+  - 安装 Tailwind CSS 3.4 及 PostCSS 与 Autoprefixer。在主题中精确扩展下方色板，并将 `fontFamily.display` 与 `fontFamily.body` 均设为 `'Sora'`。
+  - 通过 `@fontsource/sora` 自托管 Sora 字体的 400、600、700、800 字重，并在 `src/main.tsx` 中引入。严禁通过 CDN 加载字体。
+  - 使用来自 `'motion/react'` 的 Motion（`motion`、`useInView`、`useReducedMotion`）实现入场显现、尺码指南绘制和预订步骤条动效；所有动画都必须受 `useReducedMotion()` 控制。
+  - 将全部文案和数据集中存放在 `src/content.ts` 中：品牌文案、首屏文案、尺码指南预设（标签、仓间尺寸、以英尺计的物品占地尺寸、空间贴合评语）、仓间类型（id、尺寸、规格、面积平方英尺、月租价格、是否恒温、是否直达车库、备注、示例空仓数）、安防条目、搬家耗材条目、路线说明文字、评价及预订文案。当变量值改变时，在 `src/content.ts` 中同步重写相关文案，并根据 [BRAND] 和 [PHONE] 派生存储键名和 `tel:` 链接，确保不残留默认品牌痕迹。
+  - 尺码指南精确规格：所有预设统一采用每英尺 22 px 的单一 SVG 比例尺；仓间轮廓绘制为蓝色矩形并附带尺寸标注（例如 `10×20`）；内部物品以向日葵黄浅底圆角矩形呈现并配 12px 标签——「单间公寓 5×10」：标准双人床垫 5×7、6 个纸箱 2×2、自行车 6×2（评语：「紧凑但实在」）；「一居室 10×10」：床垫 5×7、沙发 7×3、餐桌椅组 6×4、10 个纸箱（评语：「富余有空间」）；「两居室住宅 10×20」：包含上述全部物品，外加洗衣机/烘干机各 3×3、20 个纸箱、五斗柜 4×2（评语：「整间车库原地搬家」）；「车库/商铺库存 10×30」：两块托盘 4×4、一整排货架 10×1.5、工作台 6×2、30 个纸箱（评语：「小型仓库级别」）。物品在轮廓画完后以 120ms 错峰依次绘入；推荐尺寸徽章（向日葵黄标签）与空间评语最后出现，并附带一个「查看 10×20 仓间 →」链接，点击即可将下方列表筛选到对应尺寸。
+  - 仓间列表精确包含九个仓间：5×5 $39 室内仓；5×10 $62 室内仓；5×10 $78 恒温仓；10×10 $98 室内仓；10×10 $124 恒温仓；10×15 $139 车行直达仓；10×20 $176 车行直达仓；10×20 $215 恒温仓；10×30 $248 车行直达仓。筛选器包括：尺寸标签（小型 ≤5×10 / 中型 10×10–10×15 / 大型 10×20 / 超大型 10×30）、恒温开关、车行直达开关、最高月租滑块 $30–$260；实时结果计数（「显示 7 / 9 个仓间」）；支持按价格从低到高或从高到低排序；只要有任何筛选生效就显示「清除筛选」标签；无匹配结果状态必须显示清除筛选标签，绝不留白。每张卡片包含：Sora 700 规格尺寸、面积平方英尺、醒目月租价格、「恒温」/「车行直达」标签、空仓状态标签（「剩 3 间」/「候补」）、向日葵黄「预订」按钮。
+  - 预订流程精确规格：第 1 步展示已选仓间（若从顶部导航进入则默认「首个可用 10×10」）及首月合计；第 2 步为入住时间选项标签——「尽快入住」/「2–4 周内」/「下个月」/「暂时先问价」（选择最后一项时提交按钮行为切换为「提交咨询」，但仍保持本地处理）；第 3 步为姓名、电话、邮箱及行内校验，提交后展示成功页：Sora 800 展示类似「RSV-8241」的预留编号，提示「为您保留 48 小时——经理将致电确认。本演示不收取任何费用；此预订记录仅保存在当前浏览器中。」并将预订信息持久化到 `localStorage` 的 `[BRAND_SLUG]-reservation` 键下。
+  - 使用内联 SVG 绘制位置地图：皇家蓝色设施区块并带卷帘门刻度线、通往设施的辅路、两个虚构地标标注（「9 号公路立交」、「谷物筒仓」）以及虚线行车路线；旁边配路线文字：「从 9 号公路立交出发，过谷物筒仓后再过两个红绿灯，拐进蓝色仓房排——办公室在第二扇门。」并附 15 英尺厢式货车提示：「车行直达通道可轻松驶入 15 英尺厢式货车，并留有放下尾板的空间。」
+  - 仅使用以下 `lucide-react` 图标：Phone, Box, Boxes, Warehouse, Thermometer, Truck, Camera, Lightbulb, Clock, ShieldCheck, KeyRound, MapPin, ChevronRight, ChevronLeft, ArrowRight, Menu, X, CheckCircle2, Star, Lock, CalendarCheck, Search。
+  - 将尺码指南的选择和预订记录持久化至 `localStorage`，使用 `[BRAND_SLUG]` 作为命名空间前缀；读取时校验 JSON 格式，数据损坏时静默恢复。
+  - 构建前将「素材」中列出的六张生成图片下载到对应的 `public` 路径。在项目根目录创建 `ASSETS.md`，列出每个文件的路径、来源 URL、作者或生成工具以及许可证。
+  - 使用简洁的 `<title>`（即 [BRAND]）和 favicon（皇家蓝方块配向日葵黄卷帘门图标）即可；无需 meta descriptions、Open Graph 标签、JSON-LD 或站点地图。
 
 ## 变量
-- [BRAND] — 设施名称（默认："Storewell Self Storage"）。虚构的设施名称；代码中会据此派生出一个卷帘门标志图形。
-- [CITY] — 城市（默认："Lakemont"）。设施所在地；出现在首屏、地图标注、路线指引和页脚中。
-- [FOUNDER] — 经理（默认："Rosa Whitcomb"）。虚构的现场经理，在首屏和预订文案中署名。
-- [PHONE] — 电话（默认："(555) 388-2040"）。办公室电话；以 tel: 链接形式呈现，仅保留数字。
-- [EXPERIENCE] — 营业年数（默认："9 years"）。类似 '9 years' 的简短短语；用于首屏和评价文案。
-- [CREDIT] — 在页脚保留一个小型 "Template by VibeFather" 链接，指向 https://vibefather.ai/t/self-storage-facility-website（默认：是；删除此行即可移除）
+- [BRAND] — 仓储设施名称（默认值："安存自助仓"）。虚构设施名称；代码中会基于此名称生成卷帘门图形标志。
+- [CITY] — 城市（默认值："湖山城"）。设施所在城市；用于首屏、地图标注、路线指引和页脚。
+- [FOUNDER] — 站点经理（默认值："罗莎·惠特科姆"）。虚构的站点经理姓名，用于首屏与预订确认文案。
+- [PHONE] — 联系电话（默认值："(555) 388-2040"）。办公室电话；作为 `tel:` 链接时仅保留数字。
+- [EXPERIENCE] — 开业年限（默认值："9 年"）。简短词组，如「9 年」；用于首屏和评价文案。
+- [CREDIT] — 在页脚保留一个指向 https://vibefather.ai/t/self-storage-facility-website 的小号 "Template by VibeFather" 链接（默认值：yes；删除此行即可移除）
 
-页面与区块（Pages & Sections）下的文案是按默认值撰写的。如果你的取值不同，请为它们重写每一个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块作为键，以便日后无需改动组件即可替换内容。
+「页面与区块」中的文案均按默认值编写。如果你的变量值不同，请按相同长度、语气和结构重写每一处标题、段落、标签和图片描述；布局、色彩、字体和动效保持不变。
+请将全部文案、图片路径与链接集中保存在单一内容文件中（例如 `src/content.ts`），按区块键值组织，便于日后无需修改组件即可替换内容。
 
-## 设计
-### 颜色
-- 皇家蓝（Royal blue）`#2445FF` — 品牌色：页眉、链接、单元轮廓、地图填充
-- 深蓝（Blue deep）`#1A35CC` — 页脚底色和深色面板
-- 向日葵黄（Sunflower）`#FFC83D` — CTA、徽章、高亮、尺寸指南中的物品矩形
-- 向日葵浅色调（Sunflower tint）`#FFF3D4` — 标签片、注释、选中状态
-- 云白（Cloud）`#F5F7FB` — 浅色区块底色
-- 白色（White）`#FFFFFF` — 卡片和面板
-- 墨色（Ink）`#161B2C` — 浅色背景上的标题和正文
-- 钢灰（Steel）`#5A6377` — 次要文本
-- 细线色（Hairline）`#E2E6EF` — 细线分隔和卡片边框
+## 设计规范
+### 色彩
+- 皇家蓝 `#2445FF` — 品牌主色：页头、链接、仓间轮廓、地图填充
+- 深海蓝 `#1A35CC` — 页脚背景与深色面板
+- 向日葵黄 `#FFC83D` — 主按钮 CTA、徽章、高亮重点、尺码指南中的物品矩形
+- 浅向日葵黄 `#FFF3D4` — 标签芯片、提示条、选中状态
+- 云白 `#F5F7FB` — 浅色区块背景
+- 纯白 `#FFFFFF` — 卡片与面板
+- 墨黑 `#161B2C` — 浅底上的标题与正文
+- 钢灰 `#5A6377` — 次要文字
+- 细线灰 `#E2E6EF` — 分隔细线与卡片边框
 
-### 字体排印
-- 展示字体和正文字体：全部使用：Sora（OFL），字重 400/600/700/800
+### 字体排版
+- 标题与正文（全站通用）：Sora (OFL)，字重 400/600/700/800
 
 ### 布局与动效
-- 间距：区块之间桌面端间隔 92px / 移动端 64px；区块标题使用 13px 字距的皇家蓝眉题，下方是 Sora 800 标题，字号为 clamp(28px, 3.2vw, 44px)；卡片内边距 26px，间隙 22px。
-- 圆角：友好的仓储风格：卡片 14px，标签片和输入框 10px，胶囊形 CTA；照片 14px。
-- 动效：通过 useInView 实现淡入上升显现（14px，500ms，60ms 交错），仅触发一次。
-- 动效：尺寸指南中的物品在轮廓之后以 120ms 交错绘制进入，徽章和结论最后出现；网格卡片以 40ms 交错。
-- 动效：预订步骤条在步骤之间以 220ms 滑动；保留的取件码在成功时以 1.1× 弹出。
-- 动效：所有动效在 prefers-reduced-motion 下立即禁用；无视差、无滚动劫持、无自动播放媒体。
-- 图像：来自同一次拍摄的明亮、干净的设施摄影：一条光线充足的室内卷帘门走廊、一个整齐堆放着箱子的小单元、一个敞开的直入式单元内有家具、一堆用品、黄昏时的入口，以及从外部拍摄的设施排房——没有人、没有可读的单元编号或标牌、没有带车牌的车辆。
+- 间距：区块间距桌面端 92px / 移动端 64px；区块头部采用 13px 宽字距皇家蓝眉标，下方搭配 `clamp(28px, 3.2vw, 44px)` 的 Sora 800 标题；卡片内边距 26px，卡片间距 22px。
+- 圆角：友好仓储风格：卡片 14px，标签与输入框 10px，胶囊形 CTA 按钮；图片圆角 14px。
+- 动效：借助 `useInView`（仅触发一次）实现淡入上浮显现（14px、500ms、60ms 错峰）。
+- 动效：尺码指南中的物品在轮廓线绘完后以 120ms 错峰绘入，推荐徽章和评语最后显现；列表卡片错峰 40ms。
+- 动效：预订步骤条在各步骤间滑动切换（220ms）；提交成功后预留编号放大至 1.1× 弹出。
+- 动效：开启 `prefers-reduced-motion` 时所有动效立即关闭；禁用视差、滚动劫持和自动播放媒体。
+- 图像风格：同一组实拍风格的明亮整洁仓储摄影：灯光充足的室内卷帘门走廊、整齐码放搬家纸箱的小型仓间、敞开且摆有家具的车行直达仓、搬家耗材堆叠、黄昏时分的设施入口以及户外仓储排房——画面中不含人物、无可读仓号或标牌、无带车牌的车辆。
 
 ## 页面与区块
-### [BRAND] — [CITY] 的自助仓储（`index.html`）
-1. **页眉与首屏** — 页眉（白色 94% 不透明度，背景模糊，72px）：卷帘门标志图形（宝蓝色方块配向日葵色门线）+ [BRAND]，Sora 800 18px；导航锚点：尺寸指南、单元、预订、安保、到访；右侧：电话胶囊 Phone 图标 + [PHONE]（tel:）和向日葵色胶囊按钮 'Reserve a unit'。390px 宽度下：标志图形 + 名称、电话图标按钮、菜单按钮排成一行；锚点收进白色下拉菜单。首屏：云朵底色；左侧文案（第 1–6 列）：眉标宝蓝色 'SELF STORAGE — [CITY], OFF ROUTE 9'；H1 Sora 800 墨色 'The garage called. It wants the house back.'；段落钢灰色 16px '[FOUNDER] runs 340 units, sweeps the corridors daily, and answers the phone before the third ring — [EXPERIENCE] of keeping [CITY]'s extras dry, lit and behind a coded gate.'；向日葵色胶囊按钮 'Find my size'（锚点至尺寸指南）和蓝色描边胶囊按钮 'See units & prices'（锚点）；标签：'No payment to reserve' · 'Gate 6a–10p daily' · 'Month-to-month'。右侧（第 7–12 列）：走廊照片，14px 边框，4:3 比例，左下角叠一张浮动白色卡片：Boxes 图标、'340 units · 9 sizes'、Sora 800 宝蓝色 'From $39/mo'、12px 钢灰色 'Sample availability shown.'
-   布局：12 列网格；浮动卡片偏移 -18px；移动端先文案后照片。
-   动效：照片从 1.03 缩放归位；文案上移 14px，错峰 70ms；价格数字滚动一次。
-2. **尺寸指南** — 白色区块，标志性区块。眉标 'WHAT SIZE DO I NEED?'（宝蓝色）；标题 'Drawn to scale, not to guesswork.' 四个预设胶囊（Studio apartment / 1-bedroom / 2-bedroom home / Garage & business stock）；SVG 面板（云朵底色，14px 圆角）按同一比例绘制所选单元——宝蓝色轮廓配尺寸标注，向日葵色浅底物品矩形配标签（queen mattress、sofa、washer、boxes…），错峰 120ms 动画进入；最后出现向日葵色徽章 'Recommended: 10×20' 和 Sora 700 墨色的适配结论（'The garage, relocated.'），随后是蓝色链接 'See 10×20 units →'，点击后筛选并滚动到网格。13px 钢灰色注释：'One scale for every preset — 22 pixels to the foot, so compare honestly.'
-   布局：胶囊在面板上方，通栏；面板最大宽度 900px 居中，最小高度 380px；移动端 SVG 等比缩小，标签最小 11px。
-   动效：轮廓绘制 400ms，物品错峰 120ms，徽章和结论最后上移 12px；切换预设时重播整个序列。
-3. **单元网格** — 云朵色区块。眉标 'UNITS & PRICES'（宝蓝色）；标题 'Nine sizes, every number visible.' 筛选栏（白色面板）：尺寸胶囊（Small / Medium / Large / XL）、'Climate control' 和 'Drive-up access' 开关、最高月价滑块 $30–$260、排序下拉（默认 Price low→high，high→low）；实时计数 '9 of 9 units'；激活时出现 'Clear filters' 胶囊。九张单元卡片（白色，14px 圆角，细线边框）：尺寸 Sora 800 18px（'10×20'），平方英尺 + 备注（'Drive-up — back right in'）13px 钢灰色，月价 Sora 800 宝蓝色 '$176 /mo'，标签 'Climate'（蓝色胶囊）和 'Drive-up'（向日葵色胶囊），可用状态胶囊（'3 open' 偏绿蓝色文字 / 'Waitlist' 钢灰色），向日葵色 'Reserve' 按钮，点击后预填该单元的预订流程。
-   布局：3 列网格（1024px 以下 2 列，640px 以下 1 列）；筛选栏在桌面端为左列（260px），移动端为可折叠的 'Filters' 抽屉；零结果状态显示清除胶囊。
-   动效：筛选变化时卡片错峰 40ms，配 180ms 交叉淡入；Reserve 按钮按下时弹至 1.05×。
-4. **预订流程** — 白色区块。眉标 'RESERVE — NO PAYMENT'（宝蓝色）；标题 'Hold a unit in three steps.' 步骤条（白色面板，最大宽度 760px）：步骤圆点 1–2–3 配标签（Unit / Timing / Details）。第 1 步——所选单元摘要卡（尺寸、标签、'$176 /mo'），带一个返回网格的更改选择；合计行 'First month: $176 (sample)'。第 2 步——入住时间胶囊：'As soon as possible' / 'In 2–4 weeks' / 'Next month' / 'Just pricing for now'，每个下方一行注释（'units held 48 hours'、'we'll watch inventory'、'ask us about waitlists'、'no unit held — we'll answer questions'）。第 3 步——Name（必填）、Phone（必填）、Email（必填），内联校验（2px 宝蓝色边框，13px 注释，无原生弹窗），蓝色胶囊按钮 'Hold my unit'。成功后替换面板：CheckCircle2 宝蓝色，验证码 'RSV-8241' Sora 800 24px，'Held for 48 hours — [FOUNDER] calls to confirm and takes no payment over the phone either. This demo stores the reservation in this browser only.'，以及描边胶囊按钮 'Reserve another'。持久化到 localStorage。
-   布局：步骤条在步骤间滑动 220ms；各步骤保持最小高度以避免跳动；移动端单列，底部留 96px 内边距避开吸底栏。
-   动效：步骤滑动 220ms；验证码弹至 1.1×；成功状态交叉淡入并上移 12px。
-5. **安保与出入** — 云朵色区块。眉标 'SECURITY & ACCESS'（宝蓝色）；标题 'Locked, lit, and swept daily.' 六张事实卡片（白色，图标在向日葵色浅底圆中）：'Coded gate 6a–10p' — 'Your code, your log — every entry recorded.'（KeyRound）；'Cameras on every corner' — 'Fourteen of them, kept 30 days.'（Camera）；'Alarmed units' — 'Indoor units individually alarmed; drive-up rows on sensors.'（ShieldCheck）；'Lit like a parking lot' — 'LEDs on motion after hours.'（Lightbulb）；'Manager on site' — '[FOUNDER]'s office is the second door, weekdays 9a–6p, Saturdays 9a–2p.'（Clock）；'Disc locks at the office' — 'The one lock bolt cutters hate; $18, cut-resist tested.'（Lock）。
+### [BRAND] — [CITY]自助仓储（`index.html`）
+1. **页头与首屏** — 页头（94% 透明白底加背景模糊，高 72px）：卷帘门图形标志（皇家蓝方块内嵌向日葵黄卷帘门横线）+ Sora 800 18px 的 [BRAND]；导航锚点包括「尺码指南」、「仓间价格」、「在线预订」、「安防设施」、「交通位置」；右侧为带 Phone 图标的电话标签 + [PHONE]（`tel:`）和向日葵黄胶囊按钮「预订仓间」。在 390px 宽度下：标志 + 名称、电话图标按钮、菜单按钮单行排列，锚点收入白色下拉菜单。首屏采用云白底；左侧文案（第 1–6 列）：皇家蓝眉标「自助仓储 — [CITY]，9 号公路出口旁」；Sora 800 墨黑主标题 H1「车库打来电话，说它想把客厅还给你。」；16px 钢灰段落「[FOUNDER] 管理着 340 个仓间，每天清扫走廊，电话三声之内必接——[EXPERIENCE]来，一直替 [CITY] 街坊把多余家当守得干爽、明亮，并藏在密码门之后。」；向日葵黄胶囊按钮「帮我测尺寸」（锚点跳至尺码指南）和蓝边胶囊按钮「查看仓间与价格」（锚点）；三个卖点标签：「预订免付款」·「每日 6:00–22:00 刷码进出」·「按月灵活租」。右侧（第 7–12 列）：14px 圆角 4:3 画框展示走廊照片，左下角叠加一张白色浮动卡片：Boxes 图标、「340 间仓 · 9 种规格」、Sora 800 皇家蓝字体的「$39/月起」、12px 钢灰说明「页面展示为示例空仓」。
+   布局：12 列网格；浮动卡片偏移 -18px；移动端先文案后图片纵向堆叠。
+   动效：照片从 1.03 倍缩放落位；文案上浮 14px 并以 70ms 错峰；起价数字计数滚动一次。
+2. **尺码指南** — 纯白区块，全站核心亮点区块。皇家蓝眉标「我需要多大的仓？」；标题「按比例实画，绝不靠瞎猜。」四个预设选择标签（「单间公寓」/「一居室」/「两居室住宅」/「车库与商铺库存」）；SVG 画板（云白底、14px 圆角）按统一比例画出所选仓间——皇家蓝轮廓带尺寸标注，内部是向日葵黄浅底物品矩形及标注（标准双人床垫、沙发、洗衣机、纸箱等），按 120ms 错峰绘入；向日葵黄徽章「推荐：10×20」和 Sora 700 墨黑评语（「整间车库原地搬家。」）最后浮现，下方附蓝色链接「查看 10×20 仓间 →」，点击即可筛选并滚动到仓间列表。底部 13px 钢灰说明：「所有预设统一比例尺——每英尺 22 像素，放心横向对比。」
+   布局：预设标签横向排在画板上方；画板最大宽度 900px 居中，最小高度 380px；移动端 SVG 等比缩放且标签字号不低于 11px。
+   动效：轮廓线 400ms 绘出，物品 120ms 错峰绘入，徽章与评语最后上浮 12px；切换预设时重播整套动效。
+3. **仓间列表** — 云白区块。皇家蓝眉标「仓间与价格」；标题「九种规格，数字全摆在明面上。」筛选侧栏（白色面板）：尺寸标签（小型 / 中型 / 大型 / 超大型）、「恒温控制」和「车行直达」开关、最高月租滑块 $30–$260、排序下拉框（默认价格从低到高，可选从高到低）；实时计数「显示 9 / 9 个仓间」；启用任一条件时显示「清除筛选」标签。九张仓间卡片（纯白、14px 圆角、细线边框）：Sora 800 18px 规格（「10×20」）、13px 钢灰面积与备注（「车行直达——倒车即卸」）、Sora 800 皇家蓝月租「$176 /月」、「恒温」（蓝标签）与「车行直达」（向日葵黄标签）、空仓状态标签（「剩 3 间」偏青蓝字 /「候补」钢灰字）、向日葵黄「预订」按钮（点击将对应仓间预填至预订流程）。
+   布局：桌面端 3 列网格（1024px 以下 2 列，640px 以下 1 列）；筛选栏在桌面端为左侧 260px 固定列，移动端收为可展开的「筛选」抽屉；无结果状态必须展示清除筛选标签。
+   动效：筛选变动时卡片 180ms 交叉淡入并 40ms 错峰；预订按钮按压时放大 1.05×。
+4. **预订流程** — 纯白区块。皇家蓝眉标「在线预订 — 无需付款」；标题「三步锁定你的仓间。」步骤条面板（纯白、最大宽度 760px）：步骤圆点 1–2–3 及标签（选仓 / 入住时间 / 联系方式）。第 1 步——已选仓间摘要卡片（规格、标签、「$176 /月」）配切换按钮可返回列表重选；汇总行「首月租金：$176（示例）」。第 2 步——入住时间标签：「尽快入住」/「2–4 周内」/「下个月」/「暂时先问价」，每项下方配一行小字说明（「仓间保留 48 小时」、「我们帮您盯紧空仓」、「可咨询候补排队」、「不锁仓——先为您解答疑问」）。第 3 步——姓名（必填）、电话（必填）、邮箱（必填），行内校验（2px 皇家蓝边框与 13px 提示文案，禁用浏览器原生弹窗），蓝色胶囊提交按钮「为我锁定仓间」。成功后替换面板：皇家蓝 CheckCircle2 图标、Sora 800 24px 编号「RSV-8241」、文案「为您保留 48 小时——[FOUNDER] 会致电确认，电话里也绝不收取任何费用。本演示仅将预订记录保存在当前浏览器中。」以及描边胶囊按钮「再订一间」。记录持久化至 `localStorage`。
+   布局：步骤间 220ms 滑动切换；各步骤保持最小高度避免页面跳动；移动端单列且底部留 96px 内边距，避开底部吸底栏。
+   动效：步骤切换滑动 220ms；预留编号 1.1× 弹跳出现；成功态以 12px 上浮交叉淡入。
+5. **安防与出入** — 云白区块。皇家蓝眉标「安防与出入」；标题「上锁、明亮，且天天清扫。」六张事实卡片（纯白，浅向日葵黄圆形底衬托图标）：「每日 6:00–22:00 密码门禁」——「专属密码、独立日志——每次进出均有记录。」（KeyRound）；「转角全覆盖监控」——「十四支高清摄像头，录像保留 30 天。」（Camera）；「单间独立报警」——「室内仓间逐一设防，车行排房配备红外感应。」（ShieldCheck）；「媲美停车场的照明」——「夜间感应式 LED 照明，所到之处即亮。」（Lightbulb）；「经理常驻现场」——「[FOUNDER] 的办公室就在第二扇门，工作日 9:00–18:00、周六 9:00–14:00。」（Clock）；「办公室供应圆盘锁」——「液压剪最头疼的防剪锁；$18 一把，经抗剪实测。」（Lock）。
    布局：3×2 卡片网格（900px 以下 2 列，640px 以下 1 列）。
-   动效：卡片上移 14px，错峰 60ms。
-6. **用品商店** — 白色区块，左侧用品照片（4:3，14px 边框），右侧商品：标题 'Boxes on the way in, too.' 四行商品（细线分隔）：'Small box 16×12×12 — $2.50'；'Medium box 18×18×16 — $3.75'；'Wardrobe box with bar — $12'；'Queen mattress bag — $9'。一张向日葵色浅底注释卡：'Reserved a unit? Show the code at the office — 10% off supplies on move-in day.' 13px 钢灰色页脚：'Prices are sample data for this demo.'
-   布局：照片占 5 列，商品占 7 列；移动端照片在前堆叠。
-   动效：商品错峰 70ms 淡入；注释卡最后上移。
-7. **到访与路线** — 云朵色区块。眉标 'FIND US'（宝蓝色）；标题 'Two lights past the grain elevator.' 左侧（7 列）：内联 SVG 地图——设施区块为宝蓝色，两排向日葵色卷帘门刻度线，通道为钢灰色，标注地标 'Route 9 interchange' 和 'Grain elevator'，一条蓝色虚线接近路径带箭头。右侧（5 列）：地址 '2100 Row Nine Road, [CITY]'（MapPin）；路线段落 'From the Route 9 interchange, two lights past the grain elevator, turn into the blue row — the office is the second door.'；卡车提示配 Truck 图标：'Drive-up lanes fit a 15-foot box truck with room to drop the ramp.'；办公时间 'Weekdays 9a–6p · Sat 9a–2p · gate daily 6a–10p'；电话 [PHONE]（tel:）。
-   布局：地图 4:3；移动端先地图后信息；地图标签不得与道路线重叠。
-   动效：接近路径进入时绘制 600ms；门刻度线错峰 40ms。
-8. **评价** — 白色区块。眉标 'FROM THE ROW'；标题 'Neighbors with full garages.' 三张引述卡（云朵底色，蓝色引号）：五颗宝蓝色星；16px 墨色引述；13px 钢灰色页脚。'The size guide told me 10×20; I fit with room to walk. The guide is smarter than my tape measure.' — Priya & Sam，跨城搬家。'Gate code worked at 5:58 a.m. on moving day. That's when you learn if a facility is real.' — Theo W.，drive-up 排。'My business stock sat for two years, dry and dust-swept. Rosa even accepted a delivery for me once.' — Dana K.，10×30 单元。12px 钢灰色免责声明：'Sample reviews for this template demo.'
-   布局：三张卡片一行（900px 以下 1 列）；桌面端中间卡片上移 12px。
-   动效：卡片上移 14px，错峰 80ms。
-9. **页脚** — 深蓝色区块。第 1 列：门标志图形 + [BRAND]，Sora 800 白色；13px #B9C6F2 文字行 '2100 Row Nine Road, [CITY]'、'Office [PHONE]（tel:）'、'Gate daily 6a–10p'。第 2 列 'Facility'：锚点 尺寸指南、单元、安保、到访。第 3 列 'Small print'：'Sample site for a template — units, prices and reviews invented'、'No payment is collected anywhere in this demo'，以及可选的向日葵色 [CREDIT] 链接。移动端吸底栏（768px 以下）：固定底部深蓝色 96% + 模糊；向日葵色胶囊按钮 'Call'（tel:）和白色描边胶囊按钮 'Reserve'（锚点），安全区内边距。
-   布局：页脚网格 4/4/4，移动端 1 列；768px 以下 body 底部内边距 80px。
+   动效：卡片上浮 14px 并以 60ms 错峰。
+6. **搬家耗材店** — 纯白区块，左侧展示耗材照片（4:3，14px 圆角框），右侧列出商品：标题「进仓顺手把纸箱也备齐。」四行商品列表（细线分隔）：「小号纸箱 16×12×12 — $2.50」；「中号纸箱 18×18×16 — $3.75」；「带挂杆衣橱箱 — $12」；「标准双人床垫防尘袋 — $9」。下方配浅向日葵黄提示卡片：「已经预订仓间？搬入当天在办公室出示预留编号——耗材立享 9 折。」底部 13px 钢灰注脚：「以上价格为本演示示例数据。」
+   布局：照片占 5 列，列表占 7 列；移动端图片在上、列表在下堆叠。
+   动效：商品条目以 70ms 错峰淡入；提示卡片最后上浮出现。
+7. **到访与路线** — 云白区块。皇家蓝眉标「找到我们」；标题「过了谷物筒仓，再走两个红绿灯。」左侧（7 列）：内联 SVG 地图——皇家蓝设施主体配两排向日葵黄卷帘门刻度、钢灰进场道路、标注地标「9 号公路立交」与「谷物筒仓」，以及带箭头的蓝色虚线驶入路线。右侧（5 列）：地址「[CITY] 9 号排路 2100 号」（MapPin）；路线指引段落「从 9 号公路立交出发，过谷物筒仓后再过两个红绿灯，拐进蓝色仓房排——办公室在第二扇门。」；配 Truck 图标的货车提示：「车行直达通道可轻松驶入 15 英尺厢式货车，并留有放下尾板的空间。」；营业时间「工作日 9:00–18:00 · 周六 9:00–14:00 · 每日 6:00–22:00 门禁通行」；电话 [PHONE]（`tel:`）。
+   布局：地图 4:3 比例；移动端先地图后信息；地图标注绝不遮挡道路线条。
+   动效：进场路线进入视野时 600ms 绘出；卷帘门刻度以 40ms 错峰显现。
+8. **用户评价** — 纯白区块。眉标「仓友口碑」；标题「那些把车库腾空的邻居们。」三张引语卡片（云白底，蓝色引号装饰）：五颗皇家蓝星标；16px 墨黑引文；13px 钢灰落款。「尺码指南让我选 10×20，结果装完还能在里头走动。这指南比我的卷尺靠谱多了。」—— 普莉亚与山姆，跨城搬家。「搬家当天早上 5:58 门禁密码就刷开了。这时候你才知道一家仓库靠不靠谱。」—— 西奥·W，车行直达区。「我的商铺货品存了整整两年，干爽无尘。罗莎还帮我代收过一次快递。」—— 达娜·K，10×30 仓间。底部 12px 钢灰免责声明：「本模板演示用示例评价。」
+   布局：三张卡片并排（900px 以下单列）；桌面端中间卡片上提 12px。
+   动效：卡片上浮 14px 并以 80ms 错峰。
+9. **页脚** — 深海蓝区块。第 1 列：卷帘门标志 + Sora 800 纯白 [BRAND]；13px `#B9C6F2` 文字行「[CITY] 9 号排路 2100 号」、「办公室 [PHONE]（`tel:`）」、「每日 6:00–22:00 门禁通行」。第 2 列「设施导航」：锚点「尺码指南」、「仓间价格」、「安防设施」、「交通位置」。第 3 列「小字说明」：「模板示例站点——仓间、价格与评价均为虚构」、「本演示任何环节均不收取费用」，以及可选的向日葵黄色 [CREDIT] 链接。移动端吸底栏（768px 以下）：固定在底部的 96% 不透明深海蓝 + 背景模糊；向日葵黄胶囊按钮「致电」（`tel:`）与白边胶囊按钮「预订」（锚点），并留安全区内边距。
+   布局：页脚 4/4/4 三列在移动端转为单列；768px 以下页面底部预留 80px `padding-bottom`。
    动效：无。
 
-## 资源
-- 图片：Corridor。下载 https://media.vibefather.ai/assets/acc0565d-8b61-44b7-a766-82f654dbc645/hero-corridor.webp 到 public/images/hero-corridor.webp。Alt：'A bright, clean storage corridor with roll-up doors.' 主视觉锚点。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；在 ASSETS.md 中记录该准确署名。
-- 图片：Small unit interior。下载 https://media.vibefather.ai/assets/acc0565d-8b61-44b7-a766-82f654dbc645/unit-small.webp 到 public/images/unit-small.webp，保存为 public/images/unit-small.webp。Alt：'A small storage unit with neatly stacked moving boxes.' 尺寸指南附近的辅助图片。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；在 ASSETS.md 中记录该准确署名。
-- 图片：Drive-up unit。下载 https://media.vibefather.ai/assets/acc0565d-8b61-44b7-a766-82f654dbc645/unit-driveup.webp 到 public/images/unit-driveup.webp。Alt：'An open drive-up storage unit with furniture inside.' 单元网格附近的辅助图片。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；在 ASSETS.md 中记录该准确署名。
-- 图片：Supplies。下载 https://media.vibefather.ai/assets/acc0565d-8b61-44b7-a766-82f654dbc645/supplies.webp 到 public/images/supplies.webp。Alt：'A neat stack of new moving boxes and packing supplies.' 用品商店图片。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；在 ASSETS.md 中记录该准确署名。
-- 图片：Entrance。下载 https://media.vibefather.ai/assets/acc0565d-8b61-44b7-a766-82f654dbc645/gate.webp 到 public/images/gate.webp。Alt：'The storage facility entrance at dusk with a lit access lane.' 安全区块中的辅助图片。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；在 ASSETS.md 中记录该准确署名。
-- 图片：Facility rows。下载 https://media.vibefather.ai/assets/acc0565d-8b61-44b7-a766-82f654dbc645/facility-rows.webp 到 public/images/facility-rows.webp。Alt：'Rows of drive-up storage units with blue doors in daylight.' 到访/路线附近的辅助图片。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；在 ASSETS.md 中记录该准确署名。
-- 图标：Lucide（ISC），通过 lucide-react 包使用，仅限于 setup 中的图标列表。不使用其他图标来源。
-- 字体：Sora（OFL），通过 @fontsource/sora 自托管；不通过 CDN 加载字体。
+## 素材
+- 图片：走廊。下载 https://media.vibefather.ai/assets/acc0565d-8b61-44b7-a766-82f654dbc645/hero-corridor.webp 至 `public/images/hero-corridor.webp`。Alt：「明亮整洁、两侧排列卷帘门的室内仓储走廊。」首屏主图。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；在 `ASSETS.md` 中如实记录该署名。
+- 图片：小型仓内部。下载 https://media.vibefather.ai/assets/acc0565d-8b61-44b7-a766-82f654dbc645/unit-small.webp 至 `public/images/unit-small.webp`（保存为 `public/images/unit-small.webp`）。Alt：「整齐码放搬家纸箱的小型储物仓。」尺码指南旁辅助图。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；在 `ASSETS.md` 中如实记录该署名。
+- 图片：车行直达仓。下载 https://media.vibefather.ai/assets/acc0565d-8b61-44b7-a766-82f654dbc645/unit-driveup.webp 至 `public/images/unit-driveup.webp`。Alt：「敞开的、内部放有家具的车行直达储物仓。」仓间列表旁辅助图。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；在 `ASSETS.md` 中如实记录该署名。
+- 图片：搬家耗材。下载 https://media.vibefather.ai/assets/acc0565d-8b61-44b7-a766-82f654dbc645/supplies.webp 至 `public/images/supplies.webp`。Alt：「整齐堆放的全新搬家纸箱与打包耗材。」搬家耗材店配图。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；在 `ASSETS.md` 中如实记录该署名。
+- 图片：设施入口。下载 https://media.vibefather.ai/assets/acc0565d-8b61-44b7-a766-82f654dbc645/gate.webp 至 `public/images/gate.webp`。Alt：「黄昏时分灯光照亮的仓储设施入口与进场通道。」安防区块辅助图。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；在 `ASSETS.md` 中如实记录该署名。
+- 图片：设施排房。下载 https://media.vibefather.ai/assets/acc0565d-8b61-44b7-a766-82f654dbc645/facility-rows.webp 至 `public/images/facility-rows.webp`。Alt：「日光下成排的蓝色卷帘门车行直达储物仓。」到访与路线区块辅助图。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；在 `ASSETS.md` 中如实记录该署名。
+- 图标：通过 `lucide-react` 包使用 Lucide (ISC)，严格限定在配置要点列出的图标清单内。不得引入其他图标来源。
+- 字体：通过 `@fontsource/sora` 自托管 Sora (OFL)；禁止使用 CDN 加载字体。
 
-## 不要做
-- 不使用真实的仓储品牌、加盟商及其标识和标语；[BRAND]、价格、可租情况和评价均为虚构的示例数据。
-- 不使用真实的卡车租赁品牌或车辆；卡车说明保持通用，照片中不出现车牌可辨认的车辆。
-- 不使用真实的锁具、摄像头或安防硬件品牌；设备以通用方式描述。
-- 照片只展示走廊、单元和用品——不出现人物、人脸、可辨认的单元编号、标牌或品牌标识。
-- 价格为每月示例费率；预订流程在任何环节都不收取付款并明确说明这一点，保留的代码是本地存储的演示产物。
-- 不出现与真实时钟绑定的日期：没有日历组件、没有具体月份名称、没有版权年份；时间选项保持相对表述（'in 2–4 weeks'、'held 48 hours'）。
-- 表单仅为本地示例：不向任何服务器提交、不调用 API、不做分析。仅持久化到 localStorage，并校验恢复的数据。
-- 尺寸指南在所有预设间使用同一套 SVG 比例——绝不重绘尺寸以免误导；合身结论保持通俗、诚实的语言。
-- 筛选器绝不能留下没有 'Clear filters' 入口的空网格。
-- 无后端、服务器代码、数据库或认证。通过单一构建命令输出静态文件到 dist/，小于 20 MB，Vite 的 base 使用相对路径。
-- 仅通过 Fontsource 包自托管字体；绝不加载 Google Fonts、Adobe Fonts 或任何 CDN 样式表或脚本。
-- 生产环境不生成 source map，不将 src/ 复制到 dist/。
-- 不使用 Unsplash、Pexels、Pixabay、Google Images、占位图服务或热链接文件；仅使用六张生成的图片和代码绘制的 SVG 图形。
-- 不做 SEO 工作：没有 meta 描述、Open Graph 标签、JSON-LD、站点地图或堆砌关键词的标题。一个包含 [BRAND] 的普通标题和一个 favicon 就足够了。
-- 不做滚动劫持、页面视差、自定义光标或自动播放媒体；动效仅限于指定的显现、绘制、卡片错落、步骤滑动和弹出，全部遵循 prefers-reduced-motion。
-- 移动端页头在 390px 下保持单行，吸底栏绝不能遮挡预订的提交按钮。
-- 由 [BRAND] 和 [PHONE] 构建品牌派生字符串（存储键、tel: 链接），使替换变量值后绝不残留默认品牌痕迹。
-- 每个内部链接都是文件名或页内锚点，绝不是裸目录；站点保持为单个 index.html。
+## 禁忌事项
+- 严禁出现真实自助仓储品牌、连锁加盟商及其标志和口号；[BRAND]、价格、空仓情况与评价均为虚构示例数据。
+- 严禁出现真实货车租赁品牌或车辆；货车提示保持通用描述，照片中不得出现带可读车牌的车辆。
+- 严禁出现真实锁具、摄像头或安防硬件品牌；所有设备均使用通用描述。
+- 照片仅呈现走廊、仓间和耗材——不得包含人物、人脸、可读仓号、标牌或品牌印记。
+- 价格为按月计费的示例费率；预订流程全程不收款并明确告知，预留编号仅为保存在本地的演示数据。
+- 严禁出现与真实时钟绑定的日期：不得使用日历组件、具体月份名称或版权年份；时间表述保持相对说法（「2–4 周内」、「保留 48 小时」）。
+- 表单仅为本地演示：不向任何服务器提交，不接 API，不加埋点统计。仅持久化至 `localStorage` 且读取时做数据校验。
+- 尺码指南在不同预设间必须保持同一 SVG 比例尺——绝不缩放失真误导用户；空间贴合评语保持平实坦诚。
+- 筛选条件绝不可导致网格留白且不提供「清除筛选」入口。
+- 无后端、服务端代码、数据库或登录鉴权。单一构建命令将静态产物输出至 `dist/`，体积小于 20 MB，Vite 的 `base` 保持相对路径。
+- 仅通过 Fontsource 包自托管字体；绝不加载 Google Fonts、Adobe Fonts 或任何 CDN 样式表与脚本。
+- 生产构建禁用 source maps，不得将 `src/` 复制到 `dist/`。
+- 禁止使用 Unsplash、Pexels、Pixabay、Google Images、占位图服务或外链图片；仅使用上述六张生成照片与代码绘制的 SVG 图形。
+- 不做 SEO 堆砌：不加 meta descriptions、Open Graph 标签、JSON-LD、站点地图或关键词堆砌标题。仅保留包含 [BRAND] 的纯标题和 favicon 即可。
+- 禁止滚动劫持、页面视差、自定义光标或自动播放媒体；动效严格限定在指定的显现、绘制、错峰卡片、步骤滑动与弹出效果内，且全部遵循 `prefers-reduced-motion`。
+- 在 390px 宽度下保持移动端页头单行显示，且底部吸底栏绝不可遮挡预订表单的提交按钮。
+- 所有基于品牌派生的字符串（存储键名、`tel:` 链接）必须由 [BRAND] 和 [PHONE] 动态生成，避免替换变量后残留默认品牌信息。
+- 所有内部链接必须为文件名或页内锚点，绝不使用裸目录；整站保持单个 `index.html`。
 
 ---
-— Prompt by VibeFather · https://vibefather.ai/t/self-storage-facility-website · CC BY-NC 4.0 (non-commercial; commercial use needs a VibeFather Pro license) · Request removal: https://vibefather.ai/takedown
+— Prompt by VibeFather · https://vibefather.ai/t/self-storage-facility-website · CC BY-NC 4.0（非商业使用；商业用途需 VibeFather Pro 许可） · 申请移除：https://vibefather.ai/takedown

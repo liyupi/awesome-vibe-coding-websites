@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/film-storyboard-shotlist-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/film-storyboard-shotlist-studio/c09fd326-17ba-4438-8fea-aaf619b7e8a3/webp.7fb8adb840.webp" width="100%" alt="Film Storyboard Shotlist Studio — Film Storyboard, Camera Blocking &amp; Animatic built by GPT-6.3 Astra and MiniMax M4"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/film-storyboard-shotlist-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/film-storyboard-shotlist-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A director's pre-production storyboard, camera blocking, and animatic shotlist workbench built for commercial filmmakers, cinematographers, and creative agencies. Preloaded with four multi-shot commercial film treatments—Night Grand-Tourer Spot, Brutalist Architecture Trailer, Watchmaker Macro Film, and Coastal Documentary Teaser—directors edit and sketch directly inside frames with anamorphic 2.39:1, 16:9, or 9:16 composition guides, drag cameras with live 24mm–135mm optical FOV cones, lighting rigs, and actor marks on a synchronized top-down set floorplan, play back timed animatics with dialogue and audio cues, manage the master shotlist table, and export 2x contact-sheet PNGs and print-ready shooting call-sheets offline.
 

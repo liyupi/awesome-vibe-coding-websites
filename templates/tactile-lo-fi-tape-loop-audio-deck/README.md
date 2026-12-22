@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/tactile-lo-fi-tape-loop-audio-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/tactile-lo-fi-tape-loop-audio-deck/c5c61500-6b10-4216-b665-c37fc57214ac/webp.f32f63955b.webp" width="100%" alt="Tactile Lo-Fi Tape Loop Audio Deck — Web Audio 4-Track Lo-Fi Cassette Tape Desk built by MiniMax M4 and Gemini 4 Neon"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/tactile-lo-fi-tape-loop-audio-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/tactile-lo-fi-tape-loop-audio-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A sculptural vintage 4-track cassette and reel-to-reel lo-fi tape loop studio crafted in brushed champagne aluminum, matte walnut side panels, and smoked acrylic glass. Powered 100% by client-side Web Audio API procedural synthesis (zero external audio files), it layers 4 mixable tape stems (Warm Electric Keys, Analog Sub Bass, Dusty Vinyl & Rain, Soft Rim Percussion) through real Tape Speed/Pitch, Wow-Flutter modulation, and Warm Low-Pass Saturation knobs, complete with animated spinning SVG tape spools, swinging analog VU needles, 4 slotted channel faders with Mute/Solo switches, 4 mood tape cartridges, and an unmistakable top-bar Mute switch.
 

@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/3d-christmas-handbell-choir-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-christmas-handbell-choir-studio/9f77aa61-d2a3-407d-907c-02fcd4a472f2/webp.32f09d7f11.webp" width="100%" alt="3D Christmas Handbell Choir Studio — 3D Playable Christmas Brass Handbell Choir &amp; Carol Sequencer built by GPT-6.3 Astra"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-christmas-handbell-choir-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-christmas-handbell-choir-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 Conduct and play a gleaming Three.js 3D English handbell choir across a candlelit crimson-velvet choral table. Fifteen scaled cast-brass handbells—complete with leather handles and engraved note crests—physically lift, flick, and radiate golden acoustic rings whenever you click them, play on your keyboard, or watch five beloved holiday carols perform in live 3D choreography. Synthesized with rich physical-modeling brass overtones and warm hall reverb, the studio also includes an interactive Piano-Roll Carol Sequencer, shareable #gift= musical dedications, embossed Recital Program PNGs, and synced-audio recital video export.
 

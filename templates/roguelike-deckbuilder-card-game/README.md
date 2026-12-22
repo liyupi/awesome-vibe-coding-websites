@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/roguelike-deckbuilder-card-game?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/roguelike-deckbuilder-card-game/c43e059d-ae22-4a3f-b588-2a44d7daf782/webp.48fdc7334c.webp" width="100%" alt="Roguelike Deckbuilder Card Game — Browser Roguelike Deckbuilder Card Game built by GPT-6.2 Sol, Gemini 4 Neon and Kimi K3.1 Pro"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/roguelike-deckbuilder-card-game?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/roguelike-deckbuilder-card-game?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A complete browser-playable roguelike deckbuilder set on a storm-wrecked chain of floating islands. Opens directly inside an active turn-based battle with energy, block, status effects, clear enemy intent badges, and exact live damage previews. Features 60 original code-illustrated cards with upgraded (+) versions, 20 relics, three acts with branching node maps (fights, elites, shops, rest anchorages, storm events), tide-shifting act bosses that flip card affinities mid-fight, a full deck viewer, card rewards, run summary, and a seeded Daily Climb persisted in localStorage.
 

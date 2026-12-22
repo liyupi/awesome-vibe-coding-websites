@@ -1,120 +1,120 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
-# 定制蛋糕烘焙坊网站
+# 定制蛋糕烘焙网站
 
-完全按照以下描述构建此网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
+请严格按照以下说明构建本网站。将 [VARIABLES] 替换为你自己的值，其余所有内容保持不变。
 
 ## 简介
-为 [BRAND] 构建一个原创的单页网站，[BRAND] 是一家虚构的定制蛋糕烘焙店，在 [CITY] 提供 [SPECIALTY]。核心是一个可用的蛋糕配置器，带有实时代码绘制的 SVG 蛋糕、确定性定价、考虑提前期的自取选择，以及可复制的订单请求。使用六张协调的本地蛋糕照片用于首屏、画廊和流程部分；配置器本身必须用代码绘制，不能用静态图片表示。
+为虚构定制蛋糕烘焙坊 [BRAND] 构建一个原创单页网站，主打位于 [CITY] 的 [SPECIALTY]。网站核心是一个真正可用的蛋糕定制器，包含实时代码绘制的 SVG 蛋糕预览、确定性计价、结合提前预订天数校验的自提日期选择，以及可一键复制的订单咨询文本。首屏、作品画廊与制作流程区使用六张风格统一的本地蛋糕实拍图；而定制器中的蛋糕本身必须使用代码绘制，不得以静态图片替代。
 
-- 受众：计划生日、婚礼、迎婴派对、周年纪念和小型聚会的人，他们希望在联系本地烘焙店之前了解蛋糕选择、份数、价格和自取时间。
-- 目标：帮助访客从视觉灵感走向完整、连贯的蛋糕请求，同时让烘焙店显得成熟、细致且平易近人。让构建器在桌面端和移动端都真正有用，不设虚假结账或提交。
-- 语气：温暖、具体、自信，略带俏皮。使用简洁的感官语言描述蛋糕，用清晰的实用语言描述订购。避免夸大宣传、奢华陈词滥调和甜腻的营销废话。
+- 目标受众：正在筹备生日、婚礼、迎婴派对、纪念日与小型聚会的顾客，希望在联系本地烘焙坊之前先清楚了解蛋糕款式、份量、预估价格与自提时间。
+- 核心目标：帮助访客从视觉灵感顺畅过渡到一份完整、清晰的蛋糕定制需求，同时让烘焙坊呈现可靠、细致且亲切的形象。确保定制器在桌面端与移动端都切实可用，但不设置虚假结账或提交行为。
+- 语气风格：温暖、具体、笃定且带有一点轻快趣味。谈及蛋糕时使用凝练的感官描写，谈及订购流程时使用清晰务实的说明。避免浮夸宣称、奢侈品陈词滥调以及甜腻的营销套话。
 
 ## 技术栈
 - 框架：Vite 5 + React 18 + TypeScript
 - 样式：Tailwind CSS 3.4
-- 库：Motion 11 for React（MIT）、lucide-react（ISC）、@fontsource-variable/fraunces（OFL）、@fontsource/dm-sans（OFL）
-- 构建：`npm run build` → `dist/` 中的静态文件。无后端、无服务器代码、无外部 API。
-- 设置：
-  - 创建一个 Vite React TypeScript 项目；安装 Tailwind CSS 3.4、motion、lucide-react、@fontsource-variable/fraunces 和 @fontsource/dm-sans。
-  - 在 vite.config.ts 中设置 base: './' 和 build.sourcemap: false；生产输出必须为 dist/。
-  - 使用下方颜色、字体族、间距和关键帧配置 Tailwind；在 src/main.tsx 中导入本地 Fontsource 包。
-  - 将所有站点文案、图片路径、营业时间、常见问题、客户评价和变量派生值保留在 src/content.ts 中；将蛋糕选项和价格保留在 src/cakeOptions.ts 中。
-  - 为蛋糕配置使用一个 React 状态对象，并从中派生份数、SVG 几何、行项目和总计；切勿维护重复的价格或预览状态。
-  - 仅在 localStorage 中持久化非个人蛋糕配置选择；不要持久化姓名、联系方式、消息或取货日期。
+- 依赖库：Motion 11 for React (MIT)、lucide-react (ISC)、@fontsource-variable/fraunces (OFL)、@fontsource/dm-sans (OFL)
+- 构建：`npm run build` → 输出静态文件至 `dist/`。无后端、无服务端代码、无外部 API。
+- 初始化与配置：
+  - 创建 Vite React TypeScript 项目；安装 Tailwind CSS 3.4、motion、lucide-react、@fontsource-variable/fraunces 与 @fontsource/dm-sans。
+  - 在 vite.config.ts 中设置 base: './' 与 build.sourcemap: false；生产构建产物必须输出至 dist/。
+  - 按下文设计规范在 Tailwind 中配置色彩、字体族、间距与关键帧；在 src/main.tsx 中引入本地 Fontsource 字体包。
+  - 将全部网站文案、图片路径、营业时间、常见问题、顾客寄语与由变量派生的值集中存放在 src/content.ts 中；将蛋糕选项与价格配置存放在 src/cakeOptions.ts 中。
+  - 使用单一 React 状态对象管理蛋糕配置，并由此派生份量、SVG 几何结构、计价明细与总价；切勿维护重复的价格状态或预览状态。
+  - 仅在 localStorage 中持久化非个人性质的蛋糕配置选择；切勿持久化姓名、联系方式、祝福语或自提日期。
 
 ## 变量
-- [BRAND] — 烘焙店名称（默认："Fable & Frost"）。一个虚构的烘焙店名称，用于页眉、主视觉区、页脚和页面标题。
-- [CITY] — 城市和地区（默认："Portland, Oregon"）。用于眉题、取货指引和到访文案。
-- [SPECIALTY] — 蛋糕特色（默认："garden-inspired celebration cakes"）。一个简短的小写短语，描述烘焙店的理念。
-- [LEAD_TIME_DAYS] — 最短提前通知天数（默认："4"）。一个正整数，用于取货日期校验和订购文案。
-- [PICKUP_ADDRESS] — 取货地址（默认："18 Marigold Lane, Portland, Oregon"）。一个虚构的街道地址，用于到访区块、页脚和复制的请求内容。
-- [ORDER_EMAIL] — 订单邮箱（默认："orders@fableandfrost.example"）。访客复制其请求时显示的目标地址；虚构内容请使用保留的 .example 地址。
-- [CREDIT] — 在页脚保留一个小型 "Template by VibeFather" 链接，指向 https://vibefather.ai/t/custom-cake-bakery-website（默认：是；删除此行即可移除）
+- [BRAND] — 烘焙坊名称（默认值：「霜语甜点」）。虚构烘焙坊名称，用于页眉、首屏、页脚与页面标题。
+- [CITY] — 城市与地区（默认值：「浙江杭州」）。用于眉标、自提指引与到店信息文案。
+- [SPECIALTY] — 蛋糕特色定位（默认值：「花园灵感庆典定制蛋糕」）。一句简短的短语，描述烘焙坊的创作理念。
+- [LEAD_TIME_DAYS] — 最少提前预订天数（默认值：「4」）。正整数，同时用于自提日期校验与订购说明文案。
+- [PICKUP_ADDRESS] — 自提地址（默认值：「浙江杭州万寿菊巷 18 号」）。虚构街道地址，用于到店区块、页脚与复制后的订单需求。
+- [ORDER_EMAIL] — 订购邮箱（默认值：「orders@shuangyu.example」）。访客复制订单需求后看到的收件地址；虚构内容请使用保留的 .example 域名。
+- [CREDIT] — 在页脚保留一个低调的「Template by VibeFather」链接，指向 https://vibefather.ai/t/custom-cake-bakery-website（默认：开启；删除本行即可移除）
 
-页面与区块下的文案是按默认值编写的。如果你的值不同，请为它们重写每一个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块作为键，以便日后无需改动组件即可替换内容。
+「页面与区块」下的文案按默认值编写。如果你的变量值不同，请相应重写每条标题、段落、标签与图片说明——保持相同篇幅、语气与结构。布局、色彩、排版与动效保持原样。
+请将全部文案、图片路径与链接集中在同一个内容文件中（例如 `src/content.ts`），并按区块建立键值索引，以便日后无需改动组件即可替换内容。
 
-## 设计
-### 颜色
-- 纸白（Paper）`#F7F1E8` — 主页面背景和充裕的留白
-- 墨色（Ink）`#30251F` — 标题、正文和深色控件
-- 樱桃红（Cherry）`#A4473C` — 主按钮、选中状态、链接和小型编辑点缀
-- 腮红粉（Blush）`#EBC9C0` — 主视觉面板、插画背景和选中选项的浅色底
-- 鼠尾草绿（Sage）`#68735D` — 次级点缀、装饰茎叶和成功反馈
-- 奶油白（Cream）`#FFFCF7` — 照片衬底、表单表面和深色按钮上的文字
+## 设计规范
+### 色彩
+- 纸白 `#F7F1E8` — 主页面背景与充裕的留白空间
+- 墨褐 `#30251F` — 标题、正文与深色控件
+- 樱桃红 `#A4473C` — 主按钮、选中态、链接与小面积编排点缀
+- 腮红粉 `#EBC9C0` — 首屏底板、插画背景与选中项底色晕染
+- 鼠尾草绿 `#68735D` — 辅助点缀、装饰花茎与成功反馈
+- 奶油白 `#FFFCF7` — 照片衬纸、表单表面与深色按钮文字
 
-### 字体排印
-- 展示字体和品牌字标；桌面端使用 76px/0.98，移动端使用 48px/1.02，字重 600，偶尔使用斜体强调：Fraunces Variable（OFL），字重 500/600/700
-- 正文、导航、控件、标签和价格；正文 17px/1.65，标签 13px 并带有适度字距：DM Sans（OFL），字重 400/500/600/700
+### 排版
+- 展示标题与品牌字标；桌面端 76px/0.98，移动端 48px/1.02，字重 600，偶用斜体强调：Fraunces Variable (OFL)，字重 500/600/700
+- 正文、导航、控件、标签与价格；正文 17px/1.65，标签 13px 配适度字距：DM Sans (OFL)，字重 400/500/600/700
 
 ### 布局与动效
-- 间距：使用 8px 基础网格。主容器最大宽度 1280px，桌面端左右内边距 40px，移动端 20px。主要区块的垂直内边距桌面端 112px，移动端 72px。表单组之间保持 28px 间距，正文行宽控制在 62 个字符以内。
-- 圆角：照片边框和蛋糕预览舞台使用 18px，表单控件和选项行使用 12px，小标签使用 4px。完全圆形的形状只用于微小的状态圆点和蛋糕的裱花装饰，不要用于所有容器。
-- 动效：主要区块标题和内容组使用 Motion 的 whileInView 只揭示一次：透明度从 0 到 1，y 从 24 到 0，持续 500ms，同级元素之间错开 80ms。
-- 动效：当蛋糕选项变化时，仅对受影响的 SVG 层或装饰进行交叉淡入淡出和轻微缩放，持续 220ms；预估总价数字使用 120ms 的细微高亮动画，而不是滚动计数器。
-- 动效：画廊图片在悬停和聚焦时以 450ms 缩放至 1.03；按钮上移 2px，选中的选项行保持明显标记且不引起布局移动。
-- 动效：请求对话框使用 180ms 的透明度和缩放过渡，复制反馈使用短提示条。在 prefers-reduced-motion 下，禁用揭示动画、平滑滚动、缩放和非必要过渡。
-- 图像：使用 assets 中列出的六张生成的写实编辑风格食物照片：hero-cake.webp、berry-cake.webp、pistachio-cake.webp、chocolate-cake.webp、citrus-cake.webp 和 cake-making.webp。所有照片共享温暖的左侧窗光、柔和阴影、微妙的胶片颗粒、逼真的奶油霜，以及奶油色、赤陶色、腮红粉和柔和鼠尾草绿的色调。展示完整的蛋糕或近距离的工艺细节，绝不出现紧贴的面部、文字、标志或品牌装饰。构建器中的实时蛋糕是一个独立的原创内联 SVG，具有干净、柔和纹理的几何造型。
+- 间距：采用 8px 基准网格。主容器上限 1280px，桌面端左右内边距 40px，移动端 20px。主要区块垂直内边距桌面端 112px，移动端 72px。表单分组间距 28px，正文行宽控制在 62 个字符以内。
+- 圆角：照片画框与蛋糕预览舞台使用 18px，表单控件与选项行使用 12px，小标签使用 4px。全圆形仅保留给微小状态圆点与蛋糕上的裱花装饰，不要给所有容器都用全圆角。
+- 动效：主要区块标题与内容组使用 Motion whileInView 触发一次性显现：opacity 从 0 到 1，y 从 24 到 0，时长 500ms，同级元素错峰 80ms。
+- 动效：当蛋糕选项变化时，仅对受影响的 SVG 蛋糕层或装饰进行 220ms 的交叉淡入与轻柔缩放；预估总价数字采用 120ms 的克制高亮提示，而非滚动计数器。
+- 动效：画廊图片在悬停与聚焦时于 450ms 内缩放至 1.03；按钮悬停上移 2px，选中项保持清晰可见的标记且不产生布局位移。
+- 动效：订单确认弹窗采用 180ms 的透明度与缩放过渡，复制反馈使用简短 Toast 提示。在 prefers-reduced-motion 下，禁用显现动效、平滑滚动、缩放与非必要过渡。
+- 图像风格：使用素材列表中提供的六张生成写实编排美食摄影图：hero-cake.webp、berry-cake.webp、pistachio-cake.webp、chocolate-cake.webp、citrus-cake.webp 与 cake-making.webp。六张图片均拥有温暖的左侧窗光、柔和阴影、细腻胶片颗粒感、真实奶油霜质感，以及奶油、赤陶、腮红与低饱和鼠尾草绿的统一色调。画面呈现完整蛋糕或近景手作细节，绝不出现人物特写面孔、文字、标识或品牌装饰。定制器中的实时蛋糕则另行采用原创内联 SVG 绘制，几何轮廓干净并带柔和肌理。
 
 ## 页面与区块
-### [BRAND] — 定制庆典蛋糕（`index.html`）
-1. **页眉与导航** — 使用文字标识 '[BRAND]'，配一行小字 'CUSTOM CAKES · [CITY]'。桌面端导航项为 'Cake gallery'、'Build your cake'、'How it works' 和 'Visit'，分别链接到 #gallery、#builder、#process 和 #visit。主按钮文字为 'Start your cake'，链接到 #builder。移动端使用 Menu 图标按钮，打开一个紧凑的导航面板，包含相同链接和可见的关闭状态。
-   布局：粘性 80px 页眉，背景为近乎不透明的 Paper 色，底部有细的 Ink/12 边框。在 1280px 容器内，文字标识居左，导航加 CTA 居右。在 390px 时，缩减为 68px，仅显示文字标识和一个 44px 菜单按钮，打开的面板直接位于页眉下方，不覆盖整个屏幕。
-   动效：无入场动画。仅在未请求减少动效时启用平滑滚动锚点导航；选择导航项后关闭移动端面板。
-2. **首屏** — 眉题：'[SPECIALTY] · made to order in [CITY]'。H1：'Your celebration, baked into a cake.' 正文：'Choose the size, layers, flavor and finish. See your cake take shape and get a clear estimate before you request pickup.' 主 CTA：'Build your cake'；次级文字链接：'Browse the gallery'。添加一行小字细节：'Pickup in [CITY] · [LEAD_TIME_DAYS]-day minimum notice'。使用 hero-cake.webp 及提供的替代文本，下方配小图注：'Made for your table · About 8–70 servings'。
-   布局：桌面端使用 12 列网格，五列用于文案，七列用于照片。文案对齐到垂直居中附近，H1 保持三行有意的断行，标题与操作按钮之间留出充裕空间。图片填充 4:3 画框，18px 圆角，右上角后方有一个小的 Blush 偏移形状。移动端依次堆叠眉题、H1、正文、CTA、细节行，然后照片；保持两个 CTA 均可触达，避免水平裁切。
-   动效：加载时，文案向上淡入 18px，持续 500ms，照片以透明度加 12px 上升显现。不要逐字母动画标题。
-3. **蛋糕画廊** — H2：'A starting point, not a limit.' 引言：'Browse a few finishes, then make them yours in the builder.' 创建四个摄影条目：'Raspberry Veil' 配 'vanilla bean · raspberry frosting · seasonal fruit'；'Pistachio Pearl' 配 'lemon elderflower · pistachio frosting · piped pearls'；'Cocoa Arc' 配 'chocolate hazelnut · cocoa frosting · chocolate arcs'；以及 'Citrus Petal' 配 'lemon elderflower · silk vanilla frosting · pressed sugar petals'。每个条目都有一个可见的 'Use this finish' 按钮，将匹配的风味、糖霜和装饰应用到构建器，然后跳转到 #builder。
-   布局：使用编辑式 12 列构图而非四个等宽卡片：Raspberry Veil 占五列配竖版图片，Pistachio Pearl 占七列配横版，Cocoa Arc 占七列配一致裁切的竖版，Citrus Petal 占五列配横版。标题和描述放在图片下方，配细线分隔，而非浮动玻璃卡片。移动端变为单列，顺序相同，保持图片宽高比，按钮至少 44px 高。
-   动效：按顺序逐行显现。在图片悬停或键盘聚焦时，仅将照片缩放至 1.03 并加深 'Use this finish' 箭头；激活后在构建器中立即给出选中状态反馈。
-4. **定制蛋糕构建器** — H2：'Build the cake you have in mind.' 引言：'Every choice updates the sketch and the estimate. You can change anything before you copy your request.' 使用可访问的 fieldset 配单选输入和精确选项。SIZE：Petite 6-inch，约 8 份基础份量，$58；Classic 8-inch，约 16 份基础份量，$82；Grand 10-inch，约 28 份基础份量，$118。TIERS：One tier，无附加费，1× 基础份量；Two tiers，+$48，1.75× 基础份量四舍五入到最接近的整数；Three tiers，+$96，2.5× 基础份量四舍五入到最接近的整数。FLAVOR：Vanilla bean +$0，浅色夹层带；Chocolate hazelnut +$6，可可夹层带；Lemon elderflower +$6，淡黄色夹层带；Spiced carrot +$4，暖橙色夹层带。FROSTING：Silk vanilla +$0，#F4E5CF；Raspberry +$4，#D99491；Pistachio +$4，#AEBB9B；Cocoa +$2，#76564A。DECORATION：Pressed sugar petals +$14，Piped pearls +$10，Chocolate arcs +$12，Seasonal fruit +$16。添加一个可选的题字复选框，勾选时显示一个必填消息字段，上限 28 个字符，费用 +$6。仅在存在授权的本地字体时，使用通用手写字体回退在 SVG 蛋糕上显示题字；否则使用 DM Sans 斜体。PICKUP：原生日期输入，最小值设为本地今天加 [LEAD_TIME_DAYS] 天，最大值六个月后；通过验证禁用周日和周一，并说明 'Pickup is Tuesday–Saturday. We need at least [LEAD_TIME_DAYS] days notice.' CONTACT：必填的 Name 和 Email 字段，加上可选的 Phone 和 Celebration notes；内联验证邮箱格式和必填字段。SUMMARY：显示品牌、动态近似份量、所选选项、题字（如有）、取货日期，以及尺寸、层数、风味、糖霜、装饰和题字的分项费用。以 USD 显示 'Estimated total' 和 'Final design and price are confirmed by the bakery.' 按钮为 'Review cake request' 和一个更低调的 'Start over'。Review 打开一个可访问的模态框，包含完整摘要和一个 'Copy request' 按钮。Copy 将纯文本请求写入剪贴板，并确认 'Copied — paste it into an email to [ORDER_EMAIL].' 绝不声称请求已发送。Start over 在确认后恢复 Petite、one tier、Vanilla bean、Silk vanilla、Pressed sugar petals、无题字，并清空取货和联系字段。
-   布局：使用 Blush 色调的全宽区块，标题位于双栏工作区上方。桌面端，左侧五列包含一个粘性预览舞台，顶部：96px；右侧七列包含由细线分隔的顺序 fieldset。预览舞台包括一个 520×520 响应式 SVG，背景为 Cream，近似份量，下方分项摘要，以及审核操作。所有 fieldset 作为顺序区块保持可见；不要将选项隐藏在多步向导后面。移动端，将 SVG 预览放在最前，不使用粘性定位，然后是控件，然后是非粘性摘要。使用全宽选项行，最小 44px 触控目标，保持总计可见且无水平溢出。
-   动效：内联 SVG 必须从共享状态立即重绘：尺寸改变蛋糕宽度和高度，层数添加居中的锥形层，糖霜改变外部填充，风味改变可见夹层带，装饰添加明显不同的原创 SVG 形状，题字更新其文本。使用蛋糕架、柔和椭圆阴影和克制的糖粒纹理。通过 aria-live 播报估计总计和验证消息；选项变化时不要旋转、弹跳蛋糕或自动滚动。
-5. **订购流程与到访** — 在 #process，H2：'From sketch to celebration.' 三个编号步骤：01 'Build your cake' — 'Choose a size and finish, then add the details that make it yours.' 02 'Choose pickup' — 'Pick a Tuesday–Saturday date that allows at least [LEAD_TIME_DAYS] days notice.' 03 'Send the request' — 'Copy your summary and email it to [ORDER_EMAIL]. We will confirm the design, availability and final price before requesting a 50% deposit.' 在 #visit，显示 'Come by for cake talk.'、'[PICKUP_ADDRESS]'、'Tuesday–Friday, 9:00 AM–5:00 PM'、'Saturday, 9:00 AM–2:00 PM'、'Sunday–Monday, closed' 和 'Pickups are by appointment.' 在此实用信息旁使用 cake-making.webp。
-   布局：将三个步骤放在带线的水平行中，然后是一个双栏到访区块，流程照片在左，地址/营业时间在右。在步骤编号后方添加一个简单的原创 SVG 装饰，而非地图或外部嵌入。移动端堆叠步骤，左侧带线，并将照片放在到访详情之前。
-   动效：以短暂错峰显现每个步骤。保持所有营业时间和联系信息可见，不依赖动画。
-6. **庆典留言** — H2：'Notes from the party table.' 使用三条明确虚构、具体的引语，不带星级评分：Nina & Theo：'The lemon elderflower cake was light, not too sweet, and the sugar petals matched our table linens.' Marcus L.：'The estimate made planning our daughter’s party easier, and the two-tier cake fed everyone with a little left for Sunday.' Priya S.：'They turned a few colors I liked into a cocoa-and-petal design that felt completely ours.' 添加一条小编辑注：'Customer names and stories shown here are invented sample content.'
-   布局：三个等宽列，由顶部和底部细线分隔，使用充裕的 Fraunces 引语样式和 DM Sans 署名。移动端堆叠，间距 28px，无轮播。
-   Motion：仅使用一次克制的分组显现；不使用自动轮播的客户评价轮播。
-7. **常见问题** — H2：'Before you preheat the party plans.' 使用五个手风琴项，第一项默认展开。'How far ahead should I order?' — '[LEAD_TIME_DAYS] days is the minimum for simple cakes. For three-tier designs, two to three weeks gives us more room to plan.' 'Is the estimate the final price?' — 'It covers the choices shown here. We confirm the final quote after reviewing your request; elaborate handmade details may change it.' 'Can you accommodate allergies?' — 'Tell us about allergies in Celebration notes. Our kitchen handles wheat, dairy, eggs and nuts, so we cannot guarantee an allergen-free cake.' 'Do you deliver?' — 'Pickup is at [PICKUP_ADDRESS]. Ask about local delivery in your email and we will quote it if available.' 'How do I confirm an order?' — 'Email the copied request to [ORDER_EMAIL]. After we confirm the design and date, a 50% deposit reserves your pickup. This website does not take payment.'
-   Layout：12 列网格，四列粘性标题和八列手风琴列表。每个问题都是全宽按钮，带一个 Plus 图标，点击后旋转为减号状态；答案采用可读的 60 字符行宽。在移动端，移除粘性定位，并保持触摸目标至少 48px。
-   Motion：手风琴高度和透明度过渡持续 200ms，在减少动态效果时变为即时。
-8. **页脚** — 用大号 Fraunces 字体显示 '[BRAND]'，其下为 '[SPECIALTY]'，然后是 '[PICKUP_ADDRESS]' 和 '[ORDER_EMAIL]'。包含指向 #gallery、#builder、#process 和 #visit 的文本链接，以及最后一行小字：'Made with care in [CITY].' 以不显眼的方式附加可选的 [CREDIT] 链接。
-   Layout：Ink 背景配 Cream 文字，64px 垂直内边距，品牌区块在左，导航/联系在右。避免在小宽度下被裁切的超大文字标识；在 390px 时堆叠所有内容，并允许电子邮件地址换行。
-   Motion：页脚无持续动画。
+### [BRAND] — 庆典定制蛋糕（`index.html`）
+1. **页眉与导航** — 使用纯文字品牌字标「[BRAND]」，下方附小号副行「定制蛋糕 · [CITY]」。桌面端导航项为「蛋糕画廊」、「定制蛋糕」、「订购流程」与「到店自提」，分别链接至 #gallery、#builder、#process 与 #visit。主按钮文案为「开始定制」，链接至 #builder。移动端使用 Menu 图标按钮打开紧凑导航面板，包含相同链接并具清晰的关闭态。
+   布局：吸顶 80px 页眉，近不透明纸白背景配细微的墨褐/12% 底边框。在 1280px 容器内，字标居左，导航与 CTA 居右。在 390px 宽度下减至 68px 高，仅展示字标与 44px 菜单按钮，展开的导航面板紧贴页眉下方，不遮盖整个屏幕。
+   动效：无入场动画。仅在未开启减弱动态效果时使用平滑锚点滚动；点击任意导航项后自动收起移动端面板。
+2. **首屏** — 眉标：「[SPECIALTY] · [CITY] 接单现做」。主标题 H1：「把你的庆典，烘焙成一座蛋糕。」正文：「挑选尺寸、层数、风味与装饰风格。实时查看蛋糕成形过程，并在预约自提前获取清晰的价格估算。」主 CTA：「定制你的蛋糕」；次级文字链接：「浏览蛋糕画廊」。附加一行小字说明：「[CITY] 自提 · 至少提前 [LEAD_TIME_DAYS] 天预订」。配图使用 hero-cake.webp 及其提供的 alt 文本，图下加小号图注：「为你的餐桌而生 · 约 8–70 人份」。
+   布局：桌面端采用 12 栏网格，左侧 5 栏放文案，右侧 7 栏放照片。文案靠近垂直居中对齐，H1 严格控制在三行精致断句，标题与操作按钮间保留充裕呼吸空间。照片填充 4:3 画框，配 18px 圆角，并在右上角背后衬托一小块错位腮红粉装饰色块。移动端依次纵向堆叠眉标、H1、正文、CTA、说明行与照片；确保两个 CTA 均易于触达且无横向裁切。
+   动效：加载时文案向上淡入位移 18px，时长 500ms；照片以透明度叠加 12px 上浮显现。切勿逐字播放标题动画。
+3. **蛋糕画廊** — H2：「灵感起点，而非边界。」导语：「先浏览几款经典装饰，再去定制器里调配出属于你的版本。」展示四组摄影作品：「覆盆子轻纱」，配说明「香草豆荚 · 覆盆子奶油霜 · 时令鲜果」；「开心果珍珠」，配说明「柠檬接骨木花 · 开心果奶油霜 · 裱花珍珠」；「可可弧影」，配说明「巧克力榛子 · 可可奶油霜 · 巧克力弧片」；「柑橘花瓣」，配说明「柠檬接骨木花 · 丝滑香草霜 · 压制糖花瓣」。每项均配有清晰的「套用此风格」按钮，点击后自动将对应的风味、奶油霜与装饰应用到定制器中，并跳转至 #builder。
+   布局：采用编排式 12 栏构图，而非四张等大卡片：「覆盆子轻纱」占 5 栏配竖图，「开心果珍珠」占 7 栏配横图，「可可弧影」占 7 栏配统一裁切的竖图，「柑橘花瓣」占 5 栏配横图。标题与说明置于图片下方并以细线分隔，不使用悬浮毛玻璃卡片。移动端按相同顺序转为单列，保持图片原有纵横比，且按钮高度不低于 44px。
+   动效：各行依次显现。图片悬停或键盘聚焦时仅将照片缩放至 1.03，并加深「套用此风格」箭头颜色；触发后立即在定制器中给出清晰的选中态反馈。
+4. **定制蛋糕构建器** — H2：「亲手搭出你心里的那座蛋糕。」导语：「每一次选择都会实时更新草图与预估总价。复制订单需求前，所有细节都可随时调整。」使用无障碍 fieldset 与单选 radio 控件，选项完全按以下设定执行。尺寸（SIZE）：小巧 6 英寸，约 8 份基础份量，$58；经典 8 英寸，约 16 份基础份量，$82；盛宴 10 英寸，约 28 份基础份量，$118。层数（TIERS）：单层，无加价，基础份量 1×；双层，+$48，基础份量 1.75× 四舍五入取整；三层，+$96，基础份量 2.5× 四舍五入取整。风味（FLAVOR）：香草豆荚 +$0，配浅色夹心层；巧克力榛子 +$6，配可可色夹心层；柠檬接骨木花 +$6，配淡黄夹心层；香料胡萝卜 +$4，配暖橙夹心层。奶油霜（FROSTING）：丝滑香草 +$0，#F4E5CF；覆盆子 +$4，#D99491；开心果 +$4，#AEBB9B；可可 +$2，#76564A。装饰（DECORATION）：压制糖花瓣 +$14、裱花珍珠 +$10、巧克力弧片 +$12、时令鲜果 +$16。增加可选的定制题字复选框，勾选后显示必填祝福语输入框，上限 28 字符，加价 +$6。在 SVG 蛋糕上展示题字时，仅当具备已授权的本地手写字体时才使用手写体回退，否则使用 DM Sans 斜体。自提日期（PICKUP）：原生 date 输入框，min 设为本地当天加 [LEAD_TIME_DAYS] 天，max 设为六个月后；通过校验禁用周日与周一，并说明「自提时间为周二至周六，需至少提前 [LEAD_TIME_DAYS] 天预订。」联系信息（CONTACT）：必填的姓名与邮箱字段，加选填的电话与庆典备注；对邮箱格式与必填项进行行内校验。汇总（SUMMARY）：展示品牌名、动态估算份量、已选配置、如有题字则展示题字内容、自提日期，以及尺寸、层数、风味、奶油霜、装饰与题字的逐项费用。以 USD 展示「预估总价」，并注明「最终设计与价格将由烘焙坊确认。」操作按钮为「核对蛋糕需求」及更克制的「重新开始」。点击核对打开无障碍弹窗，展示完整汇总并提供「复制需求」按钮。点击复制将纯文本订单需求写入剪贴板，并提示「已复制——请粘贴并发送邮件至 [ORDER_EMAIL]。」绝不宣称订单已发送。点击「重新开始」经确认后恢复默认配置（小巧 6 英寸、单层、香草豆荚、丝滑香草、压制糖花瓣、无题字）并清空自提日期与联系字段。
+   布局：采用腮红粉底色晕染的全宽区块，标题位于双栏工作区上方。桌面端左侧 5 栏放置 top: 96px 的吸顶预览舞台，右侧 7 栏按顺序排布以细线分隔的各个 fieldset。预览舞台包含铺在奶油白背景上的 520×520 响应式 SVG、估算份量、下方逐项明细汇总与核对操作按钮。所有 fieldset 必须按顺序全部可见，切勿用多步向导隐藏选项。移动端取消吸顶定位，依次排列 SVG 预览、全部控件与非吸顶汇总。选项行采用全宽设计，触控目标不低于 44px，确保总价清晰可见且无横向溢出。
+   动效：内联 SVG 必须基于共享状态即时重绘：尺寸改变蛋糕宽高，层数叠加居中收窄的蛋糕层，奶油霜改变外层填充色，风味改变可见的夹心色带，装饰绘制截然不同的原创 SVG 造型，题字实时更新文字内容。画面配备蛋糕底座、柔和椭圆阴影与克制的糖霜肌理。使用 aria-live 播报预估总价与校验提示；选项变更时严禁让蛋糕旋转、弹跳或触发自动滚动。
+5. **订购流程与到店信息** — 在 #process 区块，H2：「从草图到庆典餐桌。」三个带编号的步骤：01「定制蛋糕」——「选好尺寸与装饰风格，再添上属于你们的专属细节。」02「选择自提」——「挑选周二至周六的日期，并至少预留 [LEAD_TIME_DAYS] 天制作周期。」03「发送需求」——「复制汇总清单并发送邮件至 [ORDER_EMAIL]。我们会在确认设计、档期与最终报价后，再邀请你支付 50% 定金。」在 #visit 区块，展示「欢迎到店聊聊蛋糕。」、「[PICKUP_ADDRESS]」、「周二至周五，9:00 AM–5:00 PM」、「周六，9:00 AM–2:00 PM」、「周日至周一，休息」，以及「自提采用预约制。」实用信息旁配以 cake-making.webp。
+   布局：三个步骤排成带分隔线的横向一行，下方为双栏到店信息块，左栏为制作过程照片，右栏为地址与营业时间。在步骤编号背后绘制简洁的原创 SVG 植物花饰，不使用地图或外部嵌入组件。移动端用左侧细线纵向堆叠步骤，并将照片置于到店详情之前。
+   动效：各步骤以短暂错峰显现。确保营业时间与联系信息不依赖动画也能完整可见。
+6. **庆典寄语** — H2：「来自派对餐桌的只言片语。」展示三条明确虚构、具体生动的评语，不配星级评分：林岚与周砚：「柠檬接骨木花蛋糕轻盈不腻，压制糖花瓣和我们的桌布颜色恰好呼应。」陆先生：「清晰的预估价让筹备女儿的生日派对轻松不少，双层蛋糕让每位来宾都吃得尽兴，周日还留了点当下午茶。」苏青：「我只是发了几张喜欢的色卡，他们就做出了可可与花瓣搭配的设计，完全是我们要的感觉。」附上一行编排说明：「此处展示的顾客姓名与故事均为虚构示例内容。」
+   布局：三等分列，上下以细线收束，引文采用大气的 Fraunces 字体排版，署名使用 DM Sans。移动端以 28px 间距纵向堆叠，不做轮播。
+   动效：仅执行一次克制的整组显现，禁止自动轮播的评价滑块。
+7. **常见问题** — H2：「预热派对计划之前。」设置五个手风琴问答项，首项默认展开。「需要提前多久预订？」——「简约款蛋糕至少提前 [LEAD_TIME_DAYS] 天。若是三层蛋糕，提前两到三周能让我们有更充裕的筹备时间。」「预估价格就是最终成交价吗？」——「预估价涵盖页面中列出的所有选择。我们会在审阅你的需求后确认最终报价；若涉及繁复的手工定制细节，价格可能会有所调整。」「可以处理食物过敏需求吗？」——「请在『庆典备注』中注明过敏原。我们的厨房同时使用小麦、乳制品、鸡蛋与坚果，因此无法保证绝对无过敏原。」「提供配送服务吗？」——「默认在 [PICKUP_ADDRESS] 自提。如需同城配送，请在邮件中说明，我们将视档期为你报价。」「如何正式确认订单？」——「将复制好的需求文本发送至 [ORDER_EMAIL]。我们确认设计与档期后，支付 50% 定金即可锁定自提名额。本网站不收取任何款项。」
+   布局：12 栏网格，左侧 4 栏为吸顶标题，右侧 8 栏为手风琴列表。每道问题均为全宽按钮，配可旋转切换为减号状态的 Plus 图标；回答文字保持舒适的 60 字符行宽。移动端取消吸顶定位，触控目标不低于 48px。
+   动效：手风琴高度与透明度过渡时长 200ms，在减弱动态效果模式下切换为即时展开收起。
+8. **页脚** — 以大号 Fraunces 字体展示「[BRAND]」，下方依次列出「[SPECIALTY]」、「[PICKUP_ADDRESS]」与「[ORDER_EMAIL]」。包含指向 #gallery、#builder、#process 与 #visit 的文字链接，以及末尾小字：「于 [CITY] 悉心手作。」低调附上可选的 [CREDIT] 链接。
+   布局：墨褐底色配奶油白文字，上下内边距 64px，品牌信息居左，导航与联系方式居右。避免在小屏宽度下因字标过大而裁切；在 390px 宽度下全部内容纵向堆叠，并允许邮箱地址自动换行。
+   动效：页脚无任何持续动画。
 
-## 资源
+## 素材
+- 图片：hero-cake.webp — https://media.vibefather.ai/assets/71bc3964-1198-48d9-a5f9-d3d5adbbf9a7/hero-cake.webp → public/images/hero-cake.webp。Alt：「置于石材蛋糕座上的双层奶油糖花瓣庆典蛋糕。」用作首屏主图。由 VibeFather 使用 qwen-image-3.0-pro 生成，随本模板自由再分发。请下载至本地，并在 ASSETS.md 中记录路径、URL 与署名信息。
+- 图片：berry-cake.webp — https://media.vibefather.ai/assets/71bc3964-1198-48d9-a5f9-d3d5adbbf9a7/berry-cake.webp → public/images/berry-cake.webp。Alt：「点缀新鲜草莓与覆盆子的腮红粉覆盆子蛋糕。」用于画廊中的「覆盆子轻纱」。由 VibeFather 使用 qwen-image-3.0-pro 生成，随本模板自由再分发。请下载至本地，并在 ASSETS.md 中记录路径、URL 与署名信息。
+- 图片：pistachio-cake.webp — https://media.vibefather.ai/assets/71bc3964-1198-48d9-a5f9-d3d5adbbf9a7/pistachio-cake.webp → public/images/pistachio-cake.webp。Alt：「饰有精致奶油霜裱花珍珠的低饱和开心果绿蛋糕。」用于画廊中的「开心果珍珠」。由 VibeFather 使用 qwen-image-3.0-pro 生成，随本模板自由再分发。请下载至本地，并在 ASSETS.md 中记录路径、URL 与署名信息。
+- 图片：chocolate-cake.webp — https://media.vibefather.ai/assets/71bc3964-1198-48d9-a5f9-d3d5adbbf9a7/chocolate-cake.webp → public/images/chocolate-cake.webp。Alt：「饰有雕塑感巧克力弧片的可可霜庆典蛋糕。」用于画廊中的「可可弧影」。由 VibeFather 使用 qwen-image-3.0-pro 生成，随本模板自由再分发。请下载至本地，并在 ASSETS.md 中记录路径、URL 与署名信息。
+- 图片：citrus-cake.webp — https://media.vibefather.ai/assets/71bc3964-1198-48d9-a5f9-d3d5adbbf9a7/citrus-cake.webp → public/images/citrus-cake.webp。Alt：「饰有淡柑橘与象牙白糖花瓣的象牙色柠檬蛋糕。」用于画廊中的「柑橘花瓣」。由 VibeFather 使用 qwen-image-3.0-pro 生成，随本模板自由再分发。请下载至本地，并在 ASSETS.md 中记录路径、URL 与署名信息。
+- 图片：cake-making.webp — https://media.vibefather.ai/assets/71bc3964-1198-48d9-a5f9-d3d5adbbf9a7/cake-making.webp → public/images/cake-making.webp。Alt：「烘焙师双手正在为庆典蛋糕挤制奶油花边。」用于订购流程与到店信息旁。由 VibeFather 使用 qwen-image-3.0-pro 生成，随本模板自由再分发。请下载至本地，并在 ASSETS.md 中记录路径、URL 与署名信息。
+- 图片：定制器中的蛋糕采用原创内联 React SVG 绘制，涵盖层数、夹心色带、奶油霜、四种装饰变体、底座、阴影与可选题字。小号植物花饰同样以本地 SVG 绘制。无需外部插画文件；请在 ASSETS.md 中将该 SVG 实现注明为原创代码绘制作品。
+- 图标：使用 lucide-react 提供的 Menu、X、ArrowRight、Plus、Minus、CalendarDays、MapPin、Mail、RotateCcw、Copy 与 Check。在本地安装该 ISC 许可的依赖包；切勿从 CDN 加载图标或使用品牌图标。在 ASSETS.md 中记录依赖与许可证。
+- 字体：通过 @fontsource-variable/fraunces（OFL）自托管 Fraunces Variable。仅通过 npm 包引入实际使用的可变轴与字重；在 ASSETS.md 中记录包名与许可证。
+- 字体：通过 @fontsource/dm-sans（OFL）自托管 DM Sans。在本地安装并引入 400、500、600 与 700 字重文件；在 ASSETS.md 中记录包名与许可证。
 
-- 图片：hero-cake.webp — https://media.vibefather.ai/assets/71bc3964-1198-48d9-a5f9-d3d5adbbf9a7/hero-cake.webp → public/images/hero-cake.webp。Alt：'Two-tier cream celebration cake with sugar petals on a stone pedestal.' 用作大幅主视觉照片。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发。下载到本地，并在 ASSETS.md 中记录路径、URL 和来源署名。
-- 图片：berry-cake.webp — https://media.vibefather.ai/assets/71bc3964-1198-48d9-a5f9-d3d5adbbf9a7/berry-cake.webp → public/images/berry-cake.webp。Alt：'Blush raspberry cake topped with strawberries and raspberries.' 用于画廊中的 Raspberry Veil。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发。下载到本地，并在 ASSETS.md 中记录路径、URL 和来源署名。
-- 图片：pistachio-cake.webp — https://media.vibefather.ai/assets/71bc3964-1198-48d9-a5f9-d3d5adbbf9a7/pistachio-cake.webp → public/images/pistachio-cake.webp。Alt：'Muted pistachio-green cake with delicate piped buttercream pearls.' 用于画廊中的 Pistachio Pearl。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发。下载到本地，并在 ASSETS.md 中记录路径、URL 和来源署名。
-- 图片：chocolate-cake.webp — https://media.vibefather.ai/assets/71bc3964-1198-48d9-a5f9-d3d5adbbf9a7/chocolate-cake.webp → public/images/chocolate-cake.webp。Alt：'Cocoa-frosted celebration cake decorated with sculptural chocolate arcs.' 用于画廊中的 Cocoa Arc。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发。下载到本地，并在 ASSETS.md 中记录路径、URL 和来源署名。
-- 图片：citrus-cake.webp — https://media.vibefather.ai/assets/71bc3964-1198-48d9-a5f9-d3d5adbbf9a7/citrus-cake.webp → public/images/citrus-cake.webp。Alt：'Ivory lemon cake with pale citrus and ivory sugar petals.' 用于画廊中的 Citrus Petal。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发。下载到本地，并在 ASSETS.md 中记录路径、URL 和来源署名。
-- 图片：cake-making.webp — https://media.vibefather.ai/assets/71bc3964-1198-48d9-a5f9-d3d5adbbf9a7/cake-making.webp → public/images/cake-making.webp。Alt：'Baker’s hands piping a cream border onto a celebration cake.' 用于订购流程和到店信息旁边。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发。下载到本地，并在 ASSETS.md 中记录路径、URL 和来源署名。
-- 图片：将配置器蛋糕绘制为原创的内联 React SVG，包括层数、夹心色带、糖霜、四种装饰变体、底座、阴影和可选铭文。将小型植物纹样在本地绘制为 SVG。无需外部插画文件；在 ASSETS.md 中将该 SVG 实现描述为原创代码绘制作品。
-- 图标：使用 lucide-react 实现 Menu、X、ArrowRight、Plus、Minus、CalendarDays、MapPin、Mail、RotateCcw、Copy 和 Check。在本地安装这个 ISC 许可的包；不要加载图标 CDN，也不要使用品牌图标。在 ASSETS.md 中记录该依赖和许可证。
-- 字体：通过 @fontsource-variable/fraunces 自托管 Fraunces Variable，OFL。仅通过 npm 包导入使用到的可变轴和字重；在 ASSETS.md 中记录该包和许可证。
-- 字体：通过 @fontsource/dm-sans 自托管 DM Sans，OFL。在本地安装并导入 400、500、600 和 700 文件；在 ASSETS.md 中记录该包和许可证。
-
-## 禁止事项
-- 不要使用后端、无服务器函数、API 路由、数据库、身份验证、第三方 API、分析工具、真实支付或外部表单提交。所有交互都必须在浏览器本地运行。
-- 不要声称订单已提交、邮件已发送、日期已预订或已收取付款。最终可用的操作仅复制请求摘要。
-- 不要硬编码第二份价格、份量、提前期验证或预览状态；每个显示的值都必须从共享配置和选项数据派生。
-- 不要使用真实面包店名称、现有标志、口号、品牌装饰、受版权保护的角色、名人肖像、可识别的产品品牌，或复制的网站代码、文案、照片或插图。
-- 不要使用 Unsplash、Pexels、Pixabay、Google Images、占位图服务、CC BY-NC 或 CC BY-SA 素材、商业字体、受限组件源码，或任何没有允许许可证的资产。
-- 不要热链接资产，或从 CDN 加载脚本、字体、图标、样式、地图或图片。将六张获批图片下载到 public/images，并通过指定的 npm 包自托管所有字体。
-- 不要仅用排版、扁平占位符、CSS 蛋糕或通用渐变替换摄影主视觉。不要用静态图片替换实时 SVG 配置器。
-- 不要在面包店网站内添加伪装成已验证的虚假评论、社交媒体计数、无法验证的奖项、稀缺计时器，或关于模板发布者的声明。
-- 不要将构建器选项隐藏在不可访问的 div 或多步向导后面。使用语义化 fieldset、label、单选控件、键盘可见焦点、正确标注的对话框，以及至少 44px 的触控目标。
-- 不要忽略无效的取货日期、周日、周一，或与变量值不同的提前期。不要将个人联系方式持久化到 localStorage。
-- 不要使用裸目录链接、根绝对资产路径、用于章节链接的外部导航或框架服务器。唯一页面是 index.html，所有章节链接都使用本地锚点。
-- 不要生成 source map、将 src/ 复制到 dist/、超过 20 MB，或要求超过 npm run build 来生成静态生产输出。
-- 不要在 1440×900 或 390×844 下引入控制台错误、水平溢出、页脚文本被裁剪、覆盖控件的粘性元素，或忽略 prefers-reduced-motion 的动效。
-- 不要添加超出简单 [BRAND] 标题和 favicon 的 SEO 元数据，也不要添加 JSON-LD、Open Graph 标签、站点地图工作或关键词堆砌的文案。
-- 不要过度使用圆角卡片、胶囊、玻璃效果、紫色渐变、emoji 或通用 AI 风格装饰；保留克制的编辑规则、温暖的纸张表面和实用的层级。
+## 禁忌事项
+- 禁止使用后端、Serverless 函数、API 路由、数据库、身份认证、第三方 API、统计分析、真实支付或外部表单提交。所有交互必须在浏览器本地运行。
+- 禁止宣称订单已提交、邮件已发送、档期已锁定或已完成付款。最终有效操作仅为复制需求汇总文本。
+- 禁止硬编码第二份价格、份量、提前期校验逻辑或预览状态；所有展示数值必须统一从共享配置与选项数据派生。
+- 禁止使用真实烘焙坊名称、既有标识、口号、品牌插牌、受版权保护的卡通角色、名人肖像、可识别产品商标，或抄袭既有网站的代码、文案、摄影与插画。
+- 禁止使用 Unsplash、Pexels、Pixabay、Google Images、占位图服务、CC BY-NC 或 CC BY-SA 素材、商业字体、受限组件源码，或任何缺乏合规许可的资产。
+- 禁止盗链资源，或从 CDN 加载脚本、字体、图标、样式、地图或图片。将六张经批准的图片下载至 public/images，并通过指定 npm 包自托管全部字体。
+- 禁止以纯排版、扁平占位块、CSS 拼凑蛋糕或通用渐变替换首屏实拍图；禁止以静态图片替换实时 SVG 定制器。
+- 禁止添加伪装成真实认证的虚假评价、社交媒体粉丝数、无法核实的奖项、饥饿营销倒计时，或在烘焙坊站点正文内提及模板发布方。
+- 禁止将定制器选项藏在不可访问的 div 或多步向导中。必须使用语义化 fieldset、label、radio 控件、清晰的键盘焦点态、标注完整的 dialog 对话框，以及不低于 44px 的触控目标。
+- 禁止忽略无效自提日期、周日、周一或与变量值不同的提前预订天数。禁止将个人联系信息写入 localStorage。
+- 禁止使用裸目录链接、根绝对资源路径、将区块锚点改为外部跳转，或依赖框架服务端。唯一页面为 index.html，所有区块链接均使用本地锚点。
+- 禁止输出 source map、将 src/ 复制进 dist/、令产物体积超过 20 MB，或需要除 npm run build 之外的其他命令才能生成静态生产产物。
+- 禁止在 1440×900 或 390×844 视口下出现控制台报错、横向溢出、页脚文字裁切、吸顶元素遮挡控件，或无视 prefers-reduced-motion 的动画。
+- 禁止在基础 [BRAND] 标题与 favicon 之外额外堆砌 SEO 元数据，禁止添加 JSON-LD、Open Graph 标签、sitemap 或堆砌关键词的文案。
+- 禁止滥用圆角卡片、胶囊标签、毛玻璃特效、紫色渐变、emoji 或千篇一律的 AI 风格装饰；请始终守住克制的编排法则、温润的纸白质感与清晰务实的视觉层级。
 
 ---
-— Prompt by VibeFather · https://vibefather.ai/t/custom-cake-bakery-website · CC BY-NC 4.0 (non-commercial; commercial use needs a VibeFather Pro license) · Request removal: https://vibefather.ai/takedown
+— Prompt by VibeFather · https://vibefather.ai/t/custom-cake-bakery-website · CC BY-NC 4.0（非商业使用；商业用途需 VibeFather Pro 授权）· 下架申请：https://vibefather.ai/takedown

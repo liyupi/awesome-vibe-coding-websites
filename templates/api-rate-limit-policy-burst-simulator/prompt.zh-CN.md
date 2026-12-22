@@ -1,36 +1,37 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
-# API 速率限制策略与突发模拟器
+# API 限流策略与突发流量模拟器
 
-完全按照以下描述构建此网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
+请严格按照以下说明构建本网站。将 [VARIABLES] 替换为你自己的内容；其余部分保持不变。
 
 ## 简介
-一个面向 [BRAND]（'[API_TAG]'，起始策略 '[DEFAULT_TIER]'，起始负载 '[SCENARIO_NAME]'）的日光瑞士风格后端 API 限流策略模拟器。并排对比令牌桶（Token Bucket）、滑动窗口（Sliding Window）、固定窗口（Fixed Window）和漏桶（Leaky Bucket）在实时突发流量下的表现，并导出可用于生产的 Nginx/Envoy/Lua 配置。
+一款面向 [BRAND] 的日间瑞士风格后端 API 限流策略模拟器（「[API_TAG]」，初始策略「[DEFAULT_TIER]」，初始负载「[SCENARIO_NAME]」）。在同一实时突发流量下并排对比令牌桶（Token Bucket）、滑动窗口（Sliding Window）、固定窗口（Fixed Window）与漏桶（Leaky Bucket）算法，并一键导出生产级 Nginx/Envoy/Lua 配置。
 
-- 受众：后端架构师、API 平台负责人、SRE，以及正在设计弹性多层级 API 限流的 SaaS 创始人。
-- 目标：直观揭示固定窗口（Fixed Window）边界突刺的细微缺陷，验证各层级下精确的 HTTP 429 突发行为，并在数秒内生成无缺陷的生产网关配置。
-- 基调：日光瑞士式的系统级精准——清晰锐利的细线、一目了然的 200 与 429 遥测对比，以及诚实的分布式系统数学。
+- 目标受众：后端架构师、API 平台负责人、SRE 以及设计高韧性多层级 API 限流的 SaaS 创始人。
+- 核心目标：直观暴露固定窗口边界尖峰的隐蔽缺陷，验证不同配额层级下精确的 HTTP 429 突发限流行为，并在数秒内生成零错误生产网关配置。
+- 整体调性：日间瑞士系统工程精密感——锐利极细分割线、一目了然的 200 与 429 遥测对比，以及严谨诚实的分布式系统数学。
 
 ## 技术栈
 - 框架：Vite 5 + React 18 + TypeScript
 - 样式：Tailwind CSS 3.4
-- 库：lucide-react（ISC）、@fontsource/inter（OFL-1.1）、@fontsource/jetbrains-mono（OFL-1.1）
-- 构建：`npm run build` → 静态文件输出到 `dist/`。无后端、无服务端代码、无外部 API。
-- 配置：
-  - 始终在 vite.config.ts 中设置 base: './' 和 build.sourcemap: false，使 dist/index.html 加载相对路径的 ./assets/... 脚本和样式表（绝不使用绝对路径 /assets/...）。
-  - 在 src/main.tsx 中导入 @fontsource/inter（400、500、600、700）和 @fontsource/jetbrains-mono（400、500、600）。
-  - 实现真正的确定性令牌桶（Token Bucket）、滑动窗口计数器/日志（Sliding Window Counter/Log）、固定窗口计数器（Fixed Window Counter）和漏桶（Leaky Bucket）模拟引擎，运行在 30 秒滑动时间线上，外加手动 +50 请求突发注入（+50 Request Burst injection）和实时生产环境 Nginx/Envoy/Lua 配置代码生成器。
+- 依赖库：lucide-react (ISC)、@fontsource/inter (OFL-1.1)、@fontsource/jetbrains-mono (OFL-1.1)
+- 构建：`npm run build` → 输出静态文件至 `dist/`。无后端、无服务端代码、无外部 API。
+- 配置要求：
+  - 始终在 `vite.config.ts` 中设置 `base: './'` 和 `build.sourcemap: false`，确保 `dist/index.html` 通过相对路径 `./assets/...` 加载脚本与样式表（绝不使用绝对路径 `/assets/...`）。
+  - 在 `src/main.tsx` 中引入 `@fontsource/inter`（400、500、600、700）与 `@fontsource/jetbrains-mono`（400、500、600）。
+  - 实现真实确定性的令牌桶、滑动窗口计数/日志、固定窗口计数与漏桶仿真引擎，在 30 秒滑动时间轴上实时运行，支持手动注入「+50 请求突发」并动态生成生产级 Nginx/Envoy/Lua 配置代码。
 
 ## 变量
-- [BRAND] — 速率限制模拟器名称（默认：“QuotaLab”）。虚构的 API 开发者工具名称
-- [API_TAG] — 页眉网关策略标签（默认：“EDGE GATEWAY · MULTI-TIER QUOTAS”）。页眉中的技术徽章
-- [DEFAULT_TIER] — 默认选中的定价层级徽章（默认：“Pro Tier · 50 RPS / 100 Burst”）。初始激活层级摘要
-- [SCENARIO_NAME] — 默认流量突发场景（默认：“Window Boundary Spike Attack”）。初始模拟流量负载
-- [CREDIT] — 在页脚保留一个小型“Template by VibeFather”链接至 https://vibefather.ai/t/api-rate-limit-policy-burst-simulator（默认：是；删除此行即可移除）
+- [BRAND] — 限流模拟器名称（默认：「配额工坊」）。虚构 API 开发者工具名
+- [API_TAG] — 页眉网关策略标签（默认：「边缘网关 · 多层级配额策略」）。页眉技术徽章
+- [DEFAULT_TIER] — 默认选中计费档位徽章（默认：「专业版 · 50 RPS / 100 突发配额」）。初始激活档位摘要
+- [SCENARIO_NAME] — 默认流量突发场景（默认：「窗口边界突发流量冲击」）。初始模拟流量负载
+- [CREDIT] — 在页脚保留一行小字「Template by VibeFather」链接至 https://vibefather.ai/t/api-rate-limit-policy-burst-simulator（默认：是；删除此行即可移除）
 
-“页面与区块”下的文案是针对默认值编写的。如果你的值不同，请为它们重写每一个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块作为键，以便之后无需改动组件即可替换内容。
+「页面与区块」中的文案均针对默认值编写。如果你替换了变量值，请同步改写每一处标题、段落、标签与配图说明——保持相近长度、语气与结构。布局、配色、字体与动效保持原样。
+请将所有文案、图片路径和链接集中存放在单一内容文件中（例如 `src/content.ts`），按区块键名组织，方便日后直接替换内容而无需改动组件。
 
 ---
-这是 VibeFather Pro 模板公开的部分。页面区块、布局、动效和素材说明仅对 Pro 会员开放：https://vibefather.ai/templates/api-rate-limit-policy-burst-simulator?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=pro-prompt-zh
+这是 VibeFather Pro 模板公开预览的部分。完整中文/英文提示词（设计细节、完整页面区块、动效与素材指令）及工程源码仅对 Pro 会员开放：https://vibefather.ai/zh/templates/api-rate-limit-policy-burst-simulator?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=pro-prompt-zh

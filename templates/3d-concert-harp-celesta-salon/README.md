@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/3d-concert-harp-celesta-salon?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-concert-harp-celesta-salon/aecd49fc-eda7-404b-b91f-8a811f7f149d/webp.7cf14f1b5e.webp" width="100%" alt="3D Concert Harp &amp; Celesta Salon — Playable 3D Gilded Concert Harp &amp; Chamber Recital Studio built by Claude Fable 5.2"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-concert-harp-celesta-salon?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-concert-harp-celesta-salon?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 Pluck or sweep a silky glissando across 22 visibly vibrating strings on a museum-grade 3D gilded concert grand harp. Set on chevron oak parquet inside a candlelit European chamber salon, this interactive Three.js instrument pairs physical-modeling Karplus-Strong harp and celesta Web Audio with four auto-performed chamber recitals, a live arpeggio note-roll composer, four salon lighting moods, shareable #gift= engraved recital dedications, and 2x concert program PNG or 20-second performance WebM export.
 

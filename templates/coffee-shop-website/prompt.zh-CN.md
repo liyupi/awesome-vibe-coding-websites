@@ -1,151 +1,151 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
 # 咖啡店网站
 
-完全按照下面的描述构建这个网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
+严格按照以下说明构建此网站。将 [VARIABLES] 替换为你自己的值，其余内容保持不变。
 
 ## 简介
-为 [BRAND] 打造的三页网站，这是一家位于 [CITY] 的 [STREET] 上的独立咖啡店，自 [FOUNDED] 年起烘焙来自 [BEAN_ORIGIN] 的咖啡豆。网站必须让人感觉像一家真实的社区咖啡馆：满版出血的摄影图像展示店内空间、吧台和饮品，三款招牌饮品附品鉴笔记，烘焙故事配具体数字，菜单含分类标签、饮食筛选和 8/12/16 oz 定价，营业时间配实时“现在营业”指示器，交通说明，一幅 SVG 绘制的街区地图，以及一个提前下单自取构建器，最终生成客户端确认小票。页面：index.html（首页）、menu.html（菜单）、visit.html（到店与下单）。一切都在浏览器中运行；不会向任何地方发送数据。
+为独立咖啡馆 [BRAND] 打造的三页式网站，门店位于 [CITY] 的 [STREET]，自 [FOUNDED] 年起烘焙来自 [BEAN_ORIGIN] 的咖啡豆。它必须呈现出真实街区咖啡馆的气息：店堂、吧台与饮品的全幅实景摄影、带风味笔记的三款招牌饮品、附带具体数字的烘焙故事、带分类标签与饮食筛选及 8/12/16 盎司分杯型定价的完整菜单、带实时「营业中」状态指示的营业时间表、交通指南、手绘风格 SVG 街区地图，以及最终生成前端确认取餐小票的提前下单自提工具。包含三个页面：`index.html`（首页）、`menu.html`（菜单）、`visit.html`（到店与下单）。所有逻辑均在浏览器本地运行，不向任何服务器发送数据。
 
-- 受众：住在或工作在 [STREET] 步行范围内、正在决定去哪里买早晨咖啡的人，寻找座位和插座的远程工作者，以及寻找好吃糕点的周末访客。大多为 22–55 岁，手机优先，对花哨的咖啡术语不耐烦，但欣赏好咖啡豆。
-- 目标：让本地人走进店门，并让常客通过提前下单自取跳过排队。访客应在十秒内知道这家店闻起来是什么味道、一小杯拿铁多少钱、现在是否营业，以及如何提前下单。
-- 语气：温暖、平实、带一点俏皮，就像吧台后面记得你点单的人。短句，具体数字（杯型、价格、营业时间、克数），没有不加白话解释的咖啡行家词汇，不用感叹号。
+- 受众：居住或工作在 [STREET] 步行范围内、正在决定早安咖啡去处的邻里居民，寻找座位与电源插座的远程办公族，以及周末来寻觅美味烘焙点心的访客。主要集中在 22–55 岁，习惯手机优先浏览，反感浮夸晦涩的咖啡行话，但懂得欣赏好豆子。
+- 目标：吸引附近居民推门进店，并让老客通过提前自提下单免去排队。访客在十秒内就能感受到店里的香气氛围、知道一杯小杯拿铁多少钱、确认此刻是否营业，并清楚如何提前下单。
+- 语气：温暖、质朴且带一点俏皮，就像吧台后面那位记得你常点什么的咖啡师。多用短句与具体数字（杯型、价格、时间、克重），不堆砌无通俗解释的咖啡发烧友黑话，不使用感叹号。
 
 ## 技术栈
 - 框架：Vite 5 + React 18 + TypeScript
 - 样式：Tailwind CSS 3.4
-- 库：react（MIT）、react-dom（MIT）、motion（motion.dev，从 'motion/react' 导入）（MIT）、lucide-react（ISC）、tailwindcss（MIT）、postcss（MIT）、autoprefixer（MIT）、vite（MIT）、@vitejs/plugin-react（MIT）、typescript（Apache-2.0）、@fontsource-variable/fraunces（OFL-1.1）、@fontsource/nunito-sans（OFL-1.1）
-- 构建：`npm run build` → 静态文件输出到 `dist/`。无后端、无服务端代码、无外部 API。
-- 设置：
-  - 使用 npm create vite@latest 以 react-ts 模板搭建脚手架。项目根目录下有三个真实 HTML 页面：index.html（入口 src/main-home.tsx）、menu.html（入口 src/main-menu.tsx）和 visit.html（入口 src/main-visit.tsx）。
-  - vite.config.ts：base './'，plugins [react()]，build { outDir 'dist', sourcemap false, assetsInlineLimit 0, rollupOptions { input { index: resolve(__dirname, 'index.html'), menu: resolve(__dirname, 'menu.html'), visit: resolve(__dirname, 'visit.html') } } }。不要将 src/ 复制到 dist/。
-  - 通过 PostCSS 使用 Tailwind 3.4（tailwindcss + postcss + autoprefixer），content ['./index.html', './menu.html', './visit.html', './src/**/*.{ts,tsx}']。在 tailwind.config.ts 中，将 Design 下的每种颜色以 kebab-case 键添加到 theme.extend.colors（cream、latte、foam、espresso、crema、rule、terracotta、terracotta-deep、terracotta-light、grounds、olive、caramel），并设置 fontFamily display ['Fraunces Variable', 'Georgia', 'serif']、sans ['Nunito Sans', 'system-ui', 'sans-serif']。将 borderRadius DEFAULT 设为 14px，并添加 maxWidth { container: '1200px' }。
-  - 在 src/fonts.ts 中导入 '@fontsource-variable/fraunces' 以及 '@fontsource/nunito-sans/400.css'、'@fontsource/nunito-sans/600.css'、'@fontsource/nunito-sans/700.css'；从三个入口文件都导入 src/fonts.ts 和 src/index.css。
-  - 文件布局：src/content.ts（三个页面的所有字符串、数字、饮品、糕点、咖啡豆袋、营业时间、时段规则、评价、地图标签和 FAQ 答案，带类型），src/lib/brand.ts（brandSlug = [BRAND] 转为小写并将每一段非字母数字字符替换为 '-'，brandInitials = [BRAND] 每个单词的首字母大写，emailDomain = 去掉连字符的 brandSlug + '.com'），src/lib/storage.ts（用 try/catch 包裹的安全 localStorage get/set，键以 brandSlug + ':' 为前缀），src/lib/useOpenNow.ts（根据营业时间表、客户端时钟判断当前是否营业），src/lib/useReducedMotion.ts（重新导出 Motion 的 useReducedMotion）。
-  - 状态：src/store/order.ts 是一个小型外部 store（useSyncExternalStore），保存自取草稿 { drinkId, size, milk, extras[], decaf, slot, name, note } 和已确认的票据，持久化到 localStorage 键 brandSlug + ':pickup'。菜单页面和到店页面构建器共享它，因此在 menu.html 上添加的饮品（行上的 'Order this'）会在 visit.html 的构建器中预选。
-  - src/components/ 中的组件：Header.tsx、MobileMenu.tsx、Reveal.tsx（Motion whileInView 包装器）、Eyebrow.tsx、Badge.tsx（饮食标签）、Footer.tsx、CtaBand.tsx、PriceCols.tsx（8/12/16 oz 列）；home：Hero.tsx、SignatureDrinks.tsx、BeanStory.tsx、PhotoStrip.tsx、Reviews.tsx；menu：MenuMasthead.tsx、FilterBar.tsx（标签页 + 筛选片）、MenuList.tsx、MenuRow.tsx、BeansRetail.tsx；visit：HoursCard.tsx（含 OpenNowPill.tsx）、GettingHere.tsx、BlockMap.tsx（内联 SVG）、OrderBuilder/（OrderBuilder.tsx、DrinkPicker.tsx、MilkChips.tsx、ExtraChips.tsx、SizeToggle.tsx、SlotPicker.tsx、NameStep.tsx、Ticket.tsx）、Faq.tsx。src/pages/Home.tsx、Menu.tsx 和 Visit.tsx 组合它们；每个页面都渲染 Header 和 Footer。
-  - 首次构建前，使用 curl -L -o 将 Assets 下列出的每张图片以给定的确切文件名下载到 public/images/。构建本身从不获取任何内容。
-  - public/favicon.svg 如 Assets 所述。所有三个 HTML 文件：lang en，<meta name='theme-color' content='#FAF5EC'>，<link rel='icon' href='./favicon.svg' type='image/svg+xml'>。标题：index.html '<title>[BRAND] — Coffee on [STREET], [CITY]</title>'，menu.html '<title>Menu — [BRAND]</title>'，visit.html '<title>Visit & order ahead — [BRAND]</title>'。
-  - 在项目根目录编写 ASSETS.md，如 Assets 所述。
-  - dist/ 包含三个 HTML 文件、带哈希的 JS/CSS、woff2 字体、favicon.svg 和六张图片。保持在 10 MB 以下。
+- 依赖库：react (MIT)、react-dom (MIT)、motion (motion.dev，从 `'motion/react'` 导入) (MIT)、lucide-react (ISC)、tailwindcss (MIT)、postcss (MIT)、autoprefixer (MIT)、vite (MIT)、@vitejs/plugin-react (MIT)、typescript (Apache-2.0)、@fontsource-variable/fraunces (OFL-1.1)、@fontsource/nunito-sans (OFL-1.1)
+- 构建：`npm run build` → 输出静态文件至 `dist/`。无后端、无服务端代码、无外部 API。
+- 配置与结构：
+  - 使用 `npm create vite@latest` 的 `react-ts` 模板初始化项目。项目根目录放置三个真实 HTML 页面：`index.html`（入口 `src/main-home.tsx`）、`menu.html`（入口 `src/main-menu.tsx`）和 `visit.html`（入口 `src/main-visit.tsx`）。
+  - `vite.config.ts`：`base: './'`，`plugins: [react()]`，`build: { outDir: 'dist', sourcemap: false, assetsInlineLimit: 0, rollupOptions: { input: { index: resolve(__dirname, 'index.html'), menu: resolve(__dirname, 'menu.html'), visit: resolve(__dirname, 'visit.html') } } }`。不要将 `src/` 复制进 `dist/`。
+  - 通过 PostCSS 使用 Tailwind 3.4（`tailwindcss` + `postcss` + `autoprefixer`），`content: ['./index.html', './menu.html', './visit.html', './src/**/*.{ts,tsx}']`。在 `tailwind.config.ts` 中将「设计规范」下的全部色彩添加到 `theme.extend.colors`，使用短横线命名键（`cream`、`latte`、`foam`、`espresso`、`crema`、`rule`、`terracotta`、`terracotta-deep`、`terracotta-light`、`grounds`、`olive`、`caramel`），并配置 `fontFamily`：`display: ['Fraunces Variable', 'Georgia', 'serif']`，`sans: ['Nunito Sans', 'system-ui', 'sans-serif']`。将 `borderRadius.DEFAULT` 设为 `14px`，并添加 `maxWidth: { container: '1200px' }`。
+  - 在 `src/fonts.ts` 中导入 `'@fontsource-variable/fraunces'` 以及 `'@fontsource/nunito-sans/400.css'`、`'@fontsource/nunito-sans/600.css'`、`'@fontsource/nunito-sans/700.css'`；在三个入口文件中均导入 `src/fonts.ts` 和 `src/index.css`。
+  - 文件组织：`src/content.ts`（三个页面的所有字符串、数值、饮品、烘焙点心、咖啡豆袋、营业时间、时段规则、顾客评价、地图标签与常见问题解答，均带完整类型定义）、`src/lib/brand.ts`（`brandSlug` = `[BRAND]` 转小写并将连续非字母数字字符替换为 `'-'`，`brandInitials` = `[BRAND]` 每个词首字母大写，`emailDomain` = 去掉连字符的 `brandSlug` + `'.com'`）、`src/lib/storage.ts`（以 `try/catch` 包裹的安全 `localStorage` 读写，键名统一以 `brandSlug + ':'` 为前缀）、`src/lib/useOpenNow.ts`（根据营业时间表与客户端本地时钟计算实时营业状态）、`src/lib/useReducedMotion.ts`（重新导出 Motion 的 `useReducedMotion`）。
+  - 状态管理：`src/store/order.ts` 是一个轻量外部状态存储（`useSyncExternalStore`），保存自提订单草稿 `{ drinkId, size, milk, extras[], decaf, slot, name, note }` 及已确认的取餐小票，并持久化至 `localStorage` 键 `brandSlug + ':pickup'`。菜单页与到店页下单器共享该状态，因此在 `menu.html` 某一行点击「点这杯」后，跳转至 `visit.html` 的下单器时会自动预选该饮品。
+  - 组件目录 `src/components/`：`Header.tsx`、`MobileMenu.tsx`、`Reveal.tsx`（Motion `whileInView` 封装）、`Eyebrow.tsx`、`Badge.tsx`（饮食标签）、`Footer.tsx`、`CtaBand.tsx`、`PriceCols.tsx`（8/12/16 oz 价格列）；首页组件：`Hero.tsx`、`SignatureDrinks.tsx`、`BeanStory.tsx`、`PhotoStrip.tsx`、`Reviews.tsx`；菜单页组件：`MenuMasthead.tsx`、`FilterBar.tsx`（分类标签 + 筛选胶囊）、`MenuList.tsx`、`MenuRow.tsx`、`BeansRetail.tsx`；到店页组件：`HoursCard.tsx`（含 `OpenNowPill.tsx`）、`GettingHere.tsx`、`BlockMap.tsx`（内联 SVG）、`OrderBuilder/`（`OrderBuilder.tsx`、`DrinkPicker.tsx`、`MilkChips.tsx`、`ExtraChips.tsx`、`SizeToggle.tsx`、`SlotPicker.tsx`、`NameStep.tsx`、`Ticket.tsx`）、`Faq.tsx`。`src/pages/Home.tsx`、`Menu.tsx` 与 `Visit.tsx` 组合上述组件；每个页面均渲染 `Header` 与 `Footer`。
+  - 首次构建前，使用 `curl -L -o` 按「素材」章节给出的精确文件名将全部图片下载至 `public/images/`。构建过程本身不得发起任何网络请求。
+  - 按「素材」章节说明手写 `public/favicon.svg`。三个 HTML 文件均设置 `lang`、`<meta name='theme-color' content='#FAF5EC'>`、`<link rel='icon' href='./favicon.svg' type='image/svg+xml'>`。页面标题：`index.html` 为 `<title>[BRAND] — [CITY][STREET]咖啡馆</title>`，`menu.html` 为 `<title>菜单 — [BRAND]</title>`，`visit.html` 为 `<title>到店与提前下单 — [BRAND]</title>`。
+  - 按「素材」章节要求在项目根目录编写 `ASSETS.md`。
+  - `dist/` 目录包含三个 HTML 文件、带哈希的 JS/CSS、`woff2` 字体、`favicon.svg` 及六张照片。总大小控制在 10 MB 以内。
 
 ## 变量
-- [BRAND] — 咖啡馆名称（默认："Marigold Coffee House"）。虚构的咖啡馆名称。用于字标、标题、页脚、电子邮件（hello@ + 不含连字符的 brandSlug + .com）、localStorage 键和取餐订单号（首字母缩写，例如 MCH-1042）。绝不使用真实咖啡馆或连锁品牌。
-- [CITY] — 城市（默认："Portland, Oregon"）。店铺所在的城市。用于主视觉眉题、到店指引文案和页脚。街道和每一处地标都保持虚构感；只有城市可以是真实的。
-- [STREET] — 街道（默认："Alder Row"）。店铺所在的虚构街道（'14 Alder Row'）。驱动地址、SVG 街区地图（街道名称）、交通与停车文案以及招牌拼配的名称 '[STREET] Blend'。保持为两个常见英文单词，不要使用真实地址。
-- [BEAN_ORIGIN] — 咖啡豆产地（默认："Huila, Colombia"）。店铺当前烘焙的单一产地咖啡豆。驱动咖啡豆故事、菜单的单一产地部分、零售包装袋和常见问题。真实种植产区可以使用；农场和进口商保持虚构。
-- [FOUNDED] — 开业年份（默认："2016"）。四位数字年份。驱动主视觉眉题、字标行 'Est. [FOUNDED]' 和咖啡豆故事的第一行；烘焙师和拼配时间线随之调整。
-- [CREDIT] — 在页脚保留一个小型 "Template by VibeFather" 链接指向 https://vibefather.ai/t/coffee-shop-website（默认：是；删除此行即可移除）
+- [BRAND] — 咖啡馆名称（默认：「金盏花咖啡馆」）。虚构的咖啡馆名称。用于字标、页面标题、页脚、邮箱（`hello@` + 去连字符的 `brandSlug` + `.com`）、`localStorage` 键名以及自提取餐号（首字母缩写，例如 `MCH-1042`）。切勿使用真实咖啡馆或连锁品牌名。
+- [CITY] — 所在城市（默认：「俄勒冈州波特兰」）。咖啡馆所在城市。用于首屏眉标、交通指引文案与页脚。街道与所有周边地标须保持虚构感；仅城市本身可为真实地名。
+- [STREET] — 所在街道（默认：「赤杨巷」）。门店所在的虚构街道（如「赤杨巷 14 号」）。驱动门店地址、SVG 街区地图（街道名称）、公交与停车指引文案，以及招牌拼配豆名称「[STREET]拼配」。请保持简短日常的街道名，勿用真实地址。
+- [BEAN_ORIGIN] — 咖啡豆产地（默认：「哥伦比亚慧兰」）。门店当季烘焙的单一产地咖啡豆。驱动烘焙故事、菜单单品豆区块、零售挂袋咖啡豆以及常见问题。可使用真实咖啡产区；庄园与进口商保持虚构。
+- [FOUNDED] — 开业年份（默认：「2016」）。四位数年份。驱动首屏眉标、字标副行「始于 [FOUNDED]」以及烘焙故事的首句；烘豆机与拼配时间线随之呼应调整。
+- [CREDIT] — 在页脚保留一个低调的「Template by VibeFather」链接，指向 https://vibefather.ai/t/coffee-shop-website（默认：保留；删除此行即可移除）
 
-页面与区块下的文案是按默认值撰写的。如果你的取值不同，请为它们重写每一个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块作为键，以便之后无需改动组件即可替换内容。
+「页面与区块」中的文案均按默认值编写。如果你的变量值不同，请按相同长度、语气与结构重写每一处标题、段落、标签与画面文案。布局、色彩、字体与动效保持原样。
+将所有文案、图片路径与链接集中存放在同一个内容文件（例如 `src/content.ts`）中并按区块索引，以便后续无需修改组件即可替换内容。
 
-## 设计
-### 颜色（Colors）
-- 奶油色（Cream）`#FAF5EC` — 全部三个页面的页面背景，滚动后的页头背景。
-- 拿铁色（Latte）`#F1E7D6` — 交替区块背景（招牌饮品、咖啡豆故事、FAQ）、图片槽位、行与标签的悬停填充。
-- 泡沫色（Foam）`#FFFDF8` — 卡片表面（饮品卡片、营业时间卡片、小票）、输入框填充、移动端菜单背景。
-- 浓缩咖啡色（Espresso）`#2B211B` — 浅色背景上的标题与正文、主描边按钮、图标颜色。
-- 咖啡渣色（Grounds）`#241A14` — 点单预告条带、页脚、小票头部、照片叠加层（以 rgba(36,26,20,x) 形式）。
-- 咖啡油脂色（Crema）`#7A6A5C` — 次要文本、说明文字、眉题、禁用时段标签（45% 不透明度）。
-- 分隔线色（Rule）`#E3D5BE` — 1px 细线、卡片边框、输入框边框、地图街道线。
-- 陶土色（Terracotta）`#C05A2E` — 唯一强调色：主按钮、价格、徽章、选中的标签页与标签状态、地图图钉、焦点环、时间线圆点。
-- 深陶土色（Terracotta Deep）`#A2481F` — 主按钮的悬停与按下状态。
-- 浅陶土色（Terracotta Light）`#E9A275` — 在 Grounds 背景上替代陶土色用于文本和线条（价格、激活标签边框）。
-- 橄榄色（Olive）`#67784B` — 安静的第二色：营业中圆点与“open”文本、纯素与无乳制品徽章、地图上的公园区块、低因徽章。
-- 焦糖色（Caramel）`#B98A4E` — 小号数字、咖啡豆故事中的年份、烘焙日标记、地图上的窗边座位高亮。绝不用于正文。
+## 设计规范
+### 色彩
+- 奶油白 `#FAF5EC` — 三个页面的主背景色，以及页面滚动后的顶栏背景色。
+- 拿铁米 `#F1E7D6` — 交替区块背景色（招牌饮品、烘焙故事、常见问题）、图片底槽、列表行与筛选胶囊的悬停填充色。
+- 奶泡白 `#FFFDF8` — 卡片表面（饮品卡片、营业时间卡、取餐小票）、输入框背景、移动端菜单背景。
+- 浓缩棕 `#2B211B` — 浅色背景上的标题与正文文字、次要描边按钮、图标颜色。
+- 咖啡渣黑 `#241A14` — 下单引导横幅、页脚、取餐小票顶栏、照片暗色遮罩（以 `rgba(36,26,20,x)` 使用）。
+- 油脂褐 `#7A6A5C` — 次级文案、图片说明、眉标文字、禁用时段胶囊（45% 不透明度）。
+- 分割砂 `#E3D5BE` — 1px 极细分割线、卡片边框、输入框边框、地图街道辅助线。
+- 赤陶红 `#C05A2E` — 全站唯一核心强调色：主按钮、价格数字、徽标、选中态标签与胶囊、地图定位针、聚焦环、时间线圆点。
+- 深赤陶 `#A2481F` — 主按钮悬停与按压状态色。
+- 浅赤陶 `#E9A275` — 在咖啡渣黑深色背景上替代赤陶红的文字与线条色（价格、激活胶囊边框）。
+- 橄榄绿 `#67784B` — 克制的第二辅助色：营业中指示圆点与「营业中」文字、纯素与无乳制品徽标、地图中的公园绿地、低因徽标。
+- 焦糖金 `#B98A4E` — 小号数字、烘焙故事里的年份、烘焙日标记、地图中的窗边长凳高亮。绝不用于正文排版。
 
-### 字体排印（Typography）
-- 展示字体：H1、H2、H3、饮品与糕点名称、大号价格、字标、小票总计：Fraunces（OFL），字重 500/600
-- 文本与 UI：正文、眉题、按钮、导航、表单字段、菜单描述、说明文字、数字（价格、营业时间和总计使用 font-variant-numeric tabular-nums）：Nunito Sans（OFL），字重 400/600/700
+### 字体排版
+- 展示标题：H1、H2、H3、饮品与点心名称、大号价格、品牌字标、小票总计：Fraunces (OFL)，字重 500/600
+- 正文与界面：正文、眉标、按钮、导航、表单字段、菜单简介、图注、数字（价格、时间与总计使用 `font-variant-numeric: tabular-nums`）：Nunito Sans (OFL)，字重 400/600/700
 
-### 布局与动效（Layout & motion）
-- 间距：8px 基准单位。容器最大宽度 1200px，居中，侧边内边距桌面端 48px、平板端 32px、640px 以下 20px。12 列网格，列间距 24px。区块垂直内边距桌面端 112px、1024px 以下 80px、640px 以下 64px。字号比例：H1 clamp(44px, 6.4vw, 96px) Fraunces 500，行高 1.0，字距 -0.01em；H2 clamp(34px, 4.2vw, 60px) Fraunces 500，行高 1.06；H3 26px Fraunces 600，行高 1.2；标题中的斜体短语使用 Fraunces 500 italic（在 content.ts 中以 *星号* 标记，并渲染为 <em>）；导语段落 Nunito 400 18px / 1.65 Espresso 85% 不透明度；正文 Nunito 400 16px / 1.7（最大宽度 62ch）；眉题 Nunito 700 12px 大写 字距 0.16em Crema，前置一条 24px x 1px 的 Terracotta 线，间隔 12px；说明文字 Nunito 400 13px Crema。按钮：高度 50px，内边距 0 26px，Nunito 700 14px 大写 字距 0.1em。主按钮：Terracotta 填充，Foam 文本。次按钮：1px Espresso 边框，Espresso 文本，透明（照片上：1px Foam 边框，Foam 文本）。小按钮高 38px，内边距 0 16px，12px 文本。输入框：高度 50px，1px Rule 边框，Foam 填充，16px Nunito，聚焦边框 Terracotta。全局焦点环：2px Terracotta 轮廓，偏移 3px。
-- 圆角：卡片、按钮、输入框、标签、照片和小票为 14px。仅徽章、营业中圆点、饮食徽章胶囊、尺寸切换圆点和地图图钉使用 999px。
-- 动效：缓动：--ease-out cubic-bezier(0.22, 0.61, 0.36, 1) 用于显现和抽屉；--ease-io cubic-bezier(0.65, 0, 0.35, 1) 用于标签页、手风琴和构建器步骤。没有任何弹跳。
-- 动效：显现：包裹在 <Reveal> 中的区块从 opacity 0、translateY(18px) 开始，在 15% 可见时（Motion whileInView，viewport once）以 700ms --ease-out 动画到静止状态。列表中的同级元素以 80ms 错开（index prop）。
-- 动效：主视觉照片：加载时图片在 2200ms 内从 1.07 缩放到 1.0 --ease-out；滚动时，随着主视觉滚出，图片从 0 平移到其高度的 10%（Motion useScroll 作用于主视觉，offset ['start start', 'end start']），同时标题区块在同一范围内淡出至 opacity 0.25 并移动 -32px。H1 各行从 translateY(26px) 和 opacity 0 升起，以 120ms 错开，在加载后 150ms 开始。
-- 动效：招牌饮品卡片：悬停时照片在 700ms 内缩放到 1.04 --ease-out，卡片边框变为 Espresso；价格上跳 4px 后回落。“Order this”点击：按钮交叉淡入为 Check 图标和“Added”，持续 1400ms。
-- 动效：菜单筛选：行使用 Motion layout 配合 AnimatePresence mode 'popLayout'；离场行在 200ms 内淡出并向左滑动 8px，剩余行在 380ms --ease-io 内滑到位置。标签页切换时，2px Terracotta 下划线通过 Motion layoutId 在标签之间滑动。
-- 动效：点单构建器：步骤切换以 16px 水平滑动交叉淡入，280ms --ease-io（AnimatePresence mode 'wait'）。选择尺寸、奶或加料时，标签在 150ms 内填充；累计总计在 400ms 内计数到新值；小票以淡入和虚线边框绘制替换表单，订单号在 800ms 内逐字符打出。
-- 动效：营业时间：营业中圆点仅在营业时脉动（scale 1 到 1.25，1600ms 循环）；“Opens at 6:30am”各行在午夜日期变化时交叉淡入。
-- 动效：街区地图：进入视图时街道绘制（stroke-dashoffset 到 0）历时 900ms，然后公园区块填充，接着商店图钉从 scale 0.6 以柔和过冲落下，交通、自行车和停车标记以 120ms 错开弹出。
-- 动效：页头：在照片主视觉上方透明，使用 Foam 文本；滚动 40px 后变为 94% 不透明度的 Cream、backdrop-filter blur(10px)、Espresso 文本和 1px Rule 底边框，250ms 过渡。在 menu.html 和 visit.html 上从一开始就是实色。
-- 动效：FAQ 手风琴：高度 0 到 auto，opacity 0 到 1，历时 300ms --ease-io；Plus 图标旋转 45 度变为 X。
-- 动效：链接：.link-draw 在悬停和 focus-visible 时，以 300ms --ease-out 从 0% 到 100% 宽度生长出 1px currentColor 下划线。
-- 动效：prefers-reduced-motion: reduce — 禁用主视觉缩放和视差、H1 升起、街道绘制、图钉落下、计数、脉动和布局动画（以静止状态渲染；标签页和手风琴即时切换）。颜色和边框悬停变化保留。在 index.css 中使用 CSS @media，并在组件中使用 Motion 的 useReducedMotion。
-- 图像：仅使用真实摄影，温暖自然，全部六张均为本模板以统一风格制作：晨光窗光、橡木与陶土色调、纪实编辑风格、细腻颗粒。无人物、无面孔、无手、无可读文字、标志、杯子品牌或带文字的菜单板。每张照片使用 object-fit cover，object-position 见 Assets 下说明，14px 圆角，无阴影；Cream 上的照片加 1px Rule 轮廓。照片下方说明文字为 Nunito 13px Crema。代码绘制：favicon、字标（仅字体）、插画街区地图、尺寸圆点、饮食徽章图标、小票和分隔线。图标：仅 lucide-react，描边宽度 1.5。
+### 布局与动效
+- 间距：以 8px 为基准单位。容器 `max-width: 1200px` 居中，左右内边距桌面端 48px、平板 32px、640px 以下 20px。12 列网格，列间距 24px。区块上下内边距桌面端 112px、1024px 以下 80px、640px 以下 64px。字阶规范：H1 `clamp(44px, 6.4vw, 96px)` Fraunces 500，行高 1.0，字距 -0.01em；H2 `clamp(34px, 4.2vw, 60px)` Fraunces 500，行高 1.06；H3 26px Fraunces 600，行高 1.2；标题中的斜体短语采用 Fraunces 500 斜体（在 `content.ts` 中用 `*星号*` 标记并渲染为 `<em>`）；导语段落 Nunito 400 18px / 1.65 浓缩棕 85% 不透明度；正文 Nunito 400 16px / 1.7（`max-width: 62ch`）；眉标 Nunito 700 12px 大写 字距 0.16em 油脂褐，前方配一根 24px x 1px 赤陶红短线并留 12px 间距；图注 Nunito 400 13px 油脂褐。按钮：高度 50px，内边距 `0 26px`，Nunito 700 14px 大写 字距 0.1em。主按钮：赤陶红填充，奶泡白文字。次按钮：1px 浓缩棕描边，浓缩棕文字，透明背景（照片之上改为 1px 奶泡白描边，奶泡白文字）。小按钮高 38px，内边距 `0 16px`，12px 字号。输入框：高 50px，1px 分割砂边框，奶泡白填充，16px Nunito，聚焦边框为赤陶红。全站统一聚焦环：2px 赤陶红轮廓线，偏移 3px。
+- 圆角：卡片、按钮、输入框、筛选胶囊、照片与取餐小票统一使用 14px。999px 仅用于徽标、营业中指示圆点、饮食标签胶囊、杯型切换圆点与地图定位针。
+- 动效：缓动函数：`--ease-out` 为 `cubic-bezier(0.22, 0.61, 0.36, 1)`，用于显露动画与抽屉；`--ease-io` 为 `cubic-bezier(0.65, 0, 0.35, 1)`，用于标签页、手风琴与下单步骤。禁止任何弹跳回弹效果。
+- 动效：显露动画：被 `<Reveal>` 包裹的区块初始状态为 `opacity: 0`、`translateY(18px)`，进入视口 15% 时以 700ms `--ease-out` 过渡至静止态（Motion `whileInView`，`viewport once`）。列表同级元素错峰延迟 80ms（通过 `index` 属性控制）。
+- 动效：首屏主图：加载时图片从 `scale 1.07` 平滑缩回 `1.0`，历时 2200ms `--ease-out`；随页面滚动离开首屏，图片沿纵轴平移自身高度的 0% 至 10%（在首屏容器上使用 Motion `useScroll`，`offset: ['start start', 'end start']`），同时标题区块在相同滚动区间内淡出至 `opacity: 0.25` 并上移 `-32px`。H1 每一行在加载 150ms 后从 `translateY(26px)` 与 `opacity: 0` 依次升起，行间错峰 120ms。
+- 动效：招牌饮品卡片：悬停时照片以 700ms `--ease-out` 放大至 `1.04`，卡片边框转为浓缩棕，价格向上轻跳 4px 后落定。点击「点这杯」：按钮交叉淡化为 Check 图标与「已加入」，持续 1400ms。
+- 动效：菜单筛选：列表行使用 Motion `layout` 配合 `AnimatePresence mode='popLayout'`；离场行在 200ms 内淡出并左移 8px，留存行在 380ms `--ease-io` 内平滑补位。切换分类标签时，2px 赤陶红下划线通过 Motion `layoutId` 在标签间滑动。
+- 动效：提前下单构建器：步骤切换采用 16px 水平位移与交叉淡化，耗时 280ms `--ease-io`（`AnimatePresence mode='wait'`）。选择杯型、奶类或加料时，胶囊在 150ms 内完成填色；实时总价在 400ms 内数字滚动至新金额；提交后取餐小票以淡入与虚线边框绘制效果替换表单，取餐号在 800ms 内逐字符打出。
+- 动效：营业时间：「营业中」圆点仅在营业时段内脉冲呼吸（`scale 1` 至 `1.25`，1600ms 循环）；午夜跨日时「早 6:30 开始营业」提示行交叉淡化更新。
+- 动效：街区地图：进入视口时街道线条以 900ms 描边绘制（`stroke-dashoffset` 归 0），随后公园绿地填充显色，接着门店定位针从 `scale 0.6` 轻柔过冲落点，公交站、单车架与停车标记以 120ms 间隔依次弹出。
+- 动效：顶栏：在首页首屏照片之上初始透明并显示奶泡白文字；向下滚动超过 40px 后，以 250ms 过渡变为 94% 不透明奶油白背景、`backdrop-filter: blur(10px)`、浓缩棕文字与 1px 分割砂底边框。在 `menu.html` 与 `visit.html` 页面中从一开始即保持实色状态。
+- 动效：常见问题手风琴：高度从 `0` 至 `auto`、透明度从 `0` 至 `1`，耗时 300ms `--ease-io`；右侧 Plus 图标旋转 45 度变为 X。
+- 动效：文字链接：`.link-draw` 类在悬停与 `focus-visible` 时，以 300ms `--ease-out` 让 1px `currentColor` 下划线从 0% 生长至 100% 宽度。
+- 动效：`prefers-reduced-motion: reduce`——禁用首屏缩放与视差、H1 升起、街道绘制、定位针落点、数字滚动、圆点脉冲与布局重排动画（直接静止呈现；标签与手风琴即时切换）。保留颜色与边框悬停反馈。在 `index.css` 中使用 CSS `@media` 并在组件中结合 Motion 的 `useReducedMotion`。
+- 图像与视觉：仅使用真实摄影作品，温暖自然，全套六张照片专为本模板按统一视觉风格拍摄：晨间窗光、橡木与赤陶色调、纪实编辑质感、细腻胶片颗粒。画面中不得出现人物、人脸、手部、可读文字、Logo、杯身品牌印花或带字菜单板。所有照片均使用 `object-fit: cover` 并遵循「素材」章节指定的 `object-position`，圆角 14px，无投影；置于奶油白背景上的照片加 1px 分割砂外描边。照片下方图注使用 Nunito 13px 油脂褐。由代码绘制的元素包括：favicon、纯字体字标、插画街区地图、杯型圆点、饮食徽标图标、取餐小票与分割线。图标仅使用 `lucide-react`，描边宽度 1.5。
 
 ## 页面与区块
 ### 首页（`index.html`）
-1. **内容文件与文案规则** — 以下所有文案均按默认值编写（[BRAND] = Marigold Coffee House，[CITY] = Portland, Oregon，[STREET] = Alder Row，[BEAN_ORIGIN] = Huila, Colombia，[FOUNDED] = 2016）。将每个字符串、数字和列表放入 src/content.ts 并从中渲染；三个页面共享一个内容文件。如果任何变量值不同，请重写每个标题、饮品、品鉴笔记、价格、评价、营业时间、路线指引、地图标签和 FAQ 答案，使其对新咖啡馆具体且可信，同时保持相同的结构、数量和长度。所有人物、饮品、街道和数字均为虚构。全站使用的店铺信息：地址 14 [STREET]，[CITY]；电话 (503) 555-0148；邮箱 hello@ + emailDomain（hello@marigoldcoffeehouse.com）；26 个座位；6 个窗边吧凳；1 台烘焙机（5 kg 滚筒式，安装于 [FOUNDED] + 2）；烘焙日为周二；咖啡豆静置 9 天；招牌拼配名为 '[STREET] Blend'。营业时间（客户时钟）：周一至周五 6:30–18:00，周六 7:00–18:00，周日 7:00–16:00。价格：浓缩咖啡饮品起价 $3.00，滴滤咖啡 $3.50，糕点 $4.00–7.00，零售袋装 $17–19。
-   布局：不适用
-   动效：不适用
-2. **页眉（所有页面）** — 左侧：字标 '[BRAND]'（Fraunces 600，20px，大写，字间距 0.16em），第二行为 'Est. [FOUNDED] · Roasted in-house'（Nunito 600，10px 大写，字间距 0.22em），链接到 ./index.html。中间导航（Nunito 600 14px）：'Menu' → ./menu.html，'Visit & order' → ./visit.html，'Our story' → ./index.html#story。当前页面链接有 1px 下划线。右侧：小型主按钮 'Order pickup' → ./visit.html#order（在 1024px 以下隐藏）和汉堡菜单（Lucide Menu 22px，在 820px 以下显示），打开 MobileMenu：全屏 Latte 面板，链接为 Fraunces 500 32px，订单按钮在底部，关闭图标在右上角。
-   布局：固定顶部，高度 76px，与容器对齐。仅在首页主视觉上方时初始为透明，文字为 Foam 色（见动效）。移动菜单覆盖视口，从右侧滑入，时长 300ms。
-3. **主视觉** — 背景照片 hero-interior.webp。眉题（Foam 色，Foam 色线条 60% 不透明度）：'[STREET] · [CITY] · Est. [FOUNDED]'。H1 分两行：'Slow mornings,' / '*strong coffee.*' 导语（Foam 色 88% 不透明度，最大宽度 560px）：'[BRAND] opened on [STREET] in [FOUNDED] with one grinder, six stools and a promise: proper espresso, real milk, nothing rushed. We roast single origins from [BEAN_ORIGIN] in the back room every Tuesday and pour them seven days a week.' 按钮：主按钮 'See the menu' → ./menu.html（Lucide ArrowRight 16px），照片上的次按钮 'Order pickup' → ./visit.html#order。底部四项账目栏，每项为大数值（Fraunces 500 30px Foam 色）在上方标签（Nunito 700 12px 大写 字间距 0.12em Foam 色 70% 不透明度）之上：'Est. [FOUNDED]' / 'Roasted in-house'；'7 days' / '6:30am – 6pm'；'[BEAN_ORIGIN]' / 'This month''s single origin'；'26 seats' / 'Outlets at every window stool'。在移动端，段落位于更强的 Grounds 渐变叠加层上并被缩短；统计数据以 2x2 网格堆叠，留有呼吸空间。
-   布局：高度 92svh，最小高度 640px，最大高度 980px。图片 object-fit cover，object-position 50% 60%。叠加层 linear-gradient(180deg, rgba(36,26,20,0.46) 0%, rgba(36,26,20,0.10) 35%, rgba(36,26,20,0.24) 60%, rgba(36,26,20,0.80) 100%)。内容块锚定在容器内左下角，位于账目栏上方 120px，最大宽度 780px。账目栏：绝对定位底部 0，全容器宽度，1px Foam/25% 顶部边框，4 个等宽列，列间 1px Foam/25% 垂直分隔线，内边距 24px 0 32px。768px 以下：H1 为 44px，账目栏变为 2x2 网格，按钮全宽堆叠。
-4. **招牌饮品** — 区块眉题 'The signatures' 和 H2 'Three cups we''d walk across town for.' 三张大卡片，图片/文字侧交替：1）latte-signature.webp，alt 'Honey lavender latte with latte art in a ceramic cup on an oak table' — 名称 'Honey Lavender Latte'，文案 'House lavender syrup made from the flower shop next door''s cuttings, a spoon of local honey, your choice of milk. The cup that pays our rent.' — 价格 '8oz $4.75 · 12oz $5.25 · 16oz $5.75' — 徽章 'Dairy-free with oat'。2）espresso-pour.webp，alt 'Espresso pouring from an unbranded machine into a small cup below the counter' — 名称 'Maple Cortado'，文案 'A double ristretto cut with steamed whole milk and a half-measure of dark maple. Four ounces, no lid, no hurry.' — 价格 'One size $4.50'。3）beans-scoop.webp，alt 'Freshly roasted coffee beans scooped from a plain hessian sack' — 名称 '[STREET] Batch Brew'，文案 'Our house blend, roasted Tuesdays and rested nine days. Chocolate, toasted almond, and a finish that forgives you for drinking it in a car.' — 价格 '8oz $3.50 · 12oz $4.00 · 16oz $4.50'。每张卡片有一个小型次按钮 'Order this' → ./visit.html#order，将饮品保存到自取草稿。
-   布局：Latte 背景。标题块左对齐，最大宽度 640px。卡片：12 列行，图片（5 列，宽高比 4:3，14px 圆角）和文字（6 列，偏移 1）交替；文字侧有徽章、名称（H3 32px Fraunces）、文案、价格（Fraunces 600 22px Terracotta 色）、按钮。卡片间距 96px。860px 以下卡片堆叠（图片在上），间距 72px。
-5. **咖啡豆故事** — 区块 id='story'。眉题 'Since [FOUNDED]' 和 H2 'One roaster, one row of shelves, one long Tuesday.' 两列：左侧，故事分三段短文：'The roaster came second-hand from a cafe in the hills — a 5 kg drum that had already seen ten years of mornings. We stripped it, re-wired it, and installed it where the storage room used to be, close enough to the bar that the first crack of [BEAN_ORIGIN] smells better than any candle we could buy.' / 'We roast every Tuesday, rest the beans nine days, and bag them on Monday nights. What we don''t sell as bags goes into the hopper, which is why the batch brew on a Wednesday tastes like a holiday and the batch brew on a Monday tastes like a promise.' / 'The blend changes with the seasons; the promise doesn''t: if a cup isn''t right, we remake it, no questions, no receipt needed.' 右侧，四项事实的编号账目栏（Fraunces 600 28px 数值在上方 Nunito 13px Crema 色标签之上，1px Rule 分隔线）：'5 kg / drum roaster, second-hand'；'Tuesday / roast day, every week'；'9 days / rest before we pour'；'$17 / 250g bag of [STREET] Blend'。两者下方，横跨区块的引用语（Fraunces 500 斜体 28px）：*"A cafe is just a living room with better coffee."* — Renata, who has opened every morning since [FOUNDED]。
-   布局：Cream 背景。故事列 6 列（最大宽度 56ch），账目栏 4 列偏移 1，左内边距 32px，1px Rule 左边框。引用语居中，最大宽度 820px，上下各 1px Terracotta 色线条，内缩 24px。860px 以下：故事后堆叠账目栏，引用语 22px。
-6. **照片条** — 四张方形照片排成一行，每张有说明文字：latte-signature.webp 再次使用 'The signature, before the first sip'；espresso-pour.webp 再次使用 'First pour of the day, 6:31am'；pastry-case.webp 'The case at 7am, if you''re lucky'；corner-tables.webp 'The window bench, permanent sun'。每张下方说明文字为 Nunito 13px Crema 色。
-   布局：Latte 背景。4 个等宽列，间距 16px，宽高比 1:1，14px 圆角。移动端水平滚动吸附（每张照片 78vw）。点击照片打开灯箱（固定叠加层，Grounds 色 80% 不透明度，照片最大 80vh 居中，说明文字在下方 Foam 色，X 关闭，Escape 关闭）。
-7. **评价** — 眉题 'Word of mouth' 和 H2 'What the regulars say.' 三张 Foam 色引用卡片：1）'"The cardamom bun alone is worth the walk across town."' — Priya N.，自 2019 年起常客。2）'"They remember your order by the second visit. And your dog''s name by the third."' — Tom & June A.，周六长椅常客。3）'"Best cortado in the city, and the only cafe where the window seat is free at 7am. I''ve tested both claims extensively."' — Marcus L.，在角落桌子工作。每张卡片：大号开引号（Fraunces 600 48px Terracotta 色），引用语 Fraunces 500 21px / 1.4，署名 Nunito 600 13px Crema 色。
-   布局：Cream 背景。三个等宽列，间距 24px，卡片 14px 圆角，1px Rule 边框，内边距 32px，顶部对齐，桌面端中间卡片下移 24px 错落。860px 以下：堆叠，无偏移。
-8. **订单预告带** — Grounds 背景。左侧：眉题 Terracotta Light 色 'Skip the line'，H2 Foam 色 'Order ahead. Walk in. Walk out.' 和一行文字（Foam 色 75% 不透明度）：'Pick a drink, pick a time, and it''s waiting at the end of the bar with your name on the cup — the good kind of name tag.' 右侧：主按钮 'Start an order' → ./visit.html#order，下方说明文字 Foam 色 55% 不透明度 'Pickup from 6:45am · No app, no account, no card'。
-   布局：全宽带，内部与容器对齐，两列（7 文字 / 4 按钮，偏移 1），垂直内边距 96px。1px Terracotta Light 色顶部边框，宽度 40%，左对齐。
-9. **页脚（所有页面）** — Grounds 背景。四列：1) 字标 '[BRAND]'（Fraunces 600 22px Foam），下方为 'Est. [FOUNDED] · [STREET], [CITY]' 以及社交行 'On the internet, we''re mostly closed.' 2) 'Find us'：地址 '14 [STREET]'、'[CITY]'、电话 (503) 555-0148、hello@ + emailDomain。3) 'Hours'：周一至周五 6:30–18:00，周六 7:00–18:00，周日 7:00–16:00，说明文字 'Holiday hours on the door, and here too, when they exist.' 4) 'Around the block'：'Menu' → ./menu.html，'Visit & order' → ./visit.html，'Our story' → ./index.html#story。底线位于 1px Foam/15% 分隔线下方：'© [BRAND]. Made with too much coffee on [STREET].' 文字为 Foam 80%，链接为 Foam 并带 .link-draw。
-   布局：垂直内边距 72px，4 个等宽列，底线位于分隔线下方 40px。低于 768px：两列，然后堆叠。
+1. **内容文件与文案规则** — 以下所有文案均基于默认值编写（`[BRAND]` = 金盏花咖啡馆、`[CITY]` = 俄勒冈州波特兰、`[STREET]` = 赤杨巷、`[BEAN_ORIGIN]` = 哥伦比亚慧兰、`[FOUNDED]` = 2016）。将全部字符串、数字与列表统一放入 `src/content.ts` 并从中渲染，三个页面共用同一份内容文件。若任意变量值发生变更，请重写所有标题、饮品、风味笔记、价格、评价、时间、交通路线、地图标签与问答，使其贴合新咖啡馆且具体可信，同时保持原有结构、条目数量与篇幅长度。所有人名、饮品、街道与数据均为虚构。全站统一使用的门店信息：地址「[CITY][STREET] 14 号」；电话 `(503) 555-0148`；邮箱 `hello@` + `emailDomain`（如 `hello@marigoldcoffeehouse.com`）；26 个座位；6 张临窗高脚凳；1 台烘豆机（5 公斤滚筒式，于 `[FOUNDED]` + 2 年装机）；每周二烘焙；养豆 9 天；招牌拼配豆命名为「[STREET]拼配」。营业时间（依客户端本地时钟）：周一至周五 6:30–18:00、周六 7:00–18:00、周日 7:00–16:00。定价体系：意式饮品 $3.00 起、手冲/滴滤 $3.50 起、烘焙点心 $4.00–7.00、零售豆袋 $17–19。
+   布局：无
+   动效：无
+2. **顶栏（全站共用）** — 左侧：品牌字标「[BRAND]」（Fraunces 600，20px，大写，字距 0.16em），下方副行「始于 [FOUNDED] · 店内自烘」（Nunito 600，10px 大写，字距 0.22em），链接至 `./index.html`。中部导航（Nunito 600 14px）：「菜单」→ `./menu.html`、「到店与下单」→ `./visit.html`、「我们的故事」→ `./index.html#story`。当前页面对应链接带 1px 下划线。右侧：小号主按钮「提前下单」→ `./visit.html#order`（1024px 以下隐藏）与汉堡菜单图标（Lucide `Menu` 22px，820px 以下显示），点击展开 `MobileMenu`：全屏拿铁米面板，导航链接为 Fraunces 500 32px，底部置放下单按钮，右上角置放关闭图标。
+   布局：顶部固定定位，高度 76px，与容器对齐。仅在首页首屏照片上方初始呈透明态并配奶泡白文字（见动效规范）。移动端菜单覆盖整个视口，以 300ms 自右侧滑入。
+3. **首屏主视觉** — 背景照片 `hero-interior.webp`。眉标（奶泡白，前导短线为 60% 不透明奶泡白）：「[STREET] · [CITY] · 始于 [FOUNDED]」。两行 H1 标题：「慢下来的清晨，」/「*够劲的好咖啡。*」导语（88% 不透明奶泡白，`max-width: 560px`）：「[BRAND] 于 [FOUNDED] 年在 [STREET] 开业，那时只有一台磨豆机、六张高脚凳和一个约定：扎实的浓缩、真正的鲜奶，绝不敷衍赶工。每周二我们在后屋烘焙来自 [BEAN_ORIGIN] 的单品豆，一周七天为你出品。」按钮组：主按钮「查看菜单」→ `./menu.html`（配 Lucide `ArrowRight` 16px），照片上的次按钮「提前下单」→ `./visit.html#order`。底部四格数据账本，每格由大号数值（Fraunces 500 30px 奶泡白）与下方标签（Nunito 700 12px 大写 字距 0.12em 70% 不透明奶泡白）组成：「始于 [FOUNDED]」/「店内新鲜自烘」；「每周 7 天」/「早 6:30 – 晚 6:00」；「[BEAN_ORIGIN]」/「本月主打单品」；「26 个座位」/「每张窗凳配插座」。移动端上，导语置于更深一层的咖啡渣黑渐变遮罩之上并精简字数，四项数据以 2x2 网格留白排布。
+   布局：高度 `92svh`，`min-height: 640px`，`max-height: 980px`。图片 `object-fit: cover`，`object-position: 50% 60%`。遮罩渐变 `linear-gradient(180deg, rgba(36,26,20,0.46) 0%, rgba(36,26,20,0.10) 35%, rgba(36,26,20,0.24) 60%, rgba(36,26,20,0.80) 100%)`。内容块锚定在容器左下角、距底部数据账本上方 120px，`max-width: 780px`。数据账本绝对定位贴底，撑满容器宽度，顶部 1px 25% 奶泡白边线，4 等分列配 1px 25% 奶泡白竖向分割线，内边距 `24px 0 32px`。768px 以下：H1 字号 44px，数据账本变为 2x2 网格，按钮通栏堆叠。
+4. **招牌饮品** — 区块眉标「镇店招牌」，H2 标题「值得跨城步行来喝的三杯。」三张大尺寸交替图文卡片：1）`latte-signature.webp`，`alt` 为「橡木桌陶瓷杯中带有拉花的蜂蜜薰衣草拿铁」——品名「蜂蜜薰衣草拿铁」，文案「用隔壁花店修剪下来的新鲜枝条自熬薰衣草糖浆，拌入一勺本地原蜜，可任选奶底。靠它撑起我们大半房租。」——价格「8oz $4.75 · 12oz $5.25 · 16oz $5.75」——徽标「换燕麦奶即无乳制品」。2）`espresso-pour.webp`，`alt` 为「无标识意式机正在吧台下将浓缩咖啡萃入小杯」——品名「枫糖告尔多」，文案「双份精萃浓缩兑入温热全脂丝绒奶与半勺深色枫糖浆。四盎司小杯，不盖杯盖，慢慢喝。」——价格「单一杯型 $4.50」。3）`beans-scoop.webp`，`alt` 为「从素面麻袋中舀起的新鲜烘焙咖啡豆」——品名「[STREET]每日滴滤」，文案「我们的招牌拼配，每周二烘焙、养豆九天。巧克力与烤杏仁尾韵，哪怕在车里喝也不减风味。」——价格「8oz $3.50 · 12oz $4.00 · 16oz $4.50」。每张卡片附带小号次按钮「点这杯」→ `./visit.html#order`，点击后将该饮品存入自提订单草稿。
+   布局：拿铁米背景。区块标题左对齐，`max-width: 640px`。卡片为 12 列行，图文左右交替排布：图片占 5 列（4:3 宽高比，14px 圆角），文字占 6 列（偏移 1 列）；文字侧依次为徽标、品名（H3 32px Fraunces）、简介、Fraunces 600 22px 赤陶红价格与按钮。卡片间距 96px。860px 以下改为上下堆叠（图上文下），间距 72px。
+5. **烘焙故事** — 区块 `id='story'`。眉标「自 [FOUNDED] 年起」，H2 标题「一台老烘豆机、一排豆架、漫长而香甜的星期二。」两栏布局：左栏以三段短文讲述故事：「这台烘豆机是从山坡上一家老咖啡馆淘来的二手货——一只经历过十年晨光的 5 公斤滚筒机。我们把它彻底拆解、重排线路，安放在原本的储藏间里，离吧台近到 [BEAN_ORIGIN] 第一次爆裂时的焦香胜过任何香薰蜡烛。」/「我们每周二烘焙、静置养豆九天，周一晚上装袋。没卖完的袋装豆就倒进豆仓，所以周三的每日滴滤喝起来像过节，周一的滴滤喝起来像一份踏实的承诺。」/「拼配配方会随季节流转，但承诺从不变：只要这杯不合你意，我们免费重做，不多问一句，也不看小票。」右栏是四条数据账本（Fraunces 600 28px 数值配下方 Nunito 13px 油脂褐说明，1px 分割砂横线分隔）：「5 公斤 / 二手滚筒烘豆机」；「每周二 / 雷打不动的烘焙日」；「9 天 / 出品前的养豆静置」；「$17 / 250g 装 [STREET]拼配豆」。两栏下方通栏居中一段引语（Fraunces 500 斜体 28px）：「*「咖啡馆不过是一间咖啡更好喝的客厅。」* —— 蕾娜塔，自 [FOUNDED] 年起每天清晨开门的店主」。
+   布局：奶油白背景。故事栏占 6 列（`max-width: 56ch`），数据账本占 4 列并右移 1 列，带 32px 左内边距与 1px 分割砂左边框。引语居中，`max-width: 820px`，上下各配一条内缩 24px 的 1px 赤陶红横线。860px 以下改为先故事后账本纵向堆叠，引语字号调至 22px。
+6. **照片画廊条** — 横排四张方形照片，每张下方配一行图注：再次使用 `latte-signature.webp`「第一口之前的招牌风采」；再次使用 `espresso-pour.webp`「早晨 6:31 的今日首杯萃取」；`pastry-case.webp`「早上 7 点的点心柜，手慢无」；`corner-tables.webp`「常年洒满阳光的窗边长凳」。每张下方图注为 Nunito 13px 油脂褐。
+   布局：拿铁米背景。4 等分列，间距 16px，1:1 宽高比，14px 圆角。移动端改为横向滚动吸附（每张宽 78vw）。点击任意照片打开灯箱预览（固定全屏遮罩，80% 不透明咖啡渣黑背景，居中展示最大高度 80vh 的照片，下方奶泡白图注，右上角 X 关闭，支持按 Escape 键关闭）。
+7. **老客口碑** — 眉标「街坊口碑」，H2 标题「常客们怎么说。」三张奶泡白卡片：1）「“光是那只小豆蔻卷，就值得我穿过半座城走过来。”」—— 普丽娅 N.，自 2019 年起的老熟客。2）「“来第二次他们就记住了我的固定点单，第三次连我家小狗的名字都记得了。”」—— 汤姆与琼 A.，周六窗边常驻搭档。3）「“全城最好的告尔多，也是唯一一家早上 7 点窗边座位还空着的咖啡馆。这两条我都反复实测过。”」—— 马库斯 L.，角落长桌常客。每张卡片结构：超大开引号（Fraunces 600 48px 赤陶红）、引文正文（Fraunces 500 21px / 1.4）、署名（Nunito 600 13px 油脂褐）。
+   布局：奶油白背景。三等分列，间距 24px，卡片圆角 14px，1px 分割砂边框，内边距 32px，顶部对齐并带错落层次（桌面端中间卡片向下错位 24px，视觉留白 8px 韵律）。860px 以下单列堆叠，取消错位。
+8. **提前下单引导横幅** — 咖啡渣黑深色背景。左侧：浅赤陶色眉标「免去排队」，奶泡白 H2 标题「提前下单。推门即取。转身就走。」与一行简介（75% 奶泡白）：「选好饮品与取餐时间，到了就能在吧台尽头看到写着你名字的那一杯——这才是让人开心的小名牌。」右侧：主按钮「开始下单」→ `./visit.html#order`，下方说明文字（55% 奶泡白）：「早 6:45 起可取 · 无需装 App、免注册、免绑卡」。
+   布局：通栏色带，内部与容器对齐，双栏排布（左侧文字 7 列 / 右侧按钮 4 列并偏移 1 列），上下内边距 96px。顶部靠左配一条 40% 宽度的 1px 浅赤陶顶边线。
+9. **页脚（全站共用）** — 咖啡渣黑背景。四列排布：1）品牌字标「[BRAND]」（Fraunces 600 22px 奶泡白），下方「始于 [FOUNDED] · [STREET]，[CITY]」与一句轻快注脚「在互联网上，我们大多数时候打烊。」2）「找到我们」：地址「[STREET] 14 号」、「[CITY]」、电话 `(503) 555-0148`、`hello@` + `emailDomain`。3）「营业时间」：周一至周五 6:30–18:00、周六 7:00–18:00、周日 7:00–16:00，小字注「节假日调休会贴在门上，也会同步写在这里。」4）「街区导览」：「菜单」→ `./menu.html`、「到店与下单」→ `./visit.html`、「我们的故事」→ `./index.html#story`。底栏位于一条 1px 15% 奶泡白横线下方：「© [BRAND]。在 [STREET] 用过多咖啡因烘焙而成。」正文 80% 奶泡白，链接奶泡白并应用 `.link-draw`。
+   布局：上下内边距 72px，4 等分列，底栏距横线 40px。768px 以下先变两列，再单列堆叠。
 
 ### 菜单（`menu.html`）
-1. **刊头** — 从一开始就是实色页头（无照片）。眉题 'The menu'，H1 'Everything on the counter.' 导语（最大宽度 620px）：'Sizes are 8, 12 and 16 ounces. Oat and almond milk are +50 cents, a decaf swap is free, and the pastry case is restocked at 6am and usually empty by noon — we take that as a compliment.' 导语右侧为尺寸图例：三个圆点（8、12、16）分别填充 Crema、Terracotta、Espresso 并带标签，另加注释 'Prices include tax. Card and cash at the counter.'
-   布局：Cream 背景，容器对齐，垂直内边距顶部 136px（页头高度）+ 48px。H1 最大宽度 720px。刊头底部边框 1px Rule，位于文字下方 64px。低于 860px 时图例换行到导语下方。
-2. **筛选栏** — 吸附在页头下方（top 76px），背景为 Foam 96% 带模糊，底部边框 1px Rule。分类标签页（Nunito 700 14px）：'Espresso'、'Brewed & cold'、'Pastries & bites'、'Beans to go'。筛选芯片各带一个 12px 圆点：'Dairy-free'（Olive 圆点）、'Gluten-free'（Caramel 圆点）、'Decaf'（Espresso 圆点）；芯片为开关，多个激活芯片以 AND 方式筛选。右端：计数 '18 items' 实时更新，以及说明文字 'Tap a chip to narrow things down.'
-   布局：标签页居左，芯片居中偏右，计数居右。2px Terracotta 下划线在标签页之间滑动（Motion layoutId）。低于 768px：标签页水平滚动，芯片换行到第二行。
-3. **菜单列表（Espresso）** — 行包含名称（Fraunces 600 22px）、一行描述（Nunito 15px Crema）、饮食徽章胶囊，以及 PriceCols：1) 'Honey Lavender Latte' — 'Lavender syrup from the flower shop next door, local honey, any milk' — dairy-free 徽章 — $4.75 / $5.25 / $5.75。2) 'Vanilla Bean Latte' — 'Real vanilla bean paste, none of the perfume stuff' — $4.50 / $5.00 / $5.50。3) 'Flat White' — 'Double ristretto, velvet milk, no foam architecture' — $4.50 / $5.00 / $5.50。4) 'Cappuccino' — 'Traditional: 6oz of it is the cup''s business, not ours' — $4.25 / $4.75 / $5.25。5) 'Maple Cortado' — 'Ristretto cut with whole milk and dark maple' — 单一尺寸 $4.50。6) 'Mocha' — '70% dark chocolate melted to order, no whip' — $5.00 / $5.50 / $6.00。7) 'Espresso' — '[STREET] Blend or the current single origin, your call' — 2oz $3.00 / 4oz $3.50。8) 'Espresso Tonic' — 'Double shot, artisan tonic, orange peel, summer in a glass' — 仅 16oz $5.75，dairy-free 徽章。任何 espresso 饮品均可免费换 decaf：列表中在人们实际会换 decaf 的两款饮品上带有 decaf 徽章：'Vanilla Bean Latte' 和 'Mocha'。
-   布局：行：名称 + 描述居左（8 列），PriceCols 居右（3 列，偏移 1），带 8oz / 12oz / 16oz 列标题（Nunito 700 11px 大写 Crema）和 Fraunces 600 20px Terracotta 价格；单一尺寸项跨全部三列，带 'one size' 或盎司标签。行间 1px Rule 分隔线，行内边距 20px，行悬停填充 Latte 60%，右边缘出现 'Order this' 操作（将饮品保存到自取草稿并链接到 ./visit.html#order）。低于 640px 时价格移到描述下方，呈 3 列行。
-4. **菜单列表（Brewed & cold）** — 1) 'Batch Brew' — '[STREET] Blend, roasted Tuesday, ground 90 seconds before it hits the water' — $3.50 / $4.00 / $4.50，decaf 徽章（'Swiss water, always on'）。2) 'Pour-over' — '[BEAN_ORIGIN], made one cup at a time; give it four minutes' — 仅 12oz $5.50。3) 'Cold Brew' — 'Steeped 18 hours, poured over one enormous ice cube' — $4.75 / $5.25，dairy-free 徽章。4) 'Cardamom Cold Brew' — 'Cold brew, cardamom syrup, a float of oat cream' — 仅 16oz $5.25，dairy-free 徽章。5) 'Hibiscus Iced Tea' — 'Tart, ruby, unsweetened unless you ask' — 仅 16oz $4.00，dairy-free + gluten-free 徽章。6) 'Hot Chocolate' — 'The same 70% chocolate as the mocha, whole milk, no coffee' — $4.25 / $4.75，gluten-free 徽章。
-   布局：与 Espresso 相同的行系统。
-5. **菜单列表（Pastries & bites）** — 1) 'Butter Croissant' — 'Laminated over three days by Renata''s old sous-chef' — $4.25，gluten-free 徽章通过 Caramel 圆点变体显示为 'GF on request'。2) 'Cardamom Bun' — 'The one people photograph before eating; we understand' — $4.75。3) 'Sourdough Toast & Jam' — 'Two thick slices, house butter, seasonal jam' — $6.50，dairy-free 徽章 'vegan on request'。4) 'Sausage Roll' — 'Puff pastry, breakfast sausage, fennel seed' — $5.50。5) 'Banana Bread' — 'Toasted, salted butter optional but recommended' — $4.00。6) 'Granola & Yogurt' — 'House granola, yogurt, honey from the same hive as the latte' — $7.00，gluten-free 徽章。
-   布局：相同的行系统，单一 'each' 价格列而非三个尺寸（列标题 'each'）。
-6. **菜单列表（Beans to go）** — 1) '[STREET] Blend' — 'Chocolate, toasted almond, forgiving. Our daily driver.' — 250g 袋装 $17。2) '[BEAN_ORIGIN] Single Origin' — 'The pour-over and the espresso guest slot; roasted Tuesdays' — 250g 袋装 $19。3) 'Half & Half Set' — 'One of each bag, plus brewing notes on a postcard' — 2 x 250g $33。每行带一个小型次要按钮 'Add to pickup note'，将袋装追加到自取草稿的备注字段（本站无购物车抽屉；自取以饮品优先）。
-   布局：相同的行系统，'per bag' 价格列。行保留 Latte 悬停填充；小按钮在悬停或聚焦时出现。
-7. **自取 CTA 横幅** — Grounds 横幅，居中：Foam 色 H3 'Decided? Skip the line.' 主按钮 'Order ahead for pickup' → ./visit.html#order，下方 Foam 55% 说明文字 'Ready in about 10 minutes · Pay at the counter'。
-   布局：全宽，垂直内边距 72px，居中堆叠，16px 间距。位于页脚上方。
+1. **页头导语** — 顶栏从一开始即呈实色（无背景照片）。眉标「今日菜单」，H1 标题「吧台上供应的一切。」导语（`max-width: 620px`）：「饮品分 8、12、16 盎司三档。换燕麦奶或杏仁奶加 50 美分，换低因咖啡免费；点心柜早 6 点补满，通常中午前就会清空——我们把这当作夸奖。」导语右侧为杯型图例：三个分别填充油脂褐、赤陶红、浓缩棕的圆点对应 8 / 12 / 16 盎司并配标签，下方附注「价格均已含税。吧台支持刷卡与现金。」
+   布局：奶油白背景，容器对齐，顶部内边距 136px（含顶栏高度）+ 48px。H1 `max-width: 720px`。页头底边线 1px 分割砂，距文案下方 64px。860px 以下图例折行至导语下方。
+2. **筛选栏** — 吸顶于顶栏正下方（`top: 76px`），96% 不透明奶泡白配毛玻璃模糊与 1px 分割砂底边框。分类标签（Nunito 700 14px）：「意式浓缩」、「滴滤与冷饮」、「烘焙点心」、「带走咖啡豆」。饮食筛选胶囊各带一个 12px 圆点：「无乳制品」（橄榄绿圆点）、「无麸质」（焦糖金圆点）、「可选低因」（浓缩棕圆点）；胶囊支持多选切换，多个激活胶囊以 AND 逻辑叠加筛选。最右侧实时更新计数「共 18 款」，并配小字提示「轻点标签缩小范围。」
+   布局：标签居左，筛选胶囊居中偏右，计数居右。2px 赤陶红下划线随标签切换滑动（Motion `layoutId`）。768px 以下：分类标签可横向滑动，筛选胶囊折行至第二行。
+3. **菜单列表（意式浓缩）** — 每行左侧为品名（Fraunces 600 22px）、单行简介（Nunito 15px 油脂褐）及饮食徽标胶囊，右侧为 `PriceCols`：1）「蜂蜜薰衣草拿铁」——「隔壁花店鲜枝熬制薰衣草糖浆、本地蜂蜜，任选奶底」——无乳制品徽标——`$4.75 / $5.25 / $5.75`。2）「香草荚拿铁」——「真香草荚酱，绝无香精味」——`$4.50 / $5.00 / $5.50`。3）「澳白」——「双份精萃、丝绒微奶泡，不玩花哨奶泡塔」——`$4.50 / $5.00 / $5.50`。4）「卡布奇诺」——「传统比例：6 盎司的分寸交由杯子决定」——`$4.25 / $4.75 / $5.25`。5）「枫糖告尔多」——「精萃浓缩配温热全脂奶与深色枫糖」——单一杯型 `$4.50`。6）「摩卡」——「70% 黑巧现点现融，不加奶油顶」——`$5.00 / $5.50 / $6.00`。7）「意式浓缩」——「[STREET]拼配或当季单品豆，由你定」——2oz `$3.00` / 4oz `$3.50`。8）「浓缩汤力」——「双份浓缩、精酿汤力水、鲜橙皮，装在玻璃杯里的夏天」——仅 16oz `$5.75`，无乳制品徽标。所有意式饮品均可免费换低因：列表在大家最常点低因的两款饮品「香草荚拿铁」与「摩卡」上展示低因徽标。
+   布局：每行左侧品名与简介占 8 列，右侧 `PriceCols` 占 3 列并偏移 1 列，表头为 `8oz / 12oz / 16oz`（Nunito 700 11px 大写油脂褐），价格为 Fraunces 600 20px 赤陶红；单一规格项横跨三列并标明「单一杯型」或对应盎司数。行间 1px 分割砂横线，行内边距 20px，悬停时填充 60% 拿铁米并在右缘浮现「点这杯」按钮（点击将饮品存入自提草稿并跳转至 `./visit.html#order`）。640px 以下价格移至简介下方呈三列横排。
+4. **菜单列表（滴滤与冷饮）** — 1）「每日滴滤」——「[STREET]拼配，周二烘焙，入水前 90 秒现磨」——`$3.50 / $4.00 / $4.50`，低因徽标（「瑞士水洗法，常年供应」）。2）「手冲单品」——「[BEAN_ORIGIN]，单杯现冲，请给它四分钟」——仅 12oz `$5.50`。3）「冷萃咖啡」——「低温慢萃 18 小时，配一整块方冰出品」——`$4.75 / $5.25`，无乳制品徽标。4）「小豆蔻冷萃」——「冷萃基底、小豆蔻糖浆、顶浮一层燕麦奶盖」——仅 16oz `$5.25`，无乳制品徽标。5）「洛神花冰茶」——「酸爽宝石红，默认无糖，甜度随客意」——仅 16oz `$4.00`，无乳制品 + 无麸质徽标。6）「热可可」——「与摩卡同款 70% 黑巧配全脂奶，不含咖啡因」——`$4.25 / $4.75`，无麸质徽标。
+   布局：沿用意式浓缩的同款行布局系统。
+5. **菜单列表（烘焙点心）** — 1）「黄油可颂」——「蕾娜塔昔日副厨历经三天手工开酥」——`$4.25`，无麸质徽标以焦糖金圆点变体显示「可换无麸质」。2）「小豆蔻卷」——「大家吃之前总要先拍一张的那款，我们完全理解」——`$4.75`。3）「酸种吐司配果酱」——「两片厚切、自制黄油与当季手工果酱」——`$6.50`，无乳制品徽标显示「可做纯素」。4）「香肠酥皮卷」——「千层酥皮、早餐肉肠与茴香籽」——`$5.50`。5）「香蕉核桃面包」——「烤至微脆，可选加海盐黄油，强烈推荐」——`$4.00`。6）「酸奶麦片碗」——「店内自烤燕麦脆、稠酸奶，蜂蜜取自与拿铁同源蜂箱」——`$7.00`，无麸质徽标。
+   布局：同款行布局系统，取消三杯型列，改用单一「每份」价格列（列头为「每份」）。
+6. **菜单列表（带走咖啡豆）** — 1）「[STREET]拼配」——「巧克力、烤杏仁、包容度高，我们的日常口粮豆。」——250g 袋装 `$17`。2）「[BEAN_ORIGIN] 单品豆」——「用于手冲与客座意式，每周二新鲜烘焙」——250g 袋装 `$19`。3）「双拼礼盒」——「两款各一袋，另附印有冲煮指南的明信片」——2 x 250g `$33`。每行附带小号次按钮「加入自提备注」，点击后将该豆袋追加至自提草稿的备注栏中（本站不设购物车抽屉，自提流程以饮品为主）。
+   布局：同款行布局系统，价格列头为「每袋」。保留行悬停拿铁米填充，小按钮在悬停或聚焦时显现。
+7. **自提行动号召横幅** — 咖啡渣黑背景，居中排布：奶泡白 H3「选好了吗？直接免排队。」主按钮「提前下单自提」→ `./visit.html#order`，下方 55% 奶泡白小字「约 10 分钟备妥 · 到店吧台付款」。
+   布局：通栏色带，上下内边距 72px，居中纵向堆叠，元素间距 16px。紧邻页脚上方。
 
-### 到店与点单（`visit.html`）
-1. **页头** — 实心页头。眉题 'Visit & order'，H1 'Find the door. Or don''t — we''ll bring it out.' 导语：'We''re on the sunny corner of [STREET], between the flower shop and the record store. Inside: 26 seats, six window stools with outlets, water that''s actually cold, and a restroom with a working lock. Outside: a bench that catches the 4pm sun.'
-   布局：奶油色（Cream）背景，与 menu.html 相同的页头节奏，底部边框 1px Rule。
-2. **营业时间与到达方式** — 左侧卡片（Foam，14px 圆角）：标题 'This week'，配 OpenNowPill（Olive 圆点 + 'Open now · closes 6pm' 或 Terracotta 圆点 + 'Closed · opens 6:30am'，根据客户端时钟和营业时间表计算）。营业时间表：Mon–Fri 6:30–18:00 / Sat 7:00–18:00 / Sun 7:00–16:00，当前日期行加粗并带 2px Terracotta 左边框；说明文字 'The clock above the door is two minutes fast. We side with the door.' 右侧三小行配 Lucide 图标：TrainFront 'Transit' — 'Mallow Street station is two blocks north; the 14 and 61 buses stop at the flower shop.'；Bike 'Bike' — 'Two racks on [STREET] and a pump by the door — the pump is free, the air is too.'；Car 'Car' — 'Metered on Mallow Street until 5pm, free after; the alley behind us is loading only, sorry.'
-   布局：12 列：营业时间卡片 5 列，交通行 6 列偏移 1 列堆叠，间距 24px，每行图标放在 44px Latte 圆角方块中。低于 860px 时堆叠。
-3. **插画街区地图** — Latte 背景上的内联 SVG 街区地图，代码绘制：[STREET] 从左下到右上斜向延伸；Mallow Street 在其三分之一高度处横穿；顶部边缘沿第二条街区标注 'Foundry Lane'。店铺图钉位于 [STREET]/Mallow 转角：Terracotta 水滴形，内含 Foam 咖啡杯图标、脉冲圆环，标签 '[BRAND] · 14 [STREET]'。其他绘制标签：'Flower shop'（小 Espresso 方块，[STREET] 左上）、'Record store'（小方块，店铺右侧）、'Alder Green' 公园（Olive 圆角块，右下，带两棵绘制树木）、'Mallow St station'（Espresso 方块带铁路刻度线，右上）、'P' 停车场（Espresso 描边方块，Mallow 街上）。左下角小指北针，说明行：'Not to scale. Neither is our eggnog season.' 地图下方图例行：图钉 = 我们，方块 = 邻居，橄榄绿 = 草地。SVG 地图填满其列，标签 12px 或更大；图例位于地图下方；标签永不重叠；无拥挤角落。
-   布局：SVG viewBox 0 0 960 540，宽度 100%，街道 3px Espresso 80% 不透明度，街道名沿线条以 Nunito 600 13px Espresso 显示。地图容器 7 列；图例和说明堆叠在右侧（4 列），标题 'The block, honestly drawn'。
-4. **提前点单自取构建器** — 区块 id='order'。Latte 背景。眉题 'Order ahead'，H2 'Three taps and it''s on the bar.' 步骤：1) 'Your drink' — 可滚动的 10 款可预订饮品列表（8 款浓缩咖啡饮品加 Cold Brew 和 Cardamom Cold Brew），紧凑行（名称 + 起价）；下方 SizeToggle（8oz / 12oz / 16oz 胶囊按钮；cortado 锁定为 'one size'）、MilkChips（Whole · 2% · Oat +$0.50 · Almond +$0.50）、ExtraChips（Extra shot +$0.80 · Decaf swap, free · Half syrup, free），如果已在 menu.html 或 index.html 预选饮品，则显示注释 'Kept your pick from the menu page.' 2) 'Pick a time' — 仅限今天客户端生成的时间段胶囊按钮：'ASAP (~10 min)' 优先，然后从当前时间 30 分钟后起每 15 分钟一个，直到打烊前 15 分钟；打烊后的时段不显示；说明文字 'Orders after the last slot: come by tomorrow, we open at 6:30am.' 3) 'Your name' — 一个输入框（占位符 'Name for the cup'）和一个可选备注输入框（占位符 'Anything we should know? No lactose? Dog outside?'），然后是摘要面板。摘要（始终可见，右列，Foam 卡片）：饮品行、杯型、奶、加料、时段、Fraunces 32px 总计（杯型价格 + 奶 + 加料，tabular-nums）、主按钮 'Place pickup order' 和说明 'Nothing is charged or sent — show this at the counter and pay there.' 确认后渲染票据（Ticket）：Grounds 页头条带，Foam 色 '[BRAND]' 和订单号（brandInitials + '-' + 四位数字，例如 'MCH-1042'）逐字符打出；下方 Foam 背景上，虚线边框票据主体：自取时间、饮品摘要行、总计、名字 'for [NAME]' 以 Fraunces 26px 显示、代码绘制的条形码（基于订单号种子哈希的随机高度 Espresso 条），以及行 'Show this at the counter · Good for 30 minutes'。按钮：'Start another order'（重置草稿）和 'Back to the menu' → ./menu.html。票据持久化在 localStorage 中。区块内边距保持规范节奏；步骤指示器、表单和摘要共享紧凑的 12 列网格，摘要粘性固定在表单旁——无空白区域。
-   布局：两列：当前步骤（7 列）和粘性摘要（4 列，偏移 1 列，粘性顶部 100px）。上方步骤指示器：三个编号圆点带标签，由 1px Rule 线连接，已完成步骤填充 Olive，当前步骤 Terracotta。票据替换整个两列区域，居中最大宽度 560px。低于 900px：单列，摘要位于步骤上方。
-5. **FAQ** — 眉题 'Quick answers'，H2 'Asked at the counter, answered here.' 五个手风琴：1) 'Do you have WiFi?' — 'Yes, password is on the chalkboard, and the chalkboard is honest: ''stay as long as you bought a coffee for.'' Outlets at all six window stools.' 2) 'Can I work from the cafe?' — 'Weekdays before 11am and after 2pm, absolutely. Weekend mornings belong to the paper readers and the pram fleet.' 3) 'Are you dog-friendly?' — 'On the bench out front, always; inside, yes if the dog is smaller than the roaster. Water bowls by the door.' 4) 'What about gluten-free or dairy-free?' — 'Oat and almond milk at cost +50 cents, decaf free. The granola and the hibiscus tea are gluten-free; the croissant, regrettably, is a croissant.' 5) 'Where do the beans come from?' — 'This month, [BEAN_ORIGIN], roasted by us on [STREET] every Tuesday. We name the farm on the bag when the importer lets us; the postcard in the Half & Half set tells the longer story.'
-   布局：奶油色（Cream）背景，手风琴行带 1px Rule 分隔线，问题以 Fraunces 600 20px 显示，答案 Nunito 16px / 1.7 最大宽度 62ch，右侧 Plus 图标。容器最大宽度 760px。
+### 到店与下单（`visit.html`）
+1. **页头导语** — 实色顶栏。眉标「到店与下单」，H1 标题「推门进来。或者别进来——我们送到门口。」导语：「我们在 [STREET] 阳光最足的街角，夹在花店和唱片店中间。店里有 26 个座位、6 张带电源的窗边高脚凳、真正冰凉的饮用水，以及一间门锁完好的洗手间。门外有张能晒到下午 4 点太阳的长凳。」
+   布局：奶油白背景，与 `menu.html` 保持一致的页头节奏，底边 1px 分割砂边框。
+2. **营业时间与交通指南** — 左侧卡片（奶泡白，14px 圆角）：标题「本周营业」并配 `OpenNowPill`（橄榄绿圆点 +「营业中 · 18:00 打烊」或赤陶红圆点 +「已打烊 · 早 6:30 开门」，依据客户端本地时钟与营业时间表实时计算）。营业时间表：周一至周五 6:30–18:00 / 周六 7:00–18:00 / 周日 7:00–16:00，当日所在行加粗并在左侧加 2px 赤陶红竖边；下方注脚「门上方那只挂钟快了两分钟，我们站门这边。」右侧三行紧凑交通信息，配 Lucide 图标：`TrainFront`「公共交通」——「锦葵街站就在往北两个街区；14 路与 61 路公交停在花店门口。」；`Bike`「骑行」——「[STREET] 边有两排单车架，门口备着打气筒——借气筒免费，打气也免费。」；`Car`「自驾停车」——「锦葵街下午 5 点前咪表收费、之后免费；店后小巷仅限卸货，请多包涵。」
+   布局：12 列网格：营业时间卡占 5 列，交通信息占 6 列并偏移 1 列、行间 24px 间距，每行图标置于 44px 拿铁米圆角方块中。860px 以下单列堆叠。
+3. **插画街区地图** — 以代码在拿铁米底色上绘制内联 SVG 街区地图：[STREET] 自左下向右上斜穿；锦葵街在三分之一处横交；顶缘标注第二条街道「铸造巷」。门店定位针落在 [STREET] 与锦葵街转角：赤陶红水滴针配奶泡白咖啡杯图形、脉冲光环与标签「[BRAND] · [STREET] 14 号」。其余代码绘制地标：「花店」（[STREET] 左上方浓缩棕小方块）、「唱片店」（门店右侧小方块）、「赤杨绿地」公园（右下方橄榄绿圆角块配两棵手绘小树）、「锦葵街站」（右上方带铁轨刻度的浓缩棕方块）、「P」停车位（锦葵街上浓缩棕空心方块）。左下角配迷你指北针，并附注一行说明：「未按比例绘制。我们的蛋酒供应季也没个准头。」地图下方配图例行：定位针 = 我们、方块 = 邻店、橄榄绿 = 草坪。SVG 地图撑满所在列，所有标签字号不小于 12px；图例置于地图下方；所有标签互不重叠，无拥挤边角。
+   布局：SVG `viewBox='0 0 960 540'`，宽度 100%，街道线宽 3px 80% 浓缩棕，街名沿线路以 Nunito 600 13px 浓缩棕标注。地图容器占 7 列；图例与图注在右侧 4 列纵向堆叠，标题为「诚实手绘的街区地图」。
+4. **提前下单自提构建器** — 区块 `id='order'`。拿铁米背景。眉标「提前下单」，H2 标题「点三下，咖啡已经在吧台准备好了。」三个步骤：1）「选择饮品」——可滚动列表展示 10 款可预订饮品（8 款意式饮品 + 冷萃咖啡与小豆蔻冷萃），采用紧凑行展示（品名 + 起步价）；下方依次为 `SizeToggle`（8oz / 12oz / 16oz 胶囊按钮；告尔多锁定「单一杯型」）、`MilkChips`（全脂奶 · 低脂 2% · 燕麦奶 +$0.50 · 杏仁奶 +$0.50）、`ExtraChips`（加一份浓缩 +$0.80 · 免费换低因 · 免费半糖）；若用户此前在 `menu.html` 或 `index.html` 预选了饮品，则显示提示「已保留你在菜单页挑选的饮品。」2）「选择取餐时间」——前端按今日实时生成时段胶囊：首个为「尽快取餐（约 10 分钟）」，其后从当前时间 30 分钟后起每 15 分钟一个档位，直至打烊前 15 分钟；已过打烊的时段不予显示；下方提示「错过末班时段的话，明天再来吧，我们早 6:30 开门。」3）「填写姓名」——一个必填输入框（占位符「写在杯身上的称呼」）与一个选填备注框（占位符「有什么要叮嘱的吗？乳糖不耐？狗狗在门口？」），并紧接摘要面板。摘要面板（始终可见，右栏奶泡白卡片）：所选饮品行、杯型、奶底、加料、时段、Fraunces 32px 实时总价（杯型价 + 奶底 + 加料，`tabular-nums`）、主按钮「提交自提订单」与小字注「不会扣费也不会上传任何信息——到店出示本小票并在吧台付款即可。」提交确认后渲染取餐小票 `Ticket`：咖啡渣黑顶栏展示奶泡白「[BRAND]」与逐字符打出的取餐号（`brandInitials` + `'-'` + 四位数字，例如 `MCH-1042`）；下方奶泡白虚线边框票体显示取餐时间、饮品明细行、总价、Fraunces 26px 的「致 [NAME]」、代码绘制条形码（以取餐号做种子哈希生成随机高度浓缩棕竖条），以及底部字行「到店出示此票 · 30 分钟内有效」。附两个操作按钮：「再下一单」（重置草稿）与「返回菜单」→ `./menu.html`。小票持久化保存于 `localStorage`。区块内边距严守规范节奏；步骤条、表单与摘要共享紧凑的 12 列网格，摘要吸顶伴随表单右侧，杜绝大块空白死区。
+   布局：双栏布局：当前步骤占 7 列，吸顶摘要占 4 列（偏移 1 列，`sticky top: 100px`）。上方设步骤指示器：三个带编号与标签的圆点由 1px 分割砂连线相连，已完成步骤填橄榄绿，当前步骤填赤陶红。确认小票生成后替换整个双栏区域并居中显示（`max-width: 560px`）。900px 以下转为单列，摘要置顶于步骤上方。
+5. **常见问题** — 眉标「快速答疑」，H2 标题「吧台常被问到的，这里一并答了。」五条手风琴问答：1）「店里有 WiFi 吗？」——「有，密码写在黑板上，黑板也很直白：‘买一杯咖啡，想坐多久都行。’六张窗边高脚凳全配有插座。」2）「可以在店里办公吗？」——「工作日早上 11 点前和下午 2 点后随时欢迎。周末清晨属于看报纸的人和推婴儿车的街坊们。」3）「可以带狗吗？」——「门口长凳随时欢迎；进店的话，只要狗狗个头比烘豆机小就行。门边常备饮水碗。」4）「有无麸质或无乳制品选择吗？」——「燕麦奶和杏仁奶按成本加收 50 美分，换低因免费。燕麦酸奶碗和洛神花冰茶无麸质；至于可颂嘛，很遗憾，它终究是个正经可颂。」5）「咖啡豆来自哪里？」——「本月主打 [BEAN_ORIGIN]，每周二由我们在 [STREET] 亲手烘焙。只要进口商允许，我们就会把庄园名字印在豆袋上；双拼礼盒里的明信片写着更长的故事。」
+   布局：奶油白背景，手风琴行间以 1px 分割砂横线分隔，问题使用 Fraunces 600 20px，答案使用 Nunito 16px / 1.7（`max-width: 62ch`），右侧配 Plus 图标。容器 `max-width: 760px`。
 
-## 资源
+## 素材
+- 图像：专为本设计制作的模板实景照片（可随模板免费再分发）。使用 `curl -L -o` 逐一下载至 `public/images/`：https://media.vibefather.ai/assets/307a73bc-a563-4763-8881-9e58eeadeaf7/hero-interior.webp → `public/images/hero-interior.webp`（首页首屏；`object-position: 50% 60%`；`alt`：「阳光洒落的街角咖啡馆室内，配有橡木吧台、意式机与空高脚凳」）；https://media.vibefather.ai/assets/307a73bc-a563-4763-8881-9e58eeadeaf7/latte-signature.webp → `public/images/latte-signature.webp`（首页招牌饮品卡片 1 与照片画廊条；`alt`：「橡木桌陶瓷杯中带有拉花的蜂蜜薰衣草拿铁」）；https://media.vibefather.ai/assets/307a73bc-a563-4763-8881-9e58eeadeaf7/espresso-pour.webp → `public/images/espresso-pour.webp`（招牌饮品卡片 2 与照片画廊条；`alt`：「无标识意式机正在吧台下将浓缩咖啡萃入小杯」）；https://media.vibefather.ai/assets/307a73bc-a563-4763-8881-9e58eeadeaf7/beans-scoop.webp → `public/images/beans-scoop.webp`（招牌饮品卡片 3；`alt`：「从素面麻袋中舀起的新鲜烘焙咖啡豆」）；https://media.vibefather.ai/assets/307a73bc-a563-4763-8881-9e58eeadeaf7/pastry-case.webp → `public/images/pastry-case.webp`（照片画廊条；`alt`：「刚开业时摆满可颂与小豆蔻卷的玻璃点心柜」）；https://media.vibefather.ai/assets/307a73bc-a563-4763-8881-9e58eeadeaf7/corner-tables.webp → `public/images/corner-tables.webp`（照片画廊条；`alt`：「午后阳光下的窗边长凳与角落餐桌」）。
+- 图像：在项目根目录编写 `ASSETS.md`，用表格列出：路径、来源 URL、作者、许可证——六张照片各占一行（来源填 `'media.vibefather.ai, made for this template'`，作者填 `'VibeFather'`，许可证填 `'Distributed with the template'`），外加 `@fontsource-variable/fraunces` 与 `@fontsource/nunito-sans`（OFL-1.1）及 `lucide-react`（ISC）各一行。若更改 `[BEAN_ORIGIN]` 或 `[CITY]`，可继续沿用这组照片，或仅替换为同风格暖调 CC0 / 公有领域照片及自有摄影——绝不使用 Unsplash、Pexels 或 Pixabay，也绝不使用含人脸、手部或可读品牌的图片。
+- 图标：仅使用 `lucide-react`：`Coffee`、`Menu`、`X`、`Plus`、`Check`、`ArrowRight`、`ArrowUpRight`、`MapPin`、`Phone`、`Mail`、`Clock`、`TrainFront`、`Bike`、`Car`、`Wifi`、`Leaf`、`Wheat`、`MoonStar`、`CupSoda`、`Croissant`、`Dog`、`Plug`、`ShoppingBag`。描边宽度 1.5，尺寸 16–24px，颜色继承父级。手写 `public/favicon.svg`：`viewBox='0 0 32 32'`，一个 32x32、`rx='8'`、填充 `#C05A2E` 的圆角矩形，内嵌奶泡白（`#FFFDF8`）咖啡杯图形（位于 `y=13` 的 12x10 圆角矩形杯身配右侧 2.5px 杯柄弧线）及上方两道 2px 奶泡白热气曲线。不设其他 Logo：咖啡馆名称始终以纯字体呈现。
+- 字体：按「配置与结构」要求安装 `@fontsource-variable/fraunces` 与 `@fontsource/nunito-sans` 并在 `src/fonts.ts` 中导入。Vite 会将 `woff2` 文件一并打包进 `dist/`。
+- 图像：由代码绘制的元素：插画街区地图（带街道名称标签的内联 SVG）、营业中胶囊圆点、饮食徽标圆点、杯型图例圆点、取餐小票条形码、勾选圆圈、分割线及 favicon。不再引入其他位图、插画、地图瓦片或外部地图嵌入。
 
-- 图片：为本设计制作的模板照片（可随模板自由再分发）。用 curl -L -o 将每张图片下载到 public/images/：https://media.vibefather.ai/assets/307a73bc-a563-4763-8881-9e58eeadeaf7/hero-interior.webp → public/images/hero-interior.webp（首页主视觉；object-position 50% 60%；alt 'Sunlit corner cafe interior with an oak counter, an espresso machine and empty stools'）；https://media.vibefather.ai/assets/307a73bc-a563-4763-8881-9e58eeadeaf7/latte-signature.webp → public/images/latte-signature.webp（首页招牌饮品卡片 1 和照片条；alt 'Honey lavender latte with latte art in a ceramic cup on an oak table'）；https://media.vibefather.ai/assets/307a73bc-a563-4763-8881-9e58eeadeaf7/espresso-pour.webp → public/images/espresso-pour.webp（招牌卡片 2 和照片条；alt 'Espresso pouring from an unbranded machine into a small cup below the counter'）；https://media.vibefather.ai/assets/307a73bc-a563-4763-8881-9e58eeadeaf7/beans-scoop.webp → public/images/beans-scoop.webp（招牌卡片 3；alt 'Freshly roasted coffee beans scooped from a plain hessian sack'）；https://media.vibefather.ai/assets/307a73bc-a563-4763-8881-9e58eeadeaf7/pastry-case.webp → public/images/pastry-case.webp（照片条；alt 'Glass pastry case with croissants and cardamom buns at opening time'）；https://media.vibefather.ai/assets/307a73bc-a563-4763-8881-9e58eeadeaf7/corner-tables.webp → public/images/corner-tables.webp（照片条；alt 'Window bench and corner table in afternoon sun'）。
-- 图片：在项目根目录写入 ASSETS.md，包含一张表：路径、来源 URL、作者、许可证——六张照片各一行（来源 'media.vibefather.ai, made for this template'，作者 'VibeFather'，许可证 'Distributed with the template'），另加 @fontsource-variable/fraunces 和 @fontsource/nunito-sans（OFL-1.1）以及 lucide-react（ISC）的行。如果你更改 [BEAN_ORIGIN] 或 [CITY]，请保留这些照片，或仅替换为其他 CC0 / 公有领域文件，或你自己以相同温暖风格拍摄的照片——绝不要使用 Unsplash、Pexels 或 Pixabay，也绝不要使用含人脸、手部或可读品牌标识的图片。
-- 图标：仅使用 lucide-react：Coffee、Menu、X、Plus、Check、ArrowRight、ArrowUpRight、MapPin、Phone、Mail、Clock、TrainFront、Bike、Car、Wifi、Leaf、Wheat、MoonStar、CupSoda、Croissant、Dog、Plug、ShoppingBag。描边宽度 1.5，16–24px，颜色继承。public/favicon.svg 手写：viewBox 0 0 32 32，一个 32x32 的 rect rx 8 填充 #C05A2E，一个 Foam（#FFFDF8）咖啡杯图形（一个 12x10 的圆角矩形杯身在 y 13 处，右侧带 2.5px 手柄弧线）以及上方两条 2px 的 Foam 蒸汽曲线。没有其他标志：咖啡馆名称始终以文字排版呈现。
-- 字体：安装 @fontsource-variable/fraunces 和 @fontsource/nunito-sans，并在 src/fonts.ts 中按“设置”部分所列导入它们。Vite 会将 woff2 文件打包进 dist/。
-- 图片：在代码中绘制：插画风格街区地图（带街道名称标签的内联 SVG）、营业中胶囊圆点、饮食徽章圆点、尺寸图例圆点、票券条形码、对勾圆圈、分隔线和 favicon。没有其他位图，没有插画，没有地图瓦片，没有外部地图嵌入。
-
-## 不要做
-- 不要后端、不要表单提交、不要向任何 API 发起 fetch：取货订单、其确认信息以及每一个选择都只存在于浏览器中（localStorage），订单构建器从不收取任何费用。
-- 每个内部链接都指向文件名（./index.html、./menu.html、./visit.html、./visit.html#order）——绝不指向裸目录。
-- 一切自托管：字体通过 Fontsource，图标以 npm 包或内联 SVG 形式提供，图片下载到 public/images/。不要 CDN 的 <script> 或 <link> 标签，不要 Google Fonts，不要分析工具。
-- 生产构建：压缩、无 source map、不把 src/ 复制进 dist/、单条命令 npm run build、输出在 dist/ 下且小于 10 MB。
-- 不要真实咖啡馆或连锁店名称，不要真实地址，不要真实地图瓦片或嵌入（街区地图用 SVG 绘制），不要含人脸、手或可辨识标志、杯子或招牌的照片。
-- 除 'Est. [FOUNDED]' 和故事文案外，任何地方都不要出现日期或年份；网站从不显示今天的日期。
-- 除可选的页脚署名链接外，网站内绝不提及 VibeFather 或任何其他品牌；所有文案均为虚构的美式英语。
-- 处处尊重 prefers-reduced-motion：禁用视差、数字递增、图钉落下和布局动画；保留颜色/边框悬停效果。
-- 网站必须在 1440x900 桌面端和 390x844 移动端正常工作且控制台零错误；订单构建器仅用键盘即可操作，每个交互元素都有可见的焦点环。
-- 文案保持具体：不要 lorem，不要填充内容，不要没有证据的夸张之词；价格、营业时间和尺寸始终来自 src/content.ts。
+## 禁忌事项
+- 零后端、零表单提交、零外部 API 请求：自提订单、确认小票与全部选项均仅驻留浏览器本地（`localStorage`），下单构建器绝不发起真实扣款。
+- 所有内部链接均指向具体文件名（`./index.html`、`./menu.html`、`./visit.html`、`./visit.html#order`）——切勿指向裸目录。
+- 全资源自托管：字体通过 Fontsource 引入，图标以 npm 包或内联 SVG 提供，照片下载至 `public/images/`。禁止任何 CDN `<script>` 或 `<link>` 标签，禁止 Google Fonts，禁止埋点统计。
+- 生产构建要求：代码压缩、无 source maps、不把 `src/` 复制进 `dist/`、单条命令 `npm run build` 完成，输出目录 `dist/` 体积控制在 10 MB 以内。
+- 禁止使用真实咖啡馆或连锁品牌名，禁止使用真实街道地址，禁止接入真实地图瓦片或第三方地图嵌入（街区地图必须用 SVG 绘制），禁止使用含人脸、手部或可读 Logo、杯身印花与店招的照片。
+- 除「始于 [FOUNDED]」与故事文案中的年份外，全站不得出现任何日期或年份；网站绝不显示当天日历日期。
+- 除可选的页脚致谢链接外，网站内部绝不提及 VibeFather 或其他任何真实品牌；全站文案均保持原创自然。
+- 全站尊重 `prefers-reduced-motion`：禁用视差、数字滚动、定位针落点与布局重排动画；保留颜色与边框悬停变化。
+- 网站须在 1440x900 桌面端与 390x844 移动端均流畅运行且控制台零报错；提前下单构建器须支持纯键盘操作，且每个交互元素均具备清晰可见的聚焦环。
+- 文案务必扎实具体：禁止 lorem 占位符、禁止空洞水词、禁止无依据的最高级夸耀；价格、营业时间与杯型统一从 `src/content.ts` 读取。
 
 ---
-— Prompt by VibeFather · https://vibefather.ai/t/coffee-shop-website · CC BY-NC 4.0 (non-commercial; commercial use needs a VibeFather Pro license) · Request removal: https://vibefather.ai/takedown
+— 提示词由 VibeFather 提供 · https://vibefather.ai/t/coffee-shop-website · CC BY-NC 4.0（非商业使用；商业用途需 VibeFather Pro 许可）· 申请下架：https://vibefather.ai/takedown

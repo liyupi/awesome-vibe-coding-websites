@@ -1,190 +1,191 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
 # 编辑风格餐厅网站
 
-完全按照以下描述构建此网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
+请严格按照以下说明构建本网站。将 [VARIABLES] 替换为你自己的内容；其余所有规范保持不变。
 
 ## 简介
-Larder：一个三页的编辑风格网站（首页、菜单、到访），为 [BRAND] 打造，这是一家拥有 32 个座位的餐厅，在 [NEIGHBOURHOOD] 供应 [CONCEPT]。网站采用暖色纸张质感上的超大衬线字体、非对称 12 栏网格、由分层代码绘制的 SVG 插画构成的全出血视差条带、为 [SEASON] 排版的带价格字体菜单、一张高亮显示今天的营业时间表，以及一张虚构的手绘 SVG 街道地图，上面标有图钉和步行路线。预订仅通过电话（[PHONE]）或电子邮件（[EMAIL]）进行，无后端。
+「食橱（Larder）」风格三页式编辑感餐厅网站（首页、菜单、到店指南），为拥有 32 个座位的餐厅 [BRAND] 打造，主打 [CONCEPT]，坐落于 [NEIGHBOURHOOD]。全站以暖纸底色搭配超大号衬线字体、非对称 12 列网格、由多层代码手绘 SVG 插画构成的通栏视差长条、标价清晰的 [SEASON] 排印菜单、自动高亮「今日」的营业时间表，以及带有地标图钉与步行路线的虚构手绘 SVG 街区地图。订座仅通过电话（[PHONE]）或邮件（[EMAIL]）完成，无需任何后端。
 
-- 受众：正在决定本周去哪里吃饭的食客。这意味着本地人在手机上查看当前菜单和价格，以及首次到访的游客寻找营业时间、路线和预订方式。
-- 目标：让食物和空间显得用心考究，一目了然地展示本季菜单及价格，并将兴趣转化为预订电话或电子邮件。
-- 语调：平静、温暖且富有文化气息，如同印刷的菜单卡或美食杂志。用第一人称复数（“我们”）写简短平实的句子，包含具体的食材、地点和时间。不使用感叹号、最高级或营销陈词滥调。
+- 目标受众：本周正在决定去哪家餐厅用餐的食客——包括在手机上翻看当周菜单与价格的周边常客，以及查询营业时间、路线与订座方式的初次到访者。
+- 核心目标：让菜品与餐厅空间散发出克制而用心的气质，一目了然地呈现当季带价菜单，并将访客兴趣顺畅转化为电话或邮件订座。
+- 语调风格：平静、温暖且具文学气息，宛如一张精心印制的纸质菜单卡或美食志专栏。采用第一人称复数（「我们」）的简短平实句式，落脚于具体的食材、地点与时间。不使用感叹号、最高级浮夸词或营销陈词。
 
 ## 技术栈
 - 框架：Vite 5 + 原生 TypeScript
 - 样式：Tailwind CSS 3.4
-- 库：lenis（MIT）、lucide（ISC）、@fontsource-variable/fraunces（OFL-1.1）、@fontsource-variable/instrument-sans（OFL-1.1）、tailwindcss（MIT）、postcss（MIT）、autoprefixer（MIT）、typescript（Apache-2.0）、vite（MIT）
-- 构建：`npm run build` → 静态文件输出到 `dist/`。无后端、无服务端代码、无外部 API。
-- 初始化设置：
-  - 使用 vanilla-ts 模板通过 npm create vite@5 搭建脚手架。在项目根目录保留三个真实的 HTML 文件：index.html、menu.html 和 visit.html。
-  - 安装运行时包：npm i lenis lucide @fontsource-variable/fraunces @fontsource-variable/instrument-sans。安装开发包：npm i -D tailwindcss@3.4 postcss autoprefixer。然后运行 npx tailwindcss init -p。
-  - package.json 脚本：dev = 'vite'，build = 'tsc && vite build'，preview = 'vite preview'。
-  - vite.config.ts：base './'，build.sourcemap false，build.rollupOptions.input = { index: resolve(__dirname,'index.html'), menu: resolve(__dirname,'menu.html'), visit: resolve(__dirname,'visit.html') }。
-  - tailwind.config.js：content ['./*.html','./src/**/*.ts']。theme.extend.colors：paper #F4EEE3，paper-deep #EAE1D1，ink #1E1B17，ink-soft #5B544B，hairline #CFC4B2，terracotta #A8502F，moss #5F6B47，ochre #C8963E，beet #7B3343，cream #FBF8F2。fontFamily：display ['"Fraunces Variable"','Georgia','serif']，sans ['"Instrument Sans Variable"','system-ui','sans-serif']。maxWidth.container '1360px'。
-  - 在 src/main.ts 顶部导入 '@fontsource-variable/fraunces/full.css'、'@fontsource-variable/fraunces/full-italic.css'、'@fontsource-variable/instrument-sans'、'lenis/dist/lenis.css' 和 './styles.css'。
-  - src/styles.css 包含 @tailwind base/components/utilities。它还定义了组件类 .label、.display-xl、.display-l、.statement、.dish-row、.leader、.diet-tag、.link-underline 和 .grain，[data-reveal] 状态，@keyframes pulse-ring，以及一个 @media (prefers-reduced-motion: reduce) 块，用于禁用所有动画和过渡。
-  - src/content.ts 保存所有可见文案。这涵盖 site 对象（brand、concept、neighbourhood、season、phone、仅含 + 和数字的 phoneHref、email、地址行）、nav、hours 数组（day、times、closed 标志）、带菜品的菜单课程（name、price、description、tags）、home/menu/visit 区块文案、说明文字、Market 条带价签标签和地图标签。页面通过模板字符串从中渲染。任何其他地方都不硬编码可见内容。
-  - 当变量值与默认值不同时，重写 src/content.ts 中的所有文案以适配新的品牌、概念、地点和季节：标题、菜品名称、价格、描述、营业时间、地址、说明文字、价签和地图街道标签。保持行数和字符串长度接近原始值，以维持布局。
-  - src/art/ 包含 plate.ts、stillLife.ts、strips.ts（tableStrip、fieldStrip 和 marketStrip，每个返回 { back, mid, front } SVG 字符串）和 map.ts。每个函数返回内联 SVG 标记字符串，颜色来自一个共享的调色板对象。
-  - src/main.ts 导出 initSite(page: 'home' | 'menu' | 'visit')。它将页眉、预订条带和页脚渲染到 #header、#reserve 和 #footer，然后将 html.no-js 替换为 html.js。它启动 Lenis（除非请求减少动态效果）、显现观察器、视差循环、计数动画和营业时间的今日高亮，最后调用 lucide createIcons({ icons: { Phone, Mail, MapPin, Clock, ArrowRight, ArrowUpRight, Menu, X, Footprints, Bus, Accessibility } })。
-  - src/pages/home.ts、menu.ts 和 visit.ts 各自从 content.ts 将其页面区块渲染到 #main，然后调用 initSite(page)。
-  - 每个 HTML 文件包含 <html lang='en' class='no-js'>、一个 <title>（index 为 '[BRAND] — [CONCEPT]'，'Menu — [BRAND]'，'Visit — [BRAND]'）、指向 public/favicon.svg 的 <link rel='icon' type='image/svg+xml' href='/favicon.svg'>，以及一个 class 为 'bg-paper text-ink font-sans antialiased' 的 body，其中包含 <div id='header'></div><main id='main'></main><div id='reserve'></div><div id='footer'></div><div class='grain' aria-hidden='true'></div> 和 <script type='module' src='/src/pages/<page>.ts'></script>。
-  - 在项目根目录编写 ASSETS.md，列出字体和图标集及其来源 URL、作者和许可证，并声明每幅插图均由代码绘制，不使用任何第三方图片。
+- 依赖库：lenis (MIT)、lucide (ISC)、@fontsource-variable/fraunces (OFL-1.1)、@fontsource-variable/instrument-sans (OFL-1.1)、tailwindcss (MIT)、postcss (MIT)、autoprefixer (MIT)、typescript (Apache-2.0)、vite (MIT)
+- 构建：`npm run build` → 在 `dist/` 中输出静态文件。无后端、无服务端代码、无外部 API。
+- 项目配置：
+  - 使用 `npm create vite@5` 的 `vanilla-ts` 模板初始化。在项目根目录保留三个真实 HTML 文件：`index.html`、`menu.html` 与 `visit.html`。
+  - 安装运行时依赖：`npm i lenis lucide @fontsource-variable/fraunces @fontsource-variable/instrument-sans`。安装开发依赖：`npm i -D tailwindcss@3.4 postcss autoprefixer`，随后执行 `npx tailwindcss init -p`。
+  - `package.json` 脚本：`dev = 'vite'`、`build = 'tsc && vite build'`、`preview = 'vite preview'`。
+  - `vite.config.ts`：`base: './'`、`build.sourcemap: false`、`build.rollupOptions.input = { index: resolve(__dirname,'index.html'), menu: resolve(__dirname,'menu.html'), visit: resolve(__dirname,'visit.html') }`。
+  - `tailwind.config.js`：`content: ['./*.html','./src/**/*.ts']`。`theme.extend.colors`：`paper: #F4EEE3`、`paper-deep: #EAE1D1`、`ink: #1E1B17`、`ink-soft: #5B544B`、`hairline: #CFC4B2`、`terracotta: #A8502F`、`moss: #5F6B47`、`ochre: #C8963E`、`beet: #7B3343`、`cream: #FBF8F2`。`fontFamily`：`display: ['"Fraunces Variable"','Georgia','serif']`、`sans: ['"Instrument Sans Variable"','system-ui','sans-serif']`。`maxWidth.container: '1360px'`。
+  - 在 `src/main.ts` 顶部引入 `'@fontsource-variable/fraunces/full.css'`、`'@fontsource-variable/fraunces/full-italic.css'`、`'@fontsource-variable/instrument-sans'`、`'lenis/dist/lenis.css'` 与 `'./styles.css'`。
+  - `src/styles.css` 包含 `@tailwind base/components/utilities`，并定义组件类 `.label`、`.display-xl`、`.display-l`、`.statement`、`.dish-row`、`.leader`、`.diet-tag`、`.link-underline`、`.grain`，以及 `[data-reveal]` 状态、`@keyframes pulse-ring`，还有一段统一的 `@media (prefers-reduced-motion: reduce)` 规则用于禁用全部动画与过渡。
+  - `src/content.ts` 集中保存每一处可见文案，涵盖站点配置对象（`brand`、`concept`、`neighbourhood`、`season`、`phone`、仅含 `+` 与数字的 `phoneHref`、`email`、`address` 各行）、导航栏、营业时间数组（`day`、`times`、`closed` 标记）、菜单各道菜品（`name`、`price`、`description`、`tags`）、首页/菜单页/到店页区块文案、图注、集市长条价格牌标签以及地图路名标签。页面通过模板字符串从中渲染，其他任何文件严禁硬编码可见文案。
+  - 当变量值不同于默认值时，同步改写 `src/content.ts` 中的全部文案以贴合新的品牌、定位、地点与季节：标题、菜名、价格、菜品描述、营业时间、地址、图注、价格牌与地图街名，同时保持行数与字数长度接近原文以稳固版面。
+  - `src/art/` 包含 `plate.ts`、`stillLife.ts`、`strips.ts`（导出 `tableStrip`、`fieldStrip` 与 `marketStrip`，各自返回 `{ back, mid, front }` SVG 字符串）与 `map.ts`。每个函数均返回内联 SVG 标记字符串，全部颜色取自单一共享调色板对象。
+  - `src/main.ts` 导出 `initSite(page: 'home' | 'menu' | 'visit')`：负责将页眉、订座横幅与页脚渲染至 `#header`、`#reserve` 与 `#footer`，然后将 `html.no-js` 切换为 `html.js`；若未开启减少动态效果则启动 Lenis，初始化显现观察器、视差循环、数字递增与营业时间「今日」高亮，最后调用 `lucide createIcons({ icons: { Phone, Mail, MapPin, Clock, ArrowRight, ArrowUpRight, Menu, X, Footprints, Bus, Accessibility } })`。
+  - `src/pages/home.ts`、`menu.ts` 与 `visit.ts` 各自读取 `content.ts` 将本页区块渲染至 `#main`，随后调用 `initSite(page)`。
+  - 每个 HTML 文件均包含 `<html lang='zh-CN' class='no-js'>`、`<title>`（首页为 `[BRAND] — [CONCEPT]`，菜单页为 `菜单 — [BRAND]`，到店页为 `到店指南 — [BRAND]`）、指向 `public/favicon.svg` 的 `<link rel='icon' type='image/svg+xml' href='/favicon.svg'>`，以及带类 `'bg-paper text-ink font-sans antialiased'` 的 `<body>`，内含 `<div id='header'></div><main id='main'></main><div id='reserve'></div><div id='footer'></div><div class='grain' aria-hidden='true'></div>` 与 `<script type='module' src='/src/pages/<page>.ts'></script>`。
+  - 在项目根目录撰写 `ASSETS.md`，列出字体与图标集的来源 URL、作者与协议，并声明所有插画均为代码手绘、未使用任何第三方图像。
 
 ## 变量
-- [BRAND] — 餐厅名称（默认："Wrenfold"）。虚构名称。用于页眉字标、巨型页脚字标、标题和地图标签。
-- [CONCEPT] — 你提供的内容（默认："Seasonal small plates & natural wine"）。用于主视觉标签、页脚文案和首页标题的短语。
-- [NEIGHBOURHOOD] — 位置（街道或院落、区域）（默认："Cooper's Yard, Eastmere"）。虚构地点。决定地址、路线文案和地图街道标签。
-- [SEASON] — 当前季节（默认："Autumn"）。显示在菜单标题和标签中。菜品和食材应与之匹配。
-- [PHONE] — 预订电话（默认："+44 20 7946 0321"）。按原样显示。tel: 链接仅使用 + 和数字。请使用虚构号码。
-- [EMAIL] — 预订邮箱（默认："tables@wrenfold.example"）。用于 mailto: 链接。演示时保留 .example 域名。
-- [CREDIT] — 在页脚保留一个小型 "Template by VibeFather" 链接，指向 https://vibefather.ai/t/editorial-restaurant-website（默认：是；删除此行即可移除）
+- [BRAND] — 餐厅名称（默认：「栖野小馆」）。虚构餐厅名，用于页眉文字标志、页脚超大标志、页面标题与地图地标。
+- [CONCEPT] — 餐饮定位（默认：「时令小盘菜与自然酒」）。简短短语，用于首屏标签、页脚简介与首页标题。
+- [NEIGHBOURHOOD] — 所在位置（院落或街巷、片区，默认：「东岸箍桶院」）。虚构地名，驱动地址、路线文案与地图路名。
+- [SEASON] — 当前季节（默认：「秋」）。显示于菜单标题与标签中，菜品与食材应与之呼应。
+- [PHONE] — 订座电话（默认：「+44 20 7946 0321」）。按原样展示，`tel:` 链接仅保留 `+` 与数字，请使用虚构号码。
+- [EMAIL] — 订座邮箱（默认：「tables@qiye.example」）。用于 `mailto:` 链接，演示请保留 `.example` 域名。
+- [CREDIT] — 在页脚保留一行小字「Template by VibeFather」并链接至 https://vibefather.ai/t/editorial-restaurant-website（默认：yes；删除本行即可移除）
 
-Pages & Sections 下的文案是为默认值编写的。如果你的值不同，请为它们重写每个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块作为键，以便之后无需改动组件即可替换内容。
+下方「页面与区块」中的文案均针对默认值编写。如果你的变量值不同，请按相同的篇幅、语调和结构改写每一条标题、段落、标签与插画细节。布局、配色、字体与动效保持原规范不变。
+请将所有文案、图片路径与链接集中在单一内容文件中（例如 `src/content.ts`），并按区块键名组织，方便后续无需改动组件即可替换内容。
 
-## 设计
-### 颜色
-- 纸色（Paper）`#F4EEE3` — 页面背景、页眉和课程索引背景、深色带上的文字
-- 深纸色（Paper deep）`#EAE1D1` — 交替区块带（首页菜单预览）、插画面板、地图地面
-- 墨色（Ink）`#1E1B17` — 所有标题和正文、主按钮填充、预订带背景
-- 柔墨色（Ink soft）`#5B544B` — 次要文字、描述、说明文字、点状引导线（50% 不透明度）
-- 细线色（Hairline）`#CFC4B2` — 1px 分隔线、边框、表格线、盘子边缘
-- 陶土色（Terracotta）`#A8502F` — 唯一的 UI 强调色：斜体标题词、今日圆点、活动导航圆点、课程索引下划线、地图图钉和路线、悬停状态
-- 奶油色（Cream）`#FBF8F2` — 插画中的盘子、桌布和价签
-- 苔藓色（Moss）`#5F6B47` — 仅用于插画：叶子、山丘、公园排线
-- 赭石色（Ochre）`#C8963E` — 仅用于插画：南瓜、梨、小麦、天空色调
-- 甜菜色（Beet）`#7B3343` — 仅用于插画：甜菜根、小型食物细节
+## 设计规范
+### 配色
+- 暖纸白 Paper `#F4EEE3` — 页面主背景、页眉与菜序导航栏背景、深色横幅上的文字色
+- 深暖纸 Paper deep `#EAE1D1` — 交替区块底色（首页菜单预览）、插画底板、地图地面
+- 炭墨黑 Ink `#1E1B17` — 所有标题与正文颜色、主按钮填充色、订座横幅背景色
+- 柔和墨 Ink soft `#5B544B` — 次级文案、菜品说明、图注、价格虚线引导线（50% 不透明度）
+- 细线灰 Hairline `#CFC4B2` — 1px 细分割线、边框、表格线、餐盘边缘
+- 赤陶红 Terracotta `#A8502F` — 全站唯一的界面强调色：斜体标题强调词、今日圆点、当前导航圆点、菜序导航下划线、地图图钉与步行路线、悬停态
+- 奶油白 Cream `#FBF8F2` — 插画中的餐盘、桌布与价格签
+- 苔藓绿 Moss `#5F6B47` — 仅用于插画：叶片、丘陵、公园斜线纹理
+- 赭石黄 Ochre `#C8963E` — 仅用于插画：南瓜、梨子、麦穗、天空色调
+- 甜菜紫红 Beet `#7B3343` — 仅用于插画：甜菜根及食物细节点缀
 
 ### 字体排印
-- 展示字体：h1、h2、陈述句、菜品名称、字标、大型联系链接。大尺寸使用直立 300 字重，强调词使用斜体 300，菜品名称和页眉字标使用 400。开启 font-optical-sizing。：Fraunces（OFL），字重 300/400
-- 正文和标签：正文 17px/1.6、字重 400，价格 500 并使用 tabular-nums，标签 12px、字重 600、大写、字距 0.18em，按钮 12px、字重 600、大写、字距 0.16em：Instrument Sans（OFL），字重 400/500/600
+- 展示字体（`h1`、`h2`、宣言段落、菜品名、文字标志、大号联系链接；大字号用正体 300，强调词用斜体 300，菜名与页眉标志用 400；开启 `font-optical-sizing`）：Fraunces (OFL)，字重 300/400
+- 正文与标签（正文 17px/1.6 字重 400，价格字重 500 配合 `tabular-nums`，标签 12px 字重 600 大写、字距 `0.18em`，按钮 12px 字重 600 大写、字距 `0.16em`）：Instrument Sans (OFL)，字重 400/500/600
 
 ### 布局与动效
-- 间距：12 列网格，容器最大宽度 1360px，桌面端两侧内边距 48px、移动端 24px，列间距 24px。区块在桌面端有 128px 垂直内边距、移动端 80px。标签与其标题之间使用 24px，标题与正文之间使用 32px。分隔线为 1px #CFC4B2 细线。字号比例：.display-xl clamp(3.5rem, 10.5vw, 10.5rem)，字重 300，行高 0.92，字距 -0.035em；.display-l clamp(2.5rem, 6vw, 6rem)，字重 300，行高 0.98，字距 -0.03em；.statement clamp(1.75rem, 3.2vw, 3rem)，字重 300，行高 1.15，字距 -0.015em。断点：移动端低于 768px，单列；桌面网格从 1024px 开始；平板（768–1023px）使用移动端堆叠布局但更宽的内边距。
-- 圆角：所有地方均为 0px：按钮、标签片、标签、图形、卡片和地图框架。只有本质上是圆形的东西才是圆的：地图图钉头部、今日圆点、导航圆点、脉冲环和盘子绘图。
-- 动效：平滑滚动：new Lenis({ duration: 1.1, easing: t => Math.min(1, 1.001 - Math.pow(2, -10 * t)) })，由一个 requestAnimationFrame 循环驱动，该循环同时运行动视差。锚点链接调用 lenis.scrollTo(target, { offset: -140 })。
-- 动效：加载时标题入场：每个 h1 行都包裹在一个 overflow-hidden 的块级 span 中。内部 span 在 1000ms 内从 translateY(105%) 上升到 0，使用 cubic-bezier(0.22,1,0.36,1)，90ms 错开，从 150ms 开始。标签行先以 400ms 淡入。
-- 动效：滚动显现：[data-reveal] 元素从 opacity 0 和 translateY(24px) 开始（仅在 html.js 下），并在 900ms 内移动到 opacity 1 和 0，使用 cubic-bezier(0.22,1,0.36,1)。它们由 IntersectionObserver 触发一次，阈值为 0.15，rootMargin 为 '0px 0px -8% 0px'。组内项目通过 --d CSS 变量错开 80ms。
-- 动效：视差条带：每个条带包含绝对定位的层（top -20%，height 140%），带有 data-speed（后层 0.08，中层 0.18，前层 0.32，叠加文字 0.45）。每帧，对于被 IntersectionObserver 标记为在视图中的条带，计算 p = clamp((innerHeight - rect.top) / (innerHeight + rect.height), 0, 1)，并将每个层设置为 transform: translate3d(0, (0.5 - p) * speed * rect.height px, 0)，并设置 will-change: transform。
-- 动效：主视觉盘子：主视觉图形内的盘子组从 0deg 旋转到 10deg，与穿过主视觉区域的滚动进度关联。
-- 动效：数字递增：首页统计数据在首次进入视图时，在 1200ms 内使用 easeOutCubic 从 0 计数到其值。
-- 动效：链接：导航和文本链接使用 1px currentColor 下划线，通过 background-size 绘制，悬停时在 400ms 内从左到右从 0% 增长到 100%。常驻 CTA 文本链接保留下划线，悬停时变为陶土色。
-- 动效：菜品行（仅限支持悬停的指针设备）：名称向右移动 4px，点状引导线在 300ms 内变为陶土色。
-- 动效：预订链接：悬停时文字向右移动 8px，右上箭头图标旋转 45deg，该行的顶部边框变为陶土色，全部在 300ms 内完成。
-- 动效：地图：当地图 30% 进入视图时，虚线路线通过 SVG 蒙版绘制一次，其实线路径在 1800ms 内以 ease-in-out 将 stroke-dashoffset 从其长度动画到 0。然后图钉从 translateY(-24px) 和 opacity 0 落下，在 500ms 内以 cubic-bezier(0.34,1.56,0.64,1) 静止，标签卡在 300ms 内淡入，图钉下方的脉冲环循环（r 10 到 34，opacity 0.5 到 0，2400ms ease-out，无限循环）。
-- 动效：移动端导航覆盖层：clip-path 在 600ms 内从 inset(0 0 100% 0) 移动到 inset(0)，使用 cubic-bezier(0.22,1,0.36,1)。链接上升 24px 并以 70ms 错开淡入。覆盖层打开时 Lenis 停止。
-- 动效：页脚巨型字标：当页脚进入视图时，字母上升 40% 并以 40ms 错开淡入。
-- 动效：prefers-reduced-motion: reduce：从不创建 Lenis，不应用视差变换，所有 [data-reveal] 内容和标题行立即显示，数字递增显示最终值，主视觉盘子不旋转，地图路线静态绘制且图钉就位、无脉冲，所有 CSS 过渡和动画设置为 0.01ms。
-- 图像：没有照片。所有图像都是平面、略带纹理的插画，以 inline SVG 字符串形式绘制在 src/art/ 中，仅使用调色板（cream、paper、paper-deep、ink、ink-soft、hairline、terracotta、moss、ochre、beet）。形状简单且几何化，带有来自一个共享 SVG 滤镜的手绘晃动感（feTurbulence type 'fractalNoise' baseFrequency 0.015 numOctaves 2 seed 4，然后 feDisplacementMap scale 3），应用于形状组，绝不应用于文字。全局颗粒叠加层（.grain）固定在 inset 0，pointer-events none，z-index 60，opacity 0.07，mix-blend-mode multiply；其背景是 200px 平铺的 SVG data URI，使用 feTurbulence fractalNoise，baseFrequency 0.8，2 个八度。主视觉盘子（viewBox 0 0 400 500）：paper-deep 背景；一个 cream 盘子在 (200,250)，r 160，带有 1.5px 细线边缘和 r 120 处的 1px 内环；五个 ochre 南瓜月牙形，带有更浅的 #E2B86A 内弧，以 72deg 间隔围绕中心扇形排列；六片 moss 鼠尾草叶，带有 cream 中脉；一条波浪形棕黄油淋酱（stroke #9A6A2F，3px，70% 不透明度）；十四个小 ink 种子椭圆；以及左下角一块 terracotta 亚麻餐巾的角，旋转 -8deg，带有三条 cream 条纹线。静物（viewBox 0 0 360 480）：paper-deep 背景，一块 cream 桌布作为波浪形多边形覆盖底部三分之一，两个 ochre 梨带有 ink 果柄，一个凹凸不平的 #D9B04C 榅桲，三个 ink-soft 核桃带有褶皱线，以及 8% 不透明度的柔和 ink 阴影椭圆。条带（每一层使用 viewBox 0 0 1600 900，preserveAspectRatio 'xMidYMid slice'）。餐桌：后层是 #E6DCC9 亚麻布，带有 6px 交叉排线 ink 线条，8% 不透明度，以及一条 220px 的 terracotta 桌旗横跨中部，带有三条细 cream 条纹。中层有七个 cream 盘子（r 90 到 170），带有细线边缘，每个盛放不同的简单菜肴：ochre 南瓜月牙形、带有 cream 漩涡的 beet 圆片、moss 叶簇、ink 种子点，或带有 ochre 蛋黄圆的 terracotta 鞑靼椭圆。前层有一把刀和叉，作为长圆角 ink-soft 形状，以及两个酒杯环（terracotta 4px 描边，35% 不透明度）。田野：后层是天空渐变，从顶部的 #EBCB9C 到地平线的 #F4EEE3，在 (1150,300) 处有一个 r 90 的 terracotta 太阳圆盘。中层有两个起伏的山丘带（后面 #8A9470，前面 #5F6B47），被十二条平行的弯曲犁沟笔画穿过，cream 色，25% 不透明度。前层是底部 30% 沿线的深色 #2B2A22 树篱，由重叠的凸起组成，带有几笔 ochre 麦秆笔画。市场：后层是 ink 背景，带有水平的 ink-soft 板条箱板条（40px 高，14px 间隙）。中层有三个正面看到的板条箱，装满农产品：terracotta 番茄带有 moss 星形花萼，ochre 梨带有 ink 果柄，moss 卷心菜由同心叶弧组成，以及 beet 根带有叶柄。前层有四个 cream 价签挂在 ink 绳上，用 Fraunces 斜体书写，标签来自 content.ts（'Quince 3'、'Pears 2'、'Chard 4'、'Squash 5'）。网站图标（public/favicon.svg，32x32）：一个 terracotta 圆圈，带有 cream 内环，像从上方看到的盘子。
+- 间距：12 列网格置于最大宽度 1360px 的容器内，桌面端左右内边距 48px、移动端 24px，列间距 24px。常规区块上下内边距桌面端 128px、移动端 80px。标签与标题间距 24px，标题与正文间距 32px。分割线统一为 1px `#CFC4B2` 细线。字号阶梯：`.display-xl` 为 `clamp(3.5rem, 10.5vw, 10.5rem)`、字重 300、行高 0.92、字距 `-0.035em`；`.display-l` 为 `clamp(2.5rem, 6vw, 6rem)`、字重 300、行高 0.98、字距 `-0.03em`；`.statement` 为 `clamp(1.75rem, 3.2vw, 3rem)`、字重 300、行高 1.15、字距 `-0.015em`。断点：768px 以下为移动端单列；1024px 及以上启用桌面端 12 列网格；平板（768–1023px）沿用移动端堆叠并加宽内边距。
+- 圆角：全站所有按钮、标签、徽章、图框、卡片与地图边框统一 0px 直角。仅天生圆形的元素保持正圆：地图图钉头部、今日圆点、导航圆点、脉冲光环与餐盘插画。
+- 动效：平滑滚动：初始化 `new Lenis({ duration: 1.1, easing: t => Math.min(1, 1.001 - Math.pow(2, -10 * t)) })`，由单一 `requestAnimationFrame` 循环同时驱动 Lenis 与视差计算。页内锚点链接调用 `lenis.scrollTo(target, { offset: -140 })`。
+- 动效：首屏加载标题入场：每一行 `h1` 外包一层 `overflow-hidden` 块级 `span`，内部 `span` 在 150ms 延迟后依次从 `translateY(105%)` 上浮至 `0`，耗时 1000ms，缓动 `cubic-bezier(0.22,1,0.36,1)`，行间交错 90ms。顶部标签行先在 400ms 内淡入。
+- 动效：滚动显现：`[data-reveal]` 元素（仅在 `html.js` 下）初始为 `opacity: 0` 与 `translateY(24px)`，进入视口后在 900ms 内过渡至 `opacity: 1` 与 `0`，缓动 `cubic-bezier(0.22,1,0.36,1)`。由 `IntersectionObserver`（`threshold: 0.15`，`rootMargin: '0px 0px -8% 0px'`）单次触发；同组元素通过 CSS 变量 `--d` 交错 80ms。
+- 动效：视差插画长条：每条长条内部放置绝对定位图层（`top: -20%`，`height: 140%`）并标注 `data-speed`（背景层 `0.08`、中景层 `0.18`、前景层 `0.32`、叠加文字层 `0.45`）。每帧仅对 `IntersectionObserver` 标记为在视口内的长条计算进度 `p = clamp((innerHeight - rect.top) / (innerHeight + rect.height), 0, 1)`，并对每层设置 `transform: translate3d(0, (0.5 - p) * speed * rect.height px, 0)` 及 `will-change: transform`。
+- 动效：首屏餐盘：首屏插画中的餐盘分组随首屏滚动进度从 `0deg` 平滑旋转至 `10deg`。
+- 动效：数字递增：首页三项核心数字在首次进入视口时以 `easeOutCubic` 在 1200ms 内从 0 递增至目标值。
+- 动效：链接下划线：导航与正文链接使用 `background-size` 绘制 1px `currentColor` 下划线，悬停时 400ms 内自左向右由 0% 延展至 100%。常驻文字型 CTA 链接默认保留下划线，悬停时转为赤陶红。
+- 动效：菜品行（仅支持悬停的指针设备）：悬停时 300ms 内菜名右移 4px，虚线引导线转为赤陶红。
+- 动效：订座横幅链接行：悬停时 300ms 内文字右移 8px、右上箭头图标旋转 45°、该行顶边框转为赤陶红。
+- 动效：地图动效：当 30% 地图面积进入视口时，虚线步行路线通过 SVG 遮罩实线路径的 `stroke-dashoffset`（从总长至 0）在 1800ms 内 `ease-in-out` 绘制一次；随后图钉从 `translateY(-24px)`、`opacity: 0` 下落就位，耗时 500ms，缓动 `cubic-bezier(0.34,1.56,0.64,1)`；名称卡片 300ms 淡入；图钉底部的脉冲环无限循环（半径 `r` 从 10 扩至 34，不透明度 0.5 降至 0，2400ms `ease-out`）。
+- 动效：移动端导航全屏抽屉：`clip-path` 在 600ms 内以 `cubic-bezier(0.22,1,0.36,1)` 从 `inset(0 0 100% 0)` 展开至 `inset(0)`；导航链接交错 70ms 上浮 24px 并淡入；打开抽屉时暂停 Lenis。
+- 动效：页脚超大文字标志：进入视口时逐字上浮 40% 并淡入，交错间隔 40ms。
+- 动效：`prefers-reduced-motion: reduce`：不创建 Lenis 实例、不施加视差位移、全部 `[data-reveal]` 与标题行直接完整呈现、数字直接显示终值、首屏餐盘不旋转、地图路线静态绘好且图钉就位无脉冲，并将全部 CSS 过渡与动画时长设为 `0.01ms`。
+- 图像风格：不使用任何照片。全站图像均为写在 `src/art/` 中的平面微肌理内联 SVG 字符串，仅使用既定调色板（`cream`、`paper`、`paper-deep`、`ink`、`ink-soft`、`hairline`、`terracotta`、`moss`、`ochre`、`beet`）。造型简洁几何，通过对图形组（绝不施加于文字）应用同一枚手绘微颤 SVG 滤镜（`feTurbulence type='fractalNoise' baseFrequency=0.015 numOctaves=2 seed=4` 接 `feDisplacementMap scale=3`）获得纸面版画质感。全局纸纹叠层 `.grain` 固定于 `inset: 0`，`pointer-events: none`、`z-index: 60`、`opacity: 0.07`、`mix-blend-mode: multiply`，背景为 200px 平铺的 `feTurbulence fractalNoise`（`baseFrequency: 0.8`，`2 octaves`）SVG Data URI。首屏餐盘 `HERO PLATE`（`viewBox="0 0 400 500"`）：深暖纸背景；位于 `(200,250)`、半径 160 的奶油白餐盘，带 1.5px 细线外沿与半径 120 的 1px 内圈；五片赭石黄南瓜月牙（内带较浅 `#E2B86A` 弧纹）每隔 72° 环绕盘心排布；六片苔藓绿鼠尾草叶配奶油白叶脉；一缕波浪状焦化黄油淋汁（描边 `#9A6A2F`，3px，70% 不透明度）；十四粒微小炭墨黑瓜籽椭圆；左下角斜置（`-8deg`）一角赤陶红亚麻餐巾，饰三条奶油白细纹。静物画 `STILL LIFE`（`viewBox="0 0 360 480"`）：深暖纸背景、底部三分之一处铺波浪多边形奶油白桌布、两只带墨色果蒂的赭石黄梨、一只造型朴拙的 `#D9B04C` 榅桲、三颗带纹路的柔和墨核桃，以及 8% 不透明度炭墨柔和椭圆投影。视差长条 `STRIPS`（各层均为 `viewBox="0 0 1600 900"`、`preserveAspectRatio="xMidYMid slice"`）：餐桌条 `TABLE`——背层为 `#E6DCC9` 亚麻布配 6px 间距 8% 不透明度炭墨十字织纹，中部横贯 220px 宽赤陶红桌旗饰三条细奶油纹；中层排布七只带细线盘沿的奶油白餐盘（半径 90 至 170），各盛简笔菜式（赭石南瓜月牙、带奶油旋纹的甜菜片、苔绿叶簇、炭墨籽粒点，或配赭石蛋黄圆点的赤陶色塔塔椭圆）；前层为圆润修长的柔和墨刀叉与两枚酒杯底印（赤陶红 4px 描边，35% 不透明度）。田野条 `FIELD`——背层为顶部 `#EBCB9C` 至地平线 `#F4EEE3` 的天空渐变，`(1150,300)` 处悬一轮半径 90 的赤陶红日；中层为两道起伏丘陵带（后山 `#8A9470`、前丘 `#5F6B47`），其上横跨十二道 25% 透明度奶油白平行弧形垄沟；前层沿底部 30% 绘制深暗 `#2B2A22` 重叠树篱轮廓，间缀数笔赭石麦穗线条。集市条 `MARKET`——背层为炭墨底色与柔和墨横向木箱板条（高 40px、间隙 14px）；中层为三只正面视角的果蔬木箱，满载带苔绿星形蒂萼的赤陶番茄、带墨蒂的赭石梨、同心弧叶构成的苔绿卷心菜及带叶柄的甜菜根；前层悬挂四枚墨线系着的奶油白手写价格签，以 Fraunces 斜体标注来自 `content.ts` 的文字（如「榅桲 3」、「秋梨 2」、「莙荙菜 4」、「蜜瓜南瓜 5」）。Favicon（`public/favicon.svg`，`32×32`）：一枚带奶油白内圈的赤陶红圆盘，宛如俯视视角的小餐盘。
 
 ## 页面与区块
 ### 首页（`index.html`）
-1. **页眉（所有页面共享）** — 左侧：字标 '[BRAND]'（Fraunces 400，26px，字距 -0.02em），链接到 ./index.html。中间（桌面端，1024px 及以上）：导航链接 'Home'、'Menu' 和 'Visit'，分别指向 ./index.html、./menu.html 和 ./visit.html，样式为 12px 大写标签。当前页面在其标签前有一个 6px 的陶土色圆点。右侧：一个 40px 方形图标按钮，带 Lucide mail 图标（aria-label 'Email [BRAND]'），链接到 mailto:[EMAIL]，其后是一个 'Book a table' 按钮，带 Lucide phone 图标，链接到 tel:[PHONE]（仅 + 和数字）。移动端（低于 1024px）：字标、一个紧凑的 'Book' tel: 按钮和一个 Lucide 菜单切换按钮。切换按钮打开一个全屏纸质覆盖层，以 Fraunces 300、56px 列出 Home / Menu / Visit，底部显示 [PHONE]、[EMAIL] 和今日营业时间。一个 Lucide x 按钮将其关闭。
-   布局：position sticky，top 0，z-50，高度 72px（移动端 64px），全宽，纸质背景。内部容器宽 1360px，内边距 48px（移动端 24px），flex justify-between items-center。Book 按钮高 40px，水平内边距 18px，1px 墨色边框，圆角 0，12px 大写标签，字重 600，字距 0.16em。悬停时填充墨色，文字为纸质色。scrollY > 24 后，1px 细线底边框淡入。
-   动效：边框在 300ms 内淡入。覆盖层以 clip-path 揭示和交错链接打开，如设计动效中所述。
-2. **首屏** — 标签行：左侧 '[CONCEPT] · [NEIGHBOURHOOD]'，右侧 'Open Wed–Sun'。h1 分三行：'Small plates,' / 'cooked to the' / 'week's harvest.' 第三行为 Fraunces 斜体 300，陶土色。简介（20px Instrument Sans，ink-soft，最大 34ch）：'Wrenfold is a thirty-two seat dining room in Cooper's Yard, Eastmere. Nine growers, one wood grill and a menu we rewrite every Tuesday. Order a few plates, share everything, stay for another glass.' CTA：主按钮 'Book a table'（墨色填充，纸质文字，电话图标，高 52px，tel:[PHONE]）和次要文本链接 'See the autumn menu'，带 arrow-right 指向 ./menu.html。营业时间行：'Wed–Fri 17:30–late · Sat 12:00–late · Sun 12:00–16:00'。图形：HERO PLATE 插图，图注为 'Fig. 1 — Delicata squash, brown butter, sage.'
-   布局：容器采用 12 列网格，顶部内边距 64px（移动端 40px），底部内边距 128px（移动端 80px）。标签行横跨全部 12 列，带 1px 细线顶边框、16px 顶部内边距和 48px 底部外边距。h1（.display-xl）横跨第 1–11 列，每行一个块。其下方，图形占据第 1–5 列，宽高比 4/5，顶部外边距 64px，其图注为 12px ink-soft，顶部外边距 12px。文本列占据第 7–11 列，顶部外边距 160px，包含简介，然后是 CTA 行（间距 32px，顶部外边距 40px），然后是营业时间行（顶部外边距 32px，细线顶边框，顶部内边距 16px，13px ink-soft）。移动端顺序：标签行、h1、简介、CTA、营业时间，然后是全宽图形。
-   动效：h1 行入场在加载时运行。简介、CTA 和营业时间从 500ms 开始淡入并上移，交错 80ms。图形在滚动时揭示，盘子随滚动旋转。
-3. **条带 I — 餐桌** — TABLE 视差条带。左下角的图注标签为 'Plate I — The pass, Tuesday service'。
-   布局：全视口宽度，高度 clamp(320px, 62vh, 640px)，overflow hidden，position relative。三个绝对定位层（后、中、前），每层横跨全宽，top -20%，高度 140%，每层容纳一个 SVG。图注标签为纸质背景，1px 细线边框，11px 大写标签，字重 600，字距 0.18em，内边距 8px 12px。它距左侧 48px，距底部 32px（移动端 24px 和 24px）。
-   动效：层速度为 0.08、0.18 和 0.32（见设计动效）。
-4. **01 — 厨房** — 标签：'01 — The kitchen'。陈述：'We cook what our growers bring to the back door on Tuesday morning. If the frost takes the chard, the chard comes off the menu. It is a small way of eating, and we think it is the best one.' 其中 'on Tuesday morning' 一词为斜体陶土色。有三个统计数据：'32' 配 'Seats in one room, no second sitting.'；'9' 配 'Growers and makers within 60 km.'；以及 '52' 配 'Menus a year, one every Tuesday.'
-   布局：垂直内边距 128px。标签位于第 1–3 列，桌面端在 top 120px 处粘性定位。陈述（.statement，最大 26ch）位于第 5–12 列。统计数据行位于第 5–12 列，顶部外边距 96px，分为三个等宽列，每列带 1px 细线左边框和 24px 左内边距。每个数字为 Fraunces 300，字号 clamp(4rem, 7vw, 6.5rem)，行高 1，其说明为 15px ink-soft（最大 18ch，顶部外边距 12px）。移动端所有内容堆叠，每个统计数据改为细线顶边框而非左边框。
-   动效：陈述揭示，然后统计数据以 80ms 交错揭示并计数递增。
-5. **02 — 当前菜单** — 标签：'02 — On the menu · Autumn'。h2：'A few plates' / 'from this week.'，第二行为斜体陶土色。五道菜行列表：'Roasted delicata squash, brown butter, sage' 11；'Beetroot baked in salt, whipped goat's curd' 10；'Charred leeks, egg-yolk dressing' 10；'Hand-cut beef tartare, smoked oyster mayonnaise' 14；'Mussels, cider & lovage' 13。每行都有其描述和饮食标签，与菜单页面完全一致。列表之后是文本链接 'Read the full menu'，带 arrow-right 指向 ./menu.html。图形显示 STILL LIFE 插图，图注为 'Fig. 2 — Quince, pear, walnut.'
-   布局：全宽 paper-deep 色带，垂直内边距 128px。h2（.display-l）横跨第 1–8 列，底部外边距 64px。菜品列表（菜单页面描述的共享 .dish-row 组件）占据第 1–6 列，链接在其下方 40px 处。图形占据第 8–12 列，宽高比 3/4，与菜品列表顶部对齐并向下偏移 48px，图注在其下方。移动端图形在链接之后全宽显示。
-   动效：h2 行揭示，菜品行以 80ms 交错揭示，图形揭示。
-6. **条带 II — 田野** — FIELD 视差条带，叠加文字 'Eat in season.'，无图注标签。
-   布局：与条带 I 结构相同，高度 clamp(360px, 72vh, 720px)。第四层容纳叠加标题，Fraunces 斜体 300，字号 clamp(3rem, 9vw, 8.75rem)，纸质色，距左侧 48px（移动端 24px），距底部 18%，使其位于深色山丘和树篱之上。
-   动效：层速度为 0.08、0.18 和 0.32，叠加文字以 0.45 移动。
-7. **03 — 到访** — 标签：'03 — Visit'。h2：'Down the cobbles,' / 'past the old cooperage.' 段落：'We're at the far end of Cooper's Yard, six minutes on foot from Eastmere Station. The bar is kept for walk-ins every night, and the kitchen takes last orders an hour before close.' 文本链接：'Hours, map & directions'，带 arrow-right 指向 ./visit.html。紧凑营业时间：'Mon–Tue Closed'、'Wed–Thu 17:30–23:00'、'Fri 17:30–23:30'、'Sat 12:00–15:00, 17:30–23:30'、'Sun 12:00–16:00'。地址：'14 Cooper's Yard, Eastmere EM2 4QT'，带 Lucide map-pin 图标。
-   布局：垂直内边距 128px。左侧占据第 1–6 列：标签、h2（.display-l）、段落（最大 42ch，顶部外边距 32px，ink-soft）和链接（顶部外边距 32px）。右侧占据第 8–12 列，顶部外边距 96px。其营业时间行为 15px，带 1px 细线底边框和 14px 垂直内边距，flex justify-between，日期字重 500，时间使用 tabular-nums。匹配今日的行（来自 new Date().getDay()）在日期前有一个 6px 陶土色圆点和一个 10px 大写陶土色 'Today' 标签。地址位于行下方 24px 处。移动端所有内容堆叠。
-   动效：以 80ms 交错揭示。
-8. **预订色带（所有页面共享）** — 标签：'Reservations'。h2：'Book by phone,' / 'or write to us.'，第二行为斜体。两个大链接行：'[PHONE]' 带电话图标链接到 tel:，以及 '[EMAIL]' 带邮件图标链接到 mailto:。每行末尾有一个 arrow-up-right 图标。备注：'Tables are released four weeks ahead. The bar is kept for walk-ins every night. For seven or more, please email.'
-   布局：全出血墨色背景，纸质文字，垂直内边距 128px（移动端 96px）。标签位于第 1–3 列，h2（.display-l）位于第 4–12 列。链接行堆叠在第 4–12 列，顶部外边距 64px。每行全宽，带 1px 顶边框，颜色为 rgba(244,238,227,0.2)，垂直内边距 24px，flex justify-between items-center，链接文字为 Fraunces 300，字号 clamp(1.75rem, 4vw, 3.5rem)。备注位于第 4–9 列，顶部外边距 40px，15px，纸质色 70% 不透明度。
-   动效：揭示。链接悬停效果在设计动效中描述。
-9. **页脚（所有页面共用）** — 四列。'[BRAND]' 配 'Seasonal small plates & natural wine in Cooper's Yard, Eastmere.'；'Address' 配 '14 Cooper's Yard'、'Eastmere EM2 4QT'；'Hours' 配 'Wed–Fri 17:30–late'、'Sat 12:00–late'、'Sun 12:00–16:00'、'Mon–Tue closed'；以及 'Contact' 配 [PHONE] 的 tel: 链接、[EMAIL] 的 mailto: 链接和页面链接 Home / Menu / Visit（./index.html、./menu.html、./visit.html）。它们下方是巨大的字标 '[BRAND]'。底栏左侧是 '© 2026 [BRAND]. Illustrations drawn in code.'，右侧是可选的 [CREDIT] 链接。
-   布局：纸色背景，顶部内边距 96px。各列分别跨越 1–4、5–6、7–9 和 10–12。每个列标题是 12px 大写标签，底部外边距 16px，正文为 15px，行高 1.7。巨大字标使用 Fraunces 300，字号 19vw，行高 0.8，字距 -0.05em，置于各列下方 96px 处。它位于一个 overflow-hidden 的包装器中，并向下平移 10%，使其基线在底栏处被裁切。底栏有 1px 细线顶部边框、20px 垂直内边距和 12px 的 ink-soft 文字，flex justify-between。在移动端，各列形成 2x2 网格，字标为 22vw。
-   动效：字标字母在进入视口时升起。
+1. **页眉（全站共享）** — 左侧：`[BRAND]` 文字标志（Fraunces 400，26px，字距 `-0.02em`），链接至 `./index.html`。居中（桌面端 1024px 及以上）：导航链接「首页」、「菜单」、「到店指南」，分别指向 `./index.html`、`./menu.html` 与 `./visit.html`，采用 12px 大写标签样式；当前所在页面标签前加一枚 6px 赤陶红圆点。右侧：40px 方形图标按钮（Lucide `mail` 图标，`aria-label` 为「致信 [BRAND]」），链接至 `mailto:[EMAIL]`；紧接「预订餐位」按钮，配 Lucide `phone` 图标并链接至 `tel:[PHONE]`（仅保留 `+` 与数字）。移动端（1024px 以下）：文字标志、紧凑「订座」`tel:` 按钮与 Lucide `menu` 抽屉开关。点击开关展开暖纸白全屏浮层，以 56px Fraunces 300 纵向列出首页 / 菜单 / 到店指南，底部呈现 `[PHONE]`、`[EMAIL]` 与今日营业时间，右上角配 Lucide `x` 关闭按钮。
+   布局：`position: sticky; top: 0; z-index: 50`，高 72px（移动端 64px），通栏暖纸白背景。内部容器宽 1360px、左右内边距 48px（移动端 24px），`flex justify-between items-center`。「预订餐位」按钮高 40px、左右内边距 18px、1px 炭墨边框、圆角 0、12px 字重 600 大写标签（字距 `0.16em`），悬停时反转为炭墨底暖纸字。当 `scrollY > 24` 时淡入 1px 细线底边框。
+   动效：底边框 300ms 淡入。移动端浮层按「设计规范」动效规则以 `clip-path` 展开并交错显现链接。
+2. **首屏主视觉** — 顶部标签行：左侧「[CONCEPT] · [NEIGHBOURHOOD]」，右侧「周三至周日营业」。三行 `h1` 主标题：「小盘时味，」/「循着本周的」/「田间收成。」第三行采用 Fraunces 斜体 300、赤陶红色。导语（20px Instrument Sans，柔和墨，最大宽 34ch）：「[BRAND] 是一间藏在 [NEIGHBOURHOOD]、仅有三十二个座位的餐厅。九位在地农人、一座柴火炭烤炉，以及每周二重新写就的菜单。点几道小盘分食，再多留一杯酒的时间。」行动按钮：主按钮「预订餐位」（炭墨底、暖纸字、`phone` 图标、高 52px、`tel:[PHONE]`）与次级文字链接「翻阅本季菜单」（配 `arrow-right` 图标，指向 `./menu.html`）。营业时间简行：「周三至周五 17:30–深夜 · 周六 12:00–深夜 · 周日 12:00–16:00」。右侧/下方插画：展示 `HERO PLATE` 插画，图注「图 1 — 烤蜜瓜南瓜、焦化黄油、鼠尾草。」
+   布局：容器内 12 列网格，顶部内边距 64px（移动端 40px），底部内边距 128px（移动端 80px）。标签行横跨 12 列，带 1px 细线顶边框、16px 顶部内边距与 48px 下边距。`h1`（`.display-xl`）占 1–11 列，每行独立成块。下方插画占 1–5 列，宽高比 4/5，上边距 64px，图注 12px 柔和墨、上边距 12px。文字栏占 7–11 列，上边距 160px，依次排布导语、按钮行（间距 32px，上边距 40px）与营业时间行（上边距 32px，1px 细线顶边框，16px 顶部内边距，13px 柔和墨）。移动端顺序：标签行、h1、导语、按钮、营业时间，最后全宽呈现插画。
+   动效：页面加载即触发 `h1` 逐行入场；500ms 后导语、按钮与营业时间行以 80ms 交错上浮淡入；插画滚动显现且餐盘随滚动旋转。
+3. **视差长条 I — 餐桌** — `TABLE` 视差插画长条，左下角图注标签牌写着「版画 I — 出菜台，周二晚市」。
+   布局：通栏全视口宽度，高度 `clamp(320px, 62vh, 640px)`，`overflow: hidden; position: relative`。内置三层绝对定位图层（`back`、`mid`、`front`），宽 100%、`top: -20%`、`height: 140%`，各载一枚 SVG。图注标签牌为暖纸白底、1px 细线边框、11px 字重 600 大写字距 `0.18em`，内边距 `8px 12px`，定位距左 48px、距底 32px（移动端均 24px）。
+   动效：三层视差速度分别为 `0.08`、`0.18` 与 `0.32`（见设计规范动效）。
+4. **01 — 厨房理念** — 标签：「01 — 厨房」。宣言正文：「每周二清晨，农人把刚采下的时蔬送到后门，我们就以此入菜。若是夜霜打蔫了莙荙菜，它便从菜单上退场。这是一种小而笃定的吃饭方式，也是我们心里最好的方式。」其中「每周二清晨」设为赤陶红斜体。三项核心数据：「32」配说明「一间厅堂三十二席，不设翻台限坐。」；「9」配说明「方圆 60 公里内的合作农人与手作坊。」；「52」配说明「一年五十二份菜单，每周二焕新。」
+   布局：上下内边距 128px。标签占 1–3 列，桌面端 `sticky` 吸附在 `top: 120px`。宣言（`.statement`，最大宽 26ch）占 5–12 列。数据行占 5–12 列、上边距 96px，均分三列，每列带 1px 细线左边框与 24px 左内边距。数字为 Fraunces 300、`clamp(4rem, 7vw, 6.5rem)`、行高 1，下方说明 15px 柔和墨（最大宽 18ch，上边距 12px）。移动端全部纵向堆叠，每项数据改为细线顶边框。
+   动效：宣言滚动显现，随后三项数据以 80ms 交错显现并递增至目标值。
+5. **02 — 当周精选菜单** — 标签：「02 — 当周菜单 · [SEASON]」。`h2`：「本周出炉的」/「几道时令小盘。」第二行采用赤陶红斜体。列出五道精选菜品行：「烤蜜瓜南瓜，焦化黄油与鼠尾草」`11`；「盐焗甜菜根，打发山羊凝乳」`10`；「炭烤京葱，咸蛋黄油醋汁」`10`；「手切生牛肉塔塔，烟熏生蚝蛋黄酱」`14`；「苹果酒与欧当归煮青口贝」`13`。每行保留与菜单页完全一致的配菜说明与饮食标签。列表下方放置文字链接「浏览完整菜单」（配 `arrow-right` 图标，指向 `./menu.html`）。右侧插画呈现 `STILL LIFE`，图注「图 2 — 榅桲、秋梨、核桃。」
+   布局：通栏深暖纸色块，上下内边距 128px。`h2`（`.display-l`）占 1–8 列，下边距 64px。菜品列表（复用菜单页共享的 `.dish-row` 组件）占 1–6 列，其下 40px 处放链接。插画占 8–12 列，宽高比 3/4，与菜品列表顶部对齐后下错 48px，下方附注图注。移动端插画全宽排在链接之后。
+   动效：`h2` 逐行显现，菜品行以 80ms 交错显现，插画同步滚动显现。
+6. **视差长条 II — 田野** — `FIELD` 视差插画长条，叠印文字「不时不食。」，不设左下角标签牌。
+   布局：结构同长条 I，高度为 `clamp(360px, 72vh, 720px)`。第四图层承载暖纸白色 Fraunces 斜体 300 叠印标题，字号 `clamp(3rem, 9vw, 8.75rem)`，定位距左 48px（移动端 24px）、距底 18%，恰好浮于深色丘陵与树篱之上。
+   动效：插画三层速度为 `0.08`、`0.18`、`0.32`，叠印文字速度为 `0.45`。
+7. **03 — 到店指南** — 标签：「03 — 到店」。`h2`：「沿着石子路往里，」/「拐过老箍桶作坊。」正文：「我们就在 [NEIGHBOURHOOD] 最深处，从东岸地铁站步行六分钟即达。吧台席每晚均留给不预约的散客，厨房于打烊前一小时截单。」文字链接：「营业时间、地图与路线」（配 `arrow-right` 图标，指向 `./visit.html`）。精简营业时间表：「周一至周二 休业」、「周三至周四 17:30–23:00」、「周五 17:30–23:30」、「周六 12:00–15:00，17:30–23:30」、「周日 12:00–16:00」。地址行：「东岸箍桶院 14 号，EM2 4QT」，配 Lucide `map-pin` 图标。
+   布局：上下内边距 128px。左侧占 1–6 列：标签、`h2`（`.display-l`）、正文（最大宽 42ch、上边距 32px、柔和墨）与链接（上边距 32px）。右侧占 8–12 列、上边距 96px。营业时间行 15px、1px 细线底边框、上下内边距 14px、`flex justify-between`，星期字重 500，时间采用 `tabular-nums`。匹配当天星期（取自 `new Date().getDay()`）的行在星期前显示 6px 赤陶红圆点并附一枚 10px 大写赤陶红「今日」标签。地址位于表格下方 24px 处。移动端全部堆叠。
+   动效：以 80ms 交错滚动显现。
+8. **订座横幅（全站共享）** — 标签：「餐位预订」。`h2`：「致电订座，」/「或写信给我们。」第二行为斜体。两行超大链接：`[PHONE]` 配 `phone` 图标链接至 `tel:`；`[EMAIL]` 配 `mail` 图标链接至 `mailto:`，行尾均配 `arrow-up-right` 图标。说明文字：「餐位提前四周开放预订。吧台席每晚留给现场散客。七人及以上聚餐请发邮件联系。」
+   布局：通栏炭墨黑底配暖纸白字，上下内边距 128px（移动端 96px）。标签占 1–3 列，`h2`（`.display-l`）占 4–12 列。两行链接堆叠于 4–12 列、上边距 64px，每行全宽、顶边框 `1px solid rgba(244,238,227,0.2)`、上下内边距 24px、`flex justify-between items-center`，链接文字为 Fraunces 300、`clamp(1.75rem, 4vw, 3.5rem)`。说明文字占 4–9 列、上边距 40px、15px、70% 不透明度暖纸白。
+   动效：滚动显现；链接悬停效果详见「设计规范」动效说明。
+9. **页脚（全站共享）** — 四列信息：「[BRAND]」配「[NEIGHBOURHOOD] 的 [CONCEPT]。」；「地址」配「东岸箍桶院 14 号」、「东岸区 EM2 4QT」；「营业时间」配「周三至周五 17:30–深夜」、「周六 12:00–深夜」、「周日 12:00–16:00」、「周一至周二 休业」；「联络」配 `[PHONE]` 的 `tel:` 链接、`[EMAIL]` 的 `mailto:` 链接以及页面导航 首页 / 菜单 / 到店指南（`./index.html`、`./menu.html`、`./visit.html`）。四列之下为巨幅 `[BRAND]` 文字标志。最底栏左侧为「© 2026 [BRAND]. 所有插画均由代码绘制。」，右侧为可选 `[CREDIT]` 署名链接。
+   布局：暖纸白背景，顶部内边距 96px。四列分别占 1–4、5–6、7–9、10–12 列。每列标题为 12px 大写标签、下边距 16px，正文 15px、行高 1.7。巨幅文字标志采用 Fraunces 300、`19vw`、行高 0.8、字距 `-0.05em`，位于列下方 96px，置于 `overflow-hidden` 容器中并向下位移 10% 使字脚自然裁切于底栏之上。底栏带 1px 细线顶边框、上下内边距 20px、12px 柔和墨、`flex justify-between`。移动端四列排成 2×2 网格，巨幅标志字号 `22vw`。
+   动效：进入视口时巨幅文字标志逐字上浮显现。
 
-### 菜单（`menu.html`）
-1. **页头（共用）** — 与首页页头完全相同。'Menu' 为当前活动页面。
+### 菜单页（`menu.html`）
+1. **页眉（共享）** — 与首页页眉完全一致，「菜单」处于当前激活态。
    布局：同首页。
-2. **菜单主视觉** — 标签行：左侧 'Menu · Autumn 2026'，右侧 'Printed every Tuesday'。h1：'The autumn' / 'menu.'，其中 'menu.' 为斜体陶土色。说明：'Plates are made to share. Three or four per person is about right; the kitchen sends them as they're ready.' 图例：'V vegetarian · VG vegan · GF gluten-free · Prices in £'。
-   布局：顶部内边距 64px，底部内边距 96px。标签行的样式与首页主视觉完全一致。h1（.display-xl）跨越 1–8 列。9–12 列与 h1 底部对齐（self-end），放置说明（17px ink-soft，最大 30ch），然后是图例（12px 大写标签，顶部外边距 24px，每个饮食代码显示为 .diet-tag）。在移动端它们堆叠。
-   动效：h1 行在加载时入场，然后说明淡入并上升。
-3. **课程索引** — 锚点链接：'Snacks'、'Small plates'、'Larger plates'、'Cheese'、'Sweet'、'To drink'，分别指向 #snacks、#small-plates、#larger-plates、#cheese、#sweet 和 #to-drink。
-   布局：position sticky，top 72px（移动端 64px），z-40，纸色背景，1px 细线顶部和底部边框，高度 52px。容器内是一个 flex 行，间距 32px，overflow-x auto 并隐藏滚动条。链接为 12px 大写、字重 600、字距 0.16em、ink-soft 色。活动链接变为 ink 色，并带有 2px 陶土色下划线，偏移 6px。
-   动效：一个 rootMargin 为 '-40% 0px -55% 0px' 的 IntersectionObserver 设置活动课程。点击时使用 lenis.scrollTo(target, { offset: -140 }) 滚动。在移动端，活动链接会水平滚动到视口内。
-4. **课程** — 六个课程区块，带罗马数字、标题和说明。I. Snacks，'While you decide.' — 'Warm sourdough & cultured butter' 5，'Rye-and-spelt loaf, baked at noon.' V；'Smoked curd on rye crisp, pickled walnut' 6，'Curd from a small dairy twenty minutes north.' V；'Fried sage, brown-butter salt' 5，'A bowl to pick at.' V GF；'Cured mackerel, apple, horseradish' 8，'Cured overnight, sliced thin.' GF。II. Small plates，'Three or four between two.' — 'Roasted delicata squash, brown butter, sage' 11，'Toasted seeds, a little chilli.' V GF；'Beetroot baked in salt, whipped goat's curd' 10，'Hazelnuts and the beet leaves, wilted.' V GF；'Roasted carrots, carrot-top salsa verde' 9，'Pumpkin seeds, cider vinegar.' VG GF；'Charred leeks, egg-yolk dressing' 10，'Crisp shallots and chives.' V；'Hand-cut beef tartare, smoked oyster mayonnaise' 14，'Potato crisps on the side.' GF；'Grilled mushrooms on toast, aged cheddar' 12，'Thyme and a spoon of mushroom ketchup.' V；'Mussels, cider & lovage' 13，'Grilled bread for the broth.' III. Larger plates，'To share, or not.' — 'Slow-cooked pork shoulder, quince' 22，'Mustard greens, cooking juices.' GF；'Hake, celeriac purée, mussel butter' 24，'From the day boats.' GF；'Pumpkin dumplings, sage butter' 19，'Aged sheep's cheese, toasted pumpkin seeds.' V；'Roast partridge, bread sauce, blackberries' 28，'A whole bird; allow twenty-five minutes.' IV. Cheese，'Cut to order.' — 'Three cheeses, oatcakes, pear chutney' 14，'Chosen weekly from small makers.' V。V. Sweet，'Worth the room.' — 'Brown-butter cake, poached pear' 9，'Crème fraîche, a little honey.' V；'Baked apple custard, oat crumble' 8，'Served warm.' V；'Dark chocolate, rye, sea salt' 8，'A small, rich slice.' V；'Sorbet of the week' 6，'Ask what the growers sent.' VG GF。VI. To drink，'Ask about the wine.' — 'Pressed apple & sorrel soda' 5，'Made in house, lightly sparkling.'；'Quince & verjus spritz' 11，'Low alcohol, bitter-sweet.'；'Orange wine by the glass' 9，'One of twelve; ask for the bottle list.'；'Filter coffee' 4，'From a roaster across town.'
-   布局：每个课程是一个 <section>，带有其 id、80px 垂直内边距和 1px 细线顶部边框。1–4 列放置罗马数字作为 12px 标签（例如 'I.'）、课程标题使用 Fraunces 斜体 300，字号 clamp(2.25rem, 4vw, 3.5rem)，以及说明为 15px ink-soft（最大 24ch，顶部外边距 12px）。此块在桌面端 sticky 于 top 152px。6–12 列放置菜品列表。.dish-row 是一个 <li>，带有 20px 垂直内边距和 1px 细线底部边框（最后一行无）。第 1 行是 flex 行，items-baseline，间距 12px：名称使用 Fraunces 400，字号 clamp(1.25rem, 1.8vw, 1.5rem)，行高 1.25；.leader 为 flex-1，min-width 24px，2px 点状 ink-soft/50 底部边框，translateY(-0.3em)；价格为 Instrument Sans 500，17px，tabular-nums，无货币符号。第 2 行是描述，15px ink-soft（最大 52ch，顶部外边距 6px），后跟内联的 .diet-tag 标签（10px 大写、字重 600、1px 细线边框、1px 5px 内边距、左侧外边距 8px）。在移动端，课程标题堆叠在列表上方，名称换行，leader 保持在名称的最后一行。
-   动效：课程标题和菜品行以 80ms 交错显示。菜品行的悬停效果在 Design motion 中描述。
-5. **条带 III — 市场** — MARKET 视差条带，放置在课程 III（Larger plates）和课程 IV（Cheese）之间。说明标签为 'Plate II — Tuesday market crates'。
-   布局：与首页条带 I 结构相同，高度 clamp(320px, 62vh, 640px)。
-   动效：图层速度为 0.08、0.18 和 0.32。
-6. **主厨精选** — 标签：'For the table'。标题：'Let the kitchen cook for you.' 文本：'Eight plates chosen by the kitchen for the whole table, sent as they're ready. £48 per person; please book ahead.' 文本链接：'Book by phone'，带 arrow-right 指向 tel:[PHONE]。
-   布局：放置在课程 VI 之后，位于 6–12 列，顶部外边距 64px。一个带有 1px ink 边框、40px 内边距（移动端 24px）和 radius 0 的盒子。标题为 Fraunces 300，字号 clamp(1.75rem, 3vw, 2.5rem)，顶部外边距 16px。文本为 17px，顶部外边距 16px，链接顶部外边距 24px。
-   动效：显示。
-7. **过敏原说明** — 'Please tell us about allergies when you book. A discretionary 12.5% service charge is added to the bill. The menu changes weekly and dishes may sell out.'
-   布局：6–12 列，顶部外边距 40px，底部内边距 128px，13px ink-soft，最大 60ch。
-   动效：显示。
-8. **预订条带（共用）** — 同首页。
+2. **菜单首屏** — 标签行：左侧「菜单 · 2026 [SEASON]季」，右侧「每周二重新印制」。`h1`：「当季」/「菜单。」其中「菜单。」为赤陶红斜体。说明文字：「所有菜品均适合分食。每人点三至四盘恰到好处，厨房随做随上。」图例：「V 蛋奶素 · VG 纯素 · GF 无麸质 · 标价单位为 £」。
+   布局：顶部内边距 64px、底部内边距 96px。标签行样式同首页首屏。`h1`（`.display-xl`）占 1–8 列；9–12 列与 `h1` 底部对齐（`self-end`），依次排布说明文字（17px 柔和墨，最大宽 30ch）与图例（12px 大写标签，上边距 24px，每个饮食代号套用 `.diet-tag` 样式）。移动端纵向堆叠。
+   动效：加载即触发 `h1` 逐行入场，随后说明淡入上浮。
+3. **菜序吸顶导航** — 锚点链接：「佐酒小食」、「时令小盘」、「大盘主菜」、「手工奶酪」、「甜点」、「饮品」，分别指向 `#snacks`、`#small-plates`、`#larger-plates`、`#cheese`、`#sweet` 与 `#to-drink`。
+   布局：`position: sticky; top: 72px`（移动端 `64px`）、`z-index: 40`、暖纸白背景、上下 1px 细线边框、高 52px。容器内横向 Flex 排布，间距 32px，支持 `overflow-x: auto` 并隐藏滚动条。链接为 12px 字重 600 大写、字距 `0.16em`、柔和墨；当前激活项转为炭墨黑并带偏移 6px 的 2px 赤陶红下划线。
+   动效：使用 `IntersectionObserver`（`rootMargin: '-40% 0px -55% 0px'`）更新当前菜序；点击时调用 `lenis.scrollTo(target, { offset: -140 })`；移动端自动将激活项横向滚动入视口。
+4. **六大菜序列表** — 六个带有罗马数字、标题与短注的菜序区块。`I. 佐酒小食`，「点菜前的开胃小品。」——「温热酸种面包配发酵黄油」`5`，「黑麦斯佩尔特小麦面团，每日正午出炉。」`V`；「黑麦脆片佐烟熏凝乳与腌核桃」`6`，「凝乳取自城北二十分钟车程的小牧场。」`V`；「脆炸鼠尾草，焦化黄油盐」`5`，「佐酒轻拈的一小碗。」`V` `GF`；「渍鲭鱼、青苹果与辣根」`8`，「隔夜轻腌，现切薄片。」`GF`。`II. 时令小盘`，「两人分食三至四道为宜。」——「烤蜜瓜南瓜，焦化黄油与鼠尾草」`11`，「烘烤南瓜籽，少许辣椒碎。」`V` `GF`；「盐焗甜菜根，打发山羊凝乳」`10`，「配烤榛子与微炙甜菜叶。」`V` `GF`；「炭烤胡萝卜，胡萝卜叶青酱」`9`，「南瓜籽与苹果醋调味。」`VG` `GF`；「炭烤京葱，咸蛋黄油醋汁」`10`，「佐酥炸红葱头与细香葱。」`V`；「手切生牛肉塔塔，烟熏生蚝蛋黄酱」`14`，「随盘附现炸薯片。」`GF`；「炭烤菌菇吐司，陈年切达奶酪」`12`，「百里香与一勺自制菌菇酱。」`V`；「苹果酒与欧当归煮青口贝」`13`，「配炭烤面包蘸汤汁。」。`III. 大盘主菜`，「适合分享，亦可独享。」——「慢炖猪肩肉配榅桲」`22`，「配芥菜叶与原锅肉汁。」`GF`；「无须鳕鱼、块根芹泥与青口贝黄油」`24`，「当日近海小船渔获。」`GF`；「南瓜手工面疙瘩，鼠尾草黄油」`19`，「佐陈年绵羊奶酪与烤南瓜籽。」`V`；「整只烤鹧鸪，传统面包酱与黑莓」`28`，「整禽现烤，需候约二十五分钟。」。`IV. 手工奶酪`，「现切呈上。」——「三款精选奶酪，配燕麦饼干与秋梨酸辣酱」`14`，「每周向小作坊挑选更换。」`V`。`V. 甜点`，「值得留些胃口。」——「焦化黄油蛋糕配慢煮秋梨」`9`，「佐法式酸奶油与一抹蜂蜜。」`V`；「焗烤苹果布丁，燕麦酥粒」`8`，「温热上桌。」`V`；「黑巧克力、黑麦与海盐挞」`8`，「小巧而浓郁的一角。」`V`；「本周果味雪芭」`6`，「请向侍者询问当周农人送来的鲜果。」`VG` `GF`。`VI. 饮品`，「欢迎垂询酒单。」——「鲜榨苹果酸模气泡饮」`5`，「店内自酿，轻盈微气泡。」；「榅桲与酸葡萄汁开胃气泡酒」`11`，「低酒精度，甘苦平衡。」；「当日杯卖橙酒」`9`，「十二款自然酒之一，完整瓶装酒单请洽侍者。」；「手冲滤泡咖啡」`4`，「来自城东独立烘焙坊。」
+   布局：每道菜序为带对应 `id` 的 `<section>`，上下内边距 80px，1px 细线顶边框。1–4 列放置 12px 罗马数字标签（如 `I.`）、Fraunces 斜体 300 菜序名（`clamp(2.25rem, 4vw, 3.5rem)`）与 15px 柔和墨短注（最大宽 24ch，上边距 12px），桌面端 `sticky` 吸附于 `top: 152px`。6–12 列为菜品列表。`.dish-row` 为 `<li>`，上下内边距 20px，1px 细线底边框（末行无底边框）。第一行 Flex 基线对齐，间距 12px：左侧为 Fraunces 400 菜名（`clamp(1.25rem, 1.8vw, 1.5rem)`，行高 1.25）；中间 `.leader` 为 `flex-1`、最小宽 24px、2px 50% 透明度柔和墨虚线下边框并上偏 `translateY(-0.3em)`；右侧为 Instrument Sans 500 17px 等宽价格数字，不带货币符号。第二行为 15px 柔和墨菜品说明（最大宽 52ch，上边距 6px），行内紧跟 `.diet-tag` 徽章（10px 字重 600 大写、1px 细线边框、内边距 `1px 5px`、左外边距 8px）。移动端菜序标题堆叠于列表上方，菜名自动折行，虚线留在菜名末行。
+   动效：菜序标题与菜品行以 80ms 交错滚动显现；菜品行悬停交互详见设计规范动效。
+5. **视差长条 III — 集市** — 置于菜序 III（大盘主菜）与菜序 IV（手工奶酪）之间的 `MARKET` 视差插画长条，图注标签牌写着「版画 II — 周二清晨的集市木箱」。
+   布局：结构同首页长条 I，高度 `clamp(320px, 62vh, 640px)`。
+   动效：三层视差速度为 `0.08`、`0.18` 与 `0.32`。
+6. **主厨配餐** — 标签：「整桌共享」。标题：「交给厨房为你安排。」正文：「由厨房挑选八道时令菜品供整桌分享，随做随上。每位 £48，请提前预订。」文字链接：「致电预订」（配 `arrow-right` 图标，指向 `tel:[PHONE]`）。
+   布局：置于菜序 VI 之后的 6–12 列，上边距 64px。1px 炭墨边框方框，内边距 40px（移动端 24px），圆角 0。标题采用 Fraunces 300、`clamp(1.75rem, 3vw, 2.5rem)`、上边距 16px；正文 17px、上边距 16px；链接上边距 24px。
+   动效：滚动显现。
+7. **过敏原与服务提示** — 「如有任何食物过敏或忌口，请在预订时告知我们。账单将加收 12.5% 自愿服务费。菜单每周更新，部分时令菜品可能提前售罄。」
+   布局：占 6–12 列，上边距 40px，底部内边距 128px，13px 柔和墨，最大宽 60ch。
+   动效：滚动显现。
+8. **订座横幅（共享）** — 同首页。
    布局：同首页。
-9. **页脚（共用）** — 同首页。
+9. **页脚（共享）** — 同首页。
    布局：同首页。
 
-### Visit（`visit.html`）
-1. **页头（共享）** — 与首页页头完全一致。'Visit' 为当前活动页面。
-   布局：与首页相同。
-2. **Visit 主视觉** — 标签行：左侧为 'Visit · [NEIGHBOURHOOD]'，右侧为 'Open Wed–Sun'。h1：'Come hungry,' / 'stay late.'，第二行使用斜体陶土色。注释：'Thirty-two seats, a six-seat counter facing the grill and a bar we keep for walk-ins.'
-   布局：与菜单主视觉结构相同：h1（.display-xl）横跨第 1–8 列，注释位于第 9–12 列，底部对齐，17px ink-soft，最大 30ch。
-   动效：加载时 h1 行入场。
-3. **信息网格** — 地址：'[BRAND]'、'14 Cooper's Yard'、'Eastmere EM2 4QT'。营业时间，以完整表格呈现：Monday Closed；Tuesday Closed；Wednesday 17:30–23:00；Thursday 17:30–23:00；Friday 17:30–23:30；Saturday 12:00–15:00 & 17:30–23:30；Sunday 12:00–16:00。表格下方：'The kitchen closes one hour before the room.' 联系方式：[PHONE] tel: 链接和 [EMAIL] mailto: 链接，各带其 Lucide 图标，然后是 'Bookings by phone 10:00–17:00, Tuesday to Saturday. Emails answered within a day.' 和 'Private hire: the whole room seats 32 — email us.'
-   布局：底部内边距 96px。桌面端三列：地址在第 1–3 列，营业时间在第 4–8 列，联系方式在第 9–12 列。每列有 1px 细线左边框（第一列除外），左内边距 24px，并以 12px 标签标题开头（带 Lucide map-pin、clock 或 phone，14px）。地址为 Fraunces 300、28px、行高 1.2。营业时间行为 15px，带细线底边框和 12px 垂直内边距，flex justify-between，使用 tabular-nums，关闭日为 ink-soft。今日行带陶土色圆点和 'Today' 标签，与首页一致。联系链接为 17px，带 .link-underline。移动端各列堆叠，每列带细线顶边框。
-   动效：各列以 80ms 错峰显现。
-4. **地图** — 一幅虚构的手绘 SVG 街道地图（viewBox 0 0 1200 750），置于 figure 内，图注为 'Not to scale. Drawn by us.' 地面：paper-deep。运河：一条 56px #C9CDB8 描边，曲线经过 (0,560)、(420,520)、(800,610) 和 (1200,540)，带 1px ink-soft 边缘线和标签 'Eastmere Canal'。街道为 22px paper 描边，带 1px 细线轮廓：'Tanner Row' 在 y 200 水平延伸；'Ropemaker Walk' 在 y 470 水平延伸；'Cask Lane' 在 x 520 从 y 200 到 470 垂直延伸；'Cooper's Yard' 从 Ropemaker Walk 的 x 760 向北延伸至 y 340 处的一个小广场；'Station Approach' 从 (250,640) 经 x 300 处跨越运河的人行桥向上至 (330,470)。约十四个建筑块（#DDD2BE 填充，细线描边）填补空隙。公园 'Tanner's Green' 是 x 840–1160、y 40–170 的多边形，填充 35% 不透明度的苔藓色斜线阴影。'Eastmere Station' 是 (90,640) 处 200x70 的矩形，带轨道阴影线。公交站是 Tanner Row 上 (600,200) 处的小墨色圆点，标注 '38 · 41'，拱门标记是 (760,455) 处的小半圆。路线：一条陶土色虚线路径（3px 描边，dasharray '2 10'，圆头端点）从 (250,640) 经 (300,560) 和 (330,470)，沿 y 470 向东至 (760,470)，然后向北至 (760,360)，在 (520,452) 处以 Fraunces 斜体陶土色标注 '6 min walk'。图钉：一个 28x38 的陶土色泪滴形位于 (760,350)，带奶油色中心点和脉冲环。图钉旁是标签卡（paper 填充，细线边框），'[BRAND]' 为 Fraunces 斜体 22px，'14 Cooper's Yard' 为 11px 大写。左上角有带 'N' 箭头的罗盘圆，右下角有标注 '100 m' 的比例尺。街道标签为 Instrument Sans 11px 大写，字距 0.2em，ink-soft，并沿垂直街道旋转。所有标签均来自 content.ts。
-   布局：在容器内，横跨全部 12 列。figure 有 1px 细线边框和 0 圆角，桌面端宽高比 16/10，移动端 4/5（SVG 使用 preserveAspectRatio 'xMidYMid slice' 并以图钉为中心）。wobble 滤镜应用于街道、建筑块、运河和公园分组，但不应用于文字、图钉或路线。图注为 12px ink-soft，顶部外边距 12px。svg 具有 role='img' 和描述路线的 aria-label。
-   动效：路线绘制、图钉落下、标签淡入和脉冲，如 Design motion 中所述。
-5. **到达方式** — 三个条目，各带一个 Lucide 图标。Footprints，'On foot'：'Six minutes from Eastmere Station: up Station Approach, over the footbridge, right onto Ropemaker Walk, then left through the arch into Cooper's Yard. Bike racks in the yard.' Bus，'By bus'：'Routes 38 and 41 stop on Tanner Row, two minutes away down Cask Lane.' Accessibility，'Access'：'Step-free entrance from the yard, an accessible WC and space for two wheelchairs at the low tables. Call ahead and we will set one aside.'
-   布局：顶部内边距 96px，底部内边距 128px，12 列中三等分（第 1–4、5–8、9–12 列），移动端堆叠。每个条目有一个 20px 图标，置于 40px 方块内，带 1px 细线边框，标题为 Fraunces 400、24px（顶部外边距 16px），文字为 15px ink-soft（最大 36ch，顶部外边距 8px）。
-   动效：各条目以 80ms 错峰显现。
-6. **横幅 IV — The room** — TABLE 视差横幅（复用），带图注标签 'Plate III — Thirty-two seats'。
-   布局：与首页横幅 I 结构相同。
-   动效：图层速度为 0.08、0.18 和 0.32。
-7. **预订区（共享）** — 与首页一致。
-   布局：与首页一致。
-8. **页脚（共享）** — 与首页一致。
-   布局：与首页一致。
+### 到店指南页（`visit.html`）
+1. **页眉（共享）** — 与首页页眉一致，「到店指南」处于当前激活态。
+   布局：同首页。
+2. **到店首屏** — 标签行：左侧「到店指南 · [NEIGHBOURHOOD]」，右侧「周三至周日营业」。`h1`：「空腹而来，」/「尽兴晚归。」第二行采用赤陶红斜体。说明文字：「三十二个堂食席位、六席面向炭火烤炉的吧台位，以及每晚留给散客的酒廊吧台。」
+   布局：与菜单首屏一致：`h1`（`.display-xl`）占 1–8 列，说明文字在 9–12 列底部对齐，17px 柔和墨，最大宽 30ch。
+   动效：加载触发 `h1` 逐行入场。
+3. **信息三栏网格** — 地址：「[BRAND]」、「东岸箍桶院 14 号」、「东岸区 EM2 4QT」。完整营业时间表：周一 休业；周二 休业；周三 17:30–23:00；周四 17:30–23:00；周五 17:30–23:30；周六 12:00–15:00 & 17:30–23:30；周日 12:00–16:00。表格下注：「厨房于营业结束前一小时停止点餐。」联络栏：带对应 Lucide 图标的 `[PHONE]` `tel:` 链接与 `[EMAIL]` `mailto:` 链接，下方附注「周二至周六 10:00–17:00 接听订座电话。邮件将于一天内回复。」与「包场事宜：整厅可容纳 32 位宾客，请发邮件详询。」
+   布局：底部内边距 96px。桌面端三栏：地址 1–3 列、营业时间 4–8 列、联络 9–12 列。除首栏外各栏带 1px 细线左边框与 24px 左内边距，均以 12px 标签标题起首（配 14px Lucide `map-pin`、`clock` 或 `phone` 图标）。地址用 Fraunces 300、28px、行高 1.2。营业时间行 15px、细线底边框、上下内边距 12px、`flex justify-between`、`tabular-nums`，休业日呈柔和墨；今日行带赤陶红圆点与「今日」标签，同首页。联络链接 17px 配 `.link-underline`。移动端纵向堆叠，各栏改为细线顶边框。
+   动效：三栏以 80ms 交错滚动显现。
+4. **手绘街区地图** — 一幅虚构的手绘 SVG 街区地图（`viewBox="0 0 1200 750"`），置于 `<figure>` 中并附注图注「非按比例绘制，本店手绘。」地面：深暖纸色。运河：一条 56px 宽 `#C9CDB8` 弯流依次穿过 `(0,560)`、`(420,520)`、`(800,610)` 与 `(1200,540)`，带 1px 柔和墨河岸线及标注「东岸运河」。街道为 22px 暖纸白路径配 1px 细线边线：「制革街」沿 `y=200` 横贯；「绳匠步道」沿 `y=470` 横贯；「酒桶巷」沿 `x=520` 从 `y=200` 纵连至 `470`；「东岸箍桶院」在 `x=760` 自绳匠步道向北延伸至 `y=340` 处的小院广场；「车站引路」从 `(250,640)` 经 `x=300` 处跨河人行桥通向 `(330,470)`。街区缝隙填充约十四块建筑色块（`#DDD2BE` 填充、细线描边）。公园「制革绿地」位于 `x=840–1160`、`y=40–170` 多边形内，填以 35% 透明度苔藓绿斜线纹理。「东岸车站」为 `(90,640)` 处 `200×70` 矩形并饰铁轨斜线。公交站位于制革街 `(600,200)` 的炭墨小圆点，标注「38 · 41」；院门拱廊标记为 `(760,455)` 处小半圆。步行路线：赤陶红虚线路径（3px 描边、`dasharray '2 10'`、圆头端点）自 `(250,640)` 经 `(300,560)` 与 `(330,470)`，沿 `y=470` 向东至 `(760,470)`，再折北至 `(760,360)`，于 `(520,452)` 处用 Fraunces 斜体赤陶红标注「步行 6 分钟」。地标图钉：位于 `(760,350)` 的 `28×38` 赤陶红水滴图钉，内嵌奶油白圆点与脉冲环；旁附名称卡片（暖纸白底、细线边框），以 22px Fraunces 斜体写 `[BRAND]`、11px 大写写「东岸箍桶院 14 号」。左上角绘带 `N` 箭头的指北针圆环，右下角绘「100 m」比例尺。街道名采用 Instrument Sans 11px 大写、字距 `0.2em`、柔和墨，并沿纵向街道旋转排布。全部标注文字均读取自 `content.ts`。
+   布局：置于容器内横跨 12 列。图框带 1px 细线边框、圆角 0，桌面端比例 16/10，移动端 4/5（SVG 设 `preserveAspectRatio="xMidYMid slice"` 并居中聚焦图钉）。手绘微颤滤镜仅作用于街道、建筑块、运河与公园分组，不作用于文字、图钉或路线。图注 12px 柔和墨，上边距 12px。`<svg>` 须具备 `role='img'` 及完整描述路线的 `aria-label`。
+   动效：路线绘制、图钉下落、卡片淡入与脉冲环详见设计规范动效。
+5. **抵达方式** — 三栏出行提示，各配一枚 Lucide 图标。`Footprints`「步行」：「自东岸车站出发步行六分钟：沿车站引路过人行天桥，右转入绳匠步道，再左转穿过拱门即进入东岸箍桶院。院内备有自行车停放架。」`Bus`「公交」：「38 路与 41 路在制革街停靠，下车沿酒桶巷南行两分钟即达。」`Accessibility`「无障碍通行」：「院内平层无台阶入口，配备无障碍洗手间，低桌区预留两处轮椅席位。提前致电我们将为您留妥。」
+   布局：顶部内边距 96px、底部内边距 128px，横跨 12 列均分三栏（1–4、5–8、9–12 列），移动端堆叠。每项包含 40px 1px 细线方框内的 20px 图标、Fraunces 400 24px 标题（上边距 16px）与 15px 柔和墨正文（最大宽 36ch，上边距 8px）。
+   动效：三项以 80ms 交错滚动显现。
+6. **视差长条 IV — 厅堂** — 复用 `TABLE` 视差插画长条，左下角图注标签牌写着「版画 III — 三十二席厅堂」。
+   布局：结构同首页长条 I。
+   动效：三层视差速度为 `0.08`、`0.18` 与 `0.32`。
+7. **订座横幅（共享）** — 同首页。
+   布局：同首页。
+8. **页脚（共享）** — 同首页。
+   布局：同首页。
 
-## 资产
-- 字体：Fraunces Variable，正体与斜体，来自 @fontsource-variable/fraunces npm 包（OFL-1.1）。导入 full.css 和 full-italic.css。由 Vite 自托管并打包。
-- 字体：Instrument Sans Variable，来自 @fontsource-variable/instrument-sans npm 包（OFL-1.1）。由 Vite 自托管并打包。
-- 图标：Lucide 图标，来自 lucide npm 包（ISC），使用 createIcons 渲染，仅限 phone、mail、map-pin、clock、arrow-right、arrow-up-right、menu、x、footprints、bus 和 accessibility。全部为 currentColor 的 1.5px 描边，尺寸 16–20px。
-- 图像：每张图像都以代码形式绘制为 src/art/ 中的内联 SVG 字符串：主视觉图版、静物、TABLE、FIELD 和 MARKET 条带图层，以及街道地图。颗粒叠加层是 styles.css 中的 SVG feTurbulence data URI。不下载任何内容，也没有位图。
-- 图标：Favicon：public/favicon.svg，手写为 32x32 的陶土色圆形，带奶油色内环。
+## 素材
+- 字体：Fraunces Variable（正体与斜体），来自 npm 包 `@fontsource-variable/fraunces` (OFL-1.1)，引入 `full.css` 与 `full-italic.css`，自托管并由 Vite 本地打包。
+- 字体：Instrument Sans Variable，来自 npm 包 `@fontsource-variable/instrument-sans` (OFL-1.1)，自托管并由 Vite 本地打包。
+- 图标：来自 `lucide` npm 包 (ISC) 的 Lucide 图标，通过 `createIcons` 渲染并限定为 `phone`、`mail`、`map-pin`、`clock`、`arrow-right`、`arrow-up-right`、`menu`、`x`、`footprints`、`bus` 与 `accessibility`。统一为 `currentColor`、1.5px 描边、16–20px 尺寸。
+- 图像：全站图像均为写在 `src/art/` 中的内联 SVG 字符串：首屏餐盘、静物画、`TABLE`/`FIELD`/`MARKET` 视差长条各层及街区地图。纸纹叠层为 `styles.css` 中的 SVG `feTurbulence` Data URI。不下载外部图片，无任何位图。
+- 图标：Favicon 为手写 `public/favicon.svg`，`32×32` 赤陶红圆盘配奶油白内圈。
 
-## 不要做
-- 任何形式的后端都不要：不要服务器代码、API 路由、数据库、认证，也不要任何会提交到某处的表单。预订只能通过 tel: 和 mailto: 链接完成。
-- 不要在线预订表单、预订小部件，也不要任何形式的第三方嵌入或 API。
-- 不要 Google Maps、Mapbox、OpenStreetMap 瓦片、地图库或真实地图数据。地图是虚构的手绘 SVG，只包含虚构的街道名和地标。
-- 不要任何真实餐厅的名称、标志、字标或口号，也不要从任何真实餐厅复制文案、菜品名或菜单文本。所有文案都是为 [BRAND] 虚构的。
-- 不要来自 Unsplash、Pexels、Pixabay 或其他图库网站的照片，不要 Google Images，也不要占位图服务。所有图像都是代码绘制的 SVG。
-- 不要用人物面孔作为主视觉图像，不要品牌标志或品牌图标（不要 Simple Icons）。
-- 不要商业字体或自定义字体。只用 Fontsource OFL 字体，自行托管。绝不要从 fonts.googleapis.com、fonts.gstatic.com、Adobe Fonts 或任何字体 CDN 加载任何内容。
-- 不要 CDN 的 <script> 或 <link> 标签，不要热链接文件，不要分析统计。每个字体、图标和脚本都本地打包。
-- 生产构建中不要 source map，不要把 src/ 复制进 dist/，输出必须压缩。保持 dist/ 在 20 MB 以下。
-- 内部链接始终指向文件名（./index.html、./menu.html、./visit.html），绝不要指向 '/' 或裸目录。资源路径使用相对路径（Vite base './'）。
-- 不要更改技术栈：不要 React、Vue 或其他框架，不要 UI 套件，也不要 Aceternity UI 或 Tailwind Plus/Tailwind UI 源码。
-- 不要圆角（设计部分中指定的圆形元素除外），不要投影，UI 元素上不要渐变，不要 emoji。
-- 只使用一种 UI 强调色（terracotta（陶土色））。Moss（苔藓绿）、ochre（赭黄）和 beet（甜菜紫）只出现在插图中。
-- 在 prefers-reduced-motion 下，不得有平滑滚动、视差、显现动画、标题入场、数字递增、盘子旋转、路线绘制或图钉脉冲。所有内容以其最终状态显示。
-- 在 1440x900 和 390x844 下控制台零错误，移动端无水平页面滚动（只有课程索引可横向滚动）。
-- 不要 SEO 附加项：不要 meta 描述、Open Graph 标签、JSON-LD 或站点地图。只使用普通的 <title> 和 favicon。
-- 不要使用真实电话号码或域名。保留虚构的默认值或用户自己的值。
-- 除了可选的 [CREDIT] 页脚链接外，不要在网站任何地方提及 VibeFather。
+## 禁忌事项
+- 严禁任何形式后端：不得包含服务端代码、API 路由、数据库、鉴权或对外提交的表单。订座仅通过 `tel:` 与 `mailto:` 链接完成。
+- 严禁嵌入在线订座表单、第三方预订挂件或任何外部 API。
+- 严禁接入 Google Maps、Mapbox、OpenStreetMap 瓦片、地图库或真实地理数据。地图必须为纯虚构街名与地标的手绘 SVG。
+- 严禁使用真实餐厅的名称、标志、招牌或口号，严禁抄袭任何真实餐厅的文案、菜名或菜单内容。全部文案须为 `[BRAND]` 原创虚构。
+- 严禁使用来自 Unsplash、Pexels、Pixabay 等图库网站的照片、Google Images 或占位图服务。所有图像均为代码手绘 SVG。
+- 严禁使用人物肖像作为首屏图像，严禁引入品牌 Logo 或品牌图标（禁止 Simple Icons）。
+- 严禁使用商业字体或定制付费字体。仅允许自托管 Fontsource OFL 字体，严禁从 `fonts.googleapis.com`、`fonts.gstatic.com`、Adobe Fonts 或任何字体 CDN 加载。
+- 严禁使用 CDN `<script>` 或 `<link>` 标签、外部盗链或统计埋点。全部字体、图标与脚本须本地打包。
+- 生产构建严禁输出 source map、严禁将 `src/` 拷入 `dist/`，产物须压缩且 `dist/` 体积控制在 20 MB 以内。
+- 所有站内链接均须指向具体文件名（`./index.html`、`./menu.html`、`./visit.html`），严禁指向 `'/'` 或裸目录。资源路径采用相对路径（Vite `base: './'`）。
+- 严禁更改技术栈：不得引入 React、Vue 等框架，不得使用 UI 套件，严禁拷贝 Aceternity UI 或 Tailwind Plus / Tailwind UI 源码。
+- 严禁使用圆角（设计规范中明确列出的圆形元素除外）、严禁阴影、严禁在界面元素上使用渐变，严禁使用 Emoji 表情。
+- 全站界面仅允许一种强调色（赤陶红）；苔藓绿、赭石黄与甜菜紫红仅可出现在插画中。
+- 在 `prefers-reduced-motion` 模式下严禁运行平滑滚动、视差、滚动显现、标题入场、数字递增、餐盘旋转、路线绘制或图钉脉冲，所有内容直接展示最终状态。
+- 必须在 `1440×900` 与 `390×844` 分辨率下零控制台报错，且移动端无页面横向滚动条（仅菜序导航栏允许横向滑动）。
+- 严禁堆砌多余 SEO 标签：不加 meta description、Open Graph 标签、JSON-LD 或 sitemap，仅保留简洁 `<title>` 与 favicon。
+- 严禁使用真实电话号码或真实域名，请保留虚构默认值或用户自定义值。
+- 除页脚可选的 `[CREDIT]` 署名链接外，站点内任何位置严禁提及 VibeFather。
 
 ---
 — Prompt by VibeFather · https://vibefather.ai/t/editorial-restaurant-website · CC BY-NC 4.0 (non-commercial; commercial use needs a VibeFather Pro license) · Request removal: https://vibefather.ai/takedown

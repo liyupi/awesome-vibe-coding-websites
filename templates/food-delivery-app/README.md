@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/food-delivery-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/food-delivery-app/cf8aaf90-b408-438c-a978-f184b6fafca7/webp.239d08f3ae.webp" width="100%" alt="Food Delivery App — Interactive Food Delivery Web App built by Kimi K3.1 Pro and DeepSeek V4.1 Flash"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/food-delivery-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/food-delivery-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 Food Delivery App is an original, fully client-side ordering experience for an invented neighborhood delivery service. It covers the complete customer journey: choose a delivery address, filter local kitchens by cuisine, compare ratings and fees, browse a restaurant menu, meet the minimum order, review charges, and follow the order on a live-style courier map. It suits food startups, restaurant groups, indie hackers, and designers who need a realistic product flow rather than a static restaurant listing.
 

@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/independent-film-director-pitch-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/independent-film-director-pitch-deck/9fd90b28-8838-420e-b69e-ca0fe3a774f8/webp.59239306cf.webp" width="100%" alt="Independent Film Director Pitch Deck — Independent Film 16:9 Director Lookbook Deck built by GLM-5.4 and Gemini 4 Neon"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/independent-film-director-pitch-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/independent-film-director-pitch-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A deeply atmospheric 12-slide 16:9 director's treatment and film financing lookbook deck designed for independent filmmakers, production companies, and cinematographers pitching financiers, sales agents, and cast. Anchored by 4 original 35mm-styled Nano Banana cinema photographs in nocturnal charcoal, tungsten amber, and cinema crimson, featuring visual tone & color-script breakdowns, lens & format camera notes, an interactive Production Financing & Recoupment Waterfall simulator, shooting phase calendar, full keyboard/touch navigation, G thumbnail grid, N presenter notes with timer, F fullscreen, and crisp 1-slide-per-page @media print PDF export.
 

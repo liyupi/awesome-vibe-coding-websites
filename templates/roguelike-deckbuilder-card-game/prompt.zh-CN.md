@@ -1,38 +1,39 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
-# Roguelike Deckbuilder Card Game
+# Roguelike 卡牌构筑游戏
 
-完全按照以下描述构建此网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
+严格按照以下说明构建此网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
 
 ## 简介
-构建一个完整的战术类 roguelike 牌组构筑网页游戏，标题为 [BRAND]，由 [STUDIO_NAME] 出品，主角为 [HERO_NAME]——一位灯塔看守人，正在攀登 [WORLD_NAME]，一片被风暴摧毁的浮空群岛链。首个画面直接进入一场进行中的回合制战斗——绝不是空菜单——展示 [HERO_NAME] 及其 HP、Block、Energy、Relics，以及 5 张扇形展开的手牌，面对风暴而生的敌人，敌人带有清晰无误的 Intent 徽章和精确的实时伤害预览（计入 Strength、Weak、Vulnerable 和 High/Low Tide）。包含完整的 60 张原创代码绘制卡牌目录及升级（+）版本、20 件可收集遗物、3 个逐步升级的幕，配有分支节点地图（Fights、Elites、Lantern Shops、Rest Anchorages、Storm Events，以及会在战斗中反转 High/Low Tide 规则的 Tide-Flipping Bosses）、Card Reward 选牌、Deck/Compendium 查看器、Run Summary、Seeded Daily Climb、键盘快捷键（1–5 打出卡牌，E 结束回合），以及完整的 localStorage 运行持久化。
+打造一款完整的策略向 Roguelike 卡牌构筑网页游戏《[BRAND]》，由 [STUDIO_NAME] 出品，主角 [HERO_NAME] 是一名攀登风暴肆虐浮空群岛 [WORLD_NAME] 的灯塔守望者。首屏直接进入正在进行的回合制战斗——绝不呈现空洞的标题菜单——画面即时展示 [HERO_NAME] 的生命值、格挡、能量、遗物以及 5 张扇形展开的手牌，迎战风暴孕育的敌人，并清晰标注敌人意图徽章与精确的实时伤害预览（自动计入力量、虚弱、易伤以及涨潮/落潮加成）。内置完整体系：60 张纯代码绘制插画的原创卡牌（均含强化 + 版本）、20 件可收集遗物、3 个逐级递增的章节与分支节点地图（普通战、精英战、提灯商店、泊锚休整、风暴奇遇，以及在战斗中途翻转涨潮/落潮规则的潮汐首领）、战后三选一卡牌奖励、牌组/图鉴检视器、远征结算页、种子每日攀登、快捷键操作（1–5 打出对应手牌、E 结束回合）以及完整的 localStorage 存档持久化。
 
-- 受众：策略卡牌游戏玩家、roguelike 粉丝，以及寻找深度、响应式浏览器牌组构筑游戏的网页游戏创作者。
-- 目标：让访客在第一个画面就进入令人满足的战术卡牌玩法，具备清晰无比的意图预告、利落的手牌动画，以及跨越 60 张卡牌和 20 件遗物的真正策略深度。
-- 基调：氛围化的风暴照亮海事奇幻——风化黄铜灯笼、海玻璃般的清澈，以及干脆的战术精确感。
+- 受众：策略卡牌玩家、Roguelike 爱好者以及寻求富有深度的响应式浏览器构筑游戏的网页游戏创作者。
+- 目标：在第一帧就将访客带入畅快淋漓的战术出牌体验，以清晰直观的意图预告、利落的手牌动效，以及跨越 60 张卡牌与 20 件遗物的真正策略深度留住玩家。
+- 气质：风暴灯火映照的航海奇幻氛围——历经风霜的黄铜提灯、海玻璃般的清透质感与锐利的战术精度。
 
 ## 技术栈
 - 框架：Vite 6 + React 18 + TypeScript
 - 样式：Tailwind CSS 4
-- 库：lucide-react (ISC)、@fontsource/cinzel (OFL-1.1)、@fontsource/inter (OFL-1.1)、@fontsource/jetbrains-mono (OFL-1.1)
-- 构建：`npm run build` → `dist/` 中的静态文件。无后端、无服务器代码、无外部 API。
-- 设置：
-  - 在 vite.config.ts 中设置 base: './' 和 build: { sourcemap: false }。
-  - 在 src/main.tsx 中导入 @fontsource/cinzel (600, 700)、@fontsource/inter (400, 500, 600) 和 @fontsource/jetbrains-mono (400, 500, 600)。
-  - 在 src/game/catalog.ts 中编写完整的 60 张原创航海卡牌目录（每张卡牌包含基础版和升级版 + 属性、花色：Lamp / Tide / Hull / Storm、稀有度、费用以及代码绘制的 SVG 徽章图案）和 20 件遗物。
-  - 在 src/game/engine.ts 中编写确定性种子 PRNG、3 幕分支地图生成器、带有精确伤害预览计算的回合制战斗引擎、Tide State 中 Boss 规则翻转、状态效果（Block、Flare/Strength、Soaked/Vulnerable、Fogged/Weak、Burn、Ward）、商店/休息/事件处理器以及 localStorage 运行存档。
-  - 在 src/components/NauticalArt.tsx 中为灯塔看守人、风暴敌人/Boss、浮岛背景和卡牌徽章绘制原创 SVG 插图。
+- 依赖库：lucide-react (ISC)、@fontsource/cinzel (OFL-1.1)、@fontsource/inter (OFL-1.1)、@fontsource/jetbrains-mono (OFL-1.1)
+- 构建：`npm run build` → 输出静态文件至 `dist/`。无后端、无服务端代码、无外部 API。
+- 配置要点：
+  - 在 vite.config.ts 中设置 base: './' 与 build: { sourcemap: false }。
+  - 在 src/main.tsx 中引入 @fontsource/cinzel（600、700）、@fontsource/inter（400、500、600）与 @fontsource/jetbrains-mono（400、500、600）。
+  - 在 src/game/catalog.ts 中编写全部 60 张原创航海卡牌（每张均含基础版与强化 + 版数值、派系：提灯 / 潮汐 / 船壳 / 风暴、稀有度、费用与代码绘制 SVG 徽章图案）及 20 件遗物。
+  - 在 src/game/engine.ts 中编写确定性种子伪随机数生成器（PRNG）、三章节分支地图生成器、带精确伤害预览计算的回合制战斗引擎、首领战中途潮汐规则翻转机制、状态效果（格挡、炽焰/力量、浸透/易伤、迷雾/虚弱、灼烧、护佑）、商店/休整/奇遇处理器以及 localStorage 存档逻辑。
+  - 在 src/components/NauticalArt.tsx 中绘制原创 SVG 插画，涵盖灯塔守望者、风暴敌人/首领、浮空岛背景与卡牌徽章。
 
 ## 变量
-- [BRAND] — 游戏标题（默认：“Lantern Spire”）。虚构的 roguelike 牌组构建游戏标题
-- [HERO_NAME] — 主角名称（默认：“Keeper Mira”）。可玩灯塔看守人的名字
-- [WORLD_NAME] — 群岛名称（默认：“The Shattered Archipelago”）。风暴摧毁的漂浮岛链的名称
-- [STUDIO_NAME] — 工作室印记（默认：“Foghorn Interactive”）。虚构的独立游戏工作室署名
-- [CREDIT] — 在页脚保留一个小的“Template by VibeFather”链接，指向 https://vibefather.ai/t/roguelike-deckbuilder-card-game（默认：是；删除此行即可移除）
+- [BRAND] — 游戏名称（默认值：「灯塔尖碑」）。虚构的 Roguelike 卡牌构筑游戏标题
+- [HERO_NAME] — 主角名称（默认值：「守灯人米拉」）。可操控的灯塔守望者姓名
+- [WORLD_NAME] — 群岛名称（默认值：「碎星浮空群岛」）。风暴肆虐的浮空岛链名称
+- [STUDIO_NAME] — 工作室署名（默认值：「雾笛互动」）。虚构独立游戏工作室署名
+- [CREDIT] — 在页脚保留一小行「Template by VibeFather」链接，指向 https://vibefather.ai/t/roguelike-deckbuilder-card-game（默认：保留；删除此行即可移除）
 
-页面与区块下的文案是为默认值编写的。如果你的值不同，请为它们重写每个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块作为键，以便之后可以在不触及组件的情况下替换内容。
+下方「页面与区块」中的文案均基于默认值编写。如果你的变量值不同，请按相同的篇幅、语气与结构重写每一条标题、段落、标签和图像描述；布局、色彩、字体与动效保持不变。
+请将所有文案、图片路径与链接集中保存在同一个内容文件（例如 `src/content.ts`）中并按区块索引，以便日后无需改动组件即可替换内容。
 
 ---
-这是 VibeFather Pro 模板公开的部分。页面区块、布局、动效和素材说明仅对 Pro 会员开放：https://vibefather.ai/templates/roguelike-deckbuilder-card-game?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=pro-prompt-zh
+这是 VibeFather Pro 模板公开预览的部分。完整中文/英文提示词（设计细节、完整页面区块、动效与素材指令）及工程源码仅对 Pro 会员开放：https://vibefather.ai/zh/templates/roguelike-deckbuilder-card-game?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=pro-prompt-zh

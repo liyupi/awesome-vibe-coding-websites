@@ -1,117 +1,117 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
-# 治疗师私人执业网站
+# 心理咨询私人执业网站
 
-完全按照以下描述构建此网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
+严格按照以下说明构建此网站。将 [VARIABLES] 替换为你自己的内容，其余部分保持不变。
 
 ## 简介
-为 [THERAPIST] 打造的单页网站，[THERAPIST] 是一位在 [CITY] 执业的持证治疗师——提供面对面或远程医疗会话，费用从 $[FEE] 起，并设有浮动收费。网站必须让人感觉就像那间治疗室本身：治疗取向、专长领域（以温和的方式呈现）、费用与保险的通俗说明、第一次会话的真实样貌、执业详情，以及一个在客户端确认的联系表单。单页：index.html，包含各区块（#approach、#areas、#fees、#first-session、#contact）。不做临床断言，不承诺疗效，不使用诊断性语言。一切都在浏览器中运行；不会向任何地方提交内容。
+为在 [CITY] 执业的注册心理咨询师 [THERAPIST] 打造的单页官网——提供面对面或远程视频会谈，标准费用 `$[FEE]` 起并设浮动阶梯名额。整站须如咨询室本身般安宁温和：包含工作理念、以柔和方式呈现的探索议题、坦诚平实的费用与保险说明、首次会谈的真实流程、执业时间地点以及纯前端确认的留言表单。单页 `index.html` 包含五个锚点区块（`#approach`、`#areas`、`#fees`、`#first-session`、`#contact`）。严禁出现任何临床宣称、疗效承诺或诊断性措辞。全部交互在浏览器本地运行，不向任何服务器提交数据。
 
-- 受众：那些已经“想着要去了解一下那件事”想了好几个月的成年人：他们在夜里阅读，害怕被评判或被推销，需要第一条消息让人感到安全、门槛很低。这个页面的任务是让写下一句话变得可能。
-- 目标：收到第一条消息。访客在十秒内感受到房间的平静并看到联系 CTA；在两分钟内读完第一次会话的样貌并打开表单。
-- 语气：温暖、不慌不忙、第一人称。用平实的语言讲述艰难的事；没有通俗语言配套说明时，不使用临床词汇；不对痛苦表现出欢快。
+- 目标受众：心里念叨着「改天了解一下心理咨询」好几个月的成年人——往往在深夜浏览，害怕被评判或被推销，需要迈出第一句话时感到安全而轻盈。这个页面的使命，就是让写下一句话成为一件做得到的事。
+- 核心目标：收到第一封来信。十秒内让访客感受到房间的安静并看到联络按钮；两分钟内读懂首次会谈的真实模样并愿意点开表单。
+- 语气风格：温暖、从容、第一人称。用平白的话谈论艰难的事；不让临床术语孤零零地出现，必配通俗解释；绝不对痛苦强颜欢笑。
 
 ## 技术栈
 - 框架：Vite 5 + React 18 + TypeScript
 - 样式：Tailwind CSS 3.4
-- 库：react（MIT）、react-dom（MIT）、motion（motion.dev，从 'motion/react' 导入）（MIT）、lucide-react（MIT）、tailwindcss（MIT）、postcss（MIT）、autoprefixer（MIT）、vite（MIT）、@vitejs/plugin-react（MIT）、typescript（Apache-2.0）、@fontsource/lora（OFL-1.1）、@fontsource-variable/nunito-sans（OFL-1.1）
-- 构建：`npm run build` → 静态文件输出到 `dist/`。无后端、无服务端代码、无外部 API。
-- 设置：
-  - 使用 react-ts 模板通过 npm create vite@latest 搭建脚手架。项目根目录下只有一个 HTML 页面：index.html（入口 src/main.tsx）。
-  - vite.config.ts：base './'，plugins [react()]，build { outDir 'dist', sourcemap false, assetsInlineLimit 0 }。不要将 src/ 复制到 dist/。
-  - 通过 PostCSS 使用 Tailwind 3.4，content ['./index.html', './src/**/*.{ts,tsx}']。在 tailwind.config.ts 中，将 Design 下的每种颜色以 kebab-case 键（sand、warmhaze、card、warmink、taupe、sage-soft、sage-deep、rose-quiet、rose-deep、rule）添加到 theme.extend.colors，并设置 fontFamily display ['Lora', 'Georgia', 'serif']、sans ['Nunito Sans Variable', 'system-ui', 'sans-serif']。将 borderRadius DEFAULT 设为 18px，并添加 maxWidth { container: '1040px' } —— 练习页面比商店页面窄。
-  - 在 src/fonts.ts 中导入 '@fontsource/lora/500.css'、'@fontsource/lora/600.css'、'@fontsource/lora/500-italic.css' 和 '@fontsource-variable/nunito-sans'；从入口文件导入 src/fonts.ts 和 src/index.css。
-  - 文件布局：src/content.ts（每个字符串、费用、区域行、步骤和图片路径，均带类型）、src/lib/brand.ts（therapistSlug = [THERAPIST] 转为小写，并将每一段连续的非字母数字字符替换为 '-'，emailDomain = 去掉连字符的 therapistSlug + '.com'，practiceEmail = 'hello@' + emailDomain）、src/lib/storage.ts（安全的 localStorage get/set，包裹在 try/catch 中，键前缀为 therapistSlug + ':'）。
-  - 状态：src/store/contact.ts 是一个小型外部存储（useSyncExternalStore），持有 { name, email, line, sent }，持久化到 localStorage 键 therapistSlug + ':contact'。已发送的便条会渲染一个温和的确认；'Write again' 会清除它。
-  - 组件位于 src/components/：Header.tsx（安静，无粘性紧迫感——一个小型顶部栏）、Reveal.tsx（Motion whileInView 包装器，温和）、Eyebrow.tsx、Footer.tsx；Hero.tsx、Approach.tsx、Areas.tsx（AreaCard.tsx）、Fees.tsx（FeeRow.tsx）、FirstSession.tsx（StepCard.tsx）、Details.tsx（HoursRow.tsx）、ContactForm.tsx（SentNote.tsx）、CrisisNote.tsx。src/pages/Home.tsx 组合它们。
-  - 在首次构建之前，使用 curl -L -o 和给定的确切文件名，将 Assets 下列出的每张图片下载到 public/images/。构建本身从不获取任何内容。
-  - public/favicon.svg 如 Assets 下所述。index.html：lang en，<meta name='theme-color' content='#F6F1E7'>，<link rel='icon' href='./favicon.svg' type='image/svg+xml'>，<title>[THERAPIST] — Therapy in [CITY]</title>。
-  - 在项目根目录下按 Assets 下所述编写 ASSETS.md。
-  - dist/ 包含 index.html、带哈希的 JS/CSS、woff2 字体、favicon.svg 和四张图片。保持在 6 MB 以下。
+- 依赖库：react (MIT), react-dom (MIT), motion (motion.dev, import from 'motion/react') (MIT), lucide-react (MIT), tailwindcss (MIT), postcss (MIT), autoprefixer (MIT), vite (MIT), @vitejs/plugin-react (MIT), typescript (Apache-2.0), @fontsource/lora (OFL-1.1), @fontsource-variable/nunito-sans (OFL-1.1)
+- 构建：`npm run build` → 在 `dist/` 生成静态文件。无后端、无服务端代码、无外部 API。
+- 配置与实现要点：
+  - 使用 `npm create vite@latest` 搭配 `react-ts` 模板初始化。项目根目录仅设单个 HTML 页面：`index.html`（入口 `src/main.tsx`）。
+  - `vite.config.ts`：`base: './'`、`plugins: [react()]`、`build: { outDir: 'dist', sourcemap: false, assetsInlineLimit: 0 }`。严禁将 `src/` 复制到 `dist/`。
+  - 通过 PostCSS 配置 Tailwind 3.4，`content: ['./index.html', './src/**/*.{ts,tsx}']`。在 `tailwind.config.ts` 的 `theme.extend.colors` 中以短横线命名加入「设计规范」下的全部色彩（`sand`、`warmhaze`、`card`、`warmink`、`taupe`、`sage-soft`、`sage-deep`、`rose-quiet`、`rose-deep`、`rule`），并配置 `fontFamily`：`display: ['Lora', 'Georgia', 'serif']`、`sans: ['Nunito Sans Variable', 'system-ui', 'sans-serif']`。将 `borderRadius.DEFAULT` 设为 `18px`，添加 `maxWidth: { container: '1040px' }`——私人咨询室的阅读宽度理应比商店更亲切收束。
+  - 在 `src/fonts.ts` 中引入 `'@fontsource/lora/500.css'`、`'@fontsource/lora/600.css'`、`'@fontsource/lora/500-italic.css'` 与 `'@fontsource-variable/nunito-sans'`；在入口文件导入 `src/fonts.ts` 与 `src/index.css`。
+  - 文件结构：`src/content.ts`（带完整类型的全部文案、费用、议题说明、步骤与图片路径）、`src/lib/brand.ts`（`therapistSlug` 为 [THERAPIST] 转小写并将连续非字母数字字符替换为 `'-'`，`emailDomain` 为去连字符的 `therapistSlug + '.com'`，`practiceEmail` 为 `'hello@' + emailDomain`）、`src/lib/storage.ts`（带 `try/catch` 保护的安全 `localStorage` 读写，键名以 `therapistSlug + ':'` 为前缀）。
+  - 状态管理：`src/store/contact.ts` 为轻量外部 store（`useSyncExternalStore`），保存 `{ name, email, line, sent }` 并持久化至 `localStorage` 键 `therapistSlug + ':contact'`。发送后展示温和的确认回执，点击「再写一封」可清空重置。
+  - 组件结构 `src/components/`：`Header.tsx`（静谧顶栏，不吸顶不催促）、`Reveal.tsx`（柔和的 Motion `whileInView` 包装器）、`Eyebrow.tsx`、`Footer.tsx`；`Hero.tsx`、`Approach.tsx`、`Areas.tsx`（`AreaCard.tsx`）、`Fees.tsx`（`FeeRow.tsx`）、`FirstSession.tsx`（`StepCard.tsx`）、`Details.tsx`（`HoursRow.tsx`）、`ContactForm.tsx`（`SentNote.tsx`）、`CrisisNote.tsx`。由 `src/pages/Home.tsx` 组合。
+  - 首次构建前用 `curl -L -o` 按给定精确文件名将「素材」中的全部图片下载至 `public/images/`。构建过程本身绝不发起网络请求。
+  - 按「素材」要求编写 `public/favicon.svg`。`index.html`：设置 `<meta name='theme-color' content='#F6F1E7'>`、`<link rel='icon' href='./favicon.svg' type='image/svg+xml'>`、`<title>[THERAPIST] — [CITY] 心理咨询</title>`。
+  - 按「素材」要求在项目根目录编写 `ASSETS.md`。
+  - `dist/` 仅包含 `index.html`、带哈希的 JS/CSS、woff2 字体、`favicon.svg` 与四张照片。总大小控制在 6 MB 以内。
 
 ## 变量
-- [THERAPIST] — 治疗师姓名（默认："Elena Marsh"）。虚构治疗师的名字，资质保持通用（'Lena Marsh, LMFT-style' 是错的——请使用纯 '[THERAPIST], licensed therapist'）。用于标题、署名行、电子邮件（hello@ + 姓名-slug + .com）和 localStorage 键。绝不使用真实人物。
-- [CITY] — 城市（默认："Santa Fe, New Mexico"）。执业地点。用于标题、主视觉文案、详情区块和页脚。真实城市可以；街道为虚构。
-- [FEE] — 单次咨询费（默认："140"）。标准 50 分钟咨询费，以数字表示。驱动费用区块、浮动收费行（'a limited number of sliding-scale places at $90–120'）以及无 FAQ 的坦诚文案。保持在 100–200。
-- [MODES] — 咨询方式（默认："in person and by telehealth"）。咨询如何进行，小写（'in person and by telehealth'、'in person only'）。驱动主视觉副行、详情区块和一句方法说明。
-- [CREDIT] — 在页脚保留一个小型 "Template by VibeFather" 链接，指向 https://vibefather.ai/t/therapist-private-practice-website（默认：是；删除此行即可移除）
+- [THERAPIST] — 咨询师姓名（默认：「林伊岚」）。虚构咨询师姓名，资质保持通用表述（切忌写具体执照缩写，统一表述为「[THERAPIST]，注册心理咨询师」）。用于标题、署名、邮箱（`hello@` + 姓名 slug + `.com`）及 `localStorage` 键名。严禁使用真实人物。
+- [CITY] — 执业城市（默认：「新墨西哥州圣达菲」）。执业所在地，用于标题、首屏文案、执业详情与页脚。可使用真实城市，街道须虚构。
+- [FEE] — 单次咨询费（默认：「140」）。标准 50 分钟会谈费用纯数字，驱动费用区块、浮动阶梯名额行（「少量 `$90–120` 浮动阶梯名额」）及坦诚说明文案。建议保持在 100–200 之间。
+- [MODES] — 会谈方式（默认：「线下当面咨询与线上视频咨询」）。描述会谈形式（如「线下当面咨询与线上视频咨询」或「仅限线下当面咨询」），驱动首屏副标题、执业详情与工作理念文案。
+- [CREDIT] — 在页脚保留一个低调的「Template by VibeFather」链接，指向 https://vibefather.ai/t/therapist-private-practice-website（默认：是；删除本行即可移除）
 
-Pages & Sections 下的文案是按默认值撰写的。如果你的值不同，请为它们重写每一个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块作为键，以便之后无需改动组件即可替换内容。
+下方「页面与区块」中的文案均针对默认值编写。如果你的变量值不同，请按相同的篇幅、语气与结构重写每一条标题、段落、标签与图片说明；布局、色彩、字体与动效保持不变。
+请将所有文案、图片路径与链接统一存放在单个内容文件（例如 `src/content.ts`）中并按区块索引，便于后续无需修改组件即可替换内容。
 
-## 设计
-### 颜色
-- 沙色（Sand）`#F6F1E7` — 全页背景 — 温暖、安静。
-- 暖雾色（Warmhaze）`#EFE8DA` — 交替区块背景（Areas、First session）、悬停填充、标签。
-- 卡片色（Card）`#FDFBF6` — 区域卡片、费用行、联系面板、已发送提示。
-- 暖墨色（Warmink）`#3B352C` — 标题和正文、图标颜色。
-- 灰褐色（Taupe）`#7A7163` — 次要文本、说明文字、眉题、费用标签。
-- 柔鼠尾草色（Sage Soft）`#A9B49C` — 安静的第二色：步骤编号、区域图形填充、柔和分隔线。
-- 深鼠尾草色（Sage Deep）`#6F7D62` — 主按钮、选中状态、焦点环、已发送提示的对勾。
-- 静玫瑰色（Rose Quiet）`#C99A94` — 唯一的暖色点缀：联系 CTA、斜体强调标记、照片说明中的玫瑰细节、悬停刻度。
-- 深玫瑰色（Rose Deep）`#B07D76` — 玫瑰色悬停和按下状态。
-- 分隔线色（Rule）`#E2DAC8` — 1px 细线、卡片边框、输入框边框、分隔线。
+## 设计规范
+### 色彩
+- 暖沙白 `#F6F1E7` — 全站页面主底色——温暖、宁静。
+- 暖雾米 `#EFE8DA` — 交替区块底色（探索议题、首次会谈）、悬停填充与标签底色。
+- 柔白卡 `#FDFBF6` — 议题卡片、费用行、留言面板与已发送回执表面。
+- 暖墨褐 `#3B352C` — 标题、正文主文字色与图标色。
+- 灰褐 `#7A7163` — 次要文字色、图注、眉标与费用标签。
+- 柔鼠尾草 `#A9B49C` — 安静的第二辅色：步骤编号、议题图形填充与轻柔细线。
+- 深鼠尾草 `#6F7D62` — 主按钮、选中态、焦点环与已发送勾选图标。
+- 静谧玫瑰 `#C99A94` — 唯一的暖色调点缀：联络主 CTA、斜体强调线、照片图注点缀与悬停细节。
+- 深玫瑰 `#B07D76` — 玫瑰色悬停与按压态。
+- 暖细线 `#E2DAC8` — 1px 分隔细线、卡片边框、输入框边框与分割线。
 
-### 字体排印
-- 展示字体：H1、H2、H3、治疗师姓名、费用数字、字标 — Lora，温暖而有人情味：Lora (OFL)，字重 500/600
-- 文本与 UI：正文、眉题、按钮、表单字段、说明文字；费用使用等宽数字：Nunito Sans (OFL)，字重 400/600/700
+### 排版
+- 展示字体：H1、H2、H3、咨询师姓名、费用数字与文字标志——温暖富有人情味的 Lora：Lora (OFL)，字重 500/600
+- 正文与界面字体：正文、眉标、按钮、表单字段与图注；费用采用等宽数字：Nunito Sans (OFL)，字重 400/600/700
 
 ### 布局与动效
-- 间距：8px 基础单位。容器最大宽度 1040px，居中，侧边内边距桌面端 48px，平板端 32px，640px 以下 20px。单列流式布局，首屏和费用区为两列。区块垂直内边距桌面端 96px，1024px 以下 72px，640px 以下 56px — 这是该诊所见过的所有页面中最宽裕的间距。字号比例：H1 clamp(38px, 5.6vw, 64px) Lora 500，行高 1.08；H2 clamp(26px, 3.6vw, 42px) Lora 500；H3 20px Lora 600；标题中的斜体短语使用 Lora 500 italic（以 *星号* 标记，渲染为 <em>）；导语 Nunito 400 17.5px / 1.7 Warmink 90% 不透明度；正文 16px / 1.8（最大宽度 62ch）；眉题 Nunito 700 12px 大写 字距 0.18em Taupe；说明文字 13px Taupe。按钮：高度 50px，Nunito 700 14px。主按钮（联系 CTA）：Sage Deep 填充，Card 文字。安静次要按钮：1px Warmink/30% 边框，Warmink 文字。输入框：高度 50px，1px Rule 边框，Card 填充，聚焦时 Sage Deep 边框。全局焦点环：2px Sage Deep 轮廓，偏移 3px。
-- 圆角：卡片、按钮、输入框、照片和联系面板均为 18px — 柔和圆角，此页面没有任何尖锐边角。仅药丸和圆点使用 999px。
-- 动效：缓动：--ease-out cubic-bezier(0.22, 0.61, 0.36, 1) 用于显现；--ease-io cubic-bezier(0.65, 0, 0.35, 1) 用于表单切换。所有 D 组页面中最慢、最轻柔的动效 — 900ms 显现，无弹跳，无循环。
-- 动效：显现：包裹在 <Reveal> 中的区块从 opacity 0、translateY(10px) 开始，在 20% 可见时以 900ms --ease-out 稳定下来（Motion whileInView，viewport once）。相邻元素错开 100ms。
-- 动效：首屏：房间照片从 96% 不透明度在 1400ms 内淡入（无缩放 — 没有任何突兀动作）；H1 各行上升 14px，错开 180ms；斜体强调词绘制一次 2px Rose Quiet 下划线。
-- 动效：区域卡片：悬停仅上浮 2px；小图形（一片叶子、一座桥、一个结 — 绘制的 SVG）在悬停时填充 Sage Soft。此页面没有任何脉冲动效。
-- 动效：首次会话步骤：连接细线随区块滚动向下绘制（scaleY）；步骤编号依次淡入，间隔 80ms，仅一次。
-- 动效：费用行：费用数字在显现时计数一次（600ms，轻柔）；滑动比例线最后淡入。
-- 动效：联系表单：无效提交抖动 3px 一次（最轻柔的抖动），并显示一行友善的内联文字（'An email address helps the reply find you'）；发送时切换到 SentNote（360ms --ease-io）— 一个绘制的 Sage Deep 对勾柔和缩放进入，'Thank you, [NAME].' 'A reply usually comes within two days — no newsletters, no follow-up sequence.' 以及 'Write again' 轻柔清除。持久化在 localStorage 中。
-- 动效：链接：.link-draw 在悬停和 focus-visible 时以 320ms 生长 1px currentColor 下划线。
-- 动效：prefers-reduced-motion: reduce — 一切以静止状态渲染（无显现、无绘制、无计数）；颜色/边框悬停变化保留。在 index.css 中使用 CSS @media，并在组件中使用 Motion 的 useReducedMotion。
-- 图像：平静的真实摄影，全部四张为本模板以统一风格制作：柔和的自然光、温暖的沙色和鼠尾草色调、空房间 — 窗边的扶手椅、茶具、植物、走廊。绝不出现人物（无面孔、无手、无剪影）；无可读文字。每张照片使用 object-fit cover，object-position 见 Assets 下说明，18px 圆角，无阴影；Sand 上的照片获得 1px Rule 轮廓。说明文字使用 Nunito 13px Taupe。代码绘制：区域图形（叶子、桥、结、波浪、石头、小径）、步骤编号、已发送对勾、标签和 favicon。图标：仅 lucide-react，描边宽度 1.5，克制使用。
+- 间距：8px 基准单位。主容器最大宽度 1040px 居中，左右内边距桌面端 48px、平板 32px、640px 以下 20px。主体单列流式排布，首屏与费用采用双栏结构。区块垂直内边距桌面端 96px、1024px 以下 72px、640px 以下 56px——给访客最充裕的呼吸留白。字号阶梯：H1 `clamp(38px, 5.6vw, 64px)` Lora 500、行高 `1.08`；H2 `clamp(26px, 3.6vw, 42px)` Lora 500；H3 20px Lora 600；标题中的斜体强调短语采用 Lora 500 斜体（以 `*星号*` 标注并渲染为 `<em>`）；导语 Nunito 400 17.5px / 1.7、90% 暖墨褐；正文 16px / 1.8（最大宽度 `62ch`）；眉标 Nunito 700 12px 大写字距 `0.18em` 灰褐；图注 13px 灰褐。按钮高 50px，Nunito 700 14px。主按钮（联络 CTA）：深鼠尾草填充配柔白卡文字。静谧次按钮：1px 30% 暖墨褐边框配暖墨褐文字。输入框高 50px，1px 暖细线边框、柔白卡填充、聚焦态深鼠尾草边框。全局焦点环：2px 深鼠尾草外描边配 3px 偏移。
+- 圆角：卡片、按钮、输入框、照片与留言面板一律 18px——全站圆润柔和，无任何尖锐棱角。999px 仅用于胶囊与圆点。
+- 动效：缓动曲线——入场显现使用 `--ease-out` `cubic-bezier(0.22, 0.61, 0.36, 1)`；表单切换使用 `--ease-io` `cubic-bezier(0.65, 0, 0.35, 1)`。采用全系列最舒缓轻柔的节奏——900ms 显现，绝无弹跳，绝无循环动画。
+- 动效：入场显现——包裹在 `<Reveal>` 中的区块起始为 `opacity: 0`、`translateY(10px)`，进入视口 20% 时在 900ms `--ease-out` 内落定（Motion `whileInView`，仅触发一次）。同级元素交错 100ms。
+- 动效：首屏——房间照片在 1400ms 内自 96% 不透明度柔和淡入（不做缩放，避免任何突兀感）；H1 逐行上浮 14px 并以 180ms 交错；斜体强调词绘制一次 2px 静谧玫瑰下划线。
+- 动效：议题卡片——悬停仅轻抬 2px；小型手绘 SVG 图形（叶片、小桥、绳结等）在悬停时填充柔鼠尾草色。整页严禁任何脉冲闪烁。
+- 动效：首次会谈步骤——纵向连接细线随滚动向下生长（`scaleY`）；步骤编号间隔 80ms 依次淡入，仅触发一次。
+- 动效：费用行——费用数字在显现时轻柔递增一次（600ms）；浮动阶梯说明最后淡入。
+- 动效：联络表单——校验未通过时仅轻晃 3px 一次（最克制的提示），附温和内联语（「留一个邮箱地址，方便回信顺利找到你」）；提交后在 360ms `--ease-io` 内切换为 `SentNote`——一枚手绘深鼠尾草勾选图标轻柔缩放浮现，显示「谢谢你，[NAME]。」与「我通常会在两天内回复——不发营销邮件，也不会有连环追访。」，点击「再写一封」轻柔清空。持久化于 `localStorage`。
+- 动效：链接——`.link-draw` 在悬停与 `focus-visible` 时以 320ms 绘制一条 1px `currentColor` 下划线。
+- 动效：`prefers-reduced-motion: reduce` 下所有内容直接以静止态呈现（无入场位移、无线条绘制、无数字计数）；仅保留色彩与边框悬停态。在 `index.css` 中结合 CSS `@media` 与组件内 Motion `useReducedMotion` 实现。
+- 视觉与图像：沉静实景摄影，四张均为本模板同风格定制：柔和自然光、暖沙与鼠尾草色调、空无一人的空间——窗边扶手椅、茶具、绿植与走廊。绝不出现人物（无人脸、无手部、无剪影）；无可读文字。每张照片采用 `object-fit: cover` 并按「素材」指定的 `object-position` 对齐，18px 圆角、无阴影；暖沙白底上的照片加 1px 暖细线描边。图注用 Nunito 13px 灰褐。代码手绘元素包括：六个议题图形（叶片、小桥、绳结、水波、石子、小径）、步骤编号、已发送勾选图标、标签与 favicon。图标仅少量使用 `lucide-react`，线宽 `1.5`。
 
 ## 页面与区块
-### 诊疗实践（`index.html`）
-1. **内容文件与文案规则** — 以下所有文案均按默认值编写（[THERAPIST] = Elena Marsh，[CITY] = Santa Fe, New Mexico，[FEE] = 140，[MODES] = in person and by telehealth）。将每个字符串、费用和列表都放入 src/content.ts 并从中渲染。若任何变量值不同，请重写主视觉、方法、全部六个领域、费用、步骤和详情，使其对新诊疗实践具体且可信，保持相同结构和数量（3 段方法段落、6 个领域、3 行费用、4 个步骤）。所有语言以经验为框架，绝不临床化：不出现诊断、不出现结果、不出现“treatment of”；领域是“a space to explore”。事实：会谈 50 分钟，[MODES]，标准费用 $[FEE]，有 $90–120 的浮动收费名额；营业时间周二至周五 9–5（两个晚间至 7 点）；诊所为“412 Alameda Court, [CITY]”的一间安静房间，外加一间安全视频室；治疗师亲自回复邮件；无危机热线 — CrisisNote 内容为“If you are in immediate danger, please call your local emergency number or go to your nearest emergency room — this page is not a crisis service.”
-   布局：不适用
-   动效：不适用
-2. **页眉** — 一条安静的顶栏，而非导航机器：左侧“[THERAPIST]”（Lora 500 19px），下方“Licensed therapist · [CITY]”（10px 大写 Taupe）；右侧仅两个文本链接 — “Fees” → #fees，“First session” → #first-session — 以及 Rose-to-Sage 主按钮“Write to Elena” → #contact。无粘性行为；页面是一次轻柔滚动。640px 以下：名称 + 联系按钮。
-   布局：相对定位（非粘性），高度 80px，Sand 背景，底部细线边框。
-3. **主视觉** — 两栏。左侧：眉题“A QUIET PLACE TO START”；H1：“You don''t have to” / “*know what to say.*”；导语（最大宽度 500px）：“I''m [THERAPIST], a licensed therapist in [CITY]. Sessions happen [MODES] — fifty minutes that belong entirely to you, at whatever pace the week allows.”；主按钮“Write a first note” → #contact，配说明文字“One sentence is enough. No forms, no commitment.”；下方 Taupe 小字一行：“Currently welcoming new clients”。右侧：room-chair.webp（4:3），配说明文字“The room — the chair by the window is yours”。
-   布局：Sand 背景，顶部垂直内边距 112px；左侧 6 列，右侧 5 列偏移 1。
-4. **方法** — 区块 id='approach'。眉题“HOW I WORK”和 H2“Slower, plainer, yours.”。三段（首行 Lora 主导，正文 Nunito）：“My approach is conversational first. We talk like people — about your week, your work, the thing you keep almost saying — and the deeper work finds its own way in.” / “I draw on psychodynamic and mindfulness-based traditions, translated into plain language. You will never leave a session with homework you didn''t help design.” / “Change, when it comes, tends to look quiet: a shorter pause before the old reaction, a sentence you couldn''t say last month. We notice those together.”
-   布局：Warmhaze 背景。单列最大宽度 640px；首行 Lora 600 22px，正文 16.5px / 1.8；段落间距 28px。
-5. **领域** — 区块 id='areas'。眉题“WHAT WE MIGHT EXPLORE”和 H2“Areas, not labels.”。六个 AreaCard，每个为手绘图标（Sage Soft）+ 标题（Lora 600 18px）+ 两行温和文字：“Anxiety” — “the kind that hums under everything; a place to turn the volume knob”；“Life transitions” — “new city, new job, new shape of family — thresholds deserve witnesses”；“Relationships” — “the ones you''re in, the ones you left, the one with yourself”；“Work stress” — “when the job follows you home and sits down”；“Grief” — “no timetable, no five stages in order, whatever it is to you”；“Identity” — “the questions that don''t fit on forms”。说明文字：“If your something isn''t listed, write anyway — the sentence matters more than the category.”
-   布局：Sand 背景。3x2 网格，间距 20px；卡片在 Card Rule 边框上，内边距 24px；图标 36px；800px 以下：2 列，560px 以下：单列。
-6. **费用与保险** — 区块 id='fees'。眉题“MONEY, PLAINLY”和 H2“Fees and the awkward part, answered.”。Card 上的 FeeRow：“A session” — “50 minutes” — “$[FEE]”；“Sliding scale” — “a limited number of places” — “$90–120, no paperwork, just ask”；“Insurance” — “I''m out-of-network” — “superbills provided for reimbursement”。下方两行朴素文字：“Payment is by card after each session. If the fee is the reason you''re hesitating, say so in your note — the sliding scale exists exactly for that.” / “No packages, no pre-paid bundles: one session at a time, always.”
-   布局：Warmhaze 背景。行在 Card 面板内以细线分隔，最大宽度 680px；费用数字 Lora 600 22px 等宽数字；两行文字 15px Taupe 位于面板下方。
-7. **首次会谈** — 区块 id='first-session'。眉题“THE FIRST SESSION”和 H2“What it actually looks like.”。StepCard 配 Sage Soft 数字：1）“The first ten minutes” — “Tea if you''re in the room, headphones if you''re not. We go at conversation speed; you can start anywhere, including nowhere.” 2）“The middle” — “You talk, I listen, we find the thread together. Questions when they help; silence when that helps more.” 3）“The last ten minutes” — “We surface, gently. You''ll leave with a sense of the room and how it feels to be heard in it — no plan is required.” 4）“After” — “You decide. If it fit, we find a time; if it didn''t, that''s information too, and I''ll say so kindly.”
-   布局：Sand 背景。四个步骤位于一条手绘垂直细线上；数字 Lora 28px Sage Deep；标题 Lora 600 18px；正文 15.5px / 1.75；容器最大宽度 680px。
-8. **诊疗详情** — 眉题“THE PRACTICAL BITS”和 H2“Where and when.”。Warmhaze 上两个安静栏目：“In person” — “412 Alameda Court, [CITY]” · “a quiet ground-floor room; tea and a window” · “ Tue–Thu 9–5”；“Telehealth” — “a secure video room, link sent the morning of” · “Fri 9–5, Tue/Wed evenings until 7” · “same fee, same fifty minutes”。一张柔和照片（tea-light.webp），配说明文字“The kettle is usually on”。
-   布局：Warmhaze 背景延续；栏目 5/5，间距 32px；桌面端照片 4 列居右，800px 以下堆叠。
-9. **联系与结尾** — 区块 id='contact'。眉题“A FIRST NOTE”和 H2“One sentence is enough.”。Card 上的 ContactForm：姓名（占位符“A name you''d like to be called”）、邮箱，以及一个高度充裕的字段 — “What brings you here, if you''d like to say”（占位符“Even ''not sure yet'' is a fine start.”）；主按钮“Send the note”，配说明文字“Saved in this browser — the real page would reach Elena''s own inbox. Nothing is sent here.”。SentNote：手绘对勾，“Thank you, [NAME].”“A reply usually comes within two days — no newsletters, no follow-up sequence.”以及“Write again”轻柔清除。表单下方 CrisisNote，小而稳定，Taupe 色：“If you are in immediate danger, please call your local emergency number or go to your nearest emergency room — this page is not a crisis service.”。页脚：Sand 配细线；左侧名称 + “Licensed therapist · [CITY]”；右侧 hello@ + emailDomain。底行：“© [THERAPIST]. Content on this page is informational, not medical advice.”
-   布局：Sand 背景。面板最大宽度 600px；CrisisNote 位于面板下方 32px，居中；页脚顶部细线，内边距 48px。
+### 执业主页（`index.html`）
+1. **内容文件与文案规则** — 下方文案均按默认值编写（[THERAPIST] = 林伊岚，[CITY] = 新墨西哥州圣达菲，[FEE] = 140，[MODES] = 线下当面咨询与线上视频咨询）。将所有文案、费用与列表写入 `src/content.ts` 并由此渲染。若变量值变更，须重写首屏、工作理念、全部六个议题、费用、步骤与执业详情，使其对新执业室真实贴切，并保持相同结构与数量（3 段理念、6 项议题、3 条费用行、4 个步骤）。全文坚持体验导向而非临床语境：绝不使用诊断词汇、疗效承诺或「治疗某某病症」，所有议题均表述为「一起探索的空间」。核心事实：每次会谈 50 分钟、[MODES]、标准费用 `$[FEE]` 并设 `$90–120` 浮动阶梯名额；接诊时间为周二至周五 9:00–17:00（其中两晚延长至 19:00）；执业室位于「[CITY] 阿拉米达庭院 412 号」的一间安静空间并辅以安全视频会谈室；咨询师本人亲自回复每一封邮件；不设危机热线——`CrisisNote` 注明「如果你正处于紧急危险中，请立即拨打当地急救电话或前往最近的医院急诊科——本页面并非危机干预服务。」
+   布局：无
+   动效：无
+2. **顶栏** — 一条安静的顶部横栏，而非喧闹的导航机器：左侧为「[THERAPIST]」（Lora 500 19px），下方为「注册心理咨询师 · [CITY]」（10px 大写灰褐）；右侧仅放两个文字链接——「费用说明」→ `#fees`、「首次会谈」→ `#first-session`——以及柔和玫瑰至鼠尾草色调的主按钮「给伊岚写信」→ `#contact`。不做吸顶固定，整页就是一段从容的向下漫步。640px 以下仅显示姓名与联络按钮。
+   布局：相对定位（非粘性），高 80px，暖沙白底色，底部 1px 细线边框。
+3. **首屏** — 双栏布局。左栏：眉标「一个安静的起点」；H1：「你不必一开始就」/「*想好该说什么。*」；导语（最大宽度 500px）：「我是 [THERAPIST]，[CITY] 的注册心理咨询师。我们提供 [MODES]——整整五十分钟完全属于你，按你这一周能承受的节奏慢慢来。」；主按钮「写下第一句话」→ `#contact`，下方配注「哪怕只有一句话就够了。无需填表，也没有任何绑定。」；下方一行灰褐小字：「目前可预约新来访者」。右栏：`room-chair.webp`（4:3），配图注「咨询室——窗边那张扶手椅留给你」。
+   布局：暖沙白底色，顶部内边距 112px；左 6 列，右 5 列偏移 1 列。
+4. **工作理念** — 区块 `id='approach'`。眉标「我的工作方式」与 H2「更慢一点，更平实一点，属于你。」三段文字（每段首句以 Lora 引领，正文用 Nunito）：「我的方式首先从交谈开始。我们像两个普通人那样聊起你这一周的生活、工作，以及那件你总话到嘴边又咽回去的事——更深层的触动会自己找到入口。」/「我汲取心理动力学与正念取向的传统，但会翻译成平白日常的语言。你绝不会带着一份自己没参与商量过的『作业』离开房间。」/「改变发生时，往往很安静：在旧反应涌上来之前多出的一秒停顿，或是一句上个月还说不出口的话。我们会一起留意这些时刻。」
+   布局：暖雾米底色。单列最大宽度 640px；首句 Lora 600 22px，正文 16.5px / 1.8；段间距 28px。
+5. **探索议题** — 区块 `id='areas'`。眉标「我们可以一起聊聊」与 H2「是生活切片，不是标签。」六张 `AreaCards`，每张含手绘柔鼠尾草图形 + 标题（Lora 600 18px）+ 两句轻柔描述：「焦虑不安」—「那种在一切事情底下嗡嗡作响的紧绷；一个可以慢慢调低音量的地方」；「人生转折」—「新城市、新工作、家庭的新模样——每个门槛都值得被见证」；「亲密与人际关系」—「你身处其中的关系、你已经离开的关系，以及你和自己的关系」；「工作压力」—「当工作跟着你回到家里，还在客厅坐了下来」；「哀伤与失落」—「没有时间表，也不必按所谓五个阶段排号，它是什么样就是什么样」；「自我认同」—「那些装不进标准表格里的问题」。底部图注：「如果你心里装的事不在上面，也照样可以写信——你想说的那句话，比分类重要得多。」
+   布局：暖沙白底色。3×2 网格间距 20px；柔白卡底色配暖细线边框、24px 内边距；图形 36px；800px 以下 2 列，560px 以下 1 列。
+6. **费用与保险** — 区块 `id='fees'`。眉标「费用，坦诚说清」与 H2「关于收费与难开口的事，一并答复。」柔白卡上的 `FeeRows`：「单次会谈」—「50 分钟」—「`$[FEE]`」；「浮动阶梯名额」—「限量保留席位」—「`$90–120`，无需证明材料，直接开口即可」；「保险报销」—「非网内合作机构」—「可提供标准明细单用于自行申请报销」。面板下方两句平实说明：「每次会谈结束后刷卡结算。如果费用正是让你犹豫的原因，请在来信中直言——浮动阶梯名额正是为此而设。」/「不售卖疗程包，也无预付套餐：永远一次一约，来去自由。」
+   布局：暖雾米底色。面板最大宽度 680px，柔白卡底色内以细线分隔行；费用数字 Lora 600 22px 等宽数字；面板下方两行 15px 灰褐文字。
+7. **首次会谈** — 区块 `id='first-session'`。眉标「第一次见面」与 H2「首次会谈究竟是什么样子。」四张带柔鼠尾草序号的 `StepCards`：1）「前十分钟」—「到店的话先倒杯热茶，视频的话调好耳机。我们按日常聊天的速度开始；你可以从任何地方说起，从『不知道从哪说起』开始也完全可以。」2）「中间时段」—「你来说，我来听，我们一起摸索线索。有帮助的时候我会提问；沉默更有帮助的时候，我们就安静待一会儿。」3）「最后十分钟」—「我们轻柔地回到地面。离开时你会知道这间屋子的气味，以及在这里被倾听是什么感觉——不需要当场定什么计划。」4）「会谈之后」—「由你决定。如果合拍，我们再约时间；如果不合拍，那本身也是很宝贵的信息，我也会坦诚温柔地回应。」
+   布局：暖沙白底色。四步沿向下绘制的纵向细线排列；序号 Lora 28px 深鼠尾草；标题 Lora 600 18px；正文 15.5px / 1.75；容器最大宽度 680px。
+8. **执业详情** — 眉标「实用信息」与 H2「地点与时间。」暖雾米底色上两列静谧信息：「线下当面」—「[CITY] 阿拉米达庭院 412 号」·「一楼安静咨询室；有热茶和一扇窗」·「周二至周四 9:00–17:00」；「线上视频」—「加密视频会谈室，当日清晨发送链接」·「周五 9:00–17:00，周二/周三晚间延至 19:00」·「同样费用，同样五十分钟」。旁配柔和照片（`tea-light.webp`）及图注「茶壶通常都是温热的」。
+   布局：延续暖雾米底色；5/5 两列间距 32px；桌面端右侧 4 列配照片，800px 以下纵向堆叠。
+9. **联络留言与收尾** — 区块 `id='contact'`。眉标「第一封信」与 H2「一句话就够了。」柔白卡上的 `ContactForm`：称呼（占位提示「你希望我怎么称呼你」）、邮箱，以及高度充裕的留言栏——「如果愿意的话，可以简单说说是什么带您来到这里」（占位提示「哪怕只写『还没想清楚』也是很好的开始。」）；主按钮「发出留言」配注「仅保存在当前浏览器中——真实站点会直达伊岚的私人收件箱。本演示不会发送任何内容。」`SentNote`：手绘勾选图标、「谢谢你，[NAME]。」、「我通常会在两天内回复——不发营销邮件，也不会有连环追访。」及轻柔清空按钮「再写一封」。表单下方居中放置小字沉稳灰褐 `CrisisNote`：「如果你正处于紧急危险中，请立即拨打当地急救电话或前往最近的医院急诊科——本页面并非危机干预服务。」页脚：暖沙白配细线顶边；左列姓名 +「注册心理咨询师 · [CITY]」；右列 `hello@` + `emailDomain`。底行：「© [THERAPIST]。本页面内容仅供信息参考，不构成医疗建议。」（以及可选的 [CREDIT] 链接）。
+   布局：暖沙白底色。表单面板最大宽度 600px；`CrisisNote` 位于面板下方 32px 居中；页脚顶部细线、48px 内边距。
 
-## 资源
+## 素材
+- 图片：为本设计专门制作的模板摄影（可随本模板免费再分发）。使用 `curl -L -o` 分别下载至 `public/images/`：https://media.vibefather.ai/assets/c1758982-3c2e-4a04-8e28-ab387f18c305/room-chair.webp → `public/images/room-chair.webp`（首屏；`object-position: 50% 55%`；Alt「柔和自然光下窗边的一张空扶手椅与绿植」）；https://media.vibefather.ai/assets/c1758982-3c2e-4a04-8e28-ab387f18c305/tea-light.webp → `public/images/tea-light.webp`（执业详情；Alt「暖光下矮桌上的陶瓷茶具」）；https://media.vibefather.ai/assets/c1758982-3c2e-4a04-8e28-ab387f18c305/hallway-soft.webp → `public/images/hallway-soft.webp`（工作理念配图；Alt「柔光走廊尽头一扇虚掩的木门」）；https://media.vibefather.ai/assets/c1758982-3c2e-4a04-8e28-ab387f18c305/window-plants.webp → `public/images/window-plants.webp`（探索议题配图；Alt「薄纱窗帘与窗台上的绿植」）。共四个文件。
+- 图片：在项目根目录编写 `ASSETS.md` 表格，列出路径、来源 URL、作者与许可协议——四张照片各占一行（来源「media.vibefather.ai，为本模板制作」，作者「VibeFather」，许可「随本模板分发」），另列 `@fontsource/lora`、`@fontsource-variable/nunito-sans` (OFL-1.1) 与 `lucide-react` (ISC)。严禁替换为图库照片或含人物、人脸、手部与可读文字的图片。
+- 图标：仅少量使用 `lucide-react`：`Clock`、`MapPin`、`Video`、`Check`、`ArrowRight`（本页更偏爱代码手绘图形）。六个议题图形（叶片、小桥、绳结、水波、石子、小径）、步骤编号、已发送勾选图标与 favicon 均为手写 SVG。`public/favicon.svg`：`viewBox='0 0 32 32'`，32×32 圆角矩形 `rx='10'` 填充 `#6F7D62`，内嵌柔白卡色（`#FDFBF6`）柔和叶片图形。无其他 Logo：咨询师姓名始终以纯文字排印呈现；不得出现真实执业名录或认证徽章。
+- 字体：安装 `@fontsource/lora` 与 `@fontsource-variable/nunito-sans` 并按配置章节要求在 `src/fonts.ts` 中引入。Vite 会将 woff2 文件打包进 `dist/`。
+- 图形：纯代码绘制六个议题图形、步骤编号、已发送勾选图标、标签与 favicon。除四张照片外不使用其他位图、插画或地图瓦片。
 
-- 图片：为本设计制作的模板照片（可随模板自由再分发）。用 curl -L -o 将每张图片下载到 public/images/：https://media.vibefather.ai/assets/c1758982-3c2e-4a04-8e28-ab387f18c305/room-chair.webp → public/images/room-chair.webp（Hero；object-position 50% 55%；alt 'An empty armchair beside a window with soft light and a plant'）；https://media.vibefather.ai/assets/c1758982-3c2e-4a04-8e28-ab387f18c305/tea-light.webp → public/images/tea-light.webp（Details；alt 'A ceramic tea set on a low table in warm light'）；https://media.vibefather.ai/assets/c1758982-3c2e-4a04-8e28-ab387f18c305/hallway-soft.webp → public/images/hallway-soft.webp（Approach side；alt 'A soft-lit hallway with a wooden door ajar'）；https://media.vibefather.ai/assets/c1758982-3c2e-4a04-8e28-ab387f18c305/window-plants.webp → public/images/window-plants.webp（Areas side；alt 'Plants on a windowsill with sheer curtains'）。共四个文件。
-- 图片：在项目根目录写入 ASSETS.md，包含一个表格：path、source URL、author、license——每张照片一行（source 'media.vibefather.ai, made for this template'，author 'VibeFather'，license 'Distributed with the template'），另加 @fontsource/lora 和 @fontsource-variable/nunito-sans（OFL-1.1）以及 lucide-react（ISC）的行。绝不用图库网站或含人物、面孔、手部或可读文字的图片替换照片。
-- 图标：仅使用 lucide-react：Clock、MapPin、Video、Check、ArrowRight（克制使用——此页面更偏好手绘字形）。六个区域字形（leaf、bridge、knot、wave、stone、path）、步骤编号、发送勾选标记和 favicon 均为手绘 SVG。public/favicon.svg：viewBox 0 0 32 32，一个 32x32 的 rect rx 10 填充 #6F7D62，一个 Card（#FDFBF6）柔叶字形。无其他 logo：治疗师姓名始终以文字排版呈现；无真实目录或执照徽章。
-- 字体：安装 @fontsource/lora 和 @fontsource-variable/nunito-sans，并按 Setup 中所述在 src/fonts.ts 中导入它们。Vite 会将 woff2 文件打包进 dist/。
-- 图片：以代码绘制：六个区域字形、步骤编号、发送勾选标记、chips 和 favicon。除四张照片外无其他位图；无插图；无地图瓦片。
-
-## 不要做
-- 不要后端、不要表单提交、不要向任何 API 发起 fetch：联系备注仅保存在浏览器中（localStorage），表单上要说明这一点；危机提示以通用方式指向当地紧急服务，不得编造任何热线号码。
-- 这个单页上的所有链接都是锚点（./index.html#approach、#areas、#fees、#first-session、#contact）加上页脚的 mailto。
-- 一切自托管：字体通过 Fontsource，图标用 npm 包或内联 SVG，图片下载到 public/images/。不要 CDN 的 <script> 或 <link> 标签，不要 Google Fonts，不要分析统计——也不要第三方预约组件或聊天气泡；页面上要说明治疗师亲自回复自己的邮件。
-- 生产构建：压缩，不要 source map，不要把 src/ 复制进 dist/，单条命令 npm run build，输出在 dist/ 下且小于 6 MB。
-- 任何地方都不要临床断言、疗效承诺或诊断性语言；领域描述保持体验性；不要真实治疗师、执照机构或目录徽章；不要含人物、面孔、手或可读文字的照片。
-- 任何地方都不要日期或年份；网站永远不显示今天的日期。
-- 除可选的页脚署名链接外，网站内绝不提及 VibeFather 或任何其他品牌；所有文案均为虚构的美式英语。
-- 绝对尊重 prefers-reduced-motion——这个页面的平静就是产品本身：一切静态渲染，没有循环或脉动；颜色/边框的悬停效果保留。
-- 页面必须在 1440x900 桌面和 390x844 移动端正常工作，控制台零错误；表单仅用键盘可操作且有可见的焦点环；textarea 高度舒适（4 行）。
-- 文案保持人性化、平实：不要 lorem，不要“journey of healing”之类的陈词滥调；每一项费用、时段和文案都放在 src/content.ts 中。
+## 禁忌事项
+- 无后端、无表单提交、无任何 API 请求：留言仅保存在当前浏览器（`localStorage`）并在表单旁明确说明；危机提示仅泛指当地急救服务，绝不虚构具体求助热线号码。
+- 本单页所有链接均为锚点（`./index.html#approach`、`#areas`、`#fees`、`#first-session`、`#contact`）及页脚 `mailto:` 链接。
+- 全站完全自托管：字体经 Fontsource、图标来自 npm 包或行内 SVG、图片下载至 `public/images/`。严禁 CDN `<script>` 或 `<link>`、Google Fonts、统计埋点，亦严禁嵌入第三方预约插件或悬浮聊天泡泡——页面明确写明咨询师本人亲自回信。
+- 生产构建：开启压缩、无 source map、禁止将 `src/` 复制到 `dist/`、单条命令 `npm run build`、输出 `dist/` 小于 6 MB。
+- 整站严禁任何临床宣称、疗效承诺或诊断性语言；探索议题保持体验化表述；严禁出现真实咨询师、执照监管机构或行业名录徽章；照片中不得出现人物、人脸、手部或可读文字。
+- 整站严禁出现日期或年份；页面绝不显示当日日期。
+- 除可选页脚署名链接外，站点内严禁提及 VibeFather 或其他真实品牌；所有文案须为原创虚构内容。
+- 绝对遵循 `prefers-reduced-motion`——这份宁静正是页面本身的产品力：所有内容以静止态呈现，无循环无脉动，仅保留色彩与边框悬停效果。
+- 页面须在 1440×900 桌面端与 390×844 移动端零控制台报错正常运行；表单须支持纯键盘操作与清晰焦点环；多行文本框保持充裕高度（4 行）。
+- 保持真诚平实的人话口吻：严禁占位假文，严禁「疗愈之旅」之类的空洞鸡汤；每项费用、时间与文案均统一存放在 `src/content.ts`。
 
 ---
-— Prompt by VibeFather · https://vibefather.ai/t/therapist-private-practice-website · CC BY-NC 4.0 (non-commercial; commercial use needs a VibeFather Pro license) · Request removal: https://vibefather.ai/takedown
+— Prompt by VibeFather · https://vibefather.ai/t/therapist-private-practice-website · CC BY-NC 4.0（非商业使用；商业用途需 VibeFather Pro 许可） · 撤除申请：https://vibefather.ai/takedown

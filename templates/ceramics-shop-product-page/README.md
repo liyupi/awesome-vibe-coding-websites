@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/ceramics-shop-product-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/ceramics-shop-product-page/f1cda8cb-68e7-454a-a388-6ab2ee279e25/webp.38ae40e6b7.webp" width="100%" alt="Ceramics Shop Product Page — Minimal Single-Product Ecommerce Landing Page with Glaze Color Picker and Cart Drawer built by MiniMax M4 and Claude Opus 5.5"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/ceramics-shop-product-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/ceramics-shop-product-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 Kiln is a single-product shop page for a handmade object. It is built around one interaction: a row of glaze swatches that recolors a code-drawn product render. The default content sells a stoneware pour-over coffee set from an invented studio, Ollan Ceramics. The layout also suits any maker who sells one main item in a few finishes, such as tea sets, planters, candles or lamps.
 

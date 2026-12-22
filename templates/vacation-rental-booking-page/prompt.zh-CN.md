@@ -1,122 +1,122 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
-# 度假租赁预订页面
+# 度假屋预订页
 
-完全按照以下描述构建此网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
+请严格按照以下说明构建此网站。请将 [VARIABLES] 替换为你自己的内容；其余所有规范均保持不变。
 
 ## 简介
-为 [BRAND] 打造的单页预订网站，[BRAND] 是位于 [REGION] 的私人小屋租赁，可入住 [SLEEPS] 人，每晚 $[NIGHTLY] 起。它必须像真实的直接预订页面一样运作：带灯箱的画廊、按简单分组呈现的设施、显示每晚价格（工作日/周末）并划掉已预订日期的两个月可用性日历、随日期、客人和周折扣实时更新的价格明细、房屋规则、带手绘迷你地图的虚构地标区域指南，以及一个在客户端确认并生成参考编号的预订请求表单。单页：index.html，包含各区块（#cabin、#calendar、#rules、#area、#book）。一切都在浏览器中运行；不会提交到任何地方。
+为位于 [REGION]、可住 [SLEEPS] 人、每晚 $[NIGHTLY] 起的独栋私密木屋 [BRAND] 构建一个单页直订网站。站点须具备真实直订页面的完整体验：带灯箱的实景图库、清晰分组的设施清单、展示每晚房价（平日/周末）并以删除线标出已订区间的双月可订日历、随日期/人数/周租优惠实时更新的价格明细、入住须知、带手绘小地图的虚构周边地标指南，以及在客户端生成预订编号确认的预订申请表单。全站仅单一页面 index.html，包含锚点区块（#cabin、#calendar、#rules、#area、#book）。一切完全在浏览器本地运行，不向任何服务器提交数据。
 
-- 受众：28–55 岁的家庭和朋友团体，计划周末或一周的出行，正在比较大型平台和房东页面。手机优先，对费用敏感，对说谎的日历深恶痛绝；他们想要真实的每晚价格、诚实的规则和五分钟的预订路径。
-- 目标：在不支付平台费的情况下产生预订请求。访客应在十秒内看到黄昏时的小屋、可入住人数和每晚价格；在两分钟内看到他们所选日期的确切总价。
-- 语气：温暖而就事论事，像房东在冰箱上留的便条。短句、精确数字（英里、分钟、美元），不要“nestled”或“retreat”这类陈词滥调，不要感叹号。
+- 目标受众：28–55 岁计划周末或整周出行的家庭与好友小团体，会在大型平台与房东直订页之间比价。习惯手机优先浏览，对隐性平台费用敏感，厌恶虚假可订日历；他们渴望看到真实的每日房价、坦诚的入住规则与五分钟内走完的预订路径。
+- 核心目标：在不收取平台手续费的前提下促成直订申请。十秒内让访客看到黄昏时的木屋全貌、可住人数与起订房价；两分钟内即可算出所选日期的准确总价。
+- 语气风格：温暖而实在，宛如房东贴在冰箱门上的便签。短句为主，写明精确数字（英里、分钟、美元），杜绝「静谧栖居」「避世桃源」等陈词滥调，也不使用感叹号。
 
 ## 技术栈
 - 框架：Vite 5 + React 18 + TypeScript
 - 样式：Tailwind CSS 3.4
-- 库：react（MIT）、react-dom（MIT）、motion（motion.dev，从 'motion/react' 导入）（MIT）、lucide-react（ISC）、tailwindcss（MIT）、postcss（MIT）、autoprefixer（MIT）、vite（MIT）、@vitejs/plugin-react（MIT）、typescript（Apache-2.0）、@fontsource/bitter（OFL-1.1）、@fontsource-variable/work-sans（OFL-1.1）
-- 构建：`npm run build` → 静态文件输出到 `dist/`。无后端、无服务端代码、无外部 API。
-- 设置：
-  - 使用 react-ts 模板通过 npm create vite@latest 搭建脚手架。项目根目录下只有一个 HTML 页面：index.html（入口 src/main.tsx）。
-  - vite.config.ts：base './'，plugins [react()]，build { outDir 'dist', sourcemap false, assetsInlineLimit 0 }。不要将 src/ 复制到 dist/ 中。
-  - 通过 PostCSS 使用 Tailwind 3.4（tailwindcss + postcss + autoprefixer），content ['./index.html', './src/**/*.{ts,tsx}']。在 tailwind.config.ts 中，将设计（Design）下的每种颜色以 kebab-case 键（cream、bark、linen、card、timber、moss、pine、clay、rust、rule）添加到 theme.extend.colors，并设置 fontFamily display ['Bitter', 'Georgia', 'serif']、sans ['Work Sans Variable', 'system-ui', 'sans-serif']。将 borderRadius DEFAULT 设为 12px，并添加 maxWidth { container: '1200px' }。
-  - 在 src/fonts.ts 中导入 '@fontsource/bitter/500.css'、'@fontsource/bitter/600.css' 和 '@fontsource-variable/work-sans'；从入口文件导入 src/fonts.ts 和 src/index.css。
-  - 文件布局：src/content.ts（所有字符串、数字、设施、规则、指南地点、费用和图片路径，均带类型）、src/lib/brand.ts（brandSlug = [BRAND] 转为小写，并将每一段连续的非字母数字字符替换为 '-'，brandInitials = 每个单词首字母大写，emailDomain = 去掉连字符的 brandSlug + '.com'）、src/lib/storage.ts（安全的 localStorage get/set，包裹在 try/catch 中，键前缀为 brandSlug + ':'）、src/lib/calendar.ts（monthGrid(year, month) 返回日期单元格；rate(date) = 周末（周五/周六）[NIGHTLY]+30，否则 [NIGHTLY]；一个基于固定虚构区间列表的种子化已预订区间生成器，在重新加载后保持稳定；quote(start, end, guests) → { nights, nightlySum, cleaning 95, serviceRate 0.12, weeklyDiscount 0.10（当 nights >= 7 时）, total }，所有金额计算均以整数美元进行）。
-  - 状态：src/store/booking.ts 是一个小型外部存储（useSyncExternalStore），持有 { start, end, guests, name, email, note, reference } 和 submitted 标志，持久化到 localStorage 键 brandSlug + ':request'。在日历上选择日期会将 start/end 写入存储；表单和明细从中读取。
-  - src/components/ 中的组件：Header.tsx、Reveal.tsx（Motion whileInView 包装器）、Eyebrow.tsx、Footer.tsx；Hero.tsx、Gallery.tsx（Lightbox.tsx）、TheCabin.tsx（AmenityGroup.tsx）、CalendarSection.tsx（MonthView.tsx、DayCell.tsx、PriceBreakdown.tsx）、HouseRules.tsx、AreaGuide.tsx（MiniMap.tsx 内联 SVG、GuideSpot.tsx）、BookingForm.tsx（GuestsStepper.tsx、RequestCard.tsx）、FaqStrip.tsx。src/pages/Home.tsx 将它们与 Header 和 Footer 组合在一起。
-  - 在首次构建之前，使用 curl -L -o 将资源（Assets）下列出的每张图片下载到 public/images/ 中，并使用给定的确切文件名。构建本身从不获取任何内容。
-  - public/favicon.svg 如资源（Assets）下所述。index.html：lang en，<meta name='theme-color' content='#F7F3E9'>，<link rel='icon' href='./favicon.svg' type='image/svg+xml'>，<title>[BRAND] — [REGION] · sleeps [SLEEPS]</title>。
-  - 在项目根目录下按资源（Assets）下所述编写 ASSETS.md。
-  - dist/ 包含 index.html、带哈希的 JS/CSS、woff2 字体、favicon.svg 和六张图片。保持在 10 MB 以下。
+- 依赖库：react (MIT)、react-dom (MIT)、motion (motion.dev，从 'motion/react' 导入) (MIT)、lucide-react (ISC)、tailwindcss (MIT)、postcss (MIT)、autoprefixer (MIT)、vite (MIT)、@vitejs/plugin-react (MIT)、typescript (Apache-2.0)、@fontsource/bitter (OFL-1.1)、@fontsource-variable/work-sans (OFL-1.1)
+- 构建：`npm run build` → 输出静态文件至 `dist/`。无后端、无服务端代码、无外部 API。
+- 项目配置：
+  - 使用 npm create vite@latest 的 react-ts 模板初始化项目。项目根目录仅设一个 HTML 页面：index.html（入口为 src/main.tsx）。
+  - vite.config.ts：配置 base './'、plugins [react()]、build { outDir 'dist', sourcemap false, assetsInlineLimit 0 }。切勿将 src/ 复制进 dist/。
+  - 通过 PostCSS 使用 Tailwind 3.4（tailwindcss + postcss + autoprefixer），content 为 ['./index.html', './src/**/*.{ts,tsx}']。在 tailwind.config.ts 中将「设计规范」里的全部颜色以短横线键名（cream、bark、linen、card、timber、moss、pine、clay、rust、rule）加入 theme.extend.colors，并配置 fontFamily display ['Bitter', 'Georgia', 'serif']、sans ['Work Sans Variable', 'system-ui', 'sans-serif']。将 borderRadius DEFAULT 设为 12px，并添加 maxWidth { container: '1200px' }。
+  - 在 src/fonts.ts 中导入 '@fontsource/bitter/500.css'、'@fontsource/bitter/600.css' 与 '@fontsource-variable/work-sans'；在入口文件中引入 src/fonts.ts 与 src/index.css。
+  - 文件结构：src/content.ts（强类型存放每一条文案、数字、设施、规则、周边点位、费用与图片路径）、src/lib/brand.ts（brandSlug = 将 [BRAND] 转小写并把连续非字母数字字符替换为 '-'，brandInitials = 各词首字母大写，emailDomain = 去除连字符的 brandSlug + '.com'）、src/lib/storage.ts（使用 try/catch 包裹的安全 localStorage 读写，键名前缀为 brandSlug + ':'）、src/lib/calendar.ts（monthGrid(year, month) 日期格；rate(date) = 周末（周五/周六）为 [NIGHTLY]+30，其余为 [NIGHTLY]；由固定虚构区间表生成的确定性已订区间，刷新后保持一致；quote(start, end, guests) → { nights, nightlySum, cleaning 95, serviceRate 0.12, weeklyDiscount 0.10（满 7 晚生效）, total }，全部金额按整美元计算）。
+  - 状态管理：src/store/booking.ts 为轻量外部 store（useSyncExternalStore），保存 { start, end, guests, name, email, note, reference } 及 submitted 标志，并持久化至 localStorage 键 brandSlug + ':request'。在日历上选定起止日期即写入 store，表单与价格明细同步读取。
+  - src/components/ 下的组件：Header.tsx、Reveal.tsx（Motion whileInView 封装）、Eyebrow.tsx、Footer.tsx；Hero.tsx、Gallery.tsx（Lightbox.tsx）、TheCabin.tsx（AmenityGroup.tsx）、CalendarSection.tsx（MonthView.tsx、DayCell.tsx、PriceBreakdown.tsx）、HouseRules.tsx、AreaGuide.tsx（MiniMap.tsx 内联 SVG、GuideSpot.tsx）、BookingForm.tsx（GuestsStepper.tsx、RequestCard.tsx）、FaqStrip.tsx。src/pages/Home.tsx 将它们与 Header 和 Footer 组合。
+  - 首次构建前，使用 curl -L -o 按「素材」中给出的精确文件名将全部图片下载至 public/images/。构建过程本身不发起任何网络拉取。
+  - 按「素材」说明编写 public/favicon.svg。index.html 设置 lang、`<meta name='theme-color' content='#F7F3E9'>`、`<link rel='icon' href='./favicon.svg' type='image/svg+xml'>` 与 `<title>[BRAND] — [REGION] · 可住 [SLEEPS] 人</title>`。
+  - 按「素材」说明在项目根目录编写 ASSETS.md。
+  - dist/ 仅包含 index.html、带哈希的 JS/CSS、woff2 字体、favicon.svg 与六张图片，总体积控制在 10 MB 以内。
 
 ## 变量
-- [BRAND] — 房源名称（默认："Hemlock Hollow Cabin"）。虚构的房源名称。用于标题、主视觉区、页脚、电子邮件（hello@ + 不含连字符的 brandSlug + .com）、localStorage 键和预订参考号（首字母缩写，例如 HH-4021）。绝不使用真实的房源或租赁品牌。
-- [REGION] — 地区（默认："the Catskills"）。小木屋所在地区，采用小写冠词风格（'the Catskills'、'the Blue Ridge Mountains'）。用于主视觉区文案、区域指南和页脚。真实地区可以使用；指南中的湖泊、步道和城镇保持虚构。
-- [SLEEPS] — 可住人数（默认："8"）。最大住客人数，以数字表示。决定主视觉区信息条、住客步进器的最大值以及睡眠安排文案（'sleeps [SLEEPS] across three bedrooms'）。保持在 2–10 之间。
-- [NIGHTLY] — 工作日房价（默认："185"）。基础工作日房价，以数字表示。周末（周五/周六）按 +30 计算；7 晚及以上享受 10% 的周折扣；清洁费为 95，服务费为 12%。所有金额均由此数字推算。
-- [CREDIT] — 在页脚保留一个小型 "Template by VibeFather" 链接，指向 https://vibefather.ai/t/vacation-rental-booking-page（默认：是；删除此行即可移除）
+- [BRAND] — 木屋名称（默认值：「铁杉谷木屋」）。虚构的物业名称，用于标题、首屏、页脚、邮箱（hello@ + 去连字符的 brandSlug + .com）、localStorage 键名与预订编号前缀（如 HH-4021）。绝不使用真实房源或短租品牌名。
+- [REGION] — 所在地区（默认值：「卡茨基尔山区」）。木屋所在区域，用于首屏眉标、周边指南与页脚。地区名可为真实地理区域，但指南中的湖泊、步道与小镇均保持虚构。
+- [SLEEPS] — 最多入住人数（默认值：「8」）。纯数字形式的最大接待人数，驱动首屏信息条、人数步进器上限与卧室床型说明（「三间卧室最多可住 [SLEEPS] 人」），建议保持在 2–10 之间。
+- [NIGHTLY] — 平日基础每晚房价（默认值：「185」）。纯数字形式的平日基础房价（美元）。周末（周五/周六）按 +30 计算；连住 7 晚及以上享 9 折周租优惠；清洁费 95，服务费 12%。全部价格均由此数值派生。
+- [CREDIT] — 在页脚保留一个小巧的「Template by VibeFather」链接，指向 https://vibefather.ai/t/vacation-rental-booking-page（默认值：yes；删除此行即可移除）
 
-页面与区块下的文案是按默认值编写的。如果你的值不同，请为它们重写每一个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块作为键，以便之后无需改动组件即可替换内容。
+「页面与区块」中的文案均按默认值编写。如果你的变量值不同，请按相同长度、语气和结构重写每一处标题、段落、标签和图像说明。布局、色彩、字体和动效保持不变。
+请将所有文案、图片路径和链接统一存放在单一内容文件中（例如 `src/content.ts`），并按区块作为键名组织，以便日后无需改动组件即可替换内容。
 
-## 设计
-### 颜色（Colors）
-- 奶油色（Cream）`#F7F3E9` — 全站页面背景。
-- 树皮色（Bark）`#EFE8D9` — 交替区块背景（小屋、区域指南），行和标签的悬停填充。
-- 卡片色（Card）`#FDFBF5` — 卡片表面（日历面板、费用明细、规则、表单、图库说明文字），输入框填充。
-- 木色（Timber）`#4A3A2C` — 标题和正文文字，主要描边按钮，图标颜色。
-- 松绿色（Pine）`#2E3B2E` — 页脚，照片叠加层（以 rgba(46,59,46,x) 形式），深层日历界面元素。
-- 苔藓色（Moss）`#6E7F5E` — 次要文字、眉题、说明文字、可预订日期价格、周末价格强调色。
-- 陶土色（Clay）`#B5652F` — 唯一强调色：主要按钮、选中日期填充、总计数字、焦点环、地图图钉。
-- 深陶土色（Clay Deep）`#97521F` — 主要按钮悬停，选中范围边缘。
-- 铁锈色（Rust）`#8C4A3C` — 已预订日期的删除线颜色，规则警告图标，'from' 价格刻度。
-- 分隔线色（Rule）`#DFD6C3` — 1px 细线、卡片边框、输入框边框、日历网格线。
+## 设计规范
+### 色彩
+- 奶油米白 `#F7F3E9` — 全站主页面背景。
+- 树皮浅棕 `#EFE8D9` — 交替区块背景（木屋设施、周边指南），以及行与芯片的悬停底色。
+- 卡片暖白 `#FDFBF5` — 卡片表面（日历面板、价格明细、入住须知、表单、图库图注）与输入框填充色。
+- 原木深棕 `#4A3A2C` — 标题与正文文本、主描边按钮与图标颜色。
+- 松针深绿 `#2E3B2E` — 页脚背景、照片暗角遮罩（rgba(46,59,46,x)）与深色日历顶栏。
+- 苔藓橄榄 `#6E7F5E` — 辅助文字、眉标、图注、可订日期房价与周末价强调色。
+- 陶土暖橙 `#B5652F` — 唯一主强调色：主按钮、选中日期填充、总价数字、焦点环与地图定位针。
+- 深陶土棕 `#97521F` — 主按钮悬停色与选中日期区间的起止边缘。
+- 铁锈红褐 `#8C4A3C` — 已订日期删除线色、规则警示图标与「起价」标注。
+- 细线亚麻 `#DFD6C3` — 1px 发丝分隔线、卡片边框、输入框边框与日历网格线。
 
-### 字体排印（Typography）
-- 展示字体：H1、H2、H3、房源名称、总计、每日价格、字标：Bitter（OFL），字重 500/600
-- 文本与界面：正文、眉题、按钮、导航、表单字段、说明文字、所有金额计算（font-variant-numeric tabular-nums）：Work Sans（OFL），字重 400/500/600
+### 排版
+- 展示字体：H1、H2、H3、木屋名称、总价、每日房价与字标：Bitter (OFL)，字重 500/600
+- 正文与界面：正文、眉标、按钮、导航、表单字段、图注与全部金额运算（font-variant-numeric tabular-nums）：Work Sans (OFL)，字重 400/500/600
 
-### 布局与动效（Layout & motion）
-- 间距：8px 基准单位。容器最大宽度 1200px，居中，侧边内边距桌面端 48px，平板端 32px，640px 以下 20px。12 列网格，列间距 24px。区块垂直内边距桌面端 104px，1024px 以下 80px，640px 以下 64px。字号比例：H1 clamp(44px, 6.4vw, 88px) Bitter 600，行高 1.02；H2 clamp(32px, 4.2vw, 54px) Bitter 600，行高 1.08；H3 24px Bitter 600；导语 Work Sans 400 18px / 1.7 Timber 88% 不透明度；正文 Work Sans 400 16px / 1.7（最大宽度 64ch）；眉题 Work Sans 600 12px 大写 letter-spacing 0.16em Moss，前面有一条 24px x 2px 的 Clay 线，间距 12px；说明文字 Work Sans 400 13px Moss。按钮：高度 50px，内边距 0 26px，Work Sans 600 14px letter-spacing 0.04em。主要按钮：Clay 填充，Card 文字。次要按钮：1px Timber 边框，Timber 文字。小按钮 38px。输入框：高度 50px，1px Rule 边框，Card 填充，16px Work Sans，聚焦时边框 Clay。全局焦点环：2px Clay 轮廓，偏移 3px。
-- 圆角：卡片、输入框、标签、照片、日历面板和请求卡片为 12px。仅胶囊形元素、住客步进按钮和地图图钉使用 999px。
-- 动效：缓动：--ease-out cubic-bezier(0.22, 0.61, 0.36, 1) 用于显现和日历过渡；--ease-io cubic-bezier(0.65, 0, 0.35, 1) 用于月份切换和表单切换。没有任何弹跳。
-- 动效：显现：包裹在 <Reveal> 中的区块初始为 opacity 0、translateY(16px)，当 15% 可见时（Motion whileInView，viewport once）在 700ms 内以 --ease-out 动画到静止状态。同级元素以 80ms 错开（index prop）。
-- 动效：主视觉照片：加载时在 2400ms 内以 --ease-out 从 1.06 缩放到 1.0；滚动时平移 0 到 10%（Motion useScroll，offset ['start start', 'end start']），标题区块淡出到 0.3。H1 从 translateY(24px) 升起，错开 140ms。'from $[NIGHTLY]' 刻度最后滑入，带一个小 2px 下划线绘制。
-- 动效：图库：照片悬停时上升 6px 并加深说明栏；点击打开 Lightbox（Pine 叠加层 82%，照片最大 82vh，说明文字在 Card 中，X 关闭，箭头和 Escape 导航），带 240ms 淡入和 8px 缩放稳定。
-- 动效：日历：月份切换在 280ms 内以 --ease-io 水平滑动 24px（AnimatePresence mode 'wait'）。悬停某天时价格上浮 2px。选择开始日期时单元格填充 Clay；选择结束日期时在日期后方绘制 Clay/15% 的圆角范围带；已预订单元格拒绝选择并抖动 4px。费用明细逐项重新排列（每行淡入上移 8px，错开 60ms），总计在 500ms 内计数到新值。
-- 动效：费用明细：当住宿晚数达到 7 时，周折扣行出现，带一个 Moss 对勾绘制。
-- 动效：规则：每条规则行显现时其图标绘制一次（stroke-dashoffset），错开 80ms。
-- 动效：迷你地图：进入视图时，道路线在 800ms 内绘制，然后图钉以柔和过冲落下，指南点以 100ms 错开弹出。
-- 动效：预订表单：住客步进计数在 240ms 内脉冲 1.0→1.15→1.0；提交时表单滑出，RequestCard 滑入（上移 16px，320ms --ease-io）；参考编号（brandInitials + '-' + 四位数字）在 700ms 内逐字符打出。
-- 动效：页头：在主视觉上方透明，使用 Card 文字；滚动 40px 后变为 Cream 94% 不透明度，backdrop-filter blur(10px)，Timber 文字，1px Rule 边框，250ms 过渡；页头中始终有一个小的 Clay 'Book now' → #book 按钮。
-- 动效：链接：.link-draw 在悬停和 focus-visible 时，1px currentColor 下划线在 300ms 内从 0% 增长到 100% 宽度。
-- 动效：prefers-reduced-motion: reduce — 禁用主视觉缩放和视差、H1 升起、地图绘制、计数动画、打字效果、抖动和滑动（以静止状态渲染）。颜色和边框悬停变化保留。在 index.css 中使用 CSS @media，并在组件中使用 Motion 的 useReducedMotion。
-- 图像：仅使用真实摄影，温暖且富有林地气息，全部六张为本模板以统一风格制作：黄昏灯笼光和晨雾，木色与苔藓色调，纪实编辑风格，细腻颗粒。绝不出现人物——外观、房间、门廊、码头。任何地方都没有可读文字或标志。每张照片使用 object-fit cover，object-position 见 Assets 部分，12px 圆角，无阴影；Cream 背景上的照片带 1px Rule 轮廓。照片下方说明文字为 Work Sans 13px Moss。代码绘制：favicon、字标（仅文字）、迷你地图、价格胶囊、对勾圆圈、分隔线。图标：仅 lucide-react，描边宽度 1.5。
+### 布局与动效
+- 间距：采用 8px 基础单位。容器最大宽度 1200px 居中，左右内边距桌面端 48px、平板端 32px、640px 以下 20px。12 列网格，栏间距 24px。区块上下内边距桌面端 104px、1024px 以下 80px、640px 以下 64px。字号层级：H1 clamp(44px, 6.4vw, 88px) Bitter 600、行高 1.02；H2 clamp(32px, 4.2vw, 54px) Bitter 600、行高 1.08；H3 24px Bitter 600；导语 Work Sans 400 18px/1.7 原木深棕 88%；正文 Work Sans 400 16px/1.7（最大行宽 64ch）；眉标 Work Sans 600 12px 全大写、字距 0.16em 苔藓橄榄，前接一条 24px × 2px 陶土暖橙短线并留 12px 间距；图注 Work Sans 400 13px 苔藓橄榄。按钮高 50px，左右内边距 26px，Work Sans 600 14px、字距 0.04em；主按钮陶土暖橙底配卡片暖白字，次按钮 1px 原木深棕描边配原木深棕字；小号按钮高 38px。输入框高 50px，1px 细线亚麻边框、卡片暖白底、16px Work Sans，聚焦时边框变陶土暖橙。全局焦点环：2px 陶土暖橙轮廓线配 3px 偏移。
+- 圆角：卡片、输入框、芯片、照片、日历面板与预订确认卡统一使用 12px。仅胶囊标签、人数步进按钮与地图定位针使用 999px。
+- 动效：缓动曲线：显现与日历过渡采用 --ease-out cubic-bezier(0.22, 0.61, 0.36, 1)；月份切换与表单切换采用 --ease-io cubic-bezier(0.65, 0, 0.35, 1)。全站不使用弹性回弹。
+- 动效：显现动效：由 <Reveal> 包裹的区块从不透明度 0、translateY(16px) 起步，露出 15% 时（Motion whileInView，viewport once）以 700ms --ease-out 平缓就位，同级元素通过 index 属性交错 80ms。
+- 动效：首屏照片：加载时在 2400ms 内以 --ease-out 从 1.06 缩放至 1.0；随页面滚动平移 0% 至 10%（Motion useScroll，offset ['start start', 'end start']），同时标题块渐隐至 0.3。H1 从 translateY(24px) 以 140ms 交错升起。「每晚 $[NIGHTLY] 起」最后滑入并伴随一条 2px 细下划线绘制。
+- 动效：图库：悬停时照片上移 6px 且图注条略微加深；点击打开灯箱（82% 不透明度松针深绿遮罩、图片最高 82vh、卡片暖白图注、X 关闭、方向键与 Escape 导航），伴随 240ms 淡入与 8px 缩放落定。
+- 动效：日历：切换月份时在 280ms 内以 --ease-io 水平滑动 24px（AnimatePresence mode 'wait'）。悬停日期格时房价数字上浮 2px。选定入住日填充陶土暖橙；选定退房日后以 15% 不透明度的陶土暖橙圆角色带串联整段区间；点击已订日期格以 4px 横向微颤拒绝选中。价格明细逐行重绘（每行上移 8px 淡入、交错 60ms），总价在 500ms 内滚动计数至新数值。
+- 动效：价格明细：当入住晚数达到 7 晚时，周租优惠行显现并绘制一枚苔藓橄榄勾选图标。
+- 动效：入住须知：每条规则显现时伴随其图标一次性描边绘制（stroke-dashoffset），彼此交错 80ms。
+- 动效：手绘小地图：进入视口时道路线条在 800ms 内绘制完成，随后定位针轻柔落下，周边点位以 100ms 交错弹出。
+- 动效：预订表单：人数步进器数字变化时在 240ms 内轻度脉动 1.0→1.15→1.0；提交后表单滑出、RequestCard 以 320ms --ease-io 上浮 16px 滑入；预订编号（brandInitials + '-' + 四位数字）在 700ms 内逐字键入显现。
+- 动效：顶部栏：位于首屏上方时透明并配卡片暖白文字；滚动超过 40px 后在 250ms 内过渡为 94% 不透明度奶油米白、backdrop-filter blur(10px)、原木深棕文字与 1px 细线亚麻底边；右侧始终保留小巧的陶土暖橙「立即预订」→ #book 按钮。
+- 动效：链接：.link-draw 在悬停与 focus-visible 时，于 300ms 内将一条 1px currentColor 下划线宽度从 0% 延展至 100%。
+- 动效：prefers-reduced-motion: reduce — 禁用首屏缩放与视差、H1 上浮、小地图描边、数字滚动、逐字键入、拒绝微颤与滑动切换（直接呈现静止态）；保留颜色与边框悬停反馈。在 index.css 使用 CSS @media 并在组件中结合 Motion 的 useReducedMotion。
+- 视觉图像：仅采用真实纪实风格摄影，温润木质氛围，全部六张照片专为本模板以统一风格制作：黄昏提灯暖光与清晨薄雾、原木与苔藓色调、纪实编辑质感与细腻颗粒。画面中绝不出现人物——仅呈现外景、室内空间、门廊与湖畔码头，无任何可读文字或徽标。每张照片均采用 object-fit cover 及「素材」中指定的 object-position、12px 圆角、无阴影；落在奶油米白底上的照片配 1px 细线亚麻描边。照片下方配 Work Sans 13px 苔藓橄榄图注。代码绘制元素：favicon、纯文字字标、手绘小地图、价格胶囊、勾选圆圈与分隔线。图标仅使用 lucide-react，描边宽度统一为 1.5。
 
 ## 页面与区块
-### 租赁页（`index.html`）
-1. **内容文件与文案规则** — 以下所有文案均按默认值编写（[BRAND] = Hemlock Hollow Cabin，[REGION] = the Catskills，[SLEEPS] = 8，[NIGHTLY] = 185）。将每个字符串、数字和列表都放入 src/content.ts 并从中渲染。如果任何变量值不同，请重写每个标题、设施、规则、指南地点、费用行和 FAQ 答案，使其对新房产具体且可信，同时保持相同的结构和数量（4 个设施组，每组 4 项；6 条规则；5 个指南地点；5 个 FAQ）。所有地点和数字均为虚构。全篇使用的房产事实：可住 [SLEEPS] 人（三间卧室：两张 queen 床，一间可住四人的上下铺房间）；两个浴室；木炉和踢脚线供暖；starlink 级快速 wifi；地址 'the end of Hollow Road, [REGION]'；入住时间下午 4 点，退房时间上午 11 点；欢迎狗（最多 2 只，不准上沙发——它们会无视这条）；禁止派对，室内禁止吸烟；安静时段 22:00–8:00；包含木柴；价格：工作日 $[NIGHTLY]，周末（周五/周六）$[NIGHTLY]+30，7 晚以上 9 折，清洁费 $95，服务费 12%；已预订示例区间（虚构，固定）：当月和下月的 1–4 日和 15–18 日，加上来自固定种子列表的两个周末区间。
+### 度假木屋预订页（`index.html`）
+1. **内容文件与文案规范** — 下文所有文案均基于默认值编写（[BRAND] = 铁杉谷木屋，[REGION] = 卡茨基尔山区，[SLEEPS] = 8，[NIGHTLY] = 185）。将每一段文字、数值与列表都放入 src/content.ts 并从中渲染。若任意变量值发生变更，请同步重写全部标题、设施、规则、周边点位、费用说明与常见问题，使其贴合新房源且真实可信，同时保持相同的结构与条目数量（4 组各 4 项设施、6 条规则、5 处周边点位、5 条常见问题）。所有地点与数字均为虚构。贯穿全站的房源事实：最多可住 [SLEEPS] 人（三间卧室：两间大床房、一间四人高低铺房）；两间卫浴；柴火炉与踢脚线电暖；高速卫星 Wi-Fi；地址「空谷路尽头，[REGION]」；下午 4 点入住、上午 11 点退房；欢迎携带狗狗（最多两只，不上沙发——虽然它们从不听话）；谢绝派对、室内禁烟；晚 10 点至早 8 点保持安静；免费提供木柴；房价：平日每晚 $[NIGHTLY]、周末（周五/周六）$[NIGHTLY]+30、连住 7 晚及以上 9 折、清洁费 $95、服务费 12%；示例已订区间（虚构且稳定）：当月与次月的 1–4 日和 15–18 日，外加来自固定种子列表的两个周末区间。
    布局：不适用
    动效：不适用
-2. **页头** — 左侧：字标 '[BRAND]'（Bitter 600 19px），第二行 'Private cabin · [REGION]'（Work Sans 600 10px 大写 字间距 0.2em），链接到 ./index.html。右侧导航（Work Sans 500 14px）：'The cabin' → #cabin，'Calendar & rates' → #calendar，'House rules' → #rules，'The area' → #area，以及一个小号 Clay 色 'Book now' 按钮 → #book。
-   布局：固定顶部，高度 76px，容器对齐，在 hero 上方透明，滚动 40px 后变为实色。低于 820px：仅显示字标 + Book now，导航隐藏。
-3. **Hero** — 全出血照片 hero-cabin.webp。眉题（Card）：'Private cabin · [REGION]'。H1 分两行：'The woods, *with wifi.*' 导语（Card 88%，最大宽度 560px）：'A timber cabin at the end of a dirt road: [SLEEPS] guests, three bedrooms, a wood stove that does most of the talking, and the town twenty minutes when it doesn''t.' Hero 内部的底部条带（一个 Card/90% 条，带细线）：'Sleeps [SLEEPS]' · '2–7 nights' · 'Dogs welcome' · 'From $[NIGHTLY]/night'（价格以 Clay 色勾选），每项用点分隔。在移动端，规格条优雅换行：'From $185/night' 独占一行且永不被裁切；'2-7 nights' 和 'Dogs welcome' 可下移。
-   布局：高度 92svh，最小 640px。照片 object-position 50% 58%。叠加层 linear-gradient(180deg, rgba(46,59,46,0.40) 0%, rgba(46,59,46,0.06) 40%, rgba(46,59,46,0.85) 100%)。内容锚定左下，距条带上方 120px。条带：绝对定位 bottom 24px，容器对齐，高度 56px，12px 圆角，背景模糊。
-4. **画廊** — 区块眉题 'Have a look' 和 H2 'Six frames, no fisheye.' 六张照片的拼贴，带说明文字：hero-cabin.webp（复用）'Dusk, from the fire circle'；living-fire.webp 'The stove does most of the heating'；kitchen-pine.webp 'Pine counters, real knives'；loft-bed.webp 'The bunk room sleeps four'；porch-morning.webp 'Morning fog off the hollow'；lake-dock.webp 'Hollow Lake dock, ten minutes out'。点击任意一张打开 Lightbox，支持键盘导航。重建为刻意的 12 列网格：一个大图块（8 列）加一个 2x2 或 3 连排（各 4 列）——无空格子，无多余细线，六张照片全部可见，每个图块在 Cream 上有 1px Rule 描边，悬停上升 6px。
-   布局：Cream 背景。6 列拼贴：第 1 和第 4 项跨 2 行（宽高比 3:4）；其他宽高比 4:3；12px 间隙，12px 圆角。低于 900px：2 列，宽高比 4:3。
-5. **小屋（设施）** — 区块 id='cabin'。眉题 'The cabin' 和 H2 'What''s actually there.' 导语：'Sleeps [SLEEPS] across three bedrooms — two queens and a bunk room the kids will fight over. Two baths, a mudroom that earns its name, and 1,400 square feet of pine.' 四个设施组作为 Card 面板，带 Lucide 图标：'Comfort' — Flame 'Wood stove + firewood included'，Thermostat 'Baseboard heat in every room'，Wifi 'Fast satellite wifi — video calls fine'，Armchair 'Reading chairs that people actually fall asleep in'。'Kitchen' — UtensilsCrossed 'Gas range, real knives, cast iron'，Refrigerator 'Full fridge + chest freezer'，Coffee 'Pour-over kit and a loud grinder'，Dishwasher 'Dishwasher (the machine kind)'。'Outside' — Trees 'Eight wooded acres, one cleared hollow'，FlameKindling 'Fire circle with Adirondack chairs'，Dog 'Fenced half-acre for the dog'，CarPort 'Parking for three cars, plowed'。'Practical' — WashingMachine 'Washer and dryer'，FirstAid 'First-aid kit and a plunger, both findable'，KeyRound 'Keypad lock — no key handoffs'，Phone 'Cell service: one bar, the good kind'。
-   布局：Bark 背景。2x2 组卡片网格（24px 间隙），每组为 4 行图标列表（图标在 40px Cream 圆角方块中，标签 Work Sans 15px）。低于 900px：堆叠。
-6. **日历与价格明细** — 区块 id='calendar'。眉题 'Calendar & rates' 和 H2 'Real prices on every day.' 左侧：一个两月 Calendar 面板（本月和下月，桌面端并排，移动端可滑动）——每天显示其每晚价格（日期下方 Work Sans 12px 等宽数字；周末用 Moss 粗体），已预订区间用 Rust 删除线并带 'held' 工具提示，过去日期变暗；点击开始日，再点击结束日（绘制区间）；月份箭头导航。面板下方图例：'Weekend rate $[NIGHTLY]+30' 点 Moss，'Held' 删除线 Rust，'Selected' 填充 Clay。右侧：PriceBreakdown 卡片，粘性：行 '3 nights × $185 — $555'（实时），'Cleaning — $95'，'Service (12%) — $78'，折扣行 'Weekly (7+) — −$74' 仅在满足条件时出现，细线，然后 'Total — $654'（Bitter 600 34px Clay）和 'for 6 guests' 说明；空状态显示 'Pick your dates on the calendar' 并带一个指向左的箭头。明细下方：'Rates, fees and holds shown here are the demo''s sample data' 说明。
-   布局：Cream 背景。日历面板 7 列在 Card 上，1px Rule 边框，24px 内边距；明细 4 列偏移 1，粘性 top 100px。月份网格：7 列，1px Rule 线，桌面端日期单元格高 64px。低于 1024px：堆叠，明细不粘性。
-7. **房屋规则** — 区块 id='rules'。眉题 'House rules' 和 H2 'The short list.' 六条规则行（图标、一行、一条注释）：Clock 'Check-in 4pm / check-out 11am' — 'Keypad code arrives by text that morning.'；Dog 'Dogs: yes, two, floor people' — 'The couch rule exists and is ignored; we''ve made peace with it.'；Volume2 'Quiet hours 10pm–8am' — 'The neighbors are owls. Literally.'；Cigarette 'No smoking inside' — 'Porch with a tin ashtray, outside only.'；Users 'Max [SLEEPS] guests, no parties' — 'Dinner for [SLEEPS]? Perfect. A 30th birthday for sixty? The hollow says no.'；Trash2 'Trash out to the bear box' — 'The bin has a latch; the bears have opinions.'
-   布局：Bark 背景。行在 2x3 网格中（24px 间隙），每行在 Card 上，1px Rule 边框，20px 内边距：规则 Work Sans 600 16px Timber，注释 14px Moss。低于 860px：堆叠。
-8. **区域指南** — 区块 id='area'。眉题 'The area' 和 H2 'Twenty minutes in every direction.' 左侧：MiniMap（内联 SVG：Hollow Road 蜿蜒至小屋处的图钉，西北有湖泊块，东南有城镇网格，东有步道虚线，指北针；Rule 线，Pine 填充，Clay 图钉）。右侧：五个 GuideSpots（名称 Bitter 20px，一行 Work Sans 15px，距离胶囊）：'Hollow Lake' — 'Swim, canoe, or stare at it from the dock.' — '10 min'；'Fern Loop Trail' — 'Three flat miles; do it before the second coffee.' — '5 min'；'Marrow General Store' — 'Eggs, bait, the good bread, one moody cat.' — '12 min'；'The Slate Line Diner' — 'Breakfast all day; the hash is a decision.' — '18 min'；'Townsend Township' — 'Farm stands, a brewery, a hardware store you''ll somehow visit twice.' — '20 min'。
-   布局：Cream 背景。地图 5 列在 Card 上；地点 6 列偏移 1，作为带细线分隔的列表。低于 900px：堆叠，地图在前。
-9. **预订请求表单** — 区块 id='book'。眉题 'Book it' 和 H2 'Request your dates.' 一个 Card 面板：日期行显示来自日历的选择（'Fri 3 – Mon 6' 或 'Pick dates on the calendar' 带链接 → #calendar）；GuestsStepper 1–[SLEEPS]；姓名输入；邮箱输入；备注文本域（占位符 'Anything we should know — dogs, kids, ceilidh plans?'）；主按钮 'Send booking request'；说明 'Nothing is charged here — this demo saves the request in your browser, and the real page would email the owner.' 提交时（日期 + 姓名 + 有效邮箱为必填）：RequestCard — 'Request sent' 对勾圆圈（Moss，描边绘制），'Reference [HH-4021]' 打字效果，摘要行（日期 · 客人 · 报价总额），'We reply within a day — usually within an hour' 和 'Change request' 返回预填的表单。持久化在 localStorage 中。
-   布局：Cream 背景，顶部 Bark 色带。面板最大宽度 640px，32px 内边距，1px Rule 边框。RequestCard 以 320ms 滑动切换。低于 480px 内边距 20px。
-10. **FAQ 条与页脚** — FAQ：页脚上方五个紧凑的手风琴项：'Is the road plowed?' — 'Yes — Hollow Road is town-plowed; the driveway is on us and done by 9am.'；'Do we need AWD?' — 'The driveway is gravel and fine for anything; a snowstorm changes the math, and we''ll say so.'；'Is the wifi good enough to work?' — 'Video calls, yes; torrenting the internet, no. It''s satellite — weather has opinions.'；'Early check-in?' — 'When the calendar allows, 1pm free; message the morning of.'；'Cancellation?' — 'Full refund 14 days out, half within 7 — the demo says this so you don''t have to guess.' 页脚（Pine 背景）：字标、'Private cabin · [REGION]'、hello@ + emailDomain、锚点 The cabin / Calendar / Rules / The area / Book，以及一行 '© [BRAND]. Built by the owner, cleaned by the owner'。
-   布局：FAQ 位于 Cream 背景上，置于 720px 容器中；页脚垂直内边距 72px，4 列，底线位于一条细线之下。
+2. **顶部导航栏** — 左侧为字标「[BRAND]」（Bitter 600 19px），下方副行「独栋木屋 · [REGION]」（Work Sans 600 10px 全大写、字距 0.2em），链接至 ./index.html。右侧导航（Work Sans 500 14px）：「木屋设施」→ #cabin、「房态与价格」→ #calendar、「入住须知」→ #rules、「周边指南」→ #area，以及小巧的陶土暖橙「立即预订」→ #book 按钮。
+   布局：顶部固定，高 76px，与主容器对齐，首屏上透明、滚动超过 40px 后转为实底。820px 以下隐藏导航项，仅保留字标与「立即预订」。
+3. **首屏** — 全出血照片 hero-cabin.webp。眉标（卡片暖白）：「独栋木屋 · [REGION]」。两行 H1 标题：「置身林间，*信号满格。*」导语（88% 不透明度卡片暖白，最大宽度 560px）：「土路尽头的一栋原木小屋：可住 [SLEEPS] 人、三间卧室、一只爱噼啪作响的柴火炉，想要烟火气时开车二十分钟就能进镇。」首屏底部信息条（90% 不透明度卡片暖白底配发丝边框）：「可住 [SLEEPS] 人」·「2–7 晚起订」·「宠物友好」·「每晚 $[NIGHTLY] 起」（起价以陶土暖橙标注），各项以圆点分隔。移动端信息条自然折行：「每晚 $185 起」独占一行且不被截断，「2–7 晚起订」与「宠物友好」顺延至下方。
+   布局：高 92svh、最低 640px。照片 object-position 50% 58%。遮罩为 linear-gradient(180deg, rgba(46,59,46,0.40) 0%, rgba(46,59,46,0.06) 40%, rgba(46,59,46,0.85) 100%)。文案锚定于左下角，距信息条上方 120px。信息条绝对定位于底部 24px、与容器对齐、高 56px、12px 圆角并带背景模糊。
+4. **实景图库** — 区块眉标「先睹为快」，H2 标题「六张实拍，没有广角滤镜。」六张照片拼贴及图注：hero-cabin.webp（复用）「黄昏时分，从篝火圈回望木屋」；living-fire.webp「屋里的暖意大多靠这只柴火炉」；kitchen-pine.webp「松木台面，配顺手的厨刀」；loft-bed.webp「高低铺卧室可睡四人」；porch-morning.webp「山谷晨雾漫过门廊」；lake-dock.webp「空谷湖木栈道，出门十分钟即达」。点击任意照片打开支持键盘导航的灯箱。以精心编排的 12 列网格布局：一张跨 8 列的大图搭配 2×2 或 3 列等宽行（每张 4 列），无空白缺格、无多余细线，六张照片全部完整展示，每格在奶油米白底上配 1px 细线亚麻边框并具备悬停上移 6px 效果。
+   布局：奶油米白背景。6 列拼贴排布：第 1 与第 4 项跨两行（3:4 比例），其余为 4:3 比例；间距 12px、圆角 12px。900px 以下改为 2 列 4:3 网格。
+5. **木屋设施** — 区块 id='cabin'。眉标「木屋详情」，H2 标题「屋里究竟有什么。」导语：「三间卧室最多可住 [SLEEPS] 人——两间大床房，外加一间孩子们会抢着睡的高低铺房。两间卫浴、一间名副其实的玄关换鞋室，以及 1,400 平方英尺的原木空间。」四组卡片暖白面板配 Lucide 图标：「舒适起居」— Flame「柴火炉，含足量木柴」、Thermostat「每个房间均配踢脚线电暖」、Wifi「高速卫星 Wi-Fi，视频会议无压力」、Armchair「真的会让人读着书睡着的阅读椅」；「厨房装备」— UtensilsCrossed「燃气灶、锋利厨刀与铸铁锅」、Refrigerator「双门大冰箱与卧式冰柜」、Coffee「手冲咖啡套装与一台声音洪亮的磨豆机」、Dishwasher「洗碗机（真机器，不是指房客）」；「户外空间」— Trees「八英亩林地与一片开阔谷地」、FlameKindling「围炉篝火圈配阿迪朗达克木椅」、Dog「半英亩围栏草坪供狗狗撒欢」、CarPort「可停三辆车，冬季有人清雪」；「实用细节」— WashingMachine「洗衣机与烘干机」、FirstAid「急救箱与马桶搋子，都放在一眼找到的地方」、KeyRound「密码锁自助入住，无需交接钥匙」、Phone「手机信号一格，刚好清净」。
+   布局：树皮浅棕背景。2×2 卡片网格（间距 24px），每组为 4 行图标清单（图标置于 40px 奶油米白圆角方块内，文字为 Work Sans 15px）。900px 以下纵向堆叠。
+6. **房态日历与价格明细** — 区块 id='calendar'。眉标「房态与价格」，H2 标题「每一天都明码标价。」左侧为双月日历面板（桌面端并排展示当月与次月，移动端支持左右切换）——每个日期格下方标注当晚房价（Work Sans 12px tabular-nums，周末价以苔藓橄榄加粗），已订区间用铁锈红褐删除线划去并附「已预留」提示，过往日期置灰；先点选入住日、再点选退房日即绘制入住区间；左右箭头翻月。日历下方图例：「周末价 $[NIGHTLY]+30」苔藓橄榄点、「已预留」铁锈红褐删除线、「已选」陶土暖橙填充。右侧为吸顶 PriceBreakdown 卡片：实时更新明细行「3 晚 × $185 — $555」、「清洁费 — $95」、「服务费（12%）— $78」，满 7 晚时才出现优惠行「周租优惠（7 晚及以上）— −$74」，分隔线下方为「总计 — $654」（Bitter 600 34px 陶土暖橙）与「按 6 位房客计算」说明；未选日期时的空状态提示「请在左侧日历挑选日期」并配指向左侧的箭头。明细卡片下方附注：「此处展示的房价、费用与已订时段均为演示示例数据」。
+   布局：奶油米白背景。日历面板占 7 列，落在带 1px 细线亚麻边框、24px 内边距的卡片暖白面板上；价格明细占 4 列并右偏 1 列，距顶部 100px 吸顶。月历为 7 列网格配 1px 细线亚麻网格线，桌面端日期格高 64px。1024px 以下改为上下堆叠，取消明细吸顶。
+7. **入住须知** — 区块 id='rules'。眉标「入住须知」，H2 标题「简明几条约定。」六条规则卡片（图标、主规则一行、补充说明一行）：Clock「下午 4 点入住 / 上午 11 点退房」—「入住当天上午会以短信发送门锁密码。」；Dog「欢迎狗狗：最多两只，不上沙发」—「规矩立在这里，但它们照旧会跳上去，我们也早已看开。」；Volume2「晚 10 点至早 8 点保持安静」—「我们的邻居真是猫头鹰，字面意义上的。」；Cigarette「室内禁止吸烟」—「门廊备有铁皮烟灰缸，仅限户外吸烟。」；Users「最多入住 [SLEEPS] 人，谢绝派对」—「[SLEEPS] 位好友共进晚餐再好不过，六十人的三十岁派对山谷可受不住。」；Trash2「垃圾投进防熊垃圾箱」—「箱盖带有卡扣，黑熊们对垃圾袋很有想法。」
+   布局：树皮浅棕背景。采用 2×3 卡片网格（间距 24px），每张为带 1px 细线亚麻边框、20px 内边距的卡片暖白面板：规则标题 Work Sans 600 16px 原木深棕，补充说明 14px 苔藓橄榄。860px 以下纵向堆叠。
+8. **周边指南** — 区块 id='area'。眉标「周边去处」，H2 标题「四面八方，都在二十分钟车程内。」左侧为 MiniMap（内联 SVG：蜿蜒通向木屋定位针的空谷路、西北侧湖泊轮廓、东南侧小镇路网、东侧虚线步道与指北箭头；使用细线亚麻线条、松针深绿填充与陶土暖橙定位针）。右侧为五个 GuideSpot（地名 Bitter 20px、说明 Work Sans 15px、车程胶囊）：「空谷湖」—「游泳、划独木舟，或者单纯坐在木栈道上发呆。」—「10 分钟」；「蕨类环线步道」—「三英里平缓山径，趁第二杯咖啡前走完刚好。」—「5 分钟」；「髓石杂货铺」—「土鸡蛋、鱼饵、好面包，还有一只脾气古怪的店猫。」—「12 分钟」；「青石小馆」—「全天供应早餐，点不点招牌薯饼是一道难题。」—「18 分钟」；「唐森镇」—「农夫市集摊、精酿酒馆，还有一家你不知怎的会去两次的五金店。」—「20 分钟」。
+   布局：奶油米白背景。地图占 5 列落在卡片暖白上；周边点位占 6 列右偏 1 列，以列表呈现并用发丝线分隔。900px 以下上下堆叠，地图居前。
+9. **预订申请表单** — 区块 id='book'。眉标「提交预订」，H2 标题「申请你的入住日期。」单张卡片暖白面板内含：同步自日历的日期展示行（「周五 3 日 – 周一 6 日」或带跳转至 #calendar 链接的「前往日历选择日期」）；1–[SLEEPS] 人数步进器 GuestsStepper；姓名输入框；邮箱输入框；备注文本域（占位提示「还有什么需要告诉我们的——带狗、带娃还是晚间聚餐计划？」）；主按钮「发送预订申请」；底部说明「此处不会产生任何扣款——本演示仅将申请保存在你的浏览器中，正式页面会将其以邮件发送给房东。」提交通过（需选定日期、姓名与有效邮箱）后切换为 RequestCard：「申请已提交」勾选圆圈（苔藓橄榄色描边绘制）、逐字键入显现「预订编号 [HH-4021]」、摘要行（日期 · 人数 · 估算总价）、「我们通常在一天内回复——多数时候不到一小时」以及返回预填表单的「修改申请」按钮。全部状态持久化于 localStorage。
+   布局：奶油米白背景配顶部树皮浅棕色带。面板最大宽度 640px、内边距 32px、1px 细线亚麻边框。RequestCard 以 320ms 滑动切换入场。480px 以下内边距缩至 20px。
+10. **常见问题与页脚** — 常见问题：页脚上方排布五条紧凑手风琴问答：「通往木屋的路会清雪吗？」—「会的——空谷路由镇里清雪，屋前车道由我们负责，上午 9 点前清理完毕。」；「需要四驱车吗？」—「车道是碎石路面，平常任何车型都能开；遇上暴风雪另当别论，届时我们会提前告知。」；「Wi-Fi 够远程办公吗？」—「开视频会议没问题，批量下载整张互联网就不行了。毕竟是卫星网络，天气也会有脾气。」；「可以提前入住吗？」—「只要前后房态允许，下午 1 点免费提前入住，当天上午发消息确认即可。」；「退订政策怎么算？」—「入住前 14 天全额退款，7 天内退还一半——演示页把话说在前面，免得你到处猜测。」页脚（松针深绿背景）：字标、「独栋木屋 · [REGION]」、hello@ + emailDomain、锚点链接「木屋设施 / 房态日历 / 入住须知 / 周边指南 / 立即预订」，以及底部一行「© [BRAND]。房东亲手搭建，房东亲手打扫」。
+   布局：常见问题置于奶油米白底的 720px 容器内；页脚上下内边距 72px、4 列排布，底部声明位于发丝分隔线下方。
 
-## 资源
+## 素材
+- 图像：专为本模板制作的实景摄影（可随模板自由分发）。请用 curl -L -o 逐一下载至 public/images/：https://media.vibefather.ai/assets/eb6490c4-e224-4b05-a360-faec81890dba/hero-cabin.webp → public/images/hero-cabin.webp（首屏、图库 1；object-position 50% 58%；alt「黄昏时分深色树林中亮着暖灯的一栋原木小屋」）；https://media.vibefather.ai/assets/eb6490c4-e224-4b05-a360-faec81890dba/living-fire.webp → public/images/living-fire.webp（图库；alt「点着柴火炉、摆有羊毛沙发与整齐木柴的木屋客厅」）；https://media.vibefather.ai/assets/eb6490c4-e224-4b05-a360-faec81890dba/kitchen-pine.webp → public/images/kitchen-pine.webp（图库；alt「配有松木台面、铸铁锅与燃气灶的木屋厨房」）；https://media.vibefather.ai/assets/eb6490c4-e224-4b05-a360-faec81890dba/loft-bed.webp → public/images/loft-bed.webp（图库；alt「铺有四张带被褥床位的木饰面高低铺卧室」）；https://media.vibefather.ai/assets/eb6490c4-e224-4b05-a360-faec81890dba/porch-morning.webp → public/images/porch-morning.webp（图库；alt「清晨薄雾中摆着两把摇椅的带顶木门廊」）；https://media.vibefather.ai/assets/eb6490c4-e224-4b05-a360-faec81890dba/lake-dock.webp → public/images/lake-dock.webp（图库；alt「黄昏时分伸向平静湖面的木栈道」）。共计六个文件。
+- 图像：在项目根目录编写 ASSETS.md，包含字段为路径、来源 URL、作者、许可证的表格——六张照片各占一行（来源「media.vibefather.ai，专为本模板制作」、作者「VibeFather」、许可证「随本模板分发」），另加 @fontsource/bitter 与 @fontsource-variable/work-sans (OFL-1.1) 及 lucide-react (ISC) 对应行。绝不使用图库网站（Unsplash、Pexels、Pixabay）或含有人物与可读品牌的图片替换这些照片。
+- 图标：仅使用 lucide-react：Flame、FlameKindling、Thermostat、Wifi、Armchair、UtensilsCrossed、Refrigerator、Coffee、Dishwasher、Trees、Dog、CarPort、WashingMachine、FirstAid、KeyRound、Phone、Clock、Volume2、Cigarette、Users、Trash2、CalendarDays、ChevronLeft、ChevronRight、X、Check、ArrowRight、MapPin。统一描边宽度 1.5、尺寸 16–24px、颜色继承。手写 public/favicon.svg：viewBox 0 0 32 32，32×32 圆角 rx 8 的 #2E3B2E 矩形底，内部为卡片暖白（#FDFBF5）小屋图形（三角屋顶 + 方形屋身）配陶土暖橙（#B5652F）小窗圆点。不再绘制其他徽标：木屋名称始终以纯文字排印呈现。
+- 字体：按项目配置说明安装 @fontsource/bitter 与 @fontsource-variable/work-sans 并在 src/fonts.ts 中导入，由 Vite 将 woff2 文件打包进 dist/。
+- 图像：代码绘制元素包括手绘小地图（道路、湖泊、小镇路网、步道、定位针）、价格胶囊、图例圆点、勾选圆圈、日期格状态与 favicon。不再添加其他位图、插画或地图瓦片。
 
-- 图片：为本设计制作的模板照片（可随模板自由再分发）。用 curl -L -o 将每张图片下载到 public/images/：https://media.vibefather.ai/assets/eb6490c4-e224-4b05-a360-faec81890dba/hero-cabin.webp → public/images/hero-cabin.webp（Hero、Gallery 1；object-position 50% 58%；alt 'A timber cabin glowing with warm lights among dark trees at dusk'）；https://media.vibefather.ai/assets/eb6490c4-e224-4b05-a360-faec81890dba/living-fire.webp → public/images/living-fire.webp（Gallery；alt 'A living room with a lit wood stove, wool sofa and stacked firewood'）；https://media.vibefather.ai/assets/eb6490c4-e224-4b05-a360-faec81890dba/kitchen-pine.webp → public/images/kitchen-pine.webp（Gallery；alt 'A kitchen with pine counters, cast iron pans and a gas range'）；https://media.vibefather.ai/assets/eb6490c4-e224-4b05-a360-faec81890dba/loft-bed.webp → public/images/loft-bed.webp（Gallery；alt 'A wood-paneled bunk room with four beds and quilts'）；https://media.vibefather.ai/assets/eb6490c4-e224-4b05-a360-faec81890dba/porch-morning.webp → public/images/porch-morning.webp（Gallery；alt 'A covered porch with two rocking chairs in morning mist'）；https://media.vibefather.ai/assets/eb6490c4-e224-4b05-a360-faec81890dba/lake-dock.webp → public/images/lake-dock.webp（Gallery；alt 'A wooden dock reaching into a still lake at dusk'）。共六个文件。
-- 图片：在项目根目录写入 ASSETS.md，包含一张表格：path、source URL、author、license——每张照片一行（source 为 'media.vibefather.ai, made for this template'，author 为 'VibeFather'，license 为 'Distributed with the template'），另加 @fontsource/bitter 和 @fontsource-variable/work-sans（OFL-1.1）以及 lucide-react（ISC）的行。绝不要用图库网站（Unsplash、Pexels、Pixabay）或含有人物或可辨识品牌的图片替换照片。
-- 图标：仅使用 lucide-react：Flame、FlameKindling、Thermostat、Wifi、Armchair、UtensilsCrossed、Refrigerator、Coffee、Dishwasher、Trees、Dog、CarPort、WashingMachine、FirstAid、KeyRound、Phone、Clock、Volume2、Cigarette、Users、Trash2、CalendarDays、ChevronLeft、ChevronRight、X、Check、ArrowRight、MapPin。描边宽度 1.5，16–24px，颜色继承。public/favicon.svg 手写：viewBox 0 0 32 32，一个 32x32 的 rect rx 8 填充 #2E3B2E，一个 Card（#FDFBF5）房子图形（屋顶三角形 + 正方形）带一个 Clay（#B5652F）窗户圆点。不要其他 logo：物业名称始终以文字排版呈现。
-- 字体：安装 @fontsource/bitter 和 @fontsource-variable/work-sans，并按 Setup 中所述在 src/fonts.ts 中导入它们。Vite 会将 woff2 文件打包进 dist/。
-- 图片：用代码绘制：迷你地图（道路、湖泊、城镇网格、小径、图钉）、价格胶囊标签、图例圆点、对勾圆圈、日期单元格状态和 favicon。不要其他位图，不要插画，不要地图瓦片。
-
-## 不要做
-- 不要后端、不要表单提交、不要向任何 API 发起 fetch：日历选择、明细和预订请求只在浏览器中运行（localStorage）；不收取或发送任何内容，表单中会说明这一点。
-- 这个单页上的所有链接都是锚点（./index.html#cabin、#calendar、#rules、#area、#book）。
-- 一切资源自托管：字体通过 Fontsource，图标用 npm 包或内联 SVG，图片下载到 public/images/。不要 CDN 的 <script> 或 <link> 标签，不要 Google Fonts，不要分析统计。
-- 生产构建：压缩，不要 source map，不要把 src/ 复制进 dist/，用单条命令 npm run build，输出在 dist/ 下且小于 10 MB。
-- 不要真实房源、平台或其徽章；不要含人物、面孔或手的照片；任何画面中不要有可读文字或 logo；湖泊、步道、商店和城镇都保持虚构。
-- 日历以清晰标注的示例数据展示每晚价格和已预订占位；不要任何真实日历的真实日期，页面绝不显示今天的日期（月视图从当前月份开始，但不高亮今天）。
-- 除可选的页脚署名链接外，网站内绝不提及 VibeFather 或任何其他品牌；所有文案都是虚构的美式英语。
-- 在所有地方尊重 prefers-reduced-motion：禁用视差、绘制、数字递增、抖动、打字机效果和滑动；保留颜色/边框悬停效果。
-- 网站必须在 1440x900 桌面端和 390x844 移动端正常工作，控制台零错误；日历和表单仅用键盘即可操作，每个交互元素都有可见的焦点环。
-- 文案保持具体：不要 lorem，不要“nestled retreat”之类的陈词滥调；每个费率、费用、英里和分钟都来自 src/content.ts。
+## 禁忌事项
+- 无后端、无表单提交接口、无任何 API 请求：日历选期、价格明细与预订申请仅存在于浏览器本地（localStorage）；不扣费也不外发任何信息，并在表单中明确说明。
+- 本单页内的全部链接均为页内锚点（./index.html#cabin、#calendar、#rules、#area、#book）。
+- 全部资源自托管：字体通过 Fontsource，图标使用 npm 包或内联 SVG，图片下载至 public/images/。禁用 CDN `<script>` 或 `<link>` 标签、禁用 Google Fonts、禁用统计分析。
+- 生产构建产物须压缩混淆、无 source map、不将 src/ 复制进 dist/，单条命令 npm run build 即可完成，且 dist/ 总大小小于 10 MB。
+- 严禁出现真实房源、第三方短租平台或其徽章；严禁使用含有人物、人脸或手部的照片；任何画面中不得出现可读文字或徽标；湖泊、步道、杂货铺与小镇均保持虚构。
+- 日历展示的每日房价与已订时段均为清晰标注的示例数据；不映射任何真实房源日历，且页面绝不显示「今天」的日期（月视图从当前月起展示，但绝不高亮当日）。
+- 除可选页脚署名链接外，严禁在站点内提及 VibeFather 或任何其他品牌；所有文案均为原创简体中文。
+- 全局遵循 prefers-reduced-motion：禁用视差、描边绘制、数字滚动、逐字键入、错误微颤与滑动过渡，仅保留颜色与边框悬停效果。
+- 站点须在 1440×900 桌面端与 390×844 移动端下零控制台错误运行；日历与表单须完整支持纯键盘操作，每个交互元素均具备清晰的焦点环。
+- 保持文案具体实在：杜绝 lorem 假文与「静谧避世桃源」式陈词滥调；每一项房价、费用、距离与车程均须来自 src/content.ts。
 
 ---
-— Prompt by VibeFather · https://vibefather.ai/t/vacation-rental-booking-page · CC BY-NC 4.0 (non-commercial; commercial use needs a VibeFather Pro license) · Request removal: https://vibefather.ai/takedown
+— 提示词由 VibeFather 提供 · https://vibefather.ai/t/vacation-rental-booking-page · CC BY-NC 4.0（非商业用途；商业用途需 VibeFather Pro 许可） · 申请移除：https://vibefather.ai/takedown

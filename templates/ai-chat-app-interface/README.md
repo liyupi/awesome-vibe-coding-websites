@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/ai-chat-app-interface?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/ai-chat-app-interface/ca0c25ff-0d88-41a6-b94a-dc6532205455/webp.e7d7d8e4ba.webp" width="100%" alt="AI Chat App Interface — AI Chat UI with Local History built by MiniMax M4, GLM-5.4, Gemini 4 Neon, Kimi K3.1 Pro and GPT-6 Astra"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/ai-chat-app-interface?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/ai-chat-app-interface?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 AI Chat App Interface is a complete assistant workspace for developers and small teams building an AI product. It opens on a useful, finished conversation with a readable code sample, a comparison table, and a working composer. A deep plum sidebar gives the interface a strong frame, while warm off-white surfaces and coral controls keep the main conversation inviting. The dark theme carries the same palette into a quieter plum-black workspace.
 

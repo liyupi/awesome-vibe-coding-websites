@@ -1,108 +1,109 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
-# 文案撰稿人作品集网站
+# 文案作品集网站
 
-完全按照以下描述构建此网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
+请严格按照以下说明构建此网站。将其中的 [VARIABLES] 替换为你自己的值；其余内容保持不变。
 
 ## 简介
-一个虚构自由撰稿人的作品集，排版本身就是设计。写作样本按类型分组（网站、产品页面、电子邮件、标语、长文），每个样本都包含需求简报、前后对照以及以示例数字呈现的成果；一个语气与风格游乐场，你可以选择一种品牌个性，然后看同一句话以该语气重写；服务项目包含套餐与交付周期；客户评价；新闻通讯注册；以及联系方式。奶油色 #FFF8EC、墨色 #161616，以及像马克笔一样用于关键词的高亮绿 #B8F35C。不使用照片。
+为一位虚构的自由文案撰稿人打造的个人作品集网站，以字体排版本身作为设计语言。按类型归类的写作案例（官网文案、产品页、营销邮件、品牌口号、长篇叙事），每则均附需求简报、修改前后并排对照及示例效果数据；内置「品牌语调实验室」，挑选一种品牌人格即可实时查看同一句话以该口吻改写后的版本；另含服务套餐与交付周期、客户评价、月刊订阅及联系表单。全站仅用奶油白 #FFF8EC、墨黑 #161616，以及如荧光笔般划在关键词背后的荧光绿 #B8F35C。不使用任何照片。
 
-- 受众：小型软件和消费品牌创始人与营销人员，他们需要为网站、产品页面和电子邮件写出更好的文案。
-- 目标：在最初十秒内展示普通文案与优秀文案的差异，然后引导访客前往联系表单或新闻通讯。
-- 语气：平实、精准，略带揶揄。短句。不用关于营销的营销形容词。
+- 受众：希望打磨官网、产品页与邮件表达的小型软件与消费品牌创始人及市场负责人。
+- 目标：在十秒内直观呈现平庸文案与出色文案之间的高下，进而引导访客填写联系表单或订阅月刊。
+- 语调：朴实、精准、略带冷幽默。善用短句，绝不用空洞的营销形容词来吹嘘营销。
 
 ## 技术栈
 - 框架：Vite 6 + React 18 + TypeScript
 - 样式：Tailwind CSS 3.4
-- 库：motion（MIT）、lucide-react（ISC）、@fontsource-variable/fraunces（OFL-1.1）、@fontsource-variable/hanken-grotesk（OFL-1.1）、@fontsource/ibm-plex-mono（OFL-1.1）
-- 构建：`npm run build` → 静态文件输出到 `dist/`。无后端、无服务端代码、无外部 API。
+- 依赖库：motion (MIT)、lucide-react (ISC)、@fontsource-variable/fraunces (OFL-1.1)、@fontsource-variable/hanken-grotesk (OFL-1.1)、@fontsource/ibm-plex-mono (OFL-1.1)
+- 构建：`npm run build` → 静态文件输出至 `dist/`。无后端、无服务端代码、无外部 API。
 - 配置：
-  - vite.config.ts：base 设为 './'，build.sourcemap 设为 false，src/ 中的任何内容都不会被复制到 dist/。
-  - tailwind.config.js：扩展颜色 cream #FFF8EC、edge #EFE6D0、ink #161616、muted #5C5A52、marker #B8F35C；fontFamily 中 display 为 'Fraunces Variable'，sans 为 'Hanken Grotesk Variable'，mono 为 'IBM Plex Mono'。
-  - 高亮标记是内联 span，文字后方带一个倾斜的背景块（SVG path 或带硬停止点的 linear-gradient），颜色为 marker，绝不改变文字颜色。
-  - 所有文案、示例、声音、套餐、引语和表单选项都以带类型的对象形式存放在 src/content.ts 中；组件绝不硬编码文案。
+  - vite.config.ts：设置 base 为 './'、build.sourcemap 为 false，不将 src/ 中的任何文件拷贝至 dist/。
+  - tailwind.config.js：扩展色彩 cream #FFF8EC、edge #EFE6D0、ink #161616、muted #5C5A52、marker #B8F35C；扩展 fontFamily：display 为 'Fraunces Variable'、sans 为 'Hanken Grotesk Variable'、mono 为 'IBM Plex Mono'。
+  - 荧光笔划痕为行内 span，在文字背后以 marker 色呈现略微倾斜的底块（SVG 路径或硬边 linear-gradient），绝不改变文字本身颜色。
+  - 所有文案、案例、语调样本、服务套餐、评价与表单选项均以带类型对象集中存放在 src/content.ts 中；组件内绝不硬编码文案。
 
 ## 变量
-- [BRAND] — 文案撰稿人的名字（默认：“Ada Whitlock”）
-- [CITY] — 城市（默认：“Philadelphia”）
-- [SPECIALTY] — 你撰写的领域（默认：“websites, product pages and email”）
-- [CREDIT] — 在页脚保留一个指向 https://vibefather.ai/t/copywriter-portfolio-website 的小链接“Template by VibeFather”（默认：是；删除此行即可移除）
+- [BRAND] — 文案撰稿人姓名（默认值：「林清语」）
+- [CITY] — 城市（默认值：「费城」）
+- [SPECIALTY] — 擅长领域（默认值：「官网文案、产品页与营销邮件」）
+- [CREDIT] — 在页脚保留一个指向 https://vibefather.ai/t/copywriter-portfolio-website 的小号「Template by VibeFather」链接（默认：是；删除此行即可移除）
 
-“页面与区块”下的文案是按默认值撰写的。如果你的取值不同，请为它们重写每一个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块作为键，以便之后无需改动组件即可替换内容。
+「页面与区块」中的文案均按默认值编写。如果你的变量值不同，请按相同长度、语调和结构重写每一处标题、段落、标签与图像说明。布局、配色、排版与动效保持原样。
+请将所有文案、图像路径和链接集中在同一个内容文件（例如 `src/content.ts`）中并按区块索引，以便后续替换内容时无需修改组件。
 
-## 设计
-### 颜色
-- 奶油色（cream）`#FFF8EC` — 页面底色
-- 边缘色（edge）`#EFE6D0` — 面板之前、分隔线、卡片边缘
-- 墨色（ink）`#161616` — 文本、按钮、深色色带
-- 柔和色（muted）`#5C5A52` — 奶油色和边缘色上的次要文本
-- 标记色（marker）`#B8F35C` — 唯一强调色：关键词后的荧光笔笔触、结果标签、墨色上的链接；始终位于墨色文本之后
+## 设计规范
+### 色彩
+- 奶油白（cream）`#FFF8EC` — 页面主底色
+- 纸边米（edge）`#EFE6D0` — 修改前面板、分割线、卡片边框
+- 墨黑（ink）`#161616` — 文本、按钮、深色区块底色
+- 柔灰（muted）`#5C5A52` — 奶油白与纸边米底色上的次级文本
+- 荧光笔绿（marker）`#B8F35C` — 唯一强调色：关键词背后的荧光划痕、成效标签、深色底上的链接；始终垫在 ink 文本之后
 
-### 字体排印
-- 展示 / 标题和引文：Fraunces Variable（OFL），字重 600/900
-- 正文 / UI：Hanken Grotesk Variable（OFL），字重 400/500/600
-- 等宽 / 简报、标签、数字：IBM Plex Mono（OFL），字重 400/500
+### 排版
+- 展示标题与引文：Fraunces Variable (OFL)，字重 600/900
+- 正文与界面：Hanken Grotesk Variable (OFL)，字重 400/500/600
+- 等宽字体 / 简报、标签、数字：IBM Plex Mono (OFL)，字重 400/500
 
 ### 布局与动效
-- 间距：区块内边距桌面端 py-24 / 移动端 py-16；容器 max-w-[1160px] px-6；卡片 p-6 至 p-8；8px 节奏。
-- 圆角：卡片 6px；按钮胶囊形（rounded-full）；标签胶囊形；copy-deck 卡片 10px。
-- 动效：滚动显现：区块淡入上移 20px，历时 450ms，仅一次（Motion whileInView）；内容默认可见。
-- 动效：Hero：标题出现后，标记笔触在 600ms 内从左向右生长；copy-deck 卡片的 'after' 行以每字符 60ms 的速度打字一次，然后结果标签弹出。
-- 动效：示例筛选：离开的卡片淡出 150ms，进入的卡片淡入上移 250ms，错开 40ms。
-- 动效：语气游乐场：切换声音时句子交叉淡入淡出 200ms，并滑动当前人格标签的下划线。
-- 动效：prefers-reduced-motion：无显现、打字或笔触动画；所有内容一次性以最终状态显示。
-- 图像：无照片、无插图。页面由字体、代码绘制的 copy-deck 卡片、超大引号和荧光笔笔触承载。仅使用平面奶油色、墨色和荧光绿；除 1px 边缘线外，无渐变、阴影或纹理。
+- 间距：区块内边距桌面端 py-24 / 移动端 py-16；容器 max-w-[1160px] px-6；卡片内边距 p-6 至 p-8；8px 节奏网格。
+- 圆角：卡片 6px；按钮全圆角胶囊（rounded-full）；筛选芯片胶囊形；文案样稿卡 10px。
+- 动效：滚动显现：各区块在 450ms 内上浮 20px 淡入，仅触发一次（Motion whileInView）；内容默认可见。
+- 动效：首屏：主标题出现后延迟 600ms，荧光划痕自左向右生长；右侧文案样稿卡的「修改后」句以每字符 60ms 逐字键入一次，随后成效标签弹出。
+- 动效：案例筛选：离场卡片 150ms 淡出，入场卡片 250ms 上浮淡入并错峰 40ms。
+- 动效：语调实验室：切换品牌人格时，改写句 200ms 交叉淡入淡出，同时激活胶囊的下划线平滑滑动。
+- 动效：遵循 prefers-reduced-motion：取消显现、打字与划痕生长动画，所有元素立即呈现最终状态。
+- 图像与视觉：无照片、无插画。整页完全依靠字体排版、代码绘制的文案样稿卡、巨幅引号与荧光笔划痕撑起视觉。仅采用平涂奶油白、墨黑与荧光绿；除 1px 细边线外，无渐变、投影或材质纹理。
 
 ## 页面与区块
-### 首页（`index.html`）
-1. **站点页眉** — 左侧：字标 [BRAND]，使用 Fraunces 900 22px 墨色，姓氏后方带马克笔笔触。中间导航：Samples（→ #samples）、Tone playground（→ #playground）、Services（→ #services）、Contact（→ #contact），Hanken Grotesk 500 14px 柔和色，悬停时变为墨色。右侧：胶囊按钮 'Work with me'（墨色填充、奶油色文字 → #contact）。
-   布局：粘性 64px 栏，背景为 cream/95，带背景模糊和 1px 底部细线 ink/10；内部 max-w-[1160px]。移动端：字标和 lucide 菜单按钮在 390px 宽度下保持在同一行；菜单打开全屏奶油色抽屉，链接纵向堆叠。
-   动效：链接悬停时获得马克笔笔触，150ms；抽屉淡入 200ms。
-2. **首屏 — 文字即设计** — 左侧：眉题 IBM Plex Mono 500 12px 大写、字距最宽、柔和色 'FREELANCE COPYWRITER · [CITY]'。H1 使用 Fraunces 900，字号 clamp(52px, 7vw, 108px)，墨色，行高 0.95：'I write the words that do the selling.' — 其中 'words' 和 'selling' 后方带马克笔笔触。段落 19px 柔和色 max-w-[42ch]：'I'm [BRAND]. I write [SPECIALTY] for brands that would rather sound like a person than a brochure.' 按钮：'See the before and after'（墨色胶囊、奶油色文字 → #samples）和 'Try the tone playground'（墨色描边胶囊 → #playground）。右侧：一张用代码绘制的文案卡，白色背景，10px 圆角，1px 边缘边框：头部行含等宽字体 'HOMEPAGE HERO · V3' 和绿色标签 'FINAL'；'Before' 区块位于 edge 色上，文字为 'Unlock the power of effortless financial management for your business'，以柔和色加删除线；'After' 区块使用 Fraunces 600 28px 墨色，内容为 'Your books, done by Friday.'，其中 'done by Friday' 后方带马克笔笔触；页边注为等宽字体 '−9 words. +1 reason to care.'；结果标签为马克笔底色、墨色文字 '+31% trial starts (sample)'。
-   布局：lg:grid-cols-[52%_48%] gap-12 items-center，min-h-[calc(100vh-64px)]，py-14。卡片旋转 −1deg，后方有一张偏移 12px 的第二张纸（edge 色）。卡片左上角后方有一个 240px 的 Fraunces 900 引号，马克笔色。移动端：先文字，后卡片，卡片正放、全宽。
-   动效：标题淡入上移 500ms，马克笔笔触生长 600ms，'After' 行打字机效果一次，标签弹入 250ms。
-3. **客户行** — 一行：等宽标签 'SELECTED CLIENTS' 和名称 Tallyhouse、Fieldwork、Driftwood Coffee、Pedal Post、Harrow & Sons，使用 Fraunces 600 20px ink/70，之间以小马克笔圆点分隔。
-   布局：py-10，上下各 1px 细线 ink/10；移动端名称换行。
+### 首页 (`index.html`)
+1. **站点顶栏** — 左侧：Fraunces 900 22px ink 字标 [BRAND]，名字后半段衬一道荧光划痕。中间导航：作品案例（→ #samples）、语调实验室（→ #playground）、服务方案（→ #services）、联系合作（→ #contact），Hanken Grotesk 500 14px muted，悬停变 ink。右侧：胶囊按钮「合作洽谈」（ink 填充，cream 文字 → #contact）。
+   布局：吸顶 64px 顶栏（cream/95 配背景模糊与 1px ink/10 底线）；内容器 max-w-[1160px]。移动端：390px 宽度下字标与 lucide 菜单按钮保持同一行；点击展开全屏 cream 纵向链接抽屉。
+   动效：链接悬停时 150ms 浮现荧光划痕；抽屉 200ms 淡入。
+2. **首屏 — 文字本身即设计** — 左侧：眉标 IBM Plex Mono 500 12px 大写宽字距 muted「自由文案撰稿人 · [CITY]」。H1 Fraunces 900 字号 clamp(52px, 7vw, 108px)，ink 色，行高 0.95：「我写下真正促成成交的字句。」——在「字句」与「成交」背后划上荧光笔迹。简介 19px muted max-w-[42ch]：「我是 [BRAND]。我专注撰写 [SPECIALTY]，服务那些宁愿像活人一样说话、也不愿像宣传册般套话连篇的品牌。」按钮：「查看前后对比」（ink 胶囊，cream 文字 → #samples）与「试用语调实验室」（ink 描边胶囊 → #playground）。右侧：纯白代码绘制文案样稿卡，10px 圆角配 1px edge 边框：顶栏含等宽字「首页首屏 · V3」与荧光绿芯片「定稿」；edge 底色的「修改前」区块写着被 muted 删除线划掉的「为您的企业解锁轻松财务管理的无限可能」；「修改后」区块以 Fraunces 600 28px ink 呈现「你的账目，周五前全搞定。」，并在「周五前全搞定」后衬荧光划痕；页边等宽批注「少 9 个字，多 1 个在意它的理由。」；底角 marker 色成效标签配 ink 文字「试用注册 +31%（示例）」。
+   布局：lg:grid-cols-[52%_48%] gap-12 items-center，min-h-[calc(100vh-64px)]，py-14。样稿卡逆时针微倾 −1deg，背后垫一张偏移 12px 的 edge 色副纸页，左上角背后衬一枚 240px Fraunces 900 marker 色巨幅引号。移动端：文字在上，样稿卡扶正后全宽居下。
+   动效：标题 500ms 上浮淡入，荧光划痕 600ms 生长，「修改后」句单次逐字键入，随后成效芯片 250ms 弹出。
+3. **合作品牌栏** — 单行排布：等宽标签「部分合作客户」，依次列出 Tallyhouse、Fieldwork、Driftwood Coffee、Pedal Post、Harrow & Sons（中文可对应译为「算盘屋、田野协作、浮木咖啡、踏板急送、哈罗五金」或保留虚构品牌名），采用 Fraunces 600 20px ink/70，中间以小号 marker 圆点分隔。
+   布局：py-10，上下各一条 1px ink/10 极细线；移动端自动换行。
    动效：无。
-4. **写作样本 — 前后对比** — id="samples"。H2 Fraunces 900 56px 'Same brief. Different words.' 筛选标签：All、Websites、Product pages、Email、Taglines、Long-form。样本卡片，每张包含：等宽行 'BRIEF' 和简报；两列标题 'Before' 和 'After'；以及一行结果标签，附等宽注释 'Sample numbers'。数据来自 content.ts — Websites：简报 'Homepage headline for Tallyhouse, a bookkeeping app for freelancers'；before 'Unlock the power of effortless financial management for your business'；after 'Your books, done by Friday.'；结果 '+31% trial starts'、'−12% bounce'。Websites：简报 'Pricing page intro for Fieldwork, a project tracker'；before 'Flexible pricing plans designed to scale with your team's needs'；after 'Pay for the people who log in. Nobody else.'；结果 '+9% plan upgrades'。Product pages：简报 'Product page for the Fieldwork standing desk'；before 'Ergonomic solutions for the modern workspace'；after 'A desk that remembers you like to stand at 2pm.'；结果 '+18% add-to-cart'、'Returns −6%'。Email：简报 'Win-back email for Driftwood Coffee subscriptions'；before 'We miss you! Come back and get 20% off!!!'；after 'Your grinder misses the good stuff. Here's 20% off your next bag.'；结果 '41% opens'、'9% orders'。Taglines：简报 'Tagline for Pedal Post, a same-day bike courier'；before 'Fast. Reliable. Professional.'；after 'There by lunch, sweat included.'；结果 'Used in 3 campaigns'。Long-form：简报 'About page for Harrow & Sons, a family hardware store'；before 'We are a family-owned business committed to excellence and customer satisfaction'；after 'Three generations of telling people the truth about their plumbing.'；结果 'Avg. time on page 3:40'。
-   布局：卡片白色背景，1px 边缘边框，6px 圆角，p-6，grid lg:grid-cols-2 gap-6；每张卡片内 before 和 after 列为 lg:grid-cols-2，带 1px 分隔线；before 文字位于 edge 色上、柔和色、带删除线，after 文字使用 Fraunces 600 26px 墨色，关键短语带马克笔笔触；结果标签为马克笔底色，墨色等宽 13px 文字。
-   动效：筛选动画如动效部分所述；卡片淡入上移，交错 60ms。
-5. **语气 playground** — id="playground"。墨色色带，奶油色文字。H2 'One sentence, six voices.' 左侧：待改写的句子，Fraunces 600 32px 奶油色：'Our new app helps you save money without thinking about it.' 其下是三个等宽选项的句子选择器：'Savings app'、'Standing desk'、'Coffee club'。个性标签：Warm、Wry、Direct、Playful、Premium、Plain。右侧：奶油色结果卡，改写后的句子使用 Fraunces 900 clamp(28px, 3vw, 44px) 墨色，一行等宽文字标明语气，一行注释说明该语气的作用，以及按钮 'Copy this line'（lucide copy 图标），点击将句子写入剪贴板并显示 'Copied' 2 秒。默认句子的改写 — Warm：'Put a little aside each week and watch it add up, gently.'；Wry：'Saving money, minus the spreadsheet you'll abandon in March.'；Direct：'It moves spare change into savings. You don't have to do anything.'；Playful：'Your loose change, finally doing something with its life.'；Premium：'Quiet, considered saving, handled with care.'；Plain：'The app saves small amounts for you automatically.' 语气注释 — Warm：'Speaks to one person and never rushes.'；Wry：'Adds one joke. Never two.'；Direct：'Says what happens, then stops.'；Playful：'Gives the product a personality.'；Premium：'Fewer words, slower pace.'；Plain：'The shortest sentence that is still true.' content.ts 保存了另外两个句子在相同语气下的完整 3 × 6 集合。
-   布局：色带内 lg:grid-cols-2 gap-12 py-20；标签在一行内换行排列，激活标签为马克笔文字加墨色填充；结果卡 p-8，6px 圆角。
-   动效：切换语气或句子时结果交叉淡入 200ms。
-6. **服务与套餐** — id="services"。H2 'Three ways to work with me.' 三张卡片：'Website copy — from $2,400 · 2 to 3 weeks'，条目 'Sitemap and message hierarchy'、'Every page, written and revised once'、'Handover notes for your designer'；'Product pages — from $900 per page · 1 week'，条目 'One page, one job'、'Headlines, body and FAQ'、'Two rounds of edits'；'Email sequences — from $1,200 · 10 days'，条目 'Up to five emails'、'Subject line options for each'、'A plain-text version included'。卡片下方一行柔和色 15px：'Fixed quotes before we start. No hourly billing.'
-   布局：grid md:grid-cols-3 gap-6；价格使用 Fraunces 900 32px 墨色；中间卡片墨色填充、奶油色文字、马克笔项目符号。
-   动效：卡片淡入上移，交错 80ms。
-7. **客户评价** — H2 'What clients say.' 三条评价，Fraunces 600 24px 墨色，带马克笔开引号：'“The homepage paid for itself in a month. I stopped explaining what we do on calls.”' — Priya Raman，创始人，Tallyhouse；'“She deleted half my copy and it suddenly made sense.”' — Jonas Feld，产品负责人，Fieldwork；'“People reply to our emails now. To a coffee shop.”' — Marisol Vega，店主，Driftwood Coffee。
-   布局：grid md:grid-cols-3 gap-8；姓名使用等宽 13px 柔和色。
-   动效：评价淡入上移，交错 90ms。
-8. **新闻通讯与联系** — id="contact"。左侧：H2 'One email a month.'；柔和色行：'I take one real sentence from the wild, rewrite it, and explain why. No links to buy anything.' 一个邮箱输入框和按钮 'Sign up'（墨色填充）。需要有效邮箱；错误内联显示。成功时：'You're on the list. This is a sample form, so nothing was sent.' 右侧：H2 'Tell me what you need writing.'；表单包含 Name、Email、'What is it?' 复选框（Website、Product pages、Email、Not sure yet）、'Budget' 单选胶囊（Under $2,000 / $2,000–5,000 / $5,000+ / Not sure yet）、'A few lines about the project' 文本域和 'Send'（墨色填充）。Name、有效邮箱、至少一个 'What is it?' 以及 20+ 字符的消息为必填；错误在字段下方的注释中内联显示。成功时：'Thanks, <name>. This is a sample form, so nothing was sent.'
-   布局：lg:grid-cols-2 gap-12；输入框 1px ink/25 边框，6px 圆角，奶油色背景，2px 墨色聚焦环；桌面端新闻通讯字段共享一行。
-   动效：列淡入上移，交错 90ms；成功消息淡入 200ms。
-9. **页脚（Footer）** — 文字标识 [BRAND]，重复导航，13px 弱化小字：'Copywriting for [SPECIALTY] · [CITY]' 和 'Clients, results and quotes on this site are invented sample content.'，外加 [CREDIT]。
-   布局：Grid md:grid-cols-3 gap-8 py-12，顶部带 1px 细线 ink/10。
+4. **写作案例 — 修改前后对照** — id="samples"。H2 Fraunces 900 56px「同一份需求，截然不同的字句。」筛选芯片：全部、官网文案、产品页、营销邮件、品牌口号、长篇叙事。每张案例卡包含：等宽标头「需求简报」与简报内容；「修改前」与「修改后」双栏；底部成效芯片行配等宽标注「示例数据」。数据均来自 content.ts —— 官网文案：简报「自由职业者记账应用算盘屋（Tallyhouse）首页主标题」；修改前「为您的企业解锁轻松财务管理的无限可能」；修改后「你的账目，周五前全搞定。」；成效「试用注册 +31%」、「跳出率 −12%」。官网文案：简报「项目追踪工具田野协作（Fieldwork）定价页导语」；修改前「灵活的定价方案，专为伴随团队需求扩展而设计」；修改后「只为登录使用的人付费，其余人一分不收。」；成效「方案升级 +9%」。产品页：简报「田野协作升降桌产品页」；修改前「面向现代办公空间的人体工学解决方案」；修改后「一张记得你下午两点想站着办公的桌子。」；成效「加购率 +18%」、「退货率 −6%」。营销邮件：简报「浮木咖啡（Driftwood Coffee）订阅召回邮件」；修改前「好想你！快回来立享八折优惠！！！」；修改后「你的磨豆机想念好豆子了。下一袋给你八折。」；成效「打开率 41%」、「下单率 9%」。品牌口号：简报「同城自行车急送踏板急送（Pedal Post）品牌口号」；修改前「快捷、可靠、专业。」；修改后「午饭前送到，附赠一路汗水。」；成效「用于 3 轮推广战役」。长篇叙事：简报「家族五金店哈罗父子（Harrow & Sons）关于我们页面」；修改前「我们是一家致力于卓越品质与客户满意的家族企业」；修改后「祖孙三代，只对顾客说自家水管的实话。」；成效「页面平均停留 3:40」。
+   布局：纯白卡片配 1px edge 边框与 6px 圆角，p-6，grid lg:grid-cols-2 gap-6；卡片内前后两栏采用 lg:grid-cols-2 配 1px 分隔线；「修改前」文案落于 edge 底面呈 muted 删除线，「修改后」文案为 Fraunces 600 26px ink 且核心短语衬荧光划痕；成效芯片为 marker 底配 ink mono 13px 文字。
+   动效：筛选切换按动效规范执行；卡片错峰 60ms 上浮淡入。
+5. **品牌语调实验室** — id="playground"。ink 深色通栏，cream 文字。H2「一句话，六种腔调。」左侧：待改写原句以 Fraunces 600 32px cream 展示：「我们的新应用帮你在不知不觉中存下钱。」下方为三选一等宽句源切换：「存钱应用」、「升降桌」、「咖啡俱乐部」。品牌人格胶囊：温和、冷幽默、直白、俏皮、高级、朴素。右侧：cream 底色结果卡，改写句以 Fraunces 900 clamp(28px, 3vw, 44px) ink 呈现，配等宽语调名、一句拆解该语调手法的短注，以及「复制这句」按钮（lucide copy 图标），点击写入剪贴板并在 2 秒内显示「已复制」。默认句的六种改写 —— 温和：「每周顺手拨出一点，看它安安静静攒起来。」；冷幽默：「照样存下钱，省掉那张你三月就会弃坑的表格。」；直白：「自动把零钱转进储蓄账户，你什么都不用做。」；俏皮：「你兜里的零钱，终于开始干点正事了。」；高级：「不动声色，细致妥帖地为你积蓄。」；朴素：「这款应用会自动为你存下小额资金。」语调批注 —— 温和：「只对一个人说话，绝不催促。」；冷幽默：「只加一个包袱，绝不贪多。」；直白：「把发生的事说清，随即打住。」；俏皮：「让产品长出鲜明性格。」；高级：「更少的字，更缓的节奏。」；朴素：「依然准确的最短句子。」content.ts 完整收录另外两个句源的同款 3 × 6 全量改写。
+   布局：深色区块内采用 lg:grid-cols-2 gap-12 py-20；人格胶囊单行自动换行，激活态为 ink 填充配 marker 文字；结果卡 p-8、6px 圆角。
+   动效：切换语调或句源时，结果句 200ms 交叉淡入淡出。
+6. **服务与套餐** — id="services"。H2「三种合作方式。」三张服务卡：「官网整站文案 — $2,400 起 · 2 至 3 周」，包含条目「站点结构与信息层级规划」、「全站逐页撰写并含一轮修订」、「面向设计师的交付批注」；「产品页专项 — 每页 $900 起 · 1 周」，包含条目「一页只干好一件事」、「主标题、正文与常见问答」、「两轮精修打磨」；「邮件序列 — $1,200 起 · 10 天」，包含条目「最多五封连贯邮件」、「每封附多版主题行备选」、「同步提供纯文本版本」。卡片下方一行 muted 15px 说明：「开工前一口价报价，绝不按小时计费。」
+   布局：grid md:grid-cols-3 gap-6；价格以 Fraunces 900 32px ink 呈现；中间卡片采用 ink 实色填充配 cream 文字与 marker 圆点标记。
+   动效：卡片错峰 80ms 上浮淡入。
+7. **客户评价** — H2「听听客户怎么说。」三段 Fraunces 600 24px ink 引文，段首配 marker 色开引号：「『首页上线一个月就回本了。我终于不用在电话里一遍遍解释我们是做什么的。』」—— 普丽娅·拉曼（Priya Raman），算盘屋创始人；「『她删掉了我一半文案，整页反而一下子说清楚了。』」—— 乔纳斯·费尔德（Jonas Feld），田野协作产品负责人；「『现在居然有人会回我们的邮件——回一家咖啡店的邮件。』」—— 马里索尔·维加（Marisol Vega），浮木咖啡主理人。
+   布局：grid md:grid-cols-3 gap-8；署名使用 mono 13px muted。
+   动效：评价错峰 90ms 上浮淡入。
+8. **月刊订阅与联系表单** — id="contact"。左侧：H2「每月一封邮件。」；muted 副文：「我从真实世界里挑一句现成文案，重写它，再拆解原因。里面没有任何推销链接。」配邮箱输入框与「订阅」按钮（ink 填充）。须填写有效邮箱，错误提示就地内联显示。提交成功显示：「已加入列表。此为示例表单，并未实际发送任何数据。」右侧：H2「说说你需要写什么。」；表单包含姓名、邮箱、「需要撰写什么？」多选框（官网文案、产品页、营销邮件、还没想好）、「预算范围」单选胶囊（$2,000 以下 / $2,000–5,000 / $5,000 以上 / 暂不确定）、「简单聊聊你的项目」多行文本域与「发送」按钮（ink 填充）。姓名、有效邮箱、至少勾选一项需求以及不少于 20 字符的说明为必填项，校验错误以内联提示显示在字段下方。提交成功显示：「谢谢你，<name>。此为示例表单，并未实际发送任何数据。」
+   布局：lg:grid-cols-2 gap-12；输入框采用 1px ink/25 边框、6px 圆角、cream 背景与 2px ink 聚焦环；桌面端月刊输入框与按钮同排展示。
+   动效：左右两列错峰 90ms 上浮淡入；成功提示 200ms 淡入。
+9. **页脚** — 字标 [BRAND]、复用主导航、小字 13px muted：「专注 [SPECIALTY] · [CITY]」与「本站展示的客户、数据与评价均为虚构示例内容。」以及 [CREDIT]。
+   布局：Grid md:grid-cols-3 gap-8 py-12，顶部配 1px ink/10 极细线。
    动效：无。
 
-## 资产
-- 图片：无。没有照片或插图：文案卡片、引号、标记笔画和圆点均使用 HTML、CSS 和内联 SVG 以代码绘制。
-- 图标：lucide-react npm 包（ISC）：menu、x、copy、check、arrowRight、arrowDown。不使用其他图标集，任何地方都不使用品牌标志。
-- 字体：Fontsource 包（OFL-1.1）：@fontsource-variable/fraunces、@fontsource-variable/hanken-grotesk 和 @fontsource/ibm-plex-mono，在 main.tsx 中导入。不使用字体 CDN 链接。
+## 素材
+- image：无。不使用任何照片或插画：文案样稿卡、巨幅引号、荧光划痕与圆点均由 HTML、CSS 与内联 SVG 代码绘制。
+- icon：lucide-react npm 包（ISC 协议）：menu、x、copy、check、arrowRight、arrowDown。不使用其他图标库，全站不放商业品牌 Logo。
+- font：Fontsource 包（OFL-1.1 协议）：@fontsource-variable/fraunces、@fontsource-variable/hanken-grotesk 与 @fontsource/ibm-plex-mono，在 main.tsx 中导入。严禁外部字体 CDN 链接。
 
-## 不要做
-- 无后端：没有服务器代码、API 路由、数据库、认证，也没有任何会提交到某处的表单。newsletter 和 contact 表单是本地示例，会在其确认信息中说明这一点。
-- 客户、成果、引语和人物均为虚构的示例内容；不得使用真实品牌、活动或口号，成果中始终带有 'sample' 一词。
-- 不使用照片、图库图片或插画；页面由字体和代码绘制的元素承载。
-- 不使用渐变、阴影、玻璃效果、emoji 或发光元素；仅使用扁平的奶油色（cream）、墨色（ink）和马克笔色（marker），并配以 1px 细线。
-- 荧光绿始终是墨色文字背后的描边或色块，绝不作为奶油色背景上小号文字的颜色。
-- 一切自托管：字体通过 Fontsource 包引入，不使用 CDN script 或 link 标签，不使用 Google Fonts，不使用分析工具。
-- Vite base 设为 './'，使用相对资源路径；内部链接是 index.html 上的锚点（#samples、#contact），绝不使用裸目录。
-- 生产构建需压缩，且不生成 source map；dist/ 小于 20 MB。
-- prefers-reduced-motion：无显现、打字或描边动画；所有文字一次性以其最终状态显示。绝不在等待进入视口触发器时用 clip-path 或零不透明度隐藏整个元素。
-- Tailwind 不透明度工具类使用默认刻度（例如 /10、/70、/95）；自定义档位写成任意值。
-- 不做 SEO 工作：一个包含 [BRAND] 的普通 <title> 和一个 favicon 就足够了；不要 meta 描述、Open Graph 标签、JSON-LD 或站点地图。
-- 不从任何参考网站复制代码、文案或字体；模板名称、slug、文案或 alt 文本中不得出现品牌名称。
+## 禁忌事项
+- 无后端：不写服务端代码、API 路由、数据库、身份认证或向外部提交的表单。月刊与联系表单均为本地示例，并在确认文案中明确告知。
+- 客户、数据、评价与人物均为虚构示例内容；不得使用任何真实品牌、真实广告战役或既有口号，所有成效数字均须标注「示例」。
+- 不使用照片、图库图片或插画；页面完全依靠字体排版与代码绘制元素撑起表现力。
+- 严禁渐变、投影、毛玻璃、emoji 或发光特效；全站仅采用平涂奶油白、墨黑与荧光绿，配 1px 细线。
+- 荧光笔绿始终作为墨黑文字背后的划痕或标签底色，绝不用作奶油白底面上的小号文字颜色。
+- 所有资源自托管：字体通过 Fontsource 包引入，禁用 CDN script/link 标签、Google Fonts 或统计脚本。
+- Vite 的 base 设为 './' 并使用相对资源路径；站内链接指向 index.html 锚点（#samples、#contact），严禁裸目录链接。
+- 生产构建压缩且不含 source map；dist/ 总大小低于 20 MB。
+- 遵循 prefers-reduced-motion：关闭显现、打字与划痕生长动画，所有文案立即呈现最终状态。严禁以 clip-path 或零透明度隐藏整块内容来等待进入视口触发。
+- Tailwind 透明度工具类遵循默认刻度（例如 /10、/70、/95）；自定义数值须写成任意值形式。
+- 不做繁复 SEO 脚手架：仅保留包含 [BRAND] 的纯文本 <title> 与 favicon 即可；无需 meta description、Open Graph 标签、JSON-LD 或 sitemap。
+- 严禁从任何参考站点复制代码、文案或字体；模板名、slug、文案与 alt 文本中均不得出现真实品牌名。
 
 ---
-— Prompt by VibeFather · https://vibefather.ai/t/copywriter-portfolio-website · CC BY-NC 4.0 (non-commercial; commercial use needs a VibeFather Pro license) · Request removal: https://vibefather.ai/takedown
+— Prompt by VibeFather · https://vibefather.ai/t/copywriter-portfolio-website · CC BY-NC 4.0（非商业用途；商业使用需获得 VibeFather Pro 授权）· 申请移除：https://vibefather.ai/takedown

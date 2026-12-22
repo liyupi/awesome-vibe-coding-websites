@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/venture-capital-angel-fund-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/venture-capital-angel-fund-website/98cffb0c-112c-4062-86fc-98944e4e76a6/webp.9daeec6186.webp" width="100%" alt="Venture Capital Angel Fund Website — Editorial Early-Stage Venture Capital Fund built by MiniMax M4, Gemini 4 Neon and Kimi K3.1 Pro"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/venture-capital-angel-fund-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/venture-capital-angel-fund-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A quiet, high-authority editorial website for an early-stage venture capital fund investing in developer tools, climate infrastructure, and bio-computing. Built in archival rag paper, deep evergreen ink, and brushed brass, pairing cohesive studio photography with a filterable portfolio directory & company thesis modals, founder essay reader, partner profiles, portfolio roles, and pitch-deck submission.
 

@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/daily-tarot-reading-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/daily-tarot-reading-page/fec5a5dc-3797-419f-a4d0-15fa9cf849df/webp.d1f856c693.webp" width="100%" alt="Daily Tarot Reading Page — Mystical Tarot Toy with 3D Card Flips built by Kimi K3.1 Pro and DeepSeek V4.1 Flash"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/daily-tarot-reading-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/daily-tarot-reading-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 Daily Tarot Reading Page is a single-page web toy built around an original six-card symbolic deck. Visitors can shuffle a fanned deck, reveal one daily card or a three-card past, present, and future spread, then read concise upright or reversed interpretations. The daily draw is saved in the browser for the local day, while three-card readings can be explored again. A built-in canvas creates a downloadable reading card without sending content to a service.
 

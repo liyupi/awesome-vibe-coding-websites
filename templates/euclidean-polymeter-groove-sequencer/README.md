@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/euclidean-polymeter-groove-sequencer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/euclidean-polymeter-groove-sequencer/6b816022-3dd8-4c74-b915-2a9efbc6e92f/webp.8468828e67.webp" width="100%" alt="Euclidean Polymeter Groove Sequencer — Tactile Web Audio Euclidean Drum Sequencer built by GPT-6.3 Astra and Gemini 4 Neon"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/euclidean-polymeter-groove-sequencer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/euclidean-polymeter-groove-sequencer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A tactile, zero-latency Scandinavian hardware-inspired Euclidean polymeter groovebox running 100% locally in the browser on Web Audio API. Machined in Anodized Brushed Aluminum, Matte Graphite Faceplate, Braun Signal Orange, and Cyan Oscilloscope Phosphor, it combines a 6-ring Concentric SVG Euclidean Polygon Sequencer (independent Steps N, Hits K, Rotation R, Probability %, Mute/Solo per track) with a 6-voice analog-modeled Web Audio drum & acid-bass engine, real-time HTML5 Canvas stereo oscilloscope, master tape delay & drive saturation, 6 curated rhythmic presets, and one-click offline Standard MIDI (.mid) + JSON pattern export.
 

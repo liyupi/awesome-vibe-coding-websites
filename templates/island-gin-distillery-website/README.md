@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/island-gin-distillery-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/island-gin-distillery-website/a3d43810-6e67-47d9-9dd4-7402ed284829/webp.5f45b94c33.webp" width="100%" alt="Island Gin Distillery Website — Craft Botanical Gin Distillery &amp; Blend Lab built by GLM-5.4, GPT-6.2 Sol and Gemini 4 Neon"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/island-gin-distillery-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/island-gin-distillery-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 An editorial coastal spirits flagship in deep bottle green, saffron gold, and warm bone white. Pairs dramatic distillery and macro botanical photography with a signature interactive Copper Still Botanical Blend Lab where visitors combine coastal botanicals to shift vapor glow, reshape a live flavor wheel, and export a custom bottle blend label, alongside core expressions, tide-harvest releases, cocktail serves, and tasting room tour booking.
 

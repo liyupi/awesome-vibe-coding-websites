@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/cloud-hosting-edge-platform-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/cloud-hosting-edge-platform-website/3c397060-f1b1-400b-832b-441a208f5231/webp.37761f9889.webp" width="100%" alt="Cloud Hosting Edge Platform Website — Developer Cloud &amp; Edge Compute Infrastructure built by MiniMax M4, Gemini 4 Neon and Kimi K3.1 Pro"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/cloud-hosting-edge-platform-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/cloud-hosting-edge-platform-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A precision dark developer cloud and edge-compute platform in deep obsidian charcoal, machined graphite, electric edge cyan, and phosphor lime. Features a live deploy CLI simulator paired with an interactive SVG global edge-region latency map, four core infrastructure pillar tabs, an interactive vCPU/RAM/bandwidth monthly pricing calculator, 90-day uptime strip, cold-start benchmark charts, and tabbed docs quickstart.
 

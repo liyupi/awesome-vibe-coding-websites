@@ -1,140 +1,141 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
-# 复利互动讲解器
+# 复利互动讲解页
 
-完全按照以下描述构建此网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
+严格按照以下说明构建此网站。用你自己的值替换 [VARIABLES]；其余内容保持不变。
 
 ## 简介
-由 [BRAND] 发布的单页交互式讲解页面，向 [AUDIENCE] 教授复利。首屏是一个可用的计算器：月度存款、年利率和年数的滑块驱动一幅大型手绘风格的 SVG 堆叠面积图（存款 vs. 利息）和一个动画最终余额计数器。其下方是滚动叙事章节，配有粘性图表，逐步解释复利；一个“从 [START_AGES] 开始”的场景比较两位储蓄者；一个通胀开关用今天的货币重新表述每一个数字；还有一个公式角落展示数学计算及实时数值。每个数字都是有标注的假设；页面从不提供建议。
+由 [BRAND] 发布的单页互动科普讲解页，面向 [AUDIENCE] 直观阐释复利原理。首屏本身就是一台实时运转的计算器：拖动每月定投、年化收益率与投资年限滑块，即可实时驱动一幅手写 SVG 堆叠面积图（本金投入 vs. 复利收益）与动态跳动的最终余额计数器。向下滚动，吸顶图表配合滚动叙事章节逐步拆解复利机制；「[START_AGES] 岁起步」场景直观对比两位储蓄者；通胀开关可将全页所有金额一键折算为「今日购买力」；公式角落则用当前实时数值完整展示底层数学推导。全页每个数字均标明为假设示例，绝不提供任何理财建议。
 
-- 受众：[AUDIENCE]：好奇的初学者，他们听说过“尽早开始”但从未见过原因；以及教师和写作者，他们想链接到一个清晰、可玩的解释。
-- 目标：读者在落地后五秒内拖动一个滑块，理解利息产生的利息使曲线向上弯曲，并在离开时能够用一句话解释为什么早开始十年比多存一点更重要。无需注册，无需线索收集。
-- 语气：平静、温暖且精确，像一篇精心编辑的杂志讲解。短句、具体数字，第二人称仅用于描述图表显示的内容（“你的存款”、“你的余额”），绝不告诉读者该做什么。不炒作、不制造紧迫感、不出现“保证”、不出现“你应该”。
+- 目标受众：[AUDIENCE]——听过「越早开始越好」却从未亲眼见过背后曲线的好奇初学者，以及希望分享清晰可交互讲解页的教师与专栏作者。
+- 目标：让读者在打开页面五秒内忍不住拖动滑块，直观领悟「利滚利」如何令曲线向上弯折，并在离开时能用一句话讲清：为何早开始十年远比多存一点钱更关键。无注册弹窗、无留资表单。
+- 语气风格：平和、温暖而精准，如同精雕细琢的杂志深度科普。短句为主、数字具象，仅在描述图表内容时使用第二人称（「你的投入」、「你的余额」），绝不对读者发号施令。杜绝浮夸、焦虑营销，严禁出现「保证收益」或「你应该」类表述。
 
 ## 技术栈
 - 框架：Vite 5 + React 18 + TypeScript
 - 样式：Tailwind CSS 3.4
-- 库：react、react-dom 18（MIT）、vite 5、@vitejs/plugin-react（MIT）、typescript 5（Apache-2.0）、tailwindcss 3.4、postcss、autoprefixer（MIT）、motion（motion.dev，从 motion/react 导入）（MIT）、d3-shape（area、line、curveMonotoneX）（ISC）、d3-scale（scaleLinear）（ISC）、lucide-react（ISC）、@fontsource-variable/fraunces（OFL-1.1 字体，MIT 包）、@fontsource-variable/public-sans（OFL-1.1 字体，MIT 包）、@fontsource/ibm-plex-mono（OFL-1.1 字体，MIT 包）
-- 构建：`npm run build` → 静态文件输出到 `dist/`。无后端、无服务端代码、无外部 API。
-- 设置：
-  - 用 Vite 的 react-ts 模板搭建脚手架；单页为项目根目录的 index.html，挂载 src/main.tsx。
-  - vite.config.ts：base './'，build.sourcemap false，build.outDir 'dist'。不要将 src/ 复制到 dist/。
+- 依赖库：react、react-dom 18 (MIT)、vite 5、@vitejs/plugin-react (MIT)、typescript 5 (Apache-2.0)、tailwindcss 3.4、postcss、autoprefixer (MIT)、motion（motion.dev，从 motion/react 导入）(MIT)、d3-shape（area, line, curveMonotoneX）(ISC)、d3-scale（scaleLinear）(ISC)、lucide-react (ISC)、@fontsource-variable/fraunces（OFL-1.1 字体，MIT 包）、@fontsource-variable/public-sans（OFL-1.1 字体，MIT 包）、@fontsource/ibm-plex-mono（OFL-1.1 字体，MIT 包）
+- 构建：`npm run build` → 输出静态文件至 `dist/`。无后端、无服务端代码、无外部 API。
+- 项目配置：
+  - 使用 Vite 的 react-ts 模板初始化；项目根目录单一页面 index.html 挂载 src/main.tsx。
+  - vite.config.ts 配置：base './'，build.sourcemap false，build.outDir 'dist'。不要将 src/ 复制进 dist/。
   - package.json 脚本：dev = vite，build = tsc -b && vite build，preview = vite preview。
   - 在 src/main.tsx 中一次性导入字体：'@fontsource-variable/fraunces'、'@fontsource-variable/public-sans'、'@fontsource/ibm-plex-mono/400.css'、'@fontsource/ibm-plex-mono/500.css'。
-  - tailwind.config.ts：用设计中的十六进制色值扩展颜色 paper、paper2、card、ink、muted、rule、slate、green、greenDeep、coral、coralTint、amber；fontFamily display = ['Fraunces Variable', 'Georgia', 'serif']，sans = ['Public Sans Variable', 'system-ui', 'sans-serif']，mono = ['IBM Plex Mono', 'ui-monospace', 'monospace']；maxWidth page = '1240px'。
-  - src/index.css：Tailwind 分层，body 背景为 paper、文字为 ink，所有带 .num 类的元素设置 font-feature-settings 'tnum' 1，自定义 range-input 样式（轨道 4px、rule 颜色，填充部分通过内联设置的 CSS 变量 --fill 显示为 green，22px 圆形滑块为 card 颜色、带 2px ink 边框和柔和阴影，滑块在激活时缩放至 1.1，可见的 2px green 聚焦环）。
-  - 所有文案、变量值、滑块范围、假设默认值和 FAQ 文本都放在一个文件中：src/content.ts。当变量值与默认值不同时，重写该文件中的文案以适配它们；组件只从该文件读取。
-  - src/lib/finance.ts 存放纯函数：simulate({ monthly, ratePct, years, perYear }) 返回每年一行 { year, deposits, interest, balance }，使用逐月模拟，存款在每月末存入，周期月利率 i = (1 + r/n)^(n/12) - 1，其中 n 是每年复利期数（1、4、12 或 365）；toReal(value, inflationPct, year) = value / (1 + inflationPct/100)^year；crossoverYear(rows) = 第一个 interest > deposits 的年份，否则为 null。
-  - src/lib/format.ts：一个 LOCALE 常量 'en-US' 和来自 content.ts 的 CURRENCY 供给单个 Intl.NumberFormat 用于货币（maximumFractionDigits 0）、一个用于轴标签的紧凑格式化器（$100K 风格，notation 'compact'），以及一个保留一位小数的百分比格式化器。页面上的每个数字都经过这些格式化器。
-  - src/state.tsx：一个 React context，持有 monthly、ratePct、years、perYear（默认 12）、inflationOn（默认 false）、inflationPct（默认 2.5）。页面上的每个图表和句子都从这一个 store 读取，因此移动 hero 滑块会更新每个区块。
-  - src/hooks/useTweenedNumber.ts：封装 motion 的 animate()，在 0.6s 内以 ease [0.22, 1, 0.36, 1] 将显示的数字补间到新目标；当 useReducedMotion() 为 true 时立即返回目标值。
-  - src/hooks/useActiveStep.ts：IntersectionObserver，rootMargin '-45% 0px -45% 0px'，返回当前位于视口中部的滚动叙事步骤的索引。
-  - 图表是 src/charts/ 中手写的 SVG 组件，使用 d3-scale 做比例尺，使用 d3-shape 的 area/line 配合 curveMonotoneX 生成路径。每个图表通过其包装器上的 ResizeObserver 实现响应式，viewBox 与测量宽度匹配。
-  - 将下载的插图放在 public/images/ 中，并使用相对路径（./images/...）引用它们。在项目根目录添加 ASSETS.md，列出每张图片和字体及其路径、来源 URL、作者和许可证。
-  - Favicon：public/favicon.svg，一个 32px 圆角方块，颜色为 green #2F8F5B，带白色向上弯曲的曲线描边。页面 <title>：'[BRAND] · How compound interest works'。
+  - tailwind.config.ts：使用「设计规范」中的十六进制色值扩展 paper、paper2、card、ink、muted、rule、slate、green、greenDeep、coral、coralTint、amber 颜色；fontFamily 配置 display = ['Fraunces Variable', 'Georgia', 'serif']、sans = ['Public Sans Variable', 'system-ui', 'sans-serif']、mono = ['IBM Plex Mono', 'ui-monospace', 'monospace']；maxWidth 设置 page = '1240px'。
+  - src/index.css：配置 Tailwind 层级，body 背景为 paper、文字为 ink，所有带 .num 类名的元素开启 font-feature-settings 'tnum' 1；自定义 range 滑块样式（4px rule 色轨道，已填充部分经内联 CSS 变量 --fill 渲染为 green，22px 圆形 card 色滑块配 2px ink 边框与柔和阴影，拖拽激活态放大至 1.1，聚焦态显示 2px green 焦点环）。
+  - 全部文案、变量值、滑块范围、默认假设参数与常见问题均集中保存在 src/content.ts 中。当变量值偏离默认值时，在该文件中重写相应文案，组件仅做读取渲染。
+  - src/lib/finance.ts 存放纯函数：simulate({ monthly, ratePct, years, perYear }) 按月模拟计算并每年返回一行 { year, deposits, interest, balance }，每月月末存入，月等价利率 i = (1 + r/n)^(n/12) - 1，其中 n 为每年复利计息次数（1、4、12 或 365）；toReal(value, inflationPct, year) = value / (1 + inflationPct/100)^year；crossoverYear(rows) 返回首个满足 interest > deposits 的年份，若不存在则返回 null。
+  - src/lib/format.ts：由单一 LOCALE 常量 'en-US' 与 content.ts 中的 CURRENCY 驱动统一的 Intl.NumberFormat 货币格式化器（maximumFractionDigits 0）、用于坐标轴的紧凑格式器（$100K 风格，notation 'compact'）以及保留一位小数的百分比格式器。全页所有数字均须经过这些函数格式化。
+  - src/state.tsx：通过 React context 维护全局状态 monthly、ratePct、years、perYear（默认 12）、inflationOn（默认 false）、inflationPct（默认 2.5）。全页所有图表与动态句子共享此状态源，拖动首屏滑块即联动更新整页。
+  - src/hooks/useTweenedNumber.ts：封装 motion 的 animate()，在 0.6s 内按缓动 [0.22, 1, 0.36, 1] 将显示数字平滑过渡至新目标值；当 useReducedMotion() 为 true 时直接返回目标值。
+  - src/hooks/useActiveStep.ts：使用 rootMargin 为 '-45% 0px -45% 0px' 的 IntersectionObserver 返回当前位于视口中部的滚动叙事步骤索引。
+  - 所有图表均为 src/charts/ 下的手写 SVG 组件，仅使用 d3-scale 计算比例尺，使用 d3-shape 的 area/line 配合 curveMonotoneX 生成路径。通过容器上的 ResizeObserver 动态匹配 viewBox 宽度实现响应式。
+  - 将下载的插画放入 public/images/ 并以相对路径（./images/...）引用。在项目根目录编写 ASSETS.md，列出每张图片与字体的路径、来源 URL、作者与许可协议。
+  - Favicon：public/favicon.svg，32px 圆角绿底 #2F8F5B 配白色向上弯折的指数曲线描边。页面 <title>：'[BRAND] · 复利究竟如何运转'。
 
 ## 变量
-- [BRAND] — 发布者名称（默认："Tallypine"）。发布这份解释器的新闻通讯、学校或博客。显示在页眉、页脚和页面标题中。
-- [AUDIENCE] — 目标读者（默认："people in their twenties opening their first savings account"）。决定引言文案、示例和 FAQ 的措辞。
-- [CURRENCY] — 货币（ISO 4217 代码）（默认："USD"）。以 en-US 区域设置传给 Intl.NumberFormat；页面上的每个数字都使用它。
-- [MONTHLY_DEPOSIT] — 默认每月存款额（默认："200"）。以所选货币表示的整数。存款滑块的起始值，以及对比场景中使用的存款额。
-- [START_AGES] — 要对比的两个起始年龄（默认："25 and 35"）。较早的年龄在前，相差十岁效果最佳。两位储蓄者都在 65 岁停止。
-- [CREDIT] — 在页脚保留一个小型 "Template by VibeFather" 链接，指向 https://vibefather.ai/t/compound-interest-interactive-explainer（默认：是；删除此行即可移除）
+- [BRAND] — 发布方名称（默认值：「松计漫谈」）。发布本讲解页的通讯刊物、学校或博客名称，显示于页眉、页脚与页面标题。
+- [AUDIENCE] — 目标读者（默认值：「刚开设第一个储蓄账户的二十多岁年轻人」）。决定导语、示例与问答措辞。
+- [CURRENCY] — 货币代码（ISO 4217）（默认值：「USD」）。搭配 en-US 区域设置传入 Intl.NumberFormat，全页数字统一采用该币种。
+- [MONTHLY_DEPOSIT] — 默认月存金额（默认值：「200」）。所选币种下的整数金额，作为存款滑块初始值及对比场景中的月存金额。
+- [START_AGES] — 对比的两个起步年龄（默认值：「25 和 35」）。较早年龄在前，相差十年效果最佳，两位储蓄者均在 65 岁停止。
+- [CREDIT] — 在页脚保留一个指向 https://vibefather.ai/t/compound-interest-interactive-explainer 的小号「Template by VibeFather」链接（默认：开启；删除此行即可移除）
 
-Pages & Sections 下的文案是按默认值编写的。如果你的值不同，请为它们重写每个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块作为键，以便日后无需改动组件即可替换内容。
+「页面与区块」中的文案均基于默认值编写。如果你的变量值不同，请相应重写所有标题、段落、标签与图片说明——保持相同的长度、语气与结构。布局、配色、字体与动效保持如下规范。
+将所有文案、图片路径与链接集中存放在同一个内容文件中（例如 `src/content.ts`），按区块键值组织，以便后续替换内容时无需修改组件代码。
 
-## 设计
-### 颜色（Colors）
-- paper `#F6F1E7` — 页面背景，温暖的米白色
-- paper2 `#EEE6D6` — 交替区块背景，以及图表后方的内嵌凹槽
-- card `#FFFDF8` — 控制面板、图表卡片、FAQ 条目、滑块滑块头
-- ink `#1E2226` — 标题、正文、坐标轴标签、十字准线
-- muted `#5B6168` — 次要文本、说明文字、刻度标签
-- rule `#D9CFBD` — 细线、网格线、滑块轨道、卡片边框
-- slate `#6E7F91` — 每张图表中的本金/存款层，晚起步线
-- green `#2F8F5B` — 利息层、早起步线、滑块填充、链接、主按钮
-- greenDeep `#1F6B42` — green 的悬停状态，浅绿色调上的文本
-- coral `#E2684A` — 仅用于通胀：今日货币模式徽章、通胀滑块填充、缩水购物篮强调
-- coralTint `#F7DCD2` — 免责声明带背景（文本为 ink）
-- amber `#D9A43B` — 交叉标记点及其引导线，仅此而已
+## 设计规范
+### 色彩
+- 暖纸白 paper `#F6F1E7` — 页面暖米白底色
+- 浅羊皮 paper2 `#EEE6D6` — 交替区块背景与图表内嵌底槽
+- 卡片白 card `#FFFDF8` — 控制面板、图表卡片、问答条目与滑块按钮
+- 炭墨 ink `#1E2226` — 标题、正文、坐标轴标签与十字准线
+- 柔灰 muted `#5B6168` — 次要文字、图注与刻度标签
+- 细线灰 rule `#D9CFBD` — 分隔细线、网格线、滑块轨道与卡片边框
+- 板岩蓝 slate `#6E7F91` — 所有图表中的本金投入层与晚起步者曲线
+- 复利绿 green `#2F8F5B` — 利息收益层、早起步者曲线、滑块已填充段、链接与主按钮
+- 深绿 greenDeep `#1F6B42` — 复利绿悬停态与浅绿底上的文字
+- 珊瑚橙 coral `#E2684A` — 仅用于通胀维度：今日购买力徽章、通胀滑块填充与缩水购物篮高亮
+- 浅珊瑚 coralTint `#F7DCD2` — 免责声明条底色（配炭墨文字）
+- 琥珀黄 amber `#D9A43B` — 仅用于反超交汇点标记圆点及其引线，不作他用
 
-### 排版（Typography）
-- 展示标题（H1 桌面端 64/68px，移动端 40/44px；H2 桌面端 44/50px，移动端 32/36px），字重 400，opsz 自动，轻微负字距（-0.01em）；斜体 400 用于每个标题中一个强调短语：Fraunces Variable（OFL），字重 400/600
-- UI 与正文：正文 18/30px，标签 14px 字重 600 大写字母间距 0.08em，按钮 15px 字重 600：Public Sans Variable（OFL），字重 400/500/600
-- 所有数字：计数器、滑块读数、工具提示、坐标轴刻度、公式、表格。始终使用等宽数字：IBM Plex Mono（OFL），字重 400/500
+### 字体排版
+- 展示标题（桌面端 H1 64/68px、移动端 40/44px；桌面端 H2 44/50px、移动端 32/36px），字重 400 开启 opsz auto 并略收字距 (-0.01em)；每个标题配一处 400 斜体强调短语：Fraunces Variable (OFL)，字重 400/600
+- 界面与正文：正文 18/30px，标签 14px 字重 600 大写字距 0.08em，按钮 15px 字重 600：Public Sans Variable (OFL)，字重 400/500/600
+- 全部数字：计数器、滑块读数、悬停提示、坐标刻度、公式与表格，始终启用等宽数字：IBM Plex Mono (OFL)，字重 400/500
 
-### 布局与动效（Layout & motion）
-- 间距：8px 基准单位。页面容器最大宽度 1240px，两侧内边距 24px（640px 以下为 16px）。桌面端区块之间以 128px 垂直内边距分隔，移动端为 80px。文本列上限 62ch。卡片内边距 28px（移动端 20px）。桌面端 12 列网格，列间距 32px。
-- 圆角：卡片和图表凹槽 18px；滑块轨道完全圆角；按钮和分段控件 999px 胶囊形；工具提示 10px；插图 14px，带 1px rule 色边框。
-- 动效：图表重绘：当任何输入变化时，区域和线条路径在 0.5s 内以 ease [0.22, 1, 0.36, 1] 变形为新形状（通过 motion 的 motion.path 以新的 d 值对路径 'd' 做动画，两条路径始终由相同数量的点构建，以便干净地插值）；在滑块拖动过程中，即时更新而不做补间，以保持响应性。
-- 动效：数字从不跳变：每个货币数字都使用 useTweenedNumber（0.6s）。
-- 动效：滚动显现：区块标题和段落在 25% 可见时于 0.6s 内上浮 16px 淡入，仅一次，同级之间错开 0.08s。
-- 动效：滚动叙事：当活动步骤变化时，粘性图表在 0.45s 内交叉淡化图层并高亮；非活动步骤段落降至 35% 不透明度。
-- 动效：对比场景：一个 'Play the decades' 按钮在 6s 内（线性）将年龄擦洗器从较早的起始年龄动画到 65，通过 pathLength 逐步绘制两条线；65 处的差距括号在线条完成后生长进入（0.6s 弹簧，刚度 160，阻尼 20）。
-- 动效：微交互：滑块滑块头在拖动时缩放至 1.1；分段控件通过 motion layoutId 在选项之间滑动胶囊高亮；通胀切换以 0.25s 垂直滑动交换模式徽章文本。
-- 动效：prefers-reduced-motion：禁用路径变形、补间、显现和播放动画（显示完成状态，擦洗器位于 65），仅保留即时状态变化和颜色过渡。
-- 图像：首屏的视觉锚点是精致的实时图表卡片本身，而非照片。辅助图像是一组四幅水粉与彩色铅笔编辑插图，绘制在页面调色板（石板蓝、叶绿、柔珊瑚、墨色）的温暖奶油色纸张上，为本模板生成，每章一幅，以 4:3 显示在 14px 圆角框架内，下方配以 muted 14px 文本的说明。图标为 Lucide，18px，1.75 描边宽度。其他一切（图表、购物篮、括号、标记）均以 SVG 绘制。无库存照片，无人物面孔，无带有真实货币标记的硬币。
+### 布局与动效
+- 间距：8px 基准单位。页面容器最大宽度 1240px，左右内边距 24px（640px 以下 16px）。区块上下内边距桌面端 128px、移动端 80px。正文栏宽上限 62ch。卡片内边距 28px（移动端 20px）。桌面端 12 列栅格，列间距 32px。
+- 圆角：卡片与图表槽 18px；滑块轨道全圆；按钮与分段控件 999px 胶囊；悬停提示框 10px；插画 14px 并配 1px rule 色边框。
+- 动效：图表重绘：任意输入改变时，面积与折线路径在 0.5s 内按缓动 [0.22, 1, 0.36, 1] 形变过渡（通过 motion.path 动画驱动路径 'd'，两条路径始终保持相同点数以确保平滑插值）；滑块主动拖拽期间即时更新不补间，确保跟手流畅。
+- 动效：数字绝不生硬跳变：所有货币金额均通过 useTweenedNumber 在 0.6s 内平滑过渡。
+- 动效：滚动显影：区块标题与段落进入视口 25% 时从下方 16px 淡入上浮，耗时 0.6s，仅触发一次，同级元素错开 0.08s。
+- 动效：滚动叙事：激活步骤切换时，吸顶图表在 0.45s 内交叉淡换高亮图层；非激活步骤段落降至 35% 不透明度。
+- 动效：对比场景：点击「播放数十年」按钮后，年龄游标在 6s 内线性从较早起步年龄推进至 65 岁，通过 pathLength 逐步绘制两条曲线；曲线绘毕后 65 岁处的差距括号以弹簧动效弹出（0.6s，stiffness 160，damping 20）。
+- 动效：微交互：滑块拖拽时旋钮放大至 1.1 倍；分段控件通过 motion layoutId 滑动切换胶囊高亮；通胀开关切换时模式徽章文本在 0.25s 内垂直滑动替换。
+- 动效：prefers-reduced-motion：关闭路径形变、数字补间、滚动显影与播放动画（直接展示游标位于 65 岁的完成态），仅保留瞬时状态切换与颜色过渡。
+- 图像与视觉风格：首屏视觉锚点是精致的实时互动图表卡片本身，而非照片。配套视觉为四张定制水粉加彩铅质感编辑插画，绘于暖奶油纸底之上，色调呼应页面色盘（板岩蓝、叶绿、柔珊瑚、炭墨），每章一张，以 4:3 比例置于 14px 圆角框内，下方配 14px muted 色图注。图标统一用 18px Lucide，描边宽 1.75。其余视觉（图表、购物篮、括号、标记）全用 SVG 绘制。不使用图库照片、人物肖像或带有真实货币纹样的硬币。
 
 ## 页面与区块
-### [BRAND] · 复利如何运作（`index.html`）
-1. **页眉（共享，吸顶）** — 左侧：Lucide Sprout 图标，绿色，置于 32px 卡片色圆形内，带细线边框，然后是文字标识 '[BRAND]'，使用 Fraunces 22px 字重 600。中间（仅桌面端）：锚点链接 'The tool'、'Why time wins'、'[START_AGES]'、'Inflation'、'The formula'（每个标签都改写以适应空间；对比链接在默认值下显示为 'Start at 25 vs 35'），15px 字重 500，弱化色，悬停时变为墨色并带一条从左侧生长的 2px 绿色下划线。右侧：紧凑的分段控件 'Nominal | Today's money'，绑定到 inflationOn（与主视觉切换相同的状态）；当 Today's money 激活时，其胶囊为珊瑚色配白色文字。移动端：文字标识在左，分段控件在右，一个 Lucide Menu 按钮打开全宽面板，内含锚点链接。
-   布局：全宽栏，高 68px，背景为纸色 85% 不透明度，backdrop-blur 8px，1px 细线底边框仅在滚动 8px 后出现。内容位于 1240px 容器内。
-   动效：边框和阴影在滚动时淡入。移动端面板下滑 0.3s。
-2. **免责声明带** — Lucide Info 图标，然后：'Illustrative only. Every rate on this page is a hypothetical example, not a forecast. This is not financial advice, and returns are not guaranteed.' 文字 14px 墨色，前两个词字重 600。
-   布局：紧接页眉下方，全宽，coralTint 背景，桌面端高 44px（移动端换行为两行），文字在容器内居中。
+### [BRAND] · 复利究竟如何运转 (`index.html`)
+1. **吸顶页眉（全站共用）** — 左侧：位于 32px card 底圆框（配 rule 边框）内的绿色 Lucide Sprout 图标，旁接 Fraunces 22px 字重 600 文字标「[BRAND]」。居中（仅桌面端）：页内锚点「计算器」、「为何时间胜出」、「[START_AGES] 岁对比」（默认文案为「25 岁 vs 35 岁起步」）、「通胀影响」、「底层公式」，15px 字重 500，muted 色，悬停变 ink 色并自左向右展开 2px 复利绿下划线。右侧：绑定全局 inflationOn 状态的紧凑分段控件「名义金额 | 今日购买力」，激活「今日购买力」时胶囊呈珊瑚橙底白字。移动端：左文字标、右分段控件，外加 Lucide Menu 按钮展开全宽锚点菜单抽屉。
+   布局：全宽 68px 高，85% 不透明 paper 背景配 backdrop-blur 8px，页面滚动超过 8px 后显现 1px rule 底边。内容置于 1240px 容器内。
+   动效：边框与阴影随滚动淡入；移动端菜单抽屉 0.3s 向下滑出。
+2. **免责声明条** — Lucide Info 图标后接：「仅供演示。本页所有收益率均为假设示例，并非业绩预测。内容不构成理财建议，亦不保证任何收益。」文字 14px ink，前四个字加粗至 600。
+   布局：紧贴页眉下方，全宽 coralTint 背景，桌面端高 44px（移动端折为两行），文字在容器内居中。
    动效：无。
-3. **主视觉：工具** — 左列：眉题 'An interactive explainer from [BRAND]'（14px 大写标签，绿色）。H1 由实时值构建：'Watch $200 a month quietly become *$398,298*.' 其中存款和最终余额来自状态和补间（余额使用 Fraunces 斜体，绿色）。副标题（18px 弱化色，2 行）：'Drag the sliders. The slate layer is money you put in; the green layer is interest, and interest on that interest. Every number on this page updates with you.' 其下是控制卡片，含三个滑块，每个为一行：标签（14px 大写）、等宽 20px 右对齐的实时读数、以及范围输入：'Monthly deposit' 0 到 2,000 步长 25，默认 [MONTHLY_DEPOSIT]；'Annual rate (hypothetical)' 0 到 12% 步长 0.1，默认 6.0%；'Years' 1 到 50 步长 1，默认 40。滑块下方一行含通胀开关：一个切换开关，标签 'Show in today's money'，开启时另有一个内联 'Inflation' 迷你滑块 0 到 6% 步长 0.1（默认 2.5%），珊瑚色填充。右列：图表卡片。卡片顶部：标签 'Balance after 40 years'（年数实时）和等宽 56px 字重 500 墨色的大计数器，补间；其下三个统计芯片排成一行：'Deposited $96,000'（石板色圆点）、'Interest earned $302,298'（绿色圆点）、'Interest share 76%'（等宽）。当通胀开启时，计数器上方出现珊瑚色徽章 'In today's money at 2.5% inflation'，所有值切换为实际值（默认余额读作 $148,338）。图表：堆叠面积图，存款在底部（石板色填充 0.9 不透明度），利息在上方（绿色填充 0.9），x 轴为年（根据范围每 5 或 10 一个刻度），y 轴为紧凑货币刻度，虚线网格线，无图表边框。悬停或触摸拖动显示垂直墨色十字准线、两层顶部的圆点、以及提示卡片：'Year 22'、'Deposited $52,800'、'Interest $56,445'、'Balance $109,245'。一个琥珀色圆点带细引导线标记交叉年份，注释为 'Year 22: interest passes your deposits'（当 crossoverYear 为 null 时隐藏，并显示弱化注释 'Interest does not overtake deposits in this range'）。图表下方：图例（石板色方块 'Your deposits'，绿色方块 'Interest'）和一个链接 'See how it works ↓' 指向下一节。
-   布局：容器网格，12 列：文本和控制卡片跨 5 列，图表卡片跨 7 列，顶部对齐，间距 48px。图表卡片为卡片色，1px 细线边框，18px 圆角，柔和阴影 0 20px 40px -24px rgba(30,34,38,0.25)；桌面端图表高度 420px。主视觉区块顶部内边距 72px。低于 1024px 时列堆叠：标题和副标题在前，然后是图表卡片，然后是控制卡片，图表高度降至 300px。整个主视觉（含图表）在 1440 桌面端的 900px 视口高度内适配。
-   动效：加载时 H1 单词依次淡入上移（0.05s 交错），然后区域从左到右以 clip-path 揭示绘制，历时 1.2s，计数器从 0 计数上升。滑块变化时，路径变形，数字按设计动效中所述补间。交叉标记沿 x 轴以 0.4s 弹簧滑动到新年份。
-4. **第 1 章：什么是复利（滚动叙事）** — 区块眉题 'Chapter 1' 和 H2 'Interest that earns *its own* interest.' 一段简短导语和步骤上方的插图 compounding-seedling.webp。四个步骤，每个为一张卡片，含等宽步骤编号和 2 到 3 句话，数字来自实时状态：步骤 1 'Year one'：'You deposit $2,400 over twelve months. At 6.0%, they earn about $67 in interest. Small, and almost all of the bar is slate.' 步骤 2 'Interest on interest'：'In year two, that $67 starts earning too. The green layer now grows from two sources: your new deposits and the interest already sitting there.' 步骤 3 'The bend'：'By year 22 the green layer is taller than the slate one. From here, interest adds more each year than you do.' 步骤 4 'The snowball'：'In the last ten years alone the balance grows by about $197,000, more than double everything you deposited in forty years.'（从状态计算最后十年的增长和比率）。吸顶图表显示年度柱（每年一根柱，石板色底部，绿色顶部）并随步骤变化：步骤 1 仅第 1 年可见并放大；步骤 2 前五年，绿色顶部高亮，每根柱的其余部分淡化；步骤 3 所有年份，交叉年份之后的柱为全色，之前的为 40% 不透明度，并显示琥珀色交叉标记；步骤 4 所有年份，最后十年高亮，并有一个括号标注其合计增长。
-   布局：paper2 区块背景。桌面端两列：左 5 列放置插图（4:3，14px 圆角）然后四个步骤卡片间距 60vh；右 7 列放置吸顶图表卡片（top: 120px，高度 70vh 最大 560px）。移动端图表在顶部吸顶（高度 44vh），步骤卡片在卡片背景 90% 不透明度上滚过。
-   动效：useActiveStep 选择活动步骤；步骤变化时柱的高度和透明度在 0.45s 内动画；非活动步骤 35% 不透明度。
-5. **第 2 章：为什么时间胜过金额** — 眉题 'Chapter 2'，H2 'Double the time, not *the deposit*.' 导语：'Two ways to put away the same $96,000. One saves twice as much for half as long. The other saves the regular amount for twice as long.'（总额从状态计算）。两张并排情景卡片，各含一个水平堆叠条（石板色存款，绿色利息），以相同比例绘制：卡片 A 'Double the deposit'：'$400 a month for 20 years' → '$184,816'；卡片 B 'Double the years'：'$200 a month for 40 years' → '$398,298'。其下是一行 Fraunces 斜体 24px 的结论：'Same money in. More than twice the money out, because the green layer had twenty more years to grow.' 卡片 A 使用 2 × 存款和滑块年数的一半（向下取整）；卡片 B 使用滑块的存款和年数。桌面端卡片右侧是插图 time-hourglass.webp，配文 'Time does the heavy lifting.'
-   布局：纸色背景。桌面端：卡片在 2 列网格中跨 8 列，插图在剩余 4 列，垂直居中。移动端：插图在前，然后卡片堆叠。
-   动效：卡片滚动进入视图时，条从宽度 0 增长到其值，历时 0.9s，卡片 B 在卡片 A 之后 0.3s 开始；数值补间。
-6. **第 3 章：25 岁开始 vs 35 岁开始** — 眉题 'Chapter 3'，H2 'Same deposit. *Ten years* apart.' 导语介绍两位虚构的储蓄者：'Maya starts putting $200 a month away at 25. Theo starts the same $200 a month at 35. Both stop at 65, both at the same hypothetical 6.0%.' 图表：x 轴为年龄，从较早的开始年龄到 65 岁，y 轴为余额；两条线下方带柔和面积填充，Maya（较早）为绿色，Theo（较晚）为石板色；65 岁处有终点标签，含姓名和余额：'Maya $398,298'、'Theo $200,903'。65 岁处两个终点之间有一个垂直括号，标注 'Gap $197,395'。一个 'Play the decades' 按钮（绿色胶囊形，Lucide Play 图标）驱动年龄滑块动画和实时读数 'Age 47: Maya $… · Theo $…'。图表下方有三张统计卡片：'Maya deposited $96,000'、'Theo deposited $72,000'、'Maya put in $24,000 more and ends with $197,395 more.' 然后是插图 two-paths.webp，旁边是收尾段落：'The ten years Theo missed were not just ten years of deposits. They were the first ten years of compounding, the ones every later dollar would have been built on.' 年龄来自 [START_AGES]；存款和利率来自共享状态；除非重写文案，储蓄者姓名保持 Maya 和 Theo。
-   布局：paper2 背景。图表卡片横跨整个容器宽度，桌面端高 460px（移动端 320px），控件（播放按钮和读数）在图表上方一行。统计卡片为 3 列网格（移动端堆叠）。收尾行：插图 5 列，段落 7 列。
-   动效：线条首次进入视图时绘制（pathLength 从 0 到 1，历时 1.4s，Theo 的线在 x 轴到达其开始年龄时开始）。播放按钮行为同 Design motion；再次按下重新开始。括号在线条完成后生长出现。
-7. **第 4 章：通货膨胀** — 眉题 'Chapter 4'，H2 'A big number is not *the same* as big buying power.' 导语：'Prices tend to rise over time, so a balance forty years from now buys less than the same figure would today. Switch to today's money to see every number on this page adjusted by a hypothetical inflation rate.' 一张大切换卡片重复全局开关（'Nominal' / 'Today's money'），带通胀滑块（0 到 6%，默认 2.5%，珊瑚色填充）。旁边是一个 SVG 'basket' 视觉：一个简单绘制的购物篮，装满 10 个圆角物品形状，颜色为绿色、石板色和珊瑚色；填充物品的数量缩减到与所选年数后 100 单位货币的购买力相匹配（按 2.5% 计 40 年：'$100 today buys what $37 buys in year 40'，因此 10 个物品中约剩 4 个，其余变为虚线轮廓）。两个数字并排，等宽字体 40px：'Nominal balance $398,298' 和 'In today's money $148,338'，两者之间有一个珊瑚色箭头。插图 inflation-basket.webp，配文 'The same basket, a different price.'
-   布局：paper 背景。桌面端：切换卡片和购物篮视觉在 2 列行中（6 + 6），然后两个大数字居中位于下方，插图在右侧（数字 7 列，插图 5 列）。移动端：按该顺序堆叠。
-   动效：值变化时，购物篮物品逐个弹出（scale 从 1 到 0.6，淡出为轮廓），错开 0.05s；大数字补间。打开切换时，整页图表的绿色图层向珊瑚色偏移 10%，持续 0.3s 作为视觉提示，然后稳定。
-8. **公式角落** — 眉题 'Under the hood'，H2 'The math, *with your numbers*.' 用三行简短平实的语言解释：'Each month your balance grows by a small rate, then your deposit is added. Repeat for every month. The formula below does all of those months at once.' 一张等宽字体的公式卡片：第 1 行 'i = (1 + r / n)^(n / 12) − 1'，第 2 行 'Balance = PMT × ((1 + i)^(12 × t) − 1) / i'，每行下方有一行代入实时值的绿色行，例如 'i = (1 + 0.06 / 12)^(12 / 12) − 1 = 0.005000'、'Balance = 200 × ((1.005000)^480 − 1) / 0.005000 = $398,298'。一个关键术语列表解释 PMT（每月存款）、r（年利率的小数形式）、n（每年复利期数）、t（年数）。一个分段控件 'Compounding: Yearly | Quarterly | Monthly | Daily'（n = 1、4、12、365；默认 Monthly）更新公式和整个页面。一张小对比表 'How much frequency matters' 列出所有四种频率及当前输入：Yearly $381,536、Quarterly $395,098、Monthly $398,298、Daily $399,872，选中行高亮，并附注：'Frequency moves the result a little. Time moves it a lot.' 下方有一个展开按钮 'Show the year-by-year table'（Lucide ChevronDown），展开一个可滚动表格（max-height 420px，粘性表头），列为 Year、Deposited、Interest、Balance（当通胀开启时还有 Balance in today's money），等宽表格数字，paper2 斑马纹行。
-   布局：paper2 背景。桌面端：解释和关键术语列表在 5 列，公式卡片加频率控件和对比表在 7 列。年度表格横跨下方全宽。移动端：堆叠；公式行在运算符处换行，表格在卡片内水平滚动。
-   动效：代入值变化时交叉淡入淡出（0.25s）。表格以高度动画展开 0.35s。
-9. **问题** — H2 'Fair questions'。五个手风琴项（Lucide Plus 旋转为 X）：1 'Is 6% a realistic rate?' 'It is a round, hypothetical number chosen to make the shape of the curve easy to see. Real returns vary year to year, can be negative, and are never guaranteed. Try 3% or 9% with the slider to see how much the rate changes the outcome.' 2 'Why does the chart assume the same deposit every month?' 'To isolate one idea: what time and compounding do on their own. Real life has raises, gaps and withdrawals, which this explainer leaves out on purpose.' 3 'What about taxes and fees?' 'They are not included. Any yearly fee or tax works like a lower rate, so you can approximate it by moving the rate slider down.' 4 'Does this page tell me what to invest in?' 'No. [BRAND] explains how the math works. It does not recommend any account, product or strategy, and it does not know your situation.' 5 'Why switch to today's money?' 'Because a balance decades away is measured in future prices. Adjusting for a hypothetical inflation rate makes it easier to compare with what money buys now.'
-   布局：paper 背景。窄居中列，max-width 760px，项为卡片色行，1px 规则边框，18px 圆角，24px 内边距，12px 间距。
-   动效：手风琴高度动画 0.3s，一次只打开一项。
-10. **页脚（共享）** — 顶部：免责声明重复在 coralTint 面板中：'All figures are illustrative and based on hypothetical rates. Nothing on this page is financial advice, and past or projected returns are not guaranteed.' 然后是三列行：左侧，Sprout 标记和 '[BRAND]'，配一行 'A free weekly letter about money basics for [AUDIENCE].'；中间，'About the numbers'：'Deposits are added at the end of each month. Interest compounds at the frequency you choose. Inflation adjusts each year's balance back to today's prices.'；右侧，锚点链接回到各章。底部行：左侧 '© [BRAND]'，右侧可选 [CREDIT] 链接，13px 弱化。
-   布局：ink 背景（#1E2226），paper 色文字和 70% 不透明度的弱化链接；coralTint 免责声明面板位于容器内顶部，ink 文字。顶部内边距 80px，底部 40px。移动端列堆叠。
+3. **首屏：实时复利计算器** — 左栏：眉标「来自 [BRAND] 的互动科普」（14px 大写标签，green）。动态 H1 由实时状态拼出：「看着每月 $200 悄然长成 *$398,298*。」其中月存额与最终余额随状态实时补间（余额采用复利绿斜体 Fraunces）。副标题（18px muted，两行）：「拖动滑块试试。板岩蓝是你亲手存下的本金，绿色是利息，以及利息继续生出的利息。整页所有数字都会随你同步更新。」下方为控制卡片，内含三组滑块，每行由标签（14px 大写）、右对齐 20px mono 实时读数与滑块组成：「每月定投」0 至 2,000 步长 25，默认 [MONTHLY_DEPOSIT]；「年化收益率（假设）」0 至 12% 步长 0.1，默认 6.0%；「投资年限」1 至 50 步长 1，默认 40。滑块下方为通胀开关行：开关标签「按今日购买力显示」，开启后同行展开珊瑚橙填充的迷你「通胀率」滑块（0 至 6%，步长 0.1，默认 2.5%）。右栏：图表卡片。卡片顶部显示「40 年后账户余额」（年份实时联动）与 56px 字重 500 ink 的等宽大数字计数器（平滑补间）；其下横向排列三枚统计胶囊：「累计投入 $96,000」（slate 圆点）、「复利收益 $302,298」（green 圆点）、「利息占比 76%」（mono）。开启通胀后，计数器上方出现珊瑚橙徽章「按 2.5% 通胀折算为今日购买力」，所有数值同步切为实际购买力（默认余额变为 $148,338）。图表本体：堆叠面积图，下层为本金（slate 0.9 不透明）、上层为利息（green 0.9 不透明），x 轴为年份（按跨度每 5 年或 10 年标刻度），y 轴为紧凑货币刻度配虚线 rule 网格线，无外边框。悬停或触控拖拽显示垂直 ink 十字准线、双层顶点圆点与浮窗卡片：「第 22 年」、「累计投入 $52,800」、「累计利息 $56,445」、「总余额 $109,245」。琥珀黄圆点配细引线标出反超年份并注「第 22 年：利息反超你的本金」（当 crossoverYear 为 null 时隐藏标记，改为柔和注释「当前参数范围内利息尚未超过本金」）。图表下方放置图例（slate 方块「你的投入」、green 方块「复利收益」）及「看看背后的原理 ↓」跳转链接。
+   布局：容器 12 列栅格：文案与控制卡片占 5 列，图表卡片占 7 列，顶部对齐，间距 48px。图表卡片为 card 底配 1px rule 边框、18px 圆角及柔和阴影 0 20px 40px -24px rgba(30,34,38,0.25)，桌面端图表高 420px。首屏顶部内边距 72px。1024px 以下改为纵向堆叠：先标题副标，再图表卡片，后控制卡片，图表高降至 300px。1440×900 桌面端完整首屏（含图表）可一屏容纳。
+   动效：加载时 H1 逐词淡入上浮（错开 0.05s），随后面积图在 1.2s 内经 clip-path 自左向右揭幕，计数器自 0 滚动升至目标值。滑块改动时按「设计规范」执行路径形变与数字补间；反超标记沿 x 轴以 0.4s 弹簧滑移至新年份。
+4. **第一章：复利究竟是什么（滚动叙事）** — 眉标「第一章」，H2「能自己生出*利息的*利息。」简短导语后置入插画 compounding-seedling.webp，再接四个步骤卡片，每卡含 mono 序号与 2–3 句实时读取状态的说明：步骤 1「第一年」：「十二个月里你一共存入 $2,400。按 6.0% 计算，当年利息约 $67——很小，整根柱子几乎全是板岩蓝。」步骤 2「利上生利」：「到了第二年，这 $67 也开始为你生息。绿色部分如今由两股力量共同推动：新存入的本金，以及已经在账上的利息。」步骤 3「拐点到来」：「到第 22 年，绿色高度正式超过板岩蓝。从这一刻起，每年新增的利息比你自己存下的钱还多。」步骤 4「雪球效应」：「仅最后十年，余额就增长了约 $197,000——超过你四十年累计投入总和的两倍。」（最后十年增量与倍率均从状态实时计算）。右侧吸顶图表展示逐年堆叠柱状图（每年一柱，slate 底座、green 顶部），随步骤切换视图：步骤 1 仅放大展示第 1 年；步骤 2 展示前五年并高亮绿色顶部、淡化其余部分；步骤 3 展示全部年份，反超年份之后的柱子全彩显示、此前淡至 40%，并标出琥珀黄反超标记；步骤 4 展示全部年份并高亮最后十年，附加括号标注十年总增量。
+   布局：paper2 区块背景。桌面端双栏：左 5 列先放插画（4:3，14px 圆角），再以 60vh 间隔排列四张步骤卡；右 7 列为吸顶图表卡片（top: 120px，高 70vh、最大 560px）。移动端图表吸顶于顶部（高 44vh），步骤卡片以 90% 不透明 card 底色自下方滚过。
+   动效：由 useActiveStep 判定激活步骤；步骤切换时柱体高度与不透明度在 0.45s 内过渡；非激活步骤降至 35% 不透明度。
+5. **第二章：为何时间胜过投入额** — 眉标「第二章」，H2「把时间翻倍，而非把*存款*翻倍。」导语：「同样存下 $96,000 的两种方式：一种每月多存一倍但时间减半，另一种按常规金额存满两倍年限。」（总额随状态计算）。并排两张方案对比卡，各自配备同比例横向堆叠条（slate 本金、green 利息）：方案 A「存款翻倍」：「每月 $400，持续 20 年」→「$184,816」；方案 B「时间翻倍」：「每月 $200，持续 40 年」→「$398,298」。下方一行 24px Fraunces 斜体结论：「投入分文不差，最终多出两倍有余——只因为绿色那一层多生长了二十年。」方案 A 取 2 倍存款与向下取整的一半年限；方案 B 取当前滑块存款与年限。桌面端卡片右侧配插画 time-hourglass.webp 及图注「真正挑大梁的是时间。」
+   布局：paper 背景。桌面端两张方案卡以双列网格占 8 列，插画占右侧 4 列并垂直居中；移动端先插画后堆叠卡片。
+   动效：卡片滚入视口时，横条在 0.9s 内由宽度 0 生长至目标值，方案 B 晚方案 A 0.3s 启动，数值同步补间。
+6. **第三章：25 岁起步 vs 35 岁起步** — 眉标「第三章」，H2「一样的定投，相差*整整十年*。」导语引出两位虚构储蓄者：「玛雅从 25 岁起每月存 $200，西奥从 35 岁起每月同样存 $200。两人都在 65 岁收手，享有相同的假设 6.0% 年化收益率。」图表 x 轴从较早起步年龄至 65 岁，y 轴为余额；两条带柔和面积填充的曲线分别用复利绿代表玛雅（早起步）、板岩蓝代表西奥（晚起步）；65 岁终点标注姓名与余额：「玛雅 $398,298」、「西奥 $200,903」，终点间竖向括号标明「差距 $197,395」。上方「播放数十年」绿色胶囊按钮（配 Lucide Play 图标）可驱动年龄游标与实时读数「47 岁：玛雅 $… · 西奥 $…」。图表下方三张数据卡：「玛雅累计投入 $96,000」、「西奥累计投入 $72,000」、「玛雅仅多存 $24,000，最终却多出 $197,395。」底部收尾行左置插画 two-paths.webp，右接结语：「西奥错过的并不只是十年的定投金额，更是最初十年的复利基座——后面每一块钱原本都要踩在它之上继续叠加。」起步年龄取自 [START_AGES]，存款与收益率读取全局状态；除非整体改写文案，两位人物保持玛雅与西奥。
+   布局：paper2 背景。图表卡片横跨整容器宽，桌面端高 460px（移动端 320px），播放按钮与读数排于图表上方。三张数据卡三列排布（移动端堆叠）。结语行插画占 5 列、文字占 7 列。
+   动效：首次进入视口时曲线在 1.4s 内按 pathLength 0 到 1 绘制（西奥曲线待 x 轴到达其起步年龄时接力起笔）。播放按钮交互如「设计规范」所述，再次点击可重播。曲线绘毕后差距括号弹入。
+7. **第四章：通货膨胀** — 眉标「第四章」，H2「账面数字大，不等于*购买力*同样大。」导语：「物价往往随岁月上涨，四十年后的账面金额买到的东西会少于今天同样的数字。切换到今日购买力，看看假设通胀率折算后的全页真实图景。」大型开关卡片同步全局切换（「名义金额」/「今日购买力」）并附珊瑚橙通胀滑块（0 至 6%，默认 2.5%）。旁侧配手绘 SVG「购物篮」视觉：一只简洁菜篮里装满 10 个绿、板岩蓝与珊瑚橙圆润商品图形，实心商品数量随所选年限后 100 单位货币的剩余购买力实时缩减（2.5% 通胀 40 年下：「今天的 $100 在第 40 年仅相当于 $37 的购买力」，约保留 4 件实心商品，其余转为虚线轮廓）。下方并列两个 40px mono 大数字：「名义余额 $398,298」与「折合今日购买力 $148,338」，中间以珊瑚橙箭头相连。配插画 inflation-basket.webp 与图注「同一个篮子，不一样的标价。」
+   布局：paper 背景。桌面端开关卡片与购物篮视觉平分两列（6 + 6），其下两大数字占 7 列居中对齐、插画占右侧 5 列；移动端按顺序纵向堆叠。
+   动效：数值变化时，购物篮商品以 0.05s 错峰逐一缩至 0.6 并淡化为虚线轮廓；大数字平滑补间。开启通胀开关时，整页图表绿色层会在 0.3s 内向珊瑚橙微染 10% 再回落，形成全页视觉提示。
+8. **公式角落** — 眉标「掀开引擎盖」，H2「用*你的数字*拆解数学公式。」三行白话解说：「每个月，你的余额先按一小段月利率增长，再把当月定投加进去。日复一日重复下去。下面这行公式，一次把几百个月全算完。」等宽公式卡片：第一行 'i = (1 + r / n)^(n / 12) − 1'，第二行 'Balance = PMT × ((1 + i)^(12 × t) − 1) / i'，每行下方紧跟复利绿实时代入值，如 'i = (1 + 0.06 / 12)^(12 / 12) − 1 = 0.005000'、'Balance = 200 × ((1.005000)^480 − 1) / 0.005000 = $398,298'。变量图例说明 PMT（月存额）、r（小数形式年利率）、n（年复利次数）、t（年数）。分段控件「计息频率：按年 | 按季 | 按月 | 按日」（n = 1, 4, 12, 365，默认按月）同步更新公式与整页数据。小型对照表「计息频率影响多大」列出当前参数下四种频率结果：按年 $381,536、按季 $395,098、按月 $398,298、按日 $399,872，高亮当前选中行并附注：「计息频率只微调结果，真正拉开差距的是时间。」下方设折叠按钮「展开逐年明细表」（配 Lucide ChevronDown），展开后为可滚动表格（max-height 420px，吸顶表头），列含年份、累计投入、累计利息、余额（开启通胀时追加「折合今日购买力」列），全部使用等宽对齐数字与 paper2 斑马纹。
+   布局：paper2 背景。桌面端解说与图例占 5 列，公式卡片、频率切换与对照表占 7 列，逐年明细表在下方全宽展开。移动端堆叠，公式在运算符处自然折行，表格可在卡片内横向滚动。
+   动效：实时代入值在 0.25s 内交叉淡换；明细表以 0.35s 高度动画平滑展开。
+9. **常见问题** — H2「值得多问几句」。五个手风琴条目（Lucide Plus 旋为 X）：1「6% 是现实的收益率吗？」——「它只是一个便于观察曲线形态的假设整数。现实回报每年都会波动，可能为负，也从无保证。不妨把滑块拖到 3% 或 9%，感受收益率对结果的巨大影响。」2「为什么图表假设每个月存同样多的钱？」——「为了把单一变量剥离出来，看清时间与复利本身的作用。现实生活会有涨薪、断档与支取，这里刻意暂不引入。」3「税费和手续费算进去了吗？」——「没有包含。任何按年扣除的费用或税负都相当于降低了实际收益率，你可以将收益率滑块向下微调来近似估算。」4「这个页面会推荐我买什么产品吗？」——「不会。[BRAND] 只解释背后的数学逻辑，不推荐任何账户、产品或策略，也不了解你的个人财务状况。」5「为什么要切换成今日购买力？」——「因为几十年后的余额是以未来的物价衡量的。按假设通胀率折算回今天，更容易和当下的生活开销作直观对比。」
+   布局：paper 背景。居中窄栏最大宽度 760px，条目为 card 底配 1px rule 边框、18px 圆角、24px 内边距、间距 12px。
+   动效：0.3s 高度手风琴过渡，每次仅展开一条。
+10. **页脚（全站共用）** — 顶部以 coralTint 面板重申免责声明：「所有数字均基于假设利率演示。本页面任何内容均不构成理财建议，过往或模拟回报均不代表未来保证。」下方三列布局：左列放 Sprout 图标与「[BRAND]」文字标，配「一份写给[AUDIENCE]的免费每周理财常识通讯。」；中列「关于算法」：「定投按每月月末计入。利息按你选择的频率复利滚动。通胀开关会将每年余额折算回今日物价。」；右列回链各章节锚点。底行左为「© [BRAND]」，右为可选 [CREDIT] 链接，13px muted 色。
+   布局：炭墨背景 (#1E2226) 配暖纸白文字与 70% 不透明次级链接；顶部容器内嵌 coralTint 免责声明面板配炭墨文字。顶内边距 80px、底内边距 40px，移动端单列堆叠。
    动效：无。
 
-## 资产
-- image: https://media.vibefather.ai/assets/a3fd809f-38a4-47be-91b5-cabdd47e6177/compounding-seedling.webp → public/images/compounding-seedling.webp。Alt：'A small green seedling growing out of a glass jar half filled with plain coins, painted in gouache on cream paper.' 用于第 1 章顶部。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发。
-- image: https://media.vibefather.ai/assets/a3fd809f-38a4-47be-91b5-cabdd47e6177/time-hourglass.webp → public/images/time-hourglass.webp。Alt：'An hourglass whose falling sand turns into green leaves gathering in the lower bulb.' 用于第 2 章场景卡片旁。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发。
-- image: https://media.vibefather.ai/assets/a3fd809f-38a4-47be-91b5-cabdd47e6177/two-paths.webp → public/images/two-paths.webp。Alt：'Two winding paths of different lengths climbing a gentle hill toward the same large tree at the top.' 用于第 3 章结尾一行。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发。
-- image: https://media.vibefather.ai/assets/a3fd809f-38a4-47be-91b5-cabdd47e6177/inflation-basket.webp → public/images/inflation-basket.webp。Alt：'A woven market basket holding a loaf of bread and a few apples beside a short stack of plain coins.' 用于第 4 章。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发。
-- image: 其余全部用代码绘制：所有图表（堆叠面积图、年度柱状图、情景柱状图、对比折线）、交叉点标记、差距括号、杂货篮视觉和 favicon 均为手写 SVG。不使用图表库，不使用占位图服务。
-- icon: lucide-react (ISC)：Sprout、Info、Menu、X、Play、RotateCcw、ChevronDown、Plus、ArrowRight、ArrowDown。18px，strokeWidth 1.75，currentColor。
-- font: 通过 Fontsource npm 包自托管：@fontsource-variable/fraunces、@fontsource-variable/public-sans、@fontsource/ibm-plex-mono（字重 400 和 500）。均为 OFL-1.1。在 ASSETS.md 中列出它们。
+## 素材
+- 图像：https://media.vibefather.ai/assets/a3fd809f-38a4-47be-91b5-cabdd47e6177/compounding-seedling.webp → public/images/compounding-seedling.webp。Alt：「奶油纸水粉插画：一株绿色嫩芽从装满一半素面硬币的玻璃罐中破土而出。」用于第一章顶部。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板分发。
+- 图像：https://media.vibefather.ai/assets/a3fd809f-38a4-47be-91b5-cabdd47e6177/time-hourglass.webp → public/images/time-hourglass.webp。Alt：「一只沙漏，坠落的细沙在下瓶中化作汇聚成簇的绿叶。」用于第二章方案对比卡旁。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板分发。
+- 图像：https://media.vibefather.ai/assets/a3fd809f-38a4-47be-91b5-cabdd47e6177/two-paths.webp → public/images/two-paths.webp。Alt：「两条长短不一的蜿蜒小路爬上缓坡，共同通向山顶同一棵大树。」用于第三章结语行。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板分发。
+- 图像：https://media.vibefather.ai/assets/a3fd809f-38a4-47be-91b5-cabdd47e6177/inflation-basket.webp → public/images/inflation-basket.webp。Alt：「一只编织菜篮里放着一条面包与几个苹果，旁侧叠着一小摞素面硬币。」用于第四章。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板分发。
+- 图像：其余一切图形均用代码绘制：所有图表（堆叠面积图、年度柱状图、方案横条、对比折线）、反超标记、差距括号、购物篮视觉与 favicon 均为手写 SVG。不引入图表库，不使用占位图服务。
+- 图标：lucide-react (ISC)：Sprout、Info、Menu、X、Play、RotateCcw、ChevronDown、Plus、ArrowRight、ArrowDown。尺寸 18px，strokeWidth 1.75，currentColor。
+- 字体：通过 Fontsource npm 包本地自托管：@fontsource-variable/fraunces、@fontsource-variable/public-sans、@fontsource/ibm-plex-mono（字重 400 与 500），均为 OFL-1.1，并在 ASSETS.md 中列明。
 
-## 禁止事项
-- 不得有任何形式的后端：不得有服务器代码、API 路由、数据库、认证、分析或第三方 API。不得有会提交到任何地方的表单，不得有电子邮件收集、注册、“咨询顾问”或线索流程。
-- 不得有 CDN 脚本或链接标签。字体仅通过 Fontsource 自托管；绝不从 CDN 加载 fonts.googleapis.com、fonts.gstatic.com、Adobe Fonts 或图表脚本。不得使用商业字体。
-- 不得使用图表库（不得使用 Recharts、Chart.js、ECharts、Nivo、Highcharts）。图表仅使用 d3-shape 和 d3-scale 手写 SVG。
-- 不得从现有计算器网站或受限 UI 库（Aceternity UI、Tailwind Plus / Tailwind UI）复制代码或视觉元素；每个效果都从头重新创建。
-- 任何地方都不得出现真实的银行、券商、基金、金融科技或应用名称、徽标、产品、指数基金或股票代码，包括示例数据和 FAQ。
-- 不得将关于真实历史市场回报或现实世界利率的说法作为事实呈现。所有利率都标注为假设性，免责声明同时出现在页眉下方和页脚中。
-- 不得使用建议性语言：绝不使用“you should invest”、“guaranteed”、“best investment”、“risk-free”或类似表述。
-- 不得出现真实人物的姓名、肖像或引语，包括著名投资者以及常被误归于爱因斯坦的复利名言。两位储蓄者是虚构的。
-- 生产构建中不得有 source map，不得将 src/ 复制到 dist/。通过 npm run build 在 dist/ 中生成静态输出，base 设为 './'，使所有资源路径均为相对路径。
-- 内部链接为页内锚点（#tool、#time、#compare、#inflation、#formula）或指向 ./index.html，绝不指向裸目录。
-- 绝不热链图片：将列出的每个文件下载到 public/images/，并在 ASSETS.md 中列出每张图片和字体，包含路径、来源 URL、作者和许可证。
-- 保持 dist/ 在 20 MB 以下。在 1440×900 和 390×844 下控制台零错误；移动端无水平滚动。
-- 遵循 Design motion 中所述的 prefers-reduced-motion。
-- 不得在文案中硬编码数字：标题、步骤、说明文字和公式中的每个数字都由共享状态计算得出，以便在滑块或变量变化时保持正确。
-- 除页脚中可选的 [CREDIT] 链接外，网站内不得提及 VibeFather。所有文案、标签、示例数据和替代文本均使用美式英语。
+## 禁忌事项
+- 禁止任何形式后端：无服务端代码、API 路由、数据库、鉴权、埋点或第三方 API。无外部提交表单、无邮箱收集、无注册流程、无「咨询顾问」或留资引导。
+- 禁止 CDN script 或 link 标签。字体仅通过 Fontsource 自托管，绝不加载 fonts.googleapis.com、fonts.gstatic.com、Adobe Fonts 或 CDN 图表脚本，不使用商业收费字体。
+- 禁止引入图表库（Recharts、Chart.js、ECharts、Nivo、Highcharts）。所有图表均使用手写 SVG 搭配 d3-shape 与 d3-scale 构建。
+- 禁止抄袭现有计算器网站或受限 UI 库（Aceternity UI、Tailwind Plus / Tailwind UI）的代码与视觉，所有效果从零编写。
+- 禁止出现任何真实银行、券商、基金、金融科技品牌、标志、指数基金或股票代码（包括示例数据与问答中）。
+- 禁止将真实历史市场回报或现实利率作为事实宣称。所有收益率均须标注为假设，且免责声明须同时出现在页眉下方与页脚。
+- 禁止理财建议措辞：绝不出现「你应该投资」、「保证盈利」、「最佳投资」、「零风险」等说法。
+- 禁止使用真实人物姓名、肖像或名言，包括知名投资人以及常被误传为爱因斯坦的复利名言。两位对比储蓄者保持虚构。
+- 生产构建禁止输出 source map，禁止将 src/ 复制进 dist/。通过 npm run build 输出静态产物至 dist/，配置 base './' 确保相对路径。
+- 内部链接仅使用页内锚点（#tool、#time、#compare、#inflation、#formula）或指向 ./index.html，禁止指向裸目录。
+- 禁止外链热加载图片：须将列出的全部图片下载至 public/images/，并在 ASSETS.md 中写明每张图片与字体的路径、来源 URL、作者与许可协议。
+- dist/ 体积保持在 20 MB 以内。1440×900 与 390×844 下零控制台错误，移动端无横向滚动。
+- 严格按「设计规范」动效条目遵守 prefers-reduced-motion。
+- 禁止在文案中写死计算结果：标题、步骤、图注与公式中的每一个数字均须从全局状态实时算出，确保滑块或变量变更时始终准确。
+- 除页脚可选 [CREDIT] 链接外，站点内绝不提及 VibeFather。全部文案、标签、示例数据与 alt 文本保持自然一致。
 
 ---
-— Prompt by VibeFather · https://vibefather.ai/t/compound-interest-interactive-explainer · CC BY-NC 4.0 (non-commercial; commercial use needs a VibeFather Pro license) · Request removal: https://vibefather.ai/takedown
+— 提示词由 VibeFather 提供 · https://vibefather.ai/t/compound-interest-interactive-explainer · CC BY-NC 4.0（非商业使用；商业用途需 VibeFather Pro 许可）· 下架申请：https://vibefather.ai/takedown

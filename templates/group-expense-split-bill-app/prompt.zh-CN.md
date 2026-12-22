@@ -1,77 +1,78 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
-# 群组费用分摊账单应用
+# 群组费用分账 App
 
-完全按照以下描述构建此网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
+请严格按照以下规范构建本网站。请将所有 [VARIABLES] 替换为你自己的内容；其余部分保持不变。
 
 ## 简介
-一款简洁无边框、移动优先的 Group Trip & Bill Split PWA，具备多行程切换器、Equal / Exact / Percentage 支出编辑器、真正的贪心 Minimum-Transaction Debt Simplification 引擎（“Who Pays Whom”）、一键 Settle Up 记录、SVG Category Spend Insights，以及完整的 localStorage 持久化。
+一款利落、无手机边框的移动优先多人旅行与聚餐分账 PWA 应用，内置多行程切换器、均摊 / 按金额 / 按百分比三模式记账表单、真正的贪心最少转账次数债务化简引擎（「谁该给谁转多少」）、一键标记结清、SVG 分类消费洞察，以及完整的 localStorage 本地持久化存储。
 
-- 受众：旅行团体、室友、聚餐主人，以及希望获得快速、诚实的分账体验和清晰透彻余额计算的移动优先金融科技开发者。
-- 目标：通过即时支出录入、精确到分的平衡分摊和最少转账的结算清晰度，消除群体金钱计算中的尴尬。
-- 基调：友好、轻盈、简洁，并在数学上令人安心——干净的暖白色卡片、翡翠色的“欠你”高亮，以及零杂乱的广告横幅。
+- 受众：结伴旅行的小团队、合租室友、聚餐组织者，以及希望打造敏捷坦诚、账目分毫不差的分账体验的移动金融科技开发者。
+- 目标：通过极速记账、精确到分的分摊计算与最少笔数清算方案，彻底消除多人聚会和出行算账的尴尬。
+- 调性：友好、通透、干脆利落且数学上令人安心——洁净的暖白卡片、祖母绿应收高亮，绝无杂乱广告横幅。
 
 ## 技术栈
 - 框架：Vite 5 + React 18 + TypeScript
 - 样式：Tailwind CSS 3.4
-- 库：lucide-react（ISC）、@fontsource/plus-jakarta-sans（OFL-1.1）、@fontsource/jetbrains-mono（OFL-1.1）
-- 构建：`npm run build` → `dist` 中的静态文件。无后端、无服务器代码、无外部 API。
-- 安装：
+- 依赖库：lucide-react (ISC), @fontsource/plus-jakarta-sans (OFL-1.1), @fontsource/jetbrains-mono (OFL-1.1)
+- 构建：`npm run build` → 输出静态文件至 `dist`。无后端、无服务端代码、无外部 API。
+- 配置要点：
   - npm install
 
 ## 变量
-- [BRAND] — 应用名称（默认：“Evenly”）。虚构的群组账单分摊移动端 PWA 名称
-- [DEFAULT_TRIP] — 初始激活的群组旅行（默认：“Kyoto Autumn Trip · 4 Friends”）。打开时默认加载的共享旅行账本
-- [CURRENCY_SYMBOL] — 货币符号（默认：“$”）。在费用和余额中显示的货币符号
-- [CURRENT_USER] — 本地用户的名字（默认：“Maya”）。群组内高亮显示的“你”参与者
-- [CREDIT] — 在页脚保留一个小型“Template by VibeFather”链接，指向 https://vibefather.ai/t/group-expense-split-bill-app（默认：是；删除此行即可移除）
+- [BRAND] — 应用名称（默认：「均账」）。虚构的多人群组记账分账移动 PWA 名称
+- [DEFAULT_TRIP] — 初始默认群组行程（默认：「京都秋日行 · 4 位好友」）。打开应用时默认载入的共享行程账本
+- [CURRENCY_SYMBOL] — 货币符号（默认：「¥」）。贯穿所有消费记录与结余的货币符号
+- [CURRENT_USER] — 当前本地用户名字（默认：「林夏」）。在群组中高亮标注为「我」的成员
+- [CREDIT] — 在页脚保留一个轻量的「Template by VibeFather」链接，指向 https://vibefather.ai/t/group-expense-split-bill-app（默认：保留；删除此行即可移除）
 
-“页面与区块”下的文案是按默认值编写的。如果你的值不同，请为它们重写每一个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块作为键，以便之后无需改动组件即可替换内容。
+「页面与区块」中的文案均按上述默认值编写。如果你的变量值不同，请按相同的篇幅、调性与结构重写所有标题、段落、标签与画面文案。布局、色彩、字体与动效须严格保持一致。
+请将所有文案、图片路径和链接集中存放在同一个内容文件中（例如 `src/content.ts`），按区块键值组织，以便后续无需修改组件代码即可替换内容。
 
-## 设计
-### 颜色
-- mist-canvas `#F6F7F9` — 干净的日光移动端 PWA 画布
-- card-pure `#FFFFFF` — 支出卡片、结算转账与底部标签栏
-- ink-slate `#0F172A` — 主要金额、行程标题与参与者姓名
-- muted-slate `#64748B` — 相对日期、付款人标签与分摊详情
-- owed-emerald `#059669` — 正净余额（'Owed to you'）与已结清胶囊标签
-- owe-coral `#E11D48` — 负净余额（'You owe'）
-- brand-teal `#0F766E` — 主要 '+ Add Expense' 操作与激活的底部标签
+## 设计规范
+### 色彩
+- 薄雾画布灰 `#F6F7F9` — 清爽的日光移动 PWA 画布底色
+- 卡片纯白 `#FFFFFF` — 消费明细卡片、清算转账项与底部导航栏
+- 深板岩墨 `#0F172A` — 核心金额、行程标题与成员姓名
+- 柔板岩灰 `#64748B` — 相对日期、付款人标签与分摊明细
+- 应收祖母绿 `#059669` — 正向净余额（「应收」）与「已结清」胶囊
+- 应付珊瑚红 `#E11D48` — 负向净余额（「应付」）
+- 品牌青黛绿 `#0F766E` — 主操作「+ 记一笔」按钮与底部激活标签
 
 ### 字体排版
-- 导航、支出标题、群组卡片与底部弹层：Plus Jakarta Sans（OFL），字重 400/500/600/700
-- 精确货币金额（$48.50）、百分比与净总计：JetBrains Mono（OFL），字重 400/500/600
+- 导航栏、消费名称、群组卡片与弹窗面板：Plus Jakarta Sans (OFL)，字重 400/500/600/700
+- 精确货币金额（¥48.50）、百分比与净结余汇总：JetBrains Mono (OFL)，字重 400/500/600
 
 ### 布局与动效
-- 间距：零边框移动优先 PWA，在 390x844 上边到边填充，并在 1440x900 桌面端以 max-w-[440px] 干净居中（无伪造 iPhone 边框/刘海），配有舒适的 64px 底部导航与 >= 44px 触控目标。
-- 圆角：14px 平滑移动端卡片、全胶囊分类标签与悬浮添加按钮。
-- 动效：'+ Add Expense' 与 'Settle Up' 确认的灵敏上滑弹层
-- 动效：平滑的净余额重新计算与庆祝式已结清勾选状态
-- 图像：纯粹清晰的金融科技 UI：颜色编码的成员首字母头像、内联 SVG Category Spend Donut Ring，以及水平 Per-Person Paid vs Fair-Share 条形图。零外部照片。
+- 间距规范：真正的无边框移动优先 PWA，在 390x844 屏幕铺满全宽，在 1440x900 桌面端以 max-w-[440px] 整洁居中（绝不画假 iPhone 边框或刘海），搭配舒适的 64px 底部导航栏与 >= 44px 触控热区。
+- 圆角规范：14px 顺滑移动卡片，全圆角胶囊分类标签与悬浮记账按钮。
+- 动效：「+ 记一笔」与「确认结清」抽屉采用轻快利落的底部上滑弹出动效
+- 动效：净余额实时重算平滑过渡，并呈现令人愉悦的「已结清」勾选状态
+- 图像风格：纯粹锐利的金融科技 UI：分色成员姓名首字头像、内联 SVG 分类消费环形图，以及横向「人均已付 vs 应付份额」对比柱状图。零外部照片。
 
 ## 页面与区块
-### Evenly — 群组开销与账单分摊 PWA（`index.html`）
-1. **零边框应用外壳、群组行程切换器与底部导航** — 简洁的顶部页头，包含 [BRAND]、可交互的群组切换胶囊（[DEFAULT_TRIP]、'Tahoe Ski Cabin · 5 Friends'、'+ New Group' 弹窗），以及重置演示操作。固定底部 4 标签栏：`Expenses`、`Balances`（带待处理转账数量）、`+ Add` 和 `Insights`。
-   布局：在 390x844 上为边到边移动端布局，在桌面端为居中的 max-w-[440px] 外壳（零虚假手机边框）。
-2. **Expenses 标签页 — 群组汇总横幅与时间顺序动态流** — 紧凑的顶部汇总卡片，显示群组总支出（[CURRENCY_SYMBOL]）、你的分摊额和你的净头寸（例如翡翠色的 'You are owed $64.25' 或珊瑚色的 'You owe $22.00'）+ 分类筛选标签（All、Dining、Lodging、Transit、Groceries、Tickets）。下方为逐项支出行，显示分类图标、描述、付款人（'Paid by Kenji'）、分摊摘要（'Split equally · 4 ways'）、相对时间戳（'Day 3 · 2h ago' — 零日历年）、金额，以及点击查看/删除的详情面板。
-   布局：简洁的移动端动态流，带吸顶筛选条和触感点击卡片。
-3. **Balances 标签页 — 确定性的最少转账债务简化** — 两个清晰区块：(1) 成员净余额条，列出每位好友的精确净 +/- 头寸；(2) 由贪心债权人-债务人匹配算法实时生成的简化结算方案，最小化总转账次数（例如 'Devon -> Maya · $42.50'、'Sora -> Kenji · $21.75'），配有可用的 'Mark Settled' 按钮，记录一笔结算付款并实时将该转账清零，另有 'Copy Settlement Summary' 纯文本分享按钮。
-   布局：简洁堆叠的移动端结算卡片，带高对比度操作按钮。
-4. **+ Add Expense 面板与 Insights 标签页** — 可用的添加支出视图/弹窗，包含描述、金额、付款人选择器、分类标签、参与者复选框，以及 3 个分摊标签页：`Equal`（自动公平分配分币）、`Exact`（实时剩余待分配计数器）和 `Percent`（校验总和 = 100%）。Insights 标签页渲染自定义 SVG 环形图，按分类展示支出，并配有每人已付总额 vs 公平分摊的横向条形图——全部干净地持久化在 localStorage 中。
-   布局：适合拇指操作的移动端录入表单和简洁的视觉支出明细卡片。
+### 均账 — 群组费用分账 PWA（`index.html`）
+1. **无边框应用外壳、群组行程切换器与底部导航栏** — 整洁顶栏包含 [BRAND]、可交互的群组切换胶囊（[DEFAULT_TRIP]、「长白山滑雪木屋 · 5 位好友」、「+ 新建群组」弹窗）及「重置演示数据」操作。固定底部 4 标签栏：`明细`、`结余`（带待清算笔数角标）、`+ 记一笔` 与 `洞察`。
+   布局：在 390x844 移动端全宽贴边展示，在桌面端以 max-w-[440px] 居中外壳呈现（无假手机边框）。
+2. **明细标签页 — 群组汇总横幅与按时间倒序的消费流** — 紧凑的顶部汇总卡显示群组总支出（[CURRENCY_SYMBOL]）、你的应付份额以及你的净收支状态（例如祖母绿显示「应收 ¥64.25」或珊瑚红显示「应付 ¥22.00」）+ 分类筛选胶囊（全部、餐饮、住宿、交通、采购、门票）。下方为逐条消费明细，展示分类图标、消费说明、付款人（「陈屿 支付」）、分摊摘要（「4 人均摊」）、相对时间（「第 3 天 · 2 小时前」——绝无公历年份）、金额，点击可呼出查看/删除详情抽屉。
+   布局：清晰的移动端列表流，配吸顶筛选条与轻触反馈卡片。
+3. **结余标签页 — 确定性最少笔数债务化简方案** — 包含两个清晰分区：（1）成员净余额条，列出每位好友精确的 +/- 净差额；（2）精简清算方案，由贪心债权-债务匹配算法实时生成，将总转账次数降至最少（如「周衍 -> 林夏 · ¥42.50」、「沈禾 -> 陈屿 · ¥21.75」），支持点击「标记已结清」写入一笔结算记录并实时归零该笔欠款，同时提供「复制清算摘要」纯文本分享按钮。
+   布局：干净的纵向堆叠清算卡片，配高对比度操作按钮。
+4. **「+ 记一笔」抽屉与洞察标签页** — 完整可用的记账视图/弹窗，包含消费说明、金额、付款人选择、分类胶囊、参与分摊成员多选框，以及 3 种分摊模式标签：`均摊`（公平自动处理余分）、`按金额`（实时显示剩余待分配金额）与 `按百分比`（严格校验总和 = 100%）。洞察页绘制自定义 SVG 分类消费环形图及每人「已付 vs 应付」横向对比柱状图——所有数据均完整持久化至 localStorage。
+   布局：单手拇指友好的移动端记账表单与清爽的可视化消费拆解卡片。
 
-## 资源
-- 字体：通过 `src/main.tsx` 中的 npm 导入自托管 @fontsource/plus-jakarta-sans 和 @fontsource/jetbrains-mono
-- 图标：为 Receipt、Scale、Plus、PieChart、Utensils、Home、Train、ShoppingBag、Ticket、Check、Copy 和 Trash2 使用 lucide-react 图标
+## 素材
+- font：在 src/main.tsx 中通过 npm 导入自托管的 @fontsource/plus-jakarta-sans 与 @fontsource/jetbrains-mono
+- icon：使用 lucide-react 图标库中的 Receipt、Scale、Plus、PieChart、Utensils、Home、Train、ShoppingBag、Ticket、Check、Copy 与 Trash2
 
-## 不要做
-- 不要绘制假的 iPhone 边框、刘海或状态栏模型——要构建真正的零边框移动优先 PWA。
-- 不要引用真实的账单分摊或支付品牌（不要 Splitwise、Tricount、Venmo、Cash App、PayPal、Zelle、Revolut）。
-- 不要在行程标签或支出时间戳中显示具体日历年（使用 'Day 3 · 2h ago'、'Yesterday'）。
-- 不要在余额计算中允许浮点漂移——内部使用整数分运算，并干净地格式化为 2 位小数。
-- 不要让 Exact 或 Percentage 分摊验证处于无保护状态——保存前清楚显示剩余的分/% 。
+## 禁忌事项
+- 绝不绘制假 iPhone 外壳、刘海或状态栏模型——构建真正的无边框移动优先 PWA。
+- 绝不提及真实分账或支付品牌（不得出现 Splitwise、Tricount、Venmo、Cash App、PayPal、Zelle、Revolut）。
+- 绝不在行程标签或消费时间戳中显示具体公历年份（请使用「第 3 天 · 2 小时前」、「昨天」）。
+- 绝不允许余额计算出现浮点数精度漂移——内部一律以整数「分」运算，展示时规范格式化为 2 位小数。
+- 绝不对「按金额」或「按百分比」分摊不做校验放行——保存前必须清晰提示剩余待分配的金额或百分比。
 
 ---
 — Prompt by VibeFather · https://vibefather.ai/t/group-expense-split-bill-app · CC BY-NC 4.0 (non-commercial; commercial use needs a VibeFather Pro license) · Request removal: https://vibefather.ai/takedown

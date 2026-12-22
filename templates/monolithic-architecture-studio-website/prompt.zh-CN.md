@@ -1,38 +1,39 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
-# 单体建筑工作室网站
+# 巨石美学建筑事务所网站
 
-完全按照以下描述构建此网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
+请严格按照以下说明构建此网站。仅替换其中的 [VARIABLES] 为你自己的内容，其余部分保持不变。
 
 ## 简介
-为 [BRAND] 打造一个宁静、博物馆级建筑事务所专著网站，位于 [CITY]（'[TAGLINE]'，[EMAIL]）。以温暖的石灰岩奶油色、炭化雪松墨色、原生态铜绿和深森林苔藓色为基调，用交互式程序化 Canvas2D 建筑庭院立面取代通用图库照片，置于首屏；访客可拖动太阳方位角从黎明到黄昏，观看清晰的投影扫过悬挑混凝土、木百叶和倒影水面。全站日光／黄昏切换开关，在 6 幅精选建筑项目图版间转换建筑氛围，每幅图版可打开一个正交 SVG 平面图与横截面专著抽屉，内含结构跨度、材料色板和定制委托咨询弹窗。
+为位于 [CITY] 的 [BRAND] 打造一座沉静、博物馆画册级的建筑事务所专著网站（「[TAGLINE]」，[EMAIL]）。以温润石灰岩奶油色、炭化雪松墨黑、原色铜绿古铜与深林苔绿定调，告别千篇一律的图库摄影，在首屏呈现一幅可交互的程序化 Canvas2D 建筑庭院立面图：访客可拖动太阳方位角从黎明滑向黄昏，实时欣赏锐利投射阴影缓缓掠过悬挑清水混凝土、木质格栅与镜面水池。全局「日光 / 暮色」灯光切换可将全站建筑氛围在 6 幅精选建筑作品图版间优雅转换，点击任一作品均可展开正交 SVG 平面图与剖面图专著抽屉，详述结构跨度、材质色板，并提供定制委托垂询弹窗。
 
-- 受众：建筑事务所、空间设计工作室、定制房地产开发商的、文化建筑策展人。
-- 目标：在第一帧传达安静、永恒的普利兹克级建筑声望，并展现真正的空间绘图工艺与可触知的日光交互性。
-- 基调：巨石般的沉静、印刷专著的精确、可触知的材质感、克制的编辑式奢华。
+- 受众：建筑事务所、空间设计机构、精品定制地产开发商与文化建筑策展人。
+- 目标：在首屏第一帧便以扎实的空间制图功底与富有触感的日光交互，传达沉静永恒的普利兹克级建筑格调。
+- 调性：巨石般的沉静、纸质专著级精准度、可触碰的物质性、克制的编辑奢华感。
 
 ## 技术栈
 - 框架：Vite 5 + React 18 + TypeScript
 - 样式：Tailwind CSS 3.4
-- 库：lucide-react（ISC）、@fontsource/cormorant-garamond（OFL-1.1）、@fontsource/plus-jakarta-sans（OFL-1.1）、@fontsource/jetbrains-mono（OFL-1.1）
-- 构建：`npm run build` → `dist/` 中的静态文件。无后端、无服务端代码、无外部 API。
-- 设置：
-  - 在 vite.config.ts 中设置 base: './' 和 build: { sourcemap: false }，以便相对资源在任何位置都能干净地解析。
-  - 在 src/main.tsx 中直接导入 @fontsource/cormorant-garamond（400、500、600）、@fontsource/plus-jakarta-sans（400、500、600）和 @fontsource/jetbrains-mono（400、500）。
-  - 以清晰的高 DPI Canvas2D / SVG 程序化渲染 Hero Sunlit Courtyard Architectural Elevation 和全部 6 个非对称项目建筑立面图版，具备真实几何透视、木模板混凝土纹理颗粒、与 Solar Time / Daylight-Dusk 状态联动的投射方向阴影，以及 Dusk 时微妙的温暖室内窗光。
-  - 在 src/content.ts 中集中管理品牌变量、6 个虚构建筑委托（包含坐标、总建筑面积 m²、结构体系、材料调色板、正交平面图 SVG 路径和纵向剖面图）、工作室荣誉和委托阶段。
-  - 干净地遵循 prefers-reduced-motion，并保证在 1440x900 和 390x844 下零控制台错误或水平溢出。
+- 依赖库：lucide-react (ISC)、@fontsource/cormorant-garamond (OFL-1.1)、@fontsource/plus-jakarta-sans (OFL-1.1)、@fontsource/jetbrains-mono (OFL-1.1)
+- 构建：`npm run build` → 输出静态文件至 `dist/`。无后端、无服务端代码、无外部 API。
+- 配置要点：
+  - 在 vite.config.ts 中设置 base: './' 与 build: { sourcemap: false }，确保相对路径资源在任意环境下都能稳定解析。
+  - 在 src/main.tsx 中直接引入 @fontsource/cormorant-garamond (400, 500, 600)、@fontsource/plus-jakarta-sans (400, 500, 600) 与 @fontsource/jetbrains-mono (400, 500)。
+  - 使用高 DPI Canvas2D / SVG 程序化绘制首屏日光庭院建筑立面与全部 6 幅非对称建筑项目立面图版，呈现真实几何透视、木模清水混凝土肌理颗粒、随太阳时刻 / 日光-暮色状态联动的定向投影，以及暮色模式下温暖含蓄的室内窗光。
+  - 将品牌变量、6 个虚构建筑委托项目（含经纬坐标、建筑面积 m²、结构体系、材质色板、正交平面图 SVG 路径与纵剖面图）、事务所荣誉及委托阶段集中存放于 src/content.ts。
+  - 完整遵循 prefers-reduced-motion，并确保在 1440x900 与 390x844 视口下零控制台报错、零横向溢出。
 
 ## 变量
-- [BRAND] — 建筑事务所名称（默认：“Atelier Kova”）。虚构的建筑公司名称
-- [CITY] — 主要工作室所在城市（默认：“Zurich”）。事务所总部，显示在页眉和版权页中
-- [TAGLINE] — 事务所建筑理念（默认：“Monolithic form carved by natural light.”）。简短的英雄区理念陈述
-- [EMAIL] — 事务所联系邮箱（默认：“studio@atelierkova.ch”）。虚构的工作室咨询地址
-- [CREDIT] — 在页脚保留一个小型“Template by VibeFather”链接，指向 https://vibefather.ai/t/monolithic-architecture-studio-website（默认：是；删除此行即可移除）
+- [BRAND] — 建筑事务所名称（默认：「科瓦建筑事务所」）。虚构建筑事务所名称
+- [CITY] — 事务所主城（默认：「苏黎世」）。展示于页头与版权落款的事务所总部城市
+- [TAGLINE] — 事务所建筑主张（默认：「以自然之光雕琢巨石形体。」）。简短的首屏建筑宣言
+- [EMAIL] — 事务所联络邮箱（默认：「studio@kewajianzu.ch」）。虚构事务所委托垂询邮箱
+- [CREDIT] — 在页脚保留指向 https://vibefather.ai/t/monolithic-architecture-studio-website 的小号「Template by VibeFather」链接（默认：是；删除本行即可移除）
 
-“页面与区块”下的文案是按默认值撰写的。如果你的取值不同，请为它们重写每一个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块作为键，以便日后无需改动组件即可替换内容。
+下方「页面与区块」中的文案均针对默认值编写。如果你的变量值不同，请按相同字数、调性与结构改写每一处标题、段落、标签与图像。布局、配色、字体与动效保持不变。
+请将所有文案、图片路径与链接集中保存在单个内容文件（例如 `src/content.ts`）中并按区块索引，以便日后无需修改组件即可替换内容。
 
 ---
-这是 VibeFather Pro 模板公开的部分。页面区块、布局、动效和素材说明仅对 Pro 会员开放：https://vibefather.ai/templates/monolithic-architecture-studio-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=pro-prompt-zh
+这是 VibeFather Pro 模板公开预览的部分。完整中文/英文提示词（设计细节、完整页面区块、动效与素材指令）及工程源码仅对 Pro 会员开放：https://vibefather.ai/zh/templates/monolithic-architecture-studio-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=pro-prompt-zh

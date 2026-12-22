@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/career-switcher-skills-first-resume?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/career-switcher-skills-first-resume/6b141bd6-0720-47a9-b111-0dcabb83c875/webp.a9d22d6f26.webp" width="100%" alt="Career Switcher Skills First Resume — Skills-First Dual-Mode Career Pivot Resume built by MiniMax M4 and Gemini 4 Neon"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/career-switcher-skills-first-resume?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/career-switcher-skills-first-resume?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A purpose-built dual-mode online resume and ATS-compliant A4/Letter PDF CV designed for professionals making a deliberate career transition (such as Architecture or Education into Product Management or UX Design). Instead of burying target readiness under an unrelated chronological timeline, the interactive view leads with a clickable Transferable Competency Bridge Mapper and expandable Hands-On Capstone Proofs, while a single click switches into strict high-contrast ATS Print Mode with clean @media print pagination and one-click Markdown export.
 

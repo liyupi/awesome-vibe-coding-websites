@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/pet-care-vaccine-tracker-mobile-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/pet-care-vaccine-tracker-mobile-app/ffe9ba79-c55e-48bf-adbb-e6ee6280dd2d/webp.a5ff46b556.webp" width="100%" alt="Pet Care Vaccine Tracker Mobile App — Mobile-First Pet Health &amp; Vaccine Tracker PWA built by MiniMax M4 and Kimi K3.1 Pro"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/pet-care-vaccine-tracker-mobile-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/pet-care-vaccine-tracker-mobile-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A warm, responsive mobile-first pet health record and daily care companion PWA (viewport IS the app — zero fake phone bezel) in cream parchment, sage meadow, and warm apricot. Pairs six cohesive studio portraits of dogs and cats with an instant multi-pet switcher, upcoming vaccine & flea reminders with mark-done actions, daily feeding & walk checklist, SVG weight trend chart, emergency vet card, and localStorage persistence.
 

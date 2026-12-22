@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/ai-language-speaking-coach-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/ai-language-speaking-coach-app/1adaf1e2-3ca7-45a4-8401-91ff29d28a02/webp.3afd428d03.webp" width="100%" alt="AI Language Speaking Coach App — Mobile-First AI Language Speaking Coach PWA built by Gemini 4 Neon"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/ai-language-speaking-coach-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/ai-language-speaking-coach-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A responsive, native-feeling mobile-first AI language speaking and roleplay practice PWA (strictly zero fake phone bezel — the viewport itself is the live app). Features a bottom 4-tab bar on mobile and an adaptive left navigation rail + split workspace on desktop, pre-populated with everyday conversational roleplay scenarios (Cafe Order, Job Interview, Airport Check-in, Apartment Viewing), turn-by-turn simulated coach dialogue with Web Speech API voice playback, inline grammar and natural-phrasing upgrade highlights, pronunciation phrase cards, daily streak ring, and a persistent localStorage phrasebook.
 

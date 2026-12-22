@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/webgl-gradient-saas-landing-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/webgl-gradient-saas-landing-page/1b3140e8-b296-4551-9fb2-bc60de751b4f/webp.d586c396c4.webp" width="100%" alt="WebGL Gradient SaaS Landing Page — Light SaaS Landing Page with Mesh Gradient built by Claude Opus 5.5, Claude Sonnet 5.5 and DeepSeek V4.1 Flash"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/webgl-gradient-saas-landing-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/webgl-gradient-saas-landing-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A bright, airy landing page for a B2B software product, built around a hero that feels alive: a soft mesh gradient in apricot, lilac, glacier blue, butter and seafoam drifts slowly behind a big dark headline and leans toward the cursor as it moves. The gradient is one hand-written fragment shader running on the small OGL library, with a CSS fallback for browsers without WebGL and for visitors who prefer reduced motion.
 

@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/3d-victorian-glasshouse-conservatory?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-victorian-glasshouse-conservatory/c6c25ce4-1189-4f03-bb26-b8be1f16c8c0/webp.9a6f21563b.webp" width="100%" alt="3D Victorian Glasshouse Conservatory — Interactive 3D Victorian Botanical Glasshouse &amp; Climate Studio built by Claude Fable 5.2"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-victorian-glasshouse-conservatory?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-victorian-glasshouse-conservatory?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 Step inside a sunlit Victorian wrought-iron glasshouse crafted in interactive Three.js 3D. Explore ribbed white-iron arches, slanting sunbeams, terracotta planters brimming with procedural monstera, ferns, and white orchids, and a rippling limestone fountain. Shift climate moods from sunlit morning to misty rain or golden dusk, trigger conservatory mist clouds, inspect curated botanical specimens with Latin notes, listen to procedural rain-on-glass and birdsong Web Audio, and export a 2x botanical specimen plate PNG or 20-second film.
 

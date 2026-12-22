@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/black-hole-interactive-explainer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/black-hole-interactive-explainer/e08ad67c-5e56-4f03-b4a3-5cd6879e1641/webp.4c5100d742.webp" width="100%" alt="Black Hole Interactive Explainer — Interactive Ray-Marched Black Hole Explainer built by GPT-6.2 Sol and Gemini 4 Neon"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/black-hole-interactive-explainer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/black-hole-interactive-explainer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 An interactive astrophysics explainer opening immediately on a real-time GLSL ray-marched black hole with gravitational lensing, a Doppler-beamed orange-gold accretion disk, sharp photon ring, and drag-to-orbit controls. Scroll through six hands-on chapters covering the Event Horizon, Photon Sphere light-ray bending, an interactive Time-Dilation Dual Clocks laboratory, Tidal Spaghettification stretching, an Earth-sized VLBI Virtual Telescope baseline simulator, and a logarithmic Stellar-to-Supermassive size comparator—all clearly labelled as simplified educational relativistic physics.
 

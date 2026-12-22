@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/online-code-playground?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/online-code-playground/a5cc8c47-8a3e-44a6-b894-ab1e652bd923/webp.3f81b83d26.webp" width="100%" alt="Online Code Playground — Browser HTML, CSS &amp; JS Code Sandbox App built by GPT-6.2 Sol and Gemini 4 Neon"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/online-code-playground?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/online-code-playground?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 An in-browser front-end code playground for HTML, CSS, and JavaScript featuring resizable syntax-highlighted editor panes with HTML tag autocomplete, a live sandboxed iframe preview, a line-numbered console panel capturing logs and runtime errors, 5 starter templates including a locally bundled Three.js 3D scene, layout switcher, localStorage autosave, URL hash sharing, real client-side ZIP export, and a gallery of 12 seeded interactive pens.
 

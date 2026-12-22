@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/stock-trading-dashboard?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/stock-trading-dashboard/28012101-7c1c-4895-a52f-b46a7f8b866e/webp.e4b97e05e3.webp" width="100%" alt="Stock Trading Dashboard — Interactive Paper Trading Terminal built by MiniMax M4, GLM-5.4, GPT-6.2 Astra, Gemini 4 Neon and Kimi K3.1 Pro"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/stock-trading-dashboard?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/stock-trading-dashboard?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 The first thing you see in this paper trading workspace is a market already in motion. A watchlist tracks six imaginary companies, each with its own little price trace. Picking a row brings its candles, book and trade ticket into focus together. The dark canvas gives the colored candle bodies room to breathe. Signed changes and aligned figures make it possible to read the direction of a move without relying on color.
 

@@ -1,40 +1,41 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
-# 仓库货位规划履约孪生（Warehouse Slotting Fulfillment Twin）
+# 仓库货位优化履约数字孪生
 
-完全按照以下描述构建此网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
+请严格按照以下描述构建此网站。将 [VARIABLES] 替换为你自己的内容；其余所有细节保持不变。
 
 ## 简介
-为 [BRAND] 构建一个超复杂、工业瑞士风格的仓库货位规划与履约数字孪生系统，预载 '[FACILITY_NAME]'（[FLEET_LABEL]，[CURRENCY]）。采用清晰的技术石板象牙色（`#F4F6F8`）、蓝图网格线、深工业海军蓝（`#0F1D2E`）、信号琥珀色 AMR（`#EA580C`）、翡翠绿高速区（`#059669`）以及热力拥堵叠加层，在 36×22 米校准仓库网格上运行真正的实时离散事件履约引擎：(1) 实时 A* 最短路径 AMR 仿真（可配置 `4–24` 台自主移动机器人车队，从充电桩生成，通过真实 A* 网格寻路绕过货架前往多 SKU 拣选箱，将拣选周转箱运至出库打包站，显示实时发光的规划路径轨迹、电池 SOC 条，以及点击查看机器人遥测）；(2) 交互式地面与货架货位编辑器（在地图上直接绘制/切换托盘货架、打包站、入库月台、充电桩，或重新分配任意货位的 SKU 流速等级 A/B/C/冷藏，即时 A* 重新寻路和 50 步撤销/重做，外加平滑的 **2D 俯视 ↔ 2.5D 等距投影** 切换！）；(3) 多层运营热力图（`None`、`ABC SKU Velocity`、`Aisle Travel Congestion`、`Pick Distance Cost`）；(4) 一键 **算法 ABC 货位优化器**，计算从每个货架货位到打包站的精确 A* 行驶距离，将 A 类快动品重新分配到成本最低的黄金区货位，并呈现即时的 **优化前后对比记分卡**（平均拣选距离 m、每小时拣选量、车队利用率 %、每单成本 `$`、年化节省 `$`！）；(5) 4 种完整设施拓扑（高速电商枢纽、冷链杂货微型履约中心、越库服装中心、窄巷道零件仓库）+ 实时订单波次流 + 同步 SVG 吞吐量与拥堵图表；以及 (6) 真正的离线导出（CSV 货位规划与 KPI 摘要、矢量设施地图 `.svg`、JSON 孪生保存/加载，以及 `@media print` 高管运营报告 PDF）。
+为 [BRAND] 打造一座极高复杂度、瑞士工业美学风格的**仓库货位优化与履约数字孪生系统**，预载「[FACILITY_NAME]」（[FLEET_LABEL]，计价币种 [CURRENCY]）。界面采用清爽的技术岩灰象牙白（`#F4F6F8`）、工程网格线、深邃工业海军蓝（`#0F1D2E`）、信号橙 AMR 机器人（`#EA580C`）、翡翠绿高频黄金拣选区（`#059669`）以及热力拥堵叠加层，在经过校准的 36×22 米仓库网格上运行真正的实时离散事件履约仿真引擎：(1) 实时 A* 最短路径 AMR 机器人仿真（可配置 `4–24` 台自主移动机器人从充电位出发，通过真实 A* 网格寻路绕行货架前往多 SKU 拣选货位，运送已拣料箱至出库打包台，实时渲染发光规划路径轨迹、电量 SOC 进度条，并支持点击查看单车遥测详情）；(2) 交互式场地与货位规划编辑器（直接在地图上绘制/切换托盘货架、打包台、入库月台、充电位，或重新指派任意货位的 SKU 周转等级 A/B/C/冷链，即时触发 A* 路径重算并支持 50 步撤销/重做，更有丝滑的 **2D 俯视平面 ↔ 2.5D 等轴测立体投影**切换！）；(3) 多图层运营热力图（`无`、`ABC 周转速率`、`巷道通行拥堵度`、`拣选行走距离成本`）；(4) 一键**算法级 ABC 货位优化器**——精确计算每个货位到打包台的 A* 行走距离，将 A 类高频爆品自动重排至成本最低的黄金区货位，并即时呈现**优化前后对比评分卡**（平均拣选距离 m、每小时拣选件数、车队利用率 %、单笔订单成本与年化节省金额！）；(5) 4 套完整仓储拓扑预设（高频电商履约中心、生鲜冷链前置仓、越库服装分拨中心、窄巷道备件库）+ 实时订单波次流 + 同步 SVG 吞吐量与拥堵曲线图；以及 (6) 真实离线导出能力（CSV 货位调整方案与 KPI 汇总、矢量库区平面图 `.svg`、JSON 数字孪生保存/载入，以及 `@media print` 高管运营分析报告 PDF）。
 
-- 受众：供应链总监、仓库工程师、3PL 运营商、工业机器人初创企业和物流 SaaS 团队。
-- 目标：让运营人员观看实时 A* 拣选机器人、查看巷道拥堵热力图，并点击“优化货位”实时观察吞吐量跃升，从而在 5 秒内展示无可辩驳的商业 ROI。
-- 基调：干净的瑞士工业工程精度、明亮的日光运营可读性、零科幻杂乱。
+- 目标受众：供应链总监、仓储规划工程师、第三方物流运营商、工业机器人创业团队及物流 SaaS 产品团队。
+- 目标：在 5 秒内展现无可争议的商业 ROI——让运营人员直观目睹 A* 拣选机器人实时穿行、识别巷道拥堵热力，并点击「优化货位」亲眼见证吞吐量实时跃升。
+- 语气与氛围：洁净的瑞士工业工程精度、通透明亮的日间运营可读性，拒绝浮夸科幻杂讯。
 
 ## 技术栈
 - 框架：Vite 5 + React 18 + TypeScript
 - 样式：Tailwind CSS 3.4
-- 库：lucide-react（ISC）、@fontsource/space-grotesk（OFL-1.1）、@fontsource/inter（OFL-1.1）、@fontsource/jetbrains-mono（OFL-1.1）
-- 构建：`npm run build` → 静态文件输出到 `dist/`。无后端、无服务端代码、无外部 API。
-- 配置：
-  - 在 vite.config.ts 中配置 base: './' 和 build: { sourcemap: false }。
-  - 在 src/main.tsx 中本地打包纯拉丁字符集的 @fontsource/space-grotesk（500、600、700）、@fontsource/inter（400、500、600）和 @fontsource/jetbrains-mono（400、500）。
-  - 在 src/engine/ 下架构 14+ 个模块化 TypeScript 文件（warehouseTypes.ts、astar.ts 真正的 A* 寻路器，带从打包站预计算的距离场、simEngine.ts 离散事件订单波次生成器、AMR 状态机 Idle->Picking->Delivering->Charging、通道拥堵热量累加器、slottingOptimizer.ts 真实的贪心/最优 ABC 分配，最小化期望加权 A* 拣选距离并给出精确的前后指标）、src/presets/（facilities.ts 包含 4 个不同的真实仓库平面图，故意以次优货位分配开始，以便优化器带来戏剧性的可见收益！）、src/store/（twinStore.ts 带 50 步撤销/重做）、src/components/（TopBar.tsx、WarehouseCanvas.tsx 支持清晰高 DPI 的 2D 俯视和 2.5D 等距挤出货架/AMR、ControlRail.tsx、TelemetryDeck.tsx、OrderQueueDrawer.tsx、OptimizerModal.tsx）以及 src/exporters/（exportTwin.ts）。
-  - 在 WarehouseCanvas.tsx 中，渲染清晰的建筑通道标签（`A1..A12`）、按 SKU 速度等级着色的货架隔间、带发光路径带和状态指示器的动画方向性 AMR 吊舱、月台编号，以及平滑 60fps 的半透明拥堵热力图块（尊重 prefers-reduced-motion，提供步进控制）。
-  - 确保主按钮 'Optimize ABC Slotting' 实时执行真正的数学重新货位分配，可见地将发光的 Class-A 隔间移入打包站附近的黄金区域，并在 KPI 面板中固定一个清晰的前后 ROI 差值徽章（`-34% Travel · +28% Picks/Hr`）！
-  - 实现真正的离线导出：CSV 货位清单和 KPI 日志、独立的 `.svg` 设施布局图、JSON 孪生保存/加载，以及 `@media print` 执行运营报告 PDF。
-  - 在 Playwright 中于 1440x900、1920x1080、390x844 移动端以及 prefers-reduced-motion 下，跨 2D 和等距视图、全部 4 个设施、热力图开关、一键 ABC 货位优化器、车队滑块和导出功能进行彻底验证，零控制台错误。
+- 依赖库：lucide-react (ISC)、@fontsource/space-grotesk (OFL-1.1)、@fontsource/inter (OFL-1.1)、@fontsource/jetbrains-mono (OFL-1.1)
+- 构建：`npm run build` → 输出静态文件至 `dist/`。无后端、无服务端代码、无外部 API。
+- 配置要求：
+  - 在 vite.config.ts 中配置 base: './' 与 build: { sourcemap: false }。
+  - 在 src/main.tsx 中本地打包纯拉丁字符集 @fontsource/space-grotesk (500, 600, 700)、@fontsource/inter (400, 500, 600) 与 @fontsource/jetbrains-mono (400, 500)。
+  - 在以下目录架构 14 个以上模块化 TypeScript 文件：src/engine/（warehouseTypes.ts；astar.ts 真实 A* 寻路器并支持基于打包台的距离场预计算；simEngine.ts 离散事件订单波次生成器、AMR 状态机 Idle->Picking->Delivering->Charging 及巷道拥堵热力累加器；slottingOptimizer.ts 真实贪心/最优 ABC 货位分配算法，以最小化加权期望 A* 拣选距离并输出精确优化前后指标）、src/presets/（facilities.ts 包含 4 套刻意预设为次优货位分布的真实仓库平面图，确保点击优化器后产生肉眼可见的显著增益！）、src/store/（twinStore.ts 支持 50 步撤销/重做）、src/components/（TopBar.tsx、WarehouseCanvas.tsx 同时支持高 DPI 2D 俯视图与 2.5D 等轴测立体挤出货架/AMR、ControlRail.tsx、TelemetryDeck.tsx、OrderQueueDrawer.tsx、OptimizerModal.tsx）以及 src/exporters/（exportTwin.ts）。
+  - 在 WarehouseCanvas.tsx 中以流畅 60fps 渲染锐利的建筑巷道编号（`A1..A12`）、按 SKU 周转等级分色的货架仓位、带发光路径丝带与状态指示灯的定向动态 AMR 车体、月台编号以及半透明拥堵热力瓦片（遵循 prefers-reduced-motion 并提供单步控制）。
+  - 确保核心按钮「优化 ABC 货位」执行真实实时数学重排，让高亮 A 类货位肉眼可见地聚拢至靠近打包台的黄金区，并在 KPI 面板上固定呈现锐利的优化前后 ROI 增量徽章（`-34% 行走距离 · +28% 拣选/小时`）！
+  - 实现真实离线导出：CSV 货位清单与 KPI 日志、独立 `.svg` 库区平面图、JSON 孪生体保存/加载，以及 `@media print` 高管运营分析报告 PDF。
+  - 在 Playwright 中针对 1440x900、1920x1080、390x844 移动端及 prefers-reduced-motion 全面验证 2D 与等轴测视图、全部 4 套仓型、热力图切换、一键 ABC 货位优化器、车队规模滑块及导出功能，确保零控制台报错。
 
 ## 变量
-- [BRAND] — 物流平台名称（默认："StrataOps Twin"）。虚构的仓库仿真平台
-- [FACILITY_NAME] — 默认配送中心（默认："Hub-04 E-Commerce DC"）。初始加载的履约中心名称
-- [FLEET_LABEL] — 活跃车队徽章（默认："12 Autonomous AMRs"）。活跃 AMR 车队的摘要标签
-- [CURRENCY] — 成本模型货币（默认："USD"）。用于每次拣选成本与 ROI 节省的货币代码
-- [CREDIT] — 在页脚保留一个小型 "Template by VibeFather" 链接，指向 https://vibefather.ai/t/warehouse-slotting-fulfillment-twin（默认：是；删除此行即可移除）
+- [BRAND] — 物流仿真平台名称（默认值："层域智仓孪生"）。虚构仓库数字孪生仿真平台
+- [FACILITY_NAME] — 默认履约中心名称（默认值："华东 04 号电商履约中心"）。初始载入的履约仓库名称
+- [FLEET_LABEL] — 活跃车队徽章（默认值："12 台自主 AMR 拣选车"）。当前 AMR 车队摘要标签
+- [CURRENCY] — 成本模型币种（默认值："CNY"）。单件拣选成本与 ROI 节省金额计价币种代码
+- [CREDIT] — 在页脚保留一行小字「Template by VibeFather」并链接至 https://vibefather.ai/t/warehouse-slotting-fulfillment-twin（默认值：yes；删除此行即可移除）
 
-页面与区块下的文案是按默认值撰写的。如果你的取值不同，请为它们重写每一个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块作为键，以便日后无需改动组件即可替换内容。
+以下「页面与区块」中的文案均基于默认值编写。如果你的变量值不同，请按相同的长度、语气和结构重写每一处标题、段落、标签与画面文案。布局、配色、字体与动效保持不变。
+请将所有文案、图片路径与链接集中存放在单一内容文件（例如 `src/content.ts`）中并按区块索引，便于后续无需修改组件即可替换内容。
 
 ---
-这是 VibeFather Pro 模板公开的部分。页面区块、布局、动效和素材说明仅对 Pro 会员开放：https://vibefather.ai/templates/warehouse-slotting-fulfillment-twin?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=pro-prompt-zh
+这是 VibeFather Pro 模板公开预览的部分。完整中文/英文提示词（设计细节、完整页面区块、动效与素材指令）及工程源码仅对 Pro 会员开放：https://vibefather.ai/zh/templates/warehouse-slotting-fulfillment-twin?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=pro-prompt-zh

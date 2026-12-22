@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/social-media-content-calendar?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/social-media-content-calendar/7725b3b7-da97-4330-8a17-2b987cfbc1b7/webp.5ec9b0caa8.webp" width="100%" alt="Social Media Content Calendar — Colorful Post Planner with Live Previews built by Gemini 4 Neon and GPT-6 Astra"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/social-media-content-calendar?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/social-media-content-calendar?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A tape dispenser sits under the studio lights, the caption has a first draft, and someone still has to decide when the post goes out. This calendar puts those decisions in one place. It opens on four weeks of content for a small stationery maker, with a photograph of the next scheduled post and a grid of ideas, drafts and finished pieces. Pink, blue and yellow tickets distinguish the campaigns. The weekly view gives each post a place within the day.
 

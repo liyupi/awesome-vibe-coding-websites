@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/tactile-pomodoro-focus-timer-desk?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/tactile-pomodoro-focus-timer-desk/caa108b9-c8de-43fe-82e8-e24619d4e8d3/webp.baf84de7e8.webp" width="100%" alt="Tactile Pomodoro Focus Timer Desk — Industrial Tactile Focus Timer &amp; Sound Desk built by MiniMax M4 and Gemini 4 Neon"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/tactile-pomodoro-focus-timer-desk?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/tactile-pomodoro-focus-timer-desk?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A sculptural industrial-design focus timer and deep-work desk instrument inspired by classic matte ceramic and anodized aluminum hardware. Twist or click the precision SVG rotary timer dial with crisp physical spring detents, toggle mechanical Web Audio click feedback and warm marimba completion chimes (with an instant top-bar Mute switch), blend a 3-channel procedural Web Audio ambient soundscape (Brown Noise, Soft Rain, Studio Room Hum), and manage your localStorage-persisted session checklist and daily focus ring with zero external audio files.
 

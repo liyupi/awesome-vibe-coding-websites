@@ -1,132 +1,132 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
-# 直播购物流页面
+# 直播购物页面
 
-完全按照以下描述构建此网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
+请严格按照以下说明构建此网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
 
 ## 简介
-构建 [BRAND]，一个原创的直播购物网页体验，由虚构的 [HOST_NAME] 为 [AUDIENCE] 主持。默认活动为“[SHOW_TITLE]”。使用一张宽幅生成的演播室照片和五张生成的产品照片，通过脚本化的本地计时、细微的静态图像运动、精选产品叠加层、观众聊天和礼物反应来模拟直播。包含一个可领取的倒计时优惠券、一个产品货架抽屉和一个带有透明折扣计算的持久购物车；不存在真实的流媒体或商业服务。
+构建由虚构主播 [HOST_NAME] 主持、面向 [AUDIENCE] 的原创直播购物网页体验 [BRAND]。默认专场主题为「[SHOW_TITLE]」。使用一张宽幅生成摄影棚照片与五张生成商品静物照片，通过脚本化的本地时间轴、轻柔静图微动、精选商品浮层、观众互动聊天与礼赠动效模拟实时直播氛围。内置可领取的倒计时优惠券、商品货架抽屉以及折扣算术清晰透明的本地持久化购物车；全程不涉及任何真实流媒体或电商交易服务。
 
-- 受众：[AUDIENCE]。该页面也应适用于独立零售商、创作者和开发者，用于评估一个完全以静态文件形式运行的精致直播电商交互原型。
-- 目标：让访客观看或手动浏览一场五部分的节目，了解每件精选产品，加入本地对话，领取演示优惠，浏览货架并构建一个准确计算的示例订单。每个可见按钮都必须改变真实的客户端状态，并且界面绝不能暗示正在发生真实的直播、观众或交易。
-- 语气：温暖、沉稳、亲切且具体。像一位体贴的演播室主持人分享有用的细节那样写作，带有温和的观众能量，而不是狂热的销售压力、夸大的宣传或平台陈词滥调。
+- 受众：[AUDIENCE]。同时也面向正在评估纯静态前端直播电商交互原型的独立零售商、创作者与开发者。
+- 目标：让访客观看或手动切换五段式专场节目，了解每一款精选好物、参与本地互动聊天、领取演示优惠券、浏览货架并组合出精确计算的示例订单。每一个可见按钮都必须驱动真实的客户端状态变更，同时界面绝不暗示存在真实直播、真实观众或真实付款交易。
+- 语气：温暖、从容、亲切而言之有物。如同细心体贴的选物主理人在分享实用细节，带有轻盈的社群互动感，而非喧闹催单、夸大宣传或套路化的平台话术。
 
 ## 技术栈
 - 框架：Vite 6 + React 19 + TypeScript
 - 样式：Tailwind CSS 4
-- 库：motion（MIT）、lucide-react（ISC）、@fontsource-variable/fraunces（OFL-1.1）、@fontsource-variable/manrope（OFL-1.1）
-- 构建：`npm run build` → `dist/` 中的静态文件。无后端、无服务器代码、无外部 API。
-- 设置：
-  - 将 Vite base 设为 './'，build.sourcemap 设为 false；仅将压缩后的静态文件输出到 dist/，以 index.html 作为唯一的 HTML 入口。
-  - 通过 @tailwindcss/vite 配置 Tailwind CSS 4；在 src/index.css 中定义颜色令牌（color tokens）、字体族、舞台关键帧（stage keyframes）、礼物通道（gift lanes）和可复用的界面工具类。
-  - 创建 src/content.ts，作为所有变量值和派生文案、五个产品、五个主持章节、种子聊天消息、礼物事件、工作室笔记、图片路径和 UI 标签的唯一来源；通过将 BRAND 转为小写并移除空格和标点来派生存储命名空间。
-  - 使用一个 React context 配合 reducer 管理演出播放、当前章节、聊天、礼物、已领取优惠券、活动抽屉、展开的产品、购物车行、toast 和样品订单确认；不要添加状态管理库。
-  - 用一个确定性的 60 秒本地时钟运行演出，包含五个 12 秒章节。使用单个计时器，绝不使用 Math.random，并保持当前章节、产品覆盖层和进度段同步。当文档隐藏时暂停时钟。
-  - 将购物车行、已领取优惠券、用户添加的聊天消息和优惠券截止时间持久化到 localStorage 中，使用一个从 BRAND 派生的带版本键；根据当前库存验证解析的数据和存储的数量。当演出循环或重新加载时保留截止时间。
-  - 使用 Motion 实现抽屉、对话框、产品覆盖层和 toast，使用 CSS 关键帧实现静态图像漂移和礼物通道。所有价格使用整数最小单位，显示时使用 Intl.NumberFormat 配合 [CURRENCY]。
-  - 通过列出的 Fontsource 包自托管 Fraunces Variable 和 Manrope Variable。本地打包 Lucide 图标，仅创建原始的 [BRAND] 拱形线条标志作为内联 SVG。
-  - 实现可访问的抽屉和对话框行为，包括可见的关闭按钮、Escape 和遮罩关闭、焦点捕获、焦点恢复，以及用于购物车和优惠券反馈的礼貌状态区域。
-  - 当请求 prefers-reduced-motion 时，以暂停状态启动自主演出运动；保持章节按钮、货架、购物车和所有其他控件立即可用。
+- 依赖库：motion (MIT)、lucide-react (ISC)、@fontsource-variable/fraunces (OFL-1.1)、@fontsource-variable/manrope (OFL-1.1)
+- 构建：`npm run build` → 输出静态文件至 `dist/`。无后端、无服务端代码、无外部 API。
+- 配置要求：
+  - 将 Vite 的 base 设为 './'、build.sourcemap 设为 false；仅向 dist/ 输出压缩后的静态文件，且以 index.html 作为唯一 HTML 入口。
+  - 通过 @tailwindcss/vite 配置 Tailwind CSS 4；在 src/index.css 中定义色彩令牌、字体族、舞台关键帧、礼赠飘浮轨道与可复用界面工具类。
+  - 创建 src/content.ts 作为全部变量值及派生文案、五款商品、五个主播章节、种子聊天消息、礼赠事件、选物笔记、图片路径与界面标签的单一数据源；将 BRAND 转为小写并去除空格与标点以派生本地存储命名空间。
+  - 使用单个 React Context 搭配 Reducer 管理节目播放、当前章节、聊天列表、礼赠动画、已领优惠券、当前抽屉、展开商品、购物车条目、轻提示与示例订单确认；不要引入额外状态管理库。
+  - 通过单一确定性的 60 秒本地时钟驱动整场节目，划分为五个 12 秒章节。仅使用单个计时器，绝不使用 Math.random，确保当前章节、商品浮层与分段进度条严格同步。当文档隐藏时暂停时钟。
+  - 在基于 BRAND 派生的单个带版本号的 localStorage 键下持久化购物车条目、已领优惠券、用户发送的聊天消息与优惠券截止时间；解析后校验数据有效性，并依据当前库存校验已存数量。节目循环或刷新页面时保持优惠券截止时间不变。
+  - 使用 Motion 实现抽屉、弹窗、商品浮层与轻提示动效，使用 CSS 关键帧实现静图缓慢平移与礼赠飘浮轨道。所有价格统一使用最小货币单位整数计算，展示时结合 [CURRENCY] 调用 Intl.NumberFormat 格式化。
+  - 通过上述 Fontsource 包自托管 Fraunces Variable 与 Manrope Variable。本地打包 Lucide 图标，仅以内联 SVG 绘制原创的 [BRAND] 拱门双线标志。
+  - 实现完备的无障碍抽屉与弹窗交互：清晰关闭按钮、Escape 键与遮罩点击关闭、焦点捕获、焦点恢复，以及用于播报购物车与优惠券反馈的 polite 实时状态区。
+  - 当检测到 prefers-reduced-motion 时，默认以暂停状态启动自动节目动效；同时保持章节切换按钮、商品货架、购物车与所有交互控件立即可用。
 
 ## 变量
-- [BRAND] — 虚构的直播购物品牌（默认：“Moss & Meridian”）。用于字标、文档标题、存储命名空间和页脚；更改品牌时，重写所有由品牌衍生的文案。
-- [SHOW_TITLE] — 直播活动标题（默认：“The Soft Evening Edit”）。一个简短的系列或活动名称；根据此主题调整五个章节和工作室笔记。
-- [AUDIENCE] — 主要购物受众（默认：“design-conscious renters looking for practical comfort and small home rituals”）。针对此受众重写主播讲解、聊天内容和产品卖点，但不要做出真实的性能声明。
-- [HOST_NAME] — 虚构主播姓名（默认：“Mara Ellison”）。仅使用虚构姓名；重写主播字幕和简介，同时保留提供的虚构主播图片。
-- [ACCENT] — 主操作强调色，以十六进制颜色表示（默认：“#FF7A66”）。应用于主操作、活动章节、直播指示器和礼品详情，同时保持可访问的对比度。
-- [CURRENCY] — 显示货币（默认：“USD”）。每个价格都使用 Intl.NumberFormat。更改货币仅改变格式；请显式重写价格数值，而不是暗示换算。
-- [CREDIT] — 在页脚保留一个小型“Template by VibeFather”链接，指向 https://vibefather.ai/t/live-shopping-stream-page（默认：是；删除此行即可移除）
+- [BRAND] — 虚构直播电商品牌名（默认：「苔原经纬」）。用于品牌字标、页面标题、存储命名空间与页脚；修改后须同步重写全部品牌派生文案。
+- [SHOW_TITLE] — 直播专场标题（默认：「柔和晚间好物选集」）。简短的合集或专场名称；须据此调整五个章节与选物笔记。
+- [AUDIENCE] — 核心购物受众（默认：「注重设计感、追求实用舒适与居家小仪式感的租房族」）。针对此受众重写主播解说、聊天互动与商品亮点，不做真实功效宣称。
+- [HOST_NAME] — 虚构主播姓名（默认：「林玛拉」）。仅使用虚构姓名；修改时重写主播字幕与简介，同时保留所提供的虚构主播画面。
+- [ACCENT] — 十六进制主强调色（默认：「#FF7A66」）。应用于主操作按钮、激活章节、模拟直播标识与礼赠细节，并确保无障碍对比度。
+- [CURRENCY] — 显示币种（默认：「USD」）。所有价格均通过 Intl.NumberFormat 格式化。变更币种仅改变格式展示；须显式重写价格数字而非暗示汇率换算。
+- [CREDIT] — 在页脚保留一个指向 https://vibefather.ai/t/live-shopping-stream-page 的小号「Template by VibeFather」署名链接（默认：是；删除本行即可移除）
 
-“页面与区块”下的文案是为默认值编写的。如果你的值不同，请为它们重写每个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块作为键，以便之后无需改动组件即可替换内容。
+「页面与区块」中的文案均针对默认值编写。如果你的变量值不同，请相应重写所有标题、段落、标签与画面设定——保持相同的长度、语气与结构。布局、色彩、字体与动效保持如下规范。
+将所有文案、资源路径与链接集中存放在单个内容文件（例如 `src/content.ts`）中并按区块索引，以便日后在不修改组件代码的情况下替换内容。
 
-## 设计
-### 颜色
-- 画布（Canvas）`#100F0E` — 温暖的近黑色页面背景、舞台遮罩和深色环绕区域。
-- 表面（Surface）`#1B1917` — 页眉、聊天、商品货架、购物车和次级面板。
-- 凸起（Raised）`#29241F` — 输入框、商品卡片、标签和抬升的浮层表面。
-- 羊皮纸（Parchment）`#FFF8EE` — 主文本、价格、标题和高对比度图标。
-- 柔和（Muted）`#BCB0A3` — 时间戳、元数据、次级文案和非活动控件。
-- 珊瑚（Coral）`#FF7A66` — [ACCENT] 的默认值；主按钮、活动状态和模拟直播指示器。
-- 黄油（Butter）`#F2CF7A` — 优惠券面板和节省高亮，始终搭配深色文字。
-- 鼠尾草（Sage）`#A8C5A0` — 已领取、有库存和成功的本地状态反馈。
-- 细线（Hairline）`#40372F` — 一像素分隔线、卡片边框和低调的进度轨道。
+## 设计规范
+### 色彩
+- 画布深黑 `#100F0E` — 暖近黑页面背景、舞台文字遮罩与深色外框。
+- 暖炭面板 `#1B1917` — 页眉、聊天区、商品货架、购物车与次级面板底色。
+- 抬升棕灰 `#29241F` — 输入框、商品卡片、标签芯片与悬浮层表面。
+- 羊皮纸白 `#FFF8EE` — 主文字、价格、标题与高对比度图标。
+- 柔和暖灰 `#BCB0A3` — 时间戳、元信息、次要文案与未激活控件。
+- 珊瑚橙红 `#FF7A66` — [ACCENT] 的默认值；用于主按钮、激活态与模拟直播标识。
+- 黄油暖金 `#F2CF7A` — 优惠券横幅与立减高亮，始终搭配深色文字。
+- 鼠尾草绿 `#A8C5A0` — 已领取、现货充足与成功的本地状态反馈。
+- 细线深棕 `#40372F` — 1px 分隔线、卡片描边与安静的进度条底轨。
 
 ### 字体排印
-- 主播字幕、活动标题和编辑注释：Fraunces Variable（OFL），字重 500/600/700
-- 界面、聊天、价格、商品数据和控制项：Manrope Variable（OFL），字重 400/500/600/700/800
+- 主播字幕、专场标题与选物笔记标题：Fraunces Variable (OFL)，字重 500/600/700
+- 界面文案、聊天、价格、商品参数与控件：Manrope Variable (OFL)，字重 400/500/600/700/800
 
 ### 布局与动效
-- 间距：使用 4px 基准单位。桌面端页眉为 64px，水平内边距 28px；主工作区使用 20px 间隙和 24px 外侧留白。舞台浮层使用 20–24px 内边距，聊天行垂直间隙 12px，抽屉内容 20px。移动端页眉为 56px，外侧留白 12px，商品和优惠券控件高度至少 44px，底部抽屉包含安全区内边距。
-- 圆角：直播舞台和大型抽屉使用 20px，商品和优惠券卡片使用 14px，输入框和小缩略图使用 10px，仅紧凑徽章、图标按钮和进度标签使用全圆角。使用 1px 细线边框和短促的暖色阴影，而非玻璃效果。
-- 动效：活动主播静帧缓慢漂移，从 scale 1.025 translate3d(-0.5%,0,0) 到 scale 1.075 translate3d(0.75%,-0.75%,0)，历时 16s，交替方向。当节目播放时以及文档隐藏时暂停漂移。
-- 动效：在每个 12 秒章节边界，旧精选商品卡片在 160ms 内向下退出 8px，新卡片在 280ms 内从 12px 向上进入，缩放从 96% 到 100%。主播字幕和章节进度在同一时钟节拍更新。
-- 动效：聊天播放激活时，每 2.4 秒追加一条确定性种子聊天消息。新行使用 180ms 不透明度和 6px 上升；渲染列表上限为 30 行，同时保留用户消息。
-- 动效：在每个节目周期的第 5、13、21、29、37、45 和 53 秒发出小型礼物反应。最多三个基于 Lucide 的原始礼物符号在 1400ms 内沿各自固定轨道向上移动，带有轻微水平漂移，然后移除。
-- 动效：桌面端抽屉从右侧打开，历时 320ms；移动端底部面板向上打开，历时 300ms，使用 cubic-bezier(0.22,1,0.36,1)；遮罩在 180ms 内淡入，且绝不对背景页面做动画。
-- 动效：添加商品后 180ms，购物车徽章脉冲一次。优惠券领取绘制一个对勾，提示条保留 1800ms，价格变化交叉淡入淡出，不移动周围布局。
-- 动效：优惠券计时器每秒以数字形式更新一次，不翻转也不脉冲。归零时保持 00:00 并显示 Offer ended；它永不重置。
-- 动效：在 prefers-reduced-motion 下，移除主播漂移、礼物移动、交错入场、平滑滚动和计数脉冲。节目以暂停状态开始，章节立即切换，浮层最多使用 100ms 不透明度过渡。
-- 图像：恰好使用六张本地 AI 生成的摄影图片：一张宽幅编辑风格主播场景和五张方形商品静物。全部共享温暖的钨丝实用光、胡桃木和奶油色表面、克制的珊瑚色点缀、柔和的接触阴影、可触知的真实材质和细腻的 35mm 颗粒。主播是一位虚构的成年人，出现在宽敞的宽幅或中宽幅工作场景中，绝不是紧凑的面部特写。在文字后方应用方向性画布遮罩，而不是压暗整张照片。商品必须保持通用且无品牌，不得有文字、包装标记、标志或水印。当变量变化时，不要用真人、可识别的商业设计或不相关的图像替换这些照片。
+- 间距：采用 4px 基础单位。桌面端页眉高 64px、左右内边距 28px；主工作区列间距 20px、外侧边距 24px。舞台浮层内边距 20–24px，聊天行纵向间距 12px，抽屉内容内边距 20px。移动端页眉高 56px、外侧边距 12px，商品与优惠券控件高度至少 44px，底部抽屉包含安全区留白。
+- 圆角：直播舞台与大抽屉使用 20px 圆角，商品与优惠券卡片使用 14px，输入框与小缩略图使用 10px，全圆角仅用于紧凑徽章、图标按钮与进度标签。使用 1px 细线深棕描边与短促暖阴影，不使用毛玻璃效果。
+- 动效：当前主播静图在 16s 内于 scale 1.025 translate3d(-0.5%,0,0) 与 scale 1.075 translate3d(0.75%,-0.75%,0) 之间往复缓慢平移缩放。随节目暂停及文档隐藏同步暂停该微动。
+- 动效：在每 12 秒的章节边界，旧精选商品卡片在 160ms 内下移 8px 淡出，新卡片在 280ms 内上移 12px 并从 96% 缩放到 100% 显现。主播字幕与章节进度条在同一时钟节拍同步更新。
+- 动效：聊天播放开启期间，每 2.4 秒按确定性序列追加一条种子聊天消息。新行以 180ms 透明度与 6px 上移显现；渲染列表上限 30 条，且始终保留用户发出的消息。
+- 动效：每个节目周期的第 5、13、21、29、37、45、53 秒触发一次轻巧礼赠动效。最多三个基于 Lucide 的原创礼赠图标沿各自固定轨道在 1400ms 内伴随轻微水平飘移上升后移除。
+- 动效：桌面端抽屉以 cubic-bezier(0.22,1,0.36,1) 在 320ms 内自右侧滑入，移动端底部抽屉在 300ms 内自底部滑出；遮罩在 180ms 内淡入，背景页面绝不移动。
+- 动效：加入购物袋后，购物车徽章在 180ms 内轻弹脉冲一次。领取优惠券绘制一枚勾选标记，轻提示停留 1800ms，价格变化平滑淡入淡出且不引起周围排版抖动。
+- 动效：优惠券倒计时每秒数值更新一次，不做翻牌或脉冲特效。归零后停留在 00:00 并显示「优惠已结束」，绝不重置。
+- 动效：在 prefers-reduced-motion 下，移除主播微动、礼赠飘移、交错入场、平滑滚动与计数脉冲。节目默认暂停启动，章节切换即时生效，浮层过渡不超过 100ms 透明度变化。
+- 视觉与图像：严格使用六张本地 AI 生成照片：一张宽幅编辑风主播工作场景照与五张方形商品静物照。全部画面统一采用暖钨丝实用光、胡桃木与奶油色台面、克制的珊瑚色点缀、柔和接触阴影、真实触感材质与细腻 35mm 胶片颗粒。主播为虚构成年人，呈现于开阔的宽幅或中宽幅工作场景中，绝不采用紧贴面部特写。仅在文字背后施加定向画布深黑遮罩，而非压暗整张照片。商品必须保持无品牌素面质感，不含文字、包装商标、标志或水印。当变量变更时，不得将这些照片替换为真实人物、可辨识商业设计或无关图像。
 
 ## 页面与区块
-### 直播购物秀（`index.html`）
-1. **共享外壳与模拟声明** — 创建一个原创的 [BRAND] 字标，由两条水平线上方一个小开口拱形构成，而非平台风格的播放符号。页头操作项为 Live show、Show notes 和一个带单位数量徽章的 ShoppingBag 购物车按钮。在“Interactive simulation · local sample data”旁显示一个紧凑的红珊瑚色 LIVE DEMO 标签，以免该活动被误认为真实直播。Live show 返回舞台；Show notes 滚动到备注区；购物车打开购物车抽屉。移动端保留字标、LIVE DEMO 标签和购物车，并将 Live show 与 Show notes 放在页头下方一个紧凑的双标签行中。
-   布局：使用粘性页头，桌面端 64px、移动端 56px，实色 Canvas 背景和 Hairline 底边框。桌面内容最大宽度 1440px。保持模拟声明可见且不换行覆盖字标；在 390px 时，将次要文本缩短为“Local simulation”。购物车徽章为 Butter 色配 Canvas 文字，且绝不改变按钮宽度。
-   动效：导航激活状态立即变化。直播圆点仅在节目播放时轻微呼吸；移动端标签行无持续动效。
-2. **主播舞台与首屏构图** — 使用 host-studio.webp 作为大型视觉锚点。叠加“[SHOW_TITLE]”、“with [HOST_NAME]”以及章节专属的主播说明文字。默认章节说明为：1“Let’s begin with the light: a small pool of warmth changes the whole room.” 2“This is the layer I keep nearby for slow endings and early starts.” 3“A simple pour feels better when the glass sits comfortably in your hand.” 4“Two quiet scents, one easy ritual. Burn them one at a time.” 5“Everything from tonight folds into one soft, useful carry.” 包含一个 Pause/Play show 按钮、一个无静音的“No audio in this demo”提示和一个固定的“8,412 demo viewers”标签。不要添加真实音量控制、全屏视频控制或虚假的流媒体设置。
-   布局：在 1440×900 下使用工作区网格，包含 minmax(0,1fr) 和一个 344px 的聊天栏。左侧舞台为 16:9 比例，约占 880×495px，完整显示主播、标题、当前产品卡和播放控制。左上角放置 LIVE DEMO 和观众数；右上角放置播放控制。左下角放置活动与章节文案，右侧为产品卡留出空间。低于 768px 时使用 4:5 舞台裁切，将产品卡放在照片下方而非覆盖主播，说明文字保持在底部控制上方，并让页面自然滚动。
-   动效：使用 Design 中定义的主播漂移和章节时序。仅对章节说明文字进行交叉淡入淡出；保持照片挂载以避免闪烁。
-3. **精选产品与节目流程** — 在 src/content.ts 中创建五个 12 秒章节：0–11 秒 Alder Table Lamp，12–23 秒 Cove Knit Throw，24–35 秒 Arc Glass Carafe，36–47 秒 Drift Candle Duo，48–59 秒 Fold Canvas Tote。每个精选卡片显示其本地缩略图、“Featured in the studio”、产品名称、当前价格、划线价和两个可用操作：Add to bag 和 View details。默认价格分别为 $58/$72、$46/$56、$34/$42、$24/$30 和 $28/$36。View details 打开货架并展开该商品。Add to bag 立即更新共享购物车。五个带标签的进度段位于舞台下方，允许直接跳转章节；60 秒后节目返回第 1 章，但不重置优惠券、购物车或用户聊天。Replay from start 控件仅重置节目时钟。
-   布局：桌面端精选卡片位于舞台右下角，宽 292px，含 84px 方形图片和紧凑的双按钮行。移动端卡片变为图片正下方全宽 Raised 面板。进度段仅使用产品首字母作为小文本标签，绝不作为图片替代；在 390px 时使用数字 01–05，并向屏幕阅读器播报当前产品名称。
-   动效：遵循精确的章节边界过渡。点击进度段在同一次状态更新中设置主播说明和产品，并仅重启该章节的 12 秒间隔。
-4. **观众聊天与原创礼物反应** — 构建一个标题为“Studio chat”的聊天栏，包含 All 和 Questions 筛选器以及 Pause chat/Resume chat 按钮。预置 14 条虚构消息，包括 Priya 的“The lamp glow looks much softer than ceiling light.”、Ellis 的“Would the throw work on a reading chair?”、Noor 的“The carafe shape is lovely.”和 Jules 的“I just claimed the studio coupon.”。用小型 HelpCircle 图标标记问题消息，而非彩色用户名徽章。每 2.4 秒从确定性序列追加，并显示“Demo audience · messages stay in this browser”。输入区有一个 120 字符输入框，标签为 Add a message，一个 Send 按钮和一个独立的 Send a star 按钮。用户消息显示为 You 并在本地持久化；空输入被拒绝。礼物反应使用 Heart、Star 和 Sparkles Lucide 符号，配以原创名称如 Warm star 和 Bright note，绝不使用平台礼物图稿。
-   布局：桌面端聊天填充舞台旁 344px 右栏，含 52px 页头、可滚动消息列表和粘性输入区。消息文本 13px，元数据 11px，仅使用低调的圆形字母组合头像作为聊天点缀；照片主播锚定页面。移动端在折叠面板中显示最新三条消息，带 Expand chat 按钮，然后以 78dvh 底部抽屉展示完整聊天栏。输入区控件保持在安全区域上方。
-   动效：聊天播放与节目播放相互独立。Pause chat 仅停止预置消息追加。礼物符号在裁切的舞台叠加层内浮动，绝不覆盖产品价格或控件；减少动效时显示静态星标计数。
-5. **倒计时优惠券与领取反馈** — 在舞台和进度行正下方放置一条 Butter 优惠券条：“A little thank-you for watching”、“$10 off a $60 bag”、代码 STREAM10 和一个在访客首次加载时初始化的 15:00 倒计时。按钮文案为 Claim coupon，然后变为带 Check 图标的 Coupon claimed。该优惠在折扣前商品小计达到 $60 时一次性应用于商品小计；否则购物车显示仍差的确切金额。归零时禁用领取并标注 Offer ended，但不清除已领取的有效优惠券。添加一条简洁的“Sample offer · no payment is collected”说明。
-   布局：桌面端使用单条水平条带，消息在左，代码和计时器居中，操作在右。移动端堆叠消息、代码/计时器和全宽操作，不覆盖精选产品。使用代码绘制的虚线票券边缘，而非条形码或第三方优惠券图案。
-   动效：计时器数字使用等宽数字。领取反馈和购物车资格立即更新；无紧迫感闪烁或重复倒计时动画。
-6. **产品货架抽屉** — 在优惠券下方和每个 View details 操作中提供一个醒目的 Browse all 5 products 按钮。货架按节目顺序列出 Alder Table Lamp、Cove Knit Throw、Arc Glass Carafe、Drift Candle Duo 和 Fold Canvas Tote，含本地照片、价格和库存标签。默认库存为 12、8、15、20 和 9。每行展开显示具体详情：台灯“Linen shade, walnut base, 16 in high, inline dimmer”；盖毯“Recycled-cotton knit, 50 × 60 in, machine wash cold”；水瓶“Borosilicate glass, 34 oz, hand wash”；蜡烛“Two 6 oz soy-blend candles, cedar and fig, approximate 32-hour burn each”；托特包“16 oz cotton canvas, 15 × 16 × 5 in, interior slip pocket”。Add to bag 遵守库存且绝不要求选择变体。包含当前购物袋的小结和 Go to cart 操作。
-   布局：桌面端抽屉从右侧展开，宽 480px，位于页头下方；移动端为 90dvh 底部抽屉，顶部圆角并带可见手柄，但关闭绝不依赖拖拽。产品行使用 112px 方形缩略图和 16px 间距；展开详情保持在正常流中。保持 Add 按钮可见且无需水平滚动，打开时捕获焦点。
-   动效：抽屉和遮罩遵循共享过渡。展开详情使用 180ms 高度和透明度显现；减少动效时立即展开。
-7. **购物车抽屉与示例订单** — 共享购物车按钮打开“Your studio bag”，初始为空，显示“Start with something from tonight’s shelf”和一个可用的 Browse products 操作。每行显示缩略图、产品名称、单价、受库存限制的数量步进器、行总计和带五秒 Undo 提示的 Remove。摘要行显示商品小计、符合条件时的 STREAM10 折扣、折扣后低于 $80 时模拟运费 $6 或 $80 及以上时 $0，以及最终总计。不添加税费或额外折扣。Review sample order 打开一个对话框，列出各行和总计，并显示“This is a simulated order. No payment or personal information is collected.”。Confirm sample order 仅显示本地参考号 SAMPLE-1048 并保持购物车不变。绝不请求邮箱、地址、卡号或登录。
-   布局：复用货架（shelf）中桌面端右侧抽屉和移动端底部面板的尺寸。订单摘要通过安全区域内边距（safe-area padding）固定在底部，而商品行可滚动。确认对话框居中，最大宽度 520px，在小屏幕上可滚动，关闭时将焦点返回购物车按钮。
-   动效：数量和总计在任何视觉效果之前更新。移除操作在 160ms 内折叠，撤销（Undo）恢复确切的商品行和数量。确认使用单次 200ms 的稳定过渡。
-8. **工作室说明与页脚** — 在实时工作区下方添加“演出说明”（Show notes），包含三张与默认编辑相关的实用卡片：“从一盏暖光开始”（Start with one warm light），关于将灯放在视线水平以下；“让一种纹理触手可及”（Keep one texture within reach），关于在阅读椅上叠搭针织毯；“让日常倾倒更有仪式感”（Make the everyday pour deliberate），关于将玻璃瓶和杯子放在一起存放。为 [HOST_NAME] 添加一段简短的虚构主持人简介：“一位工作室造型师，撰写关于小房间、实用物品和更慢节奏日常的内容。”这些是信息卡片，不是链接。最后以 [BRAND]、“一个仅限浏览器的直播购物概念。主持人、观众、产品、价格、库存和订单均为虚构示例内容。”以及可选的 [CREDIT] 链接收尾。不要添加日期、社交计数、法律声明或不相关的营销区块。
-   布局：使用最大宽度 1184px 的说明区块，桌面端三张等宽卡片，移动端单列，桌面端顶部内边距 64px，移动端 40px。页脚是一个安静的两行区块，顶部有细线（Hairline）边框，移动端底部留有足够的间隙。说明文字保持左对齐，且不大于 16px。
-   动效：说明首次进入视口时有一个微妙的 8px 显现效果，在减少动态效果（reduced motion）下移除。页脚无动画。
+### 直播专场 (`index.html`)
+1. **共享外壳与模拟声明** — 打造原创 [BRAND] 字标，左侧配一枚小型开口拱门叠加两条横线的标志，而非类平台的播放三角形。页眉操作项包含「直播专场」「选物笔记」以及带件数徽章的 ShoppingBag 购物车按钮。在紧凑的珊瑚橙红「模拟直播」徽标旁展示「交互演示 · 本地示例数据」，避免被误认为真实直播。点击「直播专场」返回舞台区；点击「选物笔记」滚动至下方笔记区；点击购物车打开购物车抽屉。移动端保留字标、「模拟直播」徽标与购物车按钮，并在页眉下方以紧凑双标签栏放置「直播专场」与「选物笔记」。
+   布局：采用桌面端 64px、移动端 56px 的粘性页眉，实心画布深黑背景与细线深棕底边。桌面端内容最大宽 1440px。确保模拟声明清晰可见且不与字标重叠换行；390px 下将次级说明精简为「本地模拟」。购物车徽章采用黄油暖金底色与画布深黑文字，且数字变化时绝不撑宽按钮。
+   动效：导航激活态即时切换。直播红点仅在节目播放时轻柔呼吸；移动端双标签栏无持续动画。
+2. **主播舞台与首屏构图** — 以 host-studio.webp 作为大幅视觉锚点。浮层展示「[SHOW_TITLE]」、「主播：[HOST_NAME]」以及随章节切换的主播解说字幕。默认五段字幕为：1「先从光线开始：一小池柔和暖光，就能改变整间屋子的氛围。」2「这是我总放在手边的那一层织物，陪伴每个慢下来的夜晚与微凉清晨。」3「当玻璃杯身贴合掌心，日常倒水也会变得从容愉快。」4「两支静谧香调，一种轻松仪式，每次只需点亮其中一支。」5「今晚分享的一切好物，都能利落地收进这只柔软耐用的包里。」提供「暂停 / 播放节目」按钮、清晰无静音误导的「本演示无音频」提示，以及固定的「8,412 演示观众」标签。不要添加真实音量滑块、全屏视频按钮或虚假推流设置。
+   布局：1440×900 桌面端采用 `minmax(0,1fr)` 舞台列与 344px 聊天列的工作区网格。左侧舞台保持 16:9 比例，约占 880×495px，确保完整主播画面、专场标题、当前商品卡片与播放控制悉数可见。左上角放置「模拟直播」与观众数；右上角放置播放控制。左下角放置专场标题与章节字幕，右侧为商品卡片留出充裕空间。768px 以下舞台裁切为 4:5 比例，将商品卡片移至照片正下方而非遮盖主播，字幕置于底部控件上方，让页面自然纵向滚动。
+   动效：沿用「设计规范」中的主播静图微动与章节节拍。仅对章节字幕做淡入淡出切换；保持照片节点常驻挂载以避免闪烁。
+3. **精选商品浮层与节目单** — 在 src/content.ts 中编排五个 12 秒章节：0–11 秒「桤木台灯」、12–23 秒「湾畔针织盖毯」、24–35 秒「弧线玻璃冷水壶」、36–47 秒「漂流木香薰蜡烛双支装」、48–59 秒「折边帆布托特包」。每张精选卡片显示本地缩略图、「直播间精选」眉标、商品名称、现价、划线参考价以及两个可用操作按钮：「加入购物袋」与「查看详情」。默认价格依次为 $58/$72、$46/$56、$34/$42、$24/$30、$28/$36。点击「查看详情」打开商品货架并自动展开该商品。点击「加入购物袋」立即更新共享购物车。舞台下方设有五段带标签的进度条，支持点击直达对应章节；第 60 秒结束后节目循环回到第 1 章节，且不重置优惠券、购物车或用户聊天记录。另设「从头重播」按钮仅重置节目时钟。
+   布局：桌面端精选卡片宽 292px，位于舞台右下角，含 84px 方形缩略图与紧凑双按钮行。移动端转为照片正下方的全宽抬升棕灰面板。进度分段仅以简短商品简称/编号作文字标签，绝不替代商品图；390px 下显示 01–05 编号，同时向屏幕阅读器播报当前商品名。
+   动效：严格遵循章节切换过渡规范。点击任一分段在同一状态更新中同步切换主播字幕与商品卡片，并仅重新开始该章节的 12 秒计时。
+4. **观众聊天与原创礼赠反应** — 构建标题为「直播间互动」的右侧聊天栏，提供「全部」与「提问」筛选，以及「暂停聊天 / 恢复聊天」按钮。预置 14 条虚构观众消息，包含普莉娅的「这盏台灯的光线比吸顶灯柔和太多了。」、艾利斯的「这条盖毯搭在阅读椅上合适吗？」、努尔的「冷水壶的弧线造型真好看。」以及朱尔斯的「刚刚领到直播间优惠券了。」。提问类消息旁标注小号 HelpCircle 图标，不使用彩色用户名徽章。每 2.4 秒按确定性序列追加一条种子消息，并显示说明「演示观众 · 消息仅保存在当前浏览器」。底部输入框限制 120 字符，标签为「说点什么」，配备「发送」按钮与独立的「送颗星星」按钮。用户发出的消息署名「你」并持久化至本地；拒绝空内容提交。礼赠反应采用 Lucide 的 Heart、Star 与 Sparkles 图标，搭配「暖心星光」「明亮喝彩」等原创名称，绝不使用现有平台礼物美术素材。
+   布局：桌面端聊天栏填满舞台右侧 344px 列，含 52px 顶栏、可滚动消息列表与底部粘性输入区。消息正文 13px，元信息 11px，仅用克制的圆形首字头像作为聊天点缀，保持摄影棚主播照为全页视觉核心。移动端先在折叠面板中展示最新 3 条消息与「展开聊天」按钮，点击后以 78dvh 底部抽屉展开完整聊天栏。输入控件始终位于安全区之上。
+   动效：聊天播放与节目播放彼此独立。「暂停聊天」仅停止种子消息自动追加。礼赠图标在舞台裁切浮层内飘升，绝不遮挡商品价格或按钮；减弱动态效果下改为静态星标计数显示。
+5. **倒计时优惠券与领取反馈** — 在舞台与进度栏正下方放置一条黄油暖金优惠券横幅：「感谢陪伴观看的小心意」、「满 $60 立减 $10」、券码 `STREAM10`，以及在访客首次加载时启动的 15:00 倒计时。按钮初始为「领取优惠券」，领取后变为带 Check 图标的「已领取优惠券」。当商品小计在折前满 $60 时该优惠自动生效一次；未满额时购物车明确提示还差多少即可使用。倒计时归零后禁用领取按钮并显示「优惠已结束」，但不会清空已领取的有效优惠券。附简明提示「演示优惠 · 不涉及真实付款」。
+   布局：桌面端采用单条横向票券栏：左侧文案、居中券码与倒计时、右侧领取按钮。移动端依次纵向堆叠文案、券码/倒计时与全宽按钮，且绝不遮挡精选商品卡片。使用代码绘制的虚线票券边缘，而非条形码或第三方优惠券图案。
+   动效：倒计时数字启用等宽数字（tabular numerals）。领取状态与购物车满减资格即时同步；无焦虑闪烁或重复弹跳动效。
+6. **商品货架抽屉** — 在优惠券下方提供醒目的「浏览全部 5 款商品」按钮，且每张精选卡片的「查看详情」均可打开此抽屉。货架按节目顺序列出「桤木台灯」「湾畔针织盖毯」「弧线玻璃冷水壶」「漂流木香薰蜡烛双支装」「折边帆布托特包」，展示本地实拍图、价格与库存标签。默认库存依次为 12、8、15、20、9 件。每行均可展开查看具体规格细节：台灯「亚麻灯罩，胡桃木底座，高 16 英寸，线控调光」；盖毯「再生棉针织，50 × 60 英寸，冷水机洗」；冷水壶「高硼硅玻璃，34 盎司，建议手洗」；香薰蜡烛「两支 6 盎司大豆混合蜡烛，雪松与无花果香调，单支约可燃烧 32 小时」；托特包「16 盎司纯棉帆布，15 × 16 × 5 英寸，内置插袋」。「加入购物袋」严格受库存上限约束，且无需二次规格选择。抽屉底部附带当前购物袋精简摘要与「前往购物车」按钮。
+   布局：桌面端自页眉下方右侧滑出，宽 480px；移动端为带顶部圆角与可见拖把条的 90dvh 底部抽屉，但关闭绝不依赖手势拖拽。商品行采用 112px 方形缩略图与 16px 间距，展开详情留在正常文档流中。保证「加入购物袋」按钮无需横向滚动即可点按，打开期间捕获焦点。
+   动效：抽屉与遮罩沿用共享过渡。展开详情以 180ms 高度与透明度显现；减弱动态效果下立即展开。
+7. **购物车抽屉与示例订单** — 点击共享购物车按钮打开「你的直播购物袋」，初始为空状态，显示「先从今晚的货架里挑一件吧」及可用的「浏览商品」按钮。每条商品行展示缩略图、品名、单价、受库存限制的数量步进器、行小计以及带 5 秒「撤销」轻提示的「移除」操作。汇总区依次清晰列出：商品小计、满足条件时的 `STREAM10` 优惠立减、折后满 $80 免邮否则 $6 的模拟运费，以及最终合计。不额外叠加税费或其他折扣。点击「核对示例订单」弹出订单明细与总额弹窗，注明「此为模拟订单，不会收取任何费用或个人信息。」点击「确认示例订单」仅展示本地参考单号 `SAMPLE-1048`，并保留购物车内容不清空。绝不索要邮箱、收货地址、银行卡或登录信息。
+   布局：复用货架抽屉的桌面端右侧与移动端底部抽屉尺寸。订单汇总栏在底部粘性固定并带安全区留白，商品列表区域独立滚动。确认弹窗居中排布、最大宽 520px，小屏支持内部滚动，关闭后焦点返回购物车按钮。
+   动效：数量与总额先于任何视觉动效立即更新。移除条目在 160ms 内折叠收起，「撤销」完整恢复原商品与数量。确认弹窗使用单次 200ms 稳态显现。
+8. **选物笔记与页脚** — 在直播工作区下方添加「选物笔记」区块，呈现三张与默认专场呼应的实用卡片：「先点亮一盏低位暖灯」讲解将台灯置于视线以下营造层次；「在手边留一抹柔软触感」介绍在阅读椅搭放针织盖毯；「让日常饮水更有仪式感」分享将冷水壶与水杯成套收纳的巧思。另附一段虚构主播 [HOST_NAME] 简介：「专注小空间陈设、实用器物与慢节奏日常的家居造型师。」这些均为纯信息卡片，不设外链。文末以 [BRAND]、说明「本页面为纯浏览器端直播购物交互概念演示。主播、观众、商品、价格、库存与订单均为虚构示例内容。」及可选 [CREDIT] 链接收尾。不要添加日期、社交粉丝数、法律声明或无关营销板块。
+   布局：选物笔记区块最大宽 1184px，桌面端三列等宽卡片、移动端单列堆叠，桌面端上内边距 64px、移动端 40px。页脚为克制的两行排布，带细线深棕顶边，并在移动端留足底部缓冲间距。笔记正文左对齐且字号不超过 16px。
+   动效：笔记区块首次进入视口时仅做一次细腻的 8px 上移显现，减弱动态效果下移除。页脚无动画。
 
-## 资源
+## 素材
+- image：下载 https://media.vibefather.ai/assets/20e8710f-c1bc-4e19-aca3-c727a2d962f5/host-studio.webp 至 public/images/host-studio.webp。Alt：「虚构家居主播在胡桃木摄影棚内整理暖光灯具与织物。」仅用作全出血直播舞台照片及其响应式裁切。ASSETS.md 署名：Generated by VibeFather with qwen-image-3.0-pro, redistributable with this template.
+- image：下载 https://media.vibefather.ai/assets/20e8710f-c1bc-4e19-aca3-c727a2d962f5/alder-lamp.webp 至 public/images/alder-lamp.webp。Alt：「暖光摄影布景中亮着柔光的胡桃木底座亚麻灯罩小台灯。」用于「桤木台灯」精选卡片、货架行与购物车条目。ASSETS.md 署名：Generated by VibeFather with qwen-image-3.0-pro, redistributable with this template.
+- image：下载 https://media.vibefather.ai/assets/20e8710f-c1bc-4e19-aca3-c727a2d962f5/cove-throw.webp 至 public/images/cove-throw.webp。Alt：「胡桃木长凳上折叠整齐的奶油色与铁锈红针织盖毯。」用于「湾畔针织盖毯」精选卡片、货架行与购物车条目。ASSETS.md 署名：Generated by VibeFather with qwen-image-3.0-pro, redistributable with this template.
+- image：下载 https://media.vibefather.ai/assets/20e8710f-c1bc-4e19-aca3-c727a2d962f5/arc-carafe.webp 至 public/images/arc-carafe.webp。Alt：「奶油色底座上通透弧形玻璃冷水壶与配套水杯。」用于「弧线玻璃冷水壶」精选卡片、货架行与购物车条目。ASSETS.md 署名：Generated by VibeFather with qwen-image-3.0-pro, redistributable with this template.
+- image：下载 https://media.vibefather.ai/assets/20e8710f-c1bc-4e19-aca3-c727a2d962f5/drift-candles.webp 至 public/images/drift-candles.webp。Alt：「胡桃木托盘上两支素面琥珀玻璃未点燃棉芯蜡烛。」用于「漂流木香薰蜡烛双支装」精选卡片、货架行与购物车条目。ASSETS.md 署名：Generated by VibeFather with qwen-image-3.0-pro, redistributable with this template.
+- image：下载 https://media.vibefather.ai/assets/20e8710f-c1bc-4e19-aca3-c727a2d962f5/fold-tote.webp 至 public/images/fold-tote.webp。Alt：「倚靠奶油色墙面的自然原色带铁锈红缝线柔软帆布托特包。」用于「折边帆布托特包」精选卡片、货架行与购物车条目。ASSETS.md 署名：Generated by VibeFather with qwen-image-3.0-pro, redistributable with this template.
+- icon：使用 lucide-react 提供的 ShoppingBag、Plus、Minus、X、Play、Pause、Send、Star、Heart、Sparkles、Check、HelpCircle、ChevronDown、ArrowRight、RotateCcw、PackageOpen 与 Undo2。保持图标本地打包，并在 ASSETS.md 中记录 Lucide 的 ISC 许可证。使用内联 SVG/CSS 绘制原创拱门双线品牌标志与虚线票券边缘；不要模仿任何流媒体平台图标。
+- font：通过 @fontsource-variable/fraunces 自托管 Fraunces Variable，通过 @fontsource-variable/manrope 自托管 Manrope Variable。仅导入使用到的可变字体文件，在 ASSETS.md 中记录两者的 OFL-1.1 许可证，且不发起 Google Fonts 或任何 CDN 请求。
 
-- 图片：将 https://media.vibefather.ai/assets/20e8710f-c1bc-4e19-aca3-c727a2d962f5/host-studio.webp 下载到 public/images/host-studio.webp。替代文本：'Fictional home-goods host arranging warm lighting and textiles in a walnut studio.' 仅用作全出血（full-bleed）直播舞台照片及其响应式裁切图。在 ASSETS.md 中注明来源：Generated by VibeFather with qwen-image-3.0-pro, redistributable with this template.
-- 图片：将 https://media.vibefather.ai/assets/20e8710f-c1bc-4e19-aca3-c727a2d962f5/alder-lamp.webp 下载到 public/images/alder-lamp.webp。替代文本：'Small walnut table lamp with a natural linen shade glowing on a warm set.' 用于 Alder Table Lamp 精选卡片、货架行和购物车行。在 ASSETS.md 中注明来源：Generated by VibeFather with qwen-image-3.0-pro, redistributable with this template.
-- 图片：将 https://media.vibefather.ai/assets/20e8710f-c1bc-4e19-aca3-c727a2d962f5/cove-throw.webp 下载到 public/images/cove-throw.webp。替代文本：'Folded cream and rust knitted throw on a walnut bench.' 用于 Cove Knit Throw 精选卡片、货架行和购物车行。在 ASSETS.md 中注明来源：Generated by VibeFather with qwen-image-3.0-pro, redistributable with this template.
-- 图片：将 https://media.vibefather.ai/assets/20e8710f-c1bc-4e19-aca3-c727a2d962f5/arc-carafe.webp 下载到 public/images/arc-carafe.webp。替代文本：'Clear curved glass carafe with a matching drinking glass on a cream plinth.' 用于 Arc Glass Carafe 精选卡片、货架行和购物车行。在 ASSETS.md 中注明来源：Generated by VibeFather with qwen-image-3.0-pro, redistributable with this template.
-- 图片：将 https://media.vibefather.ai/assets/20e8710f-c1bc-4e19-aca3-c727a2d962f5/drift-candles.webp 下载到 public/images/drift-candles.webp。替代文本：'Two plain amber glass candles with unlit cotton wicks on a walnut tray.' 用于 Drift Candle Duo 精选卡片、货架行和购物车行。在 ASSETS.md 中注明来源：Generated by VibeFather with qwen-image-3.0-pro, redistributable with this template.
-- 图片：将 https://media.vibefather.ai/assets/20e8710f-c1bc-4e19-aca3-c727a2d962f5/fold-tote.webp 下载到 public/images/fold-tote.webp。替代文本：'Soft natural canvas tote with rust stitching resting beside a cream wall.' 用于 Fold Canvas Tote 精选卡片、货架行和购物车行。在 ASSETS.md 中注明来源：Generated by VibeFather with qwen-image-3.0-pro, redistributable with this template.
-- 图标：使用 lucide-react 实现 ShoppingBag、Plus、Minus、X、Play、Pause、Send、Star、Heart、Sparkles、Check、HelpCircle、ChevronDown、ArrowRight、RotateCcw、PackageOpen 和 Undo2。图标保持本地打包，并在 ASSETS.md 中记录 Lucide 的 ISC 许可证。用内联 SVG/CSS 绘制原创的拱形与线条品牌符号及票券边缘；不要模仿流媒体平台的图标。
-- 字体：通过 @fontsource-variable/fraunces 自托管 Fraunces Variable，通过 @fontsource-variable/manrope 自托管 Manrope Variable。仅导入使用到的可变字体文件，在 ASSETS.md 中记录两个 OFL-1.1 许可证，并且不发起任何 Google Fonts 或其他 CDN 请求。
-
-## 禁止事项
-- 不要添加后端、服务器代码、API 路由、数据库、身份验证、远程表单、分析或第三方 API 调用。所有展示、聊天、观众、优惠券、库存和订单行为均为本地示例状态。
-- 不要使用任何现有直播电商平台的名称、标志、吉祥物、口号、标志性插画、精确配色方案、专有图标集、自定义字体、可识别的界面构图或源代码。
-- 不要使用真实主播、名人肖像或可识别的真实人物。所提供的主播为虚构生成人物；不要用真实人物的照片替换此形象，也不要将主播标识为真实主持人。
-- 不要复制现有用户名、聊天记录、观众人数、商品列表、价格、促销文案、评价、产品摄影或品牌包装；所有提供的内容和示例值必须保持原创。
-- 不要使用录播流、真实视频素材、平台专属礼物图案、专有音乐、第三方品牌标识、动漫或游戏角色，或可识别的商业产品设计。
-- 不要暗示真实直播、真实观众、真实购买或实际稀缺性。保留可见的 LIVE DEMO 和模拟披露、固定的演示观众标签以及示例优惠话术。
-- 不要添加自动播放音频、虚假麦克风或摄像头控件、虚假推流设置、真实聊天提交、支付字段、个人信息收集或会清空购物车的结账流程。
-- 不要在重新加载时或 60 秒节目循环时重置优惠券截止时间，不要重启已结束的优惠，不要在低于门槛时应用 STREAM10，不要超出库存或隐藏运费和折扣计算。
-- 不要热链资源，也不要使用 Unsplash、Pexels、Pixabay、Google Images、占位图服务、CC BY-NC 或 CC BY-SA 媒体。将列出的六张图片下载到其精确的本地路径，并在 ASSETS.md 中列出每个第三方文件。
-- 不要从 CDN 加载字体、脚本、图标或样式。仅使用固定技术栈和允许的许可证，两种字体均通过 Fontsource 自托管，且不使用受限组件源码。
-- 不要生成 source map，不要将 src/ 复制到 dist/，不要超过 20 MB，也不要使用绝对根资源 URL。生产构建必须能在嵌套静态路径下使用相对 URL 正常工作。
-- 不要添加更多页面、裸目录链接、真实路由服务或服务器回退要求；将完整体验保留在 index.html 中，使用本地抽屉和对话框。
-- 不要在 src/content.ts 之外硬编码 BRAND、SHOW_TITLE、AUDIENCE、HOST_NAME、ACCENT 或 CURRENCY，不要留下可见的变量标记，也不要在值变化时将提供的照片重命名为无关产品。
-- 不要引入 emoji 作为图标、可识别的礼物徽章、通用玻璃拟态、霓虹青红配色、过度发光、剧烈闪烁或遮挡主播、聊天或价格的动效。
-- 不要交付无响应控件、无法工作的暂停或章节按钮、损坏的焦点状态、过小的触摸目标、水平溢出或控制台错误。验证 1440×900 和 390×844、两个抽屉、聊天、优惠券资格、购物车计算以及仅键盘操作。
-- 不要忽略 prefers-reduced-motion。自主主播、聊天和礼物动效必须停止或保持暂停，同时手动章节、商品和购物车交互继续正常工作。
-- 不要添加 SEO 元数据、Open Graph 标签、JSON-LD、站点地图或关键词堆砌内容；一个普通的 [BRAND] 文档标题和原创 favicon 就足够了。
-- 除可选的渲染器提供的 [CREDIT] 页脚链接外，不要在演示中的任何位置提及 VibeFather。
+## 禁忌事项
+- 不要添加后端、服务端代码、API 路由、数据库、身份认证、远程表单、数据分析或第三方 API 调用。全部节目、聊天、观众、优惠券、库存与订单行为均为本地示例状态。
+- 不要使用任何现有直播电商平台的名称、标志、吉祥物、口号、标志性插画、精确配色方案、专有图标集、商业字体、可辨识界面构图或源代码。
+- 不要使用真实主播、名人肖像或可辨识的真实人物。所提供的主播为虚构生成人物；不要将其替换为真实人物照片或宣称为真实主持人。
+- 不要照搬现有平台的用户名、聊天记录、在线人数、商品上架信息、价格、促销文案、评价、实拍图或带商标的包装；全部示例内容与数据须保持原创。
+- 不要使用录屏流、真实视频素材、平台专属礼物美术、受版权保护的音乐、第三方品牌标志、动漫或游戏角色，或可辨识的商业产品外观设计。
+- 不要暗示真实直播、真实观众、真实交易或真实库存紧缺。始终保留可见的「模拟直播」与模拟声明、固定演示观众数及演示优惠说明。
+- 不要添加自动播放音频、虚假麦克风或摄像头开关、虚假推流参数、真实聊天提交、支付输入栏、个人信息收集，或在确认示例订单后清空购物车。
+- 不要在刷新页面或 60 秒节目循环时重置优惠券截止时间、重启已结束优惠、在未满门槛时应用 STREAM10、超出库存上限，或隐瞒运费与折扣明细。
+- 不要外链素材，也不得使用 Unsplash、Pexels、Pixabay、Google Images、占位图服务、CC BY-NC 或 CC BY-SA 媒体。将上述六张图片下载至精确本地路径，并在 ASSETS.md 中列出全部第三方文件。
+- 不要从 CDN 加载字体、脚本、图标或样式。仅使用固定技术栈与合规许可证，两款字体均通过 Fontsource 自托管，不得引入受限组件源码。
+- 不要输出 source map、将 src/ 复制进 dist/、令体积超过 20 MB 或使用根路径绝对资源 URL。生产构建必须支持在嵌套静态路径下以相对 URL 正常运行。
+- 不要新增其他页面、裸目录链接、真实路由服务或服务端回退依赖；全部体验收敛于 index.html 及本地抽屉与弹窗内。
+- 不要在 src/content.ts 之外硬编码 BRAND、SHOW_TITLE、AUDIENCE、HOST_NAME、ACCENT 或 CURRENCY，不要遗留变量标记，也不要在修改变量时把提供的商品照片硬改成风马牛不相及的品类。
+- 不要用 Emoji 替代图标，不使用可辨识的平台礼物徽章、泛滥毛玻璃、霓虹青红配色、过度发光、刺眼闪烁或会遮挡主播、聊天与价格的动画。
+- 不要交付无效按钮、不可用的暂停或章节控件、残缺焦点态、过小触控目标、横向溢出或控制台报错。务必在 1440×900 与 390×844 下验证双抽屉、聊天、满减校验、购物车算术及纯键盘操作。
+- 不要忽略 prefers-reduced-motion。开启后自动主播微动、聊天自动追加与礼赠飘移必须停止或保持暂停，同时手动切换章节、浏览商品与购物车操作继续正常工作。
+- 不要添加 SEO 元数据、Open Graph 标签、JSON-LD、站点地图或关键词堆砌内容；简洁的 [BRAND] 页面标题与原创 favicon 即可。
+- 除可选的渲染器注入 [CREDIT] 页脚链接外，不要在演示站内任何位置提及 VibeFather。
 
 ---
-— Prompt by VibeFather · https://vibefather.ai/t/live-shopping-stream-page · CC BY-NC 4.0 (non-commercial; commercial use needs a VibeFather Pro license) · Request removal: https://vibefather.ai/takedown
+— 提示词由 VibeFather 提供 · https://vibefather.ai/t/live-shopping-stream-page · CC BY-NC 4.0（仅限非商业用途；商业使用需获得 VibeFather Pro 授权）· 申请移除：https://vibefather.ai/takedown

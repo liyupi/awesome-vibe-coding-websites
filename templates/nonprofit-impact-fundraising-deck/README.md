@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/nonprofit-impact-fundraising-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/nonprofit-impact-fundraising-deck/8461c94a-568a-4cef-8e1c-629ed151418b/webp.58f7aec14c.webp" width="100%" alt="Nonprofit Impact Fundraising Deck — Coastal Reforestation Nonprofit Fundraising Deck built by MiniMax M4 and Kimi K3.1 Pro"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/nonprofit-impact-fundraising-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/nonprofit-impact-fundraising-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 An 11-slide warm documentary annual impact and donor fundraising presentation deck for a coastal mangrove & kelp reforestation nonprofit. Features cohesive sunlit coastal photography, an interactive grant-to-hectares/jobs impact calculator, transparent SVG fund-allocation donut chart, community steward spotlights, 3-year watershed roadmap, full keyboard/G/N/F controls, and clean 16:9 PDF export.
 

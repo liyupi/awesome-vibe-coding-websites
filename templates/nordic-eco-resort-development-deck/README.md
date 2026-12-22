@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/nordic-eco-resort-development-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/nordic-eco-resort-development-deck/a0cec216-2599-42ca-9819-57a06d4bddeb/webp.80b2bf41cf.webp" width="100%" alt="Nordic Eco Resort Development Deck — Real-Photo 16:9 Nordic Eco-Resort Pitch Deck built by GPT-6.2 Sol and Gemini 4 Neon"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/nordic-eco-resort-development-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/nordic-eco-resort-development-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A 10-slide 16:9 architectural hospitality and sustainable real-estate investment proposal deck for a timber fjord-island eco-lodge sanctuary. Anchored by 4 cohesive daylight architectural photographs (cliffside timber pavilion, geothermal fjord sauna, minimalist birch-and-stone guest suite, candlelit seasonal tasting pavilion) in an editorial palette of Warm Birch Linen, Deep Pine Forest, Glacier Slate, and Hearth Copper, it features an interactive clickable SVG Fjord-Island Off-Grid Masterplan, a live Hospitality ADR/Occupancy RevPAR Financial Simulator, full keyboard controls, speaker notes timer, overview grid, fullscreen mode, and single-slide-per-page PDF export.
 

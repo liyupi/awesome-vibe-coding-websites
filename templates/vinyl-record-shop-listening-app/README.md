@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/vinyl-record-shop-listening-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/vinyl-record-shop-listening-app/f9ab2590-5e5e-411b-99f0-31bb2bd3499d/webp.4cf3568577.webp" width="100%" alt="Vinyl Record Shop &amp; Listening App — Interactive Boutique Vinyl Record Crate &amp; Turntable Listening App built by GPT-6.3 Astra"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/vinyl-record-shop-listening-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/vinyl-record-shop-listening-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 Browse a warm walnut-and-cream neighborhood record shop right in your browser. Flip through eight original hand-illustrated album sleeves in an interactive 3D wooden crate, slide a translucent colored vinyl LP straight out of its jacket onto the direct-drive listening station, and drop the brass tonearm onto spinning grooves. Every record plays its own procedural Web Audio composition—from Midnight Jazz and Bossa Nova to Holiday Swing and Analog Synthwave—complete with stylus needle-drop foley, toggleable vinyl crackle, 33/45 RPM pitch control, custom #gift= mixtape sleeves, and album art export.
 

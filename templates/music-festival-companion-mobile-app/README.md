@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/music-festival-companion-mobile-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/music-festival-companion-mobile-app/d2162bc7-92d2-46aa-803e-a0c26ccdd886/webp.a4cb6b71a0.webp" width="100%" alt="Music Festival Companion Mobile App — Mobile-First Music Festival Schedule PWA built by MiniMax M4 and Gemini 4 Neon"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/music-festival-companion-mobile-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/music-festival-companion-mobile-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A vibrant, zero-bezel mobile-first progressive web app built for multi-day live music festivals. Styled in high-voltage Midnight Stage Indigo, Acid Lime, and Hot Coral for effortless readability in outdoor festival lighting, it opens straight into a pre-populated 3-day lineup across 4 stages with live 'Playing Now' indicators, one-tap My Lineup hearting with automatic set-time clash detection, an interactive pinch/filter SVG festival grounds map with water/stage/medical pins, real-time festival alerts, and seamless localStorage offline persistence.
 

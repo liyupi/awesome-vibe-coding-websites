@@ -1,131 +1,131 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
 # 精酿啤酒厂品酒室网站
 
-完全按照以下描述构建此网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
+请严格按照以下说明构建此网站。用你自己的内容替换 [VARIABLES]；其余部分保持不变。
 
 ## 简介
-为 [BRAND] 打造一个单页网站，这是由首席酿酒师 [FOUNDER] 在 [CITY] 经营的酿酒厂兼品酒室，[EXPERIENCE] 从第一口壶开始。页面外观如同标签艺术：奶油色底上以酒花绿、琥珀色和世涛棕丝网印刷，代码绘制的酒花球和卡车。网站包含可筛选的十二款啤酒龙头酒单、一个能填满绘制桨板的品鉴组合构建器、餐车每周节奏、工作日活动、参观预约、周边商品，以及一个友好的回访访客年龄门。每款啤酒、餐车和乐队名称均为虚构；网站载有理性饮酒提示，绝不鼓励过量。
+为位于 [CITY]、由首席酿酒师 [FOUNDER] 主理、自首锅开酿至今已有 [EXPERIENCE] 的精酿酒厂与品酒室 [BRAND] 打造单页网站。整体视觉宛如手工酒标丝网版画：奶油纸底上的酒花绿、琥珀黄与世涛棕，配以代码绘制的酒花球果与餐车插画。站点包含支持筛选的十二款生啤酒单、可实时注满手绘木托盘的品鉴组合定制器、按星期排班的餐车节奏、每周固定活动、酒厂参观预约、吧台周边展示，以及对回访者友好的首次年龄核验遮罩。所有酒名、餐车与乐队均为虚构；页面始终保留「理性饮酒」提示，绝不鼓吹饮酒量。
 
-- 受众：主要：本地啤酒爱好者和正在决定周四晚上去哪里的游客——那些开车前先查看龙头酒单的人。次要：苹果酒厂、蜂蜜酒厂和葡萄酒品酒室，重新指向酒单和品鉴组合构建器。
-- 目标：推动访客从“龙头酒单上有什么”到计划一次到访：一屏之内回答龙头酒单问题，让品鉴组合构建器为犹豫不决者做决定，然后转化为参观预约或仅仅是这趟行程本身。
-- 语调：酿酒厂口吻的英语：冷面、温暖，对工艺略带自豪。品鉴笔记读起来像是酿酒师在转壶间隙写下的。
+- 受众：主要受众是盘算周四晚上去哪小酌的本地精酿爱好者与游客——出门前总要先瞄一眼今晚酒头挂了什么。次要受众是计划复用酒单与品鉴组合功能的果酒厂、蜂蜜酒厂及葡萄酒吧。
+- 目标：把访客从「今晚有什么生啤」自然带到「定好时间来喝一杯」：一屏内解答酒单问题，用四杯品鉴组合帮选择困难症拍板，再促成酒厂参观预约或直接到店。
+- 语调：地道酿酒师口吻：风趣克制、带着温热人情味，对工艺有几分自豪。风味笔记读起来就像酿酒师趁着糖化间隙随手写下的。
 
 ## 技术栈
 - 框架：Vite 6 + React 18 + TypeScript
 - 样式：Tailwind CSS 3.4
-- 库：react（MIT）、react-dom（MIT）、vite（MIT）、typescript（Apache-2.0）、tailwindcss（MIT）、motion（MIT）、lucide-react（ISC）、@fontsource/bitter（OFL-1.1）、@fontsource/karla（OFL-1.1）
-- 构建：`npm run build` → 静态文件输出到 `dist/`。无后端、无服务端代码、无外部 API。
-- 设置：
-  - 创建一个 Vite 6 + React 18 + TypeScript 项目，base 设为 './'，build.outDir 设为 'dist'，build.sourcemap: false。不使用路由、无后端、无服务端代码。
-  - 安装 Tailwind CSS 3.4 及 PostCSS 和 Autoprefixer。用下方精确的调色板扩展主题，fontFamily.display 设为 'Bitter'，fontFamily.body 设为 'Karla'。
-  - 通过 @fontsource/bitter 和 @fontsource/karla 自托管 Bitter 字重 600 和 700，以及 Karla 字重 400、500、700，在 src/main.tsx 中导入。绝不从 CDN 加载字体。
-  - 使用来自 'motion/react' 的 Motion（motion、useInView、useReducedMotion）实现显现动画和酒桨注满效果；每个动画都以 useReducedMotion() 为条件。
-  - 将所有文案和数据放在 src/content.ts 中：品牌字符串、主视觉文案、十二款啤酒（名称、风格、类别、ABV、IBU、备注、色块颜色）、筛选选项、品鉴组合文案、餐车、活动、参观时段、周边商品、营业时间、理性饮酒提示语。当变量值变化时，在该文件中重写依赖的文案，并从 [BRAND] 和 [PHONE] 派生存储键和 tel: 链接，确保不残留默认品牌痕迹。
-  - 酒头列表，恰好十二款啤酒，字段为：'Millrace Pale' American pale ale 5.2% 38 'Bready start, piney finish.' #D98E2B；'Fiddleneck IPA' Hazy IPA 6.4% 45 'Citrus-forward, soft landing.' #E0A83C；'Two Row Lager' Munich helles 4.8% 18 'The lawnmower beer.' #EBC65C；'Kettle Sour' Berliner weisse 3.6% 8 'Tart, light, picnic-ready.' #F2DE8E；'Oat Cream Ale' Cream ale 5.6% 15 'Smooth as its name claims.' #DFAF4E；'Porter's Rest' Robust porter 5.8% 32 'Chocolate, not dessert.' #6B4326；'Night Shift' Oatmeal stout 6.2% 28 'Roast and a whisper of coffee.' #3A2418；'Rye the Knot' Rye IPA 6.8% 60 'Spicy rye bite over resin.' #B96A28；'Harvest Wet Hop' Fresh hop ale 6.9% 40 'One week a year; this is it.' #8FA03A；'Pilsner Bridge' Bohemian pilsner 4.9% 30 'Crisp, floral, exacting.' #E9CB63；'Belgian Table' Session saison 4.4% 20 'Peppery, dry, second-pour easy.' #E5C469；'Barleywine No. 9' English barleywine 9.6% 45 'The sipping chair in a glass.' #8C4A22。筛选：类别标签（Ales / Lagers / Dark / Sour & light）和强度标签（Session <5% / Standard / Bold 7%+）；实时计数（'12 of 12'）；激活时显示 'Clear filters'；零结果状态显示清除标签。
-  - 品鉴组合构建器：酒头列表行增加一个 'Add to flight' 切换（最多 4 款；第 5 次尝试会让酒桨抖动并弹出提示 'Four's the paddle's limit'）；一个 'Add all four? Try the house flight' 预设（Millrace Pale、Night Shift、Kettle Sour、Two Row Lager）；绘制的 SVG 酒桨（代码：一块圆角胡桃木色木板，配四个品鉴杯）按选择顺序从左到右填充，每个杯子在 500ms 内以其啤酒的色块颜色填充；摘要卡片列出每款啤酒（名称、风格、ABV）和 '4 × 5 oz pours — $14 sample'；备注 'Poured in your order — taproom only.'。将选择持久化到 localStorage 的 [BRAND_SLUG]-flight 下。
-  - 年龄门仅在首次访问时渲染：全屏奶油色遮罩，带代码绘制的啤酒花球果、品牌标识、'Old enough to be here?' 以及两个按钮 'Yes — come on in'（设置 localStorage [BRAND_SLUG]-age-ok 并在 250ms 内淡出）和 'Not yet'（切换为友好面板：'No worries — the food trucks and root-beer floats are still yours. Come back with an adult.'）；回访访客完全跳过年龄门；一旦清除，年龄门绝不阻止页面的滚动恢复。
-  - 用代码绘制标签风格的 inline-SVG 艺术：啤酒花球果标志、餐车图标（每个一个带遮阳篷的剪影）、用于区块分隔线的无拖拉机啤酒花藤蔓边框（双色叠印：啤酒花绿 + 琥珀色，带轻微偏移），以及周边商品艺术（T 恤、连帽衫、郁金香杯、贴纸）——扁平形状，无渐变，无第三方艺术。
-  - 仅使用这些 lucide-react 图标：Phone、Beer、Clock、MapPin、CalendarCheck、CheckCircle2、ChevronRight、ArrowRight、Menu、X、Users、Music、Truck、Sparkles、Leaf、Star。
-  - 将年龄门、品鉴组合选择和参观预约持久化到 localStorage，以 [BRAND_SLUG] 为命名空间；验证恢复的 JSON，并从格式错误的数据中静默恢复。
-  - 在构建前将六张生成的图片下载到 Assets 中列出的精确公共路径。在项目根目录创建 ASSETS.md，列出每个文件的路径、来源 URL、作者或生成器以及许可证。
-  - 一个纯 <title> 为 [BRAND] 以及一个 favicon（啤酒花球果标志）就足够了；不需要 meta 描述、Open Graph 标签、JSON-LD 或站点地图。
+- 依赖库：react (MIT), react-dom (MIT), vite (MIT), typescript (Apache-2.0), tailwindcss (MIT), motion (MIT), lucide-react (ISC), @fontsource/bitter (OFL-1.1), @fontsource/karla (OFL-1.1)
+- 构建：`npm run build` → 输出静态文件至 `dist/`。无后端、无服务端代码、无外部 API。
+- 配置说明：
+  - 创建 Vite 6 + React 18 + TypeScript 项目，设置 base './'、build.outDir 'dist'、build.sourcemap: false。无路由、无后端、无服务端代码。
+  - 安装 Tailwind CSS 3.4、PostCSS 与 Autoprefixer。按下方色板扩展主题，并将 fontFamily.display 设为 'Bitter'，fontFamily.body 设为 'Karla'。
+  - 通过 @fontsource/bitter（字重 600、700）与 @fontsource/karla（字重 400、500、700）在 src/main.tsx 中本地自托管字体。严禁通过 CDN 加载字体。
+  - 使用来自 'motion/react' 的 Motion（motion、useInView、useReducedMotion）实现显现动画与托盘注酒动效；所有动效均受 useReducedMotion() 门控。
+  - 将全部文案与数据集中存放在 src/content.ts：品牌信息、首屏文案、十二款生啤（名称、风格、品类、酒精度 ABV、苦度 IBU、品鉴笔记、酒液色值）、筛选项、品鉴组合文案、餐车、活动、参观时段、周边、营业时间与理性饮酒提示。当变量改变时，在其中同步更新关联文案，并由 [BRAND] 与 [PHONE] 动态派生存储键名与 tel: 链接，确保不留默认品牌痕迹。
+  - 生啤酒单严格包含十二款啤酒及字段：「水渠淡艾」美式淡色艾尔 5.2% 38「麦芽面包开场，松针清爽收尾。」#D98E2B；「蕨卷 IPA」浑浊 IPA 6.4% 45「柑橘奔放，口感轻柔落地。」#E0A83C；「二棱拉格」慕尼黑淡拉格 4.8% 18「修完草坪最解渴的那一杯。」#EBC65C；「铜锅酸啤」柏林酸小麦 3.6% 8「微酸轻盈，野餐绝配。」#F2DE8E；「燕麦奶油艾尔」奶油艾尔 5.6% 15「如其名般丝滑顺口。」#DFAF4E；「搬运工休憩」健壮波特 5.8% 32「黑巧香气，绝不甜腻。」#6B4326；「夜班世涛」燕麦世涛 6.2% 28「焦烘麦芽伴一缕咖啡尾韵。」#3A2418；「黑麦结」黑麦 IPA 6.8% 60「辛香黑麦咬感叠加松脂苦韵。」#B96A28；「鲜花季湿酒花」鲜酒花艾尔 6.9% 40「一年仅此一周，错过再等来年。」#8FA03A；「皮尔森桥」波西米亚皮尔森 4.9% 30「干爽、花香、毫不妥协。」#E9CB63；「比利时餐桌」轻盈赛松 4.4% 20「胡椒辛香干收，续杯毫无压力。」#E5C469；「九号大麦酒」英式大麦酒 9.6% 45「装在杯子里的冬夜摇椅。」#8C4A22。筛选器：品类标签（艾尔 / 拉格 / 深色 / 酸啤与轻盈）与酒精度标签（轻饮 <5% / 标准 / 浓烈 7%+）；实时计数（「12 / 12 款」）；激活筛选时显示「清空筛选」；零结果态展示清空按钮。
+  - 品鉴组合定制器：每条酒单行右侧带有「加入品鉴盘」切换按钮（最多选 4 款；尝试选第 5 款时木托盘晃动并弹出提示「木托盘最多放四杯」）；提供「一键试饮店长推荐盘」预设（水渠淡艾、夜班世涛、铜锅酸啤、二棱拉格）；代码绘制的 SVG 木托盘（圆角胡桃木板配四个品鉴杯）按点选顺序从左到右注满，每个杯子以对应啤酒色值在 500ms 内自下而上注满；右侧摘要卡列出所选四款（酒名、风格、ABV）及「4 × 5 oz 品鉴杯 —— $14 示例价」，备注「按你的顺序现打 —— 仅限品酒室堂饮。」将选择持久化至 localStorage 键 [BRAND_SLUG]-flight。
+  - 年龄核验门仅在首次访问时出现：全屏奶油纸遮罩，配代码绘制酒花球果、品牌标识、「已满法定饮酒年龄？」及两枚按钮——「是的，请进」（写入 localStorage [BRAND_SLUG]-age-ok 并 250ms 淡出）与「还没到」（切换为友好提示面板：「没关系——餐车美食和手工沙士冰淇淋漂浮依然为你敞开。下次带成年人一起来吧。」）；回访用户直接跳过核验；核验通过后绝不妨碍页面正常滚动。
+  - 以酒标版画风格用内联 SVG 代码绘制：酒花球果标志、餐车剪影图标（每辆车配独立遮阳篷配色）、无拖拉机元素的酒花藤蔓区块分割线（双色套印：酒花绿叠加微微错位的琥珀黄），以及周边单品插画（T 恤、卫衣、郁金香杯、贴纸包）——扁平色块，无渐变、无第三方素材。
+  - 仅使用以下 lucide-react 图标：Phone, Beer, Clock, MapPin, CalendarCheck, CheckCircle2, ChevronRight, ArrowRight, Menu, X, Users, Music, Truck, Sparkles, Leaf, Star。
+  - 将年龄核验状态、品鉴组合与参观预约持久化至 localStorage，统一加 [BRAND_SLUG] 前缀；校验恢复的 JSON，遇损坏数据静默恢复默认值。
+  - 构建前将「素材」章节列出的六张生成摄影图下载至指定 public 路径。在项目根目录创建 ASSETS.md，逐一记录文件路径、源 URL、作者或生成器及许可协议。
+  - 仅需包含 [BRAND] 的简洁 <title> 与酒花球果 favicon；不添加 meta description、Open Graph 标签、JSON-LD 或 sitemap。
 
 ## 变量
-- [BRAND] — 啤酒厂名称（默认：“Fiddleneck Brewing Co.”）。虚构的啤酒厂；酒花球标志在代码中由此派生。
-- [CITY] — 城镇（默认：“Millrace”）。品酒室所在地；出现在主视觉、营业时间和页脚中。
-- [FOUNDER] — 首席酿酒师（默认：“Sana Iqbal”）。虚构的首席酿酒师，在主视觉和参观文案中提及。
-- [PHONE] — 电话（默认：“(555) 812-6640”）。品酒室电话；以 tel: 链接形式呈现，仅使用数字。
-- [EXPERIENCE] — 酿酒年限（默认：“6 years”）。使用类似 '6 years' 的简单短语；用于主视觉文案。
-- [CREDIT] — 在页脚保留一个小型“Template by VibeFather”链接，指向 https://vibefather.ai/t/craft-brewery-taproom-website（默认：是；删除此行即可移除）
+- [BRAND] — 酒厂名称（默认：「蕨卷精酿酒厂」）。虚构精酿品牌；酒花球果标志由此在代码中派生。
+- [CITY] — 所在城镇（默认：「磨坊镇」）。品酒室所在地；用于首屏、营业时间与页脚。
+- [FOUNDER] — 首席酿酒师（默认：「伊克巴尔·萨娜」）。虚构首席酿酒师，出现在首屏与参观预约文案中。
+- [PHONE] — 联系电话（默认：「(555) 812-6640」）。品酒室热线；tel: 链接仅保留纯数字。
+- [EXPERIENCE] — 酿造年数（默认：「6 年」）。如「6 年」的简明短语，用于首屏文案。
+- [CREDIT] — 在页脚保留一个轻巧的「Template by VibeFather」链接，指向 https://vibefather.ai/t/craft-brewery-taproom-website（默认：yes；删除此行即可移除）
 
-页面与区块下的文案是针对默认值编写的。如果你的值不同，请为它们重写每个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块作为键，以便之后无需改动组件即可替换内容。
+以下「页面与区块」中的文案均基于默认值编写。如果你的变量值不同，请相应重写每一处标题、段落、标签和图片描述——保持相同长度、语调与结构。布局、配色、字体与动效保持不变。
+将所有文案、图片路径与链接统一存放在单个内容文件（例如 `src/content.ts`）中并按区块分键，以便日后无需改动组件即可替换内容。
 
-## 设计
-### 颜色
-- 啤酒花绿（Hop green）`#5B8C2A` — 品牌色：眉题、激活的标签、啤酒花图案、链接
-- 深啤酒花绿（Hop deep）`#3F6520` — 深绿色面板和页脚底色
-- 琥珀艾尔色（Amber ale）`#E09A2D` — 暖色点缀：价格、高亮、品鉴组合摘要
-- 琥珀浅色调（Amber tint）`#F7E9CE` — 标签和高亮面板
-- 世涛棕（Stout brown）`#2A1A12` — 深色条带、标题、页脚文字
-- 奶油纸色（Cream paper）`#F6F1E4` — 页面底色，带有细微的纸张纹理 CSS 纹理
-- 白色 `#FFFFFF` — 奶油底色上的卡片
-- 墨色（Ink）`#241811` — 正文文字
-- 钢灰色（Steel）`#6B5F52` — 次要文字
-- 细线色（Hairline）`#E4DBC8` — 细线分隔和卡片边框
+## 设计规范
+### 色彩
+- 酒花绿（Hop green） `#5B8C2A` — 品牌主色：眉标、激活标签、酒花插画与链接
+- 深酒花绿（Hop deep） `#3F6520` — 深绿面板与页脚底色
+- 琥珀艾尔（Amber ale） `#E09A2D` — 暖强调色：价格、重点高亮与品鉴盘摘要
+- 浅琥珀（Amber tint） `#F7E9CE` — 标签芯片与高亮面板底色
+- 世涛棕（Stout brown） `#2A1A12` — 深色横带、大标题与深底配字
+- 奶油纸（Cream paper） `#F6F1E4` — 叠加细微纸纹 CSS 质感的页面主底色
+- 纯白（White） `#FFFFFF` — 奶油纸上的卡片底色
+- 墨褐（Ink） `#241811` — 正文主文字色
+- 钢褐（Steel） `#6B5F52` — 辅助文字色
+- 细线（Hairline） `#E4DBC8` — 细分割线与卡片边框
 
-### 字体排印
-- 展示字体：标题、啤酒名称、价格：Bitter（OFL），字重 600/700
-- 正文字体：段落、控件、列表元信息：Karla（OFL），字重 400/500/700
+### 字体排版
+- 展示标题：大标题、酒名与价格：Bitter (OFL)，字重 600/700
+- 正文：段落、控件与列表元信息：Karla (OFL)，字重 400/500/700
 
 ### 布局与动效
-- 间距：桌面端区块间距 88px / 移动端 60px；区块标题位于双色啤酒花藤蔓分隔线下方（绿色叠在琥珀色上，略微偏移），配有 13px 字距的啤酒花绿眉题和 Bitter 700 标题，字号为 clamp(28px, 3.2vw, 44px)；卡片内边距 24px，间距 20px。
-- 圆角：便于标签使用：卡片 8px，标签 6px，胶囊形 CTA；照片 8px 并带 2px 世涛棕边框，如同印刷画框。
-- 动效：通过 useInView 实现淡入上升显现（12px，500ms，60ms 交错），仅触发一次。
-- 动效：品鉴组合中的品鉴杯自下而上填充，每杯 500ms，按选择顺序交错 150ms；被拒绝的第五个选择会让品鉴板抖动 8px，共两次。
-- 动效：筛选变化时，酒头行以 40ms 交错；年龄验证通过时，年龄门淡出 250ms。
-- 动效：在 prefers-reduced-motion 下所有动效立即禁用；无视差、无滚动劫持、无自动播放媒体。
-- 图像：来自一次拍摄的暖琥珀光精酿啤酒厂摄影：一间挂有串灯和公共长桌的品酒室、一面素柄酒头墙、不锈钢发酵罐、吧台上四杯木质品鉴组合、一杯郁金香杯正在倒酒、黄昏时分挂灯的露台——无人物，无可读的酒头标签或标牌。
+- 间距：区块间距桌面端 88px / 移动端 60px；区块标题上方配双色套印酒花藤蔓线（酒花绿叠微错位琥珀黄），下接 13px 宽字距酒花绿眉标与 Bitter 700 clamp(28px, 3.2vw, 44px) 标题；卡片内边距 24px、间距 20px。
+- 圆角：酒标般亲和：卡片 8px、标签 6px、胶囊行动按钮；照片 8px 圆角加 2px 世涛棕边框，宛如印制画框。
+- 动效：通过 useInView 实现淡入上浮显现（12px、500ms、错峰 60ms），仅触发一次。
+- 动效：品鉴组合杯按选中顺序错峰 150ms 自下而上注满，每杯 500ms；超过四杯时木托盘左右晃动 8px 两次。
+- 动效：筛选切换时酒单行错峰 40ms 刷新；年龄核验通过时 250ms 淡出。
+- 动效：prefers-reduced-motion 下所有动效即刻停用；无视差、无滚动劫持、无自动播放媒体。
+- 图像风格：同一组暖琥珀光精酿摄影：挂满串灯与长木桌的品酒室、一排无字把手酒头、不锈钢发酵罐、吧台上的木托盘四杯品鉴组合、正在倾注的郁金香杯，以及暮色串灯露台——无人像、无清晰可读酒头标签或招牌文字。
 
 ## 页面与区块
-### [BRAND] — [CITY] 的品酒室（`index.html`）
-1. **年龄门禁** — 仅首次访问，全屏奶油色（cream）遮罩覆盖在页面之上：代码绘制的啤酒花球果、Bitter 700 字体的 [BRAND]、Karla 16px 的 'Old enough to be here?'、两个胶囊按钮 — 'Yes — come on in'（啤酒花绿）和 'Not yet'（世涛色描边）。拒绝后切换为：'No worries — the food trucks and root-beer floats are still yours. Come back with an adult.'，并附一个返回的 'Changed my mind' 链接。通过后设置 localStorage 标记；回访用户永远不会看到门禁。
-   布局：居中卡片，最大宽度 460px；门禁可见时锁定页面滚动；通过后后方页面正常渲染。
-   动效：接受后门禁在 250ms 内淡出；其后方无任何动画。
-2. **页眉与主视觉** — 页眉（奶油色 94% 不透明度带背景模糊，72px）：啤酒花球果标志 + Bitter 700 18px 世涛色的 [BRAND]；导航锚点 Tap list、Flight、Food trucks、Tours、Visit；右侧：电话芯片 Phone 图标 + [PHONE]（tel:）和啤酒花绿胶囊按钮 'Book a tour'。在 390px 宽度下：标志 + 名称、电话图标按钮、菜单按钮排成一行；锚点收进奶油色下拉菜单。主视觉：左侧文案（第 1–6 列）：啤酒花绿眉题 'BREWERY & TAPROOM — [CITY]'；H1 Bitter 700 世涛色 'Twelve taps, one stubborn kettle.'；段落钢灰色 'Head brewer [FOUNDER] runs a 10-barrel rig behind the bar — [EXPERIENCE] of small batches, honest styles and a taproom that smells like breakfast for grain nerds.'；啤酒花绿胶囊按钮 'See the tap list'（锚点）、世涛色描边胶囊按钮 'Build a flight'（锚点）；芯片：'Tours Saturdays' · 'Food trucks 4 nights' · 'Family-friendly till 8'。右侧（第 7–12 列）：品酒室照片置于 8px 边框内，带 2px 世涛色边框。
-   布局：12 列网格；移动端先堆叠文案再堆叠照片。
-   动效：照片从 1.03 缩放归位；文案上浮 12px，错开 70ms。
-3. **酒单** — 奶油色区块带纸张纹理。眉题 'ON TAP NOW'（啤酒花绿）；标题 'The board, without the chalk dust.' 筛选行：类型芯片（All / Ales / Lagers / Dark / Sour & light）和强度芯片（Any / Session <5% / Standard / Bold 7%+）；实时计数 '12 of 12'。列表行（白色卡片、细线、8px）：色块圆点（该啤酒的颜色）、Bitter 700 17px 世涛色的名称、Karla 13px 钢灰色的风格、表格数字 13px 的 ABV 和 IBU 配小 Beer 图标，以及 Karla 14px 墨色斜体的品鉴笔记；右侧一个 'Add to flight' 切换开关（加入飞行装时呈啤酒花绿，飞行装已满时呈禁用外观并配桨板图标）。页脚注释 12px 钢灰色：'ABV and IBU are the current batch — the board changes with the kettle.'
-   布局：单列列表，最大宽度 860px；移动端筛选器横向滚动；零结果状态显示清除芯片。
-   动效：筛选变化时行错开 40ms 并伴随 160ms 交叉淡入；加入飞行装切换开关弹跳至 1.05×。
-4. **飞行装构建器** — 世涛棕区块，标志性区块。眉题 'BUILD A FLIGHT'（琥珀色）；标题 'Four glasses, your order.' 左侧（7 列）：绘制的 SVG 飞行装桨板 — 胡桃棕木板配四个品鉴杯；杯子按选择顺序从左到右填充，每个杯子填充其啤酒的色块颜色，500ms 自下而上填充，错开 150ms；空槽显示淡淡的啤酒花轮廓。右侧（5 列）摘要卡片（世涛色上的奶油色）：'YOUR FLIGHT' 琥珀色眉题；每款啤酒（名称 Bitter 700 16px 世涛色，风格 + ABV 13px 奶油色）；总计行 '4 × 5 oz pours — $14 sample' 琥珀色；注释 12px 'Poured in your order — taproom only.'；按钮：啤酒花绿胶囊按钮 'Save my flight'（持久化；标签切换为 'Saved ✓'）和一个描边胶囊按钮 'House flight' 预设（填充 Millrace Pale、Night Shift、Kettle Sour、Two Row Lager）。飞行装已满时第 5 次尝试会摇晃桨板并弹出提示 'Four's the paddle's limit.'
-   布局：桌面端 7/5 列；移动端堆叠，桨板在前；桨板最大宽度 480px。
-   动效：品鉴杯按指定错开填充；溢出时摇晃 8px 两次；提示在 2.4s 后淡出。
-5. **餐车** — 奶油色区块。眉题 'FOOD TRUCKS'（啤酒花绿）；标题 'Dinner parks itself here.' 四张餐车卡片排成一行，每张带代码绘制的餐车剪影（各配一种遮阳篷颜色）和一个星期锚点：'Tuesday — Taco Tangent' — 'Al pastor and a killer elote.'；'Thursday — Smoke & Ash' — 'Brisket by the pound till it's gone.'；'Friday — Pierogi Wagon' — 'Buttered, onioned, unregrettable.'；'Saturday — Brick Oven Bus' — 'Blistered margheritas in ninety seconds.' 页脚行 13px 钢灰色：'Trucks park from 5 p.m. — follow the smoke. Schedule is a sample rhythm, not a promise.'
-   布局：四张卡片一行（900px 以下 2×2，640px 以下 1 列）。
-   动效：卡片上浮 12px，错开 70ms；餐车剪影滑入 12px。
-6. **活动** — 白色区块。眉题 'THE WEEK'（啤酒花绿）；标题 'Same nights, good crowds.' 四行活动（细线分隔）：'Tuesdays — Run Club' — '6:30 a.m., 5k, first pour's on the house for runners (it's coffee)'；'Thursdays — Trivia' — 'Seven rounds, seven dollars, max teams of six'；'Fridays — Bluegrass on the patio' — 'Two sets, no amps, weather permitting'；'Sundays — Yoga & a Pint' — '10 a.m. flow on the concrete, first pour after savasana'。每行图标（Music / Users / Sparkles / Leaf）。注释 12px 钢灰色：'Recurring weekly — no tickets, just show up. Sample schedule.'
-   布局：行最大宽度 760px；图标置于琥珀色浅色圆圈中。
-   动效：行淡入，间隔 60ms。
-7. **参观与周边** — 奶油色区块，分两半。左侧：'TOURS' 眉题；标题 'The kettle, up close.' 文案：'$12 a head, Saturdays on the hour — the mash-in smell alone is worth it. [FOUNDER] or a brewer walks you grain to glass; 45 minutes, ends with a taster.' 预订表单（白色面板）：人数芯片（2 / 4 / 6 / 8）、时段芯片（1 p.m. / 2 p.m. / 3 p.m.）、姓名（必填）、电话（必填）；啤酒花绿胶囊按钮 'Hold my spot'；成功：CheckCircle2，'SPOT-2231 held — we text a confirmation. This demo stores the booking in this browser only.' 右侧：'MERCH' 眉题；四件商品配代码绘制图案：'Taproom tee — $28'；'Kettle hoodie — $52'；'Tulip glass — $9' 标注 'FLIGHT-APPROVED'；'Sticker pack — $5'。注释 12px 钢灰色：'Buy at the bar — the online cart is a sign, not a store (sample).'
-   布局：桌面端 6/6 列，移动端堆叠；参观表单字段桌面端每行两个。
-   动效：周边卡片上浮 12px 错开；成功代码弹跳至 1.1×。
-8. **到访与页脚** — 世涛棕区块，左侧倒酒照片（8px 边框），右侧到访信息：'Find us' — '14 Raceway Lane, [CITY]'（MapPin）；营业时间 'Wed–Thu 4–10 · Fri 3–11 · Sat 12–11 · Sun 12–6'；'[PHONE]（tel:）'；一行 'Kid- and dog-friendly till 8 p.m. — the picnic tables out back know it.' 页脚（啤酒花深色底）：品牌 + 标志；锚点 Tap list、Flight、Tours、Visit；'Drink responsibly. Sample site — beers, trucks and events invented.' 加上可选的 [CREDIT] 链接（琥珀色）。移动端粘性栏（768px 以下）：固定底部啤酒花深色 96% + 模糊；啤酒花绿胶囊按钮 'Hours'（锚点）和琥珀色胶囊按钮 'Book tour'（锚点），安全区内边距。
-   布局：照片 5 列，信息 7 列；页脚网格 4/4/4 到移动端 1 列；768px 以下 body 底部内边距 80px。
-   动效：页脚无动效；照片上浮 12px。
+### [BRAND] — [CITY]品酒室（`index.html`）
+1. **年龄核验门** — 仅首次访问呈现，覆盖全屏的奶油纸遮罩：代码绘制酒花球果、Bitter 700 排版的 [BRAND]、Karla 16px「已满法定饮酒年龄？」，两枚胶囊按钮——「是的，请进」（酒花绿）与「还没到」（世涛棕描边）。点「还没到」切换为：「没关系——餐车美食和手工沙士冰淇淋漂浮依然为你敞开。下次带成年人一起来吧。」并附「我改变主意了」返回链接。通过后写入 localStorage 标记，回访者不再看到此遮罩。
+   布局：居中卡片 max-width 460px；遮罩可见期间锁定页面滚动；通过后底层页面正常渲染。
+   动效：确认后遮罩 250ms 淡出；背后内容不触发多余动效。
+2. **导航栏与首屏** — 导航栏（94% 奶油纸配毛玻璃模糊，高 72px）：酒花球果标志 + Bitter 700 18px 世涛棕 [BRAND]；锚点导航：生啤酒单、品鉴组合、餐车、参观预约、到店指南；右侧：电话标签（Phone 图标 + [PHONE] 的 tel: 链接）与酒花绿胶囊按钮「预约参观」。390px 移动端：标志+名称、电话图标按钮、菜单按钮保持单行；锚点收纳于奶油纸下拉菜单。首屏左侧文案（1–6 列）：酒花绿眉标「精酿酒厂与品酒室 —— [CITY]」；H1 Bitter 700 世涛棕「十二支酒头，一口倔强糖化锅。」；钢褐正文：「首席酿酒师[FOUNDER]就在吧台后面照看这套 10 桶设备——[EXPERIENCE]小批次精酿、实诚还原经典风格，推门就是谷物控最爱的麦芽晨香。」；酒花绿胶囊「查看今晚酒单」（锚点）、世涛棕描边胶囊「自选品鉴组合」（锚点）；信息芯片：「周六开放参观」·「每周四晚餐车驻场」·「晚八点前亲子友好」。右侧（7–12 列）：品酒室照片，8px 圆角配 2px 世涛棕边框。
+   布局：12 列栅格；移动端先文后图堆叠。
+   动效：照片由 scale 1.03 柔和落位；文案错峰 70ms 上浮 12px。
+3. **生啤酒单** — 含纸纹质感的奶油纸横带。酒花绿眉标「今日在售生啤」；标题「干干净净的酒单，不沾半点粉笔灰。」筛选行：品类标签（全部 / 艾尔 / 拉格 / 深色 / 酸啤与轻盈）与酒精度标签（不限 / 轻饮 <5% / 标准 / 浓烈 7%+）；实时计数「12 / 12 款」。列表行（白底卡片、细线边框、8px 圆角）：酒液色点、Bitter 700 17px 世涛棕酒名、Karla 13px 钢褐风格、配小号 Beer 图标的等宽 13px ABV 与 IBU，以及 Karla 14px 墨褐斜体风味笔记；右侧「加入品鉴盘」切换按钮（已选呈酒花绿，满四杯时呈禁用态并附托盘图标）。底部 12px 钢褐注脚：「酒精度与苦度对应当前批次——酒单随糖化锅实时更替。」
+   布局：单列列表 max-width 860px；移动端筛选栏横向滑动；零结果态展示清空筛选按钮。
+   动效：筛选变更时行错峰 40ms 并 160ms 交叉淡显；加入品鉴盘按钮点击弹跳 1.05×。
+4. **品鉴组合定制器** — 世涛棕深色横带，全站招牌区块。琥珀黄眉标「自选品鉴组合」；标题「四杯小酌，由你定序。」左侧（7 列）：代码绘制 SVG 木托盘——胡桃木长板配四只品鉴杯，按选中顺序从左至右以各款啤酒色值自下而上注满（500ms、错峰 150ms）；空槽显示淡雅酒花轮廓。右侧（5 列）奶油纸摘要卡：「你的品鉴盘」琥珀黄眉标；逐条列出所选酒款（Bitter 700 16px 世涛棕酒名、13px 风格与 ABV）；琥珀黄总计行「4 × 5 oz 品鉴杯 —— $14 示例价」；12px 说明「按你的顺序现打 —— 仅限品酒室堂饮。」；按钮：酒花绿胶囊「保存我的组合」（持久化后变为「已保存 ✓」）与描边胶囊「店长推荐盘」预设（自动填入水渠淡艾、夜班世涛、铜锅酸啤、二棱拉格）。满员时点第 5 款触发木托盘晃动并弹出「木托盘最多放四杯。」
+   布局：桌面端 7/5 列，移动端托盘在上纵向堆叠；木托盘最大宽度 480px。
+   动效：注酒按规范错峰；超限晃动 8px 两次；提示条 2.4s 后淡出。
+5. **驻场餐车** — 奶油纸横带。酒花绿眉标「驻场餐车」；标题「晚饭自己开进了院子。」四张餐车卡片横向排布，每张配代码绘制餐车剪影（各自独立遮阳篷色）与星期锚点：「周二 —— 切线塔可车」——「炭烤猪肉塔可配绝赞烤玉米杯。」；「周四 —— 烟火灰烬烤肉」——「按磅现切烟熏牛胸肉，售完收摊。」；「周五 —— 饺子篷车」——「黄油煎香、焦糖洋葱，吃过绝不后悔。」；「周六 —— 砖窑大巴」——「九十秒出炉焦边玛格丽特披萨。」底部 13px 钢褐说明：「餐车每晚五点起入驻——循着炊烟找就行。排班为示例节奏，视天气微调。」
+   布局：桌面端四列一排（900px 以下 2×2，640px 以下单列）。
+   动效：卡片错峰 70ms 上浮 12px；餐车剪影侧滑 12px 入场。
+6. **每周活动** — 纯白横带。酒花绿眉标「每周常驻」；标题「老时间，好氛围。」四条细线分隔的活动行：「每周二 —— 晨跑俱乐部」——「早 6:30 开跑 5 公里，跑友首杯免费（放心，是咖啡）」；「每周四 —— 趣味问答夜」——「七轮答题，七美元入场，每队最多六人」；「每周五 —— 露台蓝草民谣」——「两场原声不插电演出，晴天照常」；「每周日 —— 瑜伽与一品脱」——「上午十点水泥地流瑜伽，摊尸式结束后喝第一口」。每行配图标（Music / Users / Sparkles / Leaf）。12px 钢褐备注：「每周固定举行——免门票直接来。示例活动表。」
+   布局：行宽 max-width 760px；图标置于浅琥珀圆形底托中。
+   动效：列表行间隔 60ms 淡入。
+7. **酒厂参观与周边** — 奶油纸横带，左右平分。左侧：「酒厂参观」眉标；标题「走近糖化锅。」说明：「每位 $12，每周六整点开团——单是麦芽糖化的香气就值回票价。[FOUNDER]或酿酒师带你从麦芽走到酒杯，全程 45 分钟，结尾附赠试饮。」白色面板预约表单：人数标签（2 / 4 / 6 / 8）、时段标签（下午 1 点 / 2 点 / 3 点）、姓名（必填）、电话（必填）；酒花绿胶囊按钮「预留名额」；成功态展示 CheckCircle2 与「已锁定名额 SPOT-2231 —— 我们会短信确认。本演示仅将预约保存在当前浏览器。」右侧：「吧台周边」眉标；四件代码手绘插画单品：「品酒室 T 恤 —— $28」；「糖化锅卫衣 —— $52」；「郁金香品鉴杯 —— $9」（带「品鉴认证」标签）；「酒标贴纸包 —— $5」。12px 钢褐备注：「请于吧台现场购买——线上展示仅作价目牌，非网店（示例）。」
+   布局：桌面端 6/6 列，移动端堆叠；预约表单桌面端每行两栏。
+   动效：周边卡片错峰上浮 12px；预约成功编号弹出 1.1×。
+8. **到店指南与页脚** — 世涛棕横带，左侧倒酒照片（8px 圆角框），右侧到店信息：「找到我们」——「[CITY]水渠路 14 号」（MapPin）；营业时间「周三至周四 16:00–22:00 · 周五 15:00–23:00 · 周六 12:00–23:00 · 周日 12:00–18:00」；「[PHONE] (tel:)」；补充一句：「晚八点前欢迎携孩童与宠物入场——后院野餐桌最懂这份热闹。」页脚（深酒花绿底）：品牌名 + 标志；锚点 生啤酒单、品鉴组合、参观预约、到店指南；「理性饮酒，切勿贪杯。示例站点——酒款、餐车与活动均为虚构。」及琥珀黄可选 [CREDIT] 链接。移动端底部吸顶栏（768px 以下）：固定底部 96% 深酒花绿加毛玻璃模糊，配酒花绿胶囊「营业时间」（锚点）与琥珀黄胶囊「预约参观」（锚点），预留安全区内边距。
+   布局：照片 5 列、信息 7 列；页脚 4/4/4 栅格在移动端转为单列；768px 以下 body padding-bottom 80px。
+   动效：页脚无动效；倒酒照片上浮 12px。
 
-## 资源
+## 素材
+- image: 品酒室室内。下载 https://media.vibefather.ai/assets/48197d58-6a52-46a4-9302-feef4275c625/hero-taproom.webp 至 public/images/hero-taproom.webp。Alt：「挂满串灯与长木桌的温馨品酒室。」首屏主图。Generated by VibeFather with qwen-image-3.0-pro, redistributable with this template；请将该出处原文记入 ASSETS.md。
+- image: 酒头墙。下载 https://media.vibefather.ai/assets/48197d58-6a52-46a4-9302-feef4275c625/taps-row.webp 至 public/images/taps-row.webp。Alt：「吧台后方整齐排列的一排生啤拉杆。」用于酒单区块配图。Generated by VibeFather with qwen-image-3.0-pro, redistributable with this template；请将该出处原文记入 ASSETS.md。
+- image: 发酵罐。下载 https://media.vibefather.ai/assets/48197d58-6a52-46a4-9302-feef4275c625/tanks.webp 至 public/images/tanks.webp。Alt：「暖光映照下的不锈钢发酵罐。」用于参观预约区块旁。Generated by VibeFather with qwen-image-3.0-pro, redistributable with this template；请将该出处原文记入 ASSETS.md。
+- image: 吧台品鉴盘。下载 https://media.vibefather.ai/assets/48197d58-6a52-46a4-9302-feef4275c625/glass-flight.webp 至 public/images/glass-flight.webp。Alt：「吧台上盛放四杯精酿试饮的木质托盘。」用于品鉴组合区块配图。Generated by VibeFather with qwen-image-3.0-pro, redistributable with this template；请将该出处原文记入 ASSETS.md。
+- image: 倾注瞬间。下载 https://media.vibefather.ai/assets/48197d58-6a52-46a4-9302-feef4275c625/pour-glass.webp 至 public/images/pour-glass.webp。Alt：「正倾注入郁金香杯中的琥珀色精酿啤酒。」用于到店指南区块。Generated by VibeFather with qwen-image-3.0-pro, redistributable with this template；请将该出处原文记入 ASSETS.md。
+- image: 露台夜景。下载 https://media.vibefather.ai/assets/48197d58-6a52-46a4-9302-feef4275c625/patio.webp 至 public/images/patio.webp。Alt：「暮色下亮起串灯的精酿酒厂露台。」用于每周活动区块配图。Generated by VibeFather with qwen-image-3.0-pro, redistributable with this template；请将该出处原文记入 ASSETS.md。
+- icon: 通过 lucide-react 包引入 Lucide (ISC)，外加原创代码绘制的酒标版画图形：酒花球果标志、酒花藤蔓分割线、餐车剪影与周边插画。不引入第三方插画。
+- font: 通过 @fontsource/bitter 与 @fontsource/karla 自托管 Bitter (OFL) 与 Karla (OFL)；严禁 CDN 字体加载。
 
-- 图片：品酒室内部。将 https://media.vibefather.ai/assets/48197d58-6a52-46a4-9302-feef4275c625/hero-taproom.webp 下载到 public/images/hero-taproom.webp。替代文本：'A warm taproom with string lights and communal tables.' 主视觉锚点。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请在 ASSETS.md 中记录该确切署名。
-- 图片：酒龙头墙。将 https://media.vibefather.ai/assets/48197d58-6a52-46a4-9302-feef4275c625/taps-row.webp 下载到 public/images/taps-row.webp。替代文本：'A row of tap handles on the bar back.' 酒单附近的辅助图片。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请在 ASSETS.md 中记录该确切署名。
-- 图片：发酵罐。将 https://media.vibefather.ai/assets/48197d58-6a52-46a4-9302-feef4275c625/tanks.webp 下载到 public/images/tanks.webp。替代文本：'Stainless fermentation tanks in warm light.' 用于参观区块旁。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请在 ASSETS.md 中记录该确切署名。
-- 图片：吧台上的品鉴组合。将 https://media.vibefather.ai/assets/48197d58-6a52-46a4-9302-feef4275c625/glass-flight.webp 下载到 public/images/glass-flight.webp。替代文本：'A wooden flight paddle holding four tasters on the bar.' 品鉴组合构建器附近的辅助图片。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请在 ASSETS.md 中记录该确切署名。
-- 图片：倒酒。将 https://media.vibefather.ai/assets/48197d58-6a52-46a4-9302-feef4275c625/pour-glass.webp 下载到 public/images/pour-glass.webp。替代文本：'An amber beer pouring into a tulip glass.' 用于到访横幅。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请在 ASSETS.md 中记录该确切署名。
-- 图片：露台。将 https://media.vibefather.ai/assets/48197d58-6a52-46a4-9302-feef4275c625/patio.webp 下载到 public/images/patio.webp。替代文本：'A brewery patio with string lights at dusk.' 活动附近的辅助图片。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请在 ASSETS.md 中记录该确切署名。
-- 图标：Lucide（ISC）通过 lucide-react 包，加上原创代码绘制的标签艺术：啤酒花球果标志、啤酒花藤蔓分区线、餐车剪影和周边商品插画。无第三方插画。
-- 字体：Bitter（OFL）和 Karla（OFL）通过 @fontsource/bitter 和 @fontsource/karla 自托管；无 CDN 字体加载。
-
-## 禁止事项
-- 这是一个酒精类网站：年龄验证门是强制性的（首次访问、localStorage、回访访客跳过），文案绝不鼓励数量或饮酒游戏，页脚保留“Drink responsibly”一行。
-- 不使用真实酿酒厂、啤酒名称、标签艺术、口号或节日；[BRAND]、全部十二款啤酒、餐车、活动和价格均为虚构的示例数据。
-- 不使用真实啤酒花品种商标作为品牌；啤酒花特征以通用方式描述（松木香、柑橘前调）。
-- 不使用真实餐车、餐厅或音乐人；餐车和演出均为虚构，使用通用的菜系和流派标签。
-- 不使用与时钟绑定的真实日期：餐车和活动锚定到星期几，巡演时段为静态标签，无日历日期，无版权年份。
-- 周边商品仅限酒吧购买——绝不使用真实购物车或结账；演示中声明在线网格“is a sign, not a store”。
-- 表单仅为本地示例：不向任何服务器提交，无 API，无分析。仅持久化到 localStorage 并验证恢复的数据。
-- 无后端、服务器代码、数据库或认证。通过单一构建命令在 dist/ 中输出静态文件，小于 20 MB，Vite 的 base 为相对路径。
-- 仅通过 Fontsource 包自托管字体；绝不加载 Google Fonts、Adobe Fonts 或任何 CDN 样式表或脚本。
-- 生产环境无 source map，不将 src/ 复制到 dist/。
-- 不使用 Unsplash、Pexels、Pixabay、Google Images、占位图服务或热链接文件；仅使用六张生成的图片和代码绘制的 SVG 艺术。
-- 不做 SEO 工作：无 meta 描述、Open Graph 标签、JSON-LD、站点地图或关键词堆砌的标题。一个包含 [BRAND] 的普通标题和一个 favicon 就足够了。
-- 酒头列表筛选器绝不能在没有“Clear filters”控件的情况下留下空列表；品鉴组合构建器上限为四个，并提供友好反馈，绝不硬性阻止。
-- 照片仅展示酒头、酒罐、玻璃器皿和房间——不出现人物，不出现可读的酒头手柄标签、标牌或品牌标记。
-- 无滚动劫持、页面视差、自定义光标或自动播放媒体；动效仅限于指定的显现、品鉴杯填充、抖动、交错和门淡入，全部遵循 prefers-reduced-motion。
-- 在 390px 宽度下保持移动端页眉单行显示，绝不让粘性底栏遮挡巡演表单的提交按钮。
-- 从 [BRAND] 和 [PHONE] 构建品牌派生字符串（存储键、tel: 链接），以便替代变量值绝不会留下默认品牌残留。
-- 每个内部链接都是文件名或页内锚点，绝不是裸目录；网站保持为单个 index.html。
+## 禁忌事项
+- 本站属酒类场景：必须保留首次访问年龄核验门（写入 localStorage，回访跳过），文案绝不鼓励拼酒或酒桌游戏，页脚必须保留「理性饮酒」提示。
+- 禁止出现真实酒厂、真实啤酒名、酒标艺术、广告语或啤酒节；[BRAND]、十二款啤酒、餐车、活动与价格均为虚构示例数据。
+- 禁止将真实酒花品种注册商标用作卖点；酒花风味采用通用描述（松针、柑橘香气等）。
+- 禁止出现真实餐车、餐厅或音乐人；餐车与乐队均虚构并使用通用菜系与曲风标签。
+- 不绑定真实日历日期：餐车与活动锚定至星期几，参观时段用静态标签，不出现日历日期与版权年份。
+- 周边仅限吧台现场购买——不建真实购物车或网店结账；页面明示线上网格「仅作价目牌，非网店」。
+- 所有表单均为本地示例：不提交任何服务器，无 API、无统计脚本。仅持久化至 localStorage 并校验恢复数据。
+- 无后端、服务端代码、数据库或鉴权。单条构建命令输出静态文件至 dist/，体积控制在 20 MB 以内，Vite base 设为相对路径。
+- 仅通过 Fontsource 包自托管字体；严禁加载 Google Fonts、Adobe Fonts 或任何 CDN 样式表与脚本。
+- 生产环境不输出 source map，不将 src/ 复制到 dist/。
+- 禁止使用 Unsplash、Pexels、Pixabay、Google Images、占位图服务或外链图片；仅使用上述六张生成图与代码绘制 SVG。
+- 不做 SEO 堆砌：不加 meta description、Open Graph、JSON-LD、sitemap 或堆砌关键词的标题。含 [BRAND] 的简洁标题与 favicon 即可。
+- 酒单筛选绝不可在空结果状态下缺少「清空筛选」入口；品鉴组合满四杯时给予友好反馈，而非生硬报错。
+- 照片仅展现酒头、发酵罐、杯具与空间——无人像、无清晰可读酒头标签、招牌或品牌标志。
+- 禁止滚动劫持、页面视差、自定义光标或自动播放媒体；动效仅限规定的显现、注酒、晃动、错峰与核验淡出，全部尊重 prefers-reduced-motion。
+- 移动端 390px 导航栏保持单行，底部吸顶栏绝不可遮挡参观表单的提交按钮。
+- 所有品牌派生字符串（存储键、tel: 链接）必须由 [BRAND] 与 [PHONE] 动态生成，切换变量后不得残留默认品牌字符。
+- 所有站内链接均指向明确文件名或页内锚点，绝不指向裸目录；全站保持单文件 index.html。
 
 ---
-— Prompt by VibeFather · https://vibefather.ai/t/craft-brewery-taproom-website · CC BY-NC 4.0 (non-commercial; commercial use needs a VibeFather Pro license) · Request removal: https://vibefather.ai/takedown
+— Prompt by VibeFather · https://vibefather.ai/t/craft-brewery-taproom-website · CC BY-NC 4.0（非商业用途免费；商业用途需 VibeFather Pro 许可）· 移除申请：https://vibefather.ai/takedown

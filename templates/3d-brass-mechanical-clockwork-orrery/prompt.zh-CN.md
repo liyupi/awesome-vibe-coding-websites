@@ -1,38 +1,39 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
-# 3D 黄铜机械发条太阳系仪
+# 3D 黄铜机械钟表太阳系仪
 
-完全按照以下描述构建此网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
+请严格按照下方说明构建此网站。仅将 [VARIABLES] 替换为你自己的内容，其余细节全部保持不变。
 
 ## 简介
-为 [STUDIO_NAME] 打造一座极其精巧、博物馆珍藏级的 3D 黄铜机械钟表太阳系仪，展示 '[ORRERY_TITLE]'（'[GEAR_SPEC]'、'[DIAL_TAG]'）。将这件传世黄铜仪器陈列于烛光映照的桃花心木天文柜中（`#0B0A09` 黑曜石博物馆柜体环绕、温暖做旧黄铜 `#D4A853`、发光的金色太阳核心 `#FBBF24`、浓郁桃花心木 `#3B1E14`、青金石蓝 `#2563EB` 点缀）：(1) **精密程序化啮合黄铜齿轮传动系与八角桃花心木底座** —— 车削八角桃花心木与黄铜镶嵌底座，顶部覆以清晰高 DPI 蚀刻的 **`CanvasTexture` 黄铜黄道罗盘与 360° 经度环**，其上冠以中央阶梯式同心套筒，容纳 **24 个真正啮合的程序化渐开线齿黄铜正齿轮与锥齿轮**，带辐条、倒角轮缘、发蓝钢销、外露滴答摆动的锚形擒纵轮，以及一个旋转的侧面 **象牙柄黄铜驱动曲柄**！包含一个丝滑的 **`Exploded Gear-Train Slider (0%–100%)`**，以清晰的机械引导线垂直分离每一层同心黄铜齿轮层与套筒！；(2) **6 颗雕塑宝石行星 + 弯曲黄铜臂上的绕行月球子齿轮** —— 发光的磨砂金白炽太阳球体，向弯曲华丽黄铜悬臂投射温暖点光源，悬臂托举：`Mercury`（抛光黑曜石）、`Venus`（奶油雪花石膏）、`Earth`（大理石纹青金石，带一条动画子齿轮臂环绕银色 `Moon`！）、`Mars`（红色红玉髓）、`Jupiter`（带状金色碧玉，带 2 枚微小绕行月钉）、以及 `Saturn`（带状虎眼石，被一枚雕刻花丝黄铜环环绕！）—— 全部严格与其驱动黄铜齿轮同步运动！；(3) **开普勒天文比例 vs 展览速度 + 会合查找器** —— 切换 `True Keplerian Orbital Ratios` 与 `Balanced Exhibition Cadence`，向前或向后平滑拖动 **Revolutions / Hand-Crank Scrubber**，点击 `Snap Grand Conjunction`（将所有 6 颗行星沿 0° 经度对齐！）、`Earth-Moon Syzygy`，或点击任意行星以查看其精确齿轮齿比（`e.g. 88:24`）、轨道速度与实时黄道经度（`0°–360°`）；(4) **3 种博物馆饰面与 5 种钟表摄影机位** —— 饰面（`Antiqued Florentine Brass`、`Brushed Silvered Rhodium`、`Oxidized Bronze & Copper`）与机位（`Treasury Hero`、`Gear-Train Macro`、`Overhead Ecliptic Dial`、`Earth-Moon Sub-Gear`、`20s Horology Cinema Orbit`）；(5) **温暖钟表与天体音乐盒 Web Audio** —— 柔和节奏的黄铜擒纵滴答声、随曲柄速度缩放的精致青铜齿轮系共振，以及每当行星穿越会合线时鸣响的空灵高音域黄铜音乐盒泛音（带 Mute 开关）；以及 (6) **真实离线导出** —— 20s 钟表太阳系仪电影 `.webm` 影片（微距齿轮啮合 → 爆炸分离 → 会合扫掠 + 钟表鸣响！）、3D `.obj` 黄铜太阳系仪网格、以及 2x 博物馆海报 `.png` 导出。
+为 [STUDIO_NAME] 打造一座繁复精微、博物馆珍藏级的 3D 黄铜机械钟表太阳系仪，呈现「[ORRERY_TITLE]」（「[GEAR_SPEC]」，「[DIAL_TAG]」）。将这座传世黄铜天文仪置景于烛影摇曳的桃花心木天文陈列柜中（`#0B0A09` 黑曜石陈列暗柜背景、温润复古黄铜 `#D4A853`、炽热金辉太阳核心 `#FBBF24`、深邃桃花心木 `#3B1E14`、青金石蓝 `#2563EB` 点缀）：(1) **精密程序化啮合黄铜齿轮系与八角桃花心木底座** —— 车削八角形桃花心木镶铜底座，顶部镶嵌高 DPI 蚀刻 **`CanvasTexture` 黄铜黄道罗盘与 360° 黄经刻度环**，中央立起层叠同心套筒，内置 **24 枚真正精准啮合的程序化渐开线齿形黄铜直齿轮与伞齿轮**（含轮辐、倒角轮缘、烤蓝钢销轴、外露滴答作响的锚式擒纵轮，以及侧面旋转的**象牙手柄黄铜摇柄**！）。配备丝滑的 **`齿轮系爆炸分解滑块（0%–100%）`**，沿垂直方向逐层拉升每一级同心黄铜齿轮与套筒，并显现清晰的机械引导线！；(2) **弯曲黄铜悬臂上的 6 颗雕琢宝石行星 + 绕转月球副齿轮** —— 中央磨砂鎏金白炽太阳球体散发温暖点光源，照亮优雅弯曲的雕花黄铜悬臂，托举六大行星：`水星`（抛光黑曜石）、`金星`（奶白雪花石膏）、`地球`（大理石纹青金石，配带独立副齿轮旋臂驱动银质`月球`绕转！）、`火星`（赤红玛瑙）、`木星`（条纹金碧玉，旁绕 2 枚微型卫星针）以及 `土星`（条纹虎眼石，环绕精雕镂空黄铜星环！）—— 所有天体严格与各自驱动黄铜齿轮同步运转！；(3) **开普勒真实天文齿比 vs 展演平衡速率 + 联珠定位器** —— 一键切换`真实开普勒轨道齿比`与`展演均衡节奏`，正向或反向丝滑拖动**公转周数 / 手摇柄进度条**，点击`一键六星联珠`（将六大行星齐聚 0° 黄经一线！）、`日月朔望`，或点击任意行星检视其精确齿轮齿数比（如 `88:24`）、轨道角速度与实时黄经度数（`0°–360°`）；(4) **3 款博物馆金属饰面与 5 组制表机位** —— 金属饰面（`佛罗伦萨复古黄铜`、`拉丝镀铑银灰`、`氧化青铜与红铜`）与机位（`珍宝馆主视角`、`齿轮啮合微距`、`俯视黄道刻度盘`、`地月副齿轮特写`、`20 秒制表影院环绕`）；(5) **温润机械钟表与天体八音盒 Web Audio 音效** —— 柔和有韵律的黄铜擒纵轮滴答声、随手摇速度实时变化的细腻青铜齿轮共鸣声，以及每当行星跨越联珠线时奏响的空灵高音黄铜八音盒泛音（带静音开关）；以及 (6) **真正的离线导出功能** —— 20 秒制表太阳系仪影院 `.webm` 视频（齿轮微距啮合 → 爆炸分解 → 联珠巡礼 + 钟表乐声！）、3D `.obj` 黄铜太阳系仪网格以及 2 倍博物馆海报 `.png` 导出。
 
-- 受众：钟表与钟表学爱好者、天文教育者、蒸汽朋克/古董设计爱好者、3D 艺术家与收藏家。
-- 目标：交付一座博物馆珍藏级机械 3D 黄铜太阳系仪，具有令人着迷的可见啮合齿轮、发光宝石行星、爆炸齿轮系物理与精致钟表声学。
-- 基调：18 世纪皇家天文台工艺：闪亮车削黄铜、蚀刻黄道数字、虔诚温暖的烛光阴影。
+- 目标受众：高级制表与钟表机械爱好者、天文科普教育者、蒸汽朋克与古董器械设计迷、3D 艺术家与收藏家。
+- 核心目标：打造一座博物馆珍宝级的 3D 机械黄铜太阳系仪，兼具令人着迷的可见啮合齿轮、温润宝石行星、爆炸分解机械美学与细腻钟表声学。
+- 整体调性：十八世纪皇家天文台工艺：流光溢彩的车削黄铜、蚀刻黄道刻度、庄重温暖的烛光幽影。
 
 ## 技术栈
 - 框架：Vite 5 + React 18 + TypeScript
 - 样式：Tailwind CSS 3.4
-- 库：three（MIT）、@types/three（MIT）、lucide-react（ISC）、@fontsource/cormorant-garamond（OFL-1.1）、@fontsource/inter（OFL-1.1）、@fontsource/jetbrains-mono（OFL-1.1）
-- 构建：`npm run build` → `dist/` 中的静态文件。无后端、无服务器代码、无外部 API。
-- 设置：
-  - 配置 vite.config.ts，设置 base: './' 和 build: { sourcemap: false }。
-  - 在 src/main.tsx 中本地打包 @fontsource/cormorant-garamond（500、600、700）、@fontsource/inter（400、500、600）和 @fontsource/jetbrains-mono（400、500、600）。
-  - 在 src/orrery/ 下架构 28–36+ 个模块化 TypeScript 文件（mechanics.ts 精确行星齿轮系齿数、传动比、开普勒与展演角速度、黄经与合相求解器，finishes.ts 仿古黄铜 / 镀银铑 / 氧化青铜 PBR 配置，state.ts 曲柄相位、速度、爆炸 % 与选中行星状态），src/scene/（gearBuilder.ts 程序化渐开线齿 ExtrudeGeometry 辐条黄铜正齿轮与锥齿轮，配发蓝钢销钉，plinthAndDial.ts 车削八角桃花心木底座 + 高 DPI 蚀刻 360° 黄道黄铜 CanvasTexture 表盘 + 旋转侧边象牙柄黄铜手摇曲柄，planetsAndArms.ts 中央发光太阳灯、弯曲黄铜悬臂、程序化大理石纹宝石 CanvasTexture PBR 球体、地月子齿轮与土星金银丝环，orreryEngine.ts Three.js 温暖博物馆灯光、0–100% 爆炸齿轮系分离、5 个相机、20s 钟表导演样条与 preserveDrawingBuffer），src/audio/（clockworkAudio.ts 程序化擒纵滴答、速度映射黄铜齿轮嗡鸣与合相八音盒钟声，配 MediaStreamDestination），src/exporters/（objExporter.ts + webmOrreryFilm.ts），以及 src/components/（TopBar.tsx、OrreryViewport.tsx、EphemerisTable.tsx、ClockworkInspector.tsx、CrankTimeline.tsx、ExportModal.tsx）。
-  - 以温暖博物馆珍藏风格的 3/4 英雄视角预合成打开，发光金色太阳在 24 个啮合齿齿轮、蚀刻 360° 黄道盘、雕刻桃花心木底座、青金石地月子齿轮和金银丝土星环上投射戏剧性黄铜高光！
-  - 在 1440x900、1920x1080 和 390x844 移动端上运行详尽的 Playwright 验证，测试开普勒与展演速度、手摇曲柄拖动、吸附大合相、0–100% 爆炸齿轮系、全部 3 种金属饰面、点击行星、5 个相机，以及 OBJ/PNG/WebM 导出模态框，且控制台或 WebGL 零错误。
+- 依赖库：three (MIT)、@types/three (MIT)、lucide-react (ISC)、@fontsource/cormorant-garamond (OFL-1.1)、@fontsource/inter (OFL-1.1)、@fontsource/jetbrains-mono (OFL-1.1)
+- 构建：`npm run build` → 输出静态文件至 `dist/`。无后端、无服务端代码、无外部 API。
+- 环境配置：
+  - 在 vite.config.ts 中配置 base: './' 与 build: { sourcemap: false }。
+  - 在 src/main.tsx 中本地打包引入 @fontsource/cormorant-garamond (500, 600, 700)、@fontsource/inter (400, 500, 600) 与 @fontsource/jetbrains-mono (400, 500, 600)。
+  - 架构 28–36+ 个模块化 TypeScript 文件，分布在 src/orrery/（mechanics.ts 精确行星齿轮系齿数、传动比、开普勒 vs 展演角速度、黄经坐标与联珠求解器；finishes.ts 复古黄铜 / 镀铑银 / 氧化青铜 PBR 材质配置；state.ts 手摇相位、转速、爆炸百分比与选中行星状态）、src/scene/（gearBuilder.ts 程序化渐开线齿形 ExtrudeGeometry 轮辐黄铜直齿轮与伞齿轮，配烤蓝钢销轴；plinthAndDial.ts 车削八角桃花心木底座 + 高 DPI 蚀刻 360° 黄道黄铜 CanvasTexture 刻度盘 + 侧面旋转象牙柄黄铜手摇柄；planetsAndArms.ts 中央发光太阳灯、弯曲黄铜悬臂、程序化大理石纹宝石 CanvasTexture PBR 球体、地月副齿轮与土星镂空环；orreryEngine.ts Three.js 温暖博物馆布光、0–100% 齿轮系爆炸分解、5 组机位、20 秒制表导演运镜样条与 preserveDrawingBuffer）、src/audio/（clockworkAudio.ts 程序化擒纵滴答、随转速映射的黄铜齿轮转动声与联珠八音盒钟声，接通 MediaStreamDestination）、src/exporters/（objExporter.ts + webmOrreryFilm.ts），以及 src/components/（TopBar.tsx、OrreryViewport.tsx、EphemerisTable.tsx、ClockworkInspector.tsx、CrankTimeline.tsx、ExportModal.tsx）。
+  - 首屏默认定格在温暖博物馆珍宝室 3/4 主视角：炽金太阳洒下戏剧性暖光高光，映照 24 枚啮合齿纹黄铜齿轮、蚀刻 360° 黄道圆盘、雕花桃花心木底座、青金石地月副齿轮以及镂空土星环！
+  - 在 1440x900、1920x1080 与 390x844 移动端下运行完备的 Playwright 验证，覆盖开普勒 vs 展演速率切换、手摇柄拖动、一键六星联珠、0–100% 齿轮系爆炸分解、全部 3 种金属饰面、点击行星检视、5 组机位以及 OBJ/PNG/WebM 导出弹窗，确保零控制台错误与零 WebGL 报错。
 
 ## 变量
-- [STUDIO_NAME] — 钟表工作室品牌（默认：“Astronoma”）。虚构的机械仪器工坊
-- [ORRERY_TITLE] — 默认太阳系仪型号（默认：“Grand Brass Orrery · Model VII”）。仪器铭文标题
-- [GEAR_SPEC] — 齿轮传动规格徽章（默认：“24 Meshing Brass Gears · Keplerian”）。机械复杂度标签
-- [DIAL_TAG] — 黄道盘徽章（默认：“Ecliptic 0°–360° · Exploded Train”）。功能徽章
-- [CREDIT] — 在页脚保留一个小号“Template by VibeFather”链接，指向 https://vibefather.ai/t/3d-brass-mechanical-clockwork-orrery（默认：是；删除此行即可移除）
+- [STUDIO_NAME] — 钟表仪工作室品牌（默认：「星仪坊」）。虚构的机械天文仪器工坊名称
+- [ORRERY_TITLE] — 默认太阳系仪型号（默认：「大型黄铜太阳系仪 · VII 型」）。仪器铭牌标题
+- [GEAR_SPEC] — 齿轮系规格徽章（默认：「24 枚啮合黄铜齿轮 · 开普勒齿比」）。机械复杂度标签
+- [DIAL_TAG] — 黄道盘徽章（默认：「黄经 0°–360° · 齿轮爆炸分解」）。特色能力徽章
+- [CREDIT] — 在页脚保留一个轻巧的「Template by VibeFather」链接，指向 https://vibefather.ai/t/3d-brass-mechanical-clockwork-orrery（默认：是；删除本行即可移除）
 
-“页面与区块”下的文案是按默认值撰写的。如果你的取值不同，请为它们重写每一个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块作为键，以便日后无需改动组件即可替换内容。
+下方「页面与区块」中的文案基于默认值编写。如果你的变量值不同，请按相同的长度、调性与结构改写每一处标题、段落、标签与画面说明；布局、配色、字体与动效保持原样。
+请将所有文案、图片路径与链接集中存放在单一内容文件中（例如 `src/content.ts`），按区块键值索引，方便后续无需改动组件即可替换内容。
 
 ---
-这是 VibeFather Pro 模板公开的部分。页面区块、布局、动效和素材说明仅对 Pro 会员开放：https://vibefather.ai/templates/3d-brass-mechanical-clockwork-orrery?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=pro-prompt-zh
+这是 VibeFather Pro 模板公开预览的部分。完整中文/英文提示词（设计细节、完整页面区块、动效与素材指令）及工程源码仅对 Pro 会员开放：https://vibefather.ai/zh/templates/3d-brass-mechanical-clockwork-orrery?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=pro-prompt-zh

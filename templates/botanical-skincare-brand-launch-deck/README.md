@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/botanical-skincare-brand-launch-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/botanical-skincare-brand-launch-deck/72fe1820-77f2-494a-b874-e243c814b642/shot_desktop.a644ffcaa9.webp" width="100%" alt="Botanical Skincare Brand Launch Deck — Botanical Skincare 16:9 Brand Launch Deck built by GLM-5.4 and Gemini 4 Neon"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/botanical-skincare-brand-launch-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/botanical-skincare-brand-launch-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A serene, luminous 12-slide 16:9 brand launch and luxury retail buyer presentation deck crafted for botanical skincare founders, clean-beauty houses, and apothecary wellness brands. Anchored by 4 original Nano Banana studio & architectural photographs in sunlit alabaster, travertine, deep sage, and amber glass, featuring cold-pressed formulation clinical proofs, SKU margin architecture, an interactive Retail Channel & LTV Unit Economics simulator, flagship architectural rollout, keyboard/touch controls, G thumbnail grid, N speaker notes with live timer, F fullscreen, and crisp 1-slide-per-page @media print PDF export.
 

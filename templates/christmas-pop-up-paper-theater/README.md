@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/christmas-pop-up-paper-theater?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/christmas-pop-up-paper-theater/ea613abf-32c9-445b-8b0b-4b13ff5f880b/webp.4f1fc6121f.webp" width="100%" alt="Christmas Pop-Up Paper Theater — 3D Layered Pop-Up Christmas Paper Theater Gift built by MiniMax M4 and Gemini 4 Neon"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/christmas-pop-up-paper-theater?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/christmas-pop-up-paper-theater?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 An heirloom Victorian cut-paper pop-up Christmas theater crafted as a sendable digital holiday keepsake. Turn through five intricately die-cut kirigami chapters—from a snow-arched pine grove and backlit alpine village to a midnight sleigh flight and gold-foil dedication page—where seven physical paper planes unfold in real perspective with soft cast shadows, warm LED window cutouts, drifting interlayer snow, and clickable story charms. Customize the recipient, sender, heartfelt letter, and paper colorway, accompany the stage with procedural paper-fold foley and celesta music-box harmonies, copy an instant #gift= link to send to someone special, or export a 2x keepsake card PNG and 60fps animated WebM greeting.
 

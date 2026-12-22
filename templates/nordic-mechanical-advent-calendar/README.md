@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/nordic-mechanical-advent-calendar?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/nordic-mechanical-advent-calendar/06bcd21d-70ea-49a4-8938-3688afaef1b0/webp.e74ad42cb0.webp" width="100%" alt="Nordic Mechanical Advent Calendar — Interactive 24-Day Nordic Wooden Advent Calendar built by Gemini 4 Neon"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/nordic-mechanical-advent-calendar?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/nordic-mechanical-advent-calendar?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 An architectural Scandinavian 24-drawer mechanical Advent Calendar crafted in warm Nordic birch, matte sage, and brushed brass. Every numbered drawer slides open with realistic spring motion and wooden joinery foley to reveal twenty-four distinct miniature winter delights—from spinning Nordic stars and starlight constellations to hot-spiced cider recipes, heartfelt notes, and secret gift vouchers. Each drawer also tunes a resonant wooden marimba bar so recipients can play back a festive carol as they unlock the cabinet. Switch wood finishes, customize all 24 days for someone special, share a #gift= calendar URL, or export a 2x keepsake Advent poster PNG and musical tour WebM.
 

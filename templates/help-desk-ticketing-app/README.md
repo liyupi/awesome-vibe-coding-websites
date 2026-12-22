@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/help-desk-ticketing-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/help-desk-ticketing-app/4bd89fa2-133a-41a0-b35b-f75e3eac80b4/webp.fd666636fa.webp" width="100%" alt="Help Desk Ticketing App — B2B Support Inbox &amp; SLA Help Desk Ticketing App built by MiniMax M4 and Gemini 4 Neon"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/help-desk-ticketing-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/help-desk-ticketing-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A fast, keyboard-friendly B2B customer support inbox and SLA ticketing workspace built for modern SaaS support teams. Features a 3-pane layout with left SLA queue views (Unassigned, Urgent SLA, Mine, All Open, Resolved, Analytics), center scrollable ticket queue + live conversation thread with Public Reply vs amber Internal Note composer, clickable Canned Response Macros & Knowledge-Base Snippet inserter, live Assignee / Priority / Status / Tag controls, a right-hand Customer Context sidebar with plan tier & past tickets, and a live CSAT / First-Response analytics dashboard persisted in localStorage.
 

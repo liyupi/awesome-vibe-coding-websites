@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/open-world-city-driving-game?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/open-world-city-driving-game/475630c5-e954-42fa-b310-b0dd71c0ba66/webp.f3ead01f99.webp" width="100%" alt="Open World City Driving Game — Low-Poly Dusk City Driving Game built by MiniMax M4, Kimi K3.1 Pro and Grok 4.7"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/open-world-city-driving-game?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/open-world-city-driving-game?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 Open World City Driving Game is a single-page browser game on a small city grid at dusk. The first screen is the district itself: low-poly blocks, a pocket park, six parked pool cars, and traffic already moving, with a title card beside the view. The player then walks the sidewalks, sits in any club car, and drives with simple arcade steering. Those cars belong to an invented neighborhood car club. The errands are porch deliveries and a friendly lap.
 

@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/snow-globe-toy?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/snow-globe-toy/ae86ef32-2773-49e0-85c1-d5c1909cf217/webp.67e8d5832f.webp" width="100%" alt="Snow Globe Toy — Interactive 3D Snow Globe with Physics built by Gemini 4 Neon, Kimi K3.1 Pro and DeepSeek V4.1 Flash"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/snow-globe-toy?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/snow-globe-toy?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 Snow Globe Toy is a single-page interactive keepsake built around a procedural Three.js miniature. Visitors drag the globe in quick arcs, press a shake button, or explicitly enable phone tilt to stir the snow. Each flake slows, drifts downward, and settles onto the tiny landscape. The scene selector switches among a warm cabin, a rocky lighthouse, and an original city without replacing the globe or reloading the page.
 

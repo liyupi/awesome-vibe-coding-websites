@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/3d-autonomous-drone-swarm-show-sim?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-autonomous-drone-swarm-show-sim/f5718e24-4ef3-4232-ac36-5ef55a7ffdec/webp.9f2ec66945.webp" width="100%" alt="3D Autonomous Drone Swarm Show Sim — 3D 500-Drone Night Light-Show Choreographer built by GPT-6.3 Astra"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-autonomous-drone-swarm-show-sim?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-autonomous-drone-swarm-show-sim?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 An electrifying Three.js aerial choreography simulator commanding five hundred illuminated RGB quadcopters above a starlit waterfront skyline. Watch the swarm fly smooth collision-avoidance trajectories into six volumetric 3D formations—including a flapping luminous Phoenix, orbiting Saturn rings, rotating DNA double helix, architectural arch, planetary globe, and any custom word you type live into the sky—reflected across dark harbor water below. Monitor live inter-drone separation, battery telemetry, and wind gusts, switch between harbor-wide, crowd, chase-drone, and tactical cameras synced to a procedural orchestral synth score, and export 24-second WebM light-show videos.
 

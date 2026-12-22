@@ -1,80 +1,81 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
 # 工作坊培训课程幻灯片
 
-完全按照以下描述构建此网站。将 [VARIABLES] 替换为您自己的值；其余内容保持不变。
+请严格按照以下说明构建此网站。将 [VARIABLES] 替换为你自己的值，其余部分保持不变。
 
-## 简报
-一份面向 [BRAND] 的 12 页 16:9 实操型交互式工程工作坊演示文稿，用于教授“[COURSE_TITLE]”，由 [INSTRUCTOR_NAME] 主讲。采用清晰的蓝图教学配色：明亮的制图纸白（#F8F9FC）、清爽的白色图表卡片（#FFFFFF）、蓝图靛蓝（#2A45D4）、石板碳墨（#131722）、诊断翡翠绿（#059669）以及突破琥珀色（#D97706）。全部 12 页保持干净、易扫读（零密集段落）：（01）工作坊标题与学习目标封面（[COURSE_TITLE]、[BRAND]、[INSTRUCTOR_NAME]、3 小时议程徽章）；（02）会议议程与现场实验规则（4 个定时模块：基础 / 故障模式 / 动手突破 / 生产检查清单）；（03）弹性 API 请求剖析（清晰的 SVG 请求生命周期图：Edge -> Rate Limiter -> Idempotency Key -> Worker -> Store）；（04）交互式知识检查 #1（真正可交互：关于重试风暴与指数退避的可点击 4 选项多项选择投票，显示模拟现场投票条 + 即时“Reveal Rationale”提示框）；（05）幂等性与精确一次语义（干净的并排 SVG 时序图，比较朴素重试与幂等账本）；（06）交互式架构权衡模拟器（真正可交互：在同步直连、异步队列缓冲和自适应断路器之间切换，同时调整流量峰值倍数 1x-10x，实时观看 SVG P99 延迟、错误率 % 和队列深度仪表实时变化）；（07）定时突破练习倒计时页（真正可交互：幻灯片内真实工作坊倒计时时钟，带 5m / 10m / 15m 预设、开始/暂停/重置控件，以及清晰的 3 步伙伴设计提示）；（08）小组复盘：常见陷阱与反模式（4 组高信号卡片对：无界重试、缺失超时、共享池、盲目缓存）；（09）交互式知识检查 #2（关于断路器半开探测的可点击投票，带即时技术解释）；（10）可观测性黄金信号矩阵（延迟、流量、错误、饱和度，配干净的 SLO 错误预算 SVG 条）；（11）生产就绪速查表（紧凑的 8 点可打印检查清单网格）；（12）闭幕问答、实验仓库与讲义资料（[CONTACT_EMAIL] + 醒目的“Print Takeaway Handout PDF”按钮）。完整键盘支持（Left/Right/Space/Home/End）、触摸滑动、微妙的靛蓝底部进度轨 + 01/12 计数器、G 幻灯片概览网格、N 讲师引导备注 + 实时会话时钟、F 全屏，以及清晰的 @media print 每页 1 张幻灯片的讲义导出。
+## 简介
+一套面向实战的 12 页 16:9 交互式工程工作坊演示文稿，由 [BRAND] 出品，讲师 [INSTRUCTOR_NAME] 主讲「[COURSE_TITLE]」。采用明快利落的蓝图教学配色体系：清爽制图纸白（#F8F9FC）、纯白图解卡片（#FFFFFF）、蓝图靛蓝（#2A45D4）、板岩炭墨（#131722）、诊断翡翠绿（#059669）与分组讨论琥珀黄（#D97706）。全部 12 页均保持疏朗易扫读（拒绝密密麻麻的长段落）：（01）工作坊标题与学习目标封面（[COURSE_TITLE]、[BRAND]、[INSTRUCTOR_NAME]、3 小时议程徽章）；（02）课程议程与实战实验规则（4 个限时模块：基础概念 / 故障模式 / 动手分组演练 / 生产就绪清单）；（03）高韧性 API 请求生命周期剖析（锐利 SVG 请求链路图：Edge -> 限流器 -> 幂等键 -> Worker -> 存储）；（04）课堂互动随堂测验 #1（真正可交互：围绕重试风暴与指数退避的可点击 4 选 1 投票题，即时展示模拟课堂投票柱状图与「揭示原理解析」卡片）；（05）幂等性与恰好一次语义（清爽并排 SVG 时序图对比朴素重试 vs 幂等账本）；（06）交互式架构权衡模拟器（真正可交互：在同步直连、异步队列缓冲与自适应熔断器之间自由切换，同时拖动 1x-10x 流量洪峰倍增滑块，实时观察 SVG P99 延迟、错误率 % 与队列深度仪表盘动态变化）；（07）分组实战限时倒计时页（真正可交互：页内真实课堂倒计时器，含 5 分钟 / 10 分钟 / 15 分钟快捷预设、开始/暂停/重置按钮与清晰的 3 步结对设计任务卡）；（08）小组复盘：常见陷阱与反模式（4 组高信号正反对照卡片：无上限重试、缺失超时、共享连接池、盲目缓存）；（09）课堂互动随堂测验 #2（围绕熔断器半开探测的可点击投票题与即时技术解析）；（10）可观测性四大黄金信号矩阵（延迟、流量、错误、饱和度，附清爽 SLO 错误预算 SVG 进度条）；（11）生产就绪速查清单（紧凑的 8 项可打印核对网格）；（12）答疑收尾、实验仓库与讲义导出（[CONTACT_EMAIL] 与醒目的「打印课后讲义 PDF」按钮）。全面支持键盘导航（Left/Right/Space/Home/End）、触控滑动、底部精致靛蓝进度条与 `01/12` 页码指示、`G` 幻灯片总览网格、`N` 讲师引导备注与实时课堂计时器、`F` 全屏模式，以及利落的 `@media print` 一页一帧讲义 PDF 打印导出。
 
-- 受众：资深工程师、企业工程培训师、开发者关系倡导者、大学讲师，以及举办实时交互式工作坊的技术训练营。
-- 目标：交付一份可立即使用、课堂就绪的 16:9 工作坊演示文稿，包含真实交互式知识检查、实时突破计时器、架构模拟器和干净的 PDF 讲义打印。
-- 语气：清晰、结构化、协作、深度实用——顶级工程工作坊手册。
+- 受众：开展现场互动技术工作坊的资深工程师、企业工程培训师、开发者布道师、高校讲师及技术训练营导师。
+- 目标：交付一套即刻可用、课堂级完成度的 16:9 工作坊幻灯片，内置真实互动测验、实时分组计时器、架构权衡模拟器与整洁的 PDF 讲义打印功能。
+- 调性：条理清晰、结构严谨、平等交流且极度务实——一流的工程实战工作坊手册。
 
-## 技术栈（Stack）
-- 框架（Framework）：Vite 5 + React 18 + TypeScript
-- 样式（Styling）：Tailwind CSS 3.4
-- 库（Libraries）：lucide-react（ISC）、@fontsource/space-grotesk（OFL-1.1）、@fontsource/inter（OFL-1.1）、@fontsource/jetbrains-mono（OFL-1.1）
-- 构建（Build）：`npm run build` → `dist/` 中的静态文件。无后端、无服务器代码、无外部 API。
-- 设置（Setup）：
-  - 在 vite.config.ts 中设置 base: './' 和 build: { sourcemap: false }。
-  - 在 src/main.tsx 中导入 @fontsource/space-grotesk（500、600、700）、@fontsource/inter（400、500、600）和 @fontsource/jetbrains-mono（400、500、600）。
-  - 在 src/index.css 中编写 @media print CSS，使用 @page { size: 16in 9in; margin: 0; }，每页打印 1 张干净的 16:9 讲义幻灯片，并隐藏控件。
-  - 将所有 12 张幻灯片、测验选项与解析、可靠性模拟器物理、分组讨论提示和讲师引导笔记集中放在 src/content.ts 中。
+## 技术栈
+- 框架：Vite 5 + React 18 + TypeScript
+- 样式：Tailwind CSS 3.4
+- 依赖库：lucide-react (ISC)、@fontsource/space-grotesk (OFL-1.1)、@fontsource/inter (OFL-1.1)、@fontsource/jetbrains-mono (OFL-1.1)
+- 构建：`npm run build` → 输出静态文件至 `dist/`。无后端、无服务端代码、无外部 API。
+- 配置要点：
+  - 在 `vite.config.ts` 中设置 `base: './'` 与 `build: { sourcemap: false }`。
+  - 在 `src/main.tsx` 中导入 `@fontsource/space-grotesk`（500、600、700）、`@fontsource/inter`（400、500、600）与 `@fontsource/jetbrains-mono`（400、500、600）。
+  - 在 `src/index.css` 中编写 `@media print` 样式并配置 `@page { size: 16in 9in; margin: 0; }`，打印时隐藏全部控制条，逐页输出干净利落的 16:9 讲义页面。
+  - 将全部 12 页幻灯片、测验选项与解析、可靠性模拟器物理模型、分组演练题与讲师引导备注集中存放于 `src/content.ts`。
 
 ## 变量
-- [BRAND] — 培训学院或公会名称（默认："SystemsGuild"）。虚构的工程工作坊集体
-- [COURSE_TITLE] — 工作坊标题（默认："Resilient APIs & Distributed Reliability"）。技术工作坊课程标题
-- [INSTRUCTOR_NAME] — 首席讲师姓名（默认："Priya Nair · Principal Engineer"）。虚构的讲师姓名和职位
-- [CONTACT_EMAIL] — 工作坊组织者邮箱（默认："workshops@systemsguild.example"）。虚构的培训联系邮箱
-- [CREDIT] — 在页脚保留一个小型 "Template by VibeFather" 链接，指向 https://vibefather.ai/t/workshop-training-course-slide-deck（默认：是；删除此行即可移除）
+- [BRAND] — 培训学院或技术公会名称（默认：「系统工坊」）。虚构的工程工作坊教研共同体
+- [COURSE_TITLE] — 工作坊课程标题（默认：「高韧性 API 与分布式可靠性实战」）。技术工作坊课程名称
+- [INSTRUCTOR_NAME] — 主讲讲师姓名与头衔（默认：「周明哲 · 首席系统工程师」）。虚构的讲师姓名与职位
+- [CONTACT_EMAIL] — 工作坊主办方联系邮箱（默认：「workshops@systemsguild.example」）。虚构的培训联络邮箱
+- [CREDIT] — 在页脚保留一个低调的「Template by VibeFather」链接，指向 https://vibefather.ai/t/workshop-training-course-slide-deck（默认：是；删除此行即可移除）
 
-Pages & Sections 下的文案是为默认值编写的。如果你的值不同，请为它们重写每一个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块作为键，以便之后无需改动组件即可替换内容。
+「页面与区块」中的文案均针对默认值编写。如果你替换了变量值，请同步重写所有标题、段落、标签与配图，保持相同的篇幅、语气与结构。布局、配色、字体与动效保持不变。
+请将所有文案、图片路径与链接集中存放在单个内容文件中（例如 `src/content.ts`），按区块键名索引，方便日后直接替换内容而无需改动组件代码。
 
-## 设计
-### 颜色
-- 蓝图纸（Blueprint Paper）`#F8F9FC` — 主清晰浅色 16:9 工作坊幻灯片画布
-- 图表卡片白（Diagram Card White）`#FFFFFF` — 架构图、测验卡片和分组讨论提示框
-- 蓝图靛蓝（Blueprint Indigo）`#2A45D4` — 标志性教学强调色、活动进度条和选中的权衡胶囊标签
-- 石板碳墨（Slate Carbon Ink）`#131722` — 主标题、正文和清晰的图表线条
-- 诊断翡翠（Diagnostic Emerald）`#059669` — 正确测验揭示高亮和健康 SLO 仪表
-- 分组讨论琥珀（Breakout Amber）`#D97706` — 现场练习倒计时徽章和流量峰值警告
+## 设计规范
+### 配色
+- 蓝图制图纸 `#F8F9FC` — 明快利落的浅色 16:9 工作坊幻灯片主画布
+- 图解纯白卡 `#FFFFFF` — 架构示意图、测验卡片与分组演练任务框底色
+- 蓝图靛蓝 `#2A45D4` — 标志性教学强调色、激活态进度条与选中权衡方案胶囊
+- 板岩炭墨 `#131722` — 主标题、正文文案与利落的图解线条
+- 诊断翡翠绿 `#059669` — 测验正确答案高亮与健康 SLO 仪表读数
+- 分组琥珀黄 `#D97706` — 实时演练倒计时徽章与流量洪峰告警
 
-### 排版
-- 清晰的几何幻灯片标题和模块数字：Space Grotesk (OFL)，字重 500/600/700
-- 工作坊要点、测验解释和讲师备注：Inter (OFL)，字重 400/500/600
-- 分组讨论倒计时计时器、P99 ms 读数、SLO % 和幻灯片计数器（01/12）：JetBrains Mono (OFL)，字重 400/500/600
+### 字体排版
+- 清晰几何风幻灯片主标题与模块序号：Space Grotesk (OFL)，字重 500/600/700
+- 工作坊要点、测验原理解析与讲师备注：Inter (OFL)，字重 400/500/600
+- 分组演练倒计时、P99 毫秒读数、SLO 百分比与页码（`01/12`）：JetBrains Mono (OFL)，字重 400/500/600
 
 ### 布局与动效
-- 间距：在 1440x900 下清晰居中的 16:9 教室投影舞台；在 390x844 移动端上干净的可滑动幻灯片卡片。
-- 圆角：清晰的 6px-8px 教学卡片，带有锐利的 1px 蓝图线条。
-- 动效：快速的 200ms 幻灯片过渡、平滑的测验条揭示、实时倒计时滴答，遵循 prefers-reduced-motion。
-- 图像：纯代码绘制的 SVG 请求生命周期架构图、幂等性序列图、实时可靠性仪表和可打印清单网格。
+- 间距：1440x900 桌面端居中呈现利落的 16:9 教室投影舞台；390x844 移动端适配为可顺畅滑动的清爽单页卡片。
+- 圆角：利落的 6px-8px 教学卡片配锐利 1px 蓝图线框。
+- 动效：迅捷的 200ms 翻页过渡、顺滑的测验投票条展开与实时倒计时走秒，遵循 `prefers-reduced-motion`。
+- 图像风格：纯代码绘制的 SVG 请求生命周期架构图、幂等性时序图、实时可靠性仪表盘与可打印核对清单网格。
 
 ## 页面与区块
-### [BRAND] — [COURSE_TITLE] 工作坊演示文稿 (`index.html`)
-1. **16:9 课堂演示舞台与讲师栏** — 通过键盘（Left/Right/Space/Home/End）、触摸滑动、靛蓝色底部进度条、01/12 计数器、概览网格（G）、讲师备注与计时器（N）、全屏（F）以及打印 PDF 讲义按钮，流畅导航全部 12 张幻灯片。
-   布局：在 1440x900 下居中显示 16:9 舞台；在 390x844 下为可滑动的单张幻灯片演示。
-   动效：清脆的 200ms 过渡。
-2. **互动测验（04、09）、权衡实验室（06）与分组计时器（07）** — 可实时点击的测验答案并即时显示解析，带流量峰值滑块的实时同步/队列/断路器模拟器，以及幻灯片内真实的 5m/10m/15m 分组倒计时计时器。
-   布局：16:9 画框内整洁结构化的双栏课堂模块。
-   动效：即时响应反馈。
-3. **幻灯片网格（G）与讲师引导抽屉（N）** — 4x3 可视化幻灯片导航器（G）以及讲师引导提示 + 实时会话计时器（N），在 @media print 中隐藏。
-   布局：简洁的浅色/石板色浮层。
-   动效：快速淡入。
+### [BRAND] — [COURSE_TITLE] 工作坊幻灯片（`index.html`）
+1. **16:9 课堂演示舞台与讲师控制栏** — 通过键盘（Left/Right/Space/Home/End）、触控滑动、底部靛蓝进度条与 `01/12` 页码指示流畅浏览全部 12 页，集成总览网格（`G`）、讲师备注与课堂计时器（`N`）、全屏（`F`）以及打印 PDF 讲义按钮。
+   布局：1440x900 居中 16:9 舞台；390x844 移动端为可滑动单页卡组。
+   动效：利落的 200ms 过渡。
+2. **随堂互动测验（04、09）、架构权衡实验室（06）与分组倒计时（07）** — 支持现场点选答题并即时揭晓解析的互动测验、带流量洪峰滑块的同步/队列/熔断实时模拟器，以及内嵌于幻灯片的 5 分钟 / 10 分钟 / 15 分钟真实分组演练倒计时器。
+   布局：16:9 画框内结构清晰的双栏教学互动模块。
+   动效：零延迟响应式实时反馈。
+3. **幻灯片总览网格（G）与讲师引导抽屉（N）** — 4x3 可视化幻灯片缩略导航网格（`G`）以及讲师控场提示与实时课堂计时器（`N`），在 `@media print` 下自动隐藏。
+   布局：清爽的浅色/板岩色悬浮叠层。
+   动效：轻快淡入淡出。
 
-## 资源
-- 图片：用代码绘制（SVG/CSS）：API 生命周期流程图、幂等性时序图、实时延迟/错误可靠性仪表盘，以及 SLO 错误预算图表。
-- 图标：lucide-react（ISC），用于 chevron-left、chevron-right、grid、file-text、maximize-2、printer、check-circle、timer、play、pause、rotate-ccw 和 sliders。
-- 字体：通过 @fontsource/space-grotesk、@fontsource/inter 和 @fontsource/jetbrains-mono 自托管（均为 OFL-1.1）。
+## 素材
+- image：纯代码绘制（SVG/CSS）：API 生命周期流程图、幂等性时序图、实时延迟/错误率可靠性仪表盘及 SLO 错误预算图。
+- icon：`lucide-react` (ISC)，用于 chevron-left、chevron-right、grid、file-text、maximize-2、printer、check-circle、timer、play、pause、rotate-ccw 与 sliders 图标。
+- font：通过 `@fontsource/space-grotesk`、`@fontsource/inter` 与 `@fontsource/jetbrains-mono` 本地自托管（均为 OFL-1.1）。
 
-## 不要做的事
-- 不要提及真实的云厂商或科技公司（例如 AWS、Google Cloud、Cloudflare、Netflix、Stripe、Datadog、Kubernetes、Kafka）。
-- 不要在幻灯片、讲义或页脚的任何位置显示具体的日历年份。
-- 不要在任何位置渲染 'Template by VibeFather' 或任何 VibeFather 水印。
-- 不要使用像 href='./' 这样的裸目录链接——每个内部链接都必须是 '#section' 或 './index.html'。
+## 禁忌事项
+- 严禁提及真实云厂商或科技公司（例如 AWS、Google Cloud、Cloudflare、Netflix、Stripe、Datadog、Kubernetes、Kafka）。
+- 严禁在幻灯片、讲义或页脚的任何位置展示具体日历年份。
+- 严禁在页面任何位置渲染「Template by VibeFather」或任何 VibeFather 水印。
+- 严禁使用 `href='./'` 这类裸目录链接——所有站内链接必须为 `#section` 或 `./index.html`。
 
 ---
 — Prompt by VibeFather · https://vibefather.ai/t/workshop-training-course-slide-deck · CC BY-NC 4.0 (non-commercial; commercial use needs a VibeFather Pro license) · Request removal: https://vibefather.ai/takedown

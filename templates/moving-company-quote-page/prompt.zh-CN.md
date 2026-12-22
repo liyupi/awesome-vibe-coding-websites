@@ -1,123 +1,123 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
-# 搬家公司报价页面
+# 搬家公司报价页
 
-完全按照以下描述构建此网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
+严格按照以下说明构建此网站。请将 [VARIABLES] 替换为你自己的内容；其余所有规范均保持不变。
 
 ## 简介
-为 [BRAND] 构建一个原创的单页潜在客户开发网站，[BRAND] 是一家虚构的搬家公司，服务于 [SERVICE_AREA]。该页面帮助 [AUDIENCE] 根据房屋面积、可编辑的房间物品清单和行驶距离创建透明的即时估价，然后保存一份附有该估价的预约请求。使用下文指定的默认英文文案，并在变量值变化时重写所有文案、示例、评价和联系方式。
+为服务于 [SERVICE_AREA] 的虚构本地搬家公司 [BRAND] 构建一套原创单页获客网站。页面帮助 [AUDIENCE] 根据房屋户型、可逐项增减的房间物品清单与搬运里程，透明生成即时预算区间，并将该估价快照随预约申请保存在本地。以下采用默认文案示例；当变量值调整时，请同步改写全页文案、示例、评价与联系方式。
 
-- 受众：正在比较本地搬家公司的人，他们希望在联系协调员之前获得一个有用的规划价格区间；此外还有搬家公司老板，他们需要一个可信、高意向的报价和预约页面。
-- 目标：让报价计算器成为主要交互，解释数字是如何产生的，通过具体的服务细节和虚构评价建立信任，并将完成的估价转化为客户端预约请求。
-- 语气：冷静、专业、温暖且精确。听起来像一位经验丰富的搬家协调员，而不是销售页面。使用平实的美国英语、具体的包含项、真实的示例细节，并且不施加压力手段。
+- 受众：正在对比本地搬家公司的客户，希望在与调度员沟通前先拿到有参考价值的预算区间；同时也适用于需要可信、高转化估价预约页的搬家公司经营者。
+- 目标：将报价计算器作为核心交互，讲清费用如何算出来，以具体服务细则和虚构评价建立信任，并将算好的估价顺畅承接为客户端预约申请。
+- 语气：沉稳、干练、温厚、精准，像一位经验丰富的搬家调度顾问，而非急促的推销页面。使用平实自然的简体中文、具体的服务包含项与可信示例细节，杜绝催单话术。
 
 ## 技术栈
 - 框架：Vite 6 + React 19 + TypeScript
 - 样式：Tailwind CSS 4
-- 库：react（MIT）、react-dom（MIT）、tailwindcss（MIT）、@tailwindcss/vite（MIT）、motion（MIT）、lucide-react（ISC）、@fontsource-variable/fraunces（OFL-1.1）、@fontsource-variable/dm-sans（OFL-1.1）
-- 构建：`npm run build` → `dist/` 中的静态文件。无后端、无服务器代码、无外部 API。
-- 设置：
-  - 配置 vite.config.ts，设置 base 为 './'、build.sourcemap 为 false，并启用 React 和 Tailwind 的 Vite 插件；生产入口为 index.html，所有资源 URL 必须为相对路径。
-  - 使用 Tailwind CSS 4，并在 src/index.css 中设置一个小型主题，用于定义精确的颜色、字体族、关键帧、焦点环和减少动态效果覆盖；布局组件保留在 src/components 中。
-  - 将每个变量默认值、标题、按钮标签、评论、FAQ、联系方式、库存项、搬家规模预设和定价常量放入 src/content.ts。当变量变化时，重写默认特定内容；绝不要留下旧的品牌、位置、受众、费率或电话号码。
-  - 在 src/lib/estimate.ts 中实现纯计算函数，并在 src/App.tsx 中实现共享的 React 状态。将当前库存、距离和预订草稿持久化到 localStorage，如果存储不可用则使用安全默认值。
-  - 在 src/main.tsx 中导入自托管的 Fraunces Variable 和 DM Sans Variable 包。通过 motion/react 使用 Motion for React，并使用 Lucide React 作为所有界面图标。
-  - 使用云杉色和杏色的三个简单偏移矩形轮廓创建一个原创 favicon；不要模仿现有的搬家公司标志。
+- 依赖库：react (MIT)、react-dom (MIT)、tailwindcss (MIT)、@tailwindcss/vite (MIT)、motion (MIT)、lucide-react (ISC)、@fontsource-variable/fraunces (OFL-1.1)、@fontsource-variable/dm-sans (OFL-1.1)
+- 构建：`npm run build` → 输出静态文件至 `dist/`。无后端、无服务端代码、无外部 API。
+- 项目配置：
+  - 在 `vite.config.ts` 中设置 `base: './'`、`build.sourcemap: false`，启用 React 与 Tailwind Vite 插件；生产入口为 `index.html`，所有资源路径须为相对路径。
+  - 使用 Tailwind CSS 4 搭配精简的 `src/index.css` 主题定义，精确声明颜色、字体族、关键帧、聚焦环与减弱动态效果覆写；布局组件存放在 `src/components`。
+  - 将所有变量默认值、标题、按钮标签、客户评价、FAQ、联系方式、物品条目、户型预设与定价常量集中在 `src/content.ts` 中。当变量值更改时同步改写相关默认内容，切勿残留旧品牌、地区、受众、费率或电话号码。
+  - 在 `src/lib/estimate.ts` 中实现纯函数计价逻辑，在 `src/App.tsx` 中维护共享 React 状态。将当前物品清单、里程与预约草稿持久化至 `localStorage`，存储不可用时优雅回退至安全默认值。
+  - 在 `src/main.tsx` 中导入本地自托管的 `@fontsource-variable/fraunces` 与 `@fontsource-variable/dm-sans`。通过 `motion/react` 使用 Motion for React，并使用 Lucide React 提供全部界面图标。
+  - 用三个错位叠加的极简矩形轮廓（云杉绿与杏桃色）手绘一枚原创 favicon，不得模仿任何真实搬家公司标志。
 
 ## 变量
-- [BRAND] — 搬家公司名称（默认："Juniper Lane Movers"）。一个虚构的本地搬家公司名称，贯穿整个网站使用。
-- [SERVICE_AREA] — 服务区域（默认："Portland and the Willamette Valley"）。公司服务的城市或地区。
-- [AUDIENCE] — 主要客户（默认："Apartment renters, growing families, and small offices"）。简短描述搬家服务所面向的人群和机构的短语。
-- [BASE_RATE] — 两名搬家工人的小时费率，以美元计（默认："145"）。仅限数字。计算器每增加一名搬家工人每小时加收 45。
-- [PHONE] — 预约电话号码（默认："(503) 555-0148"）。一个显示号码兼电话链接号码；请使用虚构的示例联系方式。
-- [CREDIT] — 在页脚保留一个小型 "Template by VibeFather" 链接，指向 https://vibefather.ai/t/moving-company-quote-page（默认：是；删除此行即可移除）
+- [BRAND] — 搬家公司名称（默认值："柏巷搬家"）。贯穿全站的虚构本地搬家公司名称。
+- [SERVICE_AREA] — 服务区域（默认值："杭州市区及周边城区"）。公司覆盖的城市或片区。
+- [AUDIENCE] — 主要客户群体（默认值："公寓租客、成长型家庭与小型办公室"）。描述搬家公司所服务人群与机构的短语。
+- [BASE_RATE] — 双人搬运时薪，美元计价（默认值："145"）。仅填数字；计算器每增加一名搬运员时薪加计 45。
+- [PHONE] — 预约联系电话（默认值："(503) 555-0148"）。展示与拨号链接使用的虚构示例电话号码。
+- [CREDIT] — 在页脚保留一个轻量的 "Template by VibeFather" 链接指向 https://vibefather.ai/t/moving-company-quote-page（默认值：yes；删除此行即可移除）
 
-Pages & Sections 下的文案是按默认值撰写的。如果你的值不同，请为它们重写每一个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块作为键，以便日后无需改动组件即可替换内容。
+以下「页面与区块」中的文案均基于默认值编写。如果你的变量值有所不同，请据此改写所有标题、段落、标签与图片说明——保持相同的篇幅、语气与结构。布局、色彩、字体与动效保持如下规范不变。
+请将所有文案、图片路径与链接集中存放在同一个内容文件（例如 `src/content.ts`）中并按区块索引，以便日后无需改动组件即可替换内容。
 
-## 设计
-### 颜色
-- 画布（Canvas）`#F3F0E7` — 温暖的象牙色页面背景，以及交替区块的底色。
-- 纸张（Paper）`#FFFDF8` — 卡片、表单控件、报价明细表和页头表面。
-- 云杉（Spruce）`#193C35` — 主文本、深色按钮、页脚和醒目的图标描边。
-- 柔松（Muted Pine）`#63736C` — 次要文案和辅助文本；切勿用于微小、低对比度的标签。
-- 鼠尾草淡彩（Sage Wash）`#DDE6D8` — 选中的搬家规模卡片、房间标签页、进度强调色和柔和徽章。
-- 杏色（Apricot）`#E88962` — 小型编辑性强调、当前步骤标记和估价高亮；搭配云杉色文本使用。
-- 细线（Hairline）`#D4D8CD` — 一像素边框、表格线、输入框轮廓和分隔线。
+## 设计规范
+### 色彩
+- 画布米 Canvas `#F3F0E7` — 温润象牙米页面主背景与交替区块底色。
+- 纸白 Paper `#FFFDF8` — 卡片、表单控件、估价明细台账与页头表面。
+- 云杉绿 Spruce `#193C35` — 主文字、深色按钮、页脚与清晰图标描边。
+- 柔松灰 Muted Pine `#63736C` — 次级文案与辅助提示文字；切勿用于小字号低对比度标签。
+- 浅鼠尾草 Sage Wash `#DDE6D8` — 已选户型卡片、房间标签页、进度点缀与柔和徽章底色。
+- 杏桃橘 Apricot `#E88962` — 轻量编排点缀、激活步骤编号与估价高亮，须搭配云杉绿文字。
+- 细线灰 Hairline `#D4D8CD` — 1px 边框、表格分隔线、输入框轮廓与分割线。
 
 ### 字体排印
-- 展示和编辑性标题：Fraunces Variable（OFL），字重 500/600/700
-- 正文、导航、表单和数字：DM Sans Variable（OFL），字重 400/500/600/700
+- 展示与编排标题：Fraunces Variable (OFL)，字重 500/600/700
+- 正文、导航、表单与数字：DM Sans Variable (OFL)，字重 400/500/600/700
 
 ### 布局与动效
-- 间距：使用居中的 1280px 最大容器，桌面端 32px 边距，移动端 20px 边距。基于 8px 基础网格构建。桌面端区块垂直内边距为 104px，移动端区块为 68px。Hero 使用 56px 顶部和 72px 底部内边距。卡片使用 24–32px 内边距，表单行间距 16px，库存项目行垂直间距 12px。
-- 圆角：主要摄影图使用 28px 圆角，报价工作室和预订面板使用 20px，卡片和输入框使用 14px，仅紧凑标签和步骤标签使用全圆角胶囊形。所有带边框的表面使用 1px 细线轮廓，而非厚重阴影。
-- 动效：主要区块使用 Motion 的 whileInView 一次性显现：不透明度从 0 到 1，y 从 18 到 0，持续 500ms，直接子元素错开 70ms，视口量为 0.18。
-- 动效：每当状态变化时，报价范围数字以及卡车、人员和小时数值以 280ms 交叉淡入/滑动进行动画；保持布局宽度稳定，切勿对每次按键都过度动画。
-- 动效：房间标签页、数量步进器、手风琴高度、移动端导航、悬停箭头和展开的移动端估价栏使用 180–220ms 过渡。
-- 动效：Hero 照片可在进入时从 1.025 缩放到 1，持续 700ms；不要添加持续的视差或自动播放轮播。
-- 动效：当启用 prefers-reduced-motion 时，移除变换和数字补间，立即显示最终值，并保持所有控件完全可用。
-- 图像：使用四张专为此模板生成、相互协调的写实编辑风格图片。共同风格为温暖的天然窗光、克制的象牙色/鼠尾草色/杏色、真实的搬运材料、微妙的胶片颗粒感，以及 35mm 纪实生活感。展示正在使用的空间和细致的工作，而非摆拍的广告。不要出现文字、标志、水印、品牌制服、可识别的卡车车型、可见的面部或可识别的人物。将 Hero 裁剪为大型 4:3 场景，在分栏服务区块中使用打包照片，在宽幅服务区域带中使用无标识卡车，在预订面板旁使用安顿好的房间。将所有四张图片下载到本地，并在 ASSETS.md 中列出，附上提供的生成资产署名。
+- 间距：居中最大宽度 1280px 容器，桌面端两侧留白 32px，移动端 20px。基于 8px 网格。桌面端区块上下内边距 104px，移动端 68px。首屏上内边距 56px、下内边距 72px。卡片内边距 24–32px，表单行间距 16px，物品条目纵向间距 12px。
+- 圆角：主摄影图 28px，估价工作台与预约面板 20px，普通卡片与输入框 14px，仅紧凑标签与步骤徽章使用全圆角胶囊。所有带边框表面均采用 1px Hairline 描边，避免厚重阴影。
+- 动效：主要区块通过 Motion `whileInView` 显现一次：透明度 0 至 1、纵向 y 18 至 0，耗时 500ms，直接子元素错开 70ms，`viewport amount` 为 0.18。
+- 动效：状态变更时，估价区间数字以及推荐车厢、搬运人数与工时数值以 280ms 交叉淡换/轻滑过渡；保持排版宽度稳定，切勿对每次按键过度动画化。
+- 动效：房间标签页、数量步进器、折叠面板高度、移动端导航、悬停箭头与移动端展开估价栏采用 180–220ms 过渡。
+- 动效：首屏照片入场时可在 700ms 内从 1.025 缓缩至 1；不添加持续视差或自动轮播。
+- 动效：开启 `prefers-reduced-motion` 时，移除位移与数字缓动，立即展示最终值，同时所有控件保持完全可用。
+- 视觉与图像：使用专为本模板生成的四张风格统一的纪实感摄影。共同质感为温暖自然窗光、克制的米白/鼠尾草/杏桃色调、真实搬家物料、细腻胶片颗粒与 35mm 生活纪实风，展现真实居家空间与细心作业而非摆拍广告。画面严禁出现文字、Logo、水印、品牌工服、可辨认卡车型号、可见人脸或可辨认人物。首屏裁为大画幅 4:3 场景，打包照用于左右分栏服务区块，无标搬家车用于宽幅服务范围横幅，安顿好的起居室置于预约面板旁。四张图均本地下载，并在 `ASSETS.md` 中登记生成素材署名。
 
 ## 页面与区块
-### [BRAND] — 搬家估价（`index.html`）
-1. **页眉与摄影主视觉** — 创建一个 72px 的粘性 Paper 页眉，底部带一条细线（Hairline）边框。左侧：原始偏移方框 favicon 和 DM Sans 700 字重的 [BRAND]。桌面端居中锚点：Estimate、What's included、Reviews、Service area、FAQ。右侧：[PHONE] 作为紧凑文本链接，以及一个标注为 Start my estimate 的云杉色（spruce）按钮。移动端显示品牌、带无障碍标签的电话图标，以及一个打开 Paper 下拉菜单的 Menu 按钮，菜单中包含相同的锚点。主视觉眉题：LOCAL MOVES · [SERVICE_AREA]。H1 使用 Fraunces 600：A clearer move starts with a clearer quote。辅助文案：Tell us what is coming with you. We will turn your rooms and mileage into a practical crew, truck, and budget plan。主 CTA：Build my quote。次级文本链接：See how pricing works。信任行：No deposit to estimate · A coordinator reviews every request。在 CTA 下方，放置四个紧凑的搬家规模按钮，分别标注为 Studio、1 bedroom、2 bedrooms 和 3+ bedrooms；2 bedrooms 初始为选中状态。选中一个按钮会应用对应的物品预设，并滚动到报价工作室。使用 hero-move.webp 作为视觉锚点，替代文本为：Movers carrying plain boxes through a sunlit apartment。在照片左下角添加一个小型 Paper 说明卡片：Thoughtful planning, before moving day。
-   布局：主视觉为 12 列网格，5 列用于文案，7 列用于图片，列间距 64px。文案在最小 590px 的主视觉主体内垂直居中。H1 为 clamp(48px, 5.2vw, 76px)，行高 0.98，字距 -0.035em，自然情况下每行最多 11 个字符。图片以 object-fit cover 填充其 4:3 画框。浮动说明卡片宽 220px，距边缘偏移 24px。在 390px 宽度下，文案堆叠在照片之前，H1 使用 44px，主 CTA 全宽，搬家规模行可水平滚动且控件不被裁切，图片位于下方，比例为 4:3。
-   动效：眉题、标题、文案和操作按钮以 70ms 错峰淡入。照片在 700ms 内从 1.025 缩放到 1。搬家规模选择会给出短暂的 Sage Wash 高亮，然后平滑滚动到 Estimate；对于减少动态效果偏好，使用即时滚动。
-2. **保障条** — 添加三条简洁的保障说明，分别使用 Lucide ShieldCheck、PackageCheck 和 CalendarCheck 图标：Padding and floor protection included；Clear arrival windows；Flexible rescheduling。对应的简短辅助文本：For furniture and shared hallways。So your day stays predictable。Because plans can change。
-   布局：一条全宽云杉色（Spruce）色带，在标准容器内分为三个等宽列，垂直内边距 28px，使用暖 Paper 文字，桌面端带垂直分隔线。移动端将三行堆叠，间距 16px，无分隔线。
-   动效：进入时简单的 400ms 显现；无循环动效。
-3. **交互式报价工作室** — 区块眉题：YOUR MOVE, ITEMIZED。H2：Build an estimate you can actually use。引言：Start with a home size, fine-tune each room, then add the distance. The estimate updates as you go。工作室在一个连续面板中包含三个工作阶段，而非独立路由。阶段 1 房屋：重复四张搬家规模卡片，带简短标签 Studio / Up to 400 sq ft、1 bedroom / 400–700 sq ft、2 bedrooms / 700–1,100 sq ft、3+ bedrooms / 1,100+ sq ft。显示注释：Presets are a starting point; every item below is editable。阶段 2 物品清单：房间标签页 Living room、Bedroom、Kitchen 和 Office，每个都带实时立方英尺小计。使用带可见数量和 aria-label 的加/减步进器。精确物品体积（立方英尺）：Living room — sofa 50、armchair 20、coffee table 15、TV and stand 20、standard box 每件 5。Bedroom — queen bed 70、dresser 35、nightstand 10、wardrobe box 每件 8。Kitchen — dining table 40、dining chair 每件 8、kitchen box 每件 6、microwave 5。Office — desk 35、office chair 12、bookcase 30、file box 每件 5。包含 Reset room 和 Apply preset 按钮，仅在重置非空房间时要求确认。按上述物品顺序的精确预设数量：Studio = Living [0,1,1,1,4]、Bedroom [1,1,1,3]、Kitchen [0,0,4,1]、Office [0,0,0,1]。1 bedroom = Living [1,0,1,1,6]、Bedroom [1,1,2,4]、Kitchen [1,2,6,1]、Office [0,0,1,2]。2 bedrooms = Living [1,1,1,1,8]、Bedroom [2,2,2,6]、Kitchen [1,4,8,1]、Office [1,1,1,3]。3+ bedrooms = Living [1,2,1,1,12]、Bedroom [3,3,4,9]、Kitchen [1,6,12,1]、Office [1,2,2,5]。阶段 3 距离：一个数字输入框和同步的范围滑块，用于单程英里数，最小值 1，最大值 500，默认 18。标签：Approximate distance between addresses。辅助说明：Not sure? A rough mileage is enough for this planning range。桌面端所有三个阶段以堆叠区块形式保持可见，带锚定阶段编号 01、02、03；移动端可折叠，但第一个未完成的阶段初始为展开状态。
-   布局：报价工作室为 12 列网格：8 列用于控件，4 列用于粘性估价账本，账本在区块标题下方对齐偏移 24px。控件位于一个 Paper 20px 圆角面板中，阶段之间用细线（Hairline）分隔。搬家规模为 2×2 网格。物品清单行包含物品名称、每件立方英尺和 132px 步进器；交替行无背景色。距离输入框宽 140px，旁边是弹性滑块。账本为云杉色（Spruce），Paper 文字，粘性定位在顶部 96px。在 390px 宽度下使用单列、20px 内边距、全宽房间标签页以 2×2 网格排列，以及一个固定底部估价条，显示价格范围加 View breakdown；它展开为底部抽屉，且绝不覆盖聚焦的输入框。
-   动效：切换房间时物品行在 180ms 内交叉淡入淡出。按下步进器给出 120ms 缩放反馈并立即更新总计。阶段锚点平滑滚动，标题不被粘性页眉遮挡。尊重减少动态效果偏好。
-4. **实时估价账本与计算** — 这是报价工作室内的粘性右侧账本，而非独立的单独区块。标签：YOUR PLANNING RANGE。显示一个大型动画低–高 USD 范围，然后是三行图标行：推荐卡车、人员规模和预计人员工时。添加体积和距离行。包含一个 View price breakdown 展开项，含人工、卡车费和里程。完全在 TypeScript 中计算：totalVolume 为数量 × 物品立方英尺之和。卡车：体积 ≤250 时 12 ft，≤500 时 16 ft，≤800 时 20 ft，否则 26 ft。人员：体积 ≤550 时 2 名搬运工，≤850 时 3 名，否则 4 名。loadHours = max(2, ceil((1.5 + totalVolume / 180) × 2) / 2)。driveHours = max(0.5, ceil((distance / 30) × 2) / 2)。crewHours = loadHours + driveHours。crewRate = 数值 [BASE_RATE] + (crewSize − 2) × 45。labor = crewHours × crewRate。卡车费按尺寸：$85 / $115 / $145 / $185。Mileage = max(0, distance − 15) × 2。Subtotal = labor + truck fee + mileage。Low = ceil(subtotal × 0.90 / 5) × 5；high = ceil(subtotal × 1.15 / 5) × 5。默认 2 bedrooms 和 18 英里时，初始 UI 必须显示 $1,250–$1,595、20 ft truck、3 movers、6.5 hours、640 cu ft。明细：labor $1,235、truck $145、mileage $6。明细下方写：Planning range adjusts the subtotal by −10% / +15%。CTA：Request this move。免责声明：This is an illustrative estimate, not a binding quote. A coordinator confirms access, timing, and final pricing。
-   布局：使用深色 20px 圆角卡片，内边距 28px。价格范围使用 DM Sans 700，桌面端 36px、移动端 30px，使用表格数字。分隔线为 Paper 18% 不透明度。所有账本内容保持正常流，使长数值永不重叠。展开的移动端抽屉使用相同组件、关闭按钮、焦点陷阱和 Escape 关闭。
-   动效：更新值在 280ms 内交叉淡入淡出，保持表格数字对齐稳定。明细以测量高度过渡展开。减少动态效果偏好下显示即时值和即时展开。
-5. **定价说明** — 将此区块锚定为 pricing。眉题：NO MYSTERY LINE ITEMS。H2：The math stays on the table。三张编号卡片：01 Your inventory — We use cubic feet to understand the load, not just the number of bedrooms。02 Your route — Mileage adds drive time and a $2 per-mile charge after the first 15 miles。03 Your crew — Two movers start at ${BASE_RATE} per hour; larger loads add hands rather than hiding labor in a flat fee。添加一条低调注释：Stairs, specialty items, and packing materials are reviewed before a final quote。
-   布局：三张等宽 Paper 卡片排成一行，带大型杏色（apricot）01/02/03 数字，间距 24px，内边距 32px。移动端堆叠。保持此区块紧凑，桌面端高度约 480px（含标题）。
-   动效：卡片以 70ms 错峰显现；悬停仅将卡片上移 3px，在减少动态效果偏好和触摸设备上禁用。
-6. **包含搬运关怀** — 使用 packing-care.webp，alt：双手在普通搬家纸箱旁包裹陶瓷碗。眉题：CARE IN EVERY CARRY。H2：The things we bring, besides the truck。四行清单，使用 Lucide Check 图标：家具护垫和拉伸膜；地板和门口保护；按房间卸货标签；搬家日前一次确认电话。辅助文案：Your coordinator reviews access, fragile pieces, and timing before the crew arrives。小提示：Have a piano, safe, or oversized piece? Mention it in your request so the estimate can be reviewed properly。
-   布局：两个等宽列，间距 64px：左侧 4:3 照片，右侧文案。清单行使用 Hairline 分隔线和宽裕的 18px 垂直内边距。移动端将图片放在标题之后、清单之前，图片上不浮动文字。
-   动效：图片和清单从相反方向 12px 偏移处显现，持续 500ms；无视差。
-7. **客户评价** — 眉题：NOTES FROM RECENT MOVES。H2：Less guessing makes for calmer moving days。展示三条虚构的五星评价，每条带五个小型 Lucide Star 图标，无头像或外部评价徽章。评价 1：The inventory list caught two bookcases I would have forgotten. The crew arrived inside the window and the final price matched the confirmed quote. — Maya R., two-bedroom move。评价 2：I could adjust the boxes myself instead of explaining everything over the phone. Booking the follow-up was straightforward. — Elena T., apartment move。评价 3：They labeled every carton by room and protected the shared hallway. Our small office was ready to unpack that afternoon. — Jordan Lee, office relocation。页脚注释：Customer names and reviews shown here are invented sample content for this demo。
-   布局：Sage Wash（鼠尾草水洗色）区块，标题左对齐，下方三张 Paper（纸白）评价卡等宽排列。卡片使用 20px 圆角和 28px 内边距；引文文字为 Fraunces 500、23px、1.35 行高。移动端使用垂直堆叠，绝不使用裁切的水平轮播。
-   动效：仅单次交错显现；无自动轮播评价。
-8. **服务区域和营业时间** — 使用 moving-truck.webp 作为宽幅照片横幅，alt：一辆无标识搬家卡车停在安静的住宅楼外。叠加 Spruce（云杉绿）面板，而非将文字直接放在照片的繁忙区域。眉题：CLOSE TO HOME。H2：Moving across [SERVICE_AREA]。文案：From walk-ups to family homes and compact offices, we plan the route, access, and crew before moving day。详情：调度区域 — [SERVICE_AREA]。办公室到访 — By appointment。营业时间 — Monday–Saturday 7:00 AM–7:00 PM；Sunday 9:00 AM–4:00 PM。电话 — [PHONE]。CTA：Check your address with us，滚动到预约表单。
-   布局：在标准容器内使用 16:9 图片区域，28px 圆角。放置一个 440px 宽的 Spruce 信息面板，与左边缘重叠 32px 并垂直居中；保持卡车在右侧可见。移动端将图片设为 4:3，面板放在图片下方且不重叠。
-   动效：图片淡入，信息面板进入时滑动 16px；无持续运动。
-9. **常见问题** — H2：Before you put us on the calendar。使用五个无障碍手风琴项，第一项初始展开：Is the instant range a final price? — No. It is a planning estimate based on your inventory and mileage. A coordinator confirms access, specialty items, dates, and final pricing。Why does my home size not set the price by itself? — Two homes with the same bedroom count can hold very different loads, so the editable inventory gives a better starting point。What is included in the hourly rate? — The crew, standard moving equipment, furniture padding, and basic floor protection. Truck and mileage appear separately in the estimate。Can I change my inventory after requesting a booking? — Yes. Bring the updated list to your confirmation call so the coordinator can revise the plan。How far ahead should I book? — Two to three weeks is helpful for the widest choice of arrival windows, but short-notice requests are welcome。
-   布局：两栏区块，4 列粘性标题和 8 列手风琴。每个问题是全宽按钮，带 Plus/Minus 图标、aria-expanded 和 Hairline 底边框。答案为 DM Sans、17px、1.65 行高。移动端使用单栏并移除粘性定位。
-   动效：答案高度和透明度动画持续 200ms；展开时 Plus 图标旋转 45 度。减少动态效果时立即完成。
-10. **预约请求** — 锚点为 booking。眉题：READY WHEN YOU ARE。H2：Turn your estimate into a moving plan。文案：Share a few details and keep a copy of your current inventory and planning range。表单将总容积、距离、卡车、人员、小时数和价格范围带入只读估算摘要。字段：Full name、Email、Phone、Preferred move date、Starting address or ZIP、Destination address or ZIP，以及 Notes about access or special items。将 Full name、Email、Starting address or ZIP 和 Destination address or ZIP 标记为必填。使用内联验证、autocomplete 属性和原生日期输入。同意复选框：I understand this range is an estimate and the final quote will be confirmed by a coordinator。提交按钮：Save my booking request。由于这是静态演示，在有效提交时将表单和估算快照保存到 localStorage，并显示页内确认：Request saved on this device. No message was sent. Your estimate is ready to review with [BRAND] at [PHONE]。包含 Start a new request，仅清除预约表单而保留清单。在表单旁使用 settled-home.webp，alt：A calm furnished room with unpacked chairs and plain moving boxes。
-   布局：12 列 Paper 面板，5 列图片和 7 列表单。图片覆盖整个左侧高度，左侧圆角。表单字段为两列：姓名/邮箱、电话/日期、起点/终点，Notes 全宽。估算摘要位于字段上方，作为 Sage Wash 条带。在 390px 时堆叠图片、摘要和表单；每个字段一列，控件最小高度 48px。
-   动效：显现一次，然后用 240ms 淡入将表单替换为确认。提交后聚焦确认标题，绝不显示虚假的服务器成功状态。
-11. **页脚** — 使用 Spruce 页脚，包含 [BRAND]、短句 Careful moving for [AUDIENCE]，以及锚点链接 Estimate、Reviews、Service area、FAQ 和 Booking。显示 [PHONE] 和 Serving [SERVICE_AREA]。底部行：Illustrative prices and sample business content。以不显眼的方式包含可选的 [CREDIT] 链接；不要在其他任何地方提及 VibeFather。
-   布局：标准容器，大品牌行位于 3 列链接/详情网格上方，以及 Hairline 等效的半透明顶边框。桌面端 56px 垂直内边距，移动端 40px。小屏幕堆叠，链接可读 16px，点击目标至少 44px。
-   动效：无需显现；仅简单的链接颜色和下划线过渡。
+### [BRAND] — 搬家即时估价 (`index.html`)
+1. **页头与摄影首屏** — 72px 吸顶 Paper 页头配细 Hairline 底边。左侧：原创错位箱框 favicon 与 DM Sans 700 排版的 [BRAND]。桌面端居中锚点链接：即时估价、服务包含、客户评价、服务范围、常见问题。右侧：[PHONE] 紧凑文字电话链接与云杉绿按钮「开始估价」。移动端展示品牌名、带无障碍标签的电话图标与菜单按钮，点击展开含同组锚点的 Paper 下拉菜单。首屏眉题：`本地搬家 · [SERVICE_AREA]`。Fraunces 600 主标题 H1：「更省心的搬家，从更透明的报价开始。」辅助文案：「告诉我们你要带走哪些物件，我们会按房间与里程，为你算出实用的车厢、人手与预算方案。」主 CTA：「立即计算报价」；次级文字链接：「了解计价方式」。信任提示：「估价无需定金 · 每份预约均由调度员复核」。操作按钮下方排布四枚紧凑户型快捷按钮：单身公寓、一居室、两居室、三居室及以上，默认选中两居室；点选即应用对应物品预设并滚动至估价工作台。主图使用 `hero-move.webp`（alt：「搬运人员在阳光充足的公寓中搬运素色纸箱」），左下角叠加一张紧凑 Paper 说明卡：「动身之前，先把细节算清楚。」
+   布局：首屏为 12 列网格，文字占 5 列、主图占 7 列，列间距 64px。文字在最小高度 590px 的首屏主体内垂直居中。H1 为 `clamp(48px, 5.2vw, 76px)`、行高 0.98、字距 -0.035em，自然断行紧凑有力。主图以 `object-fit: cover` 填满 4:3 画框。悬浮说明卡宽 220px、距边 24px。390px 移动端下文案居前、照片居后，H1 44px，主 CTA 通栏，户型快捷行可横向平滑滚动且不裁切控件，下方接 4:3 图片。
+   动效：眉题、主标题、辅助文案与按钮以 70ms 间隔淡入；主图在 700ms 内自 1.025 缩至 1。点击户型快捷按钮时呈现短促 Sage Wash 高亮后平滑滚至估价区，减弱动态效果下瞬间跳转。
+2. **服务保障条** — 三项简明保障配 Lucide `ShieldCheck`、`PackageCheck`、`CalendarCheck` 图标：「免费家具防撞垫与地板保护」「清晰准点的上门时段」「行程有变可灵活改期」。下方分别配简短说明：「细心护住家具与公共楼道。」「让搬家当天从容可控。」「因为计划总有临时调整的时候。」
+   布局：通栏云杉绿条带，标准容器内三等分列，上下内边距 28px，暖纸白文字，桌面端以竖线分隔。移动端纵向堆叠，间距 16px 且去除分隔线。
+   动效：入场时 400ms 简约显现，无循环动效。
+3. **交互式估价工作台** — 眉题：`你的物件，逐项明细`。H2：「算出一份真正用得上的搬家预算。」导语：「先选户型，再按房间微调物品，最后填上距离——预算实时更新。」工作台在同一个连续面板内包含三个工作阶段，不拆独立路由。阶段 1 房屋户型：四张户型卡配简短面积标注——单身公寓 / 400 平方英尺以内、一居室 / 400–700 平方英尺、两居室 / 700–1,100 平方英尺、三居室及以上 / 1,100 平方英尺以上，并附提示：「预设仅作起点，下方每件物品均可自由增减。」阶段 2 物品清单：客厅、卧室、厨房、书房四个房间标签页，各带实时立方英尺小计；每行配可见数字与 `aria-label` 的加减步进器。各物品精确体积（立方英尺）：客厅 —— 沙发 50、单人扶手椅 20、茶几 15、电视及电视柜 20、标准纸箱 5/个；卧室 —— 双人床 70、五斗柜 35、床头柜 10、挂衣箱 8/个；厨房 —— 餐桌 40、餐椅 8/把、厨房纸箱 6/个、微波炉 5；书房 —— 书桌 35、办公椅 12、书柜 30、文件箱 5/个。提供「重置当前房间」与「应用户型预设」按钮，仅当重置非空房间时提示确认。各户型精确预设数量（按上述物品顺序）：单身公寓 = 客厅 `[0,1,1,1,4]`、卧室 `[1,1,1,3]`、厨房 `[0,0,4,1]`、书房 `[0,0,0,1]`；一居室 = 客厅 `[1,0,1,1,6]`、卧室 `[1,1,2,4]`、厨房 `[1,2,6,1]`、书房 `[0,0,1,2]`；两居室 = 客厅 `[1,1,1,1,8]`、卧室 `[2,2,2,6]`、厨房 `[1,4,8,1]`、书房 `[1,1,1,3]`；三居室及以上 = 客厅 `[1,2,1,1,12]`、卧室 `[3,3,4,9]`、厨房 `[1,6,12,1]`、书房 `[1,2,2,5]`。阶段 3 搬运距离：单程英里数的数字输入框与同步滑块，最小 1、最大 500、默认 18；标签「两地大致距离」，辅注「不确定也没关系，大致里程足以算出参考区间。」桌面端三阶段以带锚点编号 01、02、03 的堆叠区块全部展开；移动端可折叠，且首个未完成阶段默认展开。
+   布局：12 列网格——左 8 列为控制区，右 4 列为吸顶估价台账，距区块标题下方 24px 对齐。控制区置于一张 20px 圆角 Paper 面板内，阶段间以 Hairline 分隔。户型为 2×2 网格。物品行含名称、单件体积（cu ft）与 132px 步进器，不做斑马条纹背景。距离输入框宽 140px，旁接自适应滑块。台账为云杉绿底配纸白字，吸顶于 `top: 96px`。390px 移动端单列排布、内边距 20px、房间标签 2×2 满宽排布，屏幕底部设固定估价条显示区间与「查看明细」，点击展开底部抽屉且绝不遮挡已聚焦输入框。
+   动效：切换房间时物品行在 180ms 内交叉淡换；点按步进器给 120ms 轻缩反馈并即时更新总计；阶段锚点平滑滚动且不被吸顶页头遮挡标题；遵循减弱动态效果。
+4. **实时估价台账与计价公式** — 位于估价工作台右侧的吸顶台账，非独立区块。标签：`参考预算区间`。顶部大号动画展示低—高美元区间，下方三行带图标指标：推荐车厢、建议人数与预计工时，随后附总体积与里程行，并提供「查看费用明细」展开面板，列出人工费、车厢费与里程费。全部计算由 TypeScript 完成：`totalVolume` 为各物品「数量 × 体积（cu ft）」之和。车厢：体积 ≤250 选 12 ft，≤500 选 16 ft，≤800 选 20 ft，其余 26 ft。人数：体积 ≤550 配 2 名搬运员，≤850 配 3 名，其余 4 名。`loadHours = max(2, ceil((1.5 + totalVolume / 180) × 2) / 2)`；`driveHours = max(0.5, ceil((distance / 30) × 2) / 2)`；`crewHours = loadHours + driveHours`；`crewRate = numeric [BASE_RATE] + (crewSize − 2) × 45`；`labor = crewHours × crewRate`。车厢费按规格依次为 `$85 / $115 / $145 / $185`。里程费 `Mileage = max(0, distance − 15) × 2`。`Subtotal = labor + truck fee + mileage`。`Low = ceil(subtotal × 0.90 / 5) × 5`；`high = ceil(subtotal × 1.15 / 5) × 5`。在默认两居室与 18 英里下，初始界面必须精确显示 `$1,250–$1,595`、`20 ft 货车`、`3 名搬运员`、`6.5 小时`、`640 cu ft`，明细为：人工 `$1,235`、车厢 `$145`、里程 `$6`。明细下方写明：「参考区间按小计的 −10% / +15% 浮动。」主按钮：「预约此次搬家」。免责说明：「此为参考估价，并非最终约束报价；调度员将核实楼层通行、时间与最终费用。」
+   布局：深色 20px 圆角卡片，内边距 28px。价格区间用 DM Sans 700、桌面端 36px、移动端 30px 并启用等宽表格数字。分隔线为 18% 透明 Paper。所有台账条目采用常规文档流，避免长数值重叠。移动端展开抽屉复用同一组件，含关闭按钮、焦点锁定与 Escape 关闭。
+   动效：数值变更时在 280ms 内稳定等宽交叉淡换；明细区采用实测高度过渡展开；减弱动态效果下直接切换数值与展开态。
+5. **透明计价说明** — 锚点为 `pricing`。眉题：`拒绝隐形收费`。H2：「每一笔算法都摆在台面上。」三张带编号卡片：01 你的物品量 —— 我们按实际立方英尺衡量装车体积，而非仅凭卧室数量粗估。02 你的路线 —— 里程决定行车工时，超出首 15 英里后按每英里 $2 计费。03 你的搬运班组 —— 双人班组每小时 $[BASE_RATE] 起；物品更多时加派人手，不把人工费藏进模糊一口价。底部附一句安静提示：「楼梯、特殊大件与打包耗材会在最终报价前逐项确认。」
+   布局：三张等宽 Paper 卡片横向排列，配大号杏桃橘 01/02/03 序号，间距 24px，内边距 32px；移动端纵向堆叠。桌面端含标题整体保持紧凑（约 480px 高）。
+   动效：卡片以 70ms 间隔显现；悬停仅微抬 3px，触控设备与减弱动态效果下禁用。
+6. **随车搬运防护** — 使用 `packing-care.webp`（alt：「在素色搬家纸箱旁细心包裹陶瓷碗的双手」）。眉题：`轻拿轻放的细节`。H2：「除了货车，我们还会带齐这些。」四条带 Lucide `Check` 图标的核对清单：「家具加厚保护毯与缠绕膜」「地板与门框防磕碰护板」「按目标房间分类卸货标签」「搬家日前一次人工确认电话」。辅文：「搬运班组出发前，调度员会提前核实楼道通行、易碎品与上门时间。」小提示框：「有钢琴、保险柜或超大件家具？请在预约备注中注明，方便调度员准确复核。」
+   布局：等宽双栏，列间距 64px：左 4:3 照片、右文案。核对行以 Hairline 分隔，上下内边距充裕为 18px。移动端图片置于标题与清单之间，不在图上叠加浮字。
+   动效：图片与清单各自从相向 12px 偏移处经 500ms 显现，无视差。
+7. **客户评价** — 眉题：`近期搬家手记`。H2：「少一点猜测，搬家当天就多一分从容。」展示三条虚构五星评价，每条配五颗小号 Lucide `Star` 图标，不放头像与外部平台徽章。评价 1：「物品清单提醒了我差点漏算的两个书柜。师傅按约定时段准时上门，最终账单与确认报价分毫不差。」—— 林女士，两居室搬迁。评价 2：「自己就能增减纸箱数量，不用在电话里反复报一遍，预约后续回访也很省心。」—— 陈先生，公寓搬迁。评价 3：「每个纸箱都按房间贴好标签，公共走廊也做了保护，我们的小办公室当天下午就能开箱复工。」—— 周经理，小型办公室搬迁。底部小注：「此处展示的客户姓名与评价均为本演示原创虚构内容。」
+   布局：浅鼠尾草背景区块，标题左对齐，下方三张等宽 Paper 评价卡，20px 圆角、28px 内边距，引文为 Fraunces 500 23px、行高 1.35。移动端纵向堆叠，绝不使用裁切的横向轮播。
+   动效：单次错落显现，不自动轮播。
+8. **服务范围与营业时间** — 使用 `moving-truck.webp` 作宽幅摄影横幅（alt：「停在安静住宅楼外的无标识搬家货车」），在照片一侧叠加云杉绿信息面板，避免直接把文字压在杂乱画面上。眉题：`就在你身边`。H2：「穿行于[SERVICE_AREA]。」文案：「无论是步梯公寓、三口之家还是紧凑办公室，我们都在搬家日前排好路线、停车与人手。」详情项：调度片区 —— [SERVICE_AREA]；门店到访 —— 预约制；服务时间 —— 周一至周六 7:00–19:00，周日 9:00–16:00；联系电话 —— [PHONE]。按钮「核对你的搬家地址」平滑滚至预约表单。
+   布局：标准容器内 16:9 画幅、28px 圆角；宽 440px 的云杉绿面板垂直居中并向左边缘叠入 32px，右侧清晰露出货车主体。移动端图片改为 4:3，面板置于其下方不重叠。
+   动效：入场时图片淡入、面板轻滑 16px，无持续动效。
+9. **常见问题** — H2：「约进日程之前，常见疑问一次说清。」五组无障碍折叠问答，第一项默认展开：「即时算出的区间就是最终价吗？」——「不是。它是根据你填写的物品与里程算出的规划参考区间；调度员会核实通行条件、特殊大件、档期与最终报价。」「为什么不能只按几居室直接定价？」——「同样是两居室，不同家庭的物品量可能相差很大，可编辑的房间清单能给出更贴近实际的起点。」「小时费率里包含哪些内容？」——「包含搬运班组、标准搬运工具、家具护垫与基础地板防护；货车费与里程费会在估价中分项列出。」「提交预约后还能增减物品清单吗？」——「可以。在确认电话时告诉调度员最新清单即可同步调整方案。」「一般需要提前多久预约？」——「提前两到三周可挑选最充裕的上门时段，也欢迎临时加急咨询。」
+   布局：双栏结构，左 4 列吸顶标题，右 8 列折叠列表。每题为通栏按钮配 Plus/Minus 图标、`aria-expanded` 与 Hairline 底边，答案 DM Sans 17px、行高 1.65。移动端单列并取消吸顶。
+   动效：答案高度与透明度在 200ms 内过渡，展开时 Plus 图标旋转 45°；减弱动态效果下瞬间展开。
+10. **预约申请** — 锚点 `booking`。眉题：`准备好了就出发`。H2：「把你的估价落成一份搬家计划。」文案：「留几项基本信息，同时保存当前物品清单与预算区间。」表单自动带入总体积、里程、车厢、人数、工时与预算区间作为只读估价摘要。字段包括：姓名、邮箱、电话、意向搬家日期、迁出地址或邮编、迁入地址或邮编、以及楼层通道或大件物品备注。其中姓名、邮箱、迁出地址或邮编、迁入地址或邮编为必填项；具备行内校验、`autocomplete` 属性与原生日期选择器。勾选同意框：「我已知晓此区间仅为参考估价，最终报价将由调度员确认。」提交按钮：「保存我的预约申请」。因本页为纯静态演示，校验通过后将表单与估价快照存入 `localStorage`，并在页内显示确认信息：「预约申请已保存在本机，未对外发送任何消息。你可以带着这份估价致电 [PHONE] 与 [BRAND] 复核。」附按钮「发起新的申请」，仅清空预约表单同时保留已选物品清单。表单左侧配图 `settled-home.webp`（alt：「摆好座椅与素色纸箱的宁静已入住居室」）。
+   布局：12 列 Paper 面板，左 5 列通高配图（左侧圆角）、右 7 列为表单。估价摘要以浅鼠尾草横条置于字段上方。姓名/邮箱、电话/日期、迁出/迁入各占双列，备注通栏。390px 移动端依次堆叠图片、摘要与单列表单，每个输入控件最小高度 48px。
+   动效：入场显现一次；提交后以 240ms 淡换将表单切换为确认面板，并将键盘焦点移至确认标题，绝不伪造服务端提交成功状态。
+11. **页脚** — 云杉绿底，展示 [BRAND]、标语「为[AUDIENCE]提供细心妥帖的搬家服务」、锚点链接（即时估价、客户评价、服务范围、常见问题、预约申请）、[PHONE] 与「服务范围：[SERVICE_AREA]」。底行注明：「页面价格与商户信息均为示例演示内容。」并以克制样式附上可选 [CREDIT] 链接，站内其他位置不提及 VibeFather。
+   布局：标准容器内大号品牌行加三列链接/详情网格，顶部配 Hairline 同级半透明分隔线。桌面端上下内边距 56px，移动端 40px；小屏纵向堆叠，链接 16px 且点击热区不小于 44px。
+   动效：无需入场动画，仅保留链接变色与下划线过渡。
 
-## 资源
+## 素材
+- image：下载 https://media.vibefather.ai/assets/7f1950a3-398e-46e0-aae7-420fc83a2e16/hero-move.webp 至 `public/images/hero-move.webp`。Alt：「搬运人员在阳光充足的公寓中搬运素色纸箱」。用于首屏主摄影。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；在 `ASSETS.md` 中记录路径、准确来源 URL、作者与本署名说明。
+- image：下载 https://media.vibefather.ai/assets/7f1950a3-398e-46e0-aae7-420fc83a2e16/packing-care.webp 至 `public/images/packing-care.webp`。Alt：「在素色搬家纸箱旁细心包裹陶瓷碗的双手」。用于「随车搬运防护」区块。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；登记在 `ASSETS.md` 中。
+- image：下载 https://media.vibefather.ai/assets/7f1950a3-398e-46e0-aae7-420fc83a2e16/moving-truck.webp 至 `public/images/moving-truck.webp`。Alt：「停在安静住宅楼外的无标识搬家货车」。用于「服务范围与营业时间」区块。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；登记在 `ASSETS.md` 中。
+- image：下载 https://media.vibefather.ai/assets/7f1950a3-398e-46e0-aae7-420fc83a2e16/settled-home.webp 至 `public/images/settled-home.webp`。Alt：「摆好座椅与素色纸箱的宁静已入住居室」。用于预约申请面板旁。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；登记在 `ASSETS.md` 中。
+- icon：仅使用本地打包的 `lucide-react` 图标：`ArrowRight`、`ArrowUpRight`、`Menu`、`X`、`Phone`、`ShieldCheck`、`PackageCheck`、`CalendarCheck`、`Plus`、`Minus`、`Check`、`Truck`、`Users`、`Clock`、`MapPin`、`Star`、`ChevronDown`、`RotateCcw`、`ClipboardCheck`。不得导入品牌图标。在 `ASSETS.md` 中列出 `lucide-react` 及其 ISC 许可证。
+- font：通过 `@fontsource-variable/fraunces` 与 `@fontsource-variable/dm-sans` 自托管 Fraunces Variable 与 DM Sans Variable，本地导入所需字重，不包含 Google Fonts 链接，并在 `ASSETS.md` 中登记两个包及其 OFL-1.1 许可证。
 
-- 图片：将 https://media.vibefather.ai/assets/7f1950a3-398e-46e0-aae7-420fc83a2e16/hero-move.webp 下载到 public/images/hero-move.webp。替代文本：搬运工在阳光充足的公寓中搬运素色纸箱。用作大幅主视觉照片。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；在 ASSETS.md 中记录路径、确切来源 URL、作者及此致谢信息。
-- 图片：将 https://media.vibefather.ai/assets/7f1950a3-398e-46e0-aae7-420fc83a2e16/packing-care.webp 下载到 public/images/packing-care.webp。替代文本：双手在素色搬家纸箱旁包裹一只陶瓷碗。用于“Included moving care”区块。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；在 ASSETS.md 中记录。
-- 图片：将 https://media.vibefather.ai/assets/7f1950a3-398e-46e0-aae7-420fc83a2e16/moving-truck.webp 下载到 public/images/moving-truck.webp。替代文本：一辆无标识搬家卡车停在安静的住宅楼外。用于“Service area and working hours”区块。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；在 ASSETS.md 中记录。
-- 图片：将 https://media.vibefather.ai/assets/7f1950a3-398e-46e0-aae7-420fc83a2e16/settled-home.webp 下载到 public/images/settled-home.webp。替代文本：一间宁静的带家具房间，摆放着尚未拆包的椅子和素色搬家纸箱。用于预约请求旁。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；在 ASSETS.md 中记录。
-- 图标：仅使用本地打包的 lucide-react 图标：ArrowRight、ArrowUpRight、Menu、X、Phone、ShieldCheck、PackageCheck、CalendarCheck、Plus、Minus、Check、Truck、Users、Clock、MapPin、Star、ChevronDown、RotateCcw 和 ClipboardCheck。不要导入品牌图标。在 ASSETS.md 中列出 lucide-react 及其 ISC 许可证。
-- 字体：通过 @fontsource-variable/fraunces 和 @fontsource-variable/dm-sans 自托管 Fraunces Variable 和 DM Sans Variable。在本地导入所需字重，不包含任何 Google Fonts URL，并在 ASSETS.md 中列出这两个包及其 OFL-1.1 许可证。
-
-## 不要做
-- 不要复制任何真实搬家公司的名称、身份、标志、口号、配色、文案、评价、照片、插图或代码。保持公司和客户内容为虚构，并在变量变化时重写默认特定内容。
-- 不要在任何素材中展示品牌制服、品牌车辆、可识别的卡车车型、可见的面孔、可识别的人物、真实人物的肖像、第三方标志或水印。
-- 不要使用图库照片服务、运行时外部图片 URL、占位图服务、Google Images、Unsplash、Pexels、Pixabay、CC BY-NC 或 CC BY-SA 素材。仅使用指定的四张生成图片和本地打包的 Lucide 图标。
-- 不要从 CDN 加载字体、脚本、样式、图标、图片、分析或任何其他运行时资源。自托管指定的 Fontsource 包，并保持所有资源本地化。
-- 不要添加后端、数据库、身份验证、API 路由、无服务器函数、外部表单服务、真实提交、跟踪或第三方 API。计算、持久化、验证和预订确认必须保持在客户端，并且必须声明未发送任何消息。
-- 不要将即时范围呈现为具有约束力的报价、保证价格或已确认的预订。保持估算免责声明和协调员审核步骤可见。
-- 不要用随机价格或不相关的公式替换指定的计算器。每个控件都必须工作，默认的 2-bedroom/18-mile 状态必须产生 $1,250–$1,595，零数量库存必须保持有效并符合公式的最小值。
-- 不要使用商业字体、受限组件库源码、复制的 Aceternity 或 Tailwind Plus 代码，或允许许可证之外的依赖项。
-- 不要在 dist 中创建额外页面、裸目录链接、源映射或复制的 src 文件。使用带有锚点部分的 index.html、相对资源路径、压缩的生产输出，以及总 dist 大小低于 20 MB。
-- 不要仅使用排版作为主视觉、自动播放轮播、过度视差、水平卡片裁剪、阻塞阅读或忽略 prefers-reduced-motion 的动效。
-- 不要留下控制台错误、无功能的按钮、无法访问的披露信息、低对比度的辅助文本或水平溢出。验证 1440×900 和 390×844、键盘操作、可见焦点和 48px 移动表单目标。
-- 不要编写 SEO 元数据、Open Graph 标签、JSON-LD、站点地图、关键词堆砌的文案或非英语网站内容。一个简单的 [BRAND] 文档标题和原始 favicon 就足够了。
+## 禁忌事项
+- 严禁抄袭任何真实搬家公司的名称、标识、Logo、口号、配色、文案、客户评价、照片、插画或代码。保持公司与客户内容原创虚构，变量更改时同步改写对应默认内容。
+- 任何素材中均不得出现品牌工服、品牌货车、可辨认卡车型号、可见人脸、可辨认人物、真实人物肖像、第三方 Logo 或水印。
+- 严禁使用图库服务、运行时外链图片、占位图服务、Google Images、Unsplash、Pexels、Pixabay 或 CC BY-NC / CC BY-SA 图片素材；仅使用指定的四张生成图片与本地打包的 Lucide 图标。
+- 严禁从 CDN 加载字体、脚本、样式、图标、图片、统计分析或任何运行时资源；全部 Fontsource 字体与资源均须本地自托管。
+- 严禁添加后端、数据库、认证、API 路由、无服务器函数、外部表单服务、真实提交、追踪或第三方 API；计价、持久化、校验与预约确认必须纯客户端实现并明示未发送外部消息。
+- 严禁将即时预算区间包装成具有约束力的报价、一口价承诺或已确认订单；必须清晰保留估价免责声明与调度员复核环节。
+- 严禁以随机数字或无关公式替换指定计算器。所有控件均须有效，默认两居室/18 英里状态下必须精确产出 `$1,250–$1,595`，物品清零时亦须按公式下限正常运行。
+- 严禁使用商业字体、受限组件库源码、复制 Aceternity 或 Tailwind Plus 代码，或引入超出允许许可证范围的依赖。
+- 严禁创建多余页面、裸目录链接、source map 或将 `src` 复制进 `dist`。保持 `index.html` 单页锚点结构、相对资源路径、压缩构建产物，且 `dist` 总大小低于 20 MB。
+- 严禁仅用纯文字充当首屏、添加自动轮播、过度视差、横向卡片裁切、阻断阅读或无视 `prefers-reduced-motion` 的动画。
+- 严禁遗留控制台报错、失效按钮、无障碍缺陷的折叠面板、低对比度辅助文字或横向溢出；须在 1440×900 与 390×844 下验证键盘操作、可见焦点环及 48px 移动端表单点击高度。
+- 不添加 SEO 元数据、Open Graph 标签、JSON-LD、sitemap 或关键词堆砌文案；保留简洁的 [BRAND] 文档标题与原创 favicon 即可。
 
 ---
-— Prompt by VibeFather · https://vibefather.ai/t/moving-company-quote-page · CC BY-NC 4.0 (non-commercial; commercial use needs a VibeFather Pro license) · Request removal: https://vibefather.ai/takedown
+— 提示词由 VibeFather 提供 · https://vibefather.ai/t/moving-company-quote-page · CC BY-NC 4.0（非商业使用；商业用途需 VibeFather Pro 许可） · 申请移除：https://vibefather.ai/takedown

@@ -1,38 +1,45 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
 # 3D 陀飞轮腕表爆炸分解影片
 
-完全按照以下描述构建此网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
+严格按照以下说明构建此网站。请将 [VARIABLES] 替换为你自己的值，其余内容保持不变。
 
 ## 简介
-为 [BRAND] 打造一个令人惊叹、博物馆级的纯代码 Three.js 3D 机械陀飞轮微距影片与爆炸拆解工作室，展示 '[CALIBER_NAME]'（'[BEAT_RATE]'、'[JEWEL_SPEC]'）。整体构图仿照日内瓦高级制表暗室微距影片控制台（`#0B0C0F` 天鹅绒黑曜石、`#15171D` 拉丝石板控制件、温暖 `#D6A65B` 18k 玫瑰金/黄铜金属光泽、`#3B82F6` 火焰蓝钢螺丝、`#E11D48` 半透明合成红宝石轴承），完全以 Three.js 程序化几何体构建一个真正的 **8 层机械钟表机芯**，并配合合成 PMREM 影棚柔光箱反射，让每一处倒角桥板、轮齿和拉丝斜面都奢华闪耀：(1) **真正的程序化渐开线齿轮与陀飞轮机构**——数学拉伸成型的带齿齿轮，带辐条镂空（`Center Wheel`、`Third Wheel`、`Fourth Wheel`、`Escape Wheel`、`Mainspring Barrel`），一个铰接的**旋转飞行陀飞轮框架**，内含带微调螺丝的摆动**摆轮**与盘绕螺旋**游丝**，以及摇摆的**擒纵叉**，日内瓦波纹桥板（程序化 CanvasTexture 罗纹 + 凹凸贴图！），开槽火焰蓝钢螺丝，倒角红宝石轴承座，镂空剑形指针，倒角蓝宝石水晶镜面与展览底盖——全部以真实耦合的运动学比例旋转！；(2) **自动化 18 秒微距电影导演与 `0%–100%` 爆炸拆解**——流畅的多幕影片编排（`0–4s Macro Cage Close-Up`、`4–9s Orbiting Vertical Exploded Disassembly 0%→100%`、`9–14s Low-Angle Layer Inspection Pass`、`14–18s Silky Reassembly & Hero Reveal`），带交互式**爆炸滑块（`0%–100%`）**、播放/暂停/拖动传输控制、慢动作微距模式（`0.1x / 0.25x / 1x`），以及手动环绕 vs 导演影片相机切换；(3) **交互式 8 层机芯检查器与标注 HUD**——点击或单独显示 8 个机械层中的任意一层（`01 Sapphire Crystal & Bezel`、`02 Hands & Chapter Ring`、`03 Upper Côtes de Genève Bridges`、`04 Flying Tourbillon Cage & Balance`、`05 Escapement & Gear Train`、`06 Mainspring Barrel`、`07 Mainplate & Ruby Bearings`、`08 Exhibition Caseback`），在 3D 中高亮该层并读取精确的机械规格（齿数、齿轮比、材料合金、功能）；(4) **同步程序化 Web Audio 擒纵滴答引擎**——合成真实清脆的金属瑞士杠杆双脉冲机械滴答声（`unlock + impulse + drop` 滤波金属瞬态！），锁定到可选节拍频率（`18,000 vph / 2.5Hz`、`21,600 vph / 3.0Hz`、`28,800 vph / 4.0Hz`、`36,000 vph / 5.0Hz Hi-Beat`），带交互式声学脉冲示波器 + 静音切换；(5) **4 种高级制表饰面**（`18k Rose Gold & Anthracite`、`Brushed Titanium & Blued Steel`、`Champagne Brass & Obsidian`、`Platinum & Ice Sapphire`）；以及 (6) **真正的离线影片与图版导出**——真实 `MediaRecorder` **18 秒 60fps `.webm` 微距电影影片**（带同步机械滴答音频！）、2x 高 DPI 标注钟表海报 `.png`，以及 JSON 配置。
+为 [BRAND] 打造一座令人惊叹的博物馆级纯代码 Three.js 3D 机械陀飞轮微距影像与爆炸分解工作台，展示「[CALIBER_NAME]」（「[BEAT_RATE]」、「[JEWEL_SPEC]」）。整体视觉如同日内瓦高级制表暗房微距影像控制台（`#0B0C0F` 丝绒黑曜石、`#15171D` 拉丝岩灰面板、温润的 `#D6A65B` 18K 玫瑰金/黄铜金属光泽、`#3B82F6` 烤蓝钢螺钉、`#E11D48` 半透明人造红宝石轴承），完全使用 Three.js 程序化几何与合成 PMREM 影棚柔光箱环境反射构建真实的 **8 层机械制表机芯**，让每一处倒角夹板、齿轮齿廓与拉丝斜棱都绽放奢华质感：
+(1) **真实程序化渐开线齿轮与陀飞轮机构** — 经数学公式挤出的带辐条镂空齿廓齿轮（`中心轮 Center Wheel`、`三轮 Third Wheel`、`四轮 Fourth Wheel`、`擒纵轮 Escape Wheel`、`发条盒 Mainspring Barrel`），精密联动的 **旋转飞行陀飞轮框架**（内置带微调砝码螺钉的往复摆动 **摆轮 Balance Wheel**、螺旋卷绕 **游丝 Hairspring** 与往复拨动 **擒纵叉 Pallet Fork**），日内瓦波纹（Côtes de Genève）夹板（程序化 CanvasTexture 纹理与凹凸贴图！），一字槽烤蓝钢螺钉、倒角红宝石轴承套筒、镂空剑形指针、斜切蓝宝石表镜与透底表背——全部齿轮均按真实传动比实时耦合运转！
+(2) **18 秒自动微距导演影片与 `0%–100%` 爆炸分解** — 流畅的多幕影片运镜编排（`0–4s 陀飞轮框架微距特写`、`4–9s 环绕垂直爆炸分解 0%→100%`、`9–14s 低角度逐层巡检掠影`、`14–18s 丝滑复位合拢与主视觉定格`），配备交互式 **爆炸滑块（`0%–100%`）**、播放/暂停/拖拽时间轴、微距慢动作模式（`0.1x / 0.25x / 1x`），以及「导演运镜」与「自由微距环绕」切换；
+(3) **交互式 8 层机芯检视器与 3D 标注 HUD** — 点击或独显全部 8 层机械组件中的任意一层（`01 蓝宝石表镜与表圈`、`02 指针与刻度圈`、`03 上层日内瓦纹夹板`、`04 飞行陀飞轮框架与摆轮`、`05 擒纵机构与轮系`、`06 发条盒组件`、`07 主夹板与红宝石轴承`、`08 透底表背`），在 3D 舞台中高亮呈现并查阅精确机械参数（齿数、传动比、合金材质、核心功用）；
+(4) **同步程序化 Web Audio 擒纵滴答声引擎** — 合成清脆逼真的瑞士杠杆式双冲量金属机械滴答声（`释放 unlock + 传冲 impulse + 落锁 drop` 滤波金属瞬态！），严格锁定可选振频档位（`18,000 vph / 2.5Hz`、`21,600 vph / 3.0Hz`、`28,800 vph / 4.0Hz`、`36,000 vph / 5.0Hz 高频`），附实时声学脉冲示波器与静音开关；
+(5) **4 套高级制表饰面方案**（`18K 玫瑰金与曜石炭灰`、`拉丝钛金属与烤蓝钢`、`香槟黄铜与黑曜石`、`铂金与冰蓝宝石`）；
+(6) **真实离线影片与图版导出** — 基于真实 `MediaRecorder` 导出 **18 秒 60fps `.webm` 微距影片**（内嵌同步机械滴答音轨！）、2 倍高分标注制表图版 `.png` 以及 JSON 配置文件。
 
-- 受众：奢华腕表爱好者、钟表品牌、3D 创意总监、机械工程教育工作者和工业设计师。
-- 目标：交付一个令人难忘、令人瞠目结舌的纯代码 3D 机械陀飞轮微距影片工作台，其金属光泽、啮合齿和爆炸编排可与离线光线追踪广告相媲美。
-- 基调：日内瓦高级制表专著电影：静谧黑曜石的虔敬感、明亮拉丝金与蓝宝石反射、锐利无比的机械真实感。
+- 目标受众：高级腕表藏家与爱好者、制表品牌、3D 创意总监、机械工程教育者与工业设计师。
+- 核心目标：打造一座令人过目难忘的纯代码 3D 机械陀飞轮微距影片工作台，其金属光泽、齿轮啮合精度与爆炸分解运镜媲美离线光线追踪商业大片。
+- 语气风格：日内瓦高级制表专著影像感——静谧的黑曜石敬畏氛围、流光溢彩的拉丝金与蓝宝石反光、锋利严谨的机械真实感。
 
 ## 技术栈
 - 框架：Vite 5 + React 18 + TypeScript
 - 样式：Tailwind CSS 3.4
-- 库：three（MIT）、lucide-react（ISC）、@fontsource/cormorant-garamond（OFL-1.1）、@fontsource/plus-jakarta-sans（OFL-1.1）、@fontsource/jetbrains-mono（OFL-1.1）
-- 构建：`npm run build` → `dist/` 中的静态文件。无后端、无服务器代码、无外部 API。
-- 设置：
-  - 配置 vite.config.ts，设置 base: './' 和 build: { sourcemap: false }。
-  - 在 src/main.tsx 中本地打包纯拉丁字符的 @fontsource/cormorant-garamond（500、600、700）、@fontsource/plus-jakarta-sans（400、500、600）和 @fontsource/jetbrains-mono（400、500）。
-  - 在 src/engine/ 下构建 14+ 个模块化 TypeScript 文件（horologyTypes.ts、gearGeometry.ts 程序化 ExtrudeGeometry 渐开线轮廓直齿轮构建器，带辐条镂空、倒角、轴心小齿轮、螺旋游丝 TubeGeometry 与开槽螺丝头、materialsPbr.ts 合成 Three.js PMREM 柔光箱影棚环境贴图 + 程序化 Côtes de Genève 波浪纹、perlage 圆形打磨与太阳放射拉丝金属 CanvasTextures + 半透明红宝石与蓝宝石 MeshPhysicalMaterials、tourbillonCaliber3d.ts 组装全部 8 个可垂直爆炸的机械层，带数学耦合的齿轮旋转与正弦摆轮振荡、filmChoreography.ts 18s 平滑样条相机与爆炸系数导演时间线、escapementAudio.ts 程序化 Web Audio 机械滴答双脉冲合成器，同步到可选择的 vph 节拍率与实时振幅包络、webmExporter.ts MediaRecorder 60fps 捕获）、src/presets/（editions.ts）、src/store/（watchStore.ts）、src/components/（TopBar.tsx、MacroViewport3D.tsx、LayerExplorerRail.tsx、CinemaTimelineBar.tsx、CaliberInspector.tsx、ExportModal.tsx）和 src/exporters/（exportFilm.ts）。
-  - 打开时预先定位到一个戏剧性的标志性微距帧（`t = 7.2s`，Explode `58%` 处于拆解中途，动态 3/4 微距角度），使第 1 帧立即展示悬浮分离的层：闪亮的辐条玫瑰金渐开线齿轮、Côtes de Genève 桥板、火焰蓝螺丝、发光的深红红宝石轴承座，以及旋转的镂空陀飞轮框架！
-  - 在 Playwright 中于 1440x900、1920x1080、390x844 移动端和 prefers-reduced-motion 下彻底验证全部 4 种金属饰面、Explode 0%→100% 拖动、单独查看机芯层、Beat Rate 切换、播放 18s Director Film 和 Export 模态框，确保零 WebGL/控制台错误。
+- 依赖库：three (MIT), lucide-react (ISC), @fontsource/cormorant-garamond (OFL-1.1), @fontsource/plus-jakarta-sans (OFL-1.1), @fontsource/jetbrains-mono (OFL-1.1)
+- 构建：`npm run build` → 输出静态文件至 `dist/`。无后端、无服务端代码、无外部 API。
+- 项目配置：
+  - 在 `vite.config.ts` 中配置 `base: './'` 与 `build: { sourcemap: false }`。
+  - 在 `src/main.tsx` 中本地打包纯拉丁子集 `@fontsource/cormorant-garamond` (500, 600, 700)、`@fontsource/plus-jakarta-sans` (400, 500, 600) 和 `@fontsource/jetbrains-mono` (400, 500)。
+  - 架构 14 个以上模块化 TypeScript 文件，分布在：`src/engine/`（`horologyTypes.ts`；`gearGeometry.ts` 程序化 `ExtrudeGeometry` 渐开线直齿轮生成器，含辐条镂空、倒角、轴齿、`TubeGeometry` 螺旋游丝与一字槽螺钉头；`materialsPbr.ts` 合成 Three.js PMREM 柔光箱影棚环境贴图、程序化日内瓦波纹、鱼鳞纹（perlage）与太阳纹拉丝金属 `CanvasTexture` 以及半透明红宝石与蓝宝石 `MeshPhysicalMaterial`；`tourbillonCaliber3d.ts` 组装全部 8 层可垂直爆炸分解的机械组件，实现数学耦合齿轮旋转与正弦摆轮振荡；`filmChoreography.ts` 18 秒平滑样条机位与爆炸系数导演时间轴；`escapementAudio.ts` 随所选 vph 振频与实时振幅包络同步的程序化 Web Audio 双冲量机械滴答合成器；`webmExporter.ts` 60fps `MediaRecorder` 录制器）、`src/presets/`（`editions.ts`）、`src/store/`（`watchStore.ts`）、`src/components/`（`TopBar.tsx`、`MacroViewport3D.tsx`、`LayerExplorerRail.tsx`、`CinemaTimelineBar.tsx`、`CaliberInspector.tsx`、`ExportModal.tsx`）以及 `src/exporters/`（`exportFilm.ts`）。
+  - 首帧默认预定位至极具戏剧张力的标志性微距画面（`t = 7.2s`，爆炸进度 `58%`，动态 3/4 微距视角半分解状态），打开即刻展现凌空悬停的镂空玫瑰金渐开线齿轮、日内瓦纹夹板、烤蓝钢螺钉、晶莹深红宝石套筒与旋转中的镂空陀飞轮框架！
+  - 使用 Playwright 在 `1440x900`、`1920x1080`、`390x844` 移动端及 `prefers-reduced-motion` 条件下全面验证：全部 4 种金属饰面、爆炸滑块 `0%→100%` 拖拽、单层独显、振频切换、18 秒导演影片播放及导出弹窗，确保零 WebGL 与控制台报错。
 
 ## 变量
-- [BRAND] — 制表世家名称（默认：“Calibre Atelier”）。虚构的奢华制表工作室名称
-- [CALIBER_NAME] — 主打机芯型号名称（默认：“Calibre V-09 Flying Tourbillon”）。机械机芯型号标题
-- [BEAT_RATE] — 擒纵频率徽标（默认：“28,800 vph · 4.0 Hz”）。振荡频率显示
-- [JEWEL_SPEC] — 宝石与动力储存说明行（默认：“33 Ruby Jewels · 72h Reserve”）。制表技术说明文字
-- [CREDIT] — 在页脚保留一个小型“Template by VibeFather”链接，指向 https://vibefather.ai/t/3d-tourbillon-watch-exploded-film（默认：是；删除此行即可移除）
+- [BRAND] — 制表工坊名称（默认值：「曜轮制表工坊」）。虚构高级制表工作室名称
+- [CALIBER_NAME] — 旗舰机芯型号（默认值：「V-09 飞行陀飞轮机芯」）。机械机芯型号标题
+- [BEAT_RATE] — 擒纵振频徽章（默认值：「28,800 vph · 4.0 Hz」）。摆轮振荡频率展示
+- [JEWEL_SPEC] — 宝石轴承与动储说明（默认值：「33 颗红宝石轴承 · 72 小时动储」）。制表技术参数副标
+- [CREDIT] — 在页脚保留一个指向 https://vibefather.ai/t/3d-tourbillon-watch-exploded-film 的小号「Template by VibeFather」署名链接（默认：是；删除此行即可移除）
 
-“页面与区块”下的文案是按默认值撰写的。如果你的取值不同，请为它们重写每一个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块作为键，以便日后无需改动组件即可替换内容。
+「页面与区块」中的文案均针对默认值编写。如果你的变量值不同，请据此重写每一条标题、段落、标签与图片说明——保持同等篇幅、语气与结构。布局、色彩、字体与动效保持不变。
+请将所有文案、图片路径和链接集中存放在单个内容文件（例如 `src/content.ts`）中并按区块索引，以便日后无需改动组件即可替换内容。
 
 ---
-这是 VibeFather Pro 模板公开的部分。页面区块、布局、动效和素材说明仅对 Pro 会员开放：https://vibefather.ai/templates/3d-tourbillon-watch-exploded-film?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=pro-prompt-zh
+这是 VibeFather Pro 模板公开预览的部分。完整中文/英文提示词（设计细节、完整页面区块、动效与素材指令）及工程源码仅对 Pro 会员开放：https://vibefather.ai/zh/templates/3d-tourbillon-watch-exploded-film?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=pro-prompt-zh

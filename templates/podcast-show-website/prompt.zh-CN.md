@@ -1,151 +1,151 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
 # 播客节目网站
 
-完全按照以下描述构建此网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
+请严格按照以下说明构建此网站。将 [VARIABLES] 替换为你自己的值，其余内容保持不变。
 
 ## 简介
-为 [BRAND] 构建一个四页的编辑型播客网站，这是一档关于 [SHOW_TOPIC] 的节目，由 [HOST_NAMES] 主持。为 [AUDIENCE] 编写默认体验，并使用 [SHOW_TAGLINE] 作为主视觉信息。网站包含最新单集音频播放器、可搜索的存档、完整的单集节目笔记和章节、嘉宾简介以及订阅操作。
+为 [BRAND] 构建一个四页杂志编辑风播客网站——这是一档探讨 [SHOW_TOPIC]、由 [HOST_NAMES] 共同主持的播客节目。默认体验面向 [AUDIENCE] 撰写，并以 [SHOW_TAGLINE] 作为首屏核心主张。全站包含最新单集音频播放器、可检索节目归档、完整单集笔记与章节、嘉宾档案以及本地订阅操作。
 
-- 受众：独立播客主播、访谈和教育类节目以及小型媒体团队；默认听众为 [AUDIENCE]。
-- 目标：让最新单集可立即播放，帮助听众发现相关的存档单集和嘉宾，提供可读性强的节目笔记和章节，并在无后端的情况下提供可用的本地订阅操作。
-- 基调：好奇、睿智、温暖，并带有安静的俏皮感；具体而非炒作驱动，具有独立文化杂志的触感节奏。
+- 受众：独立播客主播、访谈与科普类节目及小型内容团队；默认听众为 [AUDIENCE]。
+- 目标：让最新单集开屏即可播放，帮助听众高效发现感兴趣的往期节目与嘉宾，提供清晰易读的节目笔记与章节索引，并在无后端前提下提供可用的本地订阅功能。
+- 语调：充满好奇、睿智、温暖且带一点克制的趣味；言之有物而不浮夸煽动，拥有独立文化杂志般的阅读节奏感。
 
 ## 技术栈
 - 框架：Vite 5 + React 18 + TypeScript
 - 样式：Tailwind CSS 3.4
-- 库：React + ReactDOM（MIT）、Tailwind CSS（MIT）、lucide-react（ISC）
-- 构建：`npm run build` → `dist/` 中的静态文件。无后端、无服务器代码、无外部 API。
-- 设置：
-  - 配置 vite.config.ts，设置 base 为 './'、build.sourcemap 为 false，并为 index.html、episodes.html、episode.html 和 guests.html 显式配置多页面输入；每个 HTML 文件加载相同的 React 入口，该入口根据 window.location.pathname 选择页面。
-  - 使用 Tailwind 进行布局和组件状态管理，在 tailwind.config 中扩展 Design 中的精确颜色令牌和字体族；将 reveal 关键帧、range-input 样式、焦点环和 reduced-motion 覆盖放入 src/index.css。
-  - 将所有节目定位、剧集记录、章节数据、嘉宾传记、界面标签和图片 alt 文本保留在 src/content.ts 中。提供的文案用于默认变量值；每当值发生变化时，连贯地重写每个依赖的标题、剧集、节目说明、传记和标签，并移除所有默认专有名词。
-  - 通过在 src/main.tsx 中导入指定的 Fontsource 包来自托管 Fraunces、Inter 和 IBM Plex Mono；切勿使用字体 CDN。
-  - 使用本地标准库 wave/math 脚本在 public/audio/episode-preview.wav 生成一段原创的 24 秒单声道 PCM WAV：柔和的合成电钢琴音色、克制的脉冲，以及短暂的淡入/淡出，不使用采样素材、语音或外部服务。打包 WAV 和生成脚本，并在 ASSETS.md 中将音频记录为原创生成媒体。
-  - 从相同的剧集内容创建 public/feed.xml 作为一个小型有效的静态 RSS 源，使用适合演示的相对本地 enclosure 和剧集 URL；RSS 订阅按钮打开 ./feed.xml。
-  - 创建一个简单的原创波形 favicon（SVG），并仅设置包含 [BRAND] 的纯文档标题；除此之外不要添加 SEO 元数据。
+- 依赖库：React + ReactDOM (MIT)、Tailwind CSS (MIT)、lucide-react (ISC)
+- 构建：`npm run build` → 在 `dist/` 目录输出静态文件。无后端、无服务端代码、无外部 API。
+- 项目配置：
+  - 在 `vite.config.ts` 中配置 `base: './'`、`build.sourcemap: false`，并显式声明 `index.html`、`episodes.html`、`episode.html` 和 `guests.html` 四个多页入口；每个 HTML 文件加载同一份 React 入口，根据 `window.location.pathname` 渲染对应页面。
+  - 使用 Tailwind 构建布局与组件状态，在 `tailwind.config` 中扩展「设计规范」中的精确色彩 token 与字体族；在 `src/index.css` 中定义入场关键帧、进度条滑块样式、焦点环及减弱动态效果覆盖规则。
+  - 将所有节目定位、单集记录、章节数据、嘉宾简介、界面标签与图片 `alt` 文本集中在 `src/content.ts`。提供的内容针对默认变量值编写；每当变量变更时，必须连贯改写所有关联标题、单集、笔记、简介与标签，彻底清除默认专有名词。
+  - 在 `src/main.tsx` 中导入指定的 Fontsource 字体包以自托管 Fraunces、Inter 与 IBM Plex Mono；严禁使用外部字体 CDN。
+  - 使用本地标准库 `wave` / `math` 脚本在 `public/audio/episode-preview.wav` 生成一段 24 秒原创单声道 PCM WAV 音频：柔和的合成电钢琴音色、克制的律动脉冲以及简短淡入淡出，不含任何采样素材、人声或外部服务。将生成的 WAV 与生成脚本一并打包，并在 `ASSETS.md` 中将其注明为原创生成媒体。
+  - 基于同一套单集数据生成小巧有效的静态 RSS 订阅文件 `public/feed.xml`，使用适合演示站的相对本地音频与单集 URL；RSS 订阅按钮打开 `./feed.xml`。
+  - 制作一个简约原创 SVG 声波站点图标，仅设置包含 [BRAND] 的简洁文档标题；除此以外不添加多余的 SEO 元数据。
 
 ## 变量
-- [BRAND] — 节目名称（默认：“Tangent & Tide”）。一个虚构的播客名称，用于字标、页面标题、页脚和订阅源。
-- [SHOW_TOPIC] — 节目主题（默认：“the hidden design decisions behind everyday objects”）。一个简洁的主题短语，应驱动所有单集和嘉宾内容。
-- [AUDIENCE] — 听众群体（默认：“curious designers, engineers, and lifelong learners”）。节目及其文案所面向的人群。
-- [HOST_NAMES] — 主持人姓名（默认：“Mara Venn and Ivo Sen”）。两位虚构主持人；将该值拆分为单独的个人资料，并保持简介一致。
-- [SHOW_TAGLINE] — 节目标语（默认：“Ordinary things. Extraordinary stories.”）。一句简短的原创两部分标语，用于首页主视觉区。
-- [CREDIT] — 在页脚保留一个小型“Template by VibeFather”链接，指向 https://vibefather.ai/t/podcast-show-website（默认：是；删除此行即可移除）
+- [BRAND] — 节目名称（默认：「切线与潮汐」）。虚构的播客节目名称，用于字标、页面标题、页脚与 RSS 源。
+- [SHOW_TOPIC] — 节目主题（默认：「日常器物背后被忽视的设计抉择」）。简明凝练的主题短语，驱动所有单集与嘉宾内容。
+- [AUDIENCE] — 听众群体（默认：「保持好奇心的设计师、工程师与终身学习者」）。节目与全站文案所对话的目标人群。
+- [HOST_NAMES] — 主播姓名（默认：「林晚与沈知行」）。两位虚构主播；需拆分为各自档案并保持简介一致。
+- [SHOW_TAGLINE] — 节目口号（默认：「寻常之物，非凡故事。」）。用于首页首屏的简短原创双段式标语。
+- [CREDIT] — 在页脚保留一个小巧的「Template by VibeFather」链接，指向 https://vibefather.ai/t/podcast-show-website（默认：开启；删除此行即可移除）
 
-“页面与区块”下的文案是为默认值编写的。如果你的值不同，请为它们重写每一个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块作为键，以便之后无需改动组件即可替换内容。
+「页面与区块」中的文案均按默认值编写。如果你的变量值不同，请按相同长度、语调和结构改写每一处标题、段落、标签和图片描述。布局、色彩、字体与动效保持不变。
+将所有文案、图片路径和链接统一存放在一个内容文件中（例如 `src/content.ts`），并按区块组织键值，方便后续替换内容而无需修改组件。
 
-## 设计
-### 颜色
-- 羊皮纸色（Parchment）`#F4F0E8` — 主页面背景和充裕的编辑留白
-- 纸白色（Paper）`#FFFDF8` — 单集笔记、表单和音频播放器表面
-- 墨色（Ink）`#1D1B18` — 主文本、深色按钮和细线
-- 柔和墨色（Muted Ink）`#6F6A62` — 次要文案和元数据；切勿使用低于可读对比度的颜色
-- 牛血色（Oxblood）`#7A2E2A` — 激活的筛选器、选中的章节和编辑强调
-- 柿子色（Persimmon）`#E56B45` — 播放控件、进度、焦点强调和小高亮
-- 鼠尾草色（Sage）`#A8B4A0` — 交替的几何单集封面形状和低调标签
+## 设计规范
+### 色彩
+- 羊皮纸米 `#F4F0E8` — 主页面底色与舒朗的杂志留白
+- 纸白 `#FFFDF8` — 单集笔记、表单与音频播放器面板底色
+- 炭墨 `#1D1B18` — 主文字、深色按钮与精致细线
+- 柔墨灰 `#6F6A62` — 次级文案与元信息；绝不得低于可读对比度
+- 勃艮第棕红 `#7A2E2A` — 激活筛选标签、选中章节与编辑强调色
+- 柿橙 `#E56B45` — 播放控制、进度条、焦点强调与小面积亮色点缀
+- 鼠尾草绿 `#A8B4A0` — 单集几何封面的交替色块与克制标签
 
-### 字体排印
-- 展示标题和单集标题：Fraunces Variable（OFL），字重 600/700/900
-- 正文、导航和控件：Inter Variable（OFL），字重 400/500/600/700
-- 单集编号、时间戳、筛选计数和标签：IBM Plex Mono（OFL），字重 400/500
+### 字体排版
+- 展示大标题与单集标题：Fraunces Variable (OFL)，字重 600/700/900
+- 正文、导航与控件：Inter Variable (OFL)，字重 400/500/600/700
+- 单集编号、时间戳、筛选计数与标签：IBM Plex Mono (OFL)，字重 400/500
 
 ### 布局与动效
-- 间距：使用 4px 基准单位，内容最大宽度 1360px，移动端 24px、桌面端 48px 的边距，以及 12 列桌面网格、24px 间隙。区块内边距为移动端 72px、桌面端 112px；卡片内边距为 20–32px。桌面端页头高 76px。节目笔记正文每行保持 68 个字符。
-- 圆角：以利落的编辑风格边缘为主：微型标签 2px，按钮和输入框 8px，图片框架和播放器 16px，仅筛选胶囊和状态徽章使用 999px。使用 1px 墨色/15 边框，不使用柔和的浮动卡片阴影。
-- 动效：使用 IntersectionObserver 让主要区块一次性显现：不透明度从 0 到 1，translateY 从 16px 到 0，持续 400ms，相邻卡片之间错开 80ms，不劫持滚动。
-- 动效：播放时音频进度平滑更新；播放/暂停、跳过、速度、音量、复制和章节选择提供即时的 160–220ms 视觉反馈，不引起布局偏移。
-- 动效：悬停时单集封面缩放至 1.025，箭头移动 4px，持续 220ms；选中的筛选胶囊填充牛血色，而不是弹跳。
-- 动效：绝不自动播放音频。在 prefers-reduced-motion 下，移除显现、平滑滚动、封面缩放和非必要过渡，同时保留所有状态变化。
-- 图像：严格使用资源中列出的六张协调生成的图片：一张宽幅工作室场景作为首屏锚点，以及五张虚构的编辑肖像占位图。主视觉必须保持为宽敞的场景，绝不能是紧凑的面部特写。肖像代表虚构人物，不 resemblance 真实个人，年龄和族裔多样，在柔和的定向窗光下保持一致的陶土色、羊皮纸色和胡桃木色调。所有单集封面均在本地生成为原创 SVG 构图，由弧线、波形条、圆形和网格组成，使用羊皮纸色、牛血色、柿子色和鼠尾草色；仅使用单集编号作为封面文字，并为每个主题赋予确定性的图案。不要添加任何其他照片、外部 artwork、标志或可识别的人物。
+- 间距：采用 4px 基础网格，最大内容宽度 1360px，移动端左右留白 24px、桌面端 48px，桌面端 12 列网格、列间距 24px。区块上下内边距在移动端为 72px、桌面端为 112px；卡片内边距 20–32px。桌面端页眉高 76px。单集笔记正文行宽控制在每行 68 字符以内。
+- 圆角：以利落的编辑纸面边缘为主：微型标签 2px，按钮与输入框 8px，图片框与播放器 16px，仅筛选胶囊和状态徽章使用 999px。边框采用 1px `ink/15`，不使用柔和浮空卡片阴影。
+- 动效：使用 `IntersectionObserver` 为主要区块执行一次入场动效：在 400ms 内从 `opacity: 0`、`translateY(16px)` 过渡至静止，相邻卡片按 80ms 交错，不做滚动劫持。
+- 动效：播放时音频进度条平滑更新；播放/暂停、快退快进、倍速、音量、复制与章节切换均提供 160–220ms 即时视觉反馈且无布局位移。
+- 动效：单集封面悬停时在 220ms 内缩放至 `1.025`，箭头右移 4px；选中筛选胶囊填充勃艮第棕红，不做弹跳动画。
+- 动效：严禁自动播放音频。在 `prefers-reduced-motion` 下关闭入场位移、平滑滚动、封面缩放与非必要过渡，同时完整保留所有状态切换。
+- 图像风格：严格使用「素材」中列出的六张风格统一的生成图片：一张宽幅录音棚实景作为首屏视觉锚点，以及五张虚构编辑风人像占位图。首屏必须保持开阔空间感，绝不用紧贴面部的特写。人像描绘不酷似任何真实人物的虚构角色，年龄与族群多样，整体呈一致的陶土、羊皮纸与胡桃木暖色调及柔和侧向窗光。所有单集封面均在本地以原创 SVG 绘制，由弧线、声波条、圆形与网格构成，配色取自羊皮纸米、勃艮第棕红、柿橙与鼠尾草绿；封面文字仅保留单集编号，每个主题拥有固定可复现的几何图案。不得添加其他照片、外部插画、品牌标志或可辨认人物。
 
 ## 页面与区块
-### 最新单集与节目主页（`index.html`）
-1. **共享页眉与页脚** — 在全部四个页面上使用此外壳。页眉包含一个原创的三条波形标记、[BRAND] 字标，以及文本链接 Latest（./index.html）、Episodes（./episodes.html）、Guests（./guests.html），外加一个链接到 ./index.html#subscribe 的深色 Subscribe 按钮。移动端 Menu 按钮会打开一个可访问的展开面板，其中包含相同的文件链接。页脚重复字标和 [SHOW_TAGLINE]，显示相同的导航、一个 Copy show link 按钮、小字文本 'An independent show for [AUDIENCE].'，以及可选的 [CREDIT] 链接。
-   布局：羊皮纸色背景上的吸顶页眉，底部有 1px 分隔线，桌面端高度 76px，移动端高度 64px。桌面端导航位于右侧；移动端导航在下方展开，不覆盖页面。页脚为墨色色带配羊皮纸色文本，桌面端为 2 列布局，移动端内容堆叠。
-   动效：页眉链接悬停时从左向右出现下划线。移动端展开面板在 180ms 内淡入并下移 8px；吸顶尺寸变化无动画。
-2. **最新单集主视觉与自定义播放器** — 眉题：'[BRAND] · A podcast about [SHOW_TOPIC]'。H1：'[SHOW_TAGLINE]'。辅助文案：'Conversations with the people who notice the details, for [AUDIENCE].'。主 CTA 'Browse episodes' 和文本 CTA 'Meet the guests'。精选第 42 集，'Why the Humble Doorknob Turns'，元数据为 'EP 42 · OBJECTS · 31 MIN'，摘要为 'A lever, a latch, and the ergonomics hiding in plain sight.'。播放器使用 public/audio/episode-preview.wav，并明确标注为 '24-second original preview'。提供播放/暂停、后退 15 秒、前进 30 秒、键盘可访问的进度拖动条、已播放时间与总时长、1x/1.25x/1.5x/2x 倍速循环切换、静音和音量。当目标位置会超出实际预览时长时，禁用跳转控件。在单集详情页点击播放会加载同一预览和所选单集记录，但不自动播放。
-   布局：桌面端使用 12 列主视觉，文案位于第 1–5 列，studio-hero 图片位于第 6–12 列。图片采用 16:9 裁切和 16px 圆角；Paper 音频播放器面板与其底边重叠 48px，并横跨第 6–11 列。最新单集标题位于播放器控件上方。移动端依次堆叠眉题、H1、文案、CTA、图片，然后是播放器，无重叠。在移动端前 844px 内保持完整图片和主播放控件可见，且不隐藏文案。
-   动效：主视觉图片和文案以标准显现效果进入。播放图标交叉淡入淡出为暂停图标，柿子色进度填充跟随实际音频时间。无自动播放或环境动效。
-3. **主题采样** — 标题：'Follow a thread.'。引言：'Start with a question and stay for the connections.'。显示四张链接主题卡片：Objects — 'Small things, serious thinking.'；Cities — 'The choices hiding in public space.'；Behavior — 'Why we respond the way we do.'；Materials — 'Texture, tension, and the physical world.'。每张卡片链接到 ./episodes.html?topic=<lowercase-topic>，归档页会初始化该筛选条件。
-   布局：区块标题横跨 4 列；2×2 卡片网格横跨其余 8 列。每张卡片有一个小型确定性 SVG 封面片段、等宽主题标签、一句话描述和 ArrowRight。移动端使用单列，配 96px 横向封面缩略图。
-   动效：应用标准同级卡片显现效果和封面悬停缩放。
-4. **近期单集** — 标题：'New from the studio.'。链接：'All episodes'。精选第 41 集 'The Secret Life of Street Bollards'（28 分钟，Cities，Theo Wren）、第 40 集 'A Better Button for Bad Weather'（24 分钟，Materials，Amara Pell）和第 39 集 'Why Elevators Have Mirrors'（32 分钟，Behavior，Sera Quince）。每行包含其生成的 SVG 封面、单集编号、主题、时长、标题、一句话摘要，以及指向 ./episode.html?slug=<slug> 的 'Notes & preview' 链接。
-   布局：三行全宽横向行，以细线分隔。桌面端封面为 144px 正方形，标题占 6 列，嘉宾和主题占 3 列，箭头操作占 1 列。移动端行变为 96px 封面在上，紧凑元数据和标题在下，操作位于底部。
-   动效：行以 80ms 错峰显现；箭头和封面在悬停时响应。
-5. **主持人与近期嘉宾** — 标题：'The voices in the room.'。主持人卡片使用 host-mara.webp 表示 Mara Venn，host-ivo.webp 表示 Ivo Sen。Mara 的简介：'A service designer who collects overlooked details and asks one more question.'。Ivo 的简介：'An engineer and radio maker interested in how ordinary systems earn our trust.'。近期嘉宾卡片使用 guest-lena.webp、guest-theo.webp 和 guest-amara.webp，分别表示工业设计师 Lena Ort、公共空间研究员 Theo Wren 和材料科学家 Amara Pell。将每位嘉宾链接到 ./guests.html#<first-name-lowercase>。
-   布局：两张大型主持人卡片在 2 列内部网格中占据左侧 7 列；三张紧凑嘉宾卡片堆叠在右侧 5 列。主持人肖像采用 4:5 裁切，嘉宾肖像为 72px 正方形。移动端，如果名字能放下，主持人保持 2 列网格，否则堆叠；嘉宾行保持横向。
-   动效：肖像仅使用标准显现效果；无图片视差。
-6. **订阅与邮件更新** — 锚点 id='subscribe'。标题：'Keep the thread going.'。文案：'New episodes, occasional notes, nothing else.'。提供三个操作：'RSS feed' 打开 ./feed.xml；'Copy show link' 复制当前站点的 ./index.html URL，并变为带 Check 图标的 'Copied'；'Email updates' 展开一个经过验证的邮件表单。邮件表单显示 'Demo only: your address is stored in this browser and is not sent anywhere.'，将地址保存在 localStorage 中，并在有效提交后显示 'You are on the local list.'，同时提供 'Remove' 操作。
-   布局：牛血红色区块配羊皮纸色文本，标题位于第 1–6 列，操作堆栈位于第 8–12 列。移动端按钮为全宽。内联邮件表单在按钮下方展开，不打开模态框，并包含可见标签。
-   动效：表单在 200ms 内展开，复制确认持续 2 秒；减少动效时两者均立即完成。
+### 最新单集与节目首页（`index.html`）
+1. **共用页眉与页脚** — 四个页面共用此壳层。页眉左侧为原创三道声波图标和 [BRAND] 字标，右侧为文字链接「最新一期」（`./index.html`）、「全部单集」（`./episodes.html`）、「嘉宾档案」（`./guests.html`），以及指向 `./index.html#subscribe` 的深色「订阅节目」按钮。移动端菜单按钮展开无障碍折叠区，包含相同的文件链接。页脚重复展示字标与 [SHOW_TAGLINE]、相同导航链接、「复制节目链接」按钮、小字说明「一档写给 [AUDIENCE] 的独立播客。」以及可选 [CREDIT] 链接。
+   布局：羊皮纸米底色粘性页眉配底部 1px 细线，桌面端高 76px、移动端高 64px。桌面导航靠右排布；移动端折叠菜单在下方展开而不遮挡页面内容。页脚为炭墨底羊皮纸米字通栏区块，桌面端两列布局，移动端纵向堆叠。
+   动效：页眉链接悬停时下划线自左向右展开。移动端折叠菜单在 180ms 内淡入并下移 8px；页眉滚动时不做高度缩放动画。
+2. **最新单集首屏与自定义播放器** — 眉标：「[BRAND] · 一档探讨 [SHOW_TOPIC] 的播客」。H1：「[SHOW_TAGLINE]」。辅助说明：「与那些留心细节的人对谈，献给 [AUDIENCE]。」主按钮「浏览全部单集」，文字链接「认识节目嘉宾」。精选第 42 期单集《为什么不起眼的门把手要这样转动》，元信息「EP 42 · 器物 · 31 分钟」，简介「一根拨杆、一道门闩，以及藏在日常视线里的人机工学。」播放器调用 `public/audio/episode-preview.wav`，并明确标注「24 秒原创试听片段」。提供播放/暂停、后退 15 秒、快进 30 秒、支持键盘操作的进度条、已播与总时长显示、`1x/1.25x/1.5x/2x` 倍速循环切换、静音与音量调节。当快进或快退目标超出实际试听时长时禁用对应按钮。单集详情页的播放按钮加载同一试听音频与对应单集记录，且绝不自动播放。
+   布局：桌面端 12 列首屏，文案占第 1–5 列，`studio-hero` 实景图占第 6–12 列。图片为 16:9 裁切与 16px 圆角；纸白色音频播放器面板向上叠压图片底边 48px，横跨第 6–11 列。最新单集标题位于播放控件上方。移动端依次纵向排布眉标、H1、说明、CTA、图片与播放器，互不重叠。确保在移动端首屏 844px 高度内能完整看到图片和主播放按钮，不隐藏文案。
+   动效：首屏图片与文案使用标准入场动效。播放图标与暂停图标平滑淡入切换，柿橙色进度填充紧跟真实播放时间。无自动播放或环境漂浮动效。
+3. **主题脉络导览** — 标题：「顺着一条线索听下去。」导语：「从一个问题出发，沿着意想不到的关联延伸。」展示四张带链接的主题卡片：「器物」——「小物件里的大思考。」；「城市」——「藏在公共空间里的隐形抉择。」；「行为」——「我们为何会如此反应。」；「材料」——「质感、张力与物理世界。」每张卡片链接至 `./episodes.html?topic=<lowercase-topic>`，归档页打开时自动初始化对应筛选。
+   布局：区块标题占 4 列，其余 8 列为 2×2 卡片网格。每张卡片包含一小块确定性 SVG 封面局部图、等宽体主题标签、一句话说明与 `ArrowRight` 图标。移动端为单列布局，配 96px 横向封面缩略图。
+   动效：应用标准相邻卡片交错入场与封面悬停缩放。
+4. **近期单集** — 标题：「录音棚新声。」右上链接：「全部单集」。精选第 41 期《街头防撞柱的隐秘生活》（28 分钟，城市，周砚）、第 40 期《为恶劣天气重新设计一颗按钮》（24 分钟，材料，苏晴）和第 39 期《为什么电梯里总有一面镜子》（32 分钟，行为，许清宁）。每行展示生成的 SVG 封面、单集编号、主题、时长、标题、一句话简介以及指向 `./episode.html?slug=<slug>` 的「笔记与试听」链接。
+   布局：三条全宽横向条目，以细线分隔。桌面端封面为 144px 正方形，标题占 6 列，嘉宾与主题占 3 列，箭头操作占 1 列。移动端每行转为上方 96px 封面配紧凑元信息与标题，操作链接置底。
+   动效：条目按 80ms 交错入场；悬停时封面微放大、箭头右移。
+5. **主播与近期嘉宾** — 标题：「麦克风前的声音。」两位主播卡片分别使用 `host-mara.webp`（林晚）与 `host-ivo.webp`（沈知行）。林晚简介：「服务设计师，热衷收集被忽略的细节，总爱多追问一个为什么。」沈知行简介：「工程师兼声音创作者，着迷于日常系统如何一点点赢得人的信任。」三位近期嘉宾卡片分别使用 `guest-lena.webp`、`guest-theo.webp` 和 `guest-amara.webp`，对应工业设计师顾岚、公共空间研究者周砚与材料科学家苏晴。每位嘉宾链接至 `./guests.html#<first-name-lowercase>`。
+   布局：左侧 7 列以 2 列内嵌网格放置两张大号主播卡；右侧 5 列纵向堆叠三张紧凑嘉宾卡。主播肖像为 4:5 裁切，嘉宾肖像为 72px 正方形。移动端在姓名排得下的前提下保持双列主播卡，否则堆叠；嘉宾条目保持横向排布。
+   动效：肖像仅使用标准入场动效，不做视差滚动。
+6. **订阅与邮件更新** — 锚点 `id='subscribe'`。标题：「别让这条线索断掉。」说明：「新单集上线与偶发笔记，绝无多余打扰。」提供三项操作：「RSS 订阅源」打开 `./feed.xml`；「复制节目链接」复制当前站点的 `./index.html` URL 并切换为带 `Check` 图标的「已复制」；「邮件更新」展开一个带校验的邮箱表单。表单内明确注明「仅限本地演示：您的邮箱地址仅保存在当前浏览器，不会发送至任何服务器。」，提交有效邮箱后存入 `localStorage` 并显示「您已加入本地通知列表。」及「移除」按钮。
+   布局：勃艮第棕红通栏底色配羊皮纸米文字，标题占第 1–6 列，操作区占第 8–12 列。移动端按钮全宽铺满。内联邮箱表单直接在按钮下方展开，不弹出模态框，并配清晰可见的字段标签。
+   动效：表单在 200ms 内展开，复制确认状态保持 2 秒；减弱动态效果下两者即时切换。
 
-### 可搜索的单集档案（`episodes.html`）
-1. **档案介绍** — 眉题：'THE COMPLETE ARCHIVE'。H1：'Every episode, every thread.' 文案：'Search by idea, guest, or object, then filter by the thread you want to follow.' 包含可见的搜索标签 'Search episodes' 和占位符 'Try “buttons”, “Lena”, or “cities”'。
-   布局：紧凑的编辑式页头，H1 位于第 1–8 列，搜索输入框位于第 9–12 列，与基线对齐。移动端上，搜索框以全宽堆叠在介绍下方。
-   动效：标准单次显现；搜索聚焦使用 2px 柿子色（persimmon）轮廓。
-2. **筛选器与单集结果** — 提供 All、Objects、Cities、Behavior、Materials 和 Standards 筛选胶囊，以及实时结果计数和 Clear filters 操作。搜索与主题筛选可组合使用，在标题、摘要、主题和嘉宾中不区分大小写匹配，并即时更新。加载时读取 ?topic=。空状态：'No episodes found. Try another phrase or clear the filters.' 在 content.ts 中精确存储八条记录：EP42 'Why the Humble Doorknob Turns'，31 分钟，Objects，Lena Ort，'A lever, a latch, and the ergonomics hiding in plain sight.'；EP41 'The Secret Life of Street Bollards'，28 分钟，Cities，Theo Wren，'How a small post negotiates safety, movement, and public space.'；EP40 'A Better Button for Bad Weather'，24 分钟，Materials，Amara Pell，'Gloves, rain, and the physical interface we still need.'；EP39 'Why Elevators Have Mirrors'，32 分钟，Behavior，Sera Quince，'Perceived time, awkward silence, and a reflective design trick.'；EP38 'The Color of Emergency Exits'，27 分钟，Standards，Nico Vale，'How a safety color becomes a shared language.'；EP37 'The Quiet Engineering of Paper Clips'，22 分钟，Objects，Lena Ort，'Wire, spring, and the beauty of almost no instructions.'；EP36 'Who Owns the Corner Bench?'，35 分钟，Cities，Theo Wren，'A small seat reveals big ideas about welcome and belonging.'；EP35 'The Sound of a Good Switch'，26 分钟，Materials，Amara Pell，'Why a click can make an ordinary object feel precise.' 每个结果链接到 ./episode.html?slug=<slug>。
-   布局：筛选胶囊在结果上方换行排列，桌面端结果计数右对齐。单集结果使用与首页相同的水平行，但封面为 160px，摘要为两行。移动端在宽度大于 480px 时使用 2 列卡片网格，在 390px 时使用单列；筛选胶囊换行排列，而不会导致页面水平溢出。
-   动效：筛选变化时，结果列表在 160ms 内交叉淡入淡出，不对条目高度做动画。通过 aria-live 播报结果计数。
-3. **档案订阅条** — 使用标题 'Not sure where to start?' 和文案 'Play the latest preview, then follow the thread that catches your attention.' 按钮链接到 ./index.html 和 ./index.html#subscribe。
-   布局：Paper 面板，内边距 32px，标题在左，两个按钮在右，移动端堆叠。
-   动效：仅标准显现。
+### 可检索单集归档（`episodes.html`）
+1. **归档导语** — 眉标：「完整节目归档」。H1：「每一期节目，每一条线索。」说明：「按灵感、嘉宾或器物关键词检索，再筛选你想追随的主题脉络。」配备可见标签「搜索单集」与占位提示「试试“按钮”“顾岚”或“城市”」。
+   布局：紧凑的杂志式头部，H1 占第 1–8 列，搜索框占第 9–12 列并与基线对齐。移动端将全宽搜索框堆叠在导语下方。
+   动效：标准单次入场；搜索框获焦时呈现 2px 柿橙色外轮廓。
+2. **主题筛选与单集结果** — 提供「全部」「器物」「城市」「行为」「材料」与「标准」六个筛选胶囊，并附实时结果计数与「清除筛选」按钮。关键词搜索与主题筛选支持叠加组合，不区分大小写匹配标题、简介、主题与嘉宾，并实时更新结果。页面加载时读取 `?topic=` 参数。空状态提示：「未找到匹配单集，试试其他关键词或清除筛选条件。」在 `content.ts` 中严格保存八条单集记录：EP42《为什么不起眼的门把手要这样转动》，31 分钟，器物，顾岚，「一根拨杆、一道门闩，以及藏在日常视线里的人机工学。」；EP41《街头防撞柱的隐秘生活》，28 分钟，城市，周砚，「一根小小的立柱如何协调安全、通行与公共空间。」；EP40《为恶劣天气重新设计一颗按钮》，24 分钟，材料，苏晴，「戴着手套、冒着大雨时，我们依然离不开的实体交互界面。」；EP39《为什么电梯里总有一面镜子》，32 分钟，行为，许清宁，「体感时间、微妙沉默与一面反光背后的设计巧思。」；EP38《紧急出口标志为什么是这个颜色》，27 分钟，标准，程岳，「一种安全色彩如何演变为全人类通用的视觉语言。」；EP37《回形针里沉默的工程智慧》，22 分钟，器物，顾岚，「一根钢丝、一股回弹力，以及几乎无需说明书的优雅。」；EP36《街角长椅究竟属于谁？》，35 分钟，城市，周砚，「一张小小的座椅如何折射出包容与归属的大命题。」；EP35《一颗好开关的清脆声响》，26 分钟，材料，苏晴，「为什么一声干脆的咔嗒就能让日常器物显得格外精准。」每条结果均链接至 `./episode.html?slug=<slug>`。
+   布局：筛选胶囊换行排布于结果上方，桌面端结果计数右对齐。单集结果沿用首页横向条目样式，但封面加大至 160px 且展示两行简介。移动端在宽度大于 480px 时转为 2 列卡片网格、390px 下为单列；筛选胶囊自动换行，不引发页面横向溢出。
+   动效：筛选变更时结果列表在 160ms 内交叉淡入切换，不对单项高度做动画。通过 `aria-live` 播报结果数量变化。
+3. **归档页订阅条** — 标题：「不知从哪一期听起？」文案：「先点开最新试听片段，再顺着吸引你的主题一路听下去。」两个按钮分别链接至 `./index.html` 与 `./index.html#subscribe`。
+   布局：32px 内边距的纸白色面板，左侧标题文案、右侧双按钮，移动端纵向堆叠。
+   动效：仅使用标准入场动效。
 
 ### 单集笔记与章节（`episode.html`）
-1. **单集页头与预览** — 读取 slug 查询参数并渲染匹配的单集；没有 slug 或 slug 未知时，渲染 EP42，绝不出现空白或未找到状态。显示指向 ./episodes.html 的面包屑、单集编号、主题、时长、标题、摘要、嘉宾，以及首页使用的同一自定义预览播放器。预览按钮绝不自动播放，并始终使用随包提供的 24 秒原创样本。
-   布局：桌面端页头使用 5 列方形 SVG 封面和 7 列单集文案，播放器在下方全宽显示。移动端堆叠元数据、标题、封面和播放器。在内容模型中，标题保持在最多 12 个词的可读上限内。
-   动效：标准显现和即时的音频控件反馈。
-2. **节目笔记、章节与要点** — 标题：'Inside this episode'。为 EP42 撰写以下三段：'A doorknob seems solved until a closed door meets wet hands, a full bag, or a stiff wrist. Industrial designer Lena Ort joins the hosts to explain why the lever handle is more than a stylistic alternative.'；'The conversation moves from torque and spindle springs to the difference between a shape that looks intuitive and one that actually communicates its use. Lena brings three anonymous handle studies and explains what a five-second doorway observation can reveal.'；'The takeaway is not that one fitting wins everywhere. It is that a small everyday object becomes better when designers account for the broadest range of hands, habits, and hurried moments.' 要点：'Form can instruct without a label.'、'Comfort is a mechanical property, not only a feeling.' 和 'Test the doorway, not just the drawing.' 章节：00:00 'The handle that fooled us'、06:18 'From grip to torque'、14:42 'A universal design lesson' 和 24:10 'What we notice now'。选择章节会高亮其对应的笔记面板和时间戳；它不会假装 24 秒预览包含完整单集。对于其他每一集，在 content.ts 中根据其标题、摘要和嘉宾撰写独特的三段式节目笔记正文、三个具体要点和四个真实感的时间戳章节；绝不重复 EP42 的笔记。
-   布局：12 列布局，章节导航位于第 1–4 列，节目笔记位于第 6–12 列。章节按钮为全宽行，带有等宽时间戳和牛血红（oxblood）选中状态。笔记的行长为 68 字符，正文 18px，段落间距宽松。要点在下方以三行编号形式出现。移动端上，章节变为笔记上方的水平可选列表，不超出其自身容器。
-   动效：选中的章节笔记使用 180ms 背景高亮；不自动滚动，也不跳转音频。
-3. **嘉宾背景与订阅** — 对于特邀嘉宾 Lena Ort、Theo Wren 和 Amara Pell，显示匹配的肖像、角色、简短传记，以及指向嘉宾页面的链接。对于 Sera Quince 和 Nico Vale，仅在文字传记旁使用代码绘制的字母组合装饰，并保留页面现有的照片锚点；不要虚构额外肖像。包含一个紧凑的 'Subscribe to [BRAND]' 链接，指向 ./index.html#subscribe。
-   布局：在宽屏上将此侧栏放在笔记下方的右栏中，或在较小屏幕上作为紧接笔记之后的 Paper 卡片。肖像为 96px 方形，文本保持左对齐。
-   动效：仅标准显现。
-4. **相关单集** — 标题：'Keep following the thread.' 选择另外三集，优先相同主题，其次相同嘉宾。复用单集卡片，包含 SVG 封面、标题、元数据和可用的文件链接。
-   布局：桌面端三张等宽卡片，390px 时单列堆叠，间隔 24px。
-   动效：交错显现和封面悬停缩放。
+1. **单集头部与试听** — 读取 `slug` 查询参数并渲染对应单集；当无参数或参数无效时默认渲染 EP42，绝不出现空白或 404 状态。展示返回 `./episodes.html` 的面包屑、单集编号、主题、时长、标题、简介、嘉宾姓名以及与首页一致的自定义试听播放器。试听按钮永不自动播放，且始终播放打包内置的 24 秒原创音频。
+   布局：桌面端头部为 5 列正方形 SVG 封面配 7 列单集信息，播放器通栏置于下方。移动端依次堆叠元信息、标题、封面与播放器。内容模型中每期标题保持简洁易读，不超过 12 个词（中文保持精炼短标题）。
+   动效：标准入场与即时音频控件反馈。
+2. **节目笔记、章节与要点** — 标题：「本期内容提要」。为 EP42 撰写以下三段笔记：「在湿透的双手、拎满重物或手腕僵硬遇上一扇紧闭的门之前，圆球门把手看起来像个早已解决的问题。工业设计师顾岚做客录音棚，拆解为何压杆把手远不只是审美层面的替代品。」；「对话从扭矩与方轴弹簧聊起，延伸到“看起来直觉”与“真正传达用法”之间的微妙落差。顾岚带来了三组匿名把手田野观察，讲述在门廊前停留五秒就能发现的设计真相。」；「结论并非某一种五金件能通吃所有场景，而是当设计师把最广泛的手部状态、使用习惯与匆忙瞬间纳入考量时，再微小的日常器物也会变得更体贴。」三条核心收获：「形态本身就能在没有标签的情况下指引用法。」「舒适度是力学属性，不只是主观感受。」「去真实的门口测试，别只停留在图纸上。」四个章节：`00:00`「骗过我们的门把手」、`06:18`「从抓握到扭矩」、`14:42`「一堂通用设计课」、`24:10`「从今以后我们会注意到什么」。点选章节会高亮对应的笔记分段与时间戳，但不会假装 24 秒试听音频包含整期完整录音。对其余每一期节目，均须在 `content.ts` 中依据其标题、简介与嘉宾独立撰写三段专属节目笔记、三条具体收获与四个合理时间戳章节，严禁照抄 EP42 笔记。
+   布局：12 列布局，章节导航占第 1–4 列，节目笔记占第 6–12 列。章节按钮为全宽行，配等宽时间戳与勃艮第棕红选中态。笔记正文行宽 68 字符、字号 18px、段落留白舒朗。核心收获以三条编号行排布在笔记下方。移动端章节列表转为位于笔记上方的横向可滚动选择条，不超出自身容器。
+   动效：选中章节对应的笔记区以 180ms 背景高亮提示；不触发自动滚屏或音频跳转。
+3. **嘉宾背景与订阅入口** — 对重点嘉宾顾岚、周砚与苏晴，展示对应肖像图、身份头衔、简短简介与前往嘉宾页的链接。对许清宁与程岳，仅在文字简介旁配代码绘制的姓名首字徽章点缀，保留页面既有的摄影视觉锚点，不凭空多造额外人像图。附紧凑的「订阅 [BRAND]」链接，指向 `./index.html#subscribe`。
+   布局：宽屏下作为侧栏置于笔记右下方，小屏下紧随笔记之后以纸白卡片呈现。肖像为 96px 正方形，文字保持左对齐。
+   动效：仅使用标准入场动效。
+4. **相关推荐单集** — 标题：「沿着这条线索继续听。」筛选另外三期单集，优先同主题，其次同嘉宾。复用带 SVG 封面、标题、元信息与有效文件链接的单集卡片。
+   布局：桌面端三张等宽卡片横排，390px 下单列堆叠，间距 24px。
+   动效：交错入场与封面悬停缩放。
 
-### 嘉宾与主持人（`guests.html`）
-1. **嘉宾名录引言** — 眉题：'GUESTS & HOSTS'。H1：'Good questions need generous guests.' 文案：'Designers, researchers, and close observers bring the evidence behind each conversation.'
-   布局：H1 跨 8 列，辅助文案位于其下方，行宽 52 字符，底部间距 64px。移动端自然堆叠。
-   动效：标准显现。
-2. **精选嘉宾简介** — 创建三个带锚点的简介。Lena Ort（id='lena'），工业设计师：'Lena studies the small mechanical choices that make objects easier to understand. Her current work focuses on accessible handles, controls, and fastenings.' 剧集：42 和 37。Theo Wren（id='theo'），公共空间研究员：'Theo documents how streets communicate welcome, caution, and care. His field notes turn overlooked infrastructure into stories about shared life.' 剧集：41 和 36。Amara Pell（id='amara'），材料科学家：'Amara explores how surfaces respond to weather, wear, and touch. She translates lab detail into practical lessons for anyone who makes things.' 剧集：40 和 35。每个剧集标题都链接到其详情 URL。
-   布局：三张等宽的垂直卡片，3:4 肖像裁切，姓名和角色位于简短简介上方，然后是紧凑的剧集链接。使用 guest-lena.webp、guest-theo.webp 和 guest-amara.webp。桌面端卡片排成一行；移动端堆叠，若仍可读则肖像以 40% 宽度置于文字旁，否则全宽。
-   动效：交错显现；剧集链接悬停时加下划线。
-3. **主持人简介** — 标题：'Your regular hosts'。展示 Mara Venn 和 Ivo Sen，使用 host-mara.webp 和 host-ivo.webp，以及首页中的相同传记。添加一条共享说明：'They record around one wooden table, with one rule: follow the interesting detail.' 当 HOST_NAMES 变化时，连贯地重写两个姓名和传记。
-   布局：一个墨色带，包含两个 6 列简介。每个简介左侧为 160px 方形肖像，右侧为羊皮纸色文字。移动端肖像堆叠在文字上方。
-   动效：仅标准显现。
-4. **嘉宾订阅条** — 标题：'Hear the next conversation.' 文案：'Follow [BRAND] for new episodes and notes from the studio.' 按钮：'Latest episode' 链接到 ./index.html，'Subscribe' 链接到 ./index.html#subscribe。
-   布局：简单的居中文本块，带两个内联按钮，移动端全宽堆叠。
-   动效：仅标准显现。
+### 嘉宾与主播档案（`guests.html`）
+1. **嘉宾名录导语** — 眉标：「嘉宾与主播」。H1：「好问题，需要慷慨分享的嘉宾。」说明：「设计师、研究者与细致观察者，为每一场对谈带来扎实的一手证据。」
+   布局：H1 占 8 列，说明文字以 52 字符行宽居其下方，底部留白 64px。移动端自然堆叠。
+   动效：标准入场动效。
+2. **重点嘉宾档案** — 创建三张带锚点的嘉宾卡片。顾岚（`id='lena'`），工业设计师：「顾岚长期研究那些让器物更易读懂的细微机械抉择。她近年的工作聚焦于无障碍把手、旋钮控件与紧固结构。」参与单集：EP 42 与 EP 37。周砚（`id='theo'`），公共空间研究者：「周砚记录街道如何无声地传递欢迎、警示与善意。他的田野笔记把常被忽略的城市基础设施写成关于共享生活的故事。」参与单集：EP 41 与 EP 36。苏晴（`id='amara'`），材料科学家：「苏晴探索材料表面如何回应风雨、磨损与触碰，并把实验室里的细节转化为所有造物者都能用上的实战经验。」参与单集：EP 40 与 EP 35。每期单集标题均链接至对应详情页 URL。
+   布局：三张等宽竖向卡片，配 3:4 肖像裁切，姓名与头衔居于简短简介上方，底部为紧凑的单集链接列表。分别使用 `guest-lena.webp`、`guest-theo.webp` 与 `guest-amara.webp`。桌面端单行并排；移动端在保证可读性时采用 40% 宽肖像与文字并排，否则全宽上下堆叠。
+   动效：交错入场；单集链接悬停时浮现下划线。
+3. **主播档案** — 标题：「你的常驻主播」。展示林晚与沈知行，配 `host-mara.webp` 与 `host-ivo.webp` 及首页一致的个人简介。补充一句共同注记：「两人围坐在一张木桌旁录音，只守一条规矩：追着有趣的细节一路问下去。」当 `HOST_NAMES` 变更时，同步连贯改写两位主播的姓名与简介。
+   布局：炭墨通栏区块内含两栏 6 列主播档案。每份档案左侧为 160px 正方形肖像，右侧为羊皮纸米色文字。移动端肖像堆叠于文字上方。
+   动效：仅使用标准入场动效。
+4. **嘉宾页订阅条** — 标题：「收听下一场对谈。」文案：「关注 [BRAND]，第一时间获取新单集与录音棚随笔。」按钮：「最新单集」（链接至 `./index.html`）与「订阅节目」（链接至 `./index.html#subscribe`）。
+   布局：简洁居中的文字区块配两个并排按钮，移动端全宽堆叠。
+   动效：仅使用标准入场动效。
 
-## 资源
+## 素材
+- 图片：下载 https://media.vibefather.ai/assets/9ae01d35-9734-4df7-8dc6-13aefcabdd03/studio-hero.webp 至 `public/images/studio-hero.webp`。Alt：「两位播客主播在温暖录音棚的木桌两侧对谈录音。」用作首页首屏视觉主图。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请在 `ASSETS.md` 中保留相同署名与来源 URL。
+- 图片：下载 https://media.vibefather.ai/assets/9ae01d35-9734-4df7-8dc6-13aefcabdd03/host-mara.webp 至 `public/images/host-mara.webp`。Alt：「身着铁锈红外套的播客主播坐在录音棚窗边。」用于 `index.html` 与 `guests.html` 的第一位主播。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请在 `ASSETS.md` 中保留相同署名与来源 URL。
+- 图片：下载 https://media.vibefather.ai/assets/9ae01d35-9734-4df7-8dc6-13aefcabdd03/host-ivo.webp 至 `public/images/host-ivo.webp`。Alt：「身着勃艮第棕红衬衫外套的播客主播立于奶油色录音棚墙前。」用于 `index.html` 与 `guests.html` 的第二位主播。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请在 `ASSETS.md` 中保留相同署名与来源 URL。
+- 图片：下载 https://media.vibefather.ai/assets/9ae01d35-9734-4df7-8dc6-13aefcabdd03/guest-lena.webp 至 `public/images/guest-lena.webp`。Alt：「沐浴在温暖侧向棚光中的工业设计师。」用于首页、单集页与嘉宾页中的顾岚。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请在 `ASSETS.md` 中保留相同署名与来源 URL。
+- 图片：下载 https://media.vibefather.ai/assets/9ae01d35-9734-4df7-8dc6-13aefcabdd03/guest-theo.webp 至 `public/images/guest-theo.webp`。Alt：「身着胡桃棕外套的公共空间研究者立于暖中性背景前。」用于首页、单集页与嘉宾页中的周砚。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请在 `ASSETS.md` 中保留相同署名与来源 URL。
+- 图片：下载 https://media.vibefather.ai/assets/9ae01d35-9734-4df7-8dc6-13aefcabdd03/guest-amara.webp 至 `public/images/guest-amara.webp`。Alt：「身着米白衬衫的材料科学家靠在陶土色录音棚墙旁。」用于首页、单集页与嘉宾页中的苏晴。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请在 `ASSETS.md` 中保留相同署名与来源 URL。
+- 图标：仅通过 `lucide-react` (ISC) 使用通用界面图标：`Play`、`Pause`、`Search`、`ArrowRight`、`SkipBack`、`SkipForward`、`Volume2`、`VolumeX`、`Copy`、`Check`、`Menu`、`X`、`Rss`、`Mail` 与 `ChevronDown`。使用 `currentColor` 渲染并配无障碍标签，不使用品牌图标。在 `ASSETS.md` 中注明该依赖包与许可协议。
+- 字体：安装并自托管 `@fontsource-variable/fraunces`、`@fontsource-variable/inter` 与 `@fontsource/ibm-plex-mono`（400 与 500），均为 OFL。从本地导入所需字重并在 `ASSETS.md` 中列出所有包名与许可；严禁使用 Google Fonts URL。
 
-- 图片：将 https://media.vibefather.ai/assets/9ae01d35-9734-4df7-8dc6-13aefcabdd03/studio-hero.webp 下载到 public/images/studio-hero.webp。Alt：'Two podcast hosts recording across a wooden table in a warm studio.' 用作 index-hero 的大图锚点。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；在 ASSETS.md 中记录相同的署名和来源 URL。
-- 图片：将 https://media.vibefather.ai/assets/9ae01d35-9734-4df7-8dc6-13aefcabdd03/host-mara.webp 下载到 public/images/host-mara.webp。Alt：'A podcast host in a rust jacket beside a studio window.' 用于 index.html 和 guests.html 上的第一位主持人。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；在 ASSETS.md 中记录相同的署名和来源 URL。
-- 图片：将 https://media.vibefather.ai/assets/9ae01d35-9734-4df7-8dc6-13aefcabdd03/host-ivo.webp 下载到 public/images/host-ivo.webp。Alt：'A podcast host in an oxblood overshirt against a cream studio wall.' 用于 index.html 和 guests.html 上的第二位主持人。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；在 ASSETS.md 中记录相同的署名和来源 URL。
-- 图片：将 https://media.vibefather.ai/assets/9ae01d35-9734-4df7-8dc6-13aefcabdd03/guest-lena.webp 下载到 public/images/guest-lena.webp。Alt：'An industrial designer seated in warm directional studio light.' 用于首页、单集页面和嘉宾目录中的 Lena Ort。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；在 ASSETS.md 中记录相同的署名和来源 URL。
-- 图片：将 https://media.vibefather.ai/assets/9ae01d35-9734-4df7-8dc6-13aefcabdd03/guest-theo.webp 下载到 public/images/guest-theo.webp。Alt：'A public-space researcher in a walnut-brown jacket against a warm neutral background.' 用于首页、单集页面和嘉宾目录中的 Theo Wren。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；在 ASSETS.md 中记录相同的署名和来源 URL。
-- 图片：将 https://media.vibefather.ai/assets/9ae01d35-9734-4df7-8dc6-13aefcabdd03/guest-amara.webp 下载到 public/images/guest-amara.webp。Alt：'A materials scientist in a cream shirt beside a terracotta studio wall.' 用于首页、单集页面和嘉宾目录中的 Amara Pell。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；在 ASSETS.md 中记录相同的署名和来源 URL。
-- 图标：仅对通用界面图标使用 lucide-react（ISC）：Play、Pause、Search、ArrowRight、SkipBack、SkipForward、Volume2、VolumeX、Copy、Check、Menu、X、Rss、Mail 和 ChevronDown。使用 currentColor 和可访问标签渲染；不要使用品牌图标。在 ASSETS.md 中记录该包和许可证。
-- 字体：安装并自托管 @fontsource-variable/fraunces、@fontsource-variable/inter 和 @fontsource/ibm-plex-mono（400 和 500），均为 OFL。在本地导入所需字重，并在 ASSETS.md 中列出每个包和许可证；不要使用 Google Fonts URL。
-
-## 不要做
-- 不要使用真实的播客名称、标志、封面图、宣传语、单集文案、嘉宾简介或可识别的人物；每一个节目、人物和故事都必须是虚构且原创的。
-- 不要使用第三方单集音频、音乐采样、语音或远程流。只打包原创生成的 WAV，绝不要自动播放它，并保持 24 秒预览标签真实准确。
-- 不要使用外部播客平台的标志，也不要让任何真实平台成为虚构节目身份的一部分；只使用通用的 RSS、电子邮件和复制链接订阅操作。
-- 不要在成品网站中热链任何资源，不要使用占位图服务，也不要添加 Unsplash、Pexels、Pixabay、Google Images、CC BY-NC 或 CC BY-SA 素材。将提供的六张生成图片保留在本地，并在 ASSETS.md 中保留其署名信息。
-- 不要添加其他人物、肖像、品牌标记、吉祥物、动漫或游戏角色，或标志性插画。单集封面必须是原创的代码绘制 SVG，图标必须是通用的 Lucide 符号。
-- 不要加载商业字体、fonts.googleapis.com、fonts.gstatic.com、Adobe Fonts、CDN 脚本、CDN 样式表、分析工具或任何第三方 API。每个字体、图标、图片、脚本和音频文件都必须自托管。
-- 不要使用 Aceternity UI 源码、Tailwind Plus 或 Tailwind UI 源码、购买的模板、没有允许许可证的包，或受限的组件源码。
-- 不要添加后端、服务器代码、API 路由、数据库、身份验证、外部表单提交或真实电子邮件收集。搜索、筛选、播放器状态、章节选择、复制反馈和已披露的电子邮件演示必须完全在浏览器中运行。
-- 不要使用裸目录内部链接或需要重写的客户端路由。只链接到 ./index.html、./episodes.html、./episode.html?slug=...、./guests.html 和文件锚点；没有有效 slug 的 episode.html 必须显示 EP42。
-- 不要发布 source map、dist/ 中的源文件、超过 20 MB 总限制的资源、控制台错误、水平页面溢出或无法访问的未标注控件。在 1440×900 和 390×844 下验证。
-- 不要自动播放媒体、滚动劫持，或忽略 prefers-reduced-motion。在禁用动效时，保持键盘操作、可见焦点状态、可读对比度和功能控件可用。
-- 不要添加 SEO 描述、Open Graph 标签、JSON-LD、站点地图、堆砌关键词的标题，或将日期作为装饰性元数据；一个普通的 [BRAND] 标题和 favicon 就足够了。
-- 当变量变化时，不要保留默认名称、单集主题、节目笔记、替代文本或 feed 文案不变；所有依赖内容都必须从 src/content.ts 重写，并且 feed 必须匹配。
+## 禁忌事项
+- 严禁使用真实播客名称、标志、封面图、口号、节目文案、嘉宾简介或可辨认的真实人物；所有节目、人物与故事均须为虚构原创。
+- 严禁使用第三方单集音频、音乐采样、人声或远程音频流。仅打包内置原创生成的 WAV 文件，绝不自动播放，并如实保留「24 秒试听」标注。
+- 严禁使用外部播客平台 Logo 或将任何真实平台融入虚构节目品牌；仅提供通用的 RSS、邮件更新与复制链接订阅操作。
+- 严禁在成品站中外链任何素材、使用占位图服务，或引入 Unsplash、Pexels、Pixabay、Google Images、CC BY-NC 或 CC BY-SA 素材。将六张指定生成图片保存在本地，并在 `ASSETS.md` 中保留完整署名。
+- 严禁额外添加其他人物、人像、品牌标志、吉祥物、动漫或游戏角色或标志性插画。单集封面必须是原创代码绘制的 SVG，图标必须是通用 Lucide 符号。
+- 严禁加载商业字体、`fonts.googleapis.com`、`fonts.gstatic.com`、Adobe Fonts、CDN 脚本、CDN 样式表、统计分析或任何第三方 API。所有字体、图标、图片、脚本和音频均须自托管。
+- 严禁使用 Aceternity UI 源码、Tailwind Plus 或 Tailwind UI 源码、购买的商业模板、许可不合规的依赖包或受限组件源码。
+- 严禁添加后端、服务端代码、API 路由、数据库、身份认证、外部表单提交或真实邮件采集。搜索、筛选、播放状态、章节切换、复制反馈与声明为本地演示的邮箱表单均须完全在浏览器端运行。
+- 严禁使用裸目录内部链接或依赖服务端重写的客户端路由。仅链接至 `./index.html`、`./episodes.html`、`./episode.html?slug=...`、`./guests.html` 及文件锚点；`episode.html` 缺少有效 `slug` 时必须默认展示 EP42。
+- 严禁在 `dist/` 中输出 source map、包含源码文件、超出 20 MB 总大小限制、出现控制台报错、横向溢出或缺少无障碍标签的控件。须在 1440×900 与 390×844 下完成验证。
+- 严禁自动播放媒体、劫持滚动或忽视 `prefers-reduced-motion`。在关闭动效时依然保持完整键盘操作、可见焦点、清晰对比度与正常控件功能。
+- 严禁添加 SEO 描述、Open Graph 标签、JSON-LD、sitemap、堆砌关键词的标题或装饰性日期元数据；简洁的 [BRAND] 页面标题与站点图标即已足够。
+- 变量值变更时严禁遗留默认人名、单集主题、节目笔记、`alt` 文本或 RSS 内容；所有依赖内容均须从 `src/content.ts` 同步改写，且 `feed.xml` 必须保持一致。
 
 ---
-— Prompt by VibeFather · https://vibefather.ai/t/podcast-show-website · CC BY-NC 4.0 (non-commercial; commercial use needs a VibeFather Pro license) · Request removal: https://vibefather.ai/takedown
+— Prompt by VibeFather · https://vibefather.ai/t/podcast-show-website · CC BY-NC 4.0（非商业用途；商业用途需 VibeFather Pro 许可）· 申请移除：https://vibefather.ai/takedown

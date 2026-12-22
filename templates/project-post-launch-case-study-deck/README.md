@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/project-post-launch-case-study-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/project-post-launch-case-study-deck/5cc34da3-8642-424f-a8b5-0dbc8c82dda2/webp.fbd998c2f7.webp" width="100%" alt="Project Post Launch Case Study Deck — Interactive Project Post-Launch Case Study Deck built by MiniMax M4"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/project-post-launch-case-study-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/project-post-launch-case-study-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 An 11-slide Swiss-grid project wrap-up, impact review, and promotion case-study presentation deck in alabaster canvas, graphite ink, electric indigo, outcome emerald, and trade-off amber. Features Target vs Actual KPI scoreboard, interactive milestone & trade-off timeline, clickable architecture diagram, SVG cohort charts, full keyboard/G/N/F controls, and 1-slide-per-page PDF export.
 

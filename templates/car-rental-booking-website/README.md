@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/car-rental-booking-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/car-rental-booking-website/afd8e368-7857-4997-99ee-6504208f64e7/webp.9c66ee8505.webp" width="100%" alt="Car Rental Booking Website — Interactive Car Rental Booking Flow built by Gemini 4 Neon, Kimi K3.1 Pro and DeepSeek V4.1 Flash"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/car-rental-booking-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/car-rental-booking-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 Car Rental Booking Website is a complete, client-side rental experience for an invented mobility brand. It is designed for rental operators, travel startups, and small businesses that need more than a fleet brochure: visitors can search by location and dates, compare suitable vehicles, configure a rental, and finish a clearly labeled mock reservation.
 

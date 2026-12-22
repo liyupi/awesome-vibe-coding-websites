@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/christmas-year-in-review-deck-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/christmas-year-in-review-deck-studio/0e8579f8-6d19-4b86-9039-fd7a29a7b247/webp.4576b1f4cf.webp" width="100%" alt="Christmas Year-in-Review Deck Studio — Interactive Holiday Year-in-Review &amp; Gratitude Presentation Deck built by GPT-6.3 Astra and MiniMax M4"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/christmas-year-in-review-deck-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/christmas-year-in-review-deck-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 Share your team or brand's annual milestones in an unforgettable 10-slide interactive Christmas Year-in-Review presentation deck. Crafted with editorial layouts, animated KPI counters, a seasonal milestone timeline, radial impact charts, and a clickable Team Gratitude Gift Wall where visitors unwrap personal thank-you notes beneath gentle ambient snowfall. Switch among four holiday presentation themes, edit organization metrics and messages live, present with a built-in laser pointer mode, send an interactive #gift= deck link, or export 2x slide PNGs and an animated highlight reel.
 

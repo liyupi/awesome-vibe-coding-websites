@@ -1,110 +1,111 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
 # 主题公园网站
 
-完全按照下面的描述构建这个网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
+请严格按照以下说明构建此网站。仅将 [VARIABLES] 替换为你自己的内容，其余部分保持不变。
 
 ## 简介
-一个完全用代码绘制的单页主题公园网站：糖果色系品牌识别，一张插画风格的 SVG 公园地图作为主视觉锚点，包含分区、扁平矢量地标和可筛选的游乐设施圆点，配套的游乐设施列表，厚实醒目的门票与通行证对比（带演示按钮），一条示例的营业时间与演出信息条，以及一个本地保存的“规划你的一天”清单，附带可重新排序的行程安排。
+一个完全由代码绘制的单页主题公园网站：采用糖果色系视觉体系，以一张带有分区、扁平矢量地标和可筛选游乐设施圆点的手绘风 SVG 园区地图作为首屏视觉锚点，并配有联动游乐设施列表、带演示按钮的圆润门票与通票对比卡片、示例营业时间与演出条，以及支持本地保存和自由调整顺序的「规划行程」清单。
 
-- 受众：主题公园、水上乐园、家庭游乐景点和探险场馆，以及正在制作其夏季页面的工作室。
-- 目标：让一个家庭从“哇，快看”走到规划好的一天：玩转地图、按孩子的身高筛选游乐设施、挑选门票，并带着一份已保存的行程离开——所有这些都如实标注为示例数据，且未接入任何票务系统。
-- 语气：欢乐向前、带点甜腻，但绝不喧闹——允许双关，感叹号要节制；颜色在呐喊，文案则可以保持友好。
+- 目标受众：主题公园、水上乐园、亲子景点与探险乐园，以及负责搭建其夏季专题页的设计开发工作室。
+- 核心目标：带家庭游客从「哇，好有趣」顺利过渡到完整的一日游玩计划：把玩交互地图、按孩子身高筛选项目、挑选合适门票，最终带着保存好的行程单离开——且所有内容均坦诚标注为示例数据，不接入真实票务系统。
+- 语气风格：欢快灵动、带一点甜美感，但绝不吵闹浮夸——允许轻松双关，克制使用感叹号；让高饱和色彩负责热闹，文案则保持亲切友好。
 
 ## 技术栈
 - 框架：Vite 5 + React 18 + TypeScript
 - 样式：Tailwind CSS 3.4
-- 库：tailwindcss（MIT）、motion（MIT）、lucide-react（ISC）、@fontsource/fredoka（OFL）、@fontsource/dm-sans（OFL）
-- 构建：`npm run build` → `dist/` 中的静态文件。无后端、无服务器代码、无外部 API。
-- 设置：
-  - 使用 npm create vite@latest theme-park-website -- --template react-ts 搭建脚手架；将 tailwindcss@3.4、postcss 和 autoprefixer 添加为开发依赖；将 motion、lucide-react、@fontsource/fredoka 和 @fontsource/dm-sans 添加为依赖。
-  - vite.config.ts：base './'，build.sourcemap false，构建输出 dist/。
-  - tailwind.config.js：扩展颜色 cream #FFF8F0、bubblegum #FF7DA5、sky #79C7F2、lemon #FFD23F、mint #7BD9B0、grape #4A3560、lilac #8E7AAE、snow #FFFFFF；fontFamily display 'Fredoka' 和 sans 'DM Sans'；radius：chunky 默认值（chip 14px、card 24px、blob 32px）。
-  - postcss.config.js：tailwindcss + autoprefixer。
-  - src/components/ParkMap.tsx：插画地图放在一个 SVG 中，viewBox 0 0 900 560 —— 四个区域色块为圆角有机多边形，采用平涂填充（Candy Canyon 用 bubblegum、Sky Harbor 用 sky、Lemon Grove 用 lemon、Mint Meadow 用 mint），底部有一条 lilac 入口条带，带两条连接各区域的路径线，Sky Harbor 中有一个小湖形状，树点（12px 的 mint/grape 圆形，位于固定位置），扁平矢量地标（Sky Harbor 中一个带 8 根辐条的摩天轮圆形，Candy Canyon 中一条单环过山车路径，Mint Meadow 中一个带三角屋顶的旋转木马圆形），以及十四个游乐设施点（12px 白色描边圆形，使用其区域颜色，位置固定，来自 content.ts）；圆点在加载时交错弹出；filter 属性（thrill | height）将不匹配的圆点以灰度调暗至 15%（250ms）；点击圆点打开弹出卡片；键盘焦点以按钮形式在圆点间移动。
-  - src/components/RideIcon.tsx：六个小型扁平矢量游乐设施图标，用 SVG 绘制（过山车环、旋转器、跳楼机、激流冲溅、旋转木马、摩天轮）—— 简单几何形状，区域配色，28px，除 grape 2px 外无轮廓。
-  - src/components/Confetti.tsx：一次性爆发六个小糖果形状（圆形、三角形、方形，使用四种区域颜色），从触发点上升 40px 并在 600ms 内淡出，aria-hidden，在 prefers-reduced-motion 下禁用。
-  - src/hooks/useDayPlan.ts：规划你的一天状态 —— 一个有序的游乐设施/演出 id 数组，持久化到 localStorage 键 'dayPlan'；暴露 add/remove/moveUp/moveDown/clear；添加时触发一次 Confetti 爆发。
-  - src/lib/motion.ts：弹性变体 —— popIn（scale 0.6→1，spring stiffness 260 damping 18）、reveal（opacity 0→1，y 22→0，500ms ease-out，70ms stagger，whileInView once）—— 配合 useReducedMotion 回退到普通 200ms 淡入淡出，且无 confetti 或弹簧。
-  - 将所有面向用户的字符串和数据集（公园、城镇、票价、游乐设施数量、区域、rides 数组 {id, name, zone, thrill 'mild'|'wild'|'max', height 'any'|'102'|'122', icon, blurb, mapAt{x,y}}、shows、hours、tickets）保留在 src/content.ts 中；各区块从中读取，以便在一处替换值。
-  - index.html：<title>[BRAND] — [CITY]'s Theme Park</title> 加上一个代码绘制的 favicon.svg（cream 背景上的 bubblegum 气球圆形）；无其他 meta 工作。
+- 依赖库：tailwindcss (MIT)、motion (MIT)、lucide-react (ISC)、@fontsource/fredoka (OFL)、@fontsource/dm-sans (OFL)
+- 构建：`npm run build` → 输出静态文件至 `dist/`。无后端、无服务端代码、无外部 API。
+- 项目配置：
+  - 使用 `npm create vite@latest theme-park-website -- --template react-ts` 初始化项目；将 `tailwindcss@3.4`、`postcss`、`autoprefixer` 安装为开发依赖；将 `motion`、`lucide-react`、`@fontsource/fredoka` 与 `@fontsource/dm-sans` 安装为运行依赖。
+  - `vite.config.ts`：`base: './'`，`build.sourcemap: false`，构建输出目录 `dist/`。
+  - `tailwind.config.js`：扩展色板 `cream` `#FFF8F0`、`bubblegum` `#FF7DA5`、`sky` `#79C7F2`、`lemon` `#FFD23F`、`mint` `#7BD9B0`、`grape` `#4A3560`、`lilac` `#8E7AAE`、`snow` `#FFFFFF`；扩展字体 `fontFamily.display` 为 `'Fredoka'`、`fontFamily.sans` 为 `'DM Sans'`；圆角采用饱满圆润默认值（`chip` 14px、`card` 24px、`blob` 32px）。
+  - `postcss.config.js`：配置 `tailwindcss` + `autoprefixer`。
+  - `src/components/ParkMap.tsx`：将整张插画园区地图绘制在单个 SVG 中（`viewBox="0 0 900 560"`）——四个分区色块采用圆润有机多边形平涂填充（糖果峡谷使用 `bubblegum`、晴空海港使用 `sky`、柠檬果园使用 `lemon`、薄荷草甸使用 `mint`），底部设置一条 `lilac` 入口带并以两条路径线串联各分区，晴空海港内绘制一小片湖泊形状，固定位置点缀树林圆点（12px `mint`/`grape` 实心圆），配合扁平矢量地标（晴空海港中带 8 根辐条的圆环摩天轮、糖果峡谷中单线条双环过山车路径、薄荷草甸中圆形配三角顶的旋转木马），以及 14 个游乐设施圆点（12px 白色描边圆点，按所属分区配色，坐标固定取自 `content.ts`）；页面加载时圆点交错弹出；支持 `filter` 属性（`thrill` | `height`），未匹配圆点在 250ms 内淡化至 15% 不透明度并转为灰度；点击圆点弹出悬浮信息卡片；圆点作为按钮支持键盘焦点依次切换。
+  - `src/components/RideIcon.tsx`：六个小巧的扁平矢量游乐项目图标，用 SVG 绘制（过山车回环、旋转飞椅、跳楼机、激流勇进水花、旋转木马、摩天轮）——几何造型简洁、按所属分区着色、尺寸 28px、除 2px `grape` 描边外无多余线条。
+  - `src/components/Confetti.tsx`：一次性彩屑特效，从触发点升起六个小型糖果几何图形（四个分区色的圆形、三角形、方形），在 600ms 内向上飘升 40px 并淡出，设置 `aria-hidden`，在 `prefers-reduced-motion` 下禁用。
+  - `src/hooks/useDayPlan.ts`：「规划行程」状态管理——有序存储游乐设施/演出 ID 数组并持久化至 `localStorage` 键 `'dayPlan'`；对外提供 `add`/`remove`/`moveUp`/`moveDown`/`clear` 方法；每次添加触发一次 `Confetti` 彩屑。
+  - `src/lib/motion.ts`：弹性动效变体——`popIn`（`scale` 0.6→1，弹簧刚度 260、阻尼 18）、`reveal`（`opacity` 0→1、`y` 22→0，500ms ease-out，70ms 交错，`whileInView` 仅触发一次）——并通过 `useReducedMotion` 在减弱动态效果时降级为纯粹的 200ms 淡入且关闭彩屑与弹性动画。
+  - 将全部用户可见文案与数据集（乐园名、城镇名、门票价格、游乐项目数量、分区、游乐设施数组 `{id, name, zone, thrill 'mild'|'wild'|'max', height 'any'|'102'|'122', icon, blurb, mapAt{x,y}}`、演出、营业时间、票种）集中存放于 `src/content.ts`，各区块统一读取，便于一处替换。
+  - `index.html`：`<title>[BRAND] — [CITY]主题乐园</title>`，搭配代码绘制的 `favicon.svg`（奶油色底上的泡泡糖粉气球圆点）；无需其他额外 meta 配置。
 
 ## 变量
-- [BRAND] — 公园名称（默认：“Jubilee Junction”）。为字标、主视觉标题、页面标题和页脚虚构的公园名称。
-- [CITY] — 城镇（默认：“Fernhollow”）。公园所在的虚构城镇——主视觉副标题行、地址和页脚。
-- [TICKET_DAY] — 日票价格（默认：“$58”）。门票对比中的日票价格，以及页头 CTA 的预期。
-- [RIDES] — 游乐设施数量（默认：“24”）。主视觉统计行中的示例游乐设施总数（'[RIDES] rides, four zones — sample'）；地图上展示了其中十四个。
-- [CREDIT] — 在页脚保留一个小型“Template by VibeFather”链接，指向 https://vibefather.ai/t/theme-park-website（默认：是；删除此行即可移除）
+- [BRAND] — 乐园名称（默认：「欢禧乐园」）。用于文字标识、首屏主标题、页面标题与页脚的虚构乐园名称。
+- [CITY] — 所在城镇（默认：「蕨谷镇」）。乐园所在的虚构城镇——用于首屏副文案、地址与页脚。
+- [TICKET_DAY] — 单日通票价格（默认：「¥298」）。用于门票对比卡片及顶部导航 CTA 对应的单日票参考价。
+- [RIDES] — 游乐设施总数（默认：「24」）。用于首屏数据标签中的示例总数（「[RIDES] 项游乐设施 · 四大主题分区——示例」）；地图上展示其中 14 项。
+- [CREDIT] — 在页脚保留一行小号「Template by VibeFather」链接并指向 https://vibefather.ai/t/theme-park-website（默认：yes；删除此行即可移除）
 
-Pages & Sections 下的文案是按默认值编写的。如果你的值不同，请为它们重写每一个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块作为键，以便之后无需改动组件即可替换内容。
+下方「页面与区块」中的文案均基于默认值编写。如果你的变量值不同，请按相同的长度、语气和结构重写每一条标题、段落、标签与画面描述；布局、配色、字体与动效保持如下规范不变。
+请将所有文案、图片路径与链接集中存放在单一内容文件中（例如 `src/content.ts`），按区块键值组织，便于后续替换内容而无需修改组件代码。
 
-## 设计
-### 颜色
-- 奶油色（Cream）`#FFF8F0` — 全站页面底色 — 温暖的糖果店奶油色。
-- 泡泡糖粉（Bubblegum）`#FF7DA5` — 区域 1（Candy Canyon）及主强调色：CTA、激活态标签、被标记的票券。
-- 天空蓝（Sky）`#79C7F2` — 区域 2（Sky Harbor）；次级标签和信息底色。
-- 柠檬黄（Lemon）`#FFD23F` — 区域 3（Lemon Grove）；高亮标签、营业时间条上的太阳图标。
-- 薄荷绿（Mint）`#7BD9B0` — 区域 4（Mint Meadow）；成功状态、已加入计划的勾选标记。
-- 葡萄墨色（Grape ink）`#4A3560` — 正文文字及所有 SVG 描边 — 深葡萄色，绝不用黑色。
-- 丁香紫（Lilac）`#8E7AAE` — 次级文字、地图入口条、元信息行。
-- 雪白（Snow）`#FFFFFF` — 卡片、面板、游乐设施圆点描边 — 在奶油色底上呈现清爽的白色。
+## 设计规范
+### 色彩
+- 奶油白 `#FFF8F0` — 全站页面底色——温暖的糖果屋奶油质感。
+- 泡泡糖粉 `#FF7DA5` — 分区 1（糖果峡谷）及主强调色：核心 CTA 按钮、激活态筛选标签、主推票种。
+- 晴空蓝 `#79C7F2` — 分区 2（晴空海港）；次级筛选标签与信息提示色。
+- 柠檬黄 `#FFD23F` — 分区 3（柠檬果园）；高亮标签、营业时间条的太阳图标。
+- 薄荷绿 `#7BD9B0` — 分区 4（薄荷草甸）；成功状态、「已加入行程」勾选标识。
+- 葡萄深紫 `#4A3560` — 主文字色及全部 SVG 描边色——深葡萄紫，绝不使用纯黑。
+- 丁香紫 `#8E7AAE` — 辅助文字、地图入口带、元信息说明文案。
+- 纯雪白 `#FFFFFF` — 卡片、面板、游乐设施圆点描边——与奶油底色形成明快反差。
 
-### 字体排印
-- 展示字体 — 园区名称、标题、区域名称、票价（粗圆体）：Fredoka（OFL），字重 500/600/700
-- 正文字体 — 正文、标签、游乐设施简介、清单（标签大写、字距 0.08em）：DM Sans（OFL），字重 400/500/700
+### 字体排版
+- 展示字体 — 乐园名、主副标题、分区名称、门票价格（圆润饱满）：Fredoka (OFL)，字重 500/600/700
+- 正文字体 — 正文、筛选标签、项目简介、行程清单（标签大写并设字距 0.08em）：DM Sans (OFL)，字重 400/500/700
 
 ### 布局与动效
-- 间距：活泼且宽松：区块桌面端 py-24（96px）/ 移动端 py-16；内容 max-w-6xl px-6/px-10；厚实卡片内边距 24px、间距宽裕的 24px；地图面板占满内容宽度，四周留 32px 空白。
-- 圆角：处处厚实圆润：卡片和地图面板 24px，标签和输入框 14px，按钮 999px 胶囊形，区域形状 32px 不规则圆角；没有任何直角。
-- 动效：地图圆点加载时弹出（scale 0.6→1，弹簧 stiffness 260 damping 18，错峰 40ms）— 仿佛园区正在点亮灯光。
-- 动效：筛选：不匹配的圆点和游乐设施卡片变暗至 15% 并灰度化（250ms）；匹配项弹跳一次（scale 1→1.04→1）；等宽风格说明文字中的计数即时更新。
-- 动效：游乐设施弹出层：卡片从其圆点处弹出（scale 0.8→1 弹簧），点击外部、按 Escape 或点其 X 关闭。
-- 动效：加入计划：清单行弹出，伴随六种形状的 Confetti 爆发（600ms，每次添加触发一次）；上移/下移以 200ms 滑动行。
-- 动效：入场揭示：区块和卡片上升（y 22→0，500ms ease-out），通过 Motion 的 whileInView 以 70ms 错峰，仅一次；票券卡片落地时带轻微过冲。
-- 动效：prefers-reduced-motion：无弹出、弹簧或 Confetti；圆点和卡片静止渲染；筛选即时切换；所有入场揭示变为 200ms 透明度淡入。
-- 图像：零摄影 — 整个园区由扁平矢量代码绘制：糖果色区域色块、几何地标（摩天轮、环形过山车、旋转木马）、无面孔的简单树木和人群圆点、微型游乐设施图标以及 Confetti 形状。所有元素共享同一种扁平插画语言：2px 葡萄色描边、纯色填充、无渐变、无纹理、无带面孔的角色或吉祥物。
+- 间距：轻快舒展：桌面端区块上下内边距 `py-24`（96px）/ 移动端 `py-16`；内容容器 `max-w-6xl` 搭配 `px-6`/`px-10`；圆润卡片内边距 24px，间距 24px；地图面板占满内容区宽度并保留 32px 呼吸留白。
+- 圆角：全站圆润饱满：卡片与地图面板 24px，标签与输入框 14px，按钮 999px 全胶囊形，分区有机色块 32px；杜绝尖锐直角。
+- 动效：地图圆点在页面加载时交错弹出（`scale` 0.6→1，弹簧刚度 260、阻尼 18，间隔 40ms）——宛如园区逐一亮灯。
+- 动效：筛选交互：未匹配的地图圆点与项目卡片在 250ms 内淡化至 15% 并转为灰度；匹配项轻弹一次（`scale` 1→1.04→1）；等宽风格说明栏中的计数即时更新。
+- 动效：项目详情弹层：卡片从对应圆点处弹出（`scale` 0.8→1 弹簧动效），点击外部区域、按 Escape 键或点击关闭按钮 X 即可收起。
+- 动效：加入行程：清单新增行弹性弹出并伴随六颗图形的 `Confetti` 彩屑绽放（600ms，每次添加触发一次）；上移/下移操作以 200ms 顺滑换位。
+- 动效：滚动显现：区块与卡片通过 Motion `whileInView` 仅触发一次上浮显现（`y` 22→0，500ms ease-out，70ms 交错）；门票卡片落位时带有轻微回弹过冲。
+- 动效：`prefers-reduced-motion`：关闭所有弹出、弹簧与彩屑动画；圆点与卡片直接静止呈现；筛选即时切换；所有滚动显现降级为 200ms 透明度淡入。
+- 图像视觉：零实拍照片——整座园区全部采用扁平矢量代码绘制：糖果色分区色块、几何地标（摩天轮、双环过山车、旋转木马）、无五官的树林与人群圆点、小巧游乐项目图标以及彩屑图形。全站统一采用同一套扁平插画语言：2px 葡萄深紫描边、纯色平涂、无渐变、无纹理、无带五官的人物或吉祥物。
 
 ## 页面与区块
-### [BRAND] — [CITY] 主题公园（`index.html`）
-1. **页眉（Header）** — 固定顶栏，64px，奶油色底、94% 不透明度，带柔和阴影。左侧：[BRAND] 字标，Fredoka 700 20px，葡萄紫（grape）。右侧（桌面端）：锚点链接 'Map'、'Rides'、'Tickets'、'Shows'、'Plan'，DM Sans 700 14px 葡萄紫 → 悬停时变为泡泡糖粉（bubblegum）；随后是泡泡糖粉胶囊按钮 'Get tickets'（雪白文字）→ #tickets。移动端：字标 + 胶囊按钮 + lucide 菜单/x 切换按钮，点击展开雪白面板，五个链接纵向堆叠。
-   布局：position fixed，z-40。
-   动效：移动端面板弹跳下落 300ms；链接悬停 150ms；胶囊按钮按下时压缩至 0.96。
-2. **主视觉 — 插画地图** — 地图上方左侧区块：标签 DM Sans 700 12px 大写、字距 0.12em、泡泡糖粉：'[RIDES] RIDES · FOUR ZONES · [CITY]'；标题 Fredoka 700 clamp(2.75rem, 6vw, 4.75rem) 葡萄紫：'Pick your thrill.'；副标题 DM Sans 400 17px 淡紫（lilac）、max-w 42ch：'Tap a dot, check the height, build your day. [BRAND] is a demo park — every number on this page is sample copy.' 行动按钮：'Plan your day'（泡泡糖粉胶囊）→ #plan；'See tickets'（葡萄紫描边）→ #tickets。然后是 ParkMap 面板（雪白底、24px 圆角、葡萄紫 2px 边框）：四个区域色块，名称以 Fredoka 600 16px 葡萄紫置于色块上，另有地标、游乐设施圆点，以及停靠在面板底部的浮动筛选栏（雪白胶囊行）：THRILL [All / Mild / Wild / Max] × HEIGHT [All / Any height / 102 cm+ / 122 cm+]。点击圆点打开设施弹出层：名称 Fredoka 600 18px 葡萄紫、区域标签、刺激度计量（三个实心/空心葡萄紫圆点）、身高标签、简介行，以及 'Add to my day +'（薄荷绿胶囊）——点击后加入清单并触发彩纸效果。
-   布局：min-h auto：文字区块限制在 max-w-2xl，位于地图上方；地图面板占满内容宽度（宽高比约 16:10），筛选栏位于其底边内侧；移动端：地图在面板内以 4:3 横向滚动，筛选栏随后堆叠到下方。
-   动效：圆点加载时错峰弹出；筛选时非匹配圆点变暗（250ms），匹配圆点弹跳一次；弹出层从圆点处弹出；减少动态效果：圆点静止，筛选即时生效。
-3. **设施列表** — id=rides。标签 'ALL RIDES' 泡泡糖粉；标题 Fredoka：'Nine of [RIDES], filtered.' 此处镜像同样的 THRILL/HEIGHT 筛选器（与地图共享状态）。设施卡片（雪白、24px 圆角、葡萄紫 2px 边框）排成 3 列网格：区域配色的 RideIcon、名称 Fredoka 600 18px 葡萄紫、简介 DM Sans 14px 淡紫、区域标签、刺激度计量（三个圆点）和身高标签，以及 'Add to my day +'（薄荷绿胶囊，添加后变为薄荷绿对勾 'In your day'）。设施：'Gumdrop Coaster' — Candy Canyon — mild, any height — 'First loops, gentle speed, endless grins.' / 'Taffy Twister' — Candy Canyon — wild, 102 cm+ — 'Spins until the horizon disagrees.' / 'Sky Diver' — Sky Harbor — max, 122 cm+ — 'Straight down, politely.' / 'Cloud Carousel' — Sky Harbor — mild, any height — 'Bobbing seahorses, vintage paint.' / 'Big Wheel' — Sky Harbor — mild, any height — 'The view, at a civilized speed.' / 'Lemon Drop Tower' — Lemon Grove — wild, 122 cm+ — 'Up slowly, down immediately.' / 'Citrus Splash' — Lemon Grove — wild, 102 cm+ — 'The flume with the famous final wave.' / 'Mint Express' — Mint Meadow — mild, any height — 'A family coaster through the mint beds.' / 'Meadow Racers' — Mint Meadow — wild, 102 cm+ — 'Head-to-head karts, one winner's photo.' 说明文字：'HEIGHTS AND THRILL LEVELS ARE SAMPLE DATA.'
-   布局：3 列网格（平板 2 列、移动端 1 列），间距 24px；标签在卡片内换行。
-   动效：筛选时匹配卡片弹跳一次、非匹配变暗（250ms）；卡片错峰 70ms 显现；添加时弹出薄荷绿对勾并触发彩纸；减少动态效果：筛选即时生效，仅用淡入淡出。
-4. **门票** — id=tickets。标签 'TICKETS' 泡泡糖粉；标题：'Pick your wristband.' 三张厚实卡片（雪白、24px 圆角、葡萄紫 2px 边框）：'DAY PASS' — '[TICKET_DAY]' Fredoka 700 44px 葡萄紫 — 行首带 lucide 对勾（薄荷绿）：'All [RIDES] rides' / 'Both daily shows' / 'Free parking after noon'。'SEASON PASS' — '$149' — 带泡泡糖粉缎带 'PICKED FOR SUMMER' 和泡泡糖粉边框：'Every open day' / 'Bring-a-friend mornings' / '10% off snacks'。'FAMILY FOUR' — '$199' — 'Two grown-ups, two kids' / 'All rides and shows' / 'One souvenir photo'。每张卡片的 'Buy — demo' 按钮（葡萄紫胶囊）会显示共享的行内提示（300ms）：'Demo button — no ticketing is connected; nothing is charged.' 说明文字：'PRICES ARE SAMPLE DATA.'
-   布局：3 列网格（移动端堆叠），间距 24px；季卡在桌面端上浮 8px；缎带横跨其顶部边框。
-   动效：卡片显现时带轻微过冲落地；缎带摆动一次（±3°，500ms）；演示提示淡入并保持。
-5. **营业时间与演出** — id=shows。柠檬色调条带：'TODAY'S HOURS' 为 DM Sans 700 12px、字距加宽、葡萄紫，'10:00 — 20:00' 为 Fredoka 700 32px 葡萄紫，以及淡紫示例说明 'SAMPLE HOURS — NO REAL CLOCK.' 然后是三行演出（雪白卡片、24px 圆角）：'Parade of Sprinkles' — '13:00 & 17:00 · Main Street' — 'Floats, brass, one very slow tortoise.' / 'Harbor Stunt Dive' — '14:30 · Sky Harbor stage' — 'Kites, trampolines, a suspicious amount of confetti.' / 'Lantern Glow' — '19:30 · Mint Meadow' — 'A quiet end; bring the sleepy ones.' 每行演出都带一个 'Add to my day +' 薄荷绿胶囊，接入同一清单。
-   布局：营业时间条带占满宽度，带柠檬色太阳图标（手绘 SVG）；演出行排成 3 列网格（移动端堆叠）。
-   动效：条带淡入上移；演出卡片错峰 70ms 显现；太阳图标显现时旋转 360° 一次（800ms）；减少动态效果：不旋转。
-6. **规划你的一天** — id=plan。标签 'PLAN YOUR DAY' 泡泡糖粉；标题：'Your day, in order.' 引言 DM Sans 16px 淡紫：'Tap rides and shows anywhere on this page — they land here, saved on this device.' 行程面板（雪白、24px 圆角、葡萄紫 2px 边框）：有序行，带编号泡泡糖粉徽章、名称 Fredoka 600 16px 葡萄紫、其区域标签，以及控件（lucide arrow-up、arrow-down、x，均 ≥ 44px）；空状态：一张薄荷绿虚线描边卡片，写着 'Nothing yet — go tap something fun on the map.' 按钮：'Clear the day'（葡萄紫描边）和摘要行 '6 stops · 3 rides · 2 shows · 1 parade'（实时更新）。说明 DM Sans 13px 淡紫：'Saved on this device only — this demo sends nothing.'
-   布局：面板 max-w-3xl mx-auto；行高 64px，间距 12px；控件右对齐；移动端保持相同顺序。
-   动效：新行弹入（弹簧效果），彩纸在面板右上角爆发；上移/下移滑动行 200ms；清空时行淡出 200ms；减少动态效果：仅淡入淡出，无彩纸。
-7. **页脚** — 奶油色底，顶部葡萄紫 2px 边框（页面上唯一一条强分隔线）。左侧：[BRAND] 字标和一行 DM Sans 13px 淡紫：'1 Confetti Way, [CITY] — an invented park; rides, heights, hours and prices on this page are sample copy.' 右侧：锚点链接 'Map · Rides · Tickets · Shows · Plan'，葡萄紫；可选 [CREDIT] 链接。无日期，无社交行。
-   布局：py-12，max-w-6xl，flex 行，移动端换行为列。
+### [BRAND] — [CITY]主题乐园 (`index.html`)
+1. **顶部导航栏** — 固定顶栏，高 64px，94% 不透明度的奶油白底色配柔和阴影。左侧：Fredoka 700 20px 葡萄深紫的 `[BRAND]` 文字标识。右侧（桌面端）：DM Sans 700 14px 葡萄深紫锚点链接「地图」「游乐项目」「门票」「演出」「行程」，悬停切换为泡泡糖粉；末尾是泡泡糖粉胶囊按钮「立即购票」（纯雪白文字）→ `#tickets`。移动端：保留文字标识 + 购票胶囊按钮 + lucide `menu`/`x` 切换按钮，点击展开纯雪白面板纵向排列五个导航链接。
+   布局：`position: fixed`，`z-40`。
+   动效：移动端面板 300ms 弹性下滑展开；链接悬停 150ms 过渡；胶囊按钮按下时轻微压缩至 0.96。
+2. **首屏——插画园区地图** — 地图上方左侧文案块：DM Sans 700 12px 大写字距 0.12em 泡泡糖粉眉标「[RIDES] 项游乐设施 · 四大主题分区 · [CITY]」；Fredoka 700 `clamp(2.75rem, 6vw, 4.75rem)` 葡萄深紫主标题「挑一个心跳节拍。」；DM Sans 400 17px 丁香紫副文案（`max-w` 42ch）：「点开任意圆点，查好身高要求，拼出你的一日路线。[BRAND]是一座演示主题乐园——本页所有数字均为示例文案。」双 CTA：「规划今日行程」（泡泡糖粉胶囊按钮）→ `#plan`；「查看门票」（葡萄深紫描边按钮）→ `#tickets`。下方紧接 `ParkMap` 面板（纯雪白底、24px 圆角、2px 葡萄深紫边框）：四个分区色块内以 Fredoka 600 16px 葡萄深紫标注分区名、扁平地标与游乐设施圆点，面板底部悬浮停靠一条筛选栏（纯雪白胶囊行）：刺激度 `[全部 / 轻松 / 刺激 / 巅峰]` × 身高要求 `[全部 / 不限身高 / 102 cm+ / 122 cm+]`。点击任意圆点弹出项目详情卡：Fredoka 600 18px 葡萄深紫项目名、分区标签、刺激度指示器（三颗实心/空心葡萄紫圆点）、身高标签、一句话简介，以及薄荷绿胶囊按钮「加入我的行程 +」——点击后写入清单并绽放彩屑。
+   布局：`min-h: auto`：文案块限制在 `max-w-2xl` 位于地图上方；地图面板占满内容宽度（纵横比约 16:10），筛选栏内嵌于底部边缘；移动端地图在面板内以 4:3 比例横向滚动，筛选栏排布在地图下方。
+   动效：加载时圆点交错弹出；筛选时未匹配圆点在 250ms 内淡化，匹配圆点轻弹一次；详情卡从圆点处弹出；减弱动态模式下圆点静止呈现、筛选即时生效。
+3. **游乐项目列表** — `id="rides"`。泡泡糖粉眉标「全部游乐项目」；Fredoka 标题「精选九项（共 [RIDES] 项），实时筛选。」此处复用与地图共享状态的刺激度/身高筛选栏。游乐项目卡片（纯雪白、24px 圆角、2px 葡萄深紫边框）以 3 列网格排布：按分区着色的 `RideIcon`、Fredoka 600 18px 葡萄深紫项目名、DM Sans 14px 丁香紫简介、分区标签、刺激度指示器（三颗圆点）与身高标签，以及薄荷绿胶囊按钮「加入我的行程 +」（加入后切换为带勾选图标的薄荷绿状态「已在行程中」）。九项游乐设施：「软糖过山车」——糖果峡谷——轻松、不限身高——「人生第一圈回环，速度温和，笑声不停。」/「太妃糖旋风」——糖果峡谷——刺激、102 cm+——「转到连地平线都开始分不清方向。」/「晴空极速坠」——晴空海港——巅峰、122 cm+——「垂直俯冲，既礼貌又惊险。」/「云朵旋转木马」——晴空海港——轻松、不限身高——「起伏的小海马，搭配复古手绘漆色。」/「大风车摩天轮」——晴空海港——轻松、不限身高——「用最从容的速度，收揽整座乐园风景。」/「柠檬落塔」——柠檬果园——刺激、122 cm+——「缓缓升空，刹那失重。」/「柑橘激流」——柠檬果园——刺激、102 cm+——「以最后一记经典大浪闻名的水道漂流。」/「薄荷小火车」——薄荷草甸——轻松、不限身高——「穿梭在薄荷花田间的亲子过山车。」/「草甸卡丁车」——薄荷草甸——刺激、102 cm+——「双道正面较量，终点拍下一张冠军合影。」底部说明：「身高限制与刺激等级均为示例数据。」
+   布局：3 列网格（平板 2 列、移动端 1 列），间距 24px；卡片内标签自动换行。
+   动效：筛选时匹配卡片轻弹一次、未匹配卡片 250ms 淡化；卡片以 70ms 交错显现；加入行程时弹出薄荷绿勾选并绽放彩屑；减弱动态模式下即时筛选、普通淡入。
+4. **门票对比** — `id="tickets"`。泡泡糖粉眉标「门票方案」；标题「选一条你的入园手环。」三张圆润卡片（纯雪白、24px 圆角、2px 葡萄深紫边框）：「单日通票」——Fredoka 700 44px 葡萄深紫「[TICKET_DAY]」——带薄荷绿 lucide `check` 图标的权益行：「畅玩全部 [RIDES] 项游乐设施」/「两场每日精彩演出」/「午后入园免费停车」；「季卡年欢」——「¥798」——顶部饰以泡泡糖粉飘带「夏日人气之选」并配泡泡糖粉边框：「开放日无限次入园」/「早场携友同行特权」/「园内轻食九折优惠」；「家庭四人套票」——「¥998」——「两大两小同游」/「全部游乐设施与演出」/「赠纪念合影一张」。每张卡片上的葡萄深紫胶囊按钮「演示购票」点击后在 300ms 内展开共用行内提示：「演示按钮——未接入票务系统，不会产生任何扣款。」底部说明：「票价均为示例数据。」
+   布局：3 列网格（移动端堆叠），间距 24px；桌面端季卡卡片向上抬升 8px，飘带横跨其顶部边框。
+   动效：卡片显现时带轻微过冲回弹；飘带轻摆一次（±3°，500ms）；演示提示淡入后保持显示。
+5. **营业时间与演出** — `id="shows"`。一整条柠檬黄淡色横幅：DM Sans 700 12px 大字距葡萄深紫「今日营业时间」、Fredoka 700 32px 葡萄深紫「10:00 — 20:00」，以及丁香紫示例提示「示例营业时间——非实时时钟。」下方排布三张演出卡片（纯雪白、24px 圆角）：「糖豆花车大巡游」——「13:00 与 17:00 · 欢乐主街」——「缤纷花车、铜管乐队，还有一只慢悠悠的大乌龟。」/「海港特技跳水」——「14:30 · 晴空海港舞台」——「风筝、蹦床，以及量大管饱的彩纸雨。」/「薄荷星灯夜游」——「19:30 · 薄荷草甸」——「温柔的收尾时光，正适合带着犯困的小朋友。」每张演出卡均带薄荷绿胶囊按钮「加入我的行程 +」，接入同一份行程清单。
+   布局：营业时间横幅通栏展示并配手绘 SVG 柠檬太阳图标；演出卡片 3 列网格排布（移动端纵向堆叠）。
+   动效：横幅向上淡入；演出卡片 70ms 交错显现；太阳图标在显现时旋转 360° 一次（800ms）；减弱动态模式下关闭旋转。
+6. **规划行程** — `id="plan"`。泡泡糖粉眉标「规划你的行程」；标题「你的一日路线，井井有条。」DM Sans 16px 丁香紫引导语：「点击本页任意游乐项目或演出——它们都会按顺序收进这里，仅保存在当前设备。」行程面板（纯雪白、24px 圆角、2px 葡萄深紫边框）：每行包含泡泡糖粉编号圆徽章、Fredoka 600 16px 葡萄深紫项目名、所属分区标签，以及右侧操作按钮（lucide `arrow-up`、`arrow-down`、`x`，点击热区均 ≥ 44px）；空状态为薄荷绿虚线边框卡片，文案为「还没有安排——快去地图上点几个好玩的项目吧。」底部提供「清空行程」按钮（葡萄深紫描边）及实时更新的统计行「共 6 站 · 3 项游乐 · 2 场演出 · 1 场巡游」。DM Sans 13px 丁香紫提示：「仅保存在当前设备——此演示页面不会发送任何数据。」
+   布局：面板 `max-w-3xl mx-auto`；每行高 64px，行间距 12px；操作按钮右对齐；移动端保持相同排列顺序。
+   动效：新增行弹簧弹出，同时在面板右上角触发彩屑绽放；上移/下移 200ms 顺滑滑动；清空时行项 200ms 淡出；减弱动态模式下采用普通淡入淡出且关闭彩屑。
+7. **页脚** — 奶油白底色配 2px 葡萄深紫顶边框（全页唯一一条粗分割线）。左侧：`[BRAND]` 文字标识与一行 DM Sans 13px 丁香紫说明：「[CITY]彩屑大道 1 号——虚构主题乐园；本页所有游乐设施、身高要求、营业时间与票价均为示例文案。」右侧：葡萄深紫锚点链接「地图 · 游乐项目 · 门票 · 演出 · 行程」；可选 `[CREDIT]` 链接。无日期、无社交媒体图标栏。
+   布局：`py-12`，`max-w-6xl`，横向 Flex 排布并在移动端折行成纵向。
    动效：无。
 
-## 资产
-- 图标：lucide-react（ISC）通过 npm 引入——在票券行和已加入计划状态上使用 check，在行程控件上使用 arrow-up、arrow-down 和 x，在需要的地方使用 plus 和 minus，在营业时间条上使用 sun 和 clock，在页脚使用 map-pin，在移动端页眉使用 menu 和 x。不使用其他图标：不使用 emoji，不使用乐园连锁标志，不使用游乐设施标志。所有视觉元素——乐园地图、区域色块、地标、游乐设施图形、彩纸和太阳——均由构建器按照各节规范用 SVG 绘制；任何地方都不使用图片文件。
-- 字体：@fontsource/fredoka（OFL，字重 500、600、700）和 @fontsource/dm-sans（OFL，字重 400、500、700），在 src/main.tsx 中导入；绝不从 fonts.googleapis.com 或任何 CDN 加载。在项目根目录的 ASSETS.md 中列出这两个字体家族和 lucide 图标包：路径、来源、许可证——没有图片资产需要列出。
+## 素材
+- 图标：通过 npm 安装 `lucide-react` (ISC)——门票权益行与已加入状态使用 `check`，行程控制使用 `arrow-up`、`arrow-down`、`x`，按需使用 `plus` 与 `minus`，营业时间条使用 `sun` 与 `clock`，页脚使用 `map-pin`，移动端顶栏使用 `menu` 与 `x`。不使用其他图标体系：无 emoji、无真实乐园品牌标志、无游乐项目商标。全部视觉元素——园区地图、分区色块、地标、项目图标、彩屑与太阳——均由构建者按区块说明用 SVG 绘制，全站不使用任何图片文件。
+- 字体：`@fontsource/fredoka`（OFL，字重 500、600、700）与 `@fontsource/dm-sans`（OFL，字重 400、500、700），在 `src/main.tsx` 中引入；绝不从 fonts.googleapis.com 或任何 CDN 加载。请在项目根目录的 `ASSETS.md` 中列出两套字体家族及 lucide 图标包（路径、来源、许可证）——无图片素材可列。
 
-## 不要做的事
-- 不做售票后端，不做支付，不做网络请求：购买按钮是演示锚点，点击后显示内联提示（'no ticketing is connected; nothing is charged'），套餐仅保存到 localStorage，并附上如实说明。
-- 不使用真实主题公园、游乐设施名称、演出或特许品牌：公园、游乐设施、演出和价格均为虚构；不得出现城堡、角色、老鼠耳朵或任何类似真实公园或特许品牌的剪影——地图地标保持通用几何形状（摩天轮、环形轨道、旋转木马）。
-- 身高、刺激等级、营业时间和演出时间均为示例数据，并保持标注；不得出现与真实时钟绑定的日期——'today's hours' 是静态示例，绝不感知时间。
-- 所有内容均为代码绘制的扁平矢量图：不使用照片，不生成图像，不使用占位图服务；人物仅为无面部的人群圆点——不得出现有面部的人物，不得出现吉祥物。
-- 不使用任何 CDN：字体通过 Fontsource 包提供，图标来自 lucide-react；不使用第三方脚本或嵌入内容。
-- 生产构建：单条命令，压缩，无 source map，输出中不含 src/，使用相对路径（Vite base './'）；保持 dist/ 体积很小（远低于 20 MB——因为没有位图）。
-- 单页面，使用锚点导航；必须在 1440×900 和 390×844 下干净渲染，控制台零错误；地图圆点、筛选器和行程控件必须是可用键盘操作的按钮，并具有可见焦点；所有动效必须遵循 prefers-reduced-motion（不使用弹出、弹簧或彩纸效果；仅使用普通淡入淡出）。
-- 保持糖果风格锁定：奶油色底，四种区域色（bubblegum、sky、lemon、mint）加 grape ink，Fredoka 搭配 DM Sans，粗壮的 14–24px 圆角，仅使用扁平填充；无深色模式，无渐变，无玻璃拟态，无霓虹发光，界面过渡不得快于 300ms。
-- 所有文案、标签、示例数据和 alt 文本均为美式英语，存放在 src/content.ts 中；当 [BRAND]、[CITY]、[TICKET_DAY] 或 [RIDES] 变化时，重写区域名称、游乐设施和演出以适配新公园，而不是在水上乐园下留下干式游乐设施的文案。
-- 在项目根目录的 ASSETS.md 中列出每个第三方文件（两个 Fontsource 字体家族、lucide 图标）：路径、来源、许可证。
+## 禁忌事项
+- 禁止接入票务后端、支付功能或网络请求：购票按钮仅为演示触发器，点击后展开行内提示（「未接入票务系统，不会产生任何扣款」），行程仅写入 `localStorage` 并如实告知用户。
+- 禁止出现真实主题乐园、游乐设施、演出或影视 IP 名称：乐园、项目、演出与价格均为虚构；地图地标不得出现城堡、卡通角色、米奇耳朵或任何酷似真实乐园/IP 的剪影，仅保留通用几何造型（摩天轮、过山车回环、旋转木马）。
+- 身高要求、刺激等级、营业时间与演出场次均为示例数据并始终明确标注；禁止绑定真实系统时钟与日历日期——「今日营业时间」为静态示例，不随实时时间变化。
+- 全站视觉均为代码绘制的扁平矢量：禁用实拍照片、AI 生成图与占位图服务；人物仅表现为无五官的人群圆点，禁止绘制带五官的人物或吉祥物。
+- 禁止任何 CDN 资源：字体通过 Fontsource 本地打包，图标来自 `lucide-react`；不引入第三方脚本或外链嵌入。
+- 生产构建规范：单命令完成构建、开启压缩、关闭 source map、输出中不含 `src/`、使用相对路径（Vite `base: './'`）；保持 `dist/` 体积精简（远小于 20 MB——不含位图）。
+- 单页锚点导航结构；必须在 1440×900 与 390×844 分辨率下清晰渲染且零控制台报错；地图圆点、筛选器与行程控制项均须为可键盘操作的按钮并具备清晰焦点样式；所有动效必须遵循 `prefers-reduced-motion`（关闭弹出、弹簧与彩屑，仅保留普通淡入）。
+- 严格锁定糖果色视觉方向：奶油白底色、四大分区色（泡泡糖粉、晴空蓝、柠檬黄、薄荷绿）加葡萄深紫文字描边、Fredoka 搭 DM Sans、14–24px 饱满圆角、纯色平涂；禁止深色模式、渐变色、毛玻璃、霓虹光晕，禁止界面过渡时间短于 300ms 的突兀动效。
+- 全部文案、标签、示例数据与 alt 文本均使用自然简体中文并集中存放在 `src/content.ts`；当 `[BRAND]`、`[CITY]`、`[TICKET_DAY]` 或 `[RIDES]` 变更时，需同步重写分区名、游乐设施与演出内容以贴合新乐园主题（例如改为水上乐园时不能残留陆地项目文案）。
+- 在项目根目录的 `ASSETS.md` 中列明每一项第三方资源（两套 Fontsource 字体与 lucide 图标）：路径、来源与许可证。
 
 ---
-— Prompt by VibeFather · https://vibefather.ai/t/theme-park-website · CC BY-NC 4.0 (non-commercial; commercial use needs a VibeFather Pro license) · Request removal: https://vibefather.ai/takedown
+— Prompt by VibeFather · https://vibefather.ai/t/theme-park-website · CC BY-NC 4.0（非商业免费使用；商业用途需获得 VibeFather Pro 授权）· 版权移除申请：https://vibefather.ai/takedown

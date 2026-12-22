@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/brand-logo-motion-sting-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/brand-logo-motion-sting-studio/b0d1876b-0835-42a4-8bc9-f5b9f085c7b0/webp.17f11d38ee.webp" width="100%" alt="Brand Logo Motion Sting Studio — Broadcast Brand Logo Motion Sting Maker built by GPT-6.3 Astra"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/brand-logo-motion-sting-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/brand-logo-motion-sting-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A commercial motion-design studio for crafting crisp three-to-eight-second brand logo openers and video outros directly in the browser. Type your brand wordmark and tagline, select from twelve geometric vector emblems or upload your own SVG or PNG mark, and test eight broadcast-grade reveal choreographies—including Liquid Ink Wipe, Swiss Kinetic Grid, 3D Metallic Extrude, Optical Lens Sweep, Split-Flap, Glitch Lock, Origami Fold, and Vector Line-Draw—each synchronized to procedural Web Audio sonic logos and ready to export as playable WebM video or 2x high-DPI stills.
 

@@ -1,38 +1,39 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
-# Newsletter Masthead Banner Studio
+# 电子通讯报头横幅工作室
 
-完全按照以下描述构建此网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
+请严格按照以下说明构建此网站。将 [VARIABLES] 替换为你自己的内容；其余一切保持不变。
 
 ## 简介
-一个纯客户端离线 2x PNG 与矢量 SVG 编辑式新闻简报报头与期刊封面工作室（[BRAND]，示例出版物 '[SAMPLE_PUB]'、'[SAMPLE_ISSUE]'，标题 '[SAMPLE_HEADLINE]'）。跨 5 种报纸／专著印刷主题，制作像素级精准的 2400×800 邮件报头、2400×1260 期刊 OG 封面，以及 2160×2160 方形卡片。
+一款纯客户端离线 2x PNG 与矢量 SVG 编辑风电子通讯报头及单期封面工作室（[BRAND]，示例刊物「[SAMPLE_PUB]」，期号「[SAMPLE_ISSUE]」，标题「[SAMPLE_HEADLINE]」）。支持 5 款报刊/专著印刷主题，像素级精准生成 2400×800 邮件报头、2400×1260 单期 OG 分享封面与 2160×2160 方形摘要卡。
 
-- 受众：独立新闻简报作者、技术随笔作家、媒体创始人和发布每周通讯的研究分析师。
-- 目标：让独立作者在离线状态下 20 秒内获得无可混淆的报纸级视觉报头和一致的每周期刊封面横幅。
-- 基调：传统印刷大报工作室——温暖的非涂布新闻纸色调、利落的双线编辑几何、纪念碑式衬线报头，以及轻松的离线导出。
+- 受众：独立电子通讯作者、技术专栏作家、媒体创始人以及发布周度通讯的研究分析师。
+- 目标：让独立作者在离线状态下 20 秒内即可制作出极具辨识度的报刊级视觉报头与风格统一的周刊封面横幅。
+- 基调：典藏大报印刷工作室——温润的无涂布新闻纸质感、利落的双线编辑几何框、庄重宏阔的衬线体报头，以及轻松无感的离线导出体验。
 
 ## 技术栈
 - 框架：Vite 5 + React 18 + TypeScript
 - 样式：Tailwind CSS 3.4
-- 库：lucide-react（ISC）、@fontsource/cormorant-garamond（OFL-1.1）、@fontsource/plus-jakarta-sans（OFL-1.1）、@fontsource/jetbrains-mono（OFL-1.1）
-- 构建：`npm run build` → 静态文件输出到 `dist/`。无后端、无服务器代码、无外部 API。
+- 依赖库：lucide-react (ISC)、@fontsource/cormorant-garamond (OFL-1.1)、@fontsource/plus-jakarta-sans (OFL-1.1)、@fontsource/jetbrains-mono (OFL-1.1)
+- 构建：`npm run build` → 生成静态文件至 `dist/`。无后端、无服务端代码、无外部 API。
 - 配置：
-  - 始终在 vite.config.ts 中设置 base: './' 和 build.sourcemap: false，使 dist/index.html 加载相对路径的 ./assets/... 脚本和样式表（绝不使用绝对路径 /assets/...）。
-  - 在 src/main.tsx 中导入 @fontsource/cormorant-garamond（500、600、700）、@fontsource/plus-jakarta-sans（400、500、600、700）和 @fontsource/jetbrains-mono（400、500、600）。
-  - 构建一个共享的确定性 SVG 生成器（`src/lib/mastheadRenderer.ts`），处理经典报纸双线、居中与非对称编辑式报头、智能多行标题换行以及细微的版本记录徽标，使实时校对、独立 `.svg` 下载和离屏 2x HTML5 Canvas `.png` 导出在所有 3 种宽高比下 100% 一致。
-  - 将保存的出版物报头持久化到 localStorage，并包含 6 种精选的入门出版物样式。
+  - 务必在 `vite.config.ts` 中设置 `base: './'` 与 `build.sourcemap: false`，确保 `dist/index.html` 加载相对路径 `./assets/...` 脚本与样式表（绝不使用绝对路径 `/assets/...`）。
+  - 在 `src/main.tsx` 中引入 `@fontsource/cormorant-garamond`（500、600、700）、`@fontsource/plus-jakarta-sans`（400、500、600、700）与 `@fontsource/jetbrains-mono`（400、500、600）。
+  - 构建共享的确定性 SVG 生成器（`src/lib/mastheadRenderer.ts`），统一处理经典报纸双细线、居中与非对称编辑报头、智能多行标题换行与精致刊尾徽标，确保实时校样预览、独立 `.svg` 下载与离屏 2x HTML5 Canvas `.png` 导出在全部 3 种宽高比下实现 100% 严丝合缝的一致性。
+  - 使用 localStorage 持久化已保存的刊物报头，并内置 6 款精选初始刊物风格预设。
 
 ## 变量
-- [BRAND] — 通讯刊头工作室名称（默认："GazetteHead"）。虚构的编辑视觉素材工作室
-- [BRAND_SLUG] — 小写域名标识（默认："gazettehead"）。用于导出的 PNG/SVG 文件名
-- [SAMPLE_PUB] — 默认出版物刊头标题（默认："THE QUIET COMPILER"）。可编辑的报纸刊头报名
-- [SAMPLE_ISSUE] — 默认期号元数据条（默认："ISSUE #38 · WEEKLY ESSAY · 6 MIN READ"）。可编辑的日期栏，不含年份
-- [SAMPLE_HEADLINE] — 默认特稿标题（默认："Designing Tools That Respect Human Attention"）。可编辑的期号封面标题
-- [CREDIT] — 在页脚保留一个小型 "Template by VibeFather" 链接，指向 https://vibefather.ai/t/newsletter-masthead-banner-studio（默认：是；删除此行即可移除）
+- [BRAND] — 电子通讯报头工作室名称（默认值：「印报台」）。虚构的编辑视觉资产工作室
+- [BRAND_SLUG] — 小写域名标识（默认值：「gazettehead」）。用于导出的 PNG/SVG 文件名前缀
+- [SAMPLE_PUB] — 默认刊物报头名称（默认值：「静默编译器」）。可编辑的报刊报头铭牌
+- [SAMPLE_ISSUE] — 默认期号元数据缎带（默认值：「第 38 期 · 每周随笔 · 预计阅读 6 分钟」）。不含具体年份的可编辑刊期栏
+- [SAMPLE_HEADLINE] — 默认主打文章标题（默认值：「设计真正尊重人类注意力的工具」）。可编辑的单期封面主标题
+- [CREDIT] — 在页脚保留一个指向 https://vibefather.ai/t/newsletter-masthead-banner-studio 的小号「Template by VibeFather」链接（默认：保留；删除此行即可移除）
 
-Pages & Sections 下的文案是按默认值撰写的。如果你的取值不同，请为它们重写每一个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块作为键，以便日后无需改动组件即可替换内容。
+「页面与区块」下的文案均按默认值编写。如果你的变量值不同，请按相同长度、基调与结构重写每一条标题、段落、标签与画面说明。布局、色彩、字体与动效保持原样。
+请将所有文案、图片路径与链接集中存放在一个内容文件中（例如 `src/content.ts`），按区块键值索引，以便日后无需修改组件即可替换内容。
 
 ---
-这是 VibeFather Pro 模板公开的部分。页面区块、布局、动效和素材说明仅对 Pro 会员开放：https://vibefather.ai/templates/newsletter-masthead-banner-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=pro-prompt-zh
+这是 VibeFather Pro 模板公开预览的部分。完整中文/英文提示词（设计细节、完整页面区块、动效与素材指令）及工程源码仅对 Pro 会员开放：https://vibefather.ai/zh/templates/newsletter-masthead-banner-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=pro-prompt-zh

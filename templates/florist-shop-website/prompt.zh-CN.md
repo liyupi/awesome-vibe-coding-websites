@@ -1,116 +1,117 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
 # 花店网站
 
-完全按照以下描述构建此网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
+请严格按照以下说明构建此网站。将其中的 [VARIABLES] 替换为你自己的内容，其余部分保持不变。
 
 ## 简介
-为 [SHOP] 打造的单页花店——[SHOP] 是 [CITY] 的一家街角花店，[CUTOFF] 之前下单可享当日送达，花束 $[BASE_PRICE] 起。它必须诚实地卖花：八款花束的目录，尺寸和花瓶选项实时定价；一个送达日期选择器（未来 7 天，周日休息，截止时间前可当日送达）；一条礼物留言，带实时贺卡预览；一个购物车抽屉，显示每行的规格和日期；以及一个客户端结账流程，声明不收取任何付款。单页：index.html，包含各区块（#shop、#subscriptions、#care）。一切都在浏览器中运行；不会向任何地方提交数据。
+为坐落在 [CITY] 的街角花店 [SHOP] 构建单页线上花店——[CUTOFF] 前下单享当日达，花束 $[BASE_PRICE] 起。它需要坦诚、顺手地卖好花：包含八款花束的目录（支持规格与花瓶选项并实时计价）、配送日期选择器（未来 7 天，周日店休，截单前可选当日达）、带实时手写卡片预览的赠言功能、支持按行显示规格与日期的购物车抽屉，以及明确声明不扣款的纯前端结账流程。单页结构：`index.html` 包含 `#shop`、`#subscriptions`、`#care` 三个锚点区块。全部交互在浏览器本地完成，不向任何服务器提交数据。
 
-- 受众：手忙脚乱的送礼者和知道自己喜欢什么的常客：伴侣、成年子女、起草道歉的人。他们在手机上购物，最关心送达日期，希望卡片留言听起来比他们自己能写的更好。
-- 目标：填满购物车并选好日期。访客在十秒内看到当日截止时间、价格区间和首批花束；在一分钟内他们就有了尺寸、日期和已开始撰写的留言。
-- 语气：温暖，略带机智，懂花但不摆架子。具体的花茎和时令说明，一个关于百合的笑话，不说“用花表达你的情感”。
+- 目标受众：略微着急挑选礼物的送花人，以及清楚自己偏好的熟客——伴侣、成年子女、写道歉信的人。他们多用手机下单，最看重送达日期，也希望卡片上的赠言写得比自己更有文采。
+- 核心目标：把花束加入购物车并选定配送日期。访客在十秒内即可看到当日达截单时间、价格区间与首批花束；一分钟内就能选定尺寸、日期并开始写下卡片留言。
+- 语气风格：温暖、带点轻巧机智、懂花但不摆架子。讲具体的花材与应季笔记，藏一个关于百合的小玩笑，绝不写「用鲜花表达你的情感」这类套话。
 
-## 技术栈（Stack）
-- 框架（Framework）：Vite 5 + React 18 + TypeScript
-- 样式（Styling）：Tailwind CSS 3.4
-- 库（Libraries）：react（MIT）、react-dom（MIT）、motion（motion.dev，从 'motion/react' 导入）（MIT）、lucide-react（MIT）、tailwindcss（MIT）、postcss（MIT）、autoprefixer（MIT）、vite（MIT）、@vitejs/plugin-react（MIT）、typescript（Apache-2.0）、@fontsource/lora（OFL-1.1）、@fontsource-variable/albert-sans（OFL-1.1）
-- 构建（Build）：`npm run build` → 静态文件输出到 `dist/`。无后端、无服务端代码、无外部 API。
-- 初始化设置（Setup）：
-  - 使用 npm create vite@latest 并选择 react-ts 模板来搭建脚手架。项目根目录下只有一个 HTML 页面：index.html（入口为 src/main.tsx）。
-  - vite.config.ts：base 设为 './'，plugins 为 [react()]，build 配置为 { outDir 'dist', sourcemap false, assetsInlineLimit 0 }。不要将 src/ 复制到 dist/ 中。
-  - Tailwind 3.4 通过 PostCSS 接入，content 为 ['./index.html', './src/**/*.{ts,tsx}']。在 tailwind.config.ts 中，将设计（Design）下的每种颜色以 kebab-case 键名添加到 theme.extend.colors 中（cream-blush、petal、card、leaf、leaf-deep、moss、poppy、poppy-deep、ink-green、rule），并设置 fontFamily 的 display 为 ['Lora', 'Georgia', 'serif']、sans 为 ['Albert Sans Variable', 'system-ui', 'sans-serif']。将 borderRadius 的 DEFAULT 设为 14px，并添加 maxWidth { container: '1180px' }。
-  - 在 src/fonts.ts 中导入 '@fontsource/lora/500.css'、'@fontsource/lora/600.css'、'@fontsource/lora/500-italic.css' 和 '@fontsource-variable/albert-sans'；在入口文件中导入 src/fonts.ts 和 src/index.css。
-  - 文件布局（File layout）：src/content.ts（所有字符串、花束、尺寸价格、备注、评价、营业时间和图片路径，均带类型）、src/lib/brand.ts（shopSlug = [SHOP] 转为小写，并将每一段连续的非字母数字字符替换为 '-'，emailDomain = 去掉连字符的 shopSlug + '.com'）、src/lib/storage.ts（安全的 localStorage get/set，用 try/catch 包裹，键名以 shopSlug + ':' 为前缀）、src/lib/cutoff.ts（cutoffInfo(now)：解析 [CUTOFF]；根据客户端时钟返回 { sameDay: boolean, hoursLeft, minutesLeft }）、src/lib/dates.ts（nextDays(7)，周日标记为休息；价格计算：尺寸倍率 posey ×0.75 / bouquet ×1 / abundant ×1.45，基于花束基础价）。
-  - 状态（State）：src/store/cart.ts 是一个小型外部 store（useSyncExternalStore），保存行项 { key: '<slug>|<size>|<vase>', slug, size, vase, date, message, qty } 以及抽屉打开状态和已下单标志，持久化到 localStorage 键 shopSlug + ':cart'。赠言按行项存储（在加入时选择，可在抽屉中编辑）。
-  - 组件位于 src/components/：Header.tsx（含 CartButton + 数量）、CutoffBanner.tsx（实时倒计时）、Reveal.tsx（Motion whileInView 包装器）、Eyebrow.tsx、Footer.tsx；Hero.tsx、Catalogue.tsx（含 BouquetCard.tsx、SizePicker.tsx、VaseToggle.tsx、AddToCart.tsx）、DatePicker.tsx（DayChips.tsx）、MessageCard.tsx（手绘便签卡预览）、CartDrawer.tsx（LineRow.tsx、QtyStepper.tsx、Checkout.tsx、PlacedCard.tsx）、Subscriptions.tsx、Reviews.tsx、CareBlock.tsx。src/pages/Home.tsx 负责组合它们。
-  - 在首次构建之前，使用 curl -L -o 将资源（Assets）下列出的每张图片下载到 public/images/ 中，并使用给定的确切文件名。构建本身从不获取任何内容。
-  - public/favicon.svg 按资源（Assets）中的描述创建。index.html：lang 为 en，<meta name='theme-color' content='#FBF6F1'>，<link rel='icon' href='./favicon.svg' type='image/svg+xml'>，<title>[SHOP] — Flowers delivered in [CITY]</title>。
-  - 按资源（Assets）中的描述在项目根目录编写 ASSETS.md。
-  - dist/ 包含 index.html、带哈希的 JS/CSS、woff2 字体、favicon.svg 和六张图片。保持在 10 MB 以下。
+## 技术栈
+- 框架：Vite 5 + React 18 + TypeScript
+- 样式：Tailwind CSS 3.4
+- 依赖库：react (MIT)、react-dom (MIT)、motion (motion.dev，从 `'motion/react'` 导入) (MIT)、lucide-react (MIT)、tailwindcss (MIT)、postcss (MIT)、autoprefixer (MIT)、vite (MIT)、@vitejs/plugin-react (MIT)、typescript (Apache-2.0)、@fontsource/lora (OFL-1.1)、@fontsource-variable/albert-sans (OFL-1.1)
+- 构建：`npm run build` → 静态文件输出至 `dist/`。无后端、无服务端代码、无外部 API。
+- 配置要点：
+  - 使用 `npm create vite@latest` 配合 `react-ts` 模板初始化项目。项目根目录仅设一个 HTML 页面：`index.html`（入口为 `src/main.tsx`）。
+  - `vite.config.ts`：`base: './'`，`plugins: [react()]`，`build: { outDir: 'dist', sourcemap: false, assetsInlineLimit: 0 }`。切勿将 `src/` 复制到 `dist/`。
+  - 通过 PostCSS 使用 Tailwind 3.4，`content: ['./index.html', './src/**/*.{ts,tsx}']`。在 `tailwind.config.ts` 的 `theme.extend.colors` 中以 kebab-case 键名加入「设计规范」里的全部色彩（`cream-blush`、`petal`、`card`、`leaf`、`leaf-deep`、`moss`、`poppy`、`poppy-deep`、`ink-green`、`rule`），并设置 `fontFamily`: `display: ['Lora', 'Georgia', 'serif']`，`sans: ['Albert Sans Variable', 'system-ui', 'sans-serif']`。将 `borderRadius.DEFAULT` 设为 `14px`，并新增 `maxWidth: { container: '1180px' }`。
+  - 在 `src/fonts.ts` 中导入 `'@fontsource/lora/500.css'`、`'@fontsource/lora/600.css'`、`'@fontsource/lora/500-italic.css'` 和 `'@fontsource-variable/albert-sans'`；在入口文件中导入 `src/fonts.ts` 与 `src/index.css`。
+  - 文件结构：`src/content.ts`（强类型保存所有文案、花束、规格价格、花材说明、评价、营业时间与图片路径）；`src/lib/brand.ts`（`shopSlug` 为 [SHOP] 转小写后将连续非字母数字字符替换为 `'-'`，`emailDomain` 为去掉连字符的 `shopSlug + '.com'`）；`src/lib/storage.ts`（包裹在 `try/catch` 中的安全 `localStorage` 读写，键名以 `shopSlug + ':'` 为前缀）；`src/lib/cutoff.ts`（`cutoffInfo(now)` 解析 [CUTOFF]，基于客户端时钟返回 `{ sameDay: boolean, hoursLeft, minutesLeft }`）；`src/lib/dates.ts`（`nextDays(7)` 并将周日标记为店休；价格算法：以各花束基础价按规格乘算——小束 ×0.75 / 标准花束 ×1 / 丰盛大束 ×1.45）。
+  - 状态管理：`src/store/cart.ts` 为轻量外部 store（`useSyncExternalStore`），维护购物行 `{ key: '<slug>|<size>|<vase>', slug, size, vase, date, message, qty }`、抽屉展开状态与已下单标记，持久化到 `localStorage` 的 `shopSlug + ':cart'` 键。赠言按行独立保存（加购时填写，可在抽屉内修改）。
+  - `src/components/` 下的组件：`Header.tsx`（含 `CartButton` 与计数）、`CutoffBanner.tsx`（实时倒计时）、`Reveal.tsx`（Motion `whileInView` 包装器）、`Eyebrow.tsx`、`Footer.tsx`；`Hero.tsx`、`Catalogue.tsx`（`BouquetCard.tsx` 内含 `SizePicker.tsx`、`VaseToggle.tsx`、`AddToCart.tsx`）、`DatePicker.tsx`（`DayChips.tsx`）、`MessageCard.tsx`（代码绘制的手写卡片预览）、`CartDrawer.tsx`（`LineRow.tsx`、`QtyStepper.tsx`、`Checkout.tsx`、`PlacedCard.tsx`）、`Subscriptions.tsx`、`Reviews.tsx`、`CareBlock.tsx`。由 `src/pages/Home.tsx` 组合呈现。
+  - 首次构建前，使用 `curl -L -o` 按「素材」中给出的精确文件名将全部图片下载至 `public/images/`。构建过程本身绝不发起网络请求。
+  - 按「素材」说明创建 `public/favicon.svg`。`index.html` 设置 `lang`、`<meta name='theme-color' content='#FBF6F1'>`、`<link rel='icon' href='./favicon.svg' type='image/svg+xml'>`、`<title>[SHOP] — [CITY]鲜花同城配送</title>`。
+  - 按「素材」说明在项目根目录编写 `ASSETS.md`。
+  - `dist/` 包含 `index.html`、带哈希的 JS/CSS、woff2 字体、`favicon.svg` 及六张图片，总大小控制在 10 MB 以内。
 
 ## 变量
-- [SHOP] — 店铺名称（默认：“Petals & Post”）。虚构的花店名称。用于字标、标题、页脚、电子邮件（hello@ + 不含连字符的 shopSlug + .com）以及 localStorage 键。绝不是真实店铺。
-- [CITY] — 城市（默认：“Portland, Maine”）。店铺配送所在的城市。用于主视觉区、配送文案、评价和页脚。可以使用真实城市；街道为虚构。
-- [CUTOFF] — 当日截单时间（默认：“2pm”）。当日订单的截单小时，写作 '2pm' 或 '1pm'。驱动倒计时横幅、日期选择器的当日标签以及一条 FAQ 风格文案。保持在中午至下午 4 点之间。
-- [BASE_PRICE] — 花束基础价格（默认：“42”）。招牌花束标准“bouquet”尺寸的价格，以数字表示。Posey 为 ×0.75，abundant 为 ×1.45；每款花束的尺寸都基于其自身的基础价格，围绕此数值浮动。
-- [CREDIT] — 在页脚保留一个小型“Template by VibeFather”链接，指向 https://vibefather.ai/t/florist-shop-website（默认：是；删除此行即可移除）
+- [SHOP] — 花店名称（默认：「花笺邮局」）。虚构花店名，用于文字标识、页面标题、页脚、邮箱（`hello@` + 去除连字符的 `shopSlug` + `.com`）及 `localStorage` 键名。绝不使用真实花店。
+- [CITY] — 配送城市（默认：「波特兰，缅因州」）。花店配送范围，用于首屏、配送文案、顾客评价和页脚。可使用真实城市，街道须虚构。
+- [CUTOFF] — 当日达截单时间（默认：「2pm」）。当日订单截止整点，格式如 `'2pm'` 或 `'1pm'`，驱动倒计时横幅、日期选择器的当日选项及一条常见问题文案。保持在中午至下午 4 点之间。
+- [BASE_PRICE] — 花束基准价（默认：「42」）。招牌花束标准规格的价格数字。小束为 ×0.75，丰盛大束为 ×1.45；其余花束各规格均围绕此基准价按各自基础价派生。
+- [CREDIT] — 在页脚保留一行小号「Template by VibeFather」链接，指向 https://vibefather.ai/t/florist-shop-website（默认：yes；删除此行可移除）
 
-页面与区块下的文案是按默认值撰写的。如果你的值不同，请为它们重写每个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块作为键，以便之后无需改动组件即可替换内容。
+下方「页面与区块」中的文案均针对默认值编写。如果你的变量值不同，请按相同的篇幅、语气与结构重写每一处标题、段落、标签和图片描述；布局、色彩、字体与动效保持不变。
+请将所有文案、图片路径与链接集中在同一个内容文件（例如 `src/content.ts`）中并按区块分组，便于后续替换内容而无需修改组件代码。
 
-## 设计
-### 颜色（Colors）
-- Cream Blush `#FBF6F1` — 全站页面背景。
-- Petal `#F4E6DE` — 交替区块背景（Reviews、Care）、悬停填充、标签。
-- Card `#FFFDFA` — 花束卡片、便签预览、抽屉、已下单卡片。
-- Leaf `#33523F` — 主色：标题字重颜色、主按钮、已选尺寸、焦点环。
-- Leaf Deep `#243B2D` — 主色悬停、页脚背景。
-- Moss `#7E8F7C` — 次要文本、说明文字、眉题、休息日。
-- Poppy `#D4574B` — 唯一的暖色点缀：价格、截单倒计时、已选日期、购物车徽标、丝带细节。
-- Poppy Deep `#B23F35` — Poppy 悬停、按下、倒计时最后一小时。
-- Ink Green `#2A2E26` — 正文文本、花束名称、图标颜色。
-- Rule `#E7DAD1` — 1px 细线、卡片边框、输入框边框、分隔线。
+## 设计规范
+### 色彩
+- 奶油绯白 `#FBF6F1` — 全站主背景色。
+- 花瓣浅粉 `#F4E6DE` — 交替区块底色（评价、养护）、悬停填充与标签底色。
+- 卡片米白 `#FFFDFA` — 花束卡片、卡片预览、购物车抽屉与下单确认卡。
+- 枝叶深绿 `#33523F` — 主色：标题主色、主按钮、选中规格与焦点环。
+- 墨叶绿 `#243B2D` — 主按钮悬停色与页脚背景。
+- 苔藓灰绿 `#7E8F7C` — 辅助文字、图注、眉标与店休日期。
+- 虞美人红 `#D4574B` — 唯一暖调强调色：价格、截单倒计时、选中日期、购物车徽章与丝带细节。
+- 深虞美人红 `#B23F35` — 虞美人红悬停态、按压态与倒计时最后一小时提醒。
+- 墨绿灰 `#2A2E26` — 正文、花束名称与图标颜色。
+- 纸线米灰 `#E7DAD1` — 1px 细分隔线、卡片边框、输入框边框与分割线。
 
-### 字体排印（Typography）
-- 展示字体：H1、H2、花束名称、大号价格、字标、便签手写行：Lora（OFL），字重 500/600
-- 文本与 UI：正文、眉题、按钮、表单字段、说明文字；价格和倒计时使用等宽数字：Albert Sans（OFL），字重 400/600/700
+### 字体排版
+- 展示字体（H1、H2、花束名称、大号价格、品牌字标、手写卡片衬线体）：Lora (OFL)，字重 500/600
+- 正文与界面（正文、眉标、按钮、表单字段、图注；价格与倒计时启用等宽数字）：Albert Sans (OFL)，字重 400/600/700
 
-### 布局与动效（Layout & motion）
-- 间距：8px 基准单位。容器最大宽度 1180px，居中，侧边内边距桌面端 48px、平板端 32px、640px 以下 20px。12 列网格，列间距 24px。区块垂直内边距桌面端 96px、1024px 以下 72px、640px 以下 56px。字号阶梯：H1 clamp(42px, 6.2vw, 78px) Lora 500，行高 1.04；H2 clamp(28px, 3.8vw, 46px) Lora 500；H3 22px Lora 600；标题中的斜体短语使用 Lora 500 italic（以 *星号* 标记，渲染为 <em>）；导语 Albert Sans 400 17.5px / 1.7 Ink Green 90%；正文 15.5px / 1.7（最大宽度 62ch）；眉题 Albert Sans 700 12px 大写 字距 0.16em Moss；说明文字 13px Moss。按钮：高度 50px，Albert Sans 700 14px。主按钮：Leaf 填充，Card 文本。次按钮：1px Leaf 边框，Leaf 文本。小号 38px。输入框：高度 48px，1px Rule 边框，Card 填充，聚焦时 Leaf 边框。全局焦点环：2px Leaf 轮廓，偏移 3px。
-- 圆角：卡片、按钮、输入框、标签、便签和抽屉为 14px。仅胶囊、日期标签、购物车徽标和丝带圆点使用 999px。
-- 动效：缓动：--ease-out cubic-bezier(0.22, 0.61, 0.36, 1) 用于显现、抽屉和价格变化；--ease-io cubic-bezier(0.65, 0, 0.35, 1) 用于便签和结账切换。轻盈友好。
-- 动效：显现（Reveal）：包裹在 <Reveal> 中的区块初始 opacity 0、translateY(14px)，当 15% 可见时在 700ms 内以 --ease-out 落定（Motion whileInView，viewport once）。同级元素错开 75ms。
-- 动效：截单横幅（CutoffBanner）：倒计时每分钟跳动（等宽数字保持宽度）；最后一小时数字变为 Poppy Deep，横幅每分钟轻微脉动一次（减少动态效果下关闭）。
-- 动效：花束卡片：悬停上浮 3px；尺寸选择器的价格交叉淡入淡出 150ms；选择尺寸时标签填充 Leaf；花瓶开关滑入一个小型手绘花瓶图形。
-- 动效：加入购物车：按钮显示 'Added ✓' 1300ms；一片小手绘花瓣从按钮飘向购物车按钮并淡出（700ms，一次）；徽标弹跳 1→1.3→1。
-- 动效：便签预览：手绘便签位于留言字段旁；输入的文字以 Lora 斜体实时出现在卡片上，并带有柔和的下划线绘制；当姓名字段完成时，签名行（'— with love, [name]'）打字出现一次。
-- 动效：日期选择器：日期标签悬停时填充 Petal，选中时填充 Leaf（Card 文本）；当日标签带有一个 Poppy 的 'today' 圆点，截单后消失，标签本身变灰并显示说明文字 'tomorrow''s earliest now'。
-- 动效：购物车抽屉：遮罩淡入 300ms，抽屉从右侧滑入 420ms --ease-out；数量步进器使该行小计数字脉动（300ms）；移除时该行折叠 240ms。
-- 动效：结账切换：已下单卡片上升 16px（320ms --ease-io），带有手绘 Poppy 丝带 'ORDER TIED' 印章从 -6deg→-2deg 旋转进入；订单号（shopInitials-####）打字 700ms。
-- 动效：链接：.link-draw 在悬停和 focus-visible 时以 280ms 生长出 1px currentColor 下划线。
-- 动效：prefers-reduced-motion: reduce — 无脉动、花瓣、打字或计数；抽屉和切换直接出现；颜色/边框悬停变化保留。在 index.css 中使用 CSS @media，并在组件中使用 Motion 的 useReducedMotion。
-- 图像：温暖的真实摄影，全部六张均为本模板以一致风格制作：柔和日光、腮红与奶油色搭配深绿叶子和罂粟点缀，同一个店铺的世界——花桶、花茎、包装纸、工作台角落。绝不出现人物（无面孔、无手）；无可读招牌。每张照片使用 object-fit cover，object-position 见 Assets 下说明，14px 圆角，无阴影；Cream 背景上的照片加 1px Rule 轮廓。说明文字使用 Albert Sans 13px Moss。代码绘制：便签、花瓶图形、花瓣、丝带印章、标签和 favicon。图标：仅 lucide-react，描边宽度 1.75。
+### 布局与动效
+- 间距：8px 基础网格。容器最大宽度 1180px 居中，左右内边距在桌面端 48px、平板 32px、640px 以下 20px。12 栏网格，栏间距 24px。区块上下内边距在桌面端 96px、1024px 以下 72px、640px 以下 56px。字号体系：H1 `clamp(42px, 6.2vw, 78px)` Lora 500，行高 1.04；H2 `clamp(28px, 3.8vw, 46px)` Lora 500；H3 22px Lora 600；标题中的斜体短语使用 Lora 500 italic（以 `*星号*` 标记并渲染为 `<em>`）；导语 Albert Sans 400 17.5px / 1.7（墨绿灰 90% 不透明度）；正文 15.5px / 1.7（最大行宽 62ch）；眉标 Albert Sans 700 12px 全大写、字距 0.16em、苔藓灰绿；图注 13px 苔藓灰绿。按钮：高 50px，Albert Sans 700 14px；主按钮枝叶深绿填充配卡片米白字，次按钮 1px 枝叶深绿描边配枝叶深绿字，小按钮高 38px。输入框：高 48px，1px 纸线米灰边框，卡片米白填充，聚焦时边框变枝叶深绿。全局焦点环：2px 枝叶深绿轮廓，偏移 3px。
+- 圆角：卡片、按钮、输入框、标签芯片、赠言卡片与抽屉统一使用 14px 圆角。仅胶囊标签、日期芯片、购物车徽章与丝带圆点使用 999px 全圆角。
+- 动效：缓动曲线——显隐、抽屉与价格变化使用 `--ease-out` `cubic-bezier(0.22, 0.61, 0.36, 1)`，卡片预览与结账切换使用 `--ease-io` `cubic-bezier(0.65, 0, 0.35, 1)`，整体轻快友善。
+- 动效：区块显隐——由 `<Reveal>` 包裹的区块初始为 `opacity: 0`、`translateY(14px)`，进入视口 15% 时以 700ms `--ease-out` 落位（Motion `whileInView`，`viewport` 仅触发一次），同级元素交错 75ms。
+- 动效：CutoffBanner——倒计时每分钟更新一次（等宽数字保持宽度不抖动）；最后一小时数字转为深虞美人红，横幅每分钟轻柔脉冲一次（减弱动态模式下关闭）。
+- 动效：花束卡片——悬停上浮 3px；规格选择器的价格以 150ms 交叉淡变；选中规格后芯片填充枝叶深绿；开启花瓶开关时平滑滑入一枚代码绘制的小花瓶图标。
+- 动效：加入购物车——按钮在 1300ms 内显示「已加入 ✓」；一片代码绘制的小花瓣从按钮飘向购物车按钮并淡出（700ms，仅一次）；购物车计数徽章执行 `1→1.3→1` 弹跳。
+- 动效：手写卡片预览——代码绘制的卡片位于留言输入框旁；输入文字实时以 Lora 斜体呈现在卡片上并伴随柔和下划线绘制效果；姓名栏填写完毕后署名行（「—— 爱你的，[姓名]」）单次打字显现。
+- 动效：日期选择器——日期芯片悬停时填充花瓣浅粉，选中时变为枝叶深绿底配卡片米白字；当日达芯片带有虞美人红「今日」圆点，截单后圆点消失，芯片置灰并显示小注「今日已截单，最早明日送达」。
+- 动效：购物车抽屉——遮罩层 300ms 淡入，抽屉 420ms `--ease-out` 从右侧滑入；数量步进器点击时行小计脉冲一次（300ms）；删除商品时该行 240ms 收起。
+- 动效：结账切换——下单确认卡以 320ms `--ease-io` 上浮 16px，同时一枚代码绘制的虞美人红丝带印章「订单已扎带」从 `-6deg` 旋入至 `-2deg`；订单号（`shopInitials-####`）以 700ms 打字显现。
+- 动效：链接——`.link-draw` 在悬停与 `focus-visible` 时用 280ms 展开 1px `currentColor` 下划线。
+- 动效：`prefers-reduced-motion: reduce`——关闭脉冲、飘落花瓣、打字显现与计数弹跳；抽屉与界面切换直接呈现；保留色彩与边框悬停反馈。在 `index.css` 中使用 CSS `@media` 并在组件内配合 Motion 的 `useReducedMotion`。
+- 图像与视觉：温暖真实的摄影作品，六张均为本模板统一风格定制——柔和自然日光、绯粉与奶油色调配深绿枝叶与虞美人红点缀，呈现同一家花店的真实日常：花桶、花枝、牛皮纸包装与工作台一角。绝不出现人物（无面部、无手部），无可读标牌文字。每张照片均采用 `object-fit: cover` 并按「素材」指定的 `object-position` 对齐，14px 圆角、无阴影；置于奶油绯白背景上的照片加 1px 纸线米灰细边。图注使用 Albert Sans 13px 苔藓灰绿。纯代码绘制元素：手写卡片、花瓶图形、花瓣、丝带印章、日期芯片与 favicon。图标仅用 `lucide-react`，描边宽度 1.75。
 
 ## 页面与区块
-### 商店（`index.html`）
-1. **内容文件与文案规则** — 以下所有文案均按默认值编写（[SHOP] = Petals & Post，[CITY] = Portland, Maine，[CUTOFF] = 2pm，[BASE_PRICE] = 42）。将每个字符串、价格和列表放入 src/content.ts 并从中渲染。如果任何变量值不同，请重写主视觉、全部八款花束（名称、花材、季节说明）、评价、订阅文案和养护说明，使其对新店铺具体且可信，同时保持相同的结构和数量（8 款花束、每款 3 个尺寸、1 个花瓶开关、7 个日期选项、3 种订阅、3 条评价、3 条养护说明）。所有花材、价格和评价者均为虚构。花束（slug · 名称 · 基础价 · 说明 · 照片）：'meadow-post' The Meadow Post $42 'ranunculus, sweet pea, rye grass — like a letter from a field' hero-bucket；'saturday-market' Saturday Market $48 'dahlias, cosmos, whatever the grower overslept on' market-wrap；'first-blush' First Blush $45 'garden roses, lisianthus, a hesitation of astilbe' blush-rose；'hearth-side' The Hearth Side $56 'amber mums, dried grasses, eucalyptus — for tables with candles' hearth-amber；'wild-thursday' Wild Thursday $39 'whatever was left at close, made gorgeous — florist''s choice, honestly' wild-stems；'white-noise' White Noise $58 'white ranunculus, jasmine, no green in sight' white-clean；'poppy-argument' A Poppy Argument $50 'poppies, wheat, one dramatic branch — a statement, possibly an apology' poppy-argument；'tuesday-tulips' Tuesday Tulips $34 'twenty tulips, paper-wrapped, no ceremony' tulip-wrap。
+### 线上花店（`index.html`）
+1. **内容文件与文案规范** — 以下全部文案按默认值编写（[SHOP] = 花笺邮局，[CITY] = 波特兰，缅因州，[CUTOFF] = 2pm，[BASE_PRICE] = 42）。将每段文案、价格与列表统一存放于 `src/content.ts` 并从中渲染。若任意变量变化，需重写首屏、全部八款花束（名称、花材、应季笔记）、顾客评价、订阅方案与养护建议，使之贴合新花店且真实可信，同时保持相同的结构与数量（8 款花束、各 3 个规格、1 个花瓶开关、7 个日期芯片、3 档订阅、3 条评价、3 条养护提示）。所有花材、价格与评价人均为虚构。八款花束（slug · 名称 · 基准价 · 应季笔记 · 照片）：`'meadow-post'` 草甸来信 $42「花毛茛、香豌豆、黑麦草——像一封从田野寄来的信」`hero-bucket`；`'saturday-market'` 周六市集 $48「大丽花、波斯菊，还有花农睡过头才剪下的惊喜」`market-wrap`；`'first-blush'` 初绽绯红 $45「花园玫瑰、洋桔梗，外加一点欲语还休的落新妇」`blush-rose`；`'hearth-side'` 炉畔暖琥珀 $56「琥珀色菊花、干芒草、尤加利叶——专为点着蜡烛的餐桌准备」`hearth-amber`；`'wild-thursday'` 周四野趣 $39「打烊前剩下的花材重新妙手配齐——老实说，全看花艺师今天的手感」`wild-stems`；`'white-noise'` 纯白轻响 $58「白花毛茛、茉莉，不见一丝绿叶」`white-clean`；`'poppy-argument'` 虞美人辩词 $50「虞美人、麦穗与一枝很有戏剧张力的枝条——是一份宣言，也可能是一次道歉」`poppy-argument`；`'tuesday-tulips'` 周二郁金香 $34「二十支郁金香，牛皮纸一裹，不搞多余仪式感」`tulip-wrap`。
    布局：不适用
    动效：不适用
-2. **截单横幅与页头** — CutoffBanner（顶部，Petal 色带，Leaf Deep 文字）：'Order by [CUTOFF] for same-day delivery in [CITY]' 以及 Poppy 色（等宽数字）的实时倒计时 'You have 3h 12m' — 截单后：'Same-day has closed — tomorrow''s first deliveries are open.' 页头：左侧为字标 '[SHOP]'（Lora 600 21px），其下为 'Cut · wrapped · delivered · [CITY]'（10px 大写 Moss）；右侧导航（Albert Sans 600 14px）：'Bouquets' → #shop，'Subscriptions' → #subscriptions，'Care' → #care；CartButton（Lucide ShoppingBasket + Poppy 数量徽标）打开抽屉。
-   布局：横幅固定顶部，36px；页头在其下方粘性定位（72px），Cream Blush/94% 模糊，Rule 边框。
-3. **主视觉** — 两栏。左侧：眉题 'FLOWERS, CUT THIS MORNING'；H1 'Say it' / '*in season.*'；导语（最大宽度 520px）：'A corner shop in [CITY] with one rule: if it wasn''t cut this week, it isn''t going out this week. Wrapped in paper, carried by bike, at the door before dinner.'；主按钮 'Send flowers today' → #shop，附说明 'Order by [CUTOFF] — the countdown above is honest.'；三条快速事实，使用无衬线小型大写字母：'Free delivery over $60'；'Sundays we rest (the flowers too)'；'Gift note included, always'。右侧：hero-bucket.webp（4:3），附说明 'Saturday''s bucket, 7am — photo by the shop, proudly'。
-   布局：Cream Blush 背景，顶部垂直内边距 104px；左侧 6 栏，右侧 5 栏偏移 1。
-4. **花束目录** — 区块 id='shop'。眉题 'THE CATALOGUE' 和 H2 'Eight bouquets, three sizes, one honest vase.' 八张 BouquetCard 以 4x2 网格排列：照片、名称（Lora 600 20px）、季节说明（13.5px Moss）、SizePicker（Posey / Bouquet / Abundant，含推导价格，等宽数字）、VaseToggle（'+ Vase · glass, $12' — 在照片旁添加绘制的花瓶图标）、日期选项行（若在截单前则为今天，否则为明天 + 6 天，周日禁用 'we rest'）、留言字段占位符（'Gift note (optional) — we write it on the card'）以及 'Add — $42'（实时，Leaf 填充）。卡片在桌面端展开，在移动端堆叠滚动。五款不同的花束与五张不同的照片一一对应（主视觉照片绝不重复用作产品卡）；Tuesday Tulips 展示郁金香，White Noise 展示白色毛茛和茉莉，First Blush 展示腮红玫瑰，Saturday Market 展示市集包装，The Poppy Argument 展示罂粟 — 每张照片实际展示其命名的花卉。
-   布局：Petal 背景。4 栏 20px 间距（1024px 以下 2 栏，640px 以下 1 栏）；卡片使用 Card 1px Rule 边框 18px 内边距；照片顶部 4:3 宽高比；价格按钮全宽。
-5. **留言卡片** — 在目录与抽屉逻辑之间是 MessageCard 演示条：'The card, before we write it' — 一张绘制的留言卡（Card，1px Rule 边框，Poppy 丝带角），以 Lora 斜体预览当前草稿，附一行 'Handwritten, in actual ink, by whoever wraps the flowers.' 和一个小钢笔图标。这是添加流程的组件（留言字段位于每张卡片上）；该条解释其后续处理。留言卡放大显示一行手写风格示例和签名占位符，桌面端显示在字段旁，移动端显示在其上方，并带有一个微妙的眉题。
-   布局：Cream Blush 色带，两栏：绘制的卡片 4 栏，说明文字 6 栏偏移 2；72px 内边距。
-6. **购物车抽屉与结账** — CartDrawer：Leaf Deep 35% 遮罩；抽屉在 Card 上从右侧滑入（380px）：'Your flowers' 标题、行项目（照片缩略图、名称、尺寸 · 花瓶行、日期、留言预览截断至 28 字符、数量步进器、行价格等宽数字）、配送说明（'Riding to [CITY] addresses, Tue–Sat'）、小计、'Checkout' 主按钮，附说明 'This demo takes no payment — it ties the order with ribbon and saves it here.' PlacedCard：Poppy 色 'ORDER TIED' 印章、打字机效果订单号 'PP-####'、'Delivering [DAY] between 4pm and 7pm.'、在绘制的卡片上回显留言、'Another bouquet'（清除）和 'Back to the shop'。持久化在 localStorage 中。
-   布局：抽屉全高靠右，20px 内边距，行可滚动；结账在抽屉内以 320ms --ease-io 切换。
-7. **订阅、评价与养护** — 区块 id='subscriptions'。眉题 'EVERY WEEK, OR EVERY MONTH' 和三张卡片：'The Weekly Post' — 'A fresh hand-tied bouquet every Friday · from $36/week'；'The Monthly Hearth' — 'One abundant arrangement on the first of the month · from $58/month'；'Office Fridays' — 'Desk-sized poseys for the whole team · quoted per floor'。说明文字：'Pause for holidays, pollen season, or heartbreak — two taps, no calls.' 评价（id 'reviews' 隐含在区块中）：'"The card message came out better than what I sent them. I''ve stopped trying."' — 'Rosa M., monthly'；'"Ordered at 1:58pm, delivered by 5. I checked the clock twice."' — 'Dan O., same-day convert'；'"My mother now refers to Thursday as tulip day. This is their fault."' — 'Priya S., weekly'。养护（id='care'）：三行带图标 — 'Trim 2cm, cold water, every other day'；'Keep off the radiator and out of the fruit bowl (apples are gossips)'；'Swap the sugar pill for a penny — old florist''s trick, works on tulips'。
-   布局：订阅使用 Petal 色带（3 张卡片，Card 表面）；评价在 Cream Blush 上（3 栏）；养护为细线分隔的三条，56px 内边距。
-8. **页脚** — Leaf Deep 背景，Card 色调文字。三栏：1）字标 + '[SHOP]'，其下为 'Cut, wrapped, delivered · [CITY]'。2）'The shop'：'14 Marigold Lane, [CITY]'、hello@ + emailDomain、'(207) 555-0173'。3）'Around'：Bouquets、Subscriptions、Care，以及 'Weddings & events — write us'（mailto）。底部行：'© [SHOP]. Stems change; the ribbon doesn''t.'
-   布局：垂直内边距 64px，3 栏，底部行在 Card/15% 分隔线上方 32px。768px 以下：堆叠。
+2. **截单倒计时横幅与导航栏** — CutoffBanner（页面最顶，花瓣浅粉底、墨叶绿字）：「[CUTOFF] 前下单，享 [CITY] 当日送达」配虞美人红等宽数字实时倒计时「还剩 3h 12m」；过截单时间后改为：「今日达已截单——明日首批配送现已开放。」导航栏：左侧为 `[SHOP]` 文字标识（Lora 600 21px），下方配小号全大写苔藓灰绿字「鲜切 · 手扎 · 配送 · [CITY]」（10px）；右侧导航（Albert Sans 600 14px）：「花束」→ `#shop`、「鲜花订阅」→ `#subscriptions`、「养护指南」→ `#care`；右侧 `CartButton`（Lucide `ShoppingBasket` 图标 + 虞美人红数量徽章）用于打开购物车抽屉。
+   布局：横幅顶部静态展示，高 36px；导航栏紧随其下吸顶（高 72px），奶油绯白 94% 背景配毛玻璃模糊与纸线米灰底边。
+3. **首屏** — 两栏排布。左侧：眉标「今晨鲜切花材」；H1「把心意，」/「*交给当季。*」；导语（最大宽 520px）：「[CITY] 街角一家只守一条规矩的花店：不是这周刚剪下来的花，这周绝不出门。牛皮纸包扎、单车配送，晚饭前准时送到家门口。」主按钮「今天送一束花」→ `#shop`，配说明「[CUTOFF] 前下单——顶部倒计时童叟无欺。」三条精炼小大写卖点：「满 $60 免配送费」「周日我们休息（花儿也歇歇）」「每单必附手写赠言卡」。右侧：`hero-bucket.webp`（4:3 比例），图注「周六早七点的花桶——本店自拍，引以为傲」。
+   布局：奶油绯白背景，顶部内边距 104px；左侧占 6 栏，右侧占 5 栏并右偏 1 栏。
+4. **花束目录** — 区块 `id='shop'`。眉标「花束目录」，H2「八款花束，三种规格，一只实在的花瓶。」八张 `BouquetCard` 以 4×2 网格排布：照片、花束名（Lora 600 20px）、应季笔记（13.5px 苔藓灰绿）、`SizePicker`（小束 / 标准花束 / 丰盛大束，实时派生等宽数字价格）、`VaseToggle`（「+ 玻璃花瓶 · $12」——勾选后在照片旁滑入代码绘制的花瓶小图标）、日期芯片行（截单前含今日，否则从明日起的 7 天，周日禁用并标「周日店休」）、留言输入框占位提示「赠言卡片（选填）——我们替你手写上卡」，以及实时计价的枝叶深绿主按钮「加入花篮 — $42」。桌面端卡片直接展开全部选项，移动端纵向流畅排布。五款不同花束与五张不同商品照片一一对应（首屏花桶图不作为商品卡复用）：周二郁金香呈现郁金香，纯白轻响呈现白花毛茛与茉莉，初绽绯红呈现粉玫瑰，周六市集呈现市集纸包花束，虞美人辩词呈现虞美人——每张图都名副其实。
+   布局：花瓣浅粉背景。4 栏网格、间距 20px（1024px 以下 2 栏，640px 以下 1 栏）；卡片为卡片米白底配 1px 纸线米灰边框与 18px 内边距；上方照片 4:3；底部加入按钮通栏。
+5. **手写赠言卡预览带** — 位于花束目录与抽屉逻辑之间的 `MessageCard` 演示条：「落笔之前，先看一眼卡片」——一块代码绘制的卡片（卡片米白底、1px 纸线米灰边框、虞美人红丝带折角），以 Lora 斜体实时预览当前草稿，附说明「由包花的人用真正的墨水亲手写就。」及小号钢笔图标。它与每张花束卡片上的留言输入框联动，向访客直观展示留言成卡后的模样。卡片可放大展示示例手写句与署名占位，桌面端置于输入框旁，移动端居于输入框上方，并配雅致眉标。
+   布局：奶油绯白底色带，两栏排布：左侧绘制卡片占 4 栏，右侧说明区占 6 栏并右偏 2 栏；上下内边距 72px。
+6. **购物车抽屉与结账** — `CartDrawer`：遮罩为 35% 透明度墨叶绿；卡片米白抽屉从右侧滑出（宽 380px）：顶部「你的花篮」标题、商品行（缩略图、名称、规格与花瓶说明、配送日期、截断至 28 字符的留言预览、数量步进器、等宽数字行小计）、配送说明（「周二至周六单车配送至 [CITY] 各地址」）、小计、主按钮「前往结账」配注「本演示不收取任何费用——仅为你系上丝带并在本地保存订单。」`PlacedCard`：虞美人红「订单已扎带」印章、打字显现的订单号 `PP-####`、「将于 [DAY] 下午 4 点至 7 点送达。」、绘制卡片上回显的赠言，以及「再选一束」（清空订单）和「返回花店」按钮。全部持久化至 `localStorage`。
+   布局：右侧通高抽屉，内边距 20px，商品列表独立滚动；结账与下单完成态在抽屉内部以 320ms `--ease-io` 切换。
+7. **鲜花订阅、顾客评价与养护指南** — 订阅区块 `id='subscriptions'`。眉标「每周一束，或每月一约」，三张方案卡：「每周来信」——「每周五送达一束鲜扎手绑花 · $36/周起」；「每月炉畔」——「每月一日送达一束丰盛大花束 · $58/月起」；「办公室周五」——「整层团队的桌面小花束 · 按楼层报价」。附小注：「度假、花粉季或失恋时随时暂停——轻点两下，不必打电话。」评价区（隐含 `id='reviews'`）：「“他们手写的卡片比我发过去的原话动人多了，我已经放弃自己构思了。”」——「罗莎 M.，月订客户」；「“下午 1:58 下的单，5 点前就送到了，我连看了两次表。”」——「丹 O.，当日达拥趸」；「“我妈现在管周四叫郁金香日，全赖他们。”」——「普莉雅 S.，周订客户」。养护区块 `id='care'`：三条带图标的实用建议——「隔天斜剪 2 厘米花茎，换凉水」；「远离暖气片，也别挨着果盘（苹果最爱催熟花朵）」；「把保鲜糖包换成一枚硬币——老花匠偏方，对郁金香很管用」。
+   布局：订阅区为花瓣浅粉底色带（3 张卡片米白卡片）；评价区为奶油绯白底色（3 栏）；养护区为上下带细分隔线的三栏条带，上下内边距 56px。
+8. **页脚** — 墨叶绿背景配卡片米白色文字。三栏排布：1）文字标识与 `[SHOP]`，下方为「鲜切、手扎、配送 · [CITY]」；2）「门店信息」：「14 号金盏花巷，[CITY]」、`hello@` + `emailDomain`、`(207) 555-0173`；3）「浏览」：花束、鲜花订阅、养护指南，以及「婚礼与活动花艺——来信聊聊」（`mailto` 链接）。底行：「© [SHOP]。花材常换，丝带如初。」
+   布局：上下内边距 64px，3 栏排布，底行在 15% 卡片米白细线下方 32px 处。768px 以下改为纵向堆叠。
 
-## 资源
-- 图片：为本设计制作的模板照片（可随模板自由再分发）。用 curl -L -o 将每张图片下载到 public/images/：https://media.vibefather.ai/assets/1187bf3d-39e4-4025-a1ee-f4a5339d9f06/hero-bucket.webp → public/images/hero-bucket.webp（Hero、meadow-post 卡片；object-position 50% 55%；alt 'A galvanized bucket of mixed stems in morning light'）；https://media.vibefather.ai/assets/1187bf3d-39e4-4025-a1ee-f4a5339d9f06/market-wrap.webp → public/images/market-wrap.webp（saturday-market、tuesday-tulips；alt 'A paper-wrapped bouquet on a market table'）；https://media.vibefather.ai/assets/1187bf3d-39e4-4025-a1ee-f4a5339d9f06/blush-rose.webp → public/images/blush-rose.webp（first-blush、white-noise；alt 'Blush garden roses with soft astilbe in a glass jar'）；https://media.vibefather.ai/assets/1187bf3d-39e4-4025-a1ee-f4a5339d9f06/hearth-amber.webp → public/images/hearth-amber.webp（hearth-side；alt 'Amber mums and dried grasses against a dark shelf'）；https://media.vibefather.ai/assets/1187bf3d-39e4-4025-a1ee-f4a5339d9f06/wild-stems.webp → public/images/wild-stems.webp（wild-thursday；alt 'A loose wild arrangement of leftovers made beautiful'）；https://media.vibefather.ai/assets/1187bf3d-39e4-4025-a1ee-f4a5339d9f06/poppy-argument.webp → public/images/poppy-argument.webp（poppy-argument；alt 'Red poppies and wheat with one dramatic branch'）。共六个文件。
-- 图片：在项目根目录写入 ASSETS.md，包含一张表：path、source URL、author、license——每张照片一行（source 为 'media.vibefather.ai, made for this template'，author 为 'VibeFather'，license 为 'Distributed with the template'），另加 @fontsource/lora 和 @fontsource-variable/albert-sans（OFL-1.1）以及 lucide-react（ISC）的行。绝不要用图库网站或含人物、面孔、手或可读招牌的图片替换照片。
-- 图标：仅使用 lucide-react：ShoppingBasket、Plus、Minus、Check、X、Truck、CalendarDays、PenLine、Sun、Droplets、Scissors、Leaf。描边宽度 1.75，16–24px，颜色继承。便签卡、花瓶图形、花瓣、丝带印章和 favicon 为绘制的 SVG。public/favicon.svg：viewBox 0 0 32 32，一个 32x32 的 rect，rx 为 9，填充 #33523F，一个 Card（#FFFDFA）郁金香图形（两片花瓣和一根茎），带一个 Poppy（#D4574B）丝带交叉。无其他标志：店名始终以文字排版呈现；无真实支付标识。
-- 字体：安装 @fontsource/lora 和 @fontsource-variable/albert-sans，并按 Setup 中所述在 src/fonts.ts 中导入它们。Vite 会将 woff2 文件打包进 dist/。
-- 图片：以代码绘制：便签卡和丝带角、花瓶图形、飘动的花瓣、ORDER TIED 印章、日期标签和 favicon。无其他位图；无插画；无地图瓦片。
+## 素材
+- image：本设计专属模板照片（可随模板自由再分发）。请使用 `curl -L -o` 逐一下载至 `public/images/`：https://media.vibefather.ai/assets/1187bf3d-39e4-4025-a1ee-f4a5339d9f06/hero-bucket.webp → `public/images/hero-bucket.webp`（首屏与 `meadow-post` 卡片；`object-position: 50% 55%`；alt「晨光中盛满混合鲜花花枝的镀锌花桶」）；https://media.vibefather.ai/assets/1187bf3d-39e4-4025-a1ee-f4a5339d9f06/market-wrap.webp → `public/images/market-wrap.webp`（`saturday-market`、`tuesday-tulips`；alt「摆在市集木桌上的牛皮纸包扎花束」）；https://media.vibefather.ai/assets/1187bf3d-39e4-4025-a1ee-f4a5339d9f06/blush-rose.webp → `public/images/blush-rose.webp`（`first-blush`、`white-noise`；alt「玻璃瓶中的浅粉花园玫瑰与柔和落新妇」）；https://media.vibefather.ai/assets/1187bf3d-39e4-4025-a1ee-f4a5339d9f06/hearth-amber.webp → `public/images/hearth-amber.webp`（`hearth-side`；alt「深色置物架前的琥珀色菊花与干草花束」）；https://media.vibefather.ai/assets/1187bf3d-39e4-4025-a1ee-f4a5339d9f06/wild-stems.webp → `public/images/wild-stems.webp`（`wild-thursday`；alt「用当日余花巧手搭配而成的自然野趣花束」）；https://media.vibefather.ai/assets/1187bf3d-39e4-4025-a1ee-f4a5339d9f06/poppy-argument.webp → `public/images/poppy-argument.webp`（`poppy-argument`；alt「红虞美人、麦穗与一枝舒展枝条组成的花束」）。共六张文件。
+- image：在项目根目录编写 `ASSETS.md`，用表格记录 path、source URL、author、license——每张照片占一行（source 填 `'media.vibefather.ai, made for this template'`，author 填 `'VibeFather'`，license 填 `'Distributed with the template'`），另为 `@fontsource/lora`、`@fontsource-variable/albert-sans`（OFL-1.1）与 `lucide-react`（ISC）添加记录。严禁替换为图库照片或含有人物、人脸、手部、可读标牌的图片。
+- icon：仅使用 `lucide-react`：`ShoppingBasket`、`Plus`、`Minus`、`Check`、`X`、`Truck`、`CalendarDays`、`PenLine`、`Sun`、`Droplets`、`Scissors`、`Leaf`。描边宽度 1.75，尺寸 16–24px，颜色继承上下文。手写卡片、花瓶图形、花瓣、丝带印章与 favicon 均为纯代码 SVG。`public/favicon.svg`：`viewBox='0 0 32 32'`，32×32 圆角矩形（`rx='9'`）填充 `#33523F`，内绘卡片米白（`#FFFDFA`）郁金香图标（两片花瓣与花茎）配虞美人红（`#D4574B`）交叉丝带。无其他 Logo：店名始终以排版字体呈现；不放置真实支付标识。
+- font：安装 `@fontsource/lora` 与 `@fontsource-variable/albert-sans`，并按「技术栈」要求在 `src/fonts.ts` 中导入。Vite 会将 woff2 字体打包进 `dist/`。
+- image：纯代码绘制元素包括：手写卡片与丝带折角、花瓶图形、飘落花瓣、「订单已扎带」印章、日期芯片与 favicon。不引入其他位图、插画或地图瓦片。
 
-## 禁止事项
-- 无后端、无表单提交、不向任何 API 发起 fetch 请求：购物车、留言和订单仅保存在浏览器中（localStorage）；结账页面声明不收取任何付款；截单倒计时使用客户端时钟，并对此作出说明。
-- 此单页上的所有链接均为锚点（./index.html#shop、#subscriptions、#care）以及页脚的 mailto。
-- 一切资源自托管：字体通过 Fontsource 引入，图标以 npm 包或内联 SVG 形式使用，图片下载至 public/images/。不得使用 CDN 的 <script> 或 <link> 标签，不得使用 Google Fonts，不得使用分析工具。
-- 生产构建：压缩、无 source map、不将 src/ 复制到 dist/、使用单一命令 npm run build、输出位于 dist/ 且小于 10 MB。
-- 不得出现真实花店、配送品牌或支付标识；不得使用含人物、面部或手部的照片；不得出现可辨识的招牌；所有花茎、价格和评价均为虚构。
-- 任何位置不得出现日期或年份；日期选择器显示星期标签（Today/Tomorrow 然后是星期名称），不显示完整日期；网站永不显示今天的日期。
-- 除页脚可选的署名链接外，网站内绝不提及 VibeFather 或任何其他品牌；所有文案均为虚构的美式英语。
-- 遵循 prefers-reduced-motion：无脉冲、花瓣、打字机效果或计数动画；倒计时仍然跳动（它是信息，不是装饰）；颜色/边框的悬停效果保留。
-- 页面必须在 1440x900 桌面端和 390x844 移动端正常工作，控制台零报错；尺寸/日期/留言控件、抽屉和结账仅用键盘即可操作，且焦点环可见；抽屉打开时须锁定焦点。
-- 文案保持具体：不得使用 lorem，不得使用“emotions through flowers”之类表述；每个价格、花茎列表和营业时间均存放于 src/content.ts。
+## 禁忌事项
+- 无后端、无表单提交、无任何 API 请求：购物车、留言与订单仅保存在浏览器本地（`localStorage`）；结账页明确说明不扣款；截单倒计时使用客户端时钟并如实注明。
+- 本单页内的全部链接均为页内锚点（`./index.html#shop`、`#subscriptions`、`#care`）以及页脚的 `mailto` 链接。
+- 全部资源本地托管：字体通过 Fontsource 引入，图标使用 npm 包或内联 SVG，图片下载至 `public/images/`。禁止 CDN `<script>` 或 `<link>` 标签、Google Fonts 及任何统计脚本。
+- 生产构建需压缩代码、不输出 source map、不将 `src/` 复制到 `dist/`，通过单条命令 `npm run build` 输出至 `dist/` 且总大小小于 10 MB。
+- 禁止使用真实花店名、配送品牌或支付标识；照片中不得出现人物、人脸或手部，不得有可读标牌；所有花材、价格与评价均须虚构。
+- 全站任何位置均不显示具体日历日期或年份；日期选择器仅展示星期标签（今日/明日及后续星期几），绝不显示今天的公历日期。
+- 除可选页脚署名链接外，站内绝不提及 VibeFather 或其他真实品牌；全部文案采用虚构且地道的简体中文。
+- 尊重 `prefers-reduced-motion`：关闭脉冲、飘落花瓣、打字效果与数字弹跳；倒计时仍继续走时（属于有效信息而非装饰）；保留色彩与边框悬停效果。
+- 页面须在 1440×900 桌面端与 390×844 移动端零控制台报错运行；规格/日期/留言控件、抽屉与结账均支持纯键盘操作与可见焦点环；抽屉打开时锁定键盘焦点。
+- 文案保持具体克制：不用 lorem 占位文本，不写「用鲜花表达情感」类套话；每项价格、花材列表与营业时间都必须维护在 `src/content.ts` 中。
 
 ---
-— Prompt by VibeFather · https://vibefather.ai/t/florist-shop-website · CC BY-NC 4.0 (non-commercial; commercial use needs a VibeFather Pro license) · Request removal: https://vibefather.ai/takedown
+— 提示词由 VibeFather 提供 · https://vibefather.ai/t/florist-shop-website · CC BY-NC 4.0（非商业使用；商业用途需 VibeFather Pro 许可）· 移除申请：https://vibefather.ai/takedown

@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/clean-energy-microgrid-dashboard?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/clean-energy-microgrid-dashboard/b3e5ba94-c844-4c8b-a248-b8d4f5212884/webp.eeed5ae718.webp" width="100%" alt="Clean Energy Microgrid Dashboard — Interactive Solar &amp; BESS Microgrid SCADA UI built by GPT-6.2 Sol and Gemini 4 Neon"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/clean-energy-microgrid-dashboard?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/clean-energy-microgrid-dashboard?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A precision industrial-telemetry microgrid operations dashboard engineered for commercial solar PV arrays, LFP battery storage banks, and EV fast-charging campuses. Styled in an authoritative SCADA obsidian palette accented in Solar Amber, Storage Emerald, Grid Cobalt, and Peak Coral, it features a live animated SVG power-flow topology whose wattage and flow vectors dynamically reverse across operating scenarios (Midday Solar Surplus, Evening Tariff Arbitrage, Storm Grid-Outage Island Mode), interactive cloud-cover & load sliders, controllable sub-feeder breaker switches, a 24-hour generation-vs-load chart, and localStorage state.
 

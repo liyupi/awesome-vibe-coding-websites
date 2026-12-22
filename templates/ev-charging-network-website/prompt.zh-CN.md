@@ -1,114 +1,115 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
 # 电动汽车充电网络网站
 
-完全按照以下描述构建此网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
+请严格按照以下说明构建此网站。仅将 [VARIABLES] 替换为你自己的内容，其余部分保持不变。
 
 ## 简介
-一个电动汽车充电网络的单页营销网站，所有视觉效果均用 SVG/CSS 绘制：首屏以一张风格化的城市地图为核心，地图上有脉动的站点圆点，并配有实时筛选器（速度、连接器类型、可用性），筛选后会重新点亮地图；一条等宽字体的数据条；按 kWh 计费的价格展示，包含昼夜费率条和资费表；一个 CSS 手机模型应用预览，带填充式电池环；一个车队区块；以及一个客户端托管的“成为充电桩主”表单。
+一个全部视觉均以 SVG/CSS 绘制的单页电动汽车充电网络官网：首屏以风格化城市地图为锚点，配备脉动站点圆点与实时筛选器（功率、接口、可用状态）以动态点亮地图；下方依次衔接等宽数据概览带、含峰谷电价条与资费表的按度计费区块、带电量环形进度动画的 CSS 手机模型 App 预览、车队与企业方案，以及纯前端运行的「申请建桩」表单。
 
-- 受众：电动汽车充电网络和能源初创公司、电动出行与基础设施产品，以及为它们服务的设计工作室。
-- 目标：先展示网络如何运作，再提出任何请求：让访客把玩地图和筛选器，十秒内理解定价，信任应用流程，然后完成转化——司机转向应用推介，企业转向车队联系，业主转向托管表单。
-- 语气：技术化、冷静、精确——短句、真实数字、等宽字体标签；传递基础设施的自信，而非初创公司的炒作。
+- 目标受众：电动汽车充电网络运营商、能源初创企业、电动出行与基础设施产品团队，以及为其提供建站服务的设计工作室。
+- 核心目标：在向访客提出任何转化要求前先直观展现网络运作：让访客把玩地图与筛选器、十秒读懂电价、信任 App 充电流程，随后自然转化——车主了解 App，企业对接车队方案，场地业主填写建桩意向。
+- 语气风格：技术感、克制、精准——短句表达、真实感数字、等宽标签；传递基础设施般的沉稳底气，而非初创公司式的浮夸营销。
 
 ## 技术栈
 - 框架：Vite 5 + React 18 + TypeScript
 - 样式：Tailwind CSS 3.4
-- 库：tailwindcss（MIT）、motion（MIT）、lucide-react（ISC）、@fontsource/space-grotesk（OFL）、@fontsource/jetbrains-mono（OFL）
-- 构建：`npm run build` → 静态文件输出到 `dist/`。无后端、无服务端代码、无外部 API。
-- 配置：
-  - 使用 npm create vite@latest ev-charging-network-website -- --template react-ts 搭建脚手架；将 tailwindcss@3.4、postcss 和 autoprefixer 添加为开发依赖；将 motion、lucide-react、@fontsource/space-grotesk 和 @fontsource/jetbrains-mono 添加为依赖。
-  - vite.config.ts：base './'，build.sourcemap false，构建输出 dist/。
-  - tailwind.config.js：扩展颜色 graphite #101214、raised #17191D、gridline #24282D、volt #3CE97E、voltdeep #17603A、cloud #E8ECEF、steel #8A939B、amber #E0A63F；fontFamily display 'Space Grotesk' 和 mono 'JetBrains Mono'；圆角比例精简为 sm 4px 和 DEFAULT 8px。
-  - postcss.config.js：tailwindcss + autoprefixer。
-  - src/components/CityMap.tsx：风格化的虚构城市——单个 SVG，viewBox 0 0 800 600：垂直街道线每 100px 一条，水平线每 75px 一条（stroke gridline，1px），两条对角大道，一条河流路径（stroke raised，10px，从右上到左下弯曲）；站点从 content.ts 中的固定示例数组渲染（14 个条目：id、x、y、name、speed 'standard'|'fast'|'rapid'、connector 'ccs'|'type2'、state 'available'|'busy'|'offline'）；每个点是一个 5px 的圆（available 为 volt，busy 为 amber，offline 为 steel），带有一个动画脉冲环（SVG 圆 r 5→16，opacity 0.6→0，2.4s，延迟为索引×170ms）。
-  - src/components/BatteryRing.tsx：一个 120px 的 SVG 环（stroke volt，8px，轨道为 gridline），其 stroke-dasharray 在 1.8s 内从 0→68% 动画，使用 Motion 的 whileInView 仅触发一次。
-  - src/index.css 中的细线网格纹理工具类：.bg-grid —— 在 graphite 底色上以 45% 不透明度每 48px 重复 1px gridline 的 repeating-linear-gradient —— 应用于地图面板和应用区块背景。
-  - src/lib/motion.ts：共享变体——reveal（opacity 0→1，y 18→0，500ms ease-out，70ms 交错，whileInView 仅一次）——配合 useReducedMotion 回退为普通的 200ms 不透明度淡入且无脉冲。
-  - 将所有面向用户的字符串和所有示例数据（品牌、城市、费率行、站点数组、统计数据、车队卡片、托管文案、电子邮件）保留在 src/content.ts 中；各区块从中读取，以便在一处替换值。
-  - index.html：<title>[BRAND] — EV Charging in [CITY]</title> 加上一个用代码绘制的 favicon.svg（graphite 底色上的 volt 绿色闪电）；无其他 meta 工作。
+- 依赖库：tailwindcss (MIT)、motion (MIT)、lucide-react (ISC)、@fontsource/space-grotesk (OFL)、@fontsource/jetbrains-mono (OFL)
+- 构建：`npm run build` → 输出静态文件至 `dist/`。无后端、无服务端代码、无外部 API。
+- 项目配置：
+  - 使用 `npm create vite@latest ev-charging-network-website -- --template react-ts` 初始化项目；将 `tailwindcss@3.4`、`postcss`、`autoprefixer` 安装为开发依赖；将 `motion`、`lucide-react`、`@fontsource/space-grotesk` 与 `@fontsource/jetbrains-mono` 安装为运行依赖。
+  - `vite.config.ts`：`base: './'`，`build.sourcemap: false`，构建输出目录 `dist/`。
+  - `tailwind.config.js`：扩展色板 `graphite` `#101214`、`raised` `#17191D`、`gridline` `#24282D`、`volt` `#3CE97E`、`voltdeep` `#17603A`、`cloud` `#E8ECEF`、`steel` `#8A939B`、`amber` `#E0A63F`；字体 `fontFamily.display` 为 `'Space Grotesk'`、`fontFamily.mono` 为 `'JetBrains Mono'`；精简圆角比例为 `sm` 4px 与 `DEFAULT` 8px。
+  - `postcss.config.js`：配置 `tailwindcss` + `autoprefixer`。
+  - `src/components/CityMap.tsx`：绘制风格化虚构城市——单个 SVG（`viewBox="0 0 800 600"`）：每 100px 一条纵向街道线、每 75px 一条横向街道线（`stroke` 为 `gridline`，1px），两条对角主干道，一条自右上向左下蜿蜒的河流路径（`stroke` 为 `raised`，10px）；站点渲染自 `content.ts` 中的固定示例数组（14 条记录：`id, x, y, name, speed 'standard'|'fast'|'rapid', connector 'ccs'|'type2', state 'available'|'busy'|'offline'`）；每个站点为 5px 圆点（空闲用 `volt`、繁忙用 `amber`、离线用 `steel`），空闲站点附带脉冲环动画（SVG 圆环 `r` 5→16、`opacity` 0.6→0，周期 2.4s，延迟 `index×170ms`）。
+  - `src/components/BatteryRing.tsx`：120px SVG 电量环（`stroke` 为 `volt`、宽 8px、轨道 `gridline`），在 Motion `whileInView` 触发一次时于 1.8s 内将 `stroke-dasharray` 从 0 动画填充至 68%。
+  - 在 `src/index.css` 中定义细网格纹理工具类 `.bg-grid`——在 `graphite` 底色上以 45% 不透明度每 48px 重复绘制 1px `gridline` 线性渐变——应用于地图面板与 App 区块背景。
+  - `src/lib/motion.ts`：共享动效变体——`reveal`（`opacity` 0→1、`y` 18→0，500ms ease-out，70ms 交错，`whileInView` 仅触发一次）——并通过 `useReducedMotion` 降级为普通 200ms 淡入且关闭脉冲动画。
+  - 将全部用户可见文案及示例数据（品牌名、城市名、电价行、站点数组、统计数据、车队卡片、建桩文案、联系邮箱）集中存放在 `src/content.ts`，各区块统一读取以便单点替换。
+  - `index.html`：`<title>[BRAND] — [CITY]电动汽车充电网络</title>`，搭配代码绘制的 `favicon.svg`（石墨底上的电光绿闪电符号）；无需其他额外 meta 配置。
 
 ## 变量
-- [BRAND] — 网络名称（默认：“Ampline”）。用于字标、站点 ID（AM-101…）、资费和联系邮箱（来自 content.ts）的虚构网络名称。
-- [CITY] — 城市名称（默认：“Norhaven”）。演示地图和文案所描述的虚构地铁（'the [CITY] grid'、'[STATIONS] stations across [CITY]'）。
-- [RATE] — 头条费率（默认：“$0.34 / kWh”）。日间按需付费费率——主视觉定价锚点、日/夜条形图标签和资费表；单位随产品而定（content.ts 会为按分钟计费的产品重写文案）。
-- [STATIONS] — 站点数量（默认：“412”）。统计条和主视觉标签中的全网样本数量；地图本身始终显示 14 个样本点。
-- [CREDIT] — 在页脚保留一个小型“Template by VibeFather”链接，指向 https://vibefather.ai/t/ev-charging-network-website（默认：是；删除此行即可移除）
+- [BRAND] — 充电网络名称（默认：「安湃充」）。用于文字标识、站点编号（AP-101…）、资费表与联系邮箱（来源于 `content.ts`）的虚构品牌名。
+- [CITY] — 城市名称（默认：「北港市」）。演示地图与文案所描绘的虚构都市圈（「[CITY]充电网格」、「覆盖[CITY]的 [STATIONS] 座站点」）。
+- [RATE] — 主推单价（默认：「¥1.28 / kWh」）。日间即插即充单价——用于首屏价格锚点、日夜电价条标注与资费表；单位随产品形态调整（若为按分钟计费产品，`content.ts` 同步改写相关文案）。
+- [STATIONS] — 站点总数（默认：「412」）。数据概览带与首屏眉标中的全网示例站点数；地图本身始终展示 14 个示例站点圆点。
+- [CREDIT] — 在页脚保留一行小号「Template by VibeFather」链接并指向 https://vibefather.ai/t/ev-charging-network-website（默认：yes；删除此行即可移除）
 
-Pages & Sections 下的文案是按默认值编写的。如果你的值不同，请为它们重写每个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块作为键，以便日后无需改动组件即可替换内容。
+下方「页面与区块」中的文案均基于默认值编写。如果你的变量值不同，请按相同的长度、语气和结构重写每一条标题、段落、标签与画面描述；布局、配色、字体与动效保持如下规范不变。
+请将所有文案、图片路径与链接集中存放在单一内容文件中（例如 `src/content.ts`），按区块键值组织，便于后续替换内容而无需修改组件代码。
 
-## 设计
-### 颜色
-- 石墨色（Graphite）`#101214` — 所有页面的背景底色 — 深蓝石墨色，绝不使用纯 #000。
-- 浮起色（Raised）`#17191D` — 地图面板底色、手机模型、表单面板、地图中的河流。
-- 网格线（Grid line）`#24282D` — 街道线、细线、边框、背景网格纹理、环形轨道。
-- 伏特绿（Volt）`#3CE97E` — 唯一的电光绿：可用站点、脉冲环、CTA、激活的筛选标签、电池环、价格强调。
-- 深伏特绿（Volt deep）`#17603A` — 伏特绿上的按下态和填充态：标签填充、日费率条块、悬停边框。
-- 云白（Cloud）`#E8ECEF` — 主文本 — 冷调米白，用于标题和正文。
-- 钢灰（Steel）`#8A939B` — 次要文本、元信息行、离线站点、等宽字体说明文字。
-- 琥珀色（Amber）`#E0A63F` — 严格用于功能：繁忙站点和夜间费率块 — 绝不用于装饰。
+## 设计规范
+### 色彩
+- 石墨黑 `#101214` — 全站页面底色——深蓝石墨灰，绝不使用纯黑 `#000`。
+- 抬升灰 `#17191D` — 地图面板底色、手机模型外壳、表单面板与地图中的河流。
+- 网格线 `#24282D` — 街道线、细分割线、边框、背景网格纹理与电量环轨道。
+- 电光绿 `#3CE97E` — 唯一的电感绿色：空闲站点、脉冲环、CTA 按钮、激活态筛选标签、电量环与价格强调。
+- 深电绿 `#17603A` — 电光绿的按压与填充态：标签底色、日间电价条色块、悬停边框。
+- 云雾白 `#E8ECEF` — 主文字色——用于标题与正文的冷调灰白。
+- 精钢灰 `#8A939B` — 辅助文字、元信息行、离线站点与等宽说明标注。
+- 琥珀黄 `#E0A63F` — 严格限定功能用途：繁忙站点与夜间电价色块——绝不作装饰性使用。
 
-### 字体排印
-- 展示与正文 — 标题、项目符号、表单标签（技术感 grotesque 字体）：Space Grotesk（OFL），字重 500/700
-- 等宽 — 站点读数、筛选标签、统计数据、价格、区块标签（大写，字距 0.12em）：JetBrains Mono（OFL），字重 400/500/700
+### 字体排版
+- 展示与正文 — 标题、要点、表单标签（技术感无衬线体）：Space Grotesk (OFL)，字重 500/700
+- 等宽字体 — 站点读数、筛选标签、统计指标、电价、区块眉标（大写、字距 0.12em）：JetBrains Mono (OFL)，字重 400/500/700
 
 ### 布局与动效
-- 间距：紧凑且工程化：区块桌面端 py-24（96px）/ 移动端 py-16（64px）；内容 max-w-6xl px-6/px-10；面板内边距 24px，配 1px 网格线细线；地图面板是唯一全高元素。
-- 圆角：小而技术化：标签、输入框和按钮 4px，面板和手机模型 8px；不用胶囊形，不用大圆角。
-- 动效：地图脉冲：每个可用站点的环从 r 5→16 扩展，透明度 0.6→0，历时 2.4s，按 index×170ms 错开 — 城市感觉在供电，而非繁忙。
-- 动效：筛选重新点亮：更改任一筛选标签时，匹配的圆点过渡到全伏特绿并带脉冲，不匹配的圆点过渡到 15% 透明度并停止脉冲（300ms）；图例中的计数同步更新。
-- 动效：圆点悬停：站点缩放至 1.3（150ms），其等宽提示卡在上方淡入；移开时淡出（120ms）。
-- 动效：电池环：当应用区块进入视口时，stroke-dasharray 从 0→68% 以 1.8s ease-out 动画一次；kWh 计数器同步递增。
-- 动效：揭示：区块和卡片淡入上移（y 18→0，500ms ease-out），通过 Motion 的 whileInView 以 70ms 错开，仅一次。
-- 动效：筛选和表单标签切换为伏特绿底色配石墨色文字（200ms）；主机表单步进器带小幅 y 轴弹跳。
-- 动效：prefers-reduced-motion：所有脉冲和环形动画关闭（环形立即渲染为 68%），揭示变为普通 200ms 透明度淡入，提示卡无动效出现。
-- 图像：零摄影 — 一切都在石墨色底上以代码绘制：风格化城市地图（细街道网格、河流、脉冲站点星座）是主视觉锚点；应用预览是 CSS 手机模型；费率条和电池环是 SVG。细线网格纹理衬托面板。唯一的图像是网络本身，以一种电光绿点亮。
+- 间距：紧凑而富有工程感：桌面端区块 `py-24`（96px）/ 移动端 `py-16`（64px）；内容容器 `max-w-6xl` 配 `px-6`/`px-10`；面板内边距 24px 并配 1px `gridline` 细边框；地图面板为全页唯一撑满高度的视觉模块。
+- 圆角：克制而具技术感：标签、输入框与按钮 4px，面板与手机模型 8px；不使用全胶囊形，不使用大圆角。
+- 动效：地图脉冲：每个空闲站点的脉冲环在 2.4s 内从 `r` 5 扩张至 16、不透明度 0.6→0，按 `index×170ms` 交错——让整座城市显得通电在线而不凌乱。
+- 动效：筛选重亮：切换任意筛选标签时，匹配站点在 300ms 内切回高亮电光绿并开启脉冲，未匹配站点淡化至 15% 不透明度并停止脉冲；图例计数同步更新。
+- 动效：圆点悬停：站点放大至 1.3 倍（150ms），上方淡入等宽信息悬浮卡；移出后 120ms 淡出。
+- 动效：电量环：当 App 区块进入视口时，`stroke-dasharray` 在 1.8s ease-out 内从 0 填充至 68%（仅一次），旁的 kWh 数值同步递增。
+- 动效：滚动显现：区块与卡片通过 Motion `whileInView` 仅触发一次上浮淡入（`y` 18→0，500ms ease-out，70ms 交错）。
+- 动效：筛选标签与表单标签在 200ms 内切换为电光绿底配石墨黑文字；建桩表单步进器伴随轻微纵向回弹。
+- 动效：`prefers-reduced-motion`：关闭全部脉冲与电量环动画（电量环直接静止呈现 68%），滚动显现改为纯粹 200ms 透明度淡入，悬浮提示直接显隐无位移。
+- 图像视觉：零实拍照片——全部视觉在石墨黑底色上由代码绘制：风格化城市地图（细街道网格、河流、脉动站点星阵）作为首屏锚点；App 预览为 CSS 手机模型；电价条与电量环采用 SVG。细网格纹理作为面板衬底。唯一的视觉主角，是被一抹电光绿点亮的能源网络本身。
 
 ## 页面与区块
-### [BRAND] — [CITY] 的电动汽车充电（`index.html`）
-1. **页头（Header）** — 固定顶栏，64px，石墨色（graphite）底，底部有 1px 网格线细线。左侧：[BRAND] 字标，Space Grotesk 700 20px 云白（cloud），前面有一个小的 lucide zap 图标，电压色（volt）。右侧（桌面端）：锚点链接 'Map'、'Pricing'、'App'、'Fleet'、'Host'，JetBrains Mono 13px 钢灰（steel）→ 悬停时变为云白；然后是 CTA 'Get the app'（电压色底，石墨色文字，4px 圆角）→ #app。移动端：字标 + CTA + lucide menu/x 切换按钮，打开一个抬升面板，五个链接以等宽字体纵向堆叠。
-   布局：position fixed，z-40，在背后的主视觉地图上做背景模糊。
-   动效：移动端面板下滑 250ms；链接悬停从钢灰 → 云白（150ms）；zap 图标从不做动画。
-2. **主视觉 — 实时站点地图** — 左侧区块：电压色等宽标签，带字距：'[STATIONS] STATIONS · [CITY] GRID · SAMPLE DATA'；标题 Space Grotesk 700，clamp(2.75rem, 6vw, 4.75rem)，云白：'The city, charged.' 副标题，Space Grotesk 400 17px 钢灰，max-w 44ch：'Find a fast charger on the way, not across town. Filter by speed, connector and availability — this demo map runs on invented sample data.' 两个 CTA：'See pricing'（电压色底）→ #pricing；'Host a charger'（描边，网格线边框）→ #host。右侧：地图面板 — CityMap.tsx，位于抬升底色上，带 .bg-grid 纹理，8px 圆角，1px 网格线边框，填满区块高度（桌面端最小 560px / 移动端 420px）。停靠在面板底部的一条抬升条带上：三组等宽 12px 筛选器 — SPEED [All / Standard 22 / Fast 50 / Rapid 150]、CONNECTOR [All / CCS / Type 2]、AVAILABILITY [All / Available now]；激活的标签为电压色底、石墨色文字。图例位于右下角，等宽 11px 钢灰：'● AVAILABLE ● BUSY ● OFFLINE — SAMPLE DATA'。悬停任意圆点会打开等宽提示框：'AM-117 · OLD MILL RD' / 'RAPID 150 KW · CCS' / '● AVAILABLE — SAMPLE'。
-   布局：12 列网格，min-h 92vh：文字列 1–5（self-center），地图面板列 6–12（self-stretch）。移动端：地图在前（420px），文字在下；筛选标签横向滚动。
-   动效：圆点加载时脉冲，错峰；筛选变化时地图在 300ms 内重新点亮；圆点悬停缩放 1.3，提示框淡入；减少动效：静态圆点，筛选即时生效。
-3. **网络条带** — 单行，顶部细线，四个等宽统计，13px，云白数值配钢灰标签，以 1px 网格线分隔：'[STATIONS] / STATIONS ACROSS THE METRO' · '150 KW / MAX RATE ON RAPID BAYS' · 'CCS + TYPE 2 / CONNECTORS AT EVERY SITE' · '24/7 / PHONE SUPPORT FOR EVERY SESSION'。下方，等宽 11px 钢灰右对齐：'DEMO NETWORK — EVERY NUMBER IS SAMPLE DATA'。
-   布局：max-w-6xl，4 个等宽单元格，带网格线分隔（移动端堆叠为 2×2）。
-   动效：单元格错峰 70ms 淡入上移；无计数器。
-4. **定价（Pricing）** — id=pricing。等宽标签 'PRICING'；标题：'One price, posted on the pylon.' 用 CSS 绘制的 24 小时费率条：一条全宽 56px 的条，其中 07:00–22:00 为 voltdeep（标注 '[RATE]'，等宽云白），22:00–07:00 为琥珀色（amber）（标注 '$0.21 / kWh'），下方有 00/06/12/18/24 的小时刻度，等宽 11px 钢灰。其下是一个三行资费表，带网格线分隔（等宽）：'PAY-AS-YOU-GO — [RATE] day · $0.21 night · no membership, tap to charge' / '[BRAND] PLUS — $7.99 / MO · $0.29 day · $0.17 night · lower rates across the metro' / 'FLEET & BUSINESS — CUSTOM · depot and corridor rates · per-kWh invoicing → link to #fleet'。脚注等宽 11px 钢灰：'Sample rates for the demo — real tariffs vary by site.'
-   布局：费率条占满内容宽度；表格行作为 3 列 CSS 网格（档位 / 费率 / 备注），带 1px 网格线行分隔；移动端将备注堆叠在每个档位下方。
-   动效：日间区块在出现时从左到右填充一次（600ms）；行错峰 70ms 淡入上移。
-5. **应用预览（App preview）** — id=app。左侧文案：等宽标签 'THE APP'；标题：'Four taps, no fumbling.' 项目符号（Space Grotesk 16px，每个带一个电压色 lucide 图标）：'Find — filter by speed and connector'（search）、'Plug — the handle talks to the app'（plug-zap）、'Charge — watch it fill'（battery-charging）、'Pay — one tap, one receipt'（check）。右侧：一个 CSS 手机模型，位于抬升面板上，带 .bg-grid 纹理 — 280×580px，8px 圆角，1px 网格线边框，一个简单的刘海；屏幕以等宽字体显示一张会话卡片：顶部 'AM-117 · OLD MILL RD'，中央 BatteryRing 显示 68%，旁边 '31.4 kWh'，下方 'SESSION 24 MIN' 和 '$10.68 SO FAR' 为云白，以及一个假的暂停条（网格线填充，电压色填充 68%）。
-   布局：12 列网格：文案列 1–5，手机列 8–11（旋转 -3deg，24px 投影，纯 #000 40%）。移动端：手机在前，居中，640px 以下不旋转。
-   动效：圆环在出现时从 0→68% 动画一次（1.8s），kWh 计数器同步跳动；手机在悬停时从 -3deg 回正到 0（300ms）；减少动效：圆环直接渲染完整，无计数器。
-6. **车队与业务（Fleet and business）** — id=fleet。等宽标签 'FLEET'；标题：'Vans charge on schedule.' 引言钢灰：'Depot charging overnight, rapid bays on the corridors your routes actually use, and one invoice per month.' 三张细线卡片：'Overnight depots'（lucide warehouse）— '22 kW banks sized to your fleet and your off-peak window.' / 'Corridor planning'（route）— 'We model your routes and place rapid bays where the vans empty.' / 'One invoice'（receipt）— 'Per-kWh reporting per vehicle, exported monthly.' CTA 行：'Talk to the fleet desk — fleet@ampline.co'（电压色等宽链接，来自 content.ts）。
-   布局：3 列卡片网格，1px 网格线边框，24px 内边距，4px 圆角；移动端堆叠。
-   动效：卡片错峰 100ms 淡入上移；悬停时边框变为 voltdeep（200ms）；图标从不做动画。
-7. **托管充电桩（Host a charger）** — id=host。等宽标签 'HOST'；标题：'Turn a parking spot into a station.' 左侧，等宽清单（lucide check 为电压色）：'We supply and install the hardware' / 'You keep the spot; we keep it working' / '70% of session revenue, paid monthly — sample terms'。右侧，表单位于抬升面板上（标签 Space Grotesk 600 13px 云白；输入框石墨色底，网格线边框，4px 圆角）：姓名；邮箱；物业标签（'Home driveway' / 'Shop lot' / 'Office park'，单选）；地址文本输入，占位符 'Rough address is fine'；车位步进器 1–4。按钮 'Save my interest'（电压色底）。点击时：保存到 localStorage 键 'hostInterest' 并显示一条内联提示（300ms 淡入，等宽 13px 钢灰）：'Saved on this device only — this demo form sends nothing. When it's real, write host@ampline.co.' 不会提交到任何地方。
-   布局：12 列网格：清单列 1–5，表单列 7–12。移动端堆叠。
-   动效：标签和步进器过渡 200ms；保存提示淡入；减少动效仅保留颜色变化。
-8. **页脚（Footer）** — 顶部 1px 网格线细线。左侧：[BRAND] 字标配电压色 zap，以及一行等宽 12px 钢灰：'AN INVENTED DEMO NETWORK FOR [CITY] — EVERY NUMBER ON THIS PAGE IS SAMPLE DATA.' 右侧：锚点链接 'Map · Pricing · App · Fleet · Host'，等宽钢灰；可选 [CREDIT] 链接。无日期，无社交行。
-   布局：py-12，max-w-6xl，flex 行在移动端换行为列。
+### [BRAND] — [CITY]电动汽车充电网络 (`index.html`)
+1. **顶部导航栏** — 固定顶栏，高 64px，石墨黑底色配底部 1px `gridline` 细线。左侧：Space Grotesk 700 20px 云雾白 `[BRAND]` 文字标识，前方配一枚小号电光绿 lucide `zap` 图标。右侧（桌面端）：JetBrains Mono 13px 精钢灰锚点链接「地图」「电价」「App」「车队」「建桩」，悬停变为云雾白；末尾是主按钮「下载 App」（电光绿底、石墨黑字、4px 圆角）→ `#app`。移动端：文字标识 + 主按钮 + lucide `menu`/`x` 切换按钮，点击展开抬升灰面板以等宽体纵向列出五个链接。
+   布局：`position: fixed`，`z-40`，背景毛玻璃覆盖后方首屏地图。
+   动效：移动端面板 250ms 下滑展开；链接悬停 150ms 由精钢灰过渡至云雾白；闪电图标始终静止不动。
+2. **首屏——实时站点地图** — 左侧文案区：电光绿大字距等宽眉标「[STATIONS] 座站点 · [CITY]充电网格 · 示例数据」；Space Grotesk 700 `clamp(2.75rem, 6vw, 4.75rem)` 云雾白主标题「整座城市，满电待发。」；Space Grotesk 400 17px 精钢灰副文案（`max-w` 44ch）：「在沿途找到快充桩，无需横穿半城。按功率、接口与空闲状态即时筛选——本演示地图基于虚构示例数据运行。」双 CTA：「查看电价」（电光绿底）→ `#pricing`；「申请合作建桩」（描边按钮，`gridline` 边框）→ `#host`。右侧：地图面板——`CityMap.tsx` 置于带 `.bg-grid` 纹理的抬升灰底板上，8px 圆角、1px `gridline` 边框，撑满首屏高度（桌面端最小 560px / 移动端 420px）。面板底部停靠一条抬升灰筛选栏，内含三组 12px 等宽筛选标签：功率 `[全部 / 慢充 22 / 快充 50 / 超充 150]`、接口 `[全部 / CCS / Type 2]`、状态 `[全部 / 当前空闲]`；激活态标签为电光绿底配石墨黑字。右下角 11px 精钢灰等宽图例：「● 空闲 ● 繁忙 ● 离线 —— 示例数据」。悬停任意圆点弹出等宽悬浮卡：「AP-117 · 老磨坊路」/「超充 150 KW · CCS」/「● 空闲 —— 示例」。
+   布局：12 列网格，`min-h: 92vh`：文案占第 1–5 列（垂直居中），地图面板占第 6–12 列（纵向撑满）。移动端地图优先置顶（高 420px），文案在下；筛选标签支持横向滚动。
+   动效：加载时圆点交错脉动；切换筛选条件 300ms 内重亮地图；悬停圆点放大至 1.3 倍并淡入提示卡；减弱动态模式下圆点静止、筛选即时生效。
+3. **网络指标带** — 顶部带 1px 细线的单行四格等宽指标带，13px，云雾白数值配精钢灰标签，格间以 1px `gridline` 分隔：「[STATIONS] / 覆盖全城站点」·「150 KW / 超充车位峰值功率」·「CCS + TYPE 2 / 全站双标准接口」·「24/7 / 每次充电全天候电话支持」。下方右对齐 11px 精钢灰等宽标注：「演示网络——所有数字均为示例数据」。
+   布局：`max-w-6xl`，4 个等宽单元格配 `gridline` 分割线（移动端折为 2×2 网格）。
+   动效：单元格以 70ms 交错上浮显现；不做数字滚动动画。
+4. **电价说明** — `id="pricing"`。等宽眉标「电价方案」；标题「一口价，直接印在桩身上。」CSS 绘制的 24 小时电价条：通栏宽、高 56px，其中 07:00–22:00 为深电绿（内嵌等宽云雾白文字「[RATE]」），22:00–07:00 为琥珀黄（内嵌「¥0.78 / kWh」），下方配 11px 精钢灰等宽时刻刻度 `00/06/12/18/24`。下方紧接三行带 `gridline` 分隔线的等宽资费表：「即插即充 —— 日间 [RATE] · 夜间 ¥0.78 · 免会员，轻贴即充」/「[BRAND] PLUS —— ¥29 / 月 · 日间 ¥1.08 · 夜间 ¥0.62 · 全城站点专享低价」/「车队与企业 —— 定制报价 · 场站与干线专属费率 · 按度统一开票 → 跳转至 `#fleet`」。底部 11px 精钢灰等宽脚注：「演示示例费率——实际电价因站点而异。」
+   布局：电价条占满内容宽度；资费表每行采用 3 列 CSS 网格（档位 / 费率 / 说明）并配 1px `gridline` 行分割线；移动端将说明堆叠至各档位下方。
+   动效：显现时日间电价色块自左向右铺展一次（600ms）；资费表行以 70ms 交错上浮淡入。
+5. **App 预览** — `id="app"`。左侧文案：等宽眉标「专属 App」；标题「轻点四下，无需折腾。」Space Grotesk 16px 要点列表，每项配电光绿 lucide 图标：「找桩 —— 按功率与接口精准筛选」（`search`）、「插枪 —— 枪头自动握手同步 App」（`plug-zap`）、「充电 —— 实时查看电量攀升」（`battery-charging`）、「结算 —— 一键支付，一张凭证」（`check`）。右侧：置于带 `.bg-grid` 纹理抬升灰面板上的 CSS 手机模型——280×580px、8px 圆角、1px `gridline` 边框、简洁听筒凹槽；屏幕内展示等宽体充电会话卡片：顶部「AP-117 · 老磨坊路」，中央 68% 的 `BatteryRing` 旁标注「31.4 kWh」，下方云雾白显示「已充 24 分钟」与「当前费用 ¥40.19」，底部为示意暂停进度条（`gridline` 底槽、电光绿填充 68%）。
+   布局：12 列网格：文案占第 1–5 列，手机模型占第 8–11 列（逆时针旋转 `-3deg`，配纯黑 `#000` 40% 不透明度的 24px 投影）。移动端手机模型置顶居中，640px 以下取消旋转角度。
+   动效：显现时电量环 1.8s 内由 0 动画至 68%（仅一次），kWh 数值同步跳动增长；悬停手机模型时 300ms 内由 `-3deg` 回正至 0；减弱动态模式下电量环直接满格呈现、关闭计数动画。
+6. **车队与企业方案** — `id="fleet"`。等宽眉标「车队服务」；标题「商用车队，按时满电发车。」精钢灰导语：「夜间场站慢充补能，日常高频路线沿线布局超充车位，月末汇总一张清晰账单。」三张细边框卡片：「夜间场站充电」（lucide `warehouse`）——「按车队规模与低谷电价时段精准配置 22 kW 充电桩群。」/「干线站点规划」（`route`）——「基于真实运行路线建模，把超充车位建在电量见底之处。」/「月度统一开票」（`receipt`）——「按车辆维度统计用电度数，每月一键导出结算清单。」行动号召行：「联系车队顾问 —— fleet@ampline.co」（电光绿等宽链接，读取自 `content.ts`）。
+   布局：3 列卡片网格，1px `gridline` 边框，24px 内边距，4px 圆角；移动端纵向堆叠。
+   动效：卡片以 100ms 交错上浮淡入；悬停时边框 200ms 转为深电绿；图标始终静止。
+7. **申请合作建桩** — `id="host"`。等宽眉标「场地合作」；标题「把闲置车位，变成充电站。」左侧等宽权益清单（电光绿 lucide `check`）：「我们全额提供并安装充电硬件」/「车位归属不变，运维检修我们全包」/「70% 充电服务费分成，按月结算——示例条款」。右侧：抬升灰面板表单（Space Grotesk 600 13px 云雾白标签；石墨黑底输入框、`gridline` 边框、4px 圆角）：姓名；邮箱；场地类型单选标签（「私人车位」/「商铺停车场」/「办公园区」）；地址输入框（占位提示「填写大概位置即可」）；车位数量步进器 1–4。电光绿底按钮「保存我的意向」。点击后将数据写入 `localStorage` 键 `'hostInterest'`，并在 300ms 内淡入 13px 精钢灰等宽提示：「仅保存在当前设备——此演示表单不会对外发送任何数据。正式合作请致信 host@ampline.co。」表单不向任何外部地址提交。
+   布局：12 列网格：清单占第 1–5 列，表单占第 7–12 列。移动端纵向堆叠。
+   动效：标签与步进器 200ms 过渡；保存提示淡入呈现；减弱动态模式下仅保留颜色切换。
+8. **页脚** — 顶部 1px `gridline` 细线。左侧：带电光绿闪电图标的 `[BRAND]` 文字标识，以及一行 12px 精钢灰等宽说明：「[CITY]虚构演示充电网络——本页所有数字均为示例数据。」右侧：等宽精钢灰锚点链接「地图 · 电价 · App · 车队 · 建桩」；可选 `[CREDIT]` 链接。无日期、无社交媒体栏。
+   布局：`py-12`，`max-w-6xl`，横向 Flex 排布并在移动端折行成纵向。
    动效：无。
 
-## 资产
-- 图标：lucide-react（ISC）通过 npm 引入——zap（品牌标识和页眉）、search、plug-zap、battery-charging 和 check（应用要点）、warehouse、route 和 receipt（车队卡片）、check（主机清单）、plus/minus（步进器）、menu 和 x（移动端页眉）、arrow-right（CTA）。不使用其他图标：不使用 emoji、不使用汽车标志、不使用连接器品牌标识。其他所有视觉元素——城市地图、电池环、手机模型和费率条——均由构建者按照各节规范用 SVG/CSS 绘制；任何地方都不使用图片文件。
-- 字体：@fontsource/space-grotesk（OFL，字重 500 和 700）和 @fontsource/jetbrains-mono（OFL，字重 400、500、700），在 src/main.tsx 中导入；绝不从 fonts.googleapis.com 或任何 CDN 加载。在项目根目录的 ASSETS.md 中列出这两个字体家族和 lucide 图标包：路径、来源、许可证——没有图片资产需要列出。
+## 素材
+- 图标：通过 npm 安装 `lucide-react` (ISC)——`zap`（品牌标识与顶栏），`search`、`plug-zap`、`battery-charging` 与 `check`（App 要点），`warehouse`、`route` 与 `receipt`（车队卡片），`check`（建桩清单），`plus`/`minus`（步进器），`menu` 与 `x`（移动端顶栏），`arrow-right`（CTA 按钮）。不使用其他图标体系：无 emoji、无车企商标、无充电接口品牌徽标。其余全部视觉——城市地图、电量环、手机模型与电价条——均由构建者按区块说明使用 SVG/CSS 绘制，全站不使用任何图片文件。
+- 字体：`@fontsource/space-grotesk`（OFL，字重 500、700）与 `@fontsource/jetbrains-mono`（OFL，字重 400、500、700），在 `src/main.tsx` 中引入；绝不从 fonts.googleapis.com 或任何 CDN 加载。请在项目根目录的 `ASSETS.md` 中列出两套字体家族及 lucide 图标包（路径、来源、许可证）——无图片素材可列。
 
-## 禁止事项
-- 无后端、无网络请求、无分析、无支付：地图、可用状态、会话编号和统计数据均为来自 src/content.ts 的静态示例数据，并明确标注为 SAMPLE，主机表单仅保存至 localStorage，并附有内联说明——任何表单均不会提交。
-- 任何位置均不得使用摄影图片或位图图像：所有视觉元素（地图、手机模型、电池环、费率条、纹理）均以 SVG/CSS 绘制；绝不使用 Unsplash/Pexels/Pixabay、生成式照片或占位图服务。
-- 不得使用真实地图瓦片或地理数据——不得使用 Leaflet、Mapbox 或 Google Maps：城市为风格化的虚构网格，绘制于单个具有固定坐标的 SVG 中。
-- 不得使用真实充电网络、汽车制造商或连接器品牌标识：网络、站点名称、街道和价格均为虚构，凡出现名称之处均使用 [BRAND]。
-- 不得提供正常运行时间或可用性保证或声明：每个站点状态和统计数据均为示例数据，并始终如此标注。
-- 不得使用任何 CDN：字体通过 Fontsource 包提供，图标来自 lucide-react；不得使用第三方脚本、链接或嵌入内容。
-- 生产构建：单条命令、压缩、无 source map、输出中不含 src/、相对路径（Vite base './'）；保持 dist/ 极小（远低于 20 MB——因为没有任何位图）。
-- 仅单页，使用锚点导航；必须在 1440×900 和 390×844 下干净渲染，控制台零错误，并遵循 prefers-reduced-motion（脉冲和环形动画关闭；使用普通淡入淡出）。
-- 保持方向锁定：石墨色基底配细线网格纹理，一种电伏绿（琥珀色严格用于忙碌状态和夜间费率），等宽标签，4/8px 圆角；无浅色模式、无玻璃拟态、除站点脉冲环外无霓虹辉光、费率条之外无渐变。
-- 所有文案、标签、示例数据和替代文本均使用美式英语，存放于 src/content.ts；当 [BRAND]、[CITY]、[RATE] 或 [STATIONS] 变更时，重写站点名称、资费行和单位以适配新网络（例如，为不同产品采用按分钟计价），而不是留下 kWh 文案。
-- 在项目根目录的 ASSETS.md 中列出每个第三方文件（两个 Fontsource 字体家族、lucide 图标）：路径、来源、许可证。
+## 禁忌事项
+- 禁止后端、网络请求、统计埋点与支付功能：地图站点、可用状态、充电会话数值与统计指标均为来自 `src/content.ts` 的静态示例数据且明确标注「示例」，建桩表单仅写入 `localStorage` 并给出行内如实提示——绝不发生任何网络提交。
+- 全站禁用实拍照片或位图素材：所有视觉元素（地图、手机模型、电量环、电价条、网格纹理）均须用 SVG/CSS 绘制；不得使用 Unsplash/Pexels/Pixabay、AI 生成照片或占位图服务。
+- 禁止接入真实地图瓦片或地理数据——不使用 Leaflet、Mapbox 或 Google Maps：城市地图为固定坐标单 SVG 绘制的风格化虚构网格。
+- 禁止出现真实充电网络、车企或充电接口品牌标志：充电网络、站点名、街道名与电价均为虚构，凡需名称处一律使用 `[BRAND]`。
+- 禁止作出真实可用率或在线率承诺：所有站点状态与统计数据均为示例数据并始终明确标注。
+- 禁止任何 CDN 资源：字体通过 Fontsource 本地打包，图标来自 `lucide-react`；不引入第三方脚本、外链或嵌入物。
+- 生产构建规范：单命令完成构建、开启压缩、关闭 source map、输出中不含 `src/`、使用相对路径（Vite `base: './'`）；保持 `dist/` 体积精简（远小于 20 MB——不含位图）。
+- 仅限单页锚点导航；必须在 1440×900 与 390×844 分辨率下清晰渲染且零控制台报错，并遵循 `prefers-reduced-motion`（关闭脉冲与电量环动画，仅保留普通淡入）。
+- 严格锁定视觉方向：石墨黑底色配细网格纹理、唯一电光绿主强调（琥珀黄仅限繁忙状态与夜间电价）、等宽标签、4/8px 克制圆角；禁止浅色模式、毛玻璃装饰卡片、站点脉冲环以外的霓虹光晕，以及电价条以外的渐变色。
+- 全部文案、标签、示例数据与 alt 文本均使用自然简体中文并集中存放在 `src/content.ts`；当 `[BRAND]`、`[CITY]`、`[RATE]` 或 `[STATIONS]` 变更时，需同步重写站点名称、资费表与计费单位（例如改为按分钟计费产品时不得残留 kWh 文案）。
+- 在项目根目录的 `ASSETS.md` 中列明每一项第三方资源（两套 Fontsource 字体与 lucide 图标）：路径、来源与许可证。
 
 ---
-— Prompt by VibeFather · https://vibefather.ai/t/ev-charging-network-website · CC BY-NC 4.0 (non-commercial; commercial use needs a VibeFather Pro license) · Request removal: https://vibefather.ai/takedown
+— Prompt by VibeFather · https://vibefather.ai/t/ev-charging-network-website · CC BY-NC 4.0（非商业免费使用；商业用途需获得 VibeFather Pro 授权）· 版权移除申请：https://vibefather.ai/takedown

@@ -1,94 +1,95 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
-# 沙龙健身房会员预约应用
+# 精品健身与沙龙会员预约 App
 
-完全按照以下描述构建此网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
+严格按照以下说明构建此网站。请将 [VARIABLES] 替换为你自己的值，其余内容保持不变。
 
 ## 简介
-一个真正的全出血响应式移动优先精品健康工作室和私人训练预约 PWA，名为 [BRAND]（'[STUDIO_LOCATION]'），面向会员 [MEMBER_NAME]，套餐为 '[PASS_PLAN]'。移动端使用简洁的 4 标签底部栏（Book、Schedule、Pass、Account）；桌面端使用自适应左侧边栏 + 均衡的多栏工作室预约工作区（零假手机边框！）。以 6 张协调的建筑工作室室内照片为锚点，照片已本地下载到 public/assets/（每张在工作室空间和特色课程中唯一使用！）。包含 7 天交互式课程与 1 对 1 日程，支持模式/教练筛选、即时座位预约与取消流程（遵守 12 小时取消通知）并实时扣除/退还课程学分、满员课程的候补开关、显示剩余学分的数字会员卡 + 确定性可扫描 SVG 签到二维码，以及持久化在 localStorage 中的过往访问历史。
+一款真正全宽响应式的移动优先精品康养工作室与私教预约 PWA 应用，品牌名为 [BRAND]（位于「[STUDIO_LOCATION]」），面向持有「[PASS_PLAN]」的会员 [MEMBER_NAME]。移动端采用简洁的 4 标签底部导航栏（预约、日程、会籍卡、我的）；桌面端采用自适应左侧边栏搭配均衡的多栏工作室预约工作区（绝不使用虚假手机外框！）。视觉上以 6 张风格统一的建筑感工作室室内实拍照片为锚点，全部下载至本地 public/assets/ 目录（在工作室空间与精选课程中各自独立使用，绝不重复！）。核心功能包括：支持按课程类型/教练筛选的 7 日互动团课与 1 对 1 私教课表、即刻选座预约与取消流程（遵循提前 12 小时免费取消政策）并实时扣减/退还课次点数、满员课程候补队列开关、带剩余课次及确定性可扫码 SVG 签到二维码的数字会员卡，以及持久化保存在 localStorage 中的历史到访记录。
 
-- 受众：精品健身创始人、普拉提工作室、健康水疗中心、沙龙和本地服务应用构建者，正在发布移动预约 PWA。
-- 目标：创建一个平静、有触感的建筑预约 PWA 起步模板，具备真实的日程筛选、学分包预约、候补和二维码签到。
-- 基调：建筑圣所般的温暖、毫不费力的好客、清晰的编辑式克制。
+- 目标受众：精品健身房创始人、普拉提工作室、康养水疗馆、沙龙以及打造移动预约 PWA 的本地生活服务应用开发者。
+- 核心目标：打造一款沉静且富有触感的建筑美学预约 PWA 起始模板，开箱即带真实的课表筛选、课次包预约、候补队列与二维码签到体验。
+- 品牌基调：建筑庇护所般的温润感、从容自在的待客之道、克制利落的编辑排版气质。
 
 ## 技术栈
 - 框架：Vite 5 + React 18 + TypeScript
 - 样式：Tailwind CSS 3.4
-- 库：lucide-react（ISC）、@fontsource/instrument-serif（OFL-1.1）、@fontsource/inter（OFL-1.1）、@fontsource/jetbrains-mono（OFL-1.1）
-- 构建：`npm run build` → `dist/` 中的静态文件。无后端、无服务器代码、无外部 API。
-- 设置：
-  - 配置 Vite，设置 base: './' 和 build: { sourcemap: false }。
-  - 在 src/main.tsx 中导入 @fontsource/instrument-serif（400）、@fontsource/inter（400、500、600）和 @fontsource/jetbrains-mono（400、500）。
-  - 从 Assets 下载全部 6 张风格统一的精品工作室 webp 照片到 public/assets/，并严格通过相对路径 ./assets/<file> 加载。
-  - 构建一个确定性的 SVG 签到二维码矩阵辅助模块（src/qrCode.ts），使 Membership Pass 能离线显示一个锐利、可扫描风格的二维码；在 src/content.ts 中存储 7 天多样化的课程与 1 对 1 私教课、4 位虚构教练、8 个剩余学分和 4 次过往到访，并持久化到 localStorage。
+- 依赖库：lucide-react (ISC)、@fontsource/instrument-serif (OFL-1.1)、@fontsource/inter (OFL-1.1)、@fontsource/jetbrains-mono (OFL-1.1)
+- 构建：`npm run build` → 输出静态文件至 `dist/`。无后端、无服务端代码、无外部 API。
+- 项目配置：
+  - 在 Vite 配置中设置 base: './' 与 build: { sourcemap: false }。
+  - 在 src/main.tsx 中引入 @fontsource/instrument-serif (400)、@fontsource/inter (400, 500, 600) 与 @fontsource/jetbrains-mono (400, 500)。
+  - 从「素材」部分将全部 6 张风格统一的精品工作室 webp 实拍照片下载至 public/assets/，并严格通过相对路径 ./assets/<file> 加载。
+  - 编写确定性 SVG 签到二维码矩阵生成工具（src/qrCode.ts），使数字会员卡可离线展示锐利清晰的可扫码样式二维码；在 src/content.ts 中预置 7 天丰富多样的团课与 1 对 1 私教课程、4 位虚构教练、8 次剩余课次及 4 条历史到访记录，并通过 localStorage 持久化保存。
 
 ## 变量
-- [BRAND] — 精品工作室名称（默认：“Terra House”）。虚构的精品健康/Pilates 俱乐部名称
-- [STUDIO_LOCATION] — 工作室所在街区与街道（默认：“Soho Loft · Mercer & Grand”）。紧凑的工作室位置行
-- [MEMBER_NAME] — 会员全名（默认：“Elena Rostova”）。虚构的俱乐部会员
-- [PASS_PLAN] — 会员通行证档位（默认：“10-Class Movement Pack”）。当前工作室套餐标题
-- [CREDIT] — 在页脚保留一个小的“Template by VibeFather”链接，指向 https://vibefather.ai/t/salon-fitness-membership-booking-app（默认：是；删除此行即可移除）
+- [BRAND] — 精品工作室名称（默认值：「素屿空间」）。原创精品康养/普拉提俱乐部名称
+- [STUDIO_LOCATION] — 工作室街区与地址（默认值：「静安洋房 · 巨鹿路与富民路」）。精炼的工作室位置说明
+- [MEMBER_NAME] — 会员全名（默认值：「林若汐」）。虚构俱乐部会员姓名
+- [PASS_PLAN] — 会员课包等级（默认值：「10 次身心律动课包」）。当前生效的工作室课包名称
+- [CREDIT] — 在页脚保留一行小字「Template by VibeFather」链接至 https://vibefather.ai/t/salon-fitness-membership-booking-app（默认：保留；删除此行即可移除）
 
-页面与区块下的文案是按默认值编写的。如果你的值不同，请为它们重写每一个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块作为键，以便之后无需改动组件即可替换内容。
+「页面与区块」中的文案均针对默认值编写。若你的变量值不同，请按相同长度、语气与结构重写每一处标题、段落、标签和图像文案。布局、色彩、字体排版与动效保持原样不变。
+将所有文案、图片路径与链接集中存放在单个内容文件（例如 `src/content.ts`）中并按区块分键管理，以便日后无需改动组件即可替换内容。
 
-## 设计
-### 颜色
-- 暖雪花石膏 `#FAF7F2` — 主宁静全出血工作室背景
-- 瓷面 `#FFFFFF` — 课程表行、工作室空间卡片和预约确认单
-- 柔炭黑 `#1A1917` — 主标题、数字通行证深色卡片和活动图标
-- 暖赤陶 `#C85A32` — 主“预订座位”CTA、活动日高亮和余位不足徽章
-- 静鼠尾草 `#4A6B5D` — 已预订/已确认徽章、剩余次数强调和恢复方式标签
-- 亚麻色调 `#F0EAE0` — 筛选胶囊填充、日期选择栏和细微卡片强调
-- 暖细线 `#E4DDD2` — 清晰 1px 结构边框
+## 设计规范
+### 色彩
+- 暖雪花石膏 `#FAF7F2` — 宁静柔和的全宽工作室主背景色
+- 温润瓷白表面 `#FFFFFF` — 课表行、工作室空间卡片与预约确认面板
+- 柔炭黑 `#1A1917` — 主标题、数字会员卡深色卡面与激活态图标
+- 暖陶土红 `#C85A32` — 主「预约席位」行动按钮、当前选中日期高亮与余位紧张徽章
+- 静谧鼠尾草绿 `#4A6B5D` — 已预约/已确认徽章、剩余课次强调色与恢复课程标签
+- 亚麻浅底 `#F0EAE0` — 筛选胶囊填充、日期选择栏与柔和卡片底色
+- 温润细线 `#E4DDD2` — 利落的 1px 结构分隔边框
 
-### 字体排印
-- 工作室品牌刊头、课程静修标题和会员通行证标题：Instrument Serif (OFL)，字重 400
-- 课程表列表、教练简介、预约政策和导航：Inter (OFL)，字重 400/500/600
-- 课程时间（08:30 AM）、余位数量（'2 spots left'）、次数（'8 left'）和通行证 ID：JetBrains Mono (OFL)，字重 400/500
+### 字体排版
+- 工作室品牌刊头、课程空间标题与会员卡标题：Instrument Serif (OFL)，字重 400
+- 课表列表、教练简介、预约政策与导航栏：Inter (OFL)，字重 400/500/600
+- 课程时间（08:30 AM）、余位计数（「仅剩 2 席」）、课次点数（「剩余 8 次」）与会员卡编号：JetBrains Mono (OFL)，字重 400/500
 
 ### 布局与动效
-- 间距：真正的全出血响应式 PWA（零虚假手机边框！）。桌面 1440x900：232px 宁静左侧边栏（品牌、4 个视图、活动次数徽章、[MEMBER_NAME] 卡片）+ 平衡的 8:4 预订工作区（左侧：工作室空间视觉画廊 + 交互式 7 天课程与 1 对 1 课程表；右侧：粘性数字会员通行证预览 + 下一已预订课程摘要，使桌面端打开时既有丰富的待客摄影 AND 实时通行证功能！）。移动端 390x844：紧凑不透明 56px 顶栏、水平工作室亮点 + 日期条 + 课程列表，以及原生 64px 4 标签底部栏（预订、课程表、通行证、账户）对齐在同一基线上。
-- 圆角：温暖待客建筑曲线：工作室摄影卡片和数字通行证为 18px，课程表行和预约抽屉为 12px，方式胶囊和预订 CTA 为 999px。
-- 动效：移动端平滑上滑预约确认单（桌面端居中模态框），显示座位数、12 小时免费取消政策和 1 键确认预约。
-- 动效：清晰的次数余额更新和候补名单切换确认（在 prefers-reduced-motion 下即时完成）。
-- 图像：6 张协调的建筑精品工作室照片（reformer-studio、mat-movement-loft、infrared-recovery、strength-sanctuary、botanical-lounge、stretch-equipment）——每张都独特地部署在精选工作室空间和方式横幅中，相邻照片零重复，外加为所有 4 位教练和 [MEMBER_NAME] 定制的温暖定制 SVG 编辑肖像头像（零扁平首字母！）。
+- 间距规范：真正的全宽响应式 PWA（绝无虚假手机外框！）。桌面端 1440x900：232px 沉静左侧边栏（品牌标识、4 个视图切换、有效课次徽章、[MEMBER_NAME] 会员卡摘要）+ 均衡的 8:4 预约工作区（左侧：工作室空间视觉画廊 + 互动式 7 日团课与 1 对 1 私教课表；右侧：粘性数字会员卡预览 + 下一场已预约课程摘要，让桌面首屏同时呈现质感待客空间摄影与实时会员卡实用功能！）。移动端 390x844：紧凑的 56px 纯不透明顶栏、横向工作室空间精选 + 日期选择条 + 课程列表，以及原生感 64px 4 标签底部导航栏（预约、日程、会籍卡、我的），四项在同一基线上齐平对齐。
+- 圆角规范：温润的待客空间建筑曲线：工作室摄影卡片与数字会员卡采用 18px，课表行与预约抽屉采用 12px，课程类别胶囊与预约按钮采用 999px。
+- 动效规范：移动端采用顺滑上滑的预约确认抽屉（桌面端为居中弹窗），清晰展示余位数量、提前 12 小时免费取消政策与一键「确认预约」。
+- 动效规范：利落的课次余额实时刷新与候补队列切换反馈（在 prefers-reduced-motion 下改为即时状态切换）。
+- 图像与视觉：6 张风格统一的精品工作室建筑室内实拍照片（reformer-studio、mat-movement-loft、infrared-recovery、strength-sanctuary、botanical-lounge、stretch-equipment）——每张照片在精选工作室空间与课程横幅中各自独立呈现，绝不在相邻卡片中重复出现；同时为全部 4 位教练与 [MEMBER_NAME] 绘制温润定制的 SVG 编辑风人像头像（绝不使用单调的纯字母圆圈！）。
 
 ## 页面与区块
-### [BRAND] — 精品运动与健康预订（`index.html`）
-1. **自适应外壳 — 桌面左侧栏与移动端 4 标签底部导航** — 桌面端 232px 纯色雪花石膏/白色侧栏，带 [BRAND] 陶土色拱形 SVG 标志、'[STUDIO_LOCATION]'、4 个视图（'Book Studio'、'My Schedule'、'Member Pass'、'Account'）、实时鼠尾草色胶囊标签（'8 Credits Remaining'）以及带自定义 SVG 编辑风格肖像的 [MEMBER_NAME] 卡片。移动端（<768px）：紧凑不透明 56px 页头，含 [BRAND] + 学分胶囊标签，外加原生固定 4 标签底部栏（'Book'、'Schedule'、'Pass'、'Account'），整齐对齐于同一基线。
-   布局：全出血响应式 PWA 外壳；零虚假手机边框。
-   动效：平滑标签切换。
-2. **预订视图 — 建筑感工作室空间与交互式 7 天课程表** — 顶部均衡的 3 卡片 'Explore Our Spaces' 建筑感横条，展示清晰的工作室摄影（'./assets/reformer-studio.webp' Reformer Hall、'./assets/infrared-recovery.webp' Cedar Recovery Suite、'./assets/mat-movement-loft.webp' Sunlit Mat Loft — 点击任一空间可筛选下方课程表！）。正下方：7 天横向日期选择条（'Mon–Sun'）、课程类型筛选胶囊标签（'All'、'Reformer'、'Mat Mobility'、'Strength'、'Recovery'、'1-on-1 Private'）以及教练筛选下拉菜单。每行课程表显示等宽开始时间 + 时长（'08:30 · 50 min'）、课程标题、带自定义 SVG 肖像头像的教练姓名、工作室房间、剩余名额徽章（'3 spots left' 或 'Full · Waitlist'），以及触感陶土色 'Book · 1 Credit' 按钮（或 'Join Waitlist' / 'Booked ✓'）。点击 'Book' 打开简洁的确认面板，详述 12 小时取消政策，并在确认时实时扣除 1 个学分。
-   布局：桌面端 8 列主预订工作区，旁侧为 4 列粘性 'Active Pass & Next Reservation' 右侧面板；移动端为清晰纵向信息流。
-   动效：上滑预订确认面板，徽章即时翻转为鼠尾草色 'Booked ✓'。
-3. **我的课程表视图与工作室亮点** — 显示所有即将到来的已预订课程和活跃候补名额，支持一键 'Cancel Booking'（自动退还 +1 学分并弹出 toast 反馈！）、添加到日历摘要胶囊标签，以及紧凑的 'Studio Amenities' 3 照片横条，展示剩余 3 张独特室内照片（'./assets/strength-sanctuary.webp'、'./assets/botanical-lounge.webp'、'./assets/stretch-equipment.webp'），让全部 6 张工作室照片在应用中各自闪耀。
-   布局：均衡的即将到来预订列表 + 视觉设施带。
-   动效：平滑的预订移除与学分退还反馈。
-4. **数字会员通行证视图（可扫描 SVG 签到二维码与学分包）** — 醒目的炭黑色建筑感会员通行证卡片（'[BRAND] · [PASS_PLAN]'、'[MEMBER_NAME]'、会员 ID '#TH-8492'、实时剩余学分环/计数器，例如 '8 of 10 Credits'、有效期徽章），搭配清晰的大型确定性 21x21 SVG 签到二维码供前台扫描，另有快捷 'Top Up +5 Credits (Mock)' 按钮，可实时测试学分包补充。
-   布局：居中的高工艺通行证卡片 + 下方学分账本。
-   动效：微妙光泽与实时学分计数器更新。
-5. **会员账户与历史到访记录视图** — 显示 [MEMBER_NAME] 的编辑风格 SVG 肖像资料、首选工作室（'[STUDIO_LOCATION]'）、已保存的防滑袜/毛巾偏好开关、4 条预置历史到访记录（含最爱教练标签和 'Book Again' 快捷方式），以及 'Reset Demo' 按钮。
-   布局：清晰结构化的个人资料与到访历史列表。
-   动效：偏好开关即时保存至 localStorage。
+### [BRAND] — 精品律动与康养预约 (`index.html`)
+1. **自适应应用框架 — 桌面端左侧栏与移动端 4 标签底栏导航** — 桌面端 232px 实色暖白/纯白左侧栏，包含 [BRAND] 陶土红拱门 SVG 标识、「[STUDIO_LOCATION]」、4 个主视图（「预约课程」、「我的日程」、「数字会籍卡」、「个人账户」）、实时鼠尾草绿胶囊（「剩余 8 次课次」）以及带定制 SVG 编辑风肖像的 [MEMBER_NAME] 会员卡片。移动端（<768px）：紧凑的 56px 纯不透明顶栏展示 [BRAND] 与课次胶囊，底部固定原生感 4 标签导航栏（「预约」、「日程」、「会籍卡」、「我的」），统一基线利落对齐。
+   布局：全宽响应式 PWA 框架，绝无虚假手机边框。
+   动效：顺滑流畅的标签页切换。
+2. **预约视图 — 建筑感工作室空间与互动式 7 日课表** — 顶部为均衡的 3 卡「探索空间」建筑视觉长廊，展示锐利的工作室实拍摄影（`./assets/reformer-studio.webp` 普拉提核心床大厅、`./assets/infrared-recovery.webp` 雪松红外恢复套房、`./assets/mat-movement-loft.webp` 阳光垫上律动阁楼——点击任意空间即可筛选下方对应课表！）。紧接下方为 7 日横向日期选择条（「周一至周日」）、课程类型筛选胶囊（「全部」、「核心床」、「垫上舒展」、「力量塑形」、「热冷恢复」、「1 对 1 私教」）及教练筛选下拉菜单。每一行课表展示等宽字体开课时间与时长（「08:30 · 50 分钟」）、课程标题、带定制 SVG 肖像头像的教练姓名、所属教室、余位状态徽章（「仅剩 3 席」或「已满 · 候补」），以及富有触感的暖陶土红「预约 · 1 课次」按钮（或「加入候补」/「已预约 ✓」）。点击「预约」将打开简洁的确认面板，详述提前 12 小时免费取消政策，确认后实时扣减 1 课次。
+   布局：桌面端为 8 栏预约主工作区搭配 4 栏粘性右侧「有效会籍卡与下一场预约」面板；移动端为利落的纵向信息流。
+   动效：上滑预约确认面板，确认后徽章即时翻转为鼠尾草绿「已预约 ✓」。
+3. **我的日程视图与工作室空间亮点** — 集中展示所有即将到来的已预约课程与有效候补席位，支持一键「取消预约」（自动退还 +1 课次并弹出 Toast 提示！）、添加到日历摘要胶囊，并配有一组紧凑的「工作室设施」3 图精选条，展示其余 3 张独特室内实拍照片（`./assets/strength-sanctuary.webp`、`./assets/botanical-lounge.webp`、`./assets/stretch-equipment.webp`），确保全部 6 张工作室照片在应用中各展风采、互不重复。
+   布局：均衡的待赴预约列表 + 视觉设施展示带。
+   动效：顺滑的预约移除过渡与课次退还反馈。
+4. **数字会员卡视图（可扫码 SVG 签到二维码与课次包）** — 气场沉稳的炭黑建筑感数字会员卡（「[BRAND] · [PASS_PLAN]」、[MEMBER_NAME]、会员编号「#TH-8492」、实时剩余课次进度环/计数器如「剩余 8 / 10 课次」、有效期徽章），搭配清晰放大的确定性 21x21 SVG 前台签到二维码，以及「模拟续充 +5 课次」快捷按钮，方便实时测试课包充值。
+   布局：居中高质感会员卡 + 下方课次变动明细账单。
+   动效：卡面细微光泽流动与课次计数器实时跳动更新。
+5. **会员账户与历史到访记录视图** — 展示 [MEMBER_NAME] 的编辑风 SVG 肖像资料、常去门店（「[STUDIO_LOCATION]」）、防滑袜/毛巾偏好设置开关、4 条预置历史到访记录（附带常用教练标签与「再次预约」快捷入口），以及「重置演示数据」按钮。
+   布局：条理清晰的个人档案与到访历史列表。
+   动效：偏好开关即时切换并保存至 localStorage。
 
-## 资源
-- 图片：将 https://media.vibefather.ai/assets/ec710f8d-bd72-4180-ac0d-b88cb96c7219/reformer-studio.webp 下载到 public/assets/reformer-studio.webp（alt：阳光充足的精品普拉提核心床工作室，浅色橡木器械置于洞石地面上）。用于 Reformer Hall 卡片。
-- 图片：将 https://media.vibefather.ai/assets/ec710f8d-bd72-4180-ac0d-b88cb96c7219/mat-movement-loft.webp 下载到 public/assets/mat-movement-loft.webp（alt：宁静的瑜伽与灵活性阁楼，配有鼠尾草绿与陶土色软木垫及拱形窗）。用于 Mat Loft 卡片。
-- 图片：将 https://media.vibefather.ai/assets/ec710f8d-bd72-4180-ac0d-b88cb96c7219/infrared-recovery.webp 下载到 public/assets/infrared-recovery.webp（alt：极简雪松木红外桑拿与冷水浴恢复套房）。用于 Recovery Suite 卡片。
-- 图片：将 https://media.vibefather.ai/assets/ec710f8d-bd72-4180-ac0d-b88cb96c7219/strength-sanctuary.webp 下载到 public/assets/strength-sanctuary.webp（alt：精品力量训练室，配有哑光炭黑色壶铃与胡桃木哑铃）。用于 Amenities/Strength 卡片。
-- 图片：将 https://media.vibefather.ai/assets/ec710f8d-bd72-4180-ac0d-b88cb96c7219/botanical-lounge.webp 下载到 public/assets/botanical-lounge.webp（alt：宁静的健康会所接待区，配有凹槽洞石台面与陶土器皿）。用于 Amenities/Lounge。
-- 图片：将 https://media.vibefather.ai/assets/ec710f8d-bd72-4180-ac0d-b88cb96c7219/stretch-equipment.webp 下载到 public/assets/stretch-equipment.webp（alt：精品工作室辅具，配有鼠尾草绿亚麻垫、软木砖与黄铜钵）。用于 Amenities/Props。
-- 图标：Lucide React 图标（lucide-react，ISC 许可证），用于日历、时钟、二维码、信用通行证、用户、对勾标记与闪光。
-- 字体：通过 @fontsource/instrument-serif、@fontsource/inter 和 @fontsource/jetbrains-mono 自托管（均为 OFL-1.1）。
+## 素材
+- image: 下载 https://media.vibefather.ai/assets/ec710f8d-bd72-4180-ac0d-b88cb96c7219/reformer-studio.webp 至 public/assets/reformer-studio.webp（alt：阳光洒落的精品普拉提核心床工作室，浅色橡木器械陈列于洞石地面之上）。用于核心床大厅卡片。
+- image: 下载 https://media.vibefather.ai/assets/ec710f8d-bd72-4180-ac0d-b88cb96c7219/mat-movement-loft.webp 至 public/assets/mat-movement-loft.webp（alt：静谧的瑜伽与舒展律动阁楼，配备鼠尾草绿与陶土色软木垫及拱形落地窗）。用于垫上阁楼卡片。
+- image: 下载 https://media.vibefather.ai/assets/ec710f8d-bd72-4180-ac0d-b88cb96c7219/infrared-recovery.webp 至 public/assets/infrared-recovery.webp（alt：极简雪松木红外线桑拿与冷水浸浴恢复套房）。用于恢复套房卡片。
+- image: 下载 https://media.vibefather.ai/assets/ec710f8d-bd72-4180-ac0d-b88cb96c7219/strength-sanctuary.webp 至 public/assets/strength-sanctuary.webp（alt：精品力量训练室，陈列哑光炭黑壶铃与胡桃木哑铃）。用于设施/力量训练卡片。
+- image: 下载 https://media.vibefather.ai/assets/ec710f8d-bd72-4180-ac0d-b88cb96c7219/botanical-lounge.webp 至 public/assets/botanical-lounge.webp（alt：宁静的康养俱乐部接待区，采用竖纹洞石前台与陶土器皿）。用于设施/休憩区。
+- image: 下载 https://media.vibefather.ai/assets/ec710f8d-bd72-4180-ac0d-b88cb96c7219/stretch-equipment.webp 至 public/assets/stretch-equipment.webp（alt：精品工作室辅具特写，包含鼠尾草绿亚麻垫、软木瑜伽砖与黄铜钵）。用于设施/辅具区。
+- icon: Lucide React 图标（lucide-react，ISC 许可），用于日历、时钟、二维码、课次卡、用户、勾选标记与星光图标。
+- font: 通过 @fontsource/instrument-serif、@fontsource/inter 与 @fontsource/jetbrains-mono 本地自托管（均为 OFL-1.1）。
 
-## 不要做
-- 不要把应用包在假的手机边框或模拟的 iOS 状态栏里；要构建一个真正的响应式全出血 PWA。
-- 不要在导航、侧边栏或页脚内渲染任何“Template by VibeFather”或第三方水印文字。
-- 不要用纯字母首字母圆圈来表示讲师或会员头像；改用温暖的自定义 SVG 编辑风格半身肖像。
-- 不要在同一屏幕的多张可见卡片上重复使用同一张室内照片；把下载的 6 张照片干净地分配到不同的空间。
-- 不要外链图片、使用 CDN 字体或生成 source map；将 Vite 配置为 base: './' 和 sourcemap: false。
+## 禁忌事项
+- 严禁将应用套在虚假的手机外框或模拟 iOS 状态栏中；必须构建真正的全宽响应式 PWA。
+- 严禁在导航栏、侧边栏或页脚中渲染任何「Template by VibeFather」或第三方水印文字。
+- 严禁为教练或会员档案使用单调的纯字母圆圈头像；请绘制温润的定制 SVG 编辑风半身人像。
+- 严禁在同一屏幕的多个可见卡片中重复使用同一张室内照片；将下载的 6 张照片清晰分配给各自独立的空间。
+- 严禁盗链远程图片、使用 CDN 字体或输出 source map；务必在 Vite 中配置 base: './' 与 sourcemap: false。
 
 ---
-— Prompt by VibeFather · https://vibefather.ai/t/salon-fitness-membership-booking-app · CC BY-NC 4.0 (non-commercial; commercial use needs a VibeFather Pro license) · Request removal: https://vibefather.ai/takedown
+— Prompt by VibeFather · https://vibefather.ai/t/salon-fitness-membership-booking-app · CC BY-NC 4.0（非商业用途；商业使用需获取 VibeFather Pro 许可）· 申请下架：https://vibefather.ai/takedown

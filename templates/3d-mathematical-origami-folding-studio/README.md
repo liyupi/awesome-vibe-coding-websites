@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/3d-mathematical-origami-folding-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-mathematical-origami-folding-studio/bcb39a8b-1df0-4575-8ffa-45aeea37e61c/webp.79a8ae551c.webp" width="100%" alt="3D Mathematical Origami Folding Studio — 3D Rigid-Fold Origami &amp; Crease Studio built by GPT-6.3 Astra"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-mathematical-origami-folding-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-mathematical-origami-folding-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A serene mathematical origami and rigid-fold paper craft studio built in Three.js and TypeScript. Watch double-sided procedural Japanese washi sheets fold smoothly along genuine hierarchical crease hinges into six iconic 3D sculptures—including a flapping Crane, a deployable Miura-Ori tessellation, a blooming Lotus, a Waterbomb lattice, a pleated Pavilion Vault, and an Architectural Sailboat—synchronized 1:1 with an interactive 2D Mountain/Valley crease diagram. Customize eight handcrafted washi and foil paper textures, step fold-by-fold to tactile paper-rustle foley, and export WebM fold films, printable crease-pattern SVGs, or 3D OBJ sculptures.
 

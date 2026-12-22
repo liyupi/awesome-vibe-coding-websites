@@ -1,38 +1,39 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
-# 手工锤制铜制厨具工坊
+# 手工锤纹铜锅具工坊
 
-请完全按照以下描述构建此网站。将 [VARIABLES] 替换为您自己的值；其余内容保持不变。
+严格按照以下说明构建此网站。仅替换其中的 [VARIABLES] 为你自己的内容，其余细节全部保留。
 
 ## 简介
-为 [BRAND] 打造的明亮诺曼底铜匠旗舰之作——一家位于 [ATELIER_TOWN] 的虚构手工锤制 3mm 锡内衬实心铜炊具工坊。页面展开即呈现阳光洒落的石灰岩厨房主视觉，以递进式重型手工锤制铜制炖锅为核心，配锻造哑光黑铸铁铆接手柄（./images/hero-hammered-copper-pans.webp），左侧以平静的浅色石灰岩留白衬托 Fraunces 展示字体、401 W/mK 铜导热率读数，以及通往交互式热响应比较器和厨房套件档案抽屉的主要操作入口。流程依次经过标志性交互式铜厚度与导热率比较器（切换主金属 3.0mm 手工锤制铜 / 2.0mm 小酒馆铜 / 三层复合不锈钢 / 搪瓷铸铁，选择器皿形状 20cm 炖锅 / 26cm 炒锅 / 32cm 椭圆焖锅，并选择手柄冶金工艺 锻造铸铁 / 实心砂铸青铜，同时观看清晰的实时 SVG 升温与关火降温曲线，将酱汁收汁响应性与其他竞争金属进行对比，并附壁厚 mm、干重 kg、纯锡熔点上限 232°C 以及定制价格，保存至滑入式厨房套件抽屉并持久化于 localStorage）、三板块铜匠与器皿专著（手工平整凹痕与实心铜铆钉、镜亮手工擦拭纯锡内壁、传家宝椭圆烤焖锅）、砧铁工坊与烹饪工作室导轨区块（./images/coppersmith-anvils-bench.webp 和 ./images/hanging-copper-rail.webp），含 4 阶段铜匠与终身重新镀锡规程，以及厨房套件与重新镀锡登记咨询带。
+为位于 [ATELIER_TOWN] 的虚构 3mm 手工锤打挂锡纯铜锅具工坊 [BRAND] 打造的诺曼底铜匠旗舰官网。首屏铺展沐浴在晨光中的石灰岩厨房画卷，递进尺寸的厚壁手工锤纹铜柄酱汁锅装配哑光锻黑铸铁铆接手柄（./images/hero-hammered-copper-pans.webp），左侧留出宁静的浅石灰岩负空间，以 Fraunces 展示排版呈现主标题、401 W/mK 纯铜导热读数，以及直达“交互式热响应对比台”和“厨房器皿套装档案抽屉”的主操作按钮。整站流畅展开：标志性的交互式铜壁厚度与导热响应对比台（可切换主材质：3.0mm 手工锤打纯铜 / 2.0mm 小酒馆级纯铜 / 三层复合不锈钢 / 珐琅铸铁；挑选锅型：20cm 酱汁锅 / 26cm 平底炒锅 / 32cm 椭圆炖锅；选择手柄金工：锻造铸铁 / 实心砂铸青铜，同时实时观察清晰的 SVG 升温与关火降温曲线，直观对比酱汁收浓控温响应与竞品金属的余热过冲，旁列壁厚 mm、空锅自重 kg、纯锡熔点上限 232°C 与工坊定制价格，支持一键存入持久化于 localStorage 的侧滑厨房套装档案抽屉）、三图版铜匠工艺与传世锅具专著（手工平锤鱼鳞纹与实心铜铆钉、镜面手拭纯锡内衬、传世椭圆烤炖锅）、铁砧工坊与主厨铜挂杆板块（./images/coppersmith-anvils-bench.webp 与 ./images/hanging-copper-rail.webp）配四阶段锻造与终身复锡规程，以及厨房套装定制与复锡登记咨询色带。
 
-- 受众：传家宝铜炊具工坊、定制烹饪硬件制造商、专业餐厅设备供应商，以及高端厨房设计公司。
-- 目标：颂扬热精度、手工平整铜的恒久性以及代代相传的重新镀锡养护，同时将厨师和家庭烹饪者转化为配置传家宝器皿套件的客户。
-- 基调：明亮、触感丰富、烹饪级精准、经久不衰——诺曼底铜匠工作台与宁静的法国石灰岩厨房相遇。
+- 目标受众：传世铜锅具工坊、定制厨具金工品牌、高端餐厅厨具采购方以及精品厨房空间设计事务所。
+- 核心目标：礼赞精准控火的导热性能、手工平锤纯铜的恒久生命力与代代相传的复锡养护制度，并将主厨与烹饪爱好者转化为定制传世锅具套装客户。
+- 语调风格：明净通透、富有触感、严谨于火候且历久弥新——诺曼底铜匠铁砧工台与沉静法式石灰岩厨房的诗意邂逅。
 
-## 技术栈（Stack）
-- 框架（Framework）：Vite 5 + React 18 + TypeScript
-- 样式（Styling）：Tailwind CSS 3.4
-- 库（Libraries）：lucide-react (ISC)、@fontsource/fraunces (OFL-1.1)、@fontsource/dm-sans (OFL-1.1)、@fontsource/jetbrains-mono (OFL-1.1)
-- 构建（Build）：`npm run build` → `dist/` 中的静态文件。无后端、无服务器代码、无外部 API。
-- 设置（Setup）：
-  - 在 vite.config.ts 中设置 base: './' 和 build: { sourcemap: false }。
-  - 在 src/main.tsx 中导入 @fontsource/fraunces（400、500、600）、@fontsource/dm-sans（400、500、600）和 @fontsource/jetbrains-mono（400、500）。
-  - 将所有品牌变量、4 个带有 SVG 加热/冷却热曲线数组的炊具冶金配置、3 个带有精确 mm/liter/kg 规格的容器形状、2 种手柄金属、3 件传家容器以及 4 个铜匠工艺阶段保留在 src/content.ts 中。
-  - 将所有 6 张生成的图片下载到 public/images/ 中，并通过 ./images/<file> 引用。
+## 技术栈
+- 框架：Vite 5 + React 18 + TypeScript
+- 样式：Tailwind CSS 3.4
+- 依赖库：lucide-react (ISC), @fontsource/fraunces (OFL-1.1), @fontsource/dm-sans (OFL-1.1), @fontsource/jetbrains-mono (OFL-1.1)
+- 构建：`npm run build` → 输出静态文件至 `dist/`。无后端、无服务端代码、无外部 API。
+- 配置要点：
+  - 在 vite.config.ts 中设置 base: './' 与 build: { sourcemap: false }。
+  - 在 src/main.tsx 中引入 @fontsource/fraunces (400, 500, 600)、@fontsource/dm-sans (400, 500, 600) 与 @fontsource/jetbrains-mono (400, 500)。
+  - 将全部品牌变量、4 种附带 SVG 升/降温曲线数组的锅具金属冶金配置、3 种含精确 mm/升/kg 规格的锅具器型、2 种手柄材质、3 件传世器皿以及 4 个锻造工艺阶段集中维护在 src/content.ts 中。
+  - 将全部 6 张生成的摄影作品下载至 public/images/ 并通过 ./images/<file> 引用。
 
 ## 变量
-- [BRAND] — 铜匠工坊名称（默认：“Cuivre & Marteau”）。虚构的诺曼底手工锤制铜炊具工坊名称
-- [ATELIER_TOWN] — 工坊所在地区（默认：“Villedieu & Lyon”）。虚构的法国金属加工工作室城市
-- [HERO_HEADLINE] — 主视觉标题（默认：“Three millimeters of hammered copper for instant flame control.”）。7-10 个词、强调触感与烹饪工艺的标题
-- [VESSEL_BASE] — 起始奶锅价格（默认：“€460”）。20cm 手工锤制、内衬锡的铜制奶锅起始价格
-- [ATELIER_EMAIL] — 工坊咨询邮箱（默认：“forge@cuivremarteau.example”）。虚构的铜匠邮箱
-- [CREDIT] — 在页脚保留一个小号“Template by VibeFather”链接，指向 https://vibefather.ai/t/hand-hammered-copper-cookware-atelier（默认：是；删除此行即可移除）
+- [BRAND] — 铜匠工坊名称（默认：「赤铜锤坊」）。虚构诺曼底手工锤纹铜锅具工坊名称
+- [ATELIER_TOWN] — 工坊所在地区（默认：「维勒迪约 & 里昂」）。虚构法国金工工坊城市
+- [HERO_HEADLINE] — 首屏主标题（默认：「三毫米手工锤打纯铜，瞬息掌控火候分毫。」）。富有触感的烹饪手作主标题
+- [VESSEL_BASE] — 酱汁锅起步价（默认：「¥3,480」）。20cm 手工锤打挂锡纯铜酱汁锅起订价
+- [ATELIER_EMAIL] — 工坊咨询邮箱（默认：「forge@cuivremarteau.example」）。虚构铜匠工坊联系邮箱
+- [CREDIT] — 在页脚保留一处小号“Template by VibeFather”链接指向 https://vibefather.ai/t/hand-hammered-copper-cookware-atelier（默认：是；删除此行即可移除）
 
-“页面与区块”下的文案是按默认值撰写的。如果你的取值不同，请为它们重写每一个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块作为键，以便之后无需改动组件即可替换内容。
+“页面与区块”中的文案按默认值撰写。若你的变量值不同，请按相同字数、语气和结构重写每一处标题、段落、标签与配图描述。布局、色彩、排版与动效保持原规范不变。
+将全部文案、图片路径与链接统一存放在单一内容文件中（例如 `src/content.ts`），按区块键名组织，便于后续替换内容而无需修改组件代码。
 
 ---
-这是 VibeFather Pro 模板公开的部分。页面区块、布局、动效和素材说明仅对 Pro 会员开放：https://vibefather.ai/templates/hand-hammered-copper-cookware-atelier?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=pro-prompt-zh
+这是 VibeFather Pro 模板公开预览的部分。完整中文/英文提示词（设计细节、完整页面区块、动效与素材指令）及工程源码仅对 Pro 会员开放：https://vibefather.ai/zh/templates/hand-hammered-copper-cookware-atelier?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=pro-prompt-zh

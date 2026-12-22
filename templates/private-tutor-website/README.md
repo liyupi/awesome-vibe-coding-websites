@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/private-tutor-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/private-tutor-website/ee8ccfb1-719e-4bd6-a57b-f9175932b310/webp.4bf9e3b364.webp" width="100%" alt="Private Tutor Website — Private Tutor Website with Booking Calendar built by Kimi K3.1 Pro and DeepSeek V4.1 Flash"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/private-tutor-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/private-tutor-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 Private Tutor Website is a warm, credible one-person tutoring site for independent teachers who want their first impression to feel as thoughtful as their lessons. It gives families and adult learners one clear path through subjects and levels, the teaching process, sample progress, prices, availability, and a free introductory-call request. The experience is personal without relying on inflated claims: the tutor is visible, practical details are specific, and every sample outcome is labeled as illustrative.
 

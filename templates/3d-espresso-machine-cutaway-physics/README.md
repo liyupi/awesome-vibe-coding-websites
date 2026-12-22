@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/3d-espresso-machine-cutaway-physics?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-espresso-machine-cutaway-physics/02c3ea8d-1042-4d91-9390-53b849772c2e/webp.f5c65f433d.webp" width="100%" alt="3D Espresso Machine Cutaway Physics — 3D Dual-Boiler Espresso Cutaway &amp; Physics built by GPT-6.3 Astra"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-espresso-machine-cutaway-physics?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-espresso-machine-cutaway-physics?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 An ultra-tactile Three.js mechanical cutaway and coffee extraction physics workbench modeling an artisanal dual-boiler Italian espresso machine. Slide effortlessly from brushed steel and walnut cladding into a transparent cutaway exposing gleaming copper brew and steam boilers, glowing heating coils, pressurized flow tubes, and analog manometer needles. Dial grind micron size, dose, brew temperature, and multi-stage pressure profiles to watch real-time Darcy-flow extraction yield, TDS telemetry, and a honey-gold bottomless portafilter pour into a glass cup with rising crema, accompanied by pump and steam-wand Web Audio foley and WebM film export.
 

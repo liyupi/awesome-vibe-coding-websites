@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/video-thumbnail-banner-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/video-thumbnail-banner-studio/4aea15af-ac6d-4357-ae18-08f2df586a3a/webp.0a33c68867.webp" width="100%" alt="Video Thumbnail Banner Studio — High-CTR Video Thumbnail &amp; OG Banner Studio built by MiniMax M4 and Gemini 4 Neon"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/video-thumbnail-banner-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/video-thumbnail-banner-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A fast browser visual studio built for video creators, podcasters, indie hackers, and developer advocates to craft scroll-stopping 16:9 thumbnails, 1:1 podcast covers, and 1200x630 Open Graph social banners in seconds. Opens straight into a split-screen editor with 6 high-CTR layout styles (Split Metric Versus, Editorial Bold Type, Terminal Code Reveal, Neon Gradient Card, Documentary Band, Studio Minimal), live headline/kicker/badge/metric-pill editing, optional local photo cutout upload via FileReader, safe-zone overlay toggle, localStorage saved preset library, and genuine offline 2x high-DPI PNG export via HTML5 Canvas.
 

@@ -1,118 +1,119 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
-# 限时特卖落地页
+# 闪购落地页
 
-完全按照以下描述构建此网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
+请严格按照以下说明构建本网站。将 [VARIABLES] 替换为你自己的值，其余所有内容保持不变。
 
 ## 简介
-一个虚构家居品牌的常青促销页，适用于任何季节性促销：倒计时、阶梯折扣、带库存条的优惠卡片、组合套装构建器、优惠券揭晓、按收礼人和预算划分的礼品指南，以及关于发货截止时间的常见问题解答。产品照片来自同一次拍摄。深梅子色 #3A0CA3、亮红色 #F72585 和金色 #FFC300。
+为虚构家居品牌打造一个常青型大促闪购落地页，可轻松复用于任意季节性促销：包含倒计时、满额阶梯折扣、带库存进度条的特惠商品卡、自由组合套装构建器、翻转揭晓优惠码、按送礼对象与预算筛选的礼赠指南，以及配送截单常见问题。所有商品摄影出自同一场拍摄。视觉主色为深李紫 #3A0CA3、炽热洋红 #F72585 与明金黄 #FFC300。
 
-- 受众：已经喜欢该品牌、正在寻找购买理由和截止日期的购物者。
-- 目标：让折扣在三秒内显而易见，将组合套装或优惠放入购物篮，并让优惠券被使用。
-- 语气：响亮但诚实：大数字、短句、直白的条款，以及说明哪些是示例内容的小字。
+- 目标受众：本就喜欢该品牌、正需要一个心动理由与明确截止时间来下单的消费者。
+- 核心目标：三秒内让折扣力度一目了然，促成组合套装或特惠单品加入购物篮，并顺利使用额外优惠码。
+- 语气风格：响亮却坦诚：大号数字、干脆短句、直白条款，并用小字诚实标明哪些属于示例内容。
 
 ## 技术栈
 - 框架：Vite 6 + React 18 + TypeScript
 - 样式：Tailwind CSS 3.4
-- 库：motion（MIT）、lucide-react（ISC）、@fontsource/anton（OFL-1.1）、@fontsource-variable/dm-sans（OFL-1.1）、@fontsource/dm-mono（OFL-1.1）
-- 构建：`npm run build` → `dist/` 中的静态文件。无后端、无服务器代码、无外部 API。
-- 配置：
-  - vite.config.ts：base './'，build.sourcemap false，src/ 中的内容不会复制到 dist/。
-  - tailwind.config.js：扩展颜色 plum #3A0CA3、plumDeep #24046B、red #F72585、gold #FFC300、white #FFFFFF、lilac #C9B8FF、rust #C2410C；fontFamily display 'Anton'、sans 'DM Sans Variable'、mono 'DM Mono'。
-  - src/components/ProductTile.tsx 使用 background-image、background-size: 300% 300% 和 background-position: (col × 50)% (row × 50)% 从三张 3 × 3 产品图中裁出一个单元格。
-  - src/lib/pricing.ts 以纯函数形式导出阶梯逻辑：tierFor(subtotal) 从 $60 起返回 10%，从 $120 起返回 15%，从 $200 起返回 20%，否则返回 0；lineTotal、savings 和优惠券（一件全价商品减 10%）在同一文件中计算。
-  - 倒计时截止时间存储在 localStorage 中，键为 [BRAND_SLUG]-sale-deadline，值为首次访问时间加 72 小时，其中 [BRAND_SLUG] 是 [BRAND] 转为小写并用连字符连接；当截止时间已过，页面显示已结束状态，并在下次访问时设置新的截止时间。购物篮持久化存储在 [BRAND_SLUG]-basket 下。
-  - 所有文案、阶梯、产品、收件人、FAQ、优惠券代码和表单标签都位于 src/content.ts 中；组件从不硬编码文案。
+- 依赖库：motion (MIT)、lucide-react (ISC)、@fontsource/anton (OFL-1.1)、@fontsource-variable/dm-sans (OFL-1.1)、@fontsource/dm-mono (OFL-1.1)
+- 构建：`npm run build` → 输出静态文件至 `dist/`。无后端、无服务端代码、无外部 API。
+- 初始化与配置：
+  - vite.config.ts：设置 base './'，build.sourcemap false，不将 src/ 下任何文件复制进 dist/。
+  - tailwind.config.js：扩展色彩 plum #3A0CA3、plumDeep #24046B、red #F72585、gold #FFC300、white #FFFFFF、lilac #C9B8FF、rust #C2410C；fontFamily 设为 display 'Anton'、sans 'DM Sans Variable'、mono 'DM Mono'。
+  - src/components/ProductTile.tsx 通过 background-image、background-size: 300% 300% 与 background-position: (col × 50)% (row × 50)% 从三张 3 × 3 商品图谱中裁切出单个格位。
+  - src/lib/pricing.ts 以纯函数导出阶梯折扣逻辑：tierFor(subtotal) 满 $60 减 10%、满 $120 减 15%、满 $200 减 20%，否则为 0；同一文件计算 lineTotal、savings 与优惠码（单件正价商品立减 10%）。
+  - 倒计时截止时间以首次访问时间加 72 小时存入 localStorage 键 [BRAND_SLUG]-sale-deadline（其中 [BRAND_SLUG] 为 [BRAND] 小写并以连字符连接）；倒计时结束后页面进入活动结束态，并在下次访问时重置新截止时间。购物篮持久化至 [BRAND_SLUG]-basket。
+  - 所有文案、阶梯档位、商品、送礼对象、FAQ、优惠码与表单标签统一存放在 src/content.ts 中；组件内部绝不硬编码文案。
 
 ## 变量
-- [BRAND] — 品牌名称（默认："Copperleaf Home"）
-- [SALE_NAME] — 促销活动名称（默认："The Cosy Home Sale"）。更改此项即可将该页面复用于任何季节性促销。
-- [CREDIT] — 在页脚保留一个小型 "Template by VibeFather" 链接，指向 https://vibefather.ai/t/flash-sale-landing-page（默认：是；删除此行即可移除）
+- [BRAND] — 品牌名称（默认值：「铜叶家居」）
+- [SALE_NAME] — 促销活动名称（默认值：「暖居闪购季」）。修改此项即可将页面复用于任意季节性大促。
+- [CREDIT] — 在页脚保留一个低调的「Template by VibeFather」链接，指向 https://vibefather.ai/t/flash-sale-landing-page（默认：开启；删除本行即可移除）
 
-页面与区块下的文案是为默认值编写的。如果你的值不同，请为它们重写每个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块作为键，以便日后无需改动组件即可替换内容。
+「页面与区块」下的文案按默认值编写。如果你的变量值不同，请相应重写每条标题、段落、标签与图片说明——保持相同篇幅、语气与结构。布局、色彩、排版与动效保持原样。
+请将全部文案、图片路径与链接集中在同一个内容文件中（例如 `src/content.ts`），并按区块建立键值索引，以便日后无需改动组件即可替换内容。
 
-## 设计
-### 颜色
-- plum `#3A0CA3` — 深梅紫（Deep plum）：页面底色
-- plumDeep `#24046B` — 面板、卡片、倒计时框
-- red `#F72585` — 亮红（Hot red）：贴纸、促销标签、促销价、库存条；填充区域承载 18px 或更大的白色粗体文字
-- gold `#FFC300` — 金色（Gold）：带梅紫色文字的主按钮、倒计时数字、层级标题
-- white `#FFFFFF` — 标题和正文文字
-- lilac `#C9B8FF` — 梅紫底色上的次要文字和分隔线（保持 AA 对比度）
-- rust `#C2410C` — 用于带删除线的旧价格的小点缀，配白色文字
+## 设计规范
+### 色彩
+- 深李紫 `#3A0CA3` — 深李紫：页面主底色
+- 暗李紫 `#24046B` — 面板、卡片与倒计时框底色
+- 炽热洋红 `#F72585` — 炽热洋红：贴纸、特惠标签、特惠价与库存进度条；实底色块上须配 18px 及以上白色粗体文字
+- 明金黄 `#FFC300` — 明金黄：深李紫文字主按钮、倒计时数字与阶梯标题
+- 纯白 `#FFFFFF` — 主标题与正文文字
+- 丁香浅紫 `#C9B8FF` — 深李紫底上的次级文字与分隔线（保持 AA 对比度）
+- 铁锈橙 `#C2410C` — 带删除线原价的小面积强调底色，配白色文字
 
-### 字体排印
-- 展示 / 标题、价格、倒计时：Anton（OFL），字重 400
-- 正文 / UI：DM Sans Variable（OFL），字重 400/500/700
-- 等宽 / 小字印刷、层级计算、优惠码：DM Mono（OFL），字重 400/500
+### 排版
+- 展示字体 / 标题、价格、倒计时：Anton (OFL)，字重 400
+- 正文 / 界面：DM Sans Variable (OFL)，字重 400/500/700
+- 等宽字体 / 说明小字、阶梯算式、优惠码：DM Mono (OFL)，字重 400/500
 
 ### 布局与动效
-- 间距：页面 max-w-[1240px] px-6；区块内边距 py-20；卡片 p-4，圆角 8px；8px 节奏。
-- 圆角：卡片和瓷砖 8px；按钮为方形；贴纸为圆形。
-- 动效：倒计时数字每秒以 200ms 交叉淡入淡出翻转。
-- 动效：标题文字在加载时上移 24px 并淡入，错峰 80ms；贴纸从 −12 度旋转到 −6 度。
-- 动效：库存条在滚动进入视野时以 500ms 动画到其宽度；交易卡片以 60ms 错峰淡入上移；内容默认可见。
-- 动效：优惠券在揭示时以 400ms 翻转；购物篮抽屉以 250ms 滑入。
-- 动效：prefers-reduced-motion：倒计时无动画更新，其他所有内容立即出现。
-- 图像：家居用品照片来自同一次拍摄：暖色木材、锈色亚麻、琥珀色玻璃、炻器和黄铜，在低角度窗光下，带梅紫、红和金色调。三张产品图册是暖浅灰底色上的 3 × 3 网格，每格一个产品。无包装文字、无标签、无标志。
+- 间距：页面容器 max-w-[1240px] px-6；区块垂直内边距 py-20；卡片 p-4 配 8px 圆角；8px 视觉韵律。
+- 圆角：卡片与商品格 8px；按钮直角方形；促销贴纸为正圆。
+- 动效：倒计时数字每秒以 200ms 交叉淡入翻动。
+- 动效：加载时主标题逐词上浮 24px 并淡入，错峰 80ms；圆形贴纸从 −12 度旋转落定至 −6 度。
+- 动效：滚动至视口时库存条经 500ms 动画展开至目标宽度；特惠卡片以 60ms 错峰上浮淡入；内容默认可见。
+- 动效：优惠码卡片点击揭晓时经 400ms 翻转；购物篮抽屉在 250ms 内滑入。
+- 动效：prefers-reduced-motion：倒计时无动画直接刷新，其余所有元素瞬时呈现。
+- 图像风格：同场拍摄的家居器物摄影：温润原木、铁锈亚麻、琥珀玻璃、粗陶与黄铜在柔和窗光中呼应深李紫、洋红与明金色调。三张商品图谱为浅暖灰底上的 3 × 3 网格，每格展示一件独立器物。画面不含任何包装文字、标签或品牌标志。
 
 ## 页面与区块
-### 促销页（`index.html`）
-1. **站点页眉** — 左侧：字标 [BRAND]，Anton 22px 白色。中间导航：Deals、Bundles、Gifts、FAQ。右侧：一个带金色数量徽章的购物篮图标按钮。顶部一条细金色条带，DM Mono 12px 滚动文字：'FREE DELIVERY OVER $80 · EASY RETURNS within 30 days'。
-   布局：粘性 60px 条，plum/90 背景，带背景模糊和 1px 底部细线 lilac/30；内部 max-w-[1240px]。移动端：字标、购物篮按钮和一个 lucide 菜单按钮在 390px 宽度下排成一行；导航移入菜单中。
-   动效：顶部条带持续滚动；在减少动态效果模式下为静态。
-2. **首屏 — 促销** — 全出血 public/images/hero-flatlay.webp（16:9），alt 'A folded rust linen throw, stoneware mugs, a lit candle and plates on a warm wood table'，覆盖从左 plum 到右透明的渐变，使文字保持 WCAG AA 对比度。左侧，在遮罩上：眉题 DM Mono 500 13px 大写金色 '[SALE_NAME]'；H1 Anton clamp(56px, 8vw, 128px) 白色，大写，行高 0.9：'UP TO 20% OFF EVERYTHING THAT MAKES A HOUSE WARM.'；照片右上角一个圆形热红色贴纸，直径 150px，旋转 −6 度，白色 Anton 26px 居中两行显示 'UP TO 20% OFF'；按钮 'Shop the deals'（金色填充，plum 文字 → #deals）和 'Build a bundle'（白色描边 → #bundles）。右下角，一个 plumDeep 面板，金色 Anton 数字 'ENDS IN 47 : 12 : 09' 和等宽标签 'HOURS MINUTES SECONDS'。倒计时结束后，面板显示 'THIS SALE HAS ENDED'，并有一行 'Sign up below to hear about the next one.'
-   布局：Min-h-[calc(100vh-60px)]，文字块位于左下，max-w-[760px]，内边距 48px；倒计时面板在移动端位于按钮下方，桌面端位于右下。
-   动效：标题逐词升起；贴纸从 −12 度稳定下来；倒计时数字每秒交叉淡入淡出。
-3. **阶梯** — plumDeep 上的三张卡片：'Spend $60 · Save 10%'、'Spend $120 · Save 15%'、'Spend $200 · Save 20%'，每张都有一行等宽示例：'A $70 throw costs $63.'、'A $130 lamp costs $110.50.'、'A $210 bundle costs $168.'；中间卡片有金色边框和标签 'Most popular'。
-   布局：Grid md:grid-cols-3 gap-4；百分比用 Anton 56px 金色。
-   动效：卡片以 80ms 错开淡入上移。
-4. **优惠卡片** — id="deals"。H2 'The deals.' 九件产品，每件有从图集中裁切的图块、促销标签、用 rust 色删除线显示的旧价和用 Anton 红色显示的新价、名称和库存条，并附一行等宽文字：来自 grid-kitchen.webp — Speckled stoneware mug $18 now $13（图块 col 0 row 0，62% claimed）、Glass carafe $24 now $17（col 1 row 1，48%）、Small cast-iron skillet $42 now $32（col 2 row 0，'Only 7 left'，86%）；来自 grid-living.webp — Rust linen throw $68 now $51（col 0 row 0，71%）、Amber soy candle $26 now $18（col 0 row 1，54%）、Brass table lamp $120 now $90（col 1 row 1，33%）；来自 grid-bedroom-bath.webp — Linen pillowcase pair $54 now $41（col 1 row 0，59%）、Waffle bath towel $32 now $24（col 0 row 0，44%）、Brass-framed mirror $88 now $66（col 2 row 2，'Only 3 left'，91%）。每张卡片都有 'Add to basket'（金色填充，plum 文字）。网格下方一行等宽注释：'Stock bars, discounts and the countdown are sample content.'
-   布局：Grid grid-cols-2 md:grid-cols-3 gap-4；图块在浅色底上为正方形；库存条高 6px，红色填充。
-   动效：库存条和卡片如动效部分所述。
-5. **组合构建器** — id="bundles"。H2 'Build a bundle.' 左侧：十二件可组合产品以行显示，每行有小图块、名称、价格和复选框：mug $13、candle $18、carafe $17、tea towels $16、pouring jug $22、side plates $20、mustard cushion $38、rattan basket $34、soap dish $18、hand towel $28、ceramic tray $20、wooden hairbrush $26。右侧，plumDeep 上的粘性面板：'Your bundle'、已选商品、小计、已达阶梯及节省金额（'15% off · You save $18.60'）、到下一阶梯的进度条及文字 '$42 more for 20% off'、Anton 56px 金色的总计和按钮 'Add bundle to basket'（金色填充）。
-   布局：lg:grid-cols-[58%_42%] gap-8；行 py-3，带 1px lilac/20 分隔线；面板 rounded-[8px] p-6。
-   动效：总计和进度条以 250ms 补间更新。
-6. **优惠券揭示** — 左侧：public/images/candle-closeup.webp（4:3），alt 'A lit candle in amber glass with dried lavender on a wood table'。右侧：H2 'A little extra.'；行 white/80：'Take a further 10% off one full-price item.' 一张卡片，点击后从 'Reveal your code'（金色描边）翻转为 Anton 48px 金色的代码 'THANKS10'，并有一个 'Copy code' 按钮，复制后显示 'Copied'。
+### 闪购主会场（`index.html`）
+1. **站点页眉** — 左侧：Anton 22px 白色字标 [BRAND]。中间导航：特惠单品、自由组合、礼赠指南、常见问题。右侧：带明金黄计数徽章的购物篮图标按钮。顶部设一条细明金黄公告带，以 DM Mono 12px 滚动播报：「满 $80 免费配送 · 30 天无忧退换」。
+   布局：吸顶 60px 栏位，plum/90 背景模糊配 1px lilac/30 底细线；内部 max-w-[1240px]。移动端 390px 下字标、购物篮按钮与 lucide 菜单按钮保持单行；导航收纳至菜单内。
+   动效：顶部公告带持续水平滚动；减弱动态效果模式下保持静止。
+2. **首屏 — 闪购主视觉** — 全出血 public/images/hero-flatlay.webp（16:9），alt「温润木桌上整齐摆放着折叠铁锈色亚麻盖毯、粗陶马克杯、点燃的香薰蜡烛与餐盘」，上方叠加自左向右由深李紫过渡至透明的遮罩以确保文字达到 WCAG AA 对比度。左侧遮罩上依次呈现：DM Mono 500 13px 大写明金黄眉标「[SALE_NAME]」；Anton clamp(56px, 8vw, 128px) 白色大写、行高 0.9 的 H1：「让家更温暖的一切，全场至高立减 20%。」；照片右上角贴一枚直径 150px、旋转 −6 度的正圆炽热洋红贴纸，内以白色 Anton 26px 居中排布两行「至高立减 / 20%」；双按钮「抢购特惠单品」（明金黄填充、深李紫文字 → #deals）与「自由搭配套装」（白色描边 → #bundles）。右下角放置暗李紫倒计时面板，以明金黄 Anton 数字显示「距结束 47 : 12 : 09」并配等宽标签「时 分 秒」。倒计时归零时面板切换为「本次闪购已结束」并提示「在下方留下邮箱，第一时间接收下场预告。」
+   布局：min-h-[calc(100vh-60px)]，文字区居左下、max-w-[760px]、内边距 48px；倒计时面板在移动端位于按钮下方，桌面端居右下。
+   动效：标题逐词上浮显现；贴纸由 −12 度旋转就位；倒计时数字每秒交叉淡入。
+3. **阶梯满减** — 暗李紫底三张卡片：「满 $60 · 享 9 折（省 10%）」、「满 $120 · 享 85 折（省 15%）」、「满 $200 · 享 8 折（省 20%）」，各附一行等宽字体示例：「$70 盖毯到手 $63。」、「$130 台灯到手 $110.50。」、「$210 套装到手 $168。」；中间卡片加明金黄边框并贴「人气之选」标签。
+   布局：网格 md:grid-cols-3 gap-4；折扣百分比采用 Anton 56px 明金黄。
+   动效：卡片以 80ms 错峰上浮淡入。
+4. **特惠商品卡** — id="deals"。H2「限时特惠。」九款商品均配从图谱裁切出的方格图、特惠标签、铁锈橙删除线原价、Anton 炽热洋红特惠价、商品名称，以及带等宽说明的库存进度条：取自 grid-kitchen.webp——斑点粗陶马克杯 原价 $18 现价 $13（格位 col 0 row 0，已抢 62%）、玻璃水壶 原价 $24 现价 $17（col 1 row 1，已抢 48%）、迷你铸铁煎锅 原价 $42 现价 $32（col 2 row 0，「仅剩 7 件」，86%）；取自 grid-living.webp——铁锈色亚麻盖毯 原价 $68 现价 $51（col 0 row 0，71%）、琥珀大豆香薰蜡烛 原价 $26 现价 $18（col 0 row 1，54%）、黄铜台灯 原价 $120 现价 $90（col 1 row 1，33%）；取自 grid-bedroom-bath.webp——亚麻枕套一对 原价 $54 现价 $41（col 1 row 0，59%）、华夫格浴巾 原价 $32 现价 $24（col 0 row 0，44%）、黄铜框挂镜 原价 $88 现价 $66（col 2 row 2，「仅剩 3 件」，91%）。每张卡片配备「加入购物篮」（明金黄填充、深李紫文字）。网格下方附等宽小字声明：「库存进度条、折扣与倒计时均为演示示例内容。」
+   布局：网格 grid-cols-2 md:grid-cols-3 gap-4；浅色底正方形商品格；库存条高 6px 配洋红填充。
+   动效：库存条与卡片动效遵循「布局与动效」规定。
+5. **自由组合套装** — id="bundles"。H2「自由搭配套装。」左侧：十二件可参与组合的商品行，每行含小图格、名称、价格与复选框：马克杯 $13、香薰蜡烛 $18、玻璃水壶 $17、茶巾组 $16、手冲壶 $22、点心盘 $20、芥末黄抱枕 $38、藤编收纳篮 $34、香皂碟 $18、擦手巾 $28、陶瓷托盘 $20、木柄发梳 $26。右侧为暗李紫吸顶汇总面板：「你的组合」、已选商品、小计、当前达成阶梯及已省金额（「立减 15% · 已省 $18.60」）、通往下一档的进度条与提示「再凑 $42 即可享 20% 优惠」、Anton 56px 明金黄总价，以及「整套加入购物篮」按钮（明金黄填充）。
+   布局：lg:grid-cols-[58%_42%] gap-8；商品行 py-3 配 1px lilac/20 分隔线；右侧面板 rounded-[8px] p-6。
+   动效：总价与进度条以 250ms 补间更新。
+6. **翻转揭晓优惠码** — 左侧：public/images/candle-closeup.webp（4:3），alt「木桌上点亮的琥珀玻璃香薰蜡烛与干薰衣草」。右侧：H2「再送一点心意。」；white/80 说明：「任选一件正价商品再享额外 9 折（减 10%）。」点击卡片由「点击揭晓优惠码」（明金黄描边）翻转至 Anton 48px 明金黄优惠码「THANKS10」，附「复制优惠码」按钮，点击复制并切换提示「已复制」。
    布局：lg:grid-cols-2 gap-8 items-center。
-   动效：卡片翻转 400ms（减少动态效果模式下为即时）。
-7. **礼物指南** — id="gifts"。H2 'Find a gift.' 两行标签：'For'（The host、The new homeowner、The one who has everything、Your desk）和 'Budget'（Under $25、$25 to $50、$50 and over），每行都有 'All'。产品在 content.ts 中打标签，下方网格显示匹配项（三到六件），带图块、名称和促销价；无匹配时显示 'No gifts match — try a wider budget.'
-   布局：标签换行；结果网格 grid-cols-2 md:grid-cols-3 gap-4。
-   动效：标签变化时结果淡入 200ms。
-8. **FAQ** — id="faq"。H2 'Delivery and returns.' 六项手风琴：'How long does the sale run?' — 'Sale pricing lasts until the countdown at the top reaches zero.'；'When is the delivery cut-off?' — 'Order before 2 pm for next-working-day express delivery. Standard delivery takes 3 to 5 working days.'；'Will it arrive in time?' — 'Leave at least seven working days between ordering and the day you need it.'；'Can I return sale items?' — 'Yes, within 30 days and in their original condition.'；'Do the tiers stack with the coupon?' — 'The tier discount comes off the basket first; the coupon then takes 10% off one full-price item.'；'Do bundles arrive in one box?' — 'Yes, with the receipt inside the lid.'
-   布局：max-w-[800px]；行 py-5，带 1px lilac/20 分隔线；展开行有金色 chevron。
-   动效：答案展开 250ms。
-9. **购物篮抽屉** — 由购物篮按钮打开：商品带小图块、名称、数量步进器和阶梯折扣后的行总计；阶梯进度行 '$38 away from 15% off' 或 'You have 15% off'；优惠券输入框带 'Apply'，接受 THANKS10 并显示 '−10% on one item' 或 'That code isn't valid'；Subtotal、Savings、Delivery（满 $80 免费，否则 $5.99）和 Anton 字体的 Total；按钮 'Checkout'（金色填充）。结账后抽屉内容替换为：'Sample checkout. No payment was taken and no order was placed.' 和一个 'Keep shopping' 按钮。
-   布局：抽屉固定右侧 w-[420px] max-w-full h-full plumDeep，覆盖在 plum/70 背景上。
-   动效：滑入 250ms；总计即时更新。
-10. **下次促销注册和页脚** — H2 'Be first next time.'；一个邮箱输入框和 'Sign up'（金色填充）；需要有效邮箱；成功后：'Thanks. This is a sample form, so nothing was sent.' 页脚：字标、导航、12px lilac 小字 'Products, discounts, stock levels and the countdown on this page are invented sample content.' 加上 [CREDIT]。
-   布局：注册区 max-w-[520px]；页脚带 1px 顶部细线。
-   动效：成功提示淡入 200ms。
+   动效：卡片经 400ms 翻转（减弱动态效果模式下瞬时切换）。
+7. **礼赠指南** — id="gifts"。H2「挑选合心好礼。」两组筛选标签行：「送给」（爱招待客人的主人、乔迁新居者、什么都不缺的人、你的书桌）与「预算」（$25 以下、$25 至 $50、$50 及以上），每组均带「全部」选项。商品在 content.ts 中预设标签，下方网格展示匹配商品（三至六件），含图格、名称与特惠价；无匹配项时显示「暂无匹配好礼——试试放宽预算范围。」
+   布局：标签自动换行；结果网格 grid-cols-2 md:grid-cols-3 gap-4。
+   动效：切换标签时结果以 200ms 淡入切换。
+8. **常见问题** — id="faq"。H2「配送与退换说明。」六项手风琴问答：「本次闪购持续多久？」——「特惠价一直有效，直至页顶倒计时归零。」；「加急配送截单时间是几点？」——「下午 2 点前下单即可享次工作日达加急配送。标准配送需 3 至 5 个工作日。」；「能按时送达吗？」——「请在下单日与需要使用日期之间至少预留七个工作日。」；「特惠商品支持退货吗？」——「支持，收货后 30 天内保持商品原貌即可退货。」；「满额阶梯能与优惠码叠加吗？」——「先对购物篮结算满额阶梯折扣，优惠码再对其中一件正价商品额外减免 10%。」；「组合套装会装在同一个礼盒里寄出吗？」——「是的，整套合并装箱寄出，小票附于盒盖内侧。」
+   布局：max-w-[800px]；每行 py-5 配 1px lilac/20 分隔线；展开行配明金黄箭头图标。
+   动效：回答区域 250ms 展开收起。
+9. **购物篮抽屉** — 由页眉购物篮按钮唤起：商品列表含小图格、名称、数量增减器与折后行小计；阶梯进度提示「再差 $38 即可享 15% 优惠」或「已解锁 15% 优惠」；优惠码输入框配「应用」按钮，输入 THANKS10 显示「单件商品 −10%」，无效码提示「该优惠码无效」；小计、已省金额、运费（满 $80 免运费，否则 $5.99）与 Anton 字体的应付总额；明金黄填充按钮「去结算」。点击结算后抽屉内容替换为：「示例结算。未发生任何扣款，也未提交真实订单。」并附「继续逛逛」按钮。
+   布局：抽屉右侧固定 w-[420px] max-w-full h-full，暗李紫底色叠加 plum/70 遮罩。
+   动效：250ms 滑入；金额变更瞬时刷新。
+10. **下场预告订阅与页脚** — H2「下次闪购，抢先一步。」；邮箱输入框与「订阅通知」（明金黄填充），需校验邮箱格式；提交成功显示：「谢谢订阅。本页为演示表单，并未实际发送数据。」页脚包含字标、导航、12px 丁香浅紫小字声明「本页商品、折扣、库存与倒计时均为虚构示例内容。」以及 [CREDIT]。
+    布局：订阅区 max-w-[520px]；页脚顶部配 1px 发丝线。
+    动效：成功提示 200ms 淡入。
 
-## 资产
-- 图片：由 VibeFather 生成的六张图片，下载到 public/images/ 中且不在其他任何地方使用：hero-flatlay.webp（16:9）、bundle-giftset.webp（4:3，用于套装构建器旁边）、candle-closeup.webp（4:3）以及三张 2048 × 2048 产品图集，grid-kitchen.webp、grid-living.webp 和 grid-bedroom-bath.webp，每张都是在暖浅灰色背景上的 3 × 3 网格。每张均从 https://media.vibefather.ai/assets/dee21a4c-cd6f-4ea1-b0ea-ec48c1031892/<file> 下载。一个图块通过 background-size 300% 300% 和 background-position (col × 50)% (row × 50)% 显示一个单元格。Alt 文本写明产品名称。ASSETS.md 中的署名：'Generated by VibeFather with qwen-image-3.0-pro, redistributable with this template.'
-- 图标：lucide-react npm 包（ISC）：menu、x、shoppingBasket、plus、minus、check、copy、chevronDown、gift、timer、arrowRight。不使用其他图标集，任何地方都不使用品牌标志。
-- 字体：Fontsource 包（OFL-1.1）：@fontsource/anton、@fontsource-variable/dm-sans 和 @fontsource/dm-mono，在 main.tsx 中导入。不使用字体 CDN 链接。
+## 素材
+- 图片：六张由 VibeFather 生成的图片，下载至 public/images/ 且不作他用：hero-flatlay.webp（16:9）、bundle-giftset.webp（4:3，用于自由组合套装区块旁）、candle-closeup.webp（4:3），以及三张 2048 × 2048 商品图谱 grid-kitchen.webp、grid-living.webp 与 grid-bedroom-bath.webp，每张均为浅暖灰底上的 3 × 3 网格。全部从 https://media.vibefather.ai/assets/dee21a4c-cd6f-4ea1-b0ea-ec48c1031892/<file> 下载。单个图格以 background-size 300% 300% 与 background-position (col × 50)% (row × 50)% 精准裁切展示。Alt 文本标明对应商品名称。ASSETS.md 署名记录：「Generated by VibeFather with qwen-image-3.0-pro, redistributable with this template.」
+- 图标：lucide-react npm 包（ISC）：menu、x、shoppingBasket、plus、minus、check、copy、chevronDown、gift、timer、arrowRight。不使用其他图标集，页面任何位置均无品牌图标。
+- 字体：Fontsource 包（OFL-1.1）：@fontsource/anton、@fontsource-variable/dm-sans 与 @fontsource/dm-mono，在 main.tsx 中导入。严禁使用字体 CDN 链接。
 
-## 不要做
-- 无后端：没有服务器代码、API 路由、数据库、认证或对任何服务的请求。购物篮、优惠券、倒计时截止时间和注册都存放在 localStorage 中，结账处会说明这是示例。
-- 品牌、产品、折扣、库存水平和优惠券都是虚构的示例内容；不得提及或模仿任何真实的家居用品品牌、商店或产品。
-- 页面是常青的：文案中不出现任何具名节日和日历日期；时间通过倒计时和工作日来表达。
-- 库存条、倒计时和稀缺性声明在细则中标注为示例内容。
-- 照片不带有可读文字或标签；产品在代码中从三张图集中裁剪。
-- 不用渐变作装饰（主视觉遮罩仅用于可读性），不用玻璃面板或发光元素；使用扁平的梅子色（plum）、红色和金色。
-- 热红色填充承载 18px 或更大的白色粗体文字；梅子色上的小字为白色或淡紫色（lilac）；金色按钮承载梅子色文字。
-- 每个控件都有效：加入购物篮、套装构建器、优惠券揭示与应用、礼品筛选、FAQ、倒计时和结账都会改变真实状态，且刷新后仍然保留。
-- 一切自托管：字体通过 Fontsource 包，图片下载到项目中，不使用 CDN 脚本或链接标签，不使用 Google Fonts，不使用分析工具。
-- Vite base 为 './'，使用相对资源路径；内部链接是 index.html 上的锚点（#deals、#bundles、#gifts、#faq），绝不使用裸目录。
-- 生产构建压缩且无 source map；dist/ 小于 20 MB。
-- prefers-reduced-motion：不出现数字翻转、上升文字或条形；一切立即出现。绝不在等待进入视口触发器时用 clip-path 或零不透明度隐藏整个元素。
-- 在 390×844 下，页眉将字标、购物篮和菜单按钮保持在一行，贴纸缩放至 110px，标题换行且不溢出，购物篮抽屉为全宽。
-- Tailwind 不透明度工具类使用默认刻度（例如 /30、/70、/80、/90）；自定义步长写成任意值。
-- 不做 SEO 工作：一个包含 [BRAND] 的普通 <title> 和一个 favicon 就足够了。
-- 不从任何参考网站复制代码、文案、图像或字体；模板名称、slug、文案或 alt 文本中不出现品牌名称。
+## 禁忌事项
+- 无后端：无服务端代码、API 路由、数据库、认证或外部服务请求。购物篮、优惠码、倒计时截止时间与订阅均保存在 localStorage，且结算态明确提示为示例。
+- 品牌、商品、折扣、库存水位与优惠码均为虚构示例内容；禁止提及或模仿任何真实家居品牌、门店或商品。
+- 页面保持常青通用：文案中不出现具体节日名称或日历日期；时效完全通过倒计时与工作日表达。
+- 库存条、倒计时与紧缺提示均在小字声明中标明为示例内容。
+- 照片中不含可读文字或标签；所有单品缩略图均通过代码从三张图谱中裁切。
+- 禁止把渐变用于装饰（首屏遮罩仅服务于文字可读性），禁用毛玻璃面板或发光特效；坚持纯平深李紫、炽热洋红与明金黄。
+- 炽热洋红实底色块上须配 18px 及以上白色粗体文字；深李紫底上的小字采用纯白或丁香浅紫；明金黄按钮配深李紫文字。
+- 每个控件均须真实可用：加入购物篮、自由组合、优惠码揭晓与应用、礼赠筛选、FAQ、倒计时与示例结算都会修改真实状态并在刷新后留存。
+- 全部资源自托管：字体经由 Fontsource 包加载，图片下载至本地项目，禁用任何 CDN script 或 link 标签、Google Fonts 与统计代码。
+- Vite base 设为 './' 并使用相对资源路径；站内链接为 index.html 页内锚点（#deals、#bundles、#gifts、#faq），绝不使用裸目录。
+- 生产构建须压缩混淆且不生成 source map；dist/ 体积控制在 20 MB 以内。
+- 遵循 prefers-reduced-motion：关闭数字翻动、逐词上浮与进度条动画，所有元素瞬时呈现。绝不在等待入视触发时以 clip-path 或零透明度隐藏整个元素。
+- 在 390×844 下，页眉保持字标、购物篮与菜单按钮单行排列，贴纸缩放至 110px，主标题自然折行无溢出，购物篮抽屉铺满屏幕宽度。
+- Tailwind 透明度工具类遵循默认刻度（例如 /30、/70、/80、/90）；自定义透明度以任意值语法书写。
+- 不做额外 SEO 堆砌：仅保留含 [BRAND] 的简洁 `<title>` 与 favicon 即可。
+- 禁止抄袭任何参考站点的代码、文案、图像或字体；模板名称、slug、文案与 alt 文本中均不出现真实品牌名。
 
 ---
-— Prompt by VibeFather · https://vibefather.ai/t/flash-sale-landing-page · CC BY-NC 4.0 (non-commercial; commercial use needs a VibeFather Pro license) · Request removal: https://vibefather.ai/takedown
+— Prompt by VibeFather · https://vibefather.ai/t/flash-sale-landing-page · CC BY-NC 4.0（非商业使用；商业用途需 VibeFather Pro 授权）· 下架申请：https://vibefather.ai/takedown

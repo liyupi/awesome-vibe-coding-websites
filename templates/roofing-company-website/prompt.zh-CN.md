@@ -1,141 +1,142 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
 # 屋顶公司网站
 
-完全按照以下描述构建此网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
+请严格按照以下说明构建此网站。将 [VARIABLES] 替换为你自己的值，其余内容保持不变。
 
 ## 简介
-为 [BRAND] 构建一个单页网站，这家屋顶公司由 [FOUNDER] 创立，在 [CITY] 运营，拥有 [EXPERIENCE] 的翻新屋顶经验。页面以黄金时刻的主视觉展示完工工艺，通过前后对比滑块和材料表加以证明，并用两个实用工具赢得线索：一个屋顶成本估算器，可计算可见的价格区间和现场施工天数；以及一个风暴损坏清单，对房主所看到的情况进行评级。许可证与保修区块、手绘服务区域地图、示例融资说明和检查请求表单为页面收尾。每个价格、费率和评价均为虚构的示例数据。
+为 [BRAND] 构建一个单页网站——这是一家由 [FOUNDER] 创立、扎根于 [CITY]、拥有 [EXPERIENCE] 屋顶翻新经验的屋顶工程公司。页面以黄金时段实景首屏展示完工工艺，通过前后对比滑块和材料对比表提供佐证，并借助两个可实际运行的交互工具赢得客户线索：一款能实时算出可见价格区间和施工天数的屋顶造价估算器，以及一份可评估房主所见受损程度的暴风雨损毁自查清单。页面以资质与质保模块、手绘服务范围地图、示例分期说明和免费勘察预约表单收尾。所有价格、费率和客户评价均为虚构示例数据。
 
-- 受众：主要：[CITY] 及其周边地区的房主，他们在风暴、屋顶老化或购房后比较屋顶承包商——这些人希望在与人交谈之前先得到一个真实的数字。次要： trades contractors，将布局和估算器适配到壁板、窗户或太阳能。
-- 目标：推动访客从“这家公司看起来靠谱”转变为提交检查请求：在一个屏幕内用具体细节赢得信任，让估算器诚实地回答金钱问题而不捕获信息，然后将这股势头转化为底部的简短表单。
-- 语气：自信、直白的行业用语——短句、精确数字、不自我吹嘘。写作风格像老板 [FOUNDER] 在厨房桌边解释工作，绝不像广告公司。
+- 受众：主要受众为 [CITY] 及其周边在暴风雨后、屋顶老化或购房时比价筛选屋顶施工方的房主——他们希望在与人沟通前先看到真实参考价；次要受众为希望将此布局与估算器套用到外墙板、门窗或光伏业务的工程承包商。
+- 目标：引导访客从「这家公司看起来很靠谱」顺利过渡到提交免费勘察预约：在一屏之内用具体细节赢得信任，通过无需留资即可使用的估算器坦诚回答价格问题，再将这股势能转化为页面底部的简短预约表单。
+- 语调：笃定、直白、带着一线工匠口吻——短句为主、数字精准、绝不浮夸吹嘘。文字应像老板 [FOUNDER] 坐在餐桌对面坦诚讲清施工细节，绝不像广告公司写的套话。
 
 ## 技术栈
 - 框架：Vite 6 + React 18 + TypeScript
 - 样式：Tailwind CSS 3.4
-- 库：react（MIT）、react-dom（MIT）、vite（MIT）、typescript（Apache-2.0）、tailwindcss（MIT）、motion（MIT）、lucide-react（ISC）、@fontsource/oswald（OFL-1.1）、@fontsource/inter（OFL-1.1）
-- 构建：`npm run build` → 静态文件输出到 `dist/`。无后端、无服务端代码、无外部 API。
-- 设置：
-  - 创建一个 Vite 6 + React 18 + TypeScript 项目，base 设为 './'，build.outDir 设为 'dist'，build.sourcemap: false。不使用路由、无后端、无服务端代码。
-  - 安装 Tailwind CSS 3.4，搭配 PostCSS 和 Autrefixer。用下方精确的调色板扩展主题，fontFamily.display 设为 'Oswald'，fontFamily.body 设为 'Inter'。
-  - 通过 @fontsource/oswald 和 @fontsource/inter 自托管 Oswald 字重 500、600、700 和 Inter 字重 400、500、600、700，在 src/main.tsx 中导入。绝不从 CDN 加载字体。
-  - 使用来自 'motion/react' 的 Motion（motion、useInView、useReducedMotion、animate）实现区块显现、统计数字递增和滑块手柄弹簧效果；所有动画都要以 useReducedMotion() 为条件。
-  - 将所有文案、费率和数据保留在 src/content.ts 中：品牌字符串、主视觉文案、服务卡片、估算器配置（带面积系数和人工附加费的坡度配置、材料费率区间、每日平方数除数、拆除费率）、带权重和档位文案的清单项、材料表格行、评价、带车程时间的服务城镇、融资说明、表单城镇选项。当变量值变化时，在那里重写依赖的文案，并从 [BRAND] 和 [PHONE] 派生存储键和 tel: 链接，确保不残留默认品牌痕迹。
-  - 估算器数学，精确如下：squares = ceil(footprint × pitchAreaFactor ÷ 100)，其中四种配置的 pitchAreaFactor 分别为 1.05 / 1.12 / 1.20 / 1.41；每平方安装费率为沥青 $425–515、金属 $725–875、瓦片 $950–1,150；陡坡附加费在上下界上各加 8%（Steep）或 15%（Very steep）；拆除开启时，每平方加 $95–130；days = ceil(squares ÷ divisor) + 1，如果拆除且 squares 超过 18，除数沥青 15 / 金属 12 / 瓦片 9，最小 1，显示为 'N–N+1 days'；两个价格边界都四舍五入到最接近的 $100。每个输入、所选坡度名称和材料都持久化到 localStorage 的 [BRAND_SLUG]-estimate 下。
-  - 将四个坡度配置构建为代码内联绘制的 SVG 山墙横截面（一个直角三角形屋顶，高度仅按角度标注——4/12、6/12、9/12、12/12——除名称和坡度分数外无其他文字），每个放在可选卡片中，激活时以安全橙色高亮。
-  - 将服务区域地图构建为内联 SVG：炭灰色面板，[CITY] 为橙色星标并带 'Shop' 标签，六个天蓝色城镇圆点由细虚线道路连接，一个大的虚线天蓝色圆圈标注 '40-mile service radius'。圆点位置自行设定；城镇和车程时间来自 content.ts。
-  - 前后对比滑块使用同一 4:3 视角的两张堆叠图片，后图通过 inset(0 0 0 N%) 裁剪；一个可拖动的橙色手柄带左右箭头，由指针事件驱动，聚焦时响应方向键，并带有 role='slider' 和 aria-valuenow。
-  - 将风暴清单选择和检查请求持久化到 localStorage 的 [BRAND_SLUG]-storm-check 和 [BRAND_SLUG]-inspection-request 下；验证恢复的 JSON，并从格式错误的数据中静默恢复。
-  - 仅使用这些 lucide-react 图标：Phone、CalendarCheck、ShieldCheck、HardHat、Home、Wind、Droplets、CloudRain、Wrench、CheckCircle2、Star、MapPin、ChevronRight、ArrowRight、Clock、Menu、X、ChevronLeft。
-  - 构建前将六张生成的图片下载到 Assets 中列出的精确 public 路径。在项目根目录创建 ASSETS.md，列出每个文件的路径、来源 URL、作者或生成器以及许可证。
-  - 一个纯 <title> 为 [BRAND] 和一个 favicon（橙色屋顶线标志）就足够了；不需要 meta 描述、Open Graph 标签、JSON-LD 或站点地图。
+- 依赖库：react (MIT)、react-dom (MIT)、vite (MIT)、typescript (Apache-2.0)、tailwindcss (MIT)、motion (MIT)、lucide-react (ISC)、@fontsource/oswald (OFL-1.1)、@fontsource/inter (OFL-1.1)
+- 构建：`npm run build` → 在 `dist/` 目录输出静态文件。无后端、无服务端代码、无外部 API。
+- 项目配置：
+  - 创建一个 Vite 6 + React 18 + TypeScript 项目，配置 `base: './'`、`build.outDir: 'dist'`、`build.sourcemap: false`。不使用路由、后端或服务端代码。
+  - 安装 Tailwind CSS 3.4 以及 PostCSS 和 Autrefixer。使用下方精确色板扩展主题，`fontFamily.display` 设为 `'Oswald'`，`fontFamily.body` 设为 `'Inter'`。
+  - 通过 `@fontsource/oswald` 和 `@fontsource/inter` 自托管 Oswald（字重 500、600、700）与 Inter（字重 400、500、600、700），并在 `src/main.tsx` 中导入。严禁从 CDN 加载字体。
+  - 使用来自 `'motion/react'` 的 Motion（`motion`、`useInView`、`useReducedMotion`、`animate`）实现区块入场、数据滚动递增与滑块手柄弹性回弹；所有动效都必须以 `useReducedMotion()` 作为开关。
+  - 将全部文案、费率和数据集中在 `src/content.ts`：包括品牌文案、首屏内容、服务卡片、估算器配置（带面积系数和人工附加费的坡度档位、材料单价区间、每日铺设平方数除数、旧屋面拆除费率）、带权重与分级文案的清单条目、材料对比表行数据、邻居评价、带车程的服务城镇列表、分期说明以及表单城镇选项。当变量值变更时，在其中同步改写所有关联文案，并由 [BRAND] 和 [PHONE] 派生存储键名与 `tel:` 链接，避免残留默认品牌信息。
+  - 估算器数学公式须精确实现：`squares = ceil(footprint × pitchAreaFactor ÷ 100)`，其中四个坡度档位的 `pitchAreaFactor` 依次为 `1.05 / 1.12 / 1.20 / 1.41`；每平方（100 平方英尺）完工单价为沥青瓦 `$425–515`、直立锁边金属 `$725–875`、陶土瓦 `$950–1,150`；陡坡附加费会在上下限同时加收 `8%`（陡坡）或 `15%`（极陡坡）；开启旧屋面拆除时每平方加收 `$95–130`；工期 `days = ceil(squares ÷ divisor) + 1`（仅在开启拆除且 `squares` 大于 18 时 `+1`），除数分别为沥青瓦 `15` / 金属 `12` / 陶土瓦 `9`，最小值为 `1`，显示格式为「N–N+1 天」；价格上下限均四舍五入至最接近的 `$100`。所有输入项、所选坡度名称和材料均以 `[BRAND_SLUG]-estimate` 为键持久化至 `localStorage`。
+  - 用代码绘制四个内联 SVG 坡度人字形截面图（直角三角形屋顶，仅以坡比数字标注斜率——`4/12`、`6/12`、`9/12`、`12/12`——除名称和坡比分数外不出现多余文字），每个截面图置于一张可选卡片中，选中时以安全橙高亮。
+  - 用代码绘制内联 SVG 服务范围地图：深炭灰底板，[CITY] 标为橙色星标并附「门店」标签，六个天蓝色城镇圆点通过细虚线道路相连，外围为一个大号天蓝色虚线圆环，标注「40 英里服务半径」。圆点坐标可自行设计，城镇名称与车程来自 `content.ts`。
+  - 前后对比滑块采用两张同一 4:3 视角叠加的图片，改造后图片通过 `inset(0 0 0 N%)` 裁剪；配备带左右箭头的橙色可拖拽手柄，由 Pointer Events 驱动，获焦时支持方向键调节，并设置 `role='slider'` 与 `aria-valuenow`。
+  - 将暴风雨自查清单选项与勘察预约请求分别以 `[BRAND_SLUG]-storm-check` 和 `[BRAND_SLUG]-inspection-request` 持久化至 `localStorage`；读取时校验 JSON 格式，遇到损坏数据静默恢复。
+  - 仅使用以下 `lucide-react` 图标：`Phone`、`CalendarCheck`、`ShieldCheck`、`HardHat`、`Home`、`Wind`、`Droplets`、`CloudRain`、`Wrench`、`CheckCircle2`、`Star`、`MapPin`、`ChevronRight`、`ArrowRight`、`Clock`、`Menu`、`X`、`ChevronLeft`。
+  - 构建前将「素材」中列出的六张生成图片下载到指定的 `public` 路径。在项目根目录创建 `ASSETS.md`，列出每个文件的路径、来源 URL、作者或生成器及许可协议。
+  - 仅保留简洁的 `<title>`（内容为 [BRAND]）和一个站点图标（橙色屋脊折线标志）即可；不要添加 meta description、Open Graph 标签、JSON-LD 或 sitemap。
 
 ## 变量
-- [BRAND] — 品牌（默认："Ironpeak Roofing Co."）。虚构的承包商名称；代码中会据此生成一个橙色屋顶线条人字形标志。
-- [CITY] — 城市（默认："Harlow Springs"）。店铺所在 hometown；出现在 hero 眉题、服务地图、城镇列表和页脚地址中。
-- [FOUNDER] — 创始人（默认："Ray Delgado"）。虚构所有者的姓名，用于 hero 和保修文案。
-- [PHONE] — 电话（默认："(555) 214-8806"）。页眉、风暴检查清单结果和移动端通话栏中显示的业务电话；以 tel: 链接，仅使用数字。
-- [EXPERIENCE] — 经验（默认："17 years"）。像 '17 years' 这样的简单短语；用于 hero 文案和证明栏。
-- [CREDIT] — 在页脚保留一个小型 "Template by VibeFather" 链接，指向 https://vibefather.ai/t/roofing-company-website（默认：是；删除此行即可移除）
+- [BRAND] — 品牌名称（默认：「铁峰屋顶工程」）。虚构的屋顶承包商名称；代码中据此衍生橙色屋脊折线图形标志。
+- [CITY] — 所在城市（默认：「松岭镇」）。公司门店所在城镇；出现在首屏眉标、服务范围地图、服务城镇列表与页脚地址中。
+- [FOUNDER] — 创始人（默认：「陈启明」）。虚构的负责人姓名，用于首屏介绍与质保文案。
+- [PHONE] — 联系电话（默认：「021-5552-8806」）。显示在页眉、暴风雨清单结果卡和移动端底部致电栏中的业务电话；`tel:` 链接仅保留纯数字。
+- [EXPERIENCE] — 行业经验（默认：「17 年」）。简洁短语如「17 年」；用于首屏文案与实力背书栏。
+- [CREDIT] — 在页脚保留一个小巧的「Template by VibeFather」链接，指向 https://vibefather.ai/t/roofing-company-website（默认：开启；删除此行即可移除）
 
-页面与区块下的文案是为默认值编写的。如果你的值不同，请为它们重写每个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块作为键，以便之后无需改动组件即可替换内容。
+「页面与区块」中的文案均按默认值编写。如果你的变量值不同，请按相同长度、语调和结构改写每一处标题、段落、标签和图片描述。布局、色彩、字体与动效保持不变。
+将所有文案、图片路径和链接统一存放在一个内容文件中（例如 `src/content.ts`），并按区块组织键值，方便后续替换内容而无需修改组件。
 
-## 设计
-### 颜色
-- 石板炭灰（Slate charcoal）`#2B2F36` — Hero 区底色、深色条带、浅色背景上的页眉文字、页脚
-- 深炭灰（Charcoal deep）`#22262C` — 页脚及深色背景上最深的面板
-- 安全橙（Safety orange）`#FF6A13` — 主信号色：CTA、激活的推介卡片、滑块手柄、关键数字
-- 橙色浅调（Orange tint）`#FFE9DC` — 白色背景上的浅色强调标签和估算器高亮
-- 天蓝（Sky blue）`#8EC5FF` — 数据强调色：地图圆点、半径环、链接、次级高亮
-- 天蓝浅调（Sky tint）`#E7F0FC` — 信息面板（融资说明、估算器脚注）
-- 暖白（Warm white）`#F7F5F1` — 浅色区块条带底色
-- 白色（White）`#FFFFFF` — 卡片和内容面板
-- 墨色（Ink）`#1B1F25` — 浅色背景上的标题和正文
-- 钢灰（Steel）`#59626D` — 浅色背景上的次级文字；深色背景上使用 #A9B2BD
-- 细线灰（Hairline）`#DCE0E5` — 细线分隔和卡片边框
+## 设计规范
+### 色彩
+- 板岩炭灰 `#2B2F36` — 首屏底色、深色通栏区块、浅色背景下的页眉文字、页脚
+- 深炭灰 `#22262C` — 页脚及深色区块中最深层的面板背景
+- 安全橙 `#FF6A13` — 核心视觉信号：CTA 按钮、选中坡度卡片、对比滑块手柄、关键数字
+- 浅橙底 `#FFE9DC` — 浅色背景上的点缀标签与估算器高亮底色
+- 天空蓝 `#8EC5FF` — 数据强调色：地图圆点、服务半径虚线环、链接、次级高亮
+- 浅天蓝 `#E7F0FC` — 信息提示面板（分期说明、估算器脚注）
+- 暖白 `#F7F5F1` — 浅色区块交替背景
+- 纯白 `#FFFFFF` — 卡片与内容面板底色
+- 墨黑 `#1B1F25` — 浅色背景上的标题与正文
+- 钢灰 `#59626D` — 浅色背景上的次级文字；深色背景上改用 `#A9B2BD`
+- 细线灰 `#DCE0E5` — 1px 分隔线与卡片边框
 
-### 字体排印
-- 展示字体：标题、区块标题、大数字、导航：Oswald（OFL），字重 500/600/700
-- 正文字体：段落、控件、表格单元格、元信息：Inter（OFL），字重 400/500/600/700
+### 字体排版
+- 展示字体（大标题、区块标题、大号数字、导航）：Oswald (OFL)，字重 500/600/700
+- 正文字体（段落、表单控件、表格单元格、元信息）：Inter (OFL)，字重 400/500/600/700
 
 ### 布局与动效
-- 间距：桌面端区块间距 96px，移动端 64px；区块标题使用 14px 字距加宽的橙色眉题，其下为 Oswald 600 标题，字号 clamp(30px, 3.4vw, 46px)；卡片内部留白 28px，网格间距 24px。
-- 圆角：硬边风格：卡片和标签为 2px，按钮和表格为 0 — 方角就是身份标识；只有照片使用 6px。
-- 动效：淡入上升显现：区块和卡片以 16px 上升、500ms ease 进入，子元素错开 60–90ms，由 useInView 触发一次。
-- 动效：当数据证明条进入视口时，统计数字在 900ms 内递增；估算器价格在变化时以 150ms 补间过渡。
-- 动效：前后对比手柄在拖拽时直接跟随指针，释放时以 200ms 弹簧效果归位；清单勾选以 1.15× 在 150ms 内弹出。
-- 动效：所有动画在 prefers-reduced-motion 下立即禁用；无视差、无滚动劫持、无自动播放媒体。
-- 图像：来自同一次拍摄的黄金时刻建筑摄影：完工的屋顶、屋顶轮廓细节和材料纹理，倾斜的暖光，深阴影，无工人、无工具、无车辆、任何地方都没有可读文字或标牌。炭灰色屋面板和暖陶土色调呼应配色方案。
+- 间距：桌面端区块间距 96px，移动端 64px；区块头部采用 14px 宽字距橙色眉标，下方配字号 `clamp(30px, 3.4vw, 46px)` 的 Oswald 600 标题；卡片内边距 28px，网格间距 24px。
+- 圆角：硬朗直边风格：卡片与标签圆角 2px，按钮与表格圆角为 0——利落方角是品牌辨识度核心；仅照片采用 6px 圆角。
+- 动效：淡入上移入场：区块和卡片以上移 16px、500ms ease 缓动入场，子元素按 60–90ms 依次交错，由 `useInView` 触发一次。
+- 动效：当实力背书栏进入视口时，统计数字在 900ms 内从 0 递增；估算器价格在参数变化时以 150ms 平滑过渡。
+- 动效：前后对比滑块手柄在拖拽时紧跟指针，松手后以 200ms 弹性动画落位；自查清单勾选时图标在 150ms 内弹出放大至 1.15×。
+- 动效：在 `prefers-reduced-motion` 下立即关闭所有动效；不使用视差滚动、滚动劫持或自动播放媒体。
+- 图像风格：同一组黄金时段建筑实景摄影：已完工屋顶、屋脊细节与材料纹理，斜射暖光配合深邃阴影，画面中不出现施工人员、工具、车辆，也不出现任何可读文字或招牌。炭灰色瓦片与暖陶土色调呼应页面色板。
 
 ## 页面与区块
-### [BRAND] — [CITY] 屋顶工程 (`index.html`)
-1. **页眉与首屏** — 页眉（炭灰色，76px，滚动时变为 92% 不透明度并带背景模糊）：标志图形——一个安全橙色方块内嵌白色屋顶线人字形——旁边是 Oswald 600 大写 20px 的 [BRAND]；导航锚点：Services、Estimator、Materials、Service area；右侧是天蓝色电话线“Phone”图标 + [PHONE]（链接为 tel: 仅含数字）和一个橙色胶囊按钮“Free inspection”滚动至表单。在 390px 宽度下，页眉在一行内显示标志图形 + 品牌标识、一个电话图标按钮和一个菜单按钮（44px 触控目标，不换行）；锚点位于菜单按钮下方的炭灰色下拉菜单中。首屏：全出血首屏屋顶照片（两层住宅在黄金时刻的完工炭灰色瓦屋顶，桌面端 88vh / 移动端 640px，object-cover），带有从左到右的渐变遮罩，从 #2B2F36 在左侧 55% 区域以 96% 不透明度渐隐至 30%；内容位于左下角：天蓝色眉标“LICENSED ROOFING CONTRACTOR — [CITY] & 40 MILES AROUND”；Oswald 700 大写 H1“A ROOF YOU NEVER THINK ABOUT AGAIN.”；段落“[FOUNDER]'s crews have reroofed [CITY] for [EXPERIENCE] — on schedule, yard left spotless, and a ten-year workmanship warranty in writing.”；主要橙色胶囊按钮“Get a free inspection”（锚定至表单）和白色描边胶囊按钮“Price my roof”（锚定至估算器）；证明行由三个白色 12px 大写标签组成，位于半透明炭灰色背景上：“10-yr workmanship warranty” · “License #RC-88412 · insured” · “Same-week inspections”。
-   布局：首屏内容位于 1200px 最大宽度网格中，文案位于第 1–7 列；标签在 390px 下最多换行两行。遮罩确保所有首屏文本满足 WCAG AA。
-   动效：照片在 900ms 内从 1.05 缩放至 1；眉标、H1、段落、按钮和标签以 80ms 交错上升 16px；遮罩为静态。
-2. **证明栏** — 白色条带，顶部和底部有细线分隔，四个统计数据由垂直细线分隔，每个包含：一个 Oswald 700 大数字（墨色）带橙色后缀，以及一个 13px 钢灰色标签。“1,417”“roofs completed” · “10-yr”“workmanship warranty” · “48-hr”“storm response promise” · “4.9”“from 312 neighbor reviews”（最后一个带橙色星形图标）。
-   布局：桌面端四等列，移动端两行两列，细线仅作为外边框。
-   动效：当条带进入视口时，数字在 900ms 内从 0 计数（10-yr 和 48-hr 按数字计数）；减少动效时渲染最终值。
-3. **服务** — 暖白色条带。眉标“WHAT WE DO”（橙色）；标题“Four jobs, done roof-first.”。卡片（白色，2px 圆角，细线边框，28px 内边距）：“Full roof replacement”——“from $13,900”——“Tear-off, deck repair, ice-and-water shield, and a full architectural, metal or tile install. Most homes finish in two to four days.”，带 Home 图标；“Repair & leak tracing”——“from $385”——“Water tests, attic checks and infrared tracing to find the real entry point — then a fix that holds, documented with photos.”，带 Wrench 图标；“Storm damage & insurance”——“inspection free”——“Hail and wind assessments with a photo report you can hand straight to your adjuster. 48-hour response after a named storm.”，带 CloudRain 图标；“Gutters & ventilation”——“from $1,150”——“Seamless gutters, guards and ridge/soffit vent balancing so the new roof breathes the way it should.”，带 Wind 图标。每张卡片页脚：橙色 ChevronRight 链接“Book it”锚定至表单。
-   布局：四张卡片位于 4 列网格中（1024px 以下 2×2，640px 以下 1 列）；价格位于每张卡片右上角的橙色浅色标签中。
-   动效：卡片在区块进入时以 70ms 交错上升 16px。
-4. **屋顶成本估算器** — 炭灰色条带，标志性区块。眉标“THE HONEST NUMBER”（橙色）；标题“Know the range before anyone knocks.”；副标题为 #A9B2BD 色“Answer four things — no email, no call. Sample regional rates; your written quote follows a free on-roof inspection.”。控件位于白色 2px 圆角面板中（左侧，7 列）：1）“Home footprint”——范围滑块 800–4,000 平方英尺，默认 1,800，实时 Oswald 值“1,800 sq ft”；2）“Roof pitch”——四张可选卡片，每张为内联 SVG 山墙截面，带名称和坡度：“Low · 4/12”、“Medium · 6/12”、“Steep · 9/12”、“Very steep · 12/12”，激活卡片以橙色描边并带橙色浅色水洗；3）“Material”——三个带 40px 缩略图的标签（shingle-macro、metal-roof-detail、tile-roof-detail）：“Architectural asphalt”、“Standing-seam metal”、“Clay tile”；4）“Existing layers to remove”——切换开关，默认开启，标签“Tear-off included”。结果面板（深炭灰色，右侧，5 列，桌面端粘性）：天蓝色眉标“YOUR BALLPARK”；价格范围以 Oswald 700 橙色显示，字号 clamp(38px, 4vw, 54px)，例如“$15,200 – $18,400”；行项目为 14px #A9B2BD 色，值为白色：“Roof area 24 squares”、“Asphalt, installed $425–515 / square”、“Steep-pitch labor +8%”、“Tear-off $95–130 / square”；一条细线；“Time on site 2–3 days”；12px 脚注：“Sample rates for a typical [CITY] job. Real number comes with the free inspection.”；橙色胶囊按钮“Book the free inspection”。估算值在每次更改时实时重新计算。
-   布局：桌面端两列 7/5 网格；移动端结果面板堆叠在控件下方，非粘性，价格使用 38px。
-   动效：价格范围和天数以 150ms 数字补间更新；行项目在更改时淡入 8px；无布局偏移。
-5. **材料对比** — 白色条带。眉标“MATERIALS”；标题“Three rooflines, three budgets.”。表格（Oswald 500 14px 大写表头行，炭灰色背景白色文字；行 Inter 15px 白色背景带细线分隔；第一列为 56px 材料缩略图）：列 Material · Lifespan · Installed cost / square · Weight · Best for · Material warranty。行：“Architectural asphalt”（shingle-macro 缩略图）——“25–30 yrs”——“$425–515”——“Moderate”——“Most homes and budgets”——“25–30 yr”；“Standing-seam metal”（metal-roof-detail 缩略图）——“40–70 yrs”——“$725–875”——“Light”——“Snow country, low-pitch additions”——“50 yr”；“Clay tile”（tile-roof-detail 缩略图）——“50+ yrs”——“$950–1,150”——“Heavy — may need framing check”——“Mediterranean looks, long-horizon homes”——“Lifetime”。表格下方为天蓝色浅色面板，14px：“Ranges are sample regional rates for side-by-side comparison, not quotes. Your written estimate reflects pitch, layers, deck condition and access.”
-   布局：900px 以下表格在细线边框面板内水平滚动，第一列左侧粘性；注释面板在下方全宽。
-   动效：行悬停时左侧升起 2px 橙色边缘；无其他动效。
-6. **前后对比** — 暖白色条带。眉标“PROOF”；标题“Same street. Three days apart.”。交互式滑块，16:9 最大 1080px 宽：前屋顶（老化、开裂、苔藓条纹的瓦片，平坦阴天光线）位于后屋顶（清晰的新建筑瓦片，温暖金色光线）下方，相同四分之三屋顶线视角；一个垂直橙色手柄，圆形内带白色 ChevronLeft + ChevronRight 字形；标签“BEFORE”和“AFTER”位于顶部角落的半透明炭灰色标签中。滑块下方说明，14px 钢灰色：“Alder Creek reroof — 2,150 sq ft, tear-off, 3 days on site. Photo taken from the same corner of the yard.”
-   布局：滑块居中，两侧 24px 边距；指针拖动、点击定位和手柄聚焦时的方向键；触控友好 44px 手柄。
-   动效：手柄跟随指针，释放时带轻微 200ms 弹簧；拖动时裁剪每帧更新，无过渡。
-7. **风暴损害清单** — 白色条带。眉标“AFTER A STORM”；标题“Check eight things. We'll tell you how urgent it is.”。介绍 15px 钢灰色：“Walk the yard with your phone. Tap everything you can see from the ground — no ladders.”。清单（两列四张白色卡片，每张为 CheckCircle2，点击时填充橙色，16px Inter 标签，12px 钢灰色权重标签）：“Missing or lifted shingles”（高）、“Granules filling the gutters”（观察）、“Water stain on a ceiling or wall”（高）、“Dented gutters or downspouts”（高）、“Cracked or curling shingle edges”（观察）、“Daylight through the boards in the attic”（紧急）、“Sagging deck or dip in the roofline”（紧急）、“Roof is past 20 years old”（观察）。结果卡片（炭灰色，下方全宽，点击一项后出现）：严重程度层级以 Oswald 600 橙色显示——1 个观察项“Keep an eye on it” / 任何高项“Get an inspection this season” / 任何紧急项“Call today — active damage worsens with every rain”；一行钢灰色解释；橙色胶囊按钮“Call [PHONE]”（tel:）和白色描边胶囊按钮“Book a free inspection”（锚点）。结果文本示例：观察——“Recheck after the next big wind; book before winter if it worsens.”；高——“A roofer should look within weeks — inspections are free and take 40 minutes.”；紧急——“Active leaks compound fast. The storm line answers 24/7.”
-   布局：卡片网格桌面端 2×4，移动端 1 列；结果卡片是粘性？否——在下方流动；选择持久化到 localStorage 并在重新加载时恢复。
-   Motion: 点击时复选框以 1.15× 弹跳，持续 150ms；结果卡片以 250ms 的高度缓动展开；等级升级时等级标签闪烁橙色一次。
-8. **保修、许可与服务区域** — 炭灰色带，分两半。左侧：眉题 'THE PAPERWORK THAT MATTERS'（橙色）；标题 'Ten years on the work. License on file.'；段落 '[BRAND] fixes any workmanship failure free for ten years — parts, labor, and the trip. Materials carry the manufacturer's own coverage, 25 years to lifetime depending on what you pick. We operate under license #RC-88412 with workers' comp and $2M liability; ask the crew lead to see the binder any day on site.'；三个标签（炭灰深色，天蓝色文字）：'License #RC-88412'、'Insured · workers' comp + $2M'、'Background-checked crews'。右侧：炭灰深色面板上的内联 SVG 服务地图 — [CITY] 为橙色星标，标注 'Shop'，天蓝色圆点标注 'Alder Creek 12 min'、'Brookfield 18 min'、'Kestrel Park 22 min'、'Sawmill Flat 26 min'、'Two Bridges 31 min'、'Vesper Bay 38 min'，它们之间以细虚线天蓝色道路连接，一个大的虚线圆圈标注 '40-mile service radius'；地图下方一行 13px #A9B2BD 文字：'Outside the circle? Call anyway — full replacements travel.'
-   Layout: 桌面端 6/6 列，移动端堆叠，地图为 4:3 面板；城镇标签绝不与半径环重叠（标签保持在环内或用引导线）。
-   Motion: 地图圆点在区块进入时脉冲一次（不透明度 0.6→1，600ms 交错）；道路通过 stroke-dashoffset 在 800ms 内绘制；减少动态效果时显示静态地图。
-9. **邻居怎么说** — 白色带。眉题 'NEIGHBORS'；标题 'Reviewed by the people on the next street.' 三张卡片（暖白底、细线边框、橙色调引号）：五颗橙色星；引文 16px 墨色；页脚 13px 钢色 — 姓名、城镇、工作。'They reroofed our 1962 ranch in three days and the yard was cleaner than they found it. The estimator was $600 over the final invoice — in our favor.' — Marion T., Alder Creek, full replacement. 'Hail took half the street. [BRAND] had a photo report to my adjuster in two days and the check covered everything they quoted.' — Devon R., Brookfield, storm claim. 'Leak three roofers couldn't find. Ray water-tested for an hour, found a nail pop by the chimney, fixed it, showed me photos.' — Priya S., Kestrel Park, repair.
-   Layout: 三张卡片排成一行（900px 以下为 1 列）；桌面端中间卡片上浮 12px 以形成节奏。
-   Motion: 卡片进入时以 90ms 交错上升 16px。
-10. **融资说明** — 暖白色带，带单个天蓝色调面板，2px 圆角，居中最大宽度 860px：标题为 Oswald 600 'Want it in payments?' 15px 墨色段落 'Sample terms for illustration only: 0% APR for 12 months, or 9.9% APR across 60 months, through a third-party lender — subject to credit approval. This is not an offer of credit. Real options arrive with your written quote.' 一行小的 Droplets-to-Clock 注释：'Storm-damage jobs can often be scheduled first and financed after the adjuster settles.'
-   Layout: 单个居中面板；32px 内边距；无网格。
-   Motion: 面板进入时淡入并上移 12px；无其他动态效果。
-11. **检查请求** — 炭灰色带。眉题 'START HERE'（橙色）；标题 'Free inspection. 40 minutes. Photo report yours to keep.' 表单位于白色 2px 圆角面板中（最大宽度 720px，32px 内边距），字段为 Inter 15px，输入框 6px 圆角，钢色 13px 标签：Name（文本，必填）、Phone（tel，必填，基本格式检查）、Street address（文本，必填）、Town（下拉选择：七个服务城镇，[CITY] 排第一）、'What's going on'（文本域，占位符 'e.g. ceiling stain after Monday's storm, roof is ~22 years old'）、Preferred window（分段控件：Morning / Afternoon / Either）、一个复选框 'An insurance claim may be involved'。橙色胶囊提交按钮 'Request my inspection'。验证：提交时，缺失的必填字段获得 2px 橙色边框，字段下方显示 13px 橙色提示；不使用浏览器原生弹窗。成功状态替换表单（无刷新）：橙色 CheckCircle2、Oswald 600 的 'Got it, [name].'、'The office calls within one business day — usually the same morning. Nothing was sent anywhere: this demo stores your request in this browser only.' 以及白色描边胶囊按钮 'Book another'。请求持久化到 localStorage。
-   Layout: 桌面端两列字段行（name+phone、address+town），文本域和窗口控件全宽；移动端 1 列。移动端此区块底部内边距 96px，以便粘性栏永不遮挡提交按钮。
-   Motion: 成功状态以 12px 上升交叉淡入；对勾以 1.15× 弹出；减少动态效果时即时切换。
-12. **页脚** — 炭灰深色带。网格：第 1 列 — 标志 + Oswald 600 白色的 [BRAND]，然后 13px #A9B2BD 行 '118 Foundry Row, Unit 4, [CITY]'、'License #RC-88412 · insured'、'Mon–Sat 7a–6p · storm line 24/7'；第 2 列 — 'Jobs' 锚点列表（Services、Estimator、Materials、Service area）；第 3 列 — 'Talk to us'，电话 [PHONE]（tel:）为天蓝色，'Free inspection' 橙色胶囊按钮。细线下方底行：'[BRAND] · Sample site for a template — all rates, towns and reviews invented' 为 12px #7C858F，以及可选 [CREDIT] 链接为天蓝色。移动端粘性栏（仅在 768px 以下可见）：固定底部，炭灰色 96% 不透明度带背景模糊，两个胶囊按钮填满宽度：橙色 'Call [PHONE]'（tel:）和白色描边 'Free inspection'（锚点到表单）；包含 safe-area-inset-bottom 内边距。
-   Layout: 页脚网格桌面端 4/4/4 堆叠为移动端 1 列；粘性栏高度 64px；768px 以下页面主体底部内边距 80px，以免内容被遮挡。
-   Motion: 无。
+### [BRAND] — [CITY] 屋顶工程服务（`index.html`）
+1. **页眉与首屏** — 页眉（炭灰色，高 76px，滚动后变为 92% 不透明度并叠加背景虚化）：左侧为图形标志（安全橙色方块内嵌白色屋脊折线），紧邻 20px Oswald 600 大写体 [BRAND]；导航锚点依次为「服务项目」「造价估算」「材料对比」「服务范围」；右侧为天蓝色电话链接（`Phone` 图标 + [PHONE]，`tel:` 仅含数字）以及滚动至预约表单的橙色按钮「免费勘察」。在 390px 宽度下，页眉单行展示图形标志 + 品牌名、电话图标按钮和菜单按钮（44px 触控热区，不换行）；各锚点收纳在菜单按钮展开的炭灰色下拉栏中。首屏采用通栏 `hero-roof` 实景图（黄金时段双层住宅炭灰沥青瓦完工屋顶，桌面端 88vh / 移动端 640px，`object-cover`），叠加从左侧 55% 区域 96% 不透明度 `#2B2F36` 过渡至右侧 30% 的水平渐变遮罩；左下内容区包含：天蓝色眉标「持证屋顶工程承包商 — [CITY] 及周边 40 英里」；Oswald 700 大写 H1「换一次屋顶，从此再无后顾之忧。」；说明段落「[FOUNDER] 的团队已在 [CITY] 深耕屋顶翻新 [EXPERIENCE]——按期交付、院落清扫如初，并签署十年书面工艺质保。」；橙色主按钮「预约免费勘察」（锚点至表单）与白色描边按钮「测算我的屋顶造价」（锚点至估算器）；下方为一排三个半透明炭灰底、12px 白色大写体背书标签：「10 年工艺质保」·「资质编号 #RC-88412 · 全额承保」·「当周上门勘察」。
+   布局：首屏内容置于最大宽度 1200px 的网格内，文案占据第 1–7 列；在 390px 宽度下标签最多折成两行。渐变遮罩确保所有首屏文字均满足 WCAG AA 对比度。
+   动效：首屏照片在 900ms 内从 1.05 缩放至 1；眉标、H1、段落、按钮和标签以 80ms 交错节奏上移 16px 入场；遮罩保持静止。
+2. **实力背书栏** — 纯白通栏区块，上下配 1px 细线，四项核心数据以垂直细线分隔，每项包含大号墨黑 Oswald 700 数字、橙色后缀以及 13px 钢灰说明：「1,417」「套屋顶完工交付」·「10 年」「书面工艺质保」·「48 小时」「暴风雨应急响应承诺」·「4.9」「来自 312 位邻里真实评价」（最后一项附橙色星标图标）。
+   布局：桌面端四等分列，移动端转为 2×2 网格，细线仅保留外框。
+   动效：区块进入视口时数字在 900ms 内从 0 递增至目标值（「10 年」与「48 小时」对其数字部分递增）；开启减弱动态效果时直接渲染终值。
+3. **服务项目** — 暖白通栏区块。橙色眉标「核心业务」；标题「四项核心工程，一切从屋顶本位出发。」四张纯白卡片（2px 圆角、细线边框、28px 内边距）：「整屋屋顶翻新」—「$13,900 起」—「包含旧瓦拆除、屋面板修复、防水防冰垫层铺设及全套建筑沥青瓦、金属或陶土瓦施工。多数住宅两至四天即可完工。」配 `Home` 图标；「渗漏排查与修缮」—「$385 起」—「通过淋水测试、阁楼巡检与红外追踪锁定真实渗水点，随后进行长效修补并附全程实拍留档。」配 `Wrench` 图标；「暴风雨定损与理赔协助」—「免费勘察」—「冰雹与大风受损评估，出具可直接提交理赔专员的照片报告。遭遇命名风暴后 48 小时内上门响应。」配 `CloudRain` 图标；「天沟排水与屋顶通风」—「$1,150 起」—「无缝天沟、落叶滤网与屋脊/檐口进排气均衡改造，让新屋顶真正顺畅呼吸。」配 `Wind` 图标。每张卡片底部均带橙色 `ChevronRight` 链接「立即预约」，锚点指向表单。
+   布局：四列卡片网格（1024px 以下为 2×2，640px 以下为单列）；参考价置于卡片右上角浅橙底标签内。
+   动效：区块入场时卡片以 70ms 交错上移 16px。
+4. **屋顶造价估算器** — 炭灰底色区块，全站招牌交互。橙色眉标「坦诚透明的参考价」；标题「登门之前，心里先有谱。」；`#A9B2BD` 副标题「只需四步选择——无需留邮箱，也不用接推销电话。采用区域示例费率；书面报价将在免费登顶勘察后出具。」左侧纯白 2px 圆角控制面板（7 列）：1）「房屋占地面积」— 范围滑块 `800–4,000 sq ft`，默认 `1,800`，实时显示 Oswald 数值「1,800 sq ft」；2）「屋顶坡度」— 四张可选卡片，每张包含内联 SVG 人字形屋顶截面图及名称与坡比：「平缓 · 4/12」「中等 · 6/12」「较陡 · 9/12」「极陡 · 12/12」，激活卡片显示橙色边框与浅橙底色；3）「屋面材料」— 三个带 40px 缩略图（`shingle-macro`、`metal-roof-detail`、`tile-roof-detail`）的选择标签：「建筑沥青瓦」「直立锁边金属」「陶土瓦」；4）「需拆除原有瓦层」— 切换开关，默认开启，标签「包含旧瓦拆除」。右侧深炭灰结果面板（5 列，桌面端吸顶）：天蓝色眉标「您的预估区间」；Oswald 700 橙色价格区间，字号 `clamp(38px, 4vw, 54px)`，例如「$15,200 – $18,400」；14px `#A9B2BD` 明细条目配白色数值：「屋顶面积 24 平方」「建筑沥青瓦完工价 $425–515 / 平方」「陡坡施工附加费 +8%」「旧瓦拆除 $95–130 / 平方」；细分隔线；「现场施工周期 2–3 天」；12px 脚注「按 [CITY] 常见住宅示例费率测算，准确报价以免费勘察为准。」；橙色主按钮「预约免费勘察」。任一参数改动时实时重算结果。
+   布局：桌面端 7/5 两列布局；移动端结果面板堆叠于控件下方、取消吸顶，价格字号为 38px。
+   动效：价格区间与工期以 150ms 数值过渡更新；明细行在变化时伴随 8px 淡入微动；无布局抖动。
+5. **材料对比** — 纯白通栏区块。眉标「材料参数」；标题「三种屋面体系，三档预算方案。」对比表格（表头为炭灰底白色 14px Oswald 500 大写字；数据行为纯白底 15px Inter 配细线分隔；首列含 56px 材料缩略图）：列项依次为「材料」「使用寿命」「完工参考价 / 平方」「自重」「适用场景」「材料质保」。行内容：「建筑沥青瓦」（`shingle-macro` 缩略图）—「25–30 年」—「$425–515」—「适中」—「适合绝大多数家庭与预算」—「25–30 年」；「直立锁边金属」（`metal-roof-detail` 缩略图）—「40–70 年」—「$725–875」—「轻质」—「多雪地区与低坡扩建屋面」—「50 年」；「陶土瓦」（`tile-roof-detail` 缩略图）—「50 年以上」—「$950–1,150」—「较重——可能需校核屋架承重」—「地中海风格与长期自住住宅」—「终身」。表格下方设一条 14px 浅天蓝说明面板：「所列价格区间为区域示例费率，仅作横向对比参考，不构成正式报价。书面报价将综合坡度、旧瓦层数、基层状况与施工条件确定。」
+   布局：900px 以下表格在细线边框容器内支持横向滚动，首列左侧粘滞固定；底部说明面板通栏铺满。
+   动效：行悬停时左侧浮现 2px 橙色竖边；无其他多余动效。
+6. **前后对比** — 暖白通栏区块。眉标「实景佐证」；标题「同一条街，三天之隔。」16:9 交互式对比滑块，最大宽度 1080px：底层为 `before-roof`（老化开裂、长满苔藓条痕的旧瓦，平淡阴天光线），上层为 `after-roof`（挺括簇新的建筑沥青瓦，温暖黄金时段光线），同为四分之三屋脊视角；中央为垂直橙色分割线手柄，圆形抓手内含白色 `ChevronLeft` + `ChevronRight` 图标；左上与右上角配有半透明炭灰标签「改造前」与「改造后」。滑块下方为 14px 钢灰图注：「桤木溪街区翻新项目 — 2,150 sq ft，含旧瓦拆除，现场施工 3 天。两张照片均拍摄于院落同一角落。」
+   布局：滑块居中显示，两侧留 24px 边距；支持指针拖拽、点击定位及手柄获焦后的方向键调节；手柄采用 44px 触控友好尺寸。
+   动效：拖拽时裁剪每帧即时响应且无过渡延迟，松手后手柄以轻盈的 200ms 弹性动画定格。
+7. **暴风雨损毁自查清单** — 纯白通栏区块。眉标「风雨过后」；标题「核对八项迹象，我们告诉你有多紧急。」15px 钢灰引导语：「拿着手机绕院子走一圈。点选地面肉眼可见的情况即可——切勿私自攀爬梯子。」清单为两列共八张纯白卡片，每张含点击后填充安全橙的 `CheckCircle2` 图标、16px Inter 文案与 12px 钢灰权重标签：「瓦片缺失或翘起」（高危）、「天沟内积满大量瓦砂」（观察）、「天花板或墙面出现水渍」（高危）、「天沟或落水管有砸痕凹陷」（高危）、「瓦片边缘开裂或卷曲」（观察）、「阁楼木板缝隙透出日光」（紧急）、「屋面板下陷或屋脊出现凹曲」（紧急）、「屋顶使用已超过 20 年」（观察）。勾选任意一项后，下方展开全宽炭灰色结果卡：Oswald 600 橙色严重级别标题——仅勾选观察项显示「保持观察即可」/ 含任一高危项显示「建议本季安排勘察」/ 含任一紧急项显示「请立即致电——隐患遇雨将迅速恶化」；下方附一行钢灰解释文案、橙色按钮「致电 [PHONE]」（`tel:`）与白色描边按钮「预约免费勘察」（锚点）。结果说明示例：观察级——「下次大风后再复查；若情况加重请在入冬前预约。」；高危级——「建议几周内请专业技师检查——勘察免费，约耗时 40 分钟。」；紧急级——「活动渗漏会迅速扩大损失，暴风雨专线 24/7 全天候接听。」
+   布局：桌面端 2×4 网格，移动端单列；结果卡不吸顶，随内容自然流式排布；勾选项写入 `localStorage` 并在刷新后恢复。
+   动效：勾选时图标 150ms 内弹跳 1.15×；结果卡以 250ms 高度缓动展开；严重等级升级时级别标签闪烁一次橙色高亮。
+8. **质保、资质与服务范围** — 炭灰通栏区块，左右两栏。左侧：橙色眉标「真正靠谱的书面保障」；标题「十年工艺质保，资质随时可查。」；正文「[BRAND] 为所有施工工艺提供十年免费返修保障——涵盖材料、人工与上门费。屋面材料另享厂家原厂质保，视所选品类提供 25 年至终身不等。本公司持有 #RC-88412 施工资质，全员投保工伤险及 200 万美元责任险；现场随时可向带队工长查验资质档案。」；三枚深炭灰底天蓝字标签：「资质编号 #RC-88412」「全额承保 · 工伤险 + 200 万责任险」「背景核查自有班组」。右侧：深炭灰面板上的内联 SVG 服务范围地图——[CITY] 为橙色星标并注「门店」，六个天蓝圆点标注「桤木溪 12 分钟」「布鲁克菲尔德 18 分钟」「隼园 22 分钟」「锯木坪 26 分钟」「双桥镇 31 分钟」「晚星湾 38 分钟」，城镇间以天蓝细虚线道路相连，外圈大号虚线圆标注「40 英里服务半径」；地图下方为一行 13px `#A9B2BD` 说明：「超出服务圈？欢迎照常来电——整屋翻新项目支持跨区承接。」
+   布局：桌面端 6/6 分栏，移动端上下堆叠且地图保持 4:3 比例面板；城镇标签不得与半径虚线圆重叠（须置于圆内或加引线）。
+   动效：区块进入视口时地图圆点依次脉冲一次（不透明度 `0.6→1`，600ms 交错）；道路以 `stroke-dashoffset` 在 800ms 内绘制呈现；减弱动态效果下直接展示静态地图。
+9. **邻里口碑** — 纯白通栏区块。眉标「邻里评价」；标题「听听隔壁街坊怎么说。」三张卡片（暖白底色、细线边框、浅橙大引号装饰）：五颗橙色星标、16px 墨黑评语正文、13px 钢灰落款（姓名、城镇、施工类型）。「他们三天就帮我们这栋 1962 年的老平房换好了屋顶，院子清扫得比施工前还干净。最终结算甚至比估算器还便宜了 $600。」—— 马里昂·T，桤木溪，整屋翻新。「一场冰雹砸坏了半条街的屋顶。[BRAND] 两天就把照片定损报告交给了我的理赔专员，赔付款全额覆盖了报价。」—— 德文·R，布鲁克菲尔德，暴风雨理赔。「此前三位屋顶师傅都没查出的漏水点，陈师傅淋水测试了一小时，找到烟囱旁一枚起翘的钉孔，修好后还把实拍照片发给我看。」—— 普里亚·S，隼园，渗漏修缮。
+   布局：桌面端三卡横排（900px 以下为单列），中间卡片在桌面端上抬 12px 形成视觉韵律。
+   动效：区块入场时三张卡片以 90ms 交错上移 16px。
+10. **分期付款说明** — 暖白通栏区块，内嵌单个居中浅天蓝面板，2px 圆角，最大宽度 860px：Oswald 600 标题「想分期支付？」；15px 墨黑正文「以下示例方案仅供演示说明：通过第三方金融机构提供 12 期 0% 年化利率，或 60 期 9.9% 年化利率——需经信用审核。本说明不构成授信要约，实际可选方案将随书面报价一并提供。」下方附一行带 `Droplets` 与 `Clock` 图标的提示：「暴风雨理赔类工程通常可先安排排期施工，待理赔款项结算后再办理分期。」
+    布局：单个居中面板，内边距 32px，不设多列网格。
+    动效：入场时面板伴随 12px 上移淡入，无其他动效。
+11. **预约免费勘察** — 炭灰通栏区块。橙色眉标「从这里开始」；标题「免费上门勘察。40 分钟。实拍报告归您留存。」纯白 2px 圆角表单面板（最大宽度 720px，内边距 32px），字段使用 15px Inter、6px 圆角输入框与 13px 钢灰标签：姓名（文本，必填）、电话（`tel`，必填，基础格式校验）、街道地址（文本，必填）、所在城镇（下拉选择：七个服务城镇，[CITY] 排首位）、「屋顶目前有什么情况」（多行文本框，占位提示「例如：周一暴雨后天花板出现水渍，屋顶房龄约 22 年」）、期望上门时段（分段选择器：上午 / 下午 / 皆可）、一个复选框「可能涉及保险理赔」。橙色主按钮「提交免费勘察预约」。校验规则：提交时若缺少必填项，对应字段显示 2px 橙色边框并在下方展示 13px 橙色提示语，不使用浏览器原生弹窗。提交成功后原地替换为成功反馈（不刷新页面）：橙色 `CheckCircle2` 图标、Oswald 600 标题「收到，[name]。」、说明「办公室将在一个工作日内致电确认——通常就在当天上午。本演示不会向任何外部发送数据，预约记录仅保存在当前浏览器中。」以及白色描边按钮「再约一单」。预约记录持久化至 `localStorage`。
+    布局：桌面端两列字段行（姓名+电话、地址+城镇），多行文本框与时段选择占满整宽；移动端单列排布。移动端本区块底部留 96px 内边距，确保底部固定操作栏绝不遮挡提交按钮。
+    动效：成功状态伴随 12px 上移交叉淡入，勾选图标弹出放大 1.15×；减弱动态效果下即时切换。
+12. **页脚** — 深炭灰通栏区块。三列网格：第 1 列——图形标志 + 白色 Oswald 600 [BRAND]，下方为 13px `#A9B2BD` 信息行「[CITY] 铸坊路 118 号 4 单元」「资质编号 #RC-88412 · 全额承保」「周一至周六 7:00–18:00 · 暴风雨专线 24/7」；第 2 列——「服务导航」锚点列表（服务项目、造价估算、材料对比、服务范围）；第 3 列——「联系我们」，含天蓝色电话 [PHONE]（`tel:`）与橙色「免费勘察」按钮。细线下方的底栏为 12px `#7C858F` 说明「[BRAND] · 模板演示站点——所有费率、城镇与评价均为虚构示例」，右侧为可选天蓝色 [CREDIT] 链接。移动端底部吸底栏（仅在 768px 以下显示）：固定于视口底部，96% 不透明度炭灰底叠加背景虚化，两个铺满宽度的按钮：橙色「致电 [PHONE]」（`tel:`）与白色描边「免费勘察」（锚点至表单），并包含 `safe-area-inset-bottom` 安全区内边距。
+    布局：桌面端 4/4/4 三列页脚，移动端堆叠为单列；吸底栏高 64px，页面主体在 768px 以下保留 80px 底部内边距，确保内容不被遮挡。
+    动效：无。
 
-## 资产
-- 图片：Hero 完工屋顶。下载 https://media.vibefather.ai/assets/25ee36a4-c2f6-445b-88f9-2cb6f77604a2/hero-roof.webp 到 public/images/hero-roof.webp。Alt：'A finished charcoal-shingle roof on a two-story home at golden hour.' 用作 hero 的全出血视觉锚点。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；在 ASSETS.md 中记录该确切署名。
-- 图片：沥青瓦特写。下载 https://media.vibefather.ai/assets/25ee36a4-c2f6-445b-88f9-2cb6f77604a2/shingle-macro.webp 到 public/images/shingle-macro.webp。Alt：'Close view of architectural asphalt shingles.' 用作估算器的沥青缩略图和材料表的沥青行。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；在 ASSETS.md 中记录该确切署名。
-- 图片：直立锁边金属细节。下载 https://media.vibefather.ai/assets/25ee36a4-c2f6-445b-88f9-2cb6f77604a2/metal-roof-detail.webp 到 public/images/metal-roof-detail.webp。Alt：'Standing-seam metal roof panels catching warm light.' 用作估算器的金属缩略图和材料表的金属行。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；在 ASSETS.md 中记录该确切署名。
-- 图片：陶瓦细节。下载 https://media.vibefather.ai/assets/25ee36a4-c2f6-445b-88f9-2cb6f77604a2/tile-roof-detail.webp 到 public/images/tile-roof-detail.webp。Alt：'Overlapping terracotta clay roof tiles.' 用作估算器的陶瓦缩略图和材料表的陶瓦行。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；在 ASSETS.md 中记录该确切署名。
-- 图片：改造前照片。下载 https://media.vibefather.ai/assets/25ee36a4-c2f6-445b-88f9-2cb6f77604a2/before-roof.webp 到 public/images/before-roof.webp。Alt：'An aged roof with cracked, curling shingles and moss streaks.' 对比滑块的改造前图层。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；在 ASSETS.md 中记录该确切署名。
-- 图片：改造后照片。下载 https://media.vibefather.ai/assets/25ee36a4-c2f6-445b-88f9-2cb6f77604a2/after-roof.webp 到 public/images/after-roof.webp。Alt：'The same roofline with new architectural shingles in warm light.' 对比滑块的改造后图层，与改造前视角匹配。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；在 ASSETS.md 中记录该确切署名。
-- 图标：Lucide（ISC），通过 lucide-react 包引入，仅限 setup 中的图标列表。不使用其他图标来源。
-- 字体：Oswald（OFL）和 Inter（OFL），通过 @fontsource/oswald 和 @fontsource/inter 自托管；不通过 CDN 加载字体。
+## 素材
+- 图片：完工屋顶首屏大图。下载 https://media.vibefather.ai/assets/25ee36a4-c2f6-445b-88f9-2cb6f77604a2/hero-roof.webp 至 `public/images/hero-roof.webp`。Alt：「黄金时段下双层住宅的炭灰沥青瓦完工屋顶。」用作首屏通栏视觉主图。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请在 `ASSETS.md` 中如实记录该署名。
+- 图片：建筑沥青瓦微距图。下载 https://media.vibefather.ai/assets/25ee36a4-c2f6-445b-88f9-2cb6f77604a2/shingle-macro.webp 至 `public/images/shingle-macro.webp`。Alt：「建筑沥青瓦表面纹理特写。」用作估算器沥青瓦缩略图与材料对比表沥青瓦行配图。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请在 `ASSETS.md` 中如实记录该署名。
+- 图片：直立锁边金属屋面细节图。下载 https://media.vibefather.ai/assets/25ee36a4-c2f6-445b-88f9-2cb6f77604a2/metal-roof-detail.webp 至 `public/images/metal-roof-detail.webp`。Alt：「承接暖色斜阳的直立锁边金属屋面板细节。」用作估算器金属屋面缩略图与材料对比表金属行配图。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请在 `ASSETS.md` 中如实记录该署名。
+- 图片：陶土瓦细节图。下载 https://media.vibefather.ai/assets/25ee36a4-c2f6-445b-88f9-2cb6f77604a2/tile-roof-detail.webp 至 `public/images/tile-roof-detail.webp`。Alt：「层叠铺设的暖陶土屋面瓦片。」用作估算器陶土瓦缩略图与材料对比表陶土瓦行配图。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请在 `ASSETS.md` 中如实记录该署名。
+- 图片：改造前屋顶照片。下载 https://media.vibefather.ai/assets/25ee36a4-c2f6-445b-88f9-2cb6f77604a2/before-roof.webp 至 `public/images/before-roof.webp`。Alt：「瓦片开裂翘边且布满苔藓条痕的老化屋顶。」用作前后对比滑块的改造前图层。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请在 `ASSETS.md` 中如实记录该署名。
+- 图片：改造后屋顶照片。下载 https://media.vibefather.ai/assets/25ee36a4-c2f6-445b-88f9-2cb6f77604a2/after-roof.webp 至 `public/images/after-roof.webp`。Alt：「同一视角下沐浴在暖光中的全新建筑沥青瓦屋顶。」用作前后对比滑块的改造后图层，与改造前视角严格一致。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请在 `ASSETS.md` 中如实记录该署名。
+- 图标：通过 `lucide-react` 包使用 Lucide (ISC)，仅限于项目配置中列出的图标名单。不得引入其他图标源。
+- 字体：通过 `@fontsource/oswald` 和 `@fontsource/inter` 自托管 Oswald (OFL) 与 Inter (OFL)；禁止从 CDN 加载字体。
 
-## 不要做
-- 不使用真实的屋面材料制造商、产品线、瓦片颜色名称或保修计划——材料一律以通用方式描述为建筑沥青瓦、直立锁边金属屋面与陶土瓦。
-- 不使用真实的承包商、加盟商、认证徽章或检验印章；[BRAND]、许可证号 #RC-88412、评价、城镇和地址均为虚构的示例数据。
-- 照片只能展示屋顶、屋顶轮廓线和材料——任何地方都不得出现施工队、人脸、车辆、可读文字、标牌、车牌或品牌标识。
-- 所有价格、费率、融资条款和车程时间均标注为示例数据仅供说明；绝不将其呈现为报价或信贷要约，也绝不把融资部分称为贷款方的条款。
-- 页面上任何地方都不出现日期：页脚不出现年份，不出现 '© 2026'，不出现与真实时钟绑定的日期选择器；时间引用保持相对表述（'same-week'、'48-hour response'）。
-- 表单仅为本地示例：不向任何服务器提交，不使用 API，不做分析，不接入电子邮件或日历服务。仅持久化到 localStorage，并对恢复的数据进行校验。
-- 不使用后端、服务器代码、数据库或认证。通过单一构建命令在 dist/ 中输出静态产物，小于 20 MB，Vite 的 base 使用相对路径。
-- 仅通过 Fontsource 包自托管字体；绝不加载 Google Fonts、Adobe Fonts 或任何 CDN 样式表或脚本。
-- 生产环境不生成 source map，不将 src/ 复制到 dist/。
-- 不使用 Unsplash、Pexels、Pixabay、Google Images、占位图服务或热链接文件；仅使用六张生成的图片和代码绘制的 SVG 图形。
-- 不做 SEO 工作：不写 meta 描述、Open Graph 标签、JSON-LD、站点地图，也不使用堆砌关键词的标题。一个包含 [BRAND] 的普通标题和一个 favicon 就足够了。
-- 估算器绝不能静默猜测：将费率表和每一项附加费用保留在 content.ts 中可见，并反映在屏幕上的明细行中。
-- 不做滚动劫持、页面视差、自定义光标或自动播放媒体；动效仅限于指定的显现、数字递增、补间和滑块弹簧效果，且全部遵循 prefers-reduced-motion。
-- 在 390px 宽度下，移动端页眉保持单行（标志图形、通话按钮、菜单按钮），且绝不让吸底栏遮挡检验表单的提交按钮。
-- 从 [BRAND] 和 [PHONE] 构建品牌派生字符串（存储键、tel: 链接、slug），以便替换变量值后不会残留默认品牌的痕迹。
-- 每个内部链接都是文件名或页内锚点，绝不是裸目录；站点保持为单个 index.html。
+## 禁忌事项
+- 严禁出现真实屋顶建材制造商、产品线、瓦片色号名称或厂商质保计划名称——所有材料统一泛称为建筑沥青瓦、直立锁边金属与陶土瓦。
+- 严禁使用真实承包商名称、连锁品牌、认证徽章或质检印章；[BRAND]、资质编号 `#RC-88412`、邻里评价、周边城镇及地址均为虚构示例数据。
+- 照片中只允许展示屋顶、屋脊线与建材细节——不得出现施工人员、人脸、车辆、可读文字、招牌、车牌或任何品牌标志。
+- 所有价格、费率、分期方案和车程时间均须明确标注为演示示例数据；切勿将其表述为正式报价或授信要约，也切勿将分期区块称为某金融机构的正式条款。
+- 页面任何位置不得出现日期：页脚不写年份、不写「© 2026」、不使用绑定系统时钟的日期选择器；时间表述保持相对表达（如「当周」「48 小时响应」）。
+- 表单仅为本地演示：不得向任何服务器提交，不接 API、不接统计分析、不接邮件或日历服务。仅使用 `localStorage` 本地保存并校验读取的数据。
+- 不得引入后端、服务端代码、数据库或身份认证。通过单一构建命令在 `dist/` 生成静态产物，总大小控制在 20 MB 以内，且 Vite `base` 保持相对路径。
+- 仅通过 Fontsource 依赖包自托管字体；严禁加载 Google Fonts、Adobe Fonts 或任何 CDN 样式表与脚本。
+- 生产构建禁止输出 source map，禁止将 `src/` 复制到 `dist/`。
+- 严禁使用 Unsplash、Pexels、Pixabay、Google Images、占位图服务或外链图片；仅使用上述六张生成图片及代码绘制的 SVG 图形。
+- 不做 SEO 堆砌：不添加 meta description、Open Graph 标签、JSON-LD、sitemap 或堆砌关键词的标题。简洁的 [BRAND] 页面标题与站点图标即足够。
+- 估算器绝不能暗箱估算：必须将费率表和每一项附加费清晰写在 `content.ts` 中，并完整体现在屏幕明细行里。
+- 禁止滚动劫持、页面视差、自定义光标或自动播放媒体；动效严格限定在规定的入场、递增、过渡和滑块弹性范围内，且全面响应 `prefers-reduced-motion`。
+- 移动端页眉在 390px 宽度下须保持单行（图形标志、电话按钮、菜单按钮），且底部吸底栏绝不能遮挡勘察表单的提交按钮。
+- 所有与品牌关联的字符串（存储键名、`tel:` 链接、slug）均须由 [BRAND] 和 [PHONE] 动态派生，确保替换变量后不会残留默认品牌痕迹。
+- 所有内部链接必须使用文件名或页内锚点，不得使用裸目录路径；全站保持单一 `index.html`。
 
 ---
-— Prompt by VibeFather · https://vibefather.ai/t/roofing-company-website · CC BY-NC 4.0 (non-commercial; commercial use needs a VibeFather Pro license) · Request removal: https://vibefather.ai/takedown
+— Prompt by VibeFather · https://vibefather.ai/t/roofing-company-website · CC BY-NC 4.0（非商业用途；商业用途需 VibeFather Pro 许可）· 申请移除：https://vibefather.ai/takedown

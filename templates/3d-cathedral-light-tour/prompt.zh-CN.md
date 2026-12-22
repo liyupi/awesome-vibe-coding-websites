@@ -1,112 +1,113 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
-# 3D 大教堂光影之旅
+# 3D 大教堂光影导览
 
-完全按照以下描述构建此网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
+请严格按照以下说明构建此网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
 
 ## 简介
-为 [BRAND] 的虚构 [BUILDING_NAME] 构建一个单页第一人称建筑导览，以原创的 [ARCHITECTURE] 室内呈现，面向 [AUDIENCE]。默认是一座完全用 Three.js 图元和自定义 BufferGeometry 建模的哥特式大教堂中殿。全视口的门槛视图通向六个与滚动联动的建筑站点；一个共享的时段滑块会改变太阳、彩色玻璃辉光和彩色地面投影。当变量值变化时，保留六站导览、编辑式布局、照明控件和现场笔记结构，但重新设计程序化建筑、站点说明、尺寸和视觉细节，以适配新的 [ARCHITECTURE] 和 [BUILDING_NAME]。
+为 [BRAND] 虚构的 [BUILDING_NAME] 构建一个单页第一人称建筑导览网站，将其呈现为面向 [AUDIENCE] 的原创 [ARCHITECTURE] 室内空间。默认设定为一座完全使用 Three.js 基础几何体与自定义 BufferGeometry 建模的哥特式大教堂中殿。全视口入口视角将引导访客进入六个与滚动联动的建筑停靠点；共享的时段滑块可同步改变太阳位置、彩绘玻璃辉光与地面彩色投影。当变量值发生变化时，保留六站式导览、编辑式版式、光影控制与考察笔记结构，但需重新设计程序化建筑形态、各站解说、尺寸数据与视觉细节，以契合新的 [ARCHITECTURE] 与 [BUILDING_NAME]。
 
-- 受众：[AUDIENCE]，以及教育工作者、博物馆讲解员、设计师和好奇的访客——他们能从同时看到建筑结构与日光中获益。默认文案介绍核心哥特式词汇，不预设建筑学背景。
-- 目标：让访客识别六个主要建筑元素，理解其结构或空间用途，并观察窗户位置和时段如何改变彩色光线。主要操作 [PRIMARY_CTA] 从门槛推进到导览路线；现场笔记控件提供无需滚动的直达每个站点的方式。
-- 语调：沉思、精确、亲切，且具有电影感。使用简短的陈述式说明和清晰标注的示意尺寸。体验应像一场私密的建筑展览，而非恐怖场景、奇幻游戏、宗教仪式、房产列表或通用落地页。
+- 受众：[AUDIENCE]，以及能够从建筑结构与自然采光结合展示中受益的教育者、博物馆讲解员、设计师与充满好奇心的访客。默认文案在无需任何建筑学背景的前提下，介绍核心哥特式建筑术语。
+- 目标：让访客识别六大主要建筑构件，理解其结构或空间功能，并观察窗户位置与一天中的时间如何改变彩色光影。主操作按钮 [PRIMARY_CTA] 从入口视角推进至导览路线；考察笔记中的控制项提供无需滚动即可直达每一站的入口。
+- 语气：沉静、精准、友善且富有电影般的视觉质感。使用简短的陈述式解说与清晰标注的示意尺寸。整体体验应如同一场亲密的建筑主题展览，而非恐怖场景、奇幻游戏、宗教仪式、房产挂牌或千篇一律的营销落地页。
 
 ## 技术栈
 - 框架：Vite 6 + TypeScript
-- 样式：原生 CSS（Vanilla CSS）
-- 库：three（MIT）、lucide（ISC）、@fontsource-variable/newsreader（OFL）、@fontsource-variable/inter（OFL）、@fontsource/ibm-plex-mono（OFL）
-- 构建：`npm run build` → `dist/` 中的静态文件。无后端、无服务器代码、无外部 API。
-- 设置：
-  - 使用 Vite 并启用严格 TypeScript。在 vite.config.ts 中设置 base: './'、build.outDir: 'dist'、build.emptyOutDir: true 和 build.sourcemap: false；npm run build 必须只输出静态生产文件。不要替换为 React、其他渲染器、Tailwind、滚动库或全局状态包。
-  - 仅安装 three、lucide、@fontsource-variable/newsreader、@fontsource-variable/inter 和 @fontsource/ibm-plex-mono 作为运行时依赖，外加 Vite、TypeScript 和 @types/three 作为开发依赖。所有字体、脚本和图标均在本地导入。
-  - 创建 src/content.ts 作为已解析变量值、导航、主视觉文案、六个游览站点、相机关键帧、现场笔记、光照预设、标签和页脚文案的唯一来源。在其中包含默认的 [BRAND]、[BUILDING_NAME]、[ARCHITECTURE]、[AUDIENCE] 和 [PRIMARY_CTA] 值，当值变化时重写所有架构特定内容，并且绝不让方括号变量标记可见。
-  - 将场景代码组织为建筑几何、彩色玻璃、材质、光照、相机路线、投影和渲染等模块；将 DOM 代码分开用于导航、字幕、控件、图表和无障碍。使用一个共享状态，包含 tourProgress、activeStop、timeMinutes、lookOffset、menuOpen、quality 和 webglAvailable。
-  - 使用场景单位作为示意米。默认中殿宽 16m，中央走道 6m，拱顶高 22m，六个 8m 开间，后殿墙位于 z=-52。在 x=±4.8 和 z=4,-4,-12,-20,-28,-36,-44 处放置七对结构墩。为每个墩设置石芯和十二根附墙柱。用成对二次曲线构建尖拱，每个开间四段弯曲肋段使用 TubeGeometry，薄的自定义 BufferGeometry 拱顶腹板，带有细微程序化顶点颜色变化的石地板，以及在 x=±7.9 处六个开间中心的十二扇抽象柳叶窗。
-  - 用彩色几何网格和深色铅条创作原创抽象彩色玻璃：仅圆形、菱形、碎片和简单玫瑰窗几何，不出现人物、圣徒、纹章、文字或复制的教堂图案。将简化的玻璃形状复制为透明加法地板投影网格，位于地板上方 0.015m；不要使用图像纹理、贴花下载或拍摄的光线。
-  - 对石头和地板使用 MeshStandardMaterial，对玻璃使用 MeshPhysicalMaterial，ACESFilmicToneMapping，曝光 1.05，一个投射阴影的 DirectionalLight，一个 HemisphereLight，最多三个低强度彩色 SpotLights，以及克制的场景雾。桌面端像素比上限为 1.5，移动端为 1.25，仅在桌面端使用 1024px 阴影贴图，在移动端减少灰尘和几何细节，并在游览位于视口外或文档隐藏时暂停渲染。
-  - 从 360–1200 分钟（含）以 15 分钟步长创建时间模型。令 u=(minutes-360)/840，太阳高度角=sin(πu)×58°，方位角=75°+210°×u，太阳强度=0.25+2.25×sin(πu)，半球强度=0.12+0.38×sin(πu)，玻璃自发光强度=0.3+1.1×sin(πu)，投影不透明度=0.12+0.58×sin(πu)。从相同的 u 移动、旋转、倾斜和缩放投影几何；投影长度为 clamp(8,18/max(tan(elevation),0.18),32) 米。在黎明和黄昏附近暖化光线，但不要让正午变成纯蓝色。
-  - 提供一个原创的内联 SVG 中殿插图作为无 WebGL 回退，高亮当前站点，并带有由相同时间输入控制的简化彩色地板投影。保持所有字幕、现场笔记、预设控件和导航在没有画布或 WebGL 的情况下可用；绝不显示空白场景或浏览器警报错误。
-  - 仅对 Menu、X、ArrowDown、ChevronLeft、ChevronRight、RotateCcw、Sun 和 BookOpen 使用 Lucide。为每个图标按钮提供无障碍文本标签和至少 44px 的触摸目标。在 src/styles.css 中集中响应式规则，包含可见的键盘焦点和安全区域内边距，支持 1440×900 和 390×844 且无水平溢出或控制台错误，并在拆卸时释放几何体、材质、监听器和渲染器。
+- 样式：Vanilla CSS
+- 依赖库：three (MIT)、lucide (ISC)、@fontsource-variable/newsreader (OFL)、@fontsource-variable/inter (OFL)、@fontsource/ibm-plex-mono (OFL)
+- 构建：`npm run build` → 输出静态文件至 `dist/`。无后端、无服务端代码、无外部 API。
+- 配置要求：
+  - 使用 Vite 搭配严格模式的 TypeScript。在 vite.config.ts 中设置 base: './'、build.outDir: 'dist'、build.emptyOutDir: true 和 build.sourcemap: false；npm run build 必须仅输出生产静态文件。不要替换为 React、其他渲染器、Tailwind、滚动库或全局状态管理包。
+  - 仅安装 three、lucide、@fontsource-variable/newsreader、@fontsource-variable/inter 和 @fontsource/ibm-plex-mono 作为运行时依赖，以及 Vite、TypeScript 和 @types/three 作为开发依赖。所有字体、脚本和图标均从本地导入。
+  - 创建 src/content.ts 作为解析后的变量值、导航、首屏文案、六个导览站点、相机关键帧、考察笔记、光影预设、界面标签与页脚文案的单一数据源。在其中内置 [BRAND]、[BUILDING_NAME]、[ARCHITECTURE]、[AUDIENCE] 和 [PRIMARY_CTA] 的默认值，当变量值更改时重写全部与建筑风格相关的内容，绝不在界面中遗留方括号变量标记。
+  - 将场景代码按模块拆分：建筑几何、彩绘玻璃、材质、光照、相机路径、地面投影与渲染；将 DOM 代码独立拆分：导航、解说字幕、交互控件、图示与无障碍支持。使用单一共享状态，包含 tourProgress、activeStop、timeMinutes、lookOffset、menuOpen、quality 与 webglAvailable。
+  - 将场景单位视为示意米制。默认中殿宽 16m，中央过道宽 6m，拱顶高 22m，包含六个 8m 跨间，后殿墙面位于 z=-52。在 x=±4.8 且 z=4,-4,-12,-20,-28,-36,-44 处放置七对结构柱墩。每个柱墩由石质核心与十二根附壁柱构成。使用成对二次曲线构建尖拱，每个跨间用 TubeGeometry 构建四段弯曲肋拱，用薄型自定义 BufferGeometry 构建拱腹，为石质地面添加细腻的程序化顶点色变化，并在六个跨间中心的 x=±7.9 处设置十二扇抽象柳叶尖窗。
+  - 使用彩色几何网格与深色铅条创作原创抽象彩绘玻璃：仅包含圆形、菱形、碎片与简洁玫瑰窗几何形态，不包含人物、圣徒、纹章、文字或临摹教堂纹样。将简化后的玻璃形状复制为半透明叠加混合（additive）地面投影网格，置于地面上方 0.015m 处；不得使用图像纹理、下载贴花或实拍光效。
+  - 石材与地面使用 MeshStandardMaterial，玻璃使用 MeshPhysicalMaterial，采用 ACESFilmicToneMapping、曝光度 1.05，配置一盏投射阴影的 DirectionalLight、一盏 HemisphereLight、最多三盏低强度彩色 SpotLight 以及克制的场景雾效。桌面端像素比上限为 1.5，移动端为 1.25；仅在桌面端启用 1024px 阴影贴图；移动端减少微尘与几何细节；当导览区域移出视口或文档隐藏时暂停渲染。
+  - 构建 360–1200 分钟（含两端）以 15 分钟为步长的时间模型。令 u=(minutes-360)/840，太阳高度角=sin(πu)×58°，方位角=75°+210°×u，太阳光强度=0.25+2.25×sin(πu)，半球光强度=0.12+0.38×sin(πu)，玻璃自发光强度=0.3+1.1×sin(πu)，投影不透明度=0.12+0.58×sin(πu)。基于同一个 u 值移动、旋转、错切并缩放投影几何；投影长度为 clamp(8,18/max(tan(elevation),0.18),32) 米。清晨与黄昏光线偏暖，同时避免正午光线变成纯蓝色。
+  - 提供原创内联 SVG 中殿插画作为无 WebGL 回退方案，高亮显示当前站点，并由同一个时间输入控制简化版彩色地面投影。在无 Canvas 或 WebGL 时保持所有解说、考察笔记、预设控件与导航完全可用；绝不显示空白场景或浏览器弹窗报错。
+  - 仅使用 Lucide 提供 Menu、X、ArrowDown、ChevronLeft、ChevronRight、RotateCcw、Sun 与 BookOpen 图标。每个图标按钮均须提供无障碍文本标签与至少 44px 的触控目标。将响应式规则集中于 src/styles.css，包含清晰的键盘焦点样式与安全区留白（safe-area insets），支持 1440×900 与 390×844 视口且无横向溢出或控制台报错，并在卸载时销毁几何体、材质、事件监听器与渲染器。
 
 ## 变量
-- [BRAND] — Atlas 或展览名称（默认：“Vault & Light Atlas”）。虚构的教育项目名称，用于页眉、主视觉介绍和页脚；绝不是真实机构或 AI 品牌。
-- [BUILDING_NAME] — 虚构建筑（默认：“Alderquay Cathedral”）。贯穿整个导览的虚构建筑名称；它不得指向或 closely imitate 真实主教座堂。
-- [ARCHITECTURE] — 建筑风格（默认：“Gothic”）。用于程序化几何、词汇、材质、玻璃图案及全部六段说明的建筑方向。
-- [AUDIENCE] — 受众（默认：“architecture students”）。小写描述性受众短语，在介绍文案中紧接 for 之后读起来自然。
-- [PRIMARY_CTA] — 主要操作（默认：“Begin the light tour”）。短按钮标签，用于从入口推进到下一个建筑站点。
-- [CREDIT] — 在页脚保留一个小型“Template by VibeFather”链接至 https://vibefather.ai/t/3d-cathedral-light-tour（默认：是；删除此行即可移除）
+- [BRAND] — 图志或展览名称（默认：「穹顶光影图志」）。用于页眉、首屏导语和页脚的虚构教育项目名称；绝不使用真实机构或 AI 品牌名。
+- [BUILDING_NAME] — 虚构建筑名称（默认：「桤木湾大教堂」）。贯穿全篇导览的虚构建筑名；不得指向或高度模仿真实大教堂。
+- [ARCHITECTURE] — 建筑风格（默认：「哥特式」）。决定程序化几何结构、专业术语、材质表现、玻璃纹样与全部六站解说的建筑方向。
+- [AUDIENCE] — 目标受众（默认：「建筑学学生」）。可自然衔接于导语介绍文案中的受众描述短语。
+- [PRIMARY_CTA] — 主操作按钮文案（默认：「开启光影导览」）。用于从入口视角推进至下一建筑停靠点的简短按钮文字。
+- [CREDIT] — 在页脚保留一个指向 https://vibefather.ai/t/3d-cathedral-light-tour 的小号「Template by VibeFather」署名链接（默认：是；删除本行即可移除）
 
-Pages & Sections 下的文案按默认值撰写。如果你的取值不同，请为它们重写每个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块作为键，以便之后无需改动组件即可替换内容。
+「页面与区块」中的文案均针对默认值编写。如果你的变量值不同，请相应重写所有标题、段落、标签与画面设定——保持相同的长度、语气与结构。布局、色彩、字体与动效保持如下规范。
+将所有文案、资源路径与链接集中存放在单个内容文件（例如 `src/content.ts`）中并按区块索引，以便日后在不修改组件代码的情况下替换内容。
 
-## 设计
-### 颜色
-- 赭黑色（Umber black）`#12110F` — 页面背景、最深的建筑阴影，以及画布清除色。
-- 胡桃木面板色（Walnut panel）`#1B1916` — 页眉、说明文字、灯光控制台和移动端菜单表面，不透明度 92–96%。
-- 象牙色（Ivory）`#F2ECE1` — 主标题、激活标签和高对比度正文。
-- 石灰岩色（Limestone）`#B8AA93` — 程序化石材、次级标题和建筑图解。
-- 尘灰色（Dust gray）`#A69B8B` — 次级文案和非激活标签，字号不小于 13px。
-- 做旧金色（Aged gold）`#D8B26E` — 仅用于激活站点、范围滑块拇指、焦点轮廓、关键太阳光线和主操作。
-- 红宝石玻璃色（Ruby glass）`#A83B4B` — 一个抽象彩绘玻璃系列及其对应的地面投影。
-- 钴蓝玻璃色（Cobalt glass）`#3D628E` — 第二个抽象彩绘玻璃系列及其对应的地面投影。
-- 青绿玻璃色（Teal glass）`#4C8078` — 第三个抽象彩绘玻璃系列及其对应的地面投影。
-- 琥珀玻璃色（Amber glass）`#D9A44A` — 第四个抽象彩绘玻璃系列及暖色透射光点缀。
+## 设计规范
+### 色彩
+- 焦茶黑 `#12110F` — 页面背景、最深建筑阴影与 Canvas 清屏底色。
+- 胡桃木面板 `#1B1916` — 92–96% 不透明度的页眉、解说字幕、光影控制台与移动端菜单面板表面。
+- 象牙白 `#F2ECE1` — 主标题、激活态标签与高对比度正文文案。
+- 石灰岩灰 `#B8AA93` — 程序化石材、次级标题与建筑剖面图示。
+- 微尘灰 `#A69B8B` — 次要文案与未激活标签，字号不小于 13px。
+- 古金色 `#D8B26E` — 仅用于当前停靠点、滑块手柄、焦点轮廓、主太阳光线与主操作按钮。
+- 红宝玻璃 `#A83B4B` — 第一组抽象彩绘玻璃及其对应地面投影。
+- 钴蓝玻璃 `#3D628E` — 第二组抽象彩绘玻璃及其对应地面投影。
+- 青碧玻璃 `#4C8078` — 第三组抽象彩绘玻璃及其对应地面投影。
+- 琥珀玻璃 `#D9A44A` — 第四组抽象彩绘玻璃与暖色透射光点缀。
 
 ### 字体排印
-- 主视觉、建筑站点标题和章节标题：Newsreader Variable（OFL），字重 400/500/600
-- 正文、按钮、说明文字和控件：Inter Variable（OFL），字重 400/500/600
-- 站点编号、时间读数、尺寸和图解标签：IBM Plex Mono（OFL），字重 400/500
+- 首屏主标题、建筑停靠点标题与区块标题：Newsreader Variable (OFL)，字重 400/500/600
+- 正文、按钮、解说字幕与交互控件：Inter Variable (OFL)，字重 400/500/600
+- 站点编号、时间读数、尺寸标注与图示标签：IBM Plex Mono (OFL)，字重 400/500
 
 ### 布局与动效
-- 间距：使用 8px 基础单位，内容最大宽度 1440px，桌面端边距 40px，移动端边距 20px。普通区块使用桌面端 112px、移动端 76px 的垂直内边距，采用 12 列网格和 24px 间隙。正文行宽保持在 50 到 66 个字符之间。说明文字内边距为桌面端 28px、移动端 20px；灯光控件间隙为 12–16px。保留桌面端 72px、移动端 64px 的页眉净空。
-- 圆角：按钮和范围控件使用 2px，说明文字和灯光控制台使用 6px，主要区块或现场笔记行不做圆角。避免通用的浮动玻璃卡片网格。圆形仅保留给进度点和太阳符号控件。
-- 动效：首次进入时，主视觉文案以 16px 上移在 550ms 内显现，阈值相机在 900ms 内从 z=9 缓动到 z=7。进入后相机仅由滚动和刻意的视线输入控制；当请求减少动效时，移除这两种入场运动。
-- 动效：将归一化的导览进度 0、0.2、0.4、0.6、0.8、1 直接映射到六个相机关键帧。使用 smoothstep 插值相机位置和注视目标，然后调用 lookAt；绝不使用可能偏离滚动的基于时间的触发器。不要劫持滚轮、吸附页面或阻止原生滚动。
-- 动效：在每个站点，允许水平拖拽在当前注视目标周围增加最多 ±30° 偏航，垂直拖拽或指针移动增加最多 ±18° 俯仰。重置视图仅移除这些偏移。在触摸屏上，水平拖拽环顾四周，而垂直触摸移动继续滚动文档。
-- 动效：一天中时间的变化从单个 timeMinutes 值更新太阳、半球光、玻璃自发光强度、聚光灯、投影几何、SVG 图解和读数。除非请求减少动效，否则在 180ms 内平滑视觉光照变化；显示的数字值立即更新，且没有自动昼夜循环。
-- 动效：说明文字、菜单、预设按钮和现场笔记返回链接使用 160–220ms 不透明度和最多 6px 位移。激活站点变化不得等待长时间交错，所有文本保留在 DOM 中供辅助技术使用。
-- 动效：一个克制的尘埃场，桌面端 180 个或移动端 60 个尘埃微粒，可在光束内缓慢漂移。在 prefers-reduced-motion 下停止尘埃、入场缓动、视线平滑和光照插值；滚动随后立即选择离散相机状态，同时每个站点和手动控件仍然可用。
-- 图像：唯一的主视觉是一个原创的高工艺程序化 Three.js [ARCHITECTURE] 室内场景，以第一人称视平线观看。默认场景必须立即通过重复的簇柱、尖拱廊、肋状拱顶、高大的抽象彩绘玻璃长窗、温暖的石灰岩和石地面上斑斓的光线，读作哥特式教堂中殿。所有几何体、玻璃设计、材质变化、尘埃和投影均在代码中生成。不使用照片、AI 生成图像、下载的模型、HDRI、纹理贴图、宗教人物、可识别地标、人物或标志。原创内联 SVG 提供建筑剖面和无 WebGL 回退；Lucide 仅提供界面图标。
+- 间距：采用 8px 基础单位，最大内容宽度 1440px，桌面端边距 40px，移动端边距 20px。常规区块桌面端上下内边距为 112px、移动端为 76px，采用 12 列网格与 24px 列间距。正文行宽保持在 50 至 66 字符之间（中文按等宽视觉行宽控制）。解说面板内边距桌面端为 28px、移动端为 20px；光影控件间距为 12–16px。为页眉预留桌面端 72px、移动端 64px 的顶部安全空间。
+- 圆角：按钮与滑块控件使用 2px 圆角，解说字幕与光影控制台使用 6px 圆角，主区块与考察笔记行不使用圆角。避免泛滥的悬浮毛玻璃卡片网格。正圆形仅保留给进度圆点与太阳图标控件。
+- 动效：首次进入页面时，首屏文案在 550ms 内上移 16px 显现，同时入口相机在 900ms 内从 z=9 缓动至 z=7。进入之后，相机仅受滚动与主动环视输入控制；当开启减弱动态效果时移除这两段入场位移。
+- 动效：将归一化导览进度 0,0.2,0.4,0.6,0.8,1 直接映射到六个相机关键帧。使用 smoothstep 插值相机位置与观察目标后调用 lookAt；绝不使用容易与滚动脱节的定时触发器。不要劫持鼠标滚轮、强制吸附页面或阻断原生滚动。
+- 动效：在每个停靠点，允许水平拖拽围绕当前观察目标叠加最多 ±30° 偏航角，垂直拖拽或指针移动叠加最多 ±18° 俯仰角。「重置视角」仅清除这些偏移量。在触屏设备上，水平拖拽用于环视，垂直滑动继续自然滚动文档。
+- 动效：时段变化通过单一 timeMinutes 数值同步更新太阳、半球光、玻璃自发光强度、聚光灯、投影几何、SVG 图示与全部读数。除非用户请求减弱动态效果，视觉光照变化在 180ms 内平滑过渡；显示的数值立即更新，且不设自动昼夜循环。
+- 动效：解说字幕、菜单、预设按钮与考察笔记返回链接使用 160–220ms 透明度变化与不超过 6px 的位移。切换当前停靠点时不得等待冗长交错延迟，且所有文本始终保留在 DOM 中供辅助技术读取。
+- 动效：光柱内可缓慢漂浮克制的微尘粒子（桌面端 180 颗，移动端 60 颗）。在 prefers-reduced-motion 下停止微尘漂浮、入场缓动、环视平滑与光照插值；滚动直接瞬时切换至各离散相机状态，同时所有站点与手动控制保持可用。
+- 视觉与图像：唯一的首屏视觉主体是由 Three.js 程序化构建的高精原创 [ARCHITECTURE] 室内空间第一人称平视画面。默认场景必须通过重复排列的束柱、尖拱连廊、肋架拱顶、高耸抽象彩绘柳叶窗、温润石灰岩与铺满石地面的彩色光斑，一眼即辨为哥特式中殿。所有几何、玻璃图案、材质变化、微尘与投影均由代码生成。不使用照片、AI 生成图像、下载模型、HDRI、纹理贴图、宗教人物、可辨识地标、人物或品牌标志。原创内联 SVG 用于建筑剖面图与无 WebGL 回退视图；Lucide 仅提供界面图标。
 
 ## 页面与区块
 ### [BRAND] — [BUILDING_NAME] (`index.html`)
-1. **六站中殿导览与共享光照控制** — 将纯文档标题设为 [BRAND] — [BUILDING_NAME]，并用三条嵌套的尖拱线条创作一个原创 favicon。固定页眉包含 [BRAND]、一个小号 '[ARCHITECTURE] / INTERIOR STUDY' 标签，以及指向 './index.html#tour'、'./index.html#light' 和 './index.html#notes' 的链接，标签分别为 Tour、Light study 和 Field notes。移动端 Menu 按钮会在全宽面板中打开相同的链接。在滚动外壳上设置 id='tour'。首屏为第 00 站 THE NAVE：眉题 '[BUILDING_NAME] / A PROCEDURAL ARCHITECTURE TOUR'；H1 'A cathedral, read in light.'；正文 '[BUILDING_NAME] is a fictional [ARCHITECTURE] interior built entirely in code. Follow six architectural stops and change the sun to see how structure shapes daylight.' 主按钮 '[PRIMARY_CTA]' 前进至第 01 站；次按钮 'Read field notes' 跳转至 './index.html#notes'。展示三条紧凑事实：'6 BAYS'、'22 M VAULT CROWN' 和 '06:00–20:00 LIGHT RANGE'，均在现场笔记中标注为示意性数据。接下来的五个说明状态为：01 CLUSTERED COLUMNS，'Many shafts. One structural pier.' — 'Twelve engaged shafts gather around each stone core. The lower bundle supports the arcade while the upper shafts continue visually into the vault ribs.'；02 POINTED ARCHES，'A curve with a steeper purpose.' — 'Two arcs meet at a point, directing thrust downward and allowing a taller opening than a round arch of the same span.'；03 RIBBED VAULTS，'The ceiling becomes a visible framework.' — 'Four curved rib segments meet above each bay, giving the stone ceiling a legible skeleton while thinner webs fill the spans between.'；04 CLERESTORY & STAINED GLASS，'Openings that edit the sun.' — 'High windows admit daylight above the arcade. Abstract amber, ruby, cobalt, and teal glass separates that light into shifting patches of color.'；05 APSE，'Structure and light arrive together.' — 'The central axis ends beneath a faceted oculus. Piers, vault ribs, and floor projections converge to make the destination visible from the threshold.' 每个说明包含其 01–06 进度标签、一条简短的 'Look around' 提示、Previous 和 Next 按钮，以及 Reset view。一个常驻光照控制台包含 Sun 图标、一个标注为 Time of day 的范围输入、一个如 '16:30 / AFTERNOON' 的输出，以及小的 06:00 和 20:00 端点；默认 timeMinutes 为 990。其值保持与后续光照研究控件同步。
-   布局：使用 600svh 滚动外壳，搭配 sticky 100svh 场景。全出血画布位于微妙的从左到右 #12110F 可读性渐变之后，绝不置于浏览器模型内。桌面端第 00 站时，主视觉文案占据第 1–5 列并垂直居中；H1 为 Newsreader 84px/0.96 字重 500，正文为 Inter 17px/1.65，事实在 CTA 下方形成一行以边框分隔的排列。第 01–05 站时，说明占据第 8–12 列，背景为 #1B1916 94%，带精细石灰岩边框，同时建筑保持主导地位。光照控制台位于底部居中，宽 460px，高不超过 104px；六个进度点及可访问的站点名称位于其上方。使用场景米制下的相机关键帧（位置；注视目标）：00 (0,2.2,7; 0,10,-32)、01 (-2.4,2.3,-1; -4.8,8,-4)、02 (1.8,2.4,-10; 0,12,-16)、03 (0,2.5,-18; 0,21,-24)、04 (2.6,2.4,-29; 7.8,10,-32)、05 (0,2.5,-41; 0,11,-52)。在 390×844 下，使用 64px 页眉，H1 为 48px/1，主视觉文案从 104px 开始、20px 边距，全屏画布，光照控制台距底部 16px、宽度 calc(100%-32px)。后续说明位于控制台上方，高度不超过 42svh 并支持内部滚动，20px 内边距，34px 标题，Previous/Next 控件始终可见。保持六个 44px 进度目标在一行内，且绝不用控制台覆盖活动说明。
-   动效：根据滚动进度驱动相机经过六个精确关键帧，保持活动说明与相机处于同一站点索引。第 00 站文案仅在访客向第 01 站前进时淡出。主 CTA 和 Previous/Next 控件滚动到对应的归一化外壳位置，而非仅改变覆盖层。注视拖拽临时偏移偏航和俯仰，不改变相机位置或滚动进度；Reset view 恢复关键帧目标。时间滑块绝不移动相机。根据窗口几何更新投影形状，使用其自身的透明材质，而非静态装饰渐变，并使默认 16:30 视图与 08:00 和 12:30 明显不同。
-2. **交互式光照研究与建筑剖面** — 设置 id='light'。眉题：'01 / LIGHT STUDY'。标题：'One room. Fourteen hours of daylight.' 导语：'Move from 06:00 to 20:00 in 15-minute steps. The sun, glass brightness, and floor projections share the same time value.' 在文案旁，绘制一个穿过单个开间的原创 SVG 侧剖面，包含高侧窗开口、标注的太阳光线，以及石地面上的彩色多边形。标注文字为 'High opening'、'Changing incidence' 和 'Colored projection'。添加三个预设按钮：'08:00 / Morning'、'12:30 / Midday' 和 '17:30 / Late afternoon'，每个带 aria-pressed 状态，另加第二个完全同步的 Time of day 范围。读数面板使用设定公式显示 TIME、SOLAR ELEVATION 和 PROJECTION LENGTH；在默认 16:30 下分别为 16:30、约 41° 和约 21m。将所有值标注为 'Illustrative model'。按钮 'See this light in the nave' 保留所选时间并滚动到导览第 04 站。
-   布局：使用 12 列网格，SVG 剖面位于第 1–7 列，桌面高度 520px，控件位于第 8–12 列。SVG 置于微妙的建筑网格上，无外部图像，所有标签至少 12px。控件以细线分隔，而非卡片堆叠；主范围为全宽，预设形成三列行。读数形成三个等宽列，数值使用 IBM Plex Mono。移动端 SVG 高 300px，预设保持三列并带紧凑标签，读数仅在需要时换行为单列，返回按钮变为全宽。
-   动效：更改任一范围或预设时，即使画布在屏幕外也更新实际的 Three.js 光照状态，然后在同一帧内更新 SVG 光线角度、投影多边形、时间输出、仰角和长度。仅对 SVG 光线和多边形以 180ms 透明度/变换过渡进行动画，除非请求减少动效。无自主阳光循环、闪烁玻璃或装饰性粒子背景。
-3. **六条建筑现场笔记** — 设置 id='notes'。眉题：'02 / FIELD NOTES'。标题：'A structure you can read twice.' 引言：'The tour explains each element in place. These notes keep the same six ideas available as text, with sample dimensions for the fictional [BUILDING_NAME].' 创建六条全宽行而非卡片：01 NAVE — '6 repeated bays' — 'A clear central axis organizes movement, view, and daylight from threshold to apse.'；02 CLUSTERED PIERS — '12 engaged shafts per pier' — 'The bundled profile divides a large support into finer vertical lines that continue into the arcade and vault.'；03 POINTED ARCADES — '8m bay spacing' — 'Paired arcs meet above each opening, making the bay rhythm and downward load path visible.'；04 RIBBED VAULTS — '4 rib segments per bay' — 'Curved ribs meet at a central boss while thinner webs complete the ceiling surface.'；05 CLERESTORY GLASS — '12 abstract lancets' — 'High geometric panels filter daylight through amber, ruby, cobalt, and teal without narrative figures.'；06 APSE & OCULUS — '1 axial faceted oculus' — 'The final opening anchors the long view and gives the colored light a destination.' 每行包含一个带 ChevronRight 的文本按钮 'View in tour' 及目标站点索引。添加一条小注：'All geometry and dimensions are illustrative, not a survey of a real building.'
-   布局：标题和引言占据第 1–4 列，桌面端在 104px 处保持 sticky。六行占据第 5–12 列，每行含 52px 编号列、34% 术语与尺寸列、灵活描述列和 112px 返回链接列。行有顶部细线和 28px 垂直内边距。移动端无 sticky 列；每行变为两列编号/内容网格，术语、尺寸、描述和返回链接堆叠在内容列内。长术语换行，任何行都不变为水平滚动器。
-   动效：每行使用一次 160ms 透明度显现，无延迟空白状态。View in tour 滚动到精确匹配的关键帧，保留 timeMinutes，重置注视偏移，并将键盘焦点移至目标说明标题。悬停和聚焦仅改变返回链接颜色并将其 chevron 平移 3px。
-4. **Closing restart and footer（结尾重启与页脚）** — Closing eyebrow（结尾眉题）：'[BUILDING_NAME] / COMPLETE THE ROUTE'。H2：'Follow one ray. Read the whole room.' 正文：'Return to the threshold, choose another hour, or revisit any structural detail in the field notes.' 主按钮 'Restart at 16:30' 将 timeMinutes 重置为 990，清除 look offsets，并滚动到 stop 00。次按钮 'Explore the light study' 跳转到 './index.html#light'。页脚左侧：'[BRAND] — A procedural [ARCHITECTURE] interior study.' 页脚中间：'Fictional building. Illustrative geometry and daylight.' 页脚右侧：Tour、Light study 和 Field notes 链接，使用 './index.html#' 锚点，若提供可选的 [CREDIT] 链接则紧随其后。不要添加 newsletter、ticket sales、visiting hours、contact form、social links、dates，或与宗教机构有关联的声明。
-   布局：Closing section（结尾区块）有顶部细线和 7/5 网格：H2 位于第 1–7 列，使用 Newsreader 64px；正文加按钮位于第 8–12 列。页脚是独立的三列行，垂直内边距 28px，等宽字体 12px。移动端上，结尾正文堆叠在 44px 的 H2 下方，按钮变为全宽，页脚链接换行且行间距 20px。
-   动效：进入时使用单次 220ms 淡入和 10px 上移。Restart 使用原生滚动和指定的状态重置；reduced motion 下立即完成。tour canvas 离开视口后，不自动重播、不循环相机、不播放背景动画。
+1. **六站中殿导览与共享光影控制台** — 将纯文本页面标题设为「[BRAND] — [BUILDING_NAME]」，并由三道嵌套尖拱线条绘制原创 favicon。固定页眉包含 [BRAND]、小号「[ARCHITECTURE] / 室内空间研究」标识，以及指向 `./index.html#tour`、`./index.html#light` 和 `./index.html#notes` 的导航链接，文本分别为「导览」「光影研究」「考察笔记」。移动端「菜单」按钮可展开全宽面板呈现相同链接。在滚动外层容器设置 `id='tour'`。第一屏为 00 号站点「中殿全景」：眉标「[BUILDING_NAME] / 程序化建筑导览」；H1「以光读懂一座大教堂。」；正文「[BUILDING_NAME] 是一座完全由代码构筑的虚构 [ARCHITECTURE] 室内空间。沿六个建筑停靠点前行，调节太阳高度，观察结构如何塑形自然日光。」主按钮「[PRIMARY_CTA]」推进至 01 号站点；次按钮「阅读考察笔记」跳转至 `./index.html#notes`。下方展示三项精炼参数：「6 组跨间」「22 米拱顶高」「06:00–20:00 光照时段」，并在考察笔记中全部标注为示意值。随后五站解说状态依次为：01 束柱，「多股附柱，凝为一墩。」——「十二根附壁柱环绕石质核心汇聚。下段束柱承托拱廊荷载，上段附柱在视觉上顺势延展至拱顶肋架。」；02 尖拱，「更陡峭的弧线，承载更明确的结构意图。」——「两道弧线于顶点交汇，将侧推力更垂直地导入下方，使同等跨度下得以开启更高的拱券。」；03 肋架拱顶，「让穹顶成为清晰可读的骨架。」——「每跨上方四段弧形肋拱相交汇聚，赋予石质天顶一目了然的结构脉络，轻薄的拱腹则填补肋间空隙。」；04 高侧窗与彩绘玻璃，「剪裁阳光的建筑开口。」——「高窗将日光引入拱廊之上。抽象的琥珀、红宝、钴蓝与青碧玻璃将光束分解为流动的色块。」；05 后殿，「结构与光线在此交汇。」——「中轴尽头收束于一座多面圆窗之下。柱墩、拱肋与地面光斑在此聚拢，令终点自入口处便清晰可见。」每段解说均包含 01–06 进度标签、简短的「拖动环视」提示、「上一站」「下一站」按钮以及「重置视角」按钮。常驻光影控制台包含太阳图标、标注为「时段」的范围滑块、诸如「16:30 / 午后」的时间读数，以及 06:00 与 20:00 端点小标；默认 timeMinutes 为 990。该数值与后文光影研究区块的控件保持实时同步。
+   布局：采用 600svh 滚动外框与粘性 100svh 场景容器。全出血 Canvas 置于从左至右的细腻 #12110F 可读性渐变遮罩之后，绝不嵌套在浏览器样机框内。桌面端 00 号站点首屏文案占第 1–5 列并垂直居中；H1 采用 Newsreader 84px/0.96 字重 500，正文为 Inter 17px/1.65，三项参数以细线分隔排成单行位于按钮下方。01–05 号站点解说卡片占第 8–12 列，底色为 94% 不透明度的 #1B1916 并带细石灰岩边框，确保建筑画面占据主导。光影控制台居中固定于底部，宽 460px、高不超过 104px；六个带无障碍站点名称的进度圆点位于其上方。以场景米为单位设定相机关键帧（位置；观察目标）：00 (0,2.2,7; 0,10,-32)、01 (-2.4,2.3,-1; -4.8,8,-4)、02 (1.8,2.4,-10; 0,12,-16)、03 (0,2.5,-18; 0,21,-24)、04 (2.6,2.4,-29; 7.8,10,-32)、05 (0,2.5,-41; 0,11,-52)。在 390×844 移动端下，页眉高 64px，H1 为 48px/1，首屏文案自 104px 处开始且左右边距 20px，Canvas 全屏铺满，光影控制台距底部 16px、宽度为 calc(100%-32px)。后续站点解说置于控制台上方，最高不超过 42svh 且支持内部滚动，内边距 20px，标题 34px，确保「上一站 / 下一站」始终可见。六个 44px 进度触控点保持单行排列，控制台绝不可遮挡当前解说文字。
+   动效：由滚动进度直接驱动相机穿越六个精确关键帧，确保当前解说与相机停靠索引严格一致。仅当访客向 01 号站点推进时，00 号站点文案才淡出。主按钮与「上一站 / 下一站」控件通过滚动到对应归一化容器位置生效，而非仅切换浮层文案。环视拖拽临时偏移偏航与俯仰角，不改变相机坐标或滚动进度；「重置视角」恢复至关键帧目标朝向。时间滑块绝不移动相机。依据窗户几何形状与独立透明材质动态更新地面投影形态，不使用静态装饰渐变，且默认 16:30 画面须与 08:00 及 12:30 呈现清晰可见的差异。
+2. **交互式光影研究与建筑剖面** — 设置 `id='light'`。眉标：「01 / 光影研究」。标题：「一室之间，十四小时日光流转。」导语：「以 15 分钟为步长，从 06:00 推演至 20:00。太阳角度、玻璃亮度与地面投影共用同一时间参数。」在文案旁绘制一跨建筑的原创 SVG 侧剖面图，包含高侧窗开口、带标注的入射太阳光线与石地面上的彩色投影多边形。标注文案依次为「高位采光口」「变化的入射角」「彩色地面投影」。提供三个带 `aria-pressed` 状态的预设按钮：「08:00 / 清晨」「12:30 / 正午」「17:30 / 傍晚」，并配置第二个完全同步的「时段」滑块。读数面板根据配置公式显示「当前时间」「太阳高度角」与「投影长度」；默认 16:30 时分别约为 16:30、约 41° 与约 21m。所有数值均标注「示意模型」。按钮「在中殿中查看此光影」保留当前所选时间并滚动至导览 04 号站点。
+   布局：采用 12 列网格，SVG 剖面图占第 1–7 列，桌面端高 520px；控制区占第 8–12 列。SVG 置于细腻的建筑参考网格之上，不引入外部图片，全部标注字号不小于 12px。控制项之间用细分割线区隔，而非堆叠卡片；主滑块全宽排布，三个预设按钮排成三列一行。三项读数等宽三列排布，数值采用 IBM Plex Mono。移动端下 SVG 高 300px，预设按钮保持三列并采用紧凑标签，读数仅在必要时折为单列，返回中殿按钮占满整行宽度。
+   动效：调节任一滑块或点击预设按钮，即使 3D Canvas 位于视口之外也立即更新真实 Three.js 光照状态，并在同一帧内更新 SVG 光线角度、投影多边形、时间输出、高度角与投影长度。除非用户启用减弱动态效果，仅对 SVG 光线与多边形应用 180ms 透明度/变换过渡。不设自动日光循环、闪烁玻璃或装饰性粒子背景。
+3. **六则建筑考察笔记** — 设置 `id='notes'`。眉标：「02 / 考察笔记」。标题：「一座值得读两遍的结构。」导语：「导览在空间中逐一讲解各构件；此处以文字形式整理同样的六个核心概念，并附虚构建筑 [BUILDING_NAME] 的示意尺寸。」采用六条全宽横向条目而非卡片网格：01 中殿 ——「6 组重复跨间」——「清晰的中轴线串联起从入口至后殿的动线、视线与采光秩序。」；02 束柱墩 ——「每墩 12 根附壁柱」——「束状断面将厚重承重柱分解为修长的竖向线条，自然向上衔接拱廊与拱顶。」；03 尖拱连廊 ——「8m 跨间节律」——「成对弧线于开口上方相交，让跨间韵律与向下的传力路径清晰可见。」；04 肋架拱顶 ——「每跨 4 段肋拱」——「弯曲肋拱汇聚于中央拱心石，较薄的拱腹则补全天顶曲面。」；05 高侧彩绘窗 ——「12 扇抽象柳叶窗」——「高位几何窗片以琥珀、红宝、钴蓝与青碧滤光，不含叙事性人物图像。」；06 后殿与圆窗 ——「1 扇中轴多面圆窗」——「尽端开口锚定纵深视线，为地面彩色光影赋予视觉归宿。」每行右侧配备带 ChevronRight 图标的文字按钮「在导览中查看」及目标站点索引。文末附一行小字说明：「所有几何形态与尺寸均为示意模型，并非真实建筑测绘数据。」
+   布局：桌面端标题与导语占第 1–4 列并在距顶 104px 处粘性停留。六条笔记占第 5–12 列，每行由 52px 编号列、34% 术语与尺寸列、自适应说明列以及 112px 返回链接列组成。各行带顶部细分割线，上下内边距 28px。移动端取消粘性列，每行转为「编号 / 内容」两列网格，术语、尺寸、说明与返回按钮在内容列内纵向排布。长术语自然换行，绝不出现横向滚动条。
+   动效：每行仅使用一次 160ms 淡入显现，不出现延迟空白。「在导览中查看」精准滚动至对应相机关键帧，保留当前 timeMinutes，重置环视偏移量，并将键盘焦点移至目标解说标题。悬停与聚焦仅改变返回链接颜色并令箭头向右平移 3px。
+4. **收尾重启区与页脚** — 收尾眉标：「[BUILDING_NAME] / 完成本趟路线」。H2：「追随一束光线，读懂整座空间。」正文：「返回中殿入口、切换另一时刻，或随时回到考察笔记重温每一处结构细节。」主按钮「以 16:30 重新开始」将 timeMinutes 重置为 990、清除环视偏移并滚动至 00 号站点。次按钮「探索光影研究」跳转至 `./index.html#light`。页脚左侧：「[BRAND] — 程序化 [ARCHITECTURE] 室内空间研究。」页脚居中：「虚构建筑模型，示意性几何与日光模拟。」页脚右侧：使用 `./index.html#` 锚点的「导览」「光影研究」「考察笔记」链接，若启用则紧随可选的 [CREDIT] 链接。不要添加邮件订阅、票务售卖、开放时间、联系表单、社交链接、日期或任何宗教机构隶属声明。
+   布局：收尾区块带顶部细线与 7/5 网格：H2 占第 1–7 列，采用 Newsreader 64px；正文与按钮占第 8–12 列。页脚为独立三列横栏，上下内边距 28px，采用 12px 等宽字体。移动端下收尾文案叠置于 44px H2 下方，按钮全宽排布，页脚链接换行显示并保留 20px 行距。
+   动效：进入视口时仅应用一次 220ms 淡入与 10px 上移。重启操作使用原生滚动与前述状态重置；减弱动态效果下立即完成。导览 Canvas 离开视口后，不进行自动重播、相机循环或背景动画。
 
-## 资产
-- 字体：通过 @fontsource-variable/newsreader 自托管 Newsreader Variable 400/500/600，通过 @fontsource-variable/inter 自托管 Inter Variable 400/500/600，通过 @fontsource/ibm-plex-mono 自托管 IBM Plex Mono 400/500。仅导入所需的本地包文件。在 ASSETS.md 中列出本地包路径，并注明以下来源与作者：https://fontsource.org/fonts/newsreader 由 Production Type 提供，https://fontsource.org/fonts/inter 由 Rasmus Andersson 提供，https://fontsource.org/fonts/ibm-plex-mono 由 IBM 提供；三者均记录为 OFL。
-- 图标：仅使用本地安装的 lucide 包中的 Menu、X、ArrowDown、ChevronLeft、ChevronRight、RotateCcw、Sun 和 BookOpen。不要下载品牌图标或创建吉祥物。在 ASSETS.md 中列出本地 lucide 包路径，来源为 https://lucide.dev，作者为 Lucide Contributors，许可证为 ISC。
-- 图像：不使用任何位图图像或外部视觉资产。教堂、彩色玻璃、材质变化、尘埃和彩色地面投影均为原创的程序化 Three.js 几何体与材质；建筑剖面图和无 WebGL 回退方案为原创内联 SVG。不要下载照片、AI 生成图像、纹理、模型、环境贴图或占位图像。在 ASSETS.md 中记录：本模板的所有视觉几何体与图表均由代码生成。
+## 素材
+- font：通过 @fontsource-variable/newsreader 自托管 Newsreader Variable 400/500/600，通过 @fontsource-variable/inter 自托管 Inter Variable 400/500/600，通过 @fontsource/ibm-plex-mono 自托管 IBM Plex Mono 400/500。仅导入所需的本地包文件。在 ASSETS.md 中列出本地包路径及以下来源与作者：https://fontsource.org/fonts/newsreader（作者 Production Type）、https://fontsource.org/fonts/inter（作者 Rasmus Andersson）以及 https://fontsource.org/fonts/ibm-plex-mono（作者 IBM）；三者均注明 OFL 许可证。
+- icon：仅使用本地安装的 lucide 包中的 Menu、X、ArrowDown、ChevronLeft、ChevronRight、RotateCcw、Sun 与 BookOpen 图标。不要下载品牌图标或制作吉祥物。在 ASSETS.md 中记录本地 lucide 包路径、来源 https://lucide.dev、作者 Lucide Contributors 及 ISC 许可证。
+- image：不使用任何位图或外部视觉资源。大教堂、彩绘玻璃、材质变化、微尘与地面彩色投影均为原创程序化 Three.js 几何体与材质；建筑剖面图与无 WebGL 回退插画为原创内联 SVG。不要下载照片、AI 生成图、纹理、模型、环境贴图或占位图。在 ASSETS.md 中注明全部视觉几何与图示均为本模板代码原创生成。
 
-## 禁止事项
-- 不得在渲染出的网站中使用或提及 Kimi、Kimi K3.1 Pro 或 3D Make，也不得复用它们的名称、字标、徽标、产品标识、中文文案、界面布局或标志性视觉细节。
-- 不得复制参考大教堂的确切几何结构、尺寸、彩色玻璃设计、场景构图、相机路径、源代码、提示词文本、截图、模型、纹理、图标、音频、视频或任何其他参考素材。
-- 不得指认任何真实大教堂，也不得复制其平面图、立面、艺术品、纹章、宗教人物、标语或机构标识。建筑、抽象玻璃图案、注释和尺寸必须保持原创且为虚构。
-- 不得使用真实人物的肖像、第三方品牌、商业字体、受限库源码或可识别的商业建筑可视化作品。
-- 不得加载照片、AI 生成图像、外部 3D 模型、HDRI、纹理贴图、占位图服务、品牌徽标或来自 CDN 的媒体。完整场景必须由代码生成，且 dist/ 必须保持在 20MB 以下。
-- 不得添加后端、API 路由、数据库、身份验证、分析、远程表单、跟踪像素或第三方 API 调用。导览、灯光、预设、导航和回退行为必须完全在浏览器中运行。
-- 不得从 Google Fonts 或任何其他 CDN 加载字体。仅使用列出的本地 Fontsource 包及其指定的 OFL 字体和字重。
-- 不得更改固定的 Vite、TypeScript、Three.js 和原生 CSS 技术栈；不得添加 React、Tailwind、物理引擎、全局状态包、滚动劫持库，或为已用插值指定的效果添加动画依赖。
-- 不得生成 source map、将 src/ 复制到 dist/、使用绝对资源 URL 或要求服务器。将 Vite base 设为 './'，并确保 dist/ 仅包含生产静态构建产物。
-- 不得使用裸目录链接或创建空详情页。这是一个 index.html 页面；每个导航链接必须使用 './index.html#tour'、'./index.html#light' 或 './index.html#notes'。
-- 不得将关键建筑信息隐藏在仅画布内文本中。每个停靠点和现场笔记都必须以可访问的 HTML 形式存在，具备键盘可操作控件、可见焦点、有用的 aria 标签，以及有意义的无 WebGL SVG 回退。
-- 不得让环视手势困住垂直页面滚动。在移动端使用水平拖动进行环视并保留垂直触摸滚动，保持目标至少 44px，并在 390×844 下验证无字幕裁切、灯光控件重叠或水平溢出。
-- 不得自动播放相机路线或日光循环、强制滚动吸附或忽略减少动态效果设置。按要求移除尘埃、平滑和装饰性运动，并保留即时手动状态更改。
-- 不得显示日期、虚假访客数量、门票优惠、未经核实的历史声明、真实机构隶属关系，或声称示意性尺寸和日光读数来自实测建筑。
-- 不得在演示中添加 SEO 元数据块、结构化数据、站点地图说明、关键词堆砌标题或模板提供商品牌标识。纯文档标题、简单 favicon 和可选的 [CREDIT] 页脚链接即可。
-- 不得在 src/content.ts 之外硬编码仅默认架构文案，或让变量标记可见。当变量更改时，需一并重写程序化样式、停靠点名称、说明、尺寸、玻璃图案、图表以及所有架构特定文案。
+## 禁忌事项
+- 不要在渲染后的网站中使用或提及 Kimi、Kimi K3.1 Pro 或 3D Make，也不要复用其名称、字标、标志、产品标识、中文文案、界面排布或标志性视觉细节。
+- 不要复制参考案例教堂的精确几何、尺寸、彩绘玻璃图案、场景构图、相机路径、源代码、提示词文本、截图、模型、纹理、图标、音频、视频或任何其他参考素材。
+- 不要指向真实大教堂或复制其平面图、立面、艺术品、纹章、宗教人物、标语或机构身份。建筑名称、抽象玻璃图案、标注与尺寸均须保持原创虚构。
+- 不要使用真实人物肖像、第三方品牌、商业字体、受限组件库源码或可辨识的商业建筑效果图。
+- 不要加载照片、AI 生成图、外部 3D 模型、HDRI、纹理贴图、占位图服务、品牌标志或任何 CDN 媒体。完整场景必须由代码生成，且 dist/ 总大小须低于 20MB。
+- 不要添加后端、API 路由、数据库、身份认证、数据埋点、远程表单、追踪像素或第三方 API 调用。导览、光影、预设、导航与回退体验必须完全在浏览器端运行。
+- 不要从 Google Fonts 或任何 CDN 加载字体。仅使用上述本地 Fontsource 字体包及其指定的 OFL 字体与字重。
+- 不要更改既定的 Vite、TypeScript、Three.js 与 Vanilla CSS 技术栈；不要引入 React、Tailwind、物理引擎、全局状态库、滚动劫持库或用于已由插值实现的动效的额外动画依赖。
+- 不要输出 source map、将 src/ 复制进 dist/、使用绝对资源 URL 或依赖服务端环境。将 Vite 的 base 设为 './'，确保 dist/ 仅包含静态生产构建产物。
+- 不要使用裸目录链接或创建空白详情页。本项目为单一 index.html 页面；所有导航链接必须使用 './index.html#tour'、'./index.html#light' 或 './index.html#notes'。
+- 不要把核心建筑信息仅藏于 Canvas 内部文字中。每一站解说与考察笔记都必须以无障碍 HTML 呈现，支持键盘操作、清晰焦点态、实用 aria 标签与有意义的无 WebGL SVG 回退视图。
+- 不要让环视手势锁死页面纵向滚动。移动端用水平拖拽环视并保留垂直触摸滚动，触控目标至少 44px，并在 390×844 下验证无解说裁切、无光影控件遮挡、无横向溢出。
+- 不要自动播放相机巡航或昼夜循环，不要强制滚动吸附，不要忽略减弱动态效果。用户请求减弱动态时移除微尘、平滑缓动与装饰动效，同时保留即时的手动状态切换。
+- 不要展示日期、虚构访客数、购票优惠、未经核实的历史宣称、真实机构关联，或声称示意尺寸与光照读数来自真实建筑测绘。
+- 不要在演示站内添加 SEO 元数据块、结构化数据、站点地图说明、关键词堆砌标题或模板提供商品牌露出。纯文本页面标题、简洁 favicon 与可选的 [CREDIT] 页脚链接即可。
+- 不要在 src/content.ts 之外硬编码仅适用于默认值的建筑文案，也不要在界面遗留变量标记。当变量更改时，须一并重写程序化建筑风格、站点名称、解说、尺寸、玻璃图案、图示与所有建筑相关文案。
 
 ---
-Inspired by 3D Cathedral Light Tour — https://www.kimi.com/showcases/3dmake
-— Prompt by VibeFather · https://vibefather.ai/t/3d-cathedral-light-tour · CC BY-NC 4.0 (non-commercial; commercial use needs a VibeFather Pro license) · Request removal: https://vibefather.ai/takedown
+灵感源自 3D Cathedral Light Tour — https://www.kimi.com/showcases/3dmake
+— 提示词由 VibeFather 提供 · https://vibefather.ai/t/3d-cathedral-light-tour · CC BY-NC 4.0（仅限非商业用途；商业使用需获得 VibeFather Pro 授权）· 申请移除：https://vibefather.ai/takedown

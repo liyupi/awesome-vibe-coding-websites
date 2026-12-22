@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/architectural-specialty-coffee-roastery?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/architectural-specialty-coffee-roastery/e2ac8e35-1300-4160-932e-7afc3b392037/webp.369e303288.webp" width="100%" alt="Architectural Specialty Coffee Roastery — Architectural Specialty Coffee Roastery Website built by MiniMax M4 and Gemini 4 Neon"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/architectural-specialty-coffee-roastery?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/architectural-specialty-coffee-roastery?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A serene Kyoto-and-Copenhagen-inspired specialty coffee roastery and tasting-room flagship website anchored by 5 original Nano Banana photographs. Built in warm limewash, honed travertine, roasted espresso umber, and clay terracotta, featuring a filterable Single-Origin Micro-Lot Explorer with SVG flavor-note radar profiles, an interactive Pour-Over Brew Ratio & Roast-Curve Calculator, a customizable Standing Subscription Cadence Builder with live slide-over Roast Bag drawer persisted in localStorage, and an interactive Tasting Bar Seat Reservation modal.
 

@@ -1,118 +1,119 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
-# 交互式合成器网页玩具
+# 互动合成器网页小玩具
 
-完全按照以下描述构建此网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
+请严格按照以下说明构建此网站。将 [VARIABLES] 替换为你自己的内容；保留其余所有设计、布局与交互细节。
 
 ## 简介
-[BRAND] 是一个在浏览器中演奏的单页合成器。乐器本身就是首屏：一条宽大的实时波形示波器、一排声音与走带控制、一个 16 步进图案网格和 25 键键盘，在 1440x900 下全部可见可演奏，前面没有任何营销区块。所有声音都用 Web Audio API 实时合成。图案、速度、声音和音色都存储在 URL hash 中，因此复制的链接能精确回放所制作的内容。
+[BRAND] 是一款打开浏览器就能弹奏的单页合成器。乐器本身就是第一屏：宽幅实时示波器、音色与走带控制条、16 步步进音序器网格以及 25 键琴键，在 1440x900 下全部完整可见且立即可玩，前方不放任何营销宣传区块。每一个声音均通过 Web Audio API 实时合成。节奏型、速度、音色与明亮度均编码保存在 URL 哈希中，复制链接发给朋友就能原样播放你创作的旋律。
 
-- 受众：[AUDIENCE]，以及任何点开朋友发来链接的人。无需懂乐理：每个网格音符都落在同一个音阶内，所以任何图案听起来都不错。
-- 目标：让访客在五秒内发出声音，然后让他们点亮几个打击垫并把链接发给别人。这个玩具没有注册、没有定价，也没有销售区块。
-- 语气：像深色桌面上的一台亮着灯的小机器：俏皮、有触感、直接。标签简短，以大写等宽字体丝印呈现。句子平实，绝不解释什么是合成器。
+- 目标受众：[AUDIENCE]，以及所有点开朋友分享链接的访客。完全不需要懂乐理：网格里的每个音符都落在同一个音阶内，随便点亮都好听。
+- 核心目标：让访客在五秒内发出声音，接着点亮几个节拍键并把链接发给朋友。这款小玩具没有注册、没有定价，也没有任何推销区块。
+- 语气风格：像暗色书桌上一台亮着霓虹微光的小机器——俏皮、富有触感、直截了当。面板丝印标签短促且采用全大写等宽字，说明句子平实自然，从不居高临下地科普什么是合成器。
 
-## 技术栈（Stack）
-- 框架（Framework）：Vite 5 + 原生 TypeScript（vanilla TypeScript）
-- 样式（Styling）：纯 CSS（Plain CSS）
-- 库（Libraries）：vite（MIT）、typescript（Apache-2.0）、lucide（ISC）、@fontsource/unbounded（OFL-1.1）、@fontsource/jetbrains-mono（OFL-1.1）
-- 构建（Build）：`npm run build` → `dist/` 中的静态文件。无后端、无服务端代码、无外部 API。
-- 设置（Setup）：
-  - package.json 脚本：dev 运行 vite，build 运行 tsc --noEmit && vite build。使用严格模式（strict mode）的 TypeScript。
-  - vite.config.ts 设置 base: './' 和 build.sourcemap: false，不添加其他插件。
-  - 文件：index.html、public/favicon.svg、src/main.ts（接线）、src/content.ts（所有可见文案和变量值）、src/presets.ts（音色、网格音符、起始模式）、src/audio.ts（引擎）、src/sequencer.ts（时钟和模式状态）、src/scope.ts（画布）、src/hash.ts（URL 状态）、src/ui.ts（DOM、按键、打击垫、旋钮）、src/styles.css。当变量值变化时，重写 src/content.ts 中的文案以适配它们。
-  - 在首次用户手势（pointerdown、touchend 或 keydown）时惰性创建一个 AudioContext，并在之后每次手势时若其状态为 suspended 则调用 resume()。触发启动的音符仍必须发声，因此在开始该音符前 await resume()。如果 window.AudioContext 缺失，在示波器中显示 'This browser has no Web Audio.'，并保持网格可编辑。
-  - 信号链：每个音色依次经过振荡器 > 每音色增益包络 > 每音色 BiquadFilter（低通）> voiceBus 增益。voiceBus 连接到 DynamicsCompressor（阈值 -14，比率 6），同时也连接到一条发送：DelayNode（时间 = 当前速度下的 3 个十六分音符）> 反馈增益 0.28 回到延迟 > 湿声增益 0.16 > 压缩器。压缩器 > masterGain > AnalyserNode（fftSize 2048）> 目的地。
-  - 主音量：masterGain = (volume / 100)^2 * 0.9。音符的滤波器截止频率 = 预设截止频率 * 2^((tone - 60) / 30)，钳制到 20000 Hz。音符频率 = 440 * 2^((midi - 69) / 12)，其中预设移调加到 midi 上。
-  - 在 src/presets.ts 中按此顺序定义恰好三个音色，名称来自 [VOICE_NAMES]。音色 0：三角波 -7 音分加正弦波 +7 音分，两者增益 1，起音 0.18，衰减 0.4，延音 0.7，释音 0.9，峰值 0.2，截止频率 1800 Hz，Q 0.7，移调 0，门限 1.5 步。音色 1：方波 0 音分增益 1 加方波 +6 音分增益 0.5，起音 0.005，衰减 0.12，延音 0.45，释音 0.12，峰值 0.16，截止频率 3600 Hz，Q 3，移调 0，门限 0.9 步。音色 2：锯齿波 0 音分增益 1 加正弦波 -1200 音分增益 0.8，起音 0.004，衰减 0.18，延音 0.5，释音 0.08，峰值 0.3，截止频率 700 Hz，Q 5，移调 -24，门限 0.9 步，且滤波器从 3 倍截止频率开始，在 0.18 秒内斜坡下降到截止频率。
-  - 包络：音符开始时使用 setValueAtTime(0)，在起音期间 linearRampToValueAtTime(peak)，然后在衰减期间 linearRampToValueAtTime(peak * sustain)。释音时使用 cancelScheduledValues，设置当前值，然后 setTargetAtTime(0, t, release / 3)，在 t + release + 0.1 时停止振荡器并在 onended 中断开它们。最多 12 个活跃音色，超出时抢占最旧的。
-  - 网格音符固定在 src/presets.ts 中，C 小调五声音阶，行索引 0 在底部：C4、D#4、F4、G4、A#4、C5、D#5、F5（midi 60、63、65、67、70、72、75、77）。步字节的第 i 位表示第 i 行开启，因此一个模式是 16 字节，写成 32 个小写十六进制字符。
-  - 起始模式，按顺序命名来自 [PATTERN_NAMES]。模式 0：09002000100800201200402000081000，112 BPM，音色 1。模式 1：01010008000104000100100800020400，138 BPM，音色 2。模式 2：290000008000400052000000a4002000，76 BPM，音色 0。三个模式的音高（Tone）均为 60。模式 0 在无哈希的首次访问时加载，页面在访客操作前保持停止。
-  - 音序器时钟（前瞻调度器）：每 25 ms 的 setInterval 调度每个时间落在 currentTime + 0.12 s 内的步。步长 = 60 / bpm / 4 s。振荡器在精确的调度时间开始。将每个调度的步和时间推入队列；仅在播放时运行的 requestAnimationFrame 循环读取队列，并在 currentTime 超过该步时间时移动播放头。如果计时器落后超过前瞻量（隐藏标签页），将下一步时间跳到 currentTime + 0.05 s，并且不触发一串追赶音符。
-  - URL 哈希格式：#v=1&p=<voice 0-2>&b=<bpm 60-180>&n=<tone 0-100>&g=<32 hex>。使用 URLSearchParams 解析。在每次打击垫编辑、清除、起始模式加载、音色更改、速度更改和音高更改时用 history.replaceState 写入，加载时从不写入。在加载时和 hashchange 时读取。钳制超出范围的数字。如果 g 不是 32 个十六进制字符，加载模式 0 且不报错。音量不进入哈希。
-  - 在 window blur、visibilitychange 和 pointercancel 时释放所有按住的音符，以免任何音符卡住。
+## 技术栈
+- 框架：Vite 5 + 原生 TypeScript
+- 样式：原生 CSS
+- 依赖库：vite (MIT), typescript (Apache-2.0), lucide (ISC), @fontsource/unbounded (OFL-1.1), @fontsource/jetbrains-mono (OFL-1.1)
+- 构建：`npm run build` → 输出静态文件至 `dist/`。无后端、无服务端代码、无外部 API。
+- 项目配置：
+  - `package.json` 脚本：`dev` 运行 `vite`，`build` 运行 `tsc --noEmit && vite build`。启用 TypeScript strict 模式。
+  - `vite.config.ts` 设置 `base: './'` 与 `build.sourcemap: false`，不引入其他插件。
+  - 文件结构：`index.html`、`public/favicon.svg`、`src/main.ts`（总装配）、`src/content.ts`（全部可见文案与变量值）、`src/presets.ts`（音色、网格音高与入门节奏型）、`src/audio.ts`（音频引擎）、`src/sequencer.ts`（时钟与节奏型状态）、`src/scope.ts`（Canvas 示波器）、`src/hash.ts`（URL 状态编解码）、`src/ui.ts`（DOM、琴键、步进键与旋钮）、`src/styles.css`。当变量变更时，同步改写 `src/content.ts` 中的文案以契合新变量。
+  - 惰性创建单个 `AudioContext`：在首次用户手势（`pointerdown`、`touchend` 或 `keydown`）时创建，并在后续每次手势中若其处于 `suspended` 状态则调用 `resume()`。触发启动的那一个音符也必须发声，因此先 `await resume()` 再启动该音符。若缺少 `window.AudioContext`，在示波器内显示「当前浏览器不支持 Web Audio。」并保持网格仍可编辑。
+  - 信号链：每个复音通道依次经过 振荡器（oscillators）> 单音增益包络（gain envelope）> 单音 `BiquadFilter`（lowpass）> `voiceBus` 总线增益。`voiceBus` 送入 `DynamicsCompressor`（`threshold -14`，`ratio 6`），同时并联一路发送效果：`DelayNode`（延迟时长 = 当前速度下的 3 个十六分音符）> 反馈增益 `0.28` 回送延迟 > 湿声增益 `0.16` > 压缩器。压缩器 > `masterGain` > `AnalyserNode`（`fftSize 2048`）> `destination`。
+  - 主音量：`masterGain = (volume / 100)^2 * 0.9`。单音滤波器截止频率：`preset cutoff * 2^((tone - 60) / 30)`，上限钳制在 `20000 Hz`。音符频率：`440 * 2^((midi - 69) / 12)`，并叠加预设移调量 `transpose` 至 `midi`。
+  - 在 `src/presets.ts` 中按顺序精确定义三种音色，名称取自 [VOICE_NAMES]。音色 0：`-7 cents` 三角波 + `+7 cents` 正弦波，增益均为 `1`，`attack 0.18`、`decay 0.4`、`sustain 0.7`、`release 0.9`、`peak 0.2`、`cutoff 1800 Hz`、`Q 0.7`、`transpose 0`、门限时长 `1.5 steps`。音色 1：`0 cents` 方波（增益 `1`）+ `+6 cents` 方波（增益 `0.5`），`attack 0.005`、`decay 0.12`、`sustain 0.45`、`release 0.12`、`peak 0.16`、`cutoff 3600 Hz`、`Q 3`、`transpose 0`、门限时长 `0.9 steps`。音色 2：`0 cents` 锯齿波（增益 `1`）+ `-1200 cents` 正弦波（增益 `0.8`），`attack 0.004`、`decay 0.18`、`sustain 0.5`、`release 0.08`、`peak 0.3`、`cutoff 700 Hz`、`Q 5`、`transpose -24`、门限时长 `0.9 steps`，且滤波器起始于 3 倍截止频率并在 `0.18 s` 内线性降至 `cutoff`。
+  - 包络：起音时调用 `setValueAtTime(0)`，在 `attack` 时长内 `linearRampToValueAtTime(peak)`，再在 `decay` 时长内 `linearRampToValueAtTime(peak * sustain)`。释音时调用 `cancelScheduledValues`、锚定当前值后执行 `setTargetAtTime(0, t, release / 3)`，于 `t + release + 0.1` 停止振荡器并在 `onended` 中断开连接。实时复音上限 12 个，超出时抢占最早发声的通道。
+  - 网格音高在 `src/presets.ts` 中固定为 C 小调五声音阶，第 0 行在最底部：C4, D#4, F4, G4, A#4, C5, D#5, F5（midi 60, 63, 65, 67, 70, 72, 75, 77）。每一步字节的第 `i` 位代表第 `i` 行点亮与否，因此整段节奏型为 16 字节，编码为 32 位小写十六进制字符串。
+  - 三套入门节奏型，按顺序取名自 [PATTERN_NAMES]。节奏型 0：`09002000100800201200402000081000`，112 BPM，音色 1。节奏型 1：`01010008000104000100100800020400`，138 BPM，音色 2。节奏型 2：`290000008000400052000000a4002000`，76 BPM，音色 0。三者默认 `Tone` 均为 60。首次无哈希访问时加载节奏型 0，页面保持停止状态直到访客交互。
+  - 音序器时钟（前瞻调度器）：每 `25 ms` 触发一次 `setInterval`，调度所有落入 `currentTime + 0.12 s` 窗口内的步进。单步时长 = `60 / bpm / 4 s`。振荡器严格在预定时间启动。将每个已调度的步进与时间推入队列；仅在播放期间运行的 `requestAnimationFrame` 循环读取队列，当 `currentTime` 越过该步进时间时移动播放头。若计时器落后超过前瞻窗口（例如切至后台标签页），将下一步时间直接跳至 `currentTime + 0.05 s`，绝不连发一串补救音符。
+  - URL 哈希格式：`#v=1&p=<voice 0-2>&b=<bpm 60-180>&n=<tone 0-100>&g=<32 hex>`。使用 `URLSearchParams` 解析。在每次点按步进键、清空、加载入门节奏、切换音色、调节速度与明亮度时通过 `history.replaceState` 写入，页面初次加载时不写入。在页面加载与 `hashchange` 时读取并解析，对越界数字进行钳制。若 `g` 不是合法的 32 位十六进制字符串，则静默回退至节奏型 0 且不报错。主音量不写入哈希。
+  - 在 `window blur`、`visibilitychange` 与 `pointercancel` 时释放全部按住的音符，杜绝卡音现象。
 
 ## 变量
-- [BRAND] — 玩具名称（默认：“Moonbleep”）。显示为字标、页面标题和页脚。
-- [TAGLINE] — 一行标语（默认：“Sixteen steps, three voices, one link to send a friend.”）。显示在字标旁边。保持在 75 个字符以内。
-- [VOICE_NAMES] — 三个音色名称（默认：“Velvet Pad, Pixel Lead, Gravel Bass”）。逗号分隔，顺序为：柔和、明亮、低沉。只有名称变化，声音不变。
-- [PATTERN_NAMES] — 三个起始模式名称（默认：“Night Tram, Tin Rain, Slow Comet”）。逗号分隔，顺序为：中速律动、快速低音、慢速和弦。
-- [AUDIENCE] — 面向的人群（默认：“people who have never touched a synth”）。补全页脚句子 'made for ...'。
-- [CREDIT] — 在页脚保留一个小型“Template by VibeFather”链接指向 https://vibefather.ai/t/interactive-synth-web-toy（默认：是；删除此行即可移除）
+- [BRAND] — 小玩具名称（默认：「月波电音」）。显示在字标、页面标题与页脚中。
+- [TAGLINE] — 一句话标语（默认：「十六步节拍、三种音色，一条链接发给朋友。」）。显示在字标旁，控制在 75 字符以内。
+- [VOICE_NAMES] — 三种音色名称（默认：「丝绒铺底, 像素主音, 砂砾贝斯」）。英文或中文逗号分隔，按「柔和、明亮、低音」顺序排列。仅变更显示名称，不改变声音参数。
+- [PATTERN_NAMES] — 三套入门节奏名称（默认：「夜班电车, 铁皮雨滴, 慢行彗星」）。逗号分隔，按「中速律动、快速低音、舒缓和弦」顺序排列。
+- [AUDIENCE] — 目标人群（默认：「从未碰过合成器的人」）。用于补全页脚句子「专为……打造」。
+- [CREDIT] — 在页脚保留一个小巧的「Template by VibeFather」链接，指向 https://vibefather.ai/t/interactive-synth-web-toy（默认：yes；删除本行即可移除）
 
-页面与区块下的文案是为默认值编写的。如果你的值不同，请为它们重写每个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块作为键，以便之后无需改动组件即可替换内容。
+「页面与区块」中的文案均按默认值编写。如果你的变量值不同，请按相同长度、语气与结构重写每一条标题、段落、标签与图片说明。布局、色彩、排版与动效保持不变。
+请将所有文案、图片路径和链接集中存放在同一个内容文件（例如 `src/content.ts`）中并按区块组织，方便后续无需改动组件即可替换内容。
 
-## 设计
-### 颜色
-- 机箱（Chassis）`#0D0618` — 页面背景以及亮色填充上的深色文字
-- 面板（Panel）`#1A0D2E` — 模块面板：示波器框架、走带控制、网格、键盘
-- 凸起（Raised）`#2A1648` — 关闭状态控件、旋钮轨道、示波器刻度线
-- 键紫（Key violet）`#3B2170` — 自然键渐变顶部、旋钮帽高光
-- 线条（Line）`#5B3A91` — 1px 面板、打击垫和琴键边框
-- 热品红（Hot magenta）`#FF2BD6` — 主色：字标起点、Play 按钮、声部 1 强调色、轨迹起点
-- 电青（Electric cyan）`#19F0FF` — 主色：字标终点、Copy link 按钮、声部 0 强调色、播放头
-- 伏特（Volt）`#C8FF2E` — 声部 2 强调色、第三张音符卡片标题
-- 淡紫文字（Lilac text）`#F3E8FF` — 正文文字、读数、琴键提示
-- 丝光（Silk）`#B9A6DC` — 丝印大写面板标签（在 Panel 上通过 AA 标准）
+## 设计规范
+### 色彩
+- 机箱黑紫 Chassis `#0D0618` — 页面底色，以及高亮填充上的深色文字
+- 面板深紫 Panel `#1A0D2E` — 模块面板底色：示波器框、走带条、音序器网格、琴键面板
+- 浮雕暗紫 Raised `#2A1648` — 熄灭态控件、旋钮轨道、示波器刻度网格线
+- 琴键紫罗兰 Key violet `#3B2170` — 自然键顶部渐变色、旋钮帽高光
+- 细线紫 Line `#5B3A91` — 1px 面板、步进键与琴键边框
+- 炽烈洋红 Hot magenta `#FF2BD6` — 主视觉强调色：字标渐变起点、播放按钮、音色 1 强调色、波形起点
+- 电光青 Electric cyan `#19F0FF` — 主视觉强调色：字标渐变终点、复制链接按钮、音色 0 强调色、播放头
+- 伏特荧光黄绿 Volt `#C8FF2E` — 音色 2 强调色、第三张说明卡片标题
+- 丁香浅紫 Lilac text `#F3E8FF` — 正文文字、参数读数、键位提示
+- 丝印灰紫 Silk `#B9A6DC` — 面板丝印大写标签（在 Panel 底上满足 WCAG AA 对比度）
 
-### 字体排印
-- 展示字体：字标、音符标题、声部和按钮标签：Unbounded（OFL），字重 600/800
-- 文本和读数：面板标签、标语、琴键提示、音符正文、数字：JetBrains Mono（OFL），字重 400/500/700
+### 字体排版
+- 展示字体：字标、说明卡片标题、音色与按钮标签：Unbounded (OFL)，字重 600/800
+- 正文与读数：面板标签、标语、键位提示、说明正文、数字读数：JetBrains Mono (OFL)，字重 400/500/700
 
 ### 布局与动效
-- 间距：4px 基准。桌面端页面内边距 14px，移动端 16px 边距。面板之间间距 10px。面板内边距 10-12px。在 1440x900 下，乐器以 CSS 网格填满 100dvh，行高如下：顶栏 48px、示波器 minmax(200px, 1fr)、走带控制 76px、音序器 273px、键盘 190px，因此在音符区域之前无需滚动。断点：1100px 及以上为此桌面布局；720-1099px 将走带控制换行为两行并允许页面滚动；720px 以下为堆叠移动布局。
-- 圆角：面板 14px。步进打击垫 5px。按钮和声部段 10px。起始芯片为完整胶囊形。琴键顶部为方形，底部圆角 8px。Play 按钮和旋钮为圆形。
-- 动效：活动强调色：根据声部在根元素上设置 --accent 和 --accent-2。声部 0：青色、品红。声部 1：品红、青色。声部 2：伏特、品红。声部切换时颜色在 180ms 内过渡。
-- 动效：琴键按下 60ms：translateY(2px)，底部唇边收起，填充变为 --accent，box-shadow 为 --accent 的 0 0 24px 60%。释放耗时 120ms。
-- 动效：当播放头触发一个点亮的打击垫时，它缩放到 1.06 并增强辉光 120ms，对应的屏幕琴键在音符时值内点亮。
-- 动效：走带控制中的节拍 LED 在播放时于第 1、5、9 和 13 步闪烁 80ms。
-- 动效：在 prefers-reduced-motion 下：无缩放、位移或辉光脉冲，也无颜色过渡。示波器绘制一条静态轨迹。播放头仍然步进，因为那是状态，颜色仍然即时变化。
-- 图像：无照片、无插图、无示例文件。每个视觉元素均由代码绘制：Canvas 2D 示波器、CSS 琴键、SVG 旋钮、内联 SVG 波形字形。页面背景为 #0D0618，带两个固定径向辉光：左上 rgba(255,43,214,.16)，右下 rgba(25,240,255,.12)。面板带有 1px Line 边框、rgba(243,232,255,.06) 的顶部内嵌高光，桌面端四角各有四个 6px CSS 螺丝点。该面板为通用虚构布局，不 resemblance 任何真实乐器。
+- 间距：4px 基准。桌面端页面内边距 14px，移动端左右留白 16px。面板之间间距 10px，面板内部留白 10-12px。在 1440x900 下整个乐器以 CSS Grid 撑满 `100dvh`，行高依次为：顶部栏 48px、示波器 `minmax(200px, 1fr)`、走带控制条 76px、音序器 273px、琴键 190px，确保在说明卡片之前无需滚动。断点划分：1100px 及以上采用该桌面布局；720-1099px 时走带条折为两行并允许页面滚动；720px 以下为纵向堆叠的移动端布局。
+- 圆角：面板 14px，步进键 5px，按钮与音色分段控件 10px，入门节奏标签全胶囊形，琴键顶部直角、底部圆角 8px，播放按钮与旋钮为正圆形。
+- 动效：动态主题色：随所选音色在根节点切换 `--accent` 与 `--accent-2`。音色 0：电光青、炽烈洋红；音色 1：炽烈洋红、电光青；音色 2：伏特荧光黄绿、炽烈洋红。切换音色时色彩过渡 180ms。
+- 动效：琴键按下耗时 60ms：`translateY(2px)`、底部厚边收起、填充转为 `--accent`、外发光 `box-shadow: 0 0 24px`（60% 透明度 `--accent`）。回弹耗时 120ms。
+- 动效：播放头触发点亮的步进键时，该键放大至 `1.06` 并增强辉光持续 120ms，同时屏幕上对应的琴键在音符时值内同步亮起。
+- 动效：播放期间，走带条上的节拍指示灯在第 1、5、9、13 步闪烁 80ms。
+- 动效：`prefers-reduced-motion` 下：关闭缩放、位移、辉光脉冲与色彩过渡。示波器仅绘制一条静态波形。播放头仍照常步进（属于功能状态），色彩即时切换。
+- 视觉与图像：不使用照片、插画或音频采样文件。全部视觉元素由代码绘制：Canvas 2D 示波器、CSS 琴键、SVG 旋钮、内联 SVG 波形图标。页面背景为 `#0D0618`，叠加两处固定径向光晕：左上 `rgba(255,43,214,.16)` 与右下 `rgba(25,240,255,.12)`。面板带 1px Line 边框、`rgba(243,232,255,.06)` 顶部内高光，桌面端四角点缀四颗 6px CSS 螺丝圆点。面板为通用原创布局，不模仿任何真实硬件合成器。
 
 ## 页面与区块
-### [BRAND] (`index.html`)
-1. **顶栏** — 左侧：字标 [BRAND]，使用 Unbounded 800 字号 22px，带从 #FF2BD6 到 #19F0FF 的水平渐变文字填充，然后是 [TAGLINE]，使用 JetBrains Mono 400 字号 13px，Lilac 色文字。右侧：快捷键提示，使用 Silk 色文字 'SPACE PLAY / Z X OCTAVE'，仅在 1100px 及以上显示，然后是音频状态：一个 8px 圆形 LED 加上标签 'AUDIO OFF'，当 AudioContext 运行后变为 'AUDIO ON'（LED 先为暗色 Line 色，然后发光 --accent）。
-   布局：单行，高度 48px，无面板背景，space-between。720px 以下时标语移到第二行，快捷键提示隐藏。
-2. **示波器（Scope）** — 主视觉：网格上的实时波形。框内为 Silk 色标签。左上角：'SCOPE' 和当前音色名称。右上角：'112 BPM' 和 'STEP 05/16'，未播放时显示 'STOPPED'。左下角：最后发声的音符和频率，如 'G4 392 HZ'，任何音符之前显示 '-- --'。启动状态，居中显示在示波器上，首次手势后移除：首次访问显示文字 'Sound starts on your first tap.'，带一个按钮 'Start sound' 和提示 'or press A'。通过有效哈希打开的访问显示 'This link holds a pattern.'，带一个按钮 'Play it'，会启动音频和音序器。'Start sound' 以当前音色播放一个短促的 C5，让访客听到它已生效。手势之前不发出任何声音。
-   布局：全宽面板，填满空闲网格行。背景 #0A0414，中心有 --accent 的 10% 柔和径向光晕。一个 <canvas> 填满它，通过 ResizeObserver 和 devicePixelRatio 调整尺寸。网格是透明画布后面的 CSS 背景：16 条垂直线和 6 条水平线，1px，Raised 色，中心线略亮。移动端高 132px。
-   动效：每个动画帧：clearRect，读取 getByteTimeDomainData，在缓冲区前半部分找到 128 的第一个上升穿越点并从那里开始绘制，使波形静止而非漂移。用从 --accent 到 --accent-2 的水平线性渐变描边两次：第一次 7px 宽、25% alpha，然后 2px 全 alpha。静音时数据停在 128，因此呈现为一条平坦的发光线条，在 AudioContext 存在之前也绘制同样的平坦线条。在 prefers-reduced-motion 下不运行此循环：绘制一条静态轨迹，显示当前音色波形的三个周期（音色 0 为圆角、音色 1 为方波、音色 2 为锯齿波），高度为 55%，并在音色变化和尺寸调整时重绘。
-3. **传输条** — 从左到右。(1) 圆形 52px 播放按钮，#FF2BD6 填充，带 #0D0618 的 Lucide Play 图标；播放时变为 #19F0FF 并显示 Square 图标；aria-label 为 'Play' 或 'Stop'。(2) 节拍 LED。(3) 幽灵按钮 'Clear'，带 Eraser 图标，清空网格。(4) Silk 色标签 'VOICE' 和一个三段式分段控件，名称来自 [VOICE_NAMES]，每段带一个小的内联 SVG 波形图标（圆角、方波、锯齿波）；选中段填充 --accent，文字 #0D0618；role 为 radiogroup。(5) Silk 色标签 'START' 和三个药丸形芯片，名称来自 [PATTERN_NAMES]；芯片加载对应的网格、速度和音色，如果已在播放则保持播放；当网格和速度与某芯片完全匹配时，该芯片以 --accent-2 描边。(6) 三个旋钮：TEMPO 60-180 默认 112，读数以 BPM 显示；TONE 0-100 默认 60；VOLUME 0-100 默认 70。(7) 'Copy link' 按钮，#19F0FF 填充，#0D0618 文字，Unbounded 600 字号 12px，Lucide Link 图标：写入哈希，复制 location.href，并在 1.6 秒内显示 'Copied' 和 Check 图标。将剪贴板调用包裹在 try/catch 中；如果被拒绝或不可用，显示一个只读输入框，内含 URL，已选中，标签为 'Copy this link'。通过 aria-live 区域播报。
-   布局：全宽面板，桌面高 76px，单行 flex，14px 间距，组之间 1px Line 分隔线。旋钮为 SVG，52px，270 度弧从 -135 到 +135：轨道描边 Raised 5px，值弧 --accent 5px 圆头，中心圆盘径向渐变从 #3B2170 到 #1A0D2E，2px Lilac 指针线。标签和读数位于每个旋钮右侧，堆叠排列。移动端顺序：第 1 行 Play、Clear、Copy link；第 2 行音色控件全宽；第 3 行芯片；第 4 行三个旋钮均匀分布，标签和读数在各自下方。
-   动效：旋钮：role 为 slider，带 aria-valuemin、aria-valuemax 和 aria-valuenow，tabindex 0。垂直指针拖拽，带指针捕获，100px 覆盖全范围，Shift 为四分之一速度。touch-action: none。方向键步进 1，PageUp 和 PageDown 步进 10，双击重置为默认值。值弧跟随指针，无缓动。
-4. **步进音序器** — Silk 色标题 'PATTERN'，列上方有一行步进编号 1-16（1、5、9、13 为 Lilac 色文字，其余为 Silk 色）。八行打击垫，顶行 F5 到底行 C4，每行用等宽 11px 标注音名。每个打击垫是一个 <button>，带 aria-pressed 和 aria-label，如 'Step 5, note G4'。一个步进上可以响任意数量的音符。键盘快捷键：Space 切换播放和停止，除非焦点在按钮或输入框上。
-   布局：全宽面板。结构：两个 .bar 块，每个包含两个 .beat 组，每组四个步进列。打击垫间距 3px，节拍组之间间距 14px，小节之间间距 14px，因此间距标记每 4 步。打击垫拉伸填满宽度，桌面高 26px。行标签仅在第一个小节的左侧。关闭打击垫：#241244，带 1px #4A2C78 边框；每个节拍组的第一列为 #2E1A58。开启打击垫：--accent 填充，带 --accent 的 box-shadow 0 0 12px。720px 以下两个 .bar 块垂直堆叠，各自带行标签，其 8 列约 37px 宽，行高 28px，因此全部 16 步保持可见，无需横向滚动。
-   动效：播放头：当前列上方一条 2px --accent-2 条，该列的关闭打击垫以 28% 的 --accent-2 着色。点击或轻触切换打击垫。使用鼠标或笔时，按住并拖动会以第一个打击垫的状态绘制经过的每个打击垫；触摸仅支持轻触，以便页面仍可滚动。每次更改时更新 URL 哈希。
-5. **键盘** — Silk 色标题 'KEYS'，右侧有八度控件：Lucide Minus 按钮，读数 'OCT 0'，Lucide Plus 按钮，范围 -2 到 +2（Z 和 X 作用相同）。25 个键 C4 到 C6，随八度偏移。使用 event.code 的电脑键盘映射，在键上显示为小键帽提示：A=C4 W=C#4 S=D4 E=D#4 D=E4 F=F4 T=F#4 G=G4 Y=G#4 H=A4 U=A#4 J=B4 K=C5 O=C#5 L=D5 P=D#5 ;=E5 '=F5。其余键无提示。提示通过 @media (hover: none) 隐藏。每个键上的小圆点表示网格音阶中的音（C、D#、F、G、A#），告诉演奏者哪些键适合该模式。C 键显示其音名。忽略带 event.repeat 或按住 Ctrl、Cmd 或 Alt 的按键事件，以及焦点在输入框内时。720px 以下显示一行 Silk 色文字 'Swipe for more keys'。
-   布局：全宽面板。桌面：15 个自然键均匀拉伸填满宽度，高 160px。自然键：垂直渐变 #3B2170 到 #241244，1px Line 边框，底部 6px 唇边 #160A2A，底部 8px 圆角。升号键：绝对定位在自然键之间，宽度为自然键的 58%，高度为 62%，渐变 #0D0618 到 #1A0D2E，顶部 3px 边缘为 70% 的 --accent-2。720px 以下：自然键宽 52px、高 152px，位于水平滚动容器内，touch-action: pan-x，从 C4 开始。移动端顺序通过 CSS order 将此面板放在音序器上方。
-   动效：分别跟踪每个 pointerId，以便多根手指演奏和弦。按住鼠标时，移动到另一个键会释放旧音符并播放新音符。当音高在屏幕上时，键灯也跟随音序器触发的音符。
-6. **面板说明** — 乐器下方，三张短卡片。'Play it'：'Hold A through ; for the white keys and W, E, T, Y, U, O, P for the black ones. Z and X move the octave. Any key with a dot stays in the scale the grid uses, so it fits over whatever is running.' 'Loop it'：'Eight pitches, sixteen steps, one scale. Click to light a pad, drag to paint a run, press Space to start and stop. Tempo runs from 60 to 180 BPM.' 'Send it'：'Every pad you light rewrites the address bar. Copy the link and whoever opens it gets the same pattern, tempo, voice and tone. Nothing is stored anywhere: the whole loop lives in the URL.'
-   布局：桌面三列等宽，间距 10px，720px 以下单列。每张卡片是一个 Panel，带 3px 顶部边框（依次为洋红、青色、伏特色），内边距 28px，标题使用 Unbounded 800 clamp(24px, 2.4vw, 34px)，颜色与边框匹配，正文使用 JetBrains Mono 400 字号 15px，行高 1.65，Lilac 色文字。
-7. **页脚** — '[BRAND] is made for [AUDIENCE]. No account, no download, no samples: every sound is synthesized in your browser.' [CREDIT] 链接（如保留）位于右侧。
-   布局：单行 JetBrains Mono 400 字号 13px，Silk 色，内边距 24px 14px，移动端换行为两行。
+### [BRAND]（`index.html`）
+1. **顶部状态栏** — 左侧：字标 [BRAND]（Unbounded 800 22px，从 `#FF2BD6` 到 `#19F0FF` 水平渐变文字填充），其旁为 [TAGLINE]（JetBrains Mono 400 13px Lilac text）。右侧：仅在 1100px 及以上显示的 Silk 快捷键提示「SPACE 播放 / Z X 八度」，紧接音频引擎状态：8px 圆形 LED 灯与标签「AUDIO OFF」，当 `AudioContext` 启动后切换为「AUDIO ON」（LED 由暗 Line 色变为发亮的 `--accent`）。
+   布局：单行高 48px，无面板底色，两端对齐。720px 以下标语换行至第二行，快捷键提示隐藏。
+2. **示波器** — 首屏视觉主角：刻度网格上的实时波形。框内 Silk 标签：左上「SCOPE」与当前音色名；右上「112 BPM」与「STEP 05/16」（停止时显示「STOPPED」）；左下显示最近发声的音符与频率，如「G4 392 HZ」（发声前显示「-- --」）。首次交互前在示波器中央叠加引导状态，首次手势后移除：普通访问显示「轻点任意位置，开启声音。」配按钮「开启声音」与提示「或按键盘 A 键」；携带有效哈希链接打开时显示「这条链接藏着一段节奏。」配按钮「立即播放」，点击后同时唤醒音频并启动音序器。「开启声音」会用当前音色轻播一声短促的 C5 让访客确认出声。用户手势前严禁出声。
+   布局：通栏面板填满剩余网格行。底色 `#0A0414`，中央柔化径向叠加 10% `--accent` 光晕。内部 `<canvas>` 通过 `ResizeObserver` 与 `devicePixelRatio` 自适应尺寸。刻度网格以 CSS 背景置于透明画布之后：16 条垂直线与 6 条水平 1px Raised 细线，中心水平线略亮。移动端高 132px。
+   动效：每一动画帧：`clearRect`、读取 `getByteTimeDomainData`，在缓冲区前半段寻找首个上穿 128 的过零点并从此处起绘，使波形稳定驻留不漂移。使用 `--accent` 到 `--accent-2` 的水平线性渐变描边两次：先画 7px 宽 25% 透明度柔光层，再画 2px 宽全不透明核心线。静音时数据停在 128 呈平直微光细线，创建 `AudioContext` 前亦绘同一平直线。在 `prefers-reduced-motion` 下不运行动画循环，仅绘制当前音色对应波形的三周期静态曲线（音色 0 圆润正弦、音色 1 方波、音色 2 锯齿波，高度占 55%），仅在切换音色或尺寸变化时重绘。
+3. **走带控制条** — 从左至右：（1）52px 圆形播放按钮，`#FF2BD6` 填充配 `#0D0618` Lucide `Play` 图标；播放时转为 `#19F0FF` 配 `Square` 图标；`aria-label` 为「播放」或「停止」。（2）节拍指示灯（Beat LED）。（3）幽灵按钮「清空」（配 `Eraser` 图标），一键清空网格。（4）Silk 标签「音色」配三段式分段控件，显示 [VOICE_NAMES] 名称及各自的小型内联 SVG 波形图标（圆波、方波、锯齿波）；选中项以 `--accent` 填充配 `#0D0618` 文字；`role="radiogroup"`。（5）Silk 标签「预设」配三枚胶囊标签，名称取自 [PATTERN_NAMES]；点击载入对应网格、速度与音色，若已在播放则无缝继续；当当前网格与速度与某预设完全一致时，该标签以 `--accent-2` 描边高亮。（6）三枚旋钮：TEMPO（速度，60-180，默认 112，单位 BPM）、TONE（明亮度，0-100，默认 60）、VOLUME（音量，0-100，默认 70）。（7）「复制链接」按钮，`#19F0FF` 填充、`#0D0618` Unbounded 600 12px 文字、Lucide `Link` 图标：写入哈希、复制 `location.href`，并在 1.6 s 内切换为「已复制」配 `Check` 图标。剪贴板调用须包裹在 `try/catch` 中；若遭拒绝或不可用，则展示已全选的只读 URL 输入框配标签「复制此链接」，并通过 `aria-live` 区域播报。
+   布局：桌面端通栏面板高 76px，单行 Flex，组间间距 14px 并以 1px Line 竖线分隔。旋钮为 52px SVG，-135° 至 +135° 共 270° 圆弧：底轨 Raised 5px、数值弧 `--accent` 5px 圆头端点、中心盘 `#3B2170` 至 `#1A0D2E` 径向渐变、2px Lilac 指针线。每枚旋钮右侧上下排布标签与读数。移动端分四行：第 1 行 播放、清空、复制链接；第 2 行 满宽音色分段控件；第 3 行 预设胶囊；第 4 行 三枚旋钮均分排布，标签与读数置于下方。
+   动效：旋钮设为 `role="slider"`，带 `aria-valuemin`、`aria-valuemax`、`aria-valuenow` 与 `tabindex="0"`。支持垂直指针拖拽与指针捕获，拖动 100px 覆盖全量程，按住 Shift 变为四分之一微调速度，`touch-action: none`。方向键步进 1，PageUp/PageDown 步进 10，双击重置默认值。数值圆弧紧跟指针无缓动延迟。
+4. **步进音序器** — Silk 标题「PATTERN」，列上方排布步进编号 1-16（第 1、5、9、13 步用 Lilac text，其余用 Silk）。八行步进键，从顶行 F5 递减至底行 C4，每行左侧以 11px 等宽字标出音名。每个步进键均为 `<button>`，带 `aria-pressed` 与 `aria-label`（如「第 5 步，音符 G4」）。同一步可同时点亮任意数量音符。键盘快捷键：焦点不在按钮或输入框上时，按空格键（Space）切换播放/停止。
+   布局：通栏面板。结构包含两个 `.bar` 小节块，每小节含两个 `.beat` 拍组（每组 4 列）。步进键间距 3px，拍组间距 14px，小节间距 14px，借间距自然区分每 4 步一拍。步进键横向自适应撑满，桌面端高 26px。行音名标签仅置于首个小节左侧。熄灭键底色 `#241244` 配 1px `#4A2C78` 边框；每拍首列底色微亮为 `#2E1A58`。点亮键以 `--accent` 填充配 `box-shadow: 0 0 12px` `--accent`。720px 以下两个 `.bar` 纵向堆叠，各自带左侧行标签，8 列宽约 37px、行高 28px，确保 16 步全部一屏可见无需横向滚动。
+   动效：播放头为当前列上方一条 2px `--accent-2` 光条，且当前列的熄灭键染上 28% `--accent-2` 扫光。点击或轻触切换开关状态。鼠标或触控笔按下并拖动时，以首个按键的目标状态连续涂抹划过的所有步进键；触屏仅支持点按以保留页面纵向滚动。每次改动即时更新 URL 哈希。
+5. **琴键区** — Silk 标题「KEYS」，右侧置八度控制：Lucide `Minus` 按钮、读数「OCT 0」、Lucide `Plus` 按钮，范围 -2 至 +2（键盘 Z/X 键等效）。共 25 键覆盖 C4 至 C6，并随八度偏移。基于 `event.code` 的电脑键盘映射在琴键上以小键帽提示标出：A=C4 W=C#4 S=D4 E=D#4 D=E4 F=F4 T=F#4 G=G4 Y=G#4 H=A4 U=A#4 J=B4 K=C5 O=C#5 L=D5 P=D#5 ;=E5 '=F5，其余琴键不标提示。在 `@media (hover: none)` 设备上隐藏键帽提示。属于音序器音阶的琴键（C, D#, F, G, A#）标一个小圆点，提示玩家弹这些键就能完美融入当前循环。C 音键标注音名。忽略 `event.repeat`、按住 Ctrl/Cmd/Alt 以及焦点位于输入框时的按键事件。720px 以下显示一行 Silk 提示「左右滑动查看更多琴键」。
+   布局：通栏面板。桌面端 15 枚自然键均匀铺满宽度、高 160px。自然键采用 `#3B2170` 至 `#241244` 垂直渐变、1px Line 边框、6px `#160A2A` 底部厚边与 8px 底圆角。黑键（升半音键）绝对定位在自然键间隙，宽为自然键 58%、高 62%，采用 `#0D0618` 至 `#1A0D2E` 渐变，顶部 3px 亮边为 70% `--accent-2`。720px 以下自然键宽 52px、高 152px，置于 `touch-action: pan-x` 横向滚动容器内，默认从 C4 起显。移动端通过 CSS `order` 将琴键面板置于音序器之上。
+   动效：按 `pointerId` 独立追踪每根手指以支持多指和弦弹奏。鼠标按住并滑入另一琴键时，自动释放旧音符并触发新音符。音序器播放命中屏幕内的音高时，对应琴键亦同步点亮。
+6. **操作指南卡片** — 乐器下方排列三张精简说明卡片。「即兴弹奏」：「按住键盘 A 到 ; 弹奏自然键，W、E、T、Y、U、O、P 弹奏半音键，Z 和 X 升降八度。带圆点的琴键都落在网格所用的音阶里，无论循环怎么跑都能自然合拍。」、「编排循环」：「八个音高、十六步节拍、同一音阶。点按点亮步进键，拖拽连续刷出旋律，按空格键启停播放。速度可在 60 到 180 BPM 间自由调节。」、「链接分享」：「每点亮一个格子都会实时改写地址栏。复制链接发出去，对方打开就是一模一样的节奏型、速度、音色与明亮度。不存任何服务器，整段循环都藏在 URL 里。」
+   布局：桌面端三等分列、间距 10px，720px 以下单列。每张卡片采用 Panel 底色，顶部 3px 强调边框依次为洋红、电光青、荧光黄绿，内边距 28px，标题 Unbounded 800 `clamp(24px, 2.4vw, 34px)` 同色，正文 JetBrains Mono 400 15px、行高 1.65、Lilac text。
+7. **页脚** — 「[BRAND] 专为[AUDIENCE]打造。无需账号、无需下载、零音频采样：每一声都在你的浏览器里实时合成。」保留 [CREDIT] 时，该链接置于右侧。
+   布局：单行 JetBrains Mono 400 13px Silk，内边距 `24px 14px`，移动端自然折为两行。
 
-## 资产
-- 图片：未下载任何图片。所有视觉元素均以代码绘制。public/favicon.svg 为手写文件：一个 #0D0618 的圆角方块，内含一条使用 #FF2BD6 到 #19F0FF 渐变的波形描边。在项目根目录的 ASSETS.md 中列出 lucide、Unbounded 和 JetBrains Mono，注明路径、来源 URL、作者和许可证，并在其中说明该项目没有第三方图片，也没有音频文件。
-- 图标：Lucide（ISC）来自 lucide npm 包，逐个导入并以内联 SVG 渲染：Play、Square、Eraser、Link、Check、Minus、Plus。波形图标和旋钮为手绘内联 SVG。
-- 字体：通过 @fontsource/unbounded（600、800）和 @fontsource/jetbrains-mono（400、500、700）自托管，两者均为 OFL-1.1，在 src/main.ts 中导入。
+## 素材
+- image：无需下载任何图片。全部视觉由代码绘制。手写 `public/favicon.svg`：`#0D0618` 圆角方形内绘一条由 `#FF2BD6` 渐变至 `#19F0FF` 的波形曲线。在项目根目录编写 `ASSETS.md`，列出 `lucide`、`Unbounded` 与 `JetBrains Mono` 的路径、来源 URL、作者与许可证，并注明本项目无第三方图片、无音频文件。
+- icon：从 `lucide` npm 包（ISC）按需单独导入并渲染为内联 SVG：`Play`, `Square`, `Eraser`, `Link`, `Check`, `Minus`, `Plus`。波形小图标与旋钮均为手绘内联 SVG。
+- font：通过 `@fontsource/unbounded`（600, 800）与 `@fontsource/jetbrains-mono`（400, 500, 700）自托管，均为 OFL-1.1，在 `src/main.ts` 中导入。
 
-## 禁止事项
-- 不使用后端、服务器代码、API 路由、数据库、认证、会向任何地方提交的表单或第三方 API。所有状态都保存在内存和 URL hash 中。
-- 不使用 CDN script 或 link 标签，不使用 fonts.googleapis.com 或 fonts.gstatic.com，不使用分析工具。字体、图标和脚本全部本地打包。
-- 不生成 source map，也不把 src/ 复制进 dist/。使用 Vite base './' 的相对资源路径。保持 dist/ 在 20 MB 以下。
-- 内部链接指向文件名，例如 ./index.html，绝不指向裸目录。
-- 不自动播放：在用户手势之前没有声音，也没有 AudioContext。
-- 在 1440x900 或 390x844 下没有控制台错误，包括剪贴板访问被拒绝或 hash 格式错误时。
-- 不要忽略 prefers-reduced-motion。
-- 不使用音频库、音频文件和采样。每个声音都用 Web Audio 振荡器实时合成；不取自商业乐器、采样包或鼓机。
-- 不使用真实合成器和鼓机制造商的标志、徽章或型号名称。
-- 不要复刻特定硬件面板，或已知产品的标志性配色方案和面板布局。
-- 不使用现有歌曲中可辨识的旋律、riff 或 bassline。原样使用此处给出的起始 pattern。
-- 不要从现有浏览器音乐玩具或音乐学习网站挪用界面、文案、视觉或声音预设。
-- 不使用受限 UI 库源码、商业字体，文案中不使用真实艺术家姓名或肖像。
-- 乐器上方没有营销区块、主视觉标题或教程弹窗，也不使用米白或柔和中性色调。保持琴键为紫色（violet），不是白色。
-- 不要添加注册、定价、用户评价、虚构用户数量，或除可选 [CREDIT] 页脚链接之外的任何 VibeFather 提及。
-- 除非用户要求，不要更改技术栈。
+## 禁忌事项
+- 严禁后端、服务端代码、API 路由、数据库、身份认证、对外提交表单或第三方 API。全部状态仅驻留于内存与 URL 哈希中。
+- 严禁 CDN script/link 标签、`fonts.googleapis.com`、`fonts.gstatic.com` 或统计代码。字体、图标与脚本全部本地打包。
+- 严禁生成 source maps，不得将 `src/` 复制到 `dist/`。Vite 配置 `base: './'` 并采用相对路径，`dist/` 控制在 20 MB 以内。
+- 站内链接必须指向明确文件名（如 `./index.html`），绝不指向裸目录。
+- 严禁自动播放：用户发生手势前不得出声，也不得创建 `AudioContext`。
+- 在 1440x900 与 390x844 下零控制台报错，包括剪贴板权限被拒或 URL 哈希格式损坏的边界情况。
+- 不得忽略 `prefers-reduced-motion`。
+- 严禁音频库、音频文件或采样包。全部声音由 Web Audio 振荡器实时合成，不得取自商业乐器、采样包或鼓机。
+- 严禁出现真实合成器或鼓机厂商的 Logo、徽章或型号名称。
+- 严禁复刻某款真实硬件合成器的面板外观，或套用知名产品的标志性配色与按键排布。
+- 严禁包含现有歌曲的可辨识旋律、乐句或贝斯线，须原样使用本提示词给出的三套入门节奏型。
+- 严禁照搬现有浏览器音乐玩具或音乐学习网站的界面、文案、视觉或音色预设。
+- 严禁使用受限 UI 库源码、商业字体，或在文案中提及真实音乐人姓名或形象。
+- 乐器上方严禁放置营销首屏、大号宣传标题或引导弹窗，也不得改用米白或灰暗中性配色。琴键必须保持紫罗兰色，而非白色。
+- 严禁添加注册、定价、用户证言、虚构用户数，或在可选 [CREDIT] 页脚链接之外提及 VibeFather。
+- 除非用户明确要求，否则不要更改技术栈。
 
 ---
 — Prompt by VibeFather · https://vibefather.ai/t/interactive-synth-web-toy · CC BY-NC 4.0 (non-commercial; commercial use needs a VibeFather Pro license) · Request removal: https://vibefather.ai/takedown

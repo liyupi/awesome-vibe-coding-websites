@@ -1,38 +1,39 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
 # 品牌焕新揭晓演示
 
-完全按照以下描述构建此网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
+请严格按照以下说明构建此网站。将其中的 [VARIABLES] 替换为你自己的内容，其余部分保持不变。
 
 ## 简介
-为 [BRAND] 打造的 Bold Swiss-Bauhaus 12 页 16:9 品牌形象焕新揭晓演示文稿。[BRAND] 是一个虚构的全球企业资金管理平台，正从其杂乱无章的旧有形象，重塑为由 [STUDIO_NAME] 打造的严谨建筑式系统。以画廊白（#FAFAFA）、工作室黑曜石（#111214）、电光群青（#1D4ED8）和信号朱红（#E0462B）为基调，搭配 Space Grotesk + Instrument Serif + JetBrains Mono 字体排印。贯穿 12 页有力的 16:9 幻灯片：(01) 品牌焕新揭晓标题卡，带粗犷几何网格构造标记；(02) 为何现在焕新——诊断旧有形象的碎片化（3 个清晰审计信号）；(03) 战略定位转变（“From Back-Office Utility → Architectural Capital Clarity”）；(04) 符号与字标构造网格（实时几何 SVG 比例线、留白比例、视觉平衡）；(05) 标志性交互幻灯片 #1——可拖拽的前后形象分割帘幕（拖动手柄 0%–100%，平滑揭示左侧旧有杂乱渐变仪表盘/卡片 vs 右侧清晰的新瑞士建筑式卡片/产品 UI，外加快速 0% / 50% / 100% 吸附胶囊按钮）；(06) 色彩系统与严格表面比例（60% 画廊白 / 28% 黑曜石 / 9% 群青 / 3% 朱红，带 WCAG 对比度徽章）；(07) 字体层级与模块化比例样本；(08) 标志性交互幻灯片 #2——实时品牌令牌与表面沙盒（切换表面模式 画廊白 / 工作室黑曜石 / 电光群青 和强调色模式，实时重塑三个代码绘制的品牌触点并排展示：金属企业卡、移动资金管理页头、交通户外广告海报）；(09) 数字产品与营销表面一致性；(10) 动效语法与触觉刻度（实时可点击缓动曲线对比）；(11) 分阶段推出清单（内部套件 → 产品 UI → 公开发布，零日历年）；(12) 品牌资产门户与桌面联系（[BRAND_EMAIL]），带打印为 PDF 按钮。完整的演示者人体工学：方向键/空格/Home/End 键、滑动、底部进度条、G 概览网格、N 演讲者备注 + 实时计时器、F 全屏，以及 @media print 16:9 横向 PDF 导出。
+一套极具张力的瑞士包豪斯风 12 页 16:9 品牌视觉焕新揭晓演示文稿，专为虚构的全球企业财资管理平台 [BRAND] 打造，讲述其如何从繁杂陈旧的旧版视觉全面升级为由 [STUDIO_NAME] 操刀的严谨建筑感识别系统。整体色彩锚定在画廊白（#FAFAFA）、工作室黑曜石（#111214）、电光群青（#1D4ED8）与信号朱红（#E0462B）之上，配以 Space Grotesk + Instrument Serif + JetBrains Mono 字体组合。12 页利落的 16:9 幻灯片层层递进：(01) 品牌焕新揭晓封面，配醒目的几何网格制图标志；(02) 为何此刻焕新——诊断旧版视觉碎片化问题（3 项锐利审计信号）；(03) 战略定位跃迁（「从后台账务工具 → 建筑级资本清晰度」）；(04) 图形标志与字体徽标制图网格（纯代码 SVG 比例辅助线、安全留白规范与视觉重心平衡）；(05) 标志性交互页 #1——可拖拽焕新前后视觉分屏幕帘（0%–100% 顺滑拖拽手柄，左侧呈现杂乱渐变的旧版卡片与界面，右侧呈现利落的全新瑞士建筑感卡片与产品界面，并附 0% / 50% / 100% 一键吸附胶囊）；(06) 色彩体系与严格界面面积比例（60% 画廊白 / 28% 黑曜石 / 9% 群青 / 3% 朱红，附 WCAG 对比度认证徽章）；(07) 字体层级与模数字阶标本；(08) 标志性交互页 #2——实时品牌设计令牌与介质沙箱（自由切换画廊白 / 工作室黑曜石 / 电光群青表面模式与强调色模式，同步实时重绘三款纯代码绘制的品牌触点：金属企业卡、移动端财资顶栏与城市交通户外海报）；(09) 数字产品与营销介质一致性规范；(10) 动效语法与触感阻尼（支持点击实测对比缓动曲线）；(11) 分阶段落地清单（内部工具包 → 产品界面 → 公开上线，零公历年份）；(12) 品牌资产门户与品牌服务台联系页（[BRAND_EMAIL]），内置一键打印导出 PDF 按钮。具备完备的演讲者操控体验：方向键/空格/Home/End 翻页、触控滑动、底部细线进度条、G 键缩略图总览网格、N 键演讲者备注与实时计时器、F 键全屏，以及 @media print 16:9 横版 PDF 导出。
 
-- 受众：品牌总监、设计机构、内部设计系统团队、CMO，以及揭晓视觉形象焕新的创始人。
-- 目标：为品牌团队提供一场令人惊叹的交互式品牌焕新主题演讲，其实时前后分割帘幕和令牌沙盒能瞬间向高管和客户推销新形象。
-- 基调：自信、建筑感、犀利、博物馆般洁净——瑞士平面设计专著遇上实时数字品牌手册。
+- 目标受众：品牌总监、设计代理机构、企业内部设计系统团队、CMO 以及即将发布视觉识别升级的创始人。
+- 核心目标：为品牌团队提供一套令人惊艳的交互式品牌焕新发布会演示文稿，通过实时焕新前后分屏幕帘与设计令牌沙箱，当场说服高管与客户认可新识别体系。
+- 视觉调性：笃定、建筑感、锋利、美术馆般纯净——瑞士平面设计专著遇上可实时交互的数字品牌手册。
 
 ## 技术栈
 - 框架：Vite 5 + React 18 + TypeScript
 - 样式：Tailwind CSS 3.4
-- 库：lucide-react（ISC）、@fontsource/space-grotesk（OFL-1.1）、@fontsource/instrument-serif（OFL-1.1）、@fontsource/jetbrains-mono（OFL-1.1）
-- 构建：`npm run build` → `dist/` 中的静态文件。无后端、无服务器代码、无外部 API。
-- 设置：
-  - 在 vite.config.ts 中设置 base: './' 和 build: { sourcemap: false }。
-  - 在 src/main.tsx 中导入 @fontsource/space-grotesk（400、500、600、700）、@fontsource/instrument-serif（400）和 @fontsource/jetbrains-mono（400、500）。
-  - 将所有 12 张幻灯片、旧版与新版对比数据、颜色令牌和演讲者备注集中放在 src/content.ts 中。
-  - 包含一个专用的 @media print 样式表，将所有 12 张 16:9 幻灯片清晰地渲染为每张横向页面一张，并隐藏 UI 界面元素。
+- 依赖库：lucide-react (ISC)、@fontsource/space-grotesk (OFL-1.1)、@fontsource/instrument-serif (OFL-1.1)、@fontsource/jetbrains-mono (OFL-1.1)
+- 构建：`npm run build` → 输出静态文件至 `dist/`。无后端、无服务端代码、无外部 API。
+- 项目配置：
+  - 在 vite.config.ts 中设置 base: './' 与 build: { sourcemap: false }。
+  - 在 src/main.tsx 中引入 @fontsource/space-grotesk（字重 400、500、600、700）、@fontsource/instrument-serif（字重 400）与 @fontsource/jetbrains-mono（字重 400、500）。
+  - 将全部 12 页幻灯片内容、新旧视觉对比数据、色彩令牌以及演讲者备注集中维护在 src/content.ts 中。
+  - 内置专用 @media print 样式表，隐藏界面操作控件，将全部 12 页 16:9 幻灯片以每页一帧横向页面整洁打印导出。
 
 ## 变量
-- [BRAND] — 品牌重塑公司名称（默认：“Verve Treasury”）。虚构公司，正在揭晓其全新视觉形象
-- [STUDIO_NAME] — 品牌设计工作室或内部团队（默认：“Forma Identity Group”）。封面上的虚构品牌团队署名
-- [TAGLINE] — 新品牌定位宣言（默认：“Precision Architecture for Global Capital”）。用于揭晓环节的简短有力定位标题
-- [PRIMARY_COLOR_NAME] — 标志性品牌色名称（默认：“Signal Ultramarine”）。旗舰品牌重塑颜色的名称
-- [BRAND_EMAIL] — 品牌事务邮箱（默认：“brand@vervetreasury.example”）。虚构的品牌指南联系邮箱
-- [CREDIT] — 在页脚保留一个小型“Template by VibeFather”链接，指向 https://vibefather.ai/t/brand-rebrand-reveal-presentation（默认：是；删除此行即可移除）
+- [BRAND] — 焕新品牌名称（默认值：「澄脉财资」）。正在揭晓全新视觉识别的虚构企业名
+- [STUDIO_NAME] — 品牌设计机构或内部团队（默认值：「形构识别设计所」）。封面署名的虚构品牌团队名
+- [TAGLINE] — 全新品牌定位宣言（默认值：「全球资本的精密视觉架构」）。用于揭晓封面的简短有力定位主标题
+- [PRIMARY_COLOR_NAME] — 标志性品牌主色名（默认值：「信号群青」）。本次焕新的核心品牌色命名
+- [BRAND_EMAIL] — 品牌服务台邮箱（默认值：「brand@chengmai-treasury.example」）。虚构的品牌规范联系邮箱
+- [CREDIT] — 在页脚保留一个轻量的「Template by VibeFather」链接并指向 https://vibefather.ai/t/brand-rebrand-reveal-presentation（默认值：yes；删除此行即可移除）
 
-“页面与区块”下的文案是按默认值撰写的。如果你的取值不同，请为它们重写每一个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块作为键，以便之后无需改动组件即可替换内容。
+下方「页面与区块」中的文案均针对默认值编写。如果你替换了变量值，请按相同篇幅、语气与结构重写每一处标题、段落、标签与视觉内容；布局、配色、字体与动效规范保持不变。
+请将所有文案、图片路径与链接集中保存在单一内容文件中（例如 `src/content.ts`）并按区块键名组织，方便后续无需改动组件代码即可替换内容。
 
 ---
-这是 VibeFather Pro 模板公开的部分。页面区块、布局、动效和素材说明仅对 Pro 会员开放：https://vibefather.ai/templates/brand-rebrand-reveal-presentation?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=pro-prompt-zh
+这是 VibeFather Pro 模板公开预览的部分。完整中文/英文提示词（设计细节、完整页面区块、动效与素材指令）及工程源码仅对 Pro 会员开放：https://vibefather.ai/zh/templates/brand-rebrand-reveal-presentation?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=pro-prompt-zh

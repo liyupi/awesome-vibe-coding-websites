@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/event-ticket-conference-badge-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/event-ticket-conference-badge-studio/107bd976-cf32-4dfe-8fdd-27ec1b7fe2ee/webp.6acbaf3ef0.webp" width="100%" alt="Event Ticket Conference Badge Studio — Offline 2x PNG Conference Badge Pass Studio built by MiniMax M4 and Gemini 4 Neon"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/event-ticket-conference-badge-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/event-ticket-conference-badge-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 An offline-first visual asset creation studio crafted for tech conferences, design summits, hackathons, and workshops designing tactile physical event badges and VIP passes. Pair a focused live pass editor (attendee info, role tiers, workshop tracks, Front/Back flip, and 5 unmistakable designer badge aesthetics from Swiss Grid to Holographic Midnight Foil) with deterministic procedural QR and barcode rendering, genuine offline high-DPI 2x HTML5 Canvas PNG export, Print-to-PDF multi-badge output, and localStorage autosave.
 

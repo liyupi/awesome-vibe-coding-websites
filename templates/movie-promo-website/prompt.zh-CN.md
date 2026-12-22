@@ -1,81 +1,82 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
 # 电影宣传网站
 
-完全按照以下描述构建此网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
+请严格按照以下说明构建此网站。将其中的 [VARIABLES] 替换为你自己的内容，其余部分保持不变。
 
 ## 简介
-为虚构的近未来夜车悬疑剧情长片 [FILM_TITLE] 打造官方网站，该片由 [DIRECTOR_NAME] 执导、[STUDIO_NAME] 出品（宣传语：'[TAGLINE]'）。配色方案：深夜青（deep night teal， #0E2A33）、暖钠橙（warm sodium orange， #FF8C3A）、冷银（cool silver， #CFD6DC）与近黑（near-black， #080B0E）。页面一打开即呈现全幅电影预告片式主视觉（hero），在 4 张调色一致的 16:9 夜车剧照之间无缝动画切换，带有轻柔的视差缩放、暖钠变形宽银幕漏光，以及有节奏的标题卡（配有 Play/Pause Sequence、Still Selector 和 Skip-to-Synopsis 控件，且绝不隐藏第 1 帧）。包含可通过吸顶顶部导航到达的结构化区块：(1) 剧情简介与导演手记（片长 118 min，2.39:1 Anamorphic，Dolby Atmos）；(2) 演职员表（Cast & Crew）字幕块，含角色与工种；(3) 剧照画廊（Stills Gallery），点击打开可交互的全屏 Lightbox，支持键盘与按钮的上一个/下一个控件；(4) 原创配乐试听播放器（Original Score Preview Player），直接通过 Web Audio API 合成 3 段原创氛围黑色电影/科幻配乐（'01 · Platform Rain'、'02 · Carriage Four Signal'、'03 · Sodium Horizon'），带 Play/Pause、实时动画频谱条以及音量/静音；(5) 按国家/地区的国际院线上映日程（International Theatrical Release Schedule）（严格禁止 4 位日历日期——使用 'Opening Wave I / Wave II / Wave III' 以及 '70mm & Large Format' 等影院格式）；(6) 'Find Showtimes' 交互式本地演示表单，接受城市/ZIP 与放映格式（70mm / Large Format / Standard），列出虚构的附近影院与晚间放映时间；(7) 一键新闻资料包下载（Press Kit Download），生成干净的可下载制作档案（.txt）。将全部 4 张风格统一的夜车影院 WebP 剧照本地打包在 public/images/ 下（演员严格以背影、剪影或远景出现；零面部特写，图片中零文字）。
+为虚构的近未来夜行列车悬疑长片 [FILM_TITLE] 打造官方宣传网站，本片由 [DIRECTOR_NAME] 执导、[STUDIO_NAME] 出品（宣传语：「[TAGLINE]」）。配色方案：深邃夜青（#0E2A33）、温暖钠灯橙（#FF8C3A）、冷冽银灰（#CFD6DC）与近黑影院底色（#080B0E）。首屏直接全出血进入电影预告片式主视觉，在 4 张统一调色的 16:9 夜行列车剧照间流畅切换，辅以轻柔视差缩放、温暖钠灯宽银幕眩光与富有节奏感的字幕卡（内置「播放/暂停序列」「剧照选择器」与「直达剧情简介」控件，首帧永不遮挡隐藏）。通过吸顶顶栏可直达全部结构化区块：(1) 剧情简介与导演阐述（片长 118 分钟、2.39:1 变形宽银幕、Dolby Atmos 杜比全景声）；(2) 演职员表排位块，列明角色名与主创工种；(3) 剧照画廊，点击开启交互式全屏灯箱并支持键盘与按钮切换上一张/下一张；(4) 原声配乐试听播放器，直接通过 Web Audio API 实时合成 3 首原创黑色科幻氛围曲目（「01 · 月台落雨」「02 · 四号车厢信号」「03 · 钠光地平线」），配备播放/暂停、实时动态频谱柱与音量/静音控制；(5) 国际院线上映排期表，按国家/地区展示（严格禁止 4 位公历日期——请使用「首轮公映 · 第一梯队 / 第二梯队 / 第三梯队」及影院制式如「70mm 胶片与巨幕」）；(6)「查询场次」交互式本地演示表单，输入城市/邮编并选择放映制式（70mm / 巨幕 / 标准厅）即可列出附近虚构影院与晚间场次；(7) 一键「下载媒体资料包」，生成整洁可下载的制作档案（.txt）。将全部 4 张风格统一的夜行列车电影 WebP 剧照本地打包在 public/images/ 下（人物严格仅取背影、剪影或远景；绝无面部特写，图片内零文字）。
 
-- 受众：影迷、电影节策展人、媒体编辑与娱乐制片公司。
-- 目标：立即营造影院级悬念与夜间氛围，同时让放映时间、原声试听、剧照与新闻资料都能轻松探索。
-- 基调：氛围感新黑色电影（neo-noir）——严谨的宽银幕构图、清晰的银幕字幕排版、零杂乱。
+- 目标受众：影迷、电影节策展人、媒体编辑以及影视娱乐制片机构。
+- 核心目标：第一眼即营造出浓郁的银幕悬疑张力与午夜氛围，同时让观影场次、原声试听、高清剧照与媒体资料一览无余、触手可及。
+- 视觉调性：氛围感新黑色电影美学——严谨的宽银幕构图、利落的银幕演职员表排版、零视觉冗余。
 
 ## 技术栈
 - 框架：Vite 6 + React 18 + TypeScript
 - 样式：Tailwind CSS 4
-- 库：lucide-react（ISC）、@fontsource/cinzel（OFL-1.1）、@fontsource/inter（OFL-1.1）、@fontsource/jetbrains-mono（OFL-1.1）
-- 构建：`npm run build` → 静态文件输出到 `dist/`。无后端、无服务端代码、无外部 API。
-- 配置：
-  - 在 vite.config.ts 中设置 base: './' 和 build: { sourcemap: false }。
-  - 在 src/main.tsx 中导入 @fontsource/cinzel（500、600、700）、@fontsource/inter（400、500、600）和 @fontsource/jetbrains-mono（400、500、600）。
-  - 将全部 4 张生成的宽屏夜行列车影院风格 WebP 剧照打包到 public/images/ 中，并在 ASSETS.md 中记录它们。
-  - 在 src/audio/scoreSynth.ts 中为 3 段配乐提示实现纯浏览器 Web Audio API 合成，并具备干净的启动/停止清理机制。
+- 依赖库：lucide-react (ISC)、@fontsource/cinzel (OFL-1.1)、@fontsource/inter (OFL-1.1)、@fontsource/jetbrains-mono (OFL-1.1)
+- 构建：`npm run build` → 输出静态文件至 `dist/`。无后端、无服务端代码、无外部 API。
+- 项目配置：
+  - 在 vite.config.ts 中设置 base: './' 与 build: { sourcemap: false }。
+  - 在 src/main.tsx 中引入 @fontsource/cinzel（字重 500、600、700）、@fontsource/inter（字重 400、500、600）与 @fontsource/jetbrains-mono（字重 400、500、600）。
+  - 将全部 4 张生成的宽银幕夜行列车 WebP 剧照打包至 public/images/ 并在 ASSETS.md 中记录来源信息。
+  - 在 src/audio/scoreSynth.ts 中以纯浏览器 Web Audio API 合成 3 首原声配乐片段，并做好干净的启停与资源释放。
 
 ## 变量
-- [FILM_TITLE] — 剧情长片标题（默认：“THE NIGHT MERIDIAN”）。虚构的近未来夜行列车悬疑电影标题
-- [DIRECTOR_NAME] — 导演姓名（默认：“Elena Lindstrom”）。虚构的编剧兼导演姓名
-- [STUDIO_NAME] — 制作工作室（默认：“Solstice Filmworks”）。虚构的独立电影工作室
-- [TAGLINE] — 官方电影宣传语（默认：“Every border crossed erases one passenger's memory.”）。显示在主视觉区的一行氛围感宣传语
-- [CREDIT] — 在页脚保留一个小型“Template by VibeFather”链接，指向 https://vibefather.ai/t/movie-promo-website（默认：是；删除此行即可移除）
+- [FILM_TITLE] — 电影片名（默认值：「午夜子午线」）。虚构的近未来夜行列车悬疑电影片名
+- [DIRECTOR_NAME] — 导演姓名（默认值：「艾琳娜·林德斯特伦」）。虚构的编剧兼导演姓名
+- [STUDIO_NAME] — 出品制片厂（默认值：「至点影业」）。虚构的独立电影制片公司
+- [TAGLINE] — 官方宣传语（默认值：「每跨越一道国境，便有一位乘客的记忆被悄然抹去。」）。展示于首屏主视觉的氛围感单行宣传语
+- [CREDIT] — 在页脚保留一个轻量的「Template by VibeFather」链接并指向 https://vibefather.ai/t/movie-promo-website（默认值：yes；删除此行即可移除）
 
-“页面与区块”下的文案是按默认值撰写的。如果你的取值不同，请为它们重写每一个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块作为键，以便之后无需改动组件即可替换内容。
+下方「页面与区块」中的文案均针对默认值编写。如果你替换了变量值，请按相同篇幅、语气与结构重写每一处标题、段落、标签与视觉内容；布局、配色、字体与动效规范保持不变。
+请将所有文案、图片路径与链接集中保存在单一内容文件中（例如 `src/content.ts`）并按区块键名组织，方便后续无需改动组件代码即可替换内容。
 
-## 设计
-### 颜色（Colors）
-- 近黑影院（Near-Black Theater）`#080B0E` — 主宽银幕背景
-- 夜青（Night Teal）`#0E2A33` — 氛围阴影、卡片与夜行钢铁色调
-- 钠橙（Sodium Orange）`#FF8C3A` — 变形宽银幕漏光、票务 CTA 与激活提示强调色
-- 变形银（Anamorphic Silver）`#CFD6DC` — 主清晰银幕字体与细线边框
+## 设计规范
+### 配色
+- 影院近黑 `#080B0E` — 宽银幕主背景底色
+- 深邃夜青 `#0E2A33` — 氛围阴影、内容卡片与午夜冷钢色调
+- 钠灯暖橙 `#FF8C3A` — 变形宽银幕眩光、购票/查场次行动按钮与当前曲目强调色
+- 银幕冷银 `#CFD6DC` — 利落的银幕主文字排版与精细画框细线
 
-### 字体排印
-- 片名与标题卡：Cinzel（OFL），字重 500/600/700
-- 剧情简介、演职员与放映时间：Inter（OFL），字重 400/500/600
-- 时间码、提示时长与规格：JetBrains Mono（OFL），字重 400/500/600
+### 字体排版
+- 电影片名与字幕卡：Cinzel (OFL)，字重 500/600/700
+- 剧情简介、演职员表与场次列表：Inter (OFL)，字重 400/500/600
+- 时间码、曲目时长与技术规格：JetBrains Mono (OFL)，字重 400/500/600
 
 ### 布局与动效
-- 间距：全出血宽银幕预告片主视觉，随后是纪律严明的信箱式区块，配以深青边框和充裕的呼吸空间。
-- 圆角：14px 影院画框，带细微银色细线。
-- 动效：轻柔的 Ken Burns 视差漂移与温暖钠光漏光扫掠，在主视觉预告片序列的 4 张剧照间平滑循环（遵循 prefers-reduced-motion）。
-- 动效：实时动画均衡器条，与当前激活的 Web Audio 配乐提示同步。
-- 动效：每张电影剧照均支持平滑的全屏 Lightbox 查看。
-- 图像：来自同一次夜拍的 4 张宽银幕 16:9 影院剧照，统一调色为夜青（#0E2A33）与温暖钠橙（#FF8C3A）：雨湿站台剪影、空荡卧铺走廊、午夜蒸汽高架桥、昏暗观景休息室——零面部特写，零文字。
+- 间距：全出血宽银幕预告式首屏之后，承接严谨的宽画幅信箱式分段布局，以深邃夜青细框与充裕留白营造电影呼吸感。
+- 圆角：14px 影院剧照画框圆角，配细腻冷银色细线描边。
+- 动效：首屏预告序列在 4 张剧照间平缓循环，施以柔和的 Ken Burns 视差缓移与温暖钠灯眩光扫过效果（遵循 prefers-reduced-motion）。
+- 动效：与当前 Web Audio 原声曲目实时同步的动态音频均衡器频谱柱。
+- 动效：每张剧照均支持平滑开启全屏灯箱大图品鉴。
+- 视觉与图像：来自同一场午夜拍摄的 4 张 16:9 宽银幕剧照，统一采用深邃夜青（#0E2A33）与温暖钠灯橙（#FF8C3A）影调：雨湿月台剪影、空荡卧铺走廊、午夜蒸汽山谷高架桥，以及幽暗观景车厢——零面部特写、零文字。
 
 ## 页面与区块
 ### [FILM_TITLE] · 官方电影网站 (`#/film`)
-1. **预告片风格动画多剧照主视觉** — 即时呈现宽银幕电影画面，[FILM_TITLE] 在 4 张剧照间循环切换，带有视差效果、暖色钠灯光漏和标题卡字幕，并搭配播放/暂停序列、剧照选择器圆点、观看放映时间 CTA 和收听配乐快捷入口。
-   布局：全出血影院式主视觉（桌面端 min-h-[640px]，移动端干净堆叠）。
-   动效：平滑交叉淡入淡出、细微缩放漂移和变形宽银幕光漏光泽。
-2. **剧情简介、演职员、剧照灯箱与 Web Audio 配乐** — 官方剧情简介与导演阐述、经典影院式演职员表网格、可打开全屏灯箱的 4 张剧照画廊，以及 3 轨 Web Audio 合成配乐预览播放器。
-   布局：居中 1152px 电影感区块，置于 #080B0E 和 #0E2A33 表面之上。
-   动效：实时 Web Audio 合成器提示音，配动画电平表。
-3. **国际上映时间表、查找放映时间与新闻资料包** — 地区上映波次表格（不含 4 位日历日期）、交互式本地“查找放映时间”城市/ZIP + 格式查询表单（返回示例影院排片），以及一键可下载的新闻资料包档案。
-   布局：双栏放映时间与上映时间表位于简洁的新闻资料包下载栏上方。
-   动效：即时客户端放映时间查询和 Blob 新闻资料包导出。
+1. **预告片式多剧照动态首屏** — 首帧即呈现 [FILM_TITLE] 宽银幕电影画面，在 4 张剧照间以视差缓移、温暖钠灯眩光与字幕卡文案循环切换，配备「播放/暂停序列」、剧照切换圆点、「查询放映场次」主按钮及「试听原声配乐」快捷入口。
+   布局：全出血影院首屏（桌面端 min-h-[640px]，移动端整洁堆叠）。
+   动效：顺滑交叉淡入淡出、微幅缩放漂移与变形宽银幕眩光扫映。
+2. **剧情简介、演职员表、剧照灯箱与 Web Audio 原声配乐** — 官方剧情简介与导演阐述、经典影院排位风格的演职员表网格、点击弹出全屏灯箱的 4 图剧照画廊，以及 3 首曲目的 Web Audio 实时合成原声试听播放器。
+   布局：1152px 居中影院版心，落于 #080B0E 与 #0E2A33 深色表面之上。
+   动效：实时 Web Audio 合成器曲目配合跃动电平表。
+3. **国际上映排期、查询场次与媒体资料包** — 按地区呈现的分批公映排期表（不含 4 位公历年份）、可交互的本地「查询场次」城市/邮编与制式检索表单（即时返回示例影院排片），以及一键下载的媒体资料包档案。
+   布局：双列场次查询与上映排期模块，下方紧接整洁的媒体资料包下载条。
+   动效：前端即时场次检索与 Blob 媒体资料包文件导出。
 
-## Assets
-- image: 下载 https://media.vibefather.ai/assets/73359a95-919f-42c1-9c0e-062b0f7540b8/still-platform.webp 到 public/images/still-platform.webp。Alt：'Silhouette of a lone traveler standing in rain on a misty night-train platform lit by sodium orange lamps and night teal haze'。用途：'Hero Frame 1 and Gallery Still 1'。Credit：由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发。
-- image: 下载 https://media.vibefather.ai/assets/73359a95-919f-42c1-9c0e-062b0f7540b8/still-corridor.webp 到 public/images/still-corridor.webp。Alt：'Atmospheric narrow sleeper-train corridor at night with warm sodium wall sconces and deep teal shadows, distant figure walking away'。用途：'Hero Frame 2 and Gallery Still 2'。Credit：由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发。
-- image: 下载 https://media.vibefather.ai/assets/73359a95-919f-42c1-9c0e-062b0f7540b8/still-viaduct.webp 到 public/images/still-viaduct.webp。Alt：'Sleek futuristic night train crossing a foggy stone mountain viaduct with glowing amber carriage windows against night teal mist'。用途：'Hero Frame 3 and Gallery Still 3'。Credit：由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发。
-- image: 下载 https://media.vibefather.ai/assets/73359a95-919f-42c1-9c0e-062b0f7540b8/still-lounge.webp 到 public/images/still-lounge.webp。Alt：'Moody near-future train observation lounge at night with rain-streaked panoramic glass, warm amber table lamps, and lone passenger seen from behind'。用途：'Hero Frame 4 and Gallery Still 4'。Credit：由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发。
-- font: 通过 npm 安装 @fontsource/cinzel、@fontsource/inter 和 @fontsource/jetbrains-mono。
+## 素材
+- image：下载 https://media.vibefather.ai/assets/73359a95-919f-42c1-9c0e-062b0f7540b8/still-platform.webp 至 public/images/still-platform.webp。Alt：「孤身旅人立于雨幕氤氲的夜行列车月台上的剪影，钠灯橙光与深青夜雾交织」。用途：「首屏第 1 帧与画廊剧照 1」。来源：由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发。
+- image：下载 https://media.vibefather.ai/assets/73359a95-919f-42c1-9c0e-062b0f7540b8/still-corridor.webp 至 public/images/still-corridor.webp。Alt：「静谧狭窄的夜间卧铺列车走廊，温暖钠灯壁灯映照深青阴影，远处一道渐行渐远的身影」。用途：「首屏第 2 帧与画廊剧照 2」。来源：由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发。
+- image：下载 https://media.vibefather.ai/assets/73359a95-919f-42c1-9c0e-062b0f7540b8/still-viaduct.webp 至 public/images/still-viaduct.webp。Alt：「流线型未来感夜行列车驶过雾气缭绕的石砌山谷高架桥，琥珀色车窗微光穿透夜青薄雾」。用途：「首屏第 3 帧与画廊剧照 3」。来源：由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发。
+- image：下载 https://media.vibefather.ai/assets/73359a95-919f-42c1-9c0e-062b0f7540b8/still-lounge.webp 至 public/images/still-lounge.webp。Alt：「氛围深沉的近未来列车夜间观景休息室，全景车窗滑落雨痕，暖琥珀色台灯映照独坐乘客的背影」。用途：「首屏第 4 帧与画廊剧照 4」。来源：由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发。
+- font：通过 npm 安装 @fontsource/cinzel、@fontsource/inter 与 @fontsource/jetbrains-mono。
 
-## 禁止事项
-- 绝不在任何生成的电影剧照中展示面部特写或内嵌标题/文字。
-- 绝不在上映时间表或片尾字幕中包含 4 位日历年份或具体日历日期。
-- 绝不依赖外部音频或视频流媒体 URL——直接在 Web Audio API 中合成配乐预览。
+## 禁忌事项
+- 严禁在任何生成的电影剧照中出现人物面部特写或嵌入标题/字母文字。
+- 严禁在上映排期或演职员表中出现 4 位公历年份或具体公历日期。
+- 严禁依赖外部音频或视频流媒体 URL——必须直接通过 Web Audio API 合成原声试听。
 
 ---
-— Prompt by VibeFather · https://vibefather.ai/t/movie-promo-website · CC BY-NC 4.0 (non-commercial; commercial use needs a VibeFather Pro license) · Request removal: https://vibefather.ai/takedown
+— Prompt by VibeFather · https://vibefather.ai/t/movie-promo-website · CC BY-NC 4.0（非商业用途；商业使用需获取 VibeFather Pro 授权）· 撤下申请：https://vibefather.ai/takedown

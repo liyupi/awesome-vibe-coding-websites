@@ -1,38 +1,39 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
-# 单一庄园橄榄油橄榄园与磨坊
+# 单一庄园橄榄园与榨油坊
 
-完全按照以下描述构建此网站。将 [VARIABLES] 替换为您自己的值；其余内容保持不变。
+严格按照以下说明构建此网站。将其中的 [VARIABLES] 替换为你自己的值，其余部分保持不变。
 
 ## 简介
-为 [BRAND] 打造的阳光地中海庄园旗舰网站——[BRAND] 是一个虚构的古老山坡橄榄园与冷压花岗岩石磨坊，位于 [ESTATE_REGION]。页面以黄金时刻的梯田山坡主视觉开场，画面由古老虬曲的银绿色橄榄树与干砌石灰岩墙构成（./images/hero-ancient-olive-grove.webp），左侧留出干净明朗的晴空负空间，用于承载 Fraunces 展示字体、680 mg/kg 多酚读数，以及通往交互式品种感官轮与采收配额抽屉的主要操作入口。整体流程依次经过：标志性交互式采收品种与多酚品鉴轮探索器（可切换 3 个单一庄园品种——十月初 Frantoio 680 mg/kg、晚秋 Picual 540 mg/kg、山地 Arbequina 390 mg/kg——切换采收窗口 First Green Press / Mid-Autumn Reserve，并选择容器规格 500ml Handmade Terracotta Cruet / 750ml UV Apothecary Glass / 3-Tin Chef Allocation，同时观看一张清晰的实时 SVG 六轴感官雷达图动态变化，呈现 Peppery Finish、Green Almond、Fresh Artichoke、Cut Grass、Tomato Leaf 与 Bitterness 各项评分，并同步显示实验室游离脂肪酸酸度 0.14%、磨坊压榨温度 20.5°C、搭配建议，以及保存至 localStorage 的滑出式 Harvest Box Drawer 中的瓶装配额）、三联盘采收与冷萃取专论（Emerald-Gold Unfiltered Pour、Hand-Thrown Terracotta UV Vessels、Fresh Hand-Picked Esparto Basket）、石制 Frantoio 磨坊与庭院品鉴桌区块（./images/limestone-stone-mill.webp 与 ./images/grove-tasting-courtyard.webp），其中包含 4-Hour Tree-to-Press Chronicle，以及橄榄园品鉴桌与配额咨询横幅。
+为虚构的地中海古山坡橄榄园与花岗岩石磨冷榨油坊 [BRAND]（位于 [ESTATE_REGION]）打造的阳光庄园旗舰网站。首屏以金色暮光下的梯田山坡开篇，古老苍劲的银绿橄榄树与干砌石灰岩矮墙构成画面主体（`./images/hero-ancient-olive-grove.webp`），左侧保留澄澈的暖阳天光留白，承托 Fraunces 展示体排版、680 mg/kg 多酚检测读数，以及直达交互式品种风味轮与当季配额抽屉的主操作按钮。页面依次展开：标志性交互式采收品种与多酚风味轮探索器（切换 3 款单一庄园品种——十月初早摘 Frantoio 680 mg/kg、深秋 Picual 540 mg/kg、山地 Arbequina 390 mg/kg；切换采榨窗口——初绿首榨 / 中秋珍藏；选择避光器皿规格——500ml 手拉陶土油壶 / 750ml 防紫外线药瓶玻璃 / 主厨 3 罐配额；同时实时驱动清晰的 SVG 六轴感官风味雷达图，平滑变形呈现胡椒辛辣尾韵、青杏仁、鲜朝鲜蓟、青草香、番茄叶与苦度六项评分，同步展示实验室游离脂肪酸 0.14%、石磨榨油温度 20.5°C、餐酒搭配建议与装瓶配额报价，并可加入持久化在 `localStorage` 中的侧滑采收配额盒抽屉）、三幅采收与冷榨萃取专著画廊（翠金未过滤鲜油倾倒、手工防紫外线陶土油壶、晨露手摘青橄榄草编筐）、石磨榨油坊与橄榄树荫庭院品鉴长桌区块（`./images/limestone-stone-mill.webp` 与 `./images/grove-tasting-courtyard.webp`）及 4 小时「从枝头到压榨」工艺纪实，最后以橄榄园品鉴席位与当季配额预约区块收束。
 
-- 受众：手工橄榄油庄园、地中海农业世家、特色食品储藏室生产商，以及餐饮酒店供应采购商。
-- 目标：唤起金色石灰岩的静谧感、实验室验证的早收新鲜度与陶瓷容器的恒久质感，同时将主厨与家庭烹饪者转化为季节性采收配额客户。
-- 基调：阳光温暖、质朴本源、植物学般精准、从容不迫——地中海石灰岩庭院与实验室级新鲜感的相遇。
+- 受众：精品手工橄榄油庄园、地中海农耕世家、高端风味食材商以及餐饮与精品酒店采购方。
+- 目标：传递金色石灰岩庄园的宁静质感、实验室级早摘新鲜度与陶器承装的历久之美，并将主厨与家庭料理爱好者转化为当季新油配额预订。
+- 调性：暖阳轻拂、本真质朴、植物学般精确、从容不迫——地中海石灰岩庭院与实验室级鲜榨标准的交融。
 
 ## 技术栈
 - 框架：Vite 5 + React 18 + TypeScript
 - 样式：Tailwind CSS 3.4
-- 库：lucide-react（ISC）、@fontsource/fraunces（OFL-1.1）、@fontsource/dm-sans（OFL-1.1）、@fontsource/jetbrains-mono（OFL-1.1）
-- 构建：`npm run build` → `dist/` 中的静态文件。无后端、无服务器代码、无外部 API。
-- 设置：
-  - 在 vite.config.ts 中设置 base: './' 和 build: { sourcemap: false }。
-  - 在 src/main.tsx 中导入 @fontsource/fraunces（400、500、600）、@fontsource/dm-sans（400、500、600）和 @fontsource/jetbrains-mono（400、500）。
-  - 将所有品牌变量、3 个单一庄园橄榄品种及其 6 轴感官雷达值、2 个采收压榨窗口、3 种 UV 容器规格、3 个庄园梯田地块和 4 个从树到压榨阶段保留在 src/content.ts 中。
-  - 将所有 6 张生成的摄影图片下载到 public/images/，并通过 ./images/<file> 引用。
+- 依赖库：lucide-react (ISC)、@fontsource/fraunces (OFL-1.1)、@fontsource/dm-sans (OFL-1.1)、@fontsource/jetbrains-mono (OFL-1.1)
+- 构建：`npm run build` → 在 `dist/` 生成静态文件。无后端、无服务端代码、无外部 API。
+- 配置要点：
+  - 在 `vite.config.ts` 中设置 `base: './'` 和 `build: { sourcemap: false }`。
+  - 在 `src/main.tsx` 中引入 `@fontsource/fraunces`（400、500、600）、`@fontsource/dm-sans`（400、500、600）与 `@fontsource/jetbrains-mono`（400、500）。
+  - 将全部品牌变量、3 款单一庄园橄榄品种及其六轴感官雷达分值、2 个采榨窗口、3 种防紫外线器皿规格、3 块庄园梯田微地块以及 4 个「从枝头到压榨」工艺阶段统一保存在 `src/content.ts` 中。
+  - 将全部 6 张生成摄影图下载至 `public/images/`，并通过 `./images/<file>` 引用。
 
 ## 变量
-- [BRAND] — 橄榄庄园名称（默认：“Pietra & Ulivo”）。虚构的地中海橄榄园和石磨坊名称
-- [ESTATE_REGION] — 橄榄园地区（默认：“Val d'Orcia & Jaén”）。虚构或真实的地中海橄榄丘陵地区
-- [HERO_HEADLINE] — 主视觉标题（默认：“Early green olives cold-pressed under four hours from tree.”）。7-10 个词的阳光编辑风格标题
-- [CRUET_BASE] — 起始油瓶价格（默认：“€48”）。起始 500ml 编号陶土油瓶价格
-- [ESTATE_EMAIL] — 庄园咨询邮箱（默认：“frantoio@pietraulivo.example”）。虚构的橄榄磨坊邮箱
-- [CREDIT] — 在页脚保留一个小型“Template by VibeFather”链接至 https://vibefather.ai/t/single-estate-olive-oil-grove-mill（默认：是；删除此行即可移除）
+- [BRAND] — 橄榄油庄园名称（默认：「石磨青榄」）。虚构的地中海橄榄园与石磨油坊名称
+- [ESTATE_REGION] — 庄园产区（默认：「奥尔恰谷与哈恩」）。虚构或区域性地中海橄榄丘陵产区
+- [HERO_HEADLINE] — 首屏主标题（默认：「早摘青榄，离枝四小时内低温冷榨。」）。7–10 词或简练中文的暖阳编辑风主标题
+- [CRUET_BASE] — 油壶起售价（默认：「€48」）。500ml 编号手工陶土油壶起始价格
+- [ESTATE_EMAIL] — 庄园咨询邮箱（默认：「frantoio@pietraulivo.example」）。虚构的橄榄油坊邮箱
+- [CREDIT] — 在页脚保留一行小字「Template by VibeFather」并链接至 https://vibefather.ai/t/single-estate-olive-oil-grove-mill（默认：yes；删除此行即可移除）
 
-“页面与区块”下的文案是为默认值编写的。如果你的值不同，请为它们重写每个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块作为键，以便之后无需改动组件即可替换内容。
+以下「页面与区块」中的文案基于默认值撰写。如果你的变量值不同，请按相应主题重写所有标题、段落、标签与图片说明——保持相同篇幅、调性与结构。布局、配色、字体与动效严格维持如下规范。
+请将所有文案、图片路径与链接集中保存在单一内容文件中（例如 `src/content.ts`），按区块键值组织，便于日后无需改动组件即可替换内容。
 
 ---
-这是 VibeFather Pro 模板公开的部分。页面区块、布局、动效和素材说明仅对 Pro 会员开放：https://vibefather.ai/templates/single-estate-olive-oil-grove-mill?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=pro-prompt-zh
+这是 VibeFather Pro 模板公开预览的部分。完整中文/英文提示词（设计细节、完整页面区块、动效与素材指令）及工程源码仅对 Pro 会员开放：https://vibefather.ai/zh/templates/single-estate-olive-oil-grove-mill?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=pro-prompt-zh

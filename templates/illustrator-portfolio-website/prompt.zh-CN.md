@@ -1,141 +1,142 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
 # 插画师作品集网站
 
-完全按照以下描述构建此网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
+请严格按照以下说明构建此网站。将 [VARIABLES] 替换为你自己的内容；保留其余所有设计、布局与交互细节。
 
 ## 简介
-一个虚构的编辑类与儿童绘本插画师的作品集。一个可按客户类型筛选的瀑布流画廊，配有灯箱，在最终作品旁展示过程草图；项目页面以简报、草图、色彩草图与最终稿的形式讲述；一个出售签名版画的商店，带有尺寸选择器和购物车；一个委托咨询表单，包含预算、截止日期和使用权字段；以及一个关于页面，配有一张从背后拍摄的工作室照片。所有作品均采用同一种水粉与墨水风格，绘于暖色纸张上，配色为番茄红、青绿色与墨色。
+为一位虚构的编辑插画与儿童绘本插画师打造的作品集网站。包含按客户类型筛选的瀑布流画廊及并排展示创作过程草图与完稿的灯箱弹窗；以「需求简报、铅笔线稿、色稿与完稿」串联的项目详情页；支持尺寸选择与购物车的签名版画商店；包含预算、截稿期与授权范围字段的约稿咨询表单；以及附带工作室背影照的「关于我」页面。全部作品统一采用暖纸底、番茄红、青碧绿与深墨蓝的水粉墨线手绘风格。
 
-- 受众：绘本编辑、杂志艺术总监和包装设计师，以及想为自己的墙面添置一幅版画的读者。
-- 目标：引导访客从第一幅画走向项目页面、购物车中的版画，或一份委托咨询。
-- 语调：温暖、平实且带点俏皮，就像写在草图背面的便条：短句、关于颜料和纸张的具体细节，不说艺术圈行话。
+- 目标受众：绘本编辑、杂志美术指导、包装设计师，以及想买一幅版画挂在墙上的读者。
+- 核心目标：引导访客从第一幅画作自然流转到项目详情页、将版画加入购物车，或提交约稿咨询。
+- 语气风格：温暖、质朴又带点俏皮，就像写在草图背面的一则随笔：短句利落，多聊颜料与纸张的真实细节，杜绝故弄玄虚的艺术腔。
 
 ## 技术栈
 - 框架：Vite 6 + React 18 + TypeScript
 - 样式：Tailwind CSS 3.4
-- 库：motion（MIT）、lucide-react（ISC）、@fontsource-variable/shantell-sans（OFL-1.1）、@fontsource-variable/work-sans（OFL-1.1）
-- 构建：`npm run build` → `dist/` 中的静态文件。无后端、无服务器代码、无外部 API。
-- 配置：
-  - vite.config.ts：base './'，build.sourcemap false，src/ 中的任何内容都不会被复制到 dist/。
-  - tailwind.config.js：扩展颜色 paper #FBF6EC、paperDeep #F1E6CC、ink #22223B、tomato #E4572E、teal #2A9D8F、mustard #E9B44C；fontFamily display 'Shantell Sans Variable'，sans 'Work Sans Variable'。
-  - 路由是一个小型 hash 路由器，读取 location.hash：#/（首页）、#/work、#/work/<slug>、#/prints、#/about、#/commission。路由变化时滚动到顶部。不使用路由库。
-  - 所有文案、艺术作品、项目、版画价格、委托费率和表单选项都以类型化对象的形式存放在 src/content.ts 中；组件绝不硬编码文案。
-  - 在 index.html 中定义一个内联 SVG `<filter id="pencil-lines">`（用 feColorMatrix 转为灰度并提高对比度，然后用 feConvolveMatrix order 3 配合边缘卷积核），并通过 CSS filter: url(#pencil-lines) 应用它，从完成的艺术作品绘制出铅笔阶段。
-  - 购物车持久化到 localStorage，键为 [BRAND_SLUG]-cart，其中 [BRAND_SLUG] 是 [BRAND] 转为小写并用连字符连接。
+- 依赖库：motion (MIT), lucide-react (ISC), @fontsource-variable/shantell-sans (OFL-1.1), @fontsource-variable/work-sans (OFL-1.1)
+- 构建：`npm run build` → 输出静态文件至 `dist/`。无后端、无服务端代码、无外部 API。
+- 项目配置：
+  - `vite.config.ts`：`base: './'`，`build.sourcemap: false`，切勿将 `src/` 中的任何文件复制到 `dist/`。
+  - `tailwind.config.js`：扩展色彩 `paper #FBF6EC`、`paperDeep #F1E6CC`、`ink #22223B`、`tomato #E4572E`、`teal #2A9D8F`、`mustard #E9B44C`；扩展字体 `fontFamily`: `display: 'Shantell Sans Variable'`、`sans: 'Work Sans Variable'`。
+  - 路由采用轻量哈希路由器，读取 `location.hash`：`#/`（首页）、`#/work`、`#/work/<slug>`、`#/prints`、`#/about`、`#/commission`。路由切换时自动滚回页面顶部。不引入第三方路由库。
+  - 所有文案、画作数据、项目信息、版画定价、约稿参考价与表单选项均以带类型的对象形式集中在 `src/content.ts` 中；组件内严禁硬编码文案。
+  - 在 `index.html` 中定义一个内联 SVG `<filter id="pencil-lines">`（先以 `feColorMatrix` 转灰度并拉高对比度，再以 `feConvolveMatrix` 3 阶边缘卷积核提取线条），通过 CSS `filter: url(#pencil-lines)` 从成稿实时生成铅笔线稿阶段画面。
+  - 购物车状态以 `[BRAND_SLUG]-cart` 为键持久化到 `localStorage`，其中 `[BRAND_SLUG]` 为 [BRAND] 转小写并以连字符连接的形式。
 
 ## 变量
-- [BRAND] — 插画师姓名（默认：“Wren Kowalski”）。用作字标、简介中，以及通过 [BRAND_SLUG] 用于 localStorage 键。
-- [CITY] — 工作室所在城市（默认：“Asheville”）
-- [HERO_TITLE] — 主视觉作品标题（默认：“The Lighthouse Keeper's Lunch”）
-- [SPECIALTY] — 一句话专长（默认：“picture books and editorial”）
-- [CREDIT] — 在页脚保留一个小的“Template by VibeFather”链接，指向 https://vibefather.ai/t/illustrator-portfolio-website（默认：是；删除此行即可移除）
+- [BRAND] — 插画师姓名（默认：「林知夏」）。用作字标、作者简介署名，并通过 [BRAND_SLUG] 生成 `localStorage` 键名。
+- [CITY] — 工作室所在城市（默认：「杭州」）
+- [HERO_TITLE] — 首屏主打画作标题（默认：《守塔人的午餐》）
+- [SPECIALTY] — 一句话专长方向（默认：「绘本与杂志编辑插画」）
+- [CREDIT] — 在页脚保留一个小巧的「Template by VibeFather」链接，指向 https://vibefather.ai/t/illustrator-portfolio-website（默认：yes；删除本行即可移除）
 
-“页面与区块”下的文案是按默认值编写的。如果你的取值不同，请为它们重写每一个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块作为键，以便之后无需改动组件即可替换内容。
+「页面与区块」中的文案均按默认值编写。如果你的变量值不同，请按相同长度、语气与结构重写每一条标题、段落、标签与图片说明。布局、色彩、排版与动效保持不变。
+请将所有文案、图片路径和链接集中存放在同一个内容文件（例如 `src/content.ts`）中并按区块组织，方便后续无需改动组件即可替换内容。
 
-## 设计
-### 颜色
-- paper `#FBF6EC` — 页面底色，以及番茄色或青绿色上的文字
-- paperDeep `#F1E6CC` — 卡片、说明牌、表单面板
-- ink `#22223B` — 文字、手绘线条、主按钮
-- tomato `#E4572E` — 第一强调色：主视觉区块、荧光笔标记、委托按钮与色带
-- teal `#2A9D8F` — 第二强调色：下划线、标签、流程色带、偏移边框
-- mustard `#E9B44C` — 仅用于小面积高亮：星形、圆点、激活的尺寸胶囊
+## 设计规范
+### 色彩
+- 暖画纸 paper `#FBF6EC` — 页面底色，以及番茄红与青碧绿背景上的文字色
+- 深画纸 paperDeep `#F1E6CC` — 卡片、画作铭牌、表单面板底色
+- 深墨蓝 ink `#22223B` — 正文文字、手绘线条、主按钮
+- 番茄红 tomato `#E4572E` — 第一强调色：首屏错位色块、荧光笔涂抹痕、约稿按钮与满宽号召色带
+- 青碧绿 teal `#2A9D8F` — 第二强调色：手绘下划线、标签、创作流程色带、错位画框
+- 芥末黄 mustard `#E9B44C` — 仅作小面积点缀：星标、分隔圆点、选中尺寸胶囊
 
-### 字体排印
-- 展示字体 / 标题与字标：Shantell Sans Variable（OFL），字重 400/700
-- 正文 / UI：Work Sans Variable（OFL），字重 400/500/600
+### 字体排版
+- 展示 / 标题与字标：Shantell Sans Variable (OFL)，字重 400/700
+- 正文 / 界面：Work Sans Variable (OFL)，字重 400/500/600
 
 ### 布局与动效
-- 间距：区块内边距桌面端 py-24 / 移动端 py-16；容器 max-w-[1200px] px-6；卡片 p-5；垂直节奏以 8px 的倍数计。
-- 圆角：作品画框 rounded-[18px]；标签与按钮 rounded-full；印刷卡纸为直角，带 10px 纸边。
-- 动效：滚动显现：区块在 450ms 内上浮 20px 淡入，仅触发一次（Motion whileInView）。内容默认可见；显现效果只是增强。
-- 动效：悬停作品：画框上移 6px，其偏移色块滑动 4px（200ms ease-out）。
-- 动效：画廊筛选切换：离场图块 150ms 淡出，入场图块 250ms 淡入上浮，间隔 40ms 错开。
-- 动效：灯箱：背景 200ms 淡入，面板从 0.97 缩放；切换流程阶段时 250ms 交叉淡入。
-- 动效：购物车抽屉从右侧滑入 250ms；数量变更与小计即时更新。
-- 动效：prefers-reduced-motion：无显现、上移或滑动；灯箱与购物车即时出现。
-- 图像：水粉与墨水插画，可见笔刷质感与松弛的黑色墨线，番茄色、青绿色、芥末黄、赭石色与墨色绘于暖奶油色纸上；五幅成品看起来出自同一人之手。一张从背后拍摄的抓拍工作室照片。缩略图、铅笔线与色彩草图由成品图在代码中派生（SVG 滤镜）；装饰纸形与图标以代码绘制。无图库照片，无剪贴画，图像内无可读文字。
+- 间距：区块内边距桌面端 `py-24` / 移动端 `py-16`；容器 `max-w-[1200px] px-6`；卡片 `p-5`；垂直节奏保持 8px 倍数。
+- 圆角：画作相框 `rounded-[18px]`；标签与按钮 `rounded-full`；版画卡纸垫圈为直角并带 10px 纸张留白边。
+- 动效：滚动显隐：区块在 450ms 内向上淡入 20px，仅触发一次（Motion `whileInView`）。内容默认可见，显隐动效仅作锦上添花。
+- 动效：画作悬停：画框上浮 6px，其背衬错位色块同步滑动 4px（200ms ease-out）。
+- 动效：画廊筛选切换：离开的画片 150ms 淡出，进入的画片以 40ms 错峰在 250ms 内上浮淡入。
+- 动效：灯箱弹窗：遮罩层 200ms 淡入，面板从 `scale 0.97` 放大展开；切换创作阶段时 250ms 交叉淡变。
+- 动效：购物车抽屉从右侧 250ms 滑入；增减数量与小计金额即时更新。
+- 动效：`prefers-reduced-motion`：取消滚动显隐、悬停上浮与抽屉滑动；灯箱与购物车立即呈现。
+- 视觉与图像：带有可见笔触肌理与松弛黑墨线稿的水粉墨线插画，在暖米色画纸上运用番茄红、青碧绿、芥末黄、赭石与深墨蓝色调；五幅成品画作宛如出自同一位画师之手。另配一张从背后拍摄的工作室抓拍照。缩略草图、铅笔线稿与色稿均由成品画作通过代码（SVG 滤镜）实时衍生；装饰性剪纸图形与步骤图标均为代码手绘。不使用图库照片、剪贴画，且图片中不含任何可读文字。
 
 ## 页面与区块
 ### 首页（`index.html`）
-1. **站点页眉** — 左侧：字标 [BRAND]，使用 Shantell Sans 700，22px，ink 色，后跟一个代码绘制的小番茄星号。中间导航：Work（→ #/work）、Prints（→ #/prints）、About（→ #/about）、Commission（→ #/commission），Work Sans 500 15px ink/70，悬停时变为 ink 色并带 3px 青色下划线。右侧：胶囊按钮 'Commission me'（tomato 填充，paper 文字）→ #/commission。
-   布局：粘性 64px 栏，paper/90 背景，带背景模糊和 1px 底部细线 ink/15；内部 max-w-[1200px]。移动端：字标、紧凑的 'Commission' 链接和 lucide 菜单按钮在 390px 宽度下保持在同一行（字标可缩小至 18px）；菜单打开全屏 paper 抽屉，链接纵向堆叠。
-   动效：链接悬停时下划线 150ms；抽屉淡入 200ms。
-2. **首屏 — 一幅大画** — 左侧：眉题 Work Sans 600 12px 大写 字距最宽 teal 'ILLUSTRATION · [SPECIALTY]'。H1 使用 Shantell Sans 700，字号 clamp(44px, 6vw, 84px)，ink 色，行高 1.02：'Stories painted in gouache, drawn in ink.' — 单词 'gouache' 带有青色手绘下划线（SVG 路径），'ink' 背后有 tomato 色荧光笔笔触。段落 18px ink/75，max-w-[44ch]：'I'm [BRAND], an illustrator in [CITY]. Every piece starts as a thumbnail in a sketchbook and ends with more paint on the desk than on the page.' 按钮：'See the work'（ink 胶囊，paper 文字 → #/work）和 'Order a print'（teal 描边胶囊 → #/prints）。右侧：首屏画作 public/images/hero-lighthouse.webp（3:4），装在旋转 1.5deg 的画框中，下方和左侧偏移 20px 处有实心 tomato 色块；alt 'A child in a yellow raincoat sharing sandwiches with a red fox on a lighthouse balcony at dusk'。画框上有说明牌：'[HERO_TITLE] · Picture book'。
-   布局：lg:grid-cols-[45%_55%] items-center gap-10，min-h-[calc(100vh-64px)]，py-16。画作高度 clamp(420px, 68vh, 620px)，object-cover。移动端画作以 4:5 比例在前，文字在后；两者均无水平滚动。
-   动效：标题行淡入上移 500ms，错开 90ms；画作从 scale 1.03 稳定下来；teal 和 mustard 纸片形状（代码绘制的 SVG 叶子和星星）以 ±6px 幅度 8s 循环浮动，在减少动态效果模式下暂停。
-3. **精选作品 — 可筛选画廊** — H2 Shantell Sans 700 44px ink 'Selected work'；介绍行 ink/70：'Five finished pieces, each with its process on show.' 筛选标签 rounded-full：All、Books、Editorial、Packaging、Murals；激活标签 ink 填充配 paper 文字。瀑布流图块，每块为一张图片，下方有 paperDeep 说明牌（标题 Shantell Sans 700 20px，一个 teal 类型标签和一个 'View process' 链接）。数据来自 content.ts：[HERO_TITLE] — Picture book · Books — public/images/hero-lighthouse.webp；'Bear Weather' — Picture book · Books — public/images/book-bear.webp，alt 'A brown bear reading under a patchwork blanket while rain falls outside a round window'；'Too Many Tomatoes' — Magazine feature · Editorial — public/images/editorial-kitchen.webp，alt 'A crowded kitchen with oversized vegetables tumbling from a crate'；'Bramble Preserve' — Label artwork · Packaging — public/images/packaging-jam.webp，alt 'Plump strawberries and leaves arranged around a small preserve jar'；'Swallows Over Lark Street' — Public mural · Murals — public/images/mural-birds.webp，alt 'A flock of swallows and one large owl flying over terracotta rooftops'。点击图块打开灯箱：左侧为最终画作；右侧为 'Process' 面板，含四个标签页 — Thumbnail（SVG 绘制的六个小铅笔框）、Pencil（画作经 #pencil-lines 滤镜在 paper 上呈现）、Colour rough（画作模糊 8px、saturate 1.25、在 paper 上 multiply）、Final — 每个标签页有一句来自 content.ts 的说明，以及链接 'Read the project' → #/work/<slug>。
-   布局：标签行以 8px 间距换行；CSS 列：桌面 3 列，平板 2 列，移动 1 列，24px 间距；3:4 图块比 16:9 图块更高。灯箱：fixed inset-0 ink/80 背景，paper 面板 max-w-[1100px]，桌面 grid-cols-[60%_40%]，移动端堆叠，前后按钮、关闭按钮，Esc 和点击背景关闭，焦点移入面板并返回图块。
-   动效：筛选动画如动效部分所述；灯箱面板以 250ms 缩放进入。
-4. **流程带** — 实心 teal 色带，paper 文字。H2 'From thumbnail to final'。一行四步，每步有一个代码绘制的 ink-on-paper 图标：'Thumbnail — six tiny boxes until one feels right.'、'Pencil — the chosen box, drawn full size.'、'Colour rough — loose gouache, wrong on purpose.'、'Final — ink lines last, then clean-up.' 按钮 'Open a project'（paper 填充，ink 文字）→ #/work。
-   布局：grid md:grid-cols-4 gap-8，py-20；步骤编号 01–04 使用 Shantell Sans 700。
-   动效：步骤淡入上移，错开 80ms。
-5. **版画预告** — H2 'Take one home'；行 ink/70：'Signed giclée prints in three sizes, from $45.' 三幅装框版画（hero-lighthouse、editorial-kitchen、mural-birds），带标题和 'From $45'。按钮 'Browse prints'（ink 描边胶囊）→ #/prints。
-   布局：grid md:grid-cols-3 gap-8；画框有 10px paper 卡纸和 1px ink/20 边框。
-   动效：画框悬停时上浮 4px。
-6. **客户与委托行动号召** — 一行安静的虚构客户名称，使用 Shantell Sans 700 ink/50：'Marlow & Finch Books'、'The Saturday Table'、'Bramble Preserve Co.'、'Fairwater Borough Council'。其下为全宽 tomato 色带：H2 paper 'Have a story that needs pictures?' 和段落 paper/85：'Tell me the format, the deadline and where it will be seen. I reply within two days.' 按钮 'Commission me'（paper 填充，tomato 文字）→ #/commission。
-   布局：客户行 py-10，名称换行并以小 mustard 圆点分隔；色带 py-20，桌面文字在左按钮在右，移动端堆叠。
-   动效：色带文字淡入上移 450ms。
-7. **页脚** — 字标 [BRAND]，导航重复（Work、Prints、About、Commission），以及 13px ink/60 小字：'Illustration studio · 14 Mulberry Lane, [CITY]' 和 'Artworks, clients and prices on this site are invented sample content.' 加上 [CREDIT]。
-   布局：Grid md:grid-cols-3 gap-8 py-12，带 1px 顶部细线 ink/15。
+1. **站点页头** — 左侧：字标 [BRAND]（Shantell Sans 700，22px，ink），后跟一枚代码绘制的小巧番茄红星号。居中导航：作品（→ `#/work`）、版画（→ `#/prints`）、关于（→ `#/about`）、约稿（→ `#/commission`），Work Sans 500 15px `ink/70`，悬停转为 `ink` 并呈现 3px `teal` 下划线。右侧：胶囊按钮「联系约稿」（`tomato` 填充、`paper` 文字）→ `#/commission`。
+   布局：顶部吸顶 64px 导航栏，`paper/90` 背景模糊配底部 1px `ink/15` 细线；内容区 `max-w-[1200px]`。移动端在 390px 宽时将字标（可缩至 18px）、紧凑「约稿」链接与 lucide 菜单按钮保持在同一行；点击菜单展开全屏 `paper` 抽屉并垂直堆叠链接。
+   动效：链接悬停下划线 150ms 过渡；移动抽屉 200ms 淡入。
+2. **首屏 —— 一幅大画** — 左侧：眉标 Work Sans 600 12px 大写 `tracking-widest` `teal`「插画创作 · [SPECIALTY]」。H1 采用 Shantell Sans 700 `clamp(44px, 6vw, 84px)` `ink`、行高 1.02：「用水粉铺出故事，以墨线勾勒温度。」—— 其中「水粉」二字下方加一条 `teal` 手绘下划线（SVG 路径），「墨线」二字背后衬一笔 `tomato` 荧光涂抹色块。正文 18px `ink/75`、`max-w-[44ch]`：「我是 [BRAND]，一位在[CITY]画画的插画师。每一幅作品都始于速写本上的小方格，最后留在桌上的颜料总比画纸上多。」双按钮：「浏览作品」（`ink` 胶囊、`paper` 文字 → `#/work`）与「选购版画」（`teal` 描边胶囊 → `#/prints`）。右侧：首屏主画作 `public/images/hero-lighthouse.webp`（3:4），置入顺时针微倾 1.5deg 的画框内，背后压一块向左下方错位 20px 的纯 `tomato` 色块；alt：「黄昏灯塔阳台上，穿黄雨衣的孩子正与一只赤狐分享三明治」。画框角贴铭牌：「[HERO_TITLE] · 绘本插画」。
+   布局：`lg:grid-cols-[45%_55%] items-center gap-10`，`min-h-[calc(100vh-64px)]`，`py-16`。画作高度 `clamp(420px, 68vh, 620px)`，`object-cover`。移动端先展示 4:5 画作，再展示文字；全程无横向滚动。
+   动效：标题文字行 500ms 错峰 90ms 上浮淡入；画作从 `scale 1.03` 缓缓落稳；青碧绿与芥末黄代码手绘 SVG 剪纸叶片与星形以 8s 循环上下轻漂 `±6px`，减弱动效下暂停。
+3. **精选作品 —— 可筛选画廊** — H2 Shantell Sans 700 44px `ink`「精选作品」；导语 `ink/70`：「五幅完稿，每幅都摊开创作过程给你看。」全圆角筛选标签：全部、绘本、编辑插画、包装、壁画；激活标签为 `ink` 填充配 `paper` 文字。瀑布流图块每张包含画作与底部 `paperDeep` 铭牌（Shantell Sans 700 20px 标题、`teal` 分类标签以及「查看过程」链接）。数据源自 `content.ts`：[HERO_TITLE] —— 绘本插画 · 绘本 —— `public/images/hero-lighthouse.webp`；「棕熊的雨天」—— 绘本插画 · 绘本 —— `public/images/book-bear.webp`，alt：「圆窗外下着雨，一只棕熊裹在拼布毯下专心读书」；「满屋番茄」—— 杂志专题 · 编辑插画 —— `public/images/editorial-kitchen.webp`，alt：「拥挤的厨房里，个头夸张的蔬菜正从木箱中滚落出来」；「野莓果酱」—— 包装主视觉 · 包装 —— `public/images/packaging-jam.webp`，alt：「饱满的草莓与叶片簇拥着一只小巧果酱瓶」；「云雀街的燕群」—— 公共壁画 · 壁画 —— `public/images/mural-birds.webp`，alt：「一群燕子与一只大猫头鹰掠过红陶瓦屋顶」。点击任意图块打开灯箱：左侧展示最终完稿；右侧为「创作过程」面板，内置四个切换标签 —— 缩略草图（SVG 绘制的六个铅笔小方框）、铅笔线稿（在画纸底上对成稿应用 `#pencil-lines` 滤镜）、色稿（成稿模糊 8px、饱和度 1.25、正片叠底于画纸底）、完稿 —— 每个标签附带来自 `content.ts` 的一句话心得以及「阅读完整项目」链接 → `#/work/<slug>`。
+   布局：筛选标签行自动换行、间距 8px；CSS 多列瀑布流：桌面 3 列、平板 2 列、移动 1 列，间距 24px；3:4 竖画自然高于 16:9 横画。灯箱弹窗：`fixed inset-0` `ink/80` 遮罩，`paper` 面板 `max-w-[1100px]`，桌面 `grid-cols-[60%_40%]`、移动堆叠，含上一幅/下一幅按钮与关闭按钮，支持按 Esc 与点击遮罩关闭，打开时焦点移入面板、关闭时焦点返回原图块。
+   动效：筛选动效遵循前述动效规范；灯箱面板 250ms 缩放进入。
+4. **创作流程色带** — 纯 `teal` 满宽色带，`paper` 文字。H2「从方寸草图到最终成稿」。横向四步，每步配一枚代码手绘墨线图标：「缩略草图 —— 画六个小小方框，直到其中一个对了味。」、「铅笔线稿 —— 把选中的小方框按原寸细画出来。」、「松弛色稿 —— 大笔挥洒水粉，故意允许它画歪。」、「最终完稿 —— 最后勾上墨线，再细心收拾干净。」按钮「打开一个项目」（`paper` 填充、`ink` 文字）→ `#/work`。
+   布局：`grid md:grid-cols-4 gap-8`，`py-20`；步骤以 Shantell Sans 700 编号 01–04。
+   动效：四步按 80ms 错峰上浮淡入。
+5. **版画商店导览** — H2「带一幅回家」；说明 `ink/70`：「三种尺寸签名艺术微喷版画，¥320 起。」展示三幅装裱版画（`hero-lighthouse`、`editorial-kitchen`、`mural-birds`），附标题与「¥320 起」。按钮「浏览全部版画」（`ink` 描边胶囊）→ `#/prints`。
+   布局：`grid md:grid-cols-3 gap-8`；画框配 10px 纸质卡纸垫边与 1px `ink/20` 外框。
+   动效：悬停时画框上浮 4px。
+6. **合作客户与约稿号召** — 一排低调的虚构合作客户名称，以 Shantell Sans 700 `ink/50` 排印：「青雀童书社」、「周六餐桌杂志」、「野莓手工果酱坊」、「清河市政文化委」。下方为满宽 `tomato` 色带：H2 `paper`「有个故事正等着配画？」与段落 `paper/85`：「告诉我尺寸规格、截稿时间和用途，我会在两天内回复。」按钮「联系约稿」（`paper` 填充、`tomato` 文字）→ `#/commission`。
+   布局：客户行 `py-10`，名称自动换行，中间以小巧 `mustard` 圆点分隔；番茄红色带 `py-20`，桌面端左文右按钮，移动端上下堆叠。
+   动效：色带文案 450ms 上浮淡入。
+7. **页脚** — 字标 [BRAND]、导航复用（作品、版画、关于、约稿），以及 13px `ink/60` 小字：「插画工作室 · [CITY]桑榆巷 14 号」与「本站展示的画作、客户名称与价格均为虚构示例内容。」外加 [CREDIT]。
+   布局：`grid md:grid-cols-3 gap-8 py-12`，顶部 1px `ink/15` 细线。
    动效：无。
 
-### 项目页面（`#/work`）
-1. **项目页眉** — 显示哈希中 slug 对应的项目（#/work/lighthouse、#/work/bear-weather、#/work/tomatoes、#/work/bramble-preserve、#/work/swallows）；以 #/work 打开且无 slug 时显示第一个项目。眉题：type · client，teal 大写 12px。H1 使用 Shantell Sans 700 clamp(40px, 5vw, 68px) ink。一行摘要 18px ink/75。最终画作全宽位于下方，最大高度 640px，object-cover，带其 alt 文本。第一个项目：眉题 'Picture book · Marlow & Finch Books'，H1 '[HERO_TITLE]'，摘要 'A 32-page picture book about a keeper who cooks lunch for whoever sails past.'
-   布局：与首页相同的页眉和容器；py-16；画作在 rounded-[18px] 画框中。
-   动效：页眉淡入上移 400ms；画作从 scale 1.02 稳定下来。
-2. **简报与规格** — 左栏 H2 'The brief' 和为默认项目写的两段短文：'Marlow & Finch asked for a story that makes an ordinary job feel like an adventure. The keeper had to be warm, a little forgettable to look at, and completely at home far above the sea.' 和 'I pitched a lunch shared with a stranger, because sharing food is the quickest way to make two characters care about each other. The publisher approved it on the second thumbnail.' 其他四个项目各有一段。右栏 'Specs' 列表：Client、Use、Medium 'Gouache and ink on cold-press paper'、Size、Delivery 'Layered TIFF and PDF/X-1a'。
-   布局：lg:grid-cols-[65%_35%] gap-12 py-16；规格为表格，行线 1px ink/15。
-   动效：淡入上移 400ms。
-3. **流程 — 四个阶段** — H2 'How it was made'。一行四张阶段卡片：Thumbnail（paperDeep 卡片上 SVG 绘制的六个铅笔框）、Pencil（画作带 #pencil-lines 滤镜）、Colour rough（画作模糊 8px、saturate 1.25 在 paper 上）、Final（画作）。每张卡片有 Shantell Sans 700 的阶段标签和一句说明：'Six thumbnails, drawn in ten minutes.'、'The one the editor circled, at full spread size.'、'Three colour notes; this one kept the yellow raincoat.'、'Ink lines last, then two days of clean-up.'
-   布局：grid md:grid-cols-4 gap-6；卡片在 paperDeep 上，rounded-[18px]，p-4；阶段图片 3:4。
-   动效：卡片淡入上移，错开 80ms。
-4. **下一个项目与索引** — 'Next project' 卡片，含下一幅画作、标题和类型（循环回第一个）。下方 'All projects'：其余四个为小图块，链接到各自页面。
-   布局：Next 卡片桌面 grid-cols-[40%_60%]；索引 grid md:grid-cols-4 gap-6，py-16。
-   动效：图块悬停时上浮 4px。
+### 项目详情页（`#/work`）
+1. **项目头部** — 根据哈希中的 slug 展示对应项目（`#/work/lighthouse`、`#/work/bear-weather`、`#/work/tomatoes`、`#/work/bramble-preserve`、`#/work/swallows`）；若访问 `#/work` 未带 slug，默认显示首个项目。眉标：类型 · 客户（`teal` 大写 12px）。H1 Shantell Sans 700 `clamp(40px, 5vw, 68px)` `ink`。一句话简介 18px `ink/75`。下方通栏展示最终完稿，最大高度 640px，`object-cover`，附完整 alt 描述。首个项目默认内容：眉标「绘本插画 · 青雀童书社」，H1「[HERO_TITLE]」，简介「一本 32 页的图画书，讲述一位为每位路过航海者烹制午餐的灯塔守护者。」
+   布局：沿用首页页头与容器，`py-16`；画作置于 `rounded-[18px]` 画框内。
+   动效：头部 400ms 上浮淡入；画作从 `scale 1.02` 轻柔落稳。
+2. **需求简报与规格参数** — 左栏 H2「需求简报」及默认项目的两段短文：「青雀童书社希望这个故事能把一份寻常职业画成一场冒险。守塔人要温和亲切、长相平凡到转身就会忘，却在远海孤塔上自在如归。」与「我提议画一顿和陌生人分享的午饭，因为一起吃顿饭是让两个角色迅速牵挂彼此的最快方式。编辑在第二张缩略草图上就拍了板。」其余四个项目各配一段说明。右栏「项目规格」清单：客户、用途、媒介「冷压水彩纸水粉与墨水」、尺寸、交付格式「分层 TIFF 与 PDF/X-1a」。
+   布局：`lg:grid-cols-[65%_35%] gap-12 py-16`；规格以 1px `ink/15` 行线表格排布。
+   动效：400ms 上浮淡入。
+3. **创作过程 —— 四个阶段** — H2「诞生过程」。横向四张阶段卡片：缩略草图（`paperDeep` 卡片上的六个 SVG 铅笔小框）、铅笔线稿（应用 `#pencil-lines` 滤镜的画作）、色稿（在画纸底上模糊 8px、饱和度 1.25 的画作）、完稿（最终成品）。每张卡片附 Shantell Sans 700 阶段标题与一句话记录：「十分钟画完六张缩略构图。」、「编辑圈中的那一版，放大到整跨页尺寸细画。」、「试了三版配色小样，最后留住了这件黄雨衣。」、「最后勾上墨线，再花两天细修收尾。」
+   布局：`grid md:grid-cols-4 gap-6`；卡片 `paperDeep` 底、`rounded-[18px]`、`p-4`；阶段图统一 3:4 比例。
+   动效：四张卡片以 80ms 错峰上浮淡入。
+4. **下一个项目与作品索引** — 「下一个项目」大卡片展示下一幅作品、标题与类型（末项循环回首项）。下方「全部项目」以四张小图块列出其余项目并链接至对应详情页。
+   布局：下一个项目卡片桌面端采用 `grid-cols-[40%_60%]`；索引网格 `grid md:grid-cols-4 gap-6`，`py-16`。
+   动效：悬停时图块上浮 4px。
 
 ### 版画商店（`#/prints`）
-1. **版画页头** — H1 'Signed prints'；正文 ink/70：'Giclée prints on 310 gsm cotton rag, signed and numbered in pencil. Three sizes, shipped flat.' 一行 13px ink/60 的小注：'Sample shop: nothing is charged and no order is placed.'
-   布局：py-16。
-   动效：淡入上移 400ms。
-2. **版画网格与购物车** — 五张版画卡片：作品图、标题用 Shantell Sans 700 22px、'Giclée print · open edition'、三档尺寸药丸选择器 — A3 $45、A2 $85、A1 $140（默认选中 A3；激活药丸为芥末色）— 以及按钮 'Add to cart'（ink 填充）。添加后打开购物车抽屉：lucide shoppingBag 标题 'Your cart'，行项目含缩略图、标题、尺寸、减/加步进器、行小计和移除；小计用 Shantell Sans 700；免运费提示行，低于 $120 时显示 'Add $<amount> for free shipping'，高于时显示 'Free shipping unlocked'，配一条 teal 细进度条；按钮 'Checkout'。结账将抽屉内容替换为确认面板：'Sample checkout. No payment was taken and no order was placed. In a live shop this step would hand over to a payment provider.' 以及按钮 'Keep browsing'。
-   布局：Grid md:grid-cols-3 gap-8；抽屉固定右侧，w-[400px] max-w-full，h-full paper，滑入覆盖在 ink/40 背景遮罩上；页头购物车图标在添加商品后显示数量徽标。状态持久化在 [BRAND_SLUG]-cart 下。
-   动效：抽屉滑入 250ms；步进器按下缩放至 0.96。
+1. **版画页头** — H1「签名版画」；说明 `ink/70`：「310 gsm 全棉无酸美术纸艺术微喷，铅笔手签编号。提供三种尺寸，平板封装寄出。」小字说明 13px `ink/60`：「示例商店：本页面不会产生真实扣款，也不会生成订单。」
+   布局：`py-16`。
+   动效：400ms 上浮淡入。
+2. **版画网格与购物车** — 五张版画卡片：画作图、Shantell Sans 700 22px 标题、「艺术微喷 · 不限量版」、三枚尺寸选择胶囊 —— A3 ¥320、A2 ¥580、A1 ¥960（默认选中 A3；当前选中胶囊为 `mustard` 芥末黄）—— 以及「加入购物车」按钮（`ink` 填充）。加入后滑出购物车抽屉：lucide `shoppingBag` 图标配标题「购物车」，每条商品含缩略图、标题、尺寸、减号/加号数量步进器、行小计与移除按钮；Shantell Sans 700 总价小计；包邮进度提示（未满 ¥800 显示「再购 ¥<差额> 即可享包邮」，达标显示「已解锁包邮」）配细长 `teal` 进度条；底部「去结算」按钮。点击结算后抽屉内容切换为确认面板：「示例结算。本次未收取任何费用，也未创建真实订单。在正式商店中，此步骤将跳转至支付服务商。」并附「继续浏览」按钮。
+   布局：`grid md:grid-cols-3 gap-8`；抽屉固定右侧，`w-[400px] max-w-full`，高 `h-full`，`paper` 底色，覆盖在 `ink/40` 遮罩上；加入商品后页头购物车图标显示数量徽标。状态持久化于 `[BRAND_SLUG]-cart`。
+   动效：抽屉 250ms 滑入；步进器点击时缩放至 `0.96`。
 
 ### 关于（`#/about`）
-1. **工作室与简介** — 左侧：public/images/studio-desk.webp（4:3）置于 teal 色块上偏移 20px 的画框中，alt 'The illustrator at her desk, seen from behind, painting with gouache in a sunlit studio'。右侧：眉题 'ABOUT'；H1 'Hello from the studio'；三段文字：'I'm [BRAND]. I drew my way through a biology degree, taught for ten years, and then let the sketchbook win. Now I paint for [SPECIALTY] from a drafty studio in [CITY].' 'My work starts on cold-press paper with a dip pen and ends with more gouache than I meant to use. I like ordinary rooms, bad weather and characters who are trying their best.' 'Away from the desk I walk a small opinionated dog named Pip and keep a shelf of picture books that is slowly becoming a wall.' 一个 lucide 按钮 'Commission me' → #/commission。
-   布局：lg:grid-cols-2 gap-12 items-center py-16。
-   动效：文字以 90ms 错峰淡入上移；照片从 scale 1.03 归位。
-2. **我的工作方式** — H2 'How I work'。三项，配代码绘制的图标：'Two rounds of pencil sketches before any colour goes down.'、'Gouache from the tube, ink with a dip pen, no digital brushes.'、'Files delivered as layered TIFF and PDF/X-1a, with the sketches included.'
-   布局：grid md:grid-cols-3 gap-8 py-16，背景 paperDeep。
-   动效：各项以 80ms 错峰淡入上移。
+1. **工作室与简介** — 左侧：`public/images/studio-desk.webp`（4:3），置入画框并衬一块错位 20px 的 `teal` 色块，alt：「洒满阳光的工作室里，从背后拍摄正在画桌前用水粉作画的插画师」。右侧：眉标「关于我」；H1「来自工作室的问候」；三段正文：「我是 [BRAND]。大学念生物时一路在笔记本边角涂鸦，毕业后教了十年书，最后还是让速写本赢了。如今我在[CITY]一间透风的小工作室里专注创作[SPECIALTY]。」、「我的画总是在冷压纸上以蘸水笔起笔，最后用掉的水粉往往比计划中多得多。我偏爱寻常房间、坏天气，以及认真努力的小角色。」、「离开画桌时，我会牵着一只很有主见的小狗『豆包』散步，家里那排绘本架也正慢慢长成一整面墙。」附带 lucide 图标的按钮「联系约稿」→ `#/commission`。
+   布局：`lg:grid-cols-2 gap-12 items-center py-16`。
+   动效：文字 90ms 错峰上浮淡入；照片从 `scale 1.03` 落稳。
+2. **我的工作方式** — H2「我如何工作」。三项配代码手绘图标：「动笔上色前，先完成两轮铅笔草图沟通。」、「管装水粉配蘸水笔墨线，不使用数码笔刷。」、「交付分层 TIFF 与 PDF/X-1a 印刷文件，并随附原始草图。」
+   布局：`grid md:grid-cols-3 gap-8 py-16`，`paperDeep` 背景。
+   动效：三项 80ms 错峰上浮淡入。
 
-### 委托（`#/commission`）
-1. **委托表单** — 左侧：眉题 'COMMISSIONS'；H1 'Tell me about your project'；'What happens next' 为四个编号步骤：'Brief — you send the story, the format and the deadline; I reply with questions within two days.'、'Estimate — a fixed quote based on usage, within three days.'、'Sketches — two pencil directions to choose from, within a week.'、'Final — painted artwork and print-ready files in two to three weeks.' 一份报价参考表，行线 1px ink/15：'Picture book spread $900–1,400'、'Editorial spot $350–600'、'Editorial full page $700–1,100'、'Packaging illustration $1,200–2,500'、'Mural design $2,500–6,000'，以及一条注释 'Starting points for a conversation; the final quote depends on usage and timeline.' 右侧，paperDeep 上的表单面板 rounded-[18px] p-8：Name、Email、'Project type' 复选框（Picture book、Editorial、Packaging、Mural、Other）、'Budget' 单选药丸（Under $1,000 / $1,000–3,000 / $3,000–8,000 / Over $8,000）、'Deadline' 文本输入（placeholder 'Month and year'）、'Usage rights' 复选框（Print、Digital、Packaging、Merchandise）、'Tell me about the project' 文本域，以及提交按钮 'Send enquiry'（tomato 填充，paper 文字）。校验：姓名、有效邮箱、至少一个项目类型、预算和 20+ 字符的消息为必填；错误以 tomato 色内联显示在字段下方。成功后表单替换为确认面板：'Thanks, <name>. This is a sample form, so nothing was sent. In a live site this would reach [BRAND] by email.' 配按钮 'Send another enquiry'。
-   布局：lg:grid-cols-[55%_45%] gap-12 py-16；输入框 1px ink/30 边框、rounded-[10px]、paper 背景、3px teal 聚焦环；移动端表单优先堆叠。
-   动效：两栏以 90ms 错峰淡入上移；成功面板淡入并放大 250ms。
+### 约稿咨询（`#/commission`）
+1. **约稿表单** — 左侧：眉标「商业约稿」；H1「聊聊你的项目」；「接下来会发生什么」四步编号清单：「需求沟通 —— 你发来故事内容、规格与截稿期，我在两天内带着问题回复。」、「项目报价 —— 根据授权用途给出固定报价，三天内送达。」、「草图提案 —— 提供两个铅笔构图方向供挑选，一周内交付。」、「绘制完稿 —— 两到三周内完成手绘上色与可印刷文件交付。」参考价目表（1px `ink/15` 行线）：「绘本跨页 ¥6,000–9,500」、「编辑小插图 ¥2,400–4,200」、「编辑整页插画 ¥4,800–7,800」、「包装插画 ¥8,500–17,500」、「壁画设计 ¥18,000–42,000」，附注「以上为沟通起点参考；最终报价视授权范围与排期而定。」右侧为 `paperDeep` 底、`rounded-[18px]`、`p-8` 的表单面板：姓名、邮箱、「项目类型」复选框（绘本、编辑插画、包装、壁画、其他）、「预算区间」单选胶囊（¥7,000 以下 / ¥7,000–20,000 / ¥20,000–55,000 / ¥55,000 以上）、「截稿时间」文本输入（占位符「例如：今年秋季」或「期望交付月份」）、「授权范围」复选框（纸质印刷、数字媒体、产品包装、衍生周边）、「项目说明」多行文本框，以及提交按钮「发送咨询」（`tomato` 填充、`paper` 文字）。表单校验：姓名、有效邮箱、至少勾选一项项目类型、选择预算区间，以及 20 字以上的项目说明均为必填；错误提示以 `tomato` 红色行内显示在对应字段下方。校验通过后表单切换为确认面板：「谢谢你，<name>。这是一份示例表单，并未发送任何数据。在正式网站中，这封咨询会通过邮件直达 [BRAND]。」并附「再发一条咨询」按钮。
+   布局：`lg:grid-cols-[55%_45%] gap-12 py-16`；输入框 1px `ink/30` 边框、`rounded-[10px]`、`paper` 背景配 3px `teal` 焦点环；移动端表单排在上方。
+   动效：两栏 90ms 错峰上浮淡入；成功面板 250ms 淡入并微幅放大。
 
-## 资产
-- 图片：五幅水粉与水墨插画和一张工作室照片，由 VibeFather 生成，下载到 public/images/ 并且不在其他地方使用：hero-lighthouse.webp（3:4）、book-bear.webp（4:3）、editorial-kitchen.webp（3:4）、packaging-jam.webp（1:1）、mural-birds.webp（16:9）、studio-desk.webp（4:3）。每张均从 https://media.vibefather.ai/assets/e1de19bf-668f-4e4b-9922-4f4fc24e79ca/<file> 下载；alt 文本已在上述各节中给出。在 ASSETS.md 中署名：'Generated by VibeFather with qwen-image-3.0-pro, redistributable with this template.'
-- 图片：流程阶段（缩略图、铅笔线稿、色彩草图）、装饰纸形和步骤图标均用 SVG 和 CSS 滤镜在代码中绘制；它们没有图像文件。
-- 图标：lucide-react npm 包（ISC）：menu、x、arrowRight、arrowUpRight、plus、minus、shoppingBag、check、chevronLeft、chevronRight。不使用其他图标集，任何地方都不使用品牌标志。
-- 字体：Fontsource 可变字体包（OFL-1.1）：@fontsource-variable/shantell-sans 和 @fontsource-variable/work-sans，在 main.tsx 中导入。不使用字体 CDN 链接。
+## 素材
+- image：由 VibeFather 生成的五幅水粉墨线插画与一张工作室照片，下载至 `public/images/` 且仅用于本模板：`hero-lighthouse.webp`（3:4）、`book-bear.webp`（4:3）、`editorial-kitchen.webp`（3:4）、`packaging-jam.webp`（1:1）、`mural-birds.webp`（16:9）、`studio-desk.webp`（4:3）。均从 https://media.vibefather.ai/assets/e1de19bf-668f-4e4b-9922-4f4fc24e79ca/<file> 下载；alt 文本见前述各区块说明。在 `ASSETS.md` 中注明来源：`'Generated by VibeFather with qwen-image-3.0-pro, redistributable with this template.'`
+- image：创作过程阶段（缩略草图、铅笔线稿、色稿）、装饰性剪纸图形与步骤图标均通过 SVG 与 CSS 滤镜以代码绘制；不额外使用图片文件。
+- icon：`lucide-react` npm 包（ISC）：`menu`, `x`, `arrowRight`, `arrowUpRight`, `plus`, `minus`, `shoppingBag`, `check`, `chevronLeft`, `chevronRight`。不引入其他图标库，全站不含品牌 Logo。
+- font：Fontsource 可变字体包（OFL-1.1）：`@fontsource-variable/shantell-sans` 与 `@fontsource-variable/work-sans`，在 `main.tsx` 中导入。不使用字体 CDN 链接。
 
-## 不要做
-- 无后端：没有服务器代码、API 路由、数据库、认证，也没有任何会提交到某处的表单。委托表单和结账都是本地示例，会在其确认文本中说明这一点。
-- 作品图、标题、客户、价格和费率都是虚构的示例内容；不得提及或模仿任何真实的出版商、杂志、品牌、代理机构、奖项或插画师。
-- 图片不包含任何可读文字、字体设计、标志或签名；作品图保持单一的水粉加墨水风格；工作室照片从背后展示插画师，绝不使用正面特写。
-- 一切自托管：字体通过 Fontsource 包引入，图片下载到项目中，不使用 CDN 脚本或链接标签，不使用 Google Fonts，不使用分析工具。
-- Vite base 设为 './'，使用相对资源路径；内部链接是锚点（#/work、#/prints）或真实文件名，绝不使用裸目录；不带 slug 打开 #/work 时显示第一个项目。
-- 生产构建压缩且不生成 source map；dist/ 小于 20 MB。
-- prefers-reduced-motion：无滚动显现、浮动形状、上浮或抽屉滑动；内容立即可见。绝不在等待进入视口触发器时用 clip-path 或零不透明度隐藏整个元素。
-- 任何置于图片之上的标题都放在实色底板或渐变遮罩上，并保持 WCAG AA 对比度；纸色或 paperDeep 上的正文使用 ink。
-- Tailwind 不透明度工具类使用默认刻度（例如 /15、/90）；自定义档位写成任意值。
-- 不做 SEO 工作：一个包含 [BRAND] 的普通 <title> 和一个 favicon 就足够了；不要 meta 描述、Open Graph 标签、JSON-LD 或站点地图。
-- 不从任何参考网站复制代码、文案、图像或字体；模板名称、slug、文案或 alt 文本中不得出现品牌名称。
+## 禁忌事项
+- 无后端：严禁服务端代码、API 路由、数据库、身份验证或真实对外提交的表单。约稿表单与版画结算均为本地示例，并在确认文案中如实说明。
+- 画作、标题、合作客户、定价与报价均为虚构示例内容；不得提及或模仿任何真实出版社、杂志、品牌、机构、奖项或插画师。
+- 图片中不得包含可读文字、手写字、Logo 或签名；全部插画保持统一的水粉墨线画风；工作室照片仅呈现插画师背影，绝不出现正面特写。
+- 全量自托管：字体通过 Fontsource 包引入，图片下载至本地项目目录，严禁使用 CDN script/link 标签、Google Fonts 或统计脚本。
+- Vite 配置 `base: './'` 并使用相对资源路径；站内链接统一使用哈希锚点（`#/work`、`#/prints`）或真实文件名，绝不使用裸目录；访问不带 slug 的 `#/work` 时默认展示首个项目。
+- 生产构建代码压缩且无 source maps；`dist/` 总大小控制在 20 MB 以内。
+- 尊重 `prefers-reduced-motion`：关闭滚动显隐、悬浮图形漂浮、悬停上浮与抽屉滑动；内容立即清晰可见。绝不要用 `clip-path` 或零透明度在等待入视口触发前将整块元素隐藏。
+- 任何叠放在图片上的标题都必须置于实色铭牌或渐变遮罩层上，保持 WCAG AA 对比度；`paper` 或 `paperDeep` 底上的正文统一使用 `ink`。
+- Tailwind 透明度工具类遵循默认阶梯（如 `/15`、`/90`）；自定义透明度一律写作任意值形式。
+- 不做冗余 SEO：包含 [BRAND] 的简洁 `<title>` 与网站图标即可；不添加 meta description、Open Graph 标签、JSON-LD 或 sitemap。
+- 严禁照搬任何参考站点的代码、文案、图像或字体；模板名称、slug、文案与 alt 文本中均不得夹带真实品牌名称。
 
 ---
 — Prompt by VibeFather · https://vibefather.ai/t/illustrator-portfolio-website · CC BY-NC 4.0 (non-commercial; commercial use needs a VibeFather Pro license) · Request removal: https://vibefather.ai/takedown

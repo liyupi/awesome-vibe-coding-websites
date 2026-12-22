@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/q-a-community-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/q-a-community-website/03153e85-e460-4f5d-947d-9f2f5a7d01d0/webp.6b12e0cf1f.webp" width="100%" alt="Q&amp;A Community Website — Long-Form Q&amp;A Community with Reputation built by Kimi K3.1 Pro and DeepSeek V4.1 Flash"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/q-a-community-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/q-a-community-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 Q&A Community Website is a working, client-side knowledge community rather than a static forum mockup. It opens directly into a substantial trending feed, with topic navigation, searchable questions, answer previews, and contributor context sharing the first screen. Dedicated question, topic, answer-writing, and reputation views make it suitable for learning communities, professional knowledge bases, hobby groups, and product portfolios that need believable app state.
 

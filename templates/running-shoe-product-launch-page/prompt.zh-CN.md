@@ -1,39 +1,40 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
 # 跑鞋产品发布页
 
-完全按照以下描述构建此网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
+请严格按照以下说明构建本网站。将 [VARIABLES] 替换为你自己的内容；其余部分保持不变。
 
 ## 简介
-构建 [BRAND]，推出 [PRODUCT]，这是一款原创虚构的日常公路跑鞋，具有方圆形鞋头和双拱分段式鞋底。这是一个产品概念演示，规格仅为示意。
+为 [BRAND] 打造 [PRODUCT] 发布页，这是一款原创虚构的日常公路跑鞋，采用微方圆鞋头与双拱分段鞋底。本项目为带有示意规格的产品概念演示站。
 
-- 受众：比较合脚度、构造和实用细节的日常跑者。
-- 目标：查看真实的原创 3D 鞋款角度，选择颜色和尺码，使用透明的尺码指南并预览本地购物袋；所有商务和发售时间均明确仅为演示。
-- 语气：充满活力、直接且具体，不包含医疗声明、运动员代言或虚构的实验室结果。
+- 受众：会仔细对比脚感贴合、鞋身结构与实用细节的日常跑者。
+- 目标：支持多角度检视原创 3D 鞋款模型、选择配色与尺码、使用透明公开的尺码指南并预览本地购物袋；所有电商流程与发售倒计时均明确标注为纯演示。
+- 语调：充满活力、直截了当且具体实在，不作医疗功效宣称、不使用运动员代言，也不捏造实验室测试数据。
 
 ## 技术栈
 - 框架：Vite + React + TypeScript
 - 样式：原生 CSS
-- 库：vite（MIT）、react（MIT）、react-dom（MIT）、typescript（Apache-2.0）、@fontsource/barlow-condensed（OFL-1.1）、@fontsource/inter（OFL-1.1）、three（MIT）
-- 构建：`npm run build` → `dist/` 中的静态文件。无后端、无服务器代码、无外部 API。
-- 设置：
-  - 将 Vite base 设为 ./，并将 build.sourcemap 设为 false。使用单个 src/content.ts 存放所有可编辑内容，并为其数据完全重写以适配变量变更。
-  - 在 src/styles.css 中实现响应式组件和 CSS 令牌。通过列出的 Fontsource 包打包字体；仅导入实际使用的字重。
-  - 提供语义化原生控件及键盘/触摸替代方案；实现焦点管理的对话框和仅本地验证的表单反馈。
-  - 使用 three.js 配合原创 BufferGeometry/Shape/ExtrudeGeometry 和本地程序化 CanvasTexture；不使用下载的鞋模型、标志、远程 HDRI、受版权保护的纹理或品牌轮廓。配置抗锯齿、透明画布、ACESFilmicToneMapping、sRGB 输出，并将 DPR 上限设为 <=1.5。使用本地中性半球光/平行光和柔和的程序化接触阴影平面；不使用外部环境。
-  - 原创模型构建：长度轴 x 从 -1.45 后跟到 +1.6 鞋头；宽方头，0.24 圆角半径，前掌宽度 .65/后跟 .46，鞋头上翘 .13。从横截面创建放样网格鞋面，而非缩放胶囊体：后跟处可见脚踝开口，低鞋面，不对称六个椭圆形侧通风口；生成微妙的编织程序化纹理。中底为无奶油色的 volt #E4FF1A，中足下方有两个大型原创足弓凹槽；外底由 8 个独立的圆角长圆形黑色胎面块组成。添加凸起的宽鞋带桥，带 5 段短管状鞋带段和厚后跟环。绝对不使用 swooping 标志、商标条纹、真实品牌徽章或复制的商业鞋型轮廓。保持模型高级且物理连贯，三角形数量低于 25k。
-  - 将模型组置于原点，提供四个角度按钮：Side（rotation y=0）、Front（y=-1.35）、Heel（y=1.65）、Top（x=.8,y=.25），并支持中性重置。在 180vh 产品展示区滚动进度将 y 从 -.35 变为 2.8，x 从 .06 变为 .22。根几何体保持完全一致；颜色仅更改材质。指针拖拽和按钮也可用；拖拽时暂停滚动控制，并通过清晰标记的 Follow scroll 开关恢复。WebGL 不可用时提供静态摄影回退。减少动态效果使用离散即时角度，绝不强制滚动。
+- 依赖库：vite (MIT)、react (MIT)、react-dom (MIT)、typescript (Apache-2.0)、@fontsource/barlow-condensed (OFL-1.1)、@fontsource/inter (OFL-1.1)、three (MIT)
+- 构建：`npm run build` → 输出静态文件至 `dist/`。无后端、无服务端代码、无外部 API。
+- 配置要点：
+  - 将 Vite 的 base 设为 ./，build.sourcemap 设为 false。使用单个 src/content.ts 集中管理全部可编辑内容，变量变化时完整重写其数据。
+  - 在 src/styles.css 中实现响应式组件样式与 CSS 令牌。通过所列 Fontsource 包打包字体，仅导入实际使用的字重。
+  - 提供原生语义化控件及键盘/触控替代操作；实现带焦点管理的弹窗与纯本地校验的表单反馈。
+  - 使用 three.js 结合原创 BufferGeometry/Shape/ExtrudeGeometry 与本地程序化 CanvasTexture 构建模型；严禁下载外部鞋模、标志、远程 HDRI、受版权保护的贴图或品牌鞋楦轮廓。开启抗锯齿、透明画布、ACESFilmicToneMapping、sRGB 输出并将 DPR 限制在 <=1.5。仅使用本地中性半球光/方向光与柔和的程序化接触阴影平面，不加载外部环境贴图。
+  - 原创模型结构：沿 x 轴从 -1.45 后跟延伸至 +1.6 鞋头；宽阔微方鞋头带 0.24 圆角半径，前掌宽 .65、后跟宽 .46，鞋头上翘 .13。通过截面放样构建织物鞋面网格，绝不用缩放胶囊凑数：后跟可见鞋口、低鞋背、鞋侧六枚不对称椭圆透气孔；生成细腻的程序化编织纹理。中底为不带奶黄调的荧光黄 #E4FF1A，中足底部设两处原创拱形凹槽；外底由 8 块独立的圆角长条黑色耐磨块组成。加入加宽隆起的鞋带桥，配 5 段短管状鞋带与厚实后跟提环。严禁出现勾形标志、商标条纹、真实品牌徽章或仿照市售跑鞋的轮廓。保持模型精致且符合结构逻辑，总面数低于 25k 三角形。
+  - 将模型组置于原点，提供四个视角按钮：侧面（rotation y=0）、正面（y=-1.35）、后跟（y=1.65）、俯视（x=.8,y=.25），并附还原默认视角按钮。在 180vh 产品舞台内滚动进度将 y 从 -.35 映射至 2.8、x 从 .06 映射至 .22。基础几何体保持一致，切换配色仅更新材质。同时支持指针拖拽与按钮控制；拖拽时暂停滚动驱动，并通过清晰标注的「跟随滚动」开关恢复。若 WebGL 不可用则回退至静态摄影图。减弱动态效果模式下仅使用离散即时角度，绝不强制滚动擦洗。
 
 ## 变量
-- [BRAND] — 品牌（默认："Tervo Run"）。针对该值重写所有相关标题、条目、标签、alt 和确认信息。
-- [PRODUCT] — 产品（默认："Relay Arc"）。针对该值重写所有相关标题、条目、标签、alt 和确认信息。
-- [WEIGHT_G] — 重量 G（默认："242"）。针对该值重写所有相关标题、条目、标签、alt 和确认信息。
-- [PRICE] — 价格（默认："148"）。针对该值重写所有相关标题、条目、标签、alt 和确认信息。
-- [CREDIT] — 在页脚保留一个小型 "Template by VibeFather" 链接，指向 https://vibefather.ai/t/running-shoe-product-launch-page（默认：是；删除此行即可移除）
+- [BRAND] — 品牌名称（默认值：「疾驰步履」）。针对此值重写所有相关标题、条目、标签、alt 与确认文案。
+- [PRODUCT] — 产品名称（默认值：「接力弧」）。针对此值重写所有相关标题、条目、标签、alt 与确认文案。
+- [WEIGHT_G] — 单只鞋重（克）（默认值：「242」）。针对此值重写所有相关标题、条目、标签、alt 与确认文案。
+- [PRICE] — 售价（默认值：「148」）。针对此值重写所有相关标题、条目、标签、alt 与确认文案。
+- [CREDIT] — 在页脚保留一个轻量的「Template by VibeFather」链接，指向 https://vibefather.ai/t/running-shoe-product-launch-page（默认值：yes；删除本行即可移除）
 
-页面与区块下的文案是按默认值编写的。如果你的值不同，请为它们重写每个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块作为键，以便之后无需改动组件即可替换内容。
+「页面与区块」中的文案均基于默认值编写。如果你的变量值不同，请按相同的长度、语调与结构重写所有标题、段落、标签与视觉内容；布局、配色、字体与动效保持原样。
+请将全部文案、图片路径与链接统一存放在单个内容文件中（例如 `src/content.ts`），按区块键名组织，方便日后无需改动组件即可替换内容。
 
 ---
-这是 VibeFather Pro 模板公开的部分。页面区块、布局、动效和素材说明仅对 Pro 会员开放：https://vibefather.ai/templates/running-shoe-product-launch-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=pro-prompt-zh
+这是 VibeFather Pro 模板公开预览的部分。完整中文/英文提示词（设计细节、完整页面区块、动效与素材指令）及工程源码仅对 Pro 会员开放：https://vibefather.ai/zh/templates/running-shoe-product-launch-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=pro-prompt-zh

@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/comparison-infographic-chart-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/comparison-infographic-chart-studio/60168958-e5ff-4576-99a3-ebd203e34eee/webp.edf1f8a8bb.webp" width="100%" alt="Comparison Infographic Chart Studio — Interactive Publication-Grade Comparison Infographic &amp; Chart Card Studio built by MiniMax M4 and Gemini 4 Neon"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/comparison-infographic-chart-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/comparison-infographic-chart-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A commercial-utility browser studio built for founders, technical writers, analysts, and social creators to turn structured benchmark and comparison data into publication-grade infographic cards ready for X, LinkedIn, pitch decks, and reports. Opens directly into a split-screen drafting studio with 4 switchable infographic layouts (Horizontal Benchmark Bars, Before/After Delta Split, Multi-Column Feature Matrix, and 4-Up Executive Metric Grid), 4 editorial color themes, 16:9 / 4:5 / 1:1 aspect ratio switcher, live editable data rows, genuine offline 2x high-DPI PNG and clean vector .svg downloads, and localStorage saved chart presets.
 

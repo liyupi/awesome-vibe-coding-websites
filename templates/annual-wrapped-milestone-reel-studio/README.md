@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/annual-wrapped-milestone-reel-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/annual-wrapped-milestone-reel-studio/3a847a04-5531-40a2-b341-f3d85c378bea/webp.3e07ad8875.webp" width="100%" alt="Annual Wrapped Milestone Reel Studio — Kinetic Milestone Recap Reel Video Maker built by GPT-6.3 Astra"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/annual-wrapped-milestone-reel-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/annual-wrapped-milestone-reel-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A vibrant, viral-ready multi-card milestone recap and story video studio built for creators, SaaS teams, and communities. Customize seven kinetic story scenes—from bold chromatic opener cards and giant animated hero stats to top-five ranked cascades, persona archetype reveals, and confetti-burst summary cards—across four complete milestone kits. Switch effortlessly between 9:16 vertical story and 16:9 widescreen reels, play along to an upbeat procedural Web Audio synth beat, and export playable WebM recap videos or crisp 2x carousel PNGs directly from your browser.
 

@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/audiobook-chapter-player-mobile-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/audiobook-chapter-player-mobile-app/5e04fd83-e364-4a95-a8fa-c91900401a6e/webp.78e6099473.webp" width="100%" alt="Audiobook Chapter Player Mobile App — Mobile-First Audiobook Chapter Player PWA built by MiniMax M4 and Kimi K3.1 Pro"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/audiobook-chapter-player-mobile-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/audiobook-chapter-player-mobile-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A warm evening literary audiobook library and chapter listening PWA (viewport IS the app — zero fake phone bezel) in deep espresso walnut, warm vellum, burnished amber, and soft ivory. Pairs six cohesive minimalist book-cover photographs with playable Web Audio synthesized chapter soundscapes, 0.8x–2.5x playback speed, sleep timer, timestamped clip bookmarks, weekly listening stats, and localStorage persistence.
 

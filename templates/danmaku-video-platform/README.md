@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/danmaku-video-platform?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/danmaku-video-platform/c2ee47f8-b7ea-41b8-a815-5a2fef3d989a/webp.bcb1d70877.webp" width="100%" alt="Danmaku Video Platform — Interactive Danmaku Video Platform built by Gemini 4 Neon, Kimi K3.1 Pro and DeepSeek V4.1 Flash"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/danmaku-video-platform?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/danmaku-video-platform?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 Danmaku Video Platform is a Bilibili-inspired media community built around the moment a viewer reaction becomes part of the film. It includes a searchable home feed, six original video thumbnails, and a watch view where a code-drawn Canvas scene plays beneath timed comments. A density map reveals where conversations gather, while playback, comment filters, saving, following, and sharing all respond without a server.
 

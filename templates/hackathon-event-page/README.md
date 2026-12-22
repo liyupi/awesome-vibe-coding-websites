@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/hackathon-event-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/hackathon-event-page/eb16b13b-d4f2-4596-a27d-0b6e35401c9b/webp.82c8053c7a.webp" width="100%" alt="Hackathon Event Page — Hackathon Page with Prize Tracks built by DeepSeek V4.1 Flash and GLM-5.3"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/hackathon-event-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/hackathon-event-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A single-page site for one hackathon: a hero with the event name, a live countdown to a [DATE] variable and a register CTA; three prize-track cards with sample amounts and briefs; a compact 36-hour schedule typed by block (build / food / demos); a judge row of four AI-generated fictional portraits with roles; a sponsor strip of drawn-generic tiered text-tiles (no logos); a five-question FAQ; and a registration form (client-side only, honest) with team-size and track pickers. The look is overnight energy: near-black ground, terminal-adjacent mono accents, code-bracket motifs, one electric lime. The countdown ticks to the [DATE] variable; no other dates or years appear. Everything runs locally.
 

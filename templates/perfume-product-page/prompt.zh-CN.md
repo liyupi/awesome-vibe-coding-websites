@@ -1,118 +1,119 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
-# 香水产品页面
+# 香水产品页
 
-完全按照以下描述构建此网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
+请完全按照以下说明构建此网站。将 [VARIABLES] 替换为你自己的值，其余内容保持不变。
 
 ## 简介
-一个为某款虚构香水打造的单页网站：腮红与琥珀的柔软感官气质，腮红丝绸上玻璃瓶的特写主视觉，一条杂志风格的氛围横条，一个随滚动展开前调-中调-后调的动画 SVG 香调金字塔，一段穿戴说明，一个带实时价格和探索套装追加销售（upsell）的规格选择器，以及安静的用户小样评价。
+专为一款虚构香水打造的单页产品站：采用腮红粉与琥珀金交织的柔美感官视觉识别，包含铺陈于粉调丝绸上的玻璃瓶微距首屏、杂志风情绪图带、随滚动逐层展开前中后调的动态 SVG 香调金字塔、穿香建议、实时变价的容量选择器与试香礼盒推荐卡片，以及克制温润的示例香评。
 
-- 受众：独立香水品牌、美妆与身体护理单品品牌、香薰蜡烛与气味工作室，以及为它们搭建发布页的设计师。
-- 目标：先卖氛围，再谈分子：让图像和徐徐展开的金字塔带着访客一路向下浏览，再通过规格选择器和探索套装优惠温和转化——演示按钮不作任何承诺。
-- 基调：柔软、感性、略带文学气息——用简短诗意的句子描述感受，而非化学成分；坦诚说明这是示例文案。
+- 目标受众：独立沙龙香氛品牌、美妆个护单品品牌、香薰蜡烛与调香工作室，以及为其设计首发页面的设计师。
+- 核心目标：在介绍香材分子之前先传递情绪氛围——借由静物摄影与渐次展开的香调金字塔引领访客沉浸浏览，再通过容量选择器与试香礼盒轻柔转化，同时用演示按钮坦诚说明不涉及真实交易。
+- 语气风格：柔和、感性、略带文学气息——以简短诗句描摹气味引发的感受而非化学成分，并如实注明示例文案属性。
 
 ## 技术栈
 - 框架：Vite 5 + React 18 + TypeScript
 - 样式：Tailwind CSS 3.4
-- 库：tailwindcss（MIT）、motion（MIT）、lucide-react（ISC）、@fontsource/cormorant-garamond（OFL）、@fontsource/josefin-sans（OFL）
-- 构建：`npm run build` → 静态文件输出到 `dist/`。无后端、无服务端代码、无外部 API。
+- 依赖库：tailwindcss (MIT)、motion (MIT)、lucide-react (ISC)、@fontsource/cormorant-garamond (OFL)、@fontsource/josefin-sans (OFL)
+- 构建：`npm run build` → 静态文件输出至 `dist/`。无后端、无服务端代码、无外部 API。
 - 初始化配置：
-  - 使用 npm create vite@latest perfume-product-page -- --template react-ts 脚手架创建项目；将 tailwindcss@3.4、postcss 和 autoprefixer 添加为开发依赖；将 motion、lucide-react、@fontsource/cormorant-garamond 和 @fontsource/josefin-sans 添加为依赖。
-  - vite.config.ts：base 设为 './'，build.sourcemap 设为 false，构建输出目录为 dist/。
-  - tailwind.config.js：扩展颜色 blush #F7E4E0、blushdeep #EFCFC9、silk #FDF8F5、amber #C9863B、amberlight #E0B273、iris #9C7F96、cocoa #4A3833、rosesmoke #A98F88；fontFamily 中 display 设为 'Cormorant Garamond'，sans 设为 'Josefin Sans'；radius 中 pill 设为 999px，panel 设为 18px。
-  - postcss.config.js：tailwindcss + autoprefixer。
-  - src/components/ScentPyramid.tsx：香调金字塔以 SVG 绘制，viewBox 为 0 0 600 420 —— 顶点位于 (300,30)，底边从 (120,390) 到 (480,390)，在 y=150 和 y=270 处用细线分割为三个色带：TOP 填充 blush #F7E4E0，HEART 填充 blushdeep #EFCFC9，BASE 填充线性渐变 amberlight #E0B273 → amber #C9863B；每个色带均以 40% 不透明度的 amber 细线描边；每个色带旁悬浮两个成分标签（pill 形状、silk 底色、cocoa 文字），通过 1px amber 引导线连接。
-  - src/lib/motion.ts：共享变体 —— reveal（opacity 0→1，y 22→0，800ms cubic-bezier(0.16,1,0.3,1)，100ms 交错，whileInView 仅触发一次）、unfold（scaleX 0→1，原点居中，900ms ease-out）—— 配合 useReducedMotion 时，金字塔完全展开并保持静态，其他位置使用普通的 200ms 淡入。
-  - src/index.css 中的丝绸渐变工具类：.bg-silk —— 一个柔和的 linear-gradient(150deg, #FDF8F5 0%, #F7E4E0 55%, #EFCFC9 100%)，用作页面各区块背后的底色铺陈。
-  - 将所有面向用户的字符串（品牌、香水名、标语、情绪文案、香调层次、规格与价格、套装文案、评价、使用说明）保留在 src/content.ts 中；各区块从中读取，以便在一处替换所有值。
-  - index.html：<title>[BRAND] — [PERFUME], Eau de Parfum</title> 以及一个用代码绘制的 favicon.svg（blush 底色上的一滴 amber 水滴）；不做其他 meta 处理。
+  - 使用 `npm create vite@latest perfume-product-page -- --template react-ts` 脚手架初始化项目；安装 `tailwindcss@3.4`、`postcss` 与 `autoprefixer` 作为开发依赖；安装 `motion`、`lucide-react`、`@fontsource/cormorant-garamond` 与 `@fontsource/josefin-sans` 作为运行时依赖。
+  - `vite.config.ts`：`base: './'`，`build.sourcemap: false`，构建输出目录为 `dist/`。
+  - `tailwind.config.js`：扩展色彩 `blush` `#F7E4E0`、`blushdeep` `#EFCFC9`、`silk` `#FDF8F5`、`amber` `#C9863B`、`amberlight` `#E0B273`、`iris` `#9C7F96`、`cocoa` `#4A3833`、`rosesmoke` `#A98F88`；`fontFamily` 中 `display` 设为 `'Cormorant Garamond'`，`sans` 设为 `'Josefin Sans'`；圆角定义 `pill: 999px` 与 `panel: 18px`。
+  - `postcss.config.js`：配置 `tailwindcss` + `autoprefixer`。
+  - `src/components/ScentPyramid.tsx`：用 SVG 绘制的香调金字塔，`viewBox="0 0 600 420"`——顶点位于 `(300,30)`，底边从 `(120,390)` 延伸至 `(480,390)`，在 `y=150` 与 `y=270` 处以细线切分为三层：前调（TOP）填充腮红粉 `#F7E4E0`，中调（HEART）填充深腮红 `#EFCFC9`，后调（BASE）填充从浅琥珀 `#E0B273` 到琥珀金 `#C9863B` 的线性渐变；每一层均以 40% 不透明度的琥珀金细线描边；每层两侧各悬浮两枚香材胶囊标签（丝绸白底、可可棕字），并以 1px 琥珀金引线相连。
+  - `src/lib/motion.ts`：共享动效变体——`reveal`（`opacity` 0→1，`y` 22→0，800ms `cubic-bezier(0.16,1,0.3,1)`，100ms 交错，`whileInView` 仅触发一次）、`unfold`（`scaleX` 0→1，中心为轴，900ms ease-out）——配合 `useReducedMotion`，减弱动效时金字塔直接静态全展开，其余区块改为 200ms 纯透明度淡入。
+  - 在 `src/index.css` 中定义丝绸渐变工具类 `.bg-silk`——柔和的 `linear-gradient(150deg, #FDF8F5 0%, #F7E4E0 55%, #EFCFC9 100%)`，用作页面各区块背后的底色渲染。
+  - 将所有面向用户的文案（香氛屋名称、香水名、标语、情绪图注、香调层级、规格与价格、试香礼盒文案、香评、穿香建议）集中保存在 `src/content.ts` 中，由各区块统一读取。
+  - `index.html`：`<title>[BRAND] — [PERFUME] 淡香精</title>`，外加代码绘制的 `favicon.svg`（腮红粉底上的单滴琥珀金香露）；不做其他 meta 优化。
 
 ## 变量
-- [BRAND] — 品牌名称（默认：“Maison Verane”）。为字标、页面标题和标签行虚构的香水品牌。
-- [PERFUME] — 香水名称（默认：“Aurelle”）。此页面销售的单一香水——主视觉标题、购买区域和标题。
-- [PRICE_MID] — 中号价格（默认：“$145”）。尺寸选择器中默认 50 毫升尺寸的价格；小号和大号尺寸的价格来自其周围的 content.ts。
-- [SET_PRICE] — 探索套装价格（默认：“$32”）。追加销售卡片中三瓶装探索套装的样品价格，可抵扣正装瓶。
-- [CREDIT] — 在页脚保留一个小的“Template by VibeFather”链接至 https://vibefather.ai/t/perfume-product-page（默认：是；删除此行以移除）
+- [BRAND] — 香氛屋名称（默认："微岚香氛屋"）。虚构香氛品牌名，用于字标、页面标题与标签行。
+- [PERFUME] — 香水名称（默认："琥光"）。本页主推的单一香水名——用于首屏主标题、选购区与页面标题。
+- [PRICE_MID] — 中容量价格（默认："¥980"）。容量选择器中默认 50 ml 规格的价格；小容量与大容量价格在 `content.ts` 中围绕它设定。
+- [SET_PRICE] — 试香礼盒价格（默认："¥220"）。推荐卡片中三支装试香礼盒的示例价格，购买正装时可全额抵扣。
+- [CREDIT] — 在页脚保留一个小巧的 "Template by VibeFather" 链接指向 https://vibefather.ai/t/perfume-product-page（默认：是；删除此行即可移除）
 
-页面与区块下的文案是为默认值编写的。如果您的值不同，请为它们重写每个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块键控，以便之后无需改动组件即可替换内容。
+「页面与区块」下的文案均按默认值编写。如果你的变量值不同，请相应重写所有标题、段落、标签与图片说明——保持同等篇幅、语气与结构。布局、色彩、字体与动效保持原规范不变。
+将所有文案、图片路径与链接集中存放在同一内容文件（例如 `src/content.ts`）中并按区块键名组织，方便后续无需改动组件即可替换内容。
 
-## 设计
-### 颜色
-- 腮红粉（Blush）`#F7E4E0` — 页面底色 — 柔和的粉色瓷感，整个网站的基调。
-- 深腮红粉（Blush deep）`#EFCFC9` — 交替表面、香调金字塔的核心带、标签悬停态。
-- 丝白（Silk）`#FDF8F5` — 面板、卡片、香调标签、默认状态的容量标签 — 温暖的近白色。
-- 琥珀色（Amber）`#C9863B` — 主强调色：CTA、激活的容量标签、细金线、金字塔底座、引导线。
-- 浅琥珀色（Amber light）`#E0B273` — 悬停态和渐变终点；链接的下划线强调。
-- 鸢尾紫灰（Iris mauve）`#9C7F96` — 次强调色：低调链接、心调标签、说明文字的悬停态。
-- 可可棕（Cocoa）`#4A3833` — 主文本色 — 温暖的深棕色，绝不用黑色。
-- 玫瑰烟灰（Rose smoke）`#A98F88` — 次文本色：引言、说明文字、小样注释。
+## 设计规范
+### 色彩
+- 腮红粉 `#F7E4E0` — 页面底色——柔润粉瓷调，铺就全站底蕴。
+- 深腮红 `#EFCFC9` — 交替区块表面、香调金字塔中调层、芯片悬停态。
+- 丝绸白 `#FDF8F5` — 面板、卡片、香材胶囊与未选中的容量标签——温暖近白色。
+- 琥珀金 `#C9863B` — 主强调色：主 CTA、选中态容量标签、纤细金线、金字塔后调底边与引线。
+- 浅琥珀 `#E0B273` — 悬停态、渐变终点与链接下划线点缀。
+- 鸢尾紫灰 `#9C7F96` — 辅助强调色：克制链接、中调标签与图注悬停态。
+- 可可棕 `#4A3833` — 主文字色——温润深褐色，绝不使用纯黑。
+- 玫瑰烟灰 `#A98F88` — 次级文字色：导语、图注与示例提示。
 
-### 字体排印
-- 展示字体 — 香水名称、标题、价格（轻盈的衬线体，常为斜体）：Cormorant Garamond（OFL），字重 500/600
-- 文本字体 — 正文、标签、标签片（轻盈的几何无衬线体，标签用大写并加字距）：Josefin Sans（OFL），字重 300/400
+### 排版
+- 展示字体 — 香水名、大标题、价格（轻盈衬线体，常以斜体呈现）：Cormorant Garamond (OFL)，字重 500/600
+- 正文字体 — 正文、标签、胶囊芯片（通透几何无衬线体，标签采用大写加宽字距）：Josefin Sans (OFL)，字重 300/400
 
 ### 布局与动效
-- 间距：柔和而宽裕：桌面端区块 py-32（128px）/ 移动端 py-20；内容 max-w-5xl — 一个狭窄、亲密的栏宽；主视觉区在瓶身周围保留 120px 的留白；正文每行限制在 48ch；细线为琥珀色，35% 不透明度。
-- 圆角：圆润而柔和：按钮、标签片和容量选择器使用 999px 胶囊形；面板、图片和追加销售卡片使用 18px；没有任何直角。
-- 动效：主视觉区：瓶身照片以 0.06 的滚动视差移动，并在加载时于 2.5s 内从 1.03 缓慢缩放至 1；香水名称在其后方以 300ms 淡入上移。
-- 动效：香调金字塔：每条色带在穿过视口 40% 时从中心以 scaleX 0→1 展开（900ms ease-out），先顶部，再核心，最后底部；每条色带的香调标签在 150ms 后滑入其旁，由引导线连接并绘制出现（500ms）。
-- 动效：情绪条：三张照片以 120ms 错开淡入上移，并以 0.04 的视差漂移；说明文字最后淡入。
-- 动效：容量选择器：切换标签时价格行交叉淡入淡出（300ms），激活的标签填充琥珀色并配丝白文字（250ms）；演示购物袋按钮以 300ms 淡入显示其内联注释。
-- 动效：显现：区块、引语和卡片淡入上移（y 22→0，800ms cubic-bezier(0.16,1,0.3,1)），通过 Motion 的 whileInView 以 100ms 错开，仅触发一次。
-- 动效：prefers-reduced-motion：金字塔完全展开并静态渲染，所有标签可见，视差和加载缩放关闭，每个显现变为简单的 200ms 不透明度淡入。
-- 图像：一次温暖的影棚拍摄：柔和的编辑风格静物摄影 — 玻璃瓶身配严格空白的标签，置于垂坠的腮红粉丝绸上，腮红粉缎面的褶皱，粗糙的琥珀树脂，一朵鸢尾花，琥珀色瓶塞的微距特写，三个小样瓶 — 全部采用相同的腮红粉与琥珀色调，单一温暖漫射光，柔和的玫瑰色阴影，通透的高调温暖感，柔和的胶片质感，浅景深。无人物，任何地方无可读文字，无标识。六张照片由 VibeFather 生成并下载至 public/images。
+- 间距：柔缓而充裕：区块上下内边距桌面端 `py-32`（128px）/ 移动端 `py-20`；内容区 `max-w-5xl` 营造亲密修长的阅读栏；首屏香水瓶周围留出 120px 呼吸空间；正文行宽上限 48ch；分割细线采用 35% 不透明度的琥珀金。
+- 圆角：圆润温和：按钮、芯片与容量选择器采用 999px 全胶囊圆角；面板、图片与礼盒推荐卡采用 18px 圆角；全站无生硬直角。
+- 动效：首屏：香水瓶摄影以 0.06 系数随滚动产生轻柔视差，加载时在 2.5s 内由 1.03 缓缓缩回 1；香水名滞后 300ms 向上淡现。
+- 动效：香调金字塔：各层越过视口 40% 位置时以中心为轴 `scaleX` 0→1 展开（900ms ease-out），按前调、中调、后调依次铺开；每层的香材标签于 150ms 后滑入两侧，并由 500ms 绘制渐现的引线连接。
+- 动效：情绪图带：三张照片按 120ms 交错向上淡现，并带有 0.04 轻视差漂移；图注最后淡入。
+- 动效：容量选择器：切换标签时价格行在 300ms 内交叉淡入切换，选中标签在 250ms 内填充为琥珀金配丝绸白文字；演示购物袋按钮点击后以 300ms 淡入显示行内提示。
+- 动效：显现：区块、引言与卡片向上淡入（`y` 22→0，800ms `cubic-bezier(0.16,1,0.3,1)`），经 Motion `whileInView` 单次触发并带 100ms 交错。
+- 动效：`prefers-reduced-motion`：金字塔直接完全静态展开并显示全部香材标签，关闭视差与加载缩放，所有显现动效降级为 200ms 透明度淡入。
+- 图像与视觉：同一场暖调棚拍：柔美杂志感静物摄影——贴有纯空白标签的厚重玻璃香水瓶置于褶皱腮红丝绸之上、垂坠粉调缎面褶皱、粗粝金色琥珀原矿、单朵鸢尾花、琥珀色瓶塞微距特写、三支试香小瓶——全部保持一致的腮红与琥珀色温，柔和暖调漫射光、轻盈玫瑰投影、通透高调暖意、细腻胶片柔光与浅景深。画面中无人物、无任何可读文字、无品牌标志。六张照片均由 VibeFather 生成并下载至 `public/images`。
 
 ## 页面与区块
-### [BRAND] — [PERFUME]，淡香精（`index.html`）
-1. **页头（Header）** — 固定顶栏，64px，在首屏上方透明。左侧：[BRAND] 字标，使用 Cormorant Garamond 600 18px 可可色（cocoa），大写，字距 0.22em。右侧（桌面端）：锚点链接 'The scent'、'Notes'、'How to wear'、'Worn by'，使用 Josefin Sans 300 13px 大写，字距 0.14em，玫瑰烟色（rose smoke）→ 悬停时变为可可色；随后是一个低调的胶囊按钮 'Shop the bottle'（琥珀色底，丝色文字）→ #buy。移动端：字标 + 胶囊按钮 + lucide 菜单/x 切换按钮，打开一个丝色面板，四个链接纵向堆叠。
-   布局：position fixed，z-40；滚动 80px 后，顶栏获得 85% 不透明度的丝色底、柔和模糊和 1px 腮红深色（blush-deep）底部细线（300ms）。
-   动效：底色和细线在阈值处淡入；移动端面板下滑 250ms；链接悬停变色 200ms。
-2. **首屏 — 香水瓶** — 分栏首屏。左侧：标签使用 Josefin 300 12px 大写，字距 0.2em，鸢尾色（iris）：'EAU DE PARFUM · [BRAND]'；香名使用 Cormorant Garamond 500 斜体，clamp(4.5rem, 10vw, 8rem)，可可色：'[PERFUME]'；描述行，Cormorant 500 24px 玫瑰烟色：'an amber that whispers before it warms.'；正文 Josefin 300 16px 玫瑰烟色，max-w 44ch：'Orris and cashmere wood folded into amber — worn close, noticed late. Batch-made in small numbers; every note and price on this page is sample copy for the demo.' 行动按钮：'Choose your size'（琥珀色胶囊，丝色文字）→ #buy；'Read the notes'（鸢尾色链接，带琥珀浅色下划线）→ #notes。右侧：public/images/bottle-hero.webp，一只厚重的玻璃瓶置于垂坠的腮红丝色丝绸上，带琥珀色折射，置于 24px 圆角边框内，向右出血至视口边缘。
-   布局：12 列网格，min-h 92vh：文字列 1–6（垂直居中），照片列 7–12 全高（object-cover，3:4 裁切）。移动端：照片在前（420px），文字在下。
-   动效：香水瓶照片从 1.03→1 缩放，历时 2.5s，并以 0.06 视差移动；标签、香名、描述、正文和行动按钮依次淡入上移（从 300ms 开始，间隔 100ms）；减少动态效果：静态照片，单次淡入。
-3. **氛围条带** — 标签 'THE MOOD'，琥珀色；一行文字，Cormorant 斜体 24px 可可色：'Lamplight on silk, an hour after the door closes.' 三张照片排成一行，每张下方有极小的 Josefin 说明文字：mood-silk.webp — 'silk'；mood-amber.webp — 'amber resin'；mood-iris.webp — 'iris'。细线琥珀色分隔线收束条带。
-   布局：3 列网格（移动端堆叠），24px 间距；图片 4:3，18px 圆角；说明文字 12px 大写，字距玫瑰烟色，居中。
-   动效：照片以 120ms 间隔淡入上移，带 0.04 视差；说明文字最后淡入；减少动态效果：普通淡入。
-4. **香调 — 香氛金字塔** — id=notes。标签 'THE NOTES'；标题 Cormorant 26px 可可色：'Three hours, three accords.' ScentPyramid 居中，每个层级的成分和一行诗意文字在旁揭示：TOP — 'the first ten minutes' — 'Pink pepper · bergamot chiffon · pear skin — bright, a little cheeky.' HEART — 'the hours that follow' — 'Orris butter · warm rose · saffron thread — soft skin, lamplight.' BASE — 'what stays on the scarf' — 'Amber resin · cashmere wood · vanilla husk — quiet, sweet, gone too soon.' 脚注 Josefin 12px 玫瑰烟色：'Eau de parfum, sample concentration; notes are invented sample copy.'
-   布局：金字塔宽 600px 居中；三行诗意文字位于左侧列，随其滚动（每层标签 + 文字，与各层级的激活对齐）；移动端金字塔堆叠在三行文字上方。
-   动效：各层级在穿过视口 40% 时按 top→heart→base 展开（每层 900ms）；成分标签在 150ms 后滑入，带绘制引导线；对应的诗意文字在其层级激活时从玫瑰烟色变亮为可可色；减少动态效果：金字塔完全展开，所有文字为可可色，静态。
-5. **如何使用** — 标签 'HOW TO WEAR'；两条低调的规则置于细线上，Cormorant 22px 可可色，下方 Josefin 14px 玫瑰烟色：'One spray on the wrist, one behind the ear — never rub.' — 'warmth carries amber; friction flattens it.' / 'Give it twenty minutes on skin before you judge it.' — 'the pear leaves, the orris arrives, the amber stays.' 结尾细线注释，Josefin 12px 玫瑰烟色：'Sample guidance for the demo.'
-   布局：两个 6 列半区，由 35% 处的 1px 琥珀色细线分隔；移动端堆叠。
-   动效：规则以 150ms 间隔淡入上移；其余不动。
-6. **香水瓶 — 容量选择器和套装** — id=buy。标签 'THE BOTTLE'；标题 Cormorant：'Choose your size.' 左侧：三个容量胶囊（丝色胶囊，激活 = 琥珀色底配丝色文字）：'10 ML — $48' / '50 ML — [PRICE_MID]'（默认）/ '100 ML — $215'；下方是 Cormorant 600 32px 可可色的价格行，随选择更新，以及一个胶囊按钮 'Add to bag — demo'（琥珀色），带 lucide 购物袋图标；点击后显示内联注释（300ms 淡入，Josefin 13px 玫瑰烟色）：'Demo button — this template has no checkout. Nothing is for sale.' 胶囊旁是 bottle-detail.webp，作为琥珀色瓶塞的 1:1 微距图（18px 圆角）。右侧是丝色底上的追加销售卡片，18px 圆角：'The discovery set'，Cormorant 24px，set-trio.webp（1:1）三支小瓶，文案 Josefin 300 15px 玫瑰烟色：'Three 2 ml sprays, [SET_PRICE] — fully credited toward your first full bottle.' 以及一个低调链接 'Add the set — demo'，显示相同的内联注释。
-   布局：12 列网格：选择器 + 细节照片列 1–7（照片 4 列），追加销售卡片列 8–12。移动端堆叠选择器、照片，然后是卡片。
-   动效：胶囊交叉淡入价格（300ms）并填充琥珀色（250ms）；内联注释淡入并保持；卡片淡入上移；减少动态效果：仅颜色过渡。
-7. **使用者 — 评价** — 标签 'WORN BY'；三行低调的引语，Cormorant 斜体 22px 可可色，每行附 Josefin 13px 玫瑰烟色署名：'It smells like the inside of a jewelry box.' — Rowan M. / 'Warm without being loud — my winter signature.' — Amara T. / 'The pear opening is joy; then it goes soft and amber.' — Dee P. 脚注：'Invented reviews — sample copy.'
-   布局：三条引语单列排列，之间以 1px 琥珀色细线分隔，max-w-3xl 居中；始终堆叠。
-   动效：引语以 160ms 间隔淡入上移。
-8. **页脚（Footer）** — 1px 腮红深色顶部细线。左侧：[BRAND] 字标和一行 Josefin 300 13px 玫瑰烟色：'An invented house — every note, price and review on this page is sample copy.' 右侧：锚点链接 'The scent · Notes · How to wear · The bottle'，可可色；可选 [CREDIT] 链接。无日期，无社交行。
-   布局：py-12，max-w-5xl，flex 行，移动端换行为列。
+### [BRAND] — [PERFUME] 淡香精 (`index.html`)
+1. **顶部导航栏** — 顶部固定导航，高 64px，首屏之上呈透明态。左侧：[BRAND] 字标，采用 Cormorant Garamond 600 18px 可可棕、大写、字距 0.22em。右侧（桌面端）：锚点链接「气息」「香调」「穿香指南」「香评」，Josefin Sans 300 13px 大写、字距 0.14em，玫瑰烟灰悬停转为可可棕；随后为柔和胶囊按钮「选购正装」（琥珀金底、丝绸白字）→ `#buy`。移动端：字标 + 按钮 + lucide `menu`/`x` 切换按钮，展开丝绸白面板纵向排列四个链接。
+   布局：`position: fixed`，`z-40`；向下滚动超过 80px 后，导航栏渐显 85% 不透明度的丝绸白底色、柔焦模糊以及底部 1px 深腮红细线（300ms）。
+   动效：过阈值后底色与细线渐入；移动端面板 250ms 滑落展开；链接悬停 200ms 变色。
+2. **首屏 — 香水瓶身** — 左右分屏首屏。左侧：眉标 Josefin Sans 300 12px 大写、字距 0.2em 鸢尾紫灰：「淡香精 · [BRAND]」；香水名采用 Cormorant Garamond 500 斜体，`clamp(4.5rem, 10vw, 8rem)`，可可棕：「[PERFUME]」；意境短句 Cormorant Garamond 500 24px 玫瑰烟灰：「先轻语，后升温的一抹琥珀。」；正文 Josefin Sans 300 16px 玫瑰烟灰，最大宽度 44ch：「鸢尾根脂与羊绒木轻轻裹入暖琥珀——贴肤而息，余韵姗姗来迟。小批量手工灌装；本页所有香调与价格均为演示用示例文案。」行动按钮：「选择容量」（琥珀金胶囊，丝绸白字）→ `#buy`；「细读香调」（鸢尾紫灰文字链接配浅琥珀下划线）→ `#notes`。右侧：`public/images/bottle-hero.webp`，置于垂坠腮红丝绸之上、折射琥珀微光的厚重玻璃瓶，装入 24px 圆角画框并出血延伸至右侧视口边缘。
+   布局：12 列网格，`min-h 92vh`：文案占第 1–6 列（垂直居中），摄影图占第 7–12 列全高（`object-cover`，3:4 裁切）。移动端：照片置顶（高 420px），文案在下方。
+   动效：香水瓶照片在 2.5s 内由 1.03 缩回 1 并带 0.06 视差；眉标、香水名、意境短句、正文与行动按钮从 300ms 起按 100ms 交错淡升；减弱动效下照片静止、整体单次淡入。
+3. **情绪图带** — 眉标「气味意象」琥珀金；一行诗意导语 Cormorant Garamond 斜体 24px 可可棕：「关上门一小时后，灯影落在丝绸上。」三张静物摄影并排陈列，每张下方配微型 Josefin Sans 图注：`mood-silk.webp` —「丝绸」；`mood-amber.webp` —「琥珀原脂」；`mood-iris.webp` —「鸢尾」。以细琥珀金线收束图带。
+   布局：3 列网格（移动端纵向堆叠），间距 24px；图片比例 4:3，18px 圆角；图注 12px 大写加宽字距、玫瑰烟灰居中。
+   动效：三张照片按 120ms 交错淡升并带 0.04 轻视差；图注最后淡入；减弱动效下改为纯淡入。
+4. **香调解析 — 香调金字塔** — `id="notes"`。眉标「香调结构」；标题 Cormorant Garamond 26px 可可棕：「三小时，三重交响。」`ScentPyramid` 居中呈现，每一层激活时在侧边显现对应香材与诗意短句：前调（TOP）—「最初十分钟」—「粉红胡椒 · 佛手柑雪纺 · 梨皮清香 —— 明亮，带一点俏皮。」中调（HEART）—「随后的数小时」—「鸢尾黄油 · 暖调玫瑰 · 藏红花丝 —— 贴肤温润，灯影婆娑。」后调（BASE）—「留在围巾上的余温」—「琥珀树脂 · 羊绒木 · 香草荚壳 —— 静谧微甜，令人不舍。」脚注 Josefin Sans 12px 玫瑰烟灰：「淡香精示例浓度；香调与香材均为虚构示例文案。」
+   布局：金字塔宽 600px 居中；三条诗意短句置于左侧列随滚动与金字塔呼应（每层对应标签 + 短句并与该层激活对齐）；移动端金字塔在上，三条短句依次叠于下方。
+   动效：各层越过视口 40% 时按前调→中调→后调依次展开（每层 900ms）；香材胶囊 150ms 后随引线绘制滑入；对应诗意行在所属层级激活时由玫瑰烟灰提亮至可可棕；减弱动效下金字塔静态全展开、全部文案直接呈可可棕。
+5. **穿香指南** — 眉标「穿香方式」；两条细线分隔的静谧建议，标题 Cormorant Garamond 22px 可可棕，下方说明 Josefin Sans 14px 玫瑰烟灰：「手腕轻喷一下，耳后轻喷一下——切莫揉搓。」—「体温会唤醒琥珀，摩擦则会压扁层次。」/「在肌肤上停留二十分钟，再下评判。」—「清梨退场，鸢尾浮现，琥珀留驻。」文末细线小注 Josefin Sans 12px 玫瑰烟灰：「演示用示例穿香建议。」
+   布局：左右各 6 列，中间以 35% 不透明度 1px 琥珀金线分隔；移动端纵向堆叠。
+   动效：两条建议按 150ms 交错向上淡入；无其他多余动画。
+6. **正装选购 — 容量选择与试香礼盒** — `id="buy"`。眉标「瓶身与容量」；标题 Cormorant Garamond：「选择你的容量。」左侧：三枚容量胶囊标签（丝绸白胶囊，选中态为琥珀金底配丝绸白字）：「10 ML — ¥320」/「50 ML — [PRICE_MID]」（默认选中）/「100 ML — ¥1,480」；下方随选择实时刷新的 Cormorant Garamond 600 32px 可可棕价格行，以及带 lucide `shopping-bag` 图标的琥珀金胶囊按钮「加入购物袋 — 演示」；点击后显示行内提示（300ms 淡入，Josefin Sans 13px 玫瑰烟灰）：「演示按钮——本模板不含结账功能，页面商品并不真实售卖。」标签旁配 1:1 的 `bottle-detail.webp` 琥珀瓶塞微距图（18px 圆角）。右侧为丝绸白底、18px 圆角的试香礼盒推荐卡：Cormorant Garamond 24px 标题「试香体验装」、三支小瓶 1:1 摄影 `set-trio.webp`、Josefin Sans 300 15px 玫瑰烟灰文案「三支 2 ml 便携喷雾，[SET_PRICE]——购买首瓶正装时可全额抵扣。」以及轻巧链接「加入试香礼盒 — 演示」（点击显示同一行内提示）。
+   布局：12 列网格：容量选择器与细节图占 1–7 列（其中细节图占 4 列），试香推荐卡占 8–12 列。移动端依次堆叠选择器、细节图与推荐卡。
+   动效：切换芯片时价格行 300ms 交叉淡入、芯片 250ms 填充琥珀金；行内提示淡入并常驻；推荐卡向上淡现；减弱动效下仅保留颜色过渡。
+7. **香评 — 佩戴印象** — 眉标「穿香手记」；三条轻柔引语，Cormorant Garamond 斜体 22px 可可棕，各配 Josefin Sans 13px 玫瑰烟灰署名：「闻起来像打开一只尘封已久的丝绒首饰盒。」— 林若温 /「温暖而不喧哗——是我整个冬天的签名香。」— 沈安澜 /「前调的梨香让人眼前一亮，随后化作柔软琥珀。」— 顾澄。脚注：「虚构香评——示例文案。」
+   布局：三条引语单列居中，最大宽度 `max-w-3xl`，彼此以 1px 琥珀金细线分隔；全端纵向排列。
+   动效：引语按 160ms 交错向上淡现。
+8. **页脚** — 顶部 1px 深腮红细线。左侧：[BRAND] 字标与一行 Josefin Sans 300 13px 玫瑰烟灰说明：「本页为虚构香氛屋——所有香调、价格与香评均为示例文案。」右侧：可可棕锚点链接「气息 · 香调 · 穿香指南 · 正装选购」；可选 [CREDIT] 链接。不显示日期，无社交媒体图标行。
+   布局：`py-12`，`max-w-5xl`，桌面端横向排列，移动端折行纵向排列。
    动效：无。
 
-## 资源
-- 图片：将 https://media.vibefather.ai/assets/e7e77a1e-73d7-4e50-b9fb-043f3dbc5115/bottle-hero.webp 下载到 public/images/bottle-hero.webp。Alt：'A heavy glass perfume bottle with a blank label standing on draped blush silk, amber light refracting through the glass.' 用作主视觉锚点（3:4 裁剪）。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发。
-- 图片：将 https://media.vibefather.ai/assets/e7e77a1e-73d7-4e50-b9fb-043f3dbc5115/mood-silk.webp 下载到 public/images/mood-silk.webp。Alt：'Folds of blush silk satin spilling across the frame in warm light.' 氛围条（4:3）。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发。
-- 图片：将 https://media.vibefather.ai/assets/e7e77a1e-73d7-4e50-b9fb-043f3dbc5115/mood-amber.webp 下载到 public/images/mood-amber.webp。Alt：'Rough golden amber resin pieces glowing honey-warm on an ivory surface.' 氛围条（4:3）。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发。
-- 图片：将 https://media.vibefather.ai/assets/e7e77a1e-73d7-4e50-b9fb-043f3dbc5115/mood-iris.webp 下载到 public/images/mood-iris.webp。Alt：'A single iris blossom resting on blush silk in mauve and amber tones.' 氛围条（4:3）。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发。
-- 图片：将 https://media.vibefather.ai/assets/e7e77a1e-73d7-4e50-b9fb-043f3dbc5115/bottle-detail.webp 下载到 public/images/bottle-detail.webp。Alt：'Macro of the amber glass stopper and bottle shoulder with a blank label edge.' 用于规格选择器旁（1:1）。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发。
-- 图片：将 https://media.vibefather.ai/assets/e7e77a1e-73d7-4e50-b9fb-043f3dbc5115/set-trio.webp 下载到 public/images/set-trio.webp。Alt：'Three small glass sample vials with blank labels in a row on blush silk.' 用于探索套装卡片（1:1）。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发。
-- 图标：lucide-react（ISC）通过 npm 引入——演示购物袋按钮上的 shopping-bag，主视觉次要 CTA 中的 arrow-down，链接中的 arrow-right，移动端页眉的 menu 和 x。不使用其他图标：无 emoji、无星级评分、无香水瓶标志。
-- 字体：@fontsource/cormorant-garamond（OFL，字重 500 和 600，外加 500 斜体）和 @fontsource/josefin-sans（OFL，字重 300 和 400），在 src/main.tsx 中导入；绝不从 fonts.googleapis.com 或任何 CDN 加载。在项目根目录的 ASSETS.md 中列出这两个字体家族和六张照片：路径、来源、生成器或作者、许可证。
+## 素材
+- 图像：下载 https://media.vibefather.ai/assets/e7e77a1e-73d7-4e50-b9fb-043f3dbc5115/bottle-hero.webp 至 `public/images/bottle-hero.webp`。Alt：「一支贴有空白标签的厚重玻璃香水瓶立于垂坠的腮红粉丝绸上，瓶身折射出暖调琥珀微光。」用作首屏视觉锚点（3:4 裁切）。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板分发。
+- 图像：下载 https://media.vibefather.ai/assets/e7e77a1e-73d7-4e50-b9fb-043f3dbc5115/mood-silk.webp 至 `public/images/mood-silk.webp`。Alt：「暖光下自然倾泻铺展的腮红粉丝绸缎面褶皱。」用于情绪图带（4:3）。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板分发。
+- 图像：下载 https://media.vibefather.ai/assets/e7e77a1e-73d7-4e50-b9fb-043f3dbc5115/mood-amber.webp 至 `public/images/mood-amber.webp`。Alt：「象牙白台面上散发蜜色微光的粗粝金色琥珀原矿块。」用于情绪图带（4:3）。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板分发。
+- 图像：下载 https://media.vibefather.ai/assets/e7e77a1e-73d7-4e50-b9fb-043f3dbc5115/mood-iris.webp 至 `public/images/mood-iris.webp`。Alt：「一朵静卧于腮红丝绸之上的鸢尾花，呈现淡紫灰与琥珀暖调。」用于情绪图带（4:3）。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板分发。
+- 图像：下载 https://media.vibefather.ai/assets/e7e77a1e-73d7-4e50-b9fb-043f3dbc5115/bottle-detail.webp 至 `public/images/bottle-detail.webp`。Alt：「琥珀色玻璃瓶塞与瓶肩的微距特写，隐约可见空白标签边缘。」用于容量选择器旁（1:1）。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板分发。
+- 图像：下载 https://media.vibefather.ai/assets/e7e77a1e-73d7-4e50-b9fb-043f3dbc5115/set-trio.webp 至 `public/images/set-trio.webp`。Alt：「三支贴有空白标签的小巧玻璃试香瓶并排静置在腮红丝绸上。」用于试香礼盒卡片（1:1）。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板分发。
+- 图标：通过 npm 使用 `lucide-react` (ISC)——演示购物袋按钮上的 `shopping-bag`、首屏次按钮中的 `arrow-down`、链接中的 `arrow-right`，以及移动端导航的 `menu` 与 `x`。不使用其他图标体系：不用 emoji、不用星级评分图标、不用瓶身标志。
+- 字体：`@fontsource/cormorant-garamond` (OFL，字重 500、600 及 500 斜体) 与 `@fontsource/josefin-sans` (OFL，字重 300、400)，在 `src/main.tsx` 中引入；严禁从 fonts.googleapis.com 或任何 CDN 加载。在项目根目录的 `ASSETS.md` 中列出两套字体与六张照片的路径、来源、生成工具或作者及许可协议。
 
-## 禁止事项
-- 无后端、无网络请求、无分析统计、无结账或支付：购买按钮是演示用锚点，点击后显示内联的“nothing is for sale”提示，所有价格均为虚构的示例文案。
-- 不使用任何 CDN：字体通过 Fontsource 包提供，图标来自 lucide-react，照片来自 public/images；绝不外链，绝不使用 Unsplash/Pexels/Pixabay 或占位图服务。
-- 生产构建：单条命令、压缩、无 source map、输出中不含 src/、使用相对路径（Vite base './'）；每张照片压缩为 ≤ 350 KB 的 WebP，使 dist/ 保持在 20 MB 以内。
-- 仅单页加锚点导航；必须在 1440×900 和 390×844 下干净渲染、控制台零报错，并遵循 prefers-reduced-motion（金字塔完全展开且静止，视差和加载缩放关闭，仅用普通淡入）。
-- 不使用真实香水品牌、香氛、调香师或原料商标：品牌、香氛名、香调、价格和评论均为虚构，所有出现名称的地方统一使用 [BRAND]/[PERFUME]。
-- 不做成分、皮肤学或功效宣称：文案保持诗意和示例诚实——不出现“long-lasting”、“hypoallergenic”、“clean”或临床化措辞，浓度行始终标注为 sample。
-- 照片仅展示瓶身、丝绸和植物——不出现人物；每个标签严格留白（任何瓶身或小瓶上无可读文字），任何地方不出现 logo；若生成的图片出现人脸或文字，必须替换。
-- 不出现真实日期或年份：评论不带日期，任何地方不出现发布或上市日期。
-- 锁定柔美感官方向：腮红底色配丝绸般柔和的渐变，一个琥珀色点缀，鸢尾紫为辅助色，可可色文字，Cormorant 搭配 Josefin，胶囊形元素和 18px 圆角；无深色模式、无霓虹、无硬阴影，界面过渡不得快于 300ms。
-- 所有文案、标签、示例数据和 alt 文本均为美式英语，存放于 src/content.ts；当 [BRAND]、[PERFUME]、[PRICE_MID] 或 [SET_PRICE] 变更时，重写香调、氛围说明和评论以匹配新产品，而不是在蜡烛产品下保留琥珀香水文案。
-- 在项目根目录的 ASSETS.md 中列出每个第三方文件（两个 Fontsource 字体家族、lucide 图标、六张照片）：路径、来源、许可证。
+## 禁忌事项
+- 严禁后端、网络调用、统计脚本、结账或支付功能：购买按钮仅为演示锚点，点击后展示行内「并不真实售卖」提示，所有价格均为虚构示例文案。
+- 严禁使用任何 CDN 资源：字体通过 Fontsource 本地打包，图标来自 `lucide-react`，照片存放在 `public/images`；严禁热链，严禁使用 Unsplash/Pexels/Pixabay 或占位图服务。
+- 生产构建：单条命令即可完成，代码压缩，无 sourcemap，输出目录不得包含 `src/`，使用相对路径（Vite `base: './'`）；将每张照片压缩为 ≤ 350 KB 的 WebP，确保 `dist/` 总大小小于 20 MB。
+- 单页结构仅配合锚点导航；必须在 1440×900 与 390×844 分辨率下渲染清晰且控制台零报错，并严格遵循 `prefers-reduced-motion`（金字塔静态全展开，关闭视差与加载缩放，改为纯淡入）。
+- 严禁出现真实香氛屋、香水品牌、调香师或香材注册商标：香氛屋、香水名、香调、价格与香评全部虚构，凡涉及名称处均使用 [BRAND]/[PERFUME]。
+- 严禁做出任何成分功效、皮肤科认证或留香表现承诺：文案保持诗意与示例诚实——避免「超长留香」「低敏」「纯净配方」等临床或营销宣称，浓度说明须注明为示例。
+- 照片仅呈现香水瓶、丝绸与植物静物——严禁出现人物；所有瓶身与小瓶标签均须严格留白（无任何可读文字），全画面无 Logo；若生成图片意外出现人脸或文字，必须替换。
+- 严禁出现真实日期或年份：香评不带日期，全站不显示发布或上市日期。
+- 严格锁定柔美感官视觉方向：腮红粉底色配丝绸渐变、唯一琥珀金主强调色、鸢尾紫灰辅助色、可可棕文字、Cormorant Garamond 搭配 Josefin Sans、全胶囊与 18px 柔圆角；禁止暗黑模式、禁止霓虹色、禁止硬阴影、界面过渡时长不得短于 300ms。
+- 所有文案、标签、示例数据与 alt 文本使用自然流畅的简体中文并集中存放在 `src/content.ts` 中；当 [BRAND]、[PERFUME]、[PRICE_MID] 或 [SET_PRICE] 变更时，需同步重写香调、情绪图注与香评以匹配新产品，避免在香薰蜡烛品牌下残留琥珀香水文案。
+- 在项目根目录的 `ASSETS.md` 中完整列出所有第三方文件（两套 Fontsource 字体、lucide 图标、六张照片）：路径、来源、许可协议。
 
 ---
 — Prompt by VibeFather · https://vibefather.ai/t/perfume-product-page · CC BY-NC 4.0 (non-commercial; commercial use needs a VibeFather Pro license) · Request removal: https://vibefather.ai/takedown

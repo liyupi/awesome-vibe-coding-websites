@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/wireless-headphones-launch-keynote?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/wireless-headphones-launch-keynote/66b70e73-c8cd-423f-abda-eb6e8d5eac61/webp.176fdf4069.webp" width="100%" alt="Wireless Headphones Launch Keynote — Dark 3D Hardware Launch Slide Deck built by GPT-6.3 Astra and Claude Fable 5.2"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/wireless-headphones-launch-keynote?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/wireless-headphones-launch-keynote?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A cinema-grade 12-slide 16:9 interactive product launch keynote crafted for flagship wireless headphones and consumer audio hardware. Set on an anodized obsidian stage lit by acoustic signal vermilion and warm amber harmonic accents, it opens with a live Three.js procedural studio headphone and soundwave sculpture, then steps through an interactive 0-100% exploded 5-layer driver inspector, a real-time ANC and frequency-response curve lab with ambient noise control, and an investor-ready unit-economics calculator. Includes keyboard and touch navigation, thumbnail grid (G), speaker notes with live timer (N), fullscreen (F), subtle opt-in Web Audio ticks, and clean 1-slide-per-page landscape PDF printing.
 

@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/magnetic-design-studio-case-index?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/magnetic-design-studio-case-index/d07d5026-5fd8-4bef-ba0a-1866456b3789/webp.d9cc3238b8.webp" width="100%" alt="Magnetic Design Studio Case Index — Editorial Design Studio Case Index Portfolio built by GLM-5.4, GPT-6.2 Sol and Gemini 4 Neon"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/magnetic-design-studio-case-index?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/magnetic-design-studio-case-index?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A museum-grade creative direction and industrial design studio portfolio anchored by a full-width interactive case index. Hovering any row unveils a spring-damped cursor-following photography preview, while clicking opens a rich editorial case study drawer with full-bleed art-direction imagery, tactile category filter pills with optional Web Audio clicks, a restrained studio manifesto, and an interactive project scope estimator.
 

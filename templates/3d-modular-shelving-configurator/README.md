@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/3d-modular-shelving-configurator?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-modular-shelving-configurator/e33719f4-a1bb-4264-831f-bc37619209bc/webp.d13041301e.webp" width="100%" alt="3D Modular Shelving Configurator — Parametric 3D Furniture &amp; Cabinet Customizer built by GPT-6.3 Astra and Claude Fable 5.2"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-modular-shelving-configurator?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-modular-shelving-configurator?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A warm Nordic architectural Three.js parametric modular shelving and credenza configurator built for DTC furniture brands, interior studios, and custom cabinetry makers. Drag real-time sliders for width (120-360cm), height (90-240cm), depth (30-48cm), column count, and shelf rhythm presets, click any individual shelf bay directly in 3D to toggle between open shelving, sliding cabinet doors, or twin drawers with animated opening preview, swap procedural PBR wood grain and powder-coated finishes, overlay live millimeter engineering dimensions and decor props, inspect structural load and instant itemized pricing, and export crisp 3D PNG snapshots plus a printable 2D millimeter fabrication spec sheet offline.
 

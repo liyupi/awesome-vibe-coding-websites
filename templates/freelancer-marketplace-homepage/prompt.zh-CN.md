@@ -1,157 +1,158 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
-# 自由职业者市场首页（Freelancer Marketplace Homepage）
+# 自由职业者市场首页
 
-请完全按照以下描述构建此网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
+严格按照以下说明构建本网站。请将 [VARIABLES] 替换为你自己的值；其余内容全部保持不变。
 
 ## 简介
-为 [BRAND] 构建一个原创的四页市场网站，[BRAND] 是一个虚构的目录，通过 [MARKET_FOCUS] 连接 [AUDIENCE]。默认品牌是 Workkind，位于 [LOCATION]，主标题为 [HERO_HEADLINE]。包含一个精致的首页、一个由查询驱动的人才类别页面、个人资料视图，以及一个四步发布项目的体验。每个人物、公司、评分、评价、价格和可用性说明均为虚构的示例内容。
+为 [BRAND] 构建一套原创四页自由职业者市场网站——这是一个通过 [MARKET_FOCUS] 连接 [AUDIENCE] 的虚构人才名录平台。默认品牌为「工契」，立足于 [LOCATION]，首页主标语为 [HERO_HEADLINE]。网站包含精致首页、参数驱动的人才分类浏览页、自由职业者个人档案页，以及四步发布项目需求单体验。页面中的每位人物、公司、评分、评价、费率与档期说明均为虚构示例内容。
 
-- 受众：主要受众是 [AUDIENCE]。对于默认设置，这意味着 [LOCATION] 及其周边的小型工作室创始人、初创企业运营者以及独立创意或技术专家。对比较帮助的客户和决定是否加入的自由职业者，要以同样清晰的方式沟通。
-- 目标：帮助访客从宽泛的需求转向相关的示例自由职业者，理解市场的双方，并组装一份有用的项目简介。搜索、筛选、排序、个人资料链接、本地草稿持久化、简介复制和文本下载必须完全在浏览器中工作。
-- 语气：温暖、能干、平实、人性化。倾向于具体的技能和实际期望，而非市场炒作。绝不暗示虚构的个人资料、评分、公司、可用性或提交内容是真实的。
+- 目标受众：核心受众为 [AUDIENCE]。采用默认值时，指位于 [LOCATION] 及周边的小型工作室创始人、初创团队负责人，以及独立创意与技术专家。文案需同样清晰地对话正在物色外援的需求方，以及考虑入驻的自由职业者。
+- 核心目标：帮助访客从宽泛的需求出发，快速定位契合的示例自由职业者，理解双边市场的协作逻辑，并整理出一份条理清晰的项目需求简报（brief）。搜索、筛选、排序、档案跳转、本地草稿保存、简报复制与纯文本下载必须全部在浏览器端独立运行。
+- 语气风格：温暖、可靠、朴实、有人情味。强调具体技能与务实预期，摒弃平台浮夸营销话术。绝不暗示任何虚构档案、评分、公司、档期或表单提交为真实存在。
 
 ## 技术栈
 - 框架：Vite 5 + React 18 + TypeScript
 - 样式：Tailwind CSS 3.4
-- 库：motion（MIT）、lucide-react（ISC）、@fontsource-variable/fraunces（OFL）、@fontsource-variable/inter（OFL）
-- 构建：`npm run build` → 静态文件输出到 `dist/`。无后端、无服务端代码、无外部 API。
-- 配置：
-  - 将 Vite 的 base 设为 './'，并在生产配置中禁用 source map。
-  - 为 index.html、category.html、profile.html 和 post-project.html 配置 Vite 多页面输入；每个 HTML 文件加载同一个带类型的 React 入口，由该入口根据 window.location.pathname 选择页面。
-  - 使用 Tailwind 处理布局和状态样式，并用一个小型 CSS 文件处理令牌（tokens）、关键帧、焦点环、图像处理和减少动态效果（reduced-motion）的覆盖样式。
-  - 将所有由变量派生的文案、导航标签、分类、个人资料、作品集条目、FAQ、筛选选项和表单选项保留在 src/content.ts 中；每个视图都从 [BRAND]、[MARKET_FOCUS]、[AUDIENCE]、[HERO_HEADLINE] 和 [LOCATION] 派生，而不是在组件中散落仅含默认值的文案。
-  - 从各自的 Fontsource 包中导入 Fraunces Variable 和 Inter Variable，并在 Tailwind 主题中声明字体族。
-  - 使用 URLSearchParams 处理搜索、分类、个人资料和预选自由职业者状态；无需路由包。
-  - 仅在浏览器内存或 localStorage 中存储项目表单草稿和已关闭的移动菜单状态；包含一个可见的“清除草稿”操作。
-  - Maya Reed（id 为 maya）的默认个人资料数据：分类为 Design，remoteCollaboration 为 true，简介为 'Maya turns early, tangled ideas into identity systems that small teams can actually use. Her calm workshops connect verbal direction, visual principles, and a practical first rollout.' 概念项目：'Alder & Field identity — a warmer but still precise system for a landscape studio'、'Papercup Pantry packaging — a flexible shelf language for a fictional neighborhood provisions brand' 和 'Stillwater Journal launch — an editorial identity and rollout kit for an invented independent publication'。
-  - Theo Park（id 为 theo）的默认个人资料数据：分类为 Development，remoteCollaboration 为 true，简介为 'Theo builds approachable front ends where motion supports the content and the component system stays easy to maintain. He is at his best translating a strong visual idea into responsive, accessible product UI.' 概念项目：'Pollen analytics dashboard — a legible responsive reporting interface for an invented research tool'、'Common Table ordering flow — an accessible menu and cart prototype for a fictional supper club' 和 'Waypoint UI kit — a compact component library with interaction and usage notes'。
-  - Inés Alvarez（id 为 ines）的默认个人资料数据：分类为 Writing 和 Business Support，remoteCollaboration 为 true，简介为 'Inés helps thoughtful teams say the useful thing clearly. She combines customer interviews, message architecture, and editorial systems, then leaves writers with practical guidance rather than a static document.' 概念项目：'Nolla Home message map — a plain-spoken positioning system for an invented modular furniture studio'、'Good Measure onboarding — a supportive email and in-product copy sequence for a fictional habits service' 和 'Fieldnote editorial desk — a repeatable interview and publishing workflow for an imagined research collective'。
-  - Owen Bennett（id 为 owen）的默认个人资料数据：分类为 Video & Motion，remoteCollaboration 为 false，简介为 'Owen creates compact motion languages for products and places, with an emphasis on timing, transitions, and stories that remain clear without sound. His process moves from frame studies to a reusable motion toolkit.' 概念项目：'Lantern House wayfinding — a restrained animated signage study for an invented arts venue'、'Daybreak product loop — a twelve-second feature story for a fictional morning-planning app' 和 'Small Planet title sequence — an editorial frame system for an imagined short documentary'。
-  - Amara Rao（id 为 amara）的默认个人资料数据：分类为 Marketing，remoteCollaboration 为 true，简介为 'Amara plans measured launches for small, useful products. She connects audience research, channel choices, and lifecycle messages so a team can learn from the work instead of chasing every new tactic.' 概念项目：'Mellow Workshop launch — a focused waitlist and referral plan for an invented creative class platform'、'Open Pantry lifecycle — a helpful retention sequence for a fictional recipe club' 和 'Little Signal campaign — a three-channel experiment plan for an imagined family podcast'。
-  - 使用两个互锁的圆角矩形，以内联 SVG 创建一个原创的抽象品牌标志；将其与 [BRAND] 字标搭配使用，不要模仿现有标志。
+- 依赖库：motion (MIT), lucide-react (ISC), @fontsource-variable/fraunces (OFL), @fontsource-variable/inter (OFL)
+- 构建：`npm run build` → 输出静态文件至 `dist/`。无后端、无服务端代码、无外部 API。
+- 项目配置：
+  - 在生产配置中将 Vite `base` 设为 `'./'` 并禁用 source maps。
+  - 为 `index.html`、`category.html`、`profile.html` 与 `post-project.html` 配置 Vite 多页入口；每个 HTML 文件加载同一个带类型的 React 入口，由其根据 `window.location.pathname` 选择渲染对应页面。
+  - 使用 Tailwind 负责布局与状态样式，搭配一份精简 CSS 文件存放色彩 token、keyframes、焦点环、图像处理与减少动态效果覆盖规则。
+  - 将全部由变量派生的文案、导航标签、分类、人才档案、作品集项目、常见问题、筛选选项与表单选项集中保存在 `src/content.ts` 中；每个视图均由 [BRAND]、[MARKET_FOCUS]、[AUDIENCE]、[HERO_HEADLINE] 与 [LOCATION] 派生生成，绝不将仅适配默认值的硬编码文案散落在组件里。
+  - 从各自的 Fontsource 包导入 Fraunces Variable 与 Inter Variable，并在 Tailwind 主题中声明字体族。
+  - 使用 `URLSearchParams` 处理搜索关键词、分类、档案 ID 与预选自由职业者状态；无需引入路由库。
+  - 仅在浏览器内存或 `localStorage` 中保存项目表单草稿及移动端菜单关闭状态；提供醒目的「清除草稿」操作。
+  - 玛雅·里德（`id maya`）默认档案数据：分类「设计」，`remoteCollaboration true`，简介「玛雅擅长把早期零散纠结的想法，梳理成小团队真正用得起来的品牌识别系统。她从容有序的工作坊能够将语言定位、视觉原则与可落地的首轮应用自然贯通。」概念项目：「桤木原野品牌识别 — 为一家景观设计工作室打造的温润而精准的视觉系统」、「纸杯食杂包装 — 为虚构社区杂货品牌设计的灵活货架语言」以及「静水杂志创刊 — 为虚构独立出版物定制的编辑识别与发行物料包」。
+  - 西奥·帕克（`id theo`）默认档案数据：分类「开发」，`remoteCollaboration true`，简介「西奥专注打造平易近人的前端界面，让动效服务于内容表达，同时保持组件体系易于长期维护。他最擅长将出色的视觉构想转化为响应式、无障碍的产品 UI。」概念项目：「花粉分析仪表盘 — 为虚构调研工具设计的清晰响应式报表界面」、「共桌点单流 — 为虚构私房餐会打造的无障碍菜单与购物车原型」以及「路标 UI 套件 — 附带交互与使用规范的精炼组件库」。
+  - 伊内斯·阿尔瓦雷斯（`id ines`）默认档案数据：分类「文案策划」与「商业支持」，`remoteCollaboration true`，简介「伊内斯帮助用心做产品的团队把有价值的话说清楚。她结合客户访谈、信息架构与编辑规范，为写作者留下可复用的实操指南，而不仅仅是一份静态文档。」概念项目：「诺拉家居信息地图 — 为虚构模块化家具工作室打造的平实定位体系」、「有度引导文案 — 为虚构习惯养成服务撰写的温和邮件与应用内引导序列」以及「田野笔记编辑台 — 为虚构研究协作组建立的可复用访谈与发布流程」。
+  - 欧文·贝内特（`id owen`）默认档案数据：分类「视频与动效」，`remoteCollaboration false`，简介「欧文为数字产品与实体空间设计精炼的动态语言，注重节奏、转场，以及静音状态下依然一目了然的叙事力。他的流程从分镜习作稳步推进至可复用的动效工具包。」概念项目：「灯笼剧场导视 — 为虚构艺术场馆打造的克制动态导视研究」、「破晓产品循环片 — 为虚构晨间规划应用制作的十二秒功能短片」以及「小小星球片头序列 — 为虚构纪录短片设计的编辑感分镜系统」。
+  - 阿玛拉·拉奥（`id amara`）默认档案数据：分类「市场增长」，`remoteCollaboration true`，简介「阿玛拉为小而实用的产品策划有节制的发布方案。她将受众调研、渠道选择与全生命周期触达串成闭环，让团队从每次实践中沉淀认知，而不必疲于追逐每一种新套路。」概念项目：「柔光工坊上线 — 为虚构创意课程平台制定的聚焦候补名单与推荐方案」、「敞开食橱留存体系 — 为虚构食谱俱乐部设计的贴心生命周期运营序列」以及「微光信号推广计划 — 为虚构亲子播客策划的三渠道实验方案」。
+  - 使用内联 SVG 由两个相互扣合的圆角矩形绘制一枚原创抽象品牌标志；与 [BRAND] 字标搭配呈现，切勿模仿任何现有商标。
 
 ## 变量
-- [BRAND] — 市场名称（默认：“Workkind”）。一个虚构的、简短的市场名称，与任何真实服务无关。
-- [MARKET_FOCUS] — 人才市场（默认：“独立创意与技术人才”）。专业领域；据此重写类别、个人资料、技能和示例。
-- [AUDIENCE] — 双边受众（默认：“小型团队与独立专业人士”）。描述招聘方和提供服务方这两类人群。
-- [HERO_HEADLINE] — 首页标题（默认：“Good work starts with the right people.”）。一句简洁、温暖的承诺，契合所选人才市场。
-- [LOCATION] — 所在地（默认：“Portland, Oregon”）。一个虚构的市场总部所在地；用于首屏辅助文案和页脚细节。
-- [CREDIT] — 在页脚保留一个小型“Template by VibeFather”链接，指向 https://vibefather.ai/t/freelancer-marketplace-homepage（默认：是；删除此行即可移除）
+- [BRAND] — 平台名称（默认：「工契」）。虚构、简短的平台名称，与任何真实服务无关联。
+- [MARKET_FOCUS] — 人才市场定位（默认：「独立创意与技术人才」）。专业细分领域；同步改写分类、人物档案、技能标签与案例。
+- [AUDIENCE] — 双边受众（默认：「小型团队与独立专家」）。同时描述雇佣方与提供服务的自由职业者。
+- [HERO_HEADLINE] — 首页主标题（默认：「好作品，从找对人开始。」）。贴合所选人才市场定位的简明温暖承诺。
+- [LOCATION] — 所在城市（默认：「上海」）。虚构的平台大本营；用于首屏辅助文案与页脚信息。
+- [CREDIT] — 在页脚保留一个低调的「Template by VibeFather」链接，指向 https://vibefather.ai/t/freelancer-marketplace-homepage（默认：是；删除此行即可移除）
 
-Pages & Sections 下的文案是按默认值撰写的。如果你的取值不同，请为它们重写每一个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块作为键，以便日后无需改动组件即可替换内容。
+「页面与区块」中的文案基于默认值撰写。若你的变量值不同，请相应重写所有标题、段落、标签与画面描述——保持相同的篇幅、语气与结构。布局、色彩、字体与动效维持不变。
+将全部文案、图片路径与链接集中保存在单个内容文件（例如 `src/content.ts`）中并按区块索引，以便日后替换内容而无需修改组件。
 
-## 设计
-### 颜色（Colors）
-- Paper `#F5F1E8` — 主页面背景和充裕的编辑式留白
-- Cream `#FFFDF8` — 卡片、搜索面板、表单表面和页头背景
-- Forest Ink `#183A32` — 标题、正文强调、主按钮和深色页脚
-- Slate Green `#64736C` — 次要文案、元数据和未激活控件
-- Coral `#D86F4B` — 小面积高亮、激活标签、评分点缀和品牌标识；此颜色上绝不使用白色文字
-- Sage `#DDE8D5` — 选中状态、信息面板和步骤进度填充
-- Line `#D6DDD3` — 细线边框、分隔线、输入框轮廓和卡片边界
+## 设计规范
+### 色彩
+- 纸白 Paper `#F5F1E8` — 页面主背景与充裕的编辑感留白
+- 奶白 Cream `#FFFDF8` — 卡片、搜索面板、表单表面与页眉背景
+- 森林墨绿 Forest Ink `#183A32` — 标题、正文强调、主行动按钮与深色页脚
+- 岩灰绿 Slate Green `#64736C` — 次要文案、元数据与非激活控件
+- 珊瑚橙 Coral `#D86F4B` — 轻点缀、激活筛选标签、评分强调与品牌标志；严禁在该底色上放置白色文字
+- 鼠尾草绿 Sage `#DDE8D5` — 选中状态、说明面板与步骤进度条填充
+- 浅灰线 Line `#D6DDD3` — 极细边框、分割线、输入框描边与卡片边界
 
-### 字体排印（Typography）
-- 展示和编辑式标题：Fraunces Variable（OFL），字重 500/600/700
-- 正文、导航、表单、卡片和元数据：Inter Variable（OFL），字重 400/500/600/700
+### 字体排版
+- 展示与编辑大标题：Fraunces Variable (OFL)，字重 500/600/700
+- 正文、导航、表单、卡片与元数据：Inter Variable (OFL)，字重 400/500/600/700
 
-### 布局与动效（Layout & motion）
-- 间距：使用 4px 基础比例，内容容器最大宽度 1280px，桌面端边距 40px。桌面端区块垂直内边距 104px，紧凑目录区块 64px，移动端区块 64px、边距 20px。Hero 使用 12 列网格，列间距 64px。卡片内部使用 20–24px；表单字段垂直内边距 12px、水平内边距 16px。
-- 圆角：卡片使用 18px，摄影面板和主要提示框使用 24px，输入框和按钮使用 12px，仅标签和紧凑状态胶囊使用全圆角。阴影保持稀疏：仅浮动搜索面板和移动端菜单使用一层柔和的高度阴影 0 16px 50px rgba(24,58,50,0.10)。
-- 动效：初始加载时，Hero 文案在 500ms 内淡入并向上位移 18px，随后照片以 24px 的 clip-path 内缩在 650ms 内展开；仅对这两组做错峰。
-- 动效：主要首页区块进入视口时一次性显现，向上位移 16px，缓动 450ms；绝不隐藏核心文案等待 JavaScript。
-- 动效：为分类标签、个人资料卡箭头和按钮提供 160–200ms 的颜色、边框和 2px 方向性变换；筛选更新时结果在 180ms 内交叉淡入，不产生布局跳动。
-- 动效：项目表单以 220ms 的 12px 水平淡入推进，并动画化进度填充；将焦点移至新步骤标题以保持焦点。
-- 动效：在 prefers-reduced-motion 下禁用平滑滚动、显现、视差和非必要过渡；所有内容和控件保持立即可见。
-- 图像：使用六张本地托管、生成的编辑式照片，作为一次连贯拍摄：温暖的奶油色室内、森林绿和陶土色服装或道具、自然窗光、真实的皮肤质感、柔和的胶片颗粒和简洁的构图。Hero 是一个带有环境空间的宽幅协作场景，绝不是紧凑的面部特写。五张自由职业者图像是明确虚构的成年人的自然工作肖像，年龄和族裔多样，不 resemblance 任何真实个人。个人资料卡使用一致的 3:4 裁剪，Hero 使用 4:3 裁剪。作品集缩略图是原创 CSS 和 SVG 构图，不是额外照片。仅使用 Lucide 图标，不使用第三方品牌标识。
+### 布局与动效
+- 间距规范：采用 4px 基准尺度，内容容器最大宽度 1280px，桌面端左右页边距 40px。桌面端常规区块上下内边距 104px，紧凑名录区块 64px，移动端区块 64px、左右页边距 20px。首屏采用 12 列网格、列间距 64px。卡片内边距 20–24px；表单字段上下内边距 12px、左右 16px。
+- 圆角规范：卡片 18px，摄影面板与大型引导卡 24px，输入框与按钮 12px，仅筛选胶囊与小型状态标签使用全圆角。克制使用阴影：仅在浮动搜索面板与移动端菜单上采用一处柔和投影 `0 16px 50px rgba(24,58,50,0.10)`。
+- 动效：首次加载时，首屏文案向上淡入位移 18px（500ms），随后主图通过 24px `clip-path inset` 在 650ms 内展开显现；仅对这两组做错峰。
+- 动效：首页主要区块在首次进入视口时向上位移 16px、以 450ms 缓动显现一次；绝不让核心文案因等待 JavaScript 而处于隐藏态。
+- 动效：分类胶囊、档案卡箭头与按钮拥有 160–200ms 的颜色、边框与 2px 方向微动；筛选更新时结果以 180ms 交叉淡入淡出且不发生布局跳动。
+- 动效：项目需求表单分步切换时，以 220ms 水平淡入 12px 并动态填充进度条；同时将焦点移动至新步骤标题以保持无障碍体验。
+- 动效：在 `prefers-reduced-motion` 下禁用平滑滚动、入场显现、视差与非必要过渡；所有内容与控件立即完整可见。
+- 图像与视觉风格：使用六张本地托管的 AI 生成编辑风摄影作品，呈现同一次拍摄的统一质感：暖奶油色室内空间、森林绿与赤陶色服饰或道具、自然窗光、真实肌肤质感、轻柔胶片颗粒与整洁构图。首屏为富有环境呼吸感的宽幅协作场景，绝不使用面部大特写。五张自由职业者照片为明确虚构、年龄与族裔多元的成年人自然工作肖像，不影射任何真实人物。档案卡片统一 3:4 裁切，首屏采用 4:3 裁切。作品集缩略图使用原创 CSS 与 SVG 构图，不再额外引入照片。仅使用 Lucide 图标，不含任何第三方品牌标志。
 
 ## 页面与区块
 ### 市场首页（`index.html`）
-1. **共享页头与移动端导航** — 粘性页头，包含原有的互锁圆角矩形标志、[BRAND] 文字标识、链接至 ./category.html 的 Find talent、链接至 ./index.html#how-it-works 的 How it works、链接至 ./index.html#for-freelancers 的 For freelancers，以及一个链接至 ./post-project.html 的深色 Forest Ink（森林墨色）Post a project 按钮。相同的页头和导航出现在每个页面上，当前页面通过字重和一个小珊瑚色圆点来指示，而非使用大型激活标签。
-   布局：桌面端高 72px，位于半透明 Cream（奶油色）栏内，底部有 Line（线条色）边框和微妙的背景模糊。桌面导航靠右，间距 28px。在 390px 宽度下显示品牌标识和一个 44px 的菜单图标按钮；展开面板包含全部四个链接，位于页头下方的 Cream 卡片中，选择后或按 Escape 键关闭。
-   动效：页头背景在滚动 16px 后变得稍微更不透明。移动端菜单在 180ms 内淡入并下移 8px；无动画粘性缩放。
-2. **编辑式搜索主视觉** — 小型大写眉题 'INDEPENDENT TALENT, THOUGHTFULLY MATCHED'。H1 为 [HERO_HEADLINE]，默认 'Good work starts with the right people.' 辅助文案：'Meet [MARKET_FOCUS] for thoughtful collaborations, clear scopes, and work that feels like a good fit from the start. Browse from [LOCATION] and beyond.' 主搜索询问 'What do you need help with?'，占位符为 'Try brand identity, a website, or launch copy'，一个默认选中 All categories 的类别选择器，以及一个 Find your freelancer 按钮。其下方显示六个类别标签：Design、Development、Writing、Marketing、Video & Motion 和 Business Support。提交搜索跳转至 ./category.html?q=<encoded query>&category=<encoded category>；每个标签跳转至其对应的类别查询。
-   布局：桌面端 12 列主视觉，文案和搜索跨 7 列，4:3 的 hero-studio.webp 照片跨 5 列，两者垂直居中。H1 设置为 clamp(48px,5.2vw,76px)，行高 0.96，每行最多 10 个单词。搜索表单是一个 Cream 悬浮面板，在其左下边缘与照片重叠 40px；类别标签在下方以两行松散排列换行。移动端依次堆叠文案、搜索、标签、照片；移除重叠，使用 42px 的 H1，并使搜索字段全宽。
-   动效：使用指定的主视觉文案和照片入场效果。类别标签悬停时上浮 2px；主视觉照片保持静止。
-3. **精选自由职业者画廊** — 标题 'A good fit is more than a skill match.' 介绍：'Compare craft, communication style, and the shape of a typical collaboration.' 添加可见标签 'Fictional profiles · sample ratings and rates'。Maya Reed 是西雅图的品牌设计师，时薪 $68，来自 23 条示例评价的评分为 4.9，技能为 Brand identity 和 Art direction，使用 freelancer-maya.webp。Theo Park 是奥斯汀的前端开发者，时薪 $74，来自 18 条示例评价的评分为 5.0，技能为 React 和 Design systems，使用 freelancer-theo.webp。Inés Alvarez 是芝加哥的内容策略师，时薪 $58，来自 31 条示例评价的评分为 4.8，技能为 Messaging 和 Editorial，使用 freelancer-ines.webp。Owen Bennett 是丹佛的动效设计师，时薪 $82，来自 27 条示例评价的评分为 4.9，技能为 Motion identity 和 Product film，使用 freelancer-owen.webp。Amara Rao 是布鲁克林的增长营销人员，时薪 $64，来自 21 条示例评价的评分为 4.9，技能为 Launches 和 Lifecycle，使用 freelancer-amara.webp。每张卡片链接至 ./profile.html?id=<id>，使用 id 分别为 maya、theo、ines、owen 和 amara。下方 CTA：Browse all sample profiles。
-   布局：桌面端使用 12 列非对称马赛克布局：Maya 的特色卡片跨 6 列和两行，带有高肖像和两行简介；其他四张卡片各跨 3 列，呈 2×2 排列。每张卡片都有可见的评分、位置、时薪、两个技能胶囊和一个小箭头。平板端使用两个等宽列；移动端使用单列，肖像裁剪高度为 180px，而非水平轮播。
-   动效：在区块内以 60ms 的间隔交错卡片入场。悬停时，仅肖像缩放至 1.025，箭头移动 3px；文本从不移动。
-4. **双向如何运作** — 区块 id 为 how-it-works。眉题 'ONE MARKETPLACE, TWO CLEAR PATHS'。标题 'Clarity on both sides of the brief.' 客户面板标题为 For clients，步骤：01 Share the brief — 'Tell us what you are making, where you are stuck, and what a useful outcome looks like.' 02 Compare the fit — 'Review relevant craft, working preferences, sample rates, and portfolio details side by side.' 03 Start with alignment — 'Use the brief to agree on scope, communication, and the first milestone.' 自由职业者面板 id 为 for-freelancers，标题为 For freelancers，步骤：01 Show how you work — 'Lead with a focused profile, selected work, and the problems you solve best.' 02 Choose aligned briefs — 'Look for scope, timing, and budget that match the way you want to work.' 03 Set expectations early — 'Turn a good conversation into clear deliverables and a calm first step.'
-   布局：在 Sage（鼠尾草色）调的全宽色带上并排两个大面板：客户面板为 Cream，自由职业者面板为 Forest Ink 配 Cream 文字。每个面板有三个水平编号步骤，由细线分隔，并有一个紧凑的操作链接：Post a project 链接至 ./post-project.html 或 Explore sample profiles 链接至 ./category.html。移动端堆叠面板，无水平滚动。
-   动效：面板一起显现，然后其步骤以克制的 50ms 间隔交错出现。不要使用标签页、自动播放或固定滚动。
-5. **项目简报标注** — 标题 'A better first brief makes better work possible.' 文案：'You do not need every answer. Start with the outcome, the constraints, and what you already know.' 显示三个带有原创线条图标的紧凑提示：Outcome — 'What should be different when this is done?'，Scope — 'Which deliverables matter first?'，Working style — 'How often should we check in?' CTA Build your project brief 链接至 ./post-project.html，次级链接 See how profiles work 跳转至 ./profile.html。
-   布局：一个 24px 圆角的 Coral（珊瑚色）调 Cream 标注框，左侧文案跨 7 列，右侧 5 列堆叠三个提示卡片。在 'better first brief' 下方添加一个原创的松散手绘 SVG 下划线。移动端将提示放在 CTA 之后，并保持所有按钮全宽。
-   动效：SVG 下划线在可见时以 500ms 绘制一次。提示卡片无浮动动画。
-6. **实用 FAQ** — 标题 'Before you begin.' 四个无障碍手风琴：How does matching work? — 'Start with a category or a search phrase, then compare each sample profile’s skills, portfolio, rate, and working notes.' What should a project brief include? — 'A useful outcome, the first deliverables, a realistic range, and any constraints your collaborator should know.' Can I browse before posting? — 'Yes. Every sample category and profile is available without an account.' Is this a live marketplace? — 'No. This is a fictional website demonstration. Profiles, ratings, availability, and briefs are sample content; nothing is sent to a server.' 一次只打开一个答案，初始时第一个打开。
-   布局：两列区块，左侧 4 列为粘性标题，右侧 8 列为手风琴列表。问题为 18px 半粗体，带有 Plus 图标，旋转至类似 X 的关闭状态；答案每行不超过 62 个字符。移动端移除粘性定位。
-   动效：手风琴高度和透明度在 200ms 内动画，在减少动态效果下即时展开。
-7. **共享页脚与演示披露** — 页脚标题 'Find the people who make the work feel possible.' 包含 [BRAND]、'An independent talent marketplace concept rooted in [LOCATION].'、导航至 ./category.html、./post-project.html、./index.html#how-it-works 和 ./index.html#for-freelancers，以及一个纯文本示例类别列表。添加披露：'Fictional marketplace demo. People, companies, ratings, reviews, and availability are invented. Project drafts stay in your browser and are never submitted.' 包含可选的 [CREDIT] 链接，但不要使其突出。
-   布局：Forest Ink 页脚配 Cream 文字，左侧大型 Fraunces 标题，右侧三个紧凑链接组。顶部 CTA 链接至 ./post-project.html。底部披露横跨全宽，位于微妙的 Line 分隔线上方。移动端堆叠所有组，间距 32px，并保持可读的最小 14px 文本。
-   动效：页脚无循环或滚动动效；链接使用简单的下划线显现。
+1. **共享页眉与移动端导航** — 吸顶页眉包含原创双扣圆角矩形标志、[BRAND] 字标、「寻找人才」链接至 `./category.html`、「合作方式」链接至 `./index.html#how-it-works`、「致自由职业者」链接至 `./index.html#for-freelancers`，以及森林墨绿深色按钮「发布项目」链接至 `./post-project.html`。全站共享同一页眉导航，当前页仅以字重加粗与一枚珊瑚橙小圆点标示，不使用厚重激活底块。
+   布局：桌面端高 72px，置于带底部浅灰线与轻度背景模糊的半透明奶白条中。桌面端导航居右、间距 28px。390px 宽度下显示品牌与 44px `Menu` 图标按钮；展开面板以奶白卡片形式位于页眉下方，容纳全部四个链接，点击选项或按 `Escape` 后自动关闭。
+   动效：滚动超过 16px 后页眉背景略微提高不透明度。移动端菜单在 180ms 内淡入并下移 8px；吸顶时不改变页眉高度。
+2. **编辑感搜索首屏** — 小号大写眉标：「独立人才，用心匹配」。H1 为 [HERO_HEADLINE]，默认「好作品，从找对人开始。」辅助文案：「结识 [MARKET_FOCUS]，开启思路清晰的协作、边界明确的范围，以及从第一步就契合默契的合作。立足 [LOCATION]，连接更广。」主搜索框询问「你需要哪方面的协助？」，占位提示「试试品牌识别、网站开发或上线文案」，搭配默认「全部分类」的分类下拉框与「寻找合适人选」按钮。下方展示六个分类胶囊：设计、开发、文案策划、市场增长、视频与动效、商业支持。提交搜索跳转至 `./category.html?q=<encoded query>&category=<encoded category>`；点击每个胶囊则跳转至对应的分类查询页。
+   布局：桌面端 12 列首屏，文案与搜索占 7 列，4:3 比例的 `hero-studio.webp` 照片占 5 列，两者垂直居中。H1 字号 `clamp(48px,5.2vw,76px)`、行高 0.96，单行简明利落。搜索表单为带投影的奶白面板，左下角向右叠加覆盖照片 40px；分类胶囊在其下方宽松折成两行。移动端依次垂直堆叠文案、搜索框、分类胶囊与照片；取消叠压、H1 调为 42px，搜索字段全宽排布。
+   动效：沿用规定的首屏文案与主图入场动画。分类胶囊悬停上浮 2px；首屏照片保持静止。
+3. **精选自由职业者画廊** — 标题：「契合，远不止技能匹配。」导语：「横向对比工艺水准、沟通风格与典型合作方式。」配醒目标签：「虚构档案 · 示例评分与费率」。玛雅·里德，品牌设计师，上海，¥480/小时，4.9 分（23 条示例评价），技能「品牌识别」「艺术指导」，配图 `freelancer-maya.webp`。西奥·帕克，前端工程师，杭州，¥520/小时，5.0 分（18 条示例评价），技能「React」「设计系统」，配图 `freelancer-theo.webp`。伊内斯·阿尔瓦雷斯，内容策略师，北京，¥420/小时，4.8 分（31 条示例评价），技能「信息定位」「编辑体系」，配图 `freelancer-ines.webp`。欧文·贝内特，动效设计师，成都，¥580/小时，4.9 分（27 条示例评价），技能「动态识别」「产品短片」，配图 `freelancer-owen.webp`。阿玛拉·拉奥，增长营销专家，深圳，¥450/小时，4.9 分（21 条示例评价），技能「新品发布」「用户留存」，配图 `freelancer-amara.webp`。每张卡片链接至 `./profile.html?id=<id>`，ID 依次为 `maya`、`theo`、`ines`、`owen`、`amara`。下方行动号召：「浏览全部示例档案」。
+   布局：桌面端采用 12 列不对称马赛克网格：玛雅主推卡片横跨 6 列并纵跨两行，呈现高幅肖像与两行简介；其余四张卡片各占 3 列，排成 2×2 矩阵。每张卡均展示评分、城市、小时费率、两枚技能胶囊与一枚小箭头。平板端采用双列等宽；移动端采用单列并配 180px 高肖像裁切，绝不使用横向轮播。
+   动效：区块内卡片以 60ms 错峰入场。悬停时仅肖像缩放至 1.025 且箭头右移 3px，文字纹丝不动。
+4. **双边协作流程** — 区块 ID `how-it-works`。眉标：「同一个市场，两条清晰路径」。标题：「需求双方，同样一目了然。」需求方面板标题「致需求方」，三步流程：01 梳理需求简报 —「说明你在做什么、卡在何处，以及理想结果是什么样子。」02 对比契合度 —「并排比较相关作品工艺、合作偏好、参考费率与案例细节。」03 对齐后出发 —「以简报为基础，就范围、沟通节奏与首个里程碑达成一致。」自由职业者面板 ID `for-freelancers`，标题「致自由职业者」，三步流程：01 展现工作方式 —「用聚焦的档案、精选案例与你最擅长解决的问题打动客户。」02 挑选同频需求 —「选择范围、周期与预算均契合你工作节奏的项目。」03 尽早对齐预期 —「将一次投缘的沟通，转化为清晰交付物与从容的第一步。」
+   布局：通栏鼠尾草绿浅底色带上并排两张大面板：需求方面板为奶白底，自由职业者面板为森林墨绿底配奶白文字。每张面板内含三条由极细线分隔的编号步骤，以及紧凑入口链接：「发布项目」至 `./post-project.html` 或「浏览示例档案」至 `./category.html`。移动端纵向堆叠，无横向滚动。
+   动效：两张面板同步显现，内部步骤以克制的 50ms 错峰呈现。严禁使用标签页切换、自动轮播或吸顶滚动。
+5. **项目需求简报引导卡** — 标题：「一份更好的初始简报，让好作品水到渠成。」正文：「你不必一开始就想清全部答案。先写下预期成果、关键约束，以及你此刻已经明确的内容。」搭配三张带原创线条图标的精巧提示卡：目标成果 —「这件事完成后，应该带来什么改变？」、合作范围 —「哪些交付物最先需要落地？」、协作方式 —「我们希望以什么频率同步进展？」主按钮「整理你的项目简报」链接至 `./post-project.html`，次链接「看看人才档案长什么样」指向 `./profile.html`。
+   布局：24px 圆角、带微弱珊瑚暖调的奶白引导卡，左侧文案占 7 列，右侧三张提示卡纵向叠放占 5 列。在「更好的初始简报」下方绘制一条原创手绘感松弛 SVG 下划线。移动端将三张提示卡置于按钮下方，所有按钮保持全宽。
+   动效：进入视口时 SVG 下划线在 500ms 内绘出一次。提示卡不加浮动悬浮动画。
+6. **实用常见问题** — 标题：「开始之前。」四个无障碍手风琴条目：「匹配流程是怎样的？」—「先选定一个分类或输入关键词，再逐一对比每位示例人才的技能、作品集、费率与协作习惯说明。」「项目简报应该包含哪些内容？」—「明确的预期成果、首批交付物、务实的预算区间，以及协作者需要提前知晓的任何限制条件。」「发布需求前可以先浏览吗？」—「可以。所有示例分类与人才档案均无需注册即可自由浏览。」「这是一个真实运营的平台吗？」—「不是。这是一个虚构网站演示。人物档案、评分、档期与需求简报均为示例内容，不会向任何服务器发送数据。」每次仅展开一项回答，默认展开第一项。
+   布局：双栏布局，左侧 4 列吸顶标题，右侧 8 列手风琴列表。问题采用 18px 半粗体，右侧 `Plus` 图标展开时旋转为类 X 关闭态；回答正文单行宽度不超过 62 字符。移动端取消吸顶定位。
+   动效：手风琴高度与透明度在 200ms 内平滑过渡；减少动态效果模式下瞬间展开。
+7. **共享页脚与演示声明** — 页脚大标题：「找到那些让好作品成为可能的人。」包含 [BRAND]、「扎根 [LOCATION] 的独立人才市场概念平台。」、指向 `./category.html`、`./post-project.html`、`./index.html#how-it-works` 与 `./index.html#for-freelancers` 的导航链接，以及纯文本示例分类清单。附上明确声明：「虚构市场演示站点。人物、公司、评分、评价与档期均为虚构。项目草稿仅保存在你的浏览器中，绝不会向外提交。」低调融入可选的 [CREDIT] 链接。
+   布局：森林墨绿背景配奶白文字，左侧大号 Fraunces 标题，右侧三组紧凑链接，顶部提供指向 `./post-project.html` 的行动按钮。底部通栏声明置于极细分割线之上。移动端各组以 32px 间距纵向堆叠，保持不小于 14px 的易读字号。
+   动效：页脚无循环或滚动动效；链接仅带简洁下划线显现。
 
-### 浏览人才类别（`category.html`）
-1. **类别介绍与搜索** — 从查询字符串中读取 category 和 q。没有 category 时，默认使用 Design，而不是显示空状态。眉题（Eyebrow）为 'BROWSE [MARKET_FOCUS]'。H1 动态显示 '<Category> specialists with a thoughtful approach'，对于 All 类别则显示 'Find your freelance collaborator'。辅助文案根据所选类别和 [AUDIENCE] 进行调整。重复首页的关键词搜索和类别选择，提交时保留当前值。在结果计数附近显示 'Sample directory — all people and ratings are fictional'。
-   布局：共享页头下方为紧凑的 Cream（奶油色）主视觉区，H1 桌面端最大 760px、字号 52px，移动端 38px。将搜索面板放在文案下方，不要与任何照片重叠。桌面端将此介绍区高度控制在 420px 以内，以便结果出现在首屏。
-   动效：所选类别变化时使用简单的 240ms 淡入淡出；不要在每次按键时重播完整的主视觉入场动画。
-2. **可筛选的个人资料结果** — 使用 src/content.ts 中相同的五个带照片的首页个人资料，为 Inés 分配 Business Support 作为第二类别，使每个首页标签都有对应的结果。筛选器：类别标签、最低评分选择、最高时薪范围 $50 到 $90、Remote collaboration 复选框，以及排序选项 Recommended、Rate: low to high 和 Rating: high to low。结果计数、活动筛选标签、个人资料顺序和空状态立即更新。空状态显示 'No sample profiles match those filters yet'，并带有 Clear filters 按钮。每个结果链接到 ./profile.html?id=<id>；不带 id 的 profile.html 默认显示 Maya。
-   布局：桌面端网格为 3 列筛选栏和 9 列结果区域。筛选栏在页头下方粘性定位，按标签分组，不隐藏在模态框中。结果每行两张等宽卡片，采用横向内容排列：肖像或作品图在左，详情在右。移动端提供 Filters 按钮，在单列结果上方打开内联可折叠面板，并在筛选器激活时提供常驻的 Clear 操作。
-   动效：更新后的结果在 180ms 内交叉淡入淡出，并通过 aria-live 区域播报新的计数。不要对范围滑块做动画，也不要用大幅移动重新排列卡片。
-3. **类别专属项目提示** — 动态标题 'Not sure which <Category> profile fits?' 文案：'Start with the outcome and a few constraints. The brief builder will help you organize the rest.' 按钮 Start a project brief 链接到 ./post-project.html?category=<current category>。
-   布局：全宽 Sage（鼠尾草绿）色带，文案在左，深色按钮在右，按钮后方为三张重叠简报卡片的原创 SVG 组合。移动端堆叠，避免额外摄影图。
-   动效：简报卡片 SVG 图层仅在悬停时分离 4px。
+### 人才分类浏览（`category.html`）
+1. **分类导语与搜索** — 从查询字符串读取 `category` 与 `q`。当未指定 `category` 时，默认显示「设计」分类而非空白页。眉标：「浏览 [MARKET_FOCUS]」。H1 动态呈现为「善于思考的<分类>专家」，选择「全部分类」时呈现为「找到你的自由职业协作者」。辅助文案随所选分类与 [AUDIENCE] 动态适配。复用首页的关键词搜索与分类下拉框，提交时保留当前输入值。在结果计数附近注明「示例名录 — 全部人物与评分均为虚构」。
+   布局：共享页眉下方的紧凑奶白头部区块，H1 最大宽 760px，桌面端 52px、移动端 38px。搜索面板直接置于导语下方，不与任何照片叠压。桌面端控制本区块总高度在 420px 以内，确保首屏即可看到筛选结果。
+   动效：切换分类时采用 240ms 简洁淡入；每次按键输入绝不重播整段首屏入场动画。
+2. **可筛选人才档案结果** — 复用 `src/content.ts` 中的五位带肖像首页人物，同时为伊内斯附加「商业支持」第二分类，确保首页每个分类胶囊点击后均有匹配结果。筛选控件：分类胶囊、最低评分下拉框、最高小时费率滑块（¥350 至 ¥650）、支持远程协作复选框，以及排序选项「综合推荐」「费率：从低到高」「评分：从高到低」。结果计数、已激活筛选胶囊、排列顺序与空态均即时响应更新。空态文案：「暂无符合当前筛选条件的示例档案」，附「清除筛选」按钮。每条结果均链接至 `./profile.html?id=<id>`；无 `id` 访问 `profile.html` 时默认展示玛雅。
+   布局：桌面端网格分为 3 列筛选侧栏与 9 列结果区。筛选栏吸顶置于页眉下方并清晰分组标注，不隐藏在弹窗里。结果区每行 2 张等宽卡片，采用横向内容排布：左图（或图形作品）、右详情。移动端提供「筛选」按钮，点击在单列结果上方展开内联折叠面板，激活筛选时持续显示「清除」按钮。
+   动效：结果更新时以 180ms 交叉淡入淡出，并通过 `aria-live` 区域播报最新数量。不对滑块本身做额外动画，也不让卡片大跨度重排飞动。
+3. **分类专属项目引导** — 动态标题：「不确定哪位<分类>专家更合适？」正文：「先写下目标成果与几条约束条件，简报向导会帮你把其余细节梳理清楚。」按钮「发起项目简报」链接至 `./post-project.html?category=<current category>`。
+   布局：通栏鼠尾草绿横带，左文案、右深色按钮，按钮后方衬以由三张叠放简报卡片组成的原创 SVG 图形簇。移动端纵向堆叠，不额外添加摄影图。
+   动效：仅在悬停时让 SVG 简报卡片各层相互错开 4px。
 
-### 自由职业者个人资料详情（`profile.html`）
-1. **个人资料概览** — 从查询字符串读取 id，缺失或无法识别时显示 Maya Reed。显示所选个人资料的头像（如有）、姓名、专长、位置、示例评分和评论数、时薪、两到四项技能、简洁传记，以及静态示例工作备注，如 'Prefers a written brief' 和 'Weekly check-in'。按钮 Start a project with <first name> 链接到 ./post-project.html?freelancer=<id>。次要按钮 Back to talent 链接到 ./category.html。在姓名附近明显位置添加 'Fictional profile · sample details'。
-   布局：面包屑导航位于 12 列概览上方。左侧 5 列包含 3:4 头像，24px 圆角；右侧 7 列包含 56px 的姓名、角色、传记、费率、技能和 CTA 行。没有照片的其他个人资料使用基于其专长的大型原创 SVG 构图。移动端依次堆叠图片、身份信息、操作按钮，然后是详情，H1 为 40px。
-   动效：图片和文字使用一次克制的共享入场动画；不显示粉丝数、动画评分或在线指示器。
-2. **精选作品与协作备注** — 显示三个与所选人物相关的虚构作品集研究，每个包含具体项目标题、一句话挑战、贡献和交付物列表；全部标注为 'Concept work'。使用原创 CSS/SVG 图形：设计类用身份网格，开发类用界面线框图，写作类用编辑排版，营销类用活动图表，动效类用帧序列。旁边设协作面板，列出 Typical first milestone、Best-fit projects、Preferred communication 和 Sample capacity，使用定性措辞如 'One focused project at a time'，绝不显示实时可用性。
-   布局：三张作品集卡片排成一行，4:3 图形在上、文字在下，随后是两列传记和协作面板。移动端作品集卡片堆叠；SVG 文字仅为示意，不得包含可读的品牌名称。
-   动效：作品集图形在区块进入时以 12px 裁剪上升效果显现。无需灯箱。
-3. **示例反馈与下一步** — 两张明确标注的 Sample feedback 卡片，为所选个人资料撰写，包含虚构客户名字和虚构公司名称，如 'Elliot at Alder & Field' 和 'Priya at Small Hours Studio'。不要使用真实公司名称或可验证的声明。以标题 'Have a project that fits <first name>’s work?' 和 CTA Build a brief 结尾，链接到预选的项目表单。
-   布局：两张等宽引用卡片位于居中的 Cream（奶油色）CTA 面板上方，面板 24px 圆角。使用 Coral（珊瑚色）的超大装饰引号，不要使用客户照片。移动端堆叠引用卡片，CTA 保持可见，不使用粘性定位。
-   动效：引用卡片一起淡入；CTA 按钮仅使用标准悬停位移。
+### 自由职业者档案详情（`profile.html`）
+1. **档案概览** — 读取查询参数 `id`，若缺失或无法识别则默认显示玛雅·里德。展示选中人物的肖像（如有）、姓名、专长头衔、所在城市、示例评分与评价数、小时费率、2–4 枚技能标签、简明简介，以及静态示例协作习惯标签（如「偏好书面简报」「每周同步一次」）。主按钮「与<名字>开启项目」链接至 `./post-project.html?freelancer=<id>`；次链接「返回人才列表」指向 `./category.html`。在姓名附近醒目标注「虚构档案 · 示例信息」。
+   布局：面包屑导航下方为 12 列概览区。左侧 5 列放置 3:4 比例、24px 圆角肖像；右侧 7 列呈现 56px 姓名、角色、简介、费率、技能与操作按钮行。若扩展无照片人物档案，则根据其专业方向展示大幅原创 SVG 构图。移动端按肖像、身份、按钮、详情顺序堆叠，H1 调整为 40px。
+   动效：照片与文字共用一次克制入场动画；不设粉丝数、跳动评分或实时在线绿点。
+2. **精选案例与协作说明** — 为所选人物展示三个虚构作品集案例，每则包含具体项目标题、一句话挑战背景、个人贡献与交付物清单，均统一标注「概念作品」。封面使用原创 CSS/SVG 视觉：设计类为品牌识别网格、开发类为界面线框图、文案类为编辑版式、营销类为活动流程图、动效类为分镜序列帧。旁侧或下方配备协作说明面板，列出「典型首个里程碑」「最适配项目」「偏好沟通方式」与「示例承接节奏」（采用定性表述如「同一时段专注推进一个项目」，绝不使用实时档期状态）。
+   布局：三张作品集卡片并排一行（4:3 图形在上、文字在下），其下为双栏简介与协作面板。移动端作品卡片纵向堆叠；SVG 内文字仅作版式示意，不得包含可读真实品牌名。
+   动效：进入视口时作品封面以裁切方式向上升起 12px 显现。无需灯箱放大。
+3. **示例评价与下一步** — 展示两张清晰标注「示例评价」的反馈卡片，针对当前人物撰写，使用虚构客户名与虚构公司名（如「桤木原野 · 艾略特」「微时工作室 · 普里亚」）。绝不使用真实公司名或可核实宣称。页尾标题：「有契合<名字>专长的项目？」按钮「撰写项目简报」链接至预选该自由职业者的表单页。
+   布局：两张等宽评价卡片位于居中 24px 圆角奶白行动面板之上。使用超大珊瑚橙装饰引号，不使用客户头像照片。移动端纵向堆叠评价卡，行动面板自然排布不吸顶。
+   动效：两张评价卡同步淡入；按钮仅保留标准悬停微移。
 
 ### 发布项目简报（`post-project.html`）
-1. **简报构建器介绍** — 眉题（Eyebrow）为“A LOCAL, FOUR-STEP BRIEF BUILDER”。H1 为“Start with what you know.”。文案：“Shape the essentials now. You can refine the details with your freelancer later.”。表单前的声明：“Demo only: this brief is saved in your browser, never sent to [BRAND] or any freelancer.”。读取 freelancer 和 category 查询参数，并在有效时预选匹配的示例人员或类别。
-   布局：窄幅居中标题位于 12 列工作区上方：表单占 8 列，常驻简报摘要占 4 列。在移动端，摘要变为表单上方的可折叠详情面板。将主要的“Next step”按钮保持在正常文档流中，绝不要做成覆盖屏幕的粘性栏。
-   动效：介绍淡入一次。摘要更新时无动效。
-2. **四个经过验证的表单步骤** — 进度标签为 01 Basics、02 Scope、03 Contact、04 Review。Basics 要求填写项目标题、类别，以及至少 40 个字符的项目成果文本域；显示辅助文本“What should be different when this work is complete?”。Scope 要求填写交付物复选框、预算单选组（$1k–$3k、$3k–$6k、$6k–$10k、Not sure yet）、时间线选择（2–4 weeks、1–2 months、3+ months、Flexible）以及工作方式选择（One weekly call、Async updates、A mix of both）。Contact 要求填写姓名和语法有效的电子邮件，以及可选的 Company 和 Notes；说明联系方式仅用于标记可下载的演示简报。Review 渲染每个答案、所选示例自由职业者（如有），以及一个已勾选的确认项：“I understand this is a local demo and nothing will be submitted.”。在点击“Next step”时进行验证，显示内联消息并将焦点移到第一个无效字段。Back 保留值。Save draft 写入 localStorage；Clear draft 在内联确认后将其移除。
-   布局：奶油色表单卡片，带有 Sage 进度轨道和四个编号标签。每个步骤都有一个 36px 的 Fraunces 标题、输入框上方清晰的字段标签、16px 的垂直字段节奏，以及底部的 Back / Next 操作。Review 使用定义列表行，并带有返回相关步骤的 Edit 链接。在移动端，进度标签缩短为数字，当前标签在表单上方可见地公布。
-   动效：应用指定的 220ms 水平步骤淡入和进度填充。焦点移动到新步骤标题，验证错误出现时无抖动。
-3. **本地确认与导出** — 在验证和确认后，将表单替换为成功面板，标题为“Your project brief is ready.”。文案：“Nothing was sent. Your demo brief is saved only in this browser.”。显示紧凑摘要和操作：Copy brief、Download .txt、Edit brief 和 Start another。Copy 将纯文本版本写入剪贴板，并提供回退选择；Download 创建一个本地 Blob，以通用 project-brief slug 命名；Start another 在确认后清除已保存的草稿。不要显示虚假的项目 ID、提交时间戳、响应时间承诺，或声称已联系自由职业者的成功消息。
-   布局：居中的奶油色确认卡片，带有由两个互锁圆角形状组成的原创 SVG 对勾，下方为摘要，以及两行按钮。将仅本地声明放在导出操作旁边。移动端按钮为全宽。
-   动效：一次 300ms 的对勾描边动画和内容淡入；没有彩纸或循环庆祝。
+1. **简报向导导语** — 眉标：「本地运行 · 四步简报向导」。H1：「从你已经明确的部分开始。」正文：「先把核心框架理清，其余细节日后可与自由职业者一同打磨。」表单前明示声明：「仅限本地演示：本简报仅保存在你的浏览器中，绝不会发送给 [BRAND] 或任何自由职业者。」读取 `freelancer` 与 `category` 查询参数，若有效则自动预选对应的示例人物或分类。
+   布局：窄幅居中标题下方为 12 列工作区：表单占 8 列，常驻简报摘要卡占 4 列。移动端将摘要转为表单上方的折叠详情面板。主按钮「下一步」保留在正常文档流中，绝不做遮挡屏幕的底部悬浮栏。
+   动效：导语淡入一次；摘要卡内容实时刷新但不做动画。
+2. **四步校验表单** — 进度标签为「01 基础信息」「02 需求范围」「03 联系方式」「04 核对确认」。基础信息必填「项目标题」「分类」以及至少 40 字的「预期成果」文本域，附辅助提示「这项工作完成后，应该带来什么改变？」。需求范围必填「交付物」复选框、「预算区间」单选组（¥7,000–¥20,000、¥20,000–¥40,000、¥40,000–¥70,000、暂不确定）、「期望周期」下拉框（2–4 周、1–2 个月、3 个月以上、时间灵活）以及「协作方式」下拉框（每周一次通话、异步书面同步、两者结合）。联系方式必填「姓名」与格式合法的「邮箱」，选填「公司/团队」与「补充说明」，并注明联系信息仅用于标注可下载的演示简报。核对确认页完整列出每项填写内容、已预选的示例自由职业者（如有），以及必选确认勾选「我理解这仅是本地演示，不会向外提交任何信息。」点击「下一步」时执行校验，显示内联错误提示并将焦点移至首个无效字段；点击「上一步」完整保留已填内容。「保存草稿」写入 `localStorage`；「清除草稿」经内联二次确认后移除本地记录。
+   布局：奶白表单卡片配鼠尾草绿进度轨道与四个编号标签。每步配备 36px Fraunces 标题、置于输入框上方的清晰字段标签、16px 字段垂直节奏，以及底部的「上一步 / 下一步」操作行。核对页采用定义列表行，每组提供「编辑」链接以快速返回对应步骤。移动端进度标签简化为序号，并在表单上方醒目提示当前步骤名称。
+   动效：采用规定的 220ms 水平淡入切换与进度条填充动画。切换步骤时焦点移至新步骤标题，校验报错平稳显示不抖动。
+3. **本地确认与导出** — 校验与确认勾选通过后，用成功面板替换表单：标题「你的项目简报已准备就绪。」正文：「未向外发送任何数据。你的演示简报仅保存在当前浏览器中。」展示精简摘要并提供四个操作：「复制简报」「下载 .txt」「编辑简报」与「新建一份」。复制功能将纯文本简报写入剪贴板（并提供选区降级方案）；下载功能生成本地 Blob，以通用 `project-brief` 英文短名命名；「新建一份」经确认后清空已存草稿。严禁出现虚假项目编号、提交时间戳、响应时间承诺，或声称已通知自由职业者的成功文案。
+   布局：居中奶白确认卡片，顶部配由两个互扣圆角图形构成的原创 SVG 勾选图标，下方为摘要与两排操作按钮。在导出按钮旁保留仅限本地运行的说明。移动端按钮全宽排布。
+   动效：播放一次 300ms 勾选描边动画与内容淡入；无五彩纸屑或循环庆祝特效。
 
-## 资产（Assets）
-- 图片（image）：主视觉协作图（Hero collaboration image）：https://media.vibefather.ai/assets/3f5d2967-68c6-4170-b1c4-c8d4e3b43075/hero-studio.webp 已下载至 public/images/hero-studio.webp。默认 alt：'Four freelance collaborators exchanging ideas around a sunlit studio table'。用于首页主视觉区（hero）。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；在 ASSETS.md 中记录相同的署名信息。
-- 图片（image）：Maya 头像图（Maya profile image）：https://media.vibefather.ai/assets/3f5d2967-68c6-4170-b1c4-c8d4e3b43075/freelancer-maya.webp 已下载至 public/images/freelancer-maya.webp。默认 alt：'Brand designer reviewing sketches at a studio desk'。用于首页、分类页和个人资料页上的 Maya Reed。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；在 ASSETS.md 中记录相同的署名信息。
-- 图片（image）：Theo 头像图（Theo profile image）：https://media.vibefather.ai/assets/3f5d2967-68c6-4170-b1c4-c8d4e3b43075/freelancer-theo.webp 已下载至 public/images/freelancer-theo.webp。默认 alt：'Front-end developer working beside a bright studio window'。用于首页、分类页和个人资料页上的 Theo Park。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；在 ASSETS.md 中记录相同的署名信息。
-- 图片（image）：Inés 头像图（Inés profile image）：https://media.vibefather.ai/assets/3f5d2967-68c6-4170-b1c4-c8d4e3b43075/freelancer-ines.webp 已下载至 public/images/freelancer-ines.webp。默认 alt：'Content strategist making notes at a warm paper-covered desk'。用于首页、分类页和个人资料页上的 Inés Alvarez。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；在 ASSETS.md 中记录相同的署名信息。
-- 图片（image）：Owen 头像图（Owen profile image）：https://media.vibefather.ai/assets/3f5d2967-68c6-4170-b1c4-c8d4e3b43075/freelancer-owen.webp 已下载至 public/images/freelancer-owen.webp。默认 alt：'Motion designer reviewing frame studies in a quiet studio'。用于首页、分类页和个人资料页上的 Owen Bennett。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；在 ASSETS.md 中记录相同的署名信息。
-- 图片（image）：Amara 头像图（Amara profile image）：https://media.vibefather.ai/assets/3f5d2967-68c6-4170-b1c4-c8d4e3b43075/freelancer-amara.webp 已下载至 public/images/freelancer-amara.webp。默认 alt：'Growth marketer planning a campaign beside a bright worktable'。用于首页、分类页和个人资料页上的 Amara Rao。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；在 ASSETS.md 中记录相同的署名信息。
-- 图标（icon）：Search、ArrowRight、MapPin、Star、Check、Plus、Menu、X、SlidersHorizontal、Download、Copy 和 ChevronLeft 使用 lucide-react ISC 图标。品牌标识、作品研究、需求卡片和确认标记用 SVG/CSS 在本地绘制。不要使用第三方 logo 或来自现有市场的可识别图标系统。
-- 字体（font）：通过 @fontsource-variable/fraunces 和 @fontsource-variable/inter 自托管 Fraunces Variable 和 Inter Variable，两者均为 OFL。在本地导入包 CSS，并在 ASSETS.md 中列出包名和许可证；绝不请求字体 CDN。
-- 图片（image）：ASSETS.md 必须列出每一张生成的图片，包含其本地路径、准确的源 URL、署名 'Generated by VibeFather with qwen-image-3.0-pro, redistributable with this template' 以及用途。所有其他图形均为原创 SVG/CSS，无需外部图片来源。
+## 素材
+- 图像：首屏协作图：https://media.vibefather.ai/assets/3f5d2967-68c6-4170-b1c4-c8d4e3b43075/hero-studio.webp 下载至 `public/images/hero-studio.webp`。默认 Alt：「四位自由职业协作者围坐在洒满阳光的工作室长桌旁交流创意」。用于首页首屏。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请在 `ASSETS.md` 中记录相同署名。
+- 图像：玛雅肖像图：https://media.vibefather.ai/assets/3f5d2967-68c6-4170-b1c4-c8d4e3b43075/freelancer-maya.webp 下载至 `public/images/freelancer-maya.webp`。默认 Alt：「正在工作室书桌前审阅草图的品牌设计师」。用于首页、分类页与档案页的玛雅·里德。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请记录于 `ASSETS.md`。
+- 图像：西奥肖像图：https://media.vibefather.ai/assets/3f5d2967-68c6-4170-b1c4-c8d4e3b43075/freelancer-theo.webp 下载至 `public/images/freelancer-theo.webp`。默认 Alt：「在明亮工作室窗边工作的前端工程师」。用于首页、分类页与档案页的西奥·帕克。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请记录于 `ASSETS.md`。
+- 图像：伊内斯肖像图：https://media.vibefather.ai/assets/3f5d2967-68c6-4170-b1c4-c8d4e3b43075/freelancer-ines.webp 下载至 `public/images/freelancer-ines.webp`。默认 Alt：「在铺满暖色纸张的桌前记录笔记的内容策略师」。用于首页、分类页与档案页的伊内斯·阿尔瓦雷斯。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请记录于 `ASSETS.md`。
+- 图像：欧文肖像图：https://media.vibefather.ai/assets/3f5d2967-68c6-4170-b1c4-c8d4e3b43075/freelancer-owen.webp 下载至 `public/images/freelancer-owen.webp`。默认 Alt：「在安静工作室中审看分镜习作的动效设计师」。用于首页、分类页与档案页的欧文·贝内特。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请记录于 `ASSETS.md`。
+- 图像：阿玛拉肖像图：https://media.vibefather.ai/assets/3f5d2967-68c6-4170-b1c4-c8d4e3b43075/freelancer-amara.webp 下载至 `public/images/freelancer-amara.webp`。默认 Alt：「在明亮工作台旁策划推广方案的增长营销专家」。用于首页、分类页与档案页的阿玛拉·拉奥。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请记录于 `ASSETS.md`。
+- 图标：使用 `lucide-react` ISC 图标提供 `Search`, `ArrowRight`, `MapPin`, `Star`, `Check`, `Plus`, `Menu`, `X`, `SlidersHorizontal`, `Download`, `Copy` 与 `ChevronLeft`。在本地以 SVG/CSS 绘制原创品牌标志、作品集概念图、简报卡片与确认勾选标志。严禁使用第三方标志或任何现有市场平台的可辨识图标体系。
+- 字体：通过 `@fontsource-variable/fraunces` 与 `@fontsource-variable/inter` 本地自托管 Fraunces Variable 与 Inter Variable，均采用 OFL 协议。本地导入包 CSS 并在 `ASSETS.md` 中列出包名与许可；严禁请求字体 CDN。
+- 图像：`ASSETS.md` 必须逐一列出每张生成照片的本地路径、精确来源 URL、署名「Generated by VibeFather with qwen-image-3.0-pro, redistributable with this template」及用途。其余视觉均为原创 SVG/CSS，无需外部图片来源。
 
-## 禁止事项
-- 不得使用或模仿任何真实市场平台的名称、标志、口号、界面文案、精确配色、专有插图或自定义图标。
-- 不得使用真实人物、可辨认的肖像、真实的自由职业者简介、真实客户公司或可验证的评价；每一份个人资料、评分、评论、价格、公司和工作记录均为虚构的示例内容。
-- 不得声称真实的市场规模、经核实的收入、有保证的结果、实时在线状态、当前可用性、响应时间、成功安置或实际项目提交。
-- 不得添加后端逻辑、API 路由、数据库、身份验证、支付、消息传递、身份验证、外部表单端点、分析或第三方 API 调用。搜索、筛选、个人资料、草稿存储和导出必须保持客户端运行。
-- 不得热链接资源，也不得从 CDN 加载脚本、样式、图标、图像或字体。将六张指定的生成图像下载到 public/images，并在网站中使用本地路径。
-- 不得使用 Unsplash、Pexels、Pixabay、Google Images、占位图服务、CC BY-NC 或 CC BY-SA 素材、商业字体，或任何超出许可许可证范围的依赖项。
-- 不得生成可辨认的名人或公众人物肖像。生成的人物为虚构成年人，年龄和族裔多样，照片中不得包含标志、可读屏幕、水印或文字。
-- 不得显示当前日期、时间戳、动态变化的可用性、虚假项目 ID 或虚假提交状态。使用相对时间线和明确标注的静态示例详情。
-- 不得让 profile.html 缺少有效 id，或让 category.html 缺少有效 category 而处于空白或未找到状态；分别默认使用 Maya Reed 和 Design，同时保持控件可用。
-- 不得使用裸目录链接。每个内部导航目标必须是显式的 HTML 文件，例如 ./index.html、./category.html、./profile.html 或 ./post-project.html，并在指定位置使用哈希锚点或查询参数。
-- 不得输出会破坏嵌套静态托管的绝对资源路径。使用 Vite base './'、相对构建资源、压缩的生产文件，且不生成 source map；不得将 src/ 复制到 dist/，并保持 dist/ 在 20 MB 以下。
-- 不得添加 SEO 元数据、Open Graph 标签、JSON-LD、站点地图或关键词堆砌的文案。包含 [BRAND] 的普通文档标题和本地原创 favicon 即可。
-- 不得让任何核心内容依赖于动画、悬停、自动播放或仅 JavaScript 可见性。遵循 prefers-reduced-motion，保留键盘焦点，并在 1440×900 和 390×844 下保持零控制台错误。
-- 不得隐藏仅本地表单的披露信息或模拟网络成功。复制和下载 .txt 必须基于当前简报运行，清除草稿和开始另一个必须按所述删除本地草稿。
-- 不得在 src/content.ts 之外硬编码仅默认名称或细分文案。当 [BRAND]、[MARKET_FOCUS]、[AUDIENCE]、[HERO_HEADLINE] 或 [LOCATION] 变化时，连贯地重写个人资料、类别、示例、替代文本、标签和 FAQ 答案。
-- 除可选的 [CREDIT] 页脚链接外，不得在渲染网站的任何位置提及 VibeFather；所需的生成致谢应放在 ASSETS.md 中，而不是可见的市场文案中。
+## 禁忌事项
+- 严禁使用或模仿任何真实自由职业平台的名称、标志、口号、界面文案、精确配色、专有插画或定制图标体系。
+- 严禁使用真实人物、可辨识肖像、真实自由职业者履历、真实客户公司或可核实评价；每位人物档案、评分、评价、价格、公司与协作说明均须为虚构示例内容。
+- 严禁宣称真实平台规模、认证收入、结果保证、实时在线状态、当前空档期、回复时长、成功撮合记录或真实项目提交。
+- 严禁添加后端逻辑、API 路由、数据库、认证、支付、即时通讯、身份核验、外部表单接口、数据分析或第三方 API 调用。搜索、筛选、档案浏览、草稿存储与导出须全部在客户端完成。
+- 严禁外链资源或从 CDN 加载脚本、样式、图标、图片或字体。将指定的六张生成图下载至 `public/images` 并在站内使用本地路径。
+- 严禁使用 Unsplash、Pexels、Pixabay、Google Images、占位图服务、CC BY-NC 或 CC BY-SA 素材、商业字体，或任何不在允许许可证范围内的依赖。
+- 严禁生成可辨识的名人或公众人物形象。生成人物须为年龄与族裔多元的虚构成年人，照片中不得出现标志、可读屏幕内容、水印或文字。
+- 严禁展示当前日期、时间戳、动态跳动的档期状态、虚假项目编号或伪造的已提交状态。一律使用相对周期与清晰标注的静态示例信息。
+- 严禁让无有效 `id` 的 `profile.html` 或无有效 `category` 的 `category.html` 落入空白或 404 状态；须分别默认展示玛雅·里德与「设计」分类，同时保证所有控件可用。
+- 严禁使用裸目录链接。每条站内导航目标都必须是显式 HTML 文件，如 `./index.html`、`./category.html`、`./profile.html` 或 `./post-project.html`，按规范附带锚点或查询参数。
+- 严禁输出会破坏嵌套静态托管的绝对资源路径。使用 Vite `base './'`、相对构建资源路径、压缩生产文件且无 source maps；不得将 `src/` 复制入 `dist/`，且 `dist/` 体积须小于 20 MB。
+- 严禁堆砌 SEO 元数据、Open Graph 标签、JSON-LD、sitemap 或关键词堆砌文案。仅保留包含 [BRAND] 的简洁文档标题与本地原创 favicon 即可。
+- 严禁让任何核心内容依赖动画、悬停、自动播放或仅限 JavaScript 才可见。严格遵循 `prefers-reduced-motion`、维护键盘焦点，并在 1440×900 与 390×844 下保证控制台零报错。
+- 严禁隐藏仅限本地演示的表单声明或伪造网络提交成功。「复制简报」与「下载 .txt」必须基于当前简报真实生效，「清除草稿」与「新建一份」须按规定清除本地草稿。
+- 严禁在 `src/content.ts` 之外硬编码仅适配默认值的名称或垂类文案。当 [BRAND]、[MARKET_FOCUS]、[AUDIENCE]、[HERO_HEADLINE] 或 [LOCATION] 变更时，须整体连贯地改写人物档案、分类、案例、alt 文本、标签与常见问题回答。
+- 除页脚可选的 [CREDIT] 链接外，渲染页面任何位置均不得提及 VibeFather；图片生成署名仅写在 `ASSETS.md` 中，不得出现在可见市场文案里。
 
 ---
-— Prompt by VibeFather · https://vibefather.ai/t/freelancer-marketplace-homepage · CC BY-NC 4.0 (non-commercial; commercial use needs a VibeFather Pro license) · Request removal: https://vibefather.ai/takedown
+— Prompt by VibeFather · https://vibefather.ai/t/freelancer-marketplace-homepage · CC BY-NC 4.0（非商业使用；商业用途需获得 VibeFather Pro 许可） · 移除请求：https://vibefather.ai/takedown

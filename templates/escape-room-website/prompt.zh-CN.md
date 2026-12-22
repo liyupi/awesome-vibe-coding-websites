@@ -1,113 +1,114 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
 # 密室逃脱网站
 
-完全按照以下描述构建此网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
+请严格按照以下说明构建本网站。将 [VARIABLES] 替换为你自己的内容；其余部分保持不变。
 
-## 简要说明
-为 [BRAND] 打造的单页网站，[BRAND] 是位于 [CITY] 的一家密室逃脱场馆，设有四个虚构主题房间。页面以氛围为先：近乎黑色的纹理底色、一处琥珀色光晕、宽字距的黑色电影风格字体，以及深阴影中仅用单一实用光源拍摄的房间照片。访客可以浏览房间、为同行伙伴预留晚间时段，并查看团建套餐。一切都在浏览器中运行。
+## 简介
+为 [CITY] 的密室逃脱馆 [BRAND] 构建单页网站，内设四个原创密室主题。页面先以氛围慑人：近黑的微颗粒底色、一抹琥珀微光、宽字距黑色电影风排版，以及在深邃阴影中由单一实景光源照亮的密室实拍。访客可浏览主题、为同行伙伴暂留晚间场次，并查看团建包场方案。所有交互均在浏览器端完成。
 
-- 受众：[CITY] 的朋友聚会群体、下班后的团队以及企业活动组织者，他们想找一个 60 分钟的挑战，并希望无需反复电话沟通就能锁定一个晚间时段。
-- 目标：让访客选定一个房间、按同行人数预留时段（保存在本地，并如实标注），或致电咨询私人团队之夜。
-- 语调：黑色电影式的自信：简短陈述句，带一点冷幽默，绝不浮夸做作。房间低语；琥珀色光晕负责大声宣告。
+- 受众：[CITY] 当地想体验 60 分钟烧脑挑战、希望免去反复电话沟通即可锁定晚间场次的朋友小队、下班同僚与企业活动组织者。
+- 目标：引导访客选定主题、按人数暂留一个晚间场次（本地保存并如实告知），或致电咨询团队包场之夜。
+- 语调：黑色电影般的笃定气质：短促直白的陈述句，带一丝冷幽默，绝不浮夸装神弄鬼。密室低语，琥珀微光代为发声。
 
-## 技术栈（Stack）
-- 框架（Framework）：Vite 5 + React 18 + TypeScript
-- 样式（Styling）：Tailwind CSS 3.4
-- 库（Libraries）：react + react-dom 18（MIT）、motion（motion.dev）11（MIT）、lucide-react（ISC）、@fontsource/bebas-neue、@fontsource/barlow、@fontsource/space-mono（OFL）
-- 构建（Build）：`npm run build` → 静态文件输出到 `dist/`。无后端、无服务端代码、无外部 API。
-- 配置（Setup）：
-  - 使用 react-ts 模板通过 npm create vite@latest 脚手架创建项目。项目根目录下只有一个 HTML 页面：index.html（入口 src/main.tsx）。
-  - vite.config.ts：base './'，plugins [react()]，build { outDir 'dist', sourcemap false, assetsInlineLimit 0 }。切勿将 src/ 复制到 dist/ 中。
-  - Tailwind 3.4 通过 PostCSS 接入，content ['./index.html', './src/**/*.{ts,tsx}']。在 tailwind.config.ts 中将设计颜色（Design colors）添加到 theme.extend.colors（ink、char、smoke、bone、ash、amberGlow、amberDeep、rule），字体族（font families）display/text/mono，以及字距令牌（letter-spacing tokens）（tracking-noir 0.16em、tracking-wide-caps 0.12em）。
-  - src/fonts.ts 导入 @fontsource/bebas-neue、@fontsource/barlow/400.css、500.css、600.css，以及 @fontsource/space-mono/400.css、700.css。从 src/main.tsx 导入 fonts.ts。
-  - 全局 CSS 位于 src/index.css：body 背景为 ink，带有固定的细颗粒纹理（内联 SVG feTurbulence data-URI，3% 不透明度，pointer-events none，z-0），选中颜色为 ink 上的 amberGlow，focus-visible 轮廓为 1px amberGlow。
-  - src/content.ts 存放所有字符串和数据结构：rooms（slug、name、locks 1-5、players、teaser、image、alt）、dayChips、带 dark-hours 规则的 slots、party range、packages、faqs、address、hours、phone、rate、brand。文案不得存放在其他任何地方；当变量变化时，构建器会重写此文件。
-  - src/lib/brand.ts：brandSlug = [BRAND] 转为小写，非字母数字字符折叠为连字符；localStorage 键 `${brandSlug}:hold` 以 JSON 存储 { room, day, slot, players }。
-  - 组件位于 src/components/：Header.tsx、Hero.tsx（包含 DustCanvas）、Reveal.tsx（Motion whileInView 包装器，淡入 + 24px 上移，480ms，80ms 交错）、RoomCard.tsx、Booking.tsx（DayChips、SlotGrid、Stepper、SummaryPanel）、TeamBuilding.tsx、Faq.tsx、Footer.tsx。
-  - DustCanvas：在 hero 照片上方绘制 60 个粒子的 canvas，粒子为 1-2px 的 amber，3% 不透明度，通过 requestAnimationFrame 缓慢向左上漂移；在 prefers-reduced-motion 下绘制一帧静态画面后停止。
-  - public/favicon.svg：一个 64px 的圆角方块，颜色为 #0B0A08，带有简单的 amber 钥匙剪影（代码绘制）。构建前将六张照片从 Assets 下载到 public/images/；在项目根目录写入 ASSETS.md。
-  - dist/ 包含 index.html、带哈希的 JS/CSS、woff2 字体、favicon.svg 和六张 webp 图片。保持在 20 MB 以下。
+## 技术栈
+- 框架：Vite 5 + React 18 + TypeScript
+- 样式：Tailwind CSS 3.4
+- 依赖库：react + react-dom 18 (MIT)、motion (motion.dev) 11 (MIT)、lucide-react (ISC)、@fontsource/bebas-neue、@fontsource/barlow、@fontsource/space-mono (OFL)
+- 构建：`npm run build` → 输出静态文件至 `dist/`。无后端、无服务端代码、无外部 API。
+- 配置要点：
+  - 使用 npm create vite@latest 的 react-ts 模板初始化。项目根目录仅保留单个 HTML 页面：index.html（入口 src/main.tsx）。
+  - vite.config.ts：设置 base 为 './'，plugins 为 [react()]，build 为 { outDir 'dist', sourcemap false, assetsInlineLimit 0 }。绝不将 src/ 复制到 dist/。
+  - 通过 PostCSS 接入 Tailwind 3.4，content 设为 ['./index.html', './src/**/*.{ts,tsx}']。在 tailwind.config.ts 中将设计配色加入 theme.extend.colors（ink、char、smoke、bone、ash、amberGlow、amberDeep、rule），配置字体族 display/text/mono，并添加字距令牌（tracking-noir 0.16em、tracking-wide-caps 0.12em）。
+  - src/fonts.ts 导入 @fontsource/bebas-neue、@fontsource/barlow/400.css、500.css、600.css 以及 @fontsource/space-mono/400.css、700.css，并在 src/main.tsx 中引入 fonts.ts。
+  - src/index.css 全局样式：body 背景为 ink 并叠加固定微颗粒质感（3% 不透明度的内联 SVG feTurbulence data-URI，pointer-events none，z-0），选中文本高亮为 ink 底上的 amberGlow，focus-visible 轮廓为 1px amberGlow。
+  - src/content.ts 集中保存所有字符串与数据结构：rooms（slug、name、locks 1-5、players、teaser、image、alt）、dayChips、带暗夜场规则的 slots、人数范围、packages、faqs、地址、营业时间、电话、票价与品牌信息。组件中不留任何硬编码文案，替换变量时只需改写此文件。
+  - src/lib/brand.ts：brandSlug 为 [BRAND] 转小写并将非字母数字合并为连字符后的标识；localStorage 键名为 `${brandSlug}:hold`，以 JSON 存储 { room, day, slot, players }。
+  - src/components/ 下包含：Header.tsx、Hero.tsx（内含 DustCanvas）、Reveal.tsx（Motion whileInView 封装，淡入 + 上移 24px，480ms，80ms 错峰）、RoomCard.tsx、Booking.tsx（DayChips、SlotGrid、Stepper、SummaryPanel）、TeamBuilding.tsx、Faq.tsx、Footer.tsx。
+  - DustCanvas：覆盖于首屏照片之上的 60 粒子画布，1–2px 琥珀微尘以 3% 不透明度通过 requestAnimationFrame 缓慢向左上方飘浮；在 prefers-reduced-motion 下仅绘制一帧静态画面即停止。
+  - public/favicon.svg：64px #0B0A08 圆角方块内嵌简洁的代码绘制琥珀色钥匙剪影。构建前将「素材」中的六张照片下载至 public/images/，并在项目根目录编写 ASSETS.md。
+  - dist/ 包含 index.html、带哈希的 JS/CSS、woff2 字体、favicon.svg 及六张 webp 图片，总大小控制在 20 MB 以内。
 
 ## 变量
-- [BRAND] — 场馆名称（默认：“Vault Nine”）。虚构的密室逃脱品牌。用于字标、页面标题、brandSlug（localStorage 键）以及每一处提及。绝不使用真实场馆或加盟品牌。
-- [CITY] — 城市（默认：“Portland, Oregon”）。场馆所在地。出现在主视觉眉题和页脚地址中。可以使用真实城市。
-- [SIGNATURE_ROOM] — 旗舰房间（默认：“The Last Signal”）。主打房间：第一张房间卡片、预订面板中的默认选项，以及主视觉文案所依托的房间。
-- [RATE] — 每位玩家价格（默认：“$38”）。每个房间每位玩家的价格字符串。用于每张房间卡片、预订总价计算（玩家数 × RATE）以及团建介绍。
-- [CREDIT] — 在页脚保留一个小型“Template by VibeFather”链接，指向 https://vibefather.ai/t/escape-room-website（默认：是；删除此行即可移除）
+- [BRAND] — 场馆名称（默认值：「九号秘库」）。虚构的密室逃脱品牌。用于字标、页面标题、brandSlug（localStorage 键名）及全站各处提及，严禁使用真实场馆或连锁品牌。
+- [CITY] — 所在城市（默认值：「俄勒冈州波特兰」）。场馆所在地，出现在首屏眉标与页脚地址中。可使用真实城市。
+- [SIGNATURE_ROOM] — 招牌主题（默认值：「最后一道电波」）。主打密室：排在首位主题卡片、预约面板默认选中项，也是首屏文案的核心依托。
+- [RATE] — 单人票价（默认值：「¥268」）。每位玩家单场票价字符串，用于每张主题卡片、预约总价计算（players × RATE）与团建导语。
+- [CREDIT] — 在页脚保留一个轻量的「Template by VibeFather」链接，指向 https://vibefather.ai/t/escape-room-website（默认值：yes；删除本行即可移除）
 
-Pages & Sections 下的文案是按默认值撰写的。如果你的取值不同，请为它们重写每一个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块作为键，以便之后无需改动组件即可替换内容。
+「页面与区块」中的文案均基于默认值编写。如果你的变量值不同，请按相同的长度、语调与结构重写所有标题、段落、标签与视觉内容；布局、配色、字体与动效保持原样。
+请将全部文案、图片路径与链接统一存放在单个内容文件中（例如 `src/content.ts`），按区块键名组织，方便日后无需改动组件即可替换内容。
 
-## 设计
-### 颜色（Colors）
-- Ink `#0B0A08` — 所有页面的底色 — 关灯的房间，带有 3% 细颗粒噪点纹理。
-- Char `#15120D` — 卡片凹槽、预订摘要面板、FAQ 行、移动端菜单遮罩。
-- Smoke `#1F1B15` — 悬停表面、标签填充、步进按钮。
-- Bone `#EDE5D3` — 主文本：标题、正文、导航、深色背景上的按钮。
-- Ash `#9C9080` — 次要文本：眉题、预告、说明文字、未选中的时段。
-- Amber Glow `#E2A13C` — 唯一强调色：CTA 填充、锁图标、价格、选中的标签、光晕脉冲、焦点环。
-- Amber Deep `#B87E23` — 琥珀色悬停和按下状态。
-- Rule `#2B261E` — 1px 细线：卡片边框、页眉底边、FAQ 分隔线、步进器轮廓。
+## 设计规范
+### 色彩
+- 墨夜黑 `#0B0A08` — 全局页面底色——宛如熄灯后的密室，叠加 3% 细腻胶片颗粒纹理。
+- 炭褐黑 `#15120D` — 卡片槽底、预约摘要面板、FAQ 行与移动端菜单遮罩。
+- 烟灰褐 `#1F1B15` — 悬停表面、芯片底色与人数步进器按钮。
+- 象牙骨白 `#EDE5D3` — 主文本：标题、正文、导航与深底按钮文字。
+- 灰烬褐 `#9C9080` — 次要文本：眉标、悬念短语、说明与未选场次。
+- 琥珀微光 `#E2A13C` — 唯一强调色：主 CTA 填充、锁具图标、价格、已选标签、呼吸微光与聚焦环。
+- 深琥珀 `#B87E23` — 琥珀色的悬停与按压态。
+- 暗线褐 `#2B261E` — 1px 细线：卡片边框、页眉底线、FAQ 分隔线与步进器描边。
 
-### 字体排印（Typography）
-- Display — 字标、H1、H2、房间名称、面板标题。Bebas Neue，始终大写，letter-spacing 0.16em（房间卡片上为 0.12em），紧凑行高 1.05：Bebas Neue (OFL)，字重 400
-- Text — 正文、预告、导航、按钮（Barlow 600 大写，标签字距 0.12em）：Barlow (OFL)，字重 400/500/600
-- Mono — 时段、价格、人数、电话号码、hero 下方的房间索引：Space Mono (OFL)，字重 400/700
+### 字体排版
+- 展示 — 字标、H1、H2、主题名、面板标题。Bebas Neue，全大写，字距 0.16em（主题卡片 0.12em），紧凑行高 1.05：Bebas Neue (OFL)，字重 400
+- 正文 — 正文、悬念简介、导航与按钮（标签使用 Barlow 600 全大写配 0.12em 字距）：Barlow (OFL)，字重 400/500/600
+- 等宽 — 场次时间、价格、玩家人数、电话号码与首屏下方的主题索引：Space Mono (OFL)，字重 400/700
 
-### 布局与动效（Layout & motion）
-- 间距：桌面端区块间距 112px，移动端 72px；容器 1200px，两侧内边距 32px。卡片留白：内部内边距 32px，网格间距 32px。hero 高度 92vh，文案垂直居中。
-- 圆角：锐利，如业务本身：卡片、面板和图片为 2px；仅日期标签和时段胶囊为 999px；CTA 为 2px 矩形。
-- 动效：慢就是重点：显现效果在 480ms 内淡入并上移 24px，错开 80-90ms；没有任何突变。
-- 动效：琥珀色强调色会呼吸 — CTA 和字标下划线运行 6s 的 text-shadow/box-shadow 脉冲（不透明度 1.0 到 1.15），在 prefers-reduced-motion 下完全停止。
-- 动效：尘埃微粒：60 个琥珀色粒子以 3% 不透明度在 hero 中向左上漂移；reduced-motion 下绘制一帧静态画面。
-- 动效：悬停：房间照片在 300ms 内从 0.9 提亮到 1.05；标签按下时缩放到 0.96；人数变化时预订总额在 180ms 内交叉淡入淡出。
-- 动效：手风琴：220ms 高度缓动，ChevronDown 旋转 180deg。
-- 图像：一次黑色电影风格拍摄：每张照片都是深阴影中的房间或道具，由单一温暖琥珀色实用光源照亮，细腻胶片颗粒，无人物、无可读文字、无标识。hero 展示金库房间全景；房间卡片展示该房间的标志性道具；团队部分展示简报休息室。永远不要提亮到超出该调色。
+### 布局与动效
+- 间距：区块间距桌面端 112px、移动端 72px；容器宽 1200px，左右内边距 32px。卡片留白充裕：内边距 32px，网格间距 32px。首屏高 92vh，文案垂直居中。
+- 圆角：利落锋利，呼应主题气质：卡片、面板与图片 2px；仅星期芯片与场次胶囊使用 999px；CTA 按钮为 2px 矩形。
+- 动效：克制缓慢是关键：滚动入场在 480ms 内淡入并上移 24px，错峰 80–90ms，绝不生硬跳出。
+- 动效：琥珀强调色如呼吸般律动——CTA 与字标下划线运行 6s 的 text-shadow/box-shadow 脉冲（不透明度 1.0 至 1.15），在 prefers-reduced-motion 下完全停止。
+- 动效：微尘粒子：60 粒琥珀微尘以 3% 不透明度缓慢向首屏左上方飘浮；减弱动态效果下仅渲染静态单帧。
+- 动效：悬停交互：主题照片在 300ms 内将亮度由 0.9 提至 1.05；芯片按压缩放至 0.96；人数变更时预约总价在 180ms 内交叉淡变。
+- 动效：手风琴：220ms 高度缓动展开，伴随 ChevronDown 旋转 180deg。
+- 图像与视觉：统一黑色电影实拍影调：每张照片均呈现深邃阴影中由单一暖琥珀实景光源照亮的密室或道具，带细腻胶片颗粒，无人物、无可读文字、无标志。首屏为广角秘库全景；主题卡片为对应核心道具；团建区块为简报休息厅。切勿过度提亮破坏影调。
 
 ## 页面与区块
-### [BRAND] — 房间、预订、团队之夜与常见问题，尽在一个深色页面（`index.html`）
-1. **页头（Header）** — 粘性页头，在英雄区上方透明，滚动 24px 后变为实心 Ink 色，底部带 1px Rule 细线。左侧：字标 [BRAND]，Bebas Neue 24px，0.18em 字距，Bone 色，最后一个词下方有 2px Amber Glow 下划线，缓慢脉动。中间导航（桌面端）：Rooms、Book、Teams、FAQ — Barlow 500，12px 大写，0.12em 字距，Ash 到 Bone 的 150ms 淡入；每项滚动到对应锚点。右侧：电话 (503) 555-0173，Space Mono 13px，带 Phone 图标（16px，Ash），以及紧凑 CTA 'Book a room' — Amber Glow 填充，Ink 文字，Barlow 600 大写，2px 圆角。移动端：字标加汉堡菜单（两条 1px Bone 线），打开全屏 Ink 覆盖层，四个锚点以 Bebas Neue 32px 堆叠，电话号码在底部。
-   布局：单行，1200px 容器，20px 垂直内边距。移动端覆盖层覆盖视口，内容左对齐并垂直居中。
-   动效：页头背景在滚动时交叉淡入为实心；汉堡覆盖层淡入并上移 12px，200ms；链接错开 40ms。
-2. **英雄区（Hero）** — 全出血 hero-vault-room.webp，高度 92vh，object-cover，照片上覆盖从左到右的 Ink 渐变（rgba(11,10,8,0.92) 到 60% 处透明），全局噪点纹理位于两者之上。文案块左对齐并垂直居中：眉题 'ESCAPE ROOMS — [CITY]'，Barlow 600 大写 12px，0.32em 字距，Ash。H1 为 [BRAND]，Bebas Neue，clamp(64px, 10vw, 148px)，0.16em 字距，Bone，带微弱琥珀色文字阴影（0 0 24px rgba(226,161,60,0.25)）。副行：'Four rooms. Sixty minutes each. One way out — bring people you trust.' Barlow 400 18px，Ash，最大宽度 46ch。CTA：'Book a room'（Amber Glow 实心）和 'See the rooms'（幽灵按钮，1px Rule 边框，Bone 文字）。左下角，首屏边缘上方：四个房间名作为安静索引，Space Mono 11px，以琥珀色斜杠分隔 — 'THE LAST SIGNAL / THE CLOCKMAKER'S DEBT / THE RED LEDGER / HALL OF SECOND THOUGHTS'。
-   布局：文案位于 1200px 容器的左侧 55%；照片填满其后整个视口宽度。移动端：照片作为全背景，文案底部对齐，24px 内边距。
-   动效：加载时，眉题、H1、副行和 CTA 以 80ms 间隔错开进入（淡入 + 上移 24px，500ms）。H1 字距从 0.28em 过渡到 0.16em，历时 900ms — 微妙，仅一次。DustCanvas 在照片上运行；减少动效模式跳过所有动效，字距直接渲染为最终值。
-3. **房间（Rooms）** — 眉题 'THE ROOMS'（Barlow 600 大写，0.32em，Ash）和 H2 'Pick your hour.'，Bebas Neue 44px。四张卡片在 2×2 网格中（移动端 1 列）。每张卡片：房间道具照片 4:3（saturate 0.8，brightness 0.9；悬停 brightness 1.05），1px Rule 边框，Char 背景，32px 内边距。照片下方：房间名 Bebas Neue 28px 0.12em；难度以五个 Lock 图标（16px）表示，n 个填充 Amber Glow，其余为 Rule 色，后跟如 '4 of 5' 的标签；人数 '2–6 players' 带 Users 图标；一行预告 Barlow 15px Ash；价格 '[RATE] per player'，Space Mono 15px Amber Glow。精确房间数据：The Last Signal — 4 把锁，2–6 名玩家，'The radio tower answers one question before midnight.' The Clockmaker's Debt — 3 把锁，2–5 名玩家，'Wind the wrong spring and the workshop keeps you.' The Red Ledger — 2 把锁，2–4 名玩家，'A burnt-out detective left the case half-solved.' Hall of Second Thoughts — 5 把锁，4–8 名玩家，'The mirrors disagree about the exit.' 每张卡片以 'Choose this room' 文字链接结尾（Barlow 600 大写，琥珀色，箭头），滚动到预订面板并预选该房间。
-   布局：2×2 网格，32px 间距，卡片 1fr；区块位于 Ink 上，带噪点纹理。
-   动效：卡片在滚动时成对显现（淡入 + 上移 24px，480ms，90ms 错开）。'Choose this room' 平滑滚动，预订面板的房间选择更新，边框闪烁 Amber Glow 一次。
-4. **预订（Booking）** — 桌面端两列 7/5，移动端堆叠，位于 H2 'Hold an evening.' 下方。左列：七个日期芯片 — MON TUE WED THU FRI SAT SUN — 作为 999px 胶囊（Rule 边框，Space Mono 13px，Ash；选中：Amber Glow 边框和文字，Char 背景）。这些是示例周模式，永远不是日期。下方，五个时段按钮，Space Mono 15px：17:00、18:30、20:00、21:30、23:00。周一至周四，23:00 时段以 40% 不透明度变暗渲染，附说明 'dark hours — ask us'；周五和周六保留全部五个。始终有一个时段可选。右列：摘要面板，Char 背景，1px Rule 边框，2px 圆角，32px 内边距 — 房间选择（四个房间，默认 [SIGNATURE_ROOM]），人数步进器从 2 到 8（Minus / 计数 Space Mono 20px / Plus），然后摘要行 'Room'、'Evening'（日期 + 时段）、'Players' 和显示计算的总计行：'4 × [RATE] = $152'，总计 Space Mono 24px Amber Glow。按钮 'Hold this slot'（Amber Glow，全宽）。按下时将 { room, day, slot, players } 保存到 localStorage 的 `${brandSlug}:hold` 下，并将面板内容切换为确认状态：Check 图标、'Held on this device' 和 'Nothing was paid or sent. Call (503) 555-0173 to confirm — we answer Wed–Sun from noon.' 以及一个 'Change hold' 链接，返回预填的表单。
-   布局：7/5 网格，48px 列间距；摘要面板在桌面端粘性定位 top 96px，日期芯片滚动。
-   动效：芯片和时段按下时缩放到 0.96；选择交叉淡入 180ms；人数变化时总计行交叉淡入；确认状态淡入并上移 12px，240ms。
-5. **团队建设（Team building）** — H2 'Nights that build teams.'，Ash 色介绍行：'Same rooms, private floor, and a leaderboard nobody forgets.' 左侧：lounge-team.webp 4:3，黑色电影调色，1px Rule 边框。右侧：三行套餐，以 Rule 细线分隔 — The Warm-Up，'$49 per player'，'one room, coffee after'；The Full Night，'$79 per player'，'two rooms, pizza between'；The Lockout，'$119 per player'，'private floor, three rooms, engraved trophy'。名称 Bebas Neue 24px，价格 Space Mono Amber Glow，描述 Barlow 15px Ash。脚注行：'Packages are sample tiers for this template — weekday blocks from 17:00, up to 32 players. Call (503) 555-0173 and ask for the night desk.'
-   布局：5/7 图片到列表分割，48px 间距；移动端堆叠，图片在前。
-   动效：图片和行以标准 480ms 淡入上移动效显现；每行价格在行悬停时从 Ash 变亮为 Amber Glow（200ms）。
-6. **常见问题（FAQ）** — H2 'Before you knock.' 四行手风琴，Char 背景，Rule 分隔线。What if we get stuck? — 'Ask the radio. Hints are unlimited and the game master is paid to be mysterious, not cruel.' Is it scary? — 'Tense, never horror. Our darkest room still has a light switch — finding it is the puzzle.' Can two people play? — 'Yes. The Hall prefers three or more; the Ledger was built for pairs.' What should we bring? — 'Nothing but wits and closed shoes. Lockers, pencils and nerves provided.' 问题 Barlow 600 17px Bone；答案 Barlow 400 15px Ash，最大 60ch。
-   布局：单列 760px，左对齐，行间 1px Rule 分隔线。
-   动效：行点击以 220ms 高度缓动打开；ChevronDown 旋转 180deg；一次只开一行；第一行默认打开。
-7. **页脚（Footer）** — Rule 细线，然后 Ink 上的三部分页脚：字标重复，Bebas Neue 20px；联系块 — 'Sublevel 3, 44 Mercer Lane, [CITY]' 带 MapPin，'Wed–Sun 16:00–23:30' 带 Clock，'(503) 555-0173' 带 Phone；以及四个锚点链接重复，Barlow 12px 大写。底部行 Ash 13px：'Every room, price and package on this page is an invented example.' 后跟可选的 [CREDIT] 链接。
-   布局：桌面端三列（字标左，联系中，链接右），移动端堆叠，32px 间距。
-   动效：无 — 页脚静止。
+### [BRAND] — 单页暗调密室主题、预约、团建之夜与 FAQ（`index.html`）
+1. **页眉** — 吸顶页眉，在首屏上方呈透明态，向下滚动 24px 后转为实心墨夜黑并带 1px 暗线褐底线。左侧：Bebas Neue 24px、0.18em 字距、象牙骨白字标 [BRAND]，末尾下方有一条缓慢呼吸脉冲的 2px 琥珀微光下划线。中间导航（桌面端）：「主题」「预约」「团建」「FAQ」——Barlow 500 12px 大写、0.12em 字距，150ms 内由灰烬褐淡变为象牙骨白，各自平滑滚至对应锚点。右侧：Space Mono 13px 电话 (503) 555-0173 配 16px 灰烬褐 Phone 图标，及紧凑 CTA「预约密室」——琥珀微光底、墨夜黑字、Barlow 600 大写、2px 圆角。移动端：字标加两条 1px 象牙骨白横线构成的菜单按钮，点击展开全屏墨夜黑遮罩，纵向以 Bebas Neue 32px 排列四个锚点并在底部显示电话号码。
+   布局：单行，1200px 容器，上下内边距 20px。移动端遮罩铺满视口，内容左对齐并垂直居中。
+   动效：滚动时页眉背景交叉淡变为实心；移动端菜单遮罩 200ms 淡入并上移 12px，链接错峰 40ms。
+2. **首屏** — 全出血 hero-vault-room.webp，高 92vh，object-cover，叠加自左向右的墨夜黑渐变（rgba(11,10,8,0.92) 至 60% 处透明），全局颗粒纹理置于最上层。左侧垂直居中文案区：眉标「密室逃脱 — [CITY]」（Barlow 600 大写 12px、0.32em 字距、灰烬褐）。H1 为 Bebas Neue、clamp(64px, 10vw, 148px)、0.16em 字距、象牙骨白的 [BRAND]，配柔和琥珀字影（0 0 24px rgba(226,161,60,0.25)）。副文案：「四间密室。每场六十分钟。唯一出口——带上你信得过的人。」（Barlow 400 18px、灰烬褐、max-width 46ch）。按钮：「预约密室」（实心琥珀微光）与「查看主题」（描边幽灵按钮，1px 暗线褐边框、象牙骨白字）。首屏左下角边缘上方，以 Space Mono 11px 安静列出四个主题名索引，中间以琥珀斜杠分隔：「最后一道电波 / 钟表匠的债 / 红皮账簿 / 复念长廊」。
+   布局：文案位于 1200px 容器左侧 55%；照片在后铺满视口宽度。移动端照片铺满背景，文案底部对齐并留 24px 内边距。
+   动效：载入时眉标、H1、副文案与按钮间隔 80ms 依次入场（淡入 + 上移 24px，500ms）。H1 字距在 900ms 内从 0.28em 轻柔收拢至 0.16em，仅执行一次。DustCanvas 在照片上方运行；减弱动态效果下跳过全部动画并直接呈现最终字距。
+3. **密室主题** — 眉标「全部主题」（Barlow 600 大写、0.32em、灰烬褐）与 Bebas Neue 44px H2「挑好你的六十分钟。」四张卡片呈 2×2 网格（移动端单列）。每张卡片包含：4:3 道具照片（saturate 0.8、brightness 0.9；悬停 brightness 1.05）、1px 暗线褐边框、炭褐黑背景、32px 内边距。照片下方：Bebas Neue 28px 0.12em 主题名；以五枚 16px Lock 图标展示难度（n 枚填充琥珀微光，其余为暗线褐），后接「4 / 5 难度」类标签；配 Users 图标的玩家人数「2–6 人」；Barlow 15px 灰烬褐一行悬念简介；Space Mono 15px 琥珀微光单价「[RATE] / 人」。四个主题准确数据如下：「最后一道电波」— 4 锁、2–6 人、「无线电塔只在午夜前回答一个问题。」；「钟表匠的债」— 3 锁、2–5 人、「上错发条，整间工坊便会把你留下。」；「红皮账簿」— 2 锁、2–4 人、「筋疲力尽的侦探只把案子查了一半。」；「复念长廊」— 5 锁、4–8 人、「镜子们对出口在哪里意见不合。」每张卡片末尾附带箭头的「选择此主题」文字链接（Barlow 600 大写、琥珀色），点击平滑滚动至预约面板并预选该主题。
+   布局：2×2 网格，间距 32px，卡片 1fr；区块位于带颗粒纹理的墨夜黑底上。
+   动效：卡片随滚动两两成对淡入上移（24px，480ms，90ms 错峰）。点击「选择此主题」平滑滚动并更新预约面板的主题下拉，同时令下拉边框闪亮一次琥珀微光。
+4. **场次预约** — H2「暂留一个夜晚。」下方为桌面 7/5 双栏（移动端堆叠）。左栏：七枚星期芯片——周一 周二 周三 周四 周五 周六 周日——以 999px 胶囊呈现（暗线褐边框、Space Mono 13px、灰烬褐；选中态为炭褐黑底配琥珀微光边框与文字）。此为固定示例周排期，绝不显示具体日期。下方为五个 Space Mono 15px 场次按钮：17:00、18:30、20:00、21:30、23:00。周一至周四的 23:00 场次以 40% 不透明度暗化并附注「深夜暗场 — 请致电洽询」；周五与周六五个场次全部开放。始终确保至少一个场次可选。右栏：炭褐黑摘要面板，1px 暗线褐边框、2px 圆角、32px 内边距——内含主题下拉（四个主题，默认 [SIGNATURE_ROOM]）、2 至 8 人步进器（Minus / Space Mono 20px 人数 / Plus），随后展示摘要行「主题」「场次」（星期 + 时间）、「人数」，以及含计算过程的总价行：「4 × [RATE] = ¥1,072」，总价以 Space Mono 24px 琥珀微光显示。通栏琥珀微光按钮「暂留此时段」。点击后将 { room, day, slot, players } 写入 localStorage 的 `${brandSlug}:hold`，并将面板切换为确认态：Check 图标、「已在本设备暂留」，说明「未扣费也未发送任何数据。请于周三至周日正午后致电 (503) 555-0173 确认场次。」，另附「修改暂留」链接以已填信息返回表单。
+   布局：7/5 网格，列间距 48px；桌面端摘要面板在 top 96px 处吸顶跟随。
+   动效：芯片与场次按压缩放至 0.96；选中切换 180ms 交叉淡变；人数变更时总价行交叉淡变；确认态 240ms 淡入并上移 12px。
+5. **团队建设** — H2「让团队升温的夜晚。」附灰烬褐导语：「同样的密室，独享整层空间，还有一份没人会忘的榜单。」左侧：黑色电影影调的 4:3 lounge-team.webp，配 1px 暗线褐边框。右侧：三条以暗线褐细线分隔的方案行——「热身场」，「¥328 / 人」，「单场密室，赛后现煮咖啡」；「尽兴之夜」，「¥528 / 人」，「连刷两场，中场披萨补给」；「全馆包场」，「¥798 / 人」，「整层包场、三间密室与定制刻字奖杯」。方案名用 Bebas Neue 24px，价格用 Space Mono 琥珀微光，说明用 Barlow 15px 灰烬褐。脚注：「以上套餐均为本模板示例档位——工作日 17:00 起可约，最多容纳 32 人。请致电 (503) 555-0173 转夜场前台。」
+   布局：5/7 图文分栏，间距 48px；移动端堆叠且图片居上。
+   动效：图片与方案行沿用标准 480ms 淡入上移；悬停方案行时价格在 200ms 内由灰烬褐提亮为琥珀微光。
+6. **常见问题** — H2「敲门之前。」炭褐黑底上四条以暗线褐分隔的手风琴行。「卡关了怎么办？」—「拿起对讲机就行。提示不限次数，主持人拿的是保持神秘的薪水，不是为难玩家的薪水。」；「会很吓人吗？」—「紧张悬疑，绝非恐怖鬼屋。我们最暗的房间里也有电灯开关——找到它本身就是谜题。」；「两个人也能玩吗？」—「可以。复念长廊更推荐三人以上；红皮账簿则是专为双人搭档设计的。」；「需要自带什么吗？」—「只需带上脑子与包趾鞋。储物柜、铅笔与胆量我们备好。」问题用 Barlow 600 17px 象牙骨白；回答用 Barlow 400 15px 灰烬褐，最大宽度 60ch。
+   布局：单列 760px 左对齐，行间 1px 暗线褐分隔线。
+   动效：点击行 220ms 高度缓动展开，ChevronDown 旋转 180deg；同时仅展开一行，默认首行展开。
+7. **页脚** — 顶部暗线褐细线，下方为墨夜黑三栏页脚：左侧重复 Bebas Neue 20px 字标；中间联系块——配 MapPin 的「[CITY] 默瑟巷 44 号 地下三层」、配 Clock 的「周三至周日 16:00–23:30」、配 Phone 的「(503) 555-0173」；右侧以 Barlow 12px 大写重复四个锚点链接。底部 13px 灰烬褐小字：「本页所有密室主题、价格与套餐均为虚构示例。」后接可选 [CREDIT] 链接。
+   布局：桌面端三栏（左字标、中联系、右链接），移动端堆叠且间距 32px。
+   动效：无——页脚保持静止。
 
-## 资源（Assets）
-- 图片（image）：为本模板制作的六张黑色电影风格照片，可随模板一起再分发。构建前，用 curl -L -o 将每张图片下载到 public/images/。https://media.vibefather.ai/assets/7212bd1d-e397-44e0-af1e-bba82a902104/hero-vault-room.webp -> public/images/hero-vault-room.webp（首屏背景；alt 'A brick vault room in near darkness, one hanging bulb over a table of brass cogs and an open blank ledger'）；https://media.vibefather.ai/assets/7212bd1d-e397-44e0-af1e-bba82a902104/prop-radio.webp -> public/images/prop-radio.webp（The Last Signal 卡片；alt 'A vintage valve radio in the dark, its unmarked dial glowing amber'）；https://media.vibefather.ai/assets/7212bd1d-e397-44e0-af1e-bba82a902104/prop-clockwork.webp -> public/images/prop-clockwork.webp（The Clockmaker's Debt 卡片；alt 'A workshop wall of brass gears lit by one amber lamp'）；https://media.vibefather.ai/assets/7212bd1d-e397-44e0-af1e-bba82a902104/prop-desk.webp -> public/images/prop-desk.webp（The Red Ledger 卡片；alt 'A brass lamp glowing over a rotary telephone and blank ledger pages'）；https://media.vibefather.ai/assets/7212bd1d-e397-44e0-af1e-bba82a902104/prop-mirror.webp -> public/images/prop-mirror.webp（Hall of Second Thoughts 卡片；alt 'An ornate mirror at the end of a dark corridor catching one amber light'）；https://media.vibefather.ai/assets/7212bd1d-e397-44e0-af1e-bba82a902104/lounge-team.webp -> public/images/lounge-team.webp（团队建设区块；alt 'A briefing lounge of worn leather chairs around a low table, lit by one floor lamp'）。在 ASSETS.md 中为每张图片注明：'Generated by VibeFather with qwen-image-3.0-pro, redistributable with this template.'
-- 图标（icon）：仅使用 lucide-react：Phone、Lock、Users、Clock、MapPin、ChevronDown、Check、Plus、Minus、ArrowRight。描边宽度 1.75，尺寸 16-24px，颜色继承。钥匙 favicon 是用代码绘制的 SVG，不是图标字体。不使用其他图标集。
-- 字体（font）：@fontsource/bebas-neue（400）、@fontsource/barlow（400、500、600）、@fontsource/space-mono（400、700），在 src/fonts.ts 中导入，以便 Vite 将 woff2 文件打包进 dist/。绝不从 CDN 加载字体。
+## 素材
+- image：专为本模板制作的六张黑色电影风摄影照片，可随模板一同分发。构建前请使用 curl -L -o 逐一下载至 public/images/。https://media.vibefather.ai/assets/7212bd1d-e397-44e0-af1e-bba82a902104/hero-vault-room.webp -> public/images/hero-vault-room.webp（首屏背景；alt「近乎全暗的砖墙秘库，一盏吊灯照亮摆满黄铜齿轮与摊开空白账簿的长桌」）；https://media.vibefather.ai/assets/7212bd1d-e397-44e0-af1e-bba82a902104/prop-radio.webp -> public/images/prop-radio.webp（最后一道电波卡片；alt「黑暗中的复古电子管收音机，无字刻度盘泛着琥珀微光」）；https://media.vibefather.ai/assets/7212bd1d-e397-44e0-af1e-bba82a902104/prop-clockwork.webp -> public/images/prop-clockwork.webp（钟表匠的债卡片；alt「单盏琥珀台灯照亮的满墙黄铜齿轮工坊」）；https://media.vibefather.ai/assets/7212bd1d-e397-44e0-af1e-bba82a902104/prop-desk.webp -> public/images/prop-desk.webp（红皮账簿卡片；alt「一盏黄铜台灯照亮转盘电话与空白账簿纸页」）；https://media.vibefather.ai/assets/7212bd1d-e397-44e0-af1e-bba82a902104/prop-mirror.webp -> public/images/prop-mirror.webp（复念长廊卡片；alt「幽暗走廊尽头映出一缕琥珀光线的雕花大镜」）；https://media.vibefather.ai/assets/7212bd1d-e397-44e0-af1e-bba82a902104/lounge-team.webp -> public/images/lounge-team.webp（团建区块；alt「一盏落地灯照亮的简报休息厅，旧皮椅围在矮桌四周」）。在 ASSETS.md 中为每张图署名：「Generated by VibeFather with qwen-image-3.0-pro, redistributable with this template.」
+- icon：仅使用 lucide-react：Phone、Lock、Users、Clock、MapPin、ChevronDown、Check、Plus、Minus、ArrowRight。描边宽度 1.75，尺寸 16–24px，颜色继承。钥匙 favicon 为代码绘制 SVG，不使用图标字体，不引入其他图标集。
+- font：@fontsource/bebas-neue (400)、@fontsource/barlow (400, 500, 600)、@fontsource/space-mono (400, 700)，在 src/fonts.ts 中导入，由 Vite 将 woff2 文件打包进 dist/。严禁从 CDN 加载字体。
 
-## 禁止事项
-- 无后端、无 API、无表单提交：预订保留仅保存到 localStorage，确认文案明确说明未支付任何款项、未发送任何内容。
-- 不使用真实的密室逃脱品牌、加盟店或房间名称；四个房间、套餐、排行榜文案和电话号码均为本模板虚构。
-- 照片仅展示房间和道具——不出现演员面部、不出现手部、无可读文字、无标识；切勿向演示中添加人物照片。
-- 不显示日历日期、不显示实时时钟：日期标签为固定的 MON–SUN 示例模式，时段为五个固定示例时间，网站从不显示当天日期。
-- 团建档位为虚构示例定价；不得提及任何真实团建公司名称。
-- 一切资源自托管：字体通过 Fontsource，图标通过 lucide-react，图片下载至 public/images/ ——不使用 CDN 脚本或链接标签，不使用分析工具。
-- 静态构建：压缩，无 source map，不将 src/ 复制到 dist/，一条命令 npm run build，输出位于 dist/ 且小于 20 MB。
-- 内部链接为指向 ./index.html 的锚点（#rooms、#book、#teams、#faq）；绝不链接到裸目录。
-- 遵循 prefers-reduced-motion：无光晕脉冲、无尘埃飘移、无追踪沉降——显现变为即时，页面保持完全可读。
-- 在 1440×900 桌面端和 390×844 移动端正常工作，控制台零错误；所有交互控件均可通过键盘访问，并带有可见的琥珀色焦点环。
-- 无 SEO 机制：带有 [BRAND] 的普通标题和 favicon 即可——无 meta 描述、Open Graph 标签、JSON-LD 或站点地图。
-- 绝不在网站内提及 VibeFather 或任何真实品牌；所有文案为虚构美式英语，每个字符串均位于 src/content.ts。
+## 禁忌事项
+- 无后端、无 API、无表单提交：场次暂留仅保存至 localStorage，且确认文案须明确说明未产生支付也未发送信息。
+- 严禁使用真实密室品牌、连锁场馆或主题名；四个主题、团建方案、榜单台词与电话号码均为本模板虚构。
+- 照片仅呈现密室空间与道具——不得出现演员面孔、手部、可读文字或标志；切勿向演示站添加人物照。
+- 不显示日历日期与实时时钟：星期芯片为固定的周一至周日示例模式，场次为五个固定示例时间，站点永不显示当天日期。
+- 团建档位均为虚构示例定价；严禁提及真实团建机构名称。
+- 全部资源自托管：字体用 Fontsource，图标用 lucide-react，图片下载至 public/images/——不使用 CDN script/link 标签或统计脚本。
+- 静态构建：开启压缩、无 sourcemap、不将 src/ 复制到 dist/，一条命令 npm run build 完成构建，dist/ 小于 20 MB。
+- 站内链接使用指向 ./index.html 的锚点（#rooms、#book、#teams、#faq）；绝不指向裸目录。
+- 遵循 prefers-reduced-motion：关闭呼吸脉冲、微尘飘浮与字距收拢——入场立即完成，页面保持清晰可读。
+- 在 1440×900 桌面端与 390×844 移动端均零控制台报错；所有交互控件支持键盘访问并具备清晰可见的琥珀色聚焦环。
+- 不做 SEO 工程：带 [BRAND] 的简洁 title 与 favicon 即可——不添加 meta description、Open Graph、JSON-LD 或 sitemap。
+- 站内严禁提及 VibeFather 或任何真实品牌；全部文案均为原创虚构内容且统一存放于 src/content.ts。
 
 ---
 — Prompt by VibeFather · https://vibefather.ai/t/escape-room-website · CC BY-NC 4.0 (non-commercial; commercial use needs a VibeFather Pro license) · Request removal: https://vibefather.ai/takedown

@@ -1,43 +1,44 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
-# 太阳系 3D 讲解器
+# 太阳系 3D 科普演示
 
-完全按照下面的描述构建这个网站。用你自己的值替换 [VARIABLES]；其余内容保持不变。
+严格按照以下说明构建此网站。用你自己的值替换 [VARIABLES]；其余内容保持不变。
 
 ## 简介
-一个由 [BRAND]（一家虚构的小型科学出版社）发布的 [SYSTEM] 单页交互式 3D 比例模型。一个固定的全视口 WebGL 画布从第一帧起就是主角，其上叠加着纤细的仪器风格 UI。它有两种模式：探索（拖动以环绕，点击天体飞向它并阅读其数据，一个比例切换开关，一个时间滑块）和导览（一段从 [CENTER_BODY] 向外延伸的九站滚动旅程，带有脚本化的镜头运动，最终以真实比例的揭示和一张用于在真实街道上丈量该模型的表格收尾）。标志性时刻是比例切换：当距离和尺寸动画过渡到它们的真实比例时，行星几乎全部消失，而一个实时读数会显示 [HOME_BODY] 现在有多少像素宽。
+由虚构小型科普出版商 [BRAND] 打造的 [SYSTEM] 单页交互式 3D 比例模型。固定铺满全视口的 WebGL 画布从第一帧起即为视觉主角，上方叠加纤细精密的仪器风界面。页面包含两种模式：「探索」（拖拽环绕、点击任意天体飞近查看详细数据、比例切换开关与时间流速滑块）与「导览」（从 [CENTER_BODY] 向外推进的九站式滚动旅程，配以编排好的镜头运动，以真实比例揭晓收尾，并附一份可在真实街道上用脚步丈量的比例换算表）。整站的标志性瞬间在于比例切换：当轨道距离与星球半径动画收缩至真实比例时，行星几乎从画面中消失，而实时读数会告诉你 [HOME_BODY] 此刻在屏幕上究竟只剩多少像素宽。
 
-- 受众：[AUDIENCE]。默认受众：在课堂上投影它的教师，以及在笔记本电脑或手机上充满好奇心的成年人。
-- 目标：让一个观念令人难忘：太空极其空旷，而每一张海报都把它画错了。访客应在几秒内拨动开关，然后开始导览。
-- 语气：平静、精确，带一点冷幽默，像一位优秀的科学老师。短句，真实数字优先使用美制单位，不使用感叹号，不使用诸如 vast、awe-inspiring 或 journey through the cosmos 之类的宇宙式夸张词汇。
+- 目标受众：[AUDIENCE]。默认受众：在教室投影授课的教师，以及在电脑或手机上浏览的好奇成年人。
+- 目标：让一个观念刻骨铭心——宇宙空旷得超乎想象，而每一张科普海报都画错了比例。让访客在数秒内按下比例开关，随后开启滚动导览。
+- 语气风格：冷静、准确且略带冷幽默，像一位优秀的科学老师。短句为主，优先采用真实数值（保留清晰单位换算），不用感叹号，杜绝「浩瀚无垠」「震撼人心」「宇宙漫游」等浮夸太空套话。
 
 ## 技术栈
 - 框架：Vite 5 + 原生 TypeScript + three.js
 - 样式：Tailwind CSS 3.4
-- 库：three 0.169（渲染器、来自 three/addons 的 OrbitControls）（MIT）、gsap 3.12 及 ScrollTrigger（GSAP 标准许可证（免费，含商业使用））、lucide（图标）（ISC）、@fontsource/instrument-serif（OFL-1.1）、@fontsource/ibm-plex-sans（OFL-1.1）、@fontsource/ibm-plex-mono（OFL-1.1）
-- 构建：`npm run build` → `dist/` 中的静态文件。无后端、无服务器代码、无外部 API。
-- 设置：
-  - 不使用 React 或其他 UI 框架：场景是一个命令式 canvas，UI 是一个小型 DOM 覆盖层。除非用户要求更改，否则技术栈固定不变。
-  - vite.config.ts：base './'，build.sourcemap false，build.chunkSizeWarningLimit 1200。npm 构建脚本为：tsc --noEmit && vite build。
-  - tailwind.config：用设计部分中的 void、panel、hairline、ink、muted、solar 扩展 colors，并用 display（Instrument Serif）、sans（IBM Plex Sans）、mono（IBM Plex Mono）扩展 fontFamily。自定义 CSS 和 prefers-reduced-motion 规则位于 src/styles.css。
-  - 文件布局：src/content.ts（所有文案和所有天体数据）、src/main.ts（启动和模式切换）、src/scene/system.ts（天体、轨道、比例）、src/scene/bake.ts（表面烘焙）、src/scene/shaders.ts、src/scene/camera.ts（飞行动画和巡览路径）、src/ui/instruments.ts、src/ui/panel.ts、src/ui/labels.ts、src/ui/tour.ts。
-  - src/content.ts 中的每个天体包含：id、name、kind、kicker、note、facts（由 label 和 value 字符串组成的数组）、diameterKm、distanceKm、orbitDays、rotationHours（负值表示反向）、tiltDeg、startAngleDeg、tourAngleDeg、surface（配方名称加调色板十六进制色值）、atmosphere（颜色和强度，或 null）、rings（或 null）、stop（方位角、仰角、以半径计的距离、说明文字、标签、侧边）。场景代码只读取这些数据，因此换一个星系系统无需改动场景。
-  - 如果 [SYSTEM]、[CENTER_BODY] 或 [BODIES] 与默认值不同：使用这些天体的真实公开数据，用你自己的话重新表述，填入相同字段。巡览为 [CENTER_BODY] 提供一个停靠点，并为每个天体各提供一个停靠点，按相应顺序编号。从同一配方集中选择表面配方和调色板。在不存在的地方将 belt 和 rings 设为 null。用 3D 场景部分给出的公式重新计算可读比例表，用 Walk it yourself 部分给出的方法重新计算街道表。重写任何不适用的条目（例如，Moons: none known；Day: likely always the same face to the star）。
-  - WebGL 设置：THREE.WebGLRenderer，antialias true、logarithmicDepthBuffer true、powerPreference high-performance、ACESFilmicToneMapping、exposure 1.05、clear color #05070D。桌面端像素比为 min(devicePixelRatio, 2)，指针为 coarse 时为 min(devicePixelRatio, 1.5)。每个自定义 ShaderMaterial 都必须在顶点和片元中包含 three.js 的 logdepthbuf 代码块，否则深度排序会出错。
-  - 在创建渲染器之前，测试 canvas.getContext('webgl2')。如果返回 null，则不要创建渲染器；显示 3D 场景部分所述的降级方案，以保持控制台干净。
+- 依赖库：three 0.169（渲染器及 three/addons 中的 OrbitControls）(MIT)、gsap 3.12 含 ScrollTrigger（GSAP Standard License，免费含商用）、lucide（图标）(ISC)、@fontsource/instrument-serif (OFL-1.1)、@fontsource/ibm-plex-sans (OFL-1.1)、@fontsource/ibm-plex-mono (OFL-1.1)
+- 构建：`npm run build` → 输出静态文件至 `dist/`。无后端、无服务端代码、无外部 API。
+- 项目配置：
+  - 不使用 React 或其他 UI 框架：整个场景是一个命令式画布，界面为轻量化 DOM 浮层。除非用户主动要求更改，技术栈保持固定。
+  - vite.config.ts 配置：base './'，build.sourcemap false，build.chunkSizeWarningLimit 1200。npm 构建脚本为：tsc --noEmit && vite build。
+  - tailwind.config：扩展「设计规范」中的 void、panel、hairline、ink、muted、solar 颜色，以及 fontFamily 中的 display (Instrument Serif)、sans (IBM Plex Sans)、mono (IBM Plex Mono)。自定义样式与 prefers-reduced-motion 规则写在 src/styles.css 中。
+  - 目录结构：src/content.ts（全部文案与所有天体数据）、src/main.ts（启动引导与模式切换）、src/scene/system.ts（天体、轨道与比例逻辑）、src/scene/bake.ts（地表程序化烘焙）、src/scene/shaders.ts、src/scene/camera.ts（飞近镜头与导览路径）、src/ui/instruments.ts、src/ui/panel.ts、src/ui/labels.ts、src/ui/tour.ts。
+  - src/content.ts 中每个天体对象包含：id、name、kind、kicker、note、facts（标签与数值字符串数组）、diameterKm、distanceKm、orbitDays、rotationHours（负值表示逆向自转）、tiltDeg、startAngleDeg、tourAngleDeg、surface（着色配方名与色板十六进制值）、atmosphere（颜色与强度，或 null）、rings（或 null）、stop（azimuth、elevation、以天体半径计的 distance、caption、chips、side）。场景代码仅读取该数据文件，因此替换其他星系无需改动场景逻辑。
+  - 若 [SYSTEM]、[CENTER_BODY] 或 [BODIES] 不同于默认值：使用公开天文数据并用自己的语言重写对应字段；导览按「[CENTER_BODY] + 各环绕天体」自动编号；从同一套程序化配方库挑选地表样式与色板；不存在小行星带或行星环时将 belt 和 rings 设为 null；按「3D 场景」中的公式重算可读比例表，并按「亲脚丈量」中的方法重算街道模型表；改写不适用的事实项（例如「卫星：暂无已知」、「自转日：可能始终以同一面朝向恒星」）。
+  - WebGL 初始化：THREE.WebGLRenderer 开启 antialias true、logarithmicDepthBuffer true、powerPreference high-performance、ACESFilmicToneMapping、exposure 1.05、清屏色 #05070D。桌面端像素比取 min(devicePixelRatio, 2)，粗指针设备取 min(devicePixelRatio, 1.5)。所有自定义 ShaderMaterial 必须在顶点与片元着色器中引入 three.js 的 logdepthbuf 代码块，否则深度排序会错乱。
+  - 创建渲染器前先检测 canvas.getContext('webgl2')。若返回 null，则不创建渲染器，直接展示「3D 场景」中定义的降级页面，确保控制台零报错。
 
 ## 变量
-- [BRAND] — 发布方或项目名称（默认：“Fernhill Almanac”）。虚构的科学出版方、学校项目或博物馆微型网站。
-- [SYSTEM] — 被讲解的系统（默认：“the Solar System”）。任何拥有环绕天体的恒星。
-- [CENTER_BODY] — 位于中心的天体（默认：“the Sun”）
-- [BODIES] — 环绕天体，由内到外（默认：“Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune”）。5 到 8 个天体能让导览保持合适的长度。
-- [HOME_BODY] — 用于实时像素读数的天体（默认：“Earth”）。读者最关心的那一个。
-- [AUDIENCE] — 面向的受众（默认：“middle school classrooms and curious adults”）
-- [CREDIT] — 在页脚保留一个小型“Template by VibeFather”链接，指向 https://vibefather.ai/t/solar-system-3d-explainer（默认：是；删除此行即可移除）
+- [BRAND] — 出版方或项目名称（默认值：「蕨丘星历」）。虚构的科普出版商、校园项目或博物馆微型网站。
+- [SYSTEM] — 讲解的星系（默认值：「太阳系」）。任意恒星及其环绕行星系统。
+- [CENTER_BODY] — 中心天体（默认值：「太阳」）
+- [BODIES] — 环绕天体（由内向外）（默认值：「水星、金星、地球、火星、木星、土星、天王星、海王星」）。5 至 8 颗天体最适合控制导览篇幅。
+- [HOME_BODY] — 实时像素读数参考天体（默认值：「地球」）。读者最关心的那颗星球。
+- [AUDIENCE] — 目标受众（默认值：「中学课堂与充满好奇心的成年人」）
+- [CREDIT] — 在页脚保留一个指向 https://vibefather.ai/t/solar-system-3d-explainer 的小号「Template by VibeFather」链接（默认：开启；删除此行即可移除）
 
-“页面与区块”下的文案是按默认值撰写的。如果你的取值不同，请为它们重写每一个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块作为键，以便之后无需改动组件即可替换内容。
+「页面与区块」中的文案均基于默认值编写。如果你的变量值不同，请相应重写所有标题、段落、标签与画面说明——保持相同的长度、语气与结构。布局、配色、字体与动效保持如下规范。
+将所有文案、资源路径与链接集中存放在同一个内容文件中（例如 `src/content.ts`），按区块键值组织，以便后续替换内容时无需修改组件代码。
 
 ---
-这是 VibeFather Pro 模板公开的部分。页面区块、布局、动效和素材说明仅对 Pro 会员开放：https://vibefather.ai/templates/solar-system-3d-explainer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=pro-prompt-zh
+这是 VibeFather Pro 模板公开预览的部分。完整中文/英文提示词（设计细节、完整页面区块、动效与素材指令）及工程源码仅对 Pro 会员开放：https://vibefather.ai/zh/templates/solar-system-3d-explainer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=pro-prompt-zh

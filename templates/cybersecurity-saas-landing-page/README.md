@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/cybersecurity-saas-landing-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/cybersecurity-saas-landing-page/26d457ce-90e7-418d-847a-7d3a67be9d7d/webp.3ab3deb263.webp" width="100%" alt="Cybersecurity SaaS Landing Page — Dark Cybersecurity SaaS with Live Threat Map built by Kimi K3.1 Pro and DeepSeek V4.1 Flash"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/cybersecurity-saas-landing-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/cybersecurity-saas-landing-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 Cybersecurity SaaS Landing Page is a conversion-focused single-page site for security platforms, infrastructure tools, and other technical products that need to explain a complex workflow without losing visual impact. Its first screen pairs a direct product pitch with a large operational map, animated signal routes, and a readable event queue. Every event is explicitly simulated, so the page feels active without implying a live intelligence feed.
 

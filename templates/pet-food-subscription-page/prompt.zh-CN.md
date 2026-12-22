@@ -1,114 +1,114 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
-# 宠物食品订阅页面
+# 宠物食品订阅页
 
-完全按照以下描述构建此网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
+请严格按照以下说明构建此网站。仅将 [VARIABLES] 替换为你自己的内容，其余部分保持不变。
 
 ## 简介
-为 [BRAND] 打造的单页订阅网站，[BRAND] 是一家宠物食品制造商，在 [DELIVERY_AREA] 范围内配送 [FOOD_STYLE]。页面以一张宠物肖像主视觉图作为核心；方案构建器将物种、年龄、体重和活动量转化为一个可见的方案——份量杯数、卡路里、配送频率和价格实时更新；食材、配送步骤和以宠物命名的评价则为页面收尾。
+一个为宠物鲜粮品牌 [BRAND] 打造的单页订阅网站，面向 [DELIVERY_AREA] 配送 [FOOD_STYLE]。首屏以一张明媚的宠物肖像定调；核心方案生成器将宠物种类、年龄、体重与运动量实时转化为直观的喂养计划——每日份量杯数、千卡热量、配送周期与费用动态跳动更新；随后以透明食材表、配送三步曲及带毛孩子署名的用户口碑收尾。
 
-- 受众：[DELIVERY_AREA] 内养狗和养猫的人，他们会看标签、担心份量悄悄增加，并且乐意花两分钟换取一个看起来像是为自己的动物量身定制的方案。
-- 目标：让访客在测验中构建一个方案，看着数字变化，将其保存在本地，并在真正的结账功能存在之前就感受到品牌既精准又温暖。
-- 语气：欢快而直截了当，像一位优秀的兽医技师：用词平实、数字真实、对宠物开些温和的玩笑。绝不回避这样一个事实：这些计算只是示例。
+- 目标受众：身处 [DELIVERY_AREA]、习惯细看配料表、担心喂食过量、愿意花两分钟为自家毛孩子量身算出一份专属餐单的养狗与养猫人士。
+- 核心目标：让访客在互动问卷中亲手搭出方案、看到各项数值实时变化、在本地保存结果，并在尚未接入真实结账前就感受到品牌的专业严谨与温暖质感。
+- 语气风格：轻快、坦率、不绕弯，像一位让人放心的宠物诊所护理师：平实好懂的表达、扎实清晰的数据、恰到好处的养宠小幽默，并且坦诚说明所有计算仅为示例。
 
 ## 技术栈
 - 框架：Vite 5 + React 18 + TypeScript
 - 样式：Tailwind CSS 3.4
-- 库：react + react-dom 18（MIT）、motion（motion.dev）11（MIT）、lucide-react（ISC）、@fontsource/fredoka、@fontsource/figtree（OFL）
-- 构建：`npm run build` → `dist/` 中的静态文件。无后端、无服务器代码、无外部 API。
-- 设置：
-  - 使用 react-ts 模板通过 npm create vite@latest 搭建脚手架。项目根目录下有一个 HTML 页面：index.html（入口 src/main.tsx）。
-  - vite.config.ts：base './'，plugins [react()]，build { outDir 'dist', sourcemap false, assetsInlineLimit 0 }。切勿将 src/ 复制到 dist/ 中。
-  - 通过 PostCSS 使用 Tailwind 3.4，content ['./index.html', './src/**/*.{ts,tsx}']。theme.extend.colors 映射 cream、peanut、ink、orange、orangeDeep、grass、grassDeep、rule。
-  - src/fonts.ts 导入 @fontsource/fredoka/500.css、600.css、700.css 以及 @fontsource/figtree/400.css、600.css、700.css。从 src/main.tsx 导入 fonts.ts。
-  - 全局 CSS 位于 src/index.css：body 背景为 cream；选中文本为 cream 上的 orange；focus-visible 轮廓为 3px orange；主按钮通过 box-shadow 0 4px 0 rgba(43,37,32,0.12) 实现厚重阴影。
-  - src/content.ts 保存所有字符串：测验步骤、方案标签、食材（名称、来源、简介）、配送步骤、评价（宠物名、品种行、引语、人名）、页脚数据以及方案公式常量。当变量变化时重写此文件。
-  - src/lib/brand.ts：brandSlug 来自 [BRAND]；localStorage 键 `${brandSlug}:plan` 存储完整方案对象。src/lib/plan.ts 导出确定性计算：kcal = 70 × (weightKg ^ 0.75) × activityFactor（couch 1.2、regular 1.6、athlete 2.0）× ageFactor（young 1.4、adult 1.0、senior 0.9）；cups = kcal / 400，四舍五入到最接近的四分之一；pricePerDay = baseRate × (kcal / 1000) × styleFactor（fresh 1.15、frozen 1.0），baseRate 从 [BASE_DAY_RATE] 解析，显示两位小数；deliveryPrice = pricePerDay × cadenceDays（14、28、42）。用 lb × 0.4536 将滑块磅数转换为千克。
-  - src/components/ 中的组件：Header.tsx、Reveal.tsx（Motion whileInView，淡入 + 上移 18px，420ms，70ms 交错）、PlanBuilder.tsx（SpeciesStep、AgeStep、WeightSlider、ActivityStep、PlanPanel）、BowlViz.tsx（SVG 碗，填充至 cups/fullCups 比例）、Ingredients.tsx、DeliverySteps.tsx、Reviews.tsx、FaqNote.tsx、Footer.tsx。
-  - 通过 Motion 实现弹簧：桌面端类型 spring 刚度 300 阻尼 20；移动端（max-width 768px matchMedia）改用 300ms 补间；prefers-reduced-motion 移除所有动画但保持每个数字正确。
-  - public/favicon.svg：一个 64px 代码绘制的骨头形状，orange 在 cream 上。构建前从 Assets 下载六张照片到 public/images/；在项目根目录写入 ASSETS.md。
-  - dist/ 包含 index.html、带哈希的 JS/CSS、woff2 字体、favicon.svg 和六张 webp 图片。保持在 20 MB 以下。
+- 依赖库：react + react-dom 18 (MIT)、motion (motion.dev) 11 (MIT)、lucide-react (ISC)、@fontsource/fredoka、@fontsource/figtree (OFL)
+- 构建：`npm run build` → 输出静态文件至 `dist/`。无后端、无服务端代码、无外部 API。
+- 项目配置：
+  - 使用 `npm create vite@latest` 的 `react-ts` 模板初始化项目。项目根目录仅设一个 HTML 入口页面：`index.html`（入口 `src/main.tsx`）。
+  - `vite.config.ts`：`base: './'`，`plugins: [react()]`，`build: { outDir: 'dist', sourcemap: false, assetsInlineLimit: 0 }`。绝不将 `src/` 复制到 `dist/`。
+  - 通过 PostCSS 集成 Tailwind 3.4，`content: ['./index.html', './src/**/*.{ts,tsx}']`。在 `theme.extend.colors` 中映射 `cream`、`peanut`、`ink`、`orange`、`orangeDeep`、`grass`、`grassDeep`、`rule`。
+  - `src/fonts.ts` 引入 `@fontsource/fredoka/500.css`、`600.css`、`700.css` 以及 `@fontsource/figtree/400.css`、`600.css`、`700.css`，并在 `src/main.tsx` 中导入 `fonts.ts`。
+  - `src/index.css` 定义全局样式：`body` 背景色 `cream`；文字选中为 `orange` 配 `cream`；`focus-visible` 外框为 3px `orange`；主要按钮使用厚实立体底影 `box-shadow: 0 4px 0 rgba(43,37,32,0.12)`。
+  - `src/content.ts` 集中保存全部字符串：问卷步骤、方案标签、食材列表（名称、产地、简介）、配送步骤、口碑评价（宠物名、品种信息、评价语、宠主署名）、页脚信息及方案公式常量。变更变量时集中重写此文件。
+  - `src/lib/brand.ts` 根据 `[BRAND]` 生成 `brandSlug`，使用 `localStorage` 键 `${brandSlug}:plan` 存储完整方案对象。`src/lib/plan.ts` 导出确定性计算公式：`kcal = 70 × (weightKg ^ 0.75) × activityFactor`（沙发伴侣 1.2、日常遛弯 1.6、运动健将 2.0）× `ageFactor`（幼龄 1.4、成年 1.0、高龄 0.9）；`cups = kcal / 400`，四舍五入至最近的 1/4 杯；`pricePerDay = baseRate × (kcal / 1000) × styleFactor`（鲜食 1.15、锁鲜冷冻 1.0），其中 `baseRate` 解析自 `[BASE_DAY_RATE]`，保留两位小数；`deliveryPrice = pricePerDay × cadenceDays`（14、28、42）。滑块磅数按 `lb × 0.4536` 换算为千克。
+  - 组件放在 `src/components/`：`Header.tsx`、`Reveal.tsx`（Motion `whileInView`，淡入 + 18px 上浮，420ms，70ms 交错）、`PlanBuilder.tsx`（`SpeciesStep`、`AgeStep`、`WeightSlider`、`ActivityStep`、`PlanPanel`）、`BowlViz.tsx`（按 `cups/fullCups` 比例注入填充液面的 SVG 宠物碗）、`Ingredients.tsx`、`DeliverySteps.tsx`、`Reviews.tsx`、`FaqNote.tsx`、`Footer.tsx`。
+  - Motion 弹簧参数：桌面端 `type: 'spring'`、刚度 300、阻尼 20；移动端（`max-width: 768px` matchMedia）改用 300ms 缓动过渡；`prefers-reduced-motion` 下移除全部动画但确保所有计算数值实时准确。
+  - `public/favicon.svg`：64px 代码绘制的奶油底活力橙小骨头图标。构建前先按「素材」章节下载六张照片至 `public/images/`，并在项目根目录编写 `ASSETS.md`。
+  - `dist/` 包含 `index.html`、带哈希的 JS/CSS、woff2 字体、`favicon.svg` 与六张 webp 图片，总大小控制在 20 MB 以内。
 
 ## 变量
-- [BRAND] — 品牌名称（默认："Tail & Tummy"）。虚构的宠物食品品牌。用于字标、标题、brandSlug（localStorage 键）以及每一处提及。绝不使用真实宠物食品制造商或兽医连锁机构。
-- [FOOD_STYLE] — 食品风格（默认："fresh-frozen bowls"）。品牌所烹制的食品类型。出现在主视觉眉题、配方行和配料介绍中。保持小写，例如 fresh-frozen bowls、air-dried kibble。
-- [DELIVERY_AREA] — 配送区域（默认："Denver metro"）。品牌配送的范围。用于主视觉眉题、评价署名和页脚地址行。
-- [BASE_DAY_RATE] — 基础日费率（默认："$2.90"）。冷冻方案下 1,000 kcal 成年犬的每日锚定价格；实时计算会根据卡路里、年龄、活动量和风格对其进行缩放。保持美元加美分的格式。
-- [CREDIT] — 在页脚保留一个小型 "Template by VibeFather" 链接，指向 https://vibefather.ai/t/pet-food-subscription-page（默认：是；删除此行即可移除）
+- [BRAND] — 品牌名称（默认：「摇尾暖胃」）。虚构宠物食品品牌，用于文字标识、标题、`brandSlug`（`localStorage` 键名）及全站提及。绝不使用真实宠粮厂商或连锁宠物医院名称。
+- [FOOD_STYLE] — 粮食品类（默认：「锁鲜冻干鲜食碗」）。品牌主营餐品形态，用于首屏眉标、食谱行与食材导语（例如：锁鲜冻干鲜食碗、风干肉粒粮）。
+- [DELIVERY_AREA] — 配送区域（默认：「成都都市圈」）。品牌服务范围，用于首屏眉标、口碑署名及页脚地址行。
+- [BASE_DAY_RATE] — 基准日均单价（默认：「$2.90」）。成年犬每日 1,000 kcal 冷冻方案的基准单价锚点；实时公式会按热量、年龄、运动量与餐品形态自动缩放。请保持含两位小数的金额格式。
+- [CREDIT] — 在页脚保留一行小号「Template by VibeFather」链接并指向 https://vibefather.ai/t/pet-food-subscription-page（默认：yes；删除此行即可移除）
 
-Pages & Sections 下的文案是按默认值撰写的。如果你的取值不同，请为它们重写每一个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块作为键，以便日后无需改动组件即可替换内容。
+下方「页面与区块」中的文案均基于默认值编写。如果你的变量值不同，请按相同的长度、语气和结构重写每一条标题、段落、标签与画面描述；布局、配色、字体与动效保持如下规范不变。
+请将所有文案、图片路径与链接集中存放在单一内容文件中（例如 `src/content.ts`），按区块键值组织，便于后续替换内容而无需修改组件代码。
 
-## 设计
-### 颜色
-- 奶油色（Cream）`#FFF5E8` — 所有页面的底色 — 温暖，像午后的厨房。
-- 花生色（Peanut）`#FAE7CD` — 卡片凹槽、标签、方案面板、评价卡片。
-- 墨色（Ink）`#2B2520` — 主文本：标题、数字、浅色背景上的按钮。
-- 取餐橙（Fetch Orange）`#F0761F` — 主强调色：CTA、滑块填充、当前步骤、碗的填充、焦点环。
-- 深橙（Orange Deep）`#D25F10` — 橙色悬停与按下状态。
-- 草绿色（Grass Green）`#4C9A58` — 第二强调色：宠物安全与成分标签、次要按钮、对勾、周期标签。
-- 深绿（Grass Deep）`#3B7A45` — 绿色悬停与按下状态。
-- 分隔线（Rule）`#EFDCC3` — 1px 细线与卡片边框、步骤条分隔线。
+## 设计规范
+### 色彩
+- 奶油米白 `#FFF5E8` — 全站页面底色——宛如午后阳光洒满的温暖厨房。
+- 花生奶黄 `#FAE7CD` — 卡片底托、选项标签、实时方案面板与口碑评价卡。
+- 暖墨深棕 `#2B2520` — 主文字色：标题、数值、浅底按钮文字。
+- 拾趣橙 `#F0761F` — 主强调色：CTA 按钮、滑块填充、当前步骤、食碗填充与焦点外框。
+- 焦糖深橙 `#D25F10` — 拾趣橙的悬停与按压态。
+- 草坪绿 `#4C9A58` — 辅助强调色：宠物安全与食材标签、次级按钮、勾选图标、配送周期芯片。
+- 森林深绿 `#3B7A45` — 草坪绿的悬停与按压态。
+- 麦芽细线 `#EFDCC3` — 1px 细分割线、卡片边框与步骤分隔线。
 
-### 字体排印
-- 展示字体 — 品牌字标、H1、H2、方案数字、步骤问题。Fredoka，粗圆体，句首大写，行高 1.15：Fredoka (OFL)，字重 500/600/700
-- 正文字体 — 正文、选项标签、评价（姓名用 600）、说明文字：Figtree (OFL)，字重 400/600/700
+### 字体排版
+- 展示字体 — 文字标识、H1、H2、方案数值、步骤提问。Fredoka，圆润厚实，句首风格，行高 1.15：Fredoka (OFL)，字重 500/600/700
+- 正文字体 — 正文、选项标签、口碑评价（人名用 600）、注释：Figtree (OFL)，字重 400/600/700
 
 ### 布局与动效
-- 间距：大而友好：桌面端区块节奏 104px（移动端 64px），容器 1160px，内边距 28px。卡片间距 24px；方案构建器为 6/6 分栏，栏间距 40px；按钮高度 52-56px。
-- 圆角：粗圆角：卡片和方案面板 24px，按钮、标签和徽章 999px，图片 20px。
-- 动效：弹跳但克制：测验步骤以弹簧动画滑动 28px（刚度 300，阻尼 20）；移动端改用 300ms 补间。
-- 动效：方案数字（杯数、kcal、价格）在每次输入变化时弹入到位 — 旧值向上退出，新值从下方进入，240ms。
-- 动效：碗的 SVG 按份量比例以同样的弹簧动画填充橙色；切换物种时，碗的图案以 240ms 交叉淡入淡出切换。
-- 动效：主按钮有粗厚的 0 4px 0 阴影，按下时压平；标签按下时缩放 0.96。
-- 动效：显现效果为淡入并上移 18px，持续 420ms，错开 70ms；prefers-reduced-motion 下所有动画变为即时状态切换。
-- 图像：一次明亮的棚拍：每张照片都是宠物或其食物，置于温暖的奶油色无缝背景上 — 柔和均匀的光线带温暖金色调，表情欢快，地面有柔和阴影。不出现人物、不出现手、不出现可读包装、不出现标志。
+- 间距：大气亲和：桌面端区块节奏 104px（移动端 64px），内容容器 1160px，内边距 28px。卡片间距 24px；方案生成器采用 6/6 分栏加 40px 栏间距；按钮高度 52-56px。
+- 圆角：圆润饱满：卡片与方案面板 24px，按钮、标签与徽章 999px，图片 20px。
+- 动效：灵动而有分寸：问卷步骤采用 28px 弹簧滑入（刚度 300、阻尼 20）；移动端改用 300ms 缓动过渡。
+- 动效：每次输入变动时，方案数值（份量杯数、千卡、价格）弹性切换——旧数值向上滑出，新数值自下方弹入（240ms）。
+- 动效：SVG 食碗按同一弹簧节奏以拾趣橙填充至当前份量比例；切换猫狗种类时食碗插画 240ms 交叉淡入淡出。
+- 动效：主要按钮带有厚实的 `0 4px 0` 立体底影，按压时压平贴底；选项芯片按压缩放至 0.96。
+- 动效：滚动显现以 420ms 淡入并上浮 18px，70ms 交错；`prefers-reduced-motion` 下全部动画转为即时状态切换。
+- 图像视觉：统一明亮棚拍风格：所有照片均为暖奶油色无缝背景上的宠物或鲜食——柔和均匀的暖金光线、开怀自然的表情、轻柔地面阴影。画面中不出现人物、双手、可读包装文字或品牌标志。
 
 ## 页面与区块
-### [BRAND] — 为你的宠物制定计划（`index.html`）
-1. **页头（Header）** — 在 Cream（奶油色）上吸顶，滚动 12px 后出现 1px Rule（分隔线）细线。左侧：字标 [BRAND]，Fredoka 600 22px，Ink（墨色），名称前有一个橙色的小型代码绘制爪印图形。中间导航（桌面端）：The Plan、Ingredients、Delivery、Reviews — Figtree 600 14px，Ink 从 70% 到全色，150ms，滚动到锚点。右侧：CTA 'Build a plan'（橙色填充、奶油色文字、999px、厚重阴影）。移动端：字标加汉堡菜单（两条 2px Ink 线），打开全屏 Cream 覆盖层，锚点用 Fredoka 26px，CTA 在底部。
-   布局：单行，1160px 容器，16px 垂直内边距。
-   动效：细线在滚动时淡入；覆盖层淡入并上移 12px，200ms。
-2. **首屏（Hero）** — 分栏首屏：右侧 6 列放置 hero-dog.webp（一只毛发蓬乱的梗犬混血在奶油色背景上咧嘴笑），出血到视口右边缘，左侧圆角 24px。左侧 6 列，文案垂直居中。眉题 '[BRAND] — [FOOD_STYLE] FOR DOGS AND CATS — [DELIVERY_AREA]'，Figtree 700 12px 大写 0.14em，橙色。H1 用 Fredoka 700 clamp(40px, 5.5vw, 64px)，Ink：'One bowl, built for one body.' 副标题用 Figtree 400 17px Ink 80%，最多 46ch：'Tell us about your pet — portion, calories and price appear before your coffee cools. Plans start around [BASE_DAY_RATE] a day.' CTA：'Build your plan — 60 sec'（橙色填充）和 'Read the recipe'（幽灵按钮，1.5px Ink 边框），滚动到 ingredients。信任行三个迷你徽章，图标为 grass（草绿色）：Check 'Cooked weekly'、Snowflake 'Arrives frozen'、PawPrint 'Pet-safe ingredients list'。
-   布局：6/6 分栏；桌面端图片向右出血。移动端：图片在上，4:3，文案在下，24px 内边距。
-   动效：文案以 420ms 每个、间隔 70ms 交错进入；照片从 1.03 缩放到 1.0，持续 600ms，仅一次；信任徽章在 CTA 之后依次弹出。
-3. **计划构建器（Plan builder）** — id='plan'。整个卖点。左列，在眉题 'BUILD THE PLAN' 和 H2 'Sixty seconds, one honest plan.' 下一次一步。第 1 步 'Who eats tonight?' — 两张带照片的大选项卡片：狗（hero-dog 裁剪）和猫（cat-bowl 裁剪），标签旁有 lucide Dog / Cat 图标。第 2 步 'Which birthday era?' — 芯片 'Under a year'、'One to seven'、'Seven-plus'（幼年、成年、老年）。第 3 步 'How heavy?' — 范围滑块从 4 到 120 lb（选择猫时为 4 到 20 lb），橙色填充，Ink 滑块，实时标签 '34 lb'。第 4 步 'Couch pal, daily walker, or athlete?' — 三张卡片，图标 Sofa、Footprints、Zap。四个点的进度轨（完成时橙色）位于步骤下方；Back 是文本链接；选择后步骤自动前进（滑块在 Next 时前进）。右列：Peanut 上的实时计划面板，圆角 24px — 物种和名称行（'Your dog's plan'），然后四个动画数字用 Fredoka 600：Portion '1¾ cups a day'（最接近的四分之一）、Energy '940 kcal a day'、Cadence — 三个芯片 2 / 4 / 6 周（激活时 grass 填充）、Price '$3.20 a day — $44.80 per 4-week delivery'（来自 src/lib/plan.ts）。下方，新鲜/冷冻切换：两个胶囊按钮 Flame 'Fresh, never frozen' 和 Snowflake 'Frozen at peak' — 冷冻为默认；新鲜将价格乘以 1.15 并重写配方行。BowlViz SVG（120px）位于面板角落，橙色填充到 cups / 3 cups。按钮 'Save my plan'（橙色）将计划写入 `${brandSlug}:plan` 并显示带有 grass Check 的诚实说明：'Saved on this device — this is a sample calculation, not veterinary advice. Real plans start with your vet.'
-   布局：6/6 分栏，40px 间距；步骤是左列内 3 列网格中的全宽卡片；计划面板在桌面端吸顶于顶部 96px。移动端：步骤在前，计划面板在其上方（吸顶顶部）以便数字保持可见。
-   动效：步骤以弹簧滑动；每个数字变化时弹簧；碗填充弹簧；切换在 200ms 交叉淡化配方行；保存说明上滑 12px，240ms。
-4. **食材（Ingredients）** — id='ingredients'。眉题 'THE RECIPE' 和 H2 'Short list, real food.' 介绍行用 Figtree 15px Ink 80%：'Our [FOOD_STYLE] start with a kitchen, not a factory — four things in the bowl, nothing sprayed on.' 左侧：ingredients-flat.webp 4:3 圆角 20px。右侧：四行食材，每行一个 grass 标签加一段简介：'Chicken thigh — from Hallow Farm, Idaho, cooked low'；'Sweet potato — roasted, never extruded'；'Carrots and peas — frozen the day they are picked'；'Salmon oil — a small drizzle for coats'。脚注用 Ink 60% 13px：'Recipes shown are invented samples for this template — portion math is a sample too.'
-   布局：5/7 分栏，40px 间距，行之间用 1px Rule 细线分隔；移动端堆叠，照片在前。
-   动效：行在滚动时以 420ms、70ms 交错显示；每个标签进入时弹出一次。
-5. **配送如何运作（How delivery works）** — 在眉题 'DELIVERY' 和 H2 'From our freezer to yours.' 下三步骤一行 — 每个是一个带编号的橙色圆圈（Fredoka 600 20px），有标题和两行：1 'Build the plan — sixty seconds, species to slider'；2 'Boxes ride out on your cadence — sample 2, 4 or 6 weeks across the [DELIVERY_AREA]'；3 'Thaw, scoop, serve — tubs are dishwasher-safe and stack like books'。下方，一行诚实说明用 Ink 60% 13px 带 Truck 图标：'Delivery cadence here is sample copy — no real schedules are promised.'
-   布局：3 列网格，24px 间距，无卡片容器 — 步骤在奶油色上，桌面端有连接的 1px Rule 虚线；移动端堆叠。
-   动效：步骤在滚动时以 420ms、70ms 交错显示；连接虚线绘制一次（scaleX 0 到 1，400ms）。
-6. **评价（Reviews）** — id='reviews'。眉题 'THE JURY' 和 H2 'Verdicts from the bowl.' 四张评价卡片在 Peanut 上圆角 24px，每张有五个橙色 Star 图标（12px）、一段 Figtree 400 15px 的引语，以及 Figtree 600 13px 的署名：'Biscuit, beagle, 4 — “Licks the bowl, then waits by the freezer.” — Dana R.'；'Pearl, tabby, 9 — “Ate it before the dog could investigate.” — Sam K.'；'Waffles, corgi, 6 — “The slider said one cup. Waffles disagrees.” — Priya M.'；'Miso, husky, 3 — “Coat so shiny the neighbors asked.” — Leo T.' 所有评价均为虚构；署名保持在 [DELIVERY_AREA]。
-   布局：2×2 网格（移动端 1 列），24px 间距，24px 卡片内边距。
-   动效：卡片在滚动时以 420ms、70ms 交错显示；每张卡片的星星依次弹出（间隔 80ms）。
-7. **页脚（Footer）** — 1px Rule 细线，然后在 Cream 上三列：带爪印图形的字标；'88 Ballast Row, [DELIVERY_AREA]' 带 MapPin、'(303) 555-0187' 带 Phone；导航锚点小字重复。底部行用 Ink 60% 12px：'Every brand, formula, review and price on this page is an invented example — portion output is a sample calculation, not veterinary advice.' 加上可选的 [CREDIT] 链接。
-   布局：三列，移动端堆叠，32px 间距。
-   动效：无 — 页脚静止。
+### [BRAND] — 为你的毛孩子定制餐单 (`index.html`)
+1. **顶部导航栏** — 奶油米白底吸顶顶栏，向下滚动超过 12px 后浮现 1px 麦芽细线底边框。左侧：Fredoka 600 22px 暖墨深棕 `[BRAND]` 文字标识，前方配一枚代码绘制的拾趣橙小爪印图标。居中导航（桌面端）：「定制方案」「食材配方」「配送方式」「真实口碑」——Figtree 600 14px，暖墨深棕 70% 不透明度，悬停 150ms 过渡至 100%，平滑滚动至对应锚点。右侧：主按钮「定制专属方案」（拾趣橙底、奶油米白字、999px 圆角、厚实立体底影）。移动端：文字标识加双横线（两条 2px 暖墨深棕线）菜单按钮，点击展开全屏奶油米白浮层，以 Fredoka 26px 列出锚点并将主按钮置于底部。
+   布局：单行布局，1160px 容器，上下内边距 16px。
+   动效：底边细线随滚动淡入；移动端浮层 200ms 淡入并上浮 12px。
+2. **首屏** — 左右分栏首屏：右侧 6 列展示 `hero-dog.webp`（暖奶油背景上咧嘴大笑的蓬毛梗犬混血萌犬），图片向右出血延伸至视口边缘，左侧两角设 24px 圆角。左侧 6 列文案垂直居中。眉标「[BRAND] — 猫狗专属 [FOOD_STYLE] — [DELIVERY_AREA]」，Figtree 700 12px 大写字距 0.14em 拾趣橙。H1 为 Fredoka 700 `clamp(40px, 5.5vw, 64px)` 暖墨深棕：「一碗鲜粮，专为一个小身体定制。」副文案 Figtree 400 17px 80% 暖墨深棕（`max-w` 46ch）：「告诉我们毛孩子的情况——咖啡还没凉，份量、热量与单价就已经算好。定制方案约 [BASE_DAY_RATE] / 天起。」双 CTA：「60 秒定制方案」（拾趣橙填充）与「查看配方表」（幽灵按钮，1.5px 暖墨深棕边框，滚动至食材区）。下方三枚带草坪绿图标的信任徽章：`Check`「每周新鲜现做」、`Snowflake`「低温锁鲜直达」、`PawPrint`「宠物安心配料单」。
+   布局：6/6 分栏；桌面端图片向右出血。移动端图片置顶呈 4:3，下方文案设 24px 内边距。
+   动效：文案逐项以 420ms、间隔 70ms 交错入场；主图仅一次于 600ms 内由 1.03 缩至 1.0；信任徽章在按钮之后依次轻弹显现。
+3. **定制方案生成器** — `id="plan"`。整页核心卖点。左栏在眉标「定制餐单」与 H2「六十秒，一份坦诚的喂养方案。」下分步呈现。第 1 步「今晚谁开饭？」——两张带配图的大尺寸选项卡：狗狗（`hero-dog` 裁切）与猫咪（`cat-bowl` 裁切），标签旁配 lucide `Dog` / `Cat` 图标。第 2 步「处在哪个年龄段？」——选项芯片「一岁以内」「一至七岁」「七岁以上」（对应幼龄、成年、高龄）。第 3 步「体重是多少？」——4 至 120 lb 范围滑块（选猫时自动切换为 4 至 20 lb），拾趣橙进度填充、暖墨深棕滑块拇指，实时显示如「34 lb」。第 4 步「沙发宅友、日常散步，还是运动健将？」——三张卡片分别配 `Sofa`、`Footprints`、`Zap` 图标。步骤下方设四点进度轨（已完成项为拾趣橙）；「返回上一步」为文字链接；点选即自动进入下一步（体重滑块点击「下一步」推进）。右栏：花生奶黄底 24px 圆角实时方案面板——物种标题行（「你家狗狗的专属方案」），随后以 Fredoka 600 展示四组动态数值：每日份量「1¾ 杯 / 天」（精确到 1/4 杯）、每日能量「940 kcal / 天」、配送周期——三枚芯片 2 / 4 / 6 周（选中为草坪绿填充）、费用「$3.20 / 天 —— 每 4 周配送 $44.80」（取自 `src/lib/plan.ts`）。下方提供鲜食/冷冻切换：两枚胶囊按钮 `Flame`「新鲜冷链，绝不冷冻」与 `Snowflake`「巅峰锁鲜冷冻」——默认冷冻；切至鲜食时价格乘以 1.15 并同步更新配方说明行。面板角落嵌入 120px `BowlViz` SVG 食碗，按 `cups / 3 cups` 比例以拾趣橙填充。点击拾趣橙按钮「保存我的方案」将数据写入 `${brandSlug}:plan`，并伴随草坪绿 `Check` 展开坦诚说明：「已保存至当前设备——本结果为示例测算，不构成兽医营养建议。实际喂养方案请先咨询专业兽医。」
+   布局：6/6 分栏、40px 栏间距；左栏步骤卡片在栏内呈 3 列网格或通宽排布；桌面端方案面板于 `top: 96px` 吸顶跟随。移动端方案面板置顶吸顶以便操作步骤时随时查看数值跳动。
+   动效：步骤以弹簧滑动切换；每项数值变动时弹性更新；食碗液面弹簧升降；鲜食/冷冻切换在 200ms 内交叉淡化配方行；保存提示 240ms 上浮 12px。
+4. **食材与配方** — `id="ingredients"`。眉标「透明配方」与 H2「配料表很短，食材很真。」Figtree 15px 80% 暖墨深棕导语：「我们的 [FOOD_STYLE] 源自真实厨房而非流水工厂——碗里只有四样好料，零喷涂诱食剂。」左侧：4:3 比例、20px 圆角的 `ingredients-flat.webp`。右侧：四行食材说明，每行配草坪绿标签与简介：「鸡腿肉 —— 来自山谷牧场，低温慢煮锁汁」；「红薯 —— 整块烘烤，绝不膨化」；「胡萝卜与青豆 —— 采摘当日急冻锁鲜」；「三文鱼油 —— 轻淋一勺，柔亮被毛」。底部 60% 暖墨深棕 13px 脚注：「所示食谱为本模板虚构示例——份量测算同样仅供演示。」
+   布局：5/7 分栏、40px 间距，食材行之间用 1px 麦芽细线隔开；移动端照片置顶纵向堆叠。
+   动效：食材行随滚动以 420ms、70ms 交错显现；草坪绿标签在入场时轻弹一次。
+5. **配送流程** — 眉标「冷链配送」与 H2「从我们的冷库，直达你家冰箱。」一行三步，每步以带编号的拾趣橙圆圈（Fredoka 600 20px）配标题与两行简介：1「定制餐单 —— 六十秒，从品种到体重滑块」；2「按周期准时送达 —— 覆盖 [DELIVERY_AREA] 的 2、4 或 6 周示例配送节奏」；3「解冻、挖勺、开饭 —— 餐盒可入洗碗机，叠放如书本般整齐」。下方附带 `Truck` 图标的 60% 暖墨深棕 13px 坦诚提示：「此处配送周期为示例文案——不承诺任何真实物流排期。」
+   布局：3 列网格、24px 间距，不设卡片底托——步骤直接落在奶油米白底色上，桌面端步间以 1px 麦芽虚线相连；移动端纵向堆叠。
+   动效：步骤随滚动以 420ms、70ms 交错显现；连接虚线仅一次自左向右绘出（`scaleX` 0→1，400ms）。
+6. **用户口碑** — `id="reviews"`。眉标「毛孩评审团」与 H2「来自饭碗边的真实判决。」四张花生奶黄底 24px 圆角评价卡，每张含五颗 12px 拾趣橙 `Star` 图标、Figtree 400 15px 评语及 Figtree 600 13px 署名：「饼干，比格犬，4 岁 ——『舔净碗底，然后蹲在冰箱门前等下一顿。』—— 丹娜 R.」；「珍珠，狸花猫，9 岁 ——『赶在家里狗狗凑过来侦察前就炫完了。』—— 山姆 K.」；「华夫，柯基，6 岁 ——『滑块说每天一杯。华夫对此表示强烈反对。』—— 普丽娅 M.」；「味噌，哈士奇，3 岁 ——『毛发亮得连邻居散步都要追着问吃的啥。』—— 里奥 T.」。所有评价均为虚构，署名均设在 [DELIVERY_AREA]。
+   布局：2×2 网格（移动端单列），24px 间距，24px 卡片内边距。
+   动效：卡片随滚动 420ms、70ms 交错显现；每张卡片内五颗星按 80ms 间隔依次弹出。
+7. **页脚** — 1px 麦芽细线顶边，下方在奶油米白底色上分三栏：带爪印图标的文字标识；带 `MapPin` 的「[DELIVERY_AREA] 压舱路 88 号」与带 `Phone` 的「(303) 555-0187」；缩小版重复导航锚点。底部 60% 暖墨深棕 12px 说明：「本页所有品牌、配方、评价与价格均为虚构示例——份量测算结果仅为演示计算，不构成兽医建议。」并附可选 `[CREDIT]` 链接。
+   布局：三栏排布，移动端纵向堆叠并设 32px 间距。
+   动效：无——页脚保持完全静止。
 
-## 资源
+## 素材
+- 图片：为本模板定制的六张明亮棚拍照片，可随模板一同分发。构建前请使用 `curl -L -o` 全部下载至 `public/images/`：https://media.vibefather.ai/assets/07b10d05-0050-49cc-840b-2b0087ee831d/hero-dog.webp -> `public/images/hero-dog.webp`（首屏主图及狗狗选项；alt「暖奶油色棚拍背景上开怀露笑的蓬毛梗犬混血小狗」）；https://media.vibefather.ai/assets/07b10d05-0050-49cc-840b-2b0087ee831d/cat-bowl.webp -> `public/images/cat-bowl.webp`（猫咪选项；alt「奶油色背景前凑近陶瓷食碗的灰色狸花猫」）；https://media.vibefather.ai/assets/07b10d05-0050-49cc-840b-2b0087ee831d/dog-bowl.webp -> `public/images/dog-bowl.webp`（方案面板配图；alt「盛满清晰可见鸡肉与蔬菜新鲜宠粮的粗陶食碗」）；https://media.vibefather.ai/assets/07b10d05-0050-49cc-840b-2b0087ee831d/ingredients-flat.webp -> `public/images/ingredients-flat.webp`（食材区块；alt「整齐平铺在奶油色桌面上的生鸡肉、红薯、胡萝卜、青豆与一小碟三文鱼油」）；https://media.vibefather.ai/assets/07b10d05-0050-49cc-840b-2b0087ee831d/delivery-box.webp -> `public/images/delivery-box.webp`（配送区块配图；alt「装满密封鲜粮餐盒的素面无标牛皮纸箱」）；https://media.vibefather.ai/assets/07b10d05-0050-49cc-840b-2b0087ee831d/dog-play.webp -> `public/images/dog-play.webp`（口碑区块配图；alt「腾空跃起追逐橙色布艺玩具的小型棕色混血犬」）。请在 `ASSETS.md` 中为每张图片署名：`Generated by VibeFather with qwen-image-3.0-pro, redistributable with this template.`
+- 图标：仅使用 `lucide-react`：`Dog`、`Cat`、`Sofa`、`Footprints`、`Zap`、`Flame`、`Snowflake`、`Star`、`Check`、`PawPrint`、`Truck`、`MapPin`、`Phone`、`ArrowRight`。线宽 2，尺寸 16-24px，颜色继承父级。爪印文字标识图形、骨头 favicon 与 `BowlViz` SVG 均用代码绘制。不使用其他图标库。
+- 字体：`@fontsource/fredoka`（500、600、700）与 `@fontsource/figtree`（400、600、700），在 `src/fonts.ts` 中引入，由 Vite 直接打包 woff2 字体文件至 `dist/`。绝不从任何 CDN 加载字体。
 
-- 图片：为本模板制作的六张明亮影棚照片，可随模板一起再分发。构建前用 curl -L -o 将每张图片下载到 public/images/。https://media.vibefather.ai/assets/07b10d05-0050-49cc-840b-2b0087ee831d/hero-dog.webp -> public/images/hero-dog.webp（主视觉区和狗这一物种选项；alt 'A happy scruffy terrier mix grinning on a warm cream studio backdrop'）；https://media.vibefather.ai/assets/07b10d05-0050-49cc-840b-2b0087ee831d/cat-bowl.webp -> public/images/cat-bowl.webp（猫这一物种选项；alt 'A grey tabby cat leaning toward a ceramic bowl on a cream backdrop'）；https://media.vibefather.ai/assets/07b10d05-0050-49cc-840b-2b0087ee831d/dog-bowl.webp -> public/images/dog-bowl.webp（方案面板侧栏；alt 'A stoneware bowl of fresh pet food with visible chicken and vegetables'）；https://media.vibefather.ai/assets/07b10d05-0050-49cc-840b-2b0087ee831d/ingredients-flat.webp -> public/images/ingredients-flat.webp（配料区；alt 'Raw chicken, sweet potato, carrots, peas and a dish of salmon oil laid out on cream'）；https://media.vibefather.ai/assets/07b10d05-0050-49cc-840b-2b0087ee831d/delivery-box.webp -> public/images/delivery-box.webp（配送区侧栏；alt 'A plain unbranded kraft box packed with sealed meal tubs'）；https://media.vibefather.ai/assets/07b10d05-0050-49cc-840b-2b0087ee831d/dog-play.webp -> public/images/dog-play.webp（评价区侧栏；alt 'A small brown mixed-breed dog mid-hop chasing an orange fabric toy'）。在 ASSETS.md 中为每张图片注明：'Generated by VibeFather with qwen-image-3.0-pro, redistributable with this template.'
-- 图标：仅使用 lucide-react：Dog、Cat、Sofa、Footprints、Zap、Flame、Snowflake、Star、Check、PawPrint、Truck、MapPin、Phone、ArrowRight。描边宽度 2，16-24px，颜色继承。爪印字标字形、骨头 favicon 和 BowlViz SVG 均为代码绘制。不使用其他图标集。
-- 字体：@fontsource/fredoka（500、600、700）和 @fontsource/figtree（400、600、700），在 src/fonts.ts 中导入，以便 Vite 将 woff2 文件打包进 dist/。切勿从 CDN 加载字体。
-
-## 不要做
-- 不要后端、不要 API、不要表单提交、不要结账：方案仅保存到 localStorage，文案中要说明这一点。
-- 不要兽医或健康声明：分量输出在所有出现的地方都标注为示例计算，保存提示要指向真实兽医以获取真实饮食建议。
-- 不要真实的宠物食品品牌、农场、兽医或评测网站；配方、原料来源和评价均为虚构。
-- 照片只展示宠物和食物——不要人物、不要手、不要可读包装、不要 logo。
-- 不要真实的配送承诺：配送频率标签（cadence chips）和配送条（delivery strip）是示例文案，需明确标注。
-- 不要日历日期，不要实时时钟；网站永远不显示今天的日期。
-- 一切自托管：字体通过 Fontsource，图标通过 lucide-react，图片下载到 public/images/ ——不要 CDN 标签，不要分析工具。
-- 静态构建：压缩，不要 source map，dist/ 中不要有 src/，一条命令 npm run build，输出在 dist/ 下，小于 20 MB。
-- 内部链接是指向 ./index.html 的锚点（#plan、#ingredients、#delivery、#reviews）；绝不要使用裸目录。
-- 尊重 prefers-reduced-motion：不要弹簧动画、不要碗动画、不要星星弹出——每个数字仍然即时且正确地更新。
-- 在 1440×900 和 390×844 下正常工作，控制台零错误；测验、滑块、开关和保存仅用键盘即可操作，并有可见的橙色焦点环。
-- 方案公式必须与 src/lib/plan.ts 完全一致——确定性，无随机性，相同输入始终产生相同方案。
-- 除带有 [BRAND] 的普通标题外，不要任何 SEO 机制；网站内绝不提及 VibeFather 或任何真实品牌；所有文案均为虚构的美式英语，位于 src/content.ts。
+## 禁忌事项
+- 无后端、无外部 API、无表单提交、无真实结账：喂养方案仅保存至 `localStorage`，且文案中如实告知。
+- 禁止作出兽医或医疗健康宣称：所有份量输出均须明确标注为「示例测算」，保存提示中引导用户就真实饮食计划咨询专业兽医。
+- 禁止出现真实宠物食品品牌、牧场、宠物医院或点评网站名称；配方、食材来源与用户评价均为虚构。
+- 照片仅展现宠物与食物——绝不出现人物、双手、可读包装文字或品牌标志。
+- 禁止作出真实物流送达承诺：配送周期选项与配送流程带均为示例文案并明确标注。
+- 禁止出现日历日期或实时时钟；网站绝不显示当天日期。
+- 全量自托管：字体经由 Fontsource、图标来自 `lucide-react`、图片下载到本地 `public/images/`——无 CDN 标签，无第三方统计。
+- 静态构建规范：开启压缩、关闭 source map、`dist/` 中不含 `src/`、单命令 `npm run build` 完成构建、输出总大小控制在 20 MB 以内。
+- 站内链接统一指向 `./index.html` 的锚点（`#plan`、`#ingredients`、`#delivery`、`#reviews`）；绝不使用裸目录路径。
+- 遵循 `prefers-reduced-motion`：关闭弹簧动画、食碗填充动画与星标弹出——所有计算数值依然即时且准确更新。
+- 必须在 1440×900 与 390×844 分辨率下清晰运行且零控制台报错；问卷、滑块、切换按钮与保存操作均须支持纯键盘操作并具备清晰的拾趣橙焦点环。
+- 喂养方案计算公式必须与 `src/lib/plan.ts` 严格一致——完全确定性、无随机波动，相同输入必然得出相同方案。
+- 除包含 `[BRAND]` 的简洁标题外不做多余 SEO 工程；站内正文中绝不提及 VibeFather 或任何真实品牌；全部虚构文案均使用自然简体中文并集中存放于 `src/content.ts`。
 
 ---
-— Prompt by VibeFather · https://vibefather.ai/t/pet-food-subscription-page · CC BY-NC 4.0 (non-commercial; commercial use needs a VibeFather Pro license) · Request removal: https://vibefather.ai/takedown
+— Prompt by VibeFather · https://vibefather.ai/t/pet-food-subscription-page · CC BY-NC 4.0（非商业免费使用；商业用途需获得 VibeFather Pro 授权）· 版权移除申请：https://vibefather.ai/takedown

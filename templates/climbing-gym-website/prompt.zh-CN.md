@@ -1,118 +1,118 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
 # 攀岩馆网站
 
-完全按照以下描述构建此网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
+请完全按照以下说明构建此网站。将 [VARIABLES] 替换为你自己的值，其余内容保持不变。
 
 ## 简介
-一个单页攀岩馆网站，采用粉笔白（chalk-white）视觉识别：一个色彩缤纷的墙面主视觉区，搭配厚重的窄体字型；一个可按难度等级筛选的 SVG 墙面与路线总览；以安静克制的方式对比单日票与会员方案；一个客户端入門课程预约表单；一条示例活动横条；以及一个营业时间区块，内含七日繁忙时段热力图。
+一个采用镁粉白视觉识别的单页攀岩馆网站：带有粗体窄长字体的彩色岩壁首屏、可按难度区间筛选的 SVG 岩壁与线路总览图、克制直观的单次票与会员卡对比表、纯前端的新手入门课预约表单、示例活动条带，以及带有七日客流热度图的营业时间区块。
 
-- 受众：攀岩与抱石馆，以及为其建站的工作室；也适用于任何按难度、等级或赛道售卖场次的场馆。
-- 目标：让访客从沙发上起身、走进粉笔灰里：展示墙面，让他们找到自己难度等级的路线，五秒内看清一次到访的价格，并预约入门课程——所有内容在属于示例数据之处都如实标注。
-- 语气：直接、干练、带点兴奋——攀岩馆内部情报（gym-beta）的能量：短句、具体数字、零健身陈词滥调的填充。
+- 目标受众：攀岩馆与抱石馆，以及为其建站的设计工作室；也适用于任何按难度、级别或泳道/场地售卖场次的运动空间。
+- 核心目标：把访客从沙发上拉进岩馆抹上镁粉——展示岩壁风貌，让他们找到适合自己难度的线路，五秒内看懂消费价格，并预约入门课程；所有示例数据均如实标注为示例。
+- 语气风格：直接、利落、带点岩友的热血——像岩馆里的 Beta 交流：短句、具体数字，零健身鸡汤废话。
 
 ## 技术栈
 - 框架：Vite 5 + React 18 + TypeScript
 - 样式：Tailwind CSS 3.4
-- 库：tailwindcss（MIT）、motion（MIT）、lucide-react（ISC）、@fontsource/anton（OFL）、@fontsource/public-sans（OFL）
-- 构建：`npm run build` → 静态文件输出到 `dist/`。无后端、无服务端代码、无外部 API。
+- 依赖库：tailwindcss (MIT)、motion (MIT)、lucide-react (ISC)、@fontsource/anton (OFL)、@fontsource/public-sans (OFL)
+- 构建：`npm run build` → 静态文件输出至 `dist/`。无后端、无服务端代码、无外部 API。
 - 初始化配置：
-  - 用 npm create vite@latest climbing-gym-website -- --template react-ts 搭建脚手架；将 tailwindcss@3.4、postcss 和 autoprefixer 添加为开发依赖；将 motion、lucide-react、@fontsource/anton 和 @fontsource/public-sans 添加为依赖。
-  - vite.config.ts：base 设为 './'，build.sourcemap 设为 false，构建输出到 dist/。
-  - tailwind.config.js：扩展颜色 chalk #F2F1EC、concrete #E4E2DB、chalkline #D6D3C9、ink #23252A、slate #6B6E76、neon #E61C7D、neondeep #C41366；fontFamily 中 display 为 'Anton'、sans 为 'Public Sans'；圆角：仅 chip 为 4px。
-  - postcss.config.js：tailwindcss + autoprefixer。
-  - src/components/WallMap.tsx：用 SVG 绘制的风格化攀岩馆立面图，viewBox 为 0 0 1000 360 —— 四个墙面轮廓以混凝土灰色多边形呈现（一块向左倾斜的板、一个垂直面、一个 30° 仰角、一个屋顶段），每面墙的线路以五到七个 7px 岩点圆圈的簇呈现，圆圈使用该线路胶带颜色的颜色，沿弧线排列，簇的起点处带一个小难度标签（'V1'、'V4'、'V7'）；墙面和线路来自 content.ts 中的固定数组；一个难度区间筛选 prop（all | v0-2 | v3-5 | v6+）会将不匹配的簇降至 15% 不透明度并加灰度（200ms），同时禁用其指针事件。
-  - src/components/BusyChart.tsx：SVG 中的七日热力条 —— 7 列（周一至周日）× 6 个时段（07、10、14、17、20、22），单元格为 44px，其填充色根据 content.ts 中固定的样本强度数组（0–1）从 chalk 的 0% 到 neon 的 85% alpha；悬停单元格时在一个小提示框中显示 'FRI 17:00 — PACKED (SAMPLE)'。
-  - 难度标签和场次标签共用一个组件：4px 圆角，13px Public Sans 700 大写，激活态 = neon 底色配 chalk 文字（150ms）。
-  - src/lib/motion.ts：利落的动效变体 —— reveal（opacity 0→1，y 16→0，400ms ease-out，60ms 交错，whileInView 仅一次）、pop（scale 0.92→1，150ms）—— 配合 useReducedMotion 回退为 150ms 的透明度淡入且无缩放。
-  - 将所有面向用户的字符串和数据集（场馆、区域、价格、营业时间、walls 数组 {name, profile, routes[{grade, tape, points}]}、busy 数组、活动、表单文案）保留在 src/content.ts 中；各区块从中读取，以便在一处替换数值。
-  - index.html：<title>[BRAND] — Climbing in [DISTRICT]</title> 外加一个代码绘制的 favicon.svg（chalk 底色上的单个 neon 岩点）；不做其他 meta 工作。
+  - 使用 `npm create vite@latest climbing-gym-website -- --template react-ts` 脚手架初始化项目；安装 `tailwindcss@3.4`、`postcss` 与 `autoprefixer` 作为开发依赖；安装 `motion`、`lucide-react`、`@fontsource/anton` 与 `@fontsource/public-sans` 作为运行时依赖。
+  - `vite.config.ts`：`base: './'`，`build.sourcemap: false`，构建输出目录为 `dist/`。
+  - `tailwind.config.js`：扩展色彩 `chalk` `#F2F1EC`、`concrete` `#E4E2DB`、`chalkline` `#D6D3C9`、`ink` `#23252A`、`slate` `#6B6E76`、`neon` `#E61C7D`、`neondeep` `#C41366`；`fontFamily` 中 `display` 设为 `'Anton'`，`sans` 设为 `'Public Sans'`；圆角仅定义 `chip: 4px`。
+  - `postcss.config.js`：配置 `tailwindcss` + `autoprefixer`。
+  - `src/components/WallMap.tsx`：用 SVG 绘制的风格化岩馆立面图，`viewBox="0 0 1000 360"`——以混凝土灰多边形表现四面岩壁剖面（一面左倾缓坡壁、一面垂直壁、一面 30° 仰角壁、一面屋檐区），每面岩壁的线路表现为沿弧线排布的 5 至 7 个 7px 岩点圆圈（采用该线路胶带颜色），在簇起点处配有小型难度标签（'V1'、'V4'、'V7'）；岩壁与线路数据来自 `content.ts` 中的固定数组；难度区间筛选属性（`all | v0-2 | v3-5 | v6+`）会将不匹配的线路簇淡化至 15% 不透明度并加灰度滤镜（200ms），同时禁用其指针事件。
+  - `src/components/BusyChart.tsx`：用 SVG 绘制的七日客流热度条带——7 列（周一至周日）× 6 个时段（07、10、14、17、20、22），每个单元格 44px，填充色依据 `content.ts` 中的固定示例强度数组（0–1）从镁粉白（0%）过渡至霓虹洋红 85% 透明度；悬停单元格时在微型提示框中显示「周五 17:00 — 爆满（示例）」。
+  - 难度标签与课程场次标签共用同一组件：4px 圆角，13px Public Sans 700 大写，选中态为霓虹洋红底配镁粉白文字（150ms）。
+  - `src/lib/motion.ts`：利落的动效变体——`reveal`（`opacity` 0→1，`y` 16→0，400ms ease-out，60ms 交错，`whileInView` 仅触发一次）、`pop`（`scale` 0.92→1，150ms）——配合 `useReducedMotion`，减弱动效时降级为 150ms 透明度淡入且无缩放。
+  - 将所有面向用户的文案与数据集（岩馆名、街区、价格、营业时间、岩壁数组 `{name, profile, routes[{grade, tape, points}]}`、客流数组、活动、表单文案）统一保存在 `src/content.ts`；各区块从中读取，实现一处替换全局生效。
+  - `index.html`：`<title>[BRAND] — 位于 [DISTRICT] 的攀岩馆</title>`，外加代码绘制的 `favicon.svg`（镁粉白底上的单颗霓虹洋红岩点）；不做其他 meta 优化。
 
 ## 变量
-- [BRAND] — 健身房名称（默认：“The Chalk Room”）。为字标、主视觉标题、页面标题和联系邮箱（来自 content.ts）虚构的健身房名称。
-- [DISTRICT] — 区域（默认：“the Old Glassworks”）。健身房所在位置——主视觉数据行、地址行和页脚（'climbing in [DISTRICT]'）。
-- [DAY_PASS] — 单日通行证价格（默认：“$18”）。通行证对比中的单次入场价格以及主视觉 CTA 行。
-- [WALL_SIZE] — 岩壁面积（默认：“13,000 sq ft”）。主视觉数据行中的规模声明（'[WALL_SIZE] of wall, reset weekly'）。
-- [CREDIT] — 在页脚保留一个小的“Template by VibeFather”链接，指向 https://vibefather.ai/t/climbing-gym-website（默认：是；删除此行即可移除）
+- [BRAND] — 岩馆名称（默认："白粉室攀岩馆"）。虚构岩馆名，用于字标、首屏大标题、页面标题与联系邮箱（读取自 `content.ts`）。
+- [DISTRICT] — 所在街区（默认："老玻璃厂区"）。岩馆所在地——用于首屏数据行、地址行与页脚（「位于 [DISTRICT] 的攀岩馆」）。
+- [DAY_PASS] — 单次日票价格（默认："¥118"）。单次入场价格，用于票卡对比表与首屏行动文案。
+- [WALL_SIZE] — 岩壁面积（默认："1,200 平方米"）。首屏数据行中的场地规模说明（「[WALL_SIZE] 岩壁面积，每周换线」）。
+- [CREDIT] — 在页脚保留一个小巧的 "Template by VibeFather" 链接指向 https://vibefather.ai/t/climbing-gym-website（默认：是；删除此行即可移除）
 
-页面与区块下的文案是为默认值编写的。如果你的值不同，请为它们重写每个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块作为键，以便之后无需改动组件即可替换内容。
+「页面与区块」下的文案均按默认值编写。如果你的变量值不同，请相应重写所有标题、段落、标签与图片说明——保持同等篇幅、语气与结构。布局、色彩、字体与动效保持原规范不变。
+将所有文案、图片路径与链接集中存放在同一内容文件（例如 `src/content.ts`）中并按区块键名组织，方便后续无需改动组件即可替换内容。
 
-## 设计
-### 颜色（Colors）
-- Chalk `#F2F1EC` — 所有页面的底色 — 浅暖灰的粉笔白。
-- Concrete `#E4E2DB` — 抬升表面：对比面板、表单面板、墙面地图底色。
-- Chalk line `#D6D3C9` — 细线、表格线、边框、图表单元格描边。
-- Ink `#23252A` — 主文本 — 石板近黑色，用于 Anton 标题和正文。
-- Slate `#6B6E76` — 次要文本：描述、元信息、样本注释。
-- Neon magenta `#E61C7D` — 唯一强调色：难度等级标签、繁忙热力、CTA、激活筛选、活动标签 — 绝不用于装饰。
-- Neon deep `#C41366` — 霓虹色的按下和悬停状态。
+## 设计规范
+### 色彩
+- 镁粉白 `#F2F1EC` — 全局页面底色——柔和暖灰调的镁粉白色。
+- 混凝土灰 `#E4E2DB` — 抬升表面：票卡对比面板、表单面板、岩壁地图底面。
+- 粉笔线灰 `#D6D3C9` — 极细分割线、表格线条、边框、图表单元格描边。
+- 墨岩黑 `#23252A` — 主文字色——偏板岩调的近黑色，用于 Anton 标题与正文。
+- 石板灰 `#6B6E76` — 次级文字色：说明文案、元信息、示例提示。
+- 霓虹洋红 `#E61C7D` — 唯一强调色：难度标签、客流热度、主 CTA、激活态筛选器、活动标签——绝不作纯装饰使用。
+- 深霓虹红 `#C41366` — 霓虹洋红的悬停与按压态。
 
-### 字体排印（Typography）
-- Display — 健身房名称、标题、墙面名称、大数字（粗重窄体、大写、紧凑行距）：Anton（OFL），字重 400
-- Text — 正文、标签、表格、表单标签（标签大写，字距 0.1em）：Public Sans（OFL），字重 400/500/700
+### 排版
+- 展示字体 — 岩馆名、主标题、岩壁名称、醒目数字（粗体窄长、大写、紧凑行高）：Anton (OFL)，字重 400
+- 正文字体 — 正文、标签芯片、表格、表单标签（标签大写，字距 0.1em）：Public Sans (OFL)，字重 400/500/700
 
 ### 布局与动效
-- 间距：运动感与高效：桌面端区块 py-24（96px）/ 移动端 py-16；内容 max-w-6xl px-6/px-10；用细线代替盒子；墙面地图占满内容宽度，四周留 80px 空白。
-- 圆角：硬朗边角以匹配字体：图片和面板 0px，标签和输入框 4px，仅两个 CTA 使用胶囊形。
-- 动效：利落的显现：区块、卡片和行向上淡入（y 16→0，400ms ease-out），通过 Motion whileInView 以 60ms 错峰，仅一次 — 运动的节奏，而非水疗的。
-- 动效：难度筛选：不匹配的路线群组变暗至 15% 不透明度并灰度化，其标签变为空心（200ms）；匹配的群组保持完整胶带颜色并带霓虹难度标签。
-- 动效：繁忙图表：单元格在首次显现时从粉笔色填充到霓虹透明度，每格 30ms 错峰（快速波浪，总计约 1.3s）；悬停显示样本工具提示。
-- 动效：Hero：墙面照片在 1.5s 内从 1.04 缩放到 1；Anton 标题在 120ms 后弹入；统计行从左侧滑入。
-- 动效：标签切换 150ms；介绍表单的已保存提示弹出（150ms）；通行证行在其列悬停时高亮霓虹。
-- 动效：prefers-reduced-motion：无缩放，无图表波浪（单元格立即渲染最终状态），所有显现变为 150ms 不透明度淡入。
-- 图像：一个健身房，一种光线：室内攀岩摄影，明亮均匀的健身房光线和高窗透入的冷日光，细粉笔灰在空气中飘浮，浅灰色墙面上有彩色岩点，高对比度充满活力的构图。攀岩者仅从背后出现或作为剪影，面部不可识别 — 在墙上显得很小，背对镜头。画面中任何地方无可读文字（无横幅、看板或带文字的路线标签），无标志，无品牌可识别的装备标记。六张照片由 VibeFather 生成并下载到 public/images。
+- 间距：利落高效的运动感节奏：区块内边距桌面端 `py-24`（96px）/ 移动端 `py-16`；内容区 `max-w-6xl` `px-6`/`px-10`；以细分割线代替厚重盒框；岩壁地图占满内容全宽，四周留出 80px 通透留白。
+- 圆角：硬朗直角呼应粗体字型：图片与面板 0px，标签芯片与输入框 4px，仅两个主 CTA 按钮采用胶囊圆角。
+- 动效：干脆的入场显现：区块、卡片与列表行向上淡入（`y` 16→0，400ms ease-out），通过 Motion `whileInView` 单次触发并带 60ms 交错——保持攀岩运动的明快节奏，而非水疗馆般的绵软。
+- 动效：难度筛选：不匹配的线路簇淡化至 15% 不透明度并转为灰度，其标签变为空心描边（200ms）；匹配的线路簇保留完整胶带色与霓虹洋红难度标签。
+- 动效：客流热度图：首次显现时单元格以每格 30ms 交错从镁粉白填充至对应霓虹洋红透明度（快速波浪效果，总计约 1.3s）；悬停显示示例提示框。
+- 动效：首屏：岩壁大图在 1.5s 内从 1.04 缩放到 1；Anton 大标题滞后 120ms 利落上弹显现；数据行从左侧滑入。
+- 动效：标签芯片切换耗时 150ms；入门课表单的已保存提示以 150ms 弹出；悬停票卡对比表的某方案列时对应列头高亮为霓虹洋红。
+- 动效：`prefers-reduced-motion`：关闭缩放与热度波浪（单元格直接以最终态渲染），所有显现动效改为 150ms 透明度淡入。
+- 图像与视觉：同一座岩馆、同一种光线：室内攀岩纪实摄影，均匀明亮的场馆照明搭配高窗洒入的冷调自然光，空气中漂浮细腻镁粉尘雾，浅灰岩壁上布满色彩明快的岩点，高对比度且充满动感的构图。攀岩者仅以背影或剪影出镜且无法辨认面部——在岩壁上占比偏小、背对镜头。画面中不得出现任何可读文字（无横幅、无黑板字、无带字线路牌）、无品牌标志、无可识别品牌的装备标记。六张照片均由 VibeFather 生成并下载至 `public/images`。
 
 ## 页面与区块
-### [BRAND] — [DISTRICT] 攀岩馆（`index.html`）
-1. **页眉（Header）** — 固定顶栏，60px，粉笔底色（chalk ground）92% 不透明度，底部 1px 粉笔线（chalkline）细线。左侧：[BRAND] 字标，Anton 20px 墨色（ink），大写。右侧（桌面端）：锚点链接 'Walls'、'Passes'、'Learn'、'Hours'，Public Sans 700 13px 大写，字距 0.1em，石板灰（slate）→ 悬停时变为墨色；然后是霓虹胶囊按钮 'Book intro course'（粉笔色文字）→ #learn。移动端：字标 + 胶囊按钮 + lucide menu/x 切换按钮，打开一个粉笔色面板，四个链接纵向堆叠。
-   布局：position fixed，z-40。
-   动效：移动端面板 200ms 快速下拉；链接悬停 150ms；胶囊按钮按下变为 neondeep。
-2. **首屏（Hero）— 岩壁** — 全出血宽幅照片，一面色彩缤纷的抱石墙（public/images/wall-wide.webp），上面有两个小小的攀岩者，从背后拍摄。标签，Public Sans 700 12px 大写，字距 0.16em，霓虹色：'BOULDERING · TOP ROPE · TRAINING ROOM — [DISTRICT]'。标题，Anton，clamp(3.5rem, 9vw, 7rem)，墨色，两行：'STRONG HANDS. / SOFT LANDING.' 副标题，Public Sans 400 17px 石板灰，max-w 46ch：'Every wall reset weekly, every grade from first-timer to project. Come chalk up — day pass [DAY_PASS], gear rental included.' 行动按钮（CTA）：'Get a day pass'（霓虹胶囊）→ #passes；'See the walls'（墨色描边）→ #walls。下方统计行位于粉笔线顶部横线上，Public Sans 700 13px 大写：'[WALL_SIZE] OF WALL · 120 ROUTES (SAMPLE) · RESETS EVERY WEEK'。
-   布局：min-h 92vh；照片 absolute inset-0 object-cover object-center；浅色遮罩 linear-gradient(180deg, rgba(242,241,236,0.20) 0%, rgba(242,241,236,0.05) 40%, rgba(242,241,236,0.96) 100%)；文字块位于左下，列 1–9，padding-bottom 88px。
-   动效：照片在 1.5s 内从 1.04 缩放到 1；标签、标题、副标题和行动按钮从 200ms 起以 80ms 间隔错峰上移；统计行滑入；减少动效：静态，单次淡入。
-3. **岩壁与线路 — 难度地图** — id=walls。标签 'THE WALLS' 霓虹色；标题 Anton clamp(2rem, 4.5vw, 3.25rem) 墨色：'FOUR WALLS. PICK YOUR GRADE.' 筛选行：难度标签 'ALL'、'V0–2'、'V3–5'、'V6+'（激活 = 霓虹色）。WallMap SVG 全宽置于混凝土底色面板上（1px 粉笔线边框）：下方以 Anton 16px 墨色标注四个岩壁剖面 — 'THE SLAB'、'THE FACE'、'THE PROW'、'THE ROOF' — 每个都带有以胶带颜色标示的线路簇和难度标签。右对齐的示例说明，Public Sans 12px 石板灰：'SAMPLE SET — 120 ROUTES ACROSS 4 WALLS, REFRESHED WEEKLY IN DEMO ONLY.' 地图旁（桌面端），holds-macro.webp 作为 1:1 强调裁切图，配说明文字 'FRESH SET, FRIDAY MORNING'。
-   布局：12 列网格：地图列 1–9，微距照片 + 说明列 10–12；移动端先堆叠地图再堆叠照片。
-   动效：筛选时将不匹配的线路簇调暗至 15% + 灰度（200ms）；难度标签弹出 150ms；地图以 400ms 上升显现；减少动效：即时切换筛选状态。
-4. **次卡与会员** — id=passes。标签 'PASSES' 霓虹色；标题：'PAY HOW YOU CLIMB.' 混凝土面板上的低调对比：三列 — 'DAY PASS' '[DAY_PASS]'（每次入场）、'MONTHLY' '$69'（每月）、'ANNUAL' '$590'（每年，'two months free' 标签为霓虹色）— 配四行细线行：'All walls & training room'（三列均勾选）、'Gear rental'（勾选 / 勾选 / 勾选）、'Guest passes'（— / 每月 1 次 / 每月 2 次）、'Intro course discount'（— / 20% / 20%）。面板下方，Public Sans 12px 石板灰：'Sample pricing for the demo — nothing is for sale here.' 面板旁，climber-silhouette.webp（3:4），配说明文字 'THE PROW AT 19:00'。
-   布局：12 列网格：照片列 1–4，对比表列 5–12；表格为 4 列 CSS 网格（行标签 + 三个方案），位于细线上；移动端将照片堆叠在上方。
-   动效：表格淡入上移；悬停方案列时其表头染上霓虹色（150ms）；行以 60ms 间隔错峰显现。
-5. **学习 — 入门课程** — id=learn。标签 'LEARN' 霓虹色；标题：'NEVER TIED IN? NINETY MINUTES.' 文案，Public Sans 16px 石板灰 max-w 42ch：'Harness, knots, top-rope belay and how to fall without apology. Small groups, one coach, chalk included — you leave climbing on your own rope.' 表单位于混凝土面板上（标签 Public Sans 700 13px 墨色；输入框粉笔底色，粉笔线边框，4px 圆角）：姓名；邮箱；场次标签（'Tuesday evening'、'Saturday morning'、'Sunday afternoon' — 单选）；人数步进器 1–4。按钮 'Save my spot'（霓虹色）。提交时：保存到 localStorage 键 'introCourse' 并显示内联提示（150ms 弹出，石板灰 13px）：'Saved on this device only — this demo form sends nothing. Call the front desk to confirm.' 表单旁，gym-training.webp（4:3），配说明文字 'THE TRAINING ROOM, QUIET AT NOON'。
-   布局：12 列网格：照片列 1–5，表单列 6–12；移动端将照片堆叠在表单上方。
-   动效：标签和步进器切换 150ms；保存提示弹出；减少动效：仅淡入。
-6. **活动条** — 标签 'EVENTS' 霓虹色；标题：'THE ROOM AFTER DARK.' 细线上的三行，每行带一个霓虹图案标签、一个 Anton 20px 墨色标题和一行 Public Sans 14px 石板灰文字：'WEEKLY — Set Night' — 'Watch the routes go up; old problems come down at 21:00.' / 'MONTHLY — Send Social' — 'Fresh set, loud playlist, first-timers welcome.' / 'QUARTERLY — Comp Night' — 'Flash format, all grades, one very loud room (sample).' 侧图 climber-behind.webp（3:4），配说明文字 'CHALKING UP, 19:40'。脚注：'Sample events — patterns, not dates.'
-   布局：12 列网格：行内容列 1–8，照片列 9–12；移动端堆叠。
-   动效：行以 60ms 间隔错峰上移；标签在显现时弹出一次。
-7. **营业时间与繁忙时段** — id=hours。一条宽幅带：lanes-wide.webp（16:9，34vh，object-cover），配说明文字 'TOP-ROPE LANES, MORNING'。下方两列：左侧，营业时间块 — Anton 24px 'HOURS'，细线上的行 'MON–FRI 07:00–23:00 · SAT 09:00–21:00 · SUN 09:00–21:00' 以及地址行 '7 Foundry Street, [DISTRICT] · hello@thechalkroom.com'；右侧，BusyChart 热力条（周一至周日 × 六个时段），图例 'QUIET → PACKED (SAMPLE)' — 一条从粉笔线到霓虹色的渐变条，两端为石板灰标签。
-   布局：宽幅带全宽；营业时间和图表并排各占 6 列；图表在窄屏上水平滚动。
-   动效：单元格在显现时波浪式进入（30ms 错峰）；悬停提示；减少动效：单元格立即渲染最终状态。
-8. **页脚（Footer）** — 1px 粉笔线顶部横线。左侧：[BRAND] 字标，Anton 16px，以及一行 Public Sans 13px 石板灰：'An invented gym — routes, prices, busy-times and events on this page are sample copy.' 右侧：锚点链接 'Walls · Passes · Learn · Hours'，石板灰色；可选 [CREDIT] 链接。无日期，无社交媒体行。
-   布局：py-12，max-w-6xl，flex 行，移动端换行为列。
+### [BRAND] — 位于 [DISTRICT] 的攀岩馆 (`index.html`)
+1. **顶部导航栏** — 顶部固定导航，高 60px，镁粉白底色 92% 不透明度，底部带 1px 粉笔线灰细分割线。左侧：[BRAND] 字标，使用 Anton 20px 墨岩黑大写。右侧（桌面端）：锚点链接「岩壁」「票卡」「入门课」「营业时间」，Public Sans 700 13px 大写、字距 0.1em，石板灰悬停转为墨岩黑；随后为霓虹洋红胶囊按钮「预约入门课」（镁粉白文字）→ `#learn`。移动端：字标 + 按钮 + lucide `menu`/`x` 切换按钮，展开后以镁粉白面板纵向排列四个导航链接。
+   布局：`position: fixed`，`z-40`。
+   动效：移动端面板 200ms 干脆下滑展开；链接悬停 150ms；胶囊按钮按压变为深霓虹红。
+2. **首屏 — 彩色岩壁** — 满屏宽幅彩色抱石岩壁摄影图（`public/images/wall-wide.webp`），画面中有两位身形较小的背影攀岩者。眉标采用 Public Sans 700 12px 大写、字距 0.16em 霓虹洋红：「抱石 · 顶绳 · 力量训练区 — [DISTRICT]」。主标题采用 Anton，`clamp(3.5rem, 9vw, 7rem)`，墨岩黑，分两行：「稳抓岩点。 / 轻落软垫。」副文案采用 Public Sans 400 17px 石板灰，最大宽度 46ch：「每面岩壁每周换线，从新手入门到极限挑战一应俱全。来抹上镁粉开爬——单次日票 [DAY_PASS]，含基础装备租借。」行动按钮：「查看单次票」（霓虹洋红胶囊）→ `#passes`；「浏览岩壁线路」（墨岩黑描边按钮）→ `#walls`。下方由粉笔线灰顶线隔开的数据行，Public Sans 700 13px 大写：「[WALL_SIZE] 岩壁 · 120 条线路（示例） · 每周定期换线」。
+   布局：`min-h 92vh`；底图 `absolute inset-0 object-cover object-center`；浅色渐变遮罩 `linear-gradient(180deg, rgba(242,241,236,0.20) 0%, rgba(242,241,236,0.05) 40%, rgba(242,241,236,0.96) 100%)`；文案块位于左下角，占第 1–9 列，底部内边距 88px。
+   动效：照片在 1.5s 内从 1.04 缩放到 1；眉标、主标题、副文案与按钮从 200ms 起按 80ms 交错上弹；数据行横向滑入；减弱动效模式下保持静态并单次淡入。
+3. **岩壁与线路 — 难度分布图** — `id="walls"`。眉标「岩壁分区」霓虹洋红；标题 Anton `clamp(2rem, 4.5vw, 3.25rem)` 墨岩黑：「四面岩壁，挑你的难度。」筛选行：难度芯片「全部」「V0–2」「V3–5」「V6+」（选中态为霓虹洋红）。全宽 `WallMap` SVG 置于混凝土灰面板上（1px 粉笔线灰边框）：四面岩壁剖面下方以 Anton 16px 墨岩黑标注——「缓坡壁」「垂直壁」「仰角壁」「屋檐区」——各自以胶带色圆点簇与难度标签标出线路。右对齐示例说明，Public Sans 12px 石板灰：「示例线路组 — 4 面岩壁共 120 条线路，仅作演示用每周更新。」地图旁（桌面端）配 1:1 裁切的 `holds-macro.webp` 特写图，图注为「周五清晨全新定线」。
+   布局：12 列网格：地图占 1–9 列，岩点特写图与图注占 10–12 列；移动端地图在上、照片在下纵向堆叠。
+   动效：筛选时将不匹配簇淡化至 15% + 灰度（200ms）；难度芯片 150ms 弹跳；地图 400ms 上升显现；减弱动效下筛选状态瞬时切换。
+4. **票卡与会员方案** — `id="passes"`。眉标「票卡方案」霓虹洋红；标题：「按你的频率开爬。」混凝土灰面板上的克制对比表：三列——「单次日票」`[DAY_PASS]`（每次）、「月卡会员」「¥520」（每月）、「年卡会员」「¥4,680」（每年，附霓虹洋红标签「立省两个月」）——配四行细线对比项：「全部岩壁与训练区」（三列均勾选）、「装备租借」（勾选 / 勾选 / 勾选）、「好友体验券」（— / 每月 1 张 / 每月 2 张）、「入门课程折扣」（— / 8 折 / 8 折）。面板下方以 Public Sans 12px 石板灰注明：「页面价格仅为演示示例——本站不提供任何交易购买。」面板旁配 3:4 的 `climber-silhouette.webp`，图注为「19:00 的仰角壁」。
+   布局：12 列网格：照片占 1–4 列，对比表占 5–12 列；表格采用 4 列 CSS 网格（指标列 + 三个方案列）加细分割线；移动端照片堆叠在上方。
+   动效：表格向上淡入；悬停某方案列时其列头转为霓虹洋红（150ms）；行项目以 60ms 交错显现。
+5. **入门学习 — 新手入门课** — `id="learn"`。眉标「新手入门」霓虹洋红；标题：「从未系过安全带？九十分钟学会。」说明文案，Public Sans 16px 石板灰，最大宽度 42ch：「安全带穿戴、绳结打法、顶绳保护与安心脱落技巧。小班教学、专职教练带队、镁粉免费提供——下课就能独立上绳攀爬。」混凝土灰面板上的表单（标签 Public Sans 700 13px 墨岩黑；输入框镁粉白底、粉笔线灰边框、4px 圆角）：姓名；邮箱；场次单选标签（「周二晚间」「周六上午」「周日下午」）；同行人数步进器 1–4。霓虹洋红按钮「预留名额」。提交后保存至 `localStorage` 键 `'introCourse'` 并显示行内提示（150ms 弹出，石板灰 13px）：「仅保存在当前设备——本演示表单不会向外发送数据。请致电前台确认名额。」表单旁配 4:3 的 `gym-training.webp`，图注为「午间安静的力量训练区」。
+   布局：12 列网格：照片占 1–5 列，表单占 6–12 列；移动端照片堆叠在表单上方。
+   动效：标签芯片与步进器 150ms 切换；已保存提示弹出显现；减弱动效下仅作淡入。
+6. **活动条带** — 眉标「馆内活动」霓虹洋红；标题：「入夜后的岩馆。」三条以细线分隔的活动行，每行包含霓虹洋红周期标签、Anton 20px 墨岩黑标题与 Public Sans 14px 石板灰说明：「每周 — 定线之夜」—「围观新线路诞生；旧线路于 21:00 拆点清理。」/「每月 — 完攀派对」—「全新定线、劲爆歌单，热烈欢迎初次到访的新手。」/「每季 — 馆内挑战赛」—「闪电赛制、全难度分组，整座岩馆沸腾欢呼（示例）。」侧图 `climber-behind.webp`（3:4），图注「19:40，抹粉热身」。脚注：「示例活动——仅展示周期模式，非真实日期。」
+   布局：12 列网格：活动行占 1–8 列，照片占 9–12 列；移动端纵向堆叠。
+   动效：活动行以 60ms 交错上弹显现；周期标签在显现时轻弹一次。
+7. **营业时间与客流热度** — `id="hours"`。宽幅横带：`lanes-wide.webp`（16:9，高 34vh，`object-cover`），图注「清晨的顶绳攀爬道」。下方分为两列：左侧为营业时间区块——Anton 24px 标题「营业时间」，细线分隔各行「周一至周五 07:00–23:00 · 周六 09:00–21:00 · 周日 09:00–21:00」，以及地址行「[DISTRICT] 铸造街 7 号 · hello@thechalkroom.com」；右侧为 `BusyChart` 热度条带（周一至周日 × 六个时段），配图例「空闲 → 爆满（示例）」——粉笔线灰到霓虹洋红的渐变条搭配石板灰两端标签。
+   布局：横带满宽；营业时间与热度图左右各占 6 列；窄屏下热度图支持横向滚动。
+   动效：单元格在显现时以 30ms 交错波浪填充；悬停显示提示框；减弱动效下单元格直接呈现最终态。
+8. **页脚** — 顶部 1px 粉笔线灰分割线。左侧：[BRAND] 字标（Anton 16px）与一行 Public Sans 13px 石板灰说明：「本页面为虚构攀岩馆——线路、价格、客流热度与活动均为示例文案。」右侧：石板灰锚点链接「岩壁 · 票卡 · 入门课 · 营业时间」；可选 [CREDIT] 链接。不显示日期，无社交媒体图标行。
+   布局：`py-12`，`max-w-6xl`，桌面端横向排列，移动端折行为纵向。
    动效：无。
 
-## 资源
+## 素材
+- 图像：下载 https://media.vibefather.ai/assets/0fed5c51-7978-4787-bc63-7093b13e9459/wall-wide.webp 至 `public/images/wall-wide.webp`。Alt：「一面色彩明快的宽幅抱石岩壁，两名背影攀岩者在岩壁上攀爬。」用作首屏满幅主图（16:9）。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板分发。
+- 图像：下载 https://media.vibefather.ai/assets/0fed5c51-7978-4787-bc63-7093b13e9459/holds-macro.webp 至 `public/images/holds-macro.webp`。Alt：「浅灰岩壁上彩色攀岩岩点的微距特写，空气中飘散着细腻镁粉。」用作岩壁地图旁的视觉点缀（1:1）。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板分发。
+- 图像：下载 https://media.vibefather.ai/assets/0fed5c51-7978-4787-bc63-7093b13e9459/climber-silhouette.webp 至 `public/images/climber-silhouette.webp`。Alt：「明亮馆内灯光映衬下，仰角岩壁上攀爬者的剪影。」用于票卡与会员区块（3:4）。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板分发。
+- 图像：下载 https://media.vibefather.ai/assets/0fed5c51-7978-4787-bc63-7093b13e9459/gym-training.webp 至 `public/images/gym-training.webp`。Alt：「明亮灯光下空无一人的力量训练角，配备指力板与吊环。」用于新手入门课区块（4:3）。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板分发。
+- 图像：下载 https://media.vibefather.ai/assets/0fed5c51-7978-4787-bc63-7093b13e9459/climber-behind.webp 至 `public/images/climber-behind.webp`。Alt：「岩壁底部一位背对镜头的攀岩者正在往手上抹镁粉，看不到面部。」用于活动条带区块（3:4）。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板分发。
+- 图像：下载 https://media.vibefather.ai/assets/0fed5c51-7978-4787-bc63-7093b13e9459/lanes-wide.webp 至 `public/images/lanes-wide.webp`。Alt：「高耸的顶绳攀爬区域，一名身形微小的攀岩者正位于岩壁高处。」用于营业时间宽幅横带（16:9）。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板分发。
+- 图标：通过 npm 使用 `lucide-react` (ISC)——对比表中的 `check` 与 `minus`、步进器的 `plus` 与 `minus`、行动按钮中的 `arrow-right`、营业时间区块的 `clock` 与 `map-pin`、活动标签中的 `calendar`，以及移动端导航的 `menu` 与 `x`。不使用其他图标体系：不用 emoji、不用连锁岩馆标志、不用岩点品牌徽标。
+- 字体：`@fontsource/anton` (OFL，字重 400) 与 `@fontsource/public-sans` (OFL，字重 400、500、700)，在 `src/main.tsx` 中引入；严禁从 fonts.googleapis.com 或任何 CDN 加载。在项目根目录的 `ASSETS.md` 中列出两套字体与六张照片的路径、来源、生成工具或作者及开源/使用许可。
 
-- 图片：将 https://media.vibefather.ai/assets/0fed5c51-7978-4787-bc63-7093b13e9459/wall-wide.webp 下载到 public/images/wall-wide.webp。替代文本：'A wide colorful bouldering wall with two small climbers seen from behind.' 用作全出血的 hero 锚点（16:9）。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发。
-- 图片：将 https://media.vibefather.ai/assets/0fed5c51-7978-4787-bc63-7093b13e9459/holds-macro.webp 下载到 public/images/holds-macro.webp。替代文本：'Macro of colorful climbing holds on a light gray wall with chalk dust in the air.' 位于墙面地图旁的强调图（1:1）。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发。
-- 图片：将 https://media.vibefather.ai/assets/0fed5c51-7978-4787-bc63-7093b13e9459/climber-silhouette.webp 下载到 public/images/climber-silhouette.webp。替代文本：'A climber in silhouette on an overhanging wall against bright gym light.' 通行证区块（3:4）。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发。
-- 图片：将 https://media.vibefather.ai/assets/0fed5c51-7978-4787-bc63-7093b13e9459/gym-training.webp 下载到 public/images/gym-training.webp。替代文本：'A training corner with hangboards and rings under bright gym light, no people.' 入门课程区块（4:3）。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发。
-- 图片：将 https://media.vibefather.ai/assets/0fed5c51-7978-4787-bc63-7093b13e9459/climber-behind.webp 下载到 public/images/climber-behind.webp。替代文本：'A climber seen from behind chalking up at the wall base, face not visible.' 活动条带（3:4）。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发。
-- 图片：将 https://media.vibefather.ai/assets/0fed5c51-7978-4787-bc63-7093b13e9459/lanes-wide.webp 下载到 public/images/lanes-wide.webp。替代文本：'Top-rope lanes with a single small climber high on the wall.' 营业时间条带（16:9）。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发。
-- 图标：通过 npm 使用 lucide-react（ISC）——对比表格中的 check 和 minus，步进器上的 plus 和 minus，CTA 中的 arrow-right，营业时间区块中的 clock 和 map-pin，活动标签中的 calendar，移动端页眉的 menu 和 x。不使用其他图标：不使用 emoji，不使用健身房连锁 logo，不使用岩点制造商标记。
-- 字体：@fontsource/anton（OFL，字重 400）和 @fontsource/public-sans（OFL，字重 400、500、700），在 src/main.tsx 中导入；绝不从 fonts.googleapis.com 或任何 CDN 加载。在项目根目录的 ASSETS.md 中列出这两个字体家族和六张照片：路径、来源、生成器或作者、许可证。
-
-## 禁止事项
-- 无后端、无预订后端、无支付、无网络请求：入门课程表单仅保存到 localStorage，并附上诚实的行内说明，任何地方都不进行结账。
-- 不出现真实攀岩馆、连锁品牌、岩点或装备品牌或赛事：攀岩馆、岩壁、路线、活动和价格均为虚构，任何照片中不得出现可识别品牌的装备或标志。
-- 难度等级、路线设置、路线数量、繁忙时段和活动模式均为示例数据，并始终标注为示例数据；不得有与真实时钟绑定的日期——营业时间为静态模式，活动为每周/每月/每季度模式，无发布日期或年份。
-- 照片仅从背面拍摄攀岩者或呈现为剪影，无可识别的面部，画面中任何位置不得有可读文字、横幅或标志；若生成的图像出现面部或文字，须替换。
-- 不使用任何 CDN：字体通过 Fontsource 包提供，图标来自 lucide-react，照片来自 public/images；绝不热链接，绝不使用 Unsplash/Pexels/Pixabay 或占位图服务。
-- 生产构建：单一命令，压缩，无 source map，输出中无 src/，相对路径（Vite base './'）；每张照片压缩为 ≤ 400 KB WebP，使 dist/ 保持在 20 MB 以下。
-- 单页面带锚点导航；必须在 1440×900 和 390×844 下干净渲染，零控制台错误；难度筛选器和繁忙图表必须可通过键盘操作（标签为按钮），所有动画必须遵循 prefers-reduced-motion（无缩放或热浪效果；150ms 淡入淡出）。
-- 保持粉笔与霓虹方向锁定：粉笔/混凝土浅色地面、墨色文字、仅一种电光洋红（electric magenta）强调色仅用于传达含义（难度等级、繁忙热力、CTA、标签），Anton 搭配 Public Sans，硬角；无深色模式，无第二种霓虹色，无玻璃拟态，图表强度填充之外无渐变。
-- 所有文案、标签、示例数据和替代文本均为美式英语，存放于 src/content.ts；当 [BRAND]、[DISTRICT]、[DAY_PASS] 或 [WALL_SIZE] 变更时，重写岩壁名称、活动和价格行以适配新攀岩馆，而不是在仅抱石品牌下保留绳索攀岩馆的文案。
-- 在项目根目录的 ASSETS.md 中列出每个第三方文件（两个 Fontsource 字族、lucide 图标、六张照片）：路径、来源、许可证。
+## 禁忌事项
+- 严禁接入后端、预约系统后端、支付接口或网络请求：入门课表单仅保存至 `localStorage` 并给出诚实的行内提示，整站不存在任何真实结账流程。
+- 严禁出现真实攀岩馆、连锁品牌、岩点/装备品牌或真实赛事名称：岩馆、岩壁、线路、活动与价格均为虚构，任何照片中不得出现可识别的装备品牌或 Logo。
+- 难度、线路组、线路总数、客流热度与活动规律均为示例数据并始终明确标注；不得出现与真实日历绑定的日期——营业时间为静态规律，活动为每周/每月/每季模式，不出现发布日期或年份。
+- 照片中的攀岩者仅可呈现背影或剪影且无法辨认面部，画面内不得出现任何可读文字、横幅或标志；若生成图片意外包含人脸或文字，必须替换。
+- 严禁使用任何 CDN 资源：字体通过 Fontsource 本地打包，图标来自 `lucide-react`，照片存放在 `public/images`；严禁热链，严禁使用 Unsplash/Pexels/Pixabay 或占位图服务。
+- 生产构建：单条命令即可完成，代码压缩，无 sourcemap，输出目录不得包含 `src/`，使用相对路径（Vite `base: './'`）；将每张照片压缩为 ≤ 400 KB 的 WebP，确保 `dist/` 总大小小于 20 MB。
+- 单页结构配合锚点导航；必须在 1440×900 与 390×844 分辨率下渲染清晰且控制台零报错；难度筛选器与客流热度图必须支持键盘操作（标签芯片使用 `<button>`），且所有动画必须遵循 `prefers-reduced-motion`（关闭缩放与热度波浪，改为 150ms 淡入）。
+- 严格锁定镁粉白配霓虹洋红视觉方向：镁粉白/混凝土灰浅底、墨岩黑文字、唯一电光洋红强调色且仅用于功能语义（难度、客流热度、CTA、标签）、Anton 搭配 Public Sans、硬朗直角；禁止暗黑模式、禁止第二种霓虹色、禁止毛玻璃、禁止在热度图填充之外使用渐变。
+- 所有文案、标签、示例数据与 alt 文本使用自然流畅的简体中文并集中存放在 `src/content.ts` 中；当 [BRAND]、[DISTRICT]、[DAY_PASS] 或 [WALL_SIZE] 变更时，需同步重写岩壁名称、活动与票卡行文案以契合新岩馆，避免在纯抱石馆品牌下残留顶绳文案。
+- 在项目根目录的 `ASSETS.md` 中完整列出所有第三方文件（两套 Fontsource 字体、lucide 图标、六张照片）：路径、来源、许可协议。
 
 ---
 — Prompt by VibeFather · https://vibefather.ai/t/climbing-gym-website · CC BY-NC 4.0 (non-commercial; commercial use needs a VibeFather Pro license) · Request removal: https://vibefather.ai/takedown

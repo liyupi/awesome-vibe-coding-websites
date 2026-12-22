@@ -77,16 +77,16 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/editorial-magazine-layout-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/editorial-magazine-layout-studio/cca811e8-e9a8-4f3c-b2aa-036707775a8d/shot_desktop.4852a36793.webp" width="100%" alt="Editorial Magazine Layout Studio website template — live demo built by GLM-5.4 and Claude Fable 5.2"></a><br>
-<b><a href="../templates/editorial-magazine-layout-studio">Editorial Magazine Layout Studio</a></b> <sup>PRO</sup><br>
-<sub>Swiss editorial print layout workbench with live two-page spreads, baseline/column grids, paper stocks and print PDF/2x PNG export.</sub><br>
-<sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.4 · <img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Fable 5.2 · <a href="https://vibefather.ai/templates/editorial-magazine-layout-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/editorial-magazine-layout-studio/prompt.md">Prompt</a></sub>
-</td>
-<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/blog-cms-admin-panel?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/blog-cms-admin-panel/f50bba78-d78a-4b47-abaf-6e48c51cb600/shot_desktop.5c9bc4bdab.webp" width="100%" alt="Blog CMS Admin Panel website template — live demo built by MiniMax M4"></a><br>
 <b><a href="../templates/blog-cms-admin-panel">Blog CMS Admin Panel</a></b> <sup>PRO</sup><br>
 <sub>Editorial headless blog CMS admin with split Markdown studio, live SEO score, and scheduling queue.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · <a href="https://vibefather.ai/templates/blog-cms-admin-panel?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/blog-cms-admin-panel/prompt.md">Prompt</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/editorial-magazine-layout-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/editorial-magazine-layout-studio/cca811e8-e9a8-4f3c-b2aa-036707775a8d/shot_desktop.4852a36793.webp" width="100%" alt="Editorial Magazine Layout Studio website template — live demo built by GLM-5.4 and Claude Fable 5.2"></a><br>
+<b><a href="../templates/editorial-magazine-layout-studio">Editorial Magazine Layout Studio</a></b> <sup>PRO</sup><br>
+<sub>Swiss editorial print layout workbench with live two-page spreads, baseline/column grids, paper stocks and print PDF/2x PNG export.</sub><br>
+<sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.4 · <img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Fable 5.2 · <a href="https://vibefather.ai/templates/editorial-magazine-layout-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/editorial-magazine-layout-studio/prompt.md">Prompt</a></sub>
 </td>
 </tr>
 <tr>

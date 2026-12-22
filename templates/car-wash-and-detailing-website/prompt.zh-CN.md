@@ -1,136 +1,136 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
 # 洗车与汽车美容网站
 
-完全按照以下描述构建此网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
+请严格按照以下说明构建本网站。将 [VARIABLES] 替换为你自己的值，其余所有内容保持不变。
 
 ## 简介
-为 [BRAND] 构建一个单页网站，[BRAND] 是由 [FOUNDER] 在 [CITY] 经营的洗车与汽车美容工作室，[EXPERIENCE] 位于同一个街角。页面采用光泽感深色模式——湿黑、糖果蓝、泡沫白——配有车辆尺寸选择器（会重新计算所有价格）、三个洗车套餐、带实时盈亏平衡计算的会员选择器、漆面修正前后对比滑块、按车型尺寸调整的美容菜单、时段预约、礼品卡、车队账户，以及一条设备与用水信任展示带。照片展示泡沫、光泽和反光，车辆为无徽标、无车牌的通用车型。所有价格、时段和评价均为虚构的示例数据。
+为 [BRAND] 构建一个单页网站——由 [FOUNDER] 在 [CITY] 同一街角深耕 [EXPERIENCE] 的洗车与汽车美容工作室。整体呈现高光深色视觉——湿润漆黑、糖果电蓝与泡沫纯白——配备可联动全局改价的车型尺寸选择器、三档隧道洗车套餐、附带实时回本测算的畅洗会员选择器、漆面抛光前后对比滑块、随车型调价的手工精洗菜单、时段预约、礼品卡、车队大客户表单，以及设备与水循环信任条。摄影画面呈现无车标、无车牌通用车辆上的泡沫、漆面光泽与倒影。所有价格、时段与评价均为虚构示例数据。
 
-- 受众：主要受众：[CITY] 周边正在 12 美元洗车和 45 美元/月习惯之间做决定的司机——他们想要菜单、算账和无需打电话的预约时段。次要受众：移动汽车美容师和车队洗车运营商，他们正在重新调整菜单定位。
-- 目标：推动访客从“只是洗个车”转向预约美容时段或加入会员：展示各档位及所需时间，让会员计算可见且诚实，用滑块证明美容效果，然后让预约在页面内完成。
-- 语气：自信的维修区英语——简短、有光泽感、对干净的车略带趣味。每项声明都关于流程和设备，绝不使用奇迹式形容词。
+- 目标受众：主要受众为 [CITY] 周边正在权衡单次 $12 洗车与 $45/月包月习惯的车主——希望不用打电话就能看清价目、算清账并约好时段；次要受众为打算复用该价目结构的上门精洗师与车队清洗运营方。
+- 核心目标：把「只是随便冲一下」的访客转化为精洗预约或畅洗会员：明示各档位及耗时、坦诚展示会员回本算式、用前后对比滑块证明抛光实力，并让预约在页内一气呵成。
+- 语气风格：自信利落的赛道维修区口吻——简短、闪亮，聊起干净爱车时带点轻松乐趣。每项表述都立足工艺与设备，绝不使用天花乱坠的奇迹形容词。
 
 ## 技术栈
 - 框架：Vite 6 + React 18 + TypeScript
 - 样式：Tailwind CSS 3.4
-- 库：react（MIT）、react-dom（MIT）、vite（MIT）、typescript（Apache-2.0）、tailwindcss（MIT）、motion（MIT）、lucide-react（ISC）、@fontsource/chakra-petch（OFL-1.1）、@fontsource/inter（OFL-1.1）
-- 构建：`npm run build` → `dist/` 中的静态文件。无后端、无服务器代码、无外部 API。
-- 设置：
-  - 创建一个 Vite 6 + React 18 + TypeScript 项目，base 为 './'，build.outDir 为 'dist'，build.sourcemap: false。无路由、无后端、无服务器代码。
-  - 安装 Tailwind CSS 3.4 及 PostCSS 和 Autoprefixer。使用下方精确的调色板扩展主题，fontFamily.display 为 'Chakra Petch'，fontFamily.body 为 'Inter'。
-  - 通过 @fontsource/chakra-petch 和 @fontsource/inter 自托管 Chakra Petch 字重 600 和 700 以及 Inter 字重 400、500、600、700，在 src/main.tsx 中导入。绝不从 CDN 加载字体。
-  - 使用来自 'motion/react' 的 Motion（motion、useInView、useReducedMotion）实现显现、价格补间和滑块弹簧；每个动画都以 useReducedMotion() 为条件。
-  - 将所有文案和数据保留在 src/content.ts 中：品牌字符串、主视觉文案、按车辆尺寸的单一价格表（套餐、会员、带时长的美容服务）、盈亏平衡文案、礼品卡预设、车队表单字段、信任项、评价、时段标签。当变量值变化时，在那里重写依赖的文案，并从 [BRAND] 和 [PHONE] 派生存储键和 tel: 链接，确保不残留默认品牌痕迹。
-  - 价格表，恰好一个来源：按尺寸的洗车套餐（轿车/SUV 和厢式货车/卡车和超大型）—— Express $14/$18/$22 · 5 分钟；Deluxe $24/$29/$35 · 12 分钟；Ceramic Shine $39/$46/$54 · 25 分钟。按尺寸的会员—— Suds Unlimited $29/$34/$41（无限次 Express 及以上洗车）；Gloss Unlimited $45/$52/$60（每次访问外加吸尘、轮胎泡沫和仪表盘擦拭）；Everything $69/$78/$88（外加每月一次陶瓷增强和每季度一次内饰翻新）。按尺寸的美容—— Interior Detail $189/$209/$229 · 3 小时；Machine Polish $349/$369/$389 · 5 小时；Ceramic Coating $899/$929/$959 · 8 小时；Headlight Restore $89 统一价 · 45 分钟。尺寸选择器（价格区顶部附近的三个标签）以 180ms 补间切换每个显示的价格，并持久化到 localStorage 的 [BRAND_SLUG]-size 下。
-  - 盈亏平衡计算，精确为：对于每个会员层级，盈亏平衡 = 层级月价 ÷ 当前尺寸下所含单次洗车层级的单次价格，显示到一位小数，如 '≈ 1.7 Deluxe washes and it's paid for'；它随尺寸选择器实时更新。
-  - 光泽效果仅用 CSS：湿黑色上的卡片有 1px 糖果蓝顶边和悬停时缓慢的 1200ms 镜面扫过（::after 渐变平移），在 prefers-reduced-motion 下禁用；主视觉和会员带上有淡淡的径向“水珠”图案（CSS radial-gradient 点，6% 不透明度）。文本在每个背景上保持 AA 对比度。
-  - 前后对比滑块在 after-paint（校正后的光泽）下使用 before-paint（漩涡状暗淡漆面），相同的 4:3 面板视角，由 inset(0 0 0 N%) 裁剪，带有糖果蓝手柄（指针拖动、点击定位、聚焦时方向键、role='slider'）。
-  - 预约：服务选择（任何套餐或美容服务，可从卡片预选）、相对日期窗口标签（Today / Tomorrow / This weekend），每个有三个示例时间段（Morning: 8:00, 9:30, 11:00；Midday: 12:30, 2:00；Late: 4:30, 6:00）、姓名、电话、车辆尺寸标签；内联验证、带时段代码如 'SLT-402' 的成功状态，持久化到 localStorage 的 [BRAND_SLUG]-booking 下；没有绑定真实时钟的日历日期。
-  - 礼品卡作为代码绘制的视觉元素：一张糖果蓝卡片 SVG，带泡沫白丝带、预设标签 $25/$50/$100 和“自定义金额”注释；兑换行 'redeemable for washes, details and memberships — plastic-free, emailed instantly (sample)' 明确表示没有真正购买任何东西。
-  - 车队账户：一个简短的仅本地表单（公司、联系人姓名、电子邮件、车辆数量滑块 2–40、洗车频率标签），带内联成功；注释 'we invoice monthly — no per-visit receipts in the cupholder'。
-  - 仅使用这些 lucide-react 图标：Phone、Droplets、Sparkles、Car、Truck、Timer、CheckCircle2、Star、MapPin、ChevronRight、ChevronLeft、ArrowRight、Menu、X、CreditCard、Users、Clock、Gift、Waves。
-  - 将尺寸选择、预约和车队提交持久化到 localStorage，以 [BRAND_SLUG] 为命名空间；验证恢复的 JSON 并从格式错误的数据中静默恢复。
-  - 在构建前将六张生成的照片下载到 Assets 中列出的精确公共路径。在项目根目录创建 ASSETS.md，列出每个文件的路径、源 URL、作者或生成器以及许可证。
-  - 一个纯 <title> 为 [BRAND] 和一个 favicon（湿黑色圆角方块带糖果蓝水滴标记）就足够了；没有元描述、Open Graph 标签、JSON-LD 或站点地图。
+- 依赖库：react (MIT)、react-dom (MIT)、vite (MIT)、typescript (Apache-2.0)、tailwindcss (MIT)、motion (MIT)、lucide-react (ISC)、@fontsource/chakra-petch (OFL-1.1)、@fontsource/inter (OFL-1.1)
+- 构建：`npm run build` → 输出静态文件至 `dist/`。无后端、无服务端代码、无外部 API。
+- 初始化与配置：
+  - 创建 Vite 6 + React 18 + TypeScript 项目，配置 base './'、build.outDir 'dist'、build.sourcemap: false。无路由、无后端、无服务端代码。
+  - 通过 PostCSS 与 Autoprefixer 安装 Tailwind CSS 3.4。使用下文精确色板扩展主题，设置 fontFamily.display 为 'Chakra Petch'、fontFamily.body 为 'Inter'。
+  - 通过 @fontsource/chakra-petch 与 @fontsource/inter 自托管 Chakra Petch（600/700）与 Inter（400/500/600/700），在 src/main.tsx 中导入。严禁从 CDN 加载字体。
+  - 从 'motion/react' 导入 Motion（motion、useInView、useReducedMotion）用于显现动效、价格补间与滑块弹簧；所有动效均受 useReducedMotion() 门控。
+  - 将全部文案与数据集中存放在 src/content.ts：品牌文本、首屏文案、按车型尺寸划分的唯一价目表（洗车套餐、会员方案、附带工时的精洗项目）、回本测算文案、礼品卡预设档位、车队表单字段、信任条目、评价与时段标签。变量变更时同步重写依赖文案，并由 [BRAND] 与 [PHONE] 派生存储键与 tel: 链接，不留任何默认品牌残留。
+  - 唯一价目数据源：洗车套餐按车型（轿车 / SUV 及 MPV / 皮卡及大型车）——快洗 Express $14/$18/$22 · 5 分钟；尊享 Deluxe $24/$29/$35 · 12 分钟；陶瓷炫亮 Ceramic Shine $39/$46/$54 · 25 分钟。会员按车型——泡沫畅洗 Suds Unlimited $29/$34/$41（无限次快洗及同级清洗）；炫亮畅洗 Gloss Unlimited $45/$52/$60（每次另享吸尘、轮胎增亮泡沫与仪表台擦拭）；全享会员 Everything $69/$78/$88（另赠每月一次陶瓷增亮护理与每季一次内饰焕新）。手工精洗按车型——内饰精洗 Interior Detail $189/$209/$229 · 3 小时；机械抛光 Machine Polish $349/$369/$389 · 5 小时；陶瓷镀晶 Ceramic Coating $899/$929/$959 · 8 小时；大灯翻新 Headlight Restore 统一价 $89 · 45 分钟。价格区顶部的车型选择器（三枚标签）切换时以 180ms 补间刷新所有展示价格，并持久化至 localStorage 键 [BRAND_SLUG]-size。
+  - 精确回本算式：对每一档会员，回本洗车次数 = 该档位月费 ÷ 当前车型下所含单次洗车档位价格，保留一位小数并显示为「≈ 1.7 次尊享洗车即回本」，随车型选择器实时更新。
+  - 纯 CSS 实现高光效果：湿润漆黑背景上的卡片配 1px 糖果电蓝顶边，悬停时播放 1200ms 缓慢高光扫过动画（::after 渐变横向平移），在 prefers-reduced-motion 下禁用；首屏与会员色带叠放淡雅径向「水珠」纹理（6% 透明度的 CSS radial-gradient 圆点）。所有背景上的文字均保持 AA 对比度。
+  - 前后对比滑块将 before-paint（带太阳纹的暗淡车漆）置于 after-paint（修复后的镜面光泽）之下，采用同机位 4:3 视角，以 inset(0 0 0 N%) 裁切，配糖果电蓝手柄（支持指针拖拽、点击定位、聚焦时方向键微调，设 role='slider'）。
+  - 时段预约：服务下拉（含所有洗车套餐与精洗项目，可从卡片点击预选）、相对日期窗口标签（今天 / 明天 / 本周末），每窗口对应三段示例时段（早间：8:00、9:30、11:00；午间：12:30、2:00；晚间：4:30、6:00）、姓名、电话与车型尺寸标签；行内校验，提交成功显示如「SLT-402」的预约码并持久化至 localStorage 键 [BRAND_SLUG]-booking；不绑定真实系统日历日期。
+  - 代码绘制礼品卡视觉：带泡沫白丝带的糖果电蓝 SVG 卡片，预设 $25/$50/$100 档位标签与「自定义金额」说明；注明「可用于洗车、精洗与会员——无实体塑料卡，即时邮件送达（示例）」，明确说明并未发生真实购买。
+  - 车队大客户：精简本地表单（公司名称、联系人、邮箱、2–40 辆车数滑块、清洗频率标签），行内展示成功态；说明「按月统一开票——杯架里再也不用塞满零散洗车小票」。
+  - 仅使用以下 lucide-react 图标：Phone、Droplets、Sparkles、Car、Truck、Timer、CheckCircle2、Star、MapPin、ChevronRight、ChevronLeft、ArrowRight、Menu、X、CreditCard、Users、Clock、Gift、Waves。
+  - 将车型选择、预约与车队提交结果以 [BRAND_SLUG] 命名空间持久化至 localStorage；校验恢复的 JSON 并在数据异常时静默恢复。
+  - 构建前将「素材」中列出的六张生成照片下载至对应 public 路径。在项目根目录创建 ASSETS.md，列出每个文件的路径、来源 URL、作者或生成方式及许可证。
+  - 仅需简洁的 [BRAND] `<title>` 与一枚 favicon（湿润漆黑圆角方形配糖果电蓝水滴标志）；无需 meta description、Open Graph 标签、JSON-LD 或 sitemap。
 
 ## 变量
-- [BRAND] — 品牌（默认："Sudworks Auto Spa"）。虚构的洗车店名；代码中会据此生成一个水滴形标志。
-- [CITY] — 城市（默认："Marina Heights"）。隧道洗车店所在地；出现在首屏、营业时间和页脚中。
-- [FOUNDER] — 店主（默认："Theo Marsh"）。虚构的店主，在首屏和信任文案中提及。
-- [PHONE] — 电话（默认："(555) 554-7788"）。工作室电话；以 tel: 链接形式呈现，仅使用数字。
-- [EXPERIENCE] — 街角经营年数（默认："7 years"）。使用类似 '7 years' 的普通短语；用于首屏文案。
-- [CREDIT] — 在页脚保留一个小型 "Template by VibeFather" 链接，指向 https://vibefather.ai/t/car-wash-and-detailing-website（默认：是；删除此行即可移除）
+- [BRAND] — 品牌名称（默认值：「曜泡车美工坊」）。虚构洗车品牌名；由代码派生水滴图形标志。
+- [CITY] — 所在城市/片区（默认值：「滨海高地」）。洗车隧道所在地，展示于首屏、营业时间与页脚。
+- [FOUNDER] — 主理人（默认值：「周驰」）。虚构主理人姓名，出现于首屏与信任文案中。
+- [PHONE] — 联系电话（默认值：「(555) 554-7788」）。门店热线，提取纯数字用于 tel: 链接。
+- [EXPERIENCE] — 扎根年限（默认值：「7 年」）。如「7 年」般的平实短语，用于首屏文案。
+- [CREDIT] — 在页脚保留一个低调的「Template by VibeFather」链接，指向 https://vibefather.ai/t/car-wash-and-detailing-website（默认：开启；删除本行即可移除）
 
-页面与区块下的文案是按默认值撰写的。如果你的值不同，请为它们重写每一个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块作为键，以便之后无需改动组件即可替换内容。
+「页面与区块」下的文案按默认值编写。如果你的变量值不同，请相应重写每条标题、段落、标签与图片说明——保持相同篇幅、语气与结构。布局、色彩、排版与动效保持原样。
+请将全部文案、图片路径与链接集中在同一个内容文件中（例如 `src/content.ts`），并按区块建立键值索引，以便日后无需改动组件即可替换内容。
 
-## 设计
-### 颜色
-- 湿黑（Wet black）`#0A0A0C` — 页面底色
-- 面板黑（Panel black）`#121218` — 深色背景上的卡片和面板
-- 面板浮起（Panel raised）`#181820` — 悬停和选中面板状态
-- 糖果蓝（Candy blue）`#2D7BFF` — 电光强调色：CTA、激活标签、价格、滑块手柄
-- 蓝色辉光（Blue glow）`#6FA8FF` — 渐变端点、高光、深色背景上的链接
-- 泡沫白（Foam white）`#F4F7FB` — 深色背景上的主文本、浅色卡片强调
-- 泡沫浅染（Foam tint）`#E9F1FB` — 选中标签的文本和礼品卡缎带
-- 钢灰（Steel）`#8A94A6` — 深色背景上的次要文本
-- 细线（Hairline）`#23232C` — 深色背景上的细线分隔和卡片边框
+## 设计规范
+### 色彩
+- 湿润漆黑 `#0A0A0C` — 页面主底色
+- 面板深黑 `#121218` — 深色模式下的卡片与面板
+- 抬升面板黑 `#181820` — 悬停与选中态面板
+- 糖果电蓝 `#2D7BFF` — 电光强调色：CTA 按钮、激活标签、价格与滑块手柄
+- 电蓝微光 `#6FA8FF` — 渐变尾端、高光扫光与深底链接
+- 泡沫纯白 `#F4F7FB` — 深底主文字与亮色卡片点缀
+- 泡沫淡蓝 `#E9F1FB` — 选中标签文字与礼品卡丝带
+- 钢灰 `#8A94A6` — 深底次级文字
+- 发丝线灰 `#23232C` — 深色界面中的细分隔线与卡片边框
 
-### 字体排印
-- 展示字体：标题、价格、时间、导航：Chakra Petch (OFL)，字重 600/700
-- 正文字体：段落、控件、菜单：Inter (OFL)，字重 400/500/600/700
+### 排版
+- 展示字体：标题、价格、时长与导航：Chakra Petch (OFL)，字重 600/700
+- 正文：段落、控件与菜单：Inter (OFL)，字重 400/500/600/700
 
 ### 布局与动效
-- 间距：桌面端区块间距 88px / 移动端 60px；区块标题使用 13px 字距的糖果蓝眉题，下方为 Chakra Petch 700 标题，字号 clamp(28px, 3.2vw, 44px)；卡片内边距 24px，间距 20px。
-- 圆角：汽车式柔和感：卡片和标签 10px，胶囊形 CTA；照片 10px，边框顶部有 1px 蓝色边缘。
-- 动效：淡入上升显现（12px，450ms，50ms 交错）通过 useInView 触发，仅一次 — 快速且有光泽感。
-- 动效：切换尺寸时价格以 180ms 补间过渡；盈亏平衡计数到新值用时 300ms；悬停时高光扫过卡片用时 1200ms。
-- 动效：拖动时滑块手柄直接跟随指针，释放时以 200ms 弹簧效果归位。
-- 动效：所有动效（包括扫光和珠纹图案）在 prefers-reduced-motion 下立即禁用；无视差、无滚动劫持、无自动播放媒体。
-- 图像：来自同一次拍摄的深色光泽汽车摄影：蓝色灯光洗车工位中覆满白色泡沫的汽车、镜面光泽的面板反射、同一视角下旋纹与修复后的漆面对比、 pristine 皮革内饰细节和自助吸尘站 — 仅使用通用车型，无徽标、无车牌、无人物。
+- 间距：区块间距桌面端 88px / 移动端 60px；区块标题采用 13px 加宽字距糖果电蓝眉标配 Chakra Petch 700 标题，字号 clamp(28px, 3.2vw, 44px)；卡片内边距 24px，间距 20px。
+- 圆角：汽车工业般顺滑倒角：卡片与标签 10px，胶囊形态 CTA；照片 10px 圆角并在画框顶边配 1px 电蓝边线。
+- 动效：通过 useInView 触发一次性淡入上浮（12px、450ms、50ms 错峰）——利落且有光泽感。
+- 动效：切换车型尺寸时价格在 180ms 内补间变化；回本洗车次数在 300ms 内计数过渡至新数值；悬停卡片时高光在 1200ms 内扫过。
+- 动效：拖拽滑块手柄时实时跟随指针，松手后以 200ms 弹簧回稳。
+- 动效：所有动效（包括扫光与水珠纹理动效）在 prefers-reduced-motion 下立即停用；禁止视差、滚轮劫持与自动播放媒体。
+- 图像风格：同场拍摄的暗调高光汽车摄影：蓝光洗车工位中被白色泡沫覆盖的车身、镜面漆面反光、同机位的太阳纹与抛光修复漆面对比、一尘不染的真皮内饰精洗与自助吸尘工位——仅限通用车型，无车标、无车牌、无人物。
 
 ## 页面与区块
-### [BRAND] — [CITY] 的洗车与汽车美容（`index.html`）
-1. **页眉与主视觉区** — 页眉（湿黑色 92% 不透明度，带背景模糊，68px，吸顶）：水滴标志（泡沫白圆环中的糖果蓝水滴）+ [BRAND]，使用 Chakra Petch 700 大写泡沫白 17px；导航锚点 Washes、Unlimited、Detailing、Book、Fleet；右侧：电话胶囊 Phone 图标 + [PHONE]（tel:）蓝色显示，以及糖果蓝胶囊按钮 'Book a slot'。在 390px 宽度下：标志 + 名称、电话图标按钮、菜单按钮排成一行；锚点收进面板黑下拉菜单。主视觉区：全出血泡沫照片（蓝色灯光车间中覆盖白色泡沫的汽车，桌面端 82vh / 移动端 560px），底部向上渐变遮罩从湿黑 95% 到透明 50%，叠加淡淡的 CSS 水珠图案；内容位于左下角：糖果蓝眉标 'TUNNEL WASH · HAND DETAIL — [CITY]'；H1 使用 Chakra Petch 700 大写泡沫白 'DIRT DOESN'T STAND A GLOSS.'；段落使用钢灰色 'Soft-cloth tunnel, spot-free rinse, and a hand-finish bay — [FOUNDER]'s crew has kept [CITY] shiny for [EXPERIENCE]. Pick your size below; every price updates.'；糖果蓝胶囊按钮 'Book a slot'（锚点）和泡沫白描边胶囊按钮 'See memberships'（锚点）；12px 泡沫白标签置于半透明面板黑上：'Open daily 7a–8p' · 'Water reclamation — 80% reused' · 'Free vacuums with any wash'。
-   布局：文案占第 1–7 列；标签在 390px 下最多换行两行；遮罩保证 AA 对比度。
-   动效：照片从 1.04 缩放到 1，历时 800ms；文案上移 12px，错开 60ms。
-2. **洗车套餐与尺寸选择器** — 湿黑色带。眉标 'THE TUNNEL'（糖果蓝）；标题 'Three washes. Pick your size.' 车辆尺寸选择器行（桌面端吸顶于页眉下方）：三个标签 'Sedan'（Car 图标）、'SUV & van'（Car 图标）、'Truck & oversize'（Truck 图标）——激活标签填充糖果蓝，文字为泡沫白；12px 钢灰色注释 'Prices below match your size.' 三张套餐卡片（面板黑，1px 蓝色顶边，悬停时高光扫过）：'Express' — '$14' — '5 minutes' — 'Soft-cloth wash, spot-free rinse, wheel blast, air dry.'；'Deluxe' — '$24' — '12 minutes' — 'Everything in Express plus triple-foam wax, tire shine and underbody blast.'，带泡沫白标签 'MOST WASHED'；'Ceramic Shine' — '$39' — '25 minutes' — 'Everything in Deluxe plus a ceramic sealant pass and 10-minute hand-finish in the bay.' 价格以 Chakra Petch 700、40px 渲染，并在尺寸变化时重新补间；每张卡片页脚：蓝色链接 'Book this'（锚定表单并预选该服务）。
-   布局：三张卡片一行（900px 以下单列）；选择器居中在上方，全宽；价格补间 180ms。
-   动效：卡片上移 12px，错开 60ms；悬停时高光扫过；尺寸变化时价格补间 180ms。
-3. **无限会员选择器** — 面板黑色带，带水珠图案，标志性区块。眉标 'UNLIMITED'（糖果蓝）；标题 'The membership math, shown.' 三张会员卡片：'Suds Unlimited' — '$29 / mo' — 'Unlimited Express-and-up washes. Any day, both lanes.'；'Gloss Unlimited' — '$45 / mo' — 'Plus vacuums, tire foam and a dash wipe on every visit.'，带泡沫白标签 'BEST VALUE'；'Everything' — '$69 / mo' — 'Plus a monthly ceramic boost and a quarterly interior refresh.' 卡片下方是实时计算条（糖果蓝边框）：'Break-even: ≈ 1.7 Deluxe washes — everything after that is free gloss.'，随尺寸选择器更新。12px 钢灰色脚注：'Sample prices, month-to-month, cancel any time. Join at the counter or the pay station — this demo doesn't take a card.' 一个 'How unlimited works' 三步行：'Windshield tag at the gate → wash detected automatically → drive out, no wallet'。蓝色胶囊按钮 'Start at the counter →' 锚定预约表单并预选 'Membership signup'。
-   布局：三张卡片一行（900px 以下单列）；计算条全宽位于下方；步骤三列并排。
-   动效：变化时盈亏平衡点计数到其值，历时 300ms；卡片上移 12px，错开。
-4. **漆面修正滑块** — 湿黑色带。眉标 'PROOF'（糖果蓝）；标题 'Swirls out. Gloss in.' 前后对比滑块（最大宽度 1080px，4:3 照片的 16:9 裁切）：修正前漆面（强光下暗淡、有旋纹的清漆层）位于修正后漆面（修正后的镜面光泽）之下，糖果蓝手柄带箭头，顶部两角有 'BEFORE' / 'AFTER' 标签。13px 钢灰色说明：'Fender panel, machine polish stage two — same light, same angle. No filters; the bay camera doesn't have any.'
-   布局：滑块居中；指针拖动、点击定位、聚焦时方向键；44px 手柄。
-   动效：手柄直接跟随指针，以 200ms 弹簧效果稳定；裁切每帧更新。
-5. **美容菜单** — 面板黑色带。眉标 'HAND DETAIL'（糖果蓝）；标题 'Menu by the hour, priced by size.' 四行服务（细线分隔）：'Interior Detail' — '$189' — '3 hours' — 'Full interior deep-clean: steam on fabric, leather conditioner, glass, jambs.'；'Machine Polish' — '$349' — '5 hours' — 'Two-stage correction cutting swirls and oxidation; measured with a gloss meter.'；'Ceramic Coating' — '$899' — '8 hours' — 'Multi-layer ceramic with a 24-month sample warranty; cured overnight indoors.'；'Headlight Restore' — '$89' — '45 minutes' — 'Wet-sand, polish and seal — output measured before and after.' 每行：预约按钮 'Book'（蓝色胶囊）预选表单；价格随尺寸选择器重新补间。菜单旁是内饰美容照片（10px 边框）。
-   布局：菜单占 7 列，照片占 5 列；移动端先堆叠菜单再照片。
-   动效：行以 50ms 间隔淡入；尺寸变化时价格补间 180ms。
-6. **设备与水信任** — 湿黑色带。眉标 'THE BAY, EXPLAINED'（糖果蓝）；标题 'Gentle on paint, loud about water.' 四张事实卡片：'Soft-cloth everything' — 'No brushes on paint — closed-cell foam and microfiber only.'；'Water reclamation' — '80% of every wash is filtered and reused; the bay floor drinks first.'；'Spot-free final rinse' — 'Deionized water, so drying marks never start.'；'Hand-finish bay' — 'Two towels minimum on any glossy surface, always.' 统计行计数动画：'310k' 'washes run' · '80%' 'water reused' · '4.9' 'from 502 reviews'。
-   布局：四张卡片 2×2（800px 以下单列）；统计三列并排位于下方。
-   动效：数字计数 800ms；卡片上移 12px，错开。
-7. **按时段预约** — 面板黑色带。眉标 'BOOK A SLOT'（糖果蓝）；标题 'Twelve minutes, scheduled.' 表单（湿黑面板，最大宽度 720px）：服务选择（所有洗车、美容、'Membership signup'）；相对日期标签（Today / Tomorrow / This weekend），每个带三个示例时段（Morning 8:00 / 9:30 / 11:00；Midday 12:30 / 2:00；Late 4:30 / 6:00）；姓名（必填）、电话（必填）；车辆尺寸标签镜像全局选择器。糖果蓝胶囊提交按钮 'Hold my slot'。内联验证（2px 蓝色边框，13px 注释），无原生弹窗。成功：CheckCircle2 蓝色，时段代码 'SLT-402' 使用 Chakra Petch 700 24px，'Held for 2 hours — reply to the confirmation text if you're running late. This demo stores the booking in this browser only.' 以及描边胶囊按钮 'Book another'。持久化到 localStorage。
-   布局：桌面端两列字段行，移动端单列，底部内边距 96px 以避开吸底栏；时段标签 44px 触控目标。
-   动效：成功状态交叉淡入并上移 12px；代码弹出 1.1×。
-8. **礼品卡与车队** — 湿黑色带，两半。左侧：'Gift cards' — 代码绘制的糖果蓝卡片带泡沫丝带；预设标签 $25 / $50 / $100 和自定义金额注释；行 'Redeemable for washes, details and memberships — emailed instantly, plastic-free (sample).' 右侧：'Fleet accounts' — 简短表单：公司、联系人姓名、邮箱（三项必填），车辆滑块 2–40，频率标签（Weekly / Biweekly / Monthly）；内联成功 'We'll call with a lane plan and monthly invoicing — no per-visit receipts in the cupholder.'；两者均在本地持久化。
-   布局：桌面端 6/6 列，移动端堆叠。
-   动效：卡片悬停倾斜 4°；面板上移 12px。
-9. **评价与页脚** — 面板黑色带。眉题 'FROM THE LANES'；标题 'Shiny, and said nicely.'。三张引用卡片：五颗蓝色星星；泡沫白 15px 引用；钢色 13px 页脚。'The membership math strip is real — I wash twice a week and my truck pays for Everything by the 9th.' — Danny R., Silverado。'They photographed my fender before and after polish and printed the gloss-meter numbers. Nerds. Excellent nerds.' — Priya M., hatchback。'Water reclamation is why I switched. Also the free vacuums have actual suction.' — Gwen A., minivan。免责声明 12px 钢色：'Sample reviews for this demo.'。页脚（湿黑色）：第 1 列 — 标志图形 + [BRAND]，'4 Harbor Loop Road, [CITY]'，'Daily 7a–8p · details by slot'，[PHONE]（tel:）；第 2 列 'Studio'：锚点 Washes、Unlimited、Detailing、Fleet；第 3 列 'Small print'：'Sample site for a template — prices, slots and reviews invented'，'No real payment or subscription anywhere in this demo'，可选的 [CREDIT] 链接为蓝色。移动端粘性栏（768px 以下）：固定底部湿黑色 96% + 模糊；糖果蓝胶囊按钮 'Call'（tel:）和泡沫描边胶囊按钮 'Book'（锚点），安全区内边距。
-   布局：三张卡片一行（900px 以下为 1 列）；页脚网格 4/4/4 到移动端 1 列；768px 以下 body 底部内边距 80px。
-   动效：卡片上升 12px，错开 70ms。
+### [BRAND] — [CITY]洗车与汽车美容（`index.html`）
+1. **页眉与首屏** — 页眉（92% 湿润漆黑配背景模糊，高 68px，吸顶）：水滴标志（泡沫白圆环内的糖果电蓝水滴）+ Chakra Petch 700 大写泡沫白 17px 的 [BRAND]；导航锚点包括「隧道洗车」「畅洗会员」「手工精洗」「预约」「车队合作」；右侧放置带 Phone 图标的蓝色电话胶囊 [PHONE]（tel:）以及糖果电蓝胶囊按钮「预约时段」。在 390px 宽度下，标志 + 店名、电话图标按钮、菜单按钮保持单行排布，导航锚点收进面板深黑下拉菜单。首屏：全出血泡沫实拍图（蓝光工位中披满白泡的车身，桌面端 82vh / 移动端 560px），叠加自下而上由 95% 湿润漆黑至 50% 透明的渐变遮罩以及淡雅 CSS 水珠纹理；文案居左下：糖果电蓝眉标「隧道洗车 · 手工精洗 — [CITY]」；Chakra Petch 700 大写泡沫白 H1「污渍在镜面光泽前无处遁形。」；钢灰导语「柔布隧道洗、去离子无痕漂洗外加手工收水工位——[FOUNDER] 的团队已在 [CITY] 守护爱车亮泽 [EXPERIENCE]。在下方选定车型，全站价格实时刷新。」；糖果电蓝胶囊按钮「预约时段」（锚点）与泡沫白描边胶囊「查看畅洗会员」（锚点）；三枚半透明面板深黑底上的 12px 泡沫白信息标签：「每日 7:00–20:00 营业」·「水循环回收——80% 过滤复用」·「任意洗车免费使用吸尘器」。
+   布局：文案占 1–7 栏；390px 下标签最多折成两行；渐变遮罩确保文字满足 AA 对比度。
+   动效：首屏照片在 800ms 内从 1.04 缩至 1；文案以 60ms 错峰上浮 12px。
+2. **洗车套餐与车型选择器** — 湿润漆黑色带。眉标「隧道快洗」（糖果电蓝）；标题「三档洗车，先选车型。」车型尺寸选择条（桌面端吸顶于页眉下方）：三枚标签「轿车」（Car 图标）、「SUV 及 MPV」（Car 图标）、「皮卡及大型车」（Truck 图标）——激活态填充糖果电蓝配泡沫纯白文字；旁附 12px 钢灰提示「以下价格已按你的车型匹配。」三张套餐卡片（面板深黑，1px 蓝色顶边，悬停高光扫过）：「快洗 Express」——「$14」——「5 分钟」——「柔布隧道清洗、无痕漂洗、轮毂高压冲洗、风刀吹干。」；「尊享 Deluxe」——「$24」——「12 分钟」——「包含快洗全部项目，升级三色泡沫打蜡、轮胎增亮与底盘冲洗。」，带泡沫白「最受欢迎」标签；「陶瓷炫亮 Ceramic Shine」——「$39」——「25 分钟」——「包含尊享全部项目，升级陶瓷封体喷涂及工位 10 分钟手工精细收水。」价格使用 Chakra Petch 700 40px 渲染，切换车型时补间过渡；每张卡片底部放蓝色链接「预约此项」（锚点跳转至预约表单并自动预选对应服务）。
+   布局：三卡横排（900px 以下转为单列）；车型选择器居中置顶、通栏展示；价格切换补间 180ms。
+   动效：卡片以 60ms 错峰上浮 12px；悬停触发高光扫过；车型切换时价格 180ms 补间。
+3. **畅洗会员选择器** — 带有水珠纹理的面板深黑色带，全页核心招牌区块。眉标「畅洗会员」（糖果电蓝）；标题「会员账怎么算，一眼看透。」三张会员卡片：「泡沫畅洗 Suds Unlimited」——「$29 / 月」——「无限次快洗及同级清洗。全周通用，双车道畅行。」；「炫亮畅洗 Gloss Unlimited」——「$45 / 月」——「每次到店另享吸尘、轮胎增亮泡沫与仪表台擦拭。」，带泡沫白「最具性价比」标签；「全享会员 Everything」——「$69 / 月」——「另含每月一次陶瓷增亮护理与每季一次内饰焕新。」卡片下方放置带糖果电蓝边框的实时回本测算条：「回本点：≈ 1.7 次尊享洗车——超出之后全是免费镜面光泽。」，随车型选择器实时联动。12px 钢灰注脚：「示例价格，按月扣费，随时取消。可在门店前台或缴费机开通——本演示不采集银行卡。」下方接「畅洗如何运作」三步横向说明：「挡风玻璃贴感应标 → 进闸自动识别套餐 → 洗完即走，免掏钱包」。糖果电蓝胶囊按钮「前往前台开通 →」，锚点跳转至预约表单并预选「开通畅洗会员」。
+   布局：三卡横排（900px 以下单列）；下方通栏回本测算条；三步流程横向三列。
+   动效：切换时回本数字 300ms 计数过渡；卡片错峰上浮 12px。
+4. **漆面抛光前后对比滑块** — 湿润漆黑色带。眉标「实力实证」（糖果电蓝）；标题「太阳纹退场，镜面感回归。」前后对比滑块（最大宽度 1080px，由 4:3 原图裁切为 16:9）：底层为 before-paint（强光下带太阳纹的暗哑清漆），上层为 after-paint（修复后的镜面高光），配双箭头糖果电蓝手柄，左上与右上角标注「修复前」/「修复后」标签。13px 钢灰图注：「翼子板漆面，二阶段机械抛光——同灯光、同机位。零滤镜；工位相机本来也没滤镜。」
+   布局：滑块居中；支持指针拖拽、点击定位与键盘方向键调节；手柄触控尺寸 44px。
+   动效：手柄实时跟手，释放时 200ms 弹簧回稳；裁切区域逐帧更新。
+5. **手工精洗菜单** — 面板深黑色带。眉标「手工精洗」（糖果电蓝）；标题「按工时精作，按车型明价。」四行服务清单（发丝线分隔）：「内饰精洗 Interior Detail」——「$189」——「3 小时」——「全车内饰深度清洁：织物蒸汽杀菌、真皮滋养、玻璃与门框精擦。」；「机械抛光 Machine Polish」——「$349」——「5 小时」——「两阶段漆面还原，去除太阳纹与氧化层，并以光泽度仪实测验收。」；「陶瓷镀晶 Ceramic Coating」——「$899」——「8 小时」——「多层陶瓷镀晶，附 24 个月示例质保；室内恒温过夜固化。」；「大灯翻新 Headlight Restore」——「$89」——「45 分钟」——「水砂打磨、抛光并封釉——前后实测透光亮度。」每行右侧配备蓝色胶囊按钮「预约」并预选表单项；价格随车型选择器实时补间刷新。菜单旁配 interior-detail 照片（10px 圆角框）。
+   布局：菜单占 7 栏，照片占 5 栏；移动端先菜单后照片纵向堆叠。
+   动效：各行间隔 50ms 依次淡入；切换车型时价格 180ms 补间。
+6. **设备与水循环信任条** — 湿润漆黑色带。眉标「工位透视」（糖果电蓝）；标题「呵护车漆，更珍惜每一滴水。」四张事实卡片：「全柔布接触」——「绝不使用硬毛刷伤漆——仅采用闭孔发泡棉与超细纤维。」；「水循环回收」——「每次洗车 80% 用水经过滤循环复用；工位地漏率先回流。」；「去离子无痕终漂」——「采用去离子纯水收尾，从源头杜绝水渍斑痕。」；「手工收水工位」——「任何高亮漆面始终至少使用两条专用毛巾收干。」下方配动态计数数据行：「310k」「累计洗车次」·「80%」「水循环利用率」·「4.9」「来自 502 条评价」。
+   布局：四卡呈 2×2 排列（800px 以下单列）；下方三列数据行。
+   动效：数字 800ms 递增计数；卡片错峰上浮 12px。
+7. **按时段预约** — 面板深黑色带。眉标「预约时段」（糖果电蓝）；标题「十二分钟，提前锁定。」表单（湿润漆黑面板，最大宽度 720px）：服务下拉（全部洗车套餐、精洗项目及「开通畅洗会员」）；相对日期标签（今天 / 明天 / 本周末），各自下设三组示例时段（早间 8:00 / 9:30 / 11:00；午间 12:30 / 2:00；晚间 4:30 / 6:00）；姓名（必填）、电话（必填）；与全局选择器联动的车型尺寸标签。糖果电蓝胶囊提交按钮「锁定我的时段」。采用行内校验（2px 蓝色边框与 13px 提示），不用浏览器原生弹窗。成功态展示蓝色 CheckCircle2 图标、Chakra Petch 700 24px 预约码「SLT-402」、提示语「为你保留 2 小时——若临时晚到，回复确认短信即可顺延。本演示仅将预约记录保存在当前浏览器。」以及描边胶囊「再约一次」。持久化至 localStorage。
+   布局：桌面端双列字段行，移动端单列并保留 96px 底部内边距以避开吸底栏；时段标签触控目标 44px。
+   动效：成功态以 12px 上浮交叉淡入；预约码以 1.1× 轻微弹出。
+8. **礼品卡与车队合作** — 湿润漆黑色带，左右平分。左侧「礼品卡」：代码绘制的带泡沫丝带糖果电蓝卡片；预设 $25 / $50 / $100 档位标签与自定义金额说明；底行「可用于洗车、精洗与会员——即时邮件送达，零塑料卡（示例）。」右侧「车队合作」：精简表单含公司名称、联系人、邮箱（三项必填）、2–40 辆车数滑块与清洗频率标签（每周 / 每两周 / 每月）；行内成功提示「我们将来电为你定制专属车道方案与月结对账单——杯架里再也不用塞满单次小票。」；两侧操作均在本地持久化。
+   布局：桌面端 6/6 双栏，移动端纵向堆叠。
+   动效：悬停礼品卡时轻倾 4°；面板上浮 12px 显现。
+9. **车主评价与页脚** — 面板深黑色带。眉标「车道口碑」；标题「车亮了，话也实在。」三张评价卡片：五颗电蓝星、泡沫纯白 15px 评语、钢灰 13px 署名。「会员回本条真的没糊弄人——我每周洗两次，我的皮卡每月 9 号就把全享会员的本赚回来了。」——丹尼·R.，皮卡车主。「他们抛光前后都拍了翼子板，还把光泽度仪数据打印给我。真是群技术宅，非常靠谱的技术宅。」——普丽娅·M.，两厢车车主。「我是冲着水循环回收换过来的。而且免费吸尘器吸力是真的给力。」——格温·A.，MPV 车主。12px 钢灰声明：「本页展示的评价为演示示例。」页脚（湿润漆黑）：第 1 栏——标志 + [BRAND]、「港湾环路 4 号，[CITY]」、「每日 7:00–20:00 · 精洗按预约时段」、[PHONE]（tel:）；第 2 栏「工作室」：隧道洗车、畅洗会员、手工精洗、车队合作锚点；第 3 栏「说明条款」：「模板演示站点——价格、时段与评价均为虚构示例」、「本演示不含任何真实支付或订阅扣费」，以及蓝色可选 [CREDIT] 链接。移动端吸底操作栏（768px 以下）：固定底部 96% 湿润漆黑加模糊，左侧糖果电蓝胶囊「致电」（tel:），右侧泡沫白描边胶囊「预约」（锚点），兼顾安全区内边距。
+   布局：评价三卡横排（900px 以下单列）；页脚 4/4/4 网格在移动端转为单列；768px 以下 body 设置 padding-bottom 80px。
+   动效：卡片以 70ms 错峰上浮 12px。
 
-## 资源
+## 素材
+- 图片：泡沫首屏图。下载 https://media.vibefather.ai/assets/4040e97e-485b-467c-842e-83aaab08c7b6/hero-foam.webp 至 public/images/hero-foam.webp。Alt：「蓝光洗车工位内被白色泡沫覆盖的车身。」用作首屏视觉锚点。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板自由再分发；请在 ASSETS.md 中准确记录该署名信息。
+- 图片：镜面反光图。下载 https://media.vibefather.ai/assets/4040e97e-485b-467c-842e-83aaab08c7b6/gloss-reflection.webp 至 public/images/gloss-reflection.webp。Alt：「映出蓝色工位灯光的镜面光泽车身板件。」用于设备信任区块配图。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板自由再分发；请在 ASSETS.md 中准确记录该署名信息。
+- 图片：抛光前漆面。下载 https://media.vibefather.ai/assets/4040e97e-485b-467c-842e-83aaab08c7b6/before-paint.webp 至 public/images/before-paint.webp。Alt：「强光下带有太阳纹的汽车翼子板漆面。」用作对比滑块修复前图层。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板自由再分发；请在 ASSETS.md 中准确记录该署名信息。
+- 图片：抛光后漆面。下载 https://media.vibefather.ai/assets/4040e97e-485b-467c-842e-83aaab08c7b6/after-paint.webp 至 public/images/after-paint.webp。Alt：「同一块翼子板经抛光修复后呈现镜面光泽。」用作对比滑块修复后图层，与修复前同机位对应。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板自由再分发；请在 ASSETS.md 中准确记录该署名信息。
+- 图片：内饰精洗图。下载 https://media.vibefather.ai/assets/4040e97e-485b-467c-842e-83aaab08c7b6/interior-detail.webp 至 public/images/interior-detail.webp。Alt：「精洗护理后洁净如新的汽车真皮内饰。」置于精洗菜单旁。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板自由再分发；请在 ASSETS.md 中准确记录该署名信息。
+- 图片：吸尘工位图。下载 https://media.vibefather.ai/assets/4040e97e-485b-467c-842e-83aaab08c7b6/vacuum-bay.webp 至 public/images/vacuum-bay.webp。Alt：「整洁工位内一排自助吸尘站。」用于信任区块配图。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板自由再分发；请在 ASSETS.md 中准确记录该署名信息。
+- 图标：通过 lucide-react 包使用 Lucide（ISC），严格限于「初始化与配置」中所列图标，不得使用其他图标来源。
+- 字体：通过 @fontsource/chakra-petch 与 @fontsource/inter 自托管 Chakra Petch（OFL）与 Inter（OFL）；严禁使用 CDN 加载字体。
 
-- 图片：泡沫主视觉。将 https://media.vibefather.ai/assets/4040e97e-485b-467c-842e-83aaab08c7b6/hero-foam.webp 下载到 public/images/hero-foam.webp。替代文本：'A car covered in white foam inside a blue-lit wash bay.' 主视觉锚点。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请在 ASSETS.md 中记录该确切署名。
-- 图片：光泽反射。将 https://media.vibefather.ai/assets/4040e97e-485b-467c-842e-83aaab08c7b6/gloss-reflection.webp 下载到 public/images/gloss-reflection.webp。替代文本：'A mirror-gloss car panel reflecting blue studio light.' 设备展示带中的辅助图片。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请在 ASSETS.md 中记录该确切署名。
-- 图片：施工前车漆。将 https://media.vibefather.ai/assets/4040e97e-485b-467c-842e-83aaab08c7b6/before-paint.webp 下载到 public/images/before-paint.webp。替代文本：'A car fender panel with swirl marks under harsh light.' 滑块的前景层。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请在 ASSETS.md 中记录该确切署名。
-- 图片：施工后车漆。将 https://media.vibefather.ai/assets/4040e97e-485b-467c-842e-83aaab08c7b6/after-paint.webp 下载到 public/images/after-paint.webp。替代文本：'The same fender panel corrected to a mirror gloss.' 滑块的后景层，与前景视角匹配。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请在 ASSETS.md 中记录该确切署名。
-- 图片：内饰细节。将 https://media.vibefather.ai/assets/4040e97e-485b-467c-842e-83aaab08c7b6/interior-detail.webp 下载到 public/images/interior-detail.webp。替代文本：'A pristine leather car interior after detailing.' 位于汽车美容菜单旁。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请在 ASSETS.md 中记录该确切署名。
-- 图片：吸尘区。将 https://media.vibefather.ai/assets/4040e97e-485b-467c-842e-83aaab08c7b6/vacuum-bay.webp 下载到 public/images/vacuum-bay.webp。替代文本：'A row of self-serve vacuum stations in a clean bay.' 信任展示带中的辅助图片。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请在 ASSETS.md 中记录该确切署名。
-- 图标：Lucide（ISC），通过 lucide-react 包引入，仅限设置中列出的图标列表。不得使用其他图标来源。
-- 字体：Chakra Petch（OFL）和 Inter（OFL），通过 @fontsource/chakra-petch 和 @fontsource/inter 自托管；不得从 CDN 加载字体。
-
-## 不要做
-- 不使用真实洗车品牌、连锁店或其口号；[BRAND]、价格、时段和评价均为虚构的示例数据。
-- 照片中不出现真实车辆品牌、车标或车牌；车辆均为通用且无标识的。
-- 不使用真实汽车美容产品或设备品牌（蜡、涂层、机器）；产品以通用方式描述（陶瓷密封剂、双作用抛光、去离子冲洗）。
-- 不提及真实支付处理商或订阅平台；会员保持按月示例定价，且从不在线收取银行卡——页面会说明这一点。
-- 不做奇迹式汽车美容宣称：不写“展厅级保证”，不承诺超出标注“示例保修”的涂层寿命；修复以工艺和测量来描述。
-- 不使用与真实时钟绑定的日期：预约使用相对日期标签和静态示例时段，无日历日期，无版权年份。
-- 表单仅为本地示例：不提交到任何服务器，无 API，无分析，无真实礼品卡购买。仅持久化到 localStorage 并验证恢复的数据。
-- 无后端、服务器代码、数据库或认证。通过单一构建命令在 dist/ 中输出静态文件，小于 20 MB，Vite 的 base 为相对路径。
-- 仅通过 Fontsource 包自托管字体；绝不加载 Google Fonts、Adobe Fonts 或任何 CDN 样式表或脚本。
-- 生产环境无 source map，且不将 src/ 复制到 dist/。
-- 不使用 Unsplash、Pexels、Pixabay、Google Images、占位图服务或热链接文件；仅使用六张生成的图片和代码绘制的 SVG/CSS 图形。
-- 不做 SEO 工作：无 meta 描述、Open Graph 标签、JSON-LD、站点地图或关键词堆砌的标题。一个包含 [BRAND] 的普通标题和一个 favicon 就足够了。
-- 仅一个价格来源：所有显示的价格均通过尺寸选择器从 content.ts 表格派生——绝不硬编码第二份副本。
-- 湿黑和面板黑上的文字保持 AA 对比度；镜面扫光和珠点图案是装饰层，绝不位于正文文字之后。
-- 无滚动劫持、页面视差、自定义光标或自动播放媒体；动效仅限于指定的显现、补间、扫光、计数递增和滑块弹簧，全部遵循 prefers-reduced-motion。
-- 在 390px 宽度下保持移动端页眉单行显示，且绝不让粘性底栏遮挡预约表单的提交按钮。
-- 从 [BRAND] 和 [PHONE] 构建品牌派生字符串（存储键、tel: 链接），以便替代变量值绝不会留下默认品牌残留。
-- 每个内部链接都是文件名或页内锚点，绝不是裸目录；网站保持为单个 index.html。
+## 禁忌事项
+- 禁止使用真实洗车品牌、连锁门店或其口号；[BRAND]、价格、时段与评价均为虚构示例数据。
+- 照片中禁止出现真实汽车品牌、车标或清晰车牌；车辆保持通用无标。
+- 禁止提及真实汽车美容药剂或设备品牌（车蜡、镀晶、抛光机等）；产品一律以通用工艺描述（陶瓷封体、双动抛光、去离子漂洗）。
+- 禁止提及真实支付网关或订阅平台；会员保持按月示例计价，绝不在线扣卡并在页面明示。
+- 禁止做出浮夸的奇迹美容承诺：不说「保证展厅级效果」，除明确标注的「示例质保」外不做镀晶年限保证；所有漆面修复均以工艺与实测数据表述。
+- 禁止出现绑定真实系统时钟的日期：预约采用相对日期标签与静态示例时段，不显示日历日期或版权年份。
+- 表单均为本地示例：不向任何服务器提交、无 API、无统计、不发生真实礼品卡购买。仅持久化至 localStorage 并校验恢复数据。
+- 无后端、无服务端代码、无数据库或认证。通过单一构建命令输出静态产物至 dist/，体积控制在 20 MB 以内，Vite base 设为相对路径。
+- 仅通过 Fontsource 包自托管字体；严禁加载 Google Fonts、Adobe Fonts 或任何 CDN 样式表与脚本。
+- 生产环境禁止生成 source map，禁止将 src/ 复制进 dist/。
+- 禁止使用 Unsplash、Pexels、Pixabay、Google Images、占位图服务或盗链文件；仅使用六张生成照片与代码绘制的 SVG/CSS 图形。
+- 不做额外 SEO 堆砌：无需 meta description、Open Graph 标签、JSON-LD、sitemap 或堆砌关键词的标题。仅保留含 [BRAND] 的简洁标题与 favicon 即可。
+- 唯一价格数据源：全站所有展示价格均通过车型选择器从 content.ts 单表派生——绝不硬编码第二份价格。
+- 湿润漆黑与面板深黑上的文字必须维持 AA 对比度；高光扫光与水珠纹理仅作装饰层，绝不干扰正文可读性。
+- 禁止滚轮劫持、整页视差、自定义光标或自动播放媒体；动效严格限于指定的显现、补间、扫光、计数与滑块弹簧，并全部遵循 prefers-reduced-motion。
+- 390px 下移动端页眉保持单行，绝不让吸底操作栏遮挡预约表单的提交按钮。
+- 所有品牌派生字符串（存储键、tel: 链接）均由 [BRAND] 与 [PHONE] 动态构造，确保更换变量后不留任何默认品牌痕迹。
+- 所有站内链接均为文件名或页内锚点，绝不使用裸目录；整站维持单一 index.html。
 
 ---
-— Prompt by VibeFather · https://vibefather.ai/t/car-wash-and-detailing-website · CC BY-NC 4.0 (non-commercial; commercial use needs a VibeFather Pro license) · Request removal: https://vibefather.ai/takedown
+— Prompt by VibeFather · https://vibefather.ai/t/car-wash-and-detailing-website · CC BY-NC 4.0（非商业使用；商业用途需 VibeFather Pro 授权）· 下架申请：https://vibefather.ai/takedown

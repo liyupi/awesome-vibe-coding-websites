@@ -1,39 +1,40 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
-# 3D 定制香水调香工作室
+# 3D 定制香氛调香工作室
 
-请完全按照以下描述构建此网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
+请严格按照以下描述构建此网站。将 [VARIABLES] 替换为你自己的值；其余部分保持不变。
 
 ## 简介
-一个为 [CITY] 的 [BRAND] 打造的丝绒奢华 Three.js 3D 定制香水工作室，预置 '[EDITION_NAME]'（[BATCH_CODE]）。舞台置于深茄紫-黑曜石色调之中，由温暖的烟熏琥珀轮廓光和植物玫瑰铜点缀照亮，一座雕塑般的程序化 3D 凹槽玻璃香水瓶居于舞台中央，配有滚花实心黄铜瓶盖和闪烁的内部香水液体，周围环绕着细微升腾的雾气微粒。访客通过交互式三层嗅觉金字塔选择前调、中调和基调植物香调及强度权重来调配其定制配方——实时观看 3D 液体色调、折射辉光和实时五轴 SVG 香气雷达（Woody、Citrus、Floral、Smoky、Fresh）平滑变形——通过 CanvasTexture 将雕刻羊皮纸瓶身标签实时定制到 3D 香水瓶上，切换浓度（Eau de Toilette / Eau de Parfum / Extrait 30%）和瓶身尺寸（50ml / 100ml）并实时显示奢华礼盒定价，以及导出离线 2x 定制配方卡 PNG。
+为坐落于 [CITY] 的 [BRAND] 打造一座丝绒奢华风 Three.js 3D 高定调香工作室，预置经典配方「[EDITION_NAME]」（[BATCH_CODE]）。整体置于深邃茄紫黑曜石空间中，以温润烟熏琥珀轮廓光与植物玫瑰铜色点缀；舞台中央陈列一只程序化雕琢的 3D 竖棱水晶玻璃香水瓶，配滚花实心黄铜磁吸瓶盖与微光流转的瓶内香水液，四周升腾着细微飘逸的香雾微粒。访客可在交互式三层嗅觉金字塔中挑选前调、中调、后调植物香材并调节浓度权重——实时见证 3D 瓶内液色、折射光晕与 5 轴 SVG 气味雷达图（木质、柑橘、花香、烟熏、清新）平滑蜕变；通过 CanvasTexture 将自定义羊皮纸瓶身铭牌实时镌刻至 3D 香水瓶面；自由切换香精浓度（淡香水 EDT / 浓香水 EDP / 30% 香精 Extrait）与容量规格（50ml / 100ml）并实时核算奢华礼盒定价；还可离线导出 2x 高定配方卡 PNG。
 
-- 受众：奢华香水品牌、定制化妆品 DTC 品牌、美妆电商工作室和体验式产品设计师。
-- 目标：唤起高级香水的感官魅力与玻璃和黄铜材质的触感真实感，同时提供真正的交互式定制和可分享的离线配方卡。
-- 基调：仪式感、静谧奢华、植物学精准、温暖编辑式精致。
+- 目标受众：高定沙龙香氛品牌、定制美妆 DTC 品牌、美妆电商创意工作室及体验式产品设计师。
+- 核心目标：传递高级香水屋的感官奢华与玻璃黄铜真实材质触感，同时提供深度交互式定制体验与可分享的离线配方卡片。
+- 整体调性：仪式感、静谧奢华、植物学精准美学与温润杂志级格调。
 
 ## 技术栈
 - 框架：Vite 5 + React 18 + TypeScript
 - 样式：Tailwind CSS 3.4
-- 库：three（MIT）、@types/three（MIT）、lucide-react（ISC）、@fontsource/cormorant-garamond（OFL-1.1）、@fontsource/inter（OFL-1.1）、@fontsource/jetbrains-mono（OFL-1.1）
-- 构建：`npm run build` → `dist/` 中的静态文件。无后端、无服务器代码、无外部 API。
-- 设置：
-  - 在 vite.config.ts 中设置 base: './' 和 build: { sourcemap: false }，以便相对路径始终能干净地解析。
-  - 在 src/main.tsx 中直接导入 @fontsource/cormorant-garamond（500、600、700）、@fontsource/inter（400、500）和 @fontsource/jetbrains-mono（400、500）。
-  - 配置 WebGLRenderer，启用 antialias: true、preserveDrawingBuffer: true、PCFSoftShadowMap、ACESFilmicToneMapping，并在 WebGL 失败时提供清晰的 Canvas2D 玻璃香水瓶回退方案——控制台零错误。
-  - 建模一个精致的程序化 3D 凹槽玻璃香水瓶（厚重的玻璃底座、垂直建筑感凹槽、MeshPhysicalMaterial 透射/清漆高光、独立的内部着色香水液体体积带弯月面边缘、金属雾化器颈圈、细长吸管，以及滚花重型拉丝黄铜磁吸瓶盖），并通过 CanvasTexture 渲染一个实时清晰的羊皮纸正面瓶身标签，显示 [BRAND]、自定义 [EDITION_NAME]、浓度和 [CITY]。
-  - 在 src/content.ts 中集中管理品牌变量、4 个精选调香大师预设配方、12 种植物成分（4 种前调、4 种中调、4 种基调）及其十六进制色调贡献和 5 轴嗅觉向量、浓度/容量定价以及礼盒选项。
-  - 实现离线 2x 高 DPI 定制配方与 3D 香水瓶卡片 PNG 导出，结合捕获的 3D 香水瓶渲染、嗅觉金字塔香调列表、5 轴雷达图和自定义批次印章。
+- 依赖库：three (MIT)、@types/three (MIT)、lucide-react (ISC)、@fontsource/cormorant-garamond (OFL-1.1)、@fontsource/inter (OFL-1.1)、@fontsource/jetbrains-mono (OFL-1.1)
+- 构建：`npm run build` → 输出静态文件至 `dist/`。无后端、无服务端代码、无外部 API。
+- 配置要求：
+  - 在 vite.config.ts 中设置 base: './' 与 build: { sourcemap: false }，确保相对路径始终准确解析。
+  - 在 src/main.tsx 中直接引入 @fontsource/cormorant-garamond (500, 600, 700)、@fontsource/inter (400, 500) 及 @fontsource/jetbrains-mono (400, 500)。
+  - 配置 WebGLRenderer 开启 antialias: true、preserveDrawingBuffer: true、PCFSoftShadowMap、ACESFilmicToneMapping，并在 WebGL 失败时提供清晰的 Canvas2D 玻璃瓶降级方案——确保零控制台报错。
+  - 精细建模程序化 3D 竖棱玻璃香水瓶（厚重玻璃瓶底、建筑感垂直棱纹、MeshPhysicalMaterial 透射/清漆高光、独立的内部着色香水液体及液面弯月面边缘、金属喷头项圈、纤细导液管及滚花厚重拉丝黄铜磁吸盖），并叠加通过 CanvasTexture 实时渲染的清晰羊皮纸正面瓶标，动态展示 [BRAND]、自定义 [EDITION_NAME]、香精浓度与 [CITY]。
+  - 在 src/content.ts 中集中管理品牌变量、4 套调香大师精选配方预设、12 种植物原料（前调 4 种、中调 4 种、后调 4 种，各含十六进制液色贡献与 5 轴嗅觉向量）、浓度/容量定价及礼盒选项。
+  - 实现离线 2x 高 DPI 定制配方与 3D 瓶身卡片 PNG 导出，融合截取的 3D 瓶身渲染图、嗅觉金字塔香材清单、5 轴雷达图与专属批次印记。
 
 ## 变量
-- [BRAND] — 香水世家名称（默认：“Maison Vesper”）。虚构的奢华香水品牌名称
-- [EDITION_NAME] — 默认定制香氛标题（默认：“Oud & Bergamot”）。自定义香氛名称，实时印在 3D 玻璃瓶标签上
-- [BATCH_CODE] — 瓶身批次铭文（默认：“NO. 07 · EXTRAIT”）。瓶身标签上的简短雕刻副行
-- [CITY] — 工坊城市署名（默认：“Grasse”）。瓶身标签和配方卡上的香水工坊城市
-- [CREDIT] — 在页脚保留一个小型“Template by VibeFather”链接，指向 https://vibefather.ai/t/3d-bespoke-fragrance-scent-studio（默认：是；删除此行即可移除）
+- [BRAND] — 香氛世家名称（默认：「暮霭香舍」）。虚构奢华香水品牌名
+- [EDITION_NAME] — 默认定制香氛名称（默认：「沉香与佛手柑」）。实时印刻于 3D 玻璃瓶标的定制香名
+- [BATCH_CODE] — 瓶身批次铭文（默认：「NO. 07 · 香精版」）。瓶标上的简短镌刻副行
+- [CITY] — 调香工坊城市落款（默认：「格拉斯」）。瓶标与配方卡上的工坊城市名
+- [CREDIT] — 在页脚保留指向 https://vibefather.ai/t/3d-bespoke-fragrance-scent-studio 的小号「Template by VibeFather」链接（默认：yes；删除此行即可移除）
 
-“页面与区块”下的文案是按默认值撰写的。如果你的取值不同，请为它们重写每一个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块作为键，以便之后无需改动组件即可替换内容。
+「页面与区块」中的文案均按默认值编写。如果你的变量值不同，请按相同长度、调性和结构改写每一处标题、段落、标签与画面文案。布局、色彩、字体与动效保持不变。
+将所有文案、图片路径与链接集中存放在同一个内容文件（例如 `src/content.ts`）中并按区块索引，以便日后替换内容而无需改动组件。
 
 ---
-这是 VibeFather Pro 模板公开的部分。页面区块、布局、动效和素材说明仅对 Pro 会员开放：https://vibefather.ai/templates/3d-bespoke-fragrance-scent-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=pro-prompt-zh
+这是 VibeFather Pro 模板公开预览的部分。完整中文/英文提示词（设计细节、完整页面区块、动效与素材指令）及工程源码仅对 Pro 会员开放：https://vibefather.ai/zh/templates/3d-bespoke-fragrance-scent-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=pro-prompt-zh

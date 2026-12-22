@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/university-admissions-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/university-admissions-website/1520efad-2c63-46b5-8b39-75cafc5d6773/webp.0f5df2ff2f.webp" width="100%" alt="University Admissions Website — Admissions Site with Program Finder built by DeepSeek V4.1 Flash and GLM-5.3"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/university-admissions-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/university-admissions-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 University Admissions Website is a confident one-page recruiting site for a fictional university, built around two working tools: a program finder and a cost-and-aid estimator. The finder filters eleven invented programs by level, area, and format with a live results count and a shortlist you can toggle; the estimator turns two sliders — family contribution and living arrangement — into a clearly labeled sample net price with a stacked cost bar. A campus-life photo strip, an apply-review-decide timeline with round deadline labels, and a visit-day sign-up saved in the browser complete the page.
 

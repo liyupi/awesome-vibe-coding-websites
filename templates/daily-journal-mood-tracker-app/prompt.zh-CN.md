@@ -1,78 +1,79 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
-# 每日日志心情追踪应用
+# 每日心情记录日记应用
 
-完全按照以下描述构建此网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
+请严格按照以下规范构建本网站。请将所有 [VARIABLES] 替换为你自己的内容；其余部分保持不变。
 
 ## 简介
-一款宁静、暖亚麻色调的无边框移动优先每日反思日志与心情追踪 PWA，包含 5 种心情与精力签到编辑器、引导式写作提示随机切换、可搜索的时间线信息流、交互式 12 周 SVG 心情马赛克热力图、习惯关联洞察、JSON 导出，以及完整的 localStorage 持久化。
+一款沉静、暖亚麻纸质感、无手机边框的移动优先每日反思日记与心情追踪 PWA 应用，内置 5 档心情与能量打卡编辑器、随机引导写作提示、可搜索的时间轴日记流、交互式 12 周 SVG 心情马赛克热力图、习惯关联洞察、JSON 数据导出以及完整的 localStorage 本地持久化存储。
 
-- 受众：正念每日记录者、独立健康领域创始人，以及打造温暖、私密、离线优先的个人实用型 PWA 的移动网页设计师。
-- 目标：让记录 60 秒的每日反思感觉平静、有触感，并随着数周内视觉化心情模式的出现而带来深度满足感。
-- 基调：温暖的档案文具风——不慌不忙、有人情味、宁静的植物色调，毫无临床仪表盘式的冷感。
+- 受众：坚持正念记录的日常写作者、独立身心健康创业者，以及致力于打造温暖、私密、离线优先个人效率 PWA 的移动端网页设计师。
+- 目标：让每天 60 秒的反思记录变得平静、富有触感，并在数周积累后透过可视化心情脉络带来深层治愈与满足感。
+- 调性：温润的档案级文具纸质感——从容、有人情味、沉静的植物色调，彻底摒弃冰冷的临床仪表盘气息。
 
 ## 技术栈
 - 框架：Vite 5 + React 18 + TypeScript
 - 样式：Tailwind CSS 3.4
-- 库：lucide-react（ISC）、@fontsource/fraunces（OFL-1.1）、@fontsource/plus-jakarta-sans（OFL-1.1）、@fontsource/ibm-plex-mono（OFL-1.1）
-- 构建：`npm run build` → `dist` 中的静态文件。无后端、无服务器代码、无外部 API。
-- 安装：
+- 依赖库：lucide-react (ISC), @fontsource/fraunces (OFL-1.1), @fontsource/plus-jakarta-sans (OFL-1.1), @fontsource/ibm-plex-mono (OFL-1.1)
+- 构建：`npm run build` → 输出静态文件至 `dist`。无后端、无服务端代码、无外部 API。
+- 配置要点：
   - npm install
 
 ## 变量
-- [BRAND] — 日记应用名称（默认：“FolioDay”）。虚构的温暖日常反思与心情 PWA
-- [GREETING_NAME] — 用户名字（默认：“Maya”）。显示在安静的每日问候中的名字
-- [DAILY_GOAL_WORDS] — 温和的写作提示（默认：“80 words”）。柔和的反思目标徽章
-- [DEFAULT_PROMPT] — 初始反思提示（默认：“What gave you quiet energy today, and what drained it?”）。入门引导反思问题
-- [CREDIT] — 在页脚保留一个小型“Template by VibeFather”链接，指向 https://vibefather.ai/t/daily-journal-mood-tracker-app（默认：是；删除此行即可移除）
+- [BRAND] — 日记应用名称（默认：「日笺集」）。虚构的温暖每日反思与心情记录 PWA
+- [GREETING_NAME] — 用户名字（默认：「林夏」）。显示在轻柔每日问候语中的名字
+- [DAILY_GOAL_WORDS] — 温和的写作字数提示（默认：「80 字」）。轻松无压的反思目标徽章
+- [DEFAULT_PROMPT] — 初始引导反思问题（默认：「今天是什么为你带来了安静的能量，又是什么消耗了你？」）。默认展示的引导写作提问
+- [CREDIT] — 在页脚保留一个轻量的「Template by VibeFather」链接，指向 https://vibefather.ai/t/daily-journal-mood-tracker-app（默认：保留；删除此行即可移除）
 
-“页面与区块”下的文案是按默认值撰写的。如果你的取值不同，请为它们重写每一个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块作为键，以便之后无需改动组件即可替换内容。
+「页面与区块」中的文案均按上述默认值编写。如果你的变量值不同，请按相同的篇幅、调性与结构重写所有标题、段落、标签与画面文案。布局、色彩、字体与动效须严格保持一致。
+请将所有文案、图片路径和链接集中存放在同一个内容文件中（例如 `src/content.ts`），按区块键值组织，以便后续无需修改组件代码即可替换内容。
 
-## 设计
-### 颜色
-- linen-paper `#F7F4EE` — 温暖的档案文具风移动端画布
-- card-cream `#FFFFFF` — 悬浮的反思卡片、输入框与底部导航
-- espresso-ink `#1E1B18` — 主要日记标题与正文
-- taupe-muted `#6B645B` — 时间戳、字数统计与次要提示
-- mood-sage `#4A7C59` — Radiant 与 Grounded 的积极植物系色标
-- mood-ochre `#C88A3B` — Reflective 与温暖日落高亮
-- mood-slate `#64748B` — Stretched 与 Weary 的柔和冷色色标
+## 设计规范
+### 色彩
+- 亚麻纸底 `#F7F4EE` — 温暖的档案文具风移动端画布
+- 奶油卡片白 `#FFFFFF` — 浮起的反思卡片、编辑器与底部导航栏
+- 浓缩咖啡墨 `#1E1B18` — 主日记标题与正文排版
+- 灰褐柔字 `#6B645B` — 时间戳、字数统计与次级提示
+- 植物鼠尾草绿 `#4A7C59` — 「明朗」与「笃定」正向植物心情标记
+- 暮色赭黄 `#C88A3B` — 「沉思」与温暖日落高亮色
+- 雾岩灰蓝 `#64748B` — 「紧绷」与「疲惫」柔和冷色调标记
 
-### 字体排印
-- 问候语、提示语与反思条目标题：Fraunces（OFL），字重 400/500/600
-- 日记正文、心情标签与导航：Plus Jakarta Sans（OFL），字重 400/500/600
-- 连续记录天数、字数计数器与相对日期戳：IBM Plex Mono（OFL），字重 400/500
+### 字体排版
+- 问候语、写作提示与反思条目主标题：Fraunces (OFL)，字重 400/500/600
+- 日记正文、心情胶囊与导航栏：Plus Jakarta Sans (OFL)，字重 400/500/600
+- 连续打卡天数、字数统计与相对日期标签：IBM Plex Mono (OFL)，字重 400/500
 
 ### 布局与动效
-- 间距：真正的零边框移动优先 PWA，在 390x844 上边到边铺满，并在 1440x900 桌面端以 max-w-[440px] 平静居中（不要伪造 iPhone 边框/刘海），配 64px 底部标签栏和 >= 44px 触控目标。
-- 圆角：16px 柔和纸质卡片，心情与习惯标签为完整胶囊形。
-- 动效：点击植物系心情色标时，呈现轻柔的弹簧高亮
-- 动效：点击 12 周 SVG Mood Heatmap 上任意日期单元格时，呈现平滑的格子选中预览
-- 图像：纯粹精致的植物系编辑式 UI：5 个自定义清晰 SVG 植物心情字形、可交互的 12 周 SVG Mood Mosaic Grid（84 个预置 + 实时单元格），以及简洁的水平习惯相关性条形图。零外部照片。
+- 间距规范：真正的无边框移动优先 PWA，在 390x844 屏幕铺满全宽，在 1440x900 桌面端以 max-w-[440px] 沉静居中（绝不画假 iPhone 边框或刘海），搭配 64px 底部标签栏与 >= 44px 触控热区。
+- 圆角规范：16px 柔和纸面卡片，全圆角胶囊式心情与习惯标签。
+- 动效：轻点植物心情标记时的柔和弹簧高亮动效
+- 动效：点击 12 周 SVG 心情热力图中任意日期方格时的平滑选中预览过渡
+- 图像风格：纯粹精致的植物编辑风 UI：5 枚自定义锐利 SVG 植物心情图标、交互式 12 周 SVG 心情马赛克网格（84 格预置 + 实时数据）及简洁的横向习惯关联柱状图。零外部照片。
 
 ## 页面与区块
-### FolioDay — 每日反思日记与心情追踪器（`index.html`）
-1. **零边框应用外壳与 4 标签底部 Dock** — 温暖的顶部页头显示 [BRAND]、连续记录火焰胶囊（'11-day streak'）和 JSON 导出按钮。固定底部 4 标签栏：`Today`、`Timeline`、`Insights` 和 `Prompts`。
-   布局：在 390x844 上为边到边移动端布局，在桌面端为居中的 max-w-[440px] 温暖文具风格栏（零虚假手机边框）。
-2. **Today 标签 — 5 种心情签到、习惯标签与引导式反思** — 安静的 Fraunces 问候语（'Evening, [GREETING_NAME]'）、触感式 5 种心情水平选择器（Radiant / Grounded / Reflective / Stretched / Weary，配有自定义极简 SVG 图标）、能量滑块（1-5）、多选情境标签（Deep Work、Morning Walk、Reading、Good Sleep、Friends、Coffee、Outdoors、Creative）、以 [DEFAULT_PROMPT] 开头的随机提示卡、带实时字数计数器（对照 [DAILY_GOAL_WORDS]）的自由形式反思文本区，以及“Save Today's Entry”按钮，直接追加到 localStorage。
-   布局：平静的单列移动端卡片堆叠，自然适配，输入框不拥挤。
-3. **Timeline 标签 — 可搜索的日记归档** — 实时搜索输入框 + 心情筛选标签，覆盖 10 条精心编写的预置日记条目以及所有用户创建的条目（相对时间戳如 'Today · Evening'、'Yesterday'、'3 days ago' — 零日历年），显示心情胶囊、能量点、标签、完整反思正文，以及简洁的 Delete / Favorite 星标切换。
-   布局：通透的编辑式垂直信息流，配有清晰细线分隔。
-4. **Insights 标签与 Prompt Library 标签** — Insights 标签包含：(1) 交互式 12 周 SVG 心情马赛克热力图（84 个颜色编码方块——点击任意方块即可在下方显示其确切心情、能量、标签和笔记片段！）；(2) 心情分布条形图；(3) 顶级积极因素相关性卡片，显示哪些习惯与 Radiant/Grounded 日子的相关性最强（根据已存储条目动态计算！）。Prompts 标签列出 12 条精选反思提示，按 Clarity、Gratitude 和 Unwinding 分类，并带有一键“Write With This Prompt”直接跳转到 Today。
-   布局：干净的移动端分析卡片，零水平溢出。
+### 日笺集 — 每日反思日记与心情追踪（`index.html`）
+1. **无边框应用外壳与 4 标签底部导航栏** — 温暖的顶栏展示 [BRAND]、连续打卡火苗胶囊（「已连续记录 11 天」）与 JSON 导出按钮。固定底部 4 标签栏：`今日`、`时间轴`、`洞察` 与 `灵感库`。
+   布局：在 390x844 移动端全宽贴边展示，在桌面端以 max-w-[440px] 温暖文具单栏居中呈现（无假手机边框）。
+2. **今日标签页 — 5 档心情打卡、习惯标签与引导反思** — 宁静的 Fraunces 问候语（「晚安，[GREETING_NAME]」）、富有触感的 5 档心情横向选择器（明朗 / 笃定 / 沉思 / 紧绷 / 疲惫，配有自定义极简 SVG 图标）、能量滑块（1-5）、多选情境标签（深度工作、晨间散步、阅读、好睡眠、见朋友、咖啡、户外、创作）、以 [DEFAULT_PROMPT] 起步的随机换题卡片、带实时字数统计对比 [DAILY_GOAL_WORDS] 的自由写作文本框，以及点击后直接写入 localStorage 的「保存今日记录」按钮。
+   布局：从容的单列移动卡片堆叠，输入区域舒展不拥挤。
+3. **时间轴标签页 — 可搜索的日记档案库** — 实时搜索框 + 心情筛选胶囊，覆盖 10 篇文字细腻的预置示例日记及所有用户新建记录（使用「今天 · 傍晚」、「昨天」、「3 天前」等相对时间标记——绝无公历年份），完整呈现心情胶囊、能量圆点、情境标签、反思全文以及简洁的删除 / 收藏星标切换。
+   布局：疏朗的编辑感纵向信息流，配利落细线分隔。
+4. **洞察标签页与灵感库标签页** — 洞察页包含：（1）交互式 12 周 SVG 心情马赛克热力图（84 枚色彩编码方格——轻点任意方格即可在下方展开当天的准确心情、能量值、标签与笔记摘录！）；（2）心情分布条形图；（3）正向影响因子卡片，动态计算哪些习惯与「明朗/笃定」状态相关性最高（完全基于已存日记实时计算！）。灵感库页按「清明」、「感恩」与「舒缓」分类收录 12 条精选反思提问，支持一键「用此题写作」直接跳转至「今日」标签页。
+   布局：干净清爽的移动端分析卡片，无任何横向溢出。
 
-## 资产
-- 字体：通过 `src/main.tsx` 中的 npm 导入自托管 @fontsource/fraunces、@fontsource/plus-jakarta-sans 和 @fontsource/ibm-plex-mono
-- 图标：使用 lucide-react 图标：PenLine、BookOpen、BarChart2、Sparkles、Search、Shuffle、Download、Star、Trash2 和 Check
+## 素材
+- font：在 src/main.tsx 中通过 npm 导入自托管的 @fontsource/fraunces、@fontsource/plus-jakarta-sans 与 @fontsource/ibm-plex-mono
+- icon：使用 lucide-react 图标库中的 PenLine、BookOpen、BarChart2、Sparkles、Search、Shuffle、Download、Star、Trash2 与 Check
 
-## 不要做的事
-- 始终在 vite.config.ts 中设置 base: './'，以便 dist/index.html 加载相对的 ./assets/... 脚本和样式表（绝不要使用绝对的 /assets/...）。
-- 不要渲染假的 iPhone 边框、刘海或状态栏模型——构建一个真正的零边框、边到边的移动端 PWA。
-- 不要提及真实的日记或情绪追踪应用（不要出现 Day One、Daylio、Stoic、Bearable、Reflectly、Apple Journal）。
-- 不要在条目日期、热力图或页脚中显示具体的日历年（使用 'Today · Evening'、'Yesterday'、'Day 84'）。
-- 不要让 12 周情绪热力图（Mood Heatmap）保持静态——点击色块必须能查看当天的情绪/笔记，保存今日条目必须立即更新最新的热力图色块和洞察（Insights）计数。
+## 禁忌事项
+- 务必在 vite.config.ts 中设置 base: './'，确保 dist/index.html 使用相对路径 ./assets/... 加载脚本与样式表（绝不使用绝对路径 /assets/...）。
+- 绝不绘制假 iPhone 外壳、刘海或状态栏模型——构建真正的无边框全宽移动 PWA。
+- 绝不提及真实日记或心情追踪应用（不得出现 Day One、Daylio、Stoic、Bearable、Reflectly、Apple Journal）。
+- 绝不在日记日期、热力图或页脚显示具体公历年份（请使用「今天 · 傍晚」、「昨天」、「第 84 天」）。
+- 绝不让 12 周心情热力图沦为静态装饰——点击任意方格必须可查看当天心情与笔记，且保存今日记录后必须立即更新热力图最新方格与洞察统计。
 
 ---
 — Prompt by VibeFather · https://vibefather.ai/t/daily-journal-mood-tracker-app · CC BY-NC 4.0 (non-commercial; commercial use needs a VibeFather Pro license) · Request removal: https://vibefather.ai/takedown

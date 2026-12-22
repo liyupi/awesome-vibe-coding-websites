@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/api-webhook-inspector-replay-console?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/api-webhook-inspector-replay-console/37b14ac6-6295-41f5-bcc3-12fc09305fc5/webp.ce48887107.webp" width="100%" alt="API Webhook Inspector Replay Console — Developer Webhook Inspector &amp; Replay Studio built by GPT-6.2 Sol and Gemini 4 Neon"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/api-webhook-inspector-replay-console?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/api-webhook-inspector-replay-console?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A precision dark-studio developer console for inspecting incoming webhooks, verifying cryptographic HMAC SHA-256 signatures live via the browser Web Crypto API, and simulating deterministic event replays. Pre-populated with realistic billing, subscription, and order webhook traffic, it lets engineers fire fresh synthetic test events, edit signing secrets or tamper with JSON bodies to observe instant signature validation flips, inspect headers and payload trees, replay failed deliveries with custom simulated HTTP status and latency, and persist history locally.
 

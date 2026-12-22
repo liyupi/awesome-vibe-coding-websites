@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/custom-mechanical-keyboard-atelier?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/custom-mechanical-keyboard-atelier/bf8bfd55-b1e1-4842-af65-7dfd6f60b0bb/webp.349e8d30bb.webp" width="100%" alt="Custom Mechanical Keyboard Atelier — CNC Mechanical Keyboard Atelier &amp; Acoustic Lab built by GPT-6.2 Sol and Gemini 4 Neon"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/custom-mechanical-keyboard-atelier?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/custom-mechanical-keyboard-atelier?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A tactile, precision-machined boutique mechanical keyboard atelier flagship anchored by 4 original Nano Banana studio photographs. Built in brushed slate aluminum, obsidian charcoal, warm PBT ivory, solid brass, and burnt terracotta, featuring an interactive Web Audio Acoustic Switch Sound Tester (click keys or press physical keyboard keys to hear synthesized Linear Clack, Deep POM Thock, and Crisp Tactile profiles with mute switch), live Case Finish / Plate Material / Gasket Mount configurator with instant weight & price calculation, batch foundry production tracker, and localStorage slide-over Build Bag.
 

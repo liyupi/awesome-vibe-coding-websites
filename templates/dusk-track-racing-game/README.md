@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/dusk-track-racing-game?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/dusk-track-racing-game/cc9e7fc5-6f0f-4c5d-96ad-c0fe10eb3c3c/webp.cdfe04d643.webp" width="100%" alt="Dusk Track Racing Game — Golden-Hour Banked Circuit Racer built by MiniMax M4 and Grok 4.7"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/dusk-track-racing-game?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/dusk-track-racing-game?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 Dusk Track Racing Game is a browser race on a single page. The first screen is the circuit: a low-poly car on a banked ribbon, a low sun, long shadows, and a sky that runs from warm copper at the horizon to deep blue overhead. A side panel on desktop, or a bottom sheet on a phone, carries the club name and the start button. The car and the track stay in view.
 

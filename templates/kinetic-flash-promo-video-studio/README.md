@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/kinetic-flash-promo-video-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/kinetic-flash-promo-video-studio/21a70a69-ba4f-4320-98df-afee9d781875/webp.f16cbcd746.webp" width="100%" alt="Kinetic Flash Promo Video Studio — Beat-Synced Flash-Cut Promo Video Studio built by GPT-6.3 Astra"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/kinetic-flash-promo-video-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/kinetic-flash-promo-video-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A broadcast-grade minimalist flash-cut promo video studio that transforms product launch scripts into high-velocity, beat-synced commercial trailers right in the browser. Preloaded with five complete 12-scene launch reels—from flagship titanium hardware and AI developer tools to electric mobility and fintech cards—creators edit punchy scene copy, choose from eight kinetic transitions including Whip-Pan, Strobe-Invert, Iris Mask, Spring-Slam, and Split-Curtain, lock cuts to a live procedural Web Audio percussion and sub-riser soundtrack, switch seamlessly across 16:9, 9:16, and 1:1 social aspect ratios, and record genuine 60fps WebM commercial videos or 2x keyframe PNGs completely offline.
 

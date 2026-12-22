@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/neon-hovercar-city-runner?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/neon-hovercar-city-runner/be2d0b0f-b80b-42f4-afa0-e023ce17c1d9/webp.a9a3a8cf5c.webp" width="100%" alt="Neon Hovercar City Runner — Neon Canyon Hovercar Racing Game built by MiniMax M4 and Grok 4.7"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/neon-hovercar-city-runner?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/neon-hovercar-city-runner?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 Neon Hovercar City Runner is a one-screen arcade drive. The page opens on a night canyon: a low wedge hovercar sits on wet asphalt between glowing towers. Hover height stays fixed. The car glides, bends across the lane, can push a faster pace, and can spend a surge meter to kick through an arch. Drones cut the frame on contact. Crystals add haul. The course is a fixed 1.5 km and ends at a berth. An empty frame ends the run early. Results list haul, crystals, arches, peak pace, frame left, and time, then offer the same lane again.
 

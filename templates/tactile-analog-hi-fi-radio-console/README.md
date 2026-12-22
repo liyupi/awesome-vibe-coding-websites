@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/tactile-analog-hi-fi-radio-console?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/tactile-analog-hi-fi-radio-console/ab017d92-c444-4cf4-9590-c92120b3e852/webp.2ee1637ebf.webp" width="100%" alt="Tactile Analog Hi-Fi Radio Console — Industrial Tactile Web Audio Radio Console built by GPT-6.3 Astra and Claude Fable 5.2"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/tactile-analog-hi-fi-radio-console?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/tactile-analog-hi-fi-radio-console?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A hyper-tactile, warm-ceramic and brushed-aluminum mid-century industrial desktop radio and pure Web Audio ambient synthesizer console. Featuring a machined perforated speaker grille, glowing warm-amber twin needle VU meters, a weighted-inertia rotary FM frequency dial sweeping smoothly across 5 code-synthesized ambient channels (Lo-Fi Vinyl Chords, Alpine Rain Field, Midnight Rhodes Pad, Warm Tape Drone, Shortwave Pulse) with realistic between-station radio static, spring-loaded mechanical push-buttons, draggable 3-band rotary EQ knobs, Master Volume, and a live Canvas waveform oscilloscope driven directly by Web Audio AnalyserNode data — zero external audio files.
 

@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/broadcast-lower-third-hud-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/broadcast-lower-third-hud-studio/36c01240-b9d5-4061-a327-006cbbe4b199/webp.ebc2330b7e.webp" width="100%" alt="Broadcast Lower-Third HUD Studio — Broadcast Lower-Third &amp; Stream HUD Lab built by GPT-6.3 Astra"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/broadcast-lower-third-hud-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/broadcast-lower-third-hud-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A broadcast control-room motion graphics studio for video editors, live-streamers, and webinar producers. Fire six animated on-air overlays independently with hotkeys or run an automated cue sequence—including Speaker Lower-Thirds, Breaking Tickers, Chapter Slates, Metric Comparisons, Social Callouts, and End Cards—styled across four cohesive television and documentary packages. Preview over a simulated studio backdrop, Chroma-Key Green, Chroma-Key Blue, or Alpha Checkerboard, and export chroma-key-ready WebM clips or a standalone HTML browser overlay completely offline.
 

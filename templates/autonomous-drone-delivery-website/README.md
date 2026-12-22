@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/autonomous-drone-delivery-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/autonomous-drone-delivery-website/eacae208-99c6-4045-8564-3113fad7ddb3/webp.4dfa76789d.webp" width="100%" alt="Autonomous Drone Delivery Website — Autonomous Medical Drone Logistics &amp; Map built by GPT-6.2 Sol, Gemini 4 Neon and Kimi K3.1 Pro"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/autonomous-drone-delivery-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/autonomous-drone-delivery-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A precision aviation logistics flagship in deep cockpit slate, glacier white, radar teal, and signal aviation amber. Combines cinematic industrial-design VTOL medical airframe photography with an interactive SVG Flight-Corridor Coverage Simulator (choose regional dispatch hub, mountain/island clinic destination, and cold-chain payload weight to calculate live ETA vs road van and CO2 avoided), acoustic decibel comparison, aviation safety architecture, and municipal pilot inquiry.
 

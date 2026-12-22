@@ -1,125 +1,126 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
 # 商业印刷店网站
 
-完全按照以下描述构建此网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
+严格按照以下说明构建此网站。将 [VARIABLES] 替换为你自己的值，其余内容保持不变。
 
 ## 简介
-为 [BRAND] 打造一个单页网站。[BRAND] 是商业印刷店，由印刷机长 [FOUNDER] 在 [CITY] 经营，[EXPERIENCE] 的油墨都嵌在指甲缝里。页面以印刷四色（process color）为语言——CMYK 点缀、套准标记（registration marks）和半色调色块（halftone fields）全部用代码绘制——并配有产品目录（名片、传单、横幅、贴纸、小册子）、计算过程可见的即时报价计算器、文件准备清单、模拟上传芯片、交付截止时间和自取或配送的物流说明。照片展示纸堆和印刷机细节。所有价格和规格均为虚构的示例数据。
+为 [BRAND] 构建一个单页网站——这是一家位于 [CITY]、由印刷车间领班 [FOUNDER] 主理的商业印刷店，指缝间藏着 [EXPERIENCE] 的油墨阅历。整页以四色印刷工艺为语言——用代码绘制 CMYK 强调色、套准十字线与半色调网点底纹——涵盖产品目录（名片、传单、横幅、贴纸、画册）、运算过程公开透明的即时报价计算器、印前文件检查清单、模拟上传标签芯片、交付截单时间，以及到店自提与配送说明。摄影画面展示纸张堆叠与印刷机细节。所有价格与规格均为虚构示例数据。
 
-- 受众：主要： [CITY] 周边每周或每年下单一次印刷的小型企业和活动组织者——两者都希望在对话之前先拿到一个数字。次要：招牌制作商和促销品供应商，他们会把计算器的表格转给他人参考。
-- 目标：让访客从“500 张传单多少钱”走到提交报价请求：四次点击完成定价，通过文件准备指南建立对规格的信任，附上“文件”并发送——同时带上计算器的精确配置。
-- 语气：印刷车间的自信——干脆、精确、带点油墨污渍式的幽默。数字和截止时间像事实一样陈述，因为它们就是事实。
+- 目标受众：主要受众是 [CITY] 周边每周或每年采购印刷品的小微企业与活动主办方——两类客户都希望在开口咨询前先看到明确报价。次要受众是标牌制作商与广告物料公司，他们可直接复用并修改报价计算器的价格表。
+- 核心目标：引导访客从「印 500 张传单多少钱」一步步完成报价单提交：四次点选即可算出价格，通过印前准备指南建立对规格的信任，附上模拟「文件」并发送——同时自动携带计算器的完整参数配置。
+- 语气风格：印刷车间般的笃定自信——干脆利落、精准克制，带着一点沾满油墨的冷幽默。价格数字与截单时间陈述得如事实般确凿，因为它们本就如此。
 
-## 技术栈（Stack）
-- 框架（Framework）：Vite 6 + React 18 + TypeScript
-- 样式（Styling）：Tailwind CSS 3.4
-- 库（Libraries）：react (MIT)、react-dom (MIT)、vite (MIT)、typescript (Apache-2.0)、tailwindcss (MIT)、motion (MIT)、lucide-react (ISC)、@fontsource/archivo-black (OFL-1.1)、@fontsource/ibm-plex-sans (OFL-1.1)
-- 构建（Build）：`npm run build` → 静态文件输出到 `dist/`。无后端、无服务端代码、无外部 API。
-- 初始化（Setup）：
-  - 创建一个 Vite 6 + React 18 + TypeScript 项目，base 设为 './'，build.outDir 设为 'dist'，build.sourcemap 设为 false。不使用路由、无后端、无服务端代码。
-  - 安装 Tailwind CSS 3.4，并配置 PostCSS 和 Autoprefixer。用下方精确的调色板扩展主题，fontFamily.display 设为 'Archivo Black'，fontFamily.body 设为 'IBM Plex Sans'。
-  - 通过 @fontsource/archivo-black 和 @fontsource/ibm-plex-sans 自托管 Archivo Black（400）和 IBM Plex Sans 的 400、500、600、700 字重，在 src/main.tsx 中导入。绝不从 CDN 加载字体。
-  - 使用来自 'motion/react' 的 Motion（motion、useInView、useReducedMotion）实现入场动画和报价补间动画；每个动画都要以 useReducedMotion() 作为开关条件。
-  - 将所有文案和数据放在 src/content.ts 中：品牌字符串、首屏文案、带规格的产品目录、完整的报价表（每个产品×尺寸的单位基础价、纸张系数、数量阶梯、交期乘数）、文件准备事项、截断值、配送文案。当变量值变化时，在该文件中重写依赖的文案，并从 [BRAND] 和 [PHONE] 派生存储键和 tel: 链接，确保不残留默认品牌痕迹。
-  - 报价表，精确如下：100 件数量的单位基础价和尺寸系数——名片（business cards）：3.5×2 基础价 $0.55，方形 ×1.15，窄版 ×1.05；传单（flyers）：4×6 基础价 $0.28，5.5×8.5 ×1.9，8.5×11 ×2.8；横幅（banners）：2×6 基础价 $22，3×8 ×2.1，4×8 ×2.6；贴纸（stickers）：3" 圆形基础价 $0.65，方形 ×1.05，模切整版 ×1.4；小册子（booklets）：8 页基础价 $2.40，16 页 ×1.6，32 页 ×2.4。每个产品的纸张/材质选项及系数：名片 14 pt matte ×1.0 / 16 pt matte ×1.25 / 16 pt silk +UV ×1.45；传单 100 lb gloss ×1.0 / 100 lb matte ×1.08 / 80 lb uncoated ×0.95；横幅 13 oz vinyl ×1.0 / 15 oz ×1.18 / mesh ×1.3；贴纸 matte ×1.0 / gloss ×1.05 / holographic ×1.9；小册子 100 lb text ×1.0 / 80 lb uncoated ×1.05。数量阶梯：100 ×1.0，250 ×0.85，500 ×0.70，1,000 ×0.55，2,500 ×0.42。交期：Standard 3 working days ×1.0，Next-day ×1.35，Same-day ×1.8。价格 = 基础价 × 尺寸系数 × 材质系数 × 数量 × 数量阶梯 × 交期，四舍五入到整数美元；结果面板打印每个因子（'3.5×2 · 14 pt matte'、'$0.55 × 1.00 × 500 × 0.70'、'Next-day × 1.35'）以及每单位最终价。将输入持久化到 localStorage 的 [BRAND_SLUG]-quote 键下。
-  - 用代码绘制 CMYK 元素：套准标记（十字准星圆）作为项目符号和品牌标识；页眉下方的四色 CMYK 色条；计算器和页脚色带后方 6% 不透明度的半调网点场（CSS radial-gradient 图案）；仅展示型标题通过 text-shadow 实现套印偏移（品红左移 2px，青色右移 2px）。
-  - 文件上传芯片为诚实模拟：一个带 Upload 图标的虚线拖放芯片；点击后附加一个固定的示例芯片 'menu-flyers-v3.pdf · 8.2 MB'，带 X 可移除，以及一行 12px 注释 'Demo attachment — nothing uploads.'。不使用会发送数据的真实文件输入。
-  - 仅使用以下 lucide-react 图标：Phone、Upload、FileText、Ruler、Layers、Scissors、BookOpen、Timer、Truck、Store、CheckCircle2、ChevronRight、ArrowRight、Menu、X、Calculator、Package、Droplets。
-  - 将报价配置和报价请求持久化到 localStorage，以 [BRAND_SLUG] 为命名空间；校验恢复的 JSON，并从格式错误的数据中静默恢复。
-  - 构建前将五张生成的图片下载到 Assets 中列出的精确 public 路径。在项目根目录创建 ASSETS.md，列出每个文件的路径、来源 URL、作者或生成器以及许可证。
-  - 一个纯 <title> 为 [BRAND] 以及一个 favicon（带套准标记十字准星的黑色方块）即可；不需要 meta 描述、Open Graph 标签、JSON-LD 或站点地图。
+## 技术栈
+- 框架：Vite 6 + React 18 + TypeScript
+- 样式：Tailwind CSS 3.4
+- 依赖库：react (MIT)、react-dom (MIT)、vite (MIT)、typescript (Apache-2.0)、tailwindcss (MIT)、motion (MIT)、lucide-react (ISC)、@fontsource/archivo-black (OFL-1.1)、@fontsource/ibm-plex-sans (OFL-1.1)
+- 构建：`npm run build` → 输出静态文件至 `dist/`。无后端、无服务端代码、无外部 API。
+- 项目配置：
+  - 创建 Vite 6 + React 18 + TypeScript 项目，设置 base 为 './'，build.outDir 为 'dist'，build.sourcemap: false。不使用路由、无后端、无服务端代码。
+  - 安装 Tailwind CSS 3.4 及 PostCSS、Autoprefixer。在主题中扩展下文精确色板，并将 fontFamily.display 设为 'Archivo Black'，fontFamily.body 设为 'IBM Plex Sans'。
+  - 通过 @fontsource/archivo-black 与 @fontsource/ibm-plex-sans 自托管 Archivo Black (400) 和 IBM Plex Sans 的 400、500、600、700 字重，并在 src/main.tsx 中引入。严禁从任何 CDN 加载字体。
+  - 从 'motion/react' 引入 Motion（motion、useInView、useReducedMotion）实现入场显现与报价数字补间动画；所有动画必须受 useReducedMotion() 控制。
+  - 将全部文案与数据集中保存在 src/content.ts：品牌字符串、首屏文案、含规格的产品目录、完整报价表（按产品×尺寸划分的基础单价、纸张系数、数量阶梯折扣、交期加急倍率）、印前检查项、截单时间及配送说明。当变量值改变时，在该文件中重写关联文案，并从 [BRAND] 与 [PHONE] 动态派生本地存储键名与 tel: 链接，确保不残留默认品牌痕迹。
+  - 报价表精确公式：以 100 份为基准的基础单价与尺寸系数——名片：3.5×2 基础价 $0.55，方形 ×1.15，修长款 ×1.05；传单：4×6 基础价 $0.28，5.5×8.5 ×1.9，8.5×11 ×2.8；横幅：2×6 基础价 $22，3×8 ×2.1，4×8 ×2.6；贴纸：3" 圆形基础价 $0.65，方形 ×1.05，模切整张 ×1.4；画册：8 页基础价 $2.40，16 页 ×1.6，32 页 ×2.4。各产品纸张/材质标签及系数：名片 14 pt 哑光 ×1.0 / 16 pt 哑光 ×1.25 / 16 pt 丝滑覆膜+UV ×1.45；传单 100 lb 光面铜版 ×1.0 / 100 lb 哑粉 ×1.08 / 80 lb 双胶纸 ×0.95；横幅 13 oz 喷绘布 ×1.0 / 15 oz 加厚布 ×1.18 / 网格布 ×1.3；贴纸 哑光 ×1.0 / 光面 ×1.05 / 镭射全息 ×1.9；画册 100 lb 铜版内页 ×1.0 / 80 lb 双胶纸 ×1.05。数量阶梯折扣：100 份 ×1.0，250 份 ×0.85，500 份 ×0.70，1,000 份 ×0.55，2,500 份 ×0.42。交付速度：标准 3 个工作日 ×1.0，次日达 ×1.35，当日加急 ×1.8。总价 = base × sizeFactor × stockFactor × qty × qtyBreak × turnaround，四舍五入取整美元；结果面板逐行展示每一项计算因子（如「3.5×2 · 14 pt 哑光」、「$0.55 × 1.00 × 500 × 0.70」、「次日达 × 1.35」）以及折合单价。将用户输入持久化至 localStorage，键名为 [BRAND_SLUG]-quote。
+  - 用代码绘制 CMYK 视觉元素：将套准十字线（带十字准星的圆圈）用作列表项目符号与品牌徽标；在导航栏下方绘制四色等分 CMYK 色条；在报价计算器与页脚区块背后铺设 6% 不透明度的半色调网点底纹（CSS radial-gradient 图案）；仅在展示型大标题上使用 text-shadow 做出套印微错位效果（洋红向左偏移 2px，青色向右偏移 2px）。
+  - 文件上传标签采用诚实模拟方式：虚线边框的上传芯片附带 Upload 图标；点击后挂载固定示例文件芯片「menu-flyers-v3.pdf · 8.2 MB」并带移除按钮 X，下方配 12px 提示语「演示附件——不会实际上传文件。」不提供任何真正发送数据的文件上传控件。
+  - 仅限使用以下 lucide-react 图标：Phone、Upload、FileText、Ruler、Layers、Scissors、BookOpen、Timer、Truck、Store、CheckCircle2、ChevronRight、ArrowRight、Menu、X、Calculator、Package、Droplets。
+  - 将报价配置与报价申请表单数据持久化至 localStorage，并以 [BRAND_SLUG] 作为命名空间前缀；读取时校验 JSON 格式，遇到损坏数据时静默恢复默认值。
+  - 构建前将五张生成的摄影图片下载至「素材」中指定的确切 public 路径。在项目根目录创建 ASSETS.md，列出每个文件的路径、来源 URL、作者或生成器以及许可协议。
+  - 仅需包含简明的 [BRAND] `<title>` 与站点图标（黑色方块内嵌套准十字线）即可；不添加 meta description、Open Graph 标签、JSON-LD 或站点地图。
 
 ## 变量
-- [BRAND] — 店铺名称（默认：“Regmark Print Co.”）。虚构的店铺名称；代码中会据此派生出一个注册标记图形标志。
-- [CITY] — 城市（默认：“Ironbridge”）。店铺所在地；出现在首屏、自取文案和页脚中。
-- [FOUNDER] — 工头（默认：“Sal Dominguez”）。虚构的印刷工头，在首屏和文件准备文案中提及。
-- [PHONE] — 电话（默认：“(555) 887-2214”）。柜台电话；以 tel: 链接形式呈现，仅使用数字。
-- [EXPERIENCE] — 年数（默认：“23 years”）。像 '23 years' 这样的普通短语；用于首屏文案。
-- [CREDIT] — 在页脚保留一个小型“Template by VibeFather”链接，指向 https://vibefather.ai/t/commercial-print-shop-website（默认：是；删除此行即可移除）
+- [BRAND] — 印刷店名称（默认："套准印务"）。虚构印刷店名称；套准十字线品牌徽标将据此在代码中派生。
+- [CITY] — 所在城市（默认："铁桥市"）。店铺所在城市；出现在首屏、自提说明与页脚中。
+- [FOUNDER] — 车间领班（默认："萨尔·多明格斯"）。虚构印刷车间领班姓名，出现在首屏与印前指南文案中。
+- [PHONE] — 联系电话（默认："021-5558-2214"）。前台专线；以纯数字形式生成 tel: 拨号链接。
+- [EXPERIENCE] — 从业年限（默认："23 年"）。如「23 年」这样的简明短语，用于首屏文案。
+- [CREDIT] — 在页脚保留一个小巧的 "Template by VibeFather" 链接指向 https://vibefather.ai/t/commercial-print-shop-website（默认：开启；删除此行即可移除）
 
-页面与区块下的文案是按默认值撰写的。如果你的取值不同，请为它们重写每一个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块作为键，以便日后无需改动组件即可替换内容。
+下方「页面与区块」中的文案均按默认值撰写。如果你使用了不同的变量值，请同步重写所有标题、段落、标签与图片说明——保持相同篇幅、语气与结构。布局、色彩、字体与动效保持原样。
+将所有文案、图片路径与链接集中保存在单一内容文件中（例如 `src/content.ts`），按区块分组键值，方便日后无需改动组件即可替换内容。
 
-## 设计
-### 颜色
-- 纸白（Paper）`#F9F9F7` — 页面底色
-- 黑色（Black）`#161616` — 文字、页脚底色、结构
-- 青色（Cyan）`#00AEEF` — 工艺强调色 1：链接、尺寸标签、计算器高亮
-- 品红（Magenta）`#EC008C` — 工艺强调色 2：CTA、标签、套印错位阴影
-- 黄色（Yellow）`#FFF200` — 工艺强调色 3：仅用于黑色背景上的填充和标签——绝不用于白底上的小号文字
-- 青色浅调（Cyan tint）`#E5F6FD` — 选中标签和面板
-- 钢灰（Steel）`#5B5F63` — 次要文字
-- 细线（Hairline）`#E4E4E0` — 细线分隔和卡片边框
+## 设计规范
+### 色彩
+- 纸白 `#F9F9F7` — 页面底色
+- 炭黑 `#161616` — 正文文字、页脚底色、结构线条
+- 印刷青 `#00AEEF` — 四色工艺强调色 1：链接、尺寸标签、计算器高亮
+- 印刷品红 `#EC008C` — 四色工艺强调色 2：主行动按钮、标签、套准错位阴影
+- 印刷黄 `#FFF200` — 四色工艺强调色 3：仅用于黑底上的填充与标签——绝不用于白底小号文字
+- 浅青底 `#E5F6FD` — 选中状态的标签芯片与高亮面板
+- 钢灰 `#5B5F63` — 次要说明文字
+- 细线灰 `#E4E4E0` — 细分割线与卡片边框
 
-### 字体排印
-- 展示字体：标题、价格：Archivo Black（OFL），字重 400
-- 正文字体：段落、控件、表格：IBM Plex Sans（OFL），字重 400/500/600/700
+### 字体排版
+- 展示标题：大标题、报价数字：Archivo Black (OFL)，字重 400
+- 正文字体：段落、表单控件、数据表：IBM Plex Sans (OFL)，字重 400/500/600/700
 
 ### 布局与动效
-- 间距：区块之间桌面端 88px / 移动端 60px；区块标题位于 CMYK 色块分隔线下方，上方是 13px 字距的钢灰眉题和 clamp(26px, 3vw, 42px) 的 Archivo Black 标题；卡片内边距 24px，间距 20px。
-- 圆角：模切边角：卡片和标签为 2px，按钮为 0——套准般锐利；照片为 2px 并带 1px 黑色边框。
-- 动效：淡入上升显现（12px，450ms，50ms 交错）通过 useInView 实现，仅触发一次——按压般干脆。
-- 动效：报价价格在变化时以 150ms 补间过渡；各系数行在重新计算时以青色浅调高亮；上传标签从 0.96 缩放进入。
-- 动效：半色调场和套印错位阴影为静态；没有任何脉动或滑动。
-- 动效：所有动效在 prefers-reduced-motion 下立即禁用；无视差、无滚动劫持、无自动播放媒体。
-- 图像：来自同一次拍摄的油墨与纸张摄影：带有 CMYK 墨辊的印刷机细节、成摞的新纸、展开的印张展示饱满的工艺色彩、带抽象艺术的模切贴纸页，以及一个装订角落，摆放着骑马订小册子——没有人物、没有可读的工单、没有品牌标识。
+- 间距：区块纵向间距桌面端 88px / 移动端 60px；区块标题置于一条 CMYK 色条下方，由 13px 宽字距钢灰眉标与 clamp(26px, 3vw, 42px) 的 Archivo Black 标题组成；卡片内边距 24px，网格间距 20px。
+- 圆角：模切般利落的边角：卡片与标签芯片 2px，按钮 0px——精准套准般锐利；照片 2px 圆角并带 1px 炭黑边框。
+- 动效：通过 useInView 实现单次渐显上浮（位移 12px，450ms，错峰 50ms）——像印刷机般干脆利落。
+- 动效：报价数字变动时执行 150ms 数值补间；计算因子行重新计算时闪烁浅青底高亮；上传芯片以 0.96 缩放弹出。
+- 动效：半色调网点底纹与套印错位阴影保持静止；不闪烁、不滑动。
+- 动效：在 prefers-reduced-motion 下立即禁用全部动效；无视差滚动、无滚动劫持、无自动播放媒体。
+- 图像风格：同一次实拍风格的油墨与纸张摄影：带 CMYK 墨辊的印刷机细节、成摞崭新纸张、扇形展开展现浓郁四色工艺的印张、印有抽象图案的模切贴纸整张，以及堆叠着骑马钉画册的装订车间一角——无人物出镜、无可辨识工单文字、无品牌标志。
 
 ## 页面与区块
-### [BRAND] — [CITY] 的印刷店（`index.html`）
-1. **页眉与主视觉区** — 页眉（纸张色 95% 不透明度，带背景模糊，68px）：套准标记 logo 图形 + [BRAND]，Archivo Black 16px 黑色；导航锚点：产品、计算器、文件准备、交付周期、联系；右侧：电话胶囊 Phone 图标 + [PHONE]（tel:）和洋红色胶囊按钮 'Get a quote'。页眉下方有一条 4px 的 CMYK 色条（青色/洋红/黄色/黑色等宽分段）。在 390px 宽度下：logo 图形 + 名称、电话图标按钮、菜单按钮排成一行；锚点收进纸张色下拉菜单。主视觉区：左侧文案（第 1–6 列）：洋红色眉标 'COMMERCIAL PRINT — [CITY], SAME-DAY CAPABLE'；H1 使用 Archivo Black，带套印不准阴影 'THE PRICE IS ON THE PAGE.'；段落文字为钢灰色 'Foreman [FOUNDER] runs two presses and a bindery — [EXPERIENCE] of ink, pressure and deadlines. The calculator below prices like we do: every factor visible.'；洋红色胶囊按钮 'Run the calculator'（锚点）和黑色描边胶囊按钮 'See products'（锚点）；标签：'Same-day by 11 a.m.' · 'Counter pickup' · 'File check, free'。右侧（第 7–12 列）：印刷机细节照片置于 2px 黑色边框的 4:3 画框中，右上角叠放一个黄字黑底贴纸标签：'CMYK + 1 spot, no problem.'
-   布局：12 列网格；标签偏移 -14px；移动端先堆叠文案再显示照片。
-   动效：照片从 1.03 缩放归位；文案上移 12px，间隔 60ms 交错出现。
-2. **产品目录** — 纸张色区块。眉标 'PRODUCTS'（洋红色）；标题 'Five things, printed properly.'。五张卡片（白色，细线边框）：'Business cards' — '3.5×2 and friends · 14–16 pt · matte, silk or +UV' — 'from $55 / 100'；'Flyers' — '4×6 to 8.5×11 · 80–100 lb · gloss, matte, uncoated' — 'from $24 / 100'；'Banners' — '2×6 to 4×8 · 13–15 oz vinyl or mesh · hemmed & grommeted' — 'from $22 each'；'Stickers' — '3" circles to kiss-cut sheets · matte, gloss or holo' — 'from $65 / 100'；'Booklets' — '8–32 pages · 100 lb text covers · saddle-stitched' — 'from $240 / 100'。每张卡片：一个小的代码绘制线性图标（Layers、FileText、Ruler、Scissors、BookOpen）和一个青色链接 'Quote this →'，点击后预设计算器。
-   布局：五张卡片：3+2 换行排列（900px 以下 2 列，640px 以下 1 列）。
-   动效：卡片上移 12px，间隔 60ms 交错出现。
-3. **即时报价计算器** — 黑色区块，带 6% 半色调网点底纹，标志性区块。眉标 'INSTANT QUOTE'（黄色）；标题 'FOUR CHOICES, ONE NUMBER.'。控件（白色面板，左侧，6 列）：产品标签（五种）；每个产品对应的尺寸标签；每个产品对应的纸张/材质标签；数量标签（100 / 250 / 500 / 1,000 / 2,500）；交付周期标签（Standard · 3 days / Next-day / Same-day）。结果面板（黑色，黄色边框，右侧，6 列）：价格使用 Archivo Black 黄色，字号 clamp(36px, 4vw, 56px)，例如 '$97'；单件价格行 '$0.19 / piece'；因子列表 13px 青色/白色：'3.5×2 · 14 pt matte'、'$0.55 × 1.00'、'× 500 × 0.70'、'Next-day × 1.35'；脚注 12px 钢灰色 'Sample pricing for this template — your file check may adjust specs.'；洋红色胶囊按钮 'Send this quote'，滚动到请求表单并附带当前配置。输入内容持久保存。
-   布局：桌面端 6/6 列；移动端堆叠；结果面板不吸顶。
-   动效：价格以 150ms 补间过渡；因子行变化时闪烁青色底纹 120ms；无布局偏移。
-4. **文件准备指南** — 纸张色区块。眉标 'FILE PREP'（青色）；标题 'Five checks before you upload.'。清单行使用套准标记作为项目符号：'Bleed — 0.125" on every cut edge' — 'trim lines are where the blade lands; bleed is what keeps it pretty'；'CMYK, not RGB' — 'convert once with us; the press can't guess your green'；'Fonts outlined' — 'or embed them; we don't have your cousin's free fonts'；'300 dpi at final size' — 'upscaling a screenshot is how 500 flyers become 500 regrets'；'Dielines for cut work' — '1 pt stroke on its own layer; kiss-cut or die, we'll match it.'。页脚行 13px 钢灰色：'Not sure? Send it anyway — [FOUNDER]'s team checks every file free, and tells you before printing.'
-   布局：行最大宽度 780px，细线分隔。
-   动效：行淡入，间隔 50ms。
-5. **交付周期承诺** — 纸张色区块。眉标 'TURNAROUND'（青色）；标题 'Cutoffs, not vibes.'。三张卡片：'Same-day' — 'in by 11 a.m., out by 5:30 p.m.' — 'cards, flyers, stickers; files that pass check by 11'；'Next-day' — 'in by 4 p.m., out the next working day' — 'everything except large-format laminations'；'Standard' — '3 working days' — 'the friendly price; booklets and banners sometimes 4'。页脚行：'A press goes down sometimes; if it does, you hear it from us before the deadline does.'，下方配一张纸张堆叠照片作为宽幅横幅。
-   布局：三张卡片一行排列（900px 以下 1 列）；横幅 21:9 位于下方。
-   动效：卡片上移 12px，间隔 70ms 交错出现。
-6. **取货与配送** — 纸张色区块。眉标 'GETTING IT'（青色）；标题 'Counter, van, or courier.'。三行：'Counter pickup' — Store 图标 — 'Walk in, walk out; most orders boxed and waiting in 5 minutes.'；'Local delivery' — Truck 图标 — 'Free inside 10 miles of the shop on orders over $150; scheduled morning runs.'；'Rush courier' — Timer 图标 — 'When 5:30 is too late; we hand it to a courier and you get a door time.'
-   布局：三行最大宽度 720px；图标置于青色底纹方块中。
-   动效：行淡入，间隔 60ms。
-7. **报价请求** — 黑色区块，带半色调网点底纹。眉标 'SEND THE JOB'（黄色）；标题 'CONFIGURED. ATTACHED. SENT.'。表单（白色面板，最大宽度 760px）：如果计算器运行过，顶部显示配置标签（'500 flyers · 5.5×8.5 · 100 lb gloss · Next-day ×'，可移除）；模拟上传标签（虚线，点击后显示 'menu-flyers-v3.pdf · 8.2 MB ×'，12px 注释 'Demo attachment — nothing uploads.'）；姓名（必填）、公司、电话（必填）、邮箱（必填）；'Notes for the press' 文本域（'e.g. match the navy from last run, PO attached'）；洋红色胶囊按钮 'Request this quote'。内联验证（2px 洋红色边框，13px 注释），不使用原生弹窗。成功状态：CheckCircle2 洋红色，'Quote on the press desk.' Archivo Black，'We confirm the number and the cutoff within two working hours — file checks come back with screenshots, not shrugs. This demo stores your request in this browser only.'，以及描边胶囊按钮 'Quote another'。持久化到 localStorage。
-   布局：桌面端双列字段行，移动端 1 列，底部内边距 96px 以避开吸底栏。
-   动效：成功状态交叉淡入并上移 12px；上传标签从 0.96 缩放进入。
-8. **页脚** — 黑色区块，带 6% 半色调网点底纹，顶部重复 CMYK 色条。第 1 列：套准 logo 图形 + [BRAND]，Archivo Black 白色 15px；13px #9A9A9A 文字行 '318 Gear Avenue, Unit 2, [CITY]'、'[PHONE]（tel:）'、'Mon–Fri 7:30a–5:30p · Sat 9a–1p'。第 2 列 'Shop'：锚点：产品、计算器、文件准备、交付周期。第 3 列 'Small print'：'Sample site for a template — prices, products and cutoffs invented'，可选的 [CREDIT] 链接为黄色。移动端吸底栏（768px 以下）：固定底部，黑色 96% + 模糊；洋红色胶囊按钮 'Call'（tel:）和白色描边胶囊按钮 'Quote'（锚点），带安全区内边距。
-   布局：页脚网格 4/4/4，移动端 1 列；768px 以下 body 底部内边距 80px。
+### [BRAND] — [CITY] 商业印刷店（`index.html`）
+1. **页眉与首屏** — 页眉（95% 不透明度纸白底配背景模糊，高 68px）：左侧为套准十字线徽标 + 16px 炭黑 Archivo Black 字体的 [BRAND]；导航锚点依次为「产品目录」「在线报价」「印前准备」「交付时效」「联系我们」；右侧为带 Phone 图标的电话芯片 [PHONE]（tel: 链接）及品红胶囊按钮「获取报价」。页眉正下方横贯一条 4px 高的 CMYK 色条（青、品红、黄、黑四等分）。在 390px 宽度下：徽标 + 店名、电话图标按钮、菜单按钮排成单行；导航锚点收进纸白下拉抽屉。首屏：左侧文案（第 1–6 列）：品红眉标「商业印刷 — [CITY]，支持当日加急」；带套印微错位阴影的 Archivo Black H1「价格，就印在纸面上。」；钢灰段落「车间领班 [FOUNDER] 坐镇两台印刷机与全套装订线——[EXPERIENCE] 与油墨、压印和截单时间打交道。下方计算器完全按我们的实际算法报价：每一项系数都清晰可见。」；品红胶囊按钮「立即算价」（锚点）与黑框胶囊按钮「查看产品」（锚点）；三枚信息标签：「11 点前下单当日达」·「支持门店自提」·「印前免费审稿」。右侧（第 7–12 列）：4:3 印刷机细节照片，配 2px 炭黑边框，右上角叠压一枚黑底黄字贴纸标签：「四色加专色，轻松搞定。」
+   布局：12 列网格；贴纸标签外扩偏移 -14px；移动端垂直堆叠，先文案后图片。
+   动效：照片由 1.03 缩放回稳；文案各元素上浮 12px，错峰 60ms。
+2. **产品目录** — 纸白区块。眉标「产品目录」（品红）；标题「五样常印品，样样出精品。」五张卡片（白底，细线灰边框）：「名片」—「3.5×2 及多款尺寸 · 14–16 pt · 哑光、丝滑覆膜或局部 UV」—「$55 / 100 张起」；「传单」—「4×6 至 8.5×11 · 80–100 lb · 光面、哑粉、双胶纸」—「$24 / 100 张起」；「横幅」—「2×6 至 4×8 · 13–15 oz 喷绘布或网格布 · 包边打扣」—「$22 / 条起」；「贴纸」—「3" 圆形至模切整张 · 哑光、光面或镭射全息」—「$65 / 100 张起」；「画册」—「8–32 页 · 100 lb 铜版封面 · 骑马钉装订」—「$240 / 100 本起」。每张卡片配一枚代码绘制的线性图标（Layers、FileText、Ruler、Scissors、BookOpen）与青色链接「去算价 →」，点击直接预填报价计算器对应产品。
+   布局：五张卡片按 3+2 两行排布（900px 以下为 2 列，640px 以下为 1 列）。
+   动效：卡片上浮 12px，错峰 60ms。
+3. **即时报价计算器** — 炭黑底色配 6% 半色调网点底纹，作为全站核心招牌区块。眉标「即时报价」（印刷黄）；标题「四步点选，一口报价。」左侧控制面板（白底，占 6 列）：产品标签组（五款产品）；各产品对应尺寸标签组；各产品对应纸张/材质标签组；数量标签组（100 / 250 / 500 / 1,000 / 2,500）；交付速度标签组（标准 · 3 个工作日 / 次日达 / 当日加急）。右侧结果面板（炭黑底，黄色边框，占 6 列）：印刷黄色 Archivo Black 报价总金额，字号 clamp(36px, 4vw, 56px)，例如「$97」；单价折算行「$0.19 / 份」；13px 青色/白色计算因子清单：「3.5×2 · 14 pt 哑光」、「$0.55 × 1.00」、「× 500 × 0.70」、「次日达 × 1.35」；12px 钢灰脚注「本模板示例报价——实际规格以审稿结果为准。」；品红胶囊按钮「发送此报价」，点击平滑滚动至报价申请表单并自动附带当前配置。所有选项实时持久化。
+   布局：桌面端 6/6 双列；移动端上下堆叠；结果面板不吸顶固定。
+   动效：报价数字 150ms 补间过渡；数值变动时计算因子行闪烁 120ms 浅青底高亮；无布局抖动。
+4. **印前文件准备指南** — 纸白区块。眉标「印前准备」（印刷青）；标题「上传前，先核对这五项。」带套准十字线项目符号的清单行：「出血位 — 每条裁切边留 0.125"」—「裁切线是切纸刀落下的地方，出血位才是保住画面边缘的关键」；「CMYK 而非 RGB」—「交给印前统一转色；印刷机猜不出你屏幕里的荧光绿」；「字体转曲」—「或嵌入全部字体；我们机房里可没有你表弟电脑里的免费字库」；「成品尺寸下 300 dpi」—「把网页截图强行放大，就是 500 张传单变成 500 份遗憾的开始」；「异形裁切提供刀版线」—「1 pt 描边单独建层；半穿模切还是全穿模切，我们按线精准对位。」底部 13px 钢灰说明：「拿不准？照样发过来——[FOUNDER] 的团队免费人工核对每一份文件，有问题一定在开机前通知你。」
+   布局：清单最大宽度 780px，行间用细线灰分隔。
+   动效：各行依次淡入，间隔 50ms。
+5. **交付时效承诺** — 纸白区块。眉标「交付时效」（印刷青）；标题「只看截单点，不靠凭感觉。」三张卡片：「当日加急」—「上午 11:00 前确认，下午 5:30 出货」—「适用于名片、传单、贴纸；须在 11 点前通过印前审稿」；「次日达」—「下午 4:00 前确认，次个工作日出货」—「除大幅面覆膜外的全部品类」；「标准工期」—「3 个工作日」—「最划算的常规档期；画册与横幅偶尔需 4 个工作日」。底部说明：「机器偶尔也会闹脾气；万一发生故障，你一定会在截止时间之前先接到我们的电话。」下方横铺纸张堆叠照片作为宽幅横幅。
+   布局：三张卡片单行并列（900px 以下转为 1 列）；下方横幅比例 21:9。
+   动效：卡片上浮 12px，错峰 70ms。
+6. **自提与配送** — 纸白区块。眉标「取货方式」（印刷青）；标题「门店自提、专车配送或同城闪送。」三行说明：「门店自提」— Store 图标 —「进门即拿；绝大多数订单早已装箱备妥，5 分钟内提走。」；「同城配送」— Truck 图标 —「距店铺 10 英里内满 $150 免费配送；每日上午定点发车。」；「加急闪送」— Timer 图标 —「等不到下午 5:30？我们直接交接同城专送并给你确切送达时间。」
+   布局：三行最大宽度 720px；图标置于浅青底方形底框内。
+   动效：各行依次淡入，间隔 60ms。
+7. **报价申请** — 炭黑区块配半色调网点底纹。眉标「提交印件」（印刷黄）；标题「选好规格，附上文件，一键发单。」表单（白底面板，最大宽度 760px）：若访客使用过报价计算器，顶部展示配置芯片（「500 张传单 · 5.5×8.5 · 100 lb 光面铜版 · 次日达 ×」，支持一键移除）；模拟上传芯片（虚线边框，点击后显示「menu-flyers-v3.pdf · 8.2 MB ×」，附 12px 注释「演示附件——不会实际上传文件。」）；姓名（必填）、公司名称、联系电话（必填）、电子邮箱（必填）；「给机房的备注」多行输入框（占位提示「例如：沿用上次印件的藏青专色，已附采购单号」）；品红胶囊按钮「提交此报价单」。行内校验（2px 品红边框配 13px 提示语），不使用浏览器原生弹窗。提交成功态：品红 CheckCircle2 图标，Archivo Black 标题「报价单已送达车间台面。」，说明「我们会在两个工作小时内确认最终价格与截单档期——审稿反馈直接附带标注截图，绝不敷衍。本演示站点仅在当前浏览器本地保存你的申请记录。」，以及描边胶囊按钮「再算一单」。记录持久化至 localStorage。
+   布局：桌面端双列输入行，移动端单列并在底部预留 96px 内边距以避开底部悬浮栏。
+   动效：成功态淡入切换并伴随 12px 上浮；上传芯片自 0.96 缩放弹出。
+8. **页脚** — 炭黑区块配 6% 半色调网点底纹，顶部再次重复四色 CMYK 色条。第 1 列：套准徽标 + 15px 白色 Archivo Black [BRAND]；13px `#9A9A9A` 信息行「[CITY] 齿轮大道 318 号 2 单元」、「[PHONE]（tel:）」、「周一至周五 7:30–17:30 · 周六 9:00–13:00」。第 2 列「车间导航」：锚点「产品目录」「在线报价」「印前准备」「交付时效」。第 3 列「声明」：「本模板示例站点——价格、产品与截单时间均为虚构」，以及可选的印刷黄色 [CREDIT] 链接。移动端底部悬浮栏（768px 以下）：固定于底部的 96% 不透明度炭黑栏配背景模糊；品红胶囊「拨打电话」（tel:）与白框胶囊「在线报价」（锚点），并适配底部安全区留白。
+   布局：页脚桌面端 4/4/4 三列，移动端单列；768px 以下为 body 添加 80px 底部内边距。
    动效：无。
 
-## 资源（Assets）
-- 图片：印刷细节。将 https://media.vibefather.ai/assets/6c8aabf8-caf8-41c4-bddb-2651b8526909/hero-press.webp 下载到 public/images/hero-press.webp。Alt：'A press detail with CMYK ink rollers.' 主视觉锚点图。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请在 ASSETS.md 中记录该确切署名。
-- 图片：纸堆。将 https://media.vibefather.ai/assets/6c8aabf8-caf8-41c4-bddb-2651b8526909/paper-stack.webp 下载到 public/images/paper-stack.webp。Alt：'Fresh stacks of paper waiting for the press.' 交付周期横幅图。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请在 ASSETS.md 中记录该确切署名。
-- 图片：印刷页张。将 https://media.vibefather.ai/assets/6c8aabf8-caf8-41c4-bddb-2651b8526909/printed-sheets.webp 下载到 public/images/printed-sheets.webp。Alt：'Freshly printed sheets fanned out in rich process color.' 产品目录附近的辅助图。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请在 ASSETS.md 中记录该确切署名。
-- 图片：贴纸页。将 https://media.vibefather.ai/assets/6c8aabf8-caf8-41c4-bddb-2651b8526909/sticker-sheets.webp 下载到 public/images/sticker-sheets.webp。Alt：'Die-cut sticker sheets with abstract colorful art.' 计算器附近的辅助图。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请在 ASSETS.md 中记录该确切署名。
-- 图片：装订车间。将 https://media.vibefather.ai/assets/6c8aabf8-caf8-41c4-bddb-2651b8526909/bindery.webp 下载到 public/images/bindery.webp。Alt：'A bindery corner with saddle-stitched booklets stacked.' 产品区或联系方式附近的辅助图。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请在 ASSETS.md 中记录该确切署名。
-- 图标：Lucide（ISC），通过 lucide-react 包引入，仅限 setup 中的图标列表，另加原创代码绘制的 CMYK 元素：套准标记、色条和半色调网点区域。不使用其他图标来源。
-- 字体：Archivo Black（OFL）和 IBM Plex Sans（OFL），通过 @fontsource/archivo-black 和 @fontsource/ibm-plex-sans 自托管；不从 CDN 加载字体。
+## 素材
+- 图像：印刷机细节。下载 https://media.vibefather.ai/assets/6c8aabf8-caf8-41c4-bddb-2651b8526909/hero-press.webp 至 public/images/hero-press.webp。Alt：「带有 CMYK 墨辊的印刷机细节特写。」首屏视觉锚点。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请在 ASSETS.md 中按原样记录该署名。
+- 图像：纸张堆叠。下载 https://media.vibefather.ai/assets/6c8aabf8-caf8-41c4-bddb-2651b8526909/paper-stack.webp 至 public/images/paper-stack.webp。Alt：「等待上机印刷的成摞崭新纸张。」交付时效区块宽幅横幅。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请在 ASSETS.md 中按原样记录该署名。
+- 图像：四色印张。下载 https://media.vibefather.ai/assets/6c8aabf8-caf8-41c4-bddb-2651b8526909/printed-sheets.webp 至 public/images/printed-sheets.webp。Alt：「扇形展开的刚下机印张，呈现饱满的四色印刷工艺色彩。」产品目录旁的辅助配图。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请在 ASSETS.md 中按原样记录该署名。
+- 图像：贴纸整张。下载 https://media.vibefather.ai/assets/6c8aabf8-caf8-41c4-bddb-2651b8526909/sticker-sheets.webp 至 public/images/sticker-sheets.webp。Alt：「印有抽象多彩图案的模切贴纸整张。」报价计算器旁的辅助配图。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请在 ASSETS.md 中按原样记录该署名。
+- 图像：装订车间。下载 https://media.vibefather.ai/assets/6c8aabf8-caf8-41c4-bddb-2651b8526909/bindery.webp 至 public/images/bindery.webp。Alt：「整齐码放着骑马钉画册的装订车间一角。」产品或联系区块旁的辅助配图。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请在 ASSETS.md 中按原样记录该署名。
+- 图标：仅通过 lucide-react 包使用 Lucide (ISC) 图标（严格限定为配置清单所列图标），辅以原创代码绘制的 CMYK 图形元素：套准十字线、四色色条与半色调网点底纹。不使用其他图标源。
+- 字体：通过 @fontsource/archivo-black 与 @fontsource/ibm-plex-sans 自托管 Archivo Black (OFL) 与 IBM Plex Sans (OFL)；严禁通过 CDN 加载字体。
 
-## 禁止事项
-- 不得使用真实印刷连锁品牌、出版社或纸张品牌及其商标；设备和材料保持通用（14 pt 哑光、13 oz 乙烯基）。
-- 不得将真实设计软件或快递公司名称用作背书；文件格式和加急配送保持功能性和通用性。
-- 所有价格均为标注为示例的数据；计算器会打印其计算因子，绝不冒充具有约束力的报价。
-- 上传芯片为模拟实现：没有会发送数据的真实文件输入，没有 FormData，没有网络请求——固定的示例芯片和诚实说明随构建一同交付。
-- 黄色仅作为黑色背景上的填充和标签点缀——绝不用作白底小字；正文在所有位置均保持 AA 对比度。
-- 不得将日期绑定到真实时钟：交付周期仅以工作日和时钟截止时间表示，不出现日历日期，不出现版权年份。
-- 表单仅为本地示例：不向任何服务器提交，不调用 API，不做分析。仅持久化到 localStorage，并验证恢复的数据。
-- 无后端、服务器代码、数据库或认证。静态输出通过单一构建命令生成到 dist/，小于 20 MB，Vite 的 base 使用相对路径。
-- 仅通过 Fontsource 包自托管字体；绝不加载 Google Fonts、Adobe Fonts 或任何 CDN 样式表或脚本。
-- 生产环境不生成 source map，不将 src/ 复制到 dist/。
-- 不得使用 Unsplash、Pexels、Pixabay、Google Images、占位图服务或热链接文件；仅使用五张生成的图片和代码绘制的 SVG/CSS 图形。
-- 不做 SEO 工作：不写 meta 描述、Open Graph 标签、JSON-LD、站点地图或堆砌关键词的标题。一个包含 [BRAND] 的普通标题和一个 favicon 就足够了。
-- 单一价格来源：计算器、目录中的“起价”和文案均派生自 content.ts 表格；绝不硬编码第二份数字副本。
-- 不得使用滚动劫持、页面视差、自定义光标或自动播放媒体；动效仅限于指定的显现、补间、闪烁和弹出，且全部遵循 prefers-reduced-motion。
-- 移动端页头在 390px 下保持单行，绝不让吸底栏遮挡报价表单的提交按钮。
-- 从 [BRAND] 和 [PHONE] 构建品牌派生字符串（存储键、tel: 链接），以便替换变量值后不会残留默认品牌痕迹。
-- 每个内部链接都是文件名或页内锚点，绝不是裸目录；网站保持为单个 index.html。
+## 禁忌事项
+- 严禁出现真实印刷连锁品牌、印刷机或纸张品牌及其商标；设备与纸张规格一律使用通用称谓（如 14 pt 哑光、13 oz 喷绘布）。
+- 严禁以背书口吻提及真实设计软件或快递公司名称；文件格式与加急配送保持功能性通用表述。
+- 所有价格均为标明示例属性的虚构数据；计算器如实展示各项计算因子，绝不冒充具有法律约束力的正式报价单。
+- 文件上传芯片仅为模拟交互：不得使用真正发送数据的文件输入控件，无 FormData、无网络请求——固定示例芯片与诚实提示语一并打包进构建产物。
+- 印刷黄仅可用作黑底上的填充色与标签强调色——绝不可用于白底小号文字；全站正文须处处满足 AA 对比度。
+- 严禁绑定真实系统时钟的日期：工期仅以工作日与截单时刻表示，不出现日历日期或版权年份。
+- 表单仅为本地演示：不向任何服务器提交，无 API、无统计埋点。仅持久化到 localStorage，并在读取时校验恢复的数据。
+- 无后端、无服务端代码、无数据库或登录鉴权。单条构建命令输出静态文件至 dist/，体积控制在 20 MB 以内，Vite 的 base 设为相对路径。
+- 仅通过 Fontsource 包自托管字体；严禁加载 Google Fonts、Adobe Fonts 或任何 CDN 样式表与脚本。
+- 生产构建不生成 source map，且不得将 src/ 复制进 dist/。
+- 严禁使用 Unsplash、Pexels、Pixabay、Google Images、占位图服务或外链图片；仅使用上述五张生成照片与代码绘制的 SVG/CSS 图形。
+- 不做额外 SEO 工程：不添加 meta description、Open Graph 标签、JSON-LD、站点地图或堆砌关键词的标题。带 [BRAND] 的简明 title 与站点图标即可。
+- 单一价格源：计算器、产品目录的「起价」与页面文案全部从 content.ts 的报价表动态派生；严禁在第二处硬编码数字。
+- 禁用滚动劫持、整页视差、自定义光标与自动播放媒体；动效仅限于指定的显现、补间、闪烁与弹出，且全部尊重 prefers-reduced-motion。
+- 移动端页眉在 390px 宽度下必须保持单行显示，且底部悬浮栏绝不可遮挡报价表单的提交按钮。
+- 所有品牌派生字符串（存储键名、tel: 链接）均由 [BRAND] 与 [PHONE] 生成，确保替换变量后不会残留默认品牌字样。
+- 所有内部链接必须指向具体文件名或页内锚点，绝不指向裸目录路径；全站保持单一 index.html。
 
 ---
 — Prompt by VibeFather · https://vibefather.ai/t/commercial-print-shop-website · CC BY-NC 4.0 (non-commercial; commercial use needs a VibeFather Pro license) · Request removal: https://vibefather.ai/takedown

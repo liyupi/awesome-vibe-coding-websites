@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/marketplace-shopping-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/marketplace-shopping-app/f86d3d6e-2d04-442d-aa8b-908ee8710799/webp.237688bf9d.webp" width="100%" alt="Marketplace Shopping App — Interactive Marketplace Shopping App built by MiniMax M4, GLM-5.4, Kimi K3.1 Pro and DeepSeek V4.1 Flash"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/marketplace-shopping-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/marketplace-shopping-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 Marketplace Shopping App is a dense, mobile-first storefront for an invented multi-seller marketplace. It suits founders, indie makers, and small retail teams who want more than a standard product grid: shoppers can search with suggestion chips, browse categories, follow a flash sale, claim coupons, explore an endless waterfall of products, choose exact variants, and build a cart across several stores.
 

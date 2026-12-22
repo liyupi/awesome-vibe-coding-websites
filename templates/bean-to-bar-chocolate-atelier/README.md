@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/bean-to-bar-chocolate-atelier?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/bean-to-bar-chocolate-atelier/e57fa0c9-2101-4798-86c8-cca3e0304508/webp.0fa1c58832.webp" width="100%" alt="Bean-to-Bar Chocolate Atelier — Single-Origin Bean-to-Bar Craft Chocolate Store built by MiniMax M4, GLM-5.4, GPT-6.2 Sol and Kimi K3.1 Pro"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/bean-to-bar-chocolate-atelier?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/bean-to-bar-chocolate-atelier?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A rich sensory direct-to-consumer flagship for a single-origin bean-to-bar craft chocolate atelier in roasted cacao espresso, unbleached husk cream, burnished copper foil, and wild cardamom sage. Pairs six macro cacao photographs with an interactive SVG Terroir Flavor-Radar Explorer, Build-a-Tasting-Flight 4-bar box builder synced to a localStorage cart drawer, and farm-gate transparency ledger.
 

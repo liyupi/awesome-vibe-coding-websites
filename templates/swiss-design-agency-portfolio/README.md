@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/swiss-design-agency-portfolio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/swiss-design-agency-portfolio/bfcad493-8fc9-4708-9ded-3598305f864a/webp.0160865a9a.webp" width="100%" alt="Swiss Design Agency Portfolio — Swiss Style Design Agency Portfolio Template with 12-Column Grid and Case Study Page built by MiniMax M4 and Claude Opus 5.5"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/swiss-design-agency-portfolio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/swiss-design-agency-portfolio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 Gridline is a two-page portfolio template for a small design studio, built in the International Typographic Style. It has a home page with a numbered project index and a case-study page that reads its content from the URL, so six projects share one detail template. Every element sits on a 12-column grid. You can show that grid at any time with a header toggle or the G key, which helps when you adapt the layout.
 

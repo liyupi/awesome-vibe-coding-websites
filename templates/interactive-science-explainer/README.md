@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/interactive-science-explainer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/interactive-science-explainer/902b156f-02c7-4aeb-9cfd-0ff439221dc0/webp.f4be39a826.webp" width="100%" alt="Interactive Science Explainer — Interactive Science Explainer Scrollytelling Template with Canvas Wave Simulation and Quiz built by MiniMax M4, Gemini 4 Neon, Kimi K3.1 Pro and Claude Opus 5.5"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/interactive-science-explainer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/interactive-science-explainer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 Quietwave is a single-page interactive explainer about how noise-cancelling headphones work, laid out like a feature in a printed science magazine. It opens with a large serif headline and a slowly drifting sound wave. Then it walks the reader through four chapters: what a sound wave is, how an opposite wave cancels it, what sits inside an earcup, and why some noise still gets through. It closes with a four-question quiz that gives instant feedback.
 

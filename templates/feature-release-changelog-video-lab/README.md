@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/feature-release-changelog-video-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/feature-release-changelog-video-lab/0f48b0d4-2284-4bb2-9b29-e4f3d4d594da/webp.1979790740.webp" width="100%" alt="Feature Release Changelog Video Lab — SaaS &amp; DevTool Launch Trailer Video Lab built by GPT-6.3 Astra"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/feature-release-changelog-video-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/feature-release-changelog-video-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A high-converting feature-launch and changelog video builder engineered for SaaS founders, AI teams, and developer-tool creators. Chain six modular launch scenes on a visual director timeline—opening with a bold release teaser, typing real syntax-highlighted commands inside an animated CLI terminal, racing head-to-head speed benchmarks, spotlighting a 3D-tilted product UI card, bursting key uptime metrics, and closing on a copyable install command. Customize any release kit in seconds with tactile mechanical keystroke and whoosh sound design, switch across 16:9, 9:16, and 1:1 formats, and export playable WebM launch trailers or 2x social banners offline.
 

@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/stained-glass-christmas-cathedral?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/stained-glass-christmas-cathedral/c30c4c47-dac7-4c0a-85f5-37dfc6794d81/webp.22ef0b51a0.webp" width="100%" alt="Stained Glass Christmas Cathedral — Interactive Stained Glass Christmas Rose Window built by GLM-5.4 and Claude Opus 5.5"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/stained-glass-christmas-cathedral?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/stained-glass-christmas-cathedral?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A breathtaking interactive Gothic stained-glass Christmas rose window powered by custom WebGL2/GLSL shaders and harmonic Web Audio. Set inside a candlelit stone sanctuary, real-time shafts of golden winter sunlight and silver moonlight stream through twelve-fold jewel-toned antique glass tracery with swirling dust motes and chromatic sheen. Click any stained-glass petal to illuminate its blessing and ring a warm cathedral organ and bell chord, light individual votive candles along the sill, swap central emblems and historic glass palettes, customize a personal holiday dedication, share via a #gift= link, or export a 2x illuminated card PNG and sweeping god-ray WebM film.
 

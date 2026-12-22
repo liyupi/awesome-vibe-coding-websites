@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/artisan-sake-brewery-tasting-house?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/artisan-sake-brewery-tasting-house/e7c4dfdd-0c60-4c28-9f81-f6c1e0e3800d/webp.576e9574cd.webp" width="100%" alt="Artisan Sake Brewery Tasting House — Artisan Mountain Sake Brewery &amp; Tasting House Website built by MiniMax M4, GLM-5.4, GPT-6.2 Sol and Kimi K3.1 Pro"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/artisan-sake-brewery-tasting-house?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/artisan-sake-brewery-tasting-house?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A serene architectural flagship for a fictional mountain sake kura brewery crafting small-batch wooden-vat (kioke) sake from snowmelt spring water and heirloom mountain rice. Dressed in steamed rice washi, charred sugi cedar ink, warm hinoki amber, and mountain spring slate, the site pairs six quiet winter-brewery photographs with an interactive Seimaibuai Rice-Polishing & Serving Temperature Explorer (sliding from 70% Honjozo to 23% Extreme Daiginjo and switching 5°C Chilled to 45°C Nurukan Warm while morphing a live SVG Aroma-Umami-Acidity-Finish curve), a Curated Seasonal Bottlings cellar, and a Private Hinoki Counter Tasting Flight reservation drawer persisted in localStorage.
 

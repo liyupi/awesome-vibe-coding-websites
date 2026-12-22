@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/3d-brass-mechanical-clockwork-orrery?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-brass-mechanical-clockwork-orrery/5e570527-a464-43ae-8837-1e59500cd2d5/webp.987a2c2168.webp" width="100%" alt="3D Brass Mechanical Clockwork Orrery — 3D Brass Mechanical Clockwork Orrery CAD built by GPT-6.3 Astra"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-brass-mechanical-clockwork-orrery?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-brass-mechanical-clockwork-orrery?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A museum-grade Three.js antiquarian brass and turned-mahogany mechanical orrery built in pure procedural code. Watch concentric involute brass spur and bevel gears mesh with mathematical precision to drive six sculpted gemstone planets and orbiting moons on curved cantilever arms above an etched ecliptic compass plate. Turn the side brass crank, toggle exact Keplerian ratios or exhibition speed, smoothly explode the tiered gear train from 0 to 100 percent, trigger planetary conjunctions accompanied by delicate escapement ticks and music-box chimes, and export 20-second horological WebM films or 3D OBJ models.
 

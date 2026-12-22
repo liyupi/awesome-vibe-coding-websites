@@ -1,157 +1,157 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
 # 保险代理报价网站
 
-完全按照以下描述构建此网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
+严格按照以下说明构建此网站。请将 [VARIABLES] 替换为你自己的值，其余内容保持不变。
 
 ## 简介
-为 [BRAND] 打造一个精致的三页网站，[BRAND] 是一家虚构的独立保险代理机构，为 [SERVICE_AREA] 的 [AUDIENCE] 提供服务。核心信息是 [PROMISE]。包含房屋、汽车和人寿保险覆盖路径；一个简短的分支式三步报价摘要表单；一个清晰的工作流程；三个虚构的代理人简介；明确标注为示例的评价；以及一个实用的理赔帮助页面。使用下方完全一致的默认文案和示例数据，当变量值变化时重写每一个代理机构专属细节。
+为 [BRAND] 构建一个精致的三页网站，[BRAND] 是一家虚构的独立保险代理机构，服务于 [SERVICE_AREA] 的 [AUDIENCE]。核心主张为 [PROMISE]。网站包含房屋、汽车与人寿三条保障路径；一个简短的分支式三步报价摘要表单；清晰的服务流程；三位虚构顾问简介；明确标注为示例性质的客户评价；以及实用的理赔指引页面。请严格使用下方的默认文案与示例数据，当变量值变更时，同步重写所有与机构相关的细节。
 
-- 受众：正在比较房屋、租客、汽车或定期人寿保险覆盖的个人和家庭，他们希望在联系独立代理人之前获得通俗易懂的指导。它也适合小型代理机构所有者，为自己的受众和服务区域改编一个完整的静态前端。
-- 目标：帮助访客确定正确的保险覆盖路径，理解代理机构的角色，为真实对话准备一份简明的摘要，并找到冷静的理赔指导。展示一个完整的客户端报价旅程，不计算保费、不提交个人数据，也不暗示保险已生效。
-- 语气：温暖、清晰、沉稳且具体。听起来像一位耐心的本地顾问，而不是保险公司、呼叫中心或激进的潜在客户漏斗。使用短句、具体例子、透明的局限性，不制造恐慌、不承诺节省费用，也不使用施压倒计时。
+- 目标受众：正在比较房屋险、租客险、汽车险或定期寿险，希望在与独立顾问沟通前获得通俗易懂指引的个人与家庭；也适合需要将完整静态前端适配到自身受众与服务区域的小型保险代理机构主理人。
+- 核心目标：帮助访客确定合适的保障方向、理解独立代理机构的角色、为真实沟通整理一份简洁摘要，并找到冷静清晰的理赔指引。完整演示纯前端报价流程，但不测算保费、不提交个人数据，也不暗示保障已生效。
+- 语气风格：温暖、清晰、沉稳、具体。像一位耐心的本地顾问，而非保险公司、电销中心或激进的留资漏斗。使用短句、具体示例、透明的边界说明，不制造焦虑、不承诺省钱，也不使用施压倒计时。
 
 ## 技术栈
 - 框架：Vite 5 + React 18 + TypeScript
 - 样式：Tailwind CSS 3.4
-- 库：react (MIT)、react-dom (MIT)、vite (MIT)、@vitejs/plugin-react (MIT)、typescript (Apache-2.0)、tailwindcss (MIT)、postcss (MIT)、autoprefixer (MIT)、motion (motion.dev，从 'motion/react' 导入) (MIT)、lucide-react (ISC)、@fontsource/fraunces (OFL-1.1)、@fontsource/public-sans (OFL-1.1)
-- 构建：`npm run build` → `dist/` 中的静态文件。无后端、无服务器代码、无外部 API。
-- 设置：
-  - 搭建一个 Vite React TypeScript 应用。将 index.html、quote.html 和 claims.html 保留在项目根目录，每个文件都包含一个 div id='root'，其 data-page 值分别为 home、quote 或 claims，并使用相同的 src/main.tsx 入口。
-  - 在 vite.config.ts 中设置 base './'、plugins [react()]、build.outDir 'dist'、build.sourcemap false、build.assetsInlineLimit 0，并将 rollupOptions.input 设置为所有三个根 HTML 文件，使用 resolve(__dirname, '<file>')。不要将 src/ 复制到 dist/ 中。
-  - 通过 PostCSS 配置 Tailwind 3.4，content 为 ['./index.html', './quote.html', './claims.html', './src/**/*.{ts,tsx}']。添加 Design 颜色和 fontFamily display ['Fraunces', 'Georgia', 'serif'] 以及 sans ['Public Sans', 'system-ui', 'sans-serif']。
-  - 在 src/fonts.ts 中导入 '@fontsource/fraunces/600.css'、'@fontsource/fraunces/700.css'、'@fontsource/public-sans/400.css'、'@fontsource/public-sans/500.css'、'@fontsource/public-sans/600.css' 和 '@fontsource/public-sans/700.css'；从入口文件导入 src/fonts.ts 和 src/index.css。
-  - src/main.tsx 读取根元素的 data-page 值并渲染匹配的页面，不使用路由器。每个导航链接指向 ./index.html、./quote.html 或 ./claims.html，仅在指定处使用 section 哈希和 quote 查询参数。
-  - 将所有可见字符串、示例答案选项、评论、代理、地址、营业时间、联系方式、FAQ 和图像路径保存在 src/content.ts 的类型化记录中。推导品牌相关值，并在变量变化时重写所有相关内容。
-  - 添加 src/lib/brand.ts 用于 brandSlug 和保留的 .example 电子邮件地址，src/lib/quote.ts 用于查询解析、类型化分支字段、验证、摘要格式化和重置行为，以及 src/lib/clipboard.ts 用于带本地回退的复制。
-  - 使用 Motion for React 实现区块显示、移动导航、报价步骤过渡、清单选项卡和手风琴。仅使用 Lucide 图标。将报价状态保留在当前页面会话的内存中；不要将答案持久化到 localStorage 或发送到任何地方。
-  - 在首次构建之前，将六张提供的图像下载到 public/images/ 中，使用 Assets 下的确切路径。生产构建本身从不获取任何内容。
-  - 从 Assets 下的原始敞开门线条图案创建 public/favicon.svg。为每个 HTML 文件提供一个简单的变量感知标题和本地 favicon 链接；不要添加 SEO 元数据或结构化数据。
-  - 在项目根目录编写 ASSETS.md，包含 Assets 下指定的每张提供的图像、字体包和图标包。保持 dist/ 在 20 MB 以下，无源映射。
+- 依赖库：react (MIT), react-dom (MIT), vite (MIT), @vitejs/plugin-react (MIT), typescript (Apache-2.0), tailwindcss (MIT), postcss (MIT), autoprefixer (MIT), motion (motion.dev，从 'motion/react' 导入) (MIT), lucide-react (ISC), @fontsource/fraunces (OFL-1.1), @fontsource/public-sans (OFL-1.1)
+- 构建：`npm run build` → 输出静态文件至 `dist/`。无后端、无服务端代码、无外部 API。
+- 项目配置：
+  - 初始化一个 Vite React TypeScript 应用。在项目根目录保留 `index.html`、`quote.html` 和 `claims.html`，每个文件均包含一个 `id='root'` 的 `div`，其 `data-page` 属性分别为 `home`、`quote` 或 `claims`，并共用同一个入口文件 `src/main.tsx`。
+  - 在 `vite.config.ts` 中设置 `base: './'`、`plugins: [react()]`、`build.outDir: 'dist'`、`build.sourcemap: false`、`build.assetsInlineLimit: 0`，并将 `rollupOptions.input` 通过 `resolve(__dirname, '<file>')` 指向根目录下的全部三个 HTML 文件。不要将 `src/` 复制到 `dist/` 中。
+  - 通过 PostCSS 配置 Tailwind 3.4，`content` 设为 `['./index.html', './quote.html', './claims.html', './src/**/*.{ts,tsx}']`。添加设计规范中的色彩变量，并将 `fontFamily` 配置为 `display: ['Fraunces', 'Georgia', 'serif']` 与 `sans: ['Public Sans', 'system-ui', 'sans-serif']`。
+  - 在 `src/fonts.ts` 中导入 `'@fontsource/fraunces/600.css'`、`'@fontsource/fraunces/700.css'`、`'@fontsource/public-sans/400.css'`、`'@fontsource/public-sans/500.css'`、`'@fontsource/public-sans/600.css'` 和 `'@fontsource/public-sans/700.css'`；在入口文件中导入 `src/fonts.ts` 和 `src/index.css`。
+  - `src/main.tsx` 读取根元素的 `data-page` 属性并渲染对应页面，无需路由库。所有导航链接均指向 `./index.html`、`./quote.html` 或 `./claims.html`，仅在规范明确要求的位置附带区块锚点或报价查询参数。
+  - 将所有可见文案、示例选项、评价、顾问信息、地址、营业时间、联系方式、FAQ 与图片路径集中在 `src/content.ts` 的强类型记录中。派生依赖品牌的字段，并在变量变更时重写全部关联内容。
+  - 添加 `src/lib/brand.ts` 用于处理 `brandSlug` 及保留域名 `.example` 邮箱地址；添加 `src/lib/quote.ts` 处理查询参数解析、强类型分支字段、校验、摘要格式化与重置逻辑；添加 `src/lib/clipboard.ts` 实现带本地降级方案的复制功能。
+  - 使用 Motion for React 实现区块显隐、移动端导航、报价步骤切换、清单标签页和折叠面板动效。图标仅使用 Lucide。报价状态仅保存在当前页面会话的内存中，不写入 `localStorage`，也不向任何地方发送。
+  - 首次构建前，将六张提供的图片按「素材」章节指定的精确路径下载到 `public/images/` 中。生产构建本身不得发起任何网络拉取。
+  - 根据「素材」章节中的原创敞开之门线条图形创建 `public/favicon.svg`。为每个 HTML 文件提供随变量变化的纯文本标题和本地 favicon 链接；不添加 SEO 元数据或结构化数据。
+  - 在项目根目录编写 `ASSETS.md`，按「素材」章节要求记录每张图片、字体包和图标包。保持 `dist/` 体积在 20 MB 以内且不包含 source maps。
 
 ## 变量
-- [BRAND] — 机构名称（默认："Morrow & Vale Insurance"）。一个虚构的独立机构名称，用于字标、页面标题、报价摘要、联系文案和页脚。切勿使用真实的保险公司或承保商。
-- [BRAND_SLUG] — 机构标识（默认："morrow-vale"）。由机构名称衍生的小写连字符标识。移除连字符以构成保留的 .example 电子邮件本地域；切勿使用真实域名。
-- [AUDIENCE] — 主要受众（默认："homeowners, drivers, and growing families"）。一个简洁的小写短语，用于塑造首屏、保障指导、代理人介绍和报价邀请。
-- [SERVICE_AREA] — 服务区域（默认："Alder Grove and the west-side neighborhoods"）。一个虚构的本地服务区域，贯穿整个网站使用。街道地址和街区名称保持虚构。
-- [PROMISE] — 核心承诺（默认："Clear choices. A real person in your corner."）。一句简短的原创机构承诺，用作首页 H1，并在报价和页脚文案中重复。不要承诺节省、承保或理赔结果。
-- [CREDIT] — 在页脚保留一个小型 "Template by VibeFather" 链接至 https://vibefather.ai/t/insurance-agency-quote-website（默认：是；删除此行以移除它）
+- [BRAND] — 代理机构名称（默认值：「林溪安保代理」）。用于文字标识、页面标题、报价摘要、联系文案和页脚的虚构独立保险代理机构名称。切勿使用真实保险公司或承保商名称。
+- [BRAND_SLUG] — 机构标识短码（默认值：「linxi-anbao」）。由机构名称派生的小写连字符标识。移除连字符后用于组成保留域名 `.example` 邮箱域；切勿使用真实域名。
+- [AUDIENCE] — 核心受众（默认值：「屋主、车主与成长中的家庭」）。简短的受众短语，用于塑造首屏、保障指引、顾问介绍与报价邀请文案。
+- [SERVICE_AREA] — 服务区域（默认值：「青杉谷与城西社区」）。贯穿全站的虚构本地服务区域。街道地址与社区名称均须保持虚构。
+- [PROMISE] — 核心主张（默认值：「清晰选择，真人在你身旁。」）。用作首页 H1 并在报价页与页脚重复出现的简短原创主张。切勿承诺省钱、承保通过或理赔结果。
+- [CREDIT] — 在页脚保留一个指向 https://vibefather.ai/t/insurance-agency-quote-website 的小号「Template by VibeFather」署名链接（默认：是；删除此行即可移除）
 
-页面与区块下的文案按默认值撰写。如果你的值不同，请为它们重写每一个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块为键，以便日后无需改动组件即可替换内容。
+「页面与区块」中的文案均针对默认值编写。如果你的变量值不同，请据此重写每一条标题、段落、标签与图片说明——保持同等篇幅、语气与结构。布局、色彩、字体与动效保持不变。
+请将所有文案、图片路径和链接集中存放在单个内容文件（例如 `src/content.ts`）中并按区块索引，以便日后无需改动组件即可替换内容。
 
-## 设计
-### 颜色
-- 羊皮纸色（Parchment）`#F4F0E6` — 主页面背景和温暖的编辑风格区块
-- 纸白色（Paper）`#FFFDF8` — 卡片、表单、人像说明文字，以及 Forest 上的文字
-- 森林绿（Forest）`#183B35` — 主文本、深色横带、页脚和主按钮
-- 松绿色（Pine）`#2E5B50` — 链接、选中控件、焦点环和次要按钮填充
-- 陶土色（Clay）`#C86F4B` — 装饰线条、小图标块、步骤标记和非文本强调元素
-- 鼠尾草绿（Sage）`#DCE5D8` — 低调徽章、选中背景、进度轨道和清单面板
-- 柔和灰（Muted）`#66736D` — 次要文案、说明文字、辅助文本和非活动进度标签
-- 线条色（Line）`#CBD3C8` — 细线边框、输入框、表格线和卡片轮廓
-- 错误色（Error）`#9B3E35` — 验证消息和错误边框，始终与文本和图标搭配使用
+## 设计规范
+### 色彩
+- 羊皮纸米 `#F4F0E6` — 主页面背景与温润的编辑感区块
+- 素纸白 `#FFFDF8` — 卡片、表单、人像说明及森林深绿背景上的文字
+- 森林深绿 `#183B35` — 主正文文字、深色区块、页脚与主按钮
+- 松针绿 `#2E5B50` — 链接、选中控件、焦点外框与次按钮填充
+- 陶土橘 `#C86F4B` — 装饰分隔线、小图标底块、步骤序号与非文字点缀
+- 鼠尾草灰绿 `#DCE5D8` — 柔和徽章、选中态背景、进度条轨道与清单面板
+- 柔和灰绿 `#66736D` — 次要文案、图注、辅助提示文本与未激活进度标签
+- 细线灰 `#CBD3C8` — 极细边框、输入框边框、表格线与卡片轮廓
+- 警示红 `#9B3E35` — 校验提示与错误边框，必须同时搭配文字与图标
 
 ### 字体排印
-- 展示标题、区块标题、大号引文数字和文字标识：Fraunces（OFL），字重 600/700
-- 正文、导航、表单、评价、清单、说明文字和按钮：Public Sans（OFL），字重 400/500/600/700
+- 展示型大标题、区块标题、大号报价序号与文字标识：Fraunces (OFL)，字重 600/700
+- 正文、导航、表单、客户评价、清单、图注与按钮：Public Sans (OFL)，字重 400/500/600/700
 
 ### 布局与动效
-- 间距：使用 4px 基础网格和 1280px 最大内容宽度，桌面端 32px 边距，移动端 20px 边距。主要区块使用桌面端 112px、移动端 72px 的垂直内边距。使用 12 列桌面网格，列间距 24px。H1 为 clamp(46px, 5.2vw, 74px) Fraunces 600，行高 1.01，字距 -0.035em；内页 H1 为 clamp(44px, 4.8vw, 66px)。H2 为 clamp(34px, 3.5vw, 50px)，行高 1.08；H3 为 25px。正文为 17px/1.65，最大宽度 64ch；小标签为 12px/1.4 Public Sans 700 大写，字距 0.13em。按钮和输入框高度至少 50px。焦点使用 3px Pine 轮廓，浅色表面上偏移 3px，深色表面上使用 Paper。
-- 圆角：大型照片框架使用 28px 圆角，主要卡片使用 22px，引文和清单面板使用 14px，输入框使用 12px，按钮使用 10px，仅紧凑标签使用全圆角。卡片使用 1px Line 边框而非浮动阴影；仅引文工作区使用克制的 0 20px 55px Forest 阴影，不透明度 8%。
-- 动效：在首页主视觉区，眉题、标题行、正文和 CTA 以 y 22 到 0、不透明度 0 到 1 在 600ms 内显现，错开 70ms；hero.webp 从 clip-path inset(0 0 100% 0) 到 inset(0) 在 850ms 内显现，缩放从 1.025 到 1。
-- 动效：区块标题和卡片组一次性以 y 18 和不透明度在 480ms 内显现，同级错开 60ms。内容在没有 IntersectionObserver 时仍然可见，绝不在等待动画时隐藏。
-- 动效：引文步骤以不透明度和 x 18 在 220ms 内进入，以 x -12 在 160ms 内退出。导航后将焦点移至新步骤标题。进度填充使用宽度过渡 240ms；答案在可见之前绝不播放动画。
-- 动效：移动端导航以不透明度和高度在 220ms 内打开。理赔标签页使用 180ms 内容淡入，FAQ 手风琴使用高度和不透明度过渡 200ms。复制和打印操作显示简洁的文本反馈，不使用彩带效果。
-- 动效：覆盖卡片和代理人卡片使用最大 3px 的悬停上浮，配合边框颜色过渡；不使用循环装饰、轮播、视差、保费数字滚动或动画星级评分。
-- 动效：通过 Motion 的 reduced-motion hook 和 CSS 覆盖来尊重 prefers-reduced-motion：移除变换、裁剪显现、平滑滚动、错开和非必要过渡，同时保留所有最终状态和交互。
-- 图像：将提供的六张纪实编辑风格照片作为一次连贯的机构拍摄来使用：温暖的自然日光、柔和的窗光、柔和的森林绿、羊皮纸色、陶土色、暖橡木色、真实质感和微妙的 35mm 颗粒。主视觉是一个宽阔的温馨家居场景，人物距离较远且不可识别，绝不是面部特写。三位成年代理人是虚构人物，不与任何真实个人相似，年龄和族裔多样，办公室光线一致。咨询和理赔照片让手部、对话和场所比身份更重要。任何图像都不包含可读文字、标识、承运商材料、执照卡片、品牌产品或可识别的真实人物。使用 object-fit cover 配合指定的焦点位置和描述性 alt 文本；绝不将文字放在面部上方。开门 favicon、图标、进度图形和清单标记均以代码绘制。不要用库存照片、首字母头像或额外人像替代。
+- 间距：采用 4px 基础栅格与 1280px 最大内容宽度，桌面端左右留白 32px，移动端 20px。主要区块垂直内边距在桌面端为 112px，移动端为 72px。桌面端使用 12 列栅格、列间距 24px。首页 H1 为 `clamp(46px, 5.2vw, 74px)` Fraunces 600，行高 1.01、字距 -0.035em；内页 H1 为 `clamp(44px, 4.8vw, 66px)`。H2 为 `clamp(34px, 3.5vw, 50px)`，行高 1.08；H3 为 25px。正文 17px/1.65，最大行宽 64ch；小标签 12px/1.4 Public Sans 700 大写，字距 0.13em。按钮与输入框高度至少为 50px。焦点样式在浅色表面采用 3px 松针绿 `#2E5B50` 外框（3px 偏移），深色表面采用素纸白 `#FFFDF8` 外框。
+- 圆角：大型摄影画框 28px、主要卡片 22px、报价与清单面板 14px、输入框 12px、按钮 10px，仅紧凑标签使用全圆角。卡片使用 1px 细线灰 `#CBD3C8` 边框而非浮空阴影；仅报价工作区使用克制的 `0 20px 55px` 8% 不透明度森林深绿阴影。
+- 动效：首页首屏依次展现眉标、标题行、正文与 CTA，位移 y 从 22 到 0、透明度从 0 到 1，时长 600ms，错峰间隔 70ms；`hero.webp` 通过 `clip-path: inset(0 0 100% 0)` 过渡到 `inset(0)`，时长 850ms，同时缩放从 1.025 到 1。
+- 动效：区块标题与卡片组仅触发一次入场动效，位移 y 为 18 伴随透明度过渡，时长 480ms，同级元素错峰 60ms。即使没有 `IntersectionObserver`，内容也保持可见，绝不会在等待动画时隐藏。
+- 动效：报价步骤切入使用透明度与 x 为 18 过渡（220ms），切出使用 x 为 -12（160ms）。切换后将焦点移至新步骤标题。进度填充通过宽度在 240ms 内过渡；回答选项在可见前不播放动画。
+- 动效：移动端导航以透明度与高度在 220ms 内展开。理赔标签页使用 180ms 内容淡入，FAQ 折叠面板使用高度与透明度在 200ms 内过渡。复制与打印操作展示简洁的文字反馈，不使用礼花特效。
+- 动效：保障卡片与顾问卡片悬停上浮不超过 3px 并伴随边框变色；不使用循环装饰动画、轮播、视差、跳动保费数字或动态星级评分。
+- 动效：通过 Motion 的 reduced-motion 钩子与 CSS 覆盖完整响应 `prefers-reduced-motion`：移除位移变换、裁切揭示、平滑滚动、错峰延迟与非必要过渡，同时保留全部最终状态与交互功能。
+- 视觉与图像：将提供的六张纪实编辑风摄影作品作为一个连贯的机构实拍系列使用：温暖自然日光、柔和窗光、低饱和森林绿、羊皮纸米、陶土色、暖橡木、真实质感与细腻的 35mm 胶片颗粒。首屏主图为开阔温馨的住宅场景，人物均处远景且不可辨认，切勿使用面部特写。三位成年顾问均为虚构人物，不与任何真实个体相似，年龄与背景多样且办公室光线统一。咨询与理赔照片重在呈现双手、对话与环境，而非身份特征。所有图片均不得包含可读文字、品牌标识、保险公司物料、执业证卡、品牌商品或可识别的真实人物。配合指定焦点位置使用 `object-fit: cover` 与描述性 `alt` 文本；切勿在人脸上叠加文字。敞开之门 favicon、图标、进度图形与清单方框均通过代码绘制。不得替换为图库照片、首字母头像或额外人像。
 
 ## 页面与区块
-### 独立代理机构首页与保障路径（`index.html`）
-1. **内容模型与默认示例数据** — 以下所有文案均按 [BRAND] = Morrow & Vale Insurance、[BRAND_SLUG] = morrow-vale、[AUDIENCE] = 房主、驾驶者和成长中的家庭、[SERVICE_AREA] = Alder Grove 及西侧社区、[PROMISE] = Clear choices. A real person in your corner. 编写。将所有值放入 src/content.ts，并在变量变化时重写机构专属文案。默认运营信息：虚构地址 418 Alder Grove Avenue, Suite 6；电话 (503) 555-0148；邮箱 hello@ + 不含连字符的 brandSlug + .example；办公时间周一至周五 8:30 AM–6:00 PM，周六 9:00 AM–1:00 PM。代理人：Mara Ellison，住宅与财产指导，将住宅保额上限和免赔额转化为适合真实预算的并排选项，英语和西班牙语；Theo Bennett，汽车与出行指导，帮助日常驾驶者比较使用情况、里程、免赔额和可选保障，不使用术语，英语和韩语；Elena Ruiz，人寿与家庭规划，在家庭变化的季节里让保险期限和保障目标更容易讨论，英语和西班牙语。所有人物、肖像、传记、评价、地址和运营信息均为虚构示例内容。评价：Nina and Paul R.，首次购房者，Mara drew two deductibles on a notepad and showed how each would affect our monthly budget. We finally understood the choice instead of just picking the lower price.；Celeste M.，日常通勤者，After a fender bender, Theo gave me a checklist and helped me find the claims number in my policy. I knew what to do next.；Jordan and Sam T.，新手父母，We came in to talk about life insurance and left with questions that fit our new childcare budget. No pressure, just a clear conversation. 将这些标注为示意性演示评价，绝不要标为已验证的客户证言。保持每个命名值在所有页面间同步。
-   布局：不适用
-   动效：不适用
-2. **共享工具条、页眉和移动导航** — 工具条文本：Independent guidance for [AUDIENCE] · [SERVICE_AREA]。辅助文本：Mon–Fri 8:30–6 · Sat 9–1。在文字标识 [BRAND] 旁使用原创代码绘制的开门线条图案，并配小字说明 INDEPENDENT INSURANCE AGENCY。桌面导航：Coverage → ./index.html#coverage，How it works → ./index.html#process，Agents → ./index.html#agents，Claims help → ./claims.html。主 CTA：Start a quote → ./quote.html。用 aria-current='page' 标记当前页面。移动端使用 Menu 按钮，展开面板包含相同链接和 CTA；导航后及按 Escape 时关闭。在 quote.html 和 claims.html 上复用此页眉和共享页脚。
-   布局：34px 的 Forest 工具条配 Paper 文字，位于粘性 78px 页眉上方。页眉使用 96% 不透明度的 Parchment、轻微模糊和 Line 底边框。文字标识居左，导航居中，CTA 居右，位于 1280px 容器内。低于 940px 时隐藏工具条辅助文本和桌面导航，然后显示文字标识、紧凑 Quote 按钮和 Menu。
-   动效：使用指定的移动面板过渡；不要对粘性定位做动画。
-3. **摄影主视觉与报价快速开始** — 眉题：INDEPENDENT · LOCAL · ON YOUR SIDE。H1：[PROMISE]。导语：[BRAND] helps [AUDIENCE] across [SERVICE_AREA] understand home, auto, and life coverage before making a decision. Bring your questions; leave with a clearer next step. 主 CTA：Start my quote → ./quote.html。次 CTA：Meet the agents → ./index.html#agents。添加三条紧凑事实：Home, auto, and life · Independent guidance · No-pressure conversations。使用 hero.webp，alt 为 'A welcoming green house and garden in soft morning light'，object-position 为 center 52%。在图像左下角叠加一张 Paper 快速开始卡片，标题为 What would you like to protect?，并提供三个全宽或等宽列选项：Home — House, condo, or rental → ./quote.html?type=home；Auto — Car and daily driving → ./quote.html?type=auto；Life — Family and future plans → ./quote.html?type=life。每个选项使用其 Lucide 图标和可见箭头。
-   布局：在页眉后的首个桌面屏幕内，使用 5/7 网格，文案居左，570px 高的照片居右。主视觉顶部内边距 48px，底部内边距 88px。图像横跨其列，28px 圆角，右上角后方有一个小的 Clay 偏移块。390px 宽的快速开始卡片与图像左下角重叠 36px。移动端顺序为眉题、H1、图像、导语、CTA、事实，然后是不重叠的快速开始卡片；图像保持 230px 高，两个 CTA 均全宽。
-   动效：使用主视觉入场序列。快速开始卡片在图像稳定后淡入；无自动播放轮播或循环装饰。
-4. **三条保障路径** — 区块 id='coverage'。眉题：COVERAGE, IN PLAIN LANGUAGE。H2：Start with what you want to protect. 引言：You do not need to know the terminology before we talk. Choose a starting point and we will organize the questions. 住宅卡片：HOME AND RENTERS / A place to come back to / Explore options for the structure, belongings, and personal liability, whether you own a house, have a condo, or rent. 包含三个短标签：Dwelling and belongings、Personal liability、Loss of use。CTA Start a home quote → ./quote.html?type=home。汽车卡片：AUTO / For the everyday miles / Review liability, collision, comprehensive, and optional protection around how you actually drive. 标签：Liability、Collision and comprehensive、Roadside options。CTA Start an auto quote → ./quote.html?type=auto。人寿卡片：TERM LIFE / A little more certainty for your people / Talk through income support, mortgage goals, childcare, and final expenses without a one-size-fits-all recommendation. 标签：Income goals、Term length、Beneficiary planning。CTA Start a life quote → ./quote.html?type=life。小注：Coverage availability and definitions vary by policy and carrier. These summaries are general information, not a promise of coverage.
-   布局：Parchment 区块，5/7 标题网格，后接三张等宽卡片。每张卡片有一个 48px Sage 图标块、标题、28px Fraunces 副标题、描述、分隔标签列表和底部对齐的文字 CTA。使用 House、Car 和 HeartPulse Lucide 图标。移动端堆叠卡片，不使用水平卡片轮播。
-   动效：使用标准交错显示卡片，并使用克制的悬停上浮。悬停时不隐藏卡片内容。
-5. **独立指导如何运作** — 区块 id='process'。眉题：HOW IT WORKS。H2：A conversation before a recommendation. 引言：An independent agent helps you frame the decision; the carrier still determines eligibility, pricing, and coverage. 使用 advisor.webp，alt 为 'A fictional advisor having a relaxed conversation with clients at a wooden table'，object-position 为 center 45%。三个编号步骤：01 Tell us what matters — Share the home, drive, or family goal on your mind. The quote guide takes about two minutes with sample details.；02 Compare the trade-offs — In a real agency conversation, your agent explains limits, deductibles, exclusions, and questions to ask each carrier.；03 Choose your next step — Take your summary into a conversation, ask for clarification, or take time to think. There is no pressure to decide on the spot. CTA Build my quote summary → ./quote.html。图像下方说明：Questions welcome. Fine print explained.
-   布局：Paper 区块，6/6 网格。左侧放置 4:3 顾问照片，右侧放置三个堆叠步骤，每个步骤有一个大的 Clay 数字、24px Fraunces 标题、正文和连接竖线。CTA 位于步骤下方。移动端图像在引言之后、步骤之前。
-   动效：仅使用标准图像和步骤显示；无固定或滚动擦除序列。
-6. **虚构代理人档案** — 区块 id='agents'。眉题：PEOPLE YOU CAN TALK TO。H2：Different questions. A familiar person. 引言：Three fictional profile placeholders show how an agency can make expertise and communication style visible. 使用 agent-mara.webp、agent-theo.webp 和 agent-elena.webp 渲染 Mara、Theo 和 Elena，采用 3:4 裁剪，object-position 为 center 26%。每张卡片包含姓名、专长、传记和语言。每张卡片添加一个按钮：Ask Mara / Ask Theo / Ask Elena → ./quote.html?agent=mara、theo 或 elena。报价页面读取可选 agent，并在摘要中包含该偏好。说明：Demo profiles with fictional portraits; replace them with your agency's own staff information and verified credentials.
-   布局：Parchment 区块，三张等宽卡片。肖像顶部圆角 22px；文字位于下方而非覆盖面部。桌面端按行对齐专长、描述、语言行和 CTA，移动端堆叠。按钮使用 Paper 配 Forest 边框，而非另一种厚重填充样式。
-   动效：每张卡片使用一次轻柔的肖像显示和简短文字交错。无灰度滤镜或仅悬停显示的传记。
-7. **示例客户故事** — 眉题：SAMPLE CLIENT STORIES。H2：Good guidance sounds like this。引言：默认情况下，请完全按照内容模型中的三条评价来使用，并配以虚构的姓名和背景。不要添加星级评分、评价数量、平台徽标或认证徽章。小字可见提示：Illustrative reviews written for this demo; replace them with verified customer feedback before publishing an agency site。
-   布局：Sage 区块，标题位于 4 列栏中，三条评价位于 8 列堆叠列表中。每条评价使用一个大型装饰性 Fraunces 引号、20px/1.55 文本，以及由 Clay 分隔线隔开的紧凑姓名和背景行。在移动端，标题和评价堆叠排列。不要使用轮播。
-   动效：评价行以标准错峰效果显示一次；不要自动旋转或动画引号。
-8. **理赔预览和共享页脚** — 理赔眉题：WHEN SOMETHING GOES WRONG。H2：Start with a calm checklist。文案：Get safe, document what happened, find your policy, and contact the carrier handling the claim. Our general guide helps you organize the next few steps without replacing your carrier's instructions。四个简短步骤：01 Get to safety；02 Document the scene；03 Find your policy；04 Report and ask questions。CTA Open the claims guide → ./claims.html。紧急提示：If anyone is in immediate danger, contact local emergency services first. This demo does not provide live claims support。页脚重复 [BRAND]、[PROMISE]、指向全部三个页面的链接、电话 (503) 555-0148、派生的保留 .example 电子邮件、虚构地址和办公时间。底部提示：General information only. No coverage is offered or bound by this static demonstration, and quote summaries are not transmitted。© [BRAND] 加上可选的 [CREDIT] 链接。不要添加年份、承保公司徽标或社交图标。
-   布局：理赔预览是一个 Forest 面板，Paper 文本采用 5/7 网格，右侧有四个紧凑的编号步骤，以及一个 Clay CTA 配 Forest 文本。页脚随后采用 5/3/4 网格，在更深的 Forest 表面上分别放置声明、导航和联系方式。在移动端堆叠排列，使用大点击目标，且文本不重叠。
-   动效：仅使用简单的区块显示和链接颜色过渡。
+### 独立代理首页与保障路径（`index.html`）
+1. **内容模型与默认示例数据** — 以下全部文案均基于默认值编写：[BRAND] = 林溪安保代理，[BRAND_SLUG] = linxi-anbao，[AUDIENCE] = 屋主、车主与成长中的家庭，[SERVICE_AREA] = 青杉谷与城西社区，[PROMISE] = 清晰选择，真人在你身旁。将每个值存放在 `src/content.ts` 中，当变量变更时重写机构相关文案。默认运营信息：虚构地址「青杉大道 418 号 6 室」；虚构电话 `(503) 555-0148`；邮箱 `hello@` + 去除连字符的 `brandSlug` + `.example`；营业时间「周一至周五 8:30–18:00，周六 9:00–13:00」。三位虚构顾问：林若舒（Mara Ellison），房屋与财产保障顾问，「把房屋保额与免赔额画成并排选项，帮你在真实预算里看清取舍」，语言：中文与英文；周砚明（Theo Bennett），汽车与日常出行顾问，「抛开晦涩术语，结合用车频率、里程、免赔额与附加保障逐项对比」，语言：中文与韩文；陈思岚（Elena Ruiz），人寿与家庭规划顾问，「随着家庭阶段变化，把保障期限与守护目标梳理得更易讨论」，语言：中文与英文。所有人物、肖像、履历、评价、地址与运营信息均为虚构示例内容。三条示例客户评价：宁先生与林女士（首次购房屋主），「林若舒在便签纸上画出两种免赔额方案，算清对每月预算的影响。我们终于真正看懂了区别，而不是盲目只挑低价。」；宋小姐（日常通勤车主），「那次小剐蹭后，周砚明给了我一份清晰清单，还帮我找出保单里的理赔热线。我立刻知道下一步该做什么。」；顾先生与沈女士（新手父母），「我们本是来咨询寿险，离开时带走了契合育儿预算的问题清单。没有推销施压，只有一次清晰的对话。」请明确将这些评价标注为「演示示例评价」，绝不伪装成已核实口碑。保持所有命名数据在全站各页面同步一致。
+   布局：n/a
+   动效：n/a
+2. **共享顶部信息条、页眉与移动端导航** — 顶部信息条主文案：「为 [AUDIENCE] 提供独立咨询 · [SERVICE_AREA]」。辅助文案：「周一至周五 8:30–18:00 · 周六 9:00–13:00」。在文字标识 [BRAND] 及小号副标「独立保险代理机构」旁放置原创代码绘制的敞开之门线条图形。桌面端导航链接：保障方案 → `./index.html#coverage`，服务流程 → `./index.html#process`，认识顾问 → `./index.html#agents`，理赔指引 → `./claims.html`。主 CTA：「开始报价准备」→ `./quote.html`。使用 `aria-current='page'` 标明当前页面。移动端提供「菜单」按钮并展开包含相同链接与 CTA 的面板，导航跳转或按下 Escape 后自动关闭。在 `quote.html` 和 `claims.html` 中复用此页眉与共享页脚。
+   布局：高 34px 的森林深绿 `#183B35` 顶部信息条（素纸白文字）位于 78px 高的吸顶页眉之上。页眉采用 96% 不透明度的羊皮纸米 `#F4F0E6` 背景、柔和模糊与细线灰下边框。在 1280px 容器内，左侧为文字标识、居中为导航链接、右侧为 CTA。低于 940px 时隐藏顶部信息条辅助文案与桌面端导航，显示文字标识、紧凑版「报价」按钮与「菜单」按钮。
+   动效：使用规范定义的移动端面板展开过渡；不对吸顶定位做动画。
+3. **摄影主视觉与报价快捷入口** — 眉标：「独立 · 本地 · 站在你这边」。H1：[PROMISE]。导语：「[BRAND] 帮助 [SERVICE_AREA] 的 [AUDIENCE] 在做决定前理清房屋、汽车与人寿保障。带着问题而来，带着更清晰的下一步离开。」主 CTA：「开始我的报价准备」→ `./quote.html`。次 CTA：「认识我们的顾问」→ `./index.html#agents`。加入三条紧凑要点：「房屋、汽车与人寿 · 独立客观指引 · 零压力沟通」。使用 `hero.webp`，`alt` 为「晨光柔和照耀下的温馨绿色住宅与花园」，`object-position` 为 `center 52%`。在图片左下角叠加一张素纸白快捷卡片，标题为「你想先了解哪类保障？」，包含三个等宽或通栏选项：房屋保障 — 住宅、公寓或租房 → `./quote.html?type=home`；汽车保障 — 私家车与日常出行 → `./quote.html?type=auto`；人寿保障 — 家庭与未来规划 → `./quote.html?type=life`。每个选项配对应的 Lucide 图标与可见箭头。
+   布局：桌面端页眉下方的首屏采用 5/7 栅格，左侧文案、右侧 570px 高摄影主图。首屏上内边距 48px、下内边距 88px。图片占满所属列并带 28px 圆角，右上角后方衬有一小块陶土橘 `#C86F4B` 错位色块。宽 390px 的快捷入口卡片与图片左下角重叠 36px。移动端按眉标、H1、图片、导语、双 CTA、要点与非重叠快捷卡片的顺序排列；图片高 230px，两个 CTA 均为全宽。
+   动效：采用首屏入场序列。快捷入口卡片在图片落定后淡入；不使用自动轮播或循环装饰。
+4. **三条保障路径** — 区块 `id='coverage'`。眉标：「通俗易懂的保障说明」。H2：「从你最想守护的事物开始」。导语：「在交流之前，你无需精通保险术语。选一个起点，我们帮你把关键问题理清楚。」房屋卡片：「房屋与租客险 / 安心归属的居所 / 无论是独栋住宅、公寓还是租住房屋，一起厘清建筑结构、室内财产与个人责任的保障选项。」附三个简短标签：「房屋与室内财产」、「个人责任」、「临时居住费用」，CTA「开始房屋报价准备」→ `./quote.html?type=home`。汽车卡片：「汽车险 / 守护每一次日常出行 / 围绕你真实的驾驶习惯，逐一核对第三者责任、碰撞、综合险与可选附加项。」标签：「责任保障」、「碰撞与综合险」、「道路救援选项」，CTA「开始汽车报价准备」→ `./quote.html?type=auto`。人寿卡片：「定期寿险 / 给家人多一份确定感 / 不套用千篇一律的模板，围绕收入替代、房贷目标、子女照护与善后支出坦诚沟通。」标签：「收入目标」、「保障期限」、「受益人规划」，CTA「开始人寿报价准备」→ `./quote.html?type=life`。小字提示：「具体承保范围与条款定义因保单和保险公司而异。以上摘要仅为通用信息，不构成承保承诺。」
+   布局：羊皮纸米区块，采用 5/7 标题栅格，下方接三张等宽卡片。每张卡片含 48px 鼠尾草灰绿图标底块、类别标签、28px Fraunces 副标题、简介、分隔式标签列表及底部对齐的文字 CTA。图标使用 Lucide 的 `House`、`Car` 和 `HeartPulse`。移动端垂直堆叠，不使用横向卡片轮播。
+   动效：卡片按标准错峰入场，悬停时克制上浮。不得将卡片内容隐藏在悬停状态之后。
+5. **独立咨询如何运作** — 区块 `id='process'`。眉标：「服务流程」。H2：「先有坦诚对话，再谈具体方案」。导语：「独立顾问帮你搭建决策框架；最终承保资格、定价与保障条款仍由保险公司核定。」使用 `advisor.webp`，`alt` 为「虚构顾问在木桌旁与客户轻松交谈」，`object-position` 为 `center 45%`。三个编号步骤：01 说出你最在意的事 — 「分享你关心的住宅、出行或家庭目标。用示例信息完成报价指引大约只需两分钟。」；02 并排比较利弊取舍 — 「在真实的机构咨询中，顾问会逐项解释保额上限、免赔额、免责条款以及该向保险公司提出的问题。」；03 自主决定下一步 — 「带着摘要去沟通、继续追问细节，或留出时间慢慢考虑。绝不催促现场做决定。」CTA：「整理我的报价摘要」→ `./quote.html`。图片下方图注：「欢迎随时提问，细则逐条讲清。」
+   布局：素纸白区块，6/6 栅格。左侧放置 4:3 顾问照片，右侧纵向排列三个步骤，每步含大号陶土橘序号、24px Fraunces 标题、正文与纵向连接细线。CTA 置于步骤下方。移动端图片排在导语之后、步骤之前。
+   动效：仅使用标准图片与步骤显现动效；不使用固定滚动或滚动驱动序列。
+6. **虚构顾问简介** — 区块 `id='agents'`。眉标：「随时可以对话的人」。H2：「不同的问题，熟悉的面孔」。导语：「以下三位虚构顾问资料用于展示代理机构如何清晰呈现专业方向与沟通风格。」分别使用 `agent-mara.webp`、`agent-theo.webp` 和 `agent-elena.webp` 渲染三位顾问，采用 3:4 裁切与 `object-position: center 26%`。每张卡片展示姓名、专长、简介与语言。每张卡片附按钮：「咨询林若舒」/「咨询周砚明」/「咨询陈思岚」→ `./quote.html?agent=mara`、`theo` 或 `elena`。报价页会读取可选的 `agent` 参数并将其预填入摘要中。说明文字：「以上为使用虚构肖像的演示档案；正式上线时请替换为贵机构真实员工信息与核验资质。」
+   布局：羊皮纸米区块内并排三张等宽卡片。肖像顶部圆角 22px；文字置于图片下方而非覆盖面部。桌面端按行对齐专长、简介、语言行与 CTA，移动端垂直堆叠。按钮采用素纸白背景配森林深绿边框，避免过多厚重实心色块。
+   动效：每张卡片配一次柔和的肖像显现与短促文字错峰。不使用灰度滤镜或仅悬停可见的简介。
+7. **示例客户故事** — 眉标：「示例客户故事」。H2：「好的咨询，听起来像这样」。导语：默认场景下严格使用内容模型中的三条虚构评价，包含虚构姓名与生活场景。绝不添加星级评分、评价总数、平台徽标或已核实徽章。底部显示清晰提示：「以上为本演示编写的示例评价；正式发布保险代理网站前，请替换为真实可核验的客户反馈。」
+   布局：鼠尾草灰绿 `#DCE5D8` 区块，标题置于 4 列侧栏，三条评价在右侧 8 列垂直排列。每条评价含大号装饰性 Fraunces 引号、20px/1.55 正文，以及由陶土橘细线分隔的紧凑姓名与场景行。移动端标题与评价依次堆叠，不使用轮播。
+   动效：评价行按标准错峰显现一次；不自动轮播，也不对引号做动画。
+8. **理赔指引预览与共享页脚** — 理赔预览眉标：「当意外发生时」。H2：「从一份冷静的清单开始」。正文：「先确保安全、记录现场情况、找出保单并联系承保理赔的保险公司。我们的通用指南帮你理顺接下来的几个步骤，但不能替代保险公司的官方理赔要求。」四个简短步骤：01 确保人身安全；02 记录现场信息；03 查找保单资料；04 报案并确认细节。CTA：「查看理赔指引」→ `./claims.html`。紧急提示：「如现场有人处于紧急危险中，请先拨打当地急救或报警电话。本演示网站不提供实时理赔支持。」页脚重复呈现 [BRAND]、[PROMISE]、全部三个页面链接、虚构电话 `(503) 555-0148`、派生保留 `.example` 邮箱、虚构地址与营业时间。底部声明：「仅供参考。本静态演示不提供任何保险产品，不构成承保生效，也不会传输你的报价摘要。© [BRAND]」以及可选的 [CREDIT] 链接。切勿添加年份、保险公司 Logo 或社交图标。
+   布局：理赔预览为森林深绿 `#183B35` 面板配素纸白文字，采用 5/7 栅格，右侧为四个紧凑编号步骤，CTA 采用陶土橘背景配森林深绿文字。下方接更深色调森林绿页脚，采用 5/3/4 栅格分列机构声明、导航与联系信息。移动端垂直堆叠，保证大触控热区且文字无重叠。
+   动效：仅使用简单区块显现与链接变色过渡。
 
 ### 分支式三步报价摘要（`quote.html`）
-1. **报价介绍和隐私说明** — 使用 index.html 中的共享页眉和页脚。眉题：YOUR QUOTE STARTER · ABOUT TWO MINUTES。H1：A few details. One clear summary。引言：Prepare for a conversation with [BRAND] by choosing a coverage path and answering a short set of questions. Use sample information only. This browser-only demo does not calculate a premium, check eligibility, bind coverage, or send a request。可选的 type 查询值 home、auto 和 life 会预选该路径；无效或缺失的值默认为 home。可选的 agent 查询值 mara、theo 和 elena 会预选首选代理人；否则使用 No preference。显示一个带 ShieldCheck 图标的 Sage 隐私条：Your answers stay in this page and disappear when you leave or reset. Nothing is stored or transmitted。
-   布局：紧凑的 Parchment 介绍采用 7/5 网格，文本在左，Paper 提示卡在右。提示卡内容为 NOT A BINDING QUOTE / A preparation tool for a real conversation。保持介绍足够紧凑，以便在首个桌面屏幕内显示进度指示器。在移动端堆叠排列。
-   动效：标题和提示以标准入场效果显示一次。
-2. **三步引导式报价工作区** — H2：Build your quote summary。进度标签为 1 Coverage、2 Details、3 Review，并带有可见的文本当前步骤公告，以及 33%、66% 或 100% 的进度填充。第 1 步字段：承保类型单选卡片 Home、Auto、Life，根据 type 预选；ZIP 或邮政编码文本，辅助说明 Use a fictional code for this demo；当前承保单选 Yes、No、Not sure；首选代理人选择 No preference、Mara Ellison、Theo Bennett、Elena Ruiz，根据 agent 预选。第 2 步根据路径变化。Home 字段：房产类型 Single-family home、Condo、Rental unit；关系 Own、Rent；建造年份范围 Before 1970、1970–1999、2000–2014、2015 or newer；优先事项 Lower monthly cost、Balanced cost and protection、Broader protection、Not sure。Auto 字段：车辆所有权 Own outright、Financed、Leased；主要用途 Commuting、Personal errands、Mixed personal and business；年行驶里程 Under 5,000、5,000–12,000、12,001–20,000、Over 20,000；持照驾驶员 1、2、3 or more。Life 字段：承保目标 Income support、Mortgage or housing、Childcare or education、Final expenses、Not sure；承保金额范围 $100,000–$250,000、$250,001–$500,000、$500,001–$1,000,000、Over $1,000,000、Not sure；年龄范围 18–29、30–39、40–49、50–59、60 or older；首选期限 10 years、20 years、30 years、Not sure。第 2 步还会询问当前优先事项，Auto 和 Life 使用相同的四个优先事项选项。第 3 步显示每个答案的分组审查行，带有返回相关步骤的 Edit 按钮、首选下一步单选 Phone conversation 或 Email conversation，以及最佳时间单选 Morning、Afternoon、Evening。不包含姓名、电子邮件、街道地址、出生日期、健康详情、车辆识别号码或支付字段。除首选代理人外，所有显示的字段均为必填，并且仅默认使用有效查询明确提供的值或上述列出的值。继续按钮验证可见字段，显示内联文本错误和错误摘要，聚焦第一个无效控件，并在返回时保留之前的答案。最终按钮：Create my summary。表单从不执行网络请求。
-   布局：使用 8/4 网格，Paper 表单卡在左，粘性 reassurance 栏在右。表单桌面端内边距 32px，移动端 20px，标签可见，控件 50px，大单选目标，辅助文本 16px。右栏包含所选代理人、What this tool does、What it does not do、电话、保留电子邮件，以及重复的无提交说明。进度位于两列上方。在移动端，右栏变为表单下方的紧凑展开项，而不是将表单向下推。
-   动效：使用指定的报价步骤过渡、焦点管理、进度填充和非抖动错误淡入。减少动效时立即切换步骤。
-3. **本地摘要和诚实的完成状态** — 在第 3 步有效完成后，就地替换表单，显示眉题 SUMMARY READY · NOTHING SENT 和 H2 Your conversation starter is ready。显示格式化摘要，包含 [BRAND]、承保路径、当前承保、所有路径特定答案、首选代理人、首选下一步和最佳时间。不要显示价格、费率、资格标签、节省金额、申请编号或成功提交消息。显示：This summary is not an insurance quote and does not bind coverage. Your answers were not stored or sent. Contact [BRAND] directly to discuss real options。操作：Copy summary 使用纯文本版本和本地回退；Print summary 使用干净的打印样式表；Edit answers 返回第 3 步；Start over 在确认后清除所有答案和查询派生的选择。复制反馈显示 Summary copied，并通过 aria-live 公告。将焦点移动到完成标题。打印输出仅包含摘要、代理机构联系方式和披露信息，不包含导航或装饰性图像。
-   布局：完成状态使用相同的工作区宽度，带有 Sage 标题带、Paper 摘要行，以及一个 2×2 操作网格，在低于 520px 时变为一列。将披露信息放在操作旁边，而不是底部的小字中。
-   动效：用 220ms 不透明度过渡替换表单，并显示复制反馈，不使用彩带或成功戏剧效果。
+1. **报价引导与隐私说明** — 复用 `index.html` 的共享页眉与页脚。眉标：「你的报价起点 · 约需两分钟」。H1：「几个细节，一份清晰摘要」。导语：「选择一个保障方向并回答几个简短问题，为与 [BRAND] 的真实沟通做好准备。请仅填写示例信息。本纯浏览器演示不会测算保费、核验资格、使保障生效或发送任何请求。」可选的 `type` 查询参数支持 `home`、`auto`、`life` 以预选对应路径；缺失或无效时默认选中 `home`。可选的 `agent` 查询参数支持 `mara`、`theo`、`elena` 预选意向顾问；否则默认为「无偏好」。展示一条带 `ShieldCheck` 图标的鼠尾草灰绿隐私提示带：「你的回答仅留在当前页面，离开或重置后即清空，不会被存储或发送。」
+   布局：紧凑的羊皮纸米引导区，7/5 栅格，左侧文案、右侧素纸白提示卡。提示卡写明「非约束性报价 / 仅供真实沟通前准备使用」。引导区须保持紧凑，使桌面端首屏即可看到步骤进度指示器。移动端垂直堆叠。
+   动效：标题与提示卡按标准入场方式显现一次。
+2. **三步引导式报价工作区** — H2：「整理你的报价摘要」。进度标签为「1 保障方向」、「2 关键细节」、「3 核对确认」，配可见的当前步骤文本提示与 33%、66%、100% 宽度进度条。步骤 1 字段：保障类型单选卡片（房屋、汽车、人寿，按 `type` 预选）；邮编输入框（辅助提示：「本演示请填写虚构邮编」）；当前是否已有保障单选（有、没有、不确定）；意向顾问下拉选择（无偏好、林若舒、周砚明、陈思岚，按 `agent` 预选）。步骤 2 根据所选路径动态分支。房屋分支字段：房产类型（独栋住宅、公寓、租住单元）；居住关系（自有、租住）；建造年代区间（1970 年以前、1970–1999 年、2000–2014 年、2015 年及以后）；优先考量（更低月度支出、成本与保障均衡、更全面保障、不确定）。汽车分支字段：车辆归属（全款自有、贷款购车、租赁）；主要用途（日常通勤、个人代步、个人与商务兼用）；年行驶里程（5,000 公里以下、5,000–12,000 公里、12,001–20,000 公里、20,000 公里以上）；持证驾驶人数（1 人、2 人、3 人及以上）。人寿分支字段：保障目标（收入支持、房贷与住房、育儿与教育、善后支出、不确定）；预期保额区间（$100,000–$250,000、$250,001–$500,000、$500,001–$1,000,000、$1,000,000 以上、不确定）；年龄区间（18–29 岁、30–39 岁、40–49 岁、50–59 岁、60 岁及以上）；意向期限（10 年、20 年、30 年、不确定）。汽车与人寿分支在步骤 2 中同样询问「当前优先考量」（沿用相同的四个选项）。步骤 3 分组列出所有已填回答，每组配「修改」按钮可跳回对应步骤，并询问意向沟通方式单选（电话沟通或邮件沟通）与方便联系时段单选（上午、下午、傍晚）。绝不收集姓名、邮箱、街道门牌、出生日期、健康详情、车架号或支付信息。除意向顾问外，所有展示字段均为必填，且仅在有效查询参数或上述明确规则指定时预填默认值。「继续」按钮校验当前可见字段，显示行内文字错误与顶部错误汇总，并将焦点移至首个无效控件；点击「返回」时保留此前填写的所有答案。最终提交按钮：「生成我的摘要」。表单绝不发起任何网络请求。
+   布局：采用 8/4 栅格，左侧为素纸白表单卡，右侧为吸顶安心说明栏。表单桌面端内边距 32px、移动端 20px，配清晰可见标签、50px 高控件、大热区单选项与 16px 辅助说明。右侧栏展示已选顾问、「此工具能做什么」、「此工具不会做什么」、示例电话、保留 `.example` 邮箱及再次重申的「不提交数据」声明。进度条横跨两列上方。移动端右侧栏收拢为表单下方的紧凑折叠说明，不将表单挤到首屏之外。
+   动效：采用规范定义的报价步骤切换、焦点管理、进度条宽度过渡与无抖动错误淡入。开启减弱动态效果时步骤即时切换。
+3. **本地摘要与诚实完成状态** — 步骤 3 校验通过后，在原位将表单替换为眉标「摘要已就绪 · 未发送任何信息」与 H2「你的沟通准备清单已生成」。展示结构化摘要，包含 [BRAND]、保障路径、现有保障状态、所有分支问题回答、意向顾问、意向沟通方式与方便时段。绝不展示任何价格、费率、核保结论、省钱数字、申请编号或「提交成功」字样。明确说明：「本摘要不是正式保险报价，也不构成承保生效。你的回答未被存储或发送。如需了解真实方案，请直接联系 [BRAND]。」提供四项操作：「复制摘要」（生成纯文本版本并带本地降级方案）；「打印摘要」（配合整洁的打印样式表）；「修改回答」（返回步骤 3）；「重新开始」（二次确认后清空全部答案及查询参数预选项）。复制反馈文案为「摘要已复制」并通过 `aria-live` 播报。切换至完成态后将焦点移至完成标题。打印输出仅包含摘要内容、机构联系方式与免责声明，不包含导航栏或装饰图片。
+   布局：完成态沿用相同工作区宽度，含鼠尾草灰绿顶部标题带、素纸白摘要行及 2×2 操作按钮网格（低于 520px 变为单列）。免责声明紧邻操作按钮展示，不隐藏在页面底部的极小字号中。
+   动效：表单替换为完成态使用 220ms 透明度过渡；复制反馈直接显示文字，不使用礼花或夸张庆祝动画。
 
-### 理赔帮助与文件清单（`claims.html`）
-1. **理赔指南主视觉区** — 使用 index.html 中的共享页眉和页脚。眉题：CLAIMS HELP · GENERAL GUIDANCE。H1：A calm checklist for a stressful moment。引言：Start with safety, then organize what your carrier may need. [BRAND] can help you understand the process, but the carrier handling your policy provides claim instructions and makes coverage decisions。主 CTA：Start with the first steps → ./claims.html#first-steps。次 CTA：Call the sample agency → tel:+15035550148。使用 claims.webp，alt 为 'Fictional adult hands organizing blank papers and notes at a kitchen table'，object-position 为 center 48%。紧急提示：If anyone is hurt or in danger, contact local emergency services before worrying about documents。
-   布局：使用 5/7 网格，文案在左，右侧为 430px 高的照片，尺度与首页主视觉区相近，但顶部内边距为 48px。将紧急提示放在两栏下方，横跨全宽，使用 Clay 色调条带并配 TriangleAlert 图标。移动端将照片放在 H1 之后、正文之前。
-   动效：标准标题和图片入场；无视差。
-2. **即时首要步骤** — 区块 id='first-steps'。眉题：THE FIRST FEW STEPS。H2：Take one thing at a time。四张编号卡片：01 Make sure everyone is safe — Move to a safe place if possible and contact emergency services when needed.；02 Prevent further damage only if safe — Follow emergency guidance and your carrier's instructions. Do not take risks to protect property.；03 Document what happened — When safe, take photos, write down what you remember, and keep relevant names and receipts. Avoid guessing or admitting fault.；04 Find the policy and report — Locate the declarations page and claims contact, notify the carrier promptly, and ask what they need next。小注：Requirements differ by policy, carrier, and location. This checklist is general information, not legal or coverage advice。
-   布局：Parchment 区块，采用 4/8 标题网格，四张等宽卡片排成 2×2 网格。每张卡片使用大号 Clay 数字、23px Fraunces 标题和简洁正文。移动端使用一条垂直时间线，数字相同并带连接线。
-   动效：卡片以 60ms 错峰显现；无动画紧急效果。
-3. **按保障类型划分的文件标签页** — 眉题：A PLACE TO START。H2：Gather what applies to you。引言：Use the tabs to view a general document checklist. Your carrier may ask for more, fewer, or different items。Home 标签页：policy declarations page；photos or video of damage；a simple damaged-item inventory；repair or cleanup estimates；receipts for emergency work or temporary expenses。Auto 标签页：driver and vehicle information；other party and witness details when available；photos of vehicles and the scene；police report details if applicable；repair estimates and towing receipts。Life 标签页：policy number and carrier contact；certified death certificate；claimant identification；carrier claim forms；beneficiary information requested by the carrier。每个标签页均包含：Keep originals unless the carrier asks for them, and make copies for your records。使用真实的标签页语义，支持方向键导航、aria-selected 和带标签的 tabpanel；默认选中 Home。
-   布局：Paper 区块，顶部三个大标签页，下方为 Sage 清单面板。每个清单带 ClipboardList 图标和五行，行内用代码绘制的空复选框方块仅为视觉元素，并非伪造的已保存清单。600px 以下标签页堆叠为全宽按钮。
-   动效：使用指定的 180ms 标签页淡入淡出，并将焦点保持在选中标签页上。减少动效时立即切换。
-4. **一般理赔流程与常见问题** — 眉题：WHAT USUALLY COMES NEXT。H2：A process you can ask about。四个一般阶段：Report — Share the basic incident details with the carrier.；Review — The carrier assigns its process and requests information.；Assessment — Damage, documentation, and policy terms are evaluated as applicable.；Resolution — The carrier explains its decision and any next steps。注：Timelines and requirements vary; do not show estimated days or promise an outcome。FAQ 手风琴含五项：Should I file a claim? — If you are unsure, contact the carrier or your agent to discuss the situation. Ask how a formal claim is opened before assuming a conversation creates one.；Will filing a claim raise my premium? — It depends on the policy, carrier, location, claim, and underwriting rules. No one should promise an answer before the carrier reviews it.；What if I do not have every document? — Start with what you have and ask the carrier for a specific missing-item list and safe submission method.；Can I choose my own repair shop? — Rules and network options vary. Ask the carrier how estimates, shop choice, and guarantees work under your policy and local requirements.；What can an independent agent do during a claim? — An agent may help explain the process and communication steps, but the carrier manages the claim and determines coverage。
-   布局：使用 5/7 网格，左侧为四阶段垂直流程，右侧为五项手风琴。阶段之间用 Line 分隔线隔开，并使用小号带编号的 Sage 圆圈。手风琴行有可见的加/减图标，按钮点击区域至少 52px。移动端堆叠。
-   动效：使用标准显现和指定的手风琴高度过渡；绝不能让折叠文本对屏幕阅读器可见。
-5. **理赔联系条带** — H2：Bring your questions to a real conversation。文案：For this fictional agency demo, use the sample contact details to see the intended layout. A production agency must replace them with its own monitored phone, secure document instructions, and after-hours carrier information。CTA Call (503) 555-0148 → tel:+15035550148。次 CTA Prepare a quote summary → ./quote.html。注：Do not upload claim documents to this static demo. Nothing here provides emergency response or live claim status。
-   布局：全宽 Forest 条带，Paper 文字，联系 CTA 为 Sage 底色配 Forest 文字，另有次级文字链接。使用 8/4 网格，移动端按钮全宽堆叠。
-   动效：仅链接颜色过渡。
+### 理赔指引与材料清单（`claims.html`）
+1. **理赔指引首屏** — 复用 `index.html` 的共享页眉与页脚。眉标：「理赔指引 · 通用参考」。H1：「紧张时刻的一份冷静清单」。导语：「先确认人身安全，再逐步整理保险公司可能需要的资料。[BRAND] 可以帮你理解流程，但具体理赔指引与赔付决定由承保保单的保险公司作出。」主 CTA：「先看第一步」→ `./claims.html#first-steps`。次 CTA：「拨打示例机构电话」→ `tel:+15035550148`。使用 `claims.webp`，`alt` 为「虚构成年人双手在餐桌旁整理空白纸张与笔记」，`object-position` 为 `center 48%`。紧急提示：「如现场有人受伤或处于危险中，请优先联系当地急救服务，不必急于整理单据。」
+   布局：5/7 栅格，左侧文案、右侧 430px 高摄影图，体量与首页首屏呼应，上内边距 48px。紧急提示横跨两列下方，呈陶土橘浅色调通栏条带并配 `TriangleAlert` 图标。移动端图片置于 H1 之后、正文之前。
+   动效：标准标题与图片入场动效；不使用视差。
+2. **第一时间步骤** — 区块 `id='first-steps'`。眉标：「最初的几个步骤」。H2：「一次只处理一件事」。四张编号卡片：01 确认所有人安全 — 「在条件允许时转移到安全区域，并在需要时立即联系急救或报警服务。」；02 仅在安全前提下防止损失扩大 — 「遵循应急指引与保险公司要求，切勿为了保护财物而冒人身风险。」；03 记录事发经过 — 「安全后拍摄现场照片、写下记忆要点，并留存相关人员姓名与票据。避免主观猜测或当场揽责。」；04 找到保单并报案 — 「找出保单摘要页与理赔联系方式，尽快通知保险公司并确认接下来需要准备什么。」小字提示：「具体要求因保单、保险公司与地区而异。本清单仅为通用信息，不构成法律或理赔建议。」
+   布局：羊皮纸米区块，4/8 标题栅格下方排布 2×2 等宽卡片。每张卡片含大号陶土橘序号、23px Fraunces 标题与简洁说明。移动端变为纵向时间轴样式，保留相同编号与连接线。
+   动效：卡片以 60ms 错峰显现；不使用闪烁紧急特效。
+3. **按保障分类的材料清单标签页** — 眉标：「从这里开始整理」。H2：「准备与你情况对应的材料」。导语：「切换标签查看通用材料清单。你的保险公司可能会要求更多、更少或不同的材料。」房屋标签：保单摘要页；受损部位照片或视频；简易受损物品清单；维修或清理估价单；应急抢修或临时住宿支出票据。汽车标签：驾驶人与车辆信息；对方及目击者联系信息（如有）；车辆与现场照片；警方事故认定记录（如适用）；定损估价与拖车票据。人寿标签：保单号与保险公司联系方式；经认证的死亡证明；理赔申请人身份证明；保险公司理赔申请表；保险公司要求提供的受益人资料。每个标签内均注明：「除非保险公司明确要求，请保留原件，并自留复印件备查。」必须实现标准语义化标签页，支持方向键切换、`aria-selected` 与关联 `tabpanel`；默认选中房屋标签。
+   布局：素纸白区块，顶部并列三个大号标签按钮，下方接鼠尾草灰绿清单面板。每份清单配 `ClipboardList` 图标与五行条目，行首为纯视觉代码绘制的空勾选框（不做虚假的勾选保存状态）。低于 600px 时三个标签堆叠为全宽按钮。
+   动效：采用规范定义的 180ms 标签内容淡入，切换时保持焦点在当前选中标签上。开启减弱动态效果时即时切换。
+4. **通用理赔流程与常见问题** — 眉标：「接下来通常会发生什么」。H2：「你可以主动询问的流程环节」。四个通用阶段：报案 — 「向保险公司说明事故基本情况。」；审核 — 「保险公司分配经办流程并告知需补充的材料。」；评估 — 「视情况核定损失、审查单证并对照保单条款。」；结案说明 — 「保险公司解释核定结果及后续安排。」提示：「处理时效与要求因案而异；切勿展示预计天数或承诺结果。」FAQ 折叠面板包含五条问题：「我应该报案吗？」—「若拿不准，可先联系保险公司或顾问沟通情况。在默认咨询即立案前，先确认正式开启理赔流程的标准。」；「申请理赔会涨保费吗？」—「这取决于保单条款、保险公司、所在地区、事故类型及核保规则。在保险公司审核前，任何人都不能打包票。」；「材料暂时不齐全怎么办？」—「先提交手头已有的材料，并请保险公司给出具体的缺件清单与安全提交渠道。」；「可以自己选择维修厂吗？」—「不同保单与地区的规则及合作网络各不相同。请向保险公司核实估价流程、选厂权限与质保条款。」；「理赔过程中独立顾问能帮上什么忙？」—「顾问可以协助解释流程与沟通步骤，但理赔经办与赔付决定始终由保险公司负责。」
+   布局：5/7 栅格，左侧为四阶段纵向流程图，右侧为五条 FAQ 折叠面板。阶段间以细线灰分隔并配鼠尾草灰绿编号圆标。折叠行配可见加减号图标且按钮点击高度至少 52px。移动端垂直堆叠。
+   动效：采用标准显现与规范定义的折叠面板高度过渡；收起状态的文本绝不能对屏幕阅读器保持可见。
+5. **理赔联系横幅** — H2：「把你的疑问带进一次真实对话」。正文：「本虚构机构演示仅用示例联系方式呈现页面结构。正式运营的代理机构须替换为真实人工接听电话、安全单证提交指引以及非工作时间保险公司报案渠道。」主 CTA：「拨打 (503) 555-0148」→ `tel:+15035550148`。次 CTA：「整理一份报价摘要」→ `./quote.html`。提示：「切勿向本静态演示上传任何理赔单证。本页面不提供应急救援或实时理赔进度查询。」
+   布局：通栏森林深绿横幅配素纸白文字，联系 CTA 采用鼠尾草灰绿背景配森林深绿文字，次按钮为文字链接。采用 8/4 栅格，移动端按钮全宽堆叠。
+   动效：仅保留链接颜色过渡。
 
-## 资源
+## 素材
+- 图片：下载 https://media.vibefather.ai/assets/dfa770b4-f72e-4edb-ac6d-fc2670098136/hero.webp 至 `public/images/hero.webp`；`alt` 为「晨光柔和照耀下的温馨绿色住宅与花园」；用作首页大型首屏摄影图，`object-position: center 52%`。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发。在 `ASSETS.md` 中记录路径、来源 URL、署名与许可。
+- 图片：下载 https://media.vibefather.ai/assets/dfa770b4-f72e-4edb-ac6d-fc2670098136/advisor.webp 至 `public/images/advisor.webp`；`alt` 为「虚构顾问在木桌旁与客户轻松交谈」；用于首页「服务流程」区块，`object-position: center 45%`。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发。在 `ASSETS.md` 中记录路径、来源 URL、署名与许可。
+- 图片：下载 https://media.vibefather.ai/assets/dfa770b4-f72e-4edb-ac6d-fc2670098136/agent-mara.webp 至 `public/images/agent-mara.webp`；`alt` 为「虚构顾问林若舒坐在阳光洒入的办公桌旁」；用于林若舒简介卡片，`object-position: center 26%`。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发。在 `ASSETS.md` 中记录路径、来源 URL、署名与许可。
+- 图片：下载 https://media.vibefather.ai/assets/dfa770b4-f72e-4edb-ac6d-fc2670098136/agent-theo.webp 至 `public/images/agent-theo.webp`；`alt` 为「虚构顾问周砚明站在明亮的办公室窗边」；用于周砚明简介卡片，`object-position: center 26%`。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发。在 `ASSETS.md` 中记录路径、来源 URL、署名与许可。
+- 图片：下载 https://media.vibefather.ai/assets/dfa770b4-f72e-4edb-ac6d-fc2670098136/agent-elena.webp 至 `public/images/agent-elena.webp`；`alt` 为「虚构顾问陈思岚坐在绿植环绕的温暖办公室内」；用于陈思岚简介卡片，`object-position: center 26%`。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发。在 `ASSETS.md` 中记录路径、来源 URL、署名与许可。
+- 图片：下载 https://media.vibefather.ai/assets/dfa770b4-f72e-4edb-ac6d-fc2670098136/claims.webp 至 `public/images/claims.webp`；`alt` 为「虚构成年人双手在餐桌旁整理空白纸张与笔记」；用作理赔页首屏摄影图，`object-position: center 48%`。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发。在 `ASSETS.md` 中记录路径、来源 URL、署名与许可。
+- 图标：安装 `lucide-react` (ISC)，且仅使用 `House`、`Car`、`HeartPulse`、`ArrowRight`、`ArrowLeft`、`Menu`、`X`、`ShieldCheck`、`Phone`、`Mail`、`MapPin`、`Clock3`、`ClipboardList`、`Check`、`Copy`、`Printer`、`RotateCcw`、`ChevronDown`、`Plus`、`Minus`、`CircleAlert` 与 `TriangleAlert`。用简洁的本地 SVG 线条绘制原创敞开之门 favicon 与文字标识图形；严禁使用保险公司、评价平台、社交或其他品牌图标。在 `ASSETS.md` 中记录图标包及 ISC 许可。
+- 字体：安装 `@fontsource/fraunces` (OFL-1.1)，并通过 `src/fonts.ts` 导入自托管 600 与 700 字重 woff2 文件，仅用于展示型标题。在 `ASSETS.md` 中记录包名、字体族、包元数据中的作者署名与 OFL 许可；绝不加载 Google Fonts 或其他字体 CDN。
+- 字体：安装 `@fontsource/public-sans` (OFL-1.1)，并通过 `src/fonts.ts` 导入自托管 400、500、600 与 700 字重 woff2 文件，用于正文与界面文本。在 `ASSETS.md` 中记录包名、字体族、包元数据中的作者署名与 OFL 许可；绝不加载 Google Fonts 或其他字体 CDN。
 
-- 图片：将 https://media.vibefather.ai/assets/dfa770b4-f72e-4edb-ac6d-fc2670098136/hero.webp 下载到 public/images/hero.webp；alt 为 'A welcoming green house and garden in soft morning light'；用作首页大图 hero 照片，object-position 为 center 52%。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发。在 ASSETS.md 中记录路径、源 URL、署名和许可证。
-- 图片：将 https://media.vibefather.ai/assets/dfa770b4-f72e-4edb-ac6d-fc2670098136/advisor.webp 下载到 public/images/advisor.webp；alt 为 'A fictional advisor having a relaxed conversation with clients at a wooden table'；用于首页 How it works 区块，object-position 为 center 45%。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发。在 ASSETS.md 中记录路径、源 URL、署名和许可证。
-- 图片：将 https://media.vibefather.ai/assets/dfa770b4-f72e-4edb-ac6d-fc2670098136/agent-mara.webp 下载到 public/images/agent-mara.webp；alt 为 'Fictional agent Mara Ellison seated at a sunlit office table'；用于 Mara Ellison 的个人资料，object-position 为 center 26%。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发。在 ASSETS.md 中记录路径、源 URL、署名和许可证。
-- 图片：将 https://media.vibefather.ai/assets/dfa770b4-f72e-4edb-ac6d-fc2670098136/agent-theo.webp 下载到 public/images/agent-theo.webp；alt 为 'Fictional agent Theo Bennett standing beside a bright office window'；用于 Theo Bennett 的个人资料，object-position 为 center 26%。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发。在 ASSETS.md 中记录路径、源 URL、署名和许可证。
-- 图片：将 https://media.vibefather.ai/assets/dfa770b4-f72e-4edb-ac6d-fc2670098136/agent-elena.webp 下载到 public/images/agent-elena.webp；alt 为 'Fictional agent Elena Ruiz seated in a warm plant-filled office'；用于 Elena Ruiz 的个人资料，object-position 为 center 26%。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发。在 ASSETS.md 中记录路径、源 URL、署名和许可证。
-- 图片：将 https://media.vibefather.ai/assets/dfa770b4-f72e-4edb-ac6d-fc2670098136/claims.webp 下载到 public/images/claims.webp；alt 为 'Fictional adult hands organizing blank papers and notes at a kitchen table'；用作 claims 页面 hero，object-position 为 center 48%。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发。在 ASSETS.md 中记录路径、源 URL、署名和许可证。
-- 图标：安装 lucide-react（ISC），仅使用 House、Car、HeartPulse、ArrowRight、ArrowLeft、Menu、X、ShieldCheck、Phone、Mail、MapPin、Clock3、ClipboardList、Check、Copy、Printer、RotateCcw、ChevronDown、Plus、Minus、CircleAlert 和 TriangleAlert。将原创的开着门的 favicon 和 wordmark 图案绘制为简单的本地 SVG 描边；不要使用运营商、评论平台、社交媒体或其他品牌图标。在 ASSETS.md 中记录图标包和 ISC 许可证。
-- 字体：安装 @fontsource/fraunces（OFL-1.1），并通过 src/fonts.ts 中的包导入自托管 600 和 700 的 woff2 文件。仅用于展示文本。在 ASSETS.md 中记录包、字体家族、来自包元数据的作者署名和 OFL 许可证；绝不加载 Google Fonts 或其他字体 CDN。
-- 字体：安装 @fontsource/public-sans（OFL-1.1），并通过 src/fonts.ts 中的包导入自托管 400、500、600 和 700 的 woff2 文件。用于正文和界面文本。在 ASSETS.md 中记录包、字体家族、来自包元数据的作者署名和 OFL 许可证；绝不加载 Google Fonts 或其他字体 CDN。
-
-## 不要做
-- 不要使用真实的保险公司、承保方、代理机构或评论平台名称、标识、产品名称、口号、吉祥物、品牌配色、执照号码或承保方对比。[BRAND] 及所有相关细节必须保持虚构。
-- 不要复制任何网站的代码、原文案、摄影作品、标志性插画、独特图标体系或受限组件源码。仅使用指定的宽松许可包和原创实现。
-- 不要使用真实人物的肖像、身份、证言或资质。保留提供的六张虚构照片，并将代理人资料和评论标注为演示内容；不要用图库照片或姓名首字母替换头像。
-- 不要展示保费估算、资格决定、节省金额、保证承保、保证保障范围、理赔结果、虚假评分、评论数量、认证徽章、实时指示器或申请编号。
-- 报价摘要不是保险报价，也不构成承保约束。绝不要显示“request sent”、“application submitted”或同等的成功声明；完成时必须明确说明未存储或发送任何内容。
-- 不要后端、服务器代码、API 路由、数据库、身份验证、分析、第三方 API、表单提交、理赔上传或外部跟踪。报价答案仅保存在内存中，不要求敏感个人详细信息，且绝不将其持久化到 localStorage。
-- 不要添加真实联系方式或功能性提交端点。保留预留的 .example 邮箱和虚构的 555 电话号码；生产环境连接说明仅作为解释性文本保留。
-- 严格使用 Vite 5、React 18、TypeScript、Tailwind CSS 3.4、Motion、Lucide 以及指定的两个 Fontsource 包。不要添加组件库、图标包、受限 UI 源码或未经允许许可的依赖。
-- 所有字体、图像、图标、脚本和样式必须为本地资源。构建站点中不得包含 CDN 链接、Google Fonts、fonts.gstatic.com、热链接图像、占位图服务、图库照片网站或外部托管资源。
-- 保留提供的六个精确图像路径和替代文本，在构建前下载它们，并在 ASSETS.md 中列出每个图像、图标包和字体包及其来源和许可证。不要额外照片或生成人物。
-- 将所有可见文案、标签、验证、示例数据、替代文本和打印输出保持为美式英语，并集中在 src/content.ts 中。当变量变化时，重写依赖品牌和受众的内容；不要在逻辑中硬编码 Morrow & Vale 或其标识。
-- 使用真实的 ./index.html、./quote.html 和 ./claims.html 链接，绝不要使用裸目录或仅路由部署。不带查询参数的 quote.html 必须默认到 Home 并保持完全可用；无效的 type 或 agent 值不得产生空状态。
-- 不要发布日期、版权年份、倒计时、稀缺性消息、SEO 元数据、Open Graph 标签、JSON-LD、站点地图或关键词堆砌的标题。一个变量感知的纯标题和本地 favicon 就足够了。
-- 不要将重要文案隐藏在悬停、动效、无键盘支持的标签页或动画库后面。提供标签、可见焦点、错误摘要、aria-live 反馈、语义化标签页和手风琴，以及完整的键盘操作。
-- 尊重 prefers-reduced-motion，避免滚动劫持、视差、自动播放轮播、闪烁紧急图形和循环装饰。如果 JavaScript 动画观察器失败，内容必须保持可见。
-- 生产构建必须是 dist/ 中的压缩静态文件，使用相对路径，无源映射，不复制 src/，总大小低于 20 MB。在 1440×900 和 390×844 下验证 index.html、quote.html 和 claims.html，控制台零错误且无水平溢出。
+## 禁忌事项
+- 严禁使用真实保险公司、承保商、代理机构或评价平台的名称、标识、产品名、口号、吉祥物、品牌配色、执业牌照号或承保商对比。[BRAND] 及其全部派生细节必须保持虚构。
+- 严禁复制任何网站的代码、原文文案、摄影作品、标志性插画、专有图标或受限组件源码。仅使用指定的宽松开源许可依赖包与原创实现。
+- 严禁使用真实人物的肖像、身份、评价或资质证书。保留所提供的六张虚构照片，并将顾问档案与客户评价明确标注为演示内容；不得用图库照片或首字母头像替换人像。
+- 严禁展示保费估算、核保资格结论、省钱幅度、保证承保、保证理赔、理赔结果、虚假星级、评价总数、已核实徽章、在线状态指示灯或申请编号。
+- 报价摘要不是正式保险报价，也不使保障生效。绝不出现「请求已发送」、「申请已提交」或类似成功声明；完成态必须明确告知未存储、未发送任何数据。
+- 严禁引入后端、服务端代码、API 路由、数据库、身份认证、数据埋点、第三方 API、表单提交、理赔文件上传或外部追踪。报价回答仅留在内存中，不索取敏感个人信息，也不写入 `localStorage`。
+- 严禁填写真实联系方式或可发送请求的接口端点。保留 `.example` 预留邮箱与虚构 555 电话号码；正式上线对接说明仅作为说明性文字保留。
+- 严格使用 Vite 5、React 18、TypeScript、Tailwind CSS 3.4、Motion、Lucide 与上述两个 Fontsource 字体包。不得私自添加组件库、其他图标包、受限 UI 源码或未获许可的依赖。
+- 所有字体、图片、图标、脚本与样式必须本地化。构建产物中严禁出现 CDN 链接、Google Fonts、`fonts.gstatic.com`、外链图片、占位图服务、图库网站或外部托管资源。
+- 保持六张指定图片的精确路径与 `alt` 文本，在构建前下载完毕，并在 `ASSETS.md` 中列出每张图片、图标包与字体包的来源及许可。不要额外添加照片或生成人物图。
+- 所有可见文案、标签、校验提示、示例数据、替代文本与打印输出均保持自然流畅的简体中文，并集中存放在 `src/content.ts` 中。当变量变更时重写品牌与受众相关内容；不要在业务逻辑中硬编码默认品牌名或其短码。
+- 统一使用真实的 `./index.html`、`./quote.html` 与 `./claims.html` 链接，严禁使用裸目录或依赖服务端重写的纯路由方案。不带查询参数的 `quote.html` 必须默认选中房屋保障且完整可用；无效的 `type` 或 `agent` 参数不得导致空白状态。
+- 严禁添加发布日期、版权年份、倒计时、稀缺性话术、SEO 元数据、Open Graph 标签、JSON-LD、站点地图或堆砌关键词的标题。随变量变化的纯文本标题与本地 favicon 即足够。
+- 严禁将关键文案隐藏在悬停态、动效、不支持键盘操作的标签页或动画库之后。必须提供表单标签、可见焦点、错误汇总、`aria-live` 反馈、语义化标签页与折叠面板以及完整的键盘操作体验。
+- 完整尊重 `prefers-reduced-motion`，避免滚动劫持、视差、自动轮播、闪烁急救动效与循环装饰动画。即使 JavaScript 动画观察器失效，内容仍须保持可见。
+- 生产构建必须是 `dist/` 中的压缩静态文件，使用相对路径、无 source maps、不复制 `src/` 且总大小低于 20 MB。在 1440×900 和 390×844 下逐一验证 `index.html`、`quote.html` 和 `claims.html`，确保零控制台报错且无横向溢出。
 
 ---
 — Prompt by VibeFather · https://vibefather.ai/t/insurance-agency-quote-website · CC BY-NC 4.0 (non-commercial; commercial use needs a VibeFather Pro license) · Request removal: https://vibefather.ai/takedown

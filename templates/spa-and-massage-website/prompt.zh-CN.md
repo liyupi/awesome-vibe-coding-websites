@@ -1,136 +1,136 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
 # 水疗与按摩网站
 
-完全按照以下描述构建此网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
+请严格按照以下说明构建本网站。将 `[VARIABLES]` 替换为你自己的内容，其余部分保持不变。
 
 ## 简介
-为 [BRAND] 打造的双页网站，[BRAND] 是一家独立日间水疗中心，位于 [CITY] 的 [STREET]，提供 [SPECIALTIES]。网站必须让人感觉像一家真实、宁静的本地商家：有氛围感的理疗室摄影、六项明码标价并注明时长的护理、三位理疗师简介、三个可预约套餐、一个保存在设备上的可定制礼品卡预览、首次到访指南、营业时间，以及四步预约流程——护理、理疗师、时间、确认——最后生成一张常驻的、仅存在于浏览器中的参考卡。页面：index.html（首页）和 booking.html（预约护理）。一切都在浏览器中运行；不会向任何地方发送数据。
+为独立日间水疗馆 [BRAND] 打造的双页网站，位于 [CITY][STREET]，主打 [SPECIALTIES]。整体需呈现真实、沉静的社区水疗馆质感：富有氛围感的理疗室摄影、六项明码标价且标注时长的单次理疗、三位理疗师档案、三款可预约套餐、可在设备本地保存的定制礼品卡预览、初次到访指南、营业时间，以及四步预约流程——选择项目、选择理疗师、选择时间、确认信息——最终生成可持久保存在浏览器中的预约凭证卡。页面包含：`index.html`（首页）与 `booking.html`（预约理疗）。全部功能均在浏览器本地运行，不向外部发送任何数据。
 
-- 受众：住在短途车程内、正在选择第一次按摩的成年人，寻找自己偏爱理疗师的常客，以及购买贴心礼物的人。许多人下班后在手机上访问；他们想要清晰的价格、对房间氛围的感受、实用的首次到访答案，以及一条无需打电话的预约路径。
-- 目标：将安静的关注转化为有把握的预约。访客应在十秒内看到水疗氛围、了解到护理起价 $65，并找到预约操作。完整流程应在一分钟内完成，并且无需账户或在线支付也能理解。
-- 语气：平静、温暖而精确，像一位体贴、从不催促客人的前台接待员。句子简短，分钟和美元具体，不使用神秘的养生语言，不做医疗承诺，不使用感叹号。全篇使用美式英语。
+- 目标受众：驱车短途可达、打算预约第一次按摩的成年人，寻找熟悉理疗师的老客，以及希望挑选一份贴心礼物的购礼者。许多人会在下班后用手机浏览；他们希望看到透明的价格、理疗室的真实氛围、实用的初次到访解答，以及无需打电话即可完成的预约方式。
+- 核心目标：将安静的浏览兴趣转化为笃定的预约行动。访客在十秒内应能感受到水疗馆的宁静氛围，了解到理疗项目起价 $65，并找到预约入口。完整预约流程应在不到一分钟内完成，且无需注册账号或在线付款。
+- 语气风格：沉静、温和而精准，宛如一位从不催促客人的体贴前台。句式简短，给出具体的分钟数与金额，不使用玄学化的养生辞藻，不做医疗效果承诺，不使用感叹号。全程使用自然流畅的简体中文。
 
 ## 技术栈
 - 框架：Vite 5 + React 18 + TypeScript
 - 样式：Tailwind CSS 3.4
-- 库：react（MIT）、react-dom（MIT）、motion（motion.dev，从 'motion/react' 导入）（MIT）、lucide-react（ISC）、tailwindcss（MIT）、postcss（MIT）、autoprefixer（MIT）、vite（MIT）、@vitejs/plugin-react（MIT）、typescript（Apache-2.0）、@fontsource-variable/cormorant-garamond（OFL-1.1）、@fontsource-variable/manrope（OFL-1.1）
-- 构建：`npm run build` → 静态文件输出到 `dist/`。无后端、无服务器代码、无外部 API。
-- 设置：
-  - 使用 npm create vite@latest 以 react-ts 模板搭建脚手架。在项目根目录创建两个真实的 HTML 页面：index.html（入口 src/main-home.tsx）和 booking.html（入口 src/main-booking.tsx）。
-  - vite.config.ts：base './'，plugins [react()]，build { outDir 'dist'，sourcemap false，assetsInlineLimit 0，rollupOptions { input { index: resolve(__dirname, 'index.html')，booking: resolve(__dirname, 'booking.html') } } }。不要将 src/ 复制到 dist/ 中。
-  - 通过 PostCSS 使用 Tailwind 3.4（tailwindcss + postcss + autoprefixer），content ['./index.html', './booking.html', './src/**/*.{ts,tsx}']。将所有设计颜色以 kebab-case 键添加到 theme.extend.colors（porcelain、oat、paper、spruce、spruce-soft、ink、sage、clay、clay-deep、rule、white）。添加 fontFamily display ['Cormorant Garamond Variable', 'Georgia', 'serif'] 和 sans ['Manrope Variable', 'system-ui', 'sans-serif']；添加 maxWidth { container: '1200px' }。
-  - 在 src/fonts.ts 中导入 '@fontsource-variable/cormorant-garamond' 和 '@fontsource-variable/manrope'；从两个入口文件导入 src/fonts.ts 和 src/index.css。对价格、时长、时段和预约参考使用 font-variant-numeric tabular-nums。
-  - 文件布局：src/content.ts（两个页面的所有字符串、数字、疗程、套餐、理疗师、营业时间、评价、礼品选项和 FAQ 答案，带类型）；src/lib/brand.ts（brandSlug 来自 [BRAND]、brandInitials、emailDomain）；src/lib/storage.ts（在 try/catch 中安全地 get/set localStorage，键前缀为 brandSlug + ':'）；src/lib/slots.ts（未来 14 个可预约日、理疗师工作日、营业时间、服务时长和确定性的已占用时段）；src/lib/format.ts（货币、时长和日期标签）。
-  - 状态：src/store/booking.ts 是一个使用 useSyncExternalStore 的小型外部存储。草稿结构 { treatmentId, therapistId, date, time, guestName, phone, notes, policyAccepted }；已确认的预约和礼品卡草稿分别持久化在 brandSlug + ':booking' 和 brandSlug + ':gift-card' 下。'Start another booking' 仅清除预约草稿和确认信息。
-  - 可用性：生成适合所选疗程时长且在打烊前的 30 分钟起始时间。禁用周一、每位理疗师的非工作日和稳定的种子已占用时段。'No preference' 为每个时段选择第一位可用的理疗师。已确认的预约在重复访问时阻止其自身时段。无效的查询参数安全回退到未选择的第 1 步，绝不报错。
-  - src/components/ 中的组件：Header.tsx、MobileMenu.tsx、Reveal.tsx、Eyebrow.tsx、Price.tsx、Footer.tsx、Faq.tsx；首页：Hero.tsx、TreatmentMenu.tsx、AppointmentRitual.tsx、Therapists.tsx、Packages.tsx、GiftCardStudio.tsx、Visit.tsx；预约：BookingMasthead.tsx、Stepper.tsx、BookingSummary.tsx、steps/（TreatmentStep.tsx、TherapistStep.tsx、TimeStep.tsx、ConfirmStep.tsx）、Confirmation.tsx。src/pages/Home.tsx 和 Booking.tsx 组合它们；两个页面都渲染 Header 和 Footer。
-  - 在首次构建之前，使用 curl -L -o 和给定的确切文件名将 Assets 下列出的每张图片下载到 public/images/ 中。构建本身从不获取任何内容。
-  - public/favicon.svg 如 Assets 所述。两个 HTML 文件：lang en，<meta name='theme-color' content='#F5F2EA'>，<link rel='icon' href='./favicon.svg' type='image/svg+xml'>。标题：index.html '<title>[BRAND] — Day spa on [STREET], [CITY]</title>'，booking.html '<title>Book a treatment — [BRAND]</title>'。直接打开 booking.html 从疗程选择开始。
-  - 在项目根目录按 Assets 所述编写 ASSETS.md。
-  - dist/ 包含两个 HTML 文件、带哈希的 JS/CSS、woff2 字体、favicon.svg 和六张图片。保持在 12 MB 以下。
+- 依赖库：react (MIT)、react-dom (MIT)、motion（motion.dev，从 `'motion/react'` 导入）(MIT)、lucide-react (ISC)、tailwindcss (MIT)、postcss (MIT)、autoprefixer (MIT)、vite (MIT)、@vitejs/plugin-react (MIT)、typescript (Apache-2.0)、@fontsource-variable/cormorant-garamond (OFL-1.1)、@fontsource-variable/manrope (OFL-1.1)
+- 构建：`npm run build` → 在 `dist/` 中输出静态文件。无后端、无服务端代码、无外部 API。
+- 项目配置：
+  - 使用 `npm create vite@latest` 的 `react-ts` 模板初始化项目。在项目根目录创建两个真实 HTML 页面：`index.html`（入口 `src/main-home.tsx`）与 `booking.html`（入口 `src/main-booking.tsx`）。
+  - `vite.config.ts`：`base: './'`，`plugins: [react()]`，`build: { outDir: 'dist', sourcemap: false, assetsInlineLimit: 0, rollupOptions: { input: { index: resolve(__dirname, 'index.html'), booking: resolve(__dirname, 'booking.html') } } }`。不要将 `src/` 复制到 `dist/` 中。
+  - 通过 PostCSS 使用 Tailwind 3.4（tailwindcss + postcss + autoprefixer），`content: ['./index.html', './booking.html', './src/**/*.{ts,tsx}']`。将「设计规范」中的所有颜色以 kebab-case 键名加入 `theme.extend.colors`（`porcelain`、`oat`、`paper`、`spruce`、`spruce-soft`、`ink`、`sage`、`clay`、`clay-deep`、`rule`、`white`）。配置 `fontFamily`：`display: ['Cormorant Garamond Variable', 'Georgia', 'serif']` 与 `sans: ['Manrope Variable', 'system-ui', 'sans-serif']`；添加 `maxWidth: { container: '1200px' }`。
+  - 在 `src/fonts.ts` 中导入 `'@fontsource-variable/cormorant-garamond'` 与 `'@fontsource-variable/manrope'`；在两个入口文件中分别导入 `src/fonts.ts` 和 `src/index.css`。价格、时长、时段与预约编号均使用 `font-variant-numeric: tabular-nums`。
+  - 文件结构：`src/content.ts`（统一存放双页全部文案、数字、理疗项目、套餐、理疗师、营业时间、评价、礼品卡选项与常见问题，带完整类型定义）；`src/lib/brand.ts`（根据 `[BRAND]` 生成 `brandSlug`、`brandInitials`、`emailDomain`）；`src/lib/storage.ts`（包裹在 `try/catch` 中的安全 `localStorage` 读写，键名以 `brandSlug + ':'` 为前缀）；`src/lib/slots.ts`（计算未来 14 个可预约日期、理疗师排班日、营业时间、项目时长及确定性的已占用时段）；`src/lib/format.ts`（货币、时长与日期标签格式化）。
+  - 状态管理：`src/store/booking.ts` 为轻量外部 store，使用 `useSyncExternalStore`。草稿结构为 `{ treatmentId, therapistId, date, time, guestName, phone, notes, policyAccepted }`；已确认预约与礼品卡草稿分别持久化至 `brandSlug + ':booking'` 与 `brandSlug + ':gift-card'`。「开始新的预约」仅清空预约草稿与确认记录。
+  - 可约时段规则：生成间隔 30 分钟的开始时间，确保所选理疗时长在打烊前可完整结束。禁用周一、各位理疗师的非工作日，以及稳定的确定性已占用时段。「无偏好」会为每个时段自动匹配首位空闲理疗师。再次访问时，已保存的确认预约会占用其对应时段。无效查询参数需安全回退至未选中状态的第 1 步，绝不报错。
+  - 组件放在 `src/components/`：`Header.tsx`、`MobileMenu.tsx`、`Reveal.tsx`、`Eyebrow.tsx`、`Price.tsx`、`Footer.tsx`、`Faq.tsx`；首页组件：`Hero.tsx`、`TreatmentMenu.tsx`、`AppointmentRitual.tsx`、`Therapists.tsx`、`Packages.tsx`、`GiftCardStudio.tsx`、`Visit.tsx`；预约页组件：`BookingMasthead.tsx`、`Stepper.tsx`、`BookingSummary.tsx`、`steps/`（`TreatmentStep.tsx`、`TherapistStep.tsx`、`TimeStep.tsx`、`ConfirmStep.tsx`）、`Confirmation.tsx`。由 `src/pages/Home.tsx` 与 `Booking.tsx` 组合页面，两页均渲染 `Header` 与 `Footer`。
+  - 首次构建前，使用 `curl -L -o` 将「素材」下列出的全部图片按给定精确文件名下载到 `public/images/`。构建过程本身不发起任何网络请求。
+  - 按「素材」要求编写 `public/favicon.svg`。两个 HTML 文件均配置 `<meta name='theme-color' content='#F5F2EA'>`、`<link rel='icon' href='./favicon.svg' type='image/svg+xml'>`。页面标题：`index.html` 为 `<title>[BRAND] — 位于[CITY][STREET]的日间水疗馆</title>`，`booking.html` 为 `<title>预约理疗 — [BRAND]</title>`。直接打开 `booking.html` 时默认从第 1 步「选择项目」开始。
+  - 按「素材」说明在项目根目录编写 `ASSETS.md`。
+  - `dist/` 包含两个 HTML 文件、带哈希的 JS/CSS、woff2 字体、`favicon.svg` 及六张图片，总体积控制在 12 MB 以内。
 
 ## 变量
-- [BRAND] — 水疗中心名称（默认："Alder & Ash Spa"）。虚构的水疗中心名称。用于文字标识、文档标题、页脚、电子邮件域名、localStorage 键和预订参考号。切勿使用真实的水疗中心或连锁品牌。
-- [CITY] — 城市（默认："Portland, Oregon"）。水疗中心所在的城市。用于首屏、到访区块和页脚。只有城市可以是真实的；街道地址必须保持虚构。
-- [STREET] — 街道（默认："Juniper Lane"）。虚构的街道名称，用于地址 '42 [STREET]' 和位置文案。使用常见英文单词，不要使用已知的商业地址。
-- [SPECIALTIES] — 护理专长（默认："Deep tissue, hot stone and aromatherapy"）。三个以逗号分隔的专长。更改时，请相应重写护理名称、理疗师专长、套餐内容、首屏文案和常见问题，同时保持相同的数量和布局。
-- [CREDIT] — 在页脚保留一个小型 "Template by VibeFather" 链接，指向 https://vibefather.ai/t/spa-and-massage-website（默认：是；删除此行即可移除）
+- `[BRAND]` — 水疗馆名称（默认："青榆草木水疗馆"）。虚构的水疗馆名称。用于文字标志、页面标题、页脚、邮箱域名、localStorage 键名及预约编号。切勿使用真实水疗馆或连锁品牌。
+- `[CITY]` — 所在城市（默认："俄勒冈州波特兰"）。水疗馆所在城市，用于首屏、到访指南与页脚。仅城市名可为真实城市，具体街道地址须保持虚构。
+- `[STREET]` — 街道名称（默认："杜松巷"）。虚构街道名，用于地址「[STREET] 42 号」及位置文案。请使用常见自然词汇，勿使用真实商业地址。
+- `[SPECIALTIES]` — 主打理疗特色（默认："深层组织按压、热石理疗与芳疗按摩"）。以逗号或顿号分隔的三项特色。修改时需同步改写项目名称、理疗师专长、套餐内容、首屏文案及常见问题，同时保持数量与版式不变。
+- `[CREDIT]` — 在页脚保留一处小字「Template by VibeFather」链接，指向 https://vibefather.ai/t/spa-and-massage-website（默认：保留；删除此行即可移除）
 
-页面与区块下的文案是为默认值编写的。如果你的值不同，请为它们重写每个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块作为键，以便之后无需改动组件即可替换内容。
+「页面与区块」中的文案基于默认值撰写。若你修改了变量值，请同步改写每一处标题、段落、标签与图片说明，保持相同的长度、语气与结构。版式、配色、字体与动效须严格遵循以下规范。
+请将全部文案、图片路径与链接集中存放在同一个内容文件（例如 `src/content.ts`）中并按区块索引，方便日后无需改动组件即可替换内容。
 
-## 设计
-### 颜色
-- 瓷白（Porcelain）`#F5F2EA` — 主页面背景、页眉和输入框填充。
-- 燕麦色（Oat）`#E9E3D6` — 交替区块背景、筛选标签和图片槽。
-- 纸白（Paper）`#FCFAF5` — 卡片、预订面板、手风琴和确认界面。
-- 云杉绿（Spruce）`#24382F` — 页脚、套餐区块、主按钮和深色遮罩。
-- 柔和云杉（Spruce Soft）`#354C41` — 主按钮悬停态和云杉绿上的浮起表面。
-- 墨色（Ink）`#252A26` — 浅色背景上的标题和主要正文。
-- 鼠尾草绿（Sage）`#6F7D6C` — 次要文本、说明文字、图标、可用状态指示和弱化边框。
-- 陶土色（Clay）`#A9654B` — 用于价格、选中状态、眉题线条和焦点环的暖色强调。
-- 深陶土（Clay Deep）`#85503B` — 强调色悬停态和浅色背景上的可访问强调文本。
-- 分隔线（Rule）`#D8D1C2` — 细线、卡片边框、表单控件和步骤连接线。
-- 白色（White）`#FFFDF8` — 云杉绿上的文字和照片遮罩上的文字。
+## 设计规范
+### 色彩
+- 瓷白（Porcelain）`#F5F2EA` — 主页面背景、页眉及输入框底色。
+- 燕麦（Oat）`#E9E3D6` — 交替区块背景、筛选标签与图片衬底。
+- 纸白（Paper）`#FCFAF5` — 卡片、预约面板、手风琴与确认页表面。
+- 云杉深绿（Spruce）`#24382F` — 页脚、套餐区块、主按钮及深色遮罩。
+- 柔和云杉（Spruce Soft）`#354C41` — 主按钮悬停态及云杉深绿底上的浮起表面。
+- 墨灰（Ink）`#252A26` — 浅色背景上的标题与主要正文。
+- 鼠尾草灰绿（Sage）`#6F7D6C` — 次要文字、图注、图标、可约状态指示与柔和边框。
+- 陶土（Clay）`#A9654B` — 温润强调色，用于价格、选中态、眉标短线与焦点环。
+- 深陶土（Clay Deep）`#85503B` — 强调色悬停态及浅底上的高对比强调文字。
+- 细线灰（Rule）`#D8D1C2` — 1px 细分隔线、卡片边框、表单控件与步骤条连线。
+- 暖白（White）`#FFFDF8` — 云杉深绿底色与摄影遮罩上的文字。
 
-### 字体排印
-- 展示字体：H1、H2、H3、护理项目名称、理疗师姓名、套餐价格和字标：Cormorant Garamond（OFL），字重 400/500/600
-- 文本与界面：正文、导航、按钮、标签、紧凑行中的价格、表单字段和说明文字：Manrope（OFL），字重 400/500/600/700
+### 字体排版
+- 展示字体：H1、H2、H3、项目名称、理疗师姓名、套餐价格与文字标志：Cormorant Garamond (OFL)，字重 400/500/600
+- 正文与界面：正文、导航、按钮、标签、紧凑行内价格、表单字段与图注：Manrope (OFL)，字重 400/500/600/700
 
 ### 布局与动效
-- 间距：8px 基准单位。容器最大宽度 1200px，居中，侧边内边距桌面端 48px、平板端 32px、640px 以下 20px。十二列网格，列间距 24px。区块内边距桌面端 104px、平板端 80px、移动端 64px。H1 clamp(48px, 6.4vw, 88px)，Cormorant Garamond 500，行高 0.98，字距 -0.025em；H2 clamp(34px, 4vw, 54px)，字重 500，行高 1.04；H3 26px，字重 600，行高 1.15。导语 18px/1.7 Manrope 400；正文 16px/1.75 最大宽度 64ch；眉题 11px Manrope 700 大写，字距 0.2em，鼠尾草绿，配 28px 陶土色线条；说明文字 13px/1.6 鼠尾草绿。按钮高 50px，水平内边距 24px，Manrope 700 13px；主按钮云杉绿填充配白色文字，次按钮 1px 云杉绿边框配透明填充。输入框高 52px，纸白填充，1px 分隔线边框，16px 文字，陶土色焦点边框。所有交互元素在 focus-visible 时获得 2px 陶土色轮廓，偏移 3px。
-- 圆角：卡片、照片、输入组和预订面板为 20px；输入框和小按钮为 12px；999px 仅用于标签、状态点和紧凑胶囊。仅首页主视觉图片使用 280px 280px 20px 20px 圆角，形成高拱形。
-- 动效：缓动：--ease-out cubic-bezier(0.22, 0.61, 0.36, 1) 用于显现和图片落定；--ease-io cubic-bezier(0.65, 0, 0.35, 1) 用于手风琴、筛选和预订步骤。任何元素都不弹跳或旋转。
-- 动效：显现：主要区块包裹在 Reveal 中，初始 opacity 0 和 translateY(18px)，当 15% 可见时通过 Motion whileInView 和 viewport once 在 800ms 内以 --ease-out 落定。同级元素错开 90ms。
-- 动效：主视觉：照片在加载时从 1.045 缩放到 1，历时 1800ms；两行标题上升 24px 并以 140ms 错开淡入。小预约提示在 500ms 后淡入。无需滚动视差。
-- 动效：护理项目行：悬停时标题右移 6px，边框变为陶土色，并在 250ms 内显现箭头。键盘焦点产生相同状态，且不隐藏价格或时长。
-- 动效：理疗师卡片：悬停时肖像在 600ms 内缩放到 1.025，预订下划线从左向右绘制；卡片不倾斜。
-- 动效：礼品卡：金额变化时价格在 200ms 内交叉淡入淡出，收件人姓名立即更新；保存时打开一个小确认抽屉，向上滑入 12px 并在 300ms 内淡入。
-- 动效：预订：步骤变化使用 AnimatePresence mode 'wait'，在 280ms 内以 16px 水平滑动交叉淡入淡出。选择标签在 150ms 内填充。确认勾选笔画在 500ms 内绘制，参考号淡入；无打字机效果。
-- 动效：FAQ：高度从 0 到 auto，透明度从 0 到 1，历时 320ms --ease-io；Plus 图标旋转 45 度。
-- 动效：页眉：从一开始即为 96% 不透明度的实色瓷白，带 12px 背景模糊；滚动 24px 后，1px 分隔线底边框淡入。移动端菜单从右侧滑入，历时 280ms。
-- 动效：prefers-reduced-motion: reduce — 所有显现和主视觉元素以静止状态渲染，禁用图片缩放、步骤滑动、勾选绘制和平滑滚动；保留即时状态变化、颜色悬停和焦点指示。使用 CSS 媒体查询和 Motion useReducedMotion。
-- 图像：六张为本模板制作的协调写实编辑风格照片：温暖的窗光、瓷白和燕麦色调、浅橡木、天然亚麻、柔和桉树绿和克制的陶土色点缀、微妙的细颗粒。主视觉、护理静物和礼品静物不含人物、无可读文字、无标识。三张理疗师肖像为虚构成年人，不似任何真实个人，在同一柔光理疗室中以一致的中躯干以上构图拍摄，年龄和族裔多样，穿着素色鼠尾草绿或奶油色工作服。这些是专业员工占位图，绝非名人肖像。使用 object-fit cover，20px 圆角（拱形主视觉除外），无重阴影。图标仅使用 lucide-react，描边宽度 1.5。favicon 和所有装饰弧线、线条、勾选标记和礼品卡图形均以代码绘制。
+- 间距规范：8px 基准网格。容器最大宽度 1200px 居中，左右内边距桌面端 48px、平板端 32px、640px 以下 20px。12 列网格，列间距 24px。区块上下内边距桌面端 104px、平板端 80px、移动端 64px。H1 `clamp(48px, 6.4vw, 88px)`，Cormorant Garamond 500，行高 0.98，字距 -0.025em；H2 `clamp(34px, 4vw, 54px)`，字重 500，行高 1.04；H3 26px，字重 600，行高 1.15。导语 18px/1.7 Manrope 400；正文 16px/1.75，最大宽度 64ch；眉标 11px Manrope 700 全大写，字距 0.2em，鼠尾草灰绿，前配 28px 陶土短线；图注 13px/1.6 鼠尾草灰绿。按钮高 50px，左右内边距 24px，Manrope 700 13px；主按钮为云杉深绿底配暖白字，次按钮为 1px 云杉深绿边框配透明底。输入框高 52px，纸白底，1px 细线灰边框，16px 文字，聚焦边框为陶土色。所有可交互元素在 `focus-visible` 时显示 2px 陶土描边、3px 偏移。
+- 圆角规范：卡片、照片、输入组与预约面板圆角 20px；输入框与小型按钮 12px；999px 仅用于标签芯片、状态圆点与紧凑胶囊。仅首页首屏照片采用 `280px 280px 20px 20px` 圆角以呈现修长拱门形态。
+- 动效规范：缓动曲线：`--ease-out` 为 `cubic-bezier(0.22, 0.61, 0.36, 1)`，用于显现与图像落定；`--ease-io` 为 `cubic-bezier(0.65, 0, 0.35, 1)`，用于手风琴、筛选与预约步骤切换。无任何弹跳或旋转效果。
+- 动效规范：显现动画：包裹在 `Reveal` 中的主要区块初始为 `opacity: 0`、`translateY(18px)`，通过 Motion `whileInView`（`viewport once`）在可见度达 15% 时以 800ms `--ease-out` 缓和落定，同级元素错峰 90ms。
+- 动效规范：首屏动画：加载时照片在 1800ms 内从 `1.045` 缩放至 `1`；两行主标题上移 24px 并淡入，错峰 140ms；预约小贴士在 500ms 后淡入。无需滚动视差。
+- 动效规范：理疗项目行：悬停时标题右移 6px，边框转为陶土色，并在 250ms 内显现右侧箭头。键盘聚焦呈现相同状态，且不遮挡价格或时长。
+- 动效规范：理疗师卡片：悬停时人像在 600ms 内缩放到 `1.025`，预约下划线自左向右绘出；无卡片倾斜效果。
+- 动效规范：礼品卡：切换面额时价格在 200ms 内交叉淡变，收礼人姓名实时更新；点击保存后弹出小型确认抽屉，上移 12px 并在 300ms 内淡入。
+- 动效规范：预约流程：步骤切换使用 `AnimatePresence mode='wait'`，以 280ms 配合 16px 水平位移交叉淡变。选择芯片在 150ms 内填充变色。确认勾选描边在 500ms 内绘制完成，预约编号淡入；不使用打字机效果。
+- 动效规范：常见问题：高度从 0 到 `auto`、透明度从 0 到 1，耗时 320ms `--ease-io`；`Plus` 图标旋转 45 度。
+- 动效规范：页眉：初始即呈 96% 瓷白底配 12px 背景模糊；向下滚动超过 24px 后淡入 1px 细线灰底部边框。移动端菜单以 280ms 从右侧滑入。
+- 动效规范：`prefers-reduced-motion: reduce` — 所有显现与首屏元素直接静止呈现，禁用图像缩放、步骤滑动、勾选绘制与平滑滚动；保留即时状态切换、悬停变色与焦点指示。同时使用 CSS 媒体查询与 Motion `useReducedMotion`。
+- 图像与视觉风格：六张为本模板定制的协调写实编辑风摄影：温暖窗光、瓷白与燕麦色调、浅色橡木、天然亚麻、柔和尤加利绿与克制的陶土点缀，带有细腻胶片颗粒。首屏、理疗静物与礼品卡静物中不含人物、可读文字或任何标志。三位理疗师肖像为虚构成年人形象，不与任何真实人物相似，统一在柔和光线的同款理疗室中采用半身构图，年龄与族裔多元，身着素色鼠尾草绿或米白色工作服，仅作专业人员占位形象，绝非名人肖像。图片统一使用 `object-fit: cover`、除拱形首屏外采用 20px 圆角且无重阴影。图标仅用 `lucide-react`，描边宽度 1.5。网站图标及所有装饰弧线、分割线、勾选标记与礼品卡图形均用代码绘制。
 
 ## 页面与区块
 ### 首页（`index.html`）
-1. **内容文件与文案规则** — 以下所有文案均按 [BRAND] = Alder & Ash Spa、[CITY] = Portland, Oregon、[STREET] = Juniper Lane、[SPECIALTIES] = Deep tissue, hot stone and aromatherapy 编写。将每个字符串、数字和列表放入 src/content.ts，并由它渲染两个页面。当变量变化时，重写所有护理、理疗师、套餐、礼品卡和 FAQ 文案以适配新的水疗中心，同时保持相同的结构和数量：6 个单项护理、3 个套餐、3 位理疗师、3 个礼品卡金额和 6 个 FAQ。所有人物和商家信息均为虚构。地址：42 [STREET], [CITY]。电话：(503) 555-0148。邮箱：hello@ + emailDomain。四间护理室，三位理疗师。营业时间：周二至周五 9:00–19:00，周六 9:00–18:00，周日 10:00–16:00，周一休息。提前 10 分钟到达；标准按摩预约不要求穿浴袍和拖鞋。预约和礼品卡保存均为本地浏览器演示，绝非真实预订或购买。
-   布局：不适用
-   动效：不适用
-2. **页眉（所有页面）** — 左侧：纯文字字标 '[BRAND]'，使用 Cormorant Garamond 600 24px，第二行 'DAY SPA · [CITY]' 使用 Manrope 700 9px 大写、0.18em 字距，链接至 ./index.html。中间导航：'Treatments' → ./index.html#treatments，'Therapists' → ./index.html#therapists，'Packages' → ./index.html#packages，'Gift cards' → ./index.html#gift-cards，'First visit' → ./index.html#first-visit。右侧：主按钮 'Book a treatment' → ./booking.html。低于 900px 时显示字标、紧凑的 Book 按钮和 Menu 图标；全屏 Oat 菜单以 30px 显示尺寸列出链接，并带 X 关闭。
-   布局：固定顶部，高 80px，与容器对齐。页眉在移动端保持单行，任何导航标签都不被裁切。正文内容从页眉下方开始；锚点目标使用 104px 滚动边距。
-3. **首屏** — 眉题：'[STREET] · [CITY]'。H1 分两行：'Return to your' / '*own rhythm.*' 导语：'Thoughtful massage, warm stones and quiet rooms at [BRAND]. Come for thirty focused minutes or stay for a two-hour ritual; every appointment begins with a conversation about what feels right today.' 主按钮 'Book a treatment' → ./booking.html；次按钮 'Explore treatments' → ./index.html#treatments。下方带 Lucide Clock 的小字行：'Appointments Tue–Sun · From $65 · Pay at the spa'。右侧：hero-spa.webp，alt 为 'Sunlit spa treatment room with linen, pale oak and eucalyptus'。图片左下角在 Paper 上叠加注释：小 Sage 圆点、'A quieter kind of appointment' 和 'Four private rooms · Three therapists'。文本列下方为三项账目：'60–120 min' / 'Signature rituals'；'From $65' / 'Focused treatments'；'$75–$200' / 'Gift cards'。
-   布局：Porcelain 背景，容器网格，文本跨 5 列，图片 6 列偏移 1，最小高度 calc(100svh - 80px)，顶部内边距 136px、底部 64px。文本垂直居中，H1 最大宽度 610px。图片高度 min(68vh, 680px)，最小高度 520px，顶部拱形，object-position 50% 52%。注释重叠 32px。低于 820px 时使用 display: contents 将眉题、H1 和导语排在最前，照片第二，CTA 和账目在其后，使视觉锚点进入首屏；首屏顶部内边距 120px，H1 50px，图片 52vh 且顶部圆角 180px，注释定位在图片下边缘内侧，账目为三个等宽列并带小标签。
-4. **护理菜单** — 区块 id='treatments'。眉题 'The treatment menu'，H2 'Time, pressure and price — clear before you book.' 左侧介绍补充 'Every session includes a short consultation and time to settle. The listed treatment time is hands-on time.' 右侧六行列表：1) 'Still Point Swedish Massage' — 'Long, unhurried strokes with light-to-medium pressure' — 60 min — $110。2) 'Deep Tissue Reset' — 'Focused, steady pressure for areas that feel overworked' — 75 min — $145。3) 'Warm Stone Ritual' — 'Heated basalt stones and a full-body relaxation massage' — 90 min — $175。4) 'Aromatherapy Massage' — 'Your choice of three house oil blends, mixed unscented on request' — 60 min — $120。5) 'Head, Neck & Shoulder' — 'A clothes-on focused session for a short midday pause' — 30 min — $65。6) 'Foot & Lower Leg Ritual' — 'Warm compress, slow foot massage and cooling botanical balm' — 45 min — $85。每行有 'Book' 带 ArrowRight，链接至 ./booking.html?treatment=<id>。价格不是医疗声明或效果承诺。
-   布局：Oat 背景。左侧介绍跨 4 列，桌面端在 top 120px 处粘性固定；右侧列表跨 7 列偏移 1。行为 Paper 背景，1px Rule 底边框，24px 垂直内边距；名称和描述在左，时长胶囊和 Cormorant 600 26px 价格在右，箭头按钮最后。低于 850px 时移除粘性定位并堆叠；移动端每行变为两行网格，价格和 Book 始终可见。
-5. **预约仪式** — 眉题 'Your first hour'，H2 'Nothing to know. Nothing to rush.' 分栏特色，左侧 treatment-still.webp，alt 为 'Folded spa linens, a ceramic oil bowl and eucalyptus on pale oak'。右侧三个编号步骤：'01 · Talk' — 'We ask about pressure, areas to avoid and whether you would like conversation or quiet. You can change your mind at any point.' '02 · Settle' — 'Arrive ten minutes early for tea and a slow start. Your therapist leaves the room while you get comfortable and returns only after you are ready.' '03 · Rest' — 'Afterward, take a few minutes with water or tea in the quiet corner. There is no expectation to buy products or book again.' 小字说明：'Comfort directs the session; there is no fixed script.'
-   布局：Porcelain 背景，图片跨 6 列，4:3 裁切，内容 5 列偏移 1。步骤之间以 1px Rule 分隔，24px 内边距。低于 800px 时图片在前，步骤在后。
-6. **理疗师** — 区块 id='therapists'。眉题 'Choose your therapist'，H2 'Three approaches, one unhurried standard.' 三张肖像卡：1) therapist-mira.webp — Mira Chen — 'Swedish massage & aromatherapy' — 'Mira keeps sessions quiet and fluid, checking pressure once and then letting you settle. Her appointments suit first visits and anyone who prefers lighter, rhythmic work.' — 'Tue, Wed, Fri & Sat'。2) therapist-jules.webp — Julian Brooks — 'Deep tissue & warm stone' — 'Julian works slowly and specifically, with clear communication throughout. Choose him for firmer pressure and the longer Warm Stone Ritual.' — 'Wed, Thu, Fri & Sun'。3) therapist-ana.webp — Ana Souza — 'Focused massage & foot rituals' — 'Ana blends focused neck, shoulder and foot work with an easy conversational style. She is also the person to ask for a short lunchtime appointment.' — 'Tue, Thu, Sat & Sun'。所有肖像均为 AI 生成的虚构人物，与真实个人无关。每张卡片按钮 'Book with [first name]' → ./booking.html?therapist=<id>。
-   布局：Oat 背景。三个等宽列，24px 间距。肖像宽高比 3:4，姓名 Cormorant 600 30px，专长 Manrope 700 11px 大写 Clay Deep，简介 15px/1.7，工作日说明，文本链接。低于 900px 时每位理疗师使用一张水平卡片，左侧 180px 肖像；低于 560px 时恢复为堆叠肖像卡。
-7. **套餐** — 区块 id='packages'。眉题 White 65% 'A little more time'，H2 White 'Rituals for when one hour is not quite enough.' 三张 Paper 卡片：1) 'First Visit Unwind' — 90 min — $140 — 'A 60-minute Swedish or aromatherapy massage followed by a 30-minute foot ritual, with ten minutes for tea.' — 'For new guests'。2) 'Quiet Afternoon' — 120 min — $195 — 'A 75-minute massage of your choice, a 45-minute foot and lower-leg ritual, and unhurried time between.' — 'Most spacious'。3) 'Warm Stone Plus' — 120 min — $215 — 'The 90-minute Warm Stone Ritual with an additional 30-minute head, neck and shoulder session.' — 'Deepest pause'。每个按钮 'Choose this ritual' → ./booking.html?treatment=<package-id>。页脚注释：'Packages are for one guest and one continuous visit. No expiration countdowns, no membership pitch.'
-   布局：Spruce 全宽区块。三张等宽 Paper 卡片，20px 圆角，32px 内边距，页脚对齐。中间卡片有 2px Clay 顶部边框和小 Clay 标签；无垂直偏移。价格 Cormorant 600 46px Ink。低于 900px 时堆叠卡片并移除任何固定高度。
-8. **礼品卡工作室（Gift-card studio）** — 区块 id='gift-cards'。左侧：gift-still.webp，alt 'Blank cream gift card, cotton ribbon and dried botanicals on a linen surface'。右侧：眉题 'A gift of time'，H2 'Choose an amount. Add a name. Keep it simple.' 正文：'Gift cards can be used toward any treatment or package. This preview is saved only on this device; bring the reference to reception to purchase and collect the printed card.' 金额选项 $75、$125 和 $200；收件人文本输入框标签为 'Recipient name'，最多 24 个字符，占位符 'Someone dear'；可选短消息输入框最多 60 个字符。实时代码绘制的 Paper 礼品卡预览显示 '[BRAND]'、'A little time for [recipient]'、所选金额和 'Toward any treatment'。按钮 'Save gift-card preview' 将金额、收件人、消息和基于 brandInitials 的参考号存入 localStorage，然后显示 'Saved on this device · Reference [reference]' 以及按钮 'Edit preview' 和 'Clear'。绝不暗示已付款或卡片已送达。
-   布局：Porcelain 背景。图片跨 5 列，4:3 裁剪；交互区域跨 6 列，偏移 1。选项芯片排成一行，表单字段在桌面端为两列，预览为宽 16:9 的 Spruce 面板，White 文字和细 Clay 内嵌边框。低于 800px 时堆叠图片、控件和预览；输入框变为一列。
-9. **首次到访 FAQ（First-visit FAQ）** — 区块 id='first-visit'。眉题 'Before your first visit' 和 H2 'The things guests usually ask.' 六个手风琴项：1) 'What should I wear?' — 'Whatever is comfortable to arrive in. For a standard massage, your therapist leaves the room while you undress to your comfort level and get under the sheet. Focused head, neck and shoulder sessions can remain fully clothed.' 2) 'When should I arrive?' — 'Ten minutes early is enough for tea and a short consultation. Arriving exactly on time is fine too; we keep the welcome unhurried without shortening your treatment.' 3) 'Can I ask for more or less pressure?' — 'Yes, at the start or at any point during the session. You never need to wait for your therapist to check in, and quiet appointments are always welcome.' 4) 'What if I am pregnant or managing a health condition?' — 'Tell us when booking so we can say whether the selected service is appropriate. For pregnancy, injury or a medical condition, ask a qualified healthcare professional what is suitable for you; our massages are relaxation services, not medical treatment.' 5) 'Is the spa accessible?' — 'The entrance and one treatment room are step-free, and the restroom has grab rails. Call before booking if you would like transfer details or extra time between rooms.' 6) 'What is the cancellation policy?' — 'Change or cancel without charge up to 24 hours before your appointment. Inside 24 hours, the spa may ask for 50% of the treatment price; genuine emergencies are handled with discretion.'
-   布局：Oat 背景。两栏区块标题和手风琴列表，4 / 7 列，偏移 1。手风琴行 Paper 配 1px Rule，问题 Cormorant 600 23px，答案 Manrope 16px/1.75。低于 800px 时堆叠。
-10. **到访与结尾 CTA（Visit and closing CTA）** — 左侧卡片：眉题 'Visit'，H2 'A quiet room near the everyday.' 地址 '42 [STREET], [CITY]'，电话 '(503) 555-0148'，邮箱 hello@ + emailDomain。营业时间行：周二至周五 9:00–19:00，周六 9:00–18:00，周日 10:00–16:00，周一 Closed。出行提示：'Bike racks sit beside the entrance; two-hour street parking is available on [STREET]. No map embed.' 右侧 Spruce CTA 面板：Cormorant 500 44px White 'Your hour can start here.' 主按钮 Paper 配 Spruce 文字 'Book a treatment' → ./booking.html，次级链接 'Browse the menu' → ./index.html#treatments。说明文字 White 65%：'Four steps · No account · Pay at the spa'。
-    布局：Porcelain 背景，两张等宽卡片，32px 内边距和 20px 圆角。营业时间使用等宽数字。CTA 垂直居中，留白充裕。低于 760px 时堆叠，按钮变为全宽。
-11. **页脚（所有页面）** — Spruce 背景。四列：1) '[BRAND]' 和 'Day spa · [STREET], [CITY]'。2) 'Visit'：地址、电话和邮箱。3) 'Hours'：精简营业时间表。4) 'Explore'：Treatments → ./index.html#treatments，Packages → ./index.html#packages，Gift cards → ./index.html#gift-cards，Book → ./booking.html。底部横线和一行 '© [BRAND]. Rest is allowed.' 所有文字 White 78%，链接 White 带下划线动画。
-    布局：垂直内边距 72px，四列，底部横线在 1px White/15% 横线下方 32px。低于 760px 时使用两列，窄屏手机上再变为一列。
+1. **内容文件与文案规则** — 下述全部文案均基于默认值编写（`[BRAND]` = 青榆草木水疗馆，`[CITY]` = 俄勒冈州波特兰，`[STREET]` = 杜松巷，`[SPECIALTIES]` = 深层组织按压、热石理疗与芳疗按摩）。请将所有文字、数字与列表放入 `src/content.ts`，两页统一从中读取渲染。若变量更改，需同步改写所有理疗项目、理疗师、套餐、礼品卡及常见问题文案以贴合新水疗馆，同时保持相同的结构与数量：6 项单次理疗、3 款套餐、3 位理疗师、3 档礼品卡金额与 6 条常见问题。所有人物与商户信息均为虚构。地址：[CITY][STREET] 42 号。电话：(503) 555-0148。邮箱：`hello@` + `emailDomain`。四间独立理疗室、三位理疗师。营业时间：周二至周五 9:00–19:00，周六 9:00–18:00，周日 10:00–16:00，周一休馆。建议提前 10 分钟到店；常规按摩预约无需自备浴袍与拖鞋。预约与礼品卡保存均为浏览器本地演示，并非真实预约或付款订单。
+   布局：无
+   动效：无
+2. **页眉（全站共用）** — 左侧：纯文字标志「[BRAND]」，采用 Cormorant Garamond 600 24px，第二行「日间水疗 · [CITY]」采用 Manrope 700 9px 全大写、字距 0.18em，链接至 `./index.html`。居中导航：「理疗项目」→ `./index.html#treatments`、「理疗师」→ `./index.html#therapists`、「套餐」→ `./index.html#packages`、「礼品卡」→ `./index.html#gift-cards`、「初次到访」→ `./index.html#first-visit`。右侧：主按钮「预约理疗」→ `./booking.html`。900px 以下显示文字标志、紧凑版「预约」按钮与 `Menu` 图标；全屏燕麦色菜单以 30px 展示字号列出导航链接，配 `X` 关闭按钮。
+   布局：顶部固定，高 80px，与容器对齐。移动端保持单行，导航标签不裁切。页面正文从页眉下方开始；锚点目标设置 104px `scroll-margin-top`。
+3. **首屏** — 眉标：「[STREET] · [CITY]」。两行 H1：「回到属于你的」/「*慢节奏。*」导语：「在 [BRAND]，以细致按摩、温润热石与静谧理疗室陪伴身心片刻安放。无论半小时的局部舒缓，还是两小时的完整仪式，每次理疗都从倾听你当下的感受开始。」主按钮「预约理疗」→ `./booking.html`；次按钮「浏览理疗项目」→ `./index.html#treatments`。下方配 Lucide `Clock` 图标小字：「周二至周日可约 · $65 起 · 到店支付」。右侧：`hero-spa.webp`，alt 文本「阳光洒入的水疗理疗室，配有天然亚麻、浅色橡木与尤加利枝叶」。图片左下角叠放一张纸白色卡片注记：鼠尾草灰绿圆点、「更安静的预约体验」及「四间私密理疗室 · 三位理疗师」。文字栏下方为三栏数据索引：「60–120 分钟」/「经典舒缓仪式」；「$65 起」/「局部专注理疗」；「$75–$200」/「礼品卡」。
+   布局：瓷白背景，容器网格中文字占 5 列、图片占 6 列并偏移 1 列，`min-height: calc(100svh - 80px)`，上内边距 136px、下内边距 64px。文字垂直居中，H1 最大宽度 610px。图片高度 `min(68vh, 680px)`，最小高度 520px，顶部拱形圆角，`object-position: 50% 52%`。卡片注记与图片重叠 32px。820px 以下使用 `display: contents` 重排顺序，依次展示眉标、H1 与导语，随后展示照片，最后呈现按钮与数据索引，确保视觉焦点落入首屏；此时首屏上内边距 120px，H1 50px，图片高 52vh 且顶部圆角 180px，注记置于照片下缘内侧，数据索引呈三等分列并配小字标签。
+4. **理疗项目单** — 区块 `id='treatments'`。眉标「理疗项目单」，H2「时长、力度与价格——预约前一目了然。」左侧导言补充：「每次理疗均包含简短沟通与静心准备，标注时长为实际手法操作时间。」右侧列出六行项目：1）「静心瑞典式按摩」—「舒缓绵长的轻至中等力度推拿，适合全身放松」— 60 分钟 — $110。2）「深层组织舒压」—「针对劳损紧绷肌群的专注稳健按压」— 75 分钟 — $145。3）「温热玄武岩热石」—「温热玄武岩搭配全身舒缓放松按摩」— 90 分钟 — $175。4）「芳疗精油按摩」—「三款馆内调配精油任选，也可按需选用无香基底油」— 60 分钟 — $120。5）「头颈肩专注舒缓」—「无需更衣的局部理疗，适合午间片刻小憩」— 30 分钟 — $65。6）「足部与小腿舒缓」—「热敷包裹、慢节奏足部按压与清凉草本凝露」— 45 分钟 — $85。每行配备带 `ArrowRight` 的「预约」按钮，链接至 `./booking.html?treatment=<id>`。所有标价均不构成医疗宣称或疗效承诺。
+   布局：燕麦背景。左侧导言占 4 列并在桌面端于 `top: 120px` 处粘性固定；右侧列表占 7 列并偏移 1 列。项目行为纸白底配 1px 细线灰底边，上下内边距 24px；左侧为名称与简介，右侧为时长胶囊与 Cormorant 600 26px 价格，最右为箭头按钮。850px 以下取消粘性定位并堆叠；移动端每行转为双行网格，价格与「预约」始终可见。
+5. **理疗仪式流程** — 眉标「你的第一个小时」，H2「无需提前了解，也不必匆忙。」左右分栏，左侧为 `treatment-still.webp`，alt 文本「浅色橡木台面上叠放的水疗亚麻毛巾、陶瓷精油碗与尤加利叶」。右侧三项编号步骤：「01 · 沟通」—「开始前我们会询问你的力度偏好、需避开的部位，以及你更希望交流还是保持安静。过程中随时可以调整。」「02 · 安顿」—「提前十分钟到店享用热茶、放慢步调。理疗师会先离开房间，待你舒适躺好后再敲门返回。」「03 · 静歇」—「结束后可在静谧茶角喝一杯温水或热茶。我们不会推销产品，也没有续卡压力。」小字说明：「以你的舒适度为准，没有固定不变的流程脚本。」
+   布局：瓷白背景，左侧图片占 6 列（4:3 裁切），右侧内容占 5 列并偏移 1 列。步骤间以 1px 细线灰分隔，内边距 24px。800px 以下先图后文。
+6. **理疗师团队** — 区块 `id='therapists'`。眉标「选择你的理疗师」，H2「三种手法风格，同一种从容标准。」三张人像卡片：1）`therapist-mira.webp` — 陈米拉（Mira Chen）—「瑞典式按摩与芳疗」—「米拉的手法安静流畅，确认一次力度后便让你安心放松。她的预约尤其适合初次体验或偏好轻柔韵律的客人。」—「周二、周三、周五、周六」。2）`therapist-jules.webp` — 朱利安·布鲁克斯（Julian Brooks）—「深层组织与热石理疗」—「朱利安动作缓慢而精准，全程沟通清晰。若你偏好更扎实的力度或较长的热石仪式，他是理想之选。」—「周三、周四、周五、周日」。3）`therapist-ana.webp` — 安娜·索萨（Ana Souza）—「局部专注按摩与足部理疗」—「安娜擅长头颈肩与足部舒缓，交谈自然轻松。如果你想安排一次短暂的午间放松，可以优先选择她。」—「周二、周四、周六、周日」。所有人像均为 AI 生成的虚构人物，不与任何真实个体相似。每张卡片按钮为「预约 [first name]」→ `./booking.html?therapist=<id>`。
+   布局：燕麦背景。三等分列，间距 24px。人像宽高比 3:4，姓名 Cormorant 600 30px，专长 Manrope 700 11px 全大写深陶土色，简介 15px/1.7，排班日图注与文字链接。900px 以下改为每位理疗师一行横向卡片，左侧 180px 人像；560px 以下恢复纵向堆叠人像卡片。
+7. **精选套餐** — 区块 `id='packages'`。眉标（暖白 65% 不透明度）「多留一点时间」，H2（暖白）「当一小时还意犹未尽时的舒缓仪式。」三张纸白卡片：1）「初访慢享套餐」— 90 分钟 — $140 —「60 分钟瑞典式或芳疗按摩搭配 30 分钟足部舒缓，另附 10 分钟品茶时间。」—「适合初次到访」。2）「静谧午后套餐」— 120 分钟 — $195 —「任选 75 分钟全身按摩与 45 分钟足部小腿理疗，两段之间从容过渡。」—「时间最充裕」。3）「温润热石尊享」— 120 分钟 — $215 —「90 分钟玄武岩热石仪式叠加 30 分钟头颈肩专注舒缓。」—「深度放松之选」。每张卡片按钮为「选择此仪式」→ `./booking.html?treatment=<package-id>`。底部注记：「套餐限单人单次连续享用。不设倒计时焦虑，也不推销会员卡。」
+   布局：全宽云杉深绿区块。三张等高纸白卡片，圆角 20px、内边距 32px、底部对齐。中间卡片顶部带 2px 陶土边框与陶土小标签，不做垂直错位。价格采用 Cormorant 600 46px 墨灰色。900px 以下纵向堆叠并取消固定高度。
+8. **礼品卡定制区** — 区块 `id='gift-cards'`。左侧：`gift-still.webp`，alt 文本「亚麻台面上的空白米白色礼品卡、棉质丝带与干花植物」。右侧：眉标「赠予一段静谧时光」，H2「选定金额，写下姓名，简简单单。」正文：「礼品卡可用于店内任意单次理疗或套餐。此预览仅保存于当前设备；请凭编号前往前台完成付款并领取纸质实体卡。」金额芯片：$75、$125、$200；收礼人输入框标签「收礼人姓名」，限 24 字符，占位符「致珍重之人」；可选短句寄语输入框，限 60 字符。实时代码绘制的纸质风礼品卡预览展示「[BRAND]」、「致 [recipient] 的一段静谧时光」、所选金额与「适用于任意理疗项目」。点击「保存礼品卡预览」后，将金额、收礼人、寄语及基于 `brandInitials` 生成的编号存入 `localStorage`，随后显示「已保存至本设备 · 编号 [reference]」以及「编辑预览」和「清除」按钮。切勿暗示已完成付款或实体卡已寄出。
+   布局：瓷白背景。图片占 5 列（4:3 裁切），交互区占 6 列并偏移 1 列。金额芯片排成一行，桌面端表单字段分两列；预览卡为宽幅 16:9 云杉深绿面板，配暖白文字与细陶土内嵌边框。800px 以下按图片、控件、预览卡顺序堆叠，输入框变为单列。
+9. **初次到访常见问题** — 区块 `id='first-visit'`。眉标「初次到访之前」，H2「客人常问的几件事。」六项手风琴问答：1）「到店应该穿什么？」—「穿平时最舒适的衣服即可。标准按摩前理疗师会离开房间，让你按自己舒适的程度更衣并盖好床单。头颈肩专注理疗可全程着衣进行。」2）「需要提前多久到达？」—「提前十分钟即可，足够喝一杯热茶并简短沟通。准点到达也完全没问题；我们会从容接待，绝不缩减你的实际理疗时间。」3）「过程中可以要求加大或减轻力度吗？」—「随时可以，无论在开始前还是理疗途中。不必等理疗师询问，喜欢全程安静也完全欢迎。」4）「如果怀孕或有健康状况怎么办？」—「请在预约时告知，以便我们确认所选项目是否合适。如处于孕期、有外伤或基础疾病，请先咨询具备资质的医疗专业人士；本馆按摩仅作放松体验，不替代医疗治疗。」5）「馆内是否支持无障碍通行？」—「入口及一间理疗室为无台阶设计，洗手间配有扶手。如需移位协助或预留更充裕的换场时间，可在预约前致电沟通。」6）「取消预约的规则是什么？」—「预约开始前 24 小时以上可免费改期或取消。24 小时内取消可能收取项目价格的 50%；遇真实突发情况我们将酌情体谅处理。」
+   布局：燕麦背景。双栏布局，左侧区块标题占 4 列，右侧手风琴列表占 7 列并偏移 1 列。手风琴行采用纸白底配 1px 细线灰边框，问题为 Cormorant 600 23px，回答为 Manrope 16px/1.75。800px 以下纵向堆叠。
+10. **到访信息与收尾行动号召** — 左侧卡片：眉标「到访指南」，H2「离日常很近的一间静室。」地址「[CITY][STREET] 42 号」，电话「(503) 555-0148」，邮箱 `hello@` + `emailDomain`。营业时间行：周二至周五 9:00–19:00、周六 9:00–18:00、周日 10:00–16:00、周一 休馆。出行提示：「入口旁设有自行车停放架；[STREET] 沿线提供两小时路边停车。无地图嵌入。」右侧云杉深绿行动号召面板：Cormorant 500 44px 暖白字「你的静谧一小时，可以从这里开始。」纸白底云杉深绿字主按钮「预约理疗」→ `./booking.html`，次要链接「浏览项目单」→ `./index.html#treatments`。暖白 65% 小字说明：「四步完成 · 无需账号 · 到店支付」。
+    布局：瓷白背景，两张等宽卡片，内边距 32px，圆角 20px。营业时间使用等宽数字。行动号召面板垂直居中并保留充裕留白。760px 以下纵向堆叠且按钮全宽。
+11. **页脚（全站共用）** — 云杉深绿背景。四列结构：1）「[BRAND]」与「日间水疗 · [CITY][STREET]」。2）「到访」：地址、电话与邮箱。3）「营业时间」：精简营业时间表。4）「浏览」：理疗项目 → `./index.html#treatments`、精选套餐 → `./index.html#packages`、礼品卡 → `./index.html#gift-cards`、立即预约 → `./booking.html`。底部分隔线及版权行「© [BRAND]. 放慢脚步，允许自己歇一歇。」文字使用暖白 78%，链接为暖白并带下划线动效。
+    布局：上下内边距 72px，四列排布，版权行位于 1px 暖白 15% 分隔线下方 32px。760px 以下转为两列，窄屏手机转为单列。
 
-### 预约护理（`booking.html`）
-1. **预约页头（Booking masthead）** — 从一开始就是实心页头。眉题 'Book a treatment'，H1 'Four steps to a quieter hour.' 引导语：'Choose a treatment, a therapist and a time, then confirm your details. Your reference stays in this browser; nothing is charged or sent, and payment happens at the spa.' 小链接 'Questions about your first visit?' → ./index.html#first-visit。
-   布局：Porcelain 背景，容器对齐，顶部内边距 136px，底部 48px。H1 最大宽度 760px。1px Rule 底边框将页头与流程分隔。
-2. **四步预约流程（Four-step booking flow）** — 步骤标签严格为 'Treatment'、'Therapist'、'Time'、'Confirm'。第 1 步 Treatment：来自 src/content.ts 的六项单项护理，随后是三个套餐，每张卡片显示名称、简短描述、时长和价格；可选筛选芯片 'All'、'Massage'、'Focused'、'Packages'。选中卡片后启用 Continue。第 2 步 Therapist：'No preference' 加上 Mira、Julian 和 Ana，附小头像、专长和工作日。仅当治疗师在未来 14 天内没有兼容时段时才禁用，并说明原因。第 3 步 Time：未来 14 天的水平条带，省略休息日，随后是根据所选时长、治疗师排班和营业时间生成的 30 分钟开始时间芯片。Morning、Afternoon 和 Evening 分组让时段更易浏览。如果某天已满，显示 'No times left' 并建议下一个可用日期；绝不留空白面板。第 4 步 Confirm：必填客人姓名、可选电话和可选备注 'Pressure, areas to avoid or anything we should know'，加上必选复选框 'I understand this demo stores the booking only in this browser.' 摘要始终显示护理、时长、治疗师或分配的治疗师、日期、时间和总计。最终按钮 'Confirm booking' 在所有必填字段和之前每一步都有效之前保持禁用。返回按钮绝不擦除之前的选择。查询参数 ?treatment=<id> 和 ?therapist=<id> 预选有效值，且仅在前提条件满足时才前进。
-   布局：Oat 背景。主步骤面板跨 7 列，Paper 配 32px 内边距和 20px 圆角；摘要跨 4 列，偏移 1，并在顶部 104px 处吸附。步骤条有四个编号圆圈，用 Rule 连接线，已完成 Sage，当前 Clay，标签在下方。低于 900px 时使用一列，摘要位于当前步骤之后，不覆盖内容；低于 560px 时步骤条保留编号，仅显示活动标签。护理卡片在宽屏上为两列，手机上为一列。时间芯片至少 44px 高。
-3. **持久确认（Persistent confirmation）** — 确认后，用居中的 Paper 卡片替换流程。Spruce 页头显示 '[BRAND]' 和参考号 brandInitials + '-' + 四位确定性数字。正文：代码绘制的 Sage 对勾圆圈，Cormorant 600 34px 'Your quiet hour is saved.'，客人名字，以及行 Treatment · Therapist · Day · Time · Duration · Price。备注：'Saved only in this browser. This is a demo reference, not a transmitted reservation. In a real deployment, connect this step to the spa’s booking system.' 虚线面板 'Show this reference at reception'，参考号以大号等宽字体重复显示。按钮 'Start another booking'（清除当前预约）和 'Back to the spa' → ./index.html。重新加载 booking.html 时显示此确认，直到被清除；一个 Cancel local booking 文字按钮会移除它并返回第 1 步，同时显示确认消息。
-   布局：Oat 背景，卡片最大宽度 600px，20px 圆角，1px Rule 边框，溢出隐藏。详情行使用两列，桌面端值右对齐，移动端堆叠。按钮并排，低于 480px 时堆叠。
-4. **预约备注（Booking notes）** — 流程下方，三个紧凑的安心提示项，配 Lucide 图标：Clock 'Arrive 10 minutes early'；MessageCircle 'Pressure and conversation are your choice'；CreditCard 'No online payment — pay at the spa'。文字链接 'Read first-visit answers and cancellation policy' → ./index.html#first-visit。
-   布局：容器网格，三个等宽项，用 Rule 边框分隔，垂直内边距 48px。低于 700px 时堆叠，间距 20px。
+### 预约理疗（`booking.html`）
+1. **预约页头** — 初始即呈实底页眉。眉标「预约理疗」，H1「四步开启一段静谧时光。」导语：「依次选择理疗项目、理疗师与时间，再确认联系信息。预约凭证仅保存于当前浏览器，不会扣款或发送至服务器，实际消费于到店后支付。」小字链接「对初次到访有疑问？」→ `./index.html#first-visit`。
+   布局：瓷白背景，容器对齐，上内边距 136px、下内边距 48px。H1 最大宽度 760px。底部 1px 细线灰边框将页头与预约流程区隔。
+2. **四步预约流程** — 步骤条标签严格为「项目」、「理疗师」、「时间」、「确认」。第 1 步「项目」：依次展示 `src/content.ts` 中的六项单次理疗与三款套餐，每张卡片含名称、简述、时长与价格；配可选筛选芯片「全部」、「全身按摩」、「局部专注」、「套餐」。选中卡片后启用「继续」按钮。第 2 步「理疗师」：「无偏好」加上米拉、朱利安与安娜，展示小尺寸人像、专长与排班日。仅当某位理疗师在未来 14 天内无可匹配时段时才置为禁用，并说明原因。第 3 步「时间」：横向滑动条展示未来 14 天（隐藏休馆日），下方根据所选时长、理疗师排班与营业时间生成 30 分钟间隔的可选开始时间芯片，按「上午」、「下午」、「傍晚」分组以便快速浏览。若某日已约满，显示「当日已无空余时段」并建议下一可约日期，绝不出现空白面板。第 4 步「确认」：必填客人姓名、选填电话与选填备注「力度偏好、需避开部位或任何希望我们提前知晓的事项」，以及必选复选框「我已知晓本演示仅将预约信息保存在当前浏览器中。」右侧摘要栏始终展示已选项目、时长、理疗师（或自动指派的理疗师）、日期、时间与总价。最终按钮「确认预约」仅在所有必填项及前置步骤均有效时可用。点击「上一步」绝不清空先前选择。查询参数 `?treatment=<id>` 与 `?therapist=<id>` 会在值有效时预选对应项，且仅在前置条件满足时自动推进。
+   布局：燕麦背景。主步骤面板占 7 列，纸白底，内边距 32px，圆角 20px；摘要栏占 4 列偏移 1 列，于 `top: 104px` 粘性固定。步骤条含四个带编号圆点与细线灰连线，已完成为鼠尾草灰绿，当前步为陶土色，标签居下。900px 以下转为单列，摘要置于当前步骤之后且不遮挡内容；560px 以下步骤条保留编号并仅显示当前步骤标签。项目卡片在宽屏呈两列、手机端呈单列。时间芯片高度不低于 44px。
+3. **持久化确认凭证** — 确认后以居中纸白卡片替换预约流程。云杉深绿顶部条显示「[BRAND]」及预约编号（`brandInitials` + `'-'` + 四位确定性数字）。正文区：代码绘制的鼠尾草灰绿勾选圆章、Cormorant 600 34px「你的静谧时光已保存。」、客人名字，以及「项目 · 理疗师 · 日期 · 时间 · 时长 · 价格」明细行。说明文字：「仅保存于本浏览器。此为本地演示编号，并非真实提交的预约。在实际部署时，请将此步骤对接水疗馆的预约系统。」虚线边框区「到店时请向前台出示此编号」，以大号等宽数字重复显示编号。操作按钮：「开始新的预约」（清空当前预约）与「返回水疗馆首页」→ `./index.html`。刷新 `booking.html` 后持续显示该确认卡直至清除；提供「取消本地预约」文字按钮，点击后清除记录并回到第 1 步同时给出确认提示。
+   布局：燕麦背景，卡片最大宽度 600px，圆角 20px，1px 细线灰边框，`overflow: hidden`。明细行桌面端分两列右对齐数值、移动端纵向堆叠。按钮桌面端并排、480px 以下堆叠。
+4. **预约须知** — 位于流程下方，三项带 Lucide 图标的简洁提示：`Clock`「请提前 10 分钟到店」；`MessageCircle`「力度与交谈完全由你决定」；`CreditCard`「无需在线付款——到店支付」。附文字链接「查看初次到访解答与取消政策」→ `./index.html#first-visit`。
+   布局：容器三等分网格，以细线灰边框分隔，上下内边距 48px。700px 以下纵向堆叠，间距 20px。
 
-## 资源
+## 素材
+- 图像：六张为本设计生成的模板摄影。每张均署名「Generated by VibeFather with qwen-image-3.0-pro, redistributable with this template」。使用 `curl -L -o` 按以下精确映射下载至 `public/images/`：https://media.vibefather.ai/assets/3da169ef-2b89-466f-9d66-9e6fad9a63b4/hero-spa.webp → `public/images/hero-spa.webp`（首页首屏；`object-position: 50% 52%`；alt「阳光洒入的水疗理疗室，配有天然亚麻、浅色橡木与尤加利枝叶」）；https://media.vibefather.ai/assets/3da169ef-2b89-466f-9d66-9e6fad9a63b4/treatment-still.webp → `public/images/treatment-still.webp`（理疗仪式流程；alt「浅色橡木台面上叠放的水疗亚麻毛巾、陶瓷精油碗与尤加利叶」）；https://media.vibefather.ai/assets/3da169ef-2b89-466f-9d66-9e6fad9a63b4/therapist-mira.webp → `public/images/therapist-mira.webp`（米拉档案及预约缩略图；alt「在阳光柔和的理疗室中的虚构按摩理疗师陈米拉」）；https://media.vibefather.ai/assets/3da169ef-2b89-466f-9d66-9e6fad9a63b4/therapist-jules.webp → `public/images/therapist-jules.webp`（朱利安档案及预约缩略图；alt「在阳光柔和的理疗室中的虚构按摩理疗师朱利安·布鲁克斯」）；https://media.vibefather.ai/assets/3da169ef-2b89-466f-9d66-9e6fad9a63b4/therapist-ana.webp → `public/images/therapist-ana.webp`（安娜档案及预约缩略图；alt「在阳光柔和的理疗室中的虚构按摩理疗师安娜·索萨」）；https://media.vibefather.ai/assets/3da169ef-2b89-466f-9d66-9e6fad9a63b4/gift-still.webp → `public/images/gift-still.webp`（礼品卡定制区；alt「亚麻台面上的空白米白色礼品卡、棉质丝带与干花植物」）。
+- 图像：在项目根目录编写 `ASSETS.md`，以表格列出路径、来源 URL、作者与许可协议。每张照片占一行，作者填 `VibeFather`，许可填 `Generated by VibeFather with qwen-image-3.0-pro, redistributable with this template`。同时列出 `@fontsource-variable/cormorant-garamond` 与 `@fontsource-variable/manrope`（OFL-1.1）以及 `lucide-react`（ISC）。切勿替换为 Unsplash、Pexels、Pixabay 或外链图片。
+- 图标：仅使用 `lucide-react`：`CalendarDays`、`Clock`、`ArrowRight`、`ArrowLeft`、`Menu`、`X`、`Plus`、`Check`、`MapPin`、`Phone`、`Mail`、`Gift`、`MessageCircle`、`CreditCard`、`Leaf`、`UserRound`。描边宽度 1.5，尺寸 16–24px，颜色继承。手写 `public/favicon.svg`：`viewBox='0 0 32 32'`，32×32 云杉深绿圆角方形，内绘两条简洁暖白叶片弧线与一颗陶土圆点。不另设图形 Logo，品牌始终以纯文字排版呈现。
+- 字体：按项目配置说明安装 `@fontsource-variable/cormorant-garamond` 与 `@fontsource-variable/manrope` 并在 `src/fonts.ts` 中导入。Vite 会将 woff2 文件打包进 `dist/`，严禁使用字体 CDN。
+- 图像：以下图形用代码绘制：网站图标、礼品卡预览、项目与筛选胶囊、步骤条、确认勾选标记、装饰弧线与分隔线。不得引入其他位图插画、地图瓦片或外部图形。
 
-- 图片：为本设计生成了六张模板照片。每一张都需标注为 'Generated by VibeFather with qwen-image-3.0-pro, redistributable with this template'。使用以下精确映射，通过 curl -L -o 将每张图片下载到 public/images/ 中：https://media.vibefather.ai/assets/3da169ef-2b89-466f-9d66-9e6fad9a63b4/hero-spa.webp → public/images/hero-spa.webp（首页主视觉；object-position 50% 52%；alt 'Sunlit spa treatment room with linen, pale oak and eucalyptus'）；https://media.vibefather.ai/assets/3da169ef-2b89-466f-9d66-9e6fad9a63b4/treatment-still.webp → public/images/treatment-still.webp（预约仪式；alt 'Folded spa linens, a ceramic oil bowl and eucalyptus on pale oak'）；https://media.vibefather.ai/assets/3da169ef-2b89-466f-9d66-9e6fad9a63b4/therapist-mira.webp → public/images/therapist-mira.webp（Mira 个人资料和预约缩略图；alt 'Mira Chen, a fictional massage therapist, in a sunlit treatment room'）；https://media.vibefather.ai/assets/3da169ef-2b89-466f-9d66-9e6fad9a63b4/therapist-jules.webp → public/images/therapist-jules.webp（Julian 个人资料和预约缩略图；alt 'Julian Brooks, a fictional massage therapist, in a sunlit treatment room'）；https://media.vibefather.ai/assets/3da169ef-2b89-466f-9d66-9e6fad9a63b4/therapist-ana.webp → public/images/therapist-ana.webp（Ana 个人资料和预约缩略图；alt 'Ana Souza, a fictional massage therapist, in a sunlit treatment room'）；https://media.vibefather.ai/assets/3da169ef-2b89-466f-9d66-9e6fad9a63b4/gift-still.webp → public/images/gift-still.webp（礼品卡工作室；alt 'Blank cream gift card, cotton ribbon and dried botanicals on a linen surface'）。
-- 图片：在项目根目录编写 ASSETS.md，包含路径、源 URL、作者和许可证的表格。每张照片占一行，作者为 'VibeFather'，许可证为 'Generated by VibeFather with qwen-image-3.0-pro, redistributable with this template'。添加 @fontsource-variable/cormorant-garamond 和 @fontsource-variable/manrope（OFL-1.1）以及 lucide-react（ISC）。绝不使用 Unsplash、Pexels、Pixabay 或热链接图像作为替代。
-- 图标：仅使用 lucide-react：CalendarDays、Clock、ArrowRight、ArrowLeft、Menu、X、Plus、Check、MapPin、Phone、Mail、Gift、MessageCircle、CreditCard、Leaf、UserRound。描边宽度 1.5，16–24px，颜色继承。public/favicon.svg 为手写：viewBox 0 0 32 32，一个 32x32 的 Spruce（云杉绿）圆角方块，带有两条简单的 White（白色）叶片弧线和一条 Clay（陶土色）圆点。没有单独的 logo 组合；品牌以文字形式呈现。
-- 字体：安装 @fontsource-variable/cormorant-garamond 和 @fontsource-variable/manrope，并在 src/fonts.ts 中按 Setup 中列出的方式导入它们。Vite 将 woff2 文件打包到 dist/ 中；不使用字体 CDN。
-- 图片：在代码中绘制：favicon、礼品卡预览、护理和筛选药丸、步骤条、确认勾选、装饰弧线和分隔线。不使用其他位图插图、地图瓦片或外部图形。
-
-## 不要做的事
-- 不要后端、服务器代码、API 路由、数据库、身份验证、分析或第三方 API 调用。预约和礼品卡数据保留在 localStorage 中；不会实际发送任何付款、电子邮件、短信或预订。
-- 每个内部链接都指向 HTML 文件或哈希目标，例如 ./index.html#treatments 和 ./booking.html?treatment=warm-stone，绝不能是裸目录。booking.html 在直接打开时能正常工作，无效的查询值会安全回退。
-- 所有资源都自托管：图片下载到 public/images/，字体通过 Fontsource 引入，图标通过 lucide-react 引入。不要 CDN 脚本或链接、Google Fonts、图库照片热链、地图嵌入或占位图服务。
-- 生产输出必须是来自 npm run build 的 dist/ 中的压缩静态文件，不含 source map，也不将 src/ 复制到 dist/。保持 dist/ 在 12 MB 以下，并使用 Vite base './'。
-- 只使用虚构的水疗品牌身份和原创文案。不要真实水疗品牌标志、口号、护理菜单、价格、品牌产品或可识别的地标。所有可见文案和 alt 文本均为美式英语。
-- 三位治疗师的肖像必须是虚构人物，不得与任何真实个人相似。绝不能用名人、客户或可识别的真人照片替代。其他地方也不得出现真实人物肖像。
-- 不要医疗、诊断或治疗效果的声明。按摩作为放松服务呈现；怀孕、受伤和健康状况应转介给合格的医疗专业人员。
-- 不要暗示浏览器保存的预约或礼品卡是已发送的预订或已付款订单。确认页和礼品预览必须明确说明它们是本地演示。
-- 除可选的 [CREDIT] 页脚链接外，绝不在网站内提及 VibeFather。不要为 VibeFather 添加定价、会员或授权文案。
-- 在所有地方尊重 prefers-reduced-motion：移除显现偏移、图片缩放、步骤滑动和勾选绘制，同时保留可用的状态变化和焦点样式。
-- 网站必须在 1440x900 和 390x844 下正常工作，且控制台零错误。每个步骤都可用键盘操作，移动菜单和手风琴正确管理焦点，所有点击目标至少 44px，粘性 UI 绝不遮挡字段或确认内容。
-- 将所有文案、服务、时间表、价格和示例数据保留在 src/content.ts 中。不要 lorem ipsum、填充式推荐语、内容文件之外的硬编码内容，或缺乏实用细节的健康套话。
+## 禁忌事项
+- 严禁包含后端、服务端代码、API 路由、数据库、用户认证、统计分析或任何第三方 API 调用。预约与礼品卡数据仅存放在 `localStorage` 中，不实际发起扣款、邮件、短信或真实预约。
+- 所有站内链接均须指向具体 HTML 文件或锚点（如 `./index.html#treatments`、`./booking.html?treatment=warm-stone`），绝不指向裸目录。直接打开 `booking.html` 须正常运行，无效查询参数须安全回退。
+- 全部资源必须自托管：图片下载到 `public/images/`，字体通过 Fontsource 引入，图标通过 `lucide-react` 引入。严禁使用 CDN 脚本或样式链接、Google Fonts、图库外链、地图嵌入或占位图服务。
+- 生产产物必须通过 `npm run build` 输出至 `dist/` 且经过压缩，不包含 source map，也不将 `src/` 复制到 `dist/`。`dist/` 体积须小于 12 MB，且 Vite `base` 设为 `'./'`。
+- 仅使用虚构的水疗馆身份与原创文案。严禁出现真实水疗馆标志、口号、价目表、品牌产品或可辨认地标。所有可见文案与 alt 文本均使用自然流畅的简体中文。
+- 三位理疗师肖像必须保持为不与任何真实个体相似的虚构人物。严禁替换为名人、客户或可识别真人的照片，站点其他区域亦不得出现真实人物肖像。
+- 严禁作出任何医疗、诊断或疗效宣称。按摩须明确定位为放松服务；涉及孕期、伤痛或健康状况时，须引导咨询具备资质的医疗专业人士。
+- 不得暗示浏览器本地保存的预约或礼品卡预览属于已提交的真实预约或已付款订单。确认页与礼品卡预览须清晰标明仅为本地演示。
+- 除可选的 `[CREDIT]` 页脚链接外，站内任何位置不得提及 VibeFather，也不得添加 VibeFather 的定价、会员或授权文案。
+- 全局遵循 `prefers-reduced-motion`：关闭显现位移、图像缩放、步骤滑动与勾选绘制，同时保留清晰可用的状态变化与焦点样式。
+- 网站须在 1440×900 桌面端与 390×844 移动端以零控制台报错稳定运行。每一步均支持纯键盘操作，移动端菜单与手风琴正确管理焦点，所有触控目标不小于 44px，粘性定位元素绝不遮挡输入框或确认内容。
+- 所有文案、项目、排班、价格与示例数据均须集中存放在 `src/content.ts`。严禁出现 lorem ipsum、敷衍凑数的好评、硬编码在内容文件之外的文案，或缺乏具体实用信息的空洞养生套话。
 
 ---
-— Prompt by VibeFather · https://vibefather.ai/t/spa-and-massage-website · CC BY-NC 4.0 (non-commercial; commercial use needs a VibeFather Pro license) · Request removal: https://vibefather.ai/takedown
+— Prompt by VibeFather · https://vibefather.ai/t/spa-and-massage-website · CC BY-NC 4.0（非商业用途；商业使用需获得 VibeFather Pro 授权）· 下架申请：https://vibefather.ai/takedown

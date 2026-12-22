@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/sorting-algorithms-visualizer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/sorting-algorithms-visualizer/40ef5a2a-8c8c-4fa4-b215-cc9ea14eec89/webp.6557ea15c0.webp" width="100%" alt="Sorting Algorithms Visualizer — Interactive Sorting Visualizer with Race Mode built by Gemini 4 Carbon, Claude Opus 5.5 and Claude Sonnet 5.5"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/sorting-algorithms-visualizer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/sorting-algorithms-visualizer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 This template is a working sorting lab, not a page about one. The first screen is the tool itself: a large bar stage drawn on canvas, with play, pause, single-step and scrubbing controls attached directly beneath it. Five algorithms are included: bubble, insertion, merge, quick and heap sort. Each one first produces a complete list of compare, swap, write and mark-final steps, so playback is fully deterministic. You can step backward as easily as forward, and the same seed always gives the same run.
 

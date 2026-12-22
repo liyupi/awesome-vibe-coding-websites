@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/webgl-video-transitions-shader-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/webgl-video-transitions-shader-lab/ac56646f-d244-4ca8-93b3-e640e9ba0d70/webp.95c09b8a96.webp" width="100%" alt="WebGL Video Transitions Shader Lab — 16-Transition WebGL Video Shader Studio built by GPT-6.3 Astra"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/webgl-video-transitions-shader-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/webgl-video-transitions-shader-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 An interactive WebGL2 optical video-transition workbench built for motion designers, creative developers, and editors. Blend two live-animated 60fps procedural cinema feeds across sixteen genuine GLSL shader transitions—including Anamorphic Whip Pan, Liquid Displacement, Analog Film Burn, Slit-Scan, Chromatic RGB Split, 3D Cube, Frosted Glass Refraction, and Ink Bleed—sculpt custom timing with a draggable Cubic-Bezier easing curve, pair peaks with synthesized Web Audio whoosh and film-burn sound design, chain custom transition showreels, and export playable WebM reels or production-ready GLSL shader code.
 

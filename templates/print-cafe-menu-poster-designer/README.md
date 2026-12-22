@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/print-cafe-menu-poster-designer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/print-cafe-menu-poster-designer/d0445148-a329-4361-8615-3992007b6e64/webp.be45ae6a65.webp" width="100%" alt="Print Cafe Menu Poster Designer — Printable Cafe Menu &amp; Counter Poster Studio built by Gemini 4 Neon"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/print-cafe-menu-poster-designer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/print-cafe-menu-poster-designer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A practical browser print-layout studio built for cafes, craft bakeries, tea houses, wine bars, and cocktail lounges to design publication-grade counter posters and A4 menus in minutes. Opens directly into a split-screen editor with 5 radically distinct editorial layouts (Minimalist Bistro, Retro Diner, Swiss Cafe, Botanical Tea House, Dark Cocktail List), live editing for sections, menu items, prices, descriptions, dietary badges (V, VG, GF, Seasonal), and opening hours, localStorage saved menus, crisp one-click @media print A4 PDF output, and offline high-DPI PNG export.
 

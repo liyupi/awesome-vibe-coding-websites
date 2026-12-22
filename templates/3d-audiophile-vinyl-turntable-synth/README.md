@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/3d-audiophile-vinyl-turntable-synth?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-audiophile-vinyl-turntable-synth/d20dad77-2ef8-4925-87f1-7c469a87fe75/webp.2f1cfbadff.webp" width="100%" alt="3D Audiophile Vinyl Turntable Synth — 3D Audiophile Turntable &amp; Vinyl Reel Studio built by GPT-6.3 Astra"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-audiophile-vinyl-turntable-synth?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-audiophile-vinyl-turntable-synth?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A museum-grade Three.js audiophile turntable and procedural vinyl music-reel studio. Customize 180g pressings in jet black, marbled splatter, translucent amber, or jade with editable center label artwork and shimmering concentric micro-groove reflections, set atop a machined stroboscopic platter and walnut plinth beside a glowing vacuum-tube preamp. Drop the damped S-tonearm onto four original procedural Web Audio studio records—Complete with authentic vinyl crackle, 33⅓ and 45 RPM pitch control, direct interactive platter-scratch physics, and dual analog VU meters—and export 20-second spinning-vinyl WebM music reels or 2x album mockups.
 

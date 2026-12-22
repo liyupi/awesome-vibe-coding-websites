@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/houseplant-care-watering-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/houseplant-care-watering-app/5f76b7d2-51da-497a-83af-3e749ec03deb/webp.d9f0fc2296.webp" width="100%" alt="Houseplant Care Watering App — Botanical Houseplant Watering Schedule PWA built by GPT-6.2 Sol and Kimi K3.1 Pro"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/houseplant-care-watering-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/houseplant-care-watering-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A true responsive botanical home-care PWA in deep greenhouse pine, warm terracotta clay, and sunlit parchment cream (zero fake phone bezel). Anchored by six cohesive sunlit apartment plant photographs, featuring a Today watering & misting checklist with swipe/tap-to-water progress ring, room grouping, species light & humidity care cards, Add-Plant modal, and Growth Journal persisted in localStorage.
 

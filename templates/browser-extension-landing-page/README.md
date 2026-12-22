@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/browser-extension-landing-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/browser-extension-landing-page/6b408dfc-8074-4044-a6d6-ad77fbf9bb45/webp.aa2eb8d049.webp" width="100%" alt="Browser Extension Landing Page — Extension Page with Browser Mockup built by DeepSeek V4.1 Flash and GLM-5.3"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/browser-extension-landing-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/browser-extension-landing-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A single-page site that launches one browser extension: a hero anchored by a CSS browser-window mockup running a scripted animation of the extension at work (cluttered page, popup, clean page); a three-step 'how it works' rail synced to the mockup; a feature trio with drawn glyphs; a plain-language privacy manifesto; a review row; drawn generic install buttons with a manual-download note; and a short FAQ. The default content follows an invented extension, but the structure suits any extension, userscript or desktop tool. The look is workshop dark: graphite ground, warm paper text, one amber accent, everything code-drawn — no photographs, no browser-vendor marks. All copy lives in one content file; swapping the variables rewrites the page.
 

@@ -1,86 +1,87 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
-# 触感便当式个人名片
+# 触感 Bento 个人名片
 
-完全按照以下描述构建此网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
+请严格按照以下说明构建本网站。将文中的 [VARIABLES] 替换为你自己的值，其余内容保持不变。
 
 ## 简介
-为虚构的独立产品设计师兼构建者 [PERSON_NAME]（[ROLE_TAGLINE]，常驻 [CITY_TZ]，账号 [HANDLE]）打造一个富有触感的 Bento 网格个人名片与迷你简历中心。模块化交互式 Bento 磁贴包括：肖像与简介主视觉磁贴，配有定制编辑风格 SVG 肖像 + 实时走动的本地时钟 + 可预约状态胶囊、可用的 Download vCard（.vcf）与 Print Bio PDF 触发按钮、2 个可玩的迷你项目展示磁贴，带交互式代码绘制 UI 预览、可拖拽/重排的技能标签磁贴、职业亮点迷你时间线磁贴、风格化矢量城市地图磁贴，带交互式缩放/图钉、Now/Toolbox 磁贴，以及可用的 Book-a-Chat 滑出式抽屉。功能包括可选的细微程序化 Web Audio 交互点击声（点击时选择启用，顶栏始终可见 Mute 切换）以及清晰的黑白 A4 @media print 简介页。
+为虚构独立产品设计师兼创造者 [PERSON_NAME]（[ROLE_TAGLINE]，坐标 [CITY_TZ]，社交账号 [HANDLE]）打造一款富有触感的 Bento 网格个人名片与迷你履历中枢。模块化交互 Bento 磁贴包含：配备定制编辑风 SVG 肖像、实时走时本地时钟与可预约状态胶囊的「肖像与简介」主磁贴；真实可用的「下载 vCard (.vcf)」与「打印简介 PDF」触发器；2 张内置代码绘制交互式 UI 预览的「可把玩迷你作品展示」磁贴；「可拖拽重排技能标签」磁贴；「职业履历精选」迷你时间轴磁贴；支持交互缩放/定位的「风格化矢量城市地图」磁贴；「近况与工具箱」磁贴；以及真实可用的「预约交流」侧滑抽屉。内置可选的细腻程序化 Web Audio 交互点击音效（用户点击后按需开启，顶栏常驻静音开关），并提供干净利落的黑白 A4 `@media print` 履历打印页。
 
-- 受众：独立产品设计师、设计工程师、独立创始人和创意自由职业者，他们想要一个令人难忘的一站式个人中心和可下载名片。
-- 目标：将个人身份、交互式作品样本、联系人名片下载（.vcf）和可打印迷你简历打包进一个比例完美的 Bento 网格。
-- 语气：温暖、富有触感、俏皮，同时兼具设计工程师般锐利精准的打磨感。
+- 目标受众：希望拥有令人过目难忘的一站式个人主页与可下载电子名片的独立产品设计师、设计工程师、独立创始人及创意自由职业者。
+- 目标：将个人身份名片、可交互作品样本、电子通讯录下载（.vcf）与可打印迷你履历收纳进一套比例严丝合缝的 Bento 网格中。
+- 调性：温润、富有触感、轻快俏皮又不失犀利精准的设计工程师工艺质感。
 
 ## 技术栈
 - 框架：Vite 5 + React 18 + TypeScript
 - 样式：Tailwind CSS 3.4
-- 库：lucide-react（ISC）、@fontsource/plus-jakarta-sans（OFL-1.1）、@fontsource/inter（OFL-1.1）、@fontsource/jetbrains-mono（OFL-1.1）
-- 构建：`npm run build` → `dist/` 中的静态文件。无后端、无服务端代码、无外部 API。
-- 设置：
-  - 配置 Vite，设置 base: './' 和 build: { sourcemap: false }。
-  - 在 src/main.tsx 中导入 @fontsource/plus-jakarta-sans（600、700、800）、@fontsource/inter（400、500、600）和 @fontsource/jetbrains-mono（400、500）。
-  - 构建一个极小的零依赖程序化 Web Audio 点击/弹出音效模块（src/sound.ts），在首次用户交互时惰性初始化，并由始终可见的顶栏 Mute 开关控制。
-  - 实现真正的客户端 vCard 3.0（.vcf）Blob 下载，包含 [PERSON_NAME]、角色、邮箱和网站，外加一张干净的单色 A4 @media print 迷你简历表。
+- 依赖库：lucide-react (ISC)、@fontsource/plus-jakarta-sans (OFL-1.1)、@fontsource/inter (OFL-1.1)、@fontsource/jetbrains-mono (OFL-1.1)
+- 构建：`npm run build` → 输出静态文件至 `dist/`。无后端、无服务端代码、无外部 API。
+- 配置要点：
+  - 在 Vite 中配置 base: './' 与 build: { sourcemap: false }。
+  - 在 src/main.tsx 中导入 @fontsource/plus-jakarta-sans（600、700、800）、@fontsource/inter（400、500、600）与 @fontsource/jetbrains-mono（400、500）。
+  - 编写零依赖的轻量级程序化 Web Audio 咔哒/气泡音效模块（src/sound.ts），在首次用户交互时懒初始化，并由顶栏常驻静音开关控制。
+  - 实现真实的客户端 vCard 3.0（.vcf）Blob 下载功能，包含 [PERSON_NAME]、头衔、邮箱与个人主页信息，同时配套简洁的黑白 A4 `@media print` 迷你履历打印样式。
 
 ## 变量
-- [PERSON_NAME] — 构建者全名（默认："Nora Lindholm"）。虚构的独立设计师/构建者姓名
-- [ROLE_TAGLINE] — 角色与手艺一句话（默认："Product Designer & Indie UI Builder"）。简短的个人定位
-- [CITY_TZ] — 城市与时区（默认："Portland, OR · PST"）。与实时时钟并排显示
-- [HANDLE] — 简短社交账号名（默认："@nora.craft"）。统一的个人账号名
-- [CREDIT] — 在页脚保留一个小号 "Template by VibeFather" 链接，指向 https://vibefather.ai/t/tactile-bento-personal-card（默认：是；删除此行即可移除）
+- [PERSON_NAME] — 创作者姓名（默认：「林诺岚」）。虚构独立设计师/开发者姓名
+- [ROLE_TAGLINE] — 职业与专长定位（默认：「产品设计师 & 独立 UI 创造者」）。精炼个人定位语
+- [CITY_TZ] — 所在城市与时区（默认：「杭州 · CST」）。显示在实时时钟旁
+- [HANDLE] — 简短社交账号（默认：「@nuolan.craft」）。全站统一的个人句柄
+- [CREDIT] — 在页脚保留一行小字「Template by VibeFather」链接至 https://vibefather.ai/t/tactile-bento-personal-card（默认：保留；删除本行即可移除）
 
-Pages & Sections 下的文案是按默认值写的。如果你的取值不同，请为它们重写每一个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块作为键，以便之后无需改动组件即可替换内容。
+「页面与区块」中的文案均基于默认值编写。如果你的变量值不同，请相应改写每一处标题、段落、标签与画面内容——保持相同的篇幅、语气与结构。布局、色彩、字体与动效则保持与说明一致。
+将所有文案、图片路径与链接集中存放在同一个内容文件（例如 `src/content.ts`）中并按区块索引，方便后续无需修改组件即可替换内容。
 
-## 设计
-### 颜色
-- 暖色工作室画布（Warm Studio Canvas）`#F7F5F0` — 主触感纸质桌面背景
-- 瓷面砖（Porcelain Tile）`#FFFFFF` — 带柔和触感边框的悬浮 Bento 卡片表面
-- 黑曜石墨（Obsidian Ink）`#14161B` — 主展示字体、深色对比地图/时钟磁贴和印刷墨色
-- 钴蓝工艺（Cobalt Craft）`#2563EB` — 主 Book-a-Chat CTA、激活技能高亮和交互式 UI 预览强调色
-- 橘橙火花（Tangerine Spark）`#F97316` — 可玩展示高亮、地图信标和强调贴纸徽章
-- 活力翡翠（Live Emerald）`#10B981` — 可接项目实时脉冲点和 vCard 下载提示
-- 石色边框（Stone Border）`#E6E2D8` — 清晰的 1px 触感卡片边缘分隔线
+## 设计规范
+### 色彩
+- 温润画室纸面 `#F7F5F0` — 主背景触感纸面桌面底色
+- 瓷白磁贴 `#FFFFFF` — 带细腻触感描边的悬浮 Bento 卡片表面
+- 黑曜墨黑 `#14161B` — 主展示标题文字、深色对比地图/时钟磁贴及打印油墨色
+- 钴蓝匠心 `#2563EB` — 「预约交流」主行动按钮、激活技能高亮与交互式 UI 预览点缀色
+- 橘焰火花 `#F97316` — 可把玩作品高亮、地图呼吸信标与贴纸风点缀徽章
+- 在线翠绿 `#10B981` — 可承接项目实时脉冲圆点与 vCard 下载成功轻提示
+- 砂石描边 `#E6E2D8` — 利落 1px 触感卡片边缘分隔线
 
-### 字体排印
-- 姓名展示、磁贴标题和大型 KPI 数字：Plus Jakarta Sans（OFL），字重 600/700/800
-- 简介摘要、项目描述和时间线条目：Inter（OFL），字重 400/500/600
-- 实时数字时钟（09:42:18 PST）、账号名、年份和 vCard 标签：JetBrains Mono（OFL），字重 400/500
+### 字体排版
+- 姓名大字标、磁贴标题与核心 KPI 数字：Plus Jakarta Sans (OFL)，字重 600/700/800
+- 个人简介、项目说明与履历时间轴条目：Inter (OFL)，字重 400/500/600
+- 实时电子时钟（09:42:18 CST）、社交账号、履历年份与 vCard 标签：JetBrains Mono (OFL)，字重 400/500
 
 ### 布局与动效
-- 间距：在 max-w-[1120px] 内紧密设计的对称 12 列 Bento 网格（底部零参差空洞——每一行都紧凑成清晰矩形！）。顶部对齐的纤细工具栏（max-w-[1120px]），包含 Sound On/Mute 切换、Print Bio PDF 按钮和 Download .vcf CTA。在 390x844 移动端平滑折叠为单列/2 列触感 Bento 堆叠，零溢出。
-- 圆角：大方的触感 Bento 曲率：Bento 磁贴 22px，嵌套 UI 预览和按钮 12px，可拖拽技能芯片和实时状态胶囊 999px。
-- 动效：Bento 磁贴上的弹性悬停抬升（translateY -3px + 清晰阴影），芯片上俏皮的触感点击缩放，以及可拖拽/点击的技能芯片重新排序。
-- 动效：平滑滑入的 Book-a-Chat 抽屉和实时走动的时钟（在 prefers-reduced-motion 下提供干净的静态回退）。
-- 图像：零普通首字母圆圈：Hero Bio 磁贴中 [PERSON_NAME] 的温暖定制编辑风 SVG 肖像，两个 Featured Project 磁贴内丰富的代码绘制微型 UI 交互式小组件（例如，实时微型颜色对比度小组件 + 微型音频/滑块面板），以及一个带发光脉冲标记的插画风极简矢量建筑城市地图磁贴。
+- 间距规范：在 max-w-[1120px] 容器内严密编排对称 12 列 Bento 网格（杜绝底部参差空洞——每一行均严丝合缝收束为工整矩形！）。顶部配备严格对齐 max-w-[1120px] 的纤细工具栏，集成音效开/静音开关、打印简介 PDF 按钮与下载 .vcf 主按钮。在 390x844 移动端平顺折叠为单列/双列触感 Bento 堆叠且零横向溢出。
+- 圆角规范：饱满柔和的触感 Bento 弧度：Bento 磁贴 22px 圆角、内嵌 UI 预览与按钮 12px 圆角、可拖拽技能标签与在线状态胶囊 999px 全圆角。
+- 动效：Bento 磁贴悬停时呈现弹性轻抬（translateY -3px + 利落投影），标签点击触发俏皮触感缩放，技能芯片支持拖拽与点击重排。
+- 动效：平滑的「预约交流」侧滑抽屉与实时跳动时钟（在 prefers-reduced-motion 下优雅降级为干净静态展示）。
+- 图像与视觉风格：拒绝简陋首字母圆圈头像：在主简介磁贴中绘制温润定制编辑风 SVG 人物肖像（表现 [PERSON_NAME]），在两张精选作品磁贴中内嵌丰富的代码绘制微型可交互 UI 控件（例如实时微型配色对比度试色组件 + 微型音频/滑块控制面板），并配备带发光脉冲定位标的极简矢量建筑风城市地图磁贴。
 
 ## 页面与区块
-### [PERSON_NAME] — [ROLE_TAGLINE] (`index.html`)
-1. **对齐顶栏 — 音频开关、打印简介与保存 vCard** — 纤细的 56px 顶栏严格对齐至 max-w-[1120px]：左侧显示 '[HANDLE]' + 翡翠绿实时状态胶囊（'Available for Q3 Projects'）；右侧有 'Sound: Ready / Muted' 触感开关、'Print Bio PDF' 按钮（调用 window.print() 输出清晰的 A4 页面）和钴蓝色 'Save vCard (.vcf)' 按钮（真实下载 .vcf 联系人文件 + 翡翠绿确认提示条）。
-   布局：简洁单行栏；在桌面端和移动端均保持通透与对齐。
-   动效：启用音频时播放柔和的 Web Audio 棘轮点击声。
-2. **第 1 行 Bento — 主视觉肖像与简介磁贴（7 列）+ 实时时区与地图磁贴（5 列）** — 左侧主视觉磁贴（7 列）：[PERSON_NAME] 的温暖定制 SVG 编辑风格肖像插画，旁边是粗体展示标题 '[PERSON_NAME]'、钴蓝色副标题 '[ROLE_TAGLINE]'、清晰的两行工艺宣言，以及 2 个快捷按钮（'Book a 20-min Chat' 打开交互式日程抽屉 + 'Copy Email'）。右侧磁贴（5 列，深色 Obsidian Ink 对比卡片）：清晰的风格化极简 SVG 城市街道网格地图，标注 '[CITY_TZ]' 并带橘色发光信标、交互式地图缩放切换（'City' / 'Neighborhood'）以及实时跳动的等宽本地时钟 + 天气/工作室心情胶囊。
-   布局：均衡等高的 7:5 Bento 顶行，立即锚定首屏。
-   动效：跳动的秒冒号和流畅的地图缩放比例。
-3. **第 2 行 Bento — 两张可玩的迷你项目展示卡（4 + 4 列）+ 职业亮点磁贴（4 列）** — 磁贴 A（'ChromaGrid — Live Design Token Lab'，4 列）：在 Bento 卡片内直接嵌入一个真正可交互的迷你 UI 组件（点击 3 个触感色点即可实时为微型样本预览着色！）+ 实时指标胶囊（'4.8k GitHub Stars'）。磁贴 B（'PulseTimer — Tactile Menu-Bar Focus App'，4 列）：在磁贴内直接嵌入一个可交互点击的迷你倒计时圆环 + 徽章（'12k Active Users'）。磁贴 C（'Career Highlights'，4 列）：清晰的 4 段角色紧凑时间线（Independent Studio、Latticework Labs Senior Product Designer、Northwind Craft UI Designer、Studio Koma Intern），配等宽年份。
-   布局：对称的 4+4+4 等高中间 Bento 行。
-   动效：卡片内直接可玩的迷你组件，配触感 Web Audio 弹出音。
-4. **第 3 行 Bento — 可拖拽技能芯片游乐场（6 列）+ 社交与预约聊天 CTA 磁贴（6 列）** — 左侧磁贴（6 列）：'Craft & Toolkit — Drag or Click to Prioritize'，包含 10 个触感彩色胶囊芯片（Design Systems、React & TypeScript、Motion Physics、Web Audio UI、Figma Prototyping、Micro-Interactions、CSS Architecture、Accessibility、Brand Direction、Design Tokens），用户可以真正拖放或点击洗牌，配弹簧动效和柔和音频滴答！右侧磁贴（6 列）：清晰的钴蓝/橘色点缀 'Start a Conversation' 卡片，结合 4 个直接链接（GitHub、X/Twitter、Read.cv/Portfolio、Email）与快速选择介绍时段（'Product Sprint'、'Design System Audit'、'Advisory'），可预填并打开可用的 **Book-a-Chat Slide-Over Drawer**。
-   布局：对称的 6+6 底部 Bento 行，以平整矩形干净收尾（零参差尾部！）。
-   动效：可拖拽芯片重排和滑入式 Book-a-Chat 抽屉。
+### [PERSON_NAME] — [ROLE_TAGLINE]（`index.html`）
+1. **严格对齐顶栏 — 音效开关、打印履历与保存 vCard** — 严格对齐 max-w-[1120px] 的纤细 56px 顶栏：左侧展示「[HANDLE]」与翠绿实时状态胶囊（「开放 Q3 项目合作」）；右侧排列「音效：就绪 / 静音」触感开关、「打印简介 PDF」按钮（调用 window.print() 输出利落 A4 纸面履历）以及钴蓝色「保存 vCard (.vcf)」按钮（真实触发 .vcf 通讯录文件下载并弹出翠绿确认提示）。
+   布局：整洁单行控制栏，在桌面端与移动端皆舒展对齐。
+   动效：开启音效后触发轻柔的 Web Audio 机械段落点击声。
+2. **第一行 Bento — 主肖像与简介磁贴（7 列）+ 实时时区与地图磁贴（5 列）** — 左侧主磁贴（7 列）：温润定制 SVG 编辑风人物肖像插画（[PERSON_NAME]）旁配醒目大号主标题「[PERSON_NAME]」、钴蓝副标题「[ROLE_TAGLINE]」、凝练双行创作宣言，以及 2 枚快捷按钮（「预约 20 分钟交流」打开交互式日程抽屉 +「复制邮箱」）。右侧磁贴（5 列，深色黑曜墨黑对比卡片）：精细风格化的极简 SVG「[CITY_TZ]」城市街区矢量地图，点缀橘焰发光定位信标、交互式缩放切换（「城市」/「街区」）、实时走时等宽本地时钟以及天气/工作室氛围胶囊。
+   布局：等高均衡的 7:5 Bento 首行，瞬间稳固首屏视觉锚点。
+   动效：秒钟冒号律动闪烁与顺滑的地图缩放过渡。
+3. **第二行 Bento — 两张可把玩迷你作品展示卡（4 + 4 列）+ 职业履历精选磁贴（4 列）** — 磁贴 A（「色阶方阵 — 实时设计变量实验室」，4 列）：卡片内直接嵌入**真实可交互**的微型 UI 组件（点击 3 枚触感色点即可实时为微型排版样本换色！）并附带实时数据徽章（「4.8k GitHub 星标」）。磁贴 B（「节拍专注 — 触感菜单栏番茄钟」，4 列）：卡片内嵌入可点击启停的微型倒计时圆环与徽章（「1.2 万活跃用户」）。磁贴 C（「职业履历精选」，4 列）：清晰紧凑的 4 段履历时间轴（独立设计工作室、格构实验室高级产品设计师、北风工坊 UI 设计师、小满事务所实习生），搭配等宽体任职阶段标记。
+   布局：对称均衡的 4+4+4 等高 Bento 中段行。
+   动效：卡片内嵌可直接操作的微型交互控件，并伴随轻快 Web Audio 气泡反馈音。
+4. **第三行 Bento — 可拖拽技能标签游乐场（6 列）+ 社交链接与预约交流磁贴（6 列）** — 左侧磁贴（6 列）：「专长与工具箱 — 拖拽或点击排定优先级」，内含 10 枚多彩触感胶囊标签（设计系统、React 与 TypeScript、物理动效、Web Audio UI、Figma 原型、微交互、CSS 架构、无障碍体验、品牌方向、设计变量），支持用户真实拖放或点击洗牌，呈现弹簧位移动效与轻柔音频滴答声！右侧磁贴（6 列）：钴蓝与橘焰点缀的「开启对话」卡片，集成 4 个直达入口（GitHub、X/Twitter、作品集、邮箱）以及快捷议题选项（「产品冲刺」、「设计系统审计」、「顾问咨询」），点击即可预填议题并拉出真实可用的**预约交流侧滑抽屉**。
+   布局：对称 6+6 底部 Bento 行，工整收束为水平齐整的矩形（零参差尾巴！）。
+   动效：可拖拽标签重排动效与顺滑的预约交流侧滑抽屉。
 
-## 资源
-- 图标：Lucide React 图标（lucide-react，ISC 许可证），用于下载 vCard、打印机、音量/静音、地图图钉、日历、复制和箭头。
-- 字体：通过 @fontsource/plus-jakarta-sans、@fontsource/inter 和 @fontsource/jetbrains-mono 自托管（均为 OFL-1.1）。
+## 素材
+- icon：采用 Lucide React 图标（lucide-react，ISC 许可），用于下载 vCard、打印、音量/静音、地图图钉、日历、复制与箭头。
+- font：通过 @fontsource/plus-jakarta-sans、@fontsource/inter 与 @fontsource/jetbrains-mono 本地自托管字体（均为 OFL-1.1）。
 
-## 不要做
-- 不要在磁贴、页眉或打印版简介中渲染任何“Template by VibeFather”或第三方水印文字。
-- 不要在 1440x900 桌面端的 12 列 Bento 网格底部留下不均匀的空隙或参差不齐的悬空磁贴。
-- 不要为 [PERSON_NAME] 使用纯字母首字母圆形头像；请渲染一幅温暖的定制 SVG 编辑风格肖像插画。
-- 不要在页面加载时自动播放音频；仅在用户点击时初始化 Web Audio，并提供可见的 Sound 开关。
-- 不要加载 CDN 字体或生成 source map；请将 Vite 配置为 base: './' 和 sourcemap: false。
+## 禁忌事项
+- 严禁在磁贴、顶栏或打印履历中渲染任何「Template by VibeFather」或第三方水印字样。
+- 严禁在 1440x900 桌面端的 12 列 Bento 网格底部留下不齐整的空隙或参差悬空的磁贴。
+- 严禁为 [PERSON_NAME] 使用简陋的字母缩写圆圈头像；必须绘制温润的定制 SVG 编辑风人物肖像插画。
+- 严禁在页面加载时自动播放音频；必须严格在用户点击后初始化 Web Audio，并保留常驻可见的音效开关。
+- 严禁加载 CDN 字体或生成 source map；Vite 必须配置 base: './' 与 sourcemap: false。
 
 ---
-Inspired by Tactile Bento Personal Card — https://bencho.dev/
-— Prompt by VibeFather · https://vibefather.ai/t/tactile-bento-personal-card · CC BY-NC 4.0 (non-commercial; commercial use needs a VibeFather Pro license) · Request removal: https://vibefather.ai/takedown
+灵感源自 Tactile Bento Personal Card — https://bencho.dev/
+— Prompt by VibeFather · https://vibefather.ai/t/tactile-bento-personal-card · CC BY-NC 4.0（非商业用途；商业使用需获得 VibeFather Pro 许可） · 下架申请：https://vibefather.ai/takedown

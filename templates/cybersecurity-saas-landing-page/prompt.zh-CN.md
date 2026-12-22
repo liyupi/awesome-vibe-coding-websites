@@ -1,124 +1,125 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
 # 网络安全 SaaS 落地页
 
-完全按照以下描述构建此网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
+请严格按照以下说明构建本网站。将 `[VARIABLES]` 替换为你自己的内容；其余所有规范均保持不变。
 
 ## 简介
-为 [BRAND] 构建一个原创的单页落地站点，[BRAND] 是面向 [AUDIENCE] 的 [PRODUCT_CATEGORY]。首屏将清晰的销售主张与一个丰富的动画 SVG 世界地图相结合，地图标注为 [EVENT_LABEL]，并配有模拟事件流和明确的示例数据提示。接着依次呈现产品模块、事件工作流、示意性客户成果、通用信任控制、演示请求表单、常见问题解答，以及一个聚焦的收尾行动号召。
+为 [BRAND]（一款面向 [AUDIENCE] 的 [PRODUCT_CATEGORY]）构建一个原创单页营销落地页。首屏将清晰的产品价值主张与一幅标注为「[EVENT_LABEL]」的精致动态 SVG 世界地图、模拟事件流及醒目的示例数据声明有机结合。随后依次展开产品模块标签页、事件处置工作流、示意性客户成效指标、通用信任控制项、预约演示表单、常见问题及收尾行动号召。
 
-- 受众：站点面向 [AUDIENCE]，他们需要快速理解产品，并评估一次引导式演示是否值得花时间。模板所有者是一支技术型 SaaS 团队，需要一个精致、可信的营销页面，配有实质性的产品可视化，而非抽象装饰。
-- 目标：让访客理解产品从检测到响应的故事，探索全部四个模块，认识到每一项指标和事件均为示例性质，并完成一次有效的演示请求预览。每个可见控件都必须在本地正常工作，任何表单数据都不得离开当前页面状态或在其中持久保存。
-- 语气：冷静、精确、运营化且自信。使用具体的产品语言和有用的细节，而非恐惧、电影化的黑客陈词滥调、含糊的最高级表述或缺乏依据的安全声明。将动画活动视为示意性界面内容，绝不可当作真实防护或实时遥测的证据。
+- 受众：本页面面向需要快速看懂产品价值并评估是否值得预约深度演示的 [AUDIENCE]。模板使用者则是需要一个克制可信、以扎实产品可视化而非空洞装饰为核心的技术型 SaaS 团队。
+- 目标：让访客清晰理解产品「从检测到响应」的完整链路，逐一体验全部四个核心模块，明确认知所有指标与事件均为示例演示数据，并完成一次完整的本地演示预约预览。所有可见控件均须真实可用，且表单数据不得离开或持久化于当前页面状态之外。
+- 语气：冷静、精准、务实、笃定。使用具体的产品语言与实用细节，摒弃恐吓营销、电影式黑客套话、空泛最高级吹嘘或缺乏依据的安全承诺。明确将动态活动视为界面示意内容，而非真实防护或实时遥测证据。
 
 ## 技术栈
 - 框架：Vite 5 + React 18 + TypeScript
 - 样式：Tailwind CSS 3.4
-- 库：React 18（MIT）、Vite 5（MIT）、TypeScript（Apache-2.0）、Tailwind CSS 3.4（MIT）、motion（MIT）、lucide-react（ISC）、@fontsource-variable/space-grotesk（OFL-1.1）、@fontsource-variable/inter（OFL-1.1）、@fontsource/ibm-plex-mono（OFL-1.1）
-- 构建：`npm run build` → `dist/` 中的静态文件。无后端、无服务器代码、无外部 API。
-- 设置：
-  - 使用 Vite 5 搭配 React 18 和 TypeScript。在 vite.config.ts 中设置 base: './'，将 build.sourcemap 设为 false，并且只向 dist/ 输出静态生产文件。
-  - 使用下方精确的颜色、字体族、间距、圆角和阴影配置 Tailwind CSS 3.4。将地图关键帧、焦点样式、选中颜色和减少动态效果覆盖放入 src/index.css。
-  - 将所有可编辑的品牌文案、标题、模块文案和数据、地图事件、指标、信任标签、FAQ 和表单选项保留在 src/content.ts 中，并使用 TypeScript 接口。组件不得嵌入仅适合默认主题的文案。
-  - 当变量值变化时，重写每个主题特定的标题、产品模块、事件标签、示例事件、指标、工作流步骤、信任说明、FAQ 答案和表单选项，以适配 [PRODUCT_CATEGORY]、[AUDIENCE] 和 [EVENT_LABEL]，同时保持布局和交互不变。
-  - 使用 Motion for React 实现区块入场、产品标签切换、手风琴答案和请求预览状态。地图使用原创内联 SVG 和 CSS 关键帧；不要添加地图、图表或动画依赖。
-  - 创建一个确定性的 ThreatMap 组件，包含固定节点、路线和六个预定义事件。使用一个清理过的 interval 每 2800ms 轮换高亮事件；Pause feed 必须同时停止该 interval 和装饰动画。不要使用随机数据或外部遥测。
-  - 将产品标签状态、移动菜单状态、打开的 FAQ 状态、feed 暂停状态和表单状态仅保存在 React 内存中。不要使用 localStorage、sessionStorage、cookies、分析、URL 跟踪参数或任何网络请求。
-  - 从 Fontsource 本地导入 Space Grotesk Variable、Inter Variable 和 IBM Plex Mono。创建 ASSETS.md，列出三个字体包、lucide-react、它们的来源和许可证，并说明所有地图和产品 artwork 均为原创代码绘制的 SVG/CSS，不含栅格图像。
-  - 使用语义化地标、带标签的控件、可见焦点、44px 最小触摸目标、可键盘操作的标签和手风琴，以及减少动态效果行为。在 1440×900 和 390×844 下验证完整页面，控制台零错误且无水平溢出。
+- 依赖库：React 18 (MIT)、Vite 5 (MIT)、TypeScript (Apache-2.0)、Tailwind CSS 3.4 (MIT)、motion (MIT)、lucide-react (ISC)、@fontsource-variable/space-grotesk (OFL-1.1)、@fontsource-variable/inter (OFL-1.1)、@fontsource/ibm-plex-mono (OFL-1.1)
+- 构建：`npm run build` → 输出静态文件至 `dist/`。无后端、无服务端代码、无外部 API。
+- 项目配置：
+  - 使用 Vite 5、React 18 与 TypeScript。在 `vite.config.ts` 中设置 `base: './'`、`build.sourcemap: false`，仅将静态生产文件输出至 `dist/`。
+  - 按下述确切色彩、字体族、间距、圆角与阴影配置 Tailwind CSS 3.4。将地图关键帧、焦点样式、选中文字颜色及减弱动态效果覆盖规则写入 `src/index.css`。
+  - 将所有可编辑品牌文案、标题、模块文案与示例数据、地图事件、指标、信任项标签、常见问题与表单选项全部放入 `src/content.ts` 并定义 TypeScript 接口。组件中严禁硬编码仅适用于默认主题的文案。
+  - 当变量值变化时，须全面改写每一处主题相关的标题、产品模块、事件标签、示例事件、成效指标、工作流步骤、信任控制说明、常见问题解答及表单选项，使其贴合新的 [PRODUCT_CATEGORY]、[AUDIENCE] 与 [EVENT_LABEL]，同时保持原有布局与交互。
+  - 使用 Motion for React 实现区块入场、产品标签切换、手风琴展开与预约预览切换。使用原创内联 SVG 与 CSS 关键帧绘制地图，不再引入额外的地图、图表或动画依赖。
+  - 构建确定性的 `ThreatMap` 组件，内置固定节点、连线路径与六条预定义事件。使用单个可正确清理的定时器每 2800ms 轮换高亮事件；点击「暂停动态流」须同时暂停定时器与装饰性动画。不得使用随机数据或外部遥测。
+  - 产品标签态、移动端菜单态、常见问题展开态、动态流暂停态与表单状态均仅保存在 React 内存中。不得使用 `localStorage`、`sessionStorage`、Cookie、统计分析、URL 追踪参数或任何网络请求。
+  - 从 Fontsource 本地导入 Space Grotesk Variable、Inter Variable 与 IBM Plex Mono。在项目根目录创建 `ASSETS.md`，列出三个字体包与 `lucide-react` 及其来源与许可证，并声明所有地图与产品界面图均为原创代码绘制的 SVG/CSS，无任何位图。
+  - 使用语义化地标、规范表单标签、清晰焦点环、最小 44px 触控区、全键盘可操作的标签页与手风琴，以及完整的减弱动态效果行为。在 1440×900 与 390×844 下验证零控制台报错且无水平溢出。
 
 ## 变量
-- [BRAND] — 产品品牌（默认："Sablegrid"）。一个虚构的产品名称，用于原始方括号标记、页眉、文案、表单预览和页脚。
-- [PRODUCT_CATEGORY] — 产品类别（默认："threat detection and response platform"）。一个简洁的小写类别短语；所有产品和流程文案都必须遵循它。
-- [AUDIENCE] — 主要受众（默认："lean security teams"）。一个简洁的小写受众描述，用于主视觉和销售文案。
-- [EVENT_LABEL] — 地图事件标签（默认："Threat activity"）。一个简短的首字母大写标签，用于地图及其模拟事件，例如 Data risk activity。
-- [PRIMARY_CTA] — 主要行动号召（默认："Request a demo"）。一个简短的按钮标签，点击后滚动访客至本地演示请求表单。
-- [CREDIT] — 在页脚保留一个小型 "Template by VibeFather" 链接至 https://vibefather.ai/t/cybersecurity-saas-landing-page（默认：是；删除此行即可移除）
+- [BRAND] — 产品品牌（默认值：「玄格安全」）。虚构产品名称，用于原创角标标识、顶栏、正文、表单预览与页脚。
+- [PRODUCT_CATEGORY] — 产品品类（默认值：「威胁检测与响应平台」）。简明的产品品类短语；全站产品与工作流文案须紧扣该定位。
+- [AUDIENCE] — 目标受众（默认值：「精干安全团队」）。用于首屏及营销文案中的简明受众描述。
+- [EVENT_LABEL] — 地图事件标签（默认值：「威胁态势活动」）。用于地图标题与模拟事件流的简短标签，例如「数据风险动态」。
+- [PRIMARY_CTA] — 主行动号召（默认值：「预约产品演示」）。简短按钮文案，点击平滑滚动至本地演示预约表单。
+- [CREDIT] — 在页脚保留一行小字「Template by VibeFather」链接至 https://vibefather.ai/t/cybersecurity-saas-landing-page（默认保留；删除本行即可移除）
 
-页面与区块下的文案是为默认值编写的。如果你的值不同，请为它们重写每一个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块作为键，以便之后无需改动组件即可替换内容。
+以下「页面与区块」中的文案均按默认值编写。如果你的变量值不同，请按相同长度、语气与结构改写所有标题、段落、标签和视觉文案；布局、色彩、字体与动效规范保持不变。
+请将所有文案、资源路径与链接集中存放在同一内容文件（例如 `src/content.ts`）中并按区块索引，便于后续替换内容而无需修改组件代码。
 
-## 设计
-### 颜色（Colors）
-- 深场（Deep Field）`#071114` — 页面背景、页眉和页脚
-- 面板墨色（Panel Ink）`#0D1C20` — 地图、产品查看器、表单和凸起区块表面
-- 凸起线条（Raised Line）`#173036` — 选中行、输入框背景和安静色调块
-- 网格线（Grid Line）`#28434A` — 边框、坐标线、分隔线和非活动轨道
-- 薄雾（Mist）`#E8F1EE` — 主标题、深色表面上的正文文本和重要数值
-- 石板文本（Slate Text）`#93AAA9` — 次要文案、元数据、标签和非活动控件
-- 信号薄荷（Signal Mint）`#78E0CF` — 主按钮、活动标签页、已解决事件、焦点环和关键数据
-- 警报珊瑚（Alert Coral）`#FF927A` — 仅用于调查中的事件、一个警报节点、验证错误和稀疏强调
-- 按钮墨色（Button Ink）`#09201F` — Signal Mint 按钮上的文本和图标
+## 设计规范
+### 色彩
+- 深渊青黑 Deep Field `#071114` — 页面主背景、顶栏与页脚
+- 面板深青 Panel Ink `#0D1C20` — 地图容器、产品视图、表单及抬升区块表面
+- 抬升线条 Raised Line `#173036` — 选中行、输入框底色与克制的色块层
+- 网格线灰 Grid Line `#28434A` — 边框、经纬坐标线、分割线与未激活轨道
+- 薄雾白 Mist `#E8F1EE` — 主标题、深底正文与关键数值
+- 岩灰字 Slate Text `#93AAA9` — 次要说明、元信息、标签与未激活控件
+- 信号薄荷 Signal Mint `#78E0CF` — 主按钮、激活标签、已处置事件、焦点环与核心数据
+- 告警珊瑚 Alert Coral `#FF927A` — 仅用于排查中事件、单个告警节点、校验错误与克制强调
+- 按钮深墨 Button Ink `#09201F` — 信号薄荷按钮上的文字与图标
 
-### 排版
-- 展示标题、区块标题和大型示例指标：Space Grotesk Variable，通过 @fontsource-variable/space-grotesk（OFL）自托管，字重 500/600/700
-- 正文文案、导航、按钮、标签页和表单控件：Inter Variable，通过 @fontsource-variable/inter（OFL）自托管，字重 400/500/600/700
-- 眉题、地图坐标、事件元数据、徽章和小型系统标签：IBM Plex Mono，通过 @fontsource/ibm-plex-mono（OFL）自托管，字重 400/500
+### 字体排版
+- 展示标题、区块标题与大号示例指标：Space Grotesk Variable，通过 `@fontsource-variable/space-grotesk` 自托管（OFL），字重 500/600/700
+- 正文、导航、按钮、标签与表单控件：Inter Variable，通过 `@fontsource-variable/inter` 自托管（OFL），字重 400/500/600/700
+- 眉标、地图坐标、事件元数据、徽章与小号系统标签：IBM Plex Mono，通过 `@fontsource/ibm-plex-mono` 自托管（OFL），字重 400/500
 
 ### 布局与动效
-- 间距：使用 8px 基础网格。内容最大宽度为 1280px，桌面端和移动端边距分别为 40px 和 20px。主要区块的垂直内边距在桌面端为 112px，移动端为 76px。页眉高度为 72px。Hero 文案和视觉列之间的间距为 56px；面板内边距在桌面端为 24–32px，移动端为 18–22px。正文行宽保持在 48 到 66 个字符之间。
-- 圆角：标签和小徽章使用 4px，输入框和按钮使用 8px，主要面板使用 12px。除微小的状态点外，避免使用胶囊形容器。使用 1px Grid Line 边框，并且仅在 Hero 地图和演示表单上使用克制的 0 20px 60px rgb(0 0 0 / 0.24) 阴影。
-- 动效：使用 Motion 的 whileInView 让主要区块显示一次：不透明度从 0 到 1，translateY(22px) 到 0，持续 480ms，直接子元素之间错开 60ms；即使不支持 JavaScript 交叉观察，内容也必须保持可见。
-- 动效：在 Hero 地图上，路线虚线偏移在 4.5 秒内动画，节点环从 scale 0.75 到 1.35，并在 2.4 秒内淡出不透明度。一次只有一个路线和一个节点获得 Alert Coral 强调。
-- 动效：每 2800ms 推进模拟的高亮事件，不添加或删除行。暂停信息流会冻结虚线、脉冲和间隔运动，并将其标签更改为 Resume feed；重新启动会从当前事件继续。
-- 动效：产品视图使用 AnimatePresence 进行切换，在稳定的最小高度查看器内使用 180ms 不透明度和 translateX(10px) 过渡。活动标签指示器颜色在 160ms 内变化；内容高度不得剧烈跳动。
-- 动效：按钮在悬停时向上平移 1px，按下时在 140ms 内返回。手风琴答案使用 180ms 不透明度和高度过渡，移动菜单使用 160ms 淡入和 8px 向下进入。
-- 动效：请求预览以 220ms 不透明度和 12px 上升过渡替换表单，然后将焦点移动到其标题。复制请求会将其按钮标签更改为 Request copied，持续 1600ms。
-- 动效：在 prefers-reduced-motion 下，移除区块显示、路线移动、节点脉冲、自动事件轮换、平滑滚动和变换过渡。立即显示完整的静态信息流和最终组件状态。
-- 图像：不使用照片、生成的位图、外部地图、库存插图或图像占位符。Hero 锚点是一个大型原创 SVG 操作地图：简化手绘大陆轮廓、微妙的点阵、经度和纬度参考线、六个固定位置节点、弯曲路线、十字准线细节和紧凑的事件栏。使用 HTML/CSS/SVG 绘制四个不同的产品模块界面。仅使用抽象的括号、节点、路线、波形和账本图案；不使用盾牌、兜帽人物、骷髅、挂锁陈词滥调、品牌标志或认证印章。
+- 间距：采用 8px 基准网格。内容区最大宽度 1280px，左右留白桌面端 40px、移动端 20px。主要区块上下内边距桌面端 112px、移动端 76px。顶栏高度 72px。首屏文案与视觉双栏间距 56px；面板内边距桌面端 24–32px、移动端 18–22px。正文行宽保持在 48 至 66 字符之间。
+- 圆角：小标签与徽章 4px，输入框与按钮 8px，主面板 12px。除极小状态圆点外避免使用胶囊形容器。统一使用 1px 网格线灰边框，仅在首屏地图与演示表单上使用克制的 `0 20px 60px rgb(0 0 0 / 0.24)` 阴影。
+- 动效：使用 Motion `whileInView` 触发一次主要区块入场：`opacity` 由 0 至 1、`translateY(22px)` 至 0，时长 480ms，直接子项之间错开 60ms；若浏览器不支持 JS 交叉观察，内容必须保持可见。
+- 动效：首屏地图路径虚线偏移周期为 4.5 秒，节点波纹环在 2.4 秒内从缩放 0.75 扩至 1.35 并渐隐。同一时刻仅允许一条路径与一个节点呈现告警珊瑚强调色。
+- 动效：每 2800ms 自动推进一条模拟高亮事件，且不增删列表行。点击「暂停动态流」即冻结路径流动、节点脉冲与定时轮换，并将按钮文案切换为「恢复动态流」；恢复后从当前事件继续。
+- 动效：产品模块视图在稳定最小高度的容器内使用 `AnimatePresence` 切换，采用 180ms 透明度与 `translateX(10px)` 过渡。激活标签指示色在 160ms 内过渡，容器高度不得剧烈跳动。
+- 动效：按钮悬停上移 1px、按下回位，时长 140ms。手风琴答案使用 180ms 透明度与高度过渡，移动端菜单采用 160ms 淡入并下移 8px 展开。
+- 动效：预约请求预览以 220ms 透明度与 12px 上浮替换原表单，并将焦点移至预览标题。点击「复制请求内容」后按钮文案变为「已复制请求」，持续 1600ms。
+- 动效：在 `prefers-reduced-motion` 模式下，移除区块入场、路径流动、节点脉冲、事件自动轮换、平滑滚动与位移变换，直接呈现完整静态事件流与最终组件状态。
+- 图像与视觉：不使用任何照片、生成位图、外部地图服务、图库插画或占位图。首屏视觉锚点是一幅大尺寸原创 SVG 作战态势地图：手绘简化的洲际轮廓、细腻点阵、经纬标尺线、六个固定地理节点、弧形连线、准星刻度以及紧凑事件列表条。用 HTML/CSS/SVG 原创绘制四个截然不同的产品模块界面。仅使用抽象的角标、节点、路径、波形与台账意象；严禁出现盾牌、连帽黑客、骷髅、发光挂锁套话、商业商标或认证印章。
 
 ## 页面与区块
-### 网络安全 SaaS 落地页与演示请求（`index.html`）
-1. **页眉与移动端导航** — 用四个小方形角括号围绕一个薄荷色圆点，创建原创的 [BRAND] 字标。桌面端导航链接为 Platform、Workflow、Trust 和 FAQ，分别指向对应的区块 ID。右侧按钮为 [PRIMARY_CTA]，点击后滚动至 Demo request。在字标下方添加一行小字状态，内容为 [PRODUCT_CATEGORY]。移动端显示字标、紧凑的 [PRIMARY_CTA] 按钮和一个 Menu 图标按钮。展开的菜单包含全部四个锚点，并在选择后、按 Escape 或点击外部时关闭。不要添加 Sign in、账户、社交或其他无效控件。
-   布局：粘性顶部页眉位于 z-40，高 72px，Deep Field 以 94% 不透明度配合背景模糊，底部为 1px Grid Line 边框。使用 1280px 容器。桌面端链接居中排列，间距 28px；字标和 CTA 分别锚定两端。移动端菜单是绝对定位的 Panel Ink 面板，直接位于页眉下方，行高 48px、占满宽度。包含一个在聚焦时出现的跳转链接。
-   动效：页眉保持稳定。仅在未请求减少动效时，锚点使用平滑滚动。移动端导航遵循共享的 160ms 入场动效，并在关闭时将焦点返回其触发按钮。
-2. **首屏主张与动画威胁地图** — 默认情况下，使用眉题 SECURITY OPERATIONS, WITHOUT THE NOISE，H1 为 See the signal. Stop the spiral.，正文为 [BRAND] gives [AUDIENCE] one calm workspace to detect, investigate, and contain risk before it becomes downtime.。主按钮为 [PRIMARY_CTA]，带 ArrowRight；次按钮为 Explore the platform，点击后滚动至 Platform。添加三条简洁的安心说明：Guided product walkthrough、Your workflows and priorities 和 No generic sales deck。为替代值重写这三条说明和首屏文案。右侧视觉区域标题为 [EVENT_LABEL]，带有 SIMULATED FEED 和 6 SAMPLE NODES 徽章。包含一个可用的 Pause feed 按钮。使用六个固定地点——Seattle、São Paulo、London、Lagos、Singapore 和 Sydney——以及六个预定义事件：Credential anomaly · London · Investigating；Unusual export · Singapore · Reviewing；Privilege change · São Paulo · Verified；New device cluster · Seattle · Observing；Policy drift · Sydney · Resolved；Repeated sign-in · Lagos · Contained。一次显示四行紧凑的 feed 行，并高亮当前活动行；事件为预定义示例内容，而非实时队列。页脚图例为 Observed、Investigating、Resolved，外加 Illustrative events · no live intelligence。对于替代值，仅在有用时替换地点，并针对新主题重写全部六个事件名称和状态。
-   布局：首屏最小高度为 calc(100svh - 72px)，使用 42%/58% 双列网格，项目居中，垂直内边距 48px。左侧 H1 为 Space Grotesk 68px/0.98，字重 600，最大宽度 540px；正文为 18px/1.65，最大宽度 510px。操作按钮间距 12px，安心说明项以等宽 11px 在下方换行。右侧视觉区域为 Panel Ink 12px 圆角面板，头部高 64px，SVG viewBox 为 760×440，底部集成 176px 的事件栏；总高度约 610px。地图仍是首屏的主导元素。移动端将文案堆叠在地图上方，H1 使用 clamp(43px,12vw,54px)，主 CTA 保持在视觉区域之前，并将视觉区域高度降至约 440px，feed 区域可滚动但不阻塞页面。在 390px 宽度下任何文字都不得被裁切。
-   动效：首屏文案以 20px 上浮一次性入场；地图在 100ms 后跟随。应用指定的路线、节点、间隔、暂停和减少动效行为。SVG 本身为 aria-hidden；所有事件含义仍以文本形式提供。
-3. **示意性客户成果** — 添加一个窄标题行，眉题为 ILLUSTRATIVE CUSTOMER OUTCOMES，标题为 A calmer queue, measured in practical terms.，并带一个可见的 SAMPLE DATA 徽章。使用恰好四个默认指标：38% — fewer duplicate alerts in a simulated four-team comparison；18 min — to a first triage summary in the sample workflow；3.1× — more incidents reviewed per analyst in the illustrative scenario；12 weeks — of searchable context shown in the product example。添加脚注：Fictional figures for layout demonstration, not customer results or performance guarantees。为替代值重写每个指标和说明，同时保留四个混合单位和样本数据标签。
-   布局：将此条带紧接首屏下方放置，顶部和底部为 Grid Line 边框。桌面端四等列共享一行，由垂直分隔线隔开；每个数值为 Space Grotesk 42px，每条说明为 13px/1.55 Slate Text。平板端使用两列，移动端使用单列并带水平分隔线。标题行位于网格上方，底部间距 24px。
-   动效：条带作为一组一次性显现；不要数字递增或重复动画。
-4. **四个产品模块标签页** — 区块 id 为 Platform。眉题：ONE CONNECTED WORKSPACE。标题：From raw signal to accountable action。简介：Explore four modules that share the same incident context。按此顺序构建四个可用标签页。01 Signal Ingest — Normalize events without losing their source context — 示例查看器显示三行来源 Cloud workload、Identity provider、Endpoint fleet，包含事件计数、解析状态和一个小型吞吐量迷你图。02 Detection Studio — Tune transparent rules around your own thresholds — 示例查看器显示规则 Impossible travel，包含条件卡片、阈值 2 signals / 10 min、严重性 Medium，以及一个真正在本地切换的启用开关。03 Investigation Graph — Connect identities, assets, and activity in one view — 示例查看器绘制一个五节点关系图，选中节点为 Service account，侧面板包含三条上下文事实。04 Response Ledger — Assign, contain, and document the next move — 示例查看器显示负责人 Mara Venn、操作 Disable stale token、状态 Ready for review，以及一条四项审计时间线。所有显示的状态均为样本数据。对于替代值，重命名全部四个模块，并用同样具体、符合主题的内容替换查看器数据，同时保留摄取、配置、调查和响应角色。
-   布局：以双列标题行开始，然后是 34%/66% 的工作区面板。左侧标签页为全宽 104px 行，包含编号、标题、一行描述和 ArrowUpRight；活动标签页具有 Raised Line 背景、2px Signal Mint 左边线和 Mist 文字。右侧查看器有 52px 工具栏、最小高度 470px，以及四个完全不同的代码绘制布局，而非重复同一张卡片。移动端标签页变为 2×2 紧凑网格，位于最小高度 430px 的查看器上方；保持标签清晰可读，仅简化装饰性图表细节。
-   动效：在标签页之间使用键盘方向键导航，并使用 AnimatePresence 实现查看器过渡。检测开关和图表节点选择更新本地状态，并立即给出可见反馈。无自动标签页轮换。
-5. **从检测到响应的工作流** — 区块 id 为 Workflow。眉题：A SHARED OPERATING RHYTHM。标题：One incident. Three clear moves。简介：Keep the handoffs visible and the next action owned。创建三个步骤：01 Collect — Bring cloud, identity, and endpoint events into one normalized stream。迷你 UI 显示三个来源汇聚为一个解析后的事件。02 Correlate — Group related signals around the same identity and asset instead of opening three separate tickets。迷你 UI 显示三个告警芯片合并为一张事件卡片。03 Contain — Assign an owner, choose a response, and preserve a readable audit trail。迷你 UI 显示负责人、审核复选框和已完成的账本条目。结尾说明：The interface examples use fictional events and never connect to real infrastructure。为替代变量重写来源类型、关联逻辑和响应操作。
-   布局：桌面端使用三张等宽卡片，由一条水平 1px 路线连接。每张卡片有一个等宽步骤编号、22px 标题、15px 正文，以及底部 160px 的原创图表。宽屏上中间卡片向下偏移 32px，以营造节奏感而不损害阅读顺序。移动端按数字顺序堆叠，带垂直连接线且无偏移。
-   动效：卡片按顺序显现，间隔 70ms。悬停时，图表路线变亮，其小节点移动最多 4px；无无限动画。
-6. **通用信任与合规控件** — 区块 id 为 Trust。左侧眉题：CONTROL, MADE VISIBLE。标题：Trust is a workflow, not a badge wall。正文：让买家清晰了解你的产品叙事所支持的控件，而不借用认证标志或暗示审计。包含文本链接 Review common questions，滚动至 FAQ。在右侧，创建四个通用控件徽章：ACCESS CONTROLS — 基于角色的访问模式，配原创无钥匙孔 Users 图标；ENCRYPTION CONTEXT — 清晰的静态与传输中语言，配 Binary 图标；AUDIT-READY EXPORTS — 可移植的事件历史，配 FileClock 图标；RETENTION OPTIONS — 可配置的样本保留窗口，配 Database 图标。在网格下方添加注释 Illustrative control categories only. No certification, compliance, or audit status is claimed. 在其下方，添加三个无品牌集成占位符，分别标记为 Cloud sources、Identity sources 和 Case management，使用简单的 Lucide 图标。为替代值重写控件语言，绝不插入真实客户或认证标志。
-   布局：40%/60% 双栏区块，左侧文案仅在高度足够的桌面屏幕上粘性定位。右侧控件形成 2×2 的 Panel Ink 卡片网格，每张高 176px，含小线图标、等宽标题和 14px 说明。免责声明以带边框条带横跨网格；集成占位符在其下方形成三个安静等宽行。移动端堆叠文案，每行一个控件。
-   动效：控件卡片以两对形式显现。悬停仅在 160ms 内改变边框颜色和图标颜色；徽章绝不闪烁、旋转或类似官方印章。
-7. **演示请求表单与本地预览** — 区块 id 为 Demo request。左侧眉题：A WALKTHROUGH WITH CONTEXT。标题：Bring one real workflow to the demo。正文：告诉我们你想展开什么，并使用预览检查你的请求。对于默认值，列出三个议程项：Your current alert sources、One investigation you want to simplify 和 The response handoff you want to make clearer。添加小注释：Static template demo: no request is transmitted。右侧表单字段为 Full name、Work email、Company、Team size 选择（1–10、11–50、51–200 和 201+），以及标记为 What should the demo cover? 的文本域，占位符为 For example: triaging identity alerts across two cloud accounts。提交按钮为 Preview request。验证去除首尾空格后的姓名和公司至少 2 个字符、常规电子邮件模式、团队规模非空、文本域至少 12 个字符。显示内联错误并聚焦第一个无效字段。有效提交时，不发出任何请求，将表单替换为标题 Your request preview is ready、全部五个值的定义列表摘要，以及注释 Nothing was sent or stored. This preview exists only in the current page state。提供 Copy request，使用 Clipboard API 复制纯文本摘要，并带有优雅的手动选择回退；以及 Edit details，恢复已填写的表单。不要虚构预约时间、请求 ID、交付承诺或成功确认。为替代值重写标签、议程项和占位符，同时保持相同的验证模型。
-   布局：在 Raised Line 区块面板内使用 42%/58% 双栏网格。左侧有 32px 内边距和三个编号议程行。右侧是 Deep Field 表单卡片，28px 内边距，姓名/电子邮件和公司/团队为双栏行，全宽文本域，全宽薄荷色提交按钮。输入框高 48px，使用 Raised Line 背景、Grid Line 边框和 Mist 文本；错误文本使用 Alert Coral。预览占据同一卡片，行间距 20px。移动端堆叠两栏，使用单栏字段，并保留 44px 触摸目标。
-   动效：预览遵循共享的 220ms 入场和聚焦行为。复制反馈持续 1600ms。错误出现时不造成破坏布局的位移；减少动效时使用即时状态变化。
-8. **常见问题** — 区块 id 为 FAQ。标题：Specific answers before a closer look。构建五个可访问的手风琴项，一次恰好一个打开，初始时第一个打开。问：Is the threat map connected to live intelligence? 答：No. Every route, location, status, and event in this template is predefined sample content. The pause control changes only the local animation. 问：Do the customer numbers describe real results? 答：No. They are fictional figures included to demonstrate the layout and are labeled as sample data wherever they appear. Replace them with substantiated content before using the page commercially. 问：Are the trust badges certifications? 答：No. They are generic control categories, not seals or audit claims. The template deliberately excludes official marks and customer logos. 问：What happens when I submit the demo form? 答：The page validates your entries and creates an on-screen request preview. It does not transmit, store, email, or book anything; you can copy the summary yourself. 问：Can the product modules be changed for another platform? 答：Yes. All module copy and sample data belong in the central content file. Keep the four-stage interaction model and rewrite the content for the supplied variables. 为替代值调整每个答案，使其绝不保留默认威胁术语。
-   布局：使用 36%/64% 网格，左侧为标题和简短辅助注释，右侧为手风琴。行顶部有 Grid Line 边框，24px 垂直内边距，18px 问题文本，打开时 Plus 图标旋转 45 度。答案为 15px/1.7 Slate Text，底部内边距 16px。移动端使用单栏。
-   动效：使用带 aria-expanded 和 aria-controls 的按钮、键盘支持，以及 180ms 高度/不透明度过渡。禁用动画时内容仍可读。
-9. **结尾行动号召与页脚** — 结尾眉题：START WITH ONE WORKFLOW。标题：Make the next incident feel less uncertain。正文：See how [BRAND] could fit the way [AUDIENCE] already work。按钮为 [PRIMARY_CTA]，滚动回 Demo request。页脚显示原创括号标记、[BRAND]，以及从 [PRODUCT_CATEGORY] 派生的简洁描述。页脚控件为 Platform、Workflow、Trust、FAQ 和 Demo request，均执行其命名的锚点操作。添加底部注释：All interface events and outcome figures are illustrative samples。以 [CREDIT] 结束。不要添加地址、日期、社交图标、法律链接占位符或虚构公司详情。
-   布局：结尾面板使用 Signal Mint 背景和 Button Ink 文本，桌面内边距 48px，右侧三分之一处放置大型原创路线 SVG，不覆盖文案。页脚使用 Deep Field，三栏顶行，以及以 Grid Line 分隔的底行，垂直内边距 24px。移动端堆叠所有内容，CTA 保持全宽。
-   动效：结尾面板显现一次。其静态 SVG 不动画；链接使用 140ms 颜色变化。
+### 网络安全 SaaS 落地页与演示预约（`index.html`）
+1. **顶栏与移动端导航** — 用四个小号直角边角括号环绕一枚薄荷绿圆点绘制原创 [BRAND] 标识。桌面端导航链接为「产品平台」「工作流」「信任控制」与「常见问题」，分别指向对应区块 ID。右侧主按钮为 [PRIMARY_CTA]，点击滚动至「预约演示」区块。文字标志下方附一行小字说明：[PRODUCT_CATEGORY]。移动端展示文字标志、紧凑版 [PRIMARY_CTA] 按钮及菜单图标按钮。展开的菜单包含全部四个锚点，并在点击选项、按 `Escape` 或点击外部区域时自动关闭。不要添加登录、账号、社交或其他无响应死控件。
+   布局：吸顶顶栏 `z-40`，高度 72px，94% 不透明度深渊青黑配背景模糊及 1px 网格线灰底边线。采用 1280px 容器。桌面端链接居中、间距 28px，文字标志与主按钮分置两端。移动端菜单为紧贴顶栏下方的面板深青浮层，提供全宽 48px 菜单行。包含聚焦时可见的跳至正文链接。
+   动效：顶栏保持稳固。仅在未开启减弱动态时启用平滑锚点滚动。移动端菜单沿用统一 160ms 展开动效，关闭时焦点回归触发按钮。
+2. **首屏主张与动态态势地图** — 默认文案：眉标「安全运营，远离告警噪音」，主标题 H1「看清信号，止住失控。」，正文「[BRAND] 为 [AUDIENCE] 提供沉着统一的工作台，在风险演变为业务中断之前完成检测、研判与遏制。」主按钮为 [PRIMARY_CTA] 配 `ArrowRight` 图标；次级按钮为「探索产品平台」，滚动至产品平台区。下方排布三项精炼承诺：「针对性产品演练」「贴合你的流程与优先级」「绝非泛泛而谈的销售宣讲」。若更换变量须全部改写。右侧视觉面板标题为 [EVENT_LABEL]，配徽章「模拟事件流」与「6 个示例节点」，并提供可用的「暂停动态流」按钮。地图包含六个固定节点——西雅图、圣保罗、伦敦、拉各斯、新加坡与悉尼——以及六条预定义事件：「凭据异常 · 伦敦 · 排查中」「异常数据导出 · 新加坡 · 复核中」「权限变更 · 圣保罗 · 已核实」「新设备聚类 · 西雅图 · 观察中」「策略漂移 · 悉尼 · 已处置」「高频重复登录 · 拉各斯 · 已遏制」。底部事件轨同时展示四行紧凑记录并高亮当前激活行；明确标注事件为预定义示例内容，而非实时队列。底部图例含「观察中」「排查中」「已处置」及说明「示意性事件 · 非实时情报」。更换变量时按需调整地区，并全面改写六条事件名称与状态以贴合新主题。
+   布局：首屏最小高度 `calc(100svh - 72px)`，采用 42%/58% 双栏网格垂直居中，上下内边距 48px。左侧 H1 为 Space Grotesk 68px/0.98、字重 600、最大宽度 540px；正文 18px/1.65、最大宽度 510px。按钮间距 12px，三项承诺以 11px 等宽字体排布于下方。右侧为面板深青 12px 圆角面板，含 64px 顶栏、760×440 SVG `viewBox` 以及嵌入底部的 176px 事件轨，总高约 610px，确保地图为首屏视觉核心。移动端文案居上、地图居下，H1 为 `clamp(43px, 12vw, 54px)`，主按钮位于视觉图上方，地图缩至约 440px 高并配不阻塞整页滚动的局部事件区。390px 宽度下不得发生文字裁切。
+   动效：首屏文案上移 20px 入场一次，地图延迟 100ms 跟进。完整落实路径流动、节点脉冲、轮换间隔、暂停与减弱动态规则。SVG 本体设 `aria-hidden`，全部事件信息以文本形式保持无障碍可读。
+3. **示意性客户成效** — 增加窄幅表头行，含眉标「示意性客户成效」、标题「更从容的告警队列，用务实指标衡量。」及醒目的「示例数据」徽章。使用确切四项默认指标：「38%」— 四支团队模拟对比中的重复告警降幅；「18 分钟」— 示例工作流中生成首份研判摘要的平均耗时；「3.1×」— 示意场景下每位分析师单班处置事件量提升；「12 周」— 产品示例中可检索的关联上下文保留周期。底部附注：「虚构演示数据，仅用于版式呈现，不构成真实客户成效或性能承诺。」更换变量时改写全部指标与说明，保持四种混合单位与示例数据标识。
+   布局：紧接首屏下方，上下配网格线灰边框。桌面端四列等分单行排布并以竖线分隔；数值采用 Space Grotesk 42px，说明采用 13px/1.55 岩灰字。平板转双列，移动端转单列并以横线分隔。表头行与指标网格之间留白 24px。
+   动效：作为整体单次入场显隐，不要做数字滚动递增或重复动画。
+4. **四大产品模块标签页** — 区块 id 为 `platform`。眉标：「一体化互联工作台」。标题：「从原始信号到可追溯处置。」导语：「探索共享同一事件上下文的四个核心模块。」按固定顺序构建四个可交互标签页：「01 信号接入（Signal Ingest）」— 标准化多源事件且不丢失原始上下文 — 示例界面展示三条数据源行（云工作负载、身份提供商、终端设备群），含事件计数、已解析状态与迷你吞吐量折线图；「02 检测工坊（Detection Studio）」— 围绕自身阈值灵活调优透明规则 — 示例界面展示「异地不可能登录」规则、条件卡片、阈值「2 条信号 / 10 分钟」、级别「中」，以及一个可真实在本地切换状态的启用开关；「03 溯源图谱（Investigation Graph）」— 在单一视图中关联身份、资产与行为 — 示例界面绘制五节点关系图，默认选中「服务账号」节点（支持点击切换节点），并在侧栏展示三条上下文事实；「04 响应台账（Response Ledger）」— 指派责任人、执行遏制并沉淀下一步记录 — 示例界面展示负责人「Mara Venn」、动作「禁用过期令牌」、状态「待复核」以及四条审计时间线记录。所有状态均标注为示例数据。若更换变量，须重命名全部四个模块并替换示例界面数据以贴合新主题，同时保留接入、配置、研判与响应四种职能。
+   布局：顶部为双栏表头行，下方为 34%/66% 工作台面板。左侧标签为通宽 104px 行，含编号、标题、单行简介与 `ArrowUpRight` 图标；激活态呈抬升线条底色、2px 信号薄荷左侧竖条与薄雾白文字。右侧视图含 52px 工具栏，最小高度 470px，且四个标签须呈现四种截然不同的代码绘制界面布局，绝非同一卡片重复套壳。移动端标签转为 2×2 紧凑网格位于最小高度 430px 的视图上方；确保文案清晰，仅适度精简图谱装饰细节。
+   动效：支持键盘方向键切换标签，并使用 `AnimatePresence` 过渡右侧视图。检测规则开关与图谱节点点击须即时反馈本地状态变化。严禁自动轮播标签。
+5. **检测到响应工作流** — 区块 id 为 `workflow`。眉标：「统一的运维节拍」。标题：「一起事件，三个清晰动作。」导语：「让每一次交接透明可见，让下一步动作责任到人。」三步内容：「01 归集」— 将云端、身份与终端事件统一汇入标准化事件流。迷你界面展示三路来源汇聚为一条解析事件；「02 关联」— 围绕同一身份与资产聚类相关信号，而非开出三张割裂工单。迷你界面展示三枚告警标签合并为一张事件卡；「03 遏制」— 指派负责人、选定处置动作并保留清晰可读的审计记录。迷你界面展示负责人、复核勾选框与已归档台账条目。收尾说明：「上述界面示例均采用虚构事件，绝不连接真实基础设施。」更换变量时同步改写来源类型、关联逻辑与响应动作。
+   布局：桌面端三张等宽卡片以 1px 水平连线串联。每张卡片包含等宽编号、22px 标题、15px 正文以及底部的 160px 原创示意图。宽屏下中间卡片下沉偏移 32px 以营造节奏感，同时不影响阅读顺序。移动端按序号纵向堆叠，以竖向连接线串联且取消偏移。
+   动效：卡片以 70ms 间隔依次显隐。悬停时示意图连线提亮且小节点轻移不超过 4px；禁止无限循环动画。
+6. **通用信任与合规控制** — 区块 id 为 `trust`。左侧眉标：「控制能力，清晰可见」。标题：「信任源于日常流程，而非满墙徽章。」正文：「向采购方清晰呈现产品架构所支持的控制能力，不借用第三方认证标志，也不暗示审计背书。」附文字链接「浏览常见问题」滚动至常见问题区块。右侧构建四张通用控制卡片：「访问控制（ACCESS CONTROLS）」— 基于角色的权限模式，配无钥匙孔原创感 `Users` 图标；「加密上下文（ENCRYPTION CONTEXT）」— 清晰的静态与传输加密说明，配 `Binary` 图标；「可审计导出（AUDIT-READY EXPORTS）」— 便携的事件历史导出格式，配 `FileClock` 图标；「保留周期选项（RETENTION OPTIONS）」— 可配置的示例数据保留窗口，配 `Database` 图标。网格下方加一行声明：「仅作控制类别示意，不代表任何官方认证、合规认定或审计结论。」其下排布三行无品牌集成占位条：「云基础设施来源」「身份认证来源」「工单与案例管理」，配简洁 Lucide 图标。更换变量时改写控制说明，绝不植入真实客户或认证机构 Logo。
+   布局：40%/60% 双栏区块，左侧文案仅在较高桌面视口下吸顶。右侧控制项为 2×2 网格的面板深青卡片，每张高 176px，含细线图标、等宽标题与 14px 说明。免责声明横跨网格呈带边框提示条；下方集成占位排布为三行克制的等宽横条。移动端纵向堆叠，控制项每行一张。
+   动效：控制卡片分两对依次入场。悬停仅在 160ms 内改变边框色与图标色；徽章绝不闪光、旋转或仿造官方认证章。
+7. **演示预约表单与本地预览** — 区块 id 为 `demo`。左侧眉标：「带着具体场景看演示」。标题：「带一个真实工作流来体验演示。」正文：「告诉我们你想拆解的场景，并用本地预览核对你的预约信息。」默认列举三项议程：「你当前的告警来源结构」「一个最想简化的研判流程」「一处希望更清晰的响应交接环节」。附小字说明：「静态模板演示：不会向外传输任何预约请求。」右侧表单字段包括：「姓名」「工作邮箱」「公司名称」「团队规模」下拉选择（1–10、11–50、51–200、201+）以及多行文本域「希望演示重点覆盖哪些内容？」（占位符：「例如：在两个云账号之间分诊排查身份告警」）。提交按钮为「预览预约请求」。校验规则：去除首尾空格后的姓名与公司不少于 2 个字符、符合常规邮箱格式、已选团队规模、文本域不少于 12 个字符。校验不通过时显示行内错误并将焦点移至首个错误字段。校验通过后不发任何网络请求，直接将表单替换为预览态：标题「你的预约请求预览已就绪」、包含全部五项内容的定义列表摘要，以及声明「未发送或保存任何数据。本预览仅存在于当前页面状态中。」提供「复制请求内容」按钮（使用 Clipboard API 复制纯文本摘要，并备有优雅的手动选中降级方案）与「编辑详情」按钮（恢复已填表单）。切勿虚构预约时段、请求编号、送达承诺或成功提交回执。更换变量时同步改写标签、议程项与占位符，保持相同校验模型。
+   布局：抬升线条区块面板内采用 42%/58% 双栏网格。左侧内边距 32px，排布三行编号议程。右侧为深渊青黑表单卡片，内边距 28px，姓名/邮箱与公司/团队规模各占双列行，文本域与薄荷绿提交按钮占全宽。输入框高 48px，抬升线条底色、网格线灰边框、薄雾白文字；错误提示用告警珊瑚色。预览态复用同一卡片，行间距 20px。移动端双栏纵向堆叠、字段单列排布并保留 44px 触控区。
+   动效：预览切换遵循统一 220ms 入场与聚焦行为。复制反馈维持 1600ms。错误提示浮现时不破坏布局结构；减弱动态模式下改为即时切换。
+8. **常见问题** — 区块 id 为 `faq`。标题：「深入了解前的具体解答。」构建五个无障碍手风琴条目，同一时刻仅展开一项，默认展开第一项。问：「威胁态势地图接入了实时情报吗？」答：「没有。本模板中的每一条路线、地点、状态与事件均为预定义示例内容。暂停按钮仅控制本地动画。」问：「客户成效数字代表真实案例结果吗？」答：「不是。这些均为演示版式用的虚构数据，并在所有出现位置标明了示例数据标签。商用前请替换为经过核实的真实数据。」问：「信任卡片代表官方合规认证吗？」答：「不代表。它们仅用于示意通用安全控制类别，并非认证印章或审计声明。本模板刻意排除了任何官方认证标识与客户 Logo。」问：「提交演示表单后会发生什么？」答：「页面会在本地校验你的填写内容，并生成一份屏幕上的请求预览。它不会传输、存储、发送邮件或预约任何日程；你可以自行复制这份摘要。」问：「可以把产品模块改成其他平台主题吗？」答：「可以。所有模块文案与示例数据均集中在核心内容文件中。保留四阶段交互模型，按新变量改写内容即可。」若使用其他变量值，须全面改写每条回答，不残留默认威胁检测术语。
+   布局：36%/64% 双栏网格，左侧为标题与简短辅注，右侧为手风琴。条目顶部配网格线灰边框，上下内边距 24px，问题字号 18px，右侧 `Plus` 图标展开时旋转 45 度。答案采用 15px/1.7 岩灰字，底部留白 16px。移动端转为单栏。
+   动效：按钮配备 `aria-expanded` 与 `aria-controls`、完整键盘支持及 180ms 高度/透明度过渡。禁用动画时内容依然完整可读。
+9. **收尾行动号召与页脚** — 收尾区眉标：「从一个工作流起步」。标题：「让下一次事件处置，少一分不确定。」正文：「看看 [BRAND] 如何自然融入 [AUDIENCE] 现有的工作节奏。」按钮为 [PRIMARY_CTA]，点击滚动回演示预约区。页脚展示原创角标标识、[BRAND] 以及由 [PRODUCT_CATEGORY] 衍生的一句话简介。页脚导航包含「产品平台」「工作流」「信任控制」「常见问题」与「预约演示」，均执行对应锚点跳转。底部声明：「页面中的所有界面事件与成效数字均为示意示例。」最后以 [CREDIT] 收尾。不要添加地址、日期、社交图标、法律链接占位符或虚构企业信息。
+   布局：收尾面板采用信号薄荷背景配按钮深墨文字，桌面端内边距 48px，右侧三分之一区域排布大尺寸原创路径线条 SVG（不得遮挡文字）。页脚采用深渊青黑背景、三栏顶行以及网格线灰分隔的底行，上下内边距 24px。移动端全部堆叠且按钮全宽。
+   动效：收尾面板单次入场显隐，其静态 SVG 不动；链接悬停 140ms 变色。
 
-## 资产
-- 图像：无需任何栅格图像文件或生成的图像。将世界地图、路线、节点图、迷你折线图、工作流示意图、收尾路线图案和括号品牌标记全部创建为原创的内联 SVG/CSS/HTML。不要使用外部地图几何数据、图像 URL、占位符服务或第三方插图。
-- 图标：使用本地打包的 lucide-react 图标，为 ArrowRight、ArrowUpRight、Menu、X、Pause、Play、Users、Binary、FileClock、Database、Plus、Copy、Check 以及小型产品控件采用一致的 1.7px 描边。在 ASSETS.md 中记录 lucide-react、https://github.com/lucide-icons/lucide、ISC 许可证。
-- 字体：通过 @fontsource-variable/space-grotesk 自托管 Space Grotesk Variable，通过 @fontsource-variable/inter 自托管 Inter Variable，通过 @fontsource/ibm-plex-mono 自托管 IBM Plex Mono，均为 OFL-1.1。在本地导入包 CSS，并在 ASSETS.md 中列出每个包和许可证；绝不请求字体 CDN。
+## 素材
+- 图像：无需任何位图文件或 AI 生成图像。世界地图、连线路径、节点图谱、迷你折线图、工作流示意图、收尾路径装饰及角标品牌标识全部使用原创内联 SVG/CSS/HTML 绘制。严禁使用外部地图几何数据、图片 URL、占位图服务或第三方插画。
+- 图标：仅使用本地打包的 `lucide-react` 图标，统一 1.7px 线宽，涵盖 `ArrowRight`、`ArrowUpRight`、`Menu`、`X`、`Pause`、`Play`、`Users`、`Binary`、`FileClock`、`Database`、`Plus`、`Copy`、`Check` 及小型产品控件图标。在 `ASSETS.md` 中记录 `lucide-react`、https://github.com/lucide-icons/lucide 及 ISC 许可证。
+- 字体：通过 `@fontsource-variable/space-grotesk` 自托管 Space Grotesk Variable，通过 `@fontsource-variable/inter` 自托管 Inter Variable，通过 `@fontsource/ibm-plex-mono` 自托管 IBM Plex Mono，均为 OFL-1.1 协议。本地导入包内 CSS 并将所有字体包与许可写入 `ASSETS.md`；绝不请求字体 CDN。
 
-## 不要做
-- 不要添加后端、无服务器函数、API 路由、数据库、身份验证、实时遥测、外部地图服务、第三方 API、表单端点或依赖网络的行为。演示表单仅验证并预览本地状态，绝不能声称请求已发送或已预订。
-- 不要传输或持久化姓名、电子邮件地址、公司详情或任何其他输入。不得使用 localStorage、sessionStorage、cookie、分析、跟踪像素、隐藏遥测或 URL 跟踪参数。
-- 不要加载任何 CDN 脚本、样式表、字体、图标、地图瓦片、图像或远程资源。打包所有依赖项，并使用相对资源路径与 Vite base './'。
-- 不要使用真实的网络安全公司、产品名称、徽标、客户标记、口号、专有界面、精确文案或可识别的品牌色系。保持 [BRAND] 及所有组织和人物为虚构。
-- 不要使用官方认证印章、审计员标记、合规徽标、安全保证、真实攻击归因、真实威胁情报、客户结果或未经证实的声明。保留可见的 SAMPLE DATA 和模拟信息源标签。
-- 不要使用盾牌、连帽黑客、骷髅、发光挂锁、指纹陈词滥调、紫蓝色霓虹渐变、矩阵雨、库存黑客摄影、动漫或游戏角色或真人肖像。
-- 不要复制其他产品的地图图稿或界面代码。使用此处指定的原创手写 SVG 几何图形和预定义示例事件；不得使用外部 geoJSON、瓦片服务或图表库。
-- 不要使用商业字体、fonts.googleapis.com、fonts.gstatic.com、Adobe Fonts、受限 UI 源、非宽松许可的包或固定技术栈之外的依赖项。
-- 不要使用 Unsplash、Pexels、Pixabay、Google Images、占位图服务、生成的位图、第三方徽标或热链接文件。无需栅格图像。
-- 不要让导航、信息源暂停、模块选项卡、检测开关、图形节点、FAQ 项、演示表单、复制操作、编辑操作或结尾 CTA 失效。不要添加无效的社交、登录、法律或集成链接。
-- 不要生成源映射、将 src/ 复制到 dist/、使 dist/ 超过 20 MB，或要求生产输出执行超过 npm run build 的操作。将所有内容保留在 index.html 中，仅使用文件名或哈希的本地导航。
-- 不要在组件内硬编码默认威胁内容，也不要在替代变量构建中保留 Sablegrid 安全文案。将所有可编辑文案和示例数据保留在 src/content.ts 中，并全程使用美式英语。
-- 不要添加 SEO 元数据、Open Graph 标签、JSON-LD、站点地图、关键词堆砌的标题、日期或分析；一个简单的 [BRAND] 文档标题和原创 favicon 就足够了。
-- 除可选的渲染 [CREDIT] 页脚链接外，不要在网站任何位置提及 VibeFather、其许可证、定价、指标或会员资格。
-- 不要牺牲可访问性或响应式行为：保持可见焦点、语义控件、带标签的字段、键盘可操作的选项卡和手风琴、可访问的错误焦点、减少动态效果支持、44px 触摸目标、零控制台错误，以及在 390×844 或 1440×900 下无水平溢出。
+## 禁忌事项
+- 不得添加后端、Serverless 函数、API 路由、数据库、身份认证、实时遥测、外部地图服务、第三方 API、表单提交端点或任何联网依赖。演示表单仅做本地校验与预览，绝不可声称请求已发送或预约已生效。
+- 不得传输或持久化姓名、邮箱、公司详情或任何用户输入。严禁使用 `localStorage`、`sessionStorage`、Cookie、统计分析、追踪像素、隐藏遥测或 URL 追踪参数。
+- 不得加载任何 CDN 脚本、样式表、字体、图标、地图瓦片、图片或远程资源。全部依赖本地打包，配合 Vite `base: './'` 使用相对路径。
+- 不得使用真实网络安全公司、产品名、商标、客户 Logo、口号、专有界面、原文案或标志性品牌配色体系。[BRAND] 及所有组织与人名均须保持虚构。
+- 不得使用官方认证印章、审计机构徽标、合规 Logo、绝对安全保证、真实攻击归因、真实威胁情报、虚构客户实绩或未经核实的宣传语。必须保留清晰可见的「示例数据」与「模拟事件流」标识。
+- 严禁使用盾牌、连帽黑客、骷髅、发光挂锁、指纹套话、紫蓝霓虹渐变、黑客帝国代码雨、图库黑客照片、动漫或游戏角色以及真实人物肖像。
+- 不得照搬其他产品的地图美术或界面代码。严格使用本提示词规定的原创手绘 SVG 几何图形与预定义示例事件；禁用外部 geoJSON、地图瓦片服务或图表库。
+- 不得使用商业字体、fonts.googleapis.com、fonts.gstatic.com、Adobe Fonts、受限 UI 源码、非宽松协议依赖或固定技术栈之外的依赖。
+- 不得使用 Unsplash、Pexels、Pixabay、Google Images、占位图服务、生成位图、第三方 Logo 或热链文件。本模板无需任何位图。
+- 不得留下失效导航、无效暂停键、不可切模块标签、死开关、不可选图谱节点、坏手风琴、不可用表单、失效复制/编辑按钮或无效收尾按钮。不要添加死的社交、登录、法律或集成链接。
+- 不得输出 source map、不得将 `src/` 复制到 `dist/`、不得使 `dist/` 超过 20 MB，且生产构建仅需 `npm run build`。全部内容收束于 `index.html`，仅使用文件名或哈希本地跳转。
+- 不得在组件内硬编码默认威胁内容，也不得在替换变量后残留「玄格安全」默认安全文案。所有可编辑文案与示例数据均集中在 `src/content.ts` 中，且通篇使用自然流畅的简体中文。
+- 不得添加 SEO 元标签、Open Graph 标签、JSON-LD、站点地图、关键词堆砌标题、日期或统计代码；简洁的 [BRAND] 页面标题与原创网站图标即可。
+- 除可选渲染的页脚 [CREDIT] 链接外，站点内任何位置均不得提及 VibeFather 及其许可、定价、指标或会员信息。
+- 不得牺牲无障碍与响应式体验：保持清晰焦点、语义化控件、规范字段标签、全键盘可操作的标签页与手风琴、错误焦点自动引导、减弱动态效果支持、最小 44px 触控区、零控制台错误，以及 390×844 与 1440×900 下无水平溢出。
 
 ---
-— Prompt by VibeFather · https://vibefather.ai/t/cybersecurity-saas-landing-page · CC BY-NC 4.0 (non-commercial; commercial use needs a VibeFather Pro license) · Request removal: https://vibefather.ai/takedown
+— Prompt by VibeFather · https://vibefather.ai/t/cybersecurity-saas-landing-page · CC BY-NC 4.0（非商业用途；商业使用需购买 VibeFather Pro 许可）· 移除申请：https://vibefather.ai/takedown

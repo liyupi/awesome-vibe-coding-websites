@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/pre-seed-startup-teaser-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/pre-seed-startup-teaser-deck/68bc785c-5fff-42c3-a61c-c617a2bd5b85/webp.a96b34830c.webp" width="100%" alt="Pre Seed Startup Teaser Deck — Pre-Seed Startup 16:9 Angel Teaser Deck built by MiniMax M4 and Gemini 4 Neon"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/pre-seed-startup-teaser-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/pre-seed-startup-teaser-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A sharp, high-energy 10-slide 16:9 pre-seed founder teaser deck engineered for fast angel-investor and seed-partner skimming. Built in an unmistakable deep obsidian, chalk white, and acid-volt editorial aesthetic with zero fluff: one-sentence opening hook, visceral problem framing, contrarian insight, interactive clickable product prototype preview slide, waitlist & pilot proof, founder-market fit, an interactive bottom-up TAM/SAM/SOM market sizing calculator, crisp SAFE raise ask, full keyboard/touch navigation, G thumbnail grid, N speaker notes with pitch timer, F fullscreen mode, and clean 1-slide-per-page @media print PDF export.
 

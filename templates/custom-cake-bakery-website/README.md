@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/custom-cake-bakery-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/custom-cake-bakery-website/e89e1b5d-92b0-4059-9d5a-926b990fc861/webp.014ff3e38f.webp" width="100%" alt="Custom Cake Bakery Website — Custom Cake Bakery Website with Cake Builder built by Kimi K3.1 Pro and DeepSeek V4.1 Flash"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/custom-cake-bakery-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/custom-cake-bakery-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 Custom Cake Bakery Website is a warm, editorial storefront built around a working cake configurator rather than a static contact form. It suits independent bakeries, home-based cake studios, and patisseries that want customers to explore sizes, tiers, flavors, frosting, and decorations before making an inquiry. The default content follows an invented garden-inspired bakery, while a second variable set can turn it into a retro celebration-cake shop without changing the layout.
 

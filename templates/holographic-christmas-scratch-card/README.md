@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/holographic-christmas-scratch-card?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/holographic-christmas-scratch-card/e15d0100-7551-4350-8c33-f46057de2f1d/webp.e502d44754.webp" width="100%" alt="Holographic Christmas Scratch Card — Interactive Holographic Foil Christmas Scratch-Off Gift Card built by MiniMax M4 and Claude Fable 5.2"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/holographic-christmas-scratch-card?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/holographic-christmas-scratch-card?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 Craft and send a luxury prismatic holographic Christmas scratch-off gift card that feels uncannily real under your fingertips. Resting in a dark velvet collector tray with pointer-reactive 3D iridescent foil tilt, each card seals three bespoke holiday gifts, date-night promises, or secret wishes under gleaming metallic scratch zones. Drag a milled brass coin across the foil—hearing crisp scratch-grit foley as shimmering metallic shavings flake away—to trigger celebratory harp fanfares and uncover each prize. Customize all three hidden gifts across five luxury foil editions, share an un-scratched #gift= link, or export a 2x collector PNG and reveal video.
 

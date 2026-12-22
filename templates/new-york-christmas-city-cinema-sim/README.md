@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/new-york-christmas-city-cinema-sim?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/new-york-christmas-city-cinema-sim/199e6cbc-564c-4625-a75b-a48c23992216/webp.75469e908f.webp" width="100%" alt="New York Christmas City Cinema Sim — 3D New York Christmas City Snowfall Simulation Video built by GPT-6.3 Astra and MiniMax M4"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/new-york-christmas-city-cinema-sim?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/new-york-christmas-city-cinema-sim?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A cinematic Three.js 3D simulation of a snowy New York Christmas Eve on an illuminated Art Deco avenue and sunken ice-skating plaza. Watch a towering flagship spruce sparkle with over a thousand lights beneath setback limestone skyscrapers while skaters glide across the glowing rink, yellow cabs cruise through wet-snow reflections, and warm steam rises from avenue grates. Direct the scene across five film-grade camera rigs—including Cab Dashcam POV, Ice Rink Low Glide, and Midtown Drone Crane—personalize the glowing avenue marquee for a friend via a shareable #gift= link, enjoy procedural winter jazz quartet audio, and render a 20-second multi-shot 60fps holiday city film.
 

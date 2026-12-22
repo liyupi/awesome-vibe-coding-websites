@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/kinetic-spatial-design-agency?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/kinetic-spatial-design-agency/39e7ff00-89a7-467c-b583-e097e84bd62e/webp.cfd613d50c.webp" width="100%" alt="Kinetic Spatial Design Agency — Swiss Brutalist Creative Studio Website built by GPT-6.3 Astra and Claude Fable 5.2"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/kinetic-spatial-design-agency?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/kinetic-spatial-design-agency?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 An award-caliber Swiss-brutalist creative and spatial web design agency website crafted in alabaster daylight, signal vermilion, pitch ink, and acid lime accents. Opens with oversized kinetic Syne typography over a live pointer-reactive Canvas2D glass-prism and spatial-grid stage, flows into a filterable selected-work ledger with cursor-tracked floating project previews and an expandable full-bleed case-study monograph drawer, continues with a playable procedural 4-chapter studio showreel scrubber, capabilities matrix, and interactive project scope estimator.
 

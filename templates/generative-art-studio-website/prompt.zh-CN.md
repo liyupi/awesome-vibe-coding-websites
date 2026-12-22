@@ -1,162 +1,163 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
 # 生成艺术工作室网站
 
-完全按照以下描述构建此网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
+请严格按照以下说明构建此网站。将 [VARIABLES] 替换为你自己的值；其余部分保持不变。
 
 ## 简介
-为 [BRAND] 打造的三页网站，[BRAND] 是 [ARTIST] 在 [CITY] 的工作室，从事 [PRACTICE]。网站本身就是它的演示：每个区块背景都是一块实时、带种子的画布，而一个全局种子（输入框、重新生成按钮、可分享的 URL hash）会以确定性方式重绘所有这些画布。页面包括：Studio（工作室）、Gallery（画廊，含 24 件固定种子作品，并提供大型数据视图）、以及 Print Shop（版画商店，在代码绘制的墙面上用 CSS 画框呈现所选种子，并配有仅限浏览器端的购物车）。
+为 [BRAND]（[ARTIST] 位于 [CITY] 的工作室，专注于创作 [PRACTICE]）构建一座三页式网站。整座网站本身即是一件实时作品演示：每一个区块的背景都是一幅按种子实时生成的 Canvas 画布，而唯一一个全局种子（支持输入、随机重新生成按钮与可分享的 URL hash）即可确定性地重绘全站所有画布。三个页面分别为：工作室主页（Studio）、收录 24 件固定种子作品并带大图数据视图的画廊（Gallery），以及在代码绘制的墙面上通过 CSS 画框实时呈现选定种子并配纯浏览器购物车的版画商店（Print Shop）。
 
-- 受众：为自家墙面购买艺术品、并乐于看到作品如何诞生的人：设计师、建筑师、开发者、平价版画收藏者。模板的购买者是生成艺术家、创意编程者或版画卖家。
-- 目标：让访客在十秒内玩起种子，找到一张喜欢的图，并把那个确切的种子带到商店去配置一件 [PRODUCT]。
-- 语气：干练、精确、带点幽默。像一间记录详实的工作室。短句、真实数字，不谈艺术腔，也不谈魔法。
+- 目标受众：愿意为墙面选购艺术品、同时也享受了解创作原理的人：设计师、建筑师、开发者以及亲民版画收藏者。模板使用者则为生成艺术家、创意编程者或版画主理人。
+- 核心目标：让访客在十秒内动手玩起种子数值，找到令自己心动的画面，并把这枚精确的种子带去商店定制一件 [PRODUCT]。
+- 语气风格：冷峻、精确、略带幽默。像一间勤于记录实验笔记的工坊。短句为主，用真实数字说话，不讲玄虚艺术黑话，不谈“魔法”。
 
 ## 技术栈
 - 框架：Vite 5 + React 18 + TypeScript
-- 样式：原生 CSS（自定义属性）
-- 库：react、react-dom 18（MIT）、simplex-noise 4（MIT）、lucide-react（ISC）、@fontsource-variable/syne（OFL-1.1）、@fontsource-variable/instrument-sans（OFL-1.1）、@fontsource-variable/martian-mono（OFL-1.1）
-- 构建：`npm run build` → `dist/` 中的静态文件。无后端、无服务端代码、无外部 API。
-- 设置：
-  - 使用 Vite react-ts 模板搭建脚手架。在 vite.config.ts 中设置 base: './' 和 build.sourcemap: false。
-  - 不使用路由库。编写一个小型 useHashRoute hook。路由格式：#/ 、#/gallery 、#/shop ，每个都可带可选查询参数：#/gallery?seed=4417&piece=1187 、#/shop?seed=4417&algo=flow 。缺失或无效的 seed 回退到默认值 4417；缺失 piece 表示不打开任何覆盖层。
-  - 将所有文案、作品标题、价格和 FAQ 答案放在 src/content.ts 中。当变量值与默认值不同时，重写该文案以适配新的品牌、艺术家和产品，并保持相同的结构和长度。在 content.ts 中从 [BRAND] 派生 brandSlug（小写、连字符连接），并将其用于电子邮件地址、购物车存储键和 PNG 文件名。
-  - 文件：src/art/prng.ts、src/art/palettes.ts、src/art/flowField.ts、src/art/circlePacking.ts、src/art/contours.ts、src/art/subdivision.ts、src/art/engine.ts、src/content.ts、src/seed.tsx（seed 上下文）、src/components/（ArtCanvas、TopBar、SeedDock、InstrumentPanel、Panel、FramedPrint、WallScene、CartDrawer、PieceOverlay、Footer）、src/routes/（Studio.tsx、Gallery.tsx、Shop.tsx）、src/styles.css。
-  - prng.ts，从零编写：用 32 位 FNV-1a 对字符串 `${seed}:${salt}` 进行哈希以得到初始状态，然后返回一个函数，通过对该 32 位状态执行乘法与 xorshift 步骤来产生 [0,1) 范围内的浮点数。makeRng(seed, salt) 是艺术中唯一使用的随机性。Math.random 仅在一处使用：在 Regenerate 时选择新 seed。
-  - palettes.ts：Imagery 下列出的六个艺术调色板，按该确切顺序。某个区块的调色板索引为 (seed + paletteOffset) % 6；画廊作品使用 seed % 6，无偏移。因此默认 seed 4417 在 hero 中给出 Ink Riot。
-  - engine.ts 导出 renderPiece({ canvas, seed, algorithm, salt, paletteIndex, mode })，其中 mode 为 progressive 或 final。每个算法都是一个生成器，先填充背景，然后在小批次后 yield。引擎在 requestAnimationFrame 中运行它，每帧预算 8 ms，返回 { cancel, done, params } 并报告从 0 到 1 的进度。在画布上启动新任务会取消旧任务。deriveParams(seed, algorithm, salt) 返回相同的数字而不绘制，供仪表盘使用。
-  - 构图不得依赖像素尺寸。噪声坐标为 x / shortSide 和 y / shortSide。描边宽度和半径按 shortSide / 900 缩放。元素数量按 area / (1440 * 900) 缩放。相同的 seed、salt 和宽高比意味着相同的画面。画布设备像素比限制为 1.5。对每个 getContext 调用进行 null 防护。
-  - 流场：createNoise2D(rng) 角度场，angle = noise(x*freq, y*freq) * TAU * turns。派生：freq 1.6-4.2，turns 1-3，在 1440x900 下粒子数 2400，步数 70-190，步长 1.4-2.2，线宽 0.5-1.8，alpha 0.85。四种墨色的颜色权重：46、28、18、8 百分比。描边细且自由重叠，读起来像梳理过的丝绸。艺术家区块实例（salt 'artist'）使用 6000 个粒子，宽度 0.4-0.9。
-  - 圆填充：使用均匀网格哈希的拒绝采样。派生：在 1440x900 下 9000 次尝试，半径从短边的 0.004-0.007 到 0.06-0.14，局部最大半径受低频噪声调制，间隙 1.5 px，最多 1400 个圆。按从大到小排序并按该顺序绘制。每个圆是以下之一：实心填充 55 百分比，同心环 30 百分比，半半分割圆盘 15 百分比。
-  - 噪声等值线：分形噪声，2-4 个八度，freq 1.2-3.4，9-15 个层级。在 5 px 网格（手机上 10 px）上进行 marching squares。对于从低到高的每个层级，用下一个调色板墨色填充每个单元格中高于阈值的部分，然后用调色板背景色以 1 px 细线描边等值线。每批行揭示一个层级。
-  - 细分：以 0.32-0.68 的比例递归分割矩形，沿较长边，深度 4-7，每次分割的停止概率为 0.12-0.28。每个叶子获得一个填充加一种图案：无、0 或 45 度的平行排线、点阵或四分之一弧。背景色的 2 px 间隙分隔叶子。叶子以打乱顺序出现。
-  - ArtCanvas 组件：绝对定位、全出血、aria-hidden。当距离视口 200 px 以内时启动渐进渲染。回退：路由加载后 2500 ms，任何尚未启动的画布以 final 模式渲染，一次一个，因此任何区块都不会留白。在 seed 变化和宽度变化时重新渲染，防抖 250 ms。忽略手机上的仅高度调整。
-  - 画廊缩略图通过单个队列以 480x640（手机上 240x320）渲染，在 IntersectionObserver 上启动，并将结果缓存到以 seed 和 algorithm 为键的 Map 中。印刷商店、购物车和覆盖层复用该缓存。
-  - Regenerate 使用 history.replaceState 写入新 seed，并直接更新 React 状态。所有内部链接携带当前 seed。当焦点不在输入框中时，按 R 重新生成。一个礼貌的 aria-live 区域宣布新 seed。
-  - 购物车：React 状态镜像到 localStorage 的 `${brandSlug}-cart` 下。将每次读写包裹在 try/catch 中，并在存储抛出异常时保持页面工作。复制链接在 try/catch 内使用 navigator.clipboard，如果失败则显示一个回退的选中文本字段。
+- 样式：原生 CSS（CSS Custom Properties）
+- 依赖库：react、react-dom 18 (MIT)、simplex-noise 4 (MIT)、lucide-react (ISC)、@fontsource-variable/syne (OFL-1.1)、@fontsource-variable/instrument-sans (OFL-1.1)、@fontsource-variable/martian-mono (OFL-1.1)
+- 构建：`npm run build` → 输出静态文件至 `dist/`。无后端、无服务端代码、无外部 API。
+- 环境与工程配置：
+  - 基于 Vite `react-ts` 模板搭建项目。在 `vite.config.ts` 中设置 `base: './'` 与 `build.sourcemap: false`。
+  - 不引入第三方路由库，自行编写轻量 `useHashRoute` hook。路由格式为 `#/`、`#/gallery`、`#/shop`，各自支持可选查询参数：`#/gallery?seed=4417&piece=1187`、`#/shop?seed=4417&algo=flow`。种子缺失或非法时回退至默认种子 `4417`；未指定 `piece` 时不打开作品大图弹窗。
+  - 将所有文案、作品名称、价格与 FAQ 回答统一保存在 `src/content.ts` 中。当变量值不同于默认值时，围绕新的品牌、艺术家与产品重写相应文案，同时保持同等结构与篇幅。在 `content.ts` 中由 [BRAND] 派生 `brandSlug`（小写、连字符连接，中文名可提供对应拉丁 slug），用于联系邮箱、购物车存储键与导出 PNG 文件名。
+  - 目录文件结构：`src/art/prng.ts`、`src/art/palettes.ts`、`src/art/flowField.ts`、`src/art/circlePacking.ts`、`src/art/contours.ts`、`src/art/subdivision.ts`、`src/art/engine.ts`、`src/content.ts`、`src/seed.tsx`（种子上下文）、`src/components/`（`ArtCanvas`、`TopBar`、`SeedDock`、`InstrumentPanel`、`Panel`、`FramedPrint`、`WallScene`、`CartDrawer`、`PieceOverlay`、`Footer`）、`src/routes/`（`Studio.tsx`、`Gallery.tsx`、`Shop.tsx`）、`src/styles.css`。
+  - `prng.ts` 须从零手写：用 32 位 FNV-1a 哈希字符串 `` `${seed}:${salt}` `` 得到初始状态，随后返回一个通过乘法与异或移位（multiply-and-xorshift）步进 32 位状态并输出 `[0, 1)` 浮点数的函数。`makeRng(seed, salt)` 是全部生成艺术唯一的随机源。`Math.random` 全站仅允许在唯一一处使用：点击「重新生成」时挑选新种子。
+  - `palettes.ts`：严格按「图像视觉」中所列顺序定义六组艺术配色板。各区块的配色索引计算公式为 `(seed + paletteOffset) % 6`；画廊作品则直接使用 `seed % 6`（无偏移）。因此默认种子 `4417` 在首屏恰好对应「墨潮（Ink Riot）」色板。
+  - `engine.ts` 导出 `renderPiece({ canvas, seed, algorithm, salt, paletteIndex, mode })`，其中 `mode` 为 `progressive` 或 `final`。每种算法均写成生成器函数：先铺满背景，再按小批次 `yield`。引擎通过 `requestAnimationFrame` 以每帧 8 ms 预算推进绘制，返回 `{ cancel, done, params }` 并汇报 `0` 至 `1` 的进度。在同一画布启动新任务时须取消旧任务。同时导出 `deriveParams(seed, algorithm, salt)`，用于在不绘制的前提下返回相同参数供给仪表盘展示。
+  - 构图不得依赖像素分辨率。噪声坐标归一化为 `x / shortSide` 与 `y / shortSide`。线宽与半径按 `shortSide / 900` 缩放。元素总数按 `area / (1440 * 900)` 缩放。相同的种子、盐值与宽高比必定绘出完全一致的画面。Canvas 设备像素比上限钳制在 `1.5`。每次 `getContext` 调用均须做空值保护。
+  - 流场（Flow field）：基于 `createNoise2D(rng)` 构建角度场，`angle = noise(x*freq, y*freq) * TAU * turns`。派生参数：`freq` 1.6–4.2、`turns` 1–3、在 1440×900 基准下粒子数 2400、步数 `steps` 70–190、步长 1.4–2.2、线宽 0.5–1.8、透明度 `alpha` 0.85。四种墨色的采样权重依次为 46%、28%、18%、8%。线条纤细且自由叠压，呈现梳理过的丝绸质感。艺术家区块实例（`salt: 'artist'`）使用 6000 粒子与 0.4–0.9 线宽。
+  - 圆堆积（Circle packing）：基于均匀网格哈希的拒绝采样。派生参数：1440×900 基准下尝试 9000 次，半径下限为短边的 0.004–0.007、上限为短边的 0.06–0.14，并由低频噪声调制局部最大半径，间距 1.5 px，上限 1400 个圆。按半径从大到小排序绘制。每个圆的样式分配为：纯色填充 55%、同心圆环 30%、对半双色圆盘 15%。
+  - 噪声等高线（Noise contours）：2–4 阶分形噪声，`freq` 1.2–3.4，划分 9–15 个层级。在 5 px 网格（手机端 10 px）上运行 Marching Squares 算法。按从低到高层级遍历，用对应层级配色填充高于阈值的网格单元，再以配色背景色绘制 1 px 等值细线。每批行渲染揭晓一个层级。
+  - 矩形细分（Subdivision）：沿较长边以 0.32–0.68 比例递归切分矩形，深度 4–7，每次切分有 0.12–0.28 的停止概率。每个叶节点分配一种填色外加一种肌理：无肌理、0 度或 45 度平行斜线、点阵网格或四分之一圆弧。叶块之间以 2 px 背景色缝隙隔开，按洗牌顺序逐一显现。
+  - `ArtCanvas` 组件：绝对定位、通栏出血、`aria-hidden`。当距视口 200 px 以内时启动渐进式绘制。兜底机制：路由加载 2500 ms 后，任何尚未开始绘制的画布均以 `final` 模式逐个完成绘制，确保绝不留白。种子变更或宽度变化（防抖 250 ms）时重绘；手机端忽略仅高度变化引起的 resize。
+  - 画廊缩略图通过单一队列以 480×640（手机端 240×320）分辨率渲染，由 `IntersectionObserver` 触发，并以 `seed` 与 `algorithm` 为键缓存在 `Map` 中。版画商店、购物车与大图弹窗均复用该缓存。
+  - 点击「重新生成」时通过 `history.replaceState` 写入新种子并直接更新 React 状态。所有站内链接自动携带当前种子。焦点不在输入框内时按 `R` 键触发重新生成。通过 polite 级 `aria-live` 区域播报新种子编号。
+  - 购物车：React 状态同步镜像至 `localStorage` 的 `` `${brandSlug}-cart` `` 键。所有读写均包裹在 `try/catch` 内，存储异常时页面依然正常运行。复制链接在 `try/catch` 中调用 `navigator.clipboard`，若失败则展示一个已全选的文本输入框作为回退。
 
 ## 变量
-- [BRAND] — 工作室名称（默认：“Quillfield”）。虚构的工作室或项目名称。用于字标、标题标签和所有文案。
-- [ARTIST] — 艺术家姓名（默认：“Tove Adeyemi”）。虚构的人物，或你自己。用于个人简介和主视觉文案。
-- [CITY] — 工作室所在城市（默认：“Rotterdam”）。工作室所在地。用于主视觉文案和地址。
-- [PRACTICE] — 工作室的创作内容（默认：“seeded generative prints drawn by pen plotter and pigment printer”）。一个复数名词短语，放在“making”之后读起来通顺。
-- [PRODUCT] — 商店售卖的商品（默认：“archival pigment print”）。指被装裱的那件物品的单数名词短语。
-- [CREDIT] — 在页脚保留一个小的“Template by VibeFather”链接，指向 https://vibefather.ai/t/generative-art-studio-website（默认：是；删除此行即可移除）
+- [BRAND] — 工作室名称（默认：「羽野工坊」）。原创工作室或项目名称，用于字标、页面标题与全站文案。
+- [ARTIST] — 艺术家姓名（默认：「托芙·阿德耶米」）。虚构人名或创作者本人，用于个人简介与首屏导语。
+- [CITY] — 所在城市（默认：「鹿特丹」）。工作室所在地，用于首屏导语与联系地址。
+- [PRACTICE] — 工作室创作内容（默认：「由绘图仪与颜料打印机出品的种子生成艺术版画」）。描述工作室所创作的作品形态。
+- [PRODUCT] — 商店售卖单品（默认：「收藏级颜料版画」）。供装裱选购的单件艺术品名称。
+- [CREDIT] — 在页脚保留一枚小巧的「Template by VibeFather」链接，指向 https://vibefather.ai/t/generative-art-studio-website（默认：开启；删除本行即可移除）
 
-Pages & Sections 下的文案是按默认值撰写的。如果你的取值不同，请为它们重写每一个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块作为键，以便之后无需改动组件即可替换内容。
+「页面与区块」中的文案均基于默认值编写。如果你的变量值不同，请相应重写所有标题、段落、标签和图片描述——保持同等篇幅、语气与结构。布局、色彩、字体与动效保持原样不变。
+将所有文案、图片路径与链接集中保存在单一内容文件中（例如 `src/content.ts`），按区块键值组织，以便日后无需改动组件即可替换内容。
 
-## 设计
-### 颜色（Colors）
-- 墨紫（Ink Violet）`#160A33` — 站点底色、面板背衬、亮色按钮上的文字、页脚
-- 深紫（Deep Violet）`#2A1A5E` — 凸起表面、输入框、标签背景、默认墙面颜色
-- 炽珊瑚（Hot Coral）`#FF4D3D` — 次要按钮（墨紫文字）、大型展示强调、购物车数量徽标。切勿在面板上用于小号文字
-- 酸黄（Acid Yellow）`#E6FF2E` — 主要按钮（墨紫文字）、高亮 H1 行、焦点环、激活状态、进度条
-- 电青（Electric Teal）`#14E0C8` — 面板中的等宽数据值、链接、选中标签描边
-- 群青（Ultramarine）`#1B10A8` — 画廊浮层和购物车头部中的备用凸起表面
-- 月白（Moon）`#F4EFFF` — 紫色背景上的主要文字、印刷卡纸颜色
-- 淡紫（Lilac）`#C4B9E6` — 紫色背景上的次要文字和等宽标签
-- 面板（Panel）`rgba(22, 10, 51, 0.88)` — 所有覆盖在艺术图上的文字背衬，配合 backdrop-filter: blur(14px)。首屏主标题行使用纯色 #160A33
+## 设计规范
+### 色彩
+- 墨紫黑 Ink Violet `#160A33` — 站点基底色、面板衬底、高饱和按钮上的文字色与页脚底色
+- 深紫 Deep Violet `#2A1A5E` — 抬升表面、输入框底色、筛选标签背景与默认墙面颜色
+- 炽珊瑚 Hot Coral `#FF4D3D` — 次按钮（配墨紫黑文字）、大号展示点缀与购物车数量徽标。切勿在面板上用作小字文本色
+- 酸性黄 Acid Yellow `#E6FF2E` — 主按钮（配墨紫黑文字）、H1 高亮行、焦点环、激活状态与绘制进度条
+- 电光青 Electric Teal `#14E0C8` — 仪表盘等宽数据值、链接与选中筛选标签描边
+- 群青蓝 Ultramarine `#1B10A8` — 画廊大图弹窗与购物车抽屉顶栏的交替抬升表面
+- 月白 Moon `#F4EFFF` — 紫底上的主文字色与画框卡纸色
+- 丁香浅紫 Lilac `#C4B9E6` — 紫底上的次要文字与等宽标签色
+- 面板衬底 Panel `rgba(22, 10, 51, 0.88)` — 覆盖于生成艺术画布之上的所有文字面板衬底，配合 `backdrop-filter: blur(14px)`。首屏主标题各行则使用实色 `#160A33`
 
-### 字体排印（Typography）
-- 展示字体（Display）：H1、H2、字标、配置器中的价格。CSS 字体族 'Syne Variable'。H1 clamp(44px, 7.4vw, 112px) line-height 0.98 letter-spacing -0.02em；H2 clamp(32px, 4.4vw, 64px) line-height 1.02：Syne（OFL），字重 700/800
-- 正文字体（Text）：段落、按钮、FAQ。CSS 字体族 'Instrument Sans Variable'。正文 17px line-height 1.55，手机上 16px。按钮 15px 字重 600：Instrument Sans（OFL），字重 400/500/600
-- 等宽字体（Mono）：仪表盘、种子、参数表、说明文字、导航。CSS 字体族 'Martian Mono Variable'。桌面端 11px，手机端 12px，大写标签 letter-spacing 0.08em，line-height 1.5：Martian Mono（OFL），字重 300/400/500
+### 字体排版
+- 展示体（Display）：H1、H2、字标与配置器价格。CSS 字体族 `'Syne Variable'`。H1 `clamp(44px, 7.4vw, 112px)` 行高 `0.98` 字距 `-0.02em`；H2 `clamp(32px, 4.4vw, 64px)` 行高 `1.02`：Syne (OFL)，字重 700/800
+- 正文体（Text）：段落、按钮与 FAQ。CSS 字体族 `'Instrument Sans Variable'`。正文 17px 行高 1.55，手机端 16px。按钮 15px 字重 600：Instrument Sans (OFL)，字重 400/500/600
+- 等宽体（Mono）：仪表盘、种子编号、参数表、图注与导航。CSS 字体族 `'Martian Mono Variable'`。桌面端 11px、手机端 12px，大写标签配 `0.08em` 字距、行高 `1.5`：Martian Mono (OFL)，字重 300/400/500
 
-### 布局与动效（Layout & motion）
-- 间距：8 px 基准。12 列网格，最大宽度 1360 px，24 px 列间距，手机端 16 px 侧边距。桌面端各区块 min-height 100svh，手机端为自动高度并带 72 px 垂直内边距。面板内边距 24 px（手机端 16 px）。艺术图始终出血至视口边缘；只有内容位于网格上。
-- 圆角：艺术图、画框、卡片和面板为 0。按钮、输入框和标签为 2 px。面板带 1 px 的 rgba(244, 239, 255, 0.22) 边框。UI 上无阴影；只有装裱印刷品在墙面上投下阴影。
-- 动效：艺术图是主要的动效。加载时、Regenerate 时和滚动进入时，每块画布先填充其调色板背景色，然后逐步绘制：首屏约 2.4 s 完成，其余约 2-3 s。
-- 动效：仪表盘数值在 Regenerate 时立即变化。绘制百分比递增，2 px 酸黄进度条填充，随后显示以 ms 计的渲染时间。
-- 动效：文字面板进入视口时上移 16 px 并以 400 ms ease-out 淡入，错开 80 ms。所有面板在路由加载后 2500 ms 强制可见，确保没有任何内容保持隐藏。
-- 动效：路由切换：主内容 180 ms 不透明度淡出。购物车抽屉以 260 ms 滑入。作品浮层以 200 ms 淡入。
-- 动效：印刷商店：更改尺寸时，装裱印刷品的宽度以 320 ms ease-in-out 动画过渡；更改画框时，画框样式以 200 ms 交叉淡化。
-- 动效：Regenerate 按钮图标每次按下旋转一次（500 ms）。按钮悬停时上移 1 px。画廊卡片在悬停和聚焦时显示 2 px 酸黄描边。
-- 动效：prefers-reduced-motion：所有画布以最终模式渲染，不显示可见的描边绘制，并在一次绘制中直接呈现完成帧。禁用面板上移、路由淡出、图标旋转和画框动画。Regenerate 仍然有效。
-- 图像：所有艺术图均由本站自身代码在画布上实时绘制。没有存储的艺术文件。艺术调色板按以下确切顺序，依次为背景色和四种墨色。0 Furnace：#2A0636、#FF2E63、#FFB800、#FF7A1A、#FFF1D6。1 Ink Riot：#160A33、#FF4D3D、#E6FF2E、#14E0C8、#F4EFFF。2 Deep Reef：#03203A、#14E0C8、#2E7BFF、#E6FF2E、#FF6FB5。3 Acid Bloom：#0B2A16、#C8FF00、#00E58A、#FF4D9D、#F6F7D8。4 Ultra：#1B10A8、#FF5A36、#FFE500、#39F3D0、#F2F0FF。5 Hot Paper：#FF4D3D、#160A33、#E6FF2E、#1B10A8、#FFF4E8。唯一的照片是三张生成的纪实风格照片，展示虚构艺术家及其工作室，带 1 px 酸黄边框。墙面场景和 favicon 以 SVG 绘制。
+### 布局与动效
+- 间距：8 px 基础单位。12 列网格，最大宽度 1360 px，列间距 24 px，手机端侧边距 16 px。桌面端各区块最小高度 `100svh`，手机端高度自适应并配 72 px 上下内边距。面板内边距 24 px（手机端 16 px）。生成艺术画布始终铺满出血至视口边缘，仅文字与交互内容落在网格内。
+- 圆角：艺术画布、画框、卡片与面板均为 0。按钮、输入框与标签为 2 px。面板带 1 px `rgba(244, 239, 255, 0.22)` 边框。UI 界面无阴影；仅墙面上的装裱版画投下柔和阴影。
+- 动效：生成艺术绘制本身即是核心动效。在首屏加载、点击「重新生成」及滚动入屏时，每块画布先铺上配色底色再渐进绘制：首屏约 2.4 s 完成，其余区块约 2–3 s。
+- 动效：点击「重新生成」时仪表盘参数数值即时刷新。绘制百分比递增跳动，2 px 酸性黄进度条同步推进，完成后显示以 ms 计的渲染耗时。
+- 动效：文字面板进入视口时向上 16 px 渐显，时长 400 ms `ease-out`，交错间隔 80 ms。路由加载 2500 ms 后强制全部面板可见，避免任何内容滞留隐藏。
+- 动效：路由切换为主内容区 180 ms 不透明度淡入。购物车抽屉滑入耗时 260 ms。作品大图弹窗淡入耗时 200 ms。
+- 动效：版画商店中，切换尺寸时装裱版画宽度以 320 ms `ease-in-out` 平滑缩放；切换画框时框体样式以 200 ms 交叉淡变。
+- 动效：每次按下「重新生成」，按钮图标旋转一周（500 ms）。按钮悬停时上移 1 px。画廊卡片在悬停与键盘聚焦时显现 2 px 酸性黄外框。
+- 动效：`prefers-reduced-motion`：所有画布改以 `final` 模式渲染，跳过逐笔过程直接一次性绘制完成画面。禁用面板上浮、路由淡入、图标旋转与画框过渡动画。「重新生成」功能照常工作。
+- 图像视觉：全部艺术作品皆由本站代码在 Canvas 上实时绘制，不存放任何静态艺术成品图。六组艺术配色板严格按以下顺序排列（首位为背景色，后四位为墨色）：0 熔炉（Furnace）：`#2A0636`、`#FF2E63`、`#FFB800`、`#FF7A1A`、`#FFF1D6`。1 墨潮（Ink Riot）：`#160A33`、`#FF4D3D`、`#E6FF2E`、`#14E0C8`、`#F4EFFF`。2 深礁（Deep Reef）：`#03203A`、`#14E0C8`、`#2E7BFF`、`#E6FF2E`、`#FF6FB5`。3 酸花（Acid Bloom）：`#0B2A16`、`#C8FF00`、`#00E58A`、`#FF4D9D`、`#F6F7D8`。4 极光蓝（Ultra）：`#1B10A8`、`#FF5A36`、`#FFE500`、`#39F3D0`、`#F2F0FF`。5 炽纸（Hot Paper）：`#FF4D3D`、`#160A33`、`#E6FF2E`、`#1B10A8`、`#FFF4E8`。全站仅有的摄影素材是三张生成的纪实风格照片，表现虚构艺术家与其工坊，均饰以 1 px 酸性黄细框。墙面场景与 favicon 均采用 SVG 绘制。
 
 ## 页面与区块
-### 工作室（`#/`）
-1. **共享顶栏（所有页面）** — 字标 [BRAND] 使用 Syne 800，20 px，前面有一个小型代码绘制的 SVG 标记：一个四分之一圆加三条短笔画。导航使用等宽字体：Studio、Gallery、Shop。右侧：SEED 标签、显示当前种子的 6 位数字输入框、一个重新生成图标按钮（Lucide RefreshCw，aria-label 'Regenerate'）、一个复制链接图标按钮（Lucide Link），以及一个购物车按钮（Lucide ShoppingBag），带 Hot Coral 计数徽章。
-   布局：固定，64 px 高，纯色 #160A33，底部 1 px 边框。正下方是一条 4 px 的条带，分成四个等宽区块，显示主视觉调色板的四种墨色，随种子变化。低于 768 px 时，栏高 56 px，包含字标、购物车按钮和一个 Lucide Menu 按钮，点击后打开全宽导航链接面板；种子控件移至种子停靠栏。
-   动效：激活的导航链接以 Acid Yellow 加下划线。墨色条带在种子变化时即时切换。
-2. **共享种子停靠栏（仅手机，所有页面）** — SEED 标签、数字输入框、重新生成按钮，标签为 'Regenerate'，使用 Acid Yellow。
-   布局：仅低于 768 px 时：固定于底部，60 px 高，纯色 #160A33，安全区内边距，触控目标至少 44 px。页脚增加 76 px 底部内边距以免内容被遮挡。输入框仅接受数字，0 到 999999，按 Enter 或失焦时提交。
-3. **主视觉** — H1，两行：'One number draws' / 'this entire page.'，第二行使用 Acid Yellow。段落：'Quillfield is the studio of Tove Adeyemi, making seeded generative prints drawn by pen plotter and pigment printer in Rotterdam. Type a seed or press regenerate. Every background on this site redraws, and the same seed always draws the same picture.' 按钮：主按钮 'Regenerate'（Acid Yellow），次按钮 'Frame this seed'（Hot Coral），链接到 #/shop 并携带当前种子。仪表盘行使用等宽字体，标签为 Lilac，数值为 Electric Teal：SEED 004417、ALGORITHM Flow field、PALETTE Ink Riot 带四个小色块、PARTICLES、STEPS、NOISE FREQ、TURNS、DRAW 0-100 percent 带进度条、RENDER 以 ms 计。面板底部按钮：Copy link 和 Download PNG。Download PNG 在离屏以 2000x1250 执行最终模式渲染，并保存为 `${brandSlug}-seed-${seed}-flow-field.png`。
-   布局：100svh 全出血流场画布，salt 'hero'，paletteOffset 0。桌面：标题块位于左下，列 1-8，底部外边距 64 px；每个 H1 行是内联 span，纯色 #160A33 背景，内边距 0.04em 0.16em，box-decoration-break: clone。段落和按钮位于其下的 Panel 中，最大宽度 560 px。仪表盘位于右下，列 9-12，360 px 宽，与标题块底部对齐。手机：顶部内边距 72 px，H1、段落面板、按钮，然后是一个紧凑面板，仅显示 ALGORITHM、PALETTE 和 DRAW，其余通过 'Parameters' 展开。两种尺寸下均至少保留 25% 的画面不被遮挡。
-   动效：流场笔画在加载时和每次种子变化时逐步绘制。标题块仅在首次加载时上升。
-4. **方法** — H2：'A number goes in. A picture comes out.' 三个编号面板。01 Seed：'A whole number from 0 to 999,999. It sets every decision below it, so the same number always returns the same picture.' 02 System：'Four algorithms written in this studio: flow field, circle packing, noise contours, subdivision. Nothing is borrowed and nothing is trained.' 03 Surface：'When a seed earns its place, it goes out as an archival pigment print, checked by hand against the screen proof.' 统计行使用等宽字体，数字为 Syne：'1,000,000 seeds'、'4 algorithms'、'6 palettes'、'212 prints shipped last year'。
-   布局：全出血圆填充画布，salt 'method'，paletteOffset 1。H2 位于列 1-7 的 Panel 中。三个面板位于 12 列行上，分别为列 1-4、5-8、9-12，顶部外边距阶梯为 0、64 和 128 px。统计行是区块底部的全宽纯色 #160A33 条带，含四个等宽单元格。手机：单列，无阶梯；统计形成 2x2 网格。
-   动效：区块进入时圆形从大到小绘制。面板以交错方式上升。
-5. **精选种子** — H2：'Seeds that earned a wall.' 段落：'Most numbers make mud. We keep about one in four hundred. These six stayed.' 六张卡片使用画廊作品 40213、2718、4096、1024、7702、55012。每张显示 3:4 缩略图和等宽字体说明，包含种子、标题和算法，并链接到 #/gallery 及作品集。按钮：'Open the full gallery'。
-   布局：全出血噪声轮廓画布，salt 'selected'，paletteOffset 2。标题面板位于列 1-5。下方是水平滚动吸附行，卡片 280 px 宽，间距 16 px，向右溢出边缘；在 1440 宽下约可见 4.5 张卡片。说明文字有纯色 #160A33 衬底。手机：卡片 72 vw 宽。
-   动效：轮廓层级在进入时从低到高填充。卡片悬停时显示 Acid Yellow 轮廓。
-6. **商店预告** — H2：'This exact picture, on paper.' 段落：'You are looking at seed {seed}. Order it as an archival pigment print and we print that number, not a lookalike.' 等宽字体列表：'From $78 unframed'、'4 sizes, 12 x 16 to 36 x 48 in'、'3 frames or rolled'、'Rolled ships in 5 business days, framed in 12'。按钮：'Frame seed {seed}'（Acid Yellow），链接到 #/shop 并携带当前种子。{seed} 为实时值。
-   布局：全出血细分画布，salt 'teaser'，paletteOffset 3。桌面两列：列 2-6 放置当前种子的 FramedPrint，黑色白蜡木带卡纸，3:4，约 460 px 宽，带柔和墙面阴影。列 8-12 放置 Panel。手机：印刷品先全宽减去边距，然后是面板。
-   动效：细分叶片以打乱顺序出现。装裱印刷品在种子变化时逐步重绘。
-7. **艺术家** — H2：'I write the rules, then get out of the way.' 简介：'Tove Adeyemi spent eleven years drawing shipping charts for a harbor authority before she wrote her first flow field on a night train. She founded Quillfield in a former rope workshop in Rotterdam, where two pen plotters and one large-format pigment printer now run most days. Every algorithm on this site was written here, and every print is checked against its screen proof before it ships.' 等宽字体事实表：STUDIO 'Studio 4B, 19 Ropemaker Yard, Rotterdam'；OPEN 'Saturdays 11:00-16:00, other days by appointment'；EMAIL 'studio@quillfield.example' 作为 mailto 链接；SHOWN AT 'Harbor Light Print Fair'、'Kiln Street Project Space'、'Northbank Editions Week'。按钮：'Browse the gallery'。
-   布局：全出血流场画布，salt 'artist'，paletteOffset 4（默认种子 4417 时为珊瑚色 Hot Paper 底色）。桌面：肖像照片位于列 1-4，3:4；绘图仪照片位于列 4-6，4:3，与肖像右下角重叠 48 px。简介面板位于列 7-12。手机：肖像全宽，绘图仪照片在其下方全宽，然后是面板。
-   动效：细线笔画逐步绘制。照片在进入时上升 16 px。
-8. **共享页脚（所有页面）** — 左侧：[BRAND] 字标使用 Syne 800，字号 clamp(48px, 9vw, 140px)。等宽字体行：'This page was drawn from seed {seed}.' 带一个 'Copy link' 按钮。列：Pages（Studio、Gallery、Shop）；Visit（来自艺术家区块的地址和营业时间）；Write（电子邮件）。底部等宽字体行：'[BRAND], [CITY]'，以及若保留 [CREDIT] 则显示其小链接。
-   布局：纯色 #160A33，顶部 1 px 边框，72 px 内边距。其上方是一条 96 px 全出血条带画布，运行细分，salt 'footer'，paletteOffset 5。列在手机上堆叠。
+### 工作室 (`#/`)
+1. **共享顶栏（全站通用）** — 左侧：[BRAND] 字标（Syne 800，20 px），前置一枚代码绘制的小巧 SVG 徽标（四分之一圆弧配三条短笔触）。等宽体导航：工作室、画廊、商店。右侧：`SEED` 标签、显示当前种子的 6 位数字输入框、重新生成图标按钮（Lucide `RefreshCw`，`aria-label="重新生成"`）、复制链接图标按钮（Lucide `Link`），以及带炽珊瑚数量徽标的购物车按钮（Lucide `ShoppingBag`）。
+   布局：固定定位，高 64 px，实色 `#160A33` 底配 1 px 底边线。其正下方紧贴一条 4 px 高色带，等分为四块展示首屏配色板的四种墨色，随种子即时切换。768 px 以下顶栏高 56 px，仅保留字标、购物车按钮与 Lucide `Menu` 按钮（点击展开全宽导航面板）；种子控件移至底部种子停靠栏。
+   动效：当前激活导航链接带酸性黄下划线。四色墨条随种子切换瞬间更新。
+2. **共享种子停靠栏（仅手机端，全站通用）** — `SEED` 标签、数字输入框，以及酸性黄「重新生成」按钮。
+   布局：仅在 768 px 以下显示：固定贴底，高 60 px，实色 `#160A33` 底色，含底部安全区内边距，所有交互目标不小于 44 px。页脚额外增加 76 px 底部内边距以防被遮挡。输入框仅接受 0 至 999999 的数字，按 Enter 或失焦时提交生效。
+3. **首屏 Hero** — H1 分两行：「一个数字，画出」/「这整张页面。」，第二行高亮为酸性黄。段落：「[BRAND] 是 [ARTIST] 设于 [CITY] 的工作室，专注于创作 [PRACTICE]。输入任意种子，或按下重新生成。整座网站的每一幅背景都会重新绘制，而同一个种子永远画出同一幅画。」按钮：主按钮「重新生成」（酸性黄），次按钮「装裱这枚种子」（炽珊瑚），携带当前种子链接至 `#/shop`。右侧仪表盘各行以等宽体呈现（丁香浅紫标签、电光青数值）：`SEED 004417`、`ALGORITHM 流场`、`PALETTE 墨潮`（附四枚小色块）、`PARTICLES`、`STEPS`、`NOISE FREQ`、`TURNS`、`DRAW 0-100%`（带进度条）、`RENDER`（ms）。面板底部按钮：「复制链接」与「下载 PNG」。点击「下载 PNG」在离屏以 `final` 模式渲染 2000×1250 图像并保存为 `` `${brandSlug}-seed-${seed}-flow-field.png` ``。
+   布局：`100svh` 全出血流场画布，`salt: 'hero'`、`paletteOffset: 0`。桌面端：标题块居左下 1–8 列，距底 64 px；H1 每行均以带实色 `#160A33` 背景的内联 `span` 呈现（内边距 `0.04em 0.16em`，`box-decoration-break: clone`）。段落与按钮置于其下方的 `Panel` 中，最大宽度 560 px。仪表盘居右下 9–12 列，宽 360 px，与标题块底边对齐。手机端：顶部内边距 72 px，依次排布 H1、段落面板、按钮，随后是一块精简仪表盘（仅默认显示 `ALGORITHM`、`PALETTE` 与 `DRAW`，其余收于「展开参数」折叠区中）。桌面与手机两端均须保留至少 25% 的画布区域不被遮挡。
+   动效：首次加载与每次更换种子时，流场线条均渐进绘制。标题块仅在首次加载时上浮显现。
+4. **创作方法** — H2：「输进一个数，吐出一幅画。」三张编号面板。`01 种子`：「从 0 到 999,999 的一个整数。它锁死了下方所有算法参数，所以同一个数字永远返回同一张画面。」`02 系统`：「四套由本工作室亲手编写的算法：流场、圆堆积、噪声等高线、矩形细分。不借现成模型，也不做训练。」`03 纸面`：「当一枚种子值得上墙，我们会将其印制为收藏级颜料版画，每一张都对照屏幕打样逐一手工核色。」底部等宽数据条配 Syne 大数字：「1,000,000 枚种子」、「4 套算法」、「6 组色板」、「去年发出 212 幅版画」。
+   布局：全出血圆堆积画布，`salt: 'method'`、`paletteOffset: 1`。H2 置于 1–7 列的 `Panel` 中。三张面板排在 12 列网格的 1–4、5–8、9–12 列，顶部阶梯外边距依次为 0、64、128 px。数据条为区块底部全宽实色 `#160A33` 色带，均分四格。手机端单列且取消阶梯错位，数据区转为 2×2 网格。
+   动效：区块进入视口时圆堆积由大到小依次绘出。三张面板交错上浮显现。
+5. **精选种子** — H2：「配得上一面墙的种子。」段落：「大多数数字只能跑出一团泥。我们大概四百里挑一。这六个留了下来。」六张卡片依次引用画廊作品 `40213`、`2718`、`4096`、`1024`、`7702`、`55012`。每张展示 3:4 缩略图及等宽图注（种子号、片名、算法），点击链接至携带对应 `piece` 参数的 `#/gallery`。按钮：「打开完整画廊」。
+   布局：全出血噪声等高线画布，`salt: 'selected'`、`paletteOffset: 2`。标题面板占 1–5 列。下方为宽 280 px、间距 16 px 的横向滚动吸附（scroll-snap）卡片行并向右缘出血；1440 px 宽度下约可见 4.5 张卡片。图注配实色 `#160A33` 衬底。手机端卡片宽 `72vw`。
+   动效：进入视口时等高线由低到高逐层填充。卡片悬停时显示酸性黄外框。
+6. **商店预览** — H2：「就是眼前这幅画，落在纸上。」段落：「你此刻看到的是种子 {seed}。下单定制 [PRODUCT]，我们印的就是这一个数字，而非相近的替代品。」等宽清单：「无框 ¥560 起」、「4 种尺寸，12 × 16 至 36 × 48 英寸」、「3 款画框或卷筒发货」、「卷筒 5 个工作日发货，装裱 12 个工作日」。按钮：「装裱种子 {seed}」（酸性黄），携带当前种子链接至 `#/shop`。其中 `{seed}` 随全局种子实时联动。
+   布局：全出血矩形细分画布，`salt: 'teaser'`、`paletteOffset: 3`。桌面端两列：2–6 列放置当前种子的 `FramedPrint`（黑梣木框配卡纸，3:4，约 460 px 宽，带柔和墙面投影）；8–12 列放置 `Panel`。手机端先全宽展示装裱版画（减侧边距），再排布文字面板。
+   动效：矩形细分叶块按洗牌顺序显现。全局种子变化时装裱预览实时渐进重绘。
+7. **艺术家** — H2：「我写好规则，然后让开路。」简介：「[ARTIST] 曾为港务局绘制了十一年航道海图，直到某晚在夜行火车上写出了人生第一段流场代码。后来她在 [CITY] 一间旧制绳作坊创办了 [BRAND]，如今两台笔式绘图仪和一台大幅面颜料打印机几乎天天运转。这座网站上的每一行算法都在这里写成，每一张版画发货前都要与屏幕打样逐一比对。」等宽事实表：`STUDIO`「Studio 4B, 19 Ropemaker Yard, [CITY]」；`OPEN`「周六 11:00–16:00，其余时间预约开放」；`EMAIL` 设为 `mailto:` 链接（基于 `brandSlug`，如 `studio@quillfield.example`）；`SHOWN AT`「港光版画博览会」、「窑街项目空间」、「北岸版画周」。按钮：「浏览画廊」。
+   布局：全出血流场画布，`salt: 'artist'`、`paletteOffset: 4`（默认种子 4417 下正好为炽纸 Hot Paper 珊瑚底色）。桌面端：人像纪实照占 1–4 列（3:4），绘图仪特写照占 4–6 列（4:3）并向人像右下角叠压 48 px；简介面板占 7–12 列。手机端依次全宽排布人像、绘图仪照与简介面板。
+   动效：发丝般细密的流场笔触渐进绘出。两张照片入屏时上浮 16 px。
+8. **共享页脚（全站通用）** — 左侧：[BRAND] 超大字标（Syne 800，`clamp(48px, 9vw, 140px)`）。等宽说明行：「此页由种子 {seed} 绘制而成。」附「复制链接」按钮。栏目：页面（工作室、画廊、商店）；来访（复用艺术家区块的地址与开放时间）；联络（邮箱）。底行等宽文字：「[BRAND]，[CITY]」，若保留 [CREDIT] 则附其小巧链接。
+   布局：实色 `#160A33`、1 px 顶边线、72 px 内边距。页脚正上方紧贴一条 96 px 高的全出血矩形细分画布带（`salt: 'footer'`、`paletteOffset: 5`）。手机端各栏纵向堆叠。
 
-### 画廊（`#/gallery`）
-1. **画廊页头** — H1：'24 numbers worth keeping.' 段落：'Every piece below is drawn live in your browser from the seed printed beneath it. Nothing here is a stored image.' 等宽字体的筛选标签带计数：All 24、Flow field 6、Circle packing 6、Noise contours 6、Subdivision 6。
-   布局：60svh 全出血 noise-contours 画布，salt 'gallery-head'，paletteOffset 3。标题放在左下角的 Panel 中，占第 1-7 列。筛选标签位于画布正下方一条实色 #160A33 的横条中，吸附在顶栏下方；手机上横向滚动。
-   动效：轮廓在加载时和种子变化时填充。筛选标签即时切换；激活的标签带 Electric Teal 描边。
-2. **作品网格** — 24 件固定作品（种子、标题）。Flow field：1187 Slack Water；40213 Tidewrack；7702 Undertow；92814 Ember Drift；30505 Long Exposure；615003 Salt Wind。Circle packing：2718 Frogspawn；55012 Bubble Chamber；8086 Pollen Count；310441 Lily Raft；19937 Full Car Park；777001 Coin Jar。Noise contours：4096 Imaginary Fjord；66060 Heat Map of Nowhere；12345 Thumbprint；250753 Slow Landslide；90909 Weather Front；505050 Agate。Subdivision：1024 Allotments；31337 Floor Plan；864200 Shipping Manifest；16180 Golden Excuse；70707 Window Count；428571 City Block。每张卡片：3:4 缩略图画布，等宽字体说明文字，种子用 Electric Teal，标题用 Moon，算法用 Lilac。这些种子不随全局种子变化。在网格和浮层中，按所列顺序排列作品。
-   布局：网格为 4 列，间距 16 px，最大宽度 1360 px，手机上 2 列，间距 12 px。网格后方是一个吸附的视口高度画布（position: sticky; top: 0; height: 100vh; 负底部外边距），运行 flow field，salt 'gallery-bg'，paletteOffset 1，由全局种子驱动。说明文字有实色 #160A33 衬底。24 张卡片下方是一个 Panel，含 'Found one? Hang it.' 和一个指向 #/shop 的按钮。
-   动效：缩略图在接近视口时通过队列渲染，完成后各自在 200 ms 内淡入。悬停显示 Acid Yellow 描边。
-3. **作品大图视图** — 点击卡片时打开，并在 hash 中设置 ?piece=<seed>，因此可分享。左侧：作品在大画布上逐步绘制。右侧，等宽字体：标题用 Syne 700；SEED；ALGORITHM；PALETTE 名称；五个色块，各带其十六进制色值；来自 deriveParams 的参数表；ELEMENTS drawn；RENDER ms。按钮：'Frame this piece'（Acid Yellow），链接到 #/shop 并带上种子和算法；'Use this seed on the site'（描边），设置全局种子。上一个和下一个按钮（Lucide ChevronLeft、ChevronRight）以及关闭按钮（Lucide X）。
-   布局：固定全视口对话框，背景 Ultramarine #1B10A8，画布最高 80vh，3:4，位于左侧，右侧是 380 px 实色 #160A33 数据列。手机：画布在上方占满宽度，数据在下方，整个对话框可滚动。焦点被锁定；Esc 和关闭按钮清除 piece 参数；左右方向键在作品间切换。
-   动效：在 200 ms 内淡入。笔画逐步绘制，或在减少动态效果时直接显示为完成状态。
+### 画廊 (`#/gallery`)
+1. **画廊页眉** — H1：「24 个值得留下的数字。」段落：「下方每一件作品均按其下方印着的种子在你的浏览器中实时绘制。这里没有一张预先存好的成品图。」带数量统计的等宽筛选标签：全部 24、流场 6、圆堆积 6、噪声等高线 6、矩形细分 6。
+   布局：`60svh` 全出血噪声等高线画布，`salt: 'gallery-head'`、`paletteOffset: 3`。标题置于左下 1–7 列的 `Panel` 中。筛选标签条位于画布正下方的实色 `#160A33` 栏内，吸顶于顶栏之下；手机端支持横向滚动。
+   动效：加载与种子变化时等高线逐层填充。点击标签即时切换筛选；激活标签显示电光青外框。
+2. **作品网格** — 24 件固定种子作品（种子号、标题）。流场：`1187` 滞水（Slack Water）；`40213` 潮痕（Tidewrack）；`7702` 暗流（Undertow）；`92814` 余烬漂移（Ember Drift）；`30505` 长曝光（Long Exposure）；`615003` 盐风（Salt Wind）。圆堆积：`2718` 蛙卵（Frogspawn）；`55012` 气泡室（Bubble Chamber）；`8086` 花粉计数（Pollen Count）；`310441` 浮萍筏（Lily Raft）；`19937` 满载车场（Full Car Park）；`777001` 硬币罐（Coin Jar）。噪声等高线：`4096` 虚构峡湾（Imaginary Fjord）；`66060` 无人之境热力图（Heat Map of Nowhere）；`12345` 拇指纹（Thumbprint）；`250753` 慢滑坡（Slow Landslide）；`90909` 锋面过境（Weather Front）；`505050` 玛瑙纹（Agate）。矩形细分：`1024` 份地格（Allotments）；`31337` 平面图（Floor Plan）；`864200` 装船清单（Shipping Manifest）；`16180` 黄金借口（Golden Excuse）；`70707` 窗格计数（Window Count）；`428571` 街区切片（City Block）。每张卡片含 3:4 缩略画布与等宽图注（电光青种子号、月白标题、丁香浅紫算法名）。这些作品的种子固定不变，不受全局种子影响。网格与大图弹窗中均严格按上述顺序排列。
+   布局：最大宽度 1360 px 内四列网格、间距 16 px；手机端两列、间距 12 px。网格背后垫一块吸顶视口高度画布（`position: sticky; top: 0; height: 100vh;` 配负底边距），运行受全局种子驱动的流场（`salt: 'gallery-bg'`、`paletteOffset: 1`）。图注带实色 `#160A33` 衬底。24 张卡片下方放一块 `Panel`，文案「看中一幅？挂上墙吧。」配按钮链接至 `#/shop`。
+   动效：缩略图随接近视口经由渲染队列依次绘制，绘完后以 200 ms 淡入。悬停显示酸性黄外框。
+3. **作品大图视图** — 点击任意卡片打开，同时在 URL hash 中写入 `?piece=<seed>` 以便分享。左侧：大幅画布渐进绘制该作品。右侧等宽数据栏：Syne 700 标题；`SEED`；`ALGORITHM`；`PALETTE` 名称；五枚带十六进制色值的色块；来自 `deriveParams` 的完整参数表；`ELEMENTS` 绘制元素数；`RENDER` 毫秒耗时。按钮：「装裱这件作品」（酸性黄，携该作品 `seed` 与 `algo` 跳转 `#/shop`）；「将此种子用于全站」（描边按钮，设为全局种子）。配上一件/下一件按钮（Lucide `ChevronLeft`、`ChevronRight`）与关闭按钮（Lucide `X`）。
+   布局：固定全屏对话框，背景群青蓝 `#1B10A8`，左侧为最高 `80vh` 的 3:4 大画布，右侧为 380 px 实色 `#160A33` 数据栏。手机端画布全宽居上、数据栏居下，整个对话框内部滚动。启用焦点陷阱；按 Esc 或点击关闭清除 `piece` 参数；左右方向键切换前后作品。
+   动效：200 ms 淡入。画布渐进绘制，减弱动态模式下直接显示成品。
 
-### 版画商店（`#/shop`）
-1. **配置器** — H1：'Pick a number. Hang it.' 控件位于一个 Panel 中。种子：共享种子输入框加上 'Surprise me'，点击后重新生成。算法分段控件：Flow field、Circle packing、Noise contours、Subdivision。尺寸单选，全部为 3:4：12 x 16 in $78；18 x 24 in $140；24 x 32 in $240；36 x 48 in $460。画框单选，按相同顺序列出各尺寸的加价：无框（卷装）+$0；黑蜡木 +$65/$95/$140/$220；天然橡木 +$75/$110/$160/$250；珊瑚漆 +$85/$120/$175/$270。墙面预览色块，仅用于预览：深紫（Deep Violet）#2A1A5E、珊瑚（Coral）#FF4D3D、青绿（Teal）#0E7C74、酸黄（Acid）#E6FF2E。摘要使用等宽字体，例如 '18 x 24 in, black ash, seed 4417'，价格使用 Syne 800，默认 $235。按钮：'Add to cart'（酸黄（Acid Yellow））。说明：'Rolled prints ship in 5 business days, framed in 12. Each seed is capped at 10 prints per size.' 默认值：当前全局种子，或来自 hash 的种子和算法；算法为 flow；18 x 24 in；黑蜡木；深紫墙面。
-   布局：粘性视口高度的细分画布位于区块后方，salt 为 'shop-bg'，paletteOffset 4。桌面端：H1 位于 Panel 中，占据第 1-8 列，位于 WallScene 上方，WallScene 占据第 1-8 列；控制面板位于第 9-12 列，粘性定位在顶部 88 px。WallScene 是一个 SVG 房间，16:10：墙面填充来自色块，底部 16% 为墨紫（Ink Violet）地板带，一个矮边柜，上面放着一个茎花瓶和一盏带径向光渐变的球形吊灯，全部为扁平形状，无品牌引用。FramedPrint 是一个绝对定位的 3:4 画布，居中于边柜上方，缩放使场景宽度为 120 英寸，因此 36 x 48 在边柜旁边看起来非常大。CSS 中的画框：黑蜡木 18 px #17141C 带内阴影；天然橡木 18 px 重复线性渐变纹理，介于 #C89A5B 和 #A97B3F 之间；珊瑚漆 18 px #FF4D3D 带细高光；每个带框选项都有 8% #F4EFFF 的卡纸。无框无边框，两个小夹子和细阴影。画框宽度随版画缩放。手机端：H1、WallScene 全宽，然后控件按正常流排列。
-   动效：尺寸变化以 320 ms 动画宽度。画框变化以 200 ms 交叉淡入淡出。版画在种子或算法变化时逐步重绘。加入购物车会打开购物车抽屉。
-2. **工作室精选** — H2：'Six we would hang ourselves.' 卡片，每张包含一个 FramedPrint 以及标题、种子、尺寸、画框和计算价格：40213 Tidewrack，18 x 24，黑蜡木，$235；55012 Bubble Chamber，12 x 16，珊瑚漆，$163；66060 Heat Map of Nowhere，24 x 32，天然橡木，$400；31337 Floor Plan，18 x 24，天然橡木，$250；615003 Salt Wind，36 x 48，黑蜡木，$680；90909 Weather Front，12 x 16，无框，$78。每张卡片上的按钮：'Load this one'，用于在配置器中设置种子、算法、尺寸和画框，并向上滚动到配置器。
-   布局：全出血 noise-contours 画布，salt 为 'picks'，paletteOffset 2。H2 位于 Panel 中，占据第 1-6 列。3 列卡片网格，配纯色 #160A33 说明文字；版画位于深紫卡片底色上，内边距 32 px。手机端 1 列。
-   动效：卡片以交错方式上升。缩略图来自渲染队列。
-3. **纸张与装裱** — H2：'What actually arrives.' 三列：纸张：'310 gsm cotton rag with a matte surface. Acid free, and heavy enough to lie flat.' 墨水：'A 12-color pigment set, proofed by hand against the screen before anything ships.' 画框：'Solid ash, oak or lacquered poplar with UV-filtering acrylic. Wired and ready to hang.' 等宽字体行：'Rolled: tube, $18 flat. Framed: crate, $48 flat. US and EU.'
-   布局：全出血 circle-packing 画布，salt 为 'paper'，paletteOffset 5。校样台照片 4:3 位于第 1-6 列；Panel 包含 H2 和三个堆叠文本块，位于第 7-12 列。手机端：照片，然后面板。
-   动效：进入时圆形按从大到小绘制。
-4. **收藏者笔记** — 三条引语。Priya Raman，建筑师：'We picked seed 40213 because it is our old house number. It turned out to be the best picture on the list.' Jonas Weil，软件工程师：'I checked the link a year later. Same seed, same picture. That is why I trust the print.' Dalia Mensah，咖啡馆老板：'Three 36 x 48 pieces on a brick wall. Customers keep asking what the numbers mean.'
-   布局：纯色群青（Ultramarine）#1B10A8 色带，顶部有 96 px 细分条画布（salt 为 'notes'，paletteOffset 1）。3 列引语文本，Syne 700，24 px，下方以等宽字体显示姓名和种子。手机端 1 列。
-5. **FAQ** — H2：'Questions we get at the fair.' 手风琴。'Can someone else buy the same seed?'：'Yes, up to the cap. Each seed is limited to 10 prints per size, then that size is retired.' 'Will the print match my screen?'：'Very closely. We proof each seed by hand, and pigment inks run slightly deeper than a bright display.' 'Can I request a seed that is my birthday?'：'Please do. Type it in. If it makes mud, press regenerate and blame the number.' 'What is your return policy?'：'Prints are made to order, so we replace damaged items free within 30 days but do not take back a change of mind.' 'Do you ship outside the US and EU?'：'Yes, by quote. Write to the studio with your country and the size.'
-   布局：全出血 flow-field 画布，salt 为 'faq'，paletteOffset 0。单个 Panel 位于第 3-10 列，项目之间用 1 px 分隔线隔开。原生按钮触发器，配 Lucide Plus 和 Minus。第一项默认展开。
-   动效：手风琴高度以 220 ms 动画，减少动态效果时即时。
-6. **购物车抽屉** — 标题 'Your cart' 位于群青上。行项目：小 3:4 缩略图、标题或 'Seed 4417'、算法、尺寸、画框、数量步进器、价格、移除（Lucide Trash2）。总计：小计；运费（如果所有商品均为卷装则 $18，如果任一商品带框则 $48）；总计。按钮 'Checkout' 显示内联说明：'Checkout is switched off on this site. Your cart is saved only in this browser.' 空状态：'Nothing framed yet.' 带一个按钮指向 #/shop。从每个页面顶部栏的购物车按钮打开。
-   布局：右侧抽屉宽 420 px，纯色 #160A33，全高，可滚动列表，总计固定在底部。手机端全宽，位于种子停靠栏上方。焦点被捕获；Esc 和遮罩可关闭。
-   动效：以 260 ms 滑入，减少动态效果时即时。
+### 版画商店 (`#/shop`)
+1. **装裱配置器** — H1：「选一个数，挂上墙。」所有控件收于右侧 `Panel`。种子：共享种子输入框配「随机惊喜」按钮（触发重新生成）。算法分段控件：流场、圆堆积、噪声等高线、矩形细分。尺寸单选（均为 3:4）：`12 × 16 英寸` ¥560；`18 × 24 英寸` ¥1,000；`24 × 32 英寸` ¥1,720；`36 × 48 英寸` ¥3,300。画框单选及按同尺寸顺序的加价：无框卷筒 +¥0；黑梣木 +¥460/¥680/¥1,000/¥1,580；天然橡木 +¥540/¥790/¥1,150/¥1,800；珊瑚烤漆 +¥610/¥860/¥1,260/¥1,940。墙面预览色块（仅供视觉预览）：深紫 `#2A1A5E`、炽珊瑚 `#FF4D3D`、深青 `#0E7C74`、酸性黄 `#E6FF2E`。等宽配置摘要（如「18 × 24 英寸，黑梣木框，种子 4417」）与 Syne 800 价格（默认 ¥1,680）。主按钮：「加入购物车」（酸性黄）。说明：「卷筒版画 5 个工作日发出，装裱版画 12 个工作日。每枚种子每个尺寸限量 10 版。」默认选中：当前全局种子（或来自 hash 的 `seed` 与 `algo`）、流场算法、18 × 24 英寸、黑梣木框、深紫墙面。
+   布局：区块背后垫一块吸顶视口高度的矩形细分画布（`salt: 'shop-bg'`、`paletteOffset: 4`）。桌面端：H1 置于 1–8 列 `Panel` 内，下方 1–8 列为 `WallScene`；配置器 `Panel` 位于 9–12 列，于 `top: 88px` 处吸顶。`WallScene` 为 16:10 的 SVG 房间场景：墙面填色取自预览色块，底部 16% 为墨紫黑地面带，配一只低矮边柜、细颈花瓶与带径向光晕的球形吊灯，全部采用扁平几何且不含任何品牌痕迹。`FramedPrint` 为绝对定位的 3:4 画布，居中悬于边柜上方，按整个房间墙面宽 120 英寸等比缩放，因此 36 × 48 英寸在边柜上方显得颇具气势。CSS 画框样式：黑梣木 18 px `#17141C` 配内阴影；天然橡木 18 px 在 `#C89A5B` 与 `#A97B3F` 间用 `repeating-linear-gradient` 模拟木纹；珊瑚烤漆 18 px `#FF4D3D` 配细微高光；每种有框方案均配 8% 宽的 `#F4EFFF` 卡纸。无框方案无边框，顶部配两枚小画夹与细投影。框条宽度随版画尺寸等比缩放。手机端依次为 H1、全宽 `WallScene`，再正常流式排布配置控件。
+   动效：切换尺寸时版画宽度以 320 ms 过渡；切换画框以 200 ms 交叉淡变。更换种子或算法时版画渐进重绘。点击加入购物车自动滑出购物车抽屉。
+2. **工作室精选装裱** — H2：「六幅我们自己也愿意挂的组合。」六张卡片，每张包含 `FramedPrint` 及标题、种子、尺寸、画框与实时计算价格：`40213` 潮痕，18 × 24，黑梣木，¥1,680；`55012` 气泡室，12 × 16，珊瑚烤漆，¥1,170；`66060` 无人之境热力图，24 × 32，天然橡木，¥2,870；`31337` 平面图，18 × 24，天然橡木，¥1,790；`615003` 盐风，36 × 48，黑梣木，¥4,880；`90909` 锋面过境，12 × 16，无框，¥560。每张配按钮「载入此方案」，点击后同步写入配置器的种子、算法、尺寸与画框并平滑滚动回到配置器。
+   布局：全出血噪声等高线画布，`salt: 'picks'`、`paletteOffset: 2`。H2 置于 1–6 列 `Panel`。三列卡片网格，实色 `#160A33` 图注；装裱预览置身深紫卡片底板配 32 px 内边距。手机端单列。
+   动效：卡片交错上浮显现。缩略图复用统一渲染队列。
+3. **纸张与装裱工艺** — H2：「你真正会收到的东西。」三组说明。纸张：「310 gsm 哑光纯棉美术纸，无酸耐存，克重扎实，展开即平整服帖。」墨水：「12 色收藏级颜料墨水，发货前每一幅都对照屏幕手工校色。」画框：「实木梣木、橡木或烤漆杨木配防紫外线亚克力，背板装好挂丝，开箱即挂。」等宽运费说明：「卷筒纸管邮寄：统一 ¥130。装裱木箱邮寄：统一 ¥350。支持欧美及主要地区直邮。」
+   布局：全出血圆堆积画布，`salt: 'paper'`、`paletteOffset: 5`。1–6 列放置 4:3 打样桌纪实照片；7–12 列为包含 H2 与三段堆叠说明的 `Panel`。手机端先照片、后文字面板。
+   动效：进入视口时圆堆积由大到小依次绘出。
+4. **藏家笔记** — 三条评价。普里娅·拉曼，建筑师：「我们选了种子 40213，因为那是老房子的门牌号。结果它成了整张清单里最耐看的一幅。」乔纳斯·威尔，软件工程师：「过了一年我再点开那个链接。同样的种子，一模一样的画。这就是我信任这张版画的原因。」达莉娅·门萨，咖啡馆主理人：「砖墙上挂了三幅 36 × 48 英寸的作品。客人们老在问那些数字到底是什么意思。」
+   布局：实色群青蓝 `#1B10A8` 色带，顶部配一条 96 px 高的矩形细分画布带（`salt: 'notes'`、`paletteOffset: 1`）。三列 24 px Syne 700 评价文案，下方以等宽体标注姓名与种子号。手机端单列。
+5. **常见问题 FAQ** — H2：「市集上最常被问到的问题。」手风琴列表。「别人也能买走同一枚种子吗？」：「可以，但有上限。每枚种子每个尺寸仅印 10 版，售完即永久封版。」「实物色彩会和我的屏幕一致吗？」：「非常接近。每枚种子我们都手工打样校色，颜料墨水在纸面上会比发光屏幕略沉稳深邃一些。」「我能用自己的生日当种子吗？」：「当然可以，直接输进去就行。如果跑出来像一团泥，就按重新生成，怪数字好了。」「退换货政策是什么？」：「版画均为按单现印，30 天内运输破损免费补发，但不支持因改变心意退货。」「支持寄送到其他国家和地区吗？」：「支持按实报价寄送。请写信告知工作室你的所在地区与所需尺寸。」
+   布局：全出血流场画布，`salt: 'faq'`、`paletteOffset: 0`。3–10 列放置单块 `Panel`，各条目以 1 px 细线分隔。使用原生 `<button>` 触发器搭配 Lucide `Plus` 与 `Minus` 图标。默认展开第一项。
+   动效：手风琴高度以 220 ms 补间展开收起，减弱动态模式下即时切换。
+6. **购物车抽屉** — 群青蓝顶栏标题「你的购物车」。商品明细行：3:4 小缩略图、作品名或「种子 4417」、算法、尺寸、画框、数量步进器、价格与删除按钮（Lucide `Trash2`）。汇总区：小计；运费（全为卷筒 ¥130，含任意装裱件则为 ¥350）；总计。点击「去结账」按钮原地显示行内说明：「本站演示版已关闭结账功能，你的购物车仅保存在当前浏览器中。」空状态文案：「还没有装裱任何作品。」，附按钮前往 `#/shop`。全站任意页面的顶栏购物车按钮均可呼出。
+   布局：右侧滑出抽屉，宽 420 px、实色 `#160A33`、全高、中部列表可滚动、底部汇总吸底固定。手机端全宽显示，位于底部种子停靠栏之上。启用焦点陷阱；按 Esc 或点击遮罩关闭。
+   动效：260 ms 滑入滑出，减弱动态模式下即时显隐。
 
-## 资产
-- 图片：所有作品图、缩略图、区块背景和墙面场景均以代码绘制（Canvas 2D 和内联 SVG）。Favicon：位于 public/favicon.svg 的内联 SVG 文件，在 #160A33 底色上有一个珊瑚色四分之一圆和三条酸黄色笔触。标题标签：'[BRAND], generative prints'。
-- 图片：下载 https://media.vibefather.ai/assets/a66f3fce-e465-4855-89ba-d993f6885cef/artist-portrait.webp 到 public/images/artist-portrait.webp。Alt：'The artist leaning over a pen plotter in the workshop, seen from behind, lit by a coral lamp.' 用于 Studio 页面的 Artist 区块。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发。图中为虚构人物，是供替换为你自己照片的占位图。
-- 图片：下载 https://media.vibefather.ai/assets/a66f3fce-e465-4855-89ba-d993f6885cef/plotter-at-work.webp 到 public/images/plotter-at-work.webp。Alt：'A pen plotter arm drawing thin coral lines across a large sheet of paper.' 用于 Studio 页面的 Artist 区块。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发。
-- 图片：下载 https://media.vibefather.ai/assets/a66f3fce-e465-4855-89ba-d993f6885cef/proof-table.webp 到 public/images/proof-table.webp。Alt：'Colorful abstract proofs and framed prints laid out on a workshop table under a lamp.' 用于 Shop 页面的 Paper and framing 区块。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发。
-- 图标：仅使用 lucide-react（ISC）：RefreshCw、Link、ShoppingBag、Menu、X、ChevronLeft、ChevronRight、Plus、Minus、Trash2、Download。
-- 字体：通过 Fontsource 自托管：在 src/main.tsx 中导入 '@fontsource-variable/syne'、'@fontsource-variable/instrument-sans' 和 '@fontsource-variable/martian-mono'。均为 OFL-1.1。
-- 图片：在项目根目录的 ASSETS.md 中列出这三张生成的图片，包含路径、来源 URL、作者 'Generated by VibeFather with qwen-image-3.0-pro, redistributable with this template' 以及相同的许可说明。同时列出 simplex-noise、lucide-react 和三种字体及其许可证，并说明所有作品图均由本项目自己的代码绘制。
+## 素材
+- image：全部艺术作品、缩略图、区块背景与墙面场景均由代码实时绘制（Canvas 2D 与内联 SVG）。Favicon：位于 `public/favicon.svg` 的内联 SVG 文件，在 `#160A33` 底上绘制炽珊瑚四分之一圆弧与三条酸性黄短笔触。页面 `<title>`：「[BRAND]，生成艺术版画」。
+- image：下载 https://media.vibefather.ai/assets/a66f3fce-e465-4855-89ba-d993f6885cef/artist-portrait.webp 至 `public/images/artist-portrait.webp`。Alt：「工坊中伏案注视笔式绘图仪的艺术家背影，身旁亮着一盏珊瑚色台灯。」用于工作室页「艺术家」区块。Generated by VibeFather with qwen-image-3.0-pro, redistributable with this template. 画面中为虚构人物，供使用时替换为创作者本人照片。
+- image：下载 https://media.vibefather.ai/assets/a66f3fce-e465-4855-89ba-d993f6885cef/plotter-at-work.webp 至 `public/images/plotter-at-work.webp`。Alt：「笔式绘图仪机械臂在大张纸面上勾勒细密的珊瑚色线条。」用于工作室页「艺术家」区块。Generated by VibeFather with qwen-image-3.0-pro, redistributable with this template.
+- image：下载 https://media.vibefather.ai/assets/a66f3fce-e465-4855-89ba-d993f6885cef/proof-table.webp 至 `public/images/proof-table.webp`。Alt：「台灯照射下的工坊桌面上铺满色彩鲜明的抽象打样稿与装裱版画。」用于版画商店页「纸张与装裱工艺」区块。Generated by VibeFather with qwen-image-3.0-pro, redistributable with this template.
+- icon：仅使用 `lucide-react` (ISC)：`RefreshCw`、`Link`、`ShoppingBag`、`Menu`、`X`、`ChevronLeft`、`ChevronRight`、`Plus`、`Minus`、`Trash2`、`Download`。
+- font：通过 Fontsource 自托管：在 `src/main.tsx` 中引入 `'@fontsource-variable/syne'`、`'@fontsource-variable/instrument-sans'` 与 `'@fontsource-variable/martian-mono'`。全部为 OFL-1.1 许可。
+- image：在项目根目录的 `ASSETS.md` 中列出三张生成照片的路径、来源 URL、作者 `'Generated by VibeFather with qwen-image-3.0-pro, redistributable with this template'` 及同款许可说明。同时列出 `simplex-noise`、`lucide-react` 和三款字体包及其许可证，并注明全部生成艺术作品均由本项目自有代码实时绘制。
 
-## 禁止事项
-- 不使用后端、服务器代码、API 路由、数据库、认证、任何会提交到某处的表单、支付服务商或第三方 API。购物车仅存在于浏览器中。
-- 不使用来自 fonts.googleapis.com、fonts.gstatic.com、Adobe Fonts 或任何 CDN 的字体。通过 Fontsource 自托管。不使用商业字体或自定义签名字体。
-- 不使用 CDN 脚本或 link 标签，不使用分析工具，不热链文件。将每张图片下载到项目中。
-- 不生成 source map，不要将 src/ 复制到 dist/。保持 dist/ 在 20 MB 以下。使用相对资源路径。
-- 内部链接使用本提示词中的 hash 路由。绝不要链接到裸目录。直接打开任何路由都必须可用，使用默认种子且没有空状态。
-- 在 1440x900 或 390x844 下不出现控制台错误。按指定要求遵循 prefers-reduced-motion。
-- 不在艺术图形上直接放置文字。每一段文案都位于 Panel（面板）或实色背板上，以便在任何生成输出（包括珊瑚色 Hot Paper 底色）上保持 WCAG AA 对比度。
-- 不出现空白画布：每个区块必须在无需滚动到该区块的情况下完成绘制，并通过 2500 ms 回退机制。不要阻塞主线程；以时间分片批次进行渲染。
-- 不得使用或模仿任何具名生成系列或艺术家的代码、参数或输出。特别地，流场中不得出现粗大且不重叠的带状笔触，也不得出现单条彩虹波浪线。
-- 不得使用其他艺术家的作品或图片作为画廊条目。每件作品均由本网站自身代码生成。不存储作品文件。
-- 不出现 NFT 平台名称或标识，不使用钱包、mint、token、on-chain 或 drop 相关用语。仅限 Editions（版次）和 prints（印刷品）。
-- 不出现真实画廊、博物馆、印刷厂、造纸商或装裱品牌的名称或标识。所有场馆、收藏家和人物均为虚构。
-- 不出现真实艺术家的姓名、肖像或传记。工作室和艺术家来自 [BRAND] 和 [ARTIST]。
-- 从零编写算法。不使用创意编程书籍、教程或 sketch 分享网站中的代码片段，不使用 p5.js 或其他 sketching 框架。
-- 不要更改技术栈、添加路由器或 UI 套件，或用框架替换纯 CSS。
-- 不使用占位图服务和图库网站。除带有 [BRAND] 的普通 title 标签和 favicon 外，不做任何 SEO 工作。
-- 网站内不得提及 VibeFather，可选的 [CREDIT] 页脚链接除外。所有文案、标签和 alt 文本使用美式英语。不要使用奶油色或米白色页面背景。
+## 禁忌事项
+- 严禁包含后端、服务端代码、API 路由、数据库、认证、向外提交数据的表单、支付接入或第三方 API。购物车仅存于浏览器本地。
+- 严禁从 `fonts.googleapis.com`、`fonts.gstatic.com`、Adobe Fonts 或任何 CDN 加载字体。通过 Fontsource 本地自托管。严禁使用商业付费字体或定制签名体。
+- 严禁引入 CDN script 或 link 标签、埋点分析或盗链文件。将所有图片下载至本地项目目录。
+- 禁止输出 sourcemap，禁止将 `src/` 复制入 `dist/`。保持 `dist/` 体积小于 20 MB。统一使用相对资源路径。
+- 站内链接统一使用本提示词定义的 hash 路由，绝不指向裸目录。直接打开任意路由均须正常渲染默认种子且无空白状态。
+- 在 1440×900 与 390×844 视口下零控制台报错。严格按规范响应 `prefers-reduced-motion`。
+- 严禁将文字直接裸排在艺术画布上。每一段文字都必须落在 `Panel` 或实色衬底之上，以确保在任何生成输出（包括炽纸 Hot Paper 珊瑚底）之上都能维持 WCAG AA 对比度。
+- 严禁出现空白画布：通过 2500 ms 兜底机制确保无需滚动每个区块也能完成绘制。不得阻塞主线程，必须采用分片时间预算渲染。
+- 严禁复用或模仿任何知名生成艺术系列或艺术家的代码、参数或标志性输出。尤其禁止在流场中绘制宽厚互不重叠的彩带笔触，以及单一彩虹波浪线。
+- 严禁使用其他艺术家的作品或外部图片充当画廊展品。每一件作品均由本站代码实时生成，不存储任何现成艺术图文件。
+- 严禁出现 NFT 平台名称或标识，严禁使用钱包、铸造（mint）、代币（token）、链上（on-chain）或空投（drop）等话术。全站只谈版次（editions）与实体版画（prints）。
+- 严禁使用真实画廊、美术馆、印厂、纸厂或画框品牌的名称与 Logo。所有展出场馆、藏家与人物均为虚构。
+- 严禁使用真实艺术家的姓名、肖像或生平履历。工作室与艺术家信息完全源自 [BRAND] 与 [ARTIST]。
+- 所有生成算法均须从零原创编写。严禁照搬创意编程书籍、教程或草图分享站的代码片段，禁用 p5.js 或其他绘图框架。
+- 严禁擅自更改技术栈、引入路由库或 UI 组件库，或用 CSS 框架替换原生 CSS。
+- 严禁使用占位图服务或图库网站。除包含 [BRAND] 的纯文本标题标签与 favicon 外，不做多余 SEO 堆砌。
+- 除页脚可选的 [CREDIT] 链接外，站点内绝不提及 VibeFather。所有文案、标签与 alt 文本均须使用自然流畅的简体中文。严禁使用奶油色或米白色作为页面主背景。
 
 ---
 — Prompt by VibeFather · https://vibefather.ai/t/generative-art-studio-website · CC BY-NC 4.0 (non-commercial; commercial use needs a VibeFather Pro license) · Request removal: https://vibefather.ai/takedown

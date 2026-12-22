@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/space-dogfight-arcade-game?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/space-dogfight-arcade-game/7041fb7e-09fa-4573-91c8-4fb8666e18d7/webp.99dfd0f3e2.webp" width="100%" alt="Space Dogfight Arcade Game — Low-Poly Asteroid Dogfight Arcade built by Grok 4.7"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/space-dogfight-arcade-game?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/space-dogfight-arcade-game?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 Space Dogfight Arcade Game is a single-page browser flight game in a closed asteroid field. The first screen is the field itself: a low-poly fighter already sits in a third-person chase view, with a dark glass card beside it naming the squadron, the sector, and the controls. Launching starts the patrol. The player steers, fires pale ice bolts, holds a lock until one homing missile leaves, boosts on a visible cooldown, and rolls for a short shield shimmer. Drones arrive in numbered waves that add a few craft and a little speed, with a pause between waves. At zero shields the run ends, and the retry card shows the wave reached.
 

@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/agentic-ai-workspace-launch-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/agentic-ai-workspace-launch-page/3d24b507-d43b-4431-b2eb-0c22de051050/webp.1b36a29267.webp" width="100%" alt="Agentic AI Workspace Launch Page — Flagship Interactive AI SaaS Launch Page built by GPT-6.3 Astra and Claude Fable 5.2"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/agentic-ai-workspace-launch-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/agentic-ai-workspace-launch-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A high-conversion, ultra-polished deep-space-sapphire AI workspace product launch website engineered to the motion and craft bar of modern flagship developer tools. Opens with a volumetric light-beam Canvas stage framing a genuinely interactive multi-agent command workspace right inside the hero—run four live simulated engineering workflows with streaming DAG execution nodes, millisecond latency telemetry, and split code-diff output. Continues through six live micro-interactive bento capability cards, an interactive workload latency & throughput benchmark visualizer, a live team-seat and compute-tier pricing calculator, security compliance grid, and founder manifesto.
 

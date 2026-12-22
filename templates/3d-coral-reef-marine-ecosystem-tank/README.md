@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/3d-coral-reef-marine-ecosystem-tank?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-coral-reef-marine-ecosystem-tank/c9c4e0d0-928b-46f8-9e71-882e8ebf8055/webp.05fdd93ce2.webp" width="100%" alt="3D Coral Reef Marine Ecosystem Tank — 3D Coral Reef Aquarium &amp; Boids Ecosystem built by GPT-6.3 Astra"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-coral-reef-marine-ecosystem-tank?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-coral-reef-marine-ecosystem-tank?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A mesmerizing Three.js rimless museum marine reef aquarium and autonomous Boids ecosystem simulator. Peer through crystal-clear glass into sunlit underwater caustic shafts, sculpted live rock, swaying GLSL sea anemones, branching corals, and ascending bubble streams inhabited by over sixty schooling reef fish and a gliding ray. Click anywhere in the tank to drop sinking food pellets and watch schools bank dynamically to feed, switch into dramatic 20,000K actinic royal-blue coral fluorescence, tune reef wave currents and water parameters with tranquil hydrophone audio, and export 20-second seamless WebM aquarium loops.
 

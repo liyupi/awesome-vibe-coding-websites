@@ -1,121 +1,122 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
 # Lo-fi 房间氛围混音器
 
-完全按照下面的描述构建这个网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
+请严格按照以下说明构建此网站。将 [VARIABLES] 替换为你自己的值；其余部分保持不变。
 
 ## 简介
-构建 [BRAND]，一个原创的单页氛围混音器，场景设定在 [ROOM_NAME]，[ROOM_SETTING]。首屏是一个丰富的手绘 SVG 房间，包含五个独立控制的环境声道：雨声、咖啡馆低语、壁炉、黑胶爆裂声和鸟鸣。每个滑块同时改变一段内置的本地音频循环和房间中对应的部分。包含一个专注计时器，默认时长为 [FOCUS_MINUTES] 分钟，三个预设，以及保存在 localStorage 中的命名混音。默认邀请语为 '[ROOM_TAGLINE]'。声音为选择性开启；其余一切无需账户即可立即使用。
+打造 [BRAND]，一款以 [ROOM_NAME]（[ROOM_SETTING]）为舞台的原创单页氛围混音器。首屏是一幅细节丰富的手绘 SVG 房间场景，内置五个可独立调节的环境声道：雨声、咖啡馆轻语、壁炉火声、黑胶噼啪声与鸟鸣。每条滑块都会同步改变随包附带的本地音频循环与房间中对应的动态细节。内置默认时长为 [FOCUS_MINUTES] 分钟的专注计时器、三组预设氛围，以及保存在 localStorage 中的自定义命名混音。默认首屏寄语为「[ROOM_TAGLINE]」。声音需由用户主动开启，其余所有功能均无需注册即可立即体验。
 
-- 受众：创作者、学生、开发者、设计师，以及任何正在打造安静专注空间、交互式作品集页面，或为喜欢可定制环境音的人制作的精致浏览器玩具的人。
-- 目标：让访客在五秒内理解这一体验，无需说明即可塑造可见且可听的氛围，开始一个专注工作时段，并在同一设备上回到喜爱的混音。保持房间为主体，让每个可见控件都执行真实的本地操作。
-- 语调：温暖、从容、简洁，略带诗意但不流于 whimsical 或含糊。使用实用的控件标签和细微的待客之道。不做任何医疗、睡眠、生产力或心理健康方面的声明。
+- 受众：创作者、学生、开发者、设计师，以及任何想搭建安静专注空间、交互作品集或精致浏览器声景小玩具、偏爱自定义环境音的访客。
+- 目标：让访客在五秒内直观理解体验，无需教程即可调配出所见即所听的房间氛围，开启一段专注工作时段，并在同一设备上随时召回收藏混音。让插画房间居于绝对视觉核心，并确保每个可见控件都具备真实的本地交互效果。
+- 语气：温暖、从容、精炼，带有一抹克制的诗意而不流于空泛矫情。采用务实的控件标签与细腻的待客感，绝不做任何医疗、助眠、效率提升或心理健康宣称。
 
-## 技术栈（Stack）
-- 框架（Framework）：Vite 7 + React 19 + TypeScript 5
-- 样式（Styling）：Tailwind CSS 3.4 + 自定义 CSS
-- 库（Libraries）：react（MIT）、react-dom（MIT）、lucide-react（ISC）、@fontsource-variable/fraunces（OFL）、@fontsource-variable/dm-sans（OFL）、@fontsource/ibm-plex-mono（OFL）
-- 构建（Build）：`npm run build` → `dist/` 中的静态文件。无后端、无服务端代码、无外部 API。
-- 配置（Setup）：
-  - 使用 React 19.2、TypeScript 5.9、Vite 7.2、@vitejs/plugin-react、Tailwind CSS 3.4、PostCSS 和 Autoprefixer。package.json 脚本为 dev='vite'、audio='node scripts/generate-audio.mjs'、build='npm run audio && tsc -b && vite build'、preview='vite preview'。不要添加组件、动画、音频、状态管理或路由库。
-  - 在 vite.config.ts 中设置 base='./'、plugins=[react()]、build.outDir='dist'、build.sourcemap=false、assetsInlineLimit=0。保持所有生产资源 URL 为相对路径，不要将 src/ 复制到 dist/。
-  - 为 ./index.html 和 ./src/**/*.{ts,tsx} 配置 Tailwind content。将每个 Design 颜色添加到 theme.extend.colors，字体族 display=['Fraunces Variable','Georgia','serif']、sans=['DM Sans Variable','system-ui','sans-serif']、mono=['IBM Plex Mono','monospace']。将房间专属 keyframes、range 样式、SVG 纹理和 reduced-motion 覆盖放入 src/index.css。
-  - 在 src/fonts.ts 中导入 @fontsource-variable/fraunces、@fontsource-variable/dm-sans、@fontsource/ibm-plex-mono/400.css 和 @fontsource/ibm-plex-mono/500.css。仅自托管生成的 Fontsource 文件；绝不请求字体 CDN。
-  - 将所有面向访客的字符串、频道定义、预设、SVG 标签、默认变量值和音频路径保存在带类型的 src/content.ts 中。建议的组件文件为 Header.tsx、RoomScene.tsx、MixerPanel.tsx、FocusTimer.tsx、MixShelf.tsx、SaveMixDialog.tsx、HowItWorksDialog.tsx、Toast.tsx 和 Footer.tsx，由 src/App.tsx 组合用于单个 index.html 页面。
-  - 创建无依赖的 scripts/generate-audio.mjs。使用固定种子的 PRNG、22050Hz 单声道 16 位 PCM 和 12 秒循环。从分层滤波噪声和液滴滴答声生成 public/audio/rain.wav；从带限的不可辨识低语状噪声并加入轻柔的杯子和勺子滴答声生成 cafe.wav，绝不包含语音或音乐；从低通滤波噪声和种子化爆裂包络生成 fireplace.wav；从克制的粉红噪声、灰尘爆音和细微机械嘶声生成 vinyl.wav；从七个原创正弦滑音啁啾动机叠加微弱叶片噪声生成 birds.wav。应用短接缝交叉淡化，将峰值归一化到 0.82 以下，写入规范 WAV 头，并使重复运行字节完全一致。提交这五个生成文件；它们合计应约为 2.6 MB。
-  - 实现 src/lib/audio.ts，使用一个延迟创建的 AudioContext。仅在显式按下 Listen 后，获取并解码五个确切的本地 WAV 路径，为每个频道创建一个循环 AudioBufferSourceNode 和 GainNode，通过上限为 0.7 的主 GainNode 连接它们，并开始播放。滑块调用 setTargetAtTime 以实现无点击的增益变化。Mute 保留先前的非零值；Pause sounds 挂起上下文而不丢失电平。可见地处理加载和解码失败，绝不自动播放。
-  - 实现 src/lib/storage.ts，包含安全 JSON 解析、模式检查、围绕 localStorage 的 try/catch，以及从小写连字符 BRAND slug 派生的键。持久化当前频道电平、静音状态和最多八个命名自定义混音。不要持久化或显示日历日期。计时器状态可在重新加载时重置。
-  - 由 React 状态和五个频道电平的 CSS 自定义属性驱动 RoomScene.tsx。仅在控件变化时更新 SVG 属性和类；使用 CSS transforms 和 opacity 实现连续运动，而不是每个动画帧重新渲染 SVG。遵循 prefers-reduced-motion，使用静态雨、火焰、蒸汽、唱片、鸟和即时界面状态变化。
-  - 使用 performance.now() 和绝对结束时间实现专注计时器，每秒更新可见剩余时间四次。暂停存储剩余毫秒数，重置恢复所选时长，停止时切换时长更新圆环。完成时在 aria-live 区域宣布 'Session complete. Take a breath.'，并且仅当访客已启用声音时播放短合成提示音。
+## 技术栈
+- 框架：Vite 7 + React 19 + TypeScript 5
+- 样式：Tailwind CSS 3.4 + 自定义 CSS
+- 依赖库：react (MIT), react-dom (MIT), lucide-react (ISC), @fontsource-variable/fraunces (OFL), @fontsource-variable/dm-sans (OFL), @fontsource/ibm-plex-mono (OFL)
+- 构建：`npm run build` → 在 `dist/` 中输出静态文件。无后端、无服务端代码、无外部 API。
+- 项目配置：
+  - 使用 React 19.2、TypeScript 5.9、Vite 7.2、@vitejs/plugin-react、Tailwind CSS 3.4、PostCSS 与 Autoprefixer。package.json 脚本依次为 dev='vite'、audio='node scripts/generate-audio.mjs'、build='npm run audio && tsc -b && vite build'、preview='vite preview'。不引入额外组件库、动画库、音频库、状态管理库或路由库。
+  - 在 vite.config.ts 中设置 base='./'、plugins=[react()]、build.outDir='dist'、build.sourcemap=false 与 assetsInlineLimit=0。保持全部生产资源 URL 为相对路径，且不将 src/ 复制进 dist/。
+  - 为 ./index.html 与 ./src/**/*.{ts,tsx} 配置 Tailwind content。将「设计规范」中的所有颜色写入 theme.extend.colors，字体族配置为 display=['Fraunces Variable','Georgia','serif']、sans=['DM Sans Variable','system-ui','sans-serif']、mono=['IBM Plex Mono','monospace']。将房间专用关键帧、滑块样式、SVG 质感滤镜与减弱动态覆盖规则放入 src/index.css。
+  - 在 src/fonts.ts 中引入 @fontsource-variable/fraunces、@fontsource-variable/dm-sans、@fontsource/ibm-plex-mono/400.css 与 @fontsource/ibm-plex-mono/500.css。仅自托管 Fontsource 产出的字体文件，绝不请求字体 CDN。
+  - 将所有面向访客的字符串、声道定义、预设、SVG 标签、默认变量值与音频路径统一存放在强类型的 src/content.ts 中。推荐组件结构包括 Header.tsx、RoomScene.tsx、MixerPanel.tsx、FocusTimer.tsx、MixShelf.tsx、SaveMixDialog.tsx、HowItWorksDialog.tsx、Toast.tsx 与 Footer.tsx，由 src/App.tsx 组合为单个 index.html 页面。
+  - 编写零依赖的 scripts/generate-audio.mjs。使用固定种子的伪随机数生成器，生成 22050Hz 单声道 16-bit PCM 的 12 秒无缝循环音频：public/audio/rain.wav 由分层滤波噪声与雨滴轻响合成；cafe.wav 由限带不可辨识的环境人声嗡鸣叠加轻柔杯碟与汤匙轻叩声合成（绝不含清晰对话或音乐）；fireplace.wav 由低通滤波噪声与固定种子噼啪包络合成；vinyl.wav 由克制的粉红噪声、灰尘爆点与细微机械底噪合成；birds.wav 由七段原创正弦滑音鸟鸣动机叠加微弱树叶摩挲声合成。施加短接缝交叉淡化、峰值归一化至 0.82 以下、写入标准 WAV 文件头，并确保重复运行产出逐字节一致。提交全部五个生成文件，总大小约 2.6 MB。
+  - 在 src/lib/audio.ts 中实现单个惰性创建的 AudioContext。仅在用户显式点击「聆听」按钮后，拉取并解码这五个精确本地 WAV 路径，为每个声道创建循环的 AudioBufferSourceNode 与 GainNode，汇总接入上限 0.7 的主控 GainNode 后开始播放。拖动滑块调用 setTargetAtTime 实现无咔嗒声增益渐变。静音时保留先前的非零音量；暂停声音时挂起上下文且不丢失电平。清晰提示加载与解码异常，绝不自动播放。
+  - 在 src/lib/storage.ts 中实现安全 JSON 解析、结构校验、localStorage 的 try/catch 封装，以及基于小写连字符化 BRAND slug 派生的存储键。持久化当前声道音量、静音状态及最多八组自定义命名混音。不持久化也不显示日历日期。计时器状态允许在刷新时重置。
+  - 通过 React 状态与五个声道对应的 CSS 自定义属性驱动 RoomScene.tsx。仅在控件变化时更新 SVG 属性与类名；持续动画依靠 CSS transform 与 opacity，避免每帧重渲染 SVG。遵循 prefers-reduced-motion，在减弱动态下展示静止的雨丝、火苗、热气、唱片与小鸟，并即时切换界面状态。
+  - 使用 performance.now() 与绝对结束时间戳实现专注计时器，每秒刷新可见剩余时间四次。暂停时记录剩余毫秒数，重置恢复所选时长，停止状态下切换时长同步更新圆环。计时结束时在 aria-live 区域播报「专注时段结束，歇口气吧。」，且仅当访客已开启声音时可播放一声简短合成提示音。
 
 ## 变量
-- [BRAND] — 氛围空间名称（默认：“Nooklight”）。一个自创的短名称，用于字标、文档标题、存储前缀和页脚。
-- [ROOM_NAME] — 房间名称（默认：“The Amber Study”）。为这个插画空间自创的具体名称。
-- [ROOM_SETTING] — 房间设定（默认：“an upstairs reading room on a rainy evening”）。一个简短的小写短语，描述房间和时刻。
-- [ROOM_TAGLINE] — 主视觉邀请语（默认：“Make a little weather for your thoughts.”）。一句温和的话，约 35–55 个字符；房间变化时重写它。
-- [FOCUS_MINUTES] — 默认专注时长（默认：“25”）。1 到 120 之间的正整数分钟数；用于初始计时器和中间时长预设。
-- [CREDIT] — 在页脚保留一个小型“Template by VibeFather”链接指向 https://vibefather.ai/t/lo-fi-room-ambience-mixer（默认：是；删除此行即可移除）
+- [BRAND] — 氛围空间品牌名（默认值：「灯隅」）。简短虚构名称，用于字标、页面标题、存储键前缀与页脚。
+- [ROOM_NAME] — 房间名称（默认值：「琥珀书房」）。这间插画空间的专属虚构名称。
+- [ROOM_SETTING] — 房间情境（默认值：「细雨傍晚的楼上阅读室」）。简短描绘空间与时刻的短语。
+- [ROOM_TAGLINE] — 首屏寄语（默认值：「为你的思绪，调一阵刚刚好的天气。」）。温和简短的一句话，替换房间设定时需同步改写。
+- [FOCUS_MINUTES] — 默认专注时长（默认值：「25」）。1 到 120 之间的正整数分钟数，用作初始计时器与居中时长预设。
+- [CREDIT] — 在页脚保留一个指向 https://vibefather.ai/t/lo-fi-room-ambience-mixer 的小号「Template by VibeFather」链接（默认：保留；删除此行即可移除）
 
-页面与区块下的文案是为默认值编写的。如果你的值不同，请为它们重写每个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块作为键，以便之后无需改动组件即可替换内容。
+「页面与区块」中的文案均按默认值编写。若你的变量值不同，请相应重写所有标题、段落、标签与图片说明——保持相同篇幅、语气与结构。布局、色彩、排版与动效均保持所述不变。
+将全部文案、图片路径与链接统一存放在单个内容文件（例如 `src/content.ts`）中并按区块分键，以便日后无需改动组件即可替换内容。
 
-## 设计
-### 颜色（Colors）
-- 夜墨（Night Ink）`#211C2A` — 页面背景、最深的阴影，以及琥珀色按钮上的深色文字。
-- 面板紫（Panel Plum）`#2D2637` — 混音器、计时器、对话框和已保存混音的表面。
-- 暮墙（Dusk Wall）`#493C55` — 插画房间的后墙和次级表面。
-- 淡薰衣草（Muted Lavender）`#B9AAC2` — 深色表面上的次级文字和非活动图标。
-- 暖奶油（Warm Cream）`#F6E9D2` — 主文字、灯罩、纸张和高光。
-- 旧纸（Old Paper）`#DFC9A9` — 书籍、标签和柔和的边框细节。
-- 蜜琥珀（Honey Amber）`#E8AA62` — 主操作、活动滑块、灯光和选中状态。
-- 余烬珊瑚（Ember Coral）`#D87350` — 火焰核心、唱片标签和暖色点缀；不用于正文文字。
-- 雨蓝（Rain Blue）`#8299B6` — 窗外的天空、雨丝和冷色环境高光。
-- 叶鼠尾草（Leaf Sage）`#8FA489` — 植物、鸟的树枝、成功反馈和安静的点缀。
-- 胡桃木（Walnut）`#765044` — 地板、书桌、壁炉架和家具轮廓。
-- 细线（Fine Line）`#51445D` — 深色 UI 表面上的单像素边框和分隔线。
+## 设计规范
+### 色彩
+- 夜墨紫 `#211C2A` — 页面背景、最深阴影，以及琥珀色按钮上的深色文字。
+- 梅子面板 `#2D2637` — 混音器、计时器、弹窗与已保存混音面板表面。
+- 暮色墙面 `#493C55` — 插画房间的背景墙与次级表面。
+- 雾薰衣草 `#B9AAC2` — 深色表面上的次要文字与未激活图标。
+- 暖奶油 `#F6E9D2` — 主文字、灯罩、纸张与高光细节。
+- 旧纸米 `#DFC9A9` — 书籍、标签与柔和边框细节。
+- 蜂蜜琥珀 `#E8AA62` — 主按钮、激活滑块、台灯暖光与选中状态。
+- 余烬珊瑚 `#D87350` — 火焰核心、唱片标贴与温暖点缀；不作正文色。
+- 细雨蓝 `#8299B6` — 窗外天色、雨丝与清冷环境高光。
+- 鼠尾草叶 `#8FA489` — 室内绿植、窗外鸟枝、成功反馈与宁静点缀。
+- 胡桃木 `#765044` — 地板、书桌、壁炉台面与家具轮廓线。
+- 细界线 `#51445D` — 深色界面表面上的 1px 边框与分隔线。
 
-### 字体排印（Typography）
-- 房间邀请语和大型计时器数字：Fraunces Variable（OFL），字重 600/700
-- 界面、正文、按钮、标签和对话框：DM Sans Variable（OFL），字重 400/500/600/700
-- 音量百分比、计时器预设和微小状态标签：IBM Plex Mono（OFL），字重 400/500
+### 字体排版
+- 房间寄语与大号计时器数字：Fraunces Variable (OFL)，字重 600/700
+- 界面文案、正文、按钮、标签与弹窗：DM Sans Variable (OFL)，字重 400/500/600/700
+- 音量百分比、计时预设与微标状态文字：IBM Plex Mono (OFL)，字重 400/500
 
-### 布局与动效（Layout & motion）
-- 间距：使用 4px 基础网格，以 8px 为主导节奏。页面最大宽度为 1480px；桌面端边距为 28px，平板端为 20px，移动端为 14px。页头高度为 68px。介绍区顶部内边距为 28px，底部为 24px。工作区各列间距为 20px。场景和面板的内边距为 20px；紧凑控件行的垂直间距为 10px。保持最小 44px 的指针目标，相邻目标之间至少间隔 8px。
-- 圆角：场景卡片 24px，混音器和对话框面板 20px，预设卡片 16px，标准按钮和输入框 12px，小图标按钮 10px，状态胶囊 999px。SVG 家具使用柔和的圆角连接，而非尖锐的几何转角。边框为一像素；避免嵌套的浮动卡片和厚重的玻璃效果。
-- 动效：雨丝以三条错开的线性循环下落，同时水滴沿玻璃缓缓滑下。雨量级别控制可见雨丝数量、0 到 0.8 的不透明度，以及从高音量下的 2.8 秒到零音量下冻结隐藏状态的持续时间。
-- 动效：咖啡馆级别会升起两条杯口蒸汽路径，并将其飘动循环从 5.5 秒缩短至 2.8 秒；仅在高于 35% 时，一把小勺子每 4 秒闪烁一次。这是一种克制的视觉隐喻，而非单独的咖啡馆插画。
-- 动效：壁炉火焰以错开的 700–1200ms 循环轻柔地缩放和倾斜。火焰级别控制火焰高度、余烬不透明度以及附近地板上的琥珀色光晕；零级别时留下未点燃的木柴，且无烟雾。
-- 动效：黑胶唱片在其级别高于零时每 1.8 秒旋转一圈，并带有微妙的唱臂摆动和两条级别条。减少动效时，唱片保持静止，并使用标签和级别条来显示设置。
-- 动效：室外树枝上的两个小型通用鸟剪影最多每 5 秒跳跃一次，树叶缓慢摇曳。鸟级别控制其可见性和动效；没有吉祥物、对话气泡或音符粒子。
-- 动效：按钮和卡片在 120–180ms 内响应，位移最多 2px。对话框在 180ms 内淡入并上升 8px。提示消息停留 2.4 秒。无滚动劫持、视差、自动播放、闪烁、无限文字跑马灯或光标跟随。
-- 动效：在 prefers-reduced-motion 下，移除所有环境动画和入场动画，显示完整的静态房间，保持所有状态提示可读，并保持音频行为不变。
-- 图像：创建一个详细的原创内联 SVG 房间，viewBox 0 0 1200 760，不使用栅格图像或外部插画。采用正面略微抬高的剖面构图：左侧是大雨窗和树枝，前景是胡桃木书桌上的书籍和唱机，边桌上放着冒热气的杯子，右侧是壁炉和琥珀色地板光晕，还有一把空着的软垫阅读椅、带灯罩的台灯、植物、带框的抽象线条和分层地毯。添加静态低透明度的 SVG 颗粒滤镜和两到三片大面积色彩晕染以增加深度；不要对噪点做动画。不出现人物、面孔、宠物、角色、标志、品牌产品、可识别地标、复制的房间构图或烘焙进画面的文字。完整的房间是第一屏的视觉锚点，而不是小型装饰缩略图。
+### 布局与动效
+- 间距：采用 4px 基准网格与 8px 主节奏。页面最大宽度 1480px；桌面端页边距 28px，平板 20px，移动端 14px。顶栏高度 68px。导语区上内边距 28px、下内边距 24px。工作区双列间距 20px。场景与面板内边距 20px；紧凑控件行纵向间距 10px。保持最小 44px 触控目标且相邻目标间隔至少 8px。
+- 圆角：场景卡片 24px，混音器与弹窗面板 20px，预设卡片 16px，标准按钮与输入框 12px，小图标按钮 10px，状态胶囊 999px。SVG 家具采用柔和圆角连接而非生硬直角。统一 1px 细边框；避免层层嵌套浮卡与厚重毛玻璃效果。
+- 动效：雨丝沿三条错峰线性循环飘落，同时水珠沿玻璃缓缓滑下。雨声大小控制可见雨丝数量、透明度（0 至 0.8）及周期（高音量时 2.8 秒，归零时静止隐藏）。
+- 动效：咖啡馆声道拉升两条杯口热气路径并将飘散循环从 5.5 秒加快至 2.8 秒；仅在超过 35% 时小勺每 4 秒闪过一次微光。以克制的视觉隐喻表现氛围，而非另画一间咖啡馆。
+- 动效：壁炉火焰在 700–1200ms 错峰循环中轻柔伸缩摇曳。壁炉声道控制火苗高度、余烬透明度与附近地板上的琥珀暖光；归零时仅剩未点燃的木柴，不留余烟。
+- 动效：当黑胶声道大于零时，唱片每 1.8 秒旋转一周，伴随唱臂微幅起伏与两根电平条跳动。减弱动态下唱片静止，依靠标签与电平条指示设定值。
+- 动效：窗外枝头两只简约小鸟剪影最多每 5 秒轻跳一次，枝叶徐徐摇曳。鸟鸣声道控制其可见度与律动；不出现吉祥物、对话气泡或漂浮音符粒子。
+- 动效：按钮与卡片在 120–180ms 内响应且位移不超过 2px。弹窗在 180ms 内淡入并上移 8px。轻提示停留 2.4 秒。禁止滚动劫持、视差、自动播放、闪烁、无限跑马灯或光标跟随。
+- 动效：在 prefers-reduced-motion 下移除所有环境与入场动画，呈现完整静态房间，保持所有状态提示清晰可读，且音频行为不受影响。
+- 图像风格：完全由代码绘制一幅精细原创内联 SVG 房间，viewBox 为 0 0 1200 760，不使用位图或外部插画。采用平视微俯的剖面构图：左侧为大面积雨窗与窗外枝干，前景胡桃木书桌上摆放书本与黑胶唱机，边几上有冒着热气的杯子，右侧为壁炉及地板上的琥珀暖光晕，室内点缀空置软包阅读椅、灯罩台灯、绿植、抽象线条挂画与叠铺地毯。叠加一层静态低透明度 SVG 颗粒滤镜与两三层大面积柔和色晕以营造层次，不对噪点施加动画。画面中不出现人物、人脸、宠物、卡通角色、品牌标志、带标商品、知名地标、临摹构图或嵌在画面里的文字。整幅房间作为首屏视觉核心，绝非装饰性小缩略图。
 
 ## 页面与区块
-### [BRAND] — [ROOM_NAME] (`index.html`)
-1. **页眉与房间邀请** — 页眉包含一个原创内联 SVG 标志（由一扇圆角窗户和三道雨丝组成）、[BRAND] 字标，以及一个带 'Room ready' 的小鼠尾草绿状态点。右侧，一个 BookOpen 图标和文字打开 'How it works'；不要添加指向不存在页面的导航。下方，一行大写等宽眉题写着 '[ROOM_NAME] · [ROOM_SETTING]'。H1 精确为 [ROOM_TAGLINE]，渲染为一行或两行均衡的文本。辅助文案为 'Five sounds. One slower moment.'。文档标题为 [BRAND]，favicon 使用相同的原创窗户标志。
-   布局：在 1480px 容器内使用全宽页眉，品牌居左，帮助操作居右。介绍区为 flex 行：眉题和 H1 居左，辅助文案对齐到右下。H1 使用 Fraunces 600、clamp(36px,4vw,56px)、行高 1.04、字距 -0.025em，颜色为 Warm Cream（暖奶油色）。在低于 760px 的屏幕上，介绍区堆叠，间距 10px，H1 使用 36px，仅隐藏冗余的 'Room ready' 文字，并保持帮助控件可用。
-   动效：页眉和介绍区一起以 300ms 不透明度过渡出现；没有交错文字显现或打字机效果。帮助按钮在悬停时使用安静的边框提亮。
-2. **交互式插画房间** — 用 Design 中描述的完整原创 SVG 房间填充左侧工作区。每个视觉通道都有独特的位置：雨和鸟在窗户处，咖啡蒸汽在杯子处，火焰和光在壁炉处，黑胶在书桌处。初始级别为 Rain 62、Café 24、Fireplace 48、Vinyl 18、Birds 0，因此首次视图可见地包含雨、蒸汽、火光和一张转动的唱片，而不启动音频。左下角场景说明显示 [ROOM_NAME] 和 'Visual mix active'；右下角一个 Honey Amber（蜂蜜琥珀色）主按钮，带 Volume2 或 Pause 图标，在激活前显示 'Listen'，播放时显示 'Pause sounds'，解码时显示 'Warming up…'。如果音频无法加载，在内联状态区域显示 'Audio could not load. The visual mixer still works.'。SVG 具有可访问的摘要，而内部装饰性路径对辅助技术隐藏。
-   布局：工作区为网格，场景使用 minmax(0,1.65fr)，控件使用 minmax(340px,1fr)。场景卡片宽高比 16/10，最小高度 520px，溢出隐藏，Panel Plum（面板紫李色）背景，Fine Line（细线色）边框，以及微妙的 0 20px 60px #15101966 阴影。SVG 以 preserveAspectRatio xMidYMid meet 填充卡片。场景说明位于 #211C2AD9 实底胶囊上，而非覆盖在无保护的细节艺术上。低于 980px 使用单列，场景在前、控件在后；低于 600px 使用 4/3 场景宽高比，无最小高度，说明内边距 12px，且无水平裁切或页面溢出。
-   动效：直接从通道级别应用 Design 中的五个响应式动画系统。Listen 按钮在 120ms 内淡出其标签状态。主暂停仅影响音频；可见混音仍响应滑块。减少动效用户看到所有选定元素处于静态位置。
-3. **声音混音器与专注计时器** — 右侧面板以 'Soundscape' 和一个小型 TextButton 'Reset levels' 开始。五行按此精确顺序为 Rain、Café、Fireplace、Vinyl、Birds，使用 CloudRain、Coffee、Flame、Disc3 和 Bird Lucide 图标。每行有一个文本标签、一个带可访问名称的独立静音图标按钮、一个 0–100 步长 1 的范围输入，以及一个等宽百分比输出。初始值为 62、24、48、18 和 0。移动滑块立即更新增益和场景强度；静音将该通道设为静音而不清除其先前级别，取消静音则恢复。Reset levels 恢复五个初始值，并弹出 toast 'Back to the original room.'
+### [BRAND] — [ROOM_NAME]（`index.html`）
+1. **顶栏与房间寄语** — 顶栏左侧包含原创内联 SVG 标志（圆角窗框与三道斜雨线）、[BRAND] 字标，以及带小号鼠尾草叶圆点的状态提示「房间已就绪」。右侧为带 BookOpen 图标的「使用说明」按钮；不添加指向不存在页面的多余导航。下方大写等宽字体眉标显示「[ROOM_NAME] · [ROOM_SETTING]」。H1 主标题严格展示 [ROOM_TAGLINE]，排布为均衡的一至两行。副文案为「五种声音，一段放慢的时光。」页面 title 为 [BRAND]，favicon 复用同一原创窗框标志。
+   布局：在 1480px 容器内排布全宽顶栏，左侧品牌、右侧帮助按钮。导语区为横向 flex 行：左置眉标与 H1，副文案对齐至右下方。H1 使用 Fraunces 600、clamp(36px,4vw,56px)、行高 1.04、字距 -0.025em、暖奶油色。屏幕窄于 760px 时导语区以 10px 间距纵向堆叠，H1 调整为 36px，仅隐藏冗余的「房间已就绪」文字，保留帮助按钮。
+   动效：顶栏与导语区以 300ms 透明度过渡一同显现，不做逐字打字机或错峰文案动效。帮助按钮悬停时边框柔和提亮。
+2. **交互式插画房间** — 左侧工作区完整呈现「设计规范」所述的原创 SVG 房间。每条声道各有专属位置：雨声与鸟鸣在窗边，咖啡馆热气在杯口，壁炉火焰与光晕在火塘，黑胶唱机在书桌。初始音量为雨声 62、咖啡馆 24、壁炉 48、黑胶 18、鸟鸣 0，使首屏在不自动放音的前提下就能直观看到细雨、热气、炉火与旋转唱片。左下角场景浮签展示 [ROOM_NAME] 与「视觉混音已激活」；右下角蜂蜜琥珀主按钮配 Volume2 或 Pause 图标，启动前显示「开始聆听」，播放中显示「暂停声音」，解码中显示「加载声景中…」。若音频无法加载，在行内状态区提示「音频加载失败，视觉混音器仍可正常使用。」SVG 提供无障碍摘要，同时将内部纯装饰路径对辅助技术隐藏。
+   布局：工作区采用网格 minmax(0,1.65fr) 分配给场景、minmax(340px,1fr) 分配给控件区。场景卡片采用 16/10 宽高比、最小高度 520px、overflow hidden、梅子面板底色、细界线边框及柔和阴影 0 20px 60px #15101966。SVG 通过 preserveAspectRatio xMidYMid meet 填满卡片。场景浮签置于 #211C2AD9 深色实底胶囊之上，不直接浮于繁复画面。窄于 980px 时转为单列（场景在上、控件在下）；窄于 600px 时场景采用 4/3 比例、取消最小高度、浮签内边距 12px，避免水平裁切或页面溢出。
+   动效：由声道音量直接驱动「设计规范」中的五套联动动画。「开始聆听」按钮文字状态在 120ms 内柔和切换。总暂停仅影响声音，视觉混音仍实时响应滑块拖动。减弱动态用户看到所有已开启元素处于静态位置。
+3. **声音混音器与专注计时器** — 右侧面板顶部为标题「声景调配」及小号文字按钮「恢复默认」。严格按顺序排列五行声道：雨声、咖啡馆、壁炉、黑胶、鸟鸣，分别配 CloudRain、Coffee、Flame、Disc3 与 Bird 图标。每行含名称标签、带无障碍名称的独立静音图标按钮、0–100（步长 1）滑块，以及等宽百分比读数。初始值依次为 62、24、48、18、0。拖动滑块即时更新音频增益与场景强度；静音将声道置静而不抹除原值，取消静音即刻恢复。「恢复默认」一键还原五项初始值并弹出轻提示「已回到初始房间。」
 
-   在分隔线下方，'Focus timer' 出现在 Timer 图标旁。在圆形 SVG 进度环内以 Fraunces 600 显示剩余 mm:ss。时长按钮为 '15 min'、'[FOCUS_MINUTES] min' 和 '60 min'，初始选中 [FOCUS_MINUTES]。主按钮文本循环显示 'Start focus'、'Pause' 和 'Resume'；一个单独的 RotateCcw 按钮重置。计时器从不自动启动，完成时将状态行改为 'Session complete. Take a breath.'，而不打开外部通知。
-   布局：保持整个右侧面板作为一个对齐表面可见，内边距 20px，高度与桌面场景相同。混音器行高 58px，间距 12px；标签占 112px，范围输入弹性伸缩，百分比右对齐于 42px。使用 Fine Line 中的自定义范围轨道，Honey Amber 填充，以及 20px Warm Cream 滑块拇指，Night Ink 边框。计时器区块为 116px 行，左侧 92px 圆环，右侧时长/操作。在窄移动端，每个滑块保持在其标签下方独占全宽行，保持 44px 触控目标，并让面板高度自然增长，而非缩小控件。
-   动效：范围填充和激活状态更新无动画延迟。计时器圆环使用 200ms 线性 stroke-dashoffset 更新。计时器按钮在 120ms 内响应。完成时无脉冲圆环、游戏化连续记录、彩纸或庆祝模态框。
-4. **预设与已保存混音架** — 在工作区下方，将架子标题设为 'Rooms for a moment'，辅助文本为 'Start with a blend, then make it yours.'。提供恰好三张预设卡片：'Slow Evening'，Rain 62 / Café 24 / Fireplace 48 / Vinyl 18 / Birds 0，文案 'Rain at the glass, a low fire, a little crackle.'；'Café Corner'，Rain 18 / Café 72 / Fireplace 36 / Vinyl 24 / Birds 0，文案 'Cup nearby, soft murmur, nothing urgent.'；'Morning Pages'，Rain 0 / Café 12 / Fireplace 0 / Vinyl 8 / Birds 82，文案 'Open the window and begin with the birds.'。每张卡片显示五个带标签的微型级别条，而非图像。激活卡片会更新所有通道和房间，用 aria-pressed 标记卡片，且不启动音频。
+分隔线下方为带 Timer 图标的「专注计时器」。圆形 SVG 进度环内以 Fraunces 600 显示剩余 mm:ss。时长预设按钮依次为「15 分钟」「[FOCUS_MINUTES] 分钟」「60 分钟」，初始选中 [FOCUS_MINUTES]。主按钮文案在「开始专注」「暂停」「继续」之间切换；旁设独立 RotateCcw 重置按钮。计时器绝不自动启动，倒计时结束时将状态行更新为「专注时段结束，歇口气吧。」，不触发系统外部通知。
+   布局：整个右侧面板整合为一块内边距 20px、高度与桌面端场景齐平的完整表面。混音行高 58px、间距 12px；标签宽 112px，滑块弹性伸展，百分比右对齐占 42px。定制滑块轨道为细界线底色配蜂蜜琥珀填充，滑钮为 20px 暖奶油圆点配夜墨紫描边。计时区块高 116px，左侧 92px 进度环、右侧时长与操作按钮。在窄屏移动端，每条滑块置于标签下方占满整行，保持 44px 触控高度，面板随内容自然增高而非压缩控件。
+   动效：滑块填充与激活态零延迟即时刷新。计时环采用 200ms 线性 stroke-dashoffset 更新。计时按钮 120ms 响应。结束后不放脉冲圆环、游戏化连胜、彩纸或庆祝弹窗。
+4. **预设与已保存混音架** — 工作区下方区块标题「此刻的房间」，副文案「从一组调好的氛围出发，再微调成你的模样。」提供恰好三张预设卡片：「慢板夜晚」（雨声 62 / 咖啡馆 24 / 壁炉 48 / 黑胶 18 / 鸟鸣 0）配文案「窗外细雨、微弱炉火，加一点唱片轻响。」；「咖啡馆一角」（雨声 18 / 咖啡馆 72 / 壁炉 36 / 黑胶 24 / 鸟鸣 0）配文案「手边热杯、轻声人语，一切不慌不忙。」；「晨间笔记」（雨声 0 / 咖啡馆 12 / 壁炉 0 / 黑胶 8 / 鸟鸣 82）配文案「推开窗，从清脆鸟鸣开始这一天。」每张卡片以五根微型带标电平条示意，不使用图片。点击卡片同步更新所有声道与房间场景、设置 aria-pressed，且不擅自启动音频。
 
-   一个有边框的自定义混音区域包含 'Your saved mixes'、一个 'Save current mix' 按钮，以及初始空行 'No saved mixes yet. Shape the room and keep one here.'。保存会打开一个内联对话框，包含一个必填输入框，标签为 'Mix name'，占位符 'Rainy chapter'，最多 24 个字符，Cancel 和 'Save mix'。在本地存储级别和静音状态，显示名称和微型级别条，并提供 Load 和 Delete 操作。已保存混音限制为八个，满时显示可见说明。删除需要一次内联确认。Toast 文本为 'Mix saved on this device.'。不要显示日期、账户、云同步声明或虚假分享。
-   布局：使用三列预设网格，间距 16px，并在下方 20px 处使用单独的全宽已保存混音架。预设卡片左对齐，内边距 18px，圆角 16px，Panel Plum 背景，Fine Line 边框。激活的预设具有 Honey Amber 边框和小型 'Current' 胶囊。已保存混音使用响应式两列网格；在移动宽度下，预设和已保存混音变为一列。保存对话框居中，最大宽度 420px，Night Ink 遮罩 70%，绝不使用全新页面。
-   动效：加载预设时，场景强度在 220ms 内交叉淡入淡出，同时音频增益平滑渐变。选中卡片立即改变边框。对话框使用标准 180ms 入场；删除行仅使用不透明度，减少动效会移除所有过渡。
-5. **工作原理对话框与页脚** — 帮助对话框标题为 'A room that follows your mix.'。它包含三个编号行：'01 Blend'，文案 'Move any slider. The matching corner of the room changes with the sound.'；'02 Listen'，文案 'Press Listen to begin all five local loops together. Pause whenever you like; your levels stay put.'；'03 Keep a mix'，文案 'Save up to eight atmospheres on this device, or start a focus interval while you listen.'。一个小注释写着 'Five original procedural loops · CC0 · Stored with the site. No account, no streaming, no autoplay.'。通过一个清晰标注的按钮、X 图标、Escape 或遮罩点击关闭；捕获焦点并将其返回帮助触发器。
+带边框的自定义混音区包含标题「你保存的混音」、「保存当前混音」按钮，以及初始空状态「还没有保存的混音。调出喜欢的房间氛围，留在这里吧。」点击保存弹出内联对话框，包含必填输入框「混音名称」（占位文案「雨夜读本」，限 24 字符）、「取消」与「保存混音」按钮。本地保存各声道电平与静音状态，列表中显示名称与微型电平条，并提供「载入」与「删除」操作。上限八组，满额时明确说明。删除需经一次行内二次确认。保存成功轻提示为「混音已保存在本机。」不展示日期、账号、云同步宣称或虚假分享功能。
+   布局：预设采用 3 列网格、间距 16px，下方隔 20px 为全宽已保存混音架。预设卡片左对齐、内边距 18px、圆角 16px、梅子面板底配细界线边框；当前选中预设切换为蜂蜜琥珀边框并附小号「当前」胶囊。已保存混音采用响应式双列网格；移动端预设与已保存混音均转为单列。保存对话框居中最大宽 420px，配 70% 不透明度夜墨紫遮罩，绝不跳转新页面。
+   动效：切换预设时场景强度在 220ms 内交叉淡化，音频增益平滑过渡。选中卡片边框即时切换。对话框采用标准 180ms 入场；删除行仅做透明度过渡，减弱动态下移除全部动画。
+5. **使用说明弹窗与页脚** — 帮助弹窗标题为「随混音而变的房间。」包含三行编号说明：「01 调配」—「拖动任意滑块，房间对应的角落就会随声音一起变化。」；「02 聆听」—「点击『开始聆听』同时启动五条本地循环音频。随时可暂停，你的音量配比会原样保留。」；「03 珍藏混音」—「在本机保存最多八套氛围配方，或在聆听时开启一段专注计时。」底部附小字说明：「五条原创程序合成循环 · CC0 · 随站本地存储。无需账号、无流媒体、无自动播放。」支持通过清晰标注的关闭按钮、X 图标、Escape 键或点击遮罩关闭；打开时锁定焦点，关闭后归还至触发按钮。
 
-   页脚左侧显示 [BRAND]，后跟 'A quieter corner of the browser.'。右侧包含纯文本 'Original room art · Local audio · Your mixes stay on this device'，以及启用时可选的 [CREDIT] 页脚链接。无社交链接、新闻通讯表单、定价、成员数量、日期、健康声明或虚构荣誉。
-   布局：对话框使用 Panel Plum、20px 圆角、24px 内边距、Fine Line 边框，以及由微妙分隔线隔开的三个行。页脚为全宽 flex 行，垂直内边距 28px，顶部 Fine Line 边框。在移动端堆叠，间距 12px，鸣谢在 14px 下保持清晰可读。
-   动效：仅使用标准对话框淡入和 8px 上升。页脚为静态。
+页脚左侧为 [BRAND] 紧接「浏览器里一方更安静的角落。」右侧为纯文本「原创房间插画 · 本地音频 · 混音仅留存本机」及启用时的可选 [CREDIT] 页脚链接。不放社交图标、邮件订阅框、定价、会员数、日期、健康宣称或虚构奖项。
+   布局：弹窗采用梅子面板底、20px 圆角、24px 内边距、细界线边框，三行说明以细线分隔。页脚为全宽 flex 行，上下内边距 28px，顶部配细界线边框。移动端以 12px 间距纵向堆叠，署名文字保持 14px 清晰可读。
+   动效：弹窗仅用标准淡入与 8px 上移。页脚保持静止。
 
-## 资产（Assets）
-- 图片（image）：不使用任何第三方、图库、位图或生成的图像文件。将整个主视觉房间（hero room）、窗口标记、favicon、家具、植物、鸟、壁炉、雨、黑胶唱片和纹理，全部作为原创内联 SVG/CSS 绘制在 RoomScene.tsx 和本地 favicon 中。在 ASSETS.md 中记录：所有场景艺术均为本模板用代码绘制，未使用任何外部图像资产。
-- 图标（icon）：仅使用经过 tree-shaking 的 lucide-react 图标（ISC），包括 CloudRain、Coffee、Flame、Disc3、Bird、BookOpen、Volume2、VolumeX、Pause、Play、RotateCcw、Timer、Save、Trash2、X、Plus 和 Check。不要导入品牌图标集。在 ASSETS.md 中列出所导入的模块、https://www.npmjs.com/package/lucide-react、Lucide 贡献者以及 ISC 许可证。
-- 字体（font）：通过指定的 Fontsource 包（OFL）自托管 Fraunces Variable、DM Sans Variable 和 IBM Plex Mono 400/500。在 ASSETS.md 中列出生成的本地 woff2 路径、包源 URL、从随附 OFL 文件中复制的版权持有人以及 OFL 许可证。不使用 Google Fonts、Adobe Fonts 或其他字体 CDN。
-- 视频（video）：音频资产；无视频。scripts/generate-audio.mjs 以确定性方式生成 public/audio/rain.wav、cafe.wav、fireplace.wav、vinyl.wav 和 birds.wav，作为 12 秒、22050Hz、单声道、16 位的原创程序化循环。将生成器和 WAV 文件打包在本地。这些新合成的循环和生成器源码是原创模板资产，以 CC0 1.0 发布；在 ASSETS.md 中记录全部五个路径、生成器路径、“Original procedural audio generated for this template”以及 https://creativecommons.org/publicdomain/zero/1.0/。不要下载录音、模仿现有歌曲或使用可理解的人声。
+## 素材
+- image：不使用任何第三方、图库、位图或生成式图片文件。在 RoomScene.tsx 与本地 favicon 中以原创内联 SVG/CSS 绘制整个首屏房间、窗框标志、家具、绿植、小鸟、壁炉、雨丝、唱片与质感纹理。在 ASSETS.md 中记录所有场景视觉均为本模板代码绘制，未引入外部图像素材。
+- icon：仅按需引入 lucide-react (ISC) 的 CloudRain、Coffee、Flame、Disc3、Bird、BookOpen、Volume2、VolumeX、Pause、Play、RotateCcw、Timer、Save、Trash2、X、Plus 与 Check。不引入第三方品牌图标集。在 ASSETS.md 中列明引入模块、https://www.npmjs.com/package/lucide-react、Lucide 贡献者及 ISC 许可。
+- font：通过指定的 Fontsource 包 (OFL) 自托管 Fraunces Variable、DM Sans Variable 与 IBM Plex Mono 400/500。在 ASSETS.md 中列明产出的本地 woff2 路径、包来源 URL、随包 OFL 文件中的版权方及 OFL 许可。禁止 Google Fonts、Adobe Fonts 或其他字体 CDN。
+- video：仅音频素材，无视频。scripts/generate-audio.mjs 确定性生成 public/audio/rain.wav、cafe.wav、fireplace.wav、vinyl.wav 与 birds.wav，均为 12 秒 22050Hz 单声道 16-bit 原创程序合成循环。将生成器与 WAV 文件一并本地打包。这些新合成的循环音频与生成器源码为本模板原创素材，以 CC0 1.0 协议发布；在 ASSETS.md 中登记全部五个音频路径、生成器路径、「Original procedural audio generated for this template」及 https://creativecommons.org/publicdomain/zero/1.0/。禁止下载现成录音、模仿已有曲目或包含可辨识人声。
 
-## 禁止事项
-- 不得复制任何现有氛围应用（ambience app）的房间插画、布局、控件样式、代码、提示词或原文文案；指定的 SVG 构图和界面必须从零实现。
-- 不得使用可识别的品牌名称、标志、吉祥物、标志性角色、产品口号、品牌化物品、自定义字体、独特参考图标，或现有网站的精确配色。
-- 不得添加真实人物、人脸、名人肖像、动漫、游戏或影视角色、宠物，或可识别的地标。鸟类仅限小型通用剪影。
-- 不得热链或流式播放音频，不得使用未经核实具备再分发兼容 CC0 许可的录音。仅使用五个本地生成的原创 CC0 WAV 文件，绝不获取第三方音频。
-- 不得自动播放声音、在用户手势之前创建 AudioContext、添加背景视频、使用可理解的语音、复现现有旋律，或让音频成为操作视觉混音器的必要条件。
-- 不得使用后端、服务器代码、API 路由、账户、数据库、外部 API、分析、通知、会向任何地方提交的表单、云同步或分享声明。保存的混音和设置保留在 localStorage 中。
-- 不得从 CDN 加载脚本、样式、字体、图标、图片或媒体。自托管固定的 Fontsource 字体，对 Lucide 进行 tree-shaking，使用原创 SVG 插画，并将全部五个 WAV 文件保留在构建产物中。
-- 不得在固定技术栈之外添加 npm 依赖，或使用受限 UI 源码、商业字体、CC BY-NC、CC BY-SA、未授权包、占位图服务、Unsplash、Pexels 或 Pixabay。
-- 不得将首屏做成以排版为主导的落地页、通用 bento 仪表盘、图库照片 hero、定价页或多步注册漏斗。交互式房间和混音器就是产品本身。
-- 不得添加滚动劫持、视差、闪烁、自动播放轮播、光标跟随、虚假在线活动、用户数、连续打卡、生产力评分、日期、医疗声明、睡眠声明或心理健康声明。
-- 不得输出 source map、将 src/ 复制到 dist/、使用绝对根路径资源 URL、超过 20 MB，或要求服务器。单条 npm run build 命令必须重新生成音频，并在 dist/ 中产出压缩的、使用相对路径的静态文件。
-- 不得添加路由或裸目录链接。这是一个 index.html 页面；对话框是本地界面状态，每个内部帮助或预设控件都执行此处描述的行为。
-- 不得忽略移动端或无障碍要求。在 1440×900 和 390×844 下必须零控制台错误，且无页面级横向溢出；所有控件都需要标签、键盘操作、可见焦点、44px 目标、适当的按下状态和减少动态效果行为。
+## 禁忌事项
+- 禁止临摹任何现有氛围应用的房间插画、布局、控件样式、代码、提示词或文案；上述 SVG 构图与界面须从零原创实现。
+- 禁止使用可辨识品牌名称、标志、吉祥物、代表角色、产品标语、带标物品、定制字体、独特参考图标或既有站点的确切配色。
+- 禁止出现真人、人脸、名人肖像、动漫/游戏/影视角色、宠物或知名地标。鸟儿仅限小号通用剪影。
+- 禁止热链或流式播放外部音频，亦不使用未经核实可再分发 CC0 许可的录音。仅使用本地生成的五条原创 CC0 WAV 文件，绝不请求第三方音频。
+- 禁止自动播放声音、在用户手势前创建 AudioContext、添加背景视频、使用可辨识语音、复现已有旋律，或让视觉混音器依赖音频才能操作。
+- 禁止后端、服务端代码、API 路由、账号、数据库、外部 API、埋点分析、系统通知、外发提交表单、云同步或分享宣称。已保存混音与设置仅留存 localStorage。
+- 禁止从 CDN 加载脚本、样式、字体、图标、图片或媒体。自托管指定 Fontsource 字体、按需打包 Lucide、使用原创 SVG 画面，并将五条 WAV 完整打入构建产物。
+- 禁止超出固定技术栈额外安装 npm 依赖，或使用受限 UI 源码、商用字体、CC BY-NC、CC BY-SA、无许可包、占位图服务、Unsplash、Pexels 或 Pixabay。
+- 禁止把首屏做成纯文字营销落地页、套路化便当盒仪表盘、图库照片首屏、定价页或多步注册漏斗。交互式房间与混音器本身就是产品。
+- 禁止滚动劫持、视差、闪烁、自动轮播、光标跟随、虚假在线人数、用户计数、连续打卡、效率评分、日期、医疗宣称、助眠宣称或心理健康宣称。
+- 禁止输出 source maps、将 src/ 复制进 dist/、使用根绝对路径资源 URL、体积超过 20 MB 或依赖服务端。单条 npm run build 命令须重新生成音频并在 dist/ 输出压缩后的相对路径静态文件。
+- 禁止新增路由或裸目录链接。全站仅为一个 index.html 页面；弹窗为本地界面状态，每个帮助或预设控件均落实本文所述交互。
+- 禁止忽视移动端与无障碍要求。在 1440×900 与 390×844 下必须零控制台报错且无整页横向溢出；所有控件须具备清晰标签、键盘操作、可见焦点、44px 触控尺寸、准确的按下状态及减弱动态适配。
 
 ---
-— Prompt by VibeFather · https://vibefather.ai/t/lo-fi-room-ambience-mixer · CC BY-NC 4.0 (non-commercial; commercial use needs a VibeFather Pro license) · Request removal: https://vibefather.ai/takedown
+— Prompt by VibeFather · https://vibefather.ai/t/lo-fi-room-ambience-mixer · CC BY-NC 4.0（非商业使用；商业用途需 VibeFather Pro 许可）· 申请下架：https://vibefather.ai/takedown

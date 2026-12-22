@@ -1,145 +1,146 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
-# 风景摄影师作品集
+# 风光摄影师作品集
 
-完全按照以下描述构建此网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
+请严格按照以下说明构建此网站。用你自己的内容替换 [VARIABLES]；其余部分保持不变。
 
 ## 简介
-为一个虚构的风景与编辑类摄影师（非婚礼摄影）打造的作品集网站。全出血照片系列（海岸线、沙漠、高山湖泊、夜空），支持键盘与滑动导航，带拍摄详情的灯箱，每组系列拍摄地点的地图，提供纸张与尺寸选项的版画商店，授权咨询，带日期的工坊，以及一份简短的日志。照片以统一的低饱和、氛围感风格生成。近黑色画廊 #0F0F10，暖白色与一抹安静的赭石色点缀 #C9A227；精致的衬线字体。
+为一位虚构的风光与杂志纪实摄影师打造的作品集网站（非婚礼摄影）。包含支持键盘与手势滑动切换的全出血摄影系列（海岸线、沙漠、高山湖泊、夜空）、带拍摄参数的灯箱详情、标注各系列拍摄地的地图、提供纸张与尺寸选择的艺术微喷商店、版权授权咨询、带档期安排的采风工作坊以及简短的野外随笔。全站摄影作品保持统一的克制低饱和氛围影调。近黑展厅底色 #0F0F10、暖白文字与克制的赭石金点缀 #C9A227，配以精致衬线体。
 
-- 受众：照片编辑、购买版画的收藏者，以及寻找野外工坊的摄影师。
-- 目标：让照片撑起首屏，然后引导至某个系列、版画订购、授权咨询或工坊名额。
-- 语调：安静而精确，像长途跋涉后在木屋里写下的图注：地名、天气与光线，没有宏大宣言。
+- 受众：杂志图片编辑、购买收藏级版画的藏家，以及寻找野外采风工作坊的摄影爱好者。
+- 目标：让摄影作品直接撑起首屏，再自然引导访客浏览完整系列、选购版画、发起版权授权咨询或预约工作坊名额。
+- 语调：安静而精准，像长途徒步后在山屋里写下的图注：地名、天气与光线，不喊宏大口号。
 
 ## 技术栈
 - 框架：Vite 6 + React 18 + TypeScript
 - 样式：Tailwind CSS 3.4
-- 库：motion（MIT）、lucide-react（ISC）、@fontsource/cormorant-garamond（OFL-1.1）、@fontsource-variable/figtree（OFL-1.1）、@fontsource/ibm-plex-mono（OFL-1.1）
-- 构建：`npm run build` → 静态文件输出到 `dist/`。无后端、无服务端代码、无外部 API。
-- 配置：
-  - vite.config.ts：base 设为 './'，build.sourcemap 设为 false，src/ 中的内容不会复制到 dist/。
-  - tailwind.config.js：扩展颜色 night #0F0F10、nightSoft #19191B、warm #F5F1E8、stone #A8A39A、ochre #C9A227、line #2C2C2F；fontFamily 中 display 为 'Cormorant Garamond'，sans 为 'Figtree Variable'，mono 为 'IBM Plex Mono'。
-  - src/components/Viewer.tsx 是共享的全幅查看器：它接收一组照片，并处理 ArrowLeft / ArrowRight 键（仅在其获得焦点或指针悬停在其上时）、指针与触摸滑动、照片之间的交叉淡入淡出以及索引计数器。
-  - 一个小型 hash 路由器读取 location.hash：#/（首页）、#/series、#/series/<slug>、#/prints、#/workshops、#/journal、#/about；路由变化时滚动到顶部。不使用路由库。
-  - 地图是代码中绘制的内联 SVG（海岸线、等高线、山体与水域标记），每个系列对应一个赭色图钉；不使用地图服务或瓦片。
-  - 所有文案、照片、系列、印刷选项、工作坊、日志条目和表单选项都以类型化对象的形式存放在 src/content.ts 中；组件从不硬编码文案。
-  - 购物车持久化到 localStorage，键为 [BRAND_SLUG]-cart，其中 [BRAND_SLUG] 是 [BRAND] 转为小写并用连字符连接后的形式。
+- 依赖库：motion (MIT), lucide-react (ISC), @fontsource/cormorant-garamond (OFL-1.1), @fontsource-variable/figtree (OFL-1.1), @fontsource/ibm-plex-mono (OFL-1.1)
+- 构建：`npm run build` → 输出静态文件至 `dist/`。无后端、无服务端代码、无外部 API。
+- 配置说明：
+  - vite.config.ts：base './'，build.sourcemap false，不得将 src/ 中任何文件复制到 dist/。
+  - tailwind.config.js：扩展色板 night #0F0F10、nightSoft #19191B、warm #F5F1E8、stone #A8A39A、ochre #C9A227、line #2C2C2F；fontFamily 设为 display 'Cormorant Garamond'、sans 'Figtree Variable'、mono 'IBM Plex Mono'。
+  - src/components/Viewer.tsx 为共享的全出血看图器组件：接收摄影作品数组，支持 ArrowLeft / ArrowRight 键盘切换（仅在组件获得焦点或指针悬停其上时响应）、鼠标拖拽与触屏滑动、照片交叉淡入淡出过渡以及序号计数器。
+  - 自建轻量哈希路由读取 location.hash：#/（首页）、#/series、#/series/<slug>、#/prints、#/workshops、#/journal、#/about；路由切换时自动滚回顶部。不引入第三方路由库。
+  - 拍摄地地图为代码手绘的内联 SVG（海岸线、等高线、山脉与水体标记），每个系列配一枚赭石金图钉；不接入外部地图服务或瓦片。
+  - 所有文案、照片、系列、版画选项、工作坊、随笔条目与表单选项均以类型化对象存放在 src/content.ts 中；组件内绝不硬编码文案。
+  - 购物车持久化至 localStorage，键名为 [BRAND_SLUG]-cart，其中 [BRAND_SLUG] 为 [BRAND] 转小写并以连字符连接。
 
 ## 变量
-- [BRAND] — 摄影师姓名（默认："Greta Lindholm"）
-- [CITY] — 所在城市（默认："Bozeman"）
-- [HERO_TITLE] — 精选照片的标题（默认："Sea Stack, First Light"）
-- [CREDIT] — 在页脚保留一个小型 "Template by VibeFather" 链接，指向 https://vibefather.ai/t/landscape-photographer-portfolio（默认：是；删除此行即可移除）
+- [BRAND] — 摄影师姓名（默认：「林格蕾」）。
+- [CITY] — 常驻城市（默认：「大理」）。
+- [HERO_TITLE] — 主打作品标题（默认：「海蚀柱，晨曦初现」）。
+- [CREDIT] — 在页脚保留一个轻巧的「Template by VibeFather」链接，指向 https://vibefather.ai/t/landscape-photographer-portfolio（默认：yes；删除此行即可移除）
 
-页面与区块下的文案是按默认值撰写的。如果你的取值不同，请为它们重写每一个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块作为键，以便日后无需改动组件即可替换内容。
+以下「页面与区块」中的文案均基于默认值编写。如果你的变量值不同，请相应重写每一处标题、段落、标签和图片描述——保持相同长度、语调与结构。布局、配色、字体与动效保持不变。
+将所有文案、图片路径与链接统一存放在单个内容文件（例如 `src/content.ts`）中并按区块分键，以便日后无需改动组件即可替换内容。
 
-## 设计
-### 颜色
-- night `#0F0F10` — 页面底色
-- nightSoft `#19191B` — 面板、卡片、购物车抽屉
-- warm `#F5F1E8` — 文本、配 night 色文字的按钮
-- stone `#A8A39A` — 次要文本、拍摄详情
-- ochre `#C9A227` — 低调的点缀色：eyebrow 小标题、图钉、激活状态、实心行动号召底板
-- line `#2C2C2F` — 细线
+## 设计规范
+### 色彩
+- 夜黑（night） `#0F0F10` — 页面主底色
+- 柔夜（nightSoft） `#19191B` — 面板、卡片与购物车抽屉底色
+- 暖白（warm） `#F5F1E8` — 主文字及配夜黑字体的按钮底色
+- 岩灰（stone） `#A8A39A` — 辅助文字与拍摄参数
+- 赭石金（ochre） `#C9A227` — 克制的点缀色：眉标、地图图钉、激活态与实底行动铭牌
+- 细线（line） `#2C2C2F` — 1px 分割细线
 
-### 字体排印
-- Display / 标题与引文：Cormorant Garamond（OFL），字重 300/500
-- Body / UI：Figtree Variable（OFL），字重 400/500
-- Mono / 拍摄详情、索引计数器、图注：IBM Plex Mono（OFL），字重 400
+### 字体排版
+- 展示标题与引文：Cormorant Garamond (OFL)，字重 300/500
+- 正文与界面：Figtree Variable (OFL)，字重 400/500
+- 等宽字 / 拍摄参数、序号计数器与图注：IBM Plex Mono (OFL)，字重 400
 
 ### 布局与动效
-- 间距：区块内边距桌面端 py-24 / 移动端 py-16；容器 max-w-[1240px] px-6；画廊间隙 24px；8px 节奏。
-- 圆角：四角为直角：图片、卡片和按钮均为 0px；详情面板为 4px。
-- 动效：查看器：照片交叉淡入淡出 700ms；图注文字在图片稳定后 300ms 淡入。
-- 动效：滚动显现：区块上移 16px 淡入，历时 500ms，仅触发一次（Motion whileInView）；内容默认可见。
-- 动效：缩略图悬停：亮度从 80% 提升至 100%，底部出现 1px ochre 线条（200ms）。
-- 动效：prefers-reduced-motion：照片以 150ms 淡入切换，无显现动效，无悬停动效。
-- 图像：风景照片保持统一观感：柔和的自然色彩、深邃的黑色、柔和的大气光线、水面长曝光、中画幅般的清晰度与细腻颗粒。风景照片中不出现人物；一张摄影师背影的工作照。任何图像中均不得出现文字、水印、标志或可辨认的建筑或地标。
+- 间距：区块垂直内边距桌面端 py-24 / 移动端 py-16；容器 max-w-[1240px] px-6；画廊网格间距 24px；遵循 8px 节奏。
+- 圆角：棱角方正：图片、卡片与按钮均为 0px；详情面板为 4px。
+- 动效：看图器：照片交叉淡入淡出 700ms；图注文字在照片稳定后延迟 300ms 淡入。
+- 动效：滚动显现：区块向上淡入 16px，时长 500ms，仅触发一次（Motion whileInView）；内容默认可见。
+- 动效：缩略图悬停：亮度由 80% 提亮至 100%，并在底部浮现 1px 赭石金细线（200ms）。
+- 动效：prefers-reduced-motion：照片以 150ms 短淡入切换，关闭滚动显现与悬停动效。
+- 图像风格：风格高度统一的风光摄影：低饱和自然色调、深邃暗部、柔和大气光影、水面长曝光、中画幅通透质感配细腻颗粒。风光照片中不出现人物；另配一张摄影师背影工作照。所有图片不得含文字、水印、Logo 或可识别的地标建筑。
 
 ## 页面与区块
 ### 首页（`index.html`）
-1. **站点页眉** — 左侧：字标 [BRAND]，使用 Cormorant Garamond 500 24px 暖色并带字间距。中间导航：Series（→ #/series）、Prints（→ #/prints）、Workshops（→ #/workshops）、Journal（→ #/journal）、About（→ #/about），Figtree 400 14px 石色，悬停时变为暖色。右侧：一个 lucide shoppingBag 按钮，当购物车中有商品时显示数量徽标。页眉下方有一条 1px 细线。
-   布局：64px 粘性栏覆盖在首屏之上：页面滚动前透明，滚动后变为 night/90 并带背景模糊和底部细线；内部 max-w-[1240px]。移动端：在 390px 宽度下，字标、购物车按钮和菜单按钮保持在同一行；菜单打开一个全屏 night 抽屉，链接纵向堆叠。
-   动效：滚动 40px 后页眉色调在 300ms 内淡入；抽屉在 200ms 内淡入。
-2. **精选照片 — 全出血查看器** — 一个填满首屏（减去页眉）的查看器，循环展示 content.ts 中的五张照片：[HERO_TITLE] — Coastlines — public/images/hero-coast.webp（16:9），alt 'Sea stacks in smooth water at first light, seen from a black sand shore'；'Fog on the Headland' — Coastlines — public/images/coast-cliffs.webp（4:3），alt 'Fog clearing from grass-topped cliffs above a grey sea'；'Last Light on the Dunes' — Deserts — public/images/desert-dunes.webp（4:3），alt 'Sand dunes with long shadows under the last warm light'；'Still Water, High Snow' — Alpine lakes — public/images/alpine-lake.webp（3:4），alt 'A jagged snow peak mirrored in an alpine lake at sunrise'；'The River of Stars' — Night skies — public/images/night-sky.webp（16:9），alt 'The Milky Way over a dark mountain lake'。照片之上：底部 60% 区域有从透明到 night 的渐变；左下角是一个眉题，IBM Plex Mono 12px 大写、tracking-widest、赭色 'LANDSCAPE AND EDITORIAL PHOTOGRAPHY'，标题使用 Cormorant Garamond 300，字号 clamp(44px, 6vw, 96px) 暖色，以及一行 mono 说明文字，石色，包含系列和地点；右下角是一块实心赭色板，上面是 night 色 mono 文字 '01 / 05' 和上一张 / 下一张箭头按钮；一个 'Details' 按钮（暖色描边）打开详情面板。点击照片也会打开它：一个灯箱，包含照片和一个侧面板，列出 content.ts 中的拍摄详情，例如第一张照片为 'Medium format · 45 mm · f/8 · 1/60 s · ISO 100 · tripod'，外加地点、天气和一行注释，以及链接 'Buy as a print'（→ #/prints）和 'View the series'（→ #/series/coastlines）。
-   布局：h-[calc(100vh-64px)]；当前照片是绝对定位的 img，object-cover；文本块 max-w-[720px]，内边距 48px。移动端上，色板和箭头位于说明文字下方。此处每个标题都位于渐变遮罩上，并保持 WCAG AA 对比度。
-   动效：照片之间交叉淡入淡出 700ms；ArrowLeft / ArrowRight 键和滑动可后退和前进；一个 8 秒计时器推进查看器，直到访客交互。在减少动态效果模式下没有计时器。
-3. **系列网格** — H2 Cormorant Garamond 300 56px 暖色 'Four series, one long walk.' 四张卡片：Coastlines — 'North Atlantic · 2 photographs'（封面 hero-coast.webp）；Deserts — 'High dune country · 1 photograph'（封面 desert-dunes.webp）；Alpine lakes — 'Northern ranges · 1 photograph'（封面 alpine-lake.webp）；Night skies — 'Dark-sky reserves · 1 photograph'（封面 night-sky.webp）。每张卡片链接到 #/series/<slug>。
-   布局：grid md:grid-cols-2 lg:grid-cols-4 gap-6；封面为 4:5 object-cover；说明文字在下方，Figtree 15px 石色，标题为 Cormorant Garamond 500 28px 暖色。
-   动效：悬停效果如动效部分所述；卡片以 80ms 错峰淡入上移。
-4. **系列的拍摄地** — H2 'Where these were made.' 左侧：在 nightSoft 上用代码绘制的 SVG 地图，等高线使用 line 色，每个系列一个赭色图钉，标注为 'North Atlantic coast'、'High dune country'、'Northern ranges'、'Dark-sky reserve'。右侧：四个地点的列表，每项一行 mono 文字：'Coastlines — 62 days on the shore over three years.'；'Deserts — Two springs, one truck.'；'Alpine lakes — Nine mornings above the tree line.'；'Night skies — Thirty clear nights, four of them good.'
-   布局：lg:grid-cols-[58%_42%] gap-12 items-center；地图为 16:10。
-   动效：当地图进入视野时，图钉以 120ms 错峰淡入；悬停列表行会放大其图钉。
-5. **版画与工作坊预告** — 两个区块。Prints：H2 'Prints, made to last.'；石色行：'Editions of 25 on cotton, baryta or fibre papers, from $180.'；按钮 'Browse prints'（暖色填充，night 文字 → #/prints）。Workshops：H2 'Walk out with me.'；石色行：'Small groups, long days, honest critique.'；三行 mono 文字：'April 17–20 · Coastlines field workshop · $1,450'、'July 9–12 · Alpine lakes · $1,600 · waitlist'、'October 3–6 · Night skies · $1,250'；按钮 'See dates'（赭色填充，night 文字 → #/workshops）。
-   布局：grid md:grid-cols-2 gap-6；每个区块在 nightSoft 上，p-10。
-   动效：区块以 90ms 错峰淡入上移。
-6. **日志预告与页脚** — H2 'Field notes.' 三条日志条目以文本行呈现，每条带一个小缩略图：'Waiting for fog'（coast-cliffs.webp）、'The coldest sunrise'（alpine-lake.webp）、'What the dark sounds like'（night-sky.webp），每条各有一行文字和一个指向 #/journal 的链接。页脚：字标 [BRAND]、重复导航、13px 石色小字：'Landscape and editorial photography · [CITY]' 和 'Photographs, places, prices and workshops on this site are invented sample content.' 外加 [CREDIT]。
-   布局：日志行 py-5，带 1px 分隔线；页脚 grid md:grid-cols-3 gap-8 py-12，顶部有 1px 细线。
-   动效：行以 70ms 错峰淡入上移。
+1. **站点导航栏** — 左侧：字标 [BRAND]（Cormorant Garamond 500 24px 暖白配宽字距）。中间导航：系列（→ #/series）、版画（→ #/prints）、工作坊（→ #/workshops）、随笔（→ #/journal）、关于（→ #/about），Figtree 400 14px 岩灰，悬停变暖白。右侧：lucide shoppingBag 按钮，购物车非空时显示数量角标。导航栏下方配 1px 细线。
+   布局：覆盖在首屏之上的 64px 吸顶栏：页面未滚动时透明，滚动后变为 night/90 背景加毛玻璃模糊与底部细线；内宽 max-w-[1240px]。移动端：字标、购物车按钮与菜单按钮在 390px 宽度下保持单行；菜单展开全屏夜黑抽屉纵向排列链接。
+   动效：滚动超过 40px 后导航底色历时 300ms 淡入；菜单抽屉 200ms 淡入。
+2. **主打作品 — 全出血看图器** — 铺满首屏（扣除导航栏高度）的看图器，轮播 content.ts 中的五幅作品：[HERO_TITLE] —— 海岸线 —— public/images/hero-coast.webp（16:9），alt「黑沙滩眺望晨曦初现时静水中的海蚀柱」；「岬角散雾」—— 海岸线 —— public/images/coast-cliffs.webp（4:3），alt「灰色海面上方青草覆盖的悬崖间雾气渐散」；「沙丘余晖」—— 沙漠 —— public/images/desert-dunes.webp（4:3），alt「最后一道暖光下拉出长长影子的沙丘」；「静水雪峰」—— 高山湖泊 —— public/images/alpine-lake.webp（3:4），alt「日出时倒映在高山湖泊中的锯齿雪峰」；「星河倒影」—— 夜空 —— public/images/night-sky.webp（16:9），alt「幽暗山湖上空横跨的银河」。照片底部 60% 覆盖从透明到夜黑的渐变遮罩；左下角排布 IBM Plex Mono 12px 大写宽字距赭石金眉标「风光与纪实摄影」，标题采用 Cormorant Garamond 300 clamp(44px, 6vw, 96px) 暖白字，以及岩灰等宽图注标明系列与地点；右下角为实底赭石金铭牌，内含夜黑等宽文字「01 / 05」与上一张/下一张箭头按钮；另配「详情」按钮（暖白描边）打开参数详情面板。点击照片同样打开灯箱：左侧展示完整照片，侧边面板列出 content.ts 中的拍摄参数，例如首张作品「中画幅 · 45 mm · f/8 · 1/60 s · ISO 100 · 三脚架」，附地点、天气与一行拍摄手记，以及「选购版画」（→ #/prints）与「浏览该系列」（→ #/series/coastlines）链接。
+   布局：h-[calc(100vh-64px)]；当前照片为绝对定位 img 配合 object-cover；文字块 max-w-[720px]，内边距 48px。移动端将铭牌与箭头排在图注下方。所有叠图文字均置于渐变遮罩上并满足 WCAG AA 对比度。
+   动效：照片之间 700ms 交叉淡入淡出；支持 ArrowLeft / ArrowRight 键与滑动手势切换；在访客交互前每 8 秒自动轮播。减弱动效模式下取消自动计时。
+3. **作品系列网格** — H2 Cormorant Garamond 300 56px 暖白「四个系列，一次漫长步行。」四张系列卡：海岸线 ——「北大西洋 · 2 幅作品」（封面 hero-coast.webp）；沙漠 ——「高地沙丘地带 · 1 幅作品」（封面 desert-dunes.webp）；高山湖泊 ——「北方山脉 · 1 幅作品」（封面 alpine-lake.webp）；夜空 ——「暗夜保护区 · 1 幅作品」（封面 night-sky.webp）。每张卡片链接至 #/series/<slug>。
+   布局：grid md:grid-cols-2 lg:grid-cols-4 gap-6；封面图 4:5 object-cover；下方以 Cormorant Garamond 500 28px 暖白排标题、Figtree 15px 岩灰排副标。
+   动效：悬停效果按动效规范执行；卡片错峰 80ms 向上淡入。
+4. **拍摄地地图** — H2「这些影像诞生的地方。」左侧：绘制于柔夜底板上的代码 SVG 地图，细线勾勒等高线，每个系列一枚赭石金图钉，标注「北大西洋海岸」「高地沙丘地带」「北方山脉」「暗夜保护区」。右侧：四处地点清单，各附一行等宽说明：「海岸线 —— 三年间在岸边守候了六十二天。」、「沙漠 —— 两个春天，一辆旧皮卡。」、「高山湖泊 —— 林线之上的九个清晨。」、「夜空 —— 三十个晴朗夜晚，其中四个堪称完美。」
+   布局：lg:grid-cols-[58%_42%] gap-12 items-center；地图比例 16:10。
+   动效：地图进入视口时图钉错峰 120ms 淡入；悬停右侧列表行时对应图钉微微放大。
+5. **版画与工作坊预告** — 双栏模块。版画：H2「历久弥新的艺术版画。」；岩灰说明：「限量 25 版，可选纯棉、硫酸钡或纤维纸基，$180 起。」；按钮「浏览版画」（暖白填充、夜黑文字 → #/prints）。工作坊：H2「与我一同踏入荒野。」；岩灰说明：「小团同行，漫长守候，坦诚评片。」；三行等宽档期：「4 月 17–20 日 · 海岸线采风工作坊 · $1,450」、「7 月 9–12 日 · 高山湖泊 · $1,600 · 候补开放」、「10 月 3–6 日 · 暗夜星空 · $1,250」；按钮「查看档期」（赭石金填充、夜黑文字 → #/workshops）。
+   布局：grid md:grid-cols-2 gap-6；两块均采用柔夜底色、p-10 内边距。
+   动效：模块错峰 90ms 向上淡入。
+6. **随笔预告与页脚** — H2「野外手记。」三条随笔以文字行形式排布，每行附小幅缩略图：「等雾散去」（coast-cliffs.webp）、「最冷的一次日出」（alpine-lake.webp）、「黑暗听起来是什么声音」（night-sky.webp），各配一行导读并链接至 #/journal。页脚：字标 [BRAND]、导航复用、13px 岩灰小字：「风光与纪实摄影 · [CITY]」及「本站展示的摄影作品、地点、价格与工作坊均为虚构示例内容。」外加 [CREDIT]。
+   布局：随笔行 py-5，行间以 1px 细线分隔；页脚 grid md:grid-cols-3 gap-8 py-12，顶部配 1px 细线。
+   动效：列表行错峰 70ms 向上淡入。
 
-### 系列页面（`#/series`）
-1. **系列查看器** — 显示哈希中 slug 对应的系列（#/series/coastlines、#/series/deserts、#/series/alpine-lakes、#/series/night-skies）；以 #/series 打开且无 slug 时显示第一个系列。一个全出血查看器展示该系列的照片：Coastlines 有 hero-coast.webp 和 coast-cliffs.webp；其他三个系列各有其一张照片。左上角：赭色眉题 'SERIES'；标题 Cormorant Garamond 300 clamp(48px, 6vw, 104px) 暖色，位于顶部渐变遮罩上；左下角是说明文字，包含照片标题和地点；右下角是箭头和 mono 索引。
-   布局：h-[calc(100vh-64px)]；与首页相同的查看器组件和说明文字处理。
-   动效：交叉淡入淡出 700ms，方向键和滑动；系列页面没有计时器。
-2. **田野笔记** — H2 'Field notes.' 默认系列的三段短文：'I came for the stacks and stayed for the fog. On the north shore it arrives without warning and leaves the same way, and the best photograph is usually made in the ten minutes it takes to clear.' 'Everything here is a long exposure on a tripod, mostly around half a minute, because the sea should look like it remembers being still.' 'Both photographs were made within an hour's walk of the same parking place. That is not a secret; the tide is.' 其他系列各有三段较短的段落。
-   布局：max-w-[640px] py-16，Figtree 18px 石色，第一行暖色。
-   动效：淡入上移 500ms。
-3. **本系列与地点** — 左侧：'In this series' 缩略图，展示该系列的照片及标题，每张点击后定位到查看器。右侧：该系列在小尺寸 SVG 地图副本上的图钉，以及一行 mono 文字显示所花天数；按钮 'License a photograph'（→ #/about#licensing）和 'Buy as a print'（→ #/prints）。
+### 系列详情页（`#/series`）
+1. **系列看图器** — 根据哈希中的 slug 展示对应系列（#/series/coastlines、#/series/deserts、#/series/alpine-lakes、#/series/night-skies）；若访问 #/series 未带 slug，默认展示第一个系列。全出血看图器展示该系列作品：海岸线含 hero-coast.webp 与 coast-cliffs.webp；其余三个系列各展示其单幅作品。左上角：赭石金眉标「系列」；顶部渐变遮罩上排布 Cormorant Garamond 300 clamp(48px, 6vw, 104px) 暖白标题；左下角排布作品名与地点图注；右下角为切换箭头与等宽序号。
+   布局：h-[calc(100vh-64px)]；复用首页同款看图器与图注处理。
+   动效：700ms 交叉淡入淡出，支持方向键与滑动手势；系列页不启用自动轮播计时。
+2. **野外笔记** — H2「野外手记。」默认系列配三段短文：「我为海蚀柱而来，却为海雾留了下来。北岸的雾不打招呼便漫上来，又同样悄无声息地退去，而最好的一张往往拍在雾散的那十分钟里。」「这里每一张都是架在三脚架上的长曝光，大多在半分钟左右，因为大海理应看起来还记得静止时的模样。」「两幅照片都拍在距离同一处停车点步行一小时的范围内。位置不是秘密，潮汐才是。」其余三个系列各配三段更精炼的短文。
+   布局：max-w-[640px] py-16，Figtree 18px 岩灰正文，首行以暖白突出。
+   动效：向上淡入 500ms。
+3. **本系列作品与拍摄地** — 左侧：「本系列作品」缩略图及标题，点击可跳转看图器至对应画面。右侧：在缩小版 SVG 地图上标出本系列图钉，并附一行等宽文字说明驻留天数；提供「申请图片授权」（→ #/about#licensing）与「选购版画」（→ #/prints）按钮。
    布局：lg:grid-cols-2 gap-12 py-16。
-   动效：缩略图悬停效果如动效部分所述。
+   动效：缩略图悬停遵循前述动效规范。
 
 ### 版画商店（`#/prints`）
-1. **版画页眉** — H1 'Prints.'；石色行：'Every photograph on this site, in editions of 25, signed and numbered on the back.' 一行 13px 石色 mono 注释：'Sample shop: nothing is charged and no order is placed.'
+1. **版画页眉** — H1「艺术版画。」；岩灰说明：「本站每一幅作品均限量 25 版，背面亲笔签名并编号。」一行 13px 岩灰等宽提示：「示例商店：不会产生扣款，也不会提交真实订单。」
    布局：py-16。
-   动效：淡入上移 400ms。
-2. **版画网格、选项与购物车** — 网格中五张版画，每张包含照片、标题、系列和 'Edition of 25'。从 'Choose options' 打开一个对话框，包含两组方形切换按钮：纸张 — Cotton matte +$0、Baryta gloss +$40、Fibre satin +$60 — 和尺寸 — 40 × 60 cm $180、60 × 90 cm $320、100 × 150 cm $760 — 以及一行实时价格，Cormorant Garamond 500 32px 暖色；按钮 'Add to cart'（赭色填充，night 文字）。购物车从右侧滑入：行项目包含缩略图、标题、纸张和尺寸（mono）、减 / 加步进器、行总计和移除；小计；一行 'Free shipping on orders over $400' 带细赭色进度条；按钮 'Checkout'。结账将抽屉内容替换为确认面板：'Sample checkout. No payment was taken and no order was placed.' 和按钮 'Keep browsing'。
-   布局：Grid md:grid-cols-3 gap-6；对话框居中 max-w-[520px]，在 nightSoft 上；抽屉固定右侧 w-[400px] max-w-full h-full nightSoft，覆盖在 night/70 背景上。状态持久化在 [BRAND_SLUG]-cart 下。
-   动效：抽屉滑入 250ms；价格行即时更新；步进器按下缩放至 0.96。
+   动效：向上淡入 400ms。
+2. **版画网格、规格选择与购物车** — 五幅版画以网格呈现，每张包含照片、标题、所属系列与「限量 25 版」。点击「选择规格」打开弹窗，内置两组方形切换按钮：纸张 —— 纯棉哑光 +$0、硫酸钡亮面 +$40、纤维缎面 +$60；尺寸 —— 40 × 60 cm $180、60 × 90 cm $320、100 × 150 cm $760；实时联动 Cormorant Garamond 500 32px 暖白价格行；按钮「加入购物车」（赭石金填充、夜黑文字）。购物车抽屉从右侧滑出：逐条列出缩略图、作品名、等宽纸张与尺寸、加减数量步进器、行小计与移除按钮；底部展示总计、一行「满 $400 免运费」及细条赭石金进度条，以及「结算」按钮。点击结算后抽屉内容切换为确认面板：「示例结算。未收取任何费用，亦未生成真实订单。」附「继续浏览」按钮。
+   布局：网格 md:grid-cols-3 gap-6；弹窗居中 max-w-[520px] 柔夜底；抽屉固定于右侧 w-[400px] max-w-full h-full 柔夜底配 night/70 遮罩。状态持久化于 [BRAND_SLUG]-cart。
+   动效：抽屉滑入 250ms；价格行即时刷新；步进器按压缩放至 0.96。
 
-### 工作坊（`#/workshops`）
-1. **工作坊列表** — H1 'Workshops.'；stone 色行：'Four days, six people, one region. We walk, we shoot, we look at the pictures together.' 三张卡片：'April 17–20 — Coastlines field workshop — North Atlantic coast — $1,450 — 4 places left'；'July 9–12 — Alpine lakes — Northern ranges — $1,600 — Sold out, join the waitlist'；'October 3–6 — Night skies — Dark-sky reserve — $1,250 — 6 places left'。每张卡片都有其封面照片、四行等宽字体的行程（'Day 1 — Arrival, sunset shoot'、'Day 2 — Dawn shoot, edit session'、'Day 3 — Full day on location'、'Day 4 — Dawn shoot, farewell lunch'）以及一个按钮 'Request a place'（暖色描边），售罄的那张则为 'Join the waitlist'。
+### 采风工作坊（`#/workshops`）
+1. **工作坊列表** — H1「采风工作坊。」；岩灰说明：「四天时间，六人小团，一片风土。一同步行、拍摄，并围坐认真看片。」三张卡片：「4 月 17–20 日 —— 海岸线采风工作坊 —— 北大西洋海岸 —— $1,450 —— 仅余 4 席」；「7 月 9–12 日 —— 高山湖泊 —— 北方山脉 —— $1,600 —— 已满员，可加入候补」；「10 月 3–6 日 —— 暗夜星空 —— 暗夜保护区 —— $1,250 —— 余 6 席」。每张卡片含封面照片、四行等宽行程（「第 1 天 —— 抵达与日落拍摄」、「第 2 天 —— 黎明拍摄与后期选片」、「第 3 天 —— 全天外景守候」、「第 4 天 —— 黎明拍摄与告别午餐」），以及「申请席位」（暖白描边）或满员卡片的「加入候补」按钮。
    布局：grid md:grid-cols-3 gap-6；封面比例 16:10。
-   动效：卡片以 90ms 错峰淡入上移。
-2. **名额申请** — 点击按钮打开对话框，显示工作坊名称、字段 Name、Email 和 'A few lines about you' 文本域，以及 'Send request'。Name、有效邮箱和 20+ 字符的消息为必填；错误以赭色显示在字段下方。成功后表单替换为：'Thanks, <name>. This is a sample form, so nothing was sent.'
-   布局：对话框 max-w-[520px]，位于 nightSoft 上；输入框带 1px line 边框、直角、暖色文字、2px 赭色聚焦环。
-   动效：对话框以 200ms 淡入。
+   动效：卡片错峰 90ms 向上淡入。
+2. **席位申请弹窗** — 点击按钮弹出对话框，显示工作坊名称，包含姓名、邮箱及「简单介绍一下你自己」文本域，以及「发送申请」按钮。姓名、有效邮箱与不少于 20 字的自我介绍为必填项；校验错误以赭石金色显示在输入框下方。提交成功后表单替换为：「谢谢你，<name>。这是示例表单，不会发送任何数据。」
+   布局：弹窗 max-w-[520px] 柔夜底；输入框 1px 细线边框、方角、暖白文字、2px 赭石金焦点环。
+   动效：弹窗淡入 200ms。
 
-### 日志（`#/journal`）
-1. **日志条目** — H1 'Field notes.' 三条条目，每条含缩略图、Cormorant Garamond 500 36px 暖色标题、一行等宽字体地点行，以及两段在页面上完整阅读的段落：'Waiting for fog' — North Atlantic coast：'The forecast said clear, which on this coast means fog by nine. I set up on the headland anyway and waited three hours for the sea to come back.' 'When it did, it came back one rock at a time. The photograph was made in the middle of that, and it is softer than anything I have made since.'；'The coldest sunrise' — Northern ranges：'Minus fourteen at the lake, the tripod legs freezing to the jetty. I kept one glove off and paid for it.' 'The mountain came out pink for four minutes. The lake held still the whole time, which is the only reason the picture exists.'；'What the dark sounds like' — Dark-sky reserve：'It is never quiet. There is water, wind in the pines, and once, very close, an owl.' 'I made a forty-second exposure for the stars and a second one for the lake, and the sound is in there somewhere.'
-   布局：条目堆叠，以 1px line 分隔；缩略图 4:3 max-w-[420px]，桌面端位于文字旁，移动端位于文字上方；py-16。
-   动效：条目以 90ms 错峰淡入上移。
+### 野外随笔（`#/journal`）
+1. **随笔条目** — H1「野外手记。」三篇完整随笔，每篇均带缩略图、Cormorant Garamond 500 36px 暖白标题、等宽拍摄地行及两段正文直接在页内阅读：「等雾散去」—— 北大西洋海岸：「天气预报说晴朗，在这片海岸往往意味着九点起雾。我还是照常在岬角支起脚架，等了三个小时才盼到大海重新露面。」「它回来的时候，是一块礁石接着一块礁石浮现的。这张照片就拍在那一刻，比我此后拍过的所有画面都要柔和。」；「最冷的一次日出」—— 北方山脉：「湖畔零下十四度，三脚架的脚管直接冻在了木栈道上。我摘了一只手套操作快门，手指为此付出了代价。」「山峰染成粉红只持续了四分钟。整段时间里湖面纹丝不动，这也是这张照片得以存在的唯一理由。」；「黑暗听起来是什么声音」—— 暗夜保护区：「夜里从来不是寂静的。有水流声、松林间的风声，还有一次，近在咫尺的一声猫头鹰鸣叫。」「我为星空曝了四十秒，又为湖面曝了一张，那些声音大概都藏在画面里了。」
+   布局：条目纵向排列，1px 细线分隔；桌面端 4:3 缩略图（max-w-[420px]）与文字左右并排，移动端图上文下；py-16。
+   动效：条目错峰 90ms 向上淡入。
 
 ### 关于与授权（`#/about`）
-1. **关于** — 左侧：public/images/photographer.webp（4:3），alt 'The photographer from behind, standing beside a tripod on a ridge above a foggy valley at dawn'。右侧：眉题 'ABOUT'；H1 'Greta Lindholm' 以 [BRAND] 呈现；三段文字：'I am a landscape and editorial photographer based in [CITY]. I work slowly, on foot, and mostly within an hour of a parked truck.' 'The pictures on this site come from four long projects over the last few years, on coasts, in dunes, above the tree line and after dark.' 'I do not photograph weddings. I do photograph the places people go to remember how small they are.' 一个等宽字体列表 'Selected clients'：'Northlight Travel Almanac'、'The Outdoor Quarterly'、'Harbor & Peak Outfitters'、'Stonebridge Editions'。
+1. **关于摄影师** — 左侧：public/images/photographer.webp（4:3），alt「黎明时分站在雾谷上方山脊三脚架旁的摄影师背影」。右侧：眉标「关于」；H1 以 [BRAND] 渲染；三段自述：「我是一位常驻[CITY]的风光与杂志纪实摄影师。我习惯慢节奏徒步创作，大部分作品都拍在离停车点步行一小时之内。」「本站呈现的影像来自过去几年里的四个长期项目：海岸、沙丘、林线之上以及入夜之后。」「我不拍婚礼。我只拍那些人们走进去、重新记起自己有多渺小的地方。」附等宽列表「合作客户节选」：「北光旅行年鉴」「荒野季刊」「港峰户外装备」「石桥艺术出版」。
    布局：lg:grid-cols-2 gap-12 items-center py-16。
-   动效：文字以 90ms 错峰淡入上移；照片从 scale 1.03 稳定下来。
-2. **授权咨询** — id="licensing"。H2 'License a photograph.'；stone 色行：'Editorial and commercial licences, priced by use.' 一个表单：'Photograph' 下拉选择（五个标题）、'Use' 单选胶囊（Editorial / Commercial / Personal）、'Territory' 下拉选择（One country / Worldwide）、'Duration' 下拉选择（3 months / 1 year / Unlimited）、Name、Email、'Tell me about the project' 文本域，以及 'Send enquiry'（赭色填充、night 色文字）。照片、用途、姓名、有效邮箱和 20+ 字符的消息为必填；错误以赭色显示。成功后：'Thanks, <name>. This is a sample form, so nothing was sent.'
-   布局：max-w-[720px] pb-24；输入框带 1px line 边框，位于 nightSoft 上，直角，2px 赭色聚焦环。
-   动效：成功面板以 200ms 淡入。
+   动效：文字错峰 90ms 向上淡入；照片由 scale 1.03 缓缓落位。
+2. **版权授权咨询** — id="licensing"。H2「申请图片授权。」；岩灰说明：「编辑出版与商业使用授权，按用途定价。」表单包含：「作品」下拉选择（五幅作品名）、「用途」单选胶囊（编辑出版 / 商业推广 / 个人收藏）、「授权区域」下拉（单一国家或地区 / 全球）、「授权期限」下拉（3 个月 / 1 年 / 永久）、姓名、邮箱、「介绍一下你的项目」文本域，以及「发送咨询」按钮（赭石金填充、夜黑文字）。作品、用途、姓名、有效邮箱与 20 字以上项目说明为必填；错误提示以赭石金显示。成功后显示：「谢谢你，<name>。这是示例表单，不会发送任何数据。」
+   布局：max-w-[720px] pb-24；输入框位于柔夜底板上，1px 细线边框、方角、2px 赭石金焦点环。
+   动效：成功面板淡入 200ms。
 
-## 资产
-- 图片：五张风景照片和一张工作照，由 VibeFather 生成，下载到 public/images/ 并且不在其他地方使用：hero-coast.webp（16:9）、coast-cliffs.webp（4:3）、desert-dunes.webp（4:3）、alpine-lake.webp（3:4）、night-sky.webp（16:9）、photographer.webp（4:3）。每张均从 https://media.vibefather.ai/assets/6aaed27d-397d-47c7-8164-a3adcf1cc748/<file> 下载；alt 文本已在上述各节中给出。ASSETS.md 中的署名：'Generated by VibeFather with qwen-image-3.0-pro, redistributable with this template.'
-- 图片：地图以代码形式绘制为内联 SVG（海岸线、等高线、图钉）；不使用地图瓦片或地图服务。
-- 图标：lucide-react npm 包（ISC）：menu、x、shoppingBag、plus、minus、check、chevronLeft、chevronRight、arrowRight。不使用其他图标集，任何地方都不使用品牌标志。
-- 字体：Fontsource 包（OFL-1.1）：@fontsource/cormorant-garamond（300 和 500）、@fontsource-variable/figtree 和 @fontsource/ibm-plex-mono，在 main.tsx 中导入。不使用字体 CDN 链接。
+## 素材
+- image: 五幅风光摄影与一幅工作背影照，由 VibeFather 生成，下载至 public/images/ 且仅用于本模板：hero-coast.webp (16:9), coast-cliffs.webp (4:3), desert-dunes.webp (4:3), alpine-lake.webp (3:4), night-sky.webp (16:9), photographer.webp (4:3)。每张从 https://media.vibefather.ai/assets/6aaed27d-397d-47c7-8164-a3adcf1cc748/<file> 下载；alt 文本见上文各区块说明。在 ASSETS.md 中注明出处：'Generated by VibeFather with qwen-image-3.0-pro, redistributable with this template.'
+- image: 拍摄地地图采用代码手绘的内联 SVG（海岸线、等高线、图钉）；不使用外部地图瓦片或地图服务。
+- icon: lucide-react npm 包（ISC）：menu, x, shoppingBag, plus, minus, check, chevronLeft, chevronRight, arrowRight。不引入其他图标库，全站不放任何品牌 Logo。
+- font: Fontsource 包（OFL-1.1）：@fontsource/cormorant-garamond（300 与 500 字重）、@fontsource-variable/figtree 与 @fontsource/ibm-plex-mono，在 main.tsx 中导入。严禁任何字体 CDN 链接。
 
-## 不要做
-- 无后端：没有服务器代码、API 路由、数据库、认证，也没有任何会提交到某处的表单。结账、工作坊申请和授权表单都是本地示例，会在确认信息中说明这一点。
-- 照片、标题、地点、客户、出版物、价格和工作坊均为虚构的示例内容；不得提及或模仿任何真实的摄影师、画廊、杂志或品牌。
-- 不做婚礼、人像或活动摄影；风景照片中不出现人物，工作照从背后拍摄摄影师，绝不出现正面特写。
-- 图片不携带文字、水印、标志或可识别的地标；所有照片保持统一的低饱和、氛围感外观。
-- 不使用地图服务或地图瓦片：地图是用代码绘制的内联 SVG。
-- 一切自托管：字体通过 Fontsource 包引入，图片下载到项目中，不使用 CDN 脚本或链接标签，不使用 Google Fonts，不使用分析工具。
-- Vite base 设为 './'，资源路径使用相对路径；内部链接是锚点（#/series、#/prints）或真实文件名，绝不使用裸目录；#/series 在没有 slug 的情况下打开时显示第一个系列。
-- 生产构建压缩且不生成 source map；dist/ 小于 20 MB。
-- prefers-reduced-motion：无自动切换计时器、无显现动画或悬停动效；照片以短暂淡入淡出切换。绝不在等待进入视口触发器时用 clip-path 或零不透明度隐藏整个元素。
-- 照片上的每个标题都位于渐变遮罩上并保持 WCAG AA 对比度；夜色上的小号文字使用暖色或 stone，赭色仅用于 12px 等宽字体的眉题（带字间距）、图钉以及带夜色文字的实色底板。
-- 方向键仅在查看器获得焦点或悬停时切换照片，这样页面其余部分仍可用键盘滚动。
-- Tailwind 不透明度工具类使用默认刻度（例如 /70、/90）；自定义档位写成任意值。
-- 不做 SEO 工作：一个包含 [BRAND] 的普通 <title> 和一个 favicon 就足够了；不要 meta 描述、Open Graph 标签、JSON-LD 或站点地图。
-- 不从任何参考网站复制代码、文案、图像或字体；模板名称、slug、文案或 alt 文本中不出现品牌名称。
+## 禁忌事项
+- 无后端：无服务端代码、API 路由、数据库、鉴权或真实提交表单。结算、工作坊申请与授权表单均为本地示例，并在确认提示中明确说明。
+- 作品、标题、地点、客户、刊物、价格与工作坊均为虚构示例内容；不得提及或模仿任何真实摄影师、画廊、杂志或品牌。
+- 不得出现婚礼、人像或活动摄影；风光照片中不出现人物，工作照仅展示摄影师背影，绝不使用正面近景人像。
+- 所有图片不得含文字、水印、Logo 或可识别的地标建筑；全套摄影保持统一的克制氛围影调。
+- 不接入地图服务或瓦片：地图必须为代码绘制的内联 SVG。
+- 全部资源自托管：字体通过 Fontsource 引入，图片下载到项目内，禁止 CDN script 或 link 标签、禁止 Google Fonts 与统计脚本。
+- Vite base 设为 './' 并使用相对资源路径；站内链接统一为哈希锚点（#/series、#/prints）或明确文件名，绝不指向裸目录；访问不带 slug 的 #/series 时默认展示第一个系列。
+- 生产构建须压缩且不输出 source map；dist/ 总体积控制在 20 MB 以内。
+- prefers-reduced-motion：取消自动轮播计时、滚动显现与悬停动效；照片仅用短淡入切换。切勿在等待视口触发期间用 clip-path 或零不透明度把整块元素藏死。
+- 所有叠在照片上的标题必须落在渐变遮罩上并符合 WCAG AA 对比度；夜黑底上的小号文字使用暖白或岩灰，赭石金仅用于 12px 宽字距等宽眉标、地图图钉以及配夜黑文字的实底铭牌。
+- 方向键仅在看图器聚焦或鼠标悬停时切换照片，以免影响页面其余部分的键盘滚动。
+- Tailwind 不透明度工具类使用默认刻度（如 /70、/90）；非默认步长需写成任意值语法。
+- 不做 SEO 堆砌：仅需含 [BRAND] 的简洁 <title> 与 favicon；不添加 meta description、Open Graph、JSON-LD 或 sitemap。
+- 严禁抄袭任何参考站点的代码、文案、图片或字体；模板名、slug、文案与 alt 文本中均不得出现真实品牌名。
 
 ---
-— Prompt by VibeFather · https://vibefather.ai/t/landscape-photographer-portfolio · CC BY-NC 4.0 (non-commercial; commercial use needs a VibeFather Pro license) · Request removal: https://vibefather.ai/takedown
+— Prompt by VibeFather · https://vibefather.ai/t/landscape-photographer-portfolio · CC BY-NC 4.0（非商业用途免费；商业用途需 VibeFather Pro 许可）· 移除申请：https://vibefather.ai/takedown

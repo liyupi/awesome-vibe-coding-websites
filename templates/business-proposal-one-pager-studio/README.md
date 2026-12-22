@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/business-proposal-one-pager-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/business-proposal-one-pager-studio/8f973b13-8ddd-4fd8-aada-5552f89fcced/webp.e57364a669.webp" width="100%" alt="Business Proposal One Pager Studio — Interactive Split-Screen Client Proposal &amp; Executive One-Pager Studio built by Gemini 4 Neon"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/business-proposal-one-pager-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/business-proposal-one-pager-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A commercial-utility split-screen client proposal and executive one-pager generator designed for creative agencies, independent consultants, and B2B sales teams. Pre-populated with a realistic agency sprint proposal on load, the studio pairs a crisp left live editor (client & studio info, 4 aesthetic themes, editable deliverables, 4-phase timeline, auto-summing 3-tier pricing table with Recommended tier & deposit calculator, and A4/US Letter format toggle) with a pixel-accurate right live artboard, genuine offline high-DPI PNG download via non-tainting HTML5 Canvas rendering, clean single-page @media print PDF export, and localStorage multi-draft persistence.
 

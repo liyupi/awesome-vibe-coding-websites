@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/database-schema-er-diagram-whiteboard?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/database-schema-er-diagram-whiteboard/bc63bd25-432a-449e-8a85-330c2fe6b1dd/webp.aba3fad697.webp" width="100%" alt="Database Schema ER Diagram Whiteboard — Interactive SQL Schema ER Diagram Whiteboard built by MiniMax M4 and Gemini 4 Neon"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/database-schema-er-diagram-whiteboard?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/database-schema-er-diagram-whiteboard?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A visual PostgreSQL database schema and entity-relationship diagramming workbench built for backend engineers and systems architects. Drag table nodes freely across a crisp dark blueprint dot-grid canvas while dynamic SVG Crow's-Foot foreign-key connectors recalculate in real time, edit columns, data types, PK/FK/NOT NULL constraints inline, switch between 3 realistic starter schemas (SaaS Billing, E-Commerce Orders, Collaborative Docs), watch clean PostgreSQL CREATE TABLE DDL regenerate instantaneously, and download local .sql or .svg files with localStorage persistence.
 

@@ -1,159 +1,160 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
 # 画家作品集与版画商店
 
-完全按照以下描述构建此网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
+请严格按照以下规范构建该网站。将 [VARIABLES] 替换为你自己的值，其余设计与实现细节保持不变。
 
 ## 简介
-为 [BRAND] 构建一个原创的多页面网站，由虚构画家 [ARTIST_NAME] 主导，其 [ARTWORK_THEME] 实践通过系列筛选画廊、作品详情页、档案版画配置、持久购物车和委托咨询来呈现。仅使用虚构内容和六个提供的生成资源。
+为由虚构画家 [ARTIST_NAME] 主理的 [BRAND] 打造一座原创多页网站，通过按系列筛选的画廊、作品详情页、收藏级版画配置器、持久化购物车以及定制委约咨询流程，全面呈现其[ARTWORK_THEME]艺术实践。仅使用虚构内容与提供的六张生成视觉素材。
 
-- 受众：网站的访客是 [AUDIENCE]。该模板本身面向独立画家、混合媒介艺术家和插画师，他们需要一个连贯的地方来展示原作、销售版画并讨论委托。
-- 目标：让访客自然地从视觉发现过渡到作品详情、配置版画购买或明确的委托简报，同时保持作品在视觉上占主导地位。
-- 语调：安静、善于观察、有触感且自信。像艺术家用平实的美国英语解释材料和过程那样写作；避免宏大的主张、销售压力、通用的励志文案以及对真实人物或机构的引用。
+- 目标受众：网站访客面向[AUDIENCE]。模板本身适合独立画家、综合媒介艺术家与插画师，用于在同一座气质统一的网站中展出原作、售卖版画并沟通定制委约。
+- 核心目标：让访客在始终以画作为视觉主体的前提下，自然地从视觉浏览过渡到作品详情阅读、版画参数定制购买，或提交一份条理清晰的定制需求书。
+- 语气风格：沉静、敏锐、富有触感且笃定从容。像一位用平实自然的简体中文娓娓道来材料与创作过程的艺术家；避免宏大口号、促销压迫感、泛泛的鸡汤文案，以及对真实人物或机构的任何影射。
 
 ## 技术栈
 - 框架：Vite 5 + React 18 + TypeScript 5
 - 样式：Tailwind CSS 3.4 + 原生 CSS
-- 库：react（MIT）、react-dom（MIT）、vite（MIT）、@vitejs/plugin-react（MIT）、typescript（Apache-2.0）、tailwindcss（MIT）、postcss（MIT）、autoprefixer（MIT）、motion（MIT）、lucide-react（ISC）、@fontsource/fraunces（OFL-1.1）、@fontsource/manrope（OFL-1.1）、@fontsource/ibm-plex-mono（OFL-1.1）
-- 构建：`npm run build` → 静态文件输出到 `dist/`。无后端、无服务端代码、无外部 API。
-- 设置：
-  - 创建一个 Vite React TypeScript 项目，npm 脚本 dev 设为 vite，build 设为 tsc -b && vite build；保持技术栈固定不变。
-  - 将 vite.config.ts 的 base 设为 './'，build.outDir 设为 'dist'，build.sourcemap 设为 false，build.rollupOptions.input 设为六个根文件 index.html、gallery.html、artwork.html、shop.html、print.html 和 commissions.html。
-  - 为每个根 HTML 文件指定相同的 /src/main.tsx 入口。从 window.location.pathname 和 URLSearchParams 进行路由；当 id 缺失或未知时，artwork.html 和 print.html 必须显示第一个目录条目。
-  - 按标准 Tailwind 3.4 方式配置 Tailwind 和 PostCSS，扫描所有根 HTML 文件及 src/**/*.{ts,tsx}。将精确的颜色令牌、排版、关键帧、画框处理以及减少动态效果覆盖写入 src/index.css。
-  - 在 src/index.css 中仅导入本地 Fontsource 字重文件：Fraunces 400/500/600、Manrope 400/500/600/700 和 IBM Plex Mono 400/500。
-  - 将所有变量、导航、艺术家文案、系列、作品记录、版画记录、选项价格、常见问题、表单选项、图片路径和链接保留在 src/content.ts 中。为作品指定稳定 id：tidal-orchard、quiet-current、field-notes、after-rain 和 ochre-interval。
-  - 使用共享的 React 购物车上下文，持久化到 localStorage，使用带版本号的购物车键，并优雅处理格式错误的存储数据。可售原作的最大数量为一；版画的最大数量为六。
-  - 使用 motion 包的 React 入口点处理界面过渡和 useReducedMotion；仅使用 lucide-react 图标，每个仅图标控件都要有可访问标签。
-  - 将列出的六张生成图片下载到 public/images 并使用相对图片路径。在项目根目录创建 ASSETS.md，列出每个图片路径、精确源 URL、生成署名、字体包和 OFL 许可证，以及 Lucide ISC 许可证。
+- 依赖库：react (MIT), react-dom (MIT), vite (MIT), @vitejs/plugin-react (MIT), typescript (Apache-2.0), tailwindcss (MIT), postcss (MIT), autoprefixer (MIT), motion (MIT), lucide-react (ISC), @fontsource/fraunces (OFL-1.1), @fontsource/manrope (OFL-1.1), @fontsource/ibm-plex-mono (OFL-1.1)
+- 构建：`npm run build` → 在 `dist/` 中输出静态文件。无后端、无服务端代码、无外部 API。
+- 项目配置：
+  - 创建 Vite React TypeScript 项目，npm 脚本配置 dev 为 vite、build 为 tsc -b && vite build；保持技术栈固定不变。
+  - 在 vite.config.ts 中设置 base 为 './'，build.outDir 为 'dist'，build.sourcemap 为 false，build.rollupOptions.input 指向根目录六个 HTML 文件：index.html、gallery.html、artwork.html、shop.html、print.html 与 commissions.html。
+  - 六个根目录 HTML 文件共用同一入口 /src/main.tsx。根据 window.location.pathname 与 URLSearchParams 进行页面路由；当 id 缺失或未知时，artwork.html 与 print.html 均默认回退展示目录中的第一件作品。
+  - 按 Tailwind 3.4 标准方式配置 Tailwind 与 PostCSS，扫描全部根目录 HTML 文件及 src/**/*.{ts,tsx}。在 src/index.css 中精确定义色彩令牌、字体排印、关键帧动画、画框样式处理及减弱动态覆写规则。
+  - 仅在 src/index.css 中导入本地 Fontsource 指定字重文件：Fraunces 400/500/600、Manrope 400/500/600/700 以及 IBM Plex Mono 400/500。
+  - 将全部变量、导航、艺术家文案、系列分类、原作数据、版画数据、选项定价、常见问题、表单选项、图片路径与链接集中保存在 src/content.ts。为五件画作赋予稳定 id：tidal-orchard、quiet-current、field-notes、after-rain 与 ochre-interval。
+  - 使用共享 React 购物车 Context 并持久化至 localStorage，采用带版本号的存储键并优雅兼容损坏的本地存储数据。在售原作限购数量为 1，版画限购数量为 6。
+  - 使用 motion 包的 React 入口处理界面过渡及 useReducedMotion；图标仅使用 lucide-react，并为所有纯图标按钮提供无障碍标签。
+  - 将列出的六张生成图像下载至 public/images 并以相对路径引用。在项目根目录创建 ASSETS.md，逐一记录图片路径、精确来源 URL、生成署名、字体包与 OFL 许可证以及 Lucide 的 ISC 许可证。
 
 ## 变量
-- [BRAND] — 工作室或店铺名称（默认："Mara Vale Studio"）。一个虚构的艺术家工作室名称，用于字标、页面标题、页脚和订单文案。
-- [ARTIST_NAME] — 艺术家姓名（默认："Mara Vale"）。一个虚构人物，绝非真实艺术家或公众人物。
-- [ARTWORK_THEME] — 艺术主题（默认："Coastal Abstractions"）。一个简短短语，用于指导系列名称、艺术家陈述和改写后的作品故事。
-- [LOCATION] — 工作室所在地（默认："Portland, Maine"）。用于工作室介绍和页脚的城市及州或地区。
-- [AUDIENCE] — 主要受众（默认："Collectors and design-led homeowners"）。店铺和委托文案所面向的访客。
-- [CONTACT_EMAIL] — 联系邮箱（默认："hello@maravale.example"）。一个虚构的 .example 地址，用于此静态演示。
-- [CREDIT] — 在页脚保留一个小型 "Template by VibeFather" 链接，指向 https://vibefather.ai/t/painter-portfolio-and-print-shop（默认：是；删除此行即可移除）
+- [BRAND] — 画室或商店名称（默认值："林汐画室"）。虚构的艺术家工作室名称，用于字标、页面标题、页脚与订单文案。
+- [ARTIST_NAME] — 艺术家姓名（默认值："林汐"）。虚构人物，严禁使用真实艺术家或公众人物。
+- [ARTWORK_THEME] — 艺术创作主题（默认值："海岸抽象画"）。一句简短主题词，用于引导系列名称、创作自述与改写后的画作故事。
+- [LOCATION] — 画室所在地（默认值："青岛，山东"）。用于画室介绍与页脚的城市及地区名称。
+- [AUDIENCE] — 核心受众（默认值："藏家与注重空间美学的屋主"）。商店与定制委约文案面向的访客群体。
+- [CONTACT_EMAIL] — 联系邮箱（默认值："hello@linxistudio.example"）。本静态演示使用的虚构 .example 邮箱地址。
+- [CREDIT] — 在页脚保留一行小字「Template by VibeFather」链接至 https://vibefather.ai/t/painter-portfolio-and-print-shop（默认：保留；删除此行即可移除）
 
-页面与区块下的文案是针对默认值编写的。如果你的值不同，请为它们重写每个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块作为键，以便日后无需改动组件即可替换内容。
+「页面与区块」中的文案基于默认值编写。如果你的变量值不同，请按相同的篇幅、语气与结构重写所有标题、段落、标签与图片说明；布局、色彩、字体与动效规范保持不变。
+将全部文案、图片路径和链接集中存放在单个内容文件（例如 `src/content.ts`）中并按区块分键，以便日后无需改动组件即可替换内容。
 
-## 设计
-### 颜色（Colors）
-- 纸色（Paper）`#F3EFE6` — 主页面背景，叠加 2% 不透明度的细微 CSS 噪点纹理。
-- 画布色（Canvas）`#FFFDF8` — 图片衬纸、表单、抽屉，以及交替的编辑式色带。
-- 森林墨色（Forest Ink）`#20372E` — 主文本、深色按钮、页脚背景和强调边框。
-- 炭灰色（Charcoal）`#292A27` — 正文和作品信息，用于森林绿显得过于鲜艳之处。
-- 鼠尾草色（Sage）`#9AA48F` — 选中的筛选器、低调的装饰区域和次级插画点缀；切勿用作纸色背景上的正文。
-- 陶土色（Terracotta）`#A94F37` — 可售状态点缀、焦点环、小下划线和激活状态，具备可访问的对比度。
-- 柔和文本色（Muted Text）`#676A61` — 纸色或画布色背景上的次级文案和元数据。
-- 细线色（Hairline）`#D3CCBE` — 一像素分隔线、输入框边框、图片轮廓和网格线。
+## 设计规范
+### 色彩
+- 纸白 `#F3EFE6` — 页面主背景，叠加 2% 不透明度的细腻 CSS 噪点肌理。
+- 画布白 `#FFFDF8` — 画面卡纸衬边、表单、抽屉与交替编辑色带。
+- 森林墨 `#20372E` — 主文字、深色按钮、页脚底色与强对比边框。
+- 炭黑 `#292A27` — 当森林绿显得过于跳脱时用于正文与画作详情信息。
+- 鼠尾草灰 `#9AA48F` — 选中筛选标签、克制的装饰底块与次级视觉点缀；绝不作为纸白底上的正文色。
+- 陶土红 `#A94F37` — 可购状态点缀、焦点环、短下划线与满足无障碍对比度的激活态。
+- 柔灰文字 `#676A61` — 纸白或画布白底上的次要说明与元数据。
+- 细线灰 `#D3CCBE` — 1px 分割线、输入框边框、画作外框与网格辅助线。
 
-### 字体排印（Typography）
-- 展示文字和艺术家陈述：Fraunces（OFL），字重 400/500/600
-- 正文、导航、按钮和表单：Manrope（OFL），字重 400/500/600/700
-- 作品元数据、尺寸、价格和计数器：IBM Plex Mono（OFL），字重 400/500
+### 字体排印
+- 展示标题与艺术家宣言：Fraunces (OFL)，字重 400/500/600
+- 正文、导航、按钮与表单：Manrope (OFL)，字重 400/500/600/700
+- 画作元数据、尺寸、价格与计数器：IBM Plex Mono (OFL)，字重 400/500
 
-### 布局与动效（Layout & motion）
-- 间距：使用 12 列桌面网格，最大宽度 1360px，桌面端栏间距 48px，平板端栏间距 24px，移动端栏间距 20px。区块内边距桌面端为 112px，移动端为 72px。首屏文案使用 24px 内部间距；作品说明位于图片下方 14px。使用 8px 基础间距刻度，阅读栏宽保持在 62–68 个字符。
-- 圆角：作品、图片衬纸、表单和按钮为方形，圆角 0–2px；仅可售状态徽章、筛选标签和小型购物车数量指示器可完全圆角。避免悬浮圆角卡片式构图和厚重阴影。
-- 动效：在首页首屏，标题行通过垂直遮罩在 560ms 内显现，错开 80ms；工作室图片从不透明度 0 和缩放 1.025 过渡到 1，历时 850ms，然后在 180ms 延迟后显现较小的作品插图。
-- 动效：区块标题和作品卡片以 24px 向上位移和不透明度过渡在 600ms 内显现，仅在首次进入视口时错开 70ms。如果 IntersectionObserver 不可用，切勿永久隐藏内容。
-- 动效：画廊灯箱以 180ms 背景淡入和图片从 0.985 到 1 的缩放打开。上一张/下一张切换以 140ms 交叉淡入，控件不移动。
-- 动效：购物车抽屉从右侧滑入，历时 260ms，遮罩淡入 180ms。数量总计以细微的 120ms 不透明度变化进行动画，而非弹跳徽章。
-- 动效：印刷画框处理以 160ms 交叉淡入，同时图片尺寸保持固定。筛选后的画廊项目使用 180ms 淡入和即时、稳定的网格重排。
-- 动效：在 prefers-reduced-motion 下，移除遮罩入场、缩放、平滑滚动和错开；立即渲染内容，并通过近乎即时的不透明度过渡保持状态变化可读。
-- 图像：恰好使用六个本地托管的生成资源：一张宽幅编辑式工作室工作照片和五幅原创抽象丙烯与油画棒画作。画家为虚构人物，从背后拍摄，不露脸。画作共享暖象牙色、鼠尾草色、陶土色、炭灰色和柔和钴蓝色，具有分层调色刀纹理和柔和的北窗光线。在详情页上正面、不裁剪地展示画作资源；仅在卡片和首屏使用有意的 object-fit 裁剪。画框和衬纸预览是围绕同一作品的 CSS 处理，而非额外图片。切勿添加签名、水印、真实作品、真实肖像、库存照片或对具名艺术家的模仿。
+### 布局与动效
+- 间距规范：采用 12 栏桌面网格，最大宽度 1360px，桌面栏间距 48px、平板 24px、移动端 20px。区块上下内边距桌面端 112px、移动端 72px。首屏文案内部间距 24px；画作图注位于画面下方 14px。遵循 8px 基准间距体系，阅读栏宽控制在 62–68 字符。
+- 圆角规范：画作、卡纸衬边、表单与按钮均保持方正，圆角 0–2px；仅可售徽章、筛选胶囊与小型购物车计数角标可使用全圆角。避免悬浮大圆角卡片堆砌与厚重投影。
+- 动效：首页英雄区中，主标题逐行经由垂直遮罩在 560ms 内依次显现（错峰 80ms）；画室主图在 850ms 内由 opacity 0、scale 1.025 淡入定格至 1，延迟 180ms 后再显现叠放的小幅画作插图。
+- 动效：区块标题与画作卡片仅在首次进入视口时向上平移 24px 并于 600ms 内淡入，同组错峰 70ms。若浏览器不支持 IntersectionObserver，绝不可让内容永久隐藏。
+- 动效：画廊灯箱开启时背景幕布在 180ms 内淡入，画面由 scale 0.985 缓放大至 1。切换上/下一幅时在 140ms 内交叉淡化，且控制条位置保持稳固不跳动。
+- 动效：购物车抽屉自右侧在 260ms 内滑入，遮罩同步 180ms 淡入。数量汇总变化仅做细腻的 120ms 透明度微变，不做弹跳角标。
+- 动效：版画画框样式切换时在 160ms 内交叉淡化，同时画面展示尺寸严格保持恒定。画廊筛选结果变化采用 180ms 淡入并即时稳定重排网格。
+- 动效：在 prefers-reduced-motion 下，关闭遮罩进场、缩放、平滑滚动与错峰；内容即时呈现，状态变化通过近乎瞬时的透明度切换保持清晰可读。
+- 视觉与图像风格：严格使用六张本地托管生成素材：一张宽幅编辑感画室工作实景照与五幅原创丙烯及油画棒抽象画。画家为虚构人物，以背影入画且不露正脸。五幅画作共享暖象牙、鼠尾草绿、陶土红、炭黑与柔钴蓝基调，呈现层叠刮刀肌理与柔和北窗光。详情页须正面完整展示画作原貌不裁切；仅在卡片与首屏英雄区使用有意识的 object-fit 构图裁切。画框与卡纸预览全部由 CSS 围绕同一张画作绘制，不额外增加图片。严禁添加签名、水印、真实画作、真实人物肖像、图库照片或模仿具名艺术家风格。
 
 ## 页面与区块
 ### 首页（`index.html`）
-1. **共享外壳、购物车抽屉和页脚** — 在所有六个页面上使用此外壳。一条 34px 的公告行显示 'Archival prints · Free US shipping over $150'。其下方，一个 74px 的页眉包含文字标识 [BRAND]，链接 Gallery 至 ./gallery.html、Prints 至 ./shop.html、Commissions 至 ./commissions.html、Studio 至 ./index.html#studio，以及一个带商品数量的购物车按钮。移动端菜单是一个可访问的全宽下拉菜单。全局购物车抽屉列出每个选中的艺术品或版画配置，包含缩略图、标题、尺寸、画框、单价、数量步进器和移除操作。它计算小计、低于 $150 时 $14 运费、$150 及以上免运费，以及总计。一个 'Mock checkout' 按钮打开内联的联系与配送表单，包含姓名、邮箱、街道、城市、ZIP 和国家；'Place demo order' 在本地验证、清空购物车，并显示 'Demo order confirmed — no payment was collected.'。页脚重复导航、[CONTACT_EMAIL]、[LOCATION] 以及可选的 [CREDIT] 链接。
-   布局：公告和页眉作为一个紧凑单元粘性固定，使用 Paper（纸白）背景和 1px Hairline（细线）底边框。桌面导航为水平；移动端使用 Menu 和 X 图标。购物车是一个模态对话框，具有焦点陷阱、Escape 关闭，以及右侧最大宽度 440px 的面板，在移动端变为全宽。页脚为 Forest Ink（森林墨）配 Paper 文字，采用三列网格，折叠为一列。
-   动效：使用指定的 260ms 购物车入场和 180ms 遮罩淡入；关闭时将焦点恢复到购物车触发器。
-2. **首屏** — 眉题：'[ARTWORK_THEME] · [LOCATION]'。标题：'Paintings for rooms that ask you to linger.' 辅助文案：'[ARTIST_NAME] builds layered fields of color from coastal walks, weathered surfaces, and the quiet geometry of remembered places.' 主 CTA 'Explore the gallery' 链接至 ./gallery.html；次级 CTA 'Shop archival prints' 链接至 ./shop.html。在艺术品内嵌图下方添加一个小说明：'Tidal Orchard · acrylic and oil pastel on linen'。工作室照片必须是主导的视觉锚点，画家从背后呈现，不出现面部特写。
-   布局：对于默认桌面视口，首屏填满公告和页眉之后的剩余首屏。使用 5/7 列分割：左对齐的展示文案使用 52–78px 的 clamp 字体大小，大型工作室首屏图像占据整个右侧高度。在工作室图像左下边缘重叠一个 34% 宽度的潮汐果园图像，带 12px Canvas（画布）衬边。在移动端，堆叠文案然后工作室图像，并保持内嵌图在图像边界内，无水平溢出。
-   动效：使用设计部分描述的遮罩标题、工作室淡入缩放和延迟艺术品内嵌图；在减少动效模式下禁用所有三项。
-3. **精选作品** — 标题：'Selected works'。引言：'Original paintings and small-batch prints, connected by surface, weather, and place.' 展示 Tidal Orchard、Quiet Current 和 After the Rain，包含标题、系列、尺寸和可售状态。每张图像通过 ./gallery.html?work=<id> 打开画廊灯箱；每个标题链接至 ./artwork.html?id=<id>。以 'View all five works' 链接至 ./gallery.html 结束。
-   布局：使用不对称的 12 列编辑网格：Tidal Orchard 跨 7 列，Quiet Current 跨 4 列向下偏移 72px，After the Rain 跨 5 列从第 3 列开始。保持自然宽高比，并在细线行中显示元数据，而非叠加文字。移动端为一列，无偏移。
-   动效：首次入场卡片以 70ms 错开显示；图像悬停使用 400ms 缩放至 1.015，无颜色叠加。
-4. **工作室陈述** — 将此区块 id 设为 studio。眉题：'The studio'。标题：'A painting begins with paying attention.' 正文：'In her [LOCATION] studio, [ARTIST_NAME] works in thin washes, scraped layers, and direct oil-pastel marks. Each piece holds onto the evidence of its making. The result is an original body of [ARTWORK_THEME] work shaped by observation rather than a formula.' 包含三条简洁的材料说明：'Linen and birch panels'、'Acrylic, pigment, and oil pastel'、'Original work, carefully packed'。
-   布局：Canvas 背景，采用 4/8 分割：左侧为粘性小区块标签和工作室首屏图像细节，右侧为 56px Fraunces 陈述和三条细线分隔的材料说明。在移动端，移除粘性定位，先堆叠图像再陈述。
-   动效：仅简单首次入场显示；图像无视差。
-5. **版画商店预览** — 标题：'Bring the surface home.' 文案：'Archival pigment prints on 310 gsm cotton rag paper, made to order with a one-inch white border.' 展示 Tidal Orchard、Quiet Current 和 After the Rain，分别显示 'From $68'、'From $84' 和 'From $96'。卡片链接至 ./print.html?id=<id>。添加一个低调的 'Paper, size, and frame guide' 链接至 ./shop.html#materials。
-   布局：一个 Forest Ink 色带包含 4 列引言和 8 列三图版画行。在 Canvas 衬边中展示每件艺术品，带 1px Hairline 边框；价格使用 IBM Plex Mono。在移动端，使用水平吸附行，卡片宽度 82%，并可见下一张卡片的窥视。
-   动效：卡片以短错开一起显示；移动端吸附为原生，不自动播放。
-6. **委托征集** — 标题：'A painting made for your space.' 文案：'Share the wall, the light, and the colors you return to. Commissions begin at $1,800 and include two visual check-ins.' CTA 'Start a commission brief' 链接至 ./commissions.html；次级文字链接 'See available originals' 链接至 ./gallery.html。
-   布局：双列收尾区块，左侧为大型 Fraunces 标题，右侧为紧凑的文案与 CTA 块，由 Terracotta（赤陶）顶部线条分隔。在移动端宽度堆叠。
-   动效：除标准区块显示和按钮悬停状态外，无装饰性动画。
+1. **共享顶栏、购物车抽屉与页脚** — 六个页面共用此框架。顶部 34px 公告条显示「收藏级版画 · 满 $150 享美国境内免邮」。下方 74px 导航栏包含纯文字字标 [BRAND]，链接「画廊」→ ./gallery.html、「版画」→ ./shop.html、「定制」→ ./commissions.html、「画室」→ ./index.html#studio，以及显示件数的购物车按钮。移动端菜单为无障碍全宽下拉面板。全局购物车抽屉列出每件已选原作或版画配置，包含缩略图、标题、尺寸、画框、单价、数量步进器与移除操作；自动计算小计、未满 $150 时加收 $14 运费、满 $150 免邮以及总计金额。点击「模拟结算」展开内联收货表单（姓名、邮箱、街道地址、城市、邮编、国家）；点击「提交演示订单」执行本地校验、清空购物车并展示「演示订单已确认——未产生任何扣款。」页脚复现导航链接、[CONTACT_EMAIL]、[LOCATION] 以及可选的 [CREDIT] 链接。
+   布局：公告条与导航栏作为紧凑整体吸顶固定，纸白底配 1px 细线灰底边。桌面端横向导航；移动端使用 Menu 与 X 图标切换。购物车为模态对话框，支持焦点锁定与 Escape 关闭，右侧面板最大宽度 440px，移动端铺满全宽。页脚为森林墨底、纸白文字的三栏网格，移动端收起为单栏。
+   动效：采用前述 260ms 抽屉滑入与 180ms 遮罩淡入；关闭后焦点自动回归购物车触发按钮。
+2. **首屏英雄区** — 眉标：「[ARTWORK_THEME] · [LOCATION]」。主标题：「为值得驻足的房间而画。」辅助文案：「[ARTIST_NAME]从海岸漫步、风化肌理与记忆中静谧的几何轮廓里，层叠构筑出温润的色域。」主 CTA「探索画廊」链接至 ./gallery.html；次 CTA「选购收藏级版画」链接至 ./shop.html。在叠放画作插图下方加一行小图注：「《潮汐果园》 · 亚麻布丙烯与油画棒」。画室照片须作为核心视觉锚点，画中艺术家呈背影且无面部特写。
+   布局：默认桌面视口下，首屏恰好填满公告条与导航栏之外的剩余第一屏。采用 5/7 栏分割：左侧左对齐展示文案（主标题字号 clamp 52–78px），右侧由大型 studio-hero 画室照撑满高度。在画室照左下边缘叠放一张 34% 宽度的 tidal-orchard 画作插图，配 12px 画布白卡纸衬边。移动端依次堆叠文案与画室照，确保叠放插图稳妥留在画幅边界内不造成横向溢出。
+   动效：应用设计规范中的遮罩主标题、画室照淡入缩放与延迟画作插图；减弱动态下三者一并关闭。
+3. **精选作品** — 标题：「精选作品」。导语：「原作与小批量版画，因肌理、气候与地理记忆彼此相连。」精选展出《潮汐果园》《静流》与《雨后》，标明标题、所属系列、尺寸与可购状态。点击画面经由 ./gallery.html?work=<id> 开启画廊灯箱；点击标题直达 ./artwork.html?id=<id>。底部以「查看全部五幅作品」链接至 ./gallery.html。
+   布局：采用不对称 12 栏编辑网格：《潮汐果园》占 7 栏，《静流》占 4 栏并向下错落 72px，《雨后》从第 3 栏起始占 5 栏。保留各幅画作自然长宽比，以细线信息行呈现元数据而非在画面上叠加文字。移动端转为无偏移单栏。
+   动效：卡片首次入场错峰 70ms；图片悬停 400ms 轻放大至 1.015，无色罩覆盖。
+4. **画室自述** — 区块 id 设为 studio。眉标：「画室」。主语：「一幅画，始于专注凝视。」正文：「在[LOCATION]的画室里，[ARTIST_NAME]以薄涂晕染、刮刀叠层与直率的油画棒笔触作画。每一幅作品都保留着落笔的痕迹，最终汇成一批源于细微观察而非套路公式的[ARTWORK_THEME]原创作品。」附三条精炼材质说明：「亚麻画布与桦木画板」「丙烯、矿物色粉与油画棒」「原作独立封装，妥善发运」。
+   布局：画布白底，4/8 栏分割：左侧为吸顶小节标签与 studio-hero 局部特写，右侧为 56px Fraunces 自述大字与三条细线分隔的材质说明。移动端取消吸顶，先图后文堆叠。
+   动效：仅保留基础首次入场显现；照片不做视差滚动。
+5. **版画商店预览** — 标题：「把画面的质感带回家。」文案：「310 gsm 纯棉无酸纸收藏级微喷版画，按单制作，四周预留 1 英寸白边。」展示《潮汐果园》（$68 起）、《静流》（$84 起）与《雨后》（$96 起）。卡片链接至 ./print.html?id=<id>。附一条克制的文字链「纸张、尺寸与装裱指南」指向 ./shop.html#materials。
+   布局：森林墨色带内分为 4 栏导语与 8 栏三图版画横排。每件作品置于带 1px 细线灰边框的画布白卡纸中；价格使用 IBM Plex Mono。移动端改为横向吸附滚动行，卡片宽度 82% 并露出下一张边缘提示。
+   动效：卡片以短错峰同步显现；移动端采用原生滚动吸附，绝不自动轮播。
+6. **定制委约入口** — 标题：「为你的空间定制一幅画。」文案：「分享那面墙、那束光，以及你反复回望的色彩。定制起价 $1,800，创作期间包含两次进度视觉确认。」主按钮「填写定制需求书」链接至 ./commissions.html；次级文字链接「浏览在售原作」指向 ./gallery.html。
+   布局：收尾双栏区块，上方配陶土红细顶线，左侧大号 Fraunces 标题，右侧紧凑说明与按钮。移动端上下堆叠。
+   动效：除标准区块显现与按钮悬停外不加装饰动效。
 
 ### 按系列浏览画廊（`gallery.html`）
-1. **画廊介绍和系列筛选** — 眉题：'Original work'。标题：'Color, weather, and remembered places.' 引言：'Browse the current body of work by series. Select a painting for dimensions, availability, and the story behind its surface.' 筛选器为 All work (5)、Tidal Fields (3) 和 Ground Studies (2)。Tidal Fields 包含 tidal-orchard、quiet-current 和 after-rain；Ground Studies 包含 field-notes 和 ochre-interval。读取可选查询参数 work=<id>，并在渲染后打开该项的灯箱。
-   布局：引言使用 7 列测量宽度，位于 72px 页面顶部内边距之下。筛选器在移动端位于水平可滚动行中，在桌面端为左对齐换行行。选中筛选器具有 Forest Ink 填充和 Paper 文字；未选中筛选器具有 Hairline 边框，无卡片容器。
-   动效：筛选器变化使用 180ms 淡入和即时网格重排；使用 aria-live 更新结果计数。
-2. **艺术品网格和可访问灯箱** — 目录默认值：Tidal Orchard，30 × 24 in，原作可售 $2,400，版画起价 $68；Quiet Current，36 × 28 in，原作已收藏，版画起价 $84；After the Rain，40 × 30 in，原作可售 $3,200，版画起价 $96；Field Notes No. 7，24 × 30 in，原作可售 $1,950，无版画版本；Ochre Interval，28 × 22 in，原作保留中，无版画版本。每张卡片显示标题、系列、尺寸和确切可售状态。点击卡片图像打开模态灯箱，包含大型未裁剪艺术品、标题、尺寸、可售状态、当前位置如 '2 / 5'、上一张/下一张控件、关闭控件，以及 'View artwork details' 链接至 ./artwork.html?id=<id>。点击标题直接进入详情页。
-   布局：使用多样但确定性的 12 列网格：横向作品跨 7 列，纵向作品跨 5 列，行间距 64px，交替顶部偏移。不要将纵向画作裁剪为瀑布流瓷砖；保留每个资源的宽高比。灯箱是一个全视口 Forest Ink 96% 不透明度对话框，具有居中图像区域和固定控件栏。移动端网格为一列；灯箱控件保持在图像下方可见。
-   动效：陷阱焦点，支持 Escape 和左/右箭头键，在筛选结果集内循环，防止背景滚动，并将焦点恢复到原始卡片。使用指定的灯箱过渡。
+1. **画廊导览与系列筛选** — 眉标：「原创画作」。标题：「色彩、气候与记忆之地。」导语：「按系列浏览当前创作。点选画作查看尺寸、可购状态以及画面背后的故事。」筛选选项为「全部作品 (5)」「潮汐色域 (3)」与「大地习作 (2)」。其中「潮汐色域」包含 tidal-orchard、quiet-current 与 after-rain；「大地习作」包含 field-notes 与 ochre-interval。读取可选查询参数 work=<id>，渲染后自动打开对应画作的灯箱。
+   布局：顶部留白 72px，导语占 7 栏宽。筛选栏在移动端横向可滚，桌面端左对齐换行排列。选中态为森林墨填充配纸白字；未选中态为细线灰边框，不套卡片容器。
+   动效：切换筛选时以 180ms 淡入并即时重排网格；结果数量变更通过 aria-live 播报。
+2. **画作网格与无障碍灯箱** — 默认作品目录：《潮汐果园》，30 × 24 英寸，原作可售 $2,400，版画 $68 起；《静流》，36 × 28 英寸，原作已藏，版画 $84 起；《雨后》，40 × 30 英寸，原作可售 $3,200，版画 $96 起；《田野笔记 第七号》，24 × 30 英寸，原作可售 $1,950，无版画版本；《赭石间奏》，28 × 22 英寸，原作预留中，无版画版本。每张卡片展示标题、系列、尺寸与准确状态。点击卡片图片打开全屏无障碍灯箱，展示未裁切大图、标题、尺寸、状态、当前序号（如「2 / 5」）、上/下一幅控制、关闭按钮及「查看作品详情」→ ./artwork.html?id=<id>。点击标题直接进入作品详情页。
+   布局：采用错落有致但确定的 12 栏网格：横幅作品占 7 栏，竖幅作品占 5 栏，行间距 64px 并交错设置顶部偏移。切勿将竖幅画作强行裁切为瀑布流方格，务必完整保留原始比例。灯箱为 96% 不透明度森林墨全屏对话框，中央展示画面并配固定控制条。移动端网格为单栏，灯箱控制条固定于画面下方保持可见。
+   动效：锁定对话框焦点，支持 Escape 与左右方向键，在当前筛选结果集中循环切换，禁止背景滚动，关闭后将焦点归还触发卡片。遵循设计规范中的灯箱过渡参数。
 
 ### 作品详情（`artwork.html`）
-1. **作品查看器与购藏详情** — 从查询字符串读取 id，并渲染匹配的作品；缺失或未知的 id 显示 tidal-orchard。显示标题、系列、媒介“Acrylic and oil pastel on linen”、精确尺寸、可售状态，以及来自共享目录的原始价格。可售原作带有“Add original to cart”，数量固定为一。已收藏作品显示“Original collected”，并在可售时显示版画 CTA。暂留作品显示“Currently on hold”和链接到 ./commissions.html 的“Ask about this work”。有版数的作品还显示指向 ./print.html?id=<id> 的“Configure a print”。将“Insured shipping calculated for originals before payment”和“Seven-day return window for undamaged original work”作为示例商店政策包含在内。
-   布局：面包屑链接回 ./gallery.html。使用 7/5 分栏，左侧为 Canvas 卡纸上的未裁剪图像，右侧为粘性购藏面板。元数据使用双栏细线表格。在移动端，堆叠图像、标题、可售状态和购买控件；移除粘性行为。
-   动效：仅当客户端相关作品导航更改 id 时交叉淡入淡出；绝不以延迟阅读的方式对价格或可售状态做动画。
-2. **作品故事、保养与相关作品** — 对于 Tidal Orchard，使用标题“An incoming tide, held in color”和文案“Muted blue moves across the linen in broad arcs. Terracotta marks sit like small pieces of fruit along a shoreline, while scraped charcoal keeps the softness anchored.”对于其他项目，在 src/content.ts 中提供一段独特的两句话故事，遵循相同的观察语气。手风琴涵盖 Materials、Original-work shipping 和 Print care，并给出具体答案。最后展示同一系列的两件相关作品，以及使用与画廊相同交互规则的图像/标题链接。
-   布局：故事占据 5 栏阅读栏，旁边是 6 栏手风琴组。相关作品在 Hairline 分隔线下方使用双卡片网格。移动端为一栏，区块间距 48px。
-   动效：手风琴在 180ms 内对高度做动画，并通过 aria-expanded 暴露展开状态；减少动态效果时立即打开。
+1. **画作检视器与收藏信息** — 读取查询参数 id 并渲染对应画作；id 缺失或未知时默认展示 tidal-orchard。呈现标题、系列、媒介「亚麻布丙烯与油画棒」、精确尺寸、可购状态及来自共享目录的原作定价。可售原作提供「将原作加入购物车」按钮且数量固定为 1。已藏作品显示「原作已藏」，若提供版画则展示版画按钮。预留中作品显示「当前预留中」及「咨询此作品」链接至 ./commissions.html。拥有版画版本的作品同时提供「定制版画装裱」链接至 ./print.html?id=<id>。附注示例店铺政策：「原作保价运费将于付款前核算确认」「原作完好无损享七日退换期」。
+   布局：面包屑链接返回 ./gallery.html。采用 7/5 栏分割，左侧画布白卡纸正面无裁切呈现作品，右侧为吸顶收藏操作面板。元数据以双栏细线表格排布。移动端依次堆叠画面、标题、状态与购买操作，并取消吸顶。
+   动效：仅在通过关联作品进行客户端切换 id 时触发交叉淡化；切勿对价格或状态做延迟阅读的动画。
+2. **画作手记、养护与关联作品** — 《潮汐果园》手记标题为「以色彩留住涌来的潮汐」，正文：「柔润的钴蓝以宽阔弧线掠过亚麻布面，陶土红点缀如海岸边零落的果实，而刮擦出的炭黑则稳稳锚定了整片柔软。」其余四件作品请在 src/content.ts 中按同样敏锐平实的观察语气各撰写两句独立手记。手风琴涵盖「材料工艺」「原作发运」「版画养护」并给出具体解答。底部列出同系列两幅关联作品，沿用画廊页的图文交互规则。
+   布局：手记占 5 栏阅读列，紧邻 6 栏手风琴组。关联作品位于细线灰分割线下方，呈双栏卡片网格。移动端单栏排列，区块间距 48px。
+   动效：手风琴高度在 180ms 内平滑展开并通过 aria-expanded 暴露展开态；减弱动态下即时开关。
 
-### 档案版画商店（`shop.html`）
-1. **版画系列** — 眉题：“Made to order”。标题：“Archival prints, thoughtfully framed.”简介：“Museum-weight cotton paper, color checked against the original, and simple solid-wood frames. Every print includes a one-inch border.”展示三件产品：Tidal Orchard 起价 $68，Quiet Current 起价 $84，After the Rain 起价 $96。筛选器为 All prints、Tidal Fields 和价格 Under $90；排序选项为 Featured 和 Price low to high。每张卡片链接到 ./print.html?id=<id>。
-   布局：简介位于 6 栏区块中。筛选和排序控件共享一条细线工具栏，位于三栏产品网格上方，网格包含大型 Canvas 卡纸、未裁剪作品、标题、可选尺寸和起价。移动端使用一栏，采用原生 select 排序和大型筛选标签。
-   动效：对筛选结果使用快速不透明度变化，不使用自动轮播。
-2. **纸张与画框指南** — 将此区块 id 设为 materials。标题：“The surface matters.”详述三种版画尺寸：12 × 16 in、18 × 24 in 和 24 × 32 in。说明 310 gsm 棉浆纸、档案颜料墨水、哑光饰面和一英寸操作边框。画框选项为 Unframed +$0、Natural oak +$65、Matte black +$65 和 Chalk white +$65。包含“Frames include acrylic glazing and arrive ready to hang.”添加运输说明：版画按需制作，未装裱作品根据尺寸平铺或卷起运输，追踪信息包含在真实连接的商店中。
-   布局：使用 5/7 分栏，左侧为大型材料陈述，右侧为四个带标签的 CSS 画框色板。下方，三个尺寸规格栏由 Hairlines 分隔。不要添加额外的房间照片或通用纹理图像。
-   动效：在悬停或键盘聚焦时，画框色板获得 Terracotta 轮廓；无其他装饰性动效。
-3. **商店问题** — FAQ 项目：“Are these open-edition prints?”回答是，没有人为稀缺；“Will the print look exactly like the screen?”解释仔细的颜色检查以及正常的屏幕差异；“Can I change a frame after ordering?”解释静态演示仅在浏览器中存储选择；“What if a print arrives damaged?”在示例政策中承诺凭照片更换。包含指向 ./commissions.html 的文本链接“Ask a print question”。
-   布局：双栏区块，标题在左，右侧为四个以细线分隔的手风琴。移动端堆叠。
-   动效：使用标准的无障碍手风琴行为，高度过渡 180ms。
+### 收藏级版画商店（`shop.html`）
+1. **版画系列** — 眉标：「按单制作」。标题：「悉心装裱的收藏级版画。」导语：「博物馆克重纯棉无酸纸，逐幅对照原作校色，配简洁实木画框。每幅版画均预留一英寸留白边。」陈列三款产品：《潮汐果园》$68 起、《静流》$84 起、《雨后》$96 起。筛选条件为「全部版画」「潮汐色域」与「$90 以下」；排序方式为「精选推荐」与「价格从低到高」。每张卡片链接至 ./print.html?id=<id>。
+   布局：导语占 6 栏。筛选与排序控件整合于细线工具条，下方为三栏商品网格，采用大面积画布白卡纸、未裁切画作、标题、可选尺寸与起售价。移动端单栏，排序使用原生 select，筛选为大号易点胶囊。
+   动效：筛选结果采用轻快透明度切换，不设自动轮播。
+2. **纸张与装裱指南** — 区块 id 设为 materials。标题：「纸张与表面质感同样重要。」详述三种版画尺寸：12 × 16 英寸、18 × 24 英寸与 24 × 32 英寸。说明 310 gsm 纯棉无酸纸、收藏级颜料墨水、哑光表面以及一英寸装裱留白边。画框选项为：不装框 +$0、原色橡木 +$65、哑光黑 +$65 与粉笔白 +$65。补充说明：「画框均配备亚克力保护面板，收货即可直接悬挂。」附发运提示：版画按单制作，未装框作品视尺寸平放或卷筒发运，真实接入的网店均提供物流追踪。
+   布局：5/7 栏分割，左侧为大字材质声明，右侧为四枚带文字标签的 CSS 框条色样。下方以细线灰分隔三栏尺寸规格说明。不额外添加居室样板照或通用纹理图。
+   动效：悬停或键盘聚焦时，框条色样外缘浮现陶土红描边；不加其他装饰动效。
+3. **购物常见问答** — 四条问答：「这些是开放版数版画吗？」回答是开放版数，不制造人为稀缺；「实物版画会与屏幕显示完全一致吗？」说明对照原作严格校色并解释正常的屏幕色差；「下单后可以更换画框吗？」说明本静态演示仅在本地浏览器记录选择；「版画运输途中受损怎么办？」按示例政策承诺凭照片补发。附文字链接「咨询版画相关问题」指向 ./commissions.html。
+   布局：双栏区块，左侧标题，右侧四条细线分隔手风琴。移动端堆叠。
+   动效：沿用标准无障碍手风琴行为与 180ms 高度过渡。
 
-### 配置版画（`print.html`）
-1. **实时版画配置器** — 从查询字符串读取 id；缺失、未知或非版画 id 显示 tidal-orchard。渲染所选作品标题和“Archival pigment print on 310 gsm cotton rag”。Tidal Orchard 的尺寸价格为 $68 / $110 / $168；Quiet Current 为 $84 / $126 / $188；After the Rain 为 $96 / $142 / $208，对应 12 × 16、18 × 24 和 24 × 32 英寸。画框增加 $0（Unframed）或 $65（Natural oak、Matte black 或 Chalk white）。数量范围为 1 到 6。显示单价和立即更新的总价，然后是“Add configured print to cart”。将确切的 artwork id、尺寸、画框、数量、单价和总价持久化到共享购物车中。
-   布局：使用 7/5 分栏。左侧 Canvas 舞台正面展示作品，带有按一英寸比例制作的卡纸和与所选选项匹配的 CSS 画框；Unframed 移除外部画框和阴影，但保留版画边框。右侧面板包含面包屑、标题、尺寸单选组、四个带 CSS 色板的画框单选按钮、数量步进器、价格明细和全宽添加按钮。在移动端，保持预览位于控件上方，并使加入购物车成为正常文档流中的按钮，而非覆盖层。
-   动效：在 160ms 内交叉淡入淡出画框处理，不改变舞台尺寸。添加时，打开共享购物车抽屉，并通过 aria-live 宣布添加。
-2. **版数详情与相关版画** — 包含 Paper and ink、Frame construction、Shipping 和 Returns 的手风琴。说明版数为开放版，版画没有人为编号，颜色可能因显示设备略有差异，且此静态站点不传输订单。最后以“You may also like”展示另外两件版画产品及其起价和链接。
-   布局：详情使用窄阅读栏和手风琴栏，随后是双卡片相关版画网格，使用一致的 Canvas 卡纸。移动端堆叠所有内容。
-   动效：仅标准手风琴过渡；相关产品在其固定卡纸内使用微妙的图像悬停缩放。
+### 版画装裱配置器（`print.html`）
+1. **实时版画配置器** — 读取查询参数 id；缺失、未知或无版画版本的 id 均回退展示 tidal-orchard。呈现选中作品标题及「310 gsm 纯棉无酸纸收藏级微喷版画」。各尺寸定价（依次对应 12 × 16、18 × 24、24 × 32 英寸）：《潮汐果园》$68 / $110 / $168；《静流》$84 / $126 / $188；《雨后》$96 / $142 / $208。画框加价：不装框 +$0，原色橡木、哑光黑或粉笔白均 +$65。数量范围 1 至 6。实时更新单价与总价，提供「将已配置版画加入购物车」按钮，并将精确的作品 id、尺寸、画框、数量、单价与总价持久化写入共享购物车。
+   布局：7/5 栏分割。左侧画布白展示台正面呈现作品、按比例绘制的一英寸留白卡纸以及对应选项的 CSS 画框；选择「不装框」时移除外框与投影但保留纸张白边。右侧操作面板包含面包屑、标题、尺寸单选组、四枚带 CSS 色样的画框单选钮、数量步进器、价格明细与通栏加购按钮。移动端预览居上、控件居下，加购按钮保持正常文档流而非悬浮遮挡。
+   动效：切换画框时在 160ms 内交叉淡化且展示台尺寸固定不变。加入购物车后自动滑出共享购物车抽屉，并通过 aria-live 播报已加入提示。
+2. **版本说明与关联版画** — 包含「纸张与墨水」「画框工艺」「包装发运」「退换政策」四条手风琴。清晰说明开放版数、无刻意编号、不同屏幕可能存在轻微色差，以及本静态站点不会传输订单。结尾「你可能也喜欢」展示另外两款版画的起售价与跳转链接。
+   布局：窄阅读栏配手风琴栏，其下为两卡关联版画网格并保持一致画布白卡纸。移动端全部单栏堆叠。
+   动效：仅使用标准手风琴过渡；关联商品悬停时在固定卡纸内微幅缩放画面。
 
-### 委托创作一幅画作（`commissions.html`）
-1. **委托介绍与流程** — 眉题：'Commissions'。标题：'Your space, translated into paint.' 引言：'[ARTIST_NAME] accepts a small number of original commissions for [AUDIENCE]. Projects begin at $1,800, with final pricing based on dimensions, materials, and shipping.' 流程：01 'Share the room'，提供尺寸、光线和色调；02 'Align on direction'，提供书面范围和30%定金；03 'Review the work'，在最终交付前进行两次视觉检查。添加'Typical completion is 8–12 weeks after scope approval'，并且不显示日历日期。
-   布局：首屏采用6/6分栏，文案在左，工作室首屏图片在右。下方三个流程列共享顶部细线（Hairline）和超大Fraunces数字，在移动端堆叠。图片相对于委托标题保持次要地位，但足够大以确立工作工作室的氛围。
-   动效：每个流程步骤仅使用一次首次进入显现；不使用计数器或模拟排程动画。
-2. **委托需求表单** — 构建一个经过验证的客户端表单，包含姓名、邮箱、地点、项目类型（Home、Workplace、Hospitality、Other）、墙面宽度和高度（以英寸为单位）、首选色调（Coastal neutrals、Earth and ochre、Deep contrast、Not sure）、预算（$1,800–$3,000、$3,001–$5,000、$5,001–$8,000、$8,000+）、时间线（Flexible、2–3 months、4–6 months）和项目备注。包含可选的房间照片选择，仅提供本地缩略图预览，并明确标注文件不会离开浏览器。提交时验证必填字段和数字尺寸，然后将按钮区域替换为'Your brief is ready. This static demo does not transmit inquiries; email [CONTACT_EMAIL] to continue.' 包含指向[CONTACT_EMAIL]的mailto链接。将非文件表单草稿保存在localStorage中，并提供'Clear draft'。
-   布局：4列侧边栏汇总价格、时间线、定金和联系方式；8列表单在自然处使用两列字段，备注使用全宽。输入框具有Canvas背景、1px细线（Hairline）边框、最小高度48px、可见标签、内联错误和Terracotta聚焦环。移动端使用单列，无粘性侧边栏。
-   动效：错误出现时无布局抖动动画。成功面板在160ms内淡入并获得程序化焦点。
+### 定制一幅画（`commissions.html`）
+1. **定制介绍与流程** — 眉标：「作品定制」。标题：「将你的空间，转译为画布色彩。」导语：「[ARTIST_NAME]面向[AUDIENCE]承接少量原作定制。项目起价 $1,800，最终报价依尺寸、媒介与物流而定。」三步流程：01「分享空间」提供墙面尺寸、采光与心仪色系；02「确认方向」签订书面方案并支付 30% 定金；03「审阅成稿」交付前安排两次视觉进度确认。注明「方案确认后通常需 8–12 周完工」，不出现具体日历日期。
+   布局：首屏 6/6 分栏，左文右配 studio-hero 照片。下方三栏流程共用顶部细线灰与超大 Fraunces 编号，移动端堆叠。图片视觉比重次于主标题，但足够确立真实画室氛围。
+   动效：每个流程步骤仅执行一次入场显现；不做数字滚动或模拟排期动画。
+2. **定制需求表单** — 构建带本地校验的前端表单，字段包括：姓名、邮箱、所在城市、空间类型（住宅、办公空间、酒店餐饮、其他）、墙面宽度与高度（单位：英寸）、偏好色系（海岸中性色、大地与赭石、深邃对比、尚未确定）、预算区间（$1,800–$3,000、$3,001–$5,000、$5,001–$8,000、$8,000+）、期望周期（时间灵活、2–3 个月、4–6 个月）与项目补充说明。提供可选的房间照片本地选择，仅在本地生成缩略图预览并明确标注「文件仅在当前浏览器预览，绝不上传」。提交时校验必填项与数字尺寸，通过后将按钮区域替换为「你的定制需求已准备就绪。本静态演示不会传输咨询内容；请致信 [CONTACT_EMAIL] 继续沟通。」并附上指向 [CONTACT_EMAIL] 的 mailto 链接。将非文件字段草稿自动保存至 localStorage，并提供「清空草稿」按钮。
+   布局：4 栏侧边栏汇总起步价、周期、定金比例与联系方式；8 栏表单在合适处使用双栏排布，补充说明占通栏。输入框为画布白底、1px 细线灰边框、最小高度 48px、常显标签、行内报错提示与陶土红焦点环。移动端转为单栏并取消侧边栏吸顶。
+   动效：报错提示平滑显现且不引起布局抖动。成功面板在 160ms 内淡入并主动获得程序焦点。
 
-## 资产
-- 图片：将 https://media.vibefather.ai/assets/4e57d05f-b135-4ee7-a63c-a0d24ab68690/studio-hero.webp 下载到 public/images/studio-hero.webp。替代文本：A painter seen from behind working on an abstract canvas in a sunlit studio。用于首页主视觉、工作室宣言和委托介绍。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请在 ASSETS.md 中记录此署名。
-- 图片：将 https://media.vibefather.ai/assets/4e57d05f-b135-4ee7-a63c-a0d24ab68690/tidal-orchard.webp 下载到 public/images/tidal-orchard.webp。替代文本：Abstract horizontal painting with cobalt arcs, sage layers, and terracotta marks。用于首页嵌入区、精选作品、画廊、作品详情、版画卡片、配置器和购物车中的 Tidal Orchard。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请在 ASSETS.md 中记录此署名。
-- 图片：将 https://media.vibefather.ai/assets/4e57d05f-b135-4ee7-a63c-a0d24ab68690/quiet-current.webp 下载到 public/images/quiet-current.webp。替代文本：Vertical abstract painting with flowing sage and cobalt ribbons on warm ivory。用于精选作品、画廊、作品详情、版画卡片、配置器和购物车中的 Quiet Current。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请在 ASSETS.md 中记录此署名。
-- 图片：将 https://media.vibefather.ai/assets/4e57d05f-b135-4ee7-a63c-a0d24ab68690/field-notes.webp 下载到 public/images/field-notes.webp。替代文本：Abstract painting of scraped sage blocks, terracotta dashes, and charcoal marks。用于画廊、作品详情、相关作品和购物车中的 Field Notes No. 7。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请在 ASSETS.md 中记录此署名。
-- 图片：将 https://media.vibefather.ai/assets/4e57d05f-b135-4ee7-a63c-a0d24ab68690/after-rain.webp 下载到 public/images/after-rain.webp。替代文本：Vertical atmospheric painting with ivory veils, a cobalt pool, and terracotta flashes。用于精选作品、画廊、作品详情、版画卡片、配置器和购物车中的 After the Rain。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请在 ASSETS.md 中记录此署名。
-- 图片：将 https://media.vibefather.ai/assets/4e57d05f-b135-4ee7-a63c-a0d24ab68690/ochre-interval.webp 下载到 public/images/ochre-interval.webp。替代文本：Abstract painting with ochre vertical forms, a sage field, and a cobalt sweep。用于画廊、作品详情、相关作品和购物车中的 Ochre Interval。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请在 ASSETS.md 中记录此署名。
-- 图标：安装 lucide-react，并使用 Menu、X、ArrowLeft、ArrowRight、Plus、Minus、ShoppingBag、Trash2、Check、ChevronDown 和 Expand，采用 currentColor 和 1.5px 描边。不要添加品牌标志或外部图标字体。请在 ASSETS.md 中记录 Lucide 的 ISC 许可证。在本地将 favicon 绘制为 Paper 方块上以 Fraunces 字体呈现的 [BRAND] 首字母。
-- 字体：通过 @fontsource/fraunces 自托管 Fraunces 400/500/600，通过 @fontsource/manrope 自托管 Manrope 400/500/600/700，并通过 @fontsource/ibm-plex-mono 自托管 IBM Plex Mono 400/500。在本地导入包中的字重文件，绝不使用字体 CDN，并在 ASSETS.md 中列出这些包和 OFL 许可证。
+## 素材
+- 图像：下载 https://media.vibefather.ai/assets/4e57d05f-b135-4ee7-a63c-a0d24ab68690/studio-hero.webp 至 public/images/studio-hero.webp。Alt：「阳光充沛的画室中，一位背对镜头的画家正在抽象画布前创作」。用于首页英雄区、画室自述与定制介绍。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请将该署名记录于 ASSETS.md。
+- 图像：下载 https://media.vibefather.ai/assets/4e57d05f-b135-4ee7-a63c-a0d24ab68690/tidal-orchard.webp 至 public/images/tidal-orchard.webp。Alt：「横向抽象画作，绘有钴蓝弧线、鼠尾草绿叠层与陶土红点缀」。用于《潮汐果园》的首页插图、精选作品、画廊、作品详情、版画卡片、配置器与购物车。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请将该署名记录于 ASSETS.md。
+- 图像：下载 https://media.vibefather.ai/assets/4e57d05f-b135-4ee7-a63c-a0d24ab68690/quiet-current.webp 至 public/images/quiet-current.webp。Alt：「竖向抽象画作，暖象牙底色上流淌着鼠尾草绿与钴蓝彩带」。用于《静流》的精选作品、画廊、作品详情、版画卡片、配置器与购物车。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请将该署名记录于 ASSETS.md。
+- 图像：下载 https://media.vibefather.ai/assets/4e57d05f-b135-4ee7-a63c-a0d24ab68690/field-notes.webp 至 public/images/field-notes.webp。Alt：「刮刀肌理鼠尾草色块、陶土红短笔触与炭黑线条构成的抽象画」。用于《田野笔记 第七号》的画廊、作品详情、关联作品与购物车。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请将该署名记录于 ASSETS.md。
+- 图像：下载 https://media.vibefather.ai/assets/4e57d05f-b135-4ee7-a63c-a0d24ab68690/after-rain.webp 至 public/images/after-rain.webp。Alt：「竖向氛围抽象画，象牙薄雾间浮现钴蓝水潭与陶土红微光」。用于《雨后》的精选作品、画廊、作品详情、版画卡片、配置器与购物车。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请将该署名记录于 ASSETS.md。
+- 图像：下载 https://media.vibefather.ai/assets/4e57d05f-b135-4ee7-a63c-a0d24ab68690/ochre-interval.webp 至 public/images/ochre-interval.webp。Alt：「赭石竖向色块、鼠尾草绿平涂与一笔钴蓝横扫构成的抽象画」。用于《赭石间奏》的画廊、作品详情、关联作品与购物车。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请将该署名记录于 ASSETS.md。
+- 图标：安装 lucide-react 并仅使用 Menu、X、ArrowLeft、ArrowRight、Plus、Minus、ShoppingBag、Trash2、Check、ChevronDown 与 Expand，颜色取 currentColor，描边宽度 1.5px。不添加品牌 Logo 或外部图标字体。在 ASSETS.md 中记录 Lucide 的 ISC 许可证。本地绘制 favicon：在纸白方底上以 Fraunces 呈现 [BRAND] 首字母或首字标识。
+- 字体：通过 @fontsource/fraunces 自托管 Fraunces 400/500/600、通过 @fontsource/manrope 自托管 Manrope 400/500/600/700、通过 @fontsource/ibm-plex-mono 自托管 IBM Plex Mono 400/500。仅在本地导入对应字重文件，绝不请求字体 CDN，并在 ASSETS.md 中列出各包名与 OFL 许可证。
 
-## 禁止事项
-- 不要添加后端、服务器代码、API 路由、数据库、身份验证、外部 API、分析、支付收集或传输数据的表单。购物车、草稿、预览和明确标注的模拟结账必须保持客户端实现。
-- 不要热链图片、字体、脚本、图标或样式。下载六张精确生成的图片，自托管所有 Fontsource 文件，保持每个运行时资源本地，并创建所需的 ASSETS.md。
-- 不要使用现有艺术家的姓名、传记、签名、工作室身份、可识别的画作、真实艺术作品的复制品，或对真实展览、画廊、奖项、收藏家或客户的引用。
-- 不要生成或插入文字、刻字、签名、徽标、水印、可识别的真实人物、名人肖像、动漫或游戏角色、品牌物品，或以具名艺术家风格呈现的图像。
-- 不要使用 Unsplash、Pexels、Pixabay、Google Images、占位图服务、CC BY-NC 或 CC BY-SA 资源、商业字体、受限组件源码，或允许许可证之外的依赖。
-- 变量变化时，不要更改固定技术栈、精确颜色角色、排版、区块顺序或交互模型。重写所有默认文案、系列内容、艺术家陈述、产品详情和 alt 文本以适配新值，并将一切保留在 src/content.ts 中。
-- 不要创建裸目录链接、仅客户端路由或空详情状态。每个页面都是真实的根 HTML 文件；内部链接包含 .html 文件名；artwork.html 和 print.html 始终回退到其第一个有效条目。
-- 不要输出 source map、将 src 复制到 dist、使 dist 超过 20 MB、使用绝对部署资源路径，或要求生产输出超过 npm run build。
-- 不要添加 SEO 元数据、Open Graph 标签、JSON-LD、站点地图、关键词块或额外营销区块。仅使用包含 [BRAND] 的纯文档标题和本地 favicon。
-- 不要显示日期、虚假推荐语、人为制造版本稀缺性、未经核实的销售数字、虚假评论，或关于艺术家或材料的不实声明。
-- 不要将核心内容隐藏在动效之后。支持键盘导航、可见焦点、对话框焦点陷阱、可访问名称、减少动效，并在 1440×900 和 390×844 下零控制台错误且无水平溢出。
-- 除可选的 [CREDIT] 页脚链接外，不要在网站可见内容中的任何位置提及 VibeFather。
+## 禁忌事项
+- 不得添加后端、服务端代码、API 路由、数据库、身份认证、外部 API、数据统计、真实支付或会向外发送数据的表单。购物车、草稿、图片预览以及明确标注的模拟结算均须纯客户端运行。
+- 不得外链盗链任何图片、字体、脚本、图标或样式。下载指定的六张生成图，自托管全部 Fontsource 字体，保持所有运行时资源本地化，并按要求创建 ASSETS.md。
+- 严禁使用真实艺术家的姓名、生平、签名、画室身份、可辨识真实画作、名画复制品，或提及真实展览、画廊、奖项、藏家或客户。
+- 严禁在图像中生成或插入文字、花体字、签名、Logo、水印、可辨识真人、名人肖像、动漫或游戏角色、带商标物品，或刻意模仿某位具名艺术家画风。
+- 严禁使用 Unsplash、Pexels、Pixabay、Google Images、占位图服务、CC BY-NC 或 CC BY-SA 素材、商业字体、受限组件源码或允许许可证之外的依赖。
+- 变量值变更时，不得改动固定技术栈、精确色彩分工、字体体系、区块顺序或交互模型。须结合新变量重写全部默认文案、系列内容、创作自述、商品详情与 alt 文本，并全部集中于 src/content.ts。
+- 不得使用裸目录链接、纯前端虚拟路由或空白详情页。每个页面都是项目根目录下的真实 HTML 文件；所有内部链接须带 .html 后缀；artwork.html 与 print.html 须始终回退到首个有效条目。
+- 不得输出 source maps、将 src 复制进 dist、使 dist 超过 20 MB、使用绝对部署路径，或要求除 npm run build 之外的额外构建步骤。
+- 不得添加 SEO 元标签、Open Graph 标签、JSON-LD、站点地图、关键词堆砌或多余营销区块。仅保留包含 [BRAND] 的简洁文档标题与本地 favicon。
+- 不得展示日期年份、虚假评价、人为版数稀缺噱头、未经证实的销量数字、虚假评分，或关于艺术家与材料的夸大宣称。
+- 不得将核心内容隐藏在动效之后。须完整支持键盘导航、可见焦点环、对话框焦点锁定、无障碍命名、减弱动态偏好，并在 1440×900 与 390×844 下零控制台报错且无横向溢出。
+- 除页脚可选的 [CREDIT] 署名链接外，站内任何可见内容中均不得提及 VibeFather。
 
 ---
 — Prompt by VibeFather · https://vibefather.ai/t/painter-portfolio-and-print-shop · CC BY-NC 4.0 (non-commercial; commercial use needs a VibeFather Pro license) · Request removal: https://vibefather.ai/takedown

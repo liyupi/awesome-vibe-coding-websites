@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/olive-grove-estate-press-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/olive-grove-estate-press-deck/fadfbc63-2203-4b2e-8a92-0504a741031d/webp.aa937e8ea6.webp" width="100%" alt="Olive Grove Estate Press Deck — 16:9 Real-Photo Olive Grove Estate Pitch Deck built by GLM-5.4 and Gemini 4 Neon"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/olive-grove-estate-press-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/olive-grove-estate-press-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A 10-slide 16:9 sunlit Mediterranean architectural olive grove and single-estate cold-press investment deck. Anchored by 4 cohesive real daylight photographs (limestone hillside press pavilion overlooking the sea, luminous emerald first-harvest oil pour, vaulted limestone tasting cellar with unlabelled apothecary bottles, sunlit cold-extraction micro-mill hall & olive crates) in Warm Travertine Cream, Deep Olive Canopy Green, Harvest Oil Gold, and Baked Terracotta, it features an interactive 5-Parcel Terraced Estate Terroir Map SVG, a live Harvest Yield, Bottle Margin & Agriturismo Hospitality Simulator, full keyboard navigation, speaker notes timer, overview grid, fullscreen mode, and single-slide-per-page print PDF export.
 

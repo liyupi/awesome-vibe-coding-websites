@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/smart-wearable-ring-brand-store?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/smart-wearable-ring-brand-store/e2265cd1-50f0-4a24-b1e4-7fa745616053/webp.1c1ccd7365.webp" width="100%" alt="Smart Wearable Ring Brand Store — Dark Luxury Titanium Smart Ring DTC Store built by GLM-5.4, Gemini 4 Neon and Kimi K3.1 Pro"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/smart-wearable-ring-brand-store?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/smart-wearable-ring-brand-store?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A luxury consumer hardware flagship in obsidian velvet, brushed slate, burnished titanium gold, and luminous biometric jade. Pairs dramatic macro studio photography with an interactive finish & sizing-kit configurator synced to a live preorder bag, an optical sensor architecture explorer with live Sleep, Readiness, and Recovery telemetry simulation, battery-life comparison ledger, and owner reviews.
 

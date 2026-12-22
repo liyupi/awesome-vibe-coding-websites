@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/reading-list-book-tracker-mobile-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/reading-list-book-tracker-mobile-app/745f01f8-43d5-4efe-9f80-7f7d87e1b5a6/webp.86c0a6656f.webp" width="100%" alt="Reading List Book Tracker Mobile App — Mobile-First Personal Reading Tracker PWA built by MiniMax M4 and Gemini 4 Neon"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/reading-list-book-tracker-mobile-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/reading-list-book-tracker-mobile-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A warm, tactile zero-bezel progressive web app built for avid readers tracking their personal library without bloated social feeds. Crafted in an editorial bookcloth palette of Warm Linen, Deep Forest Cloth, Spine Vermilion, and Mustard Bookmark Gold, it launches pre-populated with realistic books across Currently Reading, Up Next, and Finished shelves, featuring a live page-progress & reading-session logger, an SVG annual reading goal ring, quote & margin-note capture, book-add drawer, and instant localStorage persistence across mobile and desktop.
 

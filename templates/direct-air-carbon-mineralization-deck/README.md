@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/direct-air-carbon-mineralization-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/direct-air-carbon-mineralization-deck/930aa1d3-085d-4d75-a6a5-bc271d930561/webp.9e0313de6c.webp" width="100%" alt="Direct Air Carbon Mineralization Deck — 16:9 Carbon Mineralization CDR Pitch Deck built by Gemini 4 Neon"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/direct-air-carbon-mineralization-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/direct-air-carbon-mineralization-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A 10-slide 16:9 geological-monograph deep-tech pitch deck for a permanent direct-air carbon capture and basalt rock mineralization company locking atmospheric CO2 into solid carbonate stone for 10,000+ years. Styled in Basalt Calcite Chalk, Deep Obsidian Rock, Mineral Carbonate Teal, and Calciner Kiln Copper, it pairs bespoke geological mineralization cross-sections with an interactive FOAK-to-NOAK Carbon Removal Cost Curve SVG ($620/t → $135/t CO2), a Direct-Air Contactor & Basalt Injection Cycle Schematic, and a live Corporate CDR Offtake Tonnage & 45Q Project IRR Financial Simulator, plus full keyboard shortcuts, speaker notes timer, overview grid, fullscreen mode, and single-slide-per-page print PDF export.
 

@@ -1,37 +1,38 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
-# 商用 eVTOL 空中出租车融资路演幻灯片
+# 商用 eVTOL 空中出租车融资路演
 
-完全按照以下描述构建此网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
+请严格按照以下说明构建此网站。请将所有 [VARIABLES] 替换为你自己的内容；其余设计、结构与交互请完整保留。
 
-## 简报
-一份 10 页 16:9 航空航天编辑风格的 eVTOL C 轮投资者演示文稿，面向 [BRAND]，用于扩展 [AIRCRAFT_CODE]（'[ROUND_BADGE]'、'[HERO_SPEC]'）。将飞行手册级的精密排版与交互式 Metro Vertiport Corridor Map（城市空中交通垂直起降场走廊地图）、实时 Aircraft Turnaround & Unit Economics Simulator（飞机周转与单位经济性模拟器）以及 Acoustic Footprint（声学足迹）对比相结合。
+## 简介
+为推进 [AIRCRAFT_CODE] 规模化量产的 [BRAND] 打造的 10 页 16:9 航空杂志风 eVTOL C 轮融资路演文稿（「[ROUND_BADGE]」，「[HERO_SPEC]」）。将瑞士飞行操作手册般的精密排版与交互式都市垂直起降场航廊地图、实时单机周转与单位经济模型模拟器以及声学噪声轮廓对比融为一体。
 
-- 受众：深科技风险投资基金、主权基础设施投资者、航空公司机队合作伙伴以及机场管理机构。
-- 目标：传达无可置疑的航空航天工程纪律、监管认证严谨性，以及高利用率的城市空中出租车单位经济性。
-- 基调：瑞士飞行操作手册遇上商用航空简报——极致清晰、遥测数据丰富、零炒作。
+- 目标受众：硬科技风险投资基金、主权基础设施投资者、航空公司机队合作伙伴及机场管理机构。
+- 目标：清晰传递毫不含糊的航空工程纪律、适航审定严谨度与高利用率城市空中出租车单位经济模型。
+- 语调：瑞士飞行运行手册与商用航空简报的结合——利落精准、遥测信息丰富、零浮夸噱头。
 
 ## 技术栈
 - 框架：Vite 5 + React 18 + TypeScript
 - 样式：Tailwind CSS 3.4
-- 库：lucide-react（ISC）、@fontsource/space-grotesk（OFL-1.1）、@fontsource/inter（OFL-1.1）、@fontsource/jetbrains-mono（OFL-1.1）
-- 构建：`npm run build` → `dist/` 中的静态文件。无后端、无服务器代码、无外部 API。
-- 设置：
-  - 始终在 vite.config.ts 中设置 base: './' 和 build.sourcemap: false，以便 dist/index.html 加载相对路径的 ./assets/... 脚本和样式表（绝不要使用绝对路径 /assets/...）。
-  - 在 src/main.tsx 中导入 @fontsource/space-grotesk（500、600、700）、@fontsource/inter（400、500、600、700）和 @fontsource/jetbrains-mono（400、500、600）。
-  - 在 src/index.css 中包含一个专用的 @media print 样式表，隐藏交互式 HUD/模态框/注释，并以精确的 16:9 横向宽高比和 break-after: page 输出全部 10 张幻灯片。
+- 依赖库：lucide-react (ISC)、@fontsource/space-grotesk (OFL-1.1)、@fontsource/inter (OFL-1.1)、@fontsource/jetbrains-mono (OFL-1.1)
+- 构建：`npm run build` → 输出静态文件至 `dist/`。无后端、无服务端代码、无外部 API。
+- 配置要点：
+  - 在 vite.config.ts 中始终设置 base: './' 与 build.sourcemap: false，确保 dist/index.html 通过相对路径 ./assets/... 加载脚本和样式（绝不使用绝对路径 /assets/...）。
+  - 在 src/main.tsx 中引入 @fontsource/space-grotesk (500, 600, 700)、@fontsource/inter (400, 500, 600, 700) 与 @fontsource/jetbrains-mono (400, 500, 600)。
+  - 在 src/index.css 中编写专用 @media print 样式表，打印时隐藏交互 HUD/弹窗/备注，并以精确 16:9 横向比例通过 break-after: page 分页输出全部 10 页幻灯片。
 
 ## 变量
-- [BRAND] — eVTOL 航空公司名称（默认：“AeroVert”）。虚构的电动空中出租车品牌
-- [BRAND_SLUG] — 小写域名标识（默认：“aerovert”）。用于投资者联系邮箱
-- [AIRCRAFT_CODE] — 旗舰 eVTOL 机型代号（默认：“VX-400 5-Seat Tilt-Prop”）。虚构的机型名称
-- [ROUND_BADGE] — 融资轮次眉标（默认：“Series C · $165M Type Certification”）。机密演示文稿徽标
-- [HERO_SPEC] — 主视觉飞行规格标注（默认：“185 mph Cruise · 44 dBA Whisper Rotor”）。标题区的工程实力证明
-- [CREDIT] — 在页脚保留一个小的“Template by VibeFather”链接，指向 https://vibefather.ai/t/commercial-evtol-air-taxi-pitch-deck（默认：是；删除此行即可移除）
+- [BRAND] — eVTOL 航空品牌名称（默认：「青翼航空」）。虚构的电动空中出租车品牌
+- [BRAND_SLUG] — 小写域名标识（默认：「qingyi」）。用于投资者联系邮箱
+- [AIRCRAFT_CODE] — 旗舰 eVTOL 机型代号（默认：「VX-400 五座倾转旋翼机」）。虚构的飞行器型号
+- [ROUND_BADGE] — 融资轮次眉标（默认：「C 轮 · 1.65 亿美元型号合格审定」）。机密路演徽章
+- [HERO_SPEC] — 核心飞行指标（默认：「185 mph 巡航 · 44 dBA 静音旋翼」）。头条工程实力证明
+- [CREDIT] — 在页脚保留一个小巧的 "Template by VibeFather" 链接，指向 https://vibefather.ai/t/commercial-evtol-air-taxi-pitch-deck（默认：是；删除此行即可移除）
 
-“页面与区块”下的文案是按默认值撰写的。如果你的取值不同，请为它们重写每一个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块作为键，以便日后无需改动组件即可替换内容。
+「页面与区块」中的文案基于默认值编写。如果你的变量值不同，请按相同的篇幅、语调与结构重写所有标题、段落、标签与配图描述；布局、色彩、字体与动效保持不变。
+请将所有文案、图片路径与链接集中在同一个内容文件（例如 `src/content.ts`）中并按区块分键管理，以便后续无需修改组件即可替换内容。
 
 ---
-这是 VibeFather Pro 模板公开的部分。页面区块、布局、动效和素材说明仅对 Pro 会员开放：https://vibefather.ai/templates/commercial-evtol-air-taxi-pitch-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=pro-prompt-zh
+这是 VibeFather Pro 模板公开预览的部分。完整中文/英文提示词（设计细节、完整页面区块、动效与素材指令）及工程源码仅对 Pro 会员开放：https://vibefather.ai/zh/templates/commercial-evtol-air-taxi-pitch-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=pro-prompt-zh

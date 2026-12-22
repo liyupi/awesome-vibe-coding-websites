@@ -1,38 +1,39 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
-# 定制原声乐器制琴工坊
+# 高级声学制琴工坊
 
-完全按照以下描述构建此网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
+严格按照以下说明构建本网站。将 `[VARIABLES]` 替换为你自己的内容；其余设计、布局与规范保持不变。
 
 ## 简介
-为 [BRAND] 打造的博物馆级编辑式工坊网站，[BRAND] 是一家虚构的大师级声学制琴工作室，位于 [ATELIER_CITY]，手工雕刻音乐会弦乐器。网站以戏剧性的明暗对照（chiaroscuro）全出血首屏开场，主视觉是一张手工雕刻、琥珀色油性清漆小提琴琴头的微距照片（./images/hero-violin-scroll.webp），左侧留出平静的胡桃木阴影呼吸空间，用于 Fraunces 展示字体、音木产地标记，以及通往音木共鸣比较器和定制委托等候名单的主要路径。页面依次呈现：标志性交互式音木声学共鸣比较器（点击 4 种陈年音木——Val di Fiemme 云杉、波斯尼亚火焰枫木、西部红雪松、马达加斯加玫瑰木——观看实时 5 频段 SVG 谐波共鸣曲线在基频温暖度、泛音闪烁、厅堂投射、延音衰减和弓/拨弦起音之间平滑变形，同时显示密度 kg/m³、声速 m/s 和理想乐器搭配）、精选乐器工作台档案（可按小提琴、古典吉他、大提琴、中提琴筛选，附清漆涂层规格、琴身长度，以及交互式“Configure Commission”按钮，点击后打开滑入式委托等候名单抽屉，并持久化在 localStorage 中）、三章工作台工艺跨页（雕刻与厚度修整、天然油性清漆、声学共鸣腔调音）、风干木材库账本（列出分割木料、自然陈化年数和预留状态，不含任何具体日历日期），以及私人聆听室预约详情。
+为位于 [ATELIER_CITY] 的虚构手工音乐会弦乐器大师制琴工坊 [BRAND] 打造的博物馆级编辑风格网站。首屏以极具明暗对比张力的全幅微距摄影展开——一具手工雕刻并施以琥珀油漆的小提琴琴头卷饰（./images/hero-violin-scroll.webp）跃然眼前，左侧留出沉静克制的烟熏胡桃木暗调空间，承托 Fraunces 展示字体、音木产地标识，以及直通「音木声学共鸣对比器」与「私人定制排期登记」的核心入口。整站顺畅流转于以下核心章节：标志性的「交互式音木声学共鸣对比器」（点击切换 4 种陈化音木——菲耶梅山谷阿尔卑斯云杉、波斯尼亚虎纹枫木、北美红雪松、马达加斯加玫瑰木——实时观看 5 频段 SVG 谐波共鸣曲线在基频温润度、泛音光泽感、音乐厅投射力、延音衰减与运弓/拨弦瞬态之间顺滑变形，并同步呈现密度 kg/m³、声速 m/s 与推荐乐器配对）、精选「工作台乐器典藏馆」（可按小提琴、古典吉他、大提琴、中提琴筛选，展示漆层配方、琴身长度，并配有交互式「加入定制清单」按钮，联动持久化至 localStorage 的滑入式定制排期抽屉）、三章节「工坊制琴工艺图文志」（手工削板与厚薄调校、天然树脂油漆、私密声学室调音）、「自然风干音木窖藏账本」（列明劈裂毛坯料、风干季数与预留状态，绝不出现具体日历年份），以及「私密试音室预约」板块。
 
-- 受众：独立大师级制琴师、精品原声吉他与小提琴制作者、手工乐器工坊，以及定制传承工艺工作室。
-- 目标：传达静谧的精湛技艺、声学科学与博物馆级木工之美，同时将音乐会音乐家转化为私人聆听室预约和定制乐器委托。
-- 基调：明暗对照、虔敬、触感、声学精准——克雷莫纳工坊工作台与精致室内音乐厅的交汇。
+- 目标受众：独立制琴大师、精品原声吉他与小提琴制作师、手工乐器工坊及高端传世工艺工作室。
+- 核心目标：传递沉静的大师造诣、严谨的声学科学与博物馆级木工之美，将职业演奏家转化为私密试音室预约与高级手工乐器定制客户。
+- 语气风格：明暗对照、虔敬、富有触感、声学精准——克雷莫纳制琴工作台与精致室内乐厅的融合。
 
 ## 技术栈
 - 框架：Vite 5 + React 18 + TypeScript
 - 样式：Tailwind CSS 3.4
-- 库：lucide-react (ISC)、@fontsource/fraunces (OFL-1.1)、@fontsource/dm-sans (OFL-1.1)、@fontsource/jetbrains-mono (OFL-1.1)
-- 构建：`npm run build` → `dist/` 中的静态文件。无后端、无服务器代码、无外部 API。
-- 设置：
-  - 在 vite.config.ts 中设置 base: './' 和 build: { sourcemap: false }。
-  - 在 src/main.tsx 中导入 @fontsource/fraunces（400、500、600、700）、@fontsource/dm-sans（400、500、600）和 @fontsource/jetbrains-mono（400、500）。
-  - 将所有品牌变量、4 个音木声学数据集（含谐波响应曲线、密度、声速）、4 个定制乐器模型、3 个工作台工艺阶段和 5 行木料库坯料行存储在 src/content.ts 中。
-  - 将所有 6 张生成的图片下载到 public/images/ 中，并通过 ./images/<file> 引用。
+- 依赖库：lucide-react (ISC)、@fontsource/fraunces (OFL-1.1)、@fontsource/dm-sans (OFL-1.1)、@fontsource/jetbrains-mono (OFL-1.1)
+- 构建：`npm run build` → 静态文件输出至 `dist/`。无后端、无服务端代码、无外部 API。
+- 配置要点：
+  - 在 vite.config.ts 中设置 base: './' 与 build: { sourcemap: false }。
+  - 在 src/main.tsx 中引入 @fontsource/fraunces (400, 500, 600, 700)、@fontsource/dm-sans (400, 500, 600) 与 @fontsource/jetbrains-mono (400, 500)。
+  - 将全部品牌变量、4 组音木声学数据集（含谐波响应曲线、密度、声速）、4 款定制乐器型号、3 个工作台制琴工序以及 5 条音木窖藏毛坯记录统一存放在 src/content.ts 中。
+  - 将全部 6 张生成的摄影图下载至 public/images/，并通过 ./images/<file> 引用。
 
 ## 变量
-- [BRAND] — 制琴工作室名称（默认：“Bottega Bellini”）。虚构的原声制琴工坊名称
-- [ATELIER_CITY] — 工坊所在城市（默认：“Brescia, Northern Italy”）。虚构的欧洲或手工艺城市
-- [HERO_HEADLINE] — 主视觉标题（默认：“Carved by hand from thirty-year Alpine spruce.”）。6-10 个词的富有诗意的工艺展示标题
-- [COMMISSION_BASE] — 定制起价（默认：“€14,500”）。定制乐器委托制作的起价
-- [ATELIER_EMAIL] — 工坊咨询邮箱（默认：“bench@bottegabellini.example”）。虚构的工坊咨询邮箱
-- [CREDIT] — 在页脚保留一个小型“Template by VibeFather”链接，指向 https://vibefather.ai/t/bespoke-acoustic-luthier-atelier（默认：是；删除此行即可移除）
+- [BRAND] — 制琴工坊名称（默认：「贝利尼制琴坊」）。虚构的声学制琴工坊名称
+- [ATELIER_CITY] — 工坊所在城市（默认：「意大利北部 · 布雷西亚」）。虚构的欧洲或手工艺名城
+- [HERO_HEADLINE] — 首屏标题（默认：「取三十年阿尔卑斯云杉，循声手作。」）。6-10 字诗意工艺展示标题
+- [COMMISSION_BASE] — 定制起步价（默认：「€14,500」）。手工乐器定制起步价格
+- [ATELIER_EMAIL] — 工坊咨询邮箱（默认：「bench@bottegabellini.example」）。虚构的工坊联络邮箱
+- [CREDIT] — 在页脚保留一处小号「Template by VibeFather」链接并指向 https://vibefather.ai/t/bespoke-acoustic-luthier-atelier（默认：保留；删除本行即可移除）
 
-页面与区块下的文案是按默认值撰写的。如果你的取值不同，请为它们重写每一个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块作为键，以便之后无需改动组件即可替换内容。
+「页面与区块」中的文案均基于默认值编写。若你使用了不同的变量值，请同步重写所有标题、段落、标签与配图描述，并保持同等篇幅、语气与结构；布局、配色、字体与动效须严格遵循下文规范。
+将全部文案、图片路径和链接统一存放在单个内容文件（例如 `src/content.ts`）并按区块键值组织，以便后续替换内容而无需修改组件代码。
 
 ---
-这是 VibeFather Pro 模板公开的部分。页面区块、布局、动效和素材说明仅对 Pro 会员开放：https://vibefather.ai/templates/bespoke-acoustic-luthier-atelier?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=pro-prompt-zh
+这是 VibeFather Pro 模板公开预览的部分。完整中文/英文提示词（设计细节、完整页面区块、动效与素材指令）及工程源码仅对 Pro 会员开放：https://vibefather.ai/zh/templates/bespoke-acoustic-luthier-atelier?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=pro-prompt-zh

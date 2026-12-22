@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/boutique-stay-booking-mobile-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/boutique-stay-booking-mobile-app/f4aa6d21-6ff5-4712-a6a8-7cfb7115c894/webp.7d9412bbbf.webp" width="100%" alt="Boutique Stay Booking Mobile App — Responsive Boutique Stay &amp; Cabin Booking PWA built by GLM-5.4, Gemini 4 Neon and Kimi K3.1 Pro"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/boutique-stay-booking-mobile-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/boutique-stay-booking-mobile-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A sunlit, magazine-grade architectural boutique stay and cabin booking PWA with zero fake phone bezel. Features 6 cohesive architectural stay photographs, a 4-tab mobile bottom navigation bar (Explore, Trips, Wishlist, Profile), desktop left rail + split list & interactive stylized SVG coastal map, category filter strip, live dual-date pricing calculator, stay detail sheet with amenities & custom SVG host portraits, and instant mock reservations producing a persisted digital check-in boarding pass in localStorage.
 

@@ -1,37 +1,38 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
-# 建筑风格精品咖啡烘焙工坊
+# 建筑风精品咖啡烘焙工坊
 
-请完全按照以下描述构建此网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
+请严格按照下方说明构建此网站。将所有 [VARIABLES] 替换为你自己的值；其余内容保持不变。
 
 ## 简介
-为 [BRAND]（[CITY_ORIGIN]）打造一个建筑风格精品咖啡烘焙工坊与品鉴吧旗舰网站，以 5 张定制生成的 Nano Banana 摄影作品为核心，图片下载自 https://media.vibefather.ai/assets/6d053427-0732-4bce-9bb7-01008ea97c0a/。温暖的建筑色调：石灰水洗石材（#F6F3EC）、磨光洞石（#EAE4D7）、烘焙浓缩咖啡棕（#231A14）、日晒赤陶（#B85D3B）和洗水鼠尾草绿（#5B6E58）。各区块严格按以下节奏排列：(1) 安静的粘性编辑式页头，配有极简手冲壶标志 + [BRAND]、链接（#lots、#craft、#brew-lab、#subscription、#tasting-bar）、'Book Tasting' 按钮，以及可打开滑出式购物车抽屉的实时 Roast Bag 计数器；(2) 首屏全出血建筑风格主视觉，尺寸 1440x900，使用 coffee-hero-tasting-bar.webp（洞石吧台，右侧三分之一处放琥珀色玻璃瓶，左侧为宁静的晨光石膏留白，承载沉静的衬线标题 '[HERO_HEADLINE]'、简洁的海拔/烘焙描述、'Explore Micro-Lots' 主按钮和 'Brew Ratio Lab' 幽灵链接）；(3) 单一产地微批次探索器（#lots）：筛选标签（All / Washed / Natural / Honey）横跨 6 个虚构高海拔微批次（例如 Gedeb Halo Beriti、Huila El Mirador、Tarrazu Las Lajas、Kirinyaga Peaberry、Boquete Volcan、Sidama Daye），包含海拔、品种、5 轴 SVG 风味雷达图（Floral、Citrus、Stone Fruit、Cocoa、Sweetness）、研磨选择器（Whole Bean / Pour-Over / Espresso），以及可用的 'Add to Roast Bag'，持久化在 localStorage 中；(4) 小批量滚筒工艺与烘焙进程编辑式跨页（#craft）：非对称双图视觉故事，搭配 coffee-drum-roaster-craft.webp 和 coffee-origin-beans-triptych.webp，配有交互式 3 阶段烘焙进程切换（Green Raw -> Light Nordic -> Medium Chestnut），更新一爆温度、发展百分比和杯测风味；(5) 交互式手冲粉水比与萃取实验室（#brew-lab）：搭配 coffee-pourover-bloom-macro.webp——咖啡粉量（12g-36g）、粉水比（1:14 至 1:18）和水温（88-96C）滑块，输出精确目标水量（ml）、闷蒸注水量、3 个定时注水阶段，以及交互式实时 SVG 手冲温度/萃取曲线；(6) 常设烘焙师订阅构建器（#subscription）：搭配 coffee-minimal-pouches-shelf.webp——选择烘焙配置（Filter Light / Espresso Balance / Explorer Mix）、袋数（1-3 袋）和频率（Weekly / Bi-Weekly / Monthly），实时计算节省百分比，一键 'Add Subscription to Bag'；(7) 品鉴室建筑与预订弹窗（#tasting-bar）：安静的到访时间、洞石吧台品鉴菜单、交互式座位预订抽屉弹窗，以及干净极简的页脚（[CONTACT_EMAIL]，零日历年份）。
+面向 [BRAND]（[CITY_ORIGIN]）打造的建筑风精品咖啡烘焙工坊与品鉴吧旗舰网站，由从 https://media.vibefather.ai/assets/6d053427-0732-4bce-9bb7-01008ea97c0a/ 下载的 5 幅定制生成 Nano Banana 摄影作品担纲主视觉。温暖建筑配色体系：石灰涂刷石面（#F6F3EC）、哑光洞石台面（#EAE4D7）、深烘浓缩棕褐（#231A14）、日晒赤陶（#B85D3B）与水洗鼠尾草绿（#5B6E58）。严格按以下节奏编排区块：(1) 静谧吸顶编辑顶栏，含极简手冲滤杯徽标 + [BRAND]、导航链接（#lots、#craft、#brew-lab、#subscription、#tasting-bar）、“预约品鉴”按钮以及可唤出侧滑购物车抽屉的实时烘焙袋计数；(2) 1440x900 首屏之内的全幅建筑主视觉，采用 coffee-hero-tasting-bar.webp（右侧三分之一呈现洞石吧台与琥珀色分享壶，左侧沉静晨光灰泥留白承托舒缓衬线主标题“[HERO_HEADLINE]”、精炼海拔/烘焙说明、“探索微批次”主按钮及“冲煮粉水比实验室”幽灵链接）；(3) 单一产地微批次浏览器（#lots）：支持处理法筛选标签（全部 / 水洗 / 日晒 / 蜜处理），涵盖 6 款虚构高海拔微批次（如耶加雪菲格德布、薇拉观景台、塔拉珠拉哈斯、基里尼亚加圆豆、波奎特火山、西达摩达耶），呈现海拔、豆种、5 轴 SVG 风味雷达（花香、柑橘、核果、可可、甜感）、研磨度选择器（原豆 / 手冲 / 意式），以及持久化至 localStorage 的“加入烘焙袋”功能；(4) 小批量滚筒烘焙工艺与烘焙进程专题画报（#craft）：非对称双图视觉叙事，将 coffee-drum-roaster-craft.webp 与 coffee-origin-beans-triptych.webp 搭配交互式 3 阶段烘焙进程切换（生豆原态 -> 浅度北欧烘 -> 中度栗褐烘），实时更新一爆温度、发展率 % 与杯测风味描述；(5) 交互式手冲粉水比与萃取实验室（#brew-lab）：配以 coffee-pourover-bloom-macro.webp——提供咖啡粉量（12g–36g）、粉水比（1:14 至 1:18）与水温（88–96C）滑块，精确输出目标注水量（ml）、闷蒸注水克重、三段计时注水流程及实时 SVG 手冲温度/萃取曲线；(6) 常备烘焙师订阅配置器（#subscription）：配以 coffee-minimal-pouches-shelf.webp——可选烘焙取向（浅烘手冲 / 均衡意式 / 探索混搭）、袋数（1–3 袋）与配送周期（每周 / 每两周 / 每月），实时计算订阅省幅 % 并支持一键“将订阅加入烘焙袋”；(7) 品鉴室空间建筑与预约弹窗（#tasting-bar）：静谧营业时段、洞石吧台品鉴套餐、交互式席位预约抽屉弹窗以及极简页脚（[CONTACT_EMAIL]，不含日历年份）。
 
-- 受众：精品咖啡烘焙商、精品品鉴吧、直接贸易微批次进口商，以及建筑系酒店生活方式品牌。
-- 目标：交付一个极具触感、高转化的精品咖啡旗舰网站，让编辑式摄影与真正实用的粉水比工具、流畅的购物车/订阅用户体验相遇。
-- 语调：宁静、触感、风土痴迷、不慌不忙——建筑专著遇上京都第三波咖啡工艺。
+- 受众：精品咖啡烘焙商、独立品鉴吧、直采微批次生豆进口商及建筑美学生活品牌。
+- 目标：打造极具触感与高转化率的精品咖啡旗舰站，让编辑级摄影美学与真正实用的冲煮粉水比工具及流畅购袋/订阅体验浑然一体。
+- 调性：沉静、富有触感、痴迷风土、不疾不徐——建筑专著美学邂逅京都第三波咖啡手作工艺。
 
-## 技术栈（Stack）
-- 框架（Framework）：Vite 5 + React 18 + TypeScript
-- 样式（Styling）：Tailwind CSS 3.4
-- 库（Libraries）：lucide-react（ISC）、@fontsource/fraunces（OFL-1.1）、@fontsource/plus-jakarta-sans（OFL-1.1）、@fontsource/ibm-plex-mono（OFL-1.1）
-- 构建（Build）：`npm run build` → `dist/` 中的静态文件。无后端、无服务器代码、无外部 API。
-- 设置（Setup）：
-  - 在 vite.config.ts 中设置 base: './' 和 build: { sourcemap: false }。
-  - 在 src/main.tsx 中导入 @fontsource/fraunces（400、500、600）、@fontsource/plus-jakarta-sans（400、500、600）和 @fontsource/ibm-plex-mono（400、500）。
-  - 从 https://media.vibefather.ai/assets/6d053427-0732-4bce-9bb7-01008ea97c0a/ 下载全部 5 张咖啡照片到 public/images/，并通过 ./images/*.webp 引用——切勿热链。
-  - 将微批次目录、风味雷达数据、烘焙进程阶段、冲泡实验室配方和订阅层级集中到 src/content.ts 中；将 Roast Bag 持久化到 localStorage。
+## 技术栈
+- 框架：Vite 5 + React 18 + TypeScript
+- 样式：Tailwind CSS 3.4
+- 依赖库：lucide-react (ISC)、@fontsource/fraunces (OFL-1.1)、@fontsource/plus-jakarta-sans (OFL-1.1)、@fontsource/ibm-plex-mono (OFL-1.1)
+- 构建：`npm run build` → 输出静态文件至 `dist/`。无后端、无服务端代码、无外部 API。
+- 配置要点：
+  - 在 vite.config.ts 中设置 base: './' 与 build: { sourcemap: false }。
+  - 在 src/main.tsx 中引入 @fontsource/fraunces (400, 500, 600)、@fontsource/plus-jakarta-sans (400, 500, 600) 与 @fontsource/ibm-plex-mono (400, 500)。
+  - 将全部 5 幅咖啡摄影从 https://media.vibefather.ai/assets/6d053427-0732-4bce-9bb7-01008ea97c0a/ 下载至 public/images/，并通过 ./images/*.webp 引用——严禁外链。
+  - 将微批次目录、风味雷达数据、烘焙进程阶段、冲煮实验室公式与订阅档位集中管理于 src/content.ts；烘焙袋状态持久化至 localStorage。
 
 ## 变量
-- [BRAND] — 烘焙坊品牌名称（默认："Kama Coffee Lab"）。虚构的精品咖啡烘焙坊名称
-- [CITY_ORIGIN] — 烘焙坊所在城市（默认："Kyoto & Copenhagen"）。烘焙坊的建筑所在地
-- [HERO_HEADLINE] — 主视觉编辑式标题（默认："High-altitude lots roasted for quiet mornings."）。平静的 6-8 词精品咖啡标题
-- [CONTACT_EMAIL] — 烘焙坊联系邮箱（默认："tasting@kamacoffeelabs.example"）。虚构的烘焙坊邮箱
-- [CREDIT] — 在页脚保留一个小型 "Template by VibeFather" 链接，指向 https://vibefather.ai/t/architectural-specialty-coffee-roastery（默认：是；删除此行即可移除）
+- [BRAND] — 烘焙工坊品牌名（默认：“釜室咖啡工坊”）。虚构的精品咖啡烘焙品牌名
+- [CITY_ORIGIN] — 工坊所在城市（默认：“京都 · 哥本哈根”）。烘焙工坊建筑所在地
+- [HERO_HEADLINE] — 首屏编辑主标题（默认：“高海拔微批次，只为静谧清晨而烘。”）。沉静凝练的精品咖啡主标题
+- [CONTACT_EMAIL] — 工坊联系邮箱（默认：“tasting@kamacoffeelabs.example”）。虚构的烘焙工坊邮箱
+- [CREDIT] — 在页脚保留一个指向 https://vibefather.ai/t/architectural-specialty-coffee-roastery 的小型 “Template by VibeFather” 链接（默认：yes；删除此行可移除）
 
-页面与区块下的文案是按默认值撰写的。如果你的取值不同，请为它们重写每一个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块作为键，以便之后无需改动组件即可替换内容。
+下方「页面与区块」中的文案均基于默认值编写。如果你的变量值不同，请相应重写所有标题、段落、标签与配图，保持相同篇幅、语气与结构。布局、配色、字体与动效保持如下规范。
+请将所有文案、图片路径与链接集中存放在单个内容文件（例如 `src/content.ts`）中并按区块索引，便于后续替换内容而无需修改组件。
 
 ---
-这是 VibeFather Pro 模板公开的部分。页面区块、布局、动效和素材说明仅对 Pro 会员开放：https://vibefather.ai/templates/architectural-specialty-coffee-roastery?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=pro-prompt-zh
+这是 VibeFather Pro 模板公开预览的部分。完整中文/英文提示词（设计细节、完整页面区块、动效与素材指令）及工程源码仅对 Pro 会员开放：https://vibefather.ai/zh/templates/architectural-specialty-coffee-roastery?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=pro-prompt-zh

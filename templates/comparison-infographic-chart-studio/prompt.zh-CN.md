@@ -1,38 +1,39 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
-# 对比信息图表工作室（Comparison Infographic Chart Studio）
+# 对比信息图图表工作室
 
-完全按照以下描述构建此网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
+请严格按照以下说明构建此网站。用你的内容替换 [VARIABLES]，其余部分保持不变。
 
 ## 简介
-面向 [BRAND] 的出版级对比信息图与社交图表卡片工作室，一个面向创作者和创始人的虚构可视化数据卡片工作台。在 1440x900 下于首屏立即打开，进入锐利的左右分屏工作室：(1) 粘性 56px 顶部操作栏，含几何条形图徽标 + [BRAND] 字标、4 个布局切换胶囊按钮（Benchmark Bars / Before-After Split / Feature Matrix / Metric Grid）、宽高比切换（16:9 X & Slide / 4:5 LinkedIn / 1:1 Square）、'Export 2x PNG' 按钮（通过纯非污染离屏 HTML5 Canvas 2D 真实地以 2x 分辨率渲染实时信息图卡片）、'Export SVG' 按钮（下载干净的独立矢量 .svg），以及持久化在 localStorage 中的 'Saved Charts (N)' 抽屉按钮；(2) 左侧实时数据与样式编辑栏（桌面端 400px，390px 移动端为 Edit/Preview 标签页），提供 4 套编辑卡片调色板（Swiss Paper / Obsidian Dev / Ledger Parchment / Botanical Slate）、可编辑的 Kicker（[DEFAULT_KICKER]）、卡片标题（[DEFAULT_TITLE]）、副标题、来源脚注、Highlight Winner 开关、单位后缀（`ms`、`%`、`x`、`$`），以及实时的新增/编辑/重排/删除数据行，预填有真实的虚构基准数值（绝不为空）；(3) 右侧实时出版画板舞台，渲染精确比例的 16:9、4:5 或 1:1 信息图卡片，具备清晰的编辑排版、表格数字标注、变化量胶囊和出版级画框，并在每次按键时即时更新；(4) 滑入式已保存图表抽屉，预置 3 个不同的起始信息图（API Latency Benchmark、Before/After Conversion Lift、Plan Feature Matrix），持久化在 localStorage 中。
+面向创作者与创业者的虚构可视化数据卡片工作台 [BRAND]，提供出版级对比信息图与社交图表卡片制作体验。在桌面端 1440x900 首屏即刻呈现锐利的分屏工作室界面：（1）吸顶 56px 顶部操作栏，包含几何柱状图徽标 + [BRAND] 字标、4 个版式切换胶囊（基准柱状图 / 前后对比分栏 / 功能矩阵 / 指标网格）、画幅比例切换（16:9 社交与幻灯片 / 4:5 竖版长图 / 1:1 方形）、「导出 2x PNG」按钮（通过纯净无污染的离屏 HTML5 Canvas 2D 以 2 倍分辨率真实渲染当前信息图卡片）、「导出 SVG」按钮（下载干净的独立矢量 .svg 文件）以及持久化于 localStorage 的「已保存图表 (N)」抽屉按钮；（2）左侧实时数据与样式编辑栏（桌面端 400px，移动端 390px 切换为「编辑/预览」标签页），提供 4 套出版级卡片配色方案（瑞士纸白 / 黑曜开发 / 账本羊皮纸 / 植物板岩）、可编辑眉标（[DEFAULT_KICKER]）、卡片主标题（[DEFAULT_TITLE]）、副标题、来源脚注、「高亮胜出项」开关、单位后缀（`ms`、`%`、`x`、`$`）以及预填充真实感虚构基准数据的实时新增/编辑/排序/删除数据行（绝不留空）；（3）右侧实时出版画板舞台，按精确 16:9、4:5 或 1:1 比例渲染信息图卡片，具备干脆的编辑排版、等宽数字强调、增幅胶囊与出版装帧边框，随每次敲击键盘即时更新；（4）滑出式「已保存图表」抽屉，预置 3 张风格迥异的起始信息图（API 延迟基准测试、改版前后转化率提升、套餐功能矩阵）并持久化至 localStorage。
 
-- 受众：独立开发者、SaaS 营销人员、技术博主、研究分析师，以及在社交媒体和路演幻灯片中发布锐利数据视觉的新闻通讯作者。
-- 目标：交付一个快速、零冗余的信息图生成器，其输出看起来像是出自世界级数据新闻编辑台，并能完全离线地干净导出为清晰的 2x PNG 或矢量 SVG。
-- 基调：锐利、分析性、出版就绪、高信噪比——Economist/Swiss 数据编辑台遇上即时创作者实用工具。
+- 受众：独立开发者、SaaS 营销人员、技术博主、行业研究分析师以及在社交媒体和融资路演中发布高质量数据视觉的通讯作者。
+- 目标：打造一款迅捷、零冗余的信息图生成器，其成品宛如顶级数据新闻编辑部出品，并可在完全离线环境下无损导出高清 2x PNG 或矢量 SVG。
+- 调性：利落、理性分析、出版级成片、高信息密度——瑞士数据新闻编辑台与即时创作者工具的融合。
 
 ## 技术栈
 - 框架：Vite 5 + React 18 + TypeScript
 - 样式：Tailwind CSS 3.4
-- 库：lucide-react（ISC）、@fontsource/space-grotesk（OFL-1.1）、@fontsource/dm-sans（OFL-1.1）、@fontsource/jetbrains-mono（OFL-1.1）
-- 构建：`npm run build` → `dist/` 中的静态文件。无后端、无服务器代码、无外部 API。
-- 设置：
-  - 在 vite.config.ts 中设置 base: './' 和 build: { sourcemap: false }。
-  - 在 src/main.tsx 中导入 @fontsource/space-grotesk（500、600、700）、@fontsource/dm-sans（400、500、600）和 @fontsource/jetbrains-mono（400、500）。
-  - 实现 src/lib/renderInfographicSvg.ts，为全部 4 种布局和 3 种宽高比生成干净、自包含的 SVG 字符串，由 'Export SVG' 和 'Export 2x PNG' 共用（通过离屏 Canvas 以 2x DPI 绘制，使用打包字体，零污染）。
-  - 在 src/content.ts 中集中管理初始基准数据集、4 套编辑调色板和布局配置；将已保存的信息图持久化到 localStorage。
+- 依赖库：lucide-react (ISC)、@fontsource/space-grotesk (OFL-1.1)、@fontsource/dm-sans (OFL-1.1)、@fontsource/jetbrains-mono (OFL-1.1)
+- 构建：`npm run build` → 生成静态文件至 `dist/`。无后端、无服务端代码、无外部 API。
+- 配置要点：
+  - 在 vite.config.ts 中设置 base: './' 与 build: { sourcemap: false }。
+  - 在 src/main.tsx 中导入 @fontsource/space-grotesk（500、600、700）、@fontsource/dm-sans（400、500、600）与 @fontsource/jetbrains-mono（400、500）。
+  - 实现 src/lib/renderInfographicSvg.ts，为全部 4 种版式与 3 种画幅比例生成干净的自包含 SVG 字符串，供「导出 SVG」与「导出 2x PNG」（借助打包字体通过离屏 Canvas 以 2x DPI 绘制，零跨域污染）共用。
+  - 在 src/content.ts 中集中管理起始基准数据集、4 套出版配色与版式配置，并将已保存的信息图持久化至 localStorage。
 
 ## 变量
-- [BRAND] — 信息图工作室名称（默认："Chartpress"）。虚构的信息图和基准图表工作室名称
-- [DEFAULT_KICKER] — 默认图表引导语（默认："LATENCY BENCHMARK · P99 COLD START"）。简短的大写数据类别标签
-- [DEFAULT_TITLE] — 默认信息图标题（默认："Edge Worker Runtime Cuts Cold Starts by 71%"）。有力的数据新闻标题
-- [DEFAULT_SOURCE] — 默认脚注来源（默认："Source: Internal load test across 10,000 concurrent requests · Lower is faster"）。真实的数据方法论脚注，不含日历年份
-- [STUDIO_EMAIL] — 支持联系邮箱（默认："hello@chartpress.example"）。虚构的工作室邮箱
-- [CREDIT] — 在页脚保留一个小的 "Template by VibeFather" 链接指向 https://vibefather.ai/t/comparison-infographic-chart-studio（默认：是；删除此行即可移除）
+- [BRAND] — 信息图工作室名称（默认值：「图印工坊」）。虚构的信息图与基准图表工作室名称
+- [DEFAULT_KICKER] — 默认图表眉标（默认值：「延迟基准测试 · P99 冷启动」）。简短的大写数据分类标签
+- [DEFAULT_TITLE] — 默认信息图主标题（默认值：「边缘 Worker 运行时将冷启动耗时降低 71%」）。有力的数据新闻风格主标题
+- [DEFAULT_SOURCE] — 默认来源脚注（默认值：「来源：10,000 并发请求内部压测 · 数值越低越快」）。不含日历年份的写实数据口径脚注
+- [STUDIO_EMAIL] — 支持联系邮箱（默认值：「hello@chartpress.example」）。虚构的工作室邮箱
+- [CREDIT] — 在页脚保留一个轻巧的「Template by VibeFather」链接指向 https://vibefather.ai/t/comparison-infographic-chart-studio（默认值：yes；删除此行即可移除）
 
-页面与区块下的文案是为默认值编写的。如果你的值不同，请为它们重写每个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块作为键，以便之后无需改动组件即可替换内容。
+「页面与区块」中的文案基于默认值撰写。如果你的变量值不同，请按相同的篇幅、语气与结构重写每一条标题、段落、标签和配图说明；布局、色彩、字体和动效保持不变。
+将所有文案、图片路径和链接统一存放在单个内容文件（例如 `src/content.ts`）中并按区块索引，以便后续无需修改组件即可替换内容。
 
 ---
-这是 VibeFather Pro 模板公开的部分。页面区块、布局、动效和素材说明仅对 Pro 会员开放：https://vibefather.ai/templates/comparison-infographic-chart-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=pro-prompt-zh
+这是 VibeFather Pro 模板公开预览的部分。完整中文/英文提示词（设计细节、完整页面区块、动效与素材指令）及工程源码仅对 Pro 会员开放：https://vibefather.ai/zh/templates/comparison-infographic-chart-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=pro-prompt-zh

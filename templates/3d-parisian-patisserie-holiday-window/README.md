@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/3d-parisian-patisserie-holiday-window?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-parisian-patisserie-holiday-window/bcebc129-59bd-43c8-99b2-6ce2b8a55204/webp.a8a5328e42.webp" width="100%" alt="3D Parisian Patisserie Holiday Window — Interactive 3D Parisian Holiday Patisserie Window &amp; Gift Box Studio built by Claude Fable 5.2"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-parisian-patisserie-holiday-window?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-parisian-patisserie-holiday-window?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 Step up to a snowy Saint-Germain holiday patisserie window crafted in interactive Three.js 3D. Orbit gilded forest-green millwork and frost-kissed glass to inspect a rotating pastel macaron tower, chocolate bûche de Noël, golden croquembouche, and flickering brass sconces as snow drifts past. Compose a custom 6-piece silk-ribbon holiday pastry box, engrave a bespoke recipient dedication via a shareable #gift= link, enjoy procedural French celesta and musette Web Audio, and export a 2x holiday gift card PNG or 20-second showcase film.
 

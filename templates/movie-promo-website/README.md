@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/movie-promo-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/movie-promo-website/ae098322-41fe-4ca6-bdb3-a79d07f98efa/webp.b57be352ad.webp" width="100%" alt="Movie Promo Website — Official Sci-Fi Mystery Film Promo Site built by GPT-6.2 Sol and Gemini 4 Neon"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/movie-promo-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/movie-promo-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 The official promotional website for a fictional near-future mystery feature film set aboard an overnight transcontinental sleeper train. Opens directly on a widescreen trailer-like animated hero combining consistently graded 16:9 cinema stills, subtle parallax drift, sodium-orange anamorphic light leaks, and rhythmic title cards. Scroll through the Synopsis and director's note, Cast & Crew billing, an interactive Stills Gallery with fullscreen Lightbox, a Web Audio synthesized 3-cue Soundtrack Player, International Release Schedule by territory, a local 'Find Showtimes' demo lookup, and a downloadable Press Kit.
 

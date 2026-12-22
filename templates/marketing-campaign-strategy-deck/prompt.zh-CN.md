@@ -1,103 +1,104 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
 # 营销活动策略演示文稿
 
-完全按照以下描述构建此网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
+请严格按照以下规范构建本网站。将 [VARIABLES] 替换为你自己的内容，其余全部保持不变。
 
-## 简报
-一份 11 页的上市与季度营销活动策略演示文稿，针对虚构消费硬件发布 [BRAND] [PRODUCT_NAME]，围绕“[CAMPAIGN_THEME]”展开，包含可点击的人物标签页、一个 SVG 获客漏斗、一个交互式三情景渠道预算分配器，以及一条 8 周上市甘特时间线。
+## 简介
+一套面向虚构消费硬件新品 [BRAND] [PRODUCT_NAME] 的 11 页 Go-To-Market 与季度营销活动策略演示文稿，围绕核心主张「[CAMPAIGN_THEME]」展开，内置可点击的用户画像标签页、SVG 获客漏斗图、交互式三情景渠道预算分配器以及 8 周发布甘特排期表。
 
-- 受众：CMO、增长营销负责人、创意制作人、零售买手，以及正在评审上市活动的消费硬件创始人。
-- 目标：获得预算批准，并在目标受众、渠道组合、创意信息、公关节奏和上市 KPI 上达成跨职能一致。
-- 语气：犀利、有活力、以指标为支撑、懂消费者，且结构清晰。
+- 目标受众：评审新品上市营销方案的 CMO、增长营销负责人、创意制片人、零售买手与消费硬件创始人。
+- 目标：推动预算审批落地，并在目标客群、渠道组合、创意信息、公关节奏与上市 KPI 上达成跨部门对齐。
+- 语气风格：犀利干练、富有活力、指标扎实、深谙消费洞察且结构清晰。
 
 ## 技术栈
 - 框架：Vite 5 + React 18 + TypeScript
 - 样式：Tailwind CSS 3.4
-- 库：lucide-react（ISC）、@fontsource/bricolage-grotesque（OFL）、@fontsource/inter（OFL）、@fontsource/ibm-plex-mono（OFL）
-- 构建：`npm run build` → `dist/` 中的静态文件。无后端、无服务器代码、无外部 API。
-- 设置：
-  - 在 vite.config.ts 中设置 base: './' 和 build: { sourcemap: false }。
-  - 在 src/main.tsx 中本地导入 @fontsource/bricolage-grotesque（600、700、800）、@fontsource/inter（400、500、600、700）和 @fontsource/ibm-plex-mono（400、500、600）。
-  - 将所有活动文案、人物画像、预算场景、甘特图任务、KPI 和演讲者备注保留在 src/data/campaignDeck.ts 中。
-  - 在 src/index.css 中配置 @media print，使用 @page { size: landscape; margin: 0; }，隐藏工具栏控件并将全部 11 张幻灯片每页一张打印。
-  - 接入键盘导航（ArrowLeft、ArrowRight、Space、Home、End、G、N、F、Escape）、触摸滑动和哈希幻灯片跟踪（#/slide/1..11）。
+- 依赖库：lucide-react (ISC), @fontsource/bricolage-grotesque (OFL), @fontsource/inter (OFL), @fontsource/ibm-plex-mono (OFL)
+- 构建：`npm run build` → 输出静态文件至 `dist/`。无后端、无服务端代码、无外部 API。
+- 环境配置：
+  - 在 vite.config.ts 中设置 base: './' 与 build: { sourcemap: false }。
+  - 在 src/main.tsx 中本地引入 @fontsource/bricolage-grotesque (600, 700, 800)、@fontsource/inter (400, 500, 600, 700) 与 @fontsource/ibm-plex-mono (400, 500, 600)。
+  - 将所有营销文案、用户画像、预算情景、甘特任务、KPI 与演讲者备注集中保存在 src/data/campaignDeck.ts 中。
+  - 在 src/index.css 中配置 @media print 与 @page { size: landscape; margin: 0; }，打印时隐藏工具栏控件，每页完整打印一张幻灯片共 11 页。
+  - 接入键盘导航（ArrowLeft、ArrowRight、Space、Home、End、G、N、F、Escape）、触摸滑动以及哈希页码追踪（#/slide/1..11）。
 
 ## 变量
-- [BRAND] — 硬件品牌名称（默认："Kinetix Audio"）。虚构的消费硬件制造商
-- [PRODUCT_NAME] — 旗舰产品名称（默认："Pulse Mini Studio Monitor"）。正在发布的虚构消费设备
-- [CAMPAIGN_THEME] — 营销活动大创意标语（默认："Studio Sound Anywhere You Set Up"）。主视觉营销活动口号
-- [BUDGET_TOTAL] — 季度营销活动预算（默认："$450,000"）。跨渠道 GTM 总支出
-- [LAUNCH_TARGET] — 主要发布目标（默认："18,000 Pre-Orders"）。封面和 KPI 幻灯片上的首要转化目标
-- [CREDIT] — 在页脚保留一个小型 "Template by VibeFather" 链接，指向 https://vibefather.ai/t/marketing-campaign-strategy-deck（默认：是；删除此行即可移除）
+- [BRAND] — 硬件品牌名称（默认值：「动能声学」）。虚构消费硬件制造商
+- [PRODUCT_NAME] — 旗舰新品名称（默认值：「脉冲 Mini 监听音箱」）。正在发布的虚构消费设备
+- [CAMPAIGN_THEME] — 营销大创意口号（默认值：「桌面即录音棚，随处监听好声」）。主视觉核心号召语
+- [BUDGET_TOTAL] — 季度营销总预算（默认值：「¥3,200,000」）。全渠道 GTM 总投入
+- [LAUNCH_TARGET] — 首要上市目标（默认值：「18,000 台预售订单」）。封面与 KPI 页核心转化目标
+- [CREDIT] — 在页脚保留指向 https://vibefather.ai/t/marketing-campaign-strategy-deck 的小型「Template by VibeFather」署名链接（默认值：yes；删除此行即可移除）
 
-页面与区块（Pages & Sections）下的文案是按默认值撰写的。如果你的值不同，请为它们重写每一个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块作为键，以便之后无需改动组件即可替换内容。
+「页面与区块」中的文案均按默认值编写。若你使用了自定义变量值，请同步改写所有标题、段落、标签与画面文案——保持相近长度、语气与结构；布局、配色、字体与动效保持原规范不变。
+请将全部文案、图片路径与链接集中存放于单一内容文件（例如 `src/content.ts`），按区块键值索引，方便后续无需改动组件即可替换内容。
 
-## 设计
-### 颜色
-- 清透雪白（Crisp Snow）`#FAFAFA` — 主亮色幻灯片画布
-- 深墨黑（Deep Ink）`#121214` — 展示标题、高对比卡片和主文本
-- 鲜亮珊瑚红（Vivid Coral）`#FF4D4F` — 主活动能量强调色、激活场景条和主视觉锚点
-- 阳光黄（Sunshine Yellow）`#FACC15` — 高亮标记、里程碑区块和次级标注标签（仅与 #121214 墨色搭配以实现高对比度）
-- 浅石墨灰（Light Graphite）`#E4E4E7` — 清晰的 1px 边框和图表网格线
-- 柔和锌灰（Muted Zinc）`#52525B` — 次级说明文字和元数据
+## 设计规范
+### 配色
+- 净雪白 `#FAFAFA` — 主体明亮幻灯片画布底色
+- 深墨黑 `#121214` — 展示标题、强对比卡片与正文主色
+- 鲜活珊瑚红 `#FF4D4F` — 营销活力主强调色、激活情景柱状条与封面锚点
+- 阳光黄 `#FACC15` — 高亮标记、里程碑色块与辅助标注标签（仅搭配 #121214 深墨文字以确保高对比度）
+- 浅石墨灰 `#E4E4E7` — 利落 1px 边框与图表网格线
+- 沉静锌灰 `#52525B` — 次级说明文字与元信息
 
-### 字体排印
-- 粗体展示标题：Bricolage Grotesque（OFL），字重 600/700/800
-- 正文和 UI：Inter（OFL），字重 400/500/600/700
-- 预算、比率和幻灯片编号：IBM Plex Mono（OFL），字重 400/500/600
+### 字体排版
+- 醒目展示标题：Bricolage Grotesque (OFL)，字重 600/700/800
+- 正文与界面控件：Inter (OFL)，字重 400/500/600/700
+- 预算数字、比率与页码：IBM Plex Mono (OFL)，字重 400/500/600
 
 ### 布局与动效
-- 间距：桌面端每张 16:9 幻灯片在 100dvh 内干净排布（最大 1320px，44px 内边距），位于 56px 底部演示栏上方。移动端（<768px）干净重排为单列卡片，触控控件 >=44px，零水平溢出。
-- 圆角：人物卡片和指标卡片为 12px，切换开关和甘特条为 8px，渠道徽章为 999px。
-- 动效：200ms 轻快幻灯片交叉平移过渡，遵循 prefers-reduced-motion。
-- 动效：在 Balanced、Paid-Heavy 和 Organic 预算场景之间切换时，SVG 条形宽度平滑动画。
-- 动效：交互式人物标签高亮和就绪清单完成进度动画。
-- 动效：所有幻灯片内容立即渲染可见，无 clip-path 揭示陷阱。
-- 图像：粗体代码绘制的活动图形：封面上的几何硬件轮廓示意图、SVG 全漏斗图、动画 SVG 预算分配条、8 周甘特图视觉和 Lucide 图标。零外部照片。
+- 间距：桌面端将每张 16:9 幻灯片整洁置于 100dvh 视口内（最大宽 1320px，内边距 44px），下方固定 56px 演示控制栏。移动端（<768px）平滑重排为单列卡片，触控目标 >=44px 且零水平溢出。
+- 圆角：画像与指标卡片 12px，切换按钮与甘特条 8px，渠道徽章 999px。
+- 动效：利落的 200ms 幻灯片横移切页过渡，遵循 prefers-reduced-motion。
+- 动效：在均衡、投放驱动与自然流量三种预算情景之间切换时，SVG 柱状条宽度平滑过渡。
+- 动效：交互式用户画像标签高亮与上线就绪度清单进度动画。
+- 动效：所有幻灯片内容立即可见，无 clip-path 遮挡陷阱。
+- 视觉风格：大胆的代码绘制营销图形——封面几何硬件轮廓示意图、SVG 全链路漏斗图、动态 SVG 预算分配柱状图、8 周甘特排期视觉与 Lucide 图标，零外部照片。
 
 ## 页面与区块
 ### [BRAND] — [PRODUCT_NAME] GTM 营销活动策略（`index.html`）
-1. **演示外壳、概览网格（G）与演讲者备注（N）** — 紧凑的顶部页眉（`[BRAND] · GTM STRATEGY`、幻灯片章节胶囊标签、Print PDF 按钮）和固定的底部控制栏（上一页/下一页、等宽计数器 `01 / 11`、可点击的 11 段珊瑚色进度条、概览网格 `G`、演讲者备注 + 计时器 `N`、全屏 `F`）。G 打开响应式 11 格概览网格；N 打开幻灯片专属演讲者备注和已用计时器。
-   布局：桌面端为居中的 16:9 舞台；移动端为垂直幻灯片视图（<768px），支持滑动导航。
-2. **幻灯片 01 — 封面与营销活动大创意** — 左侧（7 列）：阳光黄色胶囊标签（`GO-TO-MARKET PLAYBOOK · 8 WEEKS`），文字色为 #121214，粗体 Bricolage 标题 '[CAMPAIGN_THEME]'，副标题 '[BRAND] [PRODUCT_NAME] Launch Strategy · Total Budget [BUDGET_TOTAL] · Goal [LAUNCH_TARGET]'，以及 3 个有力的发布支柱（Waitlist Momentum、Creator Proof、Retail Drop）。右侧视觉锚点（5 列）：粗体深墨色（#121214）硬件发布海报卡片，配有清晰的代码绘制几何声学/波形 SVG 徽标，采用鲜艳珊瑚色（#FF4D4F）和阳光黄色（#FACC15），展示发布窗口（8 Weeks）、目标 ROAS（4.2x）和预购目标（[LAUNCH_TARGET]）。
-   布局：在清爽雪白背景上采用 7/5 大胆图形分割；移动端堆叠。
-3. **幻灯片 02 — 营销活动大创意与市场钩子** — 标题 'Why Compact Creators Outgrew Plastic Desk Speakers'。顶部编辑式对比横幅框定消费者张力与我们的产品真相，随后是 3 张视觉证明卡片（Acoustic Precision in 1.2L Footprint、Instant USB-C Desk Calibration、Sub-$249 Direct Price Point），点缀珊瑚色和黄色徽章。
-   布局：全宽论点条位于 3 列证明卡片网格上方。
-4. **幻灯片 03 — 交互式受众画像卡片** — 标题 'Three High-Intent Buyer Segments'。可点击标签选择器横跨 3 个虚构画像：（1）Bedroom Beatmaker（42% 占比）、（2）Hybrid Video Editor（34% 占比）和（3）Minimalist Desk Collector（24% 占比）。选择画像会更新详细档案面板，显示 Core Pain、Buying Trigger、Top Objection & Counter-Proof、Priority Channels 和 Sample Ad Hook。
-   布局：顶部 3 个画像选择标签位于结构化 2 列画像资料卡上方。
-5. **幻灯片 04 — 全漏斗获客图** — 标题 'From 4.8M Qualified Impressions to [LAUNCH_TARGET]'。代码绘制的交互式 SVG 4 阶段漏斗（Awareness: 4.8M Reach -> Consideration: 210K Landing Visits -> Intent: 48K VIP Waitlist -> Conversion: [LAUNCH_TARGET] at 37.5% waitlist close）。点击任一阶段会高亮其转化杠杆、主要创意形式和负责人。
-   布局：水平锥形 SVG 漏斗图（7 列）+ 活跃阶段战术面板（5 列）；移动端堆叠。
-6. **幻灯片 05 — 交互式渠道预算分配器** — 标题 'Stress-Testing Our [BUDGET_TOTAL] Channel Mix'。交互式场景切换（`Balanced` / `Paid-Heavy` / `Organic-Led`），动态更新跨 5 个渠道的 SVG 水平条形图（Paid Social & Video、Creator Seeding & Sponsorships、Search & Shopping、PR & Launch Events、Lifecycle Email & Referral），并重新计算 3 个实时摘要 KPI：Projected Pre-Orders、Blended CAC 和 Expected ROAS。
-   布局：场景分段切换 + 动画 SVG 预算条与实时预测卡片之间 7/5 分割。
-7. **幻灯片 06 — 8 周发布日历甘特图视觉** — 标题 'Eight-Week Countdown From Teaser to Drop'。代码绘制的 SVG 甘特时间线横跨第 1–8 周，包含 5 个颜色编码工作流：Teaser & Waitlist Gate（第 1–3 周，黄色）、Review Unit Seeding（第 2–4 周，珊瑚色）、Embargo Lift & Creator Blitz（第 5–6 周，墨色）、VIP Early-Access Drop（第 6–7 周，珊瑚色）和 Public Retail & Retargeting（第 7–8 周，墨色），带有可点击里程碑标记，详述每周关键交付物。
-   布局：全宽响应式 SVG 甘特板位于紧凑里程碑详情条上方。
-8. **幻灯片 07 — 创意信息支柱** — 标题 'Three Stories Every Asset Must Tell'。三张高对比度支柱卡片：Pillar 01 Honest Sound（'Flat response, zero bass mud'）、Pillar 02 Desk-First Industrial Craft（'Machined aluminum that earns its footprint'）和 Pillar 03 Plug-and-Play Speed（'Calibrated in 20 seconds over single USB-C'）。每张卡片搭配 Headline Hook、Visual Direction 和 Best Format（15s vertical demo、comparison carousel、unboxing reel）。
-   布局：3 列卡片网格，粗体编号标题采用珊瑚色、黄色和墨色。
-9. **幻灯片 08 — 影响者、创作者与 PR 节奏** — 标题 'Orchestrating 45 Creator Drops on Embargo Day'。左侧：3 个创作者层级（5 Flagship Tech Reviewers、15 Mid-Tier Audio Producers、25 Aesthetic Desk Creators），包含数量、交付形式和预期观看量。右侧：4 步禁运波次时间线（Seed -> Check-In -> Embargo Lift 09:00 EST -> Second-Wave Shorts），展示协调的触达峰值。
-   布局：6/6 分割，配分层创作者卡片和阶梯式 PR 节奏图。
-10. **幻灯片 09 — 发布优惠与推荐机制** — 标题 'Turning Waitlist Sign-Ups Into Launch-Day Advocates'。解释 48 小时 VIP 早鸟窗口（$30 off + custom braided cable）、分层推荐奖励（1 friend = priority batch、3 friends = desktop isolation pads），以及内联 SVG 转化提升对比条，展示 VIP 与冷流量对比。
-   布局：2 列优惠架构 + 底部 SVG 转化对比条。
-11. **幻灯片 10 — KPI 目标记分卡** — 标题 'How We Measure Success Week by Week'。3x2 网格中的六张结构化 KPI 目标卡片：Pre-Order Volume（[LAUNCH_TARGET]）、Waitlist Lead Cost（<$1.90）、Landing Conversion Rate（9.4%）、Blended Launch ROAS（4.2x）、Day-1 Sell-Through（65% of Batch 1）和 Earned Media Mentions（35+ tier-1 features），每张都有绿色/琥珀色/红色护栏阈值。
-   布局：3x2 清爽记分卡网格，配等宽目标值和护栏指示器。
-12. **幻灯片 11 — 交互式发布就绪检查清单** — 标题 'Pre-Flight Sign-Off Before Week 1'。交互式发布就绪检查清单横跨 6 个跨职能关卡（Hardware QA Samples Locked、Waitlist Page & Tracking Verified、45 Creator Kits Packed、Paid Creative Variations Approved、Press Kit & Spec Sheet Finalized、Fulfillment Capacity Confirmed），带有负责人徽章、可点击完成复选框（持久化在 localStorage 中）、SVG 绘制的实时就绪进度环，以及 Print PDF / Reset 按钮。
-   布局：8/4 分割，将交互式检查清单与深墨色发布就绪环面板配对。
+1. **演示外壳、总览网格（G）与演讲者备注（N）** — 紧凑顶部栏（`[BRAND] · GTM 策略`、章节胶囊、打印 PDF 按钮）与底部固定控制栏（上一页/下一页、等宽页码 `01 / 11`、可点击 11 段珊瑚红进度条、总览网格 `G`、演讲者备注与计时器 `N`、全屏 `F`）。按 G 打开响应式 11 格总览视图；按 N 打开对应页演讲备注与已用计时器。
+   布局：桌面端居中 16:9 舞台；移动端（<768px）纵向卡片演示视图并支持滑动翻页。
+2. **第 01 页 — 封面与营销大创意** — 左侧（7 列）：阳光黄胶囊徽章（`上市打法手册 · 8 周倒计时`）配 #121214 文字、粗体 Bricolage 主标题「[CAMPAIGN_THEME]」、副标题「[BRAND] [PRODUCT_NAME] 上市策略 · 总预算 [BUDGET_TOTAL] · 目标 [LAUNCH_TARGET]」以及 3 大核心上市支柱（候补名单势能、创作者口碑实证、零售首发引爆）。右侧视觉锚点（5 列）：大胆的深墨黑（#121214）硬件发布海报卡，内嵌鲜活珊瑚红（#FF4D4F）与阳光黄（#FACC15）绘制的几何声学/波形 SVG 徽章，展示发布窗口（8 周）、目标 ROAS（4.2x）与预售目标（[LAUNCH_TARGET]）。
+   布局：净雪白底面上的 7/5 大胆平面分栏；移动端纵向堆叠。
+3. **第 02 页 — 营销大创意与市场切入点** — 标题「为何紧凑型创作者早已厌倦塑料桌面音箱」。顶部编辑风对比横幅提炼消费者痛点与产品真相，下方紧接 3 张视觉实证卡（1.2L 体积实现监听级声学精准度、单线 USB-C 即时桌面声场校准、直售定价低于 1,799 元），点缀珊瑚红与阳光黄徽标。
+   布局：顶部全宽核心论点横条 + 下方 3 列实证卡片网格。
+4. **第 03 页 — 交互式目标客群画像卡片** — 标题「三类高意向核心买家人群」。可点击标签页切换 3 类虚构人群：（1）卧室编曲制作人（占比 42%）、（2）混合型视频剪辑师（占比 34%）、（3）极简桌搭收藏家（占比 24%）。点击任一画像即可刷新右侧详细档案面板，展示核心痛点、购买触发点、首要异议与反证、优先触达渠道及广告钩子示例。
+   布局：顶部 3 枚画像切换标签 + 下方结构化 2 列人物档案卡。
+5. **第 04 页 — 全链路获客漏斗图** — 标题「从 480 万精准曝光到 [LAUNCH_TARGET]」。代码绘制的交互式 SVG 四阶段漏斗（认知：480 万触达 -> 考虑：21 万落地页访问 -> 意向：4.8 万 VIP 候补名单 -> 转化：以 37.5% 候补转化率达成 [LAUNCH_TARGET]）。点击任意阶段可高亮其转化杠杆、主力创意形态与负责人。
+   布局：横向收窄 SVG 漏斗图（7 列）+ 选中阶段打法面板（5 列）；移动端纵向堆叠。
+6. **第 05 页 — 交互式渠道预算分配器** — 标题「[BUDGET_TOTAL] 渠道组合压力测试」。交互式情景切换开关（`均衡配置` / `投放驱动` / `自然口碑主导`），动态更新 5 大渠道的 SVG 水平柱状图（付费社媒与短视频、创作者寄测与赞助、搜索与购物广告、公关与发布活动、生命周期邮件与裂变推荐），并实时重算 3 项汇总 KPI：预计预售量、综合 CAC 与预期 ROAS。
+   布局：分段情景切换器 + 7/5 分栏排布动态 SVG 预算柱状图与实时预测卡。
+7. **第 06 页 — 8 周上市日历甘特图** — 标题「从预热到正式发售的八周倒计时」。覆盖第 1–8 周的代码绘制 SVG 甘特时间线，包含 5 条分色工作流：悬念预热与候补入口（第 1–3 周，黄色）、评测样机寄测（第 2–4 周，珊瑚红）、解禁日与创作者矩阵爆发（第 5–6 周，深墨黑）、VIP 抢先购首发（第 6–7 周，珊瑚红）以及公开发售与再营销（第 7–8 周，深墨黑），配备可点击里程碑节点查看每周关键交付物。
+   布局：全宽响应式 SVG 甘特看板 + 下方紧凑里程碑详情条。
+8. **第 07 页 — 创意信息三大支柱** — 标题「每一支素材都必须讲清的三个故事」。三张高对比度支柱卡片：支柱 01 真实之声（「平直频响，拒绝浑浊低频」）、支柱 02 桌面优先工业工艺（「精工切削铝合金，配得上每一寸桌面空间」）、支柱 03 即插即用效率（「单根 USB-C 20 秒完成声学校准」）。每张卡配对核心钩子文案、视觉方向与最佳内容形态（15 秒竖屏实测、对比轮播图、开箱短片）。
+   布局：3 列卡片网格，分别采用珊瑚红、阳光黄与深墨黑醒目编号头栏。
+9. **第 08 页 — 达人、创作者与公关发布节奏** — 标题「解禁日协同引爆 45 位创作者同步上线」。左侧：3 个创作者层级（5 位旗舰科技评测人、15 位中腰部音频制作人、25 位桌面美学博主），标明样机数、交付内容形式与预期播放量。右侧：4 步解禁波次时间轴（寄测 -> 中期跟进 -> 09:00 统一解禁 -> 第二波短视频扩散），呈现协同流量峰值。
+   布局：6/6 对半分栏，左侧分层创作者卡片，右侧阶梯式公关节奏图。
+10. **第 09 页 — 首发权益与裂变推荐机制** — 标题「把候补预约者转化为首发日推荐官」。详解 48 小时 VIP 早鸟窗口（立减 200 元 + 定制编织线材）、阶梯式裂变奖励（邀请 1 位好友 = 优先发货批次，邀请 3 位好友 = 赠桌面防震垫），并附内联 SVG 转化率提升对比柱状图展示 VIP 与冷流量差异。
+   布局：2 列权益架构卡 + 底部 SVG 转化对比条。
+11. **第 10 页 — KPI 目标计分卡** — 标题「按周追踪上市成败的核心标尺」。3x2 网格呈现 6 张结构化 KPI 目标卡：预售订单量（[LAUNCH_TARGET]）、候补获客成本（<14 元）、落地页转化率（9.4%）、综合上市 ROAS（4.2x）、首日售罄率（首批库存 65%）以及赢得媒体报道数（35+ 篇一线报道），每项均附绿/琥珀/红三色警戒阈值。
+   布局：3x2 利落计分卡网格，搭配等宽数字目标与警戒状态指示灯。
+12. **第 11 页 — 交互式上市前就绪检查清单** — 标题「第 1 周启动前的跨部门起飞签核」。覆盖 6 项跨部门卡点的交互式清单（硬件 QA 样机封版、候补页与埋点验证、45 套创作者礼盒打包完成、付费广告多版本素材获批、媒体资料包与规格表定稿、履约仓配产能确认），配备负责人徽章、支持 localStorage 持久化的可点击勾选框、SVG 实时就绪度进度环以及打印 PDF / 重置按钮。
+   布局：8/4 分栏，左侧交互式清单搭配右侧深墨黑上市就绪进度环面板。
 
-## 资产
-- 图标：安装 lucide-react（ISC）用于渠道图标、检查清单关卡和演示文稿控件。
-- 字体：通过 @fontsource 包（OFL）自托管 Bricolage Grotesque、Inter 和 IBM Plex Mono。
-- 图像：所有漏斗图形、预算图表、甘特图条、就绪环和封面硬件徽标均以内联 SVG 绘制。零外部图像。
+## 素材
+- icon：安装 lucide-react（ISC 协议）用于渠道图标、检查清单卡点与演示控制按钮。
+- font：通过 @fontsource 包（OFL 协议）本地自托管 Bricolage Grotesque、Inter 与 IBM Plex Mono。
+- image：所有漏斗图、预算图表、甘特条、就绪度进度环与封面硬件徽章均采用内联 SVG 绘制，零外部图片。
 
-## 不要做
-- 不使用后端、API 调用、CDN 脚本或外部 Google Fonts 链接。
-- 不使用真实的消费电子品牌、社交平台商标/标识，或具名的真实网红。
-- 不在白色背景上使用低对比度的黄色文字；Sunshine Yellow（#FACC15）背景必须始终搭配 Deep Ink（#121214）文字。
-- 生产构建中不生成 source maps，并始终使用 base: './'。
-- 在 390x844 移动端不出现横向溢出，在桌面端不出现 16:9 幻灯片被裁切。
-- 不硬编码真实日历日期；使用 Week 1–8 的相对排期标签。
-- 除可选的 [CREDIT] 槽位外，不提及 VibeFather 或竞争对手。
+## 禁忌事项
+- 严禁后端代码、API 请求、CDN 脚本或外部 Google Fonts 链接。
+- 严禁出现真实消费电子品牌、社交平台商标/标识或真实网红姓名。
+- 严禁在白底上使用低对比度黄色文字；阳光黄（#FACC15）背景务必始终搭配深墨黑（#121214）文字。
+- 生产构建禁止 source map，并始终设置 base: './'。
+- 390x844 移动端严禁水平溢出，桌面端严禁裁切 16:9 幻灯片。
+- 严禁硬编码真实日历日期；请统一使用第 1–8 周相对排期标签。
+- 除可选的 [CREDIT] 署名位外，严禁提及 VibeFather 或其他竞品。
 
 ---
-— Prompt by VibeFather · https://vibefather.ai/t/marketing-campaign-strategy-deck · CC BY-NC 4.0 (non-commercial; commercial use needs a VibeFather Pro license) · Request removal: https://vibefather.ai/takedown
+— Prompt by VibeFather · https://vibefather.ai/t/marketing-campaign-strategy-deck · CC BY-NC 4.0（非商业用途；商业使用需获得 VibeFather Pro 许可）· 下架申诉：https://vibefather.ai/takedown

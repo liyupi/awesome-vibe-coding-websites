@@ -1,39 +1,40 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
-# Santa Global Flight Radar Command
+# 圣诞老人全球飞行雷达指挥中心
 
-完全按照下面的描述构建这个网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
+严格按照以下说明构建本网站。将 [VARIABLES] 替换为你自己的内容，其余部分保持不变。
 
 ## 简介
-打造一个非凡的复古航天风格 **Three.js 3D 圣诞老人全球飞行雷达与北极任务控制中心**（'[COMMAND_NAME]'），其中为 [RECIPIENT_NAME] 在 [CUSTOM_CITY] 安排了一个预定的黄金优先停靠站，携带清单物品 '[GIFT_MANIFEST]'。风格如同一个利落的 NASA 遇上北欧假日追踪中心（`#040A12` 深空轨道虚空、`#0B1826` 战术雷达控制台玻璃、`#34F5A4` 雷达扫描磷光翡翠绿、`#F43F5E` 雪橇应答器绯红、`#FBBF24` 优先黄金城市信标与星光尾迹、`#93C5FD` 大气菲涅尔边缘蓝、`#EDF6FF` 简洁仪表排版），架构 22+ 个模块化 TypeScript 文件：(1) **3D 发光夜地球与大气边缘** — 程序化高分辨率 Canvas2D 等距圆柱夜地球纹理，包含可辨认的大陆陆地、发光的金色城市灯光簇、闪烁的北极雪冠、微妙的经纬网格、自定义 GLSL 大气菲涅尔光晕、北极上空的极地极光环，以及 20 个可交互发光城市信标 + 收件人的脉动 **黄金优先停靠站信标（`[CUSTOM_CITY] · FOR [RECIPIENT_NAME]`）**；(2) **动画 3D 超音速雪橇、驯鹿尾迹与礼物投放** — 雕刻的微型发光雪橇 + 发光的鲁道夫绯红鼻子信标，沿所有 20 个城市之间的高架大圆样条曲线巡航，拖曳闪烁星光粒子，在城市飞越时发出脉动投递冲击波环，以及 4 个丝滑摄像机（`Global Orbit`、`Sleigh Chase Cam`、`Polar Command`、`Focus Priority Stop`）；(3) **战术任务控制 HUD 与实时 CRT 雷达示波器** — 实时 Canvas2D 扫描翡翠绿雷达示波器，绘制附近空域光点、实时滚动 `Gifts Delivered` 计数器（`2,418,920,410+`）、`Sleigh Velocity (Mach)`、`Altitude (ft)`、`Next Waypoint ETA`、`Reindeer Carrot Reserve`，以及可点击的飞行清单日志；(4) **病毒式传播的“安排我的城市 / 优先停靠站”定制器（`#gift=`）** — 输入任意收件人姓名，从 30+ 个全球城市中选择（或自定义城市名称 + 纬度/经度），输入他们的秘密礼物清单与圣诞老人派送备注，点击 `Lock Priority Waypoint` 立即在 3D 地球上重新规划路线/高亮他们脉动的黄金信标，并复制一个可分享的 `#gift=` 任务链接！；以及 (5) **程序化航天无线电提示音与雪橇铃音频 + 官方飞行证书 PNG 与 20 秒雪橇拦截 `.webm` 导出** — 清脆的 Web Audio 雷达 ping、柔和的 VHF 提示音遥测、雪橇铃飞越闪烁，外加 2x 官方北极飞行许可证书 PNG 与 20 秒 60fps 雪橇拦截视频！
+构建一座惊艳非凡的复古航天风 **Three.js 3D 圣诞老人全球飞行雷达与北极任务指挥中心**（「[COMMAND_NAME]」），专为 [RECIPIENT_NAME] 在 [CUSTOM_CITY] 安排金色优先停靠站，随船搭载礼品清单「[GIFT_MANIFEST]」。视觉融合利落的航天测控中心与北欧圣诞魔法美学（`#040A12` 深空轨道底色、`#0B1826` 战术雷达控制台玻璃、`#34F5A4` 雷达扫描荧光翡翠绿、`#F43F5E` 雪橇应答器绯红、`#FBBF24` 金色优先城市信标与星光尾迹、`#93C5FD` 大气菲涅尔边缘蓝、`#EDF6FF` 清晰仪表排版文字），划分 22+ 个模块化 TypeScript 文件：(1) **3D 发光夜地球与大气边缘光晕** — 高精度程序化 Canvas2D 等距柱状投影夜地球贴图，含清晰可辨的大陆板块、璀璨金色城市灯火群、微光闪烁的北极冰盖、精致经纬网格、定制 GLSL 大气菲涅尔光环、北极上空极光圆环、20 个可交互发光城市信标，以及收礼人的脉动**金色优先停靠信标（`[CUSTOM_CITY] · 致 [RECIPIENT_NAME]`）**；(2) **动态 3D 超音速雪橇、驯鹿星迹与礼品空投** — 精雕发光迷你雪橇与鲁道夫红鼻应答信标，沿高空大圆样条航线穿梭全部 20 座城市，拖曳璀璨星尘尾迹，飞掠城市时释放脉动派送光波环，配 4 个丝滑机位（`全球轨道`、`雪橇追焦视角`、`北极指挥视角`、`聚焦优先停靠站`）；(3) **战术任务控制 HUD 与实时 CRT 雷达扫描屏** — 实时 Canvas2D 荧光绿扫描雷达屏绘制周边空域回波点，配实时滚动的`已派送礼物`计数器（`2,418,920,410+`）、`雪橇马赫速度（Mach）`、`飞行高度（ft）`、`下一航点预计到达 ETA`、`驯鹿胡萝卜储备量`，以及可点击的飞行清单日志；(4) **爆款「定制我的城市 / 优先停靠站」配置器（`#gift=`）** — 输入任意收礼人姓名，从 30+ 全球城市中选择（或自定义城市名称与经纬度），填写专属秘密礼物清单与圣诞老人调度寄语，点击 `锁定优先航点` 即可立刻在 3D 地球上重绘/高亮其脉动金色信标，并一键复制可分享的 `#gift=` 任务链接！；(5) **程序化航天电台提示音与雪橇铃声音频 + 官方飞行放行证书 PNG 与 20 秒雪橇拦截 `.webm` 视频导出** — 清脆 Web Audio 雷达声呐脉冲、柔和 VHF 电台提示音、雪橇飞掠铃声微光，以及 2x 北极官方飞行放行证书 PNG 与 20 秒 60fps 雪橇拦截影片！
 
-- 受众：家庭、儿童、假日派对主办者、远程全球团队，以及交互式 3D 地球与触感航天遥测 UI 的爱好者。
-- 目标：带来即时的“任务控制”愉悦感——观看圣诞老人的雪橇划过发光的 3D 夜地球，并看到你爱的人所在的城市作为优先黄金停靠站亮起。
-- 基调：利落的航天精度融入温暖的圣诞魔法：磷光雷达翡翠绿、金色城市灯光、绯红鲁道夫应答器，以及欢乐的惊奇感。
+- 目标受众：家庭用户、儿童、节日派对主办方、全球远程团队，以及热爱交互式 3D 地球与硬核航天遥测界面的用户。
+- 核心目标：即刻带来「航天任务指挥中心」的惊喜愉悦——注视圣诞老人雪橇划过璀璨 3D 夜地球，并亲眼看见挚爱所在城市点亮金色优先停靠信标。
+- 风格基调：利落精准的航天测控质感融入温暖圣诞魔力：荧光绿雷达扫掠、金色城市灯火、绯红鲁道夫应答信标与纯粹童心奇观。
 
 ## 技术栈
 - 框架：Vite 5 + React 18 + TypeScript
 - 样式：Tailwind CSS 3.4
-- 库：three（MIT）、@types/three（MIT）、lucide-react（ISC）、@fontsource/space-grotesk（OFL-1.1）、@fontsource/inter（OFL-1.1）、@fontsource/jetbrains-mono（OFL-1.1）
-- 构建：`npm run build` → `dist/` 中的静态文件。无后端、无服务器代码、无外部 API。
-- 设置：
-  - 配置 vite.config.ts，设置 base: './' 和 build: { sourcemap: false }。将 three 拆分为独立的 vendor chunk。
-  - 在 src/main.tsx 中本地打包纯拉丁字符的 @fontsource/space-grotesk（500、600、700）、@fontsource/inter（400、500、600）和 @fontsource/jetbrains-mono（400、500、600）。
-  - 在 src/data/（worldCities.ts 20 个路线航点 + 30+ 个可选收件城市，含精确经纬度、当地节日问候与天气）、src/globe/（earthTextureGen.ts 高细节程序化 Canvas2D 大陆、城市灯光簇与极地冰盖图，atmosphereShader.ts GLSL 菲涅尔边缘辉光与极地极光冠，flightArcs.ts 大圆 3D 样条路径、城市信标与礼物投放涟漪环，sleighBuilder.ts 发光微型雪橇 + Rudolph 深红信标 + 发光粒子尾迹，radarGlobeEngine.ts Three.js 控制器，pixelRatio <= 1.5、OrbitControls、射线检测城市信标选择与 4 种相机模式）、src/audio/（radarAudio.ts Web Audio 声呐脉冲、VHF 无线电提示音、优先停靠号角与雪橇铃扫频 + MediaStreamDestination）、src/store/（flightStore.ts 含 #gift= 编码/解码）、src/exporters/（exportRadar.ts 20s Sleigh Intercept WebM + 2x Official Flight Certificate PNG）和 src/components/（CommandHeader.tsx、GlobeCanvas.tsx、TelemetrySidebar.tsx、CrtRadarScope.tsx、PriorityStopModal.tsx、ExportModal.tsx）中架构 22+ 个模块化 TypeScript 文件。
-  - 立即以 'Global Orbit' 打开，框住发光的 Night-Earth 地球，带有活跃的翡翠绿/金色飞行弧线，圣诞老人的雪橇正在飞行并带有闪烁尾迹，实时遥测计数器跳动，以及脉动的 Golden Priority Stop 信标可见。
-  - 当 WebGL2 不可用时，包含丰富的 Canvas2D 极地投影地球回退方案，零控制台错误，零日历年/日期戳，零 <a href='./'> 链接。
-  - 在 Playwright 中于 1440x900、1920x1080、390x844 移动端和 prefers-reduced-motion 下，跨所有 4 种相机、点击城市信标、安排自定义收件城市停靠、#gift= 分享状态以及 PNG/WebM 导出模态框进行全面验证。
+- 依赖库：three (MIT)、@types/three (MIT)、lucide-react (ISC)、@fontsource/space-grotesk (OFL-1.1)、@fontsource/inter (OFL-1.1)、@fontsource/jetbrains-mono (OFL-1.1)
+- 构建：`npm run build` → 在 `dist/` 生成静态文件。无后端、无服务端代码、无外部 API。
+- 配置与架构要求：
+  - 在 `vite.config.ts` 中配置 `base: './'` 与 `build: { sourcemap: false }`，并将 `three` 拆分为独立的 vendor chunk。
+  - 在 `src/main.tsx` 中本地打包纯拉丁字体 `@fontsource/space-grotesk`（500、600、700）、`@fontsource/inter`（400、500、600）与 `@fontsource/jetbrains-mono`（400、500、600）。
+  - 设计 22+ 个模块化 TypeScript 文件，分布于 `src/data/`（`worldCities.ts` 20 个航线航点 + 30+ 可选收礼人城市及精确经纬度、当地节日问候与天气）、`src/globe/`（`earthTextureGen.ts` 高精度程序化 Canvas2D 大陆、城市灯火群与极地冰盖贴图；`atmosphereShader.ts` GLSL 菲涅尔边缘光晕与北极极光冠；`flightArcs.ts` 大圆 3D 样条航线、城市信标与空投涟漪环；`sleighBuilder.ts` 发光迷你雪橇 + 鲁道夫红鼻信标 + 发光粒子星迹；`radarGlobeEngine.ts` Three.js 控制器，含 `pixelRatio <= 1.5`、OrbitControls、射线拾取城市信标与 4 种机位模式）、`src/audio/`（`radarAudio.ts` Web Audio 声呐脉冲、VHF 电台提示音、优先停靠号角与雪橇铃声扫掠，接驳 `MediaStreamDestination`）、`src/store/`（`flightStore.ts` 支持 `#gift=` 编解码）、`src/exporters/`（`exportRadar.ts` 20 秒雪橇拦截 WebM + 2x 官方飞行证书 PNG）以及 `src/components/`（`CommandHeader.tsx`、`GlobeCanvas.tsx`、`TelemetrySidebar.tsx`、`CrtRadarScope.tsx`、`PriorityStopModal.tsx`、`ExportModal.tsx`）。
+  - 打开即处于「全球轨道」视角，清晰构图发光夜地球、翠绿/金色动态航线弧、拖着璀璨星迹疾驰的圣诞雪橇、跳动中的实时遥测计数，以及醒目脉动的金色优先停靠信标。
+  - 当 WebGL2 不可用时提供精美的 Canvas2D 极地投影地球降级方案，确保零控制台报错、零日历年份/日期戳与零 `<a href='./'>` 链接。
+  - 在 Playwright 中针对 1440x900、1920x1080、390x844 移动端及 `prefers-reduced-motion` 全面测试全部 4 个机位、点击城市信标、定制专属收礼人城市停靠、`#gift=` 分享状态与 PNG/WebM 导出弹窗。
 
 ## 变量
-- [COMMAND_NAME] — 飞行指令呼号（默认：“Northstar Flight Command”）。虚构的极地任务控制中心名称
-- [RECIPIENT_NAME] — 优先停靠收件人（默认：“Leo”）。列在圣诞老人优先信标上的孩子或朋友
-- [CUSTOM_CITY] — 优先停靠城市（默认：“Toronto”）。以脉动金色信标高亮显示的城市
-- [GIFT_MANIFEST] — 货物清单项目（默认：“Wooden Astronomy Telescope & Cocoa Kit”）。列在飞行许可证书上的特别礼物
-- [CREDIT] — 在页脚保留一个小型“Template by VibeFather”链接，指向 https://vibefather.ai/t/santa-global-flight-radar-command（默认：是；删除此行即可移除）
+- [COMMAND_NAME] — 飞行指挥中心呼号（默认值：「北极星飞行指挥中心」）。虚构的极地任务控制中心名称
+- [RECIPIENT_NAME] — 优先停靠收礼人（默认值：「乐乐」）。标注在圣诞老人优先信标上的孩子或好友名字
+- [CUSTOM_CITY] — 优先停靠城市（默认值：「多伦多」）。以脉动金色信标高亮显示的城市
+- [GIFT_MANIFEST] — 货运礼物清单（默认值：「木质天文望远镜与热可可礼盒」）。印在飞行放行证书上的特别礼物
+- [CREDIT] — 在页脚保留一个小号「Template by VibeFather」链接指向 https://vibefather.ai/t/santa-global-flight-radar-command（默认值：yes；删除此行可移除）
 
-页面与区块下的文案是按默认值编写的。如果你的值不同，请为它们重写每一个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块作为键，以便之后无需改动组件即可替换内容。
+「页面与区块」中的文案基于默认值撰写。如果你的变量值不同，请按相同篇幅、基调与结构重写所有标题、段落、标签与画面内容；布局、配色、字体与动效保持不变。
+将所有文案、图片路径与链接集中存放在同一个内容文件（例如 `src/content.ts`）中并按区块索引，方便日后在不改动组件代码的前提下替换内容。
 
 ---
-这是 VibeFather Pro 模板公开的部分。页面区块、布局、动效和素材说明仅对 Pro 会员开放：https://vibefather.ai/templates/santa-global-flight-radar-command?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=pro-prompt-zh
+这是 VibeFather Pro 模板公开预览的部分。完整中文/英文提示词（设计细节、完整页面区块、动效与素材指令）及工程源码仅对 Pro 会员开放：https://vibefather.ai/zh/templates/santa-global-flight-radar-command?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=pro-prompt-zh

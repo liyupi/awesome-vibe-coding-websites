@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/principal-product-designer-resume?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/principal-product-designer-resume/d8466171-dd38-46ea-9604-744fd501dcb9/webp.2ae69bfa26.webp" width="100%" alt="Principal Product Designer Resume — Dual-Mode ATS Principal Designer Resume built by Gemini 4 Neon"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/principal-product-designer-resume?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/principal-product-designer-resume?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A refined dual-mode interactive portfolio resume and strict 1-page ATS-friendly print CV tailored for Principal and Staff Product Designers. Dressed in Warm Cream Paper, Editorial Charcoal, Terracotta Craft Accent, and Systems Cobalt, it lets hiring managers and founders toggle effortlessly between Visual Editorial Mode (clickable case-study impact metrics drawer with problem-to-outcome narratives, interactive Design-System Token Mini-Inspector showcasing typography scale & WCAG contrast ratios, and visual career timeline rail) and Clean ATS Print Mode (single-column monochrome parseable layout backed by a strict 1-page @media print stylesheet), plus one-click copy contact and instant Print / Save PDF.
 

@@ -1,127 +1,127 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
-# 老年生活社区网站
+# 养老社区网站
 
-完全按照以下描述构建此网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
+请严格按照以下说明构建此网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
 
 ## 简介
-为 [BRAND] 构建一个原创的单页网站，[BRAND] 是位于 [LOCATION] 的 [COMMUNITY_TYPE]。该网站服务于 [AUDIENCE]，采用大号易读字体、常驻的文字大小控件、独立生活、辅助生活和记忆照护的清晰对比、可筛选的日常生活图库、示例餐饮菜单、可选户型图，以及客户端导览请求。使用下方默认英文文案，并在变量值变化时重写每一个品牌特定、地点特定、受众特定和照护特定的细节。
+为位于 [LOCATION] 的 [COMMUNITY_TYPE] [BRAND] 构建一套原创单页网站。网站面向 [AUDIENCE]，提供清晰易读的大号排版、可持久化的字号切换控件，直观对比独立生活、协助生活与记忆照护三类照护方案，并配有可筛选的日常生活画廊、示例餐饮菜单、可选户型平面图及纯前端本地保存的参观预约表单。下方文案基于默认内容编写，当变量值更改时，请同步重写所有与品牌、地点、受众及照护模式相关的细节。
 
-- 受众：正在为自己研究下一个住所的老年人，以及与他们一起比较社区的成年子女、伴侣或照护者。次要受众是需要一个无障碍、可信赖的营销和导览请求网站的养老社区运营者。
-- 目标：让照护选项和日常生活易于理解，让访客按自己的阅读大小和节奏浏览，回答关于餐食和住所的实际问题，并提供清晰的导览请求，不依赖后端服务，也不做虚假的提交声明。
-- 语气：温暖、平静、尊重且具体。把住户当作独立的成年人来对话，绝不当作病人或孩子。使用平实的美国英语，给出具体的日常安排和包含项，不做基于恐惧的销售，不做临床承诺，不做夸大宣传。
+- 目标受众：正在自主考察理想居所的长辈，以及陪同对比社区环境的子女、伴侣或照护者；次级受众为需要高无障碍水准与可信赖展示体验的养老社区运营方。
+- 目标：清晰呈现照护选项与日常起居，让访客按自己舒适的字号与节奏从容阅读，务实解答膳食与居住空间的疑问，并在不引入后端服务、不虚构提交结果的前提下提供清晰的参观预约体验。
+- 语调：温暖、沉静、尊重且具体务实。始终将长辈视为独立自主的成年人，绝不用对待病人或孩童的口吻。语言平实自然，列明具体日常安排与包含服务，拒绝焦虑营销、医疗疗效承诺或夸大宣传。
 
 ## 技术栈
 - 框架：Vite 6 + React 19 + TypeScript
 - 样式：Tailwind CSS 4
-- 库：react（MIT）、react-dom（MIT）、tailwindcss（MIT）、@tailwindcss/vite（MIT）、motion（MIT）、lucide-react（ISC）、@fontsource-variable/fraunces（OFL-1.1）、@fontsource/atkinson-hyperlegible（OFL-1.1）
-- 构建：`npm run build` → 静态文件输出到 `dist/`。无后端、无服务端代码、无外部 API。
-- 配置：
-  - 在 vite.config.ts 中配置 base './'、build.sourcemap false，以及 React 和 Tailwind 的 Vite 插件。生产入口为 index.html，所有资源 URL 必须为相对路径。
-  - 使用 Tailwind CSS 4，并在 src/index.css 中配置一个小型主题，用于精确的颜色、字体族、焦点环、文本尺寸变体、关键帧、打印规则和减少动态效果覆盖。将可复用的界面组件放在 src/components 中。
-  - 将所有变量默认值、标题、段落、导航标签、护理描述、对比值、画廊说明、菜单项、平面图详情、评价、常见问题、联系方式和资源路径放在 src/content.ts 中。变量变更时重写默认特定内容；绝不要遗留之前的品牌、位置、受众、社区类型或电话号码。
-  - 将共享状态放在 src/App.tsx 中。在 React 中实现文本尺寸偏好、画廊筛选、灯箱状态、护理和餐饮标签页、平面图选择、移动端导航以及参观请求草稿。仅将文本尺寸偏好和本地参观请求持久化到 localStorage，并在存储不可用时提供安全回退。
-  - 在 src/main.tsx 中导入自托管的 Fraunces Variable 和 Atkinson Hyperlegible 400/700。通过 motion/react 使用 Motion for React，并使用 Lucide React 作为界面图标；不要加载任何 CDN 资源。
-  - 从圆角建筑拱门和两个简单的常绿叶片形状创建原创 favicon。不要模仿真实社区标志或使用可识别的设施徽章。
-  - 使用语义化地标、跳过链接、带标签的控件、可键盘操作的标签页和对话框、可见焦点以及 aria-live 确认。所有点击目标至少为 44×44px，主要表单控件高度至少为 52px。
+- 依赖库：react (MIT)、react-dom (MIT)、tailwindcss (MIT)、@tailwindcss/vite (MIT)、motion (MIT)、lucide-react (ISC)、@fontsource-variable/fraunces (OFL-1.1)、@fontsource/atkinson-hyperlegible (OFL-1.1)
+- 构建：`npm run build` → 输出静态文件至 `dist/`。无后端、无服务端代码、无外部 API。
+- 环境配置：
+  - 在 vite.config.ts 中配置 base 为 './'、build.sourcemap 为 false，并启用 React 与 Tailwind Vite 插件。生产入口为 index.html，所有资源路径必须为相对路径。
+  - 使用 Tailwind CSS 4，并在精简的 src/index.css 中定义主题配色、字体族、焦点环、字号变体、关键帧动画、打印样式与减弱动效覆盖规则。可复用界面组件统一置于 src/components。
+  - 将全部变量默认值、标题、段落、导航标签、照护说明、对比项、画廊图注、菜单菜品、户型详情、评价、常见问题、联系方式与资源路径集中存放在 src/content.ts。更换变量时须完整重写默认相关内容，切勿残留原品牌名、地点、受众、社区类型或电话号码。
+  - 在 src/App.tsx 中管理共享状态，用 React 实现字号偏好、画廊筛选、灯箱状态、照护与餐饮标签页、户型选择、移动端导航以及参观预约草稿。仅将字号偏好与本地预约记录持久化到 localStorage，并在存储不可用时做好安全降级。
+  - 在 src/main.tsx 中本地导入自托管的 Fraunces Variable 与 Atkinson Hyperlegible 400/700；通过 motion/react 使用 Motion for React，用 lucide-react 提供界面图标，严禁加载任何 CDN 资源。
+  - 设计原创 favicon：一枚圆润的建筑拱门搭配两片简洁的常青树叶，不要模仿任何真实社区标志或可辨识的机构徽章。
+  - 严格使用语义化地标元素、跳过导航链接、带清晰标签的控件、支持键盘操作的标签页与弹窗、醒目焦点环及 aria-live 状态播报。所有点击目标不小于 44×44px，主要表单控件高度不小于 52px。
 
 ## 变量
-- [BRAND] — 社区名称（默认："Avenbrook Community"）。一个虚构的养老社区名称，全站通用。
-- [LOCATION] — 社区位置（默认："Asheville, North Carolina"）。一个城市和州或地区；请相应调整地址和本地引用。
-- [COMMUNITY_TYPE] — 社区类型（默认："full-service senior living community"）。一个简短的小写短语，描述社区模式。
-- [AUDIENCE] — 主要受众（默认："older adults and their families"）。一个简短的小写短语，描述社区欢迎的人群。
-- [PHONE] — 参观电话（默认："(828) 555-0146"）。一个显示用和电话链接用的号码；请使用虚构的示例联系方式。
-- [CREDIT] — 在页脚保留一个小型 "Template by VibeFather" 链接，指向 https://vibefather.ai/t/senior-living-community-website（默认：是；删除此行即可移除）
+- [BRAND] — 社区名称（默认：「青溪颐养社区」）。贯穿全站的虚构养老社区名称。
+- [LOCATION] — 社区所在地（默认：「北卡罗来纳州阿什维尔」）。城市与州/地区名称，地址与当地细节随之适配。
+- [COMMUNITY_TYPE] — 社区类型（默认：「全服务养老生活社区」）。简短描述社区运营模式的词组。
+- [AUDIENCE] — 核心受众（默认：「长辈及其家人」）。简短描述社区服务对象的词组。
+- [PHONE] — 参观预约电话（默认：「(828) 555-0146」）。用于页面展示与电话链接的虚构示例号码。
+- [CREDIT] — 在页脚保留一小行「Template by VibeFather」链接至 https://vibefather.ai/t/senior-living-community-website（默认：yes；删除此行可移除）
 
-Pages & Sections 下的文案是按默认值撰写的。如果你的取值不同，请为它们重写每一个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块作为键，以便日后无需改动组件即可替换内容。
+以下「页面与区块」中的文案基于默认值编写。如果你的变量值不同，请相应重写每条标题、段落、标签与画面说明——保持相同篇幅、语调与结构。布局、配色、字体与动效保持不变。
+将所有文案、图像路径与链接集中在同一个内容文件（例如 `src/content.ts`）中并按区块索引，便于后续无需修改组件即可替换内容。
 
-## 设计
-### 颜色
-- 象牙白（Ivory）`#F7F3EA` — 主页面画布和温暖的留白空间。
-- 纸白（Paper）`#FFFDF8` — 页眉、卡片、表单控件、菜单和灯箱表面。
-- 常青绿（Evergreen）`#183C34` — 主文本、深色按钮、页脚、激活控件和粗图标描边。
-- 柔松绿（Soft Pine）`#52665D` — 16px 或更大的次要文案；切勿用于浅淡的微型文字。
-- 鼠尾草绿（Sage）`#DEE7D9` — 选中的标签页、护理高亮、日程行和柔和信息面板。
-- 陶土红（Clay）`#984B34` — 小型编辑性点缀、下划线和次要强调；仅在对比度达标处与 Ivory 或 Paper 文本搭配使用。
-- 蜂蜜黄（Honey）`#E6B65C` — 激活标记和 Evergreen 文本后方的小型装饰性高亮，切勿用作 Ivory 背景上的正文文本。
-- 亚麻线色（Linen Line）`#CBD1C5` — 一像素边框、输入框轮廓、对比分隔线和分隔符。
+## 设计规范
+### 色彩
+- 象牙白 `#F7F3EA` — 主页面画布与温暖留白底色。
+- 暖纸白 `#FFFDF8` — 页眉、卡片、表单控件、菜单与灯箱表面。
+- 常青深绿 `#183C34` — 主文字、深色按钮、页脚、激活态控件与清晰图标描边。
+- 柔松绿 `#52665D` — 16px 及以上次要正文；绝不用于浅淡微小字号。
+- 鼠尾草浅绿 `#DEE7D9` — 选中标签页、照护高亮区、日程行与柔和信息面板。
+- 陶土红 `#984B34` — 克制的编辑感点缀、下划线与次级强调；仅在对比度达标时搭配象牙白或暖纸白文字。
+- 暖蜜黄 `#E6B65C` — 激活标记与常青深绿文字背后的小面积装饰高亮，绝不作为正文文字直接置于象牙白之上。
+- 亚麻灰线 `#CBD1C5` — 1px 细边框、输入框描边、对比表格线条与分隔线。
 
-### 字体排印
-- 展示文字、章节标题和大型引文：Fraunces Variable（OFL），字重 500/600/700
-- 正文、导航、控件、表格和数字：Atkinson Hyperlegible（OFL），字重 400/700
+### 字体排版
+- 展示标题、区块大标题与大号引语：Fraunces Variable (OFL)，字重 500/600/700
+- 正文、导航、界面控件、表格与数字：Atkinson Hyperlegible (OFL)，字重 400/700
 
 ### 布局与动效
-- 间距：使用居中的 1200px 最大容器，桌面端 32px 边距，移动端 20px 边距。基于 8px 基础网格构建。桌面端区块垂直内边距为 96px，移动端区块为 64px。首屏顶部内边距 48px、底部 64px。卡片内边距 24–32px，表单行间距 20px，正文最大行宽 68 个字符。
-- 圆角：首屏和画廊摄影使用 28px 圆角，主要面板和对话框使用 20px，卡片和输入框使用 14px，仅文字大小、筛选和时间段控件使用全圆角胶囊形。使用 1px Linen Line 边框和非常克制的阴影，而不是让每个区块都悬浮起来。
-- 动效：主要区块使用 Motion 的 whileInView 一次性揭示：不透明度从 0 到 1，y 从 14 到 0，持续 420ms，直接子元素错开 60ms，视口触发量 0.16。
-- 动效：标签页、画廊筛选、移动端导航、手风琴高度、按钮和焦点状态使用 180–220ms 过渡；切勿因动画完成而延迟阅读。
-- 动效：画廊灯箱以 180ms 不透明度和 8px 缩放过渡打开；支持 Escape、左右方向键、焦点捕获，并将焦点恢复到原始缩略图。
-- 动效：选中的护理详情、餐饮菜单和平面图绘制以 180ms 交叉淡入淡出，同时保持面板尺寸足够稳定以避免布局跳动。
-- 动效：启用 prefers-reduced-motion 时，移除变换和平滑滚动，立即显示最终状态，并保持所有交互功能正常。
-- 图像：使用六张专为此模板生成、协调一致的写实编辑风格图片。共享外观为柔和的上午晚些时候光线、柔和的鼠尾草绿、奶油色、蜂蜜橡木色和陶土色，真实的住宅材料，微妙的 35mm 胶片颗粒，以及平静的纪实构图。通过空间、活动和餐食展示一个运营中的社区，而不是机构走廊或摆拍的临床场景。人物为虚构，年龄和族裔多样，仅从背后或远处拍摄，无可辨认的面部。首屏是一个宽敞的庭院场景，绝不是面部特写。将每张图片下载到本地，并在 ASSETS.md 中列出每张图片及提供的生成资产署名。不要添加其他照片、徽标、可读标牌、水印或品牌物品。
+- 间距：居中最大 1200px 容器，桌面端左右留白 32px，移动端 20px。基于 8px 网格构建。桌面端区块上下内边距 96px，移动端 64px；首屏上内边距 48px、下内边距 64px。卡片内边距 24–32px，表单行间距 20px，正文单行最大行宽不超过 68 个字符。
+- 圆角：首屏与画廊摄影图 28px，大型面板与弹窗 20px，卡片与输入框 14px，全胶囊圆角仅用于字号切换、筛选与时段选择控件。优先使用 1px 亚麻灰线边框与极克制的阴影，避免让每个区块都显得浮空。
+- 动效：主要区块使用 Motion whileInView 仅显现一次：420ms 内从 opacity 0→1、y 14→0，直接子元素错开 60ms，viewport amount 0.16。
+- 动效：标签页切换、画廊筛选、移动端导航、手风琴高度、按钮与焦点态采用 180–220ms 过渡，绝不因动画而拖慢阅读。
+- 动效：画廊灯箱以 180ms 透明度与 8px 缩放过渡打开，支持 Escape 关闭、左右方向键切换、焦点陷阱，并在关闭时将焦点归还至触发缩略图。
+- 动效：切换照护详情、餐饮菜单与户型图时以 180ms 交叉淡入淡出，并保持面板尺寸稳定以免发生布局跳动。
+- 动效：开启 prefers-reduced-motion 时移除位移与平滑滚动，直接呈现最终状态，同时保留全部交互功能。
+- 视觉图像：使用专为本模板生成的六张风格统一的写实编辑风摄影图。整体基调为柔和的上午晚些时候自然光、低饱和鼠尾草绿、奶油米、暖橡木与陶土色，呈现真实家居材质、细腻 35mm 胶片颗粒与沉静纪实构图，通过生活空间、日常活动与餐桌画面展现鲜活社区，而非冰冷的机构走廊或摆拍医疗场景。画面中人物均为虚构、年龄与族裔多元，且仅从背影或远景入镜、无清晰可辨认面孔。首屏为开阔庭院场景，严禁人脸特写。将六张图片全部下载至本地，并在 ASSETS.md 中记录提供的生成资源署名；不要额外添加其他照片、商标、清晰文字标牌、水印或品牌物件。
 
 ## 页面与区块
-### [BRAND] — [LOCATION] 的老年生活（`index.html`）
-1. **无障碍页头与照片主视觉** — 以一个“跳转到主要内容”链接开始，该链接在获得焦点时可见。创建一个 76px 的粘性 Paper 页头，底部带 Linen Line 边框。左侧：原始的拱形与叶片 favicon 以及使用 Atkinson Hyperlegible 700 字体的 [BRAND]。桌面端居中锚点：护理选项、日常生活、餐饮、居所、常见问题。右侧：一个带 Lucide CaseSensitive 图标的文字大小按钮，可见状态为“标准”或“大号”，以及一个 Evergreen 的“预约参观”按钮。文字大小按钮切换根元素的 data-text-size 属性和 aria-pressed，将偏好保存在本地，并将正文从 18px 提升到 20px，次要文案从 16px 提升到 18px，控件标签提升 2px，且不出现裁切或页面横向溢出。移动端显示品牌、文字大小和菜单；将导航、[PHONE] 和“预约参观”放入展开菜单中。主视觉眉题：[COMMUNITY_TYPE] · [LOCATION]。H1 使用 Fraunces 600：熟悉的节奏。在重要时刻给予支持。辅助文案：[BRAND] 以贴心的护理、美味的餐食，以及围绕您所喜爱之事安排的日子，欢迎 [AUDIENCE]。主 CTA：探索护理选项。次 CTA：预约参观。添加一个低调的电话链接：有疑问？请致电 [PHONE]。使用 hero-courtyard.webp，替代文本：一个温馨住宅社区中有顶棚的花园步道和庭院。在左下方添加一个小型 Paper 说明卡片：一个为悠闲清晨而设的庭院。
-   布局：主视觉为 12 列网格，5 列用于文案，7 列用于照片，列间距 56px，主视觉主体最小高度 570px。H1 为 clamp(48px, 5vw, 72px)，行高 1.02，字距 -0.025em。正文为 19px，行高 1.6。图片填充 4:3 的桌面框架，使用 object-fit cover 和 28px 圆角；说明卡片宽 240px，偏移 20px。CTA 并排排列，最小高度 52px。在 390px 时，文案堆叠在 4:3 照片之前，使用 43px 的 H1，全宽 CTA，并将说明卡片静态放置在图片下方而非叠加。大号文字模式必须自然换行，不得隐藏导航或 CTA。
-   动效：眉题、标题、文案和操作按钮以 60ms 的错峰淡入。照片在 600ms 内从 1.02 缩放到 1。锚点导航平滑滚动，scroll-margin-top 为 96px；在减少动态效果模式下使用即时滚动。
-2. **日常保障条** — 添加三条简洁的保障说明，配以 Lucide Utensils、Sparkles 和 Clock3 图标：每日准备三餐；每周家政和布草服务；团队成员全天候在场。对应的辅助说明分别为：每餐都有多种选择。让居家生活轻松易管理。在需求变化时获得熟悉的响应。
-   布局：一个全宽 Evergreen 色带，在标准容器内分为三个等宽列，垂直内边距 28px，Paper 文字，桌面端有细微的垂直分隔线。每一项为一个图标加两行文本组。移动端堆叠为三行，间距 16px，并移除分隔线。
-   动效：进入时一次 400ms 的显现；无循环徽章或计数器。
-3. **欢迎与决策指南** — 锚点为 about。眉题：从你的一天开始，而不是从清单开始。H2：家应该仍然像你自己的家。文案：选择你想保留的日常习惯，以及你宁愿交出去的事务。在 [BRAND]，私人公寓、共享餐食和熟悉的每周节奏可以与恰到好处的支持并存。添加三个通俗语言的决策提示，配以 Lucide Check 图标：想要摆脱做饭和房屋维护？从独立生活开始。穿衣、用药提醒或行动方面的帮助会让日子更轻松吗？探索辅助生活。记忆变化是否让熟悉的日常变得更难应对？了解我们的记忆护理社区。结尾说明：你不需要在参观之前做决定。参观是提问的机会，而不是承诺。
-   布局：两栏区块：5 列用于粘性眉题、H2 和文案；7 列用于三张 Paper 决策卡片，以 16px 间距堆叠。每张卡片有一个小型 Sage 图标区域和 24px 内边距。移动端使用单列并移除粘性定位。
-   动效：卡片以 60ms 错峰显现，触摸设备上无悬停抬升效果。
-4. **护理级别标签页与对比** — 锚点为 care。眉题：适合个人的护理。H2：并排比较支持服务。引言：这些描述只是起点。真正的护理计划应与个人及其家人讨论。构建三个键盘可操作的标签页。独立生活面板标题：你自己的节奏，更少的家务。文案：私人公寓、餐饮、活动、家政和维护，适合想要社区生活但不想承担家庭维护的人。最适合：独立的日常节奏，可选社交和餐饮支持。辅助生活面板标题：日常事务中的稳定帮手。文案：同样的住宅舒适，加上穿衣、沐浴、行动和用药提醒方面的个性化帮助。最适合：希望继续参与日常生活并获得持续就近支持的人。记忆护理面板标题：熟悉的提示和安全的環境。文案：更小的社区、一致的日常节奏，以及为记忆丧失者设计的有目的的活动。最适合：受益于安全环境和更有结构指导的人。面板下方提供一个对比表格，列为独立生活、辅助生活、记忆护理，行为：厨师准备的餐食 — 包含 / 包含 / 包含；每周家政 — 包含 / 包含 / 包含；个人护理计划 — 可选 / 包含 / 包含；用药提醒 — 可选 / 包含 / 包含；安全庭院通道 — 开放 / 开放 / 安全。下方 CTA：讨论你的选项，滚动到参观表单。
-   布局：区块位于 Paper 上。三个等宽标签按钮组成分段行，最小高度 48px；选中的标签使用 Evergreen 配 Paper 文字。活动详情为一个 20px 圆角的 Sage 面板，分为 7 列文案和 5 列，包含“最适合”和一个小的 Lucide Compass 图标。对比表格显示在下方，桌面端首列粘性，并使用清晰的“包含/可选”标签而非仅用勾选编码。在 390px 时，标签按钮垂直堆叠，面板显示为单列，并将表格放入其自己的带标签水平滚动区域，附有可见的“滚动以比较”提示；页面本身绝不能溢出。
-   动效：活动面板在 180ms 内交叉淡入淡出。仅在用户激活标签时移动焦点；方向键在标签之间移动。减少动态效果时显示即时变化。
-5. **日常生活画廊与日程** — 锚点为 daily-life。眉题：好好度过的平凡一天。H2：看看这一天能带你去哪里。引言：浏览社区中的一些示例时刻。筛选：全部 5、活动 3、餐饮 1、空间 1。画廊项目及替代文本：garden-club.webp，活动，居民们在阳光露台上一起给香草换盆，说明：露台上的园艺俱乐部；art-workshop.webp，活动，一张开放的艺术桌，居民们画着植物形状，说明：开放艺术桌；dining-room.webp，餐饮，一间明亮的餐厅，有舒适的椅子和时令午餐，说明：花园房间的午餐；apartment-interior.webp，空间，一间阳光充足的开间公寓，有清晰的行走路径，说明：放喜爱之物的空间；music-social.webp，活动，居民们聆听原声音乐社交活动，说明：下午音乐社交。每个缩略图打开一个灯箱，包含相同图片、描述性替代文本、说明、计数器、上一张和下一张控件以及关闭。画廊下方添加 [BRAND] 的示例一天：上午 7:30 晨间伸展；上午 9:00 园艺俱乐部；中午 12:00 午餐；下午 2:00 艺术工作坊；下午 4:30 音乐社交；下午 6:00 晚餐。注意：活动仅为示意；个人日常始终优先。
-   布局：使用 12 列类似瀑布流但确定性的网格：花园图片跨 7 列 2 行，艺术跨 5 列，餐饮跨 5 列，公寓跨 4 列，音乐跨 8 列。所有图片框架在其网格分配内保持 4:3，使用 object-fit cover；说明放在图片下方的 Paper 条上，绝不覆盖人脸。筛选器为网格上方 44px 高的可换行胶囊按钮。示例日程是一个 Paper 面板，包含六行两列的时间/活动行和 Linen Line 分隔线。在 390px 时，每行一张图片，无水平轮播，并将时间和活动保持在两个可读列中。
-   动效：筛选时剩余卡片在 180ms 内交叉淡入并轻微缩放，不会意外重新排序。灯箱使用指定的无障碍对话框行为。无自动播放或无限动态。
-6. **餐饮与示例菜单** — 锚点设为 dining。眉题：THE TABLE IS A GATHERING PLACE。H2：Come hungry. Stay for conversation。文案：Meals at [BRAND] balance familiar favorites with a seasonal choice, served in a room where nobody needs to rush。添加三个标签页：Breakfast、Lunch（初始选中）、Dinner。早餐项：Cinnamon oatmeal with stewed apples；Vegetable omelet with whole-grain toast；Greek yogurt with berries and walnuts。午餐项：Herb-roasted chicken with carrots and mashed potatoes；Butternut squash soup with a garden salad；Lemon rice bowl with chickpeas and roasted vegetables。晚餐项：Baked salmon with dill and green beans；Turkey meatloaf with sweet potato and peas；Mushroom risotto with roasted tomatoes。将 rice bowl 和 mushroom risotto 标记为 Vegetarian。包含一个 Print sample menu 按钮，使用 window.print 和针对当前活动菜单的打印样式表。注意：This is a sample menu. Ingredients and dietary needs should be reviewed individually with the dining team。
-   布局：两个等宽列，间距 56px。左侧在 4:3 框架中使用 dining-room.webp，并配一个小图注：A seat with time to enjoy it。右侧包含标题、文案、三个大标签页，以及一个 Paper 菜单面板，内含三行，菜品名称为 18px 700，Vegetarian 标签使用 Sage 配 Evergreen 文字。移动端将图片放在介绍之后、标签页之前；打印按钮保持全宽。
-   动效：菜单切换使用短暂的透明度过渡；不翻转卡片，不自动切换餐次标签页。
-7. **居所与可选户型图** — 锚点设为 residences。眉题：SPACE TO MAKE YOUR OWN。H2：Choose the layout that fits your life。介绍：Every sample residence includes a private bathroom, step-free shower, wide doorways, individual climate control, and an emergency call button。创建三张选择卡：Studio — 420 sq ft，from $3,300/month；One bedroom — 600 sq ft，from $4,100/month；Companion suite — 500 sq ft，from $3,000/month。选择其中一项会更新一个原创代码绘制的 SVG 户型图和详情。Studio 区域：sleeping/living 15' × 13'、kitchenette、accessible bath、entry closet。One bedroom 区域：bedroom 12' × 12'、living 14' × 12'、kitchenette、accessible bath、two closets。Companion suite 区域：two sleeping areas each 10' × 11'、shared sitting area、accessible bath、two closets。在 Paper 上用简洁的 Evergreen 线条绘制墙体、带开启弧线的门、固定设施、家具、标签和尺寸；选中区域使用 Sage，Honey 仅用于小标记。添加一个 Print floor plan 按钮和文字：Monthly rates are illustrative for this invented community and include dining, housekeeping, activities, and utilities. Care pricing is discussed separately。将 apartment-interior.webp 放在介绍旁边，alt：A furnished studio apartment with a bed, armchair, and clear walking paths。
-   布局：以 5 列照片和 7 列标题/介绍开头。下方使用 4 列堆叠的三张选择卡和 8 列 Paper 户型图面板。选择卡显示名称、面积、价格和 ChevronRight；选中的卡片有 2px Evergreen 边框和 Sage 背景。SVG 使用一致的 4:3 viewBox，并带有供屏幕阅读器使用的标题和描述，下方还有每个区域的文本列表。在 390px 时使用单列，选择卡全宽，并让 SVG 保持在视口内且不出现水平滚动。
-   动效：户型图和详情以 180ms 交叉淡入淡出，并高亮选中区域，但不对尺寸做动画。减少动态效果时立即切换。
-8. **家庭与住户留言** — 眉题：WHAT FAMILIES NOTICE。H2：The little details become the important ones。展示三条虚构引语，不使用肖像、评分或外部评价徽章。引语 1：Dad used the menu and floor-plan pages before our visit, so he arrived with his own questions. That made the tour feel like his decision. — Nadia P., daughter of a resident。引语 2：I brought my reading chair and my Friday routine. The difference is that I no longer have to plan every dinner or repair. — Robert M., assisted living resident。引语 3：The care comparison gave us a way to talk about help without making the whole conversation about loss. — Elena and Mark S., family visitors。页脚注释：Names and quotations are invented sample content for this demo。
-   布局：一个 Ivory 区块，标题左对齐，下方三张等宽 Paper 卡片，间距 24px，内边距 28px。引语文本使用 Fraunces 500、23px、1.4 行高；署名使用 Atkinson Hyperlegible 16px。移动端将卡片垂直堆叠，绝不使用裁切的轮播。
-   动效：仅使用单次交错显现；不自动轮播推荐语。
-9. **常见问题** — 锚点设为 faq。眉题：GOOD QUESTIONS ARE WELCOME。H2：Before you come for a look around。使用六个无障碍手风琴项，第一项初始展开。Do I need to know which care level I want? — No. Bring your questions and daily routine. The care comparison is only a starting point for a longer conversation。Can residents bring their own furniture? — Yes. A favorite chair, photographs, and familiar linens help a residence feel personal; the tour is a good time to discuss measurements。What does the monthly rate include? — The sample rates include the residence, dining, housekeeping, activities, maintenance, and utilities. Personal care is priced separately after an assessment。How are dietary needs handled? — Menus offer more than one choice, and ingredients or texture needs should be reviewed with the dining team before move-in。How long does a tour take? — Allow about 45 minutes for a residence, shared spaces, and time for questions. You are welcome to bring a family member。Is a tour a commitment? — No. Visiting is simply a way to see the spaces, meet people, and decide what you want to ask next。
-   布局：两列区块，4 列标题和 8 列手风琴。每个问题是全宽、最小 52px 的按钮，带 Plus/Minus 图标、aria-expanded 和 Linen Line 底部边框。答案使用 Atkinson Hyperlegible 18px、1.65 行高。移动端使用单列，并让答案保持完整可读宽度。
-   动效：答案高度和透明度以 200ms 动画过渡，展开时 Plus 旋转 45 度。减少动态效果时立即完成。
-10. **客户端参观请求** — 锚点设为 tour。眉题：COME AS YOU ARE。H2：Walk in as a visitor. Leave with a clearer plan。文案：Choose a day and time, tell us who is coming, and bring the questions that matter to you. You do not need to bring paperwork。表单字段：Full name 必填、Email 必填、Phone 可选、Who is the tour for? 下拉选择，选项为 Myself、Parent、Partner、Someone else、Care interest 下拉选择，选项为 Not sure yet、Independent living、Assisted living、Memory care、Preferred date 必填，使用原生日期输入、Preferred time 必填，带三个单选样式按钮 10:00 AM、1:00 PM、4:00 PM，以及 Questions or accessibility needs 可选文本域。包含内联验证、autocomplete 属性、持久标签和 aria-live 错误摘要。提交按钮：Save tour request。表单旁显示 Visiting details：Tours Monday–Saturday, 9:00 AM–5:00 PM；Allow about 45 minutes；[LOCATION]；[PHONE]。由于这是静态演示，有效提交会将请求和所选值保存到 localStorage，并用页内确认替换表单：Your tour request is saved on this device. No message was sent. Your requested time is [chosen date] at [chosen time]. To talk with the sample community now, call [PHONE]。包含 Start a new request 以清空表单。绝不声称协调员已收到或确认请求。
-   布局：在 Evergreen 区块背景上放置一个 Paper 20px 圆角面板。内部使用 7 列放表单，5 列放 Ivory 参观详情卡。姓名/邮箱和电话/日期使用两列字段行；其余字段跨全宽。输入框使用 Paper 背景、1px Linen Line 边框、最小高度 52px，以及 3px Honey/Evergreen 聚焦处理。时间选项是三个等宽大按钮。在 390px 时，将参观详情堆叠在表单之前，每行一个字段，并让确认信息完全处于正常文档流中。
-   动效：显现一次，然后用 200ms 淡入淡出将表单替换为确认信息。提交后聚焦确认标题。不显示加载指示器，不模拟网络活动。
-11. **页脚** — 使用 Evergreen 页脚，包含 [BRAND]、一行 A [COMMUNITY_TYPE] for [AUDIENCE]，以及锚点链接 Care options、Daily life、Dining、Residences、FAQ 和 Schedule a tour。显示 [PHONE]、[LOCATION] 和 Tours Monday–Saturday, 9:00 AM–5:00 PM。底部行：Illustrative rates, menus, availability, and sample business content。以不显眼的方式包含可选的 [CREDIT] 链接；不要在网站其他地方提及 VibeFather。
-   布局：标准容器，在 3 列导航、到访与联系网格上方放置一行大号 Fraunces 品牌文字。桌面端使用 56px 垂直内边距，移动端使用 40px。小屏幕上堆叠排列，链接为 18px，点击目标至少 44px。Paper 文本与 Sage 次级文本保持强对比。
-动效：无需入场显现；仅在链接上使用清晰的下划线与颜色过渡。
+### [BRAND] — 位于 [LOCATION] 的养老生活社区 (`index.html`)
+1. **无障碍页眉与摄影首屏** — 页面最顶部提供聚焦时显现的「跳至正文内容」链接。构建 76px 高吸顶「暖纸白」页眉，底部带「亚麻灰线」细边框。左侧为原创拱门树叶 favicon 与 Atkinson Hyperlegible 700 排版的 [BRAND]；桌面端居中锚点链接：「照护方案」「日常生活」「社区餐饮」「居住户型」「常见问题」；右侧为带 Lucide CaseSensitive 图标的「字号」切换按钮（清晰显示「标准」或「大字」状态）与「常青深绿」按钮「预约参观」。点击字号按钮切换根元素 data-text-size 属性与 aria-pressed 并将偏好写入 localStorage，使正文由 18px 升至 20px、次要文案由 16px 升至 18px、控件标签增大 2px，且不得裁切或导致页面横向溢出。移动端顶栏保留品牌、字号切换与菜单按钮，将导航链接、[PHONE] 与「预约参观」收于展开菜单中。首屏顶眉：[COMMUNITY_TYPE] · [LOCATION]。Fraunces 600 主标题：「熟悉的节奏，恰到好处的守护。」辅助文案：「[BRAND] 以周到照护、可口三餐与顺应个人志趣的日常安排，欢迎 [AUDIENCE] 在此安居。」主 CTA：「了解照护方案」；次 CTA：「预约参观」；下方低调电话链接：「有疑问？致电 [PHONE]」。主图使用 hero-courtyard.webp，alt 为「温馨居住社区的遮荫花园连廊与庭院」，左下角叠加一枚小巧的「暖纸白」图注卡片：「一方为从容清晨而设的庭院。」。
+   布局：首屏为 12 列网格，文案占 5 列、摄影图占 7 列，栏距 56px，主体最小高度 570px。H1 字号 clamp(48px, 5vw, 72px)、行高 1.02、字距 -0.025em；正文 19px、行高 1.6。摄影图以 object-fit cover 填充 4:3 桌面框（28px 圆角），图注卡宽 240px、内偏 20px。双 CTA 并排且最小高 52px。390px 移动端先排文案再排 4:3 图片，H1 调整为 43px，CTA 全宽，图注转为图片下方静态排布而不覆盖画面。大字模式下所有文本自然换行，不遮挡导航或按钮。
+   动效：顶眉、标题、正文与操作按钮以 60ms 错峰淡入；图片以 600ms 从 1.02 平滑缩至 1。锚点滚动带 96px scroll-margin-top，减弱动效下直接跳转。
+2. **日常保障条带** — 以 Lucide Utensils、Sparkles 与 Clock3 图标呈现三项精炼承诺：「每日现制三餐」——「每餐均提供多款风味选择。」；「每周保洁与床品更换」——「让居家起居轻松省心。」；「全天候在岗照护团队」——「当需求变化时，熟悉的面孔随时响应。」。
+   布局：全宽「常青深绿」色带，标准容器内均分三列，上下内边距 28px，「暖纸白」文字，桌面端列间加柔和竖线。每项为图标加两行文字组合；移动端转为三行堆叠（间距 16px）并移除竖线。
+   动效：入场时单次 400ms 淡入显现，不设循环徽章或跳动数字。
+3. **欢迎语与选择指南** — 锚点 id 为 about。顶眉：「从您的日常出发，而非一纸清单」。H2：「家，依然该有您自己的模样。」正文：「留住您钟爱的生活习惯，把繁琐杂务放心交给我们。在 [BRAND]，私密公寓、邻里共餐与熟悉的一周节律，都能与恰如其分的协助自然共存。」附三条平实引导卡（配 Lucide Check 图标）：「想卸下买菜做饭与房屋维修的琐事？不妨从独立生活看起。」；「如果在穿衣、用药提醒或日常行动上多一份照应会更轻松？欢迎了解协助生活。」；「若记忆力变化让熟悉的生活节律变得吃力？不妨认识我们的记忆照护小院。」结尾注记：「参观前不必急着做决定。一次到访只是用来安心发问，而非仓促承诺。」。
+   布局：双栏布局，左栏 5 列吸顶展示顶眉、H2 与正文，右栏 7 列纵向堆叠三张「暖纸白」引导卡（间距 16px、内边距 24px、配「鼠尾草浅绿」图标块）。移动端单列取消吸顶。
+   动效：卡片以 60ms 错峰显现，触控设备取消悬停抬升。
+4. **照护等级标签页与横向对比** — 锚点 id 为 care。顶眉：「因人而异的贴心照护」。H2：「并排对比，看清每一份支持。」引言：「以下说明仅供初步参考，真正的照护计划应由长辈本人与家人共同商议制定。」实现三个支持键盘操作的标签页。独立生活面板标题：「按自己的步调生活，少一份家务牵绊。」文案：「提供私密公寓、每日餐饮、文娱活动、保洁与设施维护，适合希望融入温暖邻里、又不想操心房屋琐事的长辈。」适合人群：「生活起居自主，希望享有灵活社交与餐饮服务。」。协助生活面板标题：「日常起居，始终有稳妥帮手相伴。」文案：「在同等的居家舒适之上，按需提供穿衣、洗浴、助行与用药提醒等个性化协助。」适合人群：「希望继续自主安排日常，同时身边随时有稳定照护支持。」。记忆照护面板标题：「熟悉的线索，安心守护的环境。」文案：「更小巧亲切的居住组团、稳定规律的作息节律，以及专为认知障碍长辈设计的有益活动。」适合人群：「更适合在安全看护环境与清晰结构化引导中生活的人士。」。面板下方提供对比表格，列为「独立生活」「协助生活」「记忆照护」，行依次为：厨师现制三餐 — 包含 / 包含 / 包含；每周保洁 — 包含 / 包含 / 包含；个人照护计划 — 可选 / 包含 / 包含；用药提醒 — 可选 / 包含 / 包含；安全庭院出入 — 开放 / 开放 / 安全门禁。表下提供 CTA「预约沟通您的照护选择」，平滑滚动至预约表单。
+   布局：区块铺「暖纸白」底色。三枚等宽标签按钮组成一行分段控件（最小高 48px），选中态「常青深绿」底配「暖纸白」字。详情面板为 20px 圆角「鼠尾草浅绿」区，7 列放说明文字、5 列放「适合人群」与 Lucide Compass 小图标。对比表桌面端首列吸顶，明确写清「包含 / 可选」文字，不只用勾选符号编码。390px 移动端将标签按钮纵向堆叠、详情单列展示，表格放入带标注的独立横向滚动区并提示「左右滑动对比」，页面本身绝不横向溢出。
+   动效：详情面板 180ms 交叉淡入；仅在用户激活标签时移动焦点，方向键可在标签间切换；减弱动效模式下即时切换。
+5. **日常生活画廊与参考作息** — 锚点 id 为 daily-life。顶眉：「寻常一日，自在丰盈」。H2：「看看一天可以怎样度过。」引言：「浏览几幕社区里的日常片段。」筛选胶囊：「全部 5」「活动 3」「餐饮 1」「空间 1」。五张画廊图片与 alt：garden-club.webp（活动，alt「长辈们在阳光露台上一起栽种香草」，图注「露台园艺社」）；art-workshop.webp（活动，alt「开放画桌旁长辈们正绘制植物图案」，图注「开放手作画桌」）；dining-room.webp（餐饮，alt「明亮舒适的餐厅内正供应时令午餐」，图注「花园餐厅午膳」）；apartment-interior.webp（空间，alt「阳光通透、动线宽敞的单间公寓」，图注「容得下心爱旧物的空间」）；music-social.webp（活动，alt「长辈们围坐聆听不插电音乐茶会」，图注「午后原声音乐会」）。点击任一缩略图均打开灯箱，展示原图、描述性 alt、图注、张数计数、上一张/下一张按钮与关闭按钮。画廊下方呈现「[BRAND] 的参考一日」：上午 7:30 晨间舒展；上午 9:00 园艺社；中午 12:00 午餐；下午 2:00 艺术工坊；下午 4:30 音乐茶会；傍晚 6:00 晚餐。备注：「活动安排仅为示例，个人起居节奏始终优先。」。
+   布局：采用确定性 12 列拼贴网格：园艺图占 7 列 2 行、艺术图占 5 列、餐厅图占 5 列、公寓图占 4 列、音乐图占 8 列。所有图框在其网格区域内保持 4:3 比例与 object-fit cover，图注置于图片下方的「暖纸白」条带内，绝不覆盖画面。筛选按钮为 44px 高可换行胶囊置于网格上方。参考作息为「暖纸白」面板，含六行两列时间/活动排布及「亚麻灰线」分隔。390px 移动端一行一图，不做横向轮播，时间与活动保持清晰两列。
+   动效：筛选时剩余卡片以 180ms 柔和淡入与微幅缩放，不发生突兀重排；灯箱遵循无障碍弹窗规范；无自动轮播或无限循环动画。
+6. **社区餐饮与示例菜单** — 锚点 id 为 dining。顶眉：「餐桌，是相聚的地方」。H2：「带着好胃口来，留下来聊聊天。」正文：「[BRAND] 的每日膳食兼顾熟悉家常味与时令新菜，餐厅氛围从容，没人需要匆忙起身。」三个标签页：「早餐」「午餐」（默认选中）「晚餐」。早餐菜品：肉桂燕麦粥配慢炖苹果；时蔬欧姆蛋配全麦吐司；希腊酸奶配莓果与核桃。午餐菜品：香草烤鸡配胡萝卜与土豆泥；奶油南瓜汤配田园沙拉；柠檬米饭碗配鹰嘴豆与烤时蔬（标注「素食」）。晚餐菜品：莳萝烤三文鱼配四季豆；火鸡肉饼配烤红薯与青豆；野菌烩饭配烤番茄（标注「素食」）。配备调用 window.print 与专属打印样式表的「打印示例菜单」按钮，仅打印当前菜单。备注：「此为示例菜单，具体食材与膳食禁忌请与餐饮团队逐一确认。」。
+   布局：双等宽栏，间距 56px。左栏以 4:3 框展示 dining-room.webp 及图注「一处可以慢慢享用的餐位」；右栏依次放标题、正文、三枚大号标签与「暖纸白」菜单面板（三行菜品，菜名 18px 700，「素食」标签采用鼠尾草浅绿底配常青深绿字）。移动端将图片置于引言之后、标签之前，打印按钮保持全宽。
+   动效：切换餐次时使用短促透明度过渡，不做翻转卡片或自动轮切。
+7. **居住空间与可选户型图** — 锚点 id 为 residences。顶眉：「按自己心意安放的空间」。H2：「挑选契合生活的居住格局。」引言：「每套示例公寓均配备独立卫浴、无障碍零门槛淋浴、加宽门洞、独立温控系统与紧急呼叫按钮。」三张户型选择卡：开间公寓 — 420 平方英尺，每月 $3,300 起；一居室 — 600 平方英尺，每月 $4,100 起；双人套间 — 500 平方英尺，每月 $3,000 起。点选卡片即更新右侧原创代码绘制 SVG 平面图与空间说明。开间公寓分区：起居/卧室 15' × 13'、简易备餐台、无障碍卫浴、玄关衣柜；一居室分区：卧室 12' × 12'、客厅 14' × 12'、简易备餐台、无障碍卫浴、双衣柜；双人套间分区：两处独立卧区各 10' × 11'、共享会客区、无障碍卫浴、双衣柜。在「暖纸白」底上用简洁「常青深绿」线条绘制墙体、带开启弧线的门、洁具、家具、分区标注与尺寸，选中分区填以「鼠尾草浅绿」，仅用「暖蜜黄」做细小标记点。附「打印户型图」按钮与说明：「月费为本虚构社区的示例参考价，包含餐饮、保洁、日常活动与水电暖；个人照护费用将另行评估沟通。」引言旁配 apartment-interior.webp，alt 为「陈设温馨的单间公寓，配有床铺、扶手椅与宽敞通行走道」。
+   布局：上半部为 5 列摄影图配 7 列标题与引言；下半部为 4 列三张选择卡堆叠配 8 列「暖纸白」户型面板。选择卡显示名称、面积、月费与 ChevronRight，选中态带 2px「常青深绿」边框与「鼠尾草浅绿」底色。SVG 统一使用 4:3 viewBox 并含面向读屏器的 title 与 description，图下以文字清单列出全部功能区。390px 移动端单列排布、选择卡全宽，确保 SVG 完整落于视口内无横向滚动。
+   动效：切换户型时平面图与详情 180ms 交叉淡入，高亮所选分区而不拉伸尺寸；减弱动效模式下即时切换。
+8. **长辈与家属感言** — 顶眉：「家人们最在意的细节」。H2：「微小的用心，往往最见真章。」展示三条虚构引语，不配头像、不打星级、不挂外部评分徽章。引语 1：「爸爸在参观前就把菜单和户型图都看了一遍，到现场时带着自己想问的问题。那次参观让他真切觉得，这是由他自己做的决定。」—— 娜迪亚·P.，住户女儿。引语 2：「我带上了常坐的读书椅，也延续着每周五的老习惯。不同的是，现在再也不用每天操心晚饭吃什么，或者家里哪里要修。」—— 罗伯特·M.，协助生活住户。引语 3：「照护等级对比表帮我们找到了一种平和的方式来聊『需要帮助』这件事，让整场对话不再充满失去感。」—— 埃琳娜与马克·S.，来访家属。底部说明：「以上姓名与感言均为本演示站点的虚构示例内容。」。
+   布局：「象牙白」底区块，标题左对齐，下方三张等宽「暖纸白」卡片（间距 24px、内边距 28px）。引语使用 Fraunces 500 23px、行高 1.4；署名采用 Atkinson Hyperlegible 16px。移动端纵向堆叠，绝不使用裁切轮播。
+   动效：仅单次错峰显现，不做自动轮播。
+9. **常见问题** — 锚点 id 为 faq。顶眉：「欢迎随时发问」。H2：「来走走看看前，常见的一些问题。」六组无障碍手风琴条目，首项默认展开。「我需要提前确定选哪种照护等级吗？」——「不需要。带着您的疑问和日常习惯来聊就好，照护对比表只是开启沟通的起点。」；「住户可以自带家里的家具吗？」——「当然可以。一把心爱的扶手椅、老照片和熟悉的床品能让房间更有家的气息，参观时我们可以一起核对尺寸。」；「月费包含哪些项目？」——「示例月费涵盖居所、每日三餐、每周保洁、文娱活动、设施维护与水电暖；个人照护服务会在评估后单独说明价格。」；「特殊饮食需求如何照顾？」——「每餐均提供多项选择，入住前餐饮团队会逐一确认过敏原、忌口与软烂度等个性化需求。」；「一次参观大概需要多久？」——「建议预留约 45 分钟，用于参观样板居室、公共空间并留出充足答疑时间，欢迎与家人同行。」；「预约参观是否代表一定要入住？」——「完全不是。到访只是实地看看环境、认识工作人员，帮您理清接下来想了解什么。」。
+   布局：双栏结构，4 列标题配 8 列手风琴。每个问题均为最小高 52px 的通栏按钮，配 Plus/Minus 图标、aria-expanded 与「亚麻灰线」底边；答案使用 Atkinson Hyperlegible 18px、行高 1.65。移动端单列铺满可读宽度。
+   动效：答案高度与透明度 200ms 过渡，展开时 Plus 旋转 45 度；减弱动效下即时开合。
+10. **纯前端本地参观预约** — 锚点 id 为 tour。顶眉：「轻松到访，不必拘谨」。H2：「以访客身份走进来，带着更清晰的规划离开。」正文：「挑一个方便的日子和时段，告诉我们同行人数并写下您最关心的问题，无需准备任何材料。」表单字段：姓名（必填）、电子邮箱（必填）、联系电话（选填）、「本次参观为谁了解？」下拉框（本人、父母、伴侣、其他亲友）、「意向照护类型」下拉框（暂不确定、独立生活、协助生活、记忆照护）、期望日期（必填原生 date 输入）、期望时段（必填三选一单选样式大按钮：上午 10:00、下午 1:00、下午 4:00）及「问题或无障碍协助需求」选填文本域。提供实时行内校验、autocomplete 属性、常驻可见标签与 aria-live 错误摘要。提交按钮：「保存参观预约」。表单旁展示「到访信息」：周一至周六 上午 9:00 – 下午 5:00；建议预留约 45 分钟；[LOCATION]；[PHONE]。由于本站为纯静态演示，校验通过提交后仅将预约与所选信息保存至 localStorage，并将表单替换为页内确认块：「您的参观预约已保存在本设备中，并未发送任何消息。您选择的时间为「所选日期」的「所选时间」。如需联系示例社区，请致电 [PHONE]。」附「重新填写预约」按钮清空表单。绝不可声称工作人员已收到或确认预约。
+    布局：「常青深绿」区块背景上承载 20px 圆角「暖纸白」面板。内部 7 列放表单、5 列放「象牙白」到访信息卡。姓名/邮箱与电话/日期采用两列并排，其余字段通栏；输入框「暖纸白」底、1px「亚麻灰线」边框、最小高 52px，聚焦呈现 3px「暖蜜黄/常青深绿」高亮环；三个时段为等宽大按钮。390px 移动端先排到访信息再排表单、每行单字段，确认块保持正常文档流。
+    动效：首次显现一次，提交后以 200ms 淡入切换为确认态并将焦点移至确认标题；不显示加载转圈，不伪造网络请求。
+11. **页脚** — 「常青深绿」背景展示 [BRAND]、副行「面向 [AUDIENCE] 的 [COMMUNITY_TYPE]」，以及锚点链接「照护方案」「日常生活」「社区餐饮」「居住户型」「常见问题」「预约参观」。列出 [PHONE]、[LOCATION] 与「参观时间：周一至周六 上午 9:00 – 下午 5:00」。底行注明：「页面中的费用、菜单、房态与机构信息均为演示示例内容。」若保留 [CREDIT]，在底栏低调展示署名链接，站内其他位置不得提及 VibeFather。
+    布局：标准容器内上方为大号 Fraunces 品牌名，下方 3 列网格分排导航、到访与联系信息；上下内边距桌面端 56px、移动端 40px。小屏单列堆叠，链接 18px 且点击热区不小于 44px；「暖纸白」主字与「鼠尾草浅绿」辅助字保持高对比度。
+    动效：无需入场动画，仅保留清晰的链接下划线与色彩过渡。
 
-## 资源
+## 素材
+- 图像：下载 https://media.vibefather.ai/assets/e18d2a62-de8e-4dac-be66-56a4244f8108/hero-courtyard.webp 至 public/images/hero-courtyard.webp。Alt：「温馨居住社区的遮荫花园连廊与庭院」，用作首屏大图。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；在 ASSETS.md 中记录本地路径、完整来源 URL、作者与本署名说明。
+- 图像：下载 https://media.vibefather.ai/assets/e18d2a62-de8e-4dac-be66-56a4244f8108/garden-club.webp 至 public/images/garden-club.webp。Alt：「长辈们在阳光露台上一起栽种香草」，用作日常生活画廊首图。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；记录于 ASSETS.md。
+- 图像：下载 https://media.vibefather.ai/assets/e18d2a62-de8e-4dac-be66-56a4244f8108/art-workshop.webp 至 public/images/art-workshop.webp。Alt：「开放画桌旁长辈们正绘制植物图案」，用于日常生活画廊。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；记录于 ASSETS.md。
+- 图像：下载 https://media.vibefather.ai/assets/e18d2a62-de8e-4dac-be66-56a4244f8108/dining-room.webp 至 public/images/dining-room.webp。Alt：「明亮舒适的餐厅内正供应时令午餐」，用于餐饮区块与画廊「餐饮」筛选。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；记录于 ASSETS.md。
+- 图像：下载 https://media.vibefather.ai/assets/e18d2a62-de8e-4dac-be66-56a4244f8108/apartment-interior.webp 至 public/images/apartment-interior.webp。Alt：「陈设温馨的单间公寓，配有床铺、扶手椅与宽敞通行走道」，用于居住空间引言与画廊「空间」筛选。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；记录于 ASSETS.md。
+- 图像：下载 https://media.vibefather.ai/assets/e18d2a62-de8e-4dac-be66-56a4244f8108/music-social.webp 至 public/images/music-social.webp。Alt：「长辈们围坐聆听不插电音乐茶会」，用作日常生活画廊末图。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；记录于 ASSETS.md。
+- 图标：仅使用本地打包的 lucide-react 图标：CaseSensitive、Menu、X、Phone、ArrowRight、Utensils、Sparkles、Clock3、Check、Compass、ChevronRight、ChevronLeft、Plus、Minus、CalendarDays、MapPin、Printer 与 CircleCheck。严禁导入品牌图标。在 ASSETS.md 中列出 lucide-react 及其 ISC 许可。
+- 字体：通过 @fontsource-variable/fraunces 自托管 Fraunces Variable，通过 @fontsource/atkinson-hyperlegible 自托管 Atkinson Hyperlegible 400/700，均为 OFL-1.1；从本地 npm 包导入，绝不使用 Google Fonts 或其他字体 CDN，并在 ASSETS.md 中列出两个包及其许可。
 
-- 图片：将 https://media.vibefather.ai/assets/e18d2a62-de8e-4dac-be66-56a4244f8108/hero-courtyard.webp 下载到 public/images/hero-courtyard.webp。替代文本：一个温馨的住宅社区中带顶棚的花园步道和庭院。用作大型主视觉照片。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；在 ASSETS.md 中记录路径、确切源 URL、作者以及此致谢信息。
-- 图片：将 https://media.vibefather.ai/assets/e18d2a62-de8e-4dac-be66-56a4244f8108/garden-club.webp 下载到 public/images/garden-club.webp。替代文本：居民们在阳光明媚的露台上一起给香草上盆。在日常生活画廊中首先使用。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；在 ASSETS.md 中记录。
-- 图片：将 https://media.vibefather.ai/assets/e18d2a62-de8e-4dac-be66-56a4244f8108/art-workshop.webp 下载到 public/images/art-workshop.webp。替代文本：一张开放式艺术桌，居民们正在绘制植物形状。用于日常生活画廊。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；在 ASSETS.md 中记录。
-- 图片：将 https://media.vibefather.ai/assets/e18d2a62-de8e-4dac-be66-56a4244f8108/dining-room.webp 下载到 public/images/dining-room.webp。替代文本：一间明亮的餐厅，配有舒适的椅子和时令午餐。用于餐饮部分和 Dining 画廊筛选。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；在 ASSETS.md 中记录。
-- 图片：将 https://media.vibefather.ai/assets/e18d2a62-de8e-4dac-be66-56a4244f8108/apartment-interior.webp 下载到 public/images/apartment-interior.webp。替代文本：一间带家具的单间公寓，配有床、扶手椅和清晰的行走通道。用于住宅介绍和 Spaces 画廊筛选。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；在 ASSETS.md 中记录。
-- 图片：将 https://media.vibefather.ai/assets/e18d2a62-de8e-4dac-be66-56a4244f8108/music-social.webp 下载到 public/images/music-social.webp。替代文本：居民们正在聆听一场原声音乐社交活动。在日常生活画廊中最后使用。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；在 ASSETS.md 中记录。
-- 图标：仅使用本地打包的 lucide-react 图标：CaseSensitive、Menu、X、Phone、ArrowRight、Utensils、Sparkles、Clock3、Check、Compass、ChevronRight、ChevronLeft、Plus、Minus、CalendarDays、MapPin、Printer 和 CircleCheck。不要导入品牌图标。在 ASSETS.md 中列出 lucide-react 及其 ISC 许可证。
-- 字体：通过 @fontsource-variable/fraunces 自托管 Fraunces Variable，并通过 @fontsource/atkinson-hyperlegible 自托管 Atkinson Hyperlegible 400/700。两者均为 OFL-1.1；在本地导入 npm 包，绝不使用 Google Fonts 或其他字体 CDN，并在 ASSETS.md 中列出这两个包及其许可证。
-
-## 不要做
-- 不要使用后端、服务器代码、API 路由、数据库、身份验证、外部表单服务、第三方 API、分析或真实网络提交。参观请求仅在本地处理，并且必须说明未发送任何消息。
-- 除通过一条 npm run build 命令在 dist/ 中生成静态生产构建外，不要生成任何其他内容；使用相对资源路径、压缩输出、不生成 source map、不将 src/ 复制到 dist/ 中，且总大小低于 20 MB。
-- 不要使用裸目录链接、失效路由、占位图片服务、CDN 脚本、CDN 样式表、远程字体加载、热链接图片或远程媒体。所有资源必须在本地随包提供，内部导航必须使用 index.html 上可正常工作的区块锚点。
-- 不要使用 Unsplash、Pexels、Pixabay、Google Images、真实社区摄影、复制的平面图，或任何具有限制性许可或不可再分发许可的资源。仅使用提供的六张生成图片、原创 SVG 平面图、列出的图标库和自托管字体。
-- 不要展示可识别的人物、真实居民或员工肖像、名人、面部特写、徽标、品牌制服、可读的设施标牌、水印或商标徽记。生成的人物必须保持虚构，面部不可识别。
-- 不要使用真实社区名称、现有口号、品牌字体、吉祥物、标志性插画、独特图标、复制的文案、医疗结果承诺、未经核实的奖项、认证印章、评论平台徽章，或关于真实可用性的声明。
-- 不要让网站给人临床、机构化、幼稚或恐惧驱动的感觉。避免医院蓝配色、医疗十字品牌、夸张微笑的库存肖像、压力倒计时，以及将老年人视为受抚养者的语言。
-- 不要将关键信息隐藏在悬停、自动播放、动画或水平页面滚动之后。不要使用自动播放轮播、持续视差、自定义光标、滚动劫持或理解内容所必需的动效。
-- 不要使用低对比度文本、仅占位符的表单标签、无无障碍名称的仅图标控件、过小的点击目标、键盘陷阱、被裁剪的大号文本或仅靠颜色编码的状态。保持可见焦点、最小 44×44px 的点击目标、减少动效支持，并在 1440×900 和 390×844 下零控制台错误。
-- 当变量不同时，不要保留默认特定的品牌、位置、受众、社区类型、电话号码、地址、价格、菜单、护理文案或推荐语不变。将所有此类内容保留在 src/content.ts 中，并连贯地重写。
-- 不要添加 SEO 元数据、Open Graph 标签、JSON-LD、站点地图工作、关键词堆砌的标题、发布日期或不相关的页面。包含 [BRAND] 的普通标题和原始 favicon 即可。
-- 除可选的 [CREDIT] 页脚链接外，不要在网站内提及 VibeFather，并且绝不要声称本地演示表单已联系或确认任何与员工相关的事项。
+## 禁忌事项
+- 禁止使用后端、服务端代码、API 路由、数据库、登录认证、外部表单服务、第三方 API、统计脚本或真实网络提交。参观预约仅在本地保存，且必须明确告知未发送任何消息。
+- 除通过单条 `npm run build` 在 dist/ 输出纯静态生产构建外，不得生成其他服务端产物；资源须使用相对路径、产物压缩、关闭 source map、不复制 src/ 至 dist/，且总体积小于 20 MB。
+- 禁止使用裸目录链接、死链、占位图服务、CDN 脚本、CDN 样式表、远程字体加载、盗链图片或远程媒体。全部资源本地打包，页内导航指向 index.html 上有效的区块锚点。
+- 禁止使用 Unsplash、Pexels、Pixabay、Google Images、真实社区照片、抄袭户型图或任何带有受限/不可再分发许可的素材。仅使用上述六张生成图、原创 SVG 户型图、指定图标库与自托管字体。
+- 禁止展示可辨识面孔的真人、真实住户或员工肖像、名人、人脸近景特写、商业商标、带标志工服、可读真实机构招牌、水印或注册徽章。画面人物须保持虚构且面部不可辨认。
+- 禁止使用真实养老社区名称、现有口号、品牌专有字体、吉祥物、标志性插画、独特图标体系、抄袭文案、医疗效果承诺、未经证实奖项、认证印章、第三方评价平台徽章或真实房态宣称。
+- 禁止让网站呈现医院感、冰冷机构感、幼稚感或恐吓营销氛围。避免医院蓝配色、医疗十字标识、过度摆拍的商业笑容图库照、制造紧迫感的倒计时以及把长辈视为被照管弱者的措辞。
+- 禁止将关键信息隐藏在悬停态、自动播放、动画或横向页面滚动之后。不得使用自动轮播、持续视差、自定义鼠标指针、滚动劫持或需要依赖动画才能读懂的交互。
+- 禁止低对比度文字、仅靠 placeholder 替代标签的表单、缺少无障碍名称的纯图标按钮、过小点击区、键盘焦点陷阱、大字模式下文字裁切以及仅凭颜色传达状态。保持醒目焦点环、不小于 44×44px 点击目标、减弱动效支持，并在 1440×900 与 390×844 下零控制台报错。
+- 当变量值改变时，禁止残留默认的品牌名、地点、受众、社区类型、电话、地址、价格、菜单、照护文案或感言；所有内容须收纳在 src/content.ts 中并保持整体一致重写。
+- 禁止添加 SEO 元数据、Open Graph 标签、JSON-LD、站点地图、堆砌关键词的标题、发布日期或无关页面。仅保留含 [BRAND] 的简洁页面标题与原创 favicon 即可。
+- 除页脚可选 [CREDIT] 链接外，站内任何位置不得提及 VibeFather，且绝不可宣称本地演示表单已联系或与工作人员确认预约。
 
 ---
-— Prompt by VibeFather · https://vibefather.ai/t/senior-living-community-website · CC BY-NC 4.0 (non-commercial; commercial use needs a VibeFather Pro license) · Request removal: https://vibefather.ai/takedown
+— Prompt by VibeFather · https://vibefather.ai/t/senior-living-community-website · CC BY-NC 4.0（非商业使用；商业使用需获得 VibeFather Pro 授权） · 申请下架：https://vibefather.ai/takedown

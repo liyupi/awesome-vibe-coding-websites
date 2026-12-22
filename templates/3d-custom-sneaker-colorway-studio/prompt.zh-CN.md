@@ -1,39 +1,40 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
-# 3D 定制运动鞋配色工作室
+# 3D 定制球鞋配色工作室
 
-完全按照以下描述构建此网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
+请严格按照以下说明构建此网站。将 [VARIABLES] 替换为你自己的内容，其余细节全部保持不变。
 
 ## 简介
-一个面向 [BRAND] 的交互式 Three.js 3D 性能运动鞋配色定制器，用于揭晓 [SHOE_MODEL]（[PRICE_USD]），并带有实时自定义后跟字母组合 '[MONOGRAM]'。场景设在一间明亮温暖的石灰岩鞋类工作室中，点缀着电光黄绿色、深靛蓝和红外珊瑚色；用户可环绕一只线条流畅、解剖结构精准的 3D 跑鞋，直接点击 7 个可定制鞋部区域（鞋面针织、防泥挡、后跟稳定片、侧向支撑笼、中底泡棉、外底纹路、鞋带与鞋舌）中的任意一个，以应用精选配色方案和程序化 PBR 纹理（工程针织、拉绒麂皮、防撕裂尼龙），选择精选专业配色预设，拖动 0-100% 的“解构鞋底工程”滑块，将鞋面、编织碳纤维推进板、氮气中底和抓地外底分离展示，查看实时重量（g）与堆叠/落差规格，触发细微的可选 Web Audio 触感点击音，并离线导出清晰的 2x 工作室 PNG 配色图。
+为 [BRAND] 打造的交互式 Three.js 3D 性能跑鞋配色定制工作室，首发旗舰鞋款 [SHOE_MODEL]（[PRICE_USD]），并支持鞋跟实时刺绣字母印记「[MONOGRAM]」。置身明亮温润的石灰岩鞋履实验室画布中，以电光荧光黄、深邃靛蓝与红外珊瑚红点亮动感视觉。用户可 360° 环绕欣赏流畅雕塑感的人体工学 3D 跑鞋，直接点击鞋身 7 大独立定制分区（编织鞋面、防泥护边、后跟稳定杯、侧翼支撑笼、中底泡棉、大底纹路、鞋带与鞋舌）套用精选色彩体系与程序化 PBR 材质纹理（工程飞织、磨砂麂皮、抗撕裂尼龙），切换精选专业配色预设，拖拽 0-100% 鞋底工程爆炸视图滑块将鞋面、编织碳纤维推进板、超临界氮气中底与耐磨抓地大底逐层分离，实时查看单鞋重量（g）与前后掌落差参数，触发按需开启的 Web Audio 触感轻响，并离线导出高清 2x 棚拍 PNG 配色大片。
 
-- 受众：鞋类 DTC 品牌、运动服饰产品设计师、运动鞋创作者，以及构建旗舰级 3D 配置器的电商团队。
-- 目标：交付一个触感十足、雕塑感强的 3D 运动鞋定制器，具备鲜明无误的轮廓工艺、真实的解构鞋底叙事，以及真正的离线 2x PNG 导出。
-- 基调：动感运动服饰设计实验室——利落、运动感、画廊级、触感十足、零噱头。
+- 目标受众：鞋履 DTC 品牌、运动产品设计师、球鞋共创者以及打造旗舰级 3D 商品定制器的电商团队。
+- 核心目标：交付一款极具触感与雕塑美感的 3D 球鞋定制器，具备过目难忘的鞋型工艺、真正的鞋底爆炸结构叙事以及可靠的离线 2x PNG 导出能力。
+- 整体调性：动感运动设计实验室——利落、竞技感、画廊级质感、富有触感、零花哨噱头。
 
 ## 技术栈
 - 框架：Vite 5 + React 18 + TypeScript
 - 样式：Tailwind CSS 3.4
-- 库：three（MIT）、@types/three（MIT）、lucide-react（ISC）、@fontsource/syne（OFL-1.1）、@fontsource/plus-jakarta-sans（OFL-1.1）、@fontsource/jetbrains-mono（OFL-1.1）
-- 构建：`npm run build` → `dist/` 中的静态文件。无后端、无服务器代码、无外部 API。
-- 设置：
-  - 在 vite.config.ts 中设置 base: './' 和 build: { sourcemap: false }，以便相对资源可从任意子目录干净解析。
-  - 在 src/main.tsx 中导入 @fontsource/syne（600、700）、@fontsource/plus-jakarta-sans（400、500、600、700）和 @fontsource/jetbrains-mono（400、500）。
-  - 配置 WebGLRenderer，启用 antialias: true、preserveDrawingBuffer: true、PCFSoftShadowMap、ACESFilmicToneMapping，并在 WebGL 失败时提供清晰的 Canvas2D 配置回退——控制台零错误。
-  - 在 src/sneakerGeometry.ts 中雕刻一个连贯、解剖学上令人信服的程序化 3D 运动鞋网格（轮廓摇杆中底、倒角华夫外底凸耳、弯曲的模压编织碳推进板嵌于鞋底叠层内、平滑雕刻的鞋面鞋头/鞋领/鞋舌、环绕式防泥板、带实时 CanvasTexture 字母组合的空气动力学后跟稳定器、侧向支撑肋笼，以及带金属鞋带头的交叉管状鞋带），并搭配程序化针织、麂皮、碳纤维编织和泡沫卵石凹凸 CanvasTextures。
-  - 在 src/content.ts 中集中管理品牌变量、5 个标志性配色预设、7 个区域定义、色板调色板、US/EU 尺码网格和鞋底工程遥测数据。
-  - 在 src/audio.ts 中实现微妙的可选 Web Audio 触觉点击（首次手势时启动，可见 Sound 开关）和离线 2x 高 DPI Studio PNG 配色卡导出。
+- 依赖库：three (MIT)、@types/three (MIT)、lucide-react (ISC)、@fontsource/syne (OFL-1.1)、@fontsource/plus-jakarta-sans (OFL-1.1)、@fontsource/jetbrains-mono (OFL-1.1)
+- 构建：`npm run build` → 在 `dist/` 目录生成静态文件。无后端、无服务端代码、无外部 API。
+- 初始化：
+  - 在 vite.config.ts 中设置 base: './' 与 build: { sourcemap: false }，确保相对资源在任意子目录正常加载。
+  - 在 src/main.tsx 中引入 @fontsource/syne (600, 700)、@fontsource/plus-jakarta-sans (400, 500, 600, 700) 与 @fontsource/jetbrains-mono (400, 500)。
+  - 配置 WebGLRenderer 启用 antialias: true、preserveDrawingBuffer: true、PCFSoftShadowMap、ACESFilmicToneMapping，并在 WebGL 不可用时提供利落的 Canvas2D 侧面轮廓降级视图——确保控制台零报错。
+  - 在 src/sneakerGeometry.ts 中雕塑结构连贯、比例逼真的程序化 3D 跑鞋网格（滚动弧度流线中底、倒角华夫大底防滑齿、嵌于中底夹层的弧形模压编织碳板、流畅雕塑鞋头/鞋口/鞋舌、环绕式防泥护边、带实时 CanvasTexture 刺绣印记的空气动力学后跟稳定杯、侧翼骨架支撑笼以及带金属绳头的交叉圆鞋带），并配程序化飞织、麂皮、碳纤维斜纹与微粒泡棉凹凸 CanvasTexture。
+  - 在 src/content.ts 中集中管理品牌变量、5 套标志性配色预设、7 大定制分区定义、色卡面板、US/EU 尺码表与中底工程遥测参数。
+  - 在 src/audio.ts 中实现克制的按需 Web Audio 触感点击音效（首次交互启动，顶栏可见音效开关）及离线 2x 高 DPI 影棚 PNG 配色卡导出。
 
 ## 变量
-- [BRAND] — 鞋履工作室品牌（默认："StrideLab"）。虚构的性能鞋履品牌名称
-- [SHOE_MODEL] — 运动鞋轮廓名称（默认："Aero Carbon V2"）。旗舰鞋款标题
-- [MONOGRAM] — 默认后跟标签字母组合（1-4 个字符）（默认："SL2"）。在 3D 后跟标签上实时渲染的短刺绣标签
-- [PRICE_USD] — 定制鞋款基础价格（默认："$225"）。订单栏上显示的零售定制价格
-- [CREDIT] — 在页脚保留一个小型 "Template by VibeFather" 链接，指向 https://vibefather.ai/t/3d-custom-sneaker-colorway-studio（默认：是；删除此行即可移除）
+- [BRAND] — 鞋履工作室品牌名（默认：「步迹实验室」）。虚构的性能运动鞋品牌名称
+- [SHOE_MODEL] — 球鞋鞋型型号名（默认：「疾风碳板 V2」）。旗舰跑鞋型号名称
+- [MONOGRAM] — 默认后跟提环印记（1-4 字符）（默认：「SL2」）。实时渲染在 3D 后跟提环上的简短刺绣文字
+- [PRICE_USD] — 定制单双起售价（默认：「$225」）。显示在底部下单条的零售定制价格
+- [CREDIT] — 在页脚保留一个指向 https://vibefather.ai/t/3d-custom-sneaker-colorway-studio 的小号「Template by VibeFather」链接（默认：是；删除此行即可移除）
 
-页面与区块下的文案是为默认值编写的。如果你的值不同，请为它们重写每一个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块作为键，以便之后无需改动组件即可替换内容。
+「页面与区块」中的文案基于默认值编写。如果你的变量值不同，请按相同长度、调性与结构重写每一处标题、段落、标签和图片描述。布局、色彩、字体与动效保持原规范。
+将所有文案、图片路径和链接集中在同一个内容文件（例如 `src/content.ts`）中并按区块索引，方便后续替换内容而无需修改组件代码。
 
 ---
-这是 VibeFather Pro 模板公开的部分。页面区块、布局、动效和素材说明仅对 Pro 会员开放：https://vibefather.ai/templates/3d-custom-sneaker-colorway-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=pro-prompt-zh
+这是 VibeFather Pro 模板公开预览的部分。完整中文/英文提示词（设计细节、完整页面区块、动效与素材指令）及工程源码仅对 Pro 会员开放：https://vibefather.ai/zh/templates/3d-custom-sneaker-colorway-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=pro-prompt-zh

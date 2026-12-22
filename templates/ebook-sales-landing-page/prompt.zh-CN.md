@@ -1,125 +1,125 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
-# 电子书销售落地页（Ebook Sales Landing Page）
+# 电子书销售落地页
 
-请完全按照以下描述构建此网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
+请严格按照以下说明构建此网站。将 [VARIABLES] 替换为你自己的内容；保留其余所有设计、布局与交互细节。
 
 ## 简介
-一个销售单本电子书的单页网站：[TITLE]，作者 [AUTHOR]，一本关于 [TOPIC] 的实用实战指南，定价 [PRICE]。首屏是一个 3D 倾斜的封面样机；其下依次是免费章节领取表单、完整章节目录、内容预览条、作者简介与肖像、读者评价墙、三档定价以及简短 FAQ。单页，index.html；一切都在浏览器中运行，不向任何地方提交数据。
+一个用于销售单本电子书的单页网站：由 [AUTHOR] 撰写的《[TITLE]》，一本关于[TOPIC]的实用实操指南，定价 [PRICE]。首屏展示一个 3D 倾斜的书籍封面样机；下方依次为免费试读章节领取条、完整章节目录、内页试读摘录、附带肖像照的作者简介、读者评价墙、三档定价方案以及简短的常见问题解答。全站仅含一个页面 `index.html`；所有交互均在浏览器本地运行，不向任何外部服务器提交数据。
 
-- 受众：先看目录再看评价的读者：专业人士和创作者，他们会在三分钟内判断这本书能否解决自己面临的问题。
-- 目标：卖出电子书并收集样章订阅邮箱。访客在十秒内看到封面、承诺和价格；在两分钟内读完三行章节标题并点击购买按钮。
-- 语气：温暖、平实、自信，像一则精心制作的版权页。不用炒作词汇，不用“unleash”，每屏最多一个冷幽默。
+- 目标受众：在看推荐语之前先扫一眼目录的读者——希望在三分钟内判断这本书能否解决自己实际问题的专业人士与创作者。
+- 核心目标：销售电子书并收集试读章节邮箱。访客在十秒内即可看清封面、核心承诺与价格；两分钟内读完三行章节简介并点击购买按钮。
+- 语气风格：温暖、质朴而笃定，就像一本精装书的版权页。拒绝浮夸词藻，不用「释放潜能」之类的营销套话，每一屏最多留一句冷幽默。
 
-## 技术栈（Stack）
-- 框架（Framework）：Vite 5 + React 18 + TypeScript
-- 样式（Styling）：Tailwind CSS 3.4
-- 库（Libraries）：react（MIT）、react-dom（MIT）、motion（motion.dev，从 'motion/react' 导入）（MIT）、lucide-react（ISC）、tailwindcss（MIT）、postcss（MIT）、autoprefixer（MIT）、vite（MIT）、@vitejs/plugin-react（MIT）、typescript（Apache-2.0）、@fontsource-variable/fraunces（OFL-1.1）、@fontsource-variable/public-sans（OFL-1.1）
-- 构建（Build）：`npm run build` → 静态文件输出到 `dist/`。无后端、无服务端代码、无外部 API。
-- 初始化配置（Setup）：
-  - 使用 react-ts 模板通过 npm create vite@latest 脚手架创建项目，然后保留一个真实的 HTML 页面：index.html（入口 src/main.tsx）。
-  - vite.config.ts：base './'，plugins [react()]，build { outDir 'dist'，sourcemap false，assetsInlineLimit 0 }。不要将 src/ 复制到 dist/。
-  - Tailwind 3.4 通过 PostCSS 接入，content ['./index.html', './src/**/*.{ts,tsx}']。在 tailwind.config.ts 中，将设计（Design）下的每种颜色以 kebab-case 键添加到 theme.extend.colors（paper、cream、card、ink、softink、amber、amber-deep、amber-mist、rule、moss、covernavy），并设置 fontFamily display ['Fraunces Variable', 'Georgia', 'serif']、sans ['Public Sans Variable', 'system-ui', 'sans-serif']。将 borderRadius DEFAULT 设为 8px，并添加 maxWidth { container: '1160px' }。
-  - 在 src/fonts.ts 中导入 '@fontsource-variable/fraunces' 和 '@fontsource-variable/public-sans'；从入口文件导入 src/fonts.ts 和 src/index.css。
-  - 文件布局：src/content.ts（所有字符串、章节、评论、档位、faq 和图片路径，带类型），src/lib/brand.ts（authorSlug = [AUTHOR] 转为小写，并将每一段连续的非字母数字字符替换为 '-'，emailDomain = 去掉连字符的 authorSlug + '.com'），src/lib/storage.ts（用 try/catch 包裹的安全 localStorage get/set，键为 authorSlug + ':sample'）。
-  - 状态（State）：src/store/sample.ts 是一个小型外部 store（useSyncExternalStore），保存示例表单的 { email, sent }，并持久化到 localStorage。
-  - 组件位于 src/components/：Header.tsx、Reveal.tsx（Motion whileInView 包装器）、Eyebrow.tsx、Footer.tsx、StarRow.tsx（绘制的 SVG 星星）；Hero.tsx（CoverMock.tsx）、SampleStrip.tsx、Chapters.tsx（ChapterRow.tsx）、InsidePeek.tsx、AuthorBio.tsx、Reviews.tsx（ReviewCard.tsx）、Pricing.tsx（TierCard.tsx）、Faq.tsx（FaqRow.tsx）。src/pages/Home.tsx 将它们组合起来。
-  - CoverMock：一个处于透视（perspective: 1200px）中的 div，包含一个 preserve-3d 卡片（宽高比 3:4，桌面端宽度约 340px / 移动端 260px）：正面 = cover-art.webp，带有微妙的琥珀色到透明的叠加渐变，排版用 CSS 设置（eyebrow 标签 'A FIELD GUIDE'，标题使用 Fraunces 600，作者在底部）；左边缘 = 14px 的书页块（在 Card 上使用 repeating-linear-gradient 绘制页面线条）；右边缘 = 10px 的 Cover Navy 书脊。地面阴影：一个随倾斜移动的模糊椭圆。指针在 hero 上移动时，卡片在 Y 轴上旋转 -9deg 到 9deg，在 X 轴上旋转 -5deg 到 5deg（线性插值，120ms 退出）。默认静止姿态：rotateY(-16deg) rotateX(4deg)，以便看到书页边缘。prefers-reduced-motion：仅静止姿态，无指针跟踪。
-  - 在首次构建之前，使用 curl -L -o 和给定的确切文件名，将资源（Assets）下列出的每张图片下载到 public/images/。构建本身从不获取任何内容。
-  - public/favicon.svg 如资源（Assets）下所述。index.html：lang en，<meta name='theme-color' content='#FBF7EF'>，<link rel='icon' href='./favicon.svg' type='image/svg+xml'>，<title>[TITLE] — an ebook by [AUTHOR]</title>。
-  - 在项目根目录编写 ASSETS.md，如资源（Assets）下所述。
-  - dist/ 包含 index.html、带哈希的 JS/CSS、woff2 字体、favicon.svg 和四张图片。保持在 8 MB 以下。
+## 技术栈
+- 框架：Vite 5 + React 18 + TypeScript
+- 样式：Tailwind CSS 3.4
+- 依赖库：react (MIT), react-dom (MIT), motion (motion.dev，从 `'motion/react'` 导入) (MIT), lucide-react (ISC), tailwindcss (MIT), postcss (MIT), autoprefixer (MIT), vite (MIT), @vitejs/plugin-react (MIT), typescript (Apache-2.0), @fontsource-variable/fraunces (OFL-1.1), @fontsource-variable/public-sans (OFL-1.1)
+- 构建：`npm run build` → 输出静态文件至 `dist/`。无后端、无服务端代码、无外部 API。
+- 项目配置：
+  - 使用 `npm create vite@latest` 的 `react-ts` 模板初始化，保留唯一真实的 HTML 页面：`index.html`（入口为 `src/main.tsx`）。
+  - `vite.config.ts`：`base: './'`，`plugins: [react()]`，`build: { outDir: 'dist', sourcemap: false, assetsInlineLimit: 0 }`。切勿将 `src/` 复制到 `dist/` 中。
+  - 通过 PostCSS 接入 Tailwind 3.4，`content` 设为 `['./index.html', './src/**/*.{ts,tsx}']`。在 `tailwind.config.ts` 中将「设计规范」下的全部颜色以 kebab-case 键名添加到 `theme.extend.colors`（`paper`, `cream`, `card`, `ink`, `softink`, `amber`, `amber-deep`, `amber-mist`, `rule`, `moss`, `covernavy`），并配置 `fontFamily`：`display: ['Fraunces Variable', 'Georgia', 'serif']`，`sans: ['Public Sans Variable', 'system-ui', 'sans-serif']`。将 `borderRadius.DEFAULT` 设为 `8px`，并添加 `maxWidth: { container: '1160px' }`。
+  - 在 `src/fonts.ts` 中导入 `'@fontsource-variable/fraunces'` 与 `'@fontsource-variable/public-sans'`；在入口文件中引入 `src/fonts.ts` 与 `src/index.css`。
+  - 文件结构：`src/content.ts`（带完整类型定义的全部文案、章节、评价、定价档位、FAQ 与图片路径），`src/lib/brand.ts`（`authorSlug` 为 [AUTHOR] 转小写并将连续非字母数字字符替换为 `'-'`，中文名可使用拼音或英文标识；`emailDomain` 为去除连字符后的 `authorSlug + '.com'`），`src/lib/storage.ts`（带 `try/catch` 保护的安全 `localStorage` 读写，键名为 `authorSlug + ':sample'`）。
+  - 状态管理：`src/store/sample.ts` 是一个极简外部状态库（基于 `useSyncExternalStore`），保存试读表单的 `{ email, sent }` 状态并持久化到 `localStorage`。
+  - `src/components/` 中的组件：`Header.tsx`、`Reveal.tsx`（Motion `whileInView` 封装）、`Eyebrow.tsx`、`Footer.tsx`、`StarRow.tsx`（手绘 SVG 星标）；`Hero.tsx`（含 `CoverMock.tsx`）、`SampleStrip.tsx`、`Chapters.tsx`（含 `ChapterRow.tsx`）、`InsidePeek.tsx`、`AuthorBio.tsx`、`Reviews.tsx`（含 `ReviewCard.tsx`）、`Pricing.tsx`（含 `TierCard.tsx`）、`Faq.tsx`（含 `FaqRow.tsx`）。由 `src/pages/Home.tsx` 组合呈现。
+  - `CoverMock`：一个设置透视（`perspective: 1200px`）的 `div`，内部包含一个 `preserve-3d` 卡片（宽高比 3:4，桌面端宽约 340px / 移动端宽约 260px）：正面为 `cover-art.webp` 叠加柔和的琥珀色至透明渐变遮罩，并通过 CSS 排版文字（顶部眉标标签「实操指南」、Fraunces 600 书名、底部作者名）；左侧边缘为 14px 厚的书页切口（在纯白底上用 `repeating-linear-gradient` 绘制书页纹理）；右侧边缘为 10px 厚的深海蓝书脊（Cover Navy）。底部投影：随倾斜角度移动的模糊椭圆阴影。鼠标在首屏移动时，封面卡片在 Y 轴 `-9deg` 至 `9deg`、X 轴 `-5deg` 至 `5deg` 之间线性插值旋转（120ms 缓出）。默认静置姿态：`rotateY(-16deg) rotateX(4deg)`，让书页切口清晰可见。在 `prefers-reduced-motion` 下：仅保持静置姿态，关闭指针跟随。
+  - 首次构建前，使用 `curl -L -o` 按「素材」中所列准确文件名将所有图片下载至 `public/images/`。构建过程本身绝不发起网络请求。
+  - 按「素材」说明创建 `public/favicon.svg`。`index.html` 中设置 `<meta name='theme-color' content='#FBF7EF'>`、`<link rel='icon' href='./favicon.svg' type='image/svg+xml'>`、`<title>[TITLE] —— [AUTHOR] 著电子书</title>`。
+  - 按「素材」说明在项目根目录编写 `ASSETS.md`。
+  - `dist/` 包含 `index.html`、带哈希的 JS/CSS、woff2 字体文件、`favicon.svg` 以及四张图片。总体积控制在 8 MB 以内。
 
 ## 变量
-- [TITLE] — 书名（默认：“The Quiet Craft”）。电子书的标题，采用标题大小写。出现在 H1、封面样机排版、标题标签以及所有提及书名的区块中。为虚构内容，绝非真实书籍。
-- [AUTHOR] — 作者姓名（默认：“Maren Holt”）。虚构作者的姓名。用于文字标识、封面底部、作者简介、页脚署名，以及电子邮件 hello@ + 不含连字符的 authorSlug + '.com'。绝非真实作者。
-- [TOPIC] — 主题短语（默认：“making work that lasts”）。一个全小写的短语，说明本书所教授的内容。用于改写眉题、H1 副标题、章节承诺和作者简介钩子。保持具体。
-- [PRICE] — 电子书价格（默认：“$19”）。单本价格，含货币符号。中间档和团队档由此推导（+$10，×5 并附折扣行）——若更改价格，请重写这些行。
-- [CREDIT] — 在页脚保留一个小型“Template by VibeFather”链接，指向 https://vibefather.ai/t/ebook-sales-landing-page（默认：是；删除此行即可移除）
+- [TITLE] — 书名（默认：「静水流深的手艺」）。电子书书名，显示在 H1、封面样机排版、网页标题及所有提及书名的区块中。必须为虚构书名，不得使用真实出版书籍。
+- [AUTHOR] — 作者名（默认：「林砚秋」）。虚构作者姓名，用于品牌字标、封面底部署名、作者简介、页脚版权以及邮箱 `hello@` + 去除连字符后的 `authorSlug` + `'.com'`。不得使用真实作者姓名。
+- [TOPIC] — 主题短语（默认：「打造经得起时间检验的作品」）。一句具体说明本书教授内容的短语，用于改写眉标、H1 副标题、章节承诺与作者简介引言。保持具体扎实。
+- [PRICE] — 电子书价格（默认：「¥68」）。带货币符号的单本定价。进阶版与团队版价格据此推算（进阶版加价约一半、团队版五份享八折），修改价格时请同步调整对应档位文案。
+- [CREDIT] — 在页脚保留一个小巧的「Template by VibeFather」链接，指向 https://vibefather.ai/t/ebook-sales-landing-page（默认：yes；删除本行即可移除）
 
-“页面与区块”下的文案是为默认值编写的。如果你的值不同，请为它们重写每个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块作为键，以便日后无需改动组件即可替换内容。
+「页面与区块」中的文案均按默认值编写。如果你的变量值不同，请按相同长度、语气与结构重写每一条标题、段落、标签与图片说明。布局、色彩、排版与动效保持不变。
+请将所有文案、图片路径和链接集中存放在同一个内容文件（例如 `src/content.ts`）中并按区块组织，方便后续无需改动组件即可替换内容。
 
-## 设计
-### 颜色（Colors）
-- Paper `#FBF7EF` — 全站页面背景。
-- Cream `#F3EDE0` — 交替区块背景（Sample、Reviews）、chip 填充、悬停填充。
-- Card `#FFFFFF` — 卡片、档位卡片、FAQ 行、表单输入框填充。
-- Ink `#201B14` — 标题与正文墨色、图标颜色。
-- Soft Ink `#5C544A` — 次要文本、eyebrow、说明文字、章节承诺语。
-- Amber `#B7521E` — 主色：章节编号、链接、主按钮、高亮档位边框、星标、焦点环。
-- Amber Deep `#93411A` — 悬停与按下状态的主色。
-- Amber Mist `#F6E4D7` — 选中 chip 填充、“Most popular” chip 背景。
-- Rule `#E7DFCF` — 1px 细线、卡片边框、输入框边框。
-- Moss `#6B7F4F` — 档位特性与信任行中的对勾。
-- Cover Navy `#223042` — 封面书脊、封面正面上的 eyebrow chip、Cream 背景上的深色引文文本。
+## 设计规范
+### 色彩
+- 宣纸白 Paper `#FBF7EF` — 全站页面主背景色。
+- 米霜色 Cream `#F3EDE0` — 交替区块背景（试读条、读者评价）、标签底色、悬停底色。
+- 纯白卡片 Card `#FFFFFF` — 卡片、定价卡片、FAQ 行、表单输入框底色。
+- 深墨黑 Ink `#201B14` — 标题与正文墨色、图标颜色。
+- 柔墨灰 Soft Ink `#5C544A` — 辅助正文、眉标、图注、章节承诺文案。
+- 琥珀橙 Amber `#B7521E` — 主强调色：章节编号、链接、主按钮、高亮定价框边框、星标、焦点轮廓环。
+- 深琥珀 Amber Deep `#93411A` — 主按钮悬停与按压态。
+- 浅琥珀雾 Amber Mist `#F6E4D7` — 选中标签底色、「最受欢迎」徽章背景。
+- 细线灰 Rule `#E7DFCF` — 1px 细分割线、卡片边框、输入框边框。
+- 苔藓绿 Moss `#6B7F4F` — 定价权益勾选图标与信任清单勾选图标。
+- 封面海蓝 Cover Navy `#223042` — 封面书脊、封面正面眉标标签、米霜背景上的深色引文文字。
 
-### 排版（Typography）
-- 展示字体：H1、H2、档位名称、章节标题、封面标题、斜体引文 — Fraunces，暖墨色衬线体，带柔和终端：Fraunces（OFL），字重 400/600
-- 文本与 UI：正文、按钮、表单、说明文字、章节元数据；页码与价格使用表格数字：Public Sans（OFL），字重 400/500/600
+### 字体排版
+- 展示字体：H1、H2、定价档位名、章节标题、封面书名、斜体引文 —— Fraunces，笔触柔和的暖调墨色衬线体：Fraunces (OFL)，字重 400/600
+- 正文与界面字体：正文、按钮、表单、图注、章节元数据；页数与价格使用等宽数字（tabular-nums）：Public Sans (OFL)，字重 400/500/600
 
-### 布局与动效（Layout & motion）
-- 间距：8px 基准单位。容器最大宽度 1160px，居中，侧边内边距桌面端 48px、平板端 32px、640px 以下 20px。12 列网格，列间距 24px。区块垂直内边距桌面端 96px、1024px 以下 72px、640px 以下 56px。字号比例：H1 clamp(40px, 5.6vw, 68px) Fraunces 600，行高 1.08；H2 clamp(26px, 3.4vw, 40px) Fraunces 600；章节标题 Fraunces 600 21px；导语 Public Sans 400 17.5px / 1.65 Ink 90%，最大宽度 54ch；正文 15.5px / 1.7；eyebrow Public Sans 600 12px 大写 letter-spacing 0.16em Soft Ink；说明文字 13px Soft Ink。按钮：高度 48px，Public Sans 600 14px；主按钮 Amber 填充配 Paper 文字，次按钮 Card 上 1px Ink 边框。输入框：高度 48px，1px Rule 边框，Card 填充，聚焦时 Amber 边框 + 2px 偏移环。全局焦点：2px Amber 轮廓，3px 偏移。
-- 圆角：卡片、按钮、输入框、chip 和照片为 8px。封面 mockup 和档位卡片为 10px。
-- 动效：缓动：--ease-out cubic-bezier(0.22, 0.61, 0.36, 1) 用于显现；--ease-io cubic-bezier(0.65, 0, 0.35, 1) 用于封面倾斜。书店般的静谧感。
-- 动效：显现：包裹在 <Reveal> 中的区块初始 opacity 0、translateY(14px)，在视口 15% 处用 700ms --ease-out 稳定下来（Motion whileInView，once）。同级元素错开 70ms。
-- 动效：Hero：封面 mockup 从 rotateY(-40deg) opacity 0 进入静止姿态，历时 900ms；H1 各行上升 12px；信任行最后淡入。
-- 动效：封面倾斜：指针悬停在 hero 上时按 Setup 中所述对旋转做 lerp；离开时在 300ms 内弹回静止状态。
-- 动效：章节：各行按顺序显现；悬停时琥珀色章节编号上浮 2px，并在标题下方滑入 24px 琥珀色下划线。
-- 动效：Sample 表单：提交时以 260ms 交叉淡入将表单替换为对勾行；小字保持可见。
-- 动效：Reviews：卡片以 60ms 错开显现；星标在首次进入视口时逐个填充为琥珀色（间隔 40ms）。
-- 动效：Pricing：高亮档位悬停时上浮 6px；特性对勾在首次进入视口时绘制出现（SVG stroke）。
-- 动效：FAQ：各行以 240ms 高度缓动展开；加号图标旋转 45deg 变为叉号。
-- 动效：链接：.link-draw 在悬停和 focus-visible 时用 260ms 生长出 1px currentColor 下划线。
-- 动效：prefers-reduced-motion: reduce — 无倾斜、无入场旋转、无星标或对勾绘制；内容立即处于静止状态；颜色和边框悬停保留。在 index.css 中使用 CSS @media 以及 Motion 的 useReducedMotion。
-- 图像：四张照片，全部为本模板以同一种温暖编辑风格制作：奶油色与琥珀色调、柔和日光、纸张质感。封面艺术为抽象层叠纸张几何图形，无可读文字——标题和作者在 mockup 上用 CSS 排版，以便跟随变量。作者肖像为 AI 生成的虚构人物（一位 40 多岁的女性坐在写作桌前，自然工作照，不似任何真实个人）。任何照片中均无 logo、无可读文字、无品牌标记；其他照片不含人物。每张照片 object-fit cover，8px 圆角；Paper 上的照片带 1px Rule 轮廓。图标：仅 lucide-react，描边宽度 1.75。favicon 和星标行使用 SVG 绘制。
+### 布局与动效
+- 间距：以 8px 为基准单位。容器最大宽度 1160px，居中对齐，左右内边距桌面端 48px、平板端 32px、640px 以下 20px。12 列栅格，列间距 24px。区块上下内边距桌面端 96px、1024px 以下 72px、640px 以下 56px。字号层级：H1 `clamp(40px, 5.6vw, 68px)` Fraunces 600、行高 1.08；H2 `clamp(26px, 3.4vw, 40px)` Fraunces 600；章节标题 Fraunces 600 21px；导语 Public Sans 400 17.5px / 行高 1.65，90% 透明度 Ink，最大宽度 54ch；正文 15.5px / 行高 1.7；眉标 Public Sans 600 12px 全大写、字距 0.16em、Soft Ink；图注 13px Soft Ink。按钮：高 48px，Public Sans 600 14px；主按钮为 Amber 底配 Paper 字，次按钮为 Card 底配 1px Ink 边框。输入框：高 48px，1px Rule 边框，Card 底色，聚焦时显示 Amber 边框 + 2px 偏移外环。全局焦点样式：2px Amber 外轮廓，3px 偏移。
+- 圆角：卡片、按钮、输入框、标签与照片均为 8px。封面样机与定价卡片为 10px。
+- 动效：缓动曲线：`--ease-out` 为 `cubic-bezier(0.22, 0.61, 0.36, 1)` 用于显隐入场；`--ease-io` 为 `cubic-bezier(0.65, 0, 0.35, 1)` 用于封面倾斜。整体保持书店般的沉静节奏。
+- 动效：入场显隐：被 `<Reveal>` 包裹的区块初始状态为 `opacity: 0`、`translateY(14px)`，进入视口 15% 时以 700ms `--ease-out` 柔和落位（Motion `whileInView`，仅触发一次）。同级元素错峰 70ms。
+- 动效：首屏：封面样机从 `rotateY(-40deg)`、`opacity: 0` 在 900ms 内旋转落位至静置姿态；H1 文本行上浮 12px；信任清单最后淡入。
+- 动效：封面倾斜：鼠标悬停首屏时按「项目配置」描述进行插值旋转；移出后 300ms 平滑回弹至静置姿态。
+- 动效：章节目录：各行按序显隐；悬停时琥珀色章节编号上浮 2px，标题下方滑出一条 24px 宽的琥珀色下划线。
+- 动效：试读表单：提交后表单以 260ms 交叉淡入淡出切换为确认勾选提示行；底部说明小字保持常驻可见。
+- 动效：读者评价：卡片以 60ms 错峰显隐；首次进入视口时五颗星标按 40ms 间隔逐一填满琥珀色。
+- 动效：定价方案：高亮推荐档位悬停时上浮 6px；权益勾选图标在首次入视口时以 SVG 描边方式绘出。
+- 动效：常见问题：折叠行以 240ms 高度缓动展开；加号图标顺时针旋转 45deg 变为叉号。
+- 动效：链接：`.link-draw` 在悬停与 `focus-visible` 时用 260ms 展开一条 1px `currentColor` 下划线。
+- 动效：`prefers-reduced-motion: reduce` —— 关闭倾斜、入场旋转、星标与勾选描边动画；内容直接处于静止就绪状态；保留色彩与边框悬停反馈。在 `index.css` 中结合 CSS `@media` 与 Motion 的 `useReducedMotion` 实现。
+- 视觉与图像：四张专为本模板创作的同系列暖调编辑风格摄影图：米霜与琥珀色系、柔和自然光、纸张质感。封面底图为抽象层叠纸艺几何图形，不含任何可读文字——书名与作者名通过 CSS 排印在样机上以响应变量。作者肖像为 AI 生成的虚构人物（一位四十多岁在书桌前伏案写作的女性，自然工作状态，不与任何真实人物相似）。所有照片中不得出现 Logo、可读文字或品牌标识；其余照片中不含人物。每张照片均采用 `object-fit: cover` 与 8px 圆角；置于 Paper 背景上的照片加 1px Rule 描边。图标仅使用 `lucide-react`，描边宽度 1.75。网站图标（favicon）与星标行采用手绘 SVG。
 
 ## 页面与区块
 ### 电子书销售页（`index.html`）
-1. **内容文件与文案规则** — 以下所有文案均按默认值编写（[TITLE] = The Quiet Craft，[AUTHOR] = Maren Holt，[TOPIC] = making work that lasts，[PRICE] = $19）。将每个字符串、章节、评论、档位、FAQ 行和图片路径放入 src/content.ts 并从中渲染。若任何变量不同，请重写 H1 副标题、全部八个章节行、作者简介、评论和档位名称，使其针对该书具体且可信，同时保持相同的结构和数量（8 章、6 条评论、3 个档位、4 行 FAQ）。章节（编号 · 标题 · 承诺 · 页数）：01 'Slow is smooth' 'why haste is the expensive option' 18；02 'The two lists' 'separating what matters from what merely lists' 24；03 'Small proof' 'shipping tiny, undeniable things' 26；04 'The maintenance hour' 'keeping what you built from eating you' 22；05 'Letters you didn't send' 'writing as a thinking tool' 20；06 'Quiet noes' 'declining without drama' 19；07 'Rooms that think' 'making meetings earn their keep' 24；08 'The long middle' 'staying good for a decade' 31。评论（引语 · 姓名 · 角色）：'I re-read chapter three before every launch week.' 'Dana Whitfield' 'Product lead'；'The maintenance hour alone was worth the price.' 'Sam Ortiz' 'Freelance developer'；'Calm, specific, and mercifully short.' 'Priya Raghavan' 'Design director'；'It reads like a letter from someone a few years ahead of you.' 'Tomas Lind' 'Startup founder'；'My whole team got the bundle. The workbook is the quiet hero.' 'Aisha Bello' 'Engineering manager'；'No filler. I checked.' 'Greg Fontaine' 'Newsletter writer'。档位：'Ebook' [PRICE] — 'PDF + EPUB'、'Free updates for the edition'、'Read in an afternoon'；'Ebook + Workbook' [PRICE] + $10 — 包含 Ebook 全部内容外加 '58-page workbook'、'The twelve-week checklist'，标签 'MOST POPULAR'（琥珀色边框，上浮）；'Team pack' [PRICE] ×5 −20% 行 'five copies, one invoice' — 包含 Ebook 全部内容外加 'Five copies'、'A short reading-guide PDF'、'One invoice'。FAQ：'What format is the book?' 'PDF and EPUB, both DRM-free and yours to keep.'；'Do I get updates?' 'Yes — every revision of this edition lands in your inbox, free.'；'What if it isn't for me?' 'Write back within 30 days and it's refunded, no form to fill.'；'Can I buy for my team?' 'The team pack covers five copies on one invoice; write for more.'
-   布局：不适用
-   动效：不适用
-2. **页眉** — 左侧：字标 '[AUTHOR]'（Fraunces 600 20px），下方为 'Author — [TITLE]'（10px 大写 Soft Ink）。右侧导航（Public Sans 500 14px）：'Chapters' → #chapters、'Author' → #author、'Reviews' → #reviews，以及一个紧凑的主按钮 'Get the book' → #pricing。低于 720px：仅显示字标 + 按钮。
-   布局：顶部粘性，高度 68px，Paper 95% 带背景模糊，Rule 底部边框。
-3. **首屏** — 两栏。左侧（6 列）：眉题 'A FIELD GUIDE TO [TOPIC]'；H1 '[TITLE].'，最后一个词为琥珀色；导语 'A practical book about [TOPIC] — 184 pages, eight chapters, zero filler. Written by [AUTHOR], read in one honest afternoon.'；CTA 行：主按钮 'Get the book — [PRICE]' → #pricing，次按钮 'Read chapter one free' → #sample；信任行（Moss 勾选）：'PDF + EPUB'、'Free edition updates'、'30-day refunds'。右侧（5 列，偏移 1）：CoverMock，下方说明文字 'Paperback sold out twice; electrons remain.'。
-   布局：Paper 背景，顶部内边距 112px。封面在其列中居中，最大高度 520px。
-4. **样章条** — 区块 id='sample'，位于 Cream 上。左侧（5 列）：眉题 'FREE CHAPTER'；H2 'Chapter one, on the house.'；正文 'The whole of Slow is smooth, straight to your inbox. One email, then silence until you ask for more.' 右侧（6 列，偏移 1）：内联表单 — 邮箱输入框（占位符 'you@work.com'）+ 主按钮 'Send chapter one' + 小字 'Sample store: this demo saves your address in your browser only and sends nothing.' 提交时：勾选行 'Done — chapter one is in your browser's memory (this demo stores nothing anywhere else).'
-   布局：Card 上的双栏卡片，Rule 边框，8px 圆角，40px 内边距；低于 900px 时堆叠。
-5. **章节** — 区块 id='chapters'。眉题 'THE TABLE OF CONTENTS'；H2 'Eight chapters, no padding.' 八个 ChapterRow：大号琥珀色数字（Fraunces 600 28px），标题（Fraunces 600 21px）下方为承诺（Public Sans 15px Soft Ink），右对齐页数（Public Sans 500 14px 表格数字 Soft Ink）。行间细线。
-   布局：Paper 背景；行为 48px 高基线网格；数字列固定 72px；高于 1100px 时为双栏章节布局（4+4），低于则为单栏。
-6. **内页预览** — 三张引语卡片，样式如打开的书页：Card 填充，顶部琥珀色 3px 线条，Fraunces 斜体 400 22px 引语 — 'Haste is a tax. You always pay it, usually twice.'；'The list that matters fits on an index card. The other list is a wishlist wearing a suit.'；'Maintained things whisper. Neglected things eventually scream.' 每张带章节标签（'Ch. 01'、'Ch. 02'、'Ch. 05'）。中间卡片后方，desk-flatlay.webp 作为小幅倾斜照片（10deg，1px Rule 轮廓）。
-   布局：Cream 背景；3 列 24px 间距（低于 800px 为 1 列）；中间卡片上浮 12px。
-7. **作者** — 区块 id='author'。左侧（4 列）：author-portrait.webp（3:4），1px Rule 轮廓，说明文字 'Maren, mid-edit (photo: fictional, like the coffee)'。右侧（7 列，偏移 1）：眉题 'THE AUTHOR'；H2 'Written by a human, edited by several.'；两段文字：'[AUTHOR] has spent fourteen years [TOPIC] — first badly, then less badly, lately with something like a system. She writes the newsletter 'Small Proof', read weekly by 40,000 makers (sample figure).' 和 'This book is the newsletter's patient older sibling: slower, longer, and it doesn't ask you to forward it to a friend.'；资质勾选（Moss）：'14 years in the workshop'、'Newsletter · 40k readers (sample)'、'Two earlier ebooks, both refundable'。链接标签 'Read the newsletter'（href '#'，title 'Demo link'）。
-   布局：Paper 背景；桌面端肖像列粘性；低于 900px 时堆叠。
-8. **评论** — 区块 id='reviews'，位于 Cream 上。眉题 'EARLY READERS'；H2 'Short sentences from real-seeming people.' 六个 ReviewCard：StarRow（5 颗琥珀色 SVG 星），引语（Public Sans 400 16px / 1.6），姓名（Public Sans 600 14px）下方角色（13px Soft Ink）。
-   布局：3 列 24px 间距（低于 1024px 为 2 列，低于 640px 为 1 列）；卡片位于 Card 上，带 Rule 边框和 4px 琥珀色顶部线条。
-9. **定价** — 区块 id='pricing'。眉题 'GET THE BOOK'；H2 'One book, three honest prices.' 三个 TierCard 如清单所述：中间一个带琥珀色 1.5px 边框、琥珀色 Mist 'MOST POPULAR' 标签，并高出 8px。功能行使用 Moss 勾选图标。每个档位的主按钮：'Get the ebook'、'Get ebook + workbook'、'Get the team pack' — 每个都是指向 #sample 的链接，网格下方有诚实的小字：'Sample store — nothing charges in this demo; the buttons park you at the free chapter.'
-   布局：Paper 背景；3 列 24px 间距（低于 860px 为 1 列）；中间卡片视觉上占主导。
-10. **FAQ 与页脚** — FAQ：四个 FaqRow（加号图标旋转为叉号）位于 Card 行上。页脚位于 Cover Navy（骨色文字 #F4EFE6）：左侧 '[AUTHOR]' 字标 + 'hello@' + emailDomain；右侧两行 '© [AUTHOR]. All rights reserved.' 和 'Built with a VibeFather template' 链接至 https://vibefather.ai。
-    布局：FAQ 位于 Paper 上；页脚高 72px，两部分，顶部细线 Rule-dark 边框。
+1. **内容文件与文案规范** — 以下文案均按默认值编写（[TITLE] = 静水流深的手艺，[AUTHOR] = 林砚秋，[TOPIC] = 打造经得起时间检验的作品，[PRICE] = ¥68）。将每一条文案、章节、评价、定价档位、FAQ 行与图片路径统一放入 `src/content.ts` 并从中渲染。若任意变量发生变更，请同步改写 H1 副标题、全部八章介绍、作者简介、读者评价与档位名称，使其紧扣新书主题且真实可信，同时保持相同的结构与数量（8 章、6 条评价、3 档定价、4 条 FAQ）。章节清单（编号 · 标题 · 一句话承诺 · 页数）：01「慢即是顺」「为什么仓促才是最昂贵的捷径」18；02「两张清单」「分清真正重要的事，和仅仅看起来很忙的事」24；03「微小实证」「持续交付虽小却无可辩驳的成果」26；04「维护小时」「别让你亲手建成的东西反过来吞噬你」22；05「未寄出的信」「把写作当作理清思绪的工具」20；06「温和说不」「不带戏剧冲突地拒绝多余请求」19；07「会思考的房间」「让每一场会议都对得起大家的时间」24；08「漫长中场」「如何连续十年保持高水准」31。读者评价（引语 · 姓名 · 身份）：「每次产品上线周之前，我都会重读第三章。」周明远 · 产品负责人；「光是『维护小时』那一章就已经值回书价。」陈屿 · 独立开发者；「克制、具体，而且难得地毫不拖沓。」苏婉清 · 设计总监；「读起来像一位早走几步的同行写来的长信。」顾承安 · 创业公司创始人；「整个团队都买了套装，配套练习册才是隐藏主角。」许知微 · 研发经理；「零注水，我逐章验过。」陆景深 · 专栏作者。定价档位：「电子书单本」[PRICE] ——「PDF + EPUB 双格式」、「本版次免费修订更新」、「一个下午即可读完」；「电子书 + 练习册」[PRICE] 加进阶套装差价（如 ¥98）—— 包含单本全部内容，另赠「58 页配套实操练习册」、「十二周行动核对清单」，顶部贴「最受欢迎」徽章（Amber 边框，视觉抬高）；「团队套装」五份打包享八折（标注「五份授权，单张发票」）—— 包含单本全部内容，另含「五份电子书授权」、「精简共读导引 PDF」、「统一开具单张发票」。FAQ：「这本书提供哪些格式？」「提供 PDF 与 EPUB 两种格式，均无 DRM 加密，下载后永久归你所有。」；「后续修订能免费获取吗？」「可以——本版次的每一次校订与补充都会免费发送到你的邮箱。」；「如果读了觉得不适合自己怎么办？」「购买后 30 天内直接回信即可全额退款，无需填写任何表单。」；「可以为团队统一采购吗？」「团队套装已包含五份授权与单张发票；如需更多份数，欢迎来信联系。」
+   布局：无
+   动效：无
+2. **顶部导航栏** — 左侧：字标「[AUTHOR]」（Fraunces 600 20px），下方小字「作者 —— 《[TITLE]》」（10px 大写 Soft Ink）。右侧导航（Public Sans 500 14px）：「章节目录」→ `#chapters`、「关于作者」→ `#author`、「读者评价」→ `#reviews`，外加一个紧凑主按钮「获取电子书」→ `#pricing`。720px 以下：仅保留字标与主按钮。
+   布局：顶部吸顶（sticky），高 68px，95% 透明度 Paper 背景配背景模糊，底部 1px Rule 细边框。
+3. **首屏区** — 左右两栏。左栏（6 列）：眉标「[TOPIC] · 实操指南」；H1「《[TITLE]》。」末字或核心词以 Amber 高亮；导语「一本关于[TOPIC]的务实之作 —— 全书 184 页、八个章节、零空话注水。由 [AUTHOR] 撰写，一个安静的下午即可读完。」；CTA 按钮行：主按钮「获取电子书 —— [PRICE]」→ `#pricing`，次按钮「免费试读第一章」→ `#sample`；信任清单行（Moss 勾选图标）：「PDF + EPUB」、「本版免费更新」、「30 天无理由退款」。右栏（5 列，偏移 1 列）：`CoverMock` 3D 封面样机，下方附注「纸质版已售罄两次；电子版随时可得。」
+   布局：Paper 背景，顶部内边距 112px。封面在右栏水平居中，最大高度 520px。
+4. **免费试读条** — 区块 `id='sample'`，Cream 背景。左栏（5 列）：眉标「免费试读」；H2「第一章，请你先读。」；正文「《慢即是顺》完整章节直达邮箱。只发这一封，除非你主动索取，绝不打扰。」右栏（6 列，偏移 1 列）：行内表单 —— 邮箱输入框（占位符 `you@work.com`）+ 主按钮「发送第一章」+ 说明小字「演示模式：本演示仅将邮箱保存在你的浏览器本地，不会向任何外部发送数据。」提交后切换为确认行：「已记录 —— 第一章试读状态已保存在浏览器本地（本演示不会向其他任何地方存储信息）。」
+   布局：位于 Card 白色卡片内，1px Rule 边框，8px 圆角，40px 内边距，左右两栏；900px 以下转为上下堆叠。
+5. **章节目录** — 区块 `id='chapters'`。眉标「完整目录」；H2「八个章节，毫无注水。」八行 `ChapterRow`：大号琥珀色编号（Fraunces 600 28px）、章节标题（Fraunces 600 21px）与下方承诺短句（Public Sans 15px Soft Ink）、右对齐页数（Public Sans 500 14px 等宽数字 Soft Ink）。行间以细分割线隔开。
+   布局：Paper 背景；行高基于 48px 基线网格；编号列固定宽 72px；1100px 以上采用 2 列排布（4+4），1100px 以下为单列。
+6. **内页试读摘录** — 三张仿摊开书页风格的引文卡片：Card 白底，顶部 3px Amber 色条，Fraunces 斜体 400 22px 引文 ——「仓促是一笔隐形税，你早晚要付，而且通常会付两次。」、「真正要紧的清单，一张索引卡就写得下；另一张不过是穿了西装的愿望单。」、「被妥善维护的事物只会轻声细语，被放任不管的事物终将大声尖叫。」每张卡片附带章节标签（「第 01 章」、「第 02 章」、「第 05 章」）。中间卡片背后衬一张微微倾斜的 `desk-flatlay.webp` 小图（倾斜 10deg，1px Rule 边框）。
+   布局：Cream 背景；3 列布局、列间距 24px（800px 以下单列）；中间卡片向上抬升 12px。
+7. **作者简介** — 区块 `id='author'`。左栏（4 列）：`author-portrait.webp`（3:4 比例），1px Rule 边框，图注「林砚秋，修订手稿间隙（配图系虚构，咖啡也是）」。右栏（7 列，偏移 1 列）：眉标「关于作者」；H2「由活生生的人写就，经多位同行审校。」；两段正文：「[AUTHOR] 花了十四年时间钻研[TOPIC] —— 起初笨拙，后来渐渐顺手，近几年终于沉淀出一套可复用的方法。她每周撰写专栏《微小实证》，拥有 40,000 名创作者订阅（示例数据）。」与「这本书就像那份专栏更有耐心的兄长：节奏更从容、展开更深入，而且绝不会催你转发给朋友。」；资历清单（Moss 勾选图标）：「十四年一线打磨」、「每周专栏 · 4 万订阅（示例）」、「此前出版两本电子书，均支持退款」。链接标签「阅读专栏」（`href='#'`，`title='演示链接'`）。
+   布局：Paper 背景；桌面端左侧肖像栏吸顶跟随（sticky）；900px 以下上下堆叠。
+8. **读者评价** — 区块 `id='reviews'`，Cream 背景。眉标「首批读者」；H2「来自真实感十足的读者短评。」六张 `ReviewCard`：`StarRow`（5 颗琥珀色 SVG 星标）、评语（Public Sans 400 16px / 行高 1.6）、姓名（Public Sans 600 14px）与下方身份（13px Soft Ink）。
+   布局：3 列布局、间距 24px（1024px 以下 2 列，640px 以下 1 列）；卡片采用 Card 白底、1px Rule 边框及顶部 4px Amber 装饰线。
+9. **定价方案** — 区块 `id='pricing'`。眉标「获取电子书」；H2「一本书，三档坦诚定价。」三张 `TierCard` 按清单排布：中间档位带有 1.5px Amber 边框、Amber Mist 底色的「最受欢迎」徽章，且位置抬高 8px。权益列表使用 Moss 勾选图标。每档主按钮分别为「获取电子书」、「获取电子书 + 练习册」、「获取团队套装」—— 均锚点链接至 `#sample`，卡片网格下方附坦诚小字：「演示商店 —— 本页面不会产生任何扣款，点击按钮将引导你前往免费试读区。」
+   布局：Paper 背景；3 列布局、间距 24px（860px 以下单列）；中间卡片在视觉上占据主导地位。
+10. **常见问题与页脚** — FAQ：四条 `FaqRow`（加号图标旋转为叉号），采用 Card 白色行样式。页脚采用 Cover Navy 深海蓝背景（米白文字 `#F4EFE6`）：左侧为「[AUTHOR]」字标 + `'hello@' + emailDomain`；右侧两行文字「© [AUTHOR]。保留所有权利。」与「由 VibeFather 模板构建」链接至 https://vibefather.ai。
+    布局：FAQ 位于 Paper 背景；页脚高 72px，左右两栏布局，顶部配深色细分割线。
 
-## 资源
+## 素材
+- image：专为本设计制作的模板照片（可随本模板免费分发）。请用 `curl -L -o` 逐一下载至 `public/images/`：https://media.vibefather.ai/assets/a7138294-e27d-4429-9c87-9dd6b36b58a5/cover-art.webp → `public/images/cover-art.webp`（`CoverMock` 封面底图；alt：「海蓝与琥珀色抽象层叠纸艺封面视觉」）；https://media.vibefather.ai/assets/a7138294-e27d-4429-9c87-9dd6b36b58a5/author-portrait.webp → `public/images/author-portrait.webp`（作者简介肖像；alt：「作者在书桌前写作的肖像照」）；https://media.vibefather.ai/assets/a7138294-e27d-4429-9c87-9dd6b36b58a5/desk-flatlay.webp → `public/images/desk-flatlay.webp`（内页试读衬图；alt：「亚麻布上的手稿书页、铅笔与咖啡」）；https://media.vibefather.ai/assets/a7138294-e27d-4429-9c87-9dd6b36b58a5/reader-scene.webp → `public/images/reader-scene.webp`（桌面端试读区配图；alt：「静置在扶手椅旁小几上的电子书阅读器」）。共计四个文件。
+- image：在项目根目录编写 `ASSETS.md`，包含表格列：路径、来源 URL、作者、许可证 —— 每张照片占一行（来源写 `'media.vibefather.ai, made for this template'`，作者 `'VibeFather'`，许可证 `'Distributed with the template'`），外加 `@fontsource-variable/fraunces` 与 `@fontsource-variable/public-sans`（OFL-1.1）以及 `lucide-react`（ISC）的条目。同时注明作者肖像为 AI 生成的虚构人物，不与任何真实人物相似。
+- icon：仅使用 `lucide-react`：`ArrowRight`, `Check`, `BookOpen`, `FileDown`, `Mail`, `Plus`, `Users`。描边宽度 1.75，尺寸 16–24px，颜色继承父级。`public/favicon.svg`：`viewBox="0 0 32 32"`，32x32 圆角矩形填充 `#B7521E`，内绘纯白（Card `#FFFFFF`）翻开书本图形（两页矩形配居中书脊）。不设其他 Logo：作者姓名始终以文字排版呈现。
+- font：安装 `@fontsource-variable/fraunces` 与 `@fontsource-variable/public-sans`，并按「项目配置」要求在 `src/fonts.ts` 中导入。Vite 会自动将 woff2 字体打包进 `dist/`。
+- image：代码绘制元素：封面样机的书脊与书页切口（CSS 渐变）、`StarRow`（五颗内联 SVG 星标）、favicon。除上述四张照片外，不再引入其他位图。
 
-- 图片：为本设计制作的模板照片（可随模板自由再分发）。用 curl -L -o 将每个文件下载到 public/images/：https://media.vibefather.ai/assets/a7138294-e27d-4429-9c87-9dd6b36b58a5/cover-art.webp → public/images/cover-art.webp（CoverMock 封面；alt 'Abstract layered-paper cover artwork in navy and amber'）；https://media.vibefather.ai/assets/a7138294-e27d-4429-9c87-9dd6b36b58a5/author-portrait.webp → public/images/author-portrait.webp（作者简介；alt 'Portrait of the author at her writing desk'）；https://media.vibefather.ai/assets/a7138294-e27d-4429-9c87-9dd6b36b58a5/desk-flatlay.webp → public/images/desk-flatlay.webp（内页预览背景；alt 'Manuscript pages, pencil and coffee on linen'）；https://media.vibefather.ai/assets/a7138294-e27d-4429-9c87-9dd6b36b58a5/reader-scene.webp → public/images/reader-scene.webp（桌面端试读条侧图；alt 'An e-reader resting on a chair-side table'）。共四个文件。
-- 图片：在项目根目录写入 ASSETS.md，包含一张表格：路径、来源 URL、作者、许可证——每张照片一行（来源 'media.vibefather.ai, made for this template'，作者 'VibeFather'，许可证 'Distributed with the template'），另加 @fontsource-variable/fraunces 和 @fontsource-variable/public-sans（OFL-1.1）以及 lucide-react（ISC）的行。注明作者肖像是 AI 生成的虚构人物，与任何真实个人无关。
-- 图标：仅使用 lucide-react：ArrowRight、Check、BookOpen、FileDown、Mail、Plus、Users。描边宽度 1.75，16–24px，颜色继承。public/favicon.svg：viewBox 0 0 32 32，一个 32x32 圆角方块填充 #B7521E，一个 Card（#FFFFFF）打开的书本图形（两个页面矩形，中间有书脊）。不使用其他标志：作者姓名始终以文字排版呈现。
-- 字体：安装 @fontsource-variable/fraunces 和 @fontsource-variable/public-sans，并按“设置”中所列在 src/fonts.ts 中导入它们。Vite 会将 woff2 文件打包进 dist/。
-- 图片：以代码绘制：封面样机的书脊和书页块（CSS 渐变）、StarRow（五个内联 SVG 星形）、favicon。除四张照片外不使用其他位图。
-
-## 禁止事项（Don'ts）
-- 无后端、无表单提交、无 API 请求、无支付：示例表单仅在浏览器中保存（localStorage），细则中已说明；购买按钮链接到 #sample，并配有诚实的演示文案。
-- 每个内部链接都指向文件名或锚点（./index.html、#chapters）——绝不指向裸目录；只有一个页面。
-- 不使用真实书籍、作者、出版商、畅销书榜单或零售商标识（不得出现 NYT/Amazon/Kindle/Apple Books 徽章或标志）；标题、作者、评论、读者数量和资质均为虚构的示例内容。
-- 封面图不含可读文字；封面上的标题和作者名通过 CSS 排版，以便跟随变量变化。
-- 作者肖像为 AI 生成的虚构人物，不相似于任何真实个人；其他照片不含人物；任何照片中均无可读文字或标志。
-- 全部自托管：字体通过 Fontsource，图标使用 npm 包或内联 SVG，图片下载至 public/images/。不使用 CDN 的 <script> 或 <link> 标签，不使用 Google Fonts，不使用分析工具。
-- 生产构建：压缩、无 source map、不将 src/ 复制到 dist/，单一命令 npm run build，输出在 dist/ 下且小于 8 MB。
-- 页面上任何位置均不出现日期或年份；网站从不显示当天日期。
-- 除页脚署名链接外，网站内绝不提及 VibeFather；所有文案均为虚构的美式英语。
-- 遵循 prefers-reduced-motion：无倾斜、无入场旋转、无绘制动画；颜色/边框悬停效果保留。
-- 网站必须在 1440x900 桌面端和 390x844 移动端正常工作，控制台零错误；表单、FAQ 和按钮仅用键盘即可操作，并具有可见的焦点环。
-- 保持无炒作语气：不使用“unleash”，不使用“game-changer”；每个字符串都存放在 src/content.ts 中。
+## 禁忌事项
+- 严禁后端、表单真实提交、API 请求或支付接入：试读表单仅保存在浏览器本地（`localStorage`）并在小字中明确告知；购买按钮链接至 `#sample` 并附坦诚的演示说明。
+- 所有站内链接均指向文件名或锚点（`./index.html`、`#chapters`），绝不指向裸目录路径；全站严格保持单页结构。
+- 严禁使用真实书籍、作者、出版社、畅销榜或书商标识（不得出现 NYT/Amazon/Kindle/Apple Books 徽章或 Logo）；书名、作者、评价、订阅数与履历均为虚构示例内容。
+- 封面底图本身不得包含可读文字；封面上的书名与作者名通过 CSS 排印，以便随变量动态同步。
+- 作者肖像为 AI 生成的虚构人物，不与任何真实人物相似；其余照片中不得出现人物；所有照片中均不得包含可读文字或 Logo。
+- 全量自托管：字体通过 Fontsource 引入，图标使用 npm 包或内联 SVG，图片下载至 `public/images/`。严禁使用 CDN `<script>` 或 `<link>` 标签、Google Fonts 或第三方统计脚本。
+- 生产构建要求：代码压缩、无 source maps、不得将 `src/` 复制到 `dist/`、仅需单条命令 `npm run build`、输出目录 `dist/` 小于 8 MB。
+- 页面任何位置不得出现日期或年份；网站绝不显示当前日期。
+- 除页脚署名链接外，站点内部绝不提及 VibeFather；全部文案为原创自然简体中文。
+- 严格尊重 `prefers-reduced-motion`：关闭倾斜、入场旋转与描边绘制动画；保留色彩与边框悬停状态。
+- 网站须在 1440x900 桌面端与 390x844 移动端零控制台报错正常运行；表单、FAQ 与按钮均支持纯键盘操作并具备清晰的焦点环。
+- 保持无浮夸营销的克制语气：杜绝「释放潜能」「颠覆性」等套话；所有文案集中维护在 `src/content.ts`。
 
 ---
 — Prompt by VibeFather · https://vibefather.ai/t/ebook-sales-landing-page · CC BY-NC 4.0 (non-commercial; commercial use needs a VibeFather Pro license) · Request removal: https://vibefather.ai/takedown

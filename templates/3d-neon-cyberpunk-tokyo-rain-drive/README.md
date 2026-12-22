@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/3d-neon-cyberpunk-tokyo-rain-drive?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-neon-cyberpunk-tokyo-rain-drive/829395f5-3f5b-4ba7-96d7-5b3b8c25c823/webp.4124341c5d.webp" width="100%" alt="3D Neon Cyberpunk Tokyo Rain Drive — 3D Rain-Night Neon Tokyo Highway Driving Cinema &amp; Synthwave built by GPT-6.3 Astra"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-neon-cyberpunk-tokyo-rain-drive?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-neon-cyberpunk-tokyo-rain-drive?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 Hit the rain-slicked elevated expressway of midnight neo-Tokyo in real-time Three.js 3D. Pilot a sculpted retro-futuristic wedge coupe past towering neon megastructures and glowing overhead highway gantries reflecting across dark wet asphalt. Steer smoothly across lanes or fire Turbo Boost, switch into immersive Cockpit POV complete with glowing digital gauges and rhythmic windshield wipers, tune across three procedural Outrun Synthwave FM radio channels layered with rain-on-glass audio, personalize the overhead neon gantry via a #gift= link, and record a 20-second 60fps night-drive film.
 

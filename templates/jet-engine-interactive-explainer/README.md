@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/jet-engine-interactive-explainer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/jet-engine-interactive-explainer/423386ce-5e88-4a76-808f-830a7685a6af/webp.d70586c203.webp" width="100%" alt="Jet Engine Interactive Explainer — Interactive 3D Turbofan Engine Explainer built by Gemini 4 Neon, Kimi K3.1 Pro and DeepSeek V4.1 Flash"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/jet-engine-interactive-explainer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/jet-engine-interactive-explainer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 Jet Engine Interactive Explainer is a single-page engineering lesson built around an original procedural Three.js turbofan, not a downloaded model or a video. The default case presents Aerofield Lab’s AF-09 high-bypass engine for engineering students. It also fits educators, museum teams, technical creators, and aviation communicators who need to show how air moves through a machine and how each major stage contributes to thrust.
 

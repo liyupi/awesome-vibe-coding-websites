@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/neo-brutalist-blog-and-portfolio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/neo-brutalist-blog-and-portfolio/ea746b8f-6b4a-470a-a617-456235f3af60/webp.076131c751.webp" width="100%" alt="Neo-Brutalist Blog and Portfolio — Neo-Brutalist Portfolio and Blog Template with Hard Shadows and Marquee built by MiniMax M4 and Claude Opus 5.5"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/neo-brutalist-blog-and-portfolio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/neo-brutalist-blog-and-portfolio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 Stickerbomb is a three-page personal site for someone who both writes and draws: a home page, a blog index and a single post layout, built as plain static HTML with Vite and no framework. It suits illustrators, essayists, zine makers, comics artists and anyone who publishes words and pictures under their own name and wants the site to feel made by hand rather than assembled from a kit.
 

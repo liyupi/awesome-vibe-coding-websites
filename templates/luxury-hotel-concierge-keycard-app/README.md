@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/luxury-hotel-concierge-keycard-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/luxury-hotel-concierge-keycard-app/5adde379-3a22-4437-842e-b1bfa8b8794f/webp.4d150b0ae4.webp" width="100%" alt="Luxury Hotel Concierge Keycard App — Interactive Boutique Hotel Concierge Mobile App &amp; 3D Keycard built by GPT-6.3 Astra"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/luxury-hotel-concierge-keycard-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/luxury-hotel-concierge-keycard-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 Experience five-star alpine hospitality in a hyper-tactile mobile-first concierge app. Hold the 3D-tilting brushed-brass NFC digital room keycard to unlock your suite with golden radio ripples and crisp brass-latch audio, then command real-time suite ambience—parting linen curtains across a snowy mountain panorama, stoking the hearth fireplace, dialing warm Kelvin lighting, and reserving private spa or ski concierge services. Personalize the engraved keycard and welcome pass via a shareable #gift= link, or export a 2x brass keycard folio PNG and interactive demo reel.
 

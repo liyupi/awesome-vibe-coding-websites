@@ -1,47 +1,48 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
 # 婚纱精品店网站
 
-完全按照以下描述构建此网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
+请严格按照以下说明构建此网站。用你自己的内容替换 [VARIABLES]；其余部分保持不变。
 
 ## 简介
-为 [BRAND] 打造一个单页网站，这是由造型师 [FOUNDER] 在 [CITY] 经营的新娘精品店，为 [EXPERIENCE] 的新娘提供着装服务。页面呈现编辑式的浪漫风格——腮红、香槟、深酒红，优雅的衬线字体，柔和光线下的婚纱照片，展示在人台上以及试衣休息区，不出现人脸。网站提供风格测验，推荐婚纱廓形；一个可筛选的系列，包含八件虚构品牌的婚纱；按派对人数预约试衣；六步修改时间线；真实婚礼故事和配饰。所有婚纱、情侣和价格均为虚构的示例数据。
+为位于 [CITY]、由造型师 [FOUNDER] 主理、已服务新娘 [EXPERIENCE] 的婚纱精品店 [BRAND] 打造单页网站。页面呈现杂志级浪漫质感——浅腮红粉、香槟金、深酒红，优雅衬线体，柔光下人台上的婚纱与试纱沙龙实景，全站不出现人物正脸。站点包含推荐廓形的风格测试、可筛选的八款虚构品牌婚纱系列、按同行人数预约试纱的表单、六步改衣时间轴、真实婚礼故事以及配饰清单。所有婚纱、新人与价格均为虚构示例数据。
 
-- 受众：主要：新订婚的新娘（及其母亲），居住在 [CITY] 驾车可达范围内，被 Pinterest 淹没，希望有真人帮她们缩小选择范围。次要：正式场合和西装精品店，可借鉴测验和时间线。
-- 目标：引导访客从“我存了 400 张图片却毫无头绪”走向预约试衣：让测验缩小范围，让系列展示多样性，然后让预约——以合适的派对人数——成为显而易见的下一步。
-- 语调：编辑式的温暖——就像一位出色的造型师说话的方式：平静、笃定、对紧张情绪充满善意。零“大日子”陈词滥调；用一句完美的话代替三个感叹号。
+- 受众：主要受众是位于 [CITY] 车程范围内、刚订婚的新娘（及其母亲），被海量收藏图弄得无所适从，渴望一位专业造型师帮她们缩小范围。次要受众是可复用风格测试与改衣时间轴的礼服馆与定制西装精品店。
+- 目标：把访客从「存了四百张图却毫无头绪」平稳带向「预约私密试纱」：先由风格测试收窄方向，再用系列婚纱证明审美水准，最后让带对亲友团的试纱预约顺理成章。
+- 语调：杂志般的温润质感——就像一位出色的造型师说话：沉静、笃定、体谅备婚时的紧张。拒绝「人生最重要的一天」之类陈词滥调；用一句恰到好处的话，胜过三个感叹号。
 
-## 技术栈（Stack）
-- 框架（Framework）：Vite 6 + React 18 + TypeScript
-- 样式（Styling）：Tailwind CSS 3.4
-- 库（Libraries）：react（MIT）、react-dom（MIT）、vite（MIT）、typescript（Apache-2.0）、tailwindcss（MIT）、motion（MIT）、lucide-react（ISC）、@fontsource/playfair-display（OFL-1.1）、@fontsource/lato（OFL-1.1）
-- 构建（Build）：`npm run build` → 静态文件输出到 `dist/`。无后端、无服务端代码、无外部 API。
-- 配置（Setup）：
-  - 创建一个 Vite 6 + React 18 + TypeScript 项目，base 设为 './'，build.outDir 设为 'dist'，build.sourcemap 设为 false。不使用路由、无后端、无服务端代码。
-  - 安装 Tailwind CSS 3.4，并配置 PostCSS 和 Autoprefixer。用下方精确的调色板扩展主题，fontFamily.display 设为 'Playfair Display'，fontFamily.body 设为 'Lato'。
-  - 通过 @fontsource/playfair-display 和 @fontsource/lato 自托管 Playfair Display 的 500、600、700 字重（外加用于引文的 500 斜体）以及 Lato 的 400、700 字重，在 src/main.tsx 中导入。绝不从 CDN 加载字体。
-  - 使用来自 'motion/react' 的 Motion（motion、AnimatePresence、useInView、useReducedMotion）实现入场动画和测验步骤切换；所有动画都要以 useReducedMotion() 为条件进行控制。
-  - 将所有文案和数据放在 src/content.ts 中：品牌字符串、首屏文案、测验问题与廓形映射、八件礼服（名称、廓形、领口、价格、一句话描述、按廓形对应的照片键）、筛选器、预约文案、修改步骤、故事、配饰。当变量值变化时，在该文件中重写依赖的文案，并从 [BRAND] 和 [PHONE] 派生存储键和 tel: 链接，确保不残留任何默认品牌痕迹。
-  - 系列（collection），恰好八件礼服，照片按廓形映射：'Wren' A-line · sweetheart · $1,850 · 'pockets, and the skirt does the talking'；'Marisol' A-line · V · $2,100 · 'champagne buttons down the spine'；'Odette' ballgown · boat · $2,900 · 'the ballroom, but make it weightless'；'Elowen' ballgown · sweetheart · $3,400 · 'corseted, cathedral-ready'；'Celeste' mermaid · V · $2,400 · 'satin that behaves like water'；'Sable' mermaid · sweetheart · $2,750 · 'the dramatic exit dress'；'Juniper' sheath · off-shoulder · $1,650 · 'city hall, then dinner, then dancing'；'Pip' sheath · boat · $1,450 · 'crepe, clean lines, done'。筛选器：廓形标签（A-line / Ballgown / Mermaid / Sheath）、领口标签（Sweetheart / V / Boat / Off-shoulder）、价格标签（Under $2,000 / $2,000–3,000 / Over $3,000）；实时计数（'8 of 8 gowns'）；激活时显示 'Clear filters'；零结果状态显示清除标签。卡片展示廓形照片 4:3、名称用 Playfair 600、领口 + 价格行、一句话说明用斜体。
-  - 风格测验，恰好：三个步骤 — Q1 'Where is it happening?'（Garden / City loft / Estate ballroom / Beach）；Q2 'Pick a vibe'（Romantic minimal / Quietly dramatic / Easy elegance）；Q3 'The dress you sketch in margins'（A train that clears the room / Sparkle everywhere / Clean lines only / Sleeves, definitely sleeves）。映射（在 content.ts 中可见）：Garden→A-line & sheath；City loft→sheath & mermaid；Estate ballroom→ballgown & mermaid；Beach→A-line & mermaid；vibe 和 sketch 各自为其自然配对增加一个权重（minimal→sheath，dramatic→mermaid/ballgown，elegance→A-line；train→ballgown，sparkle→ballgown/mermaid，clean→sheath，sleeves→A-line/sheath）。结果：前两个廓形，各附一句理由（'A-line: the garden classic — moves in photos, forgives everything'）以及链接 'See A-line gowns →' 用于筛选网格；一个 'Retake' 链接；建议是关于动态和氛围的风格建议，绝不涉及身材评论。
-  - 预约，恰好：同行人数标签（'Just me' / '2–3 VIPs' / 'The whole parade'）、时间段标签（Weekday morning / Weekday afternoon / Saturday）、姓名、电话、'wedding season, if you know it' 可选下拉（Spring / Summer / Fall / Winter / Still a secret）；成功提示 'Your appointment is requested — we call within a day to confirm and talk time. Bring photos, bring people, bring nerves; all three are normal.' 并附演示说明。持久化到 localStorage 的 [BRAND_SLUG]-appointment 键下。
-  - 修改时间线，恰好六个步骤，带周数偏移（相对值，无日期）：'Gown arrives' — '8–12 weeks out: you try it as-is; we plan'；'First fitting' — '8 weeks: structure — take-in, hem length, bustle plan'；'Second fitting' — '5–6 weeks: the details settle'；'Third fitting' — '3–4 weeks: bring the shoes, the bra, the veil'；'Final fitting' — '2 weeks: the mirror moment'；'Press & pickup' — 'the week of: steamed, boxed, ready'。绘制为香槟色线条配酒红色节点。
-  - 仅使用这些 lucide-react 图标：Phone、Heart、Sparkles、CalendarCheck、Clock、ChevronRight、ChevronLeft、ArrowRight、Menu、X、Ruler、Gem、MapPin、Users。
-  - 将测验结果和预约持久化到 localStorage，以 [BRAND_SLUG] 为命名空间；验证恢复的 JSON，并从格式错误的数据中静默恢复。
-  - 在构建前将六张生成的图片下载到 Assets 中列出的确切公共路径。在项目根目录创建 ASSETS.md，列出每个文件的路径、来源 URL、作者或生成器以及许可证。
-  - 一个纯 <title> 为 [BRAND] 以及一个 favicon（酒红色圆形配腮红丝带标记）即可；不需要 meta 描述、Open Graph 标签、JSON-LD 或站点地图。
+## 技术栈
+- 框架：Vite 6 + React 18 + TypeScript
+- 样式：Tailwind CSS 3.4
+- 依赖库：react (MIT), react-dom (MIT), vite (MIT), typescript (Apache-2.0), tailwindcss (MIT), motion (MIT), lucide-react (ISC), @fontsource/playfair-display (OFL-1.1), @fontsource/lato (OFL-1.1)
+- 构建：`npm run build` → 输出静态文件至 `dist/`。无后端、无服务端代码、无外部 API。
+- 配置说明：
+  - 创建 Vite 6 + React 18 + TypeScript 项目，设置 base './'、build.outDir 'dist'、build.sourcemap: false。无路由、无后端、无服务端代码。
+  - 安装 Tailwind CSS 3.4、PostCSS 与 Autoprefixer。按下方色板扩展主题，并将 fontFamily.display 设为 'Playfair Display'，fontFamily.body 设为 'Lato'。
+  - 通过 @fontsource/playfair-display（字重 500、600、700，另含用于引文的 500 斜体）与 @fontsource/lato（字重 400、700）在 src/main.tsx 中本地自托管字体。严禁通过 CDN 加载字体。
+  - 使用来自 'motion/react' 的 Motion（motion、AnimatePresence、useInView、useReducedMotion）实现显现与风格测试步骤切换动效；所有动效均受 useReducedMotion() 门控。
+  - 将全部文案与数据集中存放在 src/content.ts：品牌信息、首屏文案、风格测试题目与廓形权重映射、八款婚纱（名称、廓形、领型、价格、一句话风味注记、按廓形映射的图片键）、筛选项、预约文案、改衣步骤、婚礼故事与配饰。当变量改变时，在其中同步重写关联文案，并由 [BRAND] 与 [PHONE] 动态派生存储键名与 tel: 链接，确保不留默认品牌痕迹。
+  - 婚纱系列严格包含八款，图片按廓形对应：「鹪鹩」A 字裙 · 心形领 · $1,850 ·「藏着口袋，裙摆自有气场」；「玛丽索」A 字裙 · V 领 · $2,100 ·「顺着脊背排列的香槟色包扣」；「奥黛特」大蓬裙 · 一字领 · $2,900 ·「宴会厅气场，穿起来却轻若无物」；「埃洛温」大蓬裙 · 心形领 · $3,400 ·「立体鱼骨束腰，为教堂仪式而生」；「塞莱斯特」鱼尾 · V 领 · $2,400 ·「如水流般贴合流动的真丝缎」；「萨布尔」鱼尾 · 心形领 · $2,750 ·「转身离场便定格全场的礼服」；「杜松」直筒修身 · 露肩 · $1,650 ·「先去市政厅登记，再赴晚宴，接着起舞」；「小梨」直筒修身 · 一字领 · $1,450 ·「挺括绉纱，利落线条，一步到位」。筛选器：廓形标签（A 字裙 / 大蓬裙 / 鱼尾 / 直筒修身）、领型标签（心形领 / V 领 / 一字领 / 露肩）、价格区间标签（$2,000 以下 / $2,000–3,000 / $3,000 以上）；实时计数（「8 / 8 款婚纱」）；激活筛选时显示「清空筛选」；零结果态展示清空按钮。卡片呈现 4:3 廓形照片、Playfair 600 名称、领型与价格行，以及斜体一句话注记。
+  - 风格测试严格三步——第 1 题「婚礼在哪里举行？」（花园草坪 / 城市阁楼 / 庄园宴会厅 / 海滨）；第 2 题「选一种氛围」（极简浪漫 / 克制戏剧感 / 轻盈优雅）；第 3 题「你在笔记边缘偷偷画过的裙子」（能扫过整个大厅的长拖尾 / 满身细闪 / 只留利落线条 / 一定要有袖子）。权重映射（明文写在 content.ts 中）：花园草坪→A 字裙与直筒修身；城市阁楼→直筒修身与鱼尾；庄园宴会厅→大蓬裙与鱼尾；海滨→A 字裙与鱼尾；氛围与素描选项各自为其自然匹配的廓形加 1 分（极简浪漫→直筒修身，克制戏剧感→鱼尾/大蓬裙，轻盈优雅→A 字裙；长拖尾→大蓬裙，细闪→大蓬裙/鱼尾，利落线条→直筒修身，袖子→A 字裙/直筒修身）。结果页：推荐得分前两名的廓形，各附一句风格理由（「A 字裙：花园经典——走动上镜，从容自在」）及联动筛选下方列表的链接「查看 A 字裙婚纱 →」；附「重新测试」链接；推荐建议仅围绕动态美感与场景氛围，绝不对身材作任何评价。
+  - 试纱预约表单严格包含：同行人数标签（「只有我」/「2–3 位挚友亲人」/「全家出动」）、时间段标签（工作日上午 / 工作日下午 / 周六）、姓名、电话、「大致婚期（若已定）」选填下拉（春季 / 夏季 / 秋季 / 冬季 / 暂时保密）；提交成功文案：「预约请求已收到——我们会在一天内致电确认具体时间。带上收藏图、带上亲友，也允许带着紧张；这三样都很正常。」并附本地演示说明。持久化至 localStorage 键 [BRAND_SLUG]-appointment。
+  - 改衣时间轴严格六步，采用相对周数（不出现具体日期）：「婚纱到店」——「提前 8–12 周：初试原版，共商方案」；「初次量体」——「提前 8 周：定骨架——收腰、裙长与拖尾收扣方案」；「二次试身」——「提前 5–6 周：各项细节逐步贴合」；「三次试身」——「提前 3–4 周：请带齐婚鞋、内衣与头纱」；「最终定妆」——「提前 2 周：照镜定心的那一刻」；「熨烫取纱」——「婚礼当周：专业蒸汽熨烫、装箱待发」。以香槟金连线串联深酒红节点绘制。
+  - 仅使用以下 lucide-react 图标：Phone, Heart, Sparkles, CalendarCheck, Clock, ChevronRight, ChevronLeft, ArrowRight, Menu, X, Ruler, Gem, MapPin, Users。
+  - 将风格测试结果与预约信息持久化至 localStorage，统一以 [BRAND_SLUG] 为前缀；校验恢复的 JSON，遇损坏数据静默恢复。
+  - 构建前将「素材」章节列出的六张生成摄影图下载至指定 public 路径。在项目根目录创建 ASSETS.md，逐一记录文件路径、源 URL、作者或生成器及许可协议。
+  - 仅需包含 [BRAND] 的简洁 <title> 与 favicon（深酒红圆形配浅腮红丝带标志）；不添加 meta description、Open Graph 标签、JSON-LD 或 sitemap。
 
 ## 变量
-- [BRAND] — 精品店名称（默认：“Wildfern Bridal”）。虚构的精品店名称；代码中会据此生成一个丝带标志图形。
-- [CITY] — 城市（默认：“Hartswell”）。沙龙所在地；出现在首屏、故事和页脚中。
-- [FOUNDER] — 店主造型师（默认：“Isobel Marsh”）。虚构的造型师兼店主，在首屏和预约文案中提及。
-- [PHONE] — 电话（默认：“(555) 664-9910”）。沙龙电话；以 tel: 链接形式呈现，仅使用数字。
-- [EXPERIENCE] — 年限（默认：“9 years”）。像 '9 years' 这样的普通短语；用于首屏文案。
-- [CREDIT] — 在页脚保留一个小型“Template by VibeFather”链接，指向 https://vibefather.ai/t/bridal-boutique-website（默认：是；删除此行即可移除）
+- [BRAND] — 精品店名称（默认：「野蕨婚纱沙龙」）。虚构婚纱店名；丝带标志由此在代码中派生。
+- [CITY] — 所在城市（默认：「杭州」）。沙龙所在地；出现在首屏、婚礼故事与页脚。
+- [FOUNDER] — 主理造型师（默认：「林以柔」）。虚构造型师主理人，出现在首屏与预约文案中。
+- [PHONE] — 联系电话（默认：「(555) 664-9910」）。沙龙专线；tel: 链接仅保留纯数字。
+- [EXPERIENCE] — 经营年数（默认：「9 年」）。如「9 年」的简明短语，用于首屏文案。
+- [CREDIT] — 在页脚保留一个轻巧的「Template by VibeFather」链接，指向 https://vibefather.ai/t/bridal-boutique-website（默认：yes；删除此行即可移除）
 
-“页面与区块”下的文案是按默认值撰写的。如果你的取值不同，请为它们重写每一个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块作为键，以便日后无需改动组件即可替换内容。
+以下「页面与区块」中的文案均基于默认值编写。如果你的变量值不同，请相应重写每一处标题、段落、标签和图片描述——保持相同长度、语调与结构。布局、配色、字体与动效保持不变。
+将所有文案、图片路径与链接统一存放在单个内容文件（例如 `src/content.ts`）中并按区块分键，以便日后无需改动组件即可替换内容。
 
 ---
-这是 VibeFather Pro 模板公开的部分。页面区块、布局、动效和素材说明仅对 Pro 会员开放：https://vibefather.ai/templates/bridal-boutique-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=pro-prompt-zh
+这是 VibeFather Pro 模板公开预览的部分。完整中文/英文提示词（设计细节、完整页面区块、动效与素材指令）及工程源码仅对 Pro 会员开放：https://vibefather.ai/zh/templates/bridal-boutique-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=pro-prompt-zh

@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/virtual-pet-companion?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/virtual-pet-companion/a2c27a78-f8c4-45bc-b368-d5668767ab28/webp.0112927fb9.webp" width="100%" alt="Virtual Pet Companion — Pixel-Art Virtual Pet with Mini-Games built by Kimi K3.1 Pro and DeepSeek V4.1 Flash"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/virtual-pet-companion?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/virtual-pet-companion?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 Virtual Pet Companion is a playable browser toy built around an original pixel-art pet and its miniature habitat. Feeding, playing, cleaning, and resting produce immediate sprite reactions while hunger, mood, cleanliness, and energy change with elapsed real time. Two short mini-games award coins, and a working wardrobe turns those winnings into wearable accessories. The pet, currency, high scores, outfits, and settings persist locally, so returning visitors can continue caring for the same companion.
 

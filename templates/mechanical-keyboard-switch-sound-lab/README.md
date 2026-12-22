@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/mechanical-keyboard-switch-sound-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/mechanical-keyboard-switch-sound-lab/41a226f1-9ce1-4345-a8b5-b4434186367a/webp.afa4963a5c.webp" width="100%" alt="Mechanical Keyboard Switch Sound Lab — Web Audio 65% Mechanical Switch Sound Lab built by MiniMax M4 and Gemini 4 Neon"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/mechanical-keyboard-switch-sound-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/mechanical-keyboard-switch-sound-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A tactile, obsessively engineered 65% mechanical keyboard sound tester and switch acoustics workbench running 100% in the browser via the Web Audio API. Tap real keys on your computer keyboard or click sculpted on-screen PBT keycaps to physically depress switches and hear distinct downstroke and upstroke acoustics across 5 custom switch profiles (Thocky Tactile, Linear Cream, Clicky Blue, Silent Dampened, Electro-Capacitive) with zero external audio files, 4 designer keycap colorways, an interactive SVG switch force-travel curve, live typing sprint WPM/accuracy tracker, per-key press heatmap, and an immediate Mute switch.
 

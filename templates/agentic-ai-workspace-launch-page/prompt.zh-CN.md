@@ -1,38 +1,39 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
 # Agentic AI 工作区发布页
 
-完全按照以下描述构建此网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
+请严格按照以下说明构建本网站。将 [VARIABLES] 替换为你自己的内容；其余设计、布局与交互规范保持不变。
 
 ## 简介
-为 [BRAND]（'[PRODUCT_TAGLINE]'，可通过 `[CLI_CMD]` 安装，起价 [STARTING_PRICE]/席位）打造一个旗舰级、极致工艺的 AI 开发者工作区发布网站。场景设定于深空蓝宝石-黑曜石（sapphire-obsidian）之中，由电钴蓝体积光束照亮，并辅以棱镜薄荷绿精准点缀；首屏（hero）内嵌一个真正可交互的实时多智能体工作区模拟器，访客可点击 4 个真实工作流中的任意一个（'Migrate Auth to Passkeys'、'Fix P99 Query Lock'、'Generate E2E Matrix'、'Audit Stripe Webhook'），并在首屏之上观看流式并行 DAG 执行图、实时智能体日志、毫秒级延迟计时器和语法高亮代码差异实时运行。首屏之下，每个区块都保持鲜活：6 个微交互 Bento 能力磁贴、一个可交互的工作负载吞吐量/延迟基准可视化器、一个实时团队席位与账单定价计算器，以及一个可交互的 CLI / 早期访问抽屉。
+为 [BRAND]（「[PRODUCT_TAGLINE]」，可通过 `[CLI_CMD]` 快速安装，[STARTING_PRICE]/席位起）打造的旗舰级超高水准 AI 开发者工作区发布官网。以深空蓝宝石黑曜石为舞台，映衬电光钴蓝体积光束与棱镜薄荷绿精密高亮，首屏即内嵌真正可交互的实时多 Agent 工作区模拟器：访客点击 4 个真实工程工作流中的任意一项（「认证迁移至 Passkeys」、「修复 P99 查询锁」、「生成端到端测试矩阵」、「审计支付 Webhook」），即可在首屏直观看到流式并行 DAG 执行图、实时 Agent 运行日志、毫秒级延迟计数器与语法着色代码 Diff 现场演进。首屏之下每个区块均保持鲜活可交互：6 枚微交互 Bento 能力瓷砖、交互式工作负载吞吐/延迟基准可视化仪、实时团队席位与账单定价计算器，以及交互式 CLI / 抢先体验抽屉。
 
-- 受众：AI 初创公司创始人、开发者工具团队、工程副总裁，以及发布旗舰 SaaS 平台的技术产品营销人员。
-- 目标：为 AI SaaS 产品发布页面树立全新的视觉与交互黄金标准——在第一帧就以交互方式证明能力，不依赖任何一张伪造的静态截图或通用的紫色渐变。
-- 基调：锐利的工程清晰度、沉静的技术权威感、可触知的迅捷感、零炒作陈词滥调。
+- 目标受众：AI 创业公司创始人、开发者工具团队、工程副总裁以及发布旗舰 SaaS 平台的技术产品营销团队。
+- 核心目标：为 AI SaaS 产品发布页树立全新的视觉与交互标杆——在第一帧即以真实可交互的能力证明实力，拒绝虚假静态截图与廉价紫粉渐变。
+- 语调风格：锋锐清晰的工程明晰度、沉稳的技术权威感、利落触感速度，零浮夸营销套话。
 
 ## 技术栈
 - 框架：Vite 5 + React 18 + TypeScript
 - 样式：Tailwind CSS 3.4
-- 库：lucide-react（ISC）、@fontsource/space-grotesk（OFL-1.1）、@fontsource/inter（OFL-1.1）、@fontsource/jetbrains-mono（OFL-1.1）
-- 构建：`npm run build` → `dist/` 中的静态文件。无后端、无服务器代码、无外部 API。
-- 设置：
-  - 在 vite.config.ts 中设置 base: './' 和 build: { sourcemap: false }，以便相对资源在任何位置都能干净地解析。
-  - 在 src/main.tsx 中直接导入 @fontsource/space-grotesk（500、600、700）、@fontsource/inter（400、500、600）和 @fontsource/jetbrains-mono（400、500）。
-  - 在 hero 后方构建丝滑、微妙的体积蓝宝石钴光速与精确坐标网格 Canvas2D 背景（零重 GPU 卡顿，完全支持 prefers-reduced-motion），外加清晰的交互式 SVG DAG 节点图和基准曲线。
-  - 在 src/content.ts 中集中管理品牌变量（[BRAND]、[PRODUCT_TAGLINE]、[CLI_CMD]、[STARTING_PRICE]）、所有 4 个交互式 hero 代理工作流（含逼真的步骤 DAG 节点、时长和统一代码差异）、6 个 bento 小部件数据集、3 个基准工作负载配置文件、定价层级和 FAQ 条目。
-  - 确保零控制台错误、零外部 API 调用、在 1440x900 下清晰的首屏 hero 构图，以及在 390x844 下无瑕的单列响应式。
+- 依赖库：lucide-react (ISC)、@fontsource/space-grotesk (OFL-1.1)、@fontsource/inter (OFL-1.1)、@fontsource/jetbrains-mono (OFL-1.1)
+- 构建：`npm run build` → 输出静态文件至 `dist/`。无后端、无服务端代码、无外部 API。
+- 配置要点：
+  - 在 vite.config.ts 中设置 base: './' 与 build: { sourcemap: false }，确保相对路径资源在任意部署目录下稳定解析。
+  - 在 src/main.tsx 中直接引入 @fontsource/space-grotesk (500, 600, 700)、@fontsource/inter (400, 500, 600) 与 @fontsource/jetbrains-mono (400, 500)。
+  - 在首屏背后构建丝滑克制的蓝宝石-钴蓝体积光束与精密坐标网格 Canvas2D 背景（零重度 GPU 卡顿，完整支持 prefers-reduced-motion），并搭配清晰的交互式 SVG DAG 节点图与基准曲线。
+  - 将品牌变量（[BRAND]、[PRODUCT_TAGLINE]、[CLI_CMD]、[STARTING_PRICE]）、全部 4 个交互式首屏 Agent 工作流（含真实步骤 DAG 节点、耗时与统一代码 Diff）、6 组 Bento 微组件数据、3 套基准工作负载配置、定价档位与 FAQ 集中管理于 src/content.ts。
+  - 确保零控制台报错、零外部 API 调用，1440x900 首屏构图利落完整，390x844 单栏响应式洁净无瑕。
 
 ## 变量
-- [BRAND] — AI 工作区产品名称（默认：“Helios Grid”）。虚构的 AI 工程平台名称
-- [PRODUCT_TAGLINE] — 主视觉产品承诺（默认：“Orchestrate parallel agents at native speed.”）。简洁的主视觉标题陈述
-- [CLI_CMD] — 快速开始 CLI 命令（默认：“npx helios-grid init”）。在主视觉和 CTA 中展示的一行可复制命令
-- [STARTING_PRICE] — Pro 席位起始价格（默认：“$24”）。定价部分展示的每月起始席位价格
-- [CREDIT] — 在页脚保留一个小型“Template by VibeFather”链接，指向 https://vibefather.ai/t/agentic-ai-workspace-launch-page（默认：是；删除此行即可移除）
+- [BRAND] — AI 工作区产品名称（默认：「曜网矩阵」）。原创 AI 工程平台名称
+- [PRODUCT_TAGLINE] — 首屏核心产品主张（默认：「以原生速度编排并行智能体。」）。凝练的首屏主标题宣言
+- [CLI_CMD] — 快速启动 CLI 命令（默认：「npx yaowang-grid init」）。展示于首屏与行动号召区的一键复制命令
+- [STARTING_PRICE] — 专业版席位起始价（默认：「¥168」）。定价区按月起始席位价格
+- [CREDIT] — 在页脚保留一个低调的「Template by VibeFather」链接，指向 https://vibefather.ai/t/agentic-ai-workspace-launch-page（默认：保留；删除此行即可移除）
 
-页面与区块下的文案是按默认值撰写的。如果你的取值不同，请为它们重写每一个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块作为键，以便之后无需改动组件即可替换内容。
+「页面与区块」中的文案均基于上述默认值撰写。如果你的变量值不同，请按同等字数、语调与结构改写所有标题、段落、标签与画面说明；布局、配色、字体与动效规范保持不变。
+请将所有文案、图片路径与链接集中在同一个内容文件（例如 `src/content.ts`）中并按区块分键管理，便于后续替换内容而无需修改组件代码。
 
 ---
-这是 VibeFather Pro 模板公开的部分。页面区块、布局、动效和素材说明仅对 Pro 会员开放：https://vibefather.ai/templates/agentic-ai-workspace-launch-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=pro-prompt-zh
+这是 VibeFather Pro 模板公开预览的部分。完整中文/英文提示词（设计细节、完整页面区块、动效与素材指令）及工程源码仅对 Pro 会员开放：https://vibefather.ai/zh/templates/agentic-ai-workspace-launch-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=pro-prompt-zh

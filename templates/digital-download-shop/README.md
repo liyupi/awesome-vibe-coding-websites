@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/digital-download-shop?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/digital-download-shop/22112d9f-30b1-409e-b2b6-f3b6df106a45/webp.38583f0a47.webp" width="100%" alt="Digital Download Shop — Digital Download Shop with License Picker built by Kimi K3.1 Pro and DeepSeek V4.1 Flash"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/digital-download-shop?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/digital-download-shop?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 Digital Download Shop is a complete storefront concept for independent sellers of design resources, creative assets, and other downloadable products. It is designed for creators who need more than a basic product grid: shoppers can compare preview art, open a detailed product view, switch between personal and commercial licenses, add a bundle, manage a cart, and reach a clear instant-download confirmation.
 

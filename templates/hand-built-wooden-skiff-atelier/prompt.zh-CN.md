@@ -1,38 +1,39 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
-# 手工木制小艇工坊
+# 手工木质划艇工坊
 
-请完全按照以下描述构建此网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
+严格按照以下说明构建此网站。将其中的 [VARIABLES] 替换为你自己的值，其余部分保持不变。
 
 ## 简介
-为 [BRAND] 打造的清爽北欧船厂旗舰网站。[BRAND] 是一家虚构的搭接板（clinker）工艺 Sitka 云杉与桃花心木划艇工坊，位于 [BOATYARD_FJORD]。网站开场即进入一个阳光洒落的白色松木船库主视觉区，视觉锚点是一艘架在木制支架上的纤细清漆木质搭接板小艇，背景敞开于雾气弥漫的峡湾水面（./images/hero-clinker-wooden-skiff.webp），左侧以平静的浅色木材留白，衬托 Fraunces 展示字体、船体体量规格，以及通往 Interactive Hull Lines Studio 和 Build Slot Dossier Drawer 的主要操作入口。页面依次流经：Signature Interactive Hull Lines & Hydrodynamic Drag Studio（可选择 Skiff Class 4.8m Solo Fjord Wherry / 5.4m Coastal Touring Skiff / 6.1m Tandem Expedition Shell，Planking Timber Quarter-Sawn Sitka Spruce / Western Red Cedar / Larch & Mahogany Sheer，以及 Joinery Hand-Peened Copper Clinker Rivets / Glued Lapstrake，同时实时绘制 SVG Naval Architecture Hull Sheerline & Midship Section 与 Hydrodynamic Resistance Curve，覆盖 3–6 knots、干船体重量 kg、湿表面积 sqm，并将定制委托报价保存到滑入式 Build Slot Dossier Drawer 中，持久化于 localStorage）、Three-Plate Coastal Rowing Fleet & Oar Craft Gallery（Dawn Fjord Moored Skiff、Hand-Spokeshaved Laminated Spruce Oars、Varnished Mahogany Thwart & Bronze Oarlocks）、Steam-Bending & Copper Clinker Riveting Protocol（./images/copper-clinker-rivets-macro.webp 和 ./images/boatbuilder-planes-bench.webp），以及 Boatyard Build-Slot & Sea-Trial Inquiry Band。
+为虚构的北欧叠板结构西加云杉与桃花心木划艇工坊 [BRAND]（位于 [BOATYARD_FJORD]）打造的清冽航海船厂旗舰网站。首屏呈现阳光洒入的刷白松木船坞，一艘修长的清漆木质叠板划艇架在木马支架上，敞开的船坞大门外即是薄雾缭绕的峡湾水面（`./images/hero-clinker-wooden-skiff.webp`）；左侧以柔和淡木留白空间承托 Fraunces 展示体排版、船体轻量化规格以及直达交互式船体线型工作室与排期档案抽屉的主操作按钮。页面依次展开：标志性交互式船体线型与水动力阻力工作室（可选船型级别——4.8m 单人峡湾小艇 / 5.4m 沿岸巡航划艇 / 6.1m 双人远航艇；选船板木材——径切西加云杉 / 西部红雪松 / 落叶松配桃花心木舷缘；选铆接工艺——手工锤铆紫铜叠板铆钉 / 胶合搭接板；同时实时绘制双视图 SVG 造船学船体舷弧线与舯剖面图以及 3–6 节航速水动力阻力曲线，联动计算干船重 kg、湿表面积 sqm 及定制船位报价，并保存至持久化在 `localStorage` 中的侧滑建造排期档案抽屉）、三幅沿岸划艇船队与木桨工艺画廊（晨雾峡湾系泊划艇、手工弧刨层压云杉桨、清漆桃花心木座板与青铜桨架）、蒸汽弯肋与紫铜叠板铆接工艺规程（`./images/copper-clinker-rivets-macro.webp` 与 `./images/boatbuilder-planes-bench.webp`），以及船厂建造排期与峡湾试航咨询区块。
 
-- 受众：传统木船建造者、海岸划艇工艺工作室、北欧海事设计机构，以及木质船体划艇爱好者。
-- 目标：彰显轻如羽毛的搭接板云杉木作、手工锤打铜铆钉的恒久质感，以及静默峡湾划行的高效体验，同时将划艇爱好者转化为定制船体建造档期与海岸试航的客户。
-- 语调：利落、带着咸湿海风、建筑感、经久耐看——雾气弥漫的斯堪的纳维亚船库与传统船舶设计相遇。
+- 受众：传统木船匠人、沿岸划艇工艺工作室、北欧海事设计机构以及钟情木质船体的划艇爱好者。
+- 目标：致敬羽量级云杉叠板木作、手工锤铆紫铜的传世耐久与峡湾静水滑行效率，同时将划艇爱好者转化为定制船体排期预约与沿岸试航申请。
+- 调性：清冽、海风拂面、具建筑感、历久弥新——薄雾北欧船坞与传统造船美学的融合。
 
-## 技术栈（Stack）
-- 框架（Framework）：Vite 5 + React 18 + TypeScript
-- 样式（Styling）：Tailwind CSS 3.4
-- 库（Libraries）：lucide-react（ISC）、@fontsource/fraunces（OFL-1.1）、@fontsource/dm-sans（OFL-1.1）、@fontsource/jetbrains-mono（OFL-1.1）
-- 构建（Build）：`npm run build` → `dist/` 中的静态文件。无后端、无服务器代码、无外部 API。
-- 设置（Setup）：
-  - 在 vite.config.ts 中设置 base: './' 和 build: { sourcemap: false }。
-  - 在 src/main.tsx 中导入 @fontsource/fraunces（400、500、600）、@fontsource/dm-sans（400、500、600）和 @fontsource/jetbrains-mono（400、500）。
-  - 将所有品牌变量、3 个带 SVG 舷弧线路径和 3–6kt 阻力曲线的海岸划艇小艇类别、3 种船板木材、2 种紧固方法、3 个船队展示图版和 4 个造船阶段保留在 src/content.ts 中。
-  - 将所有 6 张生成的图片下载到 public/images/ 中，并通过 ./images/<file> 引用。
+## 技术栈
+- 框架：Vite 5 + React 18 + TypeScript
+- 样式：Tailwind CSS 3.4
+- 依赖库：lucide-react (ISC)、@fontsource/fraunces (OFL-1.1)、@fontsource/dm-sans (OFL-1.1)、@fontsource/jetbrains-mono (OFL-1.1)
+- 构建：`npm run build` → 在 `dist/` 生成静态文件。无后端、无服务端代码、无外部 API。
+- 配置要点：
+  - 在 `vite.config.ts` 中设置 `base: './'` 和 `build: { sourcemap: false }`。
+  - 在 `src/main.tsx` 中引入 `@fontsource/fraunces`（400、500、600）、`@fontsource/dm-sans`（400、500、600）与 `@fontsource/jetbrains-mono`（400、500）。
+  - 将全部品牌变量、3 种沿岸划艇船型（含 SVG 舷弧路径与 3–6 节阻力曲线）、3 种船板木材、2 种紧固工艺、3 幅船队展陈摄影以及 4 个造船工艺阶段统一保存在 `src/content.ts` 中。
+  - 将全部 6 张生成摄影图下载至 `public/images/`，并通过 `./images/<file>` 引用。
 
 ## 变量
-- [BRAND] — 船厂名称（默认：“Strake & Rove”）。虚构的斯堪的纳维亚搭接木板划艇船厂名称
-- [BOATYARD_FJORD] — 沿海船厂位置（默认：“Orust & Bergen”）。虚构的北欧沿海造船地点
-- [HERO_HEADLINE] — 主视觉标题（默认：“Featherweight Sitka spruce clinched in solid copper for silent water.”）。7-10 个词的北欧木船建造标题
-- [SKIFF_BASE] — 单人小艇起售价（默认：“€16,800”）。4.8m 单人搭接木板划艇起售价
-- [BOATYARD_EMAIL] — 建造档期咨询邮箱（默认：“loft@strakerove.example”）。虚构的木船厂邮箱
-- [CREDIT] — 在页脚保留一个小型“Template by VibeFather”链接，指向 https://vibefather.ai/t/hand-built-wooden-skiff-atelier（默认：是；删除此行即可移除）
+- [BRAND] — 船厂工坊名称（默认：「舷木铜铆」）。虚构的北欧叠板木质划艇船厂名称
+- [BOATYARD_FJORD] — 沿岸船厂地点（默认：「奥鲁斯特与卑尔根」）。虚构的北欧沿岸造船地名
+- [HERO_HEADLINE] — 首屏主标题（默认：「羽量西加云杉，实心紫铜铆就静水之舟。」）。7–10 词或简练中文的北欧木船工艺主标题
+- [SKIFF_BASE] — 单人艇起售价（默认：「€16,800」）。4.8m 单人叠板木质划艇起始价格
+- [BOATYARD_EMAIL] — 排期预约邮箱（默认：「loft@strakerove.example」）。虚构的木船厂邮箱
+- [CREDIT] — 在页脚保留一行小字「Template by VibeFather」并链接至 https://vibefather.ai/t/hand-built-wooden-skiff-atelier（默认：yes；删除此行即可移除）
 
-页面与区块下的文案是按默认值撰写的。如果你的取值不同，请为它们重写每一个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块作为键，以便之后无需改动组件即可替换内容。
+以下「页面与区块」中的文案基于默认值撰写。如果你的变量值不同，请按相应主题重写所有标题、段落、标签与图片说明——保持相同篇幅、调性与结构。布局、配色、字体与动效严格维持如下规范。
+请将所有文案、图片路径与链接集中保存在单一内容文件中（例如 `src/content.ts`），按区块键值组织，便于日后无需改动组件即可替换内容。
 
 ---
-这是 VibeFather Pro 模板公开的部分。页面区块、布局、动效和素材说明仅对 Pro 会员开放：https://vibefather.ai/templates/hand-built-wooden-skiff-atelier?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=pro-prompt-zh
+这是 VibeFather Pro 模板公开预览的部分。完整中文/英文提示词（设计细节、完整页面区块、动效与素材指令）及工程源码仅对 Pro 会员开放：https://vibefather.ai/zh/templates/hand-built-wooden-skiff-atelier?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=pro-prompt-zh

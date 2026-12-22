@@ -1,38 +1,39 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
-# 活动门票会议徽章工作室
+# 活动门票会议胸牌工作室
 
-完全按照以下描述构建此网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
+请严格按照以下描述构建此网站。请将 [VARIABLES] 替换为你自己的值；其余部分保持不变。
 
 ## 简介
-一个名为 [BRAND] 的触感优先、离线优先的会议胸牌与挂绳门票工作室，预置了一张为 [EVENT_NAME] 精心制作的参会者通行证（[ATTENDEE_NAME] · [ATTENDEE_ORG] · [EVENT_DATES]）。让组织者可以切换角色层级（Keynote Speaker、VIP All-Access、Builder、Press），测试 5 种独特的视觉主题，在正面胸牌（Front Badge）与背面日程/Wi-Fi 通行证（Back Schedule/Wi-Fi Pass）之间翻转，并通过 HTML5 Canvas 在本地导出清晰的 2x PNG 文件，或打印干净的 PDF 胸牌页。
+一款离线优先、富有实体印刷触感的会议胸牌与挂绳证件工作室，名为 [BRAND]，预置了一张利落的 [EVENT_NAME] 参会证（[ATTENDEE_NAME] · [ATTENDEE_ORG] · [EVENT_DATES]）。主办方可在多种身份等级（主旨演讲嘉宾、VIP 全通、开发者构建者、媒体记者）之间一键切换，试看 5 套风格鲜明的视觉主题，在胸牌正面与背面议程/Wi-Fi 卡之间自由翻转，并通过 HTML5 Canvas 本地导出高清 2 倍 PNG 文件或打印整洁的 PDF 证件拼版。
 
-- 受众：会议制作人、社区组织者、开发者关系负责人，以及生成清晰品牌活动通行证的设计团队。
-- 目标：在离线状态下几秒内制作出可打印、可分享的数字/实体会议胸牌，具备触感实体工艺和确定性 QR 码。
-- 基调：编辑式印刷工作室——清晰的瑞士排版、实体挂绳的存在感、零花哨杂乱。
+- 受众：大会制片人、社区活动组织者、开发者关系负责人以及需要快速产出高质感品牌活动通行证的设计团队。
+- 目标：完全离线在数秒内打造可直接印刷与分享的实体/数字会议胸牌，兼具纸质工艺质感与确定性二维码编码。
+- 调性：刊物级印刷工坊——利落的瑞士网格排版、真实的挂绳实体感、零花哨干扰。
 
 ## 技术栈
 - 框架：Vite 5 + React 18 + TypeScript
 - 样式：Tailwind CSS 3.4
-- 库：lucide-react (ISC)、@fontsource/space-grotesk (OFL-1.1)、@fontsource/inter (OFL-1.1)、@fontsource/jetbrains-mono (OFL-1.1)
-- 构建：`npm run build` → `dist/` 中的静态文件。无后端、无服务器代码、无外部 API。
-- 设置：
-  - 在 vite.config.ts 中设置 base: './' 和 build.sourcemap: false，使 dist/index.html 始终输出相对的 ./assets/... 路径
-  - 在 src/main.tsx 中导入 @fontsource/space-grotesk（500、600、700）、@fontsource/inter（400、500、600、700）和 @fontsource/jetbrains-mono（400、500、600），使 HTML5 Canvas 文本导出使用本地打包字体而不会污染画布
-  - 在 src/barcode.ts 中编写纯 TypeScript 的确定性类 QR 二维定位图案矩阵和 Code-128 风格线性条码生成器（零外部 API），并在 src/canvasExporter.ts 中编写专用的 2x 高 DPI（900x1320）HTML5 Canvas 导出器，忠实绘制正面或背面徽章图稿，包括打孔挂绳槽、等级色带、排版、几何徽标、QR 矩阵和条码
-  - 在 src/content.ts 中存储默认参会者预设、5 个徽章主题、4 个等级徽章和背面场地日程，以 [BRAND]、[EVENT_NAME]、[ATTENDEE_NAME]、[ATTENDEE_ORG] 和 [EVENT_DATES] 为键，并将编辑保存到 localStorage
+- 依赖库：lucide-react (ISC)、@fontsource/space-grotesk (OFL-1.1)、@fontsource/inter (OFL-1.1)、@fontsource/jetbrains-mono (OFL-1.1)
+- 构建：`npm run build` → 输出静态文件至 `dist/`。无后端、无服务端代码、无外部 API。
+- 配置要点：
+  - 在 vite.config.ts 中设置 base: './' 与 build.sourcemap: false，确保 dist/index.html 始终输出相对路径 ./assets/...
+  - 在 src/main.tsx 中引入 @fontsource/space-grotesk (500, 600, 700)、@fontsource/inter (400, 500, 600, 700) 和 @fontsource/jetbrains-mono (400, 500, 600)，确保 HTML5 Canvas 导出文字时直接调用本地打包字体且零跨域画布污染
+  - 在 src/barcode.ts 中以纯 TypeScript 编写确定性类 QR 二维定位矩阵与类 Code-128 线性条码生成器（零外部 API），并在 src/canvasExporter.ts 中实现专用的 2 倍高清（900x1320）HTML5 Canvas 导出器，忠实绘制正面或背面胸牌画面，完整包含顶部冲孔挂绳槽、等级色带、排版文字、几何徽标、二维码矩阵与条形码
+  - 在 src/content.ts 中基于 [BRAND]、[EVENT_NAME]、[ATTENDEE_NAME]、[ATTENDEE_ORG] 和 [EVENT_DATES] 集中存放默认参会人预设、5 套胸牌主题、4 档身份等级徽章及背面会场日程，并将编辑状态保存至 localStorage
 
 ## 变量
-- [BRAND] — Studio 应用名称（默认："PassPress"）。虚构的徽章制作工作室名称
-- [EVENT_NAME] — 徽章上的会议标题（默认："SIGNAL SUMMIT // SF"）。虚构的峰会名称
-- [ATTENDEE_NAME] — 默认参会者姓名（默认："Amina Patel"）。虚构的通行证持有人姓名
-- [ATTENDEE_ORG] — 参会者公司或工作室（默认："Meridian Spatial"）。显示在参会者姓名下方
-- [EVENT_DATES] — 月/日与展厅行（不含年份）（默认："OCT 14–16 · PIER 27"）。绝不包含日历年
-- [CREDIT] — 在页脚保留一个小型 "Template by VibeFather" 链接，指向 https://vibefather.ai/t/event-ticket-conference-badge-studio（默认：是；删除此行即可移除）
+- [BRAND] — 工作室应用名称（默认：「胸牌印社」）。虚构的胸牌制作工作室名称
+- [EVENT_NAME] — 胸牌上的大会标题（默认：「信号峰会 // 上海」）。虚构的峰会名称
+- [ATTENDEE_NAME] — 默认参会者姓名（默认：「苏明月」）。虚构的持证人姓名
+- [ATTENDEE_ORG] — 参会者所属公司或工作室（默认：「经纬空间实验室」）。显示在参会者姓名下方
+- [EVENT_DATES] — 月/日与场馆行（不含年份）（默认：「10 月 14–16 日 · 西岸 27 号馆」）。切勿包含具体日历年份
+- [CREDIT] — 在页脚保留一个指向 https://vibefather.ai/t/event-ticket-conference-badge-studio 的小号「Template by VibeFather」链接（默认：保留；删除此行可移除）
 
-页面与区块下的文案是为默认值编写的。如果你的值不同，请为它们重写每一个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块作为键，以便之后无需改动组件即可替换内容。
+「页面与区块」中的文案均针对默认值编写。如果你的变量值不同，请按相同的长度、调性与结构重写所有标题、段落、标签与图片说明。布局、色彩、排版与动效保持原描述不变。
+请将所有文案、图片路径和链接集中存放在单个内容文件（例如 `src/content.ts`）中并按区块索引，方便后续无需改动组件即可替换内容。
 
 ---
-这是 VibeFather Pro 模板公开的部分。页面区块、布局、动效和素材说明仅对 Pro 会员开放：https://vibefather.ai/templates/event-ticket-conference-badge-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=pro-prompt-zh
+这是 VibeFather Pro 模板公开预览的部分。完整中文/英文提示词（设计细节、完整页面区块、动效与素材指令）及工程源码仅对 Pro 会员开放：https://vibefather.ai/zh/templates/event-ticket-conference-badge-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=pro-prompt-zh

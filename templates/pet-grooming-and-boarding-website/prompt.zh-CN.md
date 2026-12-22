@@ -1,132 +1,132 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
-# 宠物美容与寄养网站
+# 宠物美容寄养网站
 
-完全按照以下描述构建此网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
+请严格按照以下说明构建本网站。将 [VARIABLES] 替换为你自己的值，其余所有内容保持不变。
 
 ## 简介
-为 [BRAND] 打造一个单页网站。[BRAND] 是 [FOUNDER] 在 [CITY] 开设的美容寄养沙龙，已积累 [EXPERIENCE] 的满意成果。页面明快清爽——白色底色上点缀泡泡糖粉、天空蓝和阳光黄——包含美容价格选择器（宠物类型、体型、毛况 → 从一张可见表格得出价格和时长）、寄养费用计算器（夜数、套房、附加项 → 逐项合计）、一日生活日程、疫苗接种要求、本地保存的宠物档案，以及内联预约流程。照片展示刚做完美容、解剖结构正确的猫狗，置身明亮沙龙中。所有价格、套房和评价均为虚构的示例数据。
+为 [BRAND] 构建一个单页网站，这是一家由 [FOUNDER] 在 [CITY] 创办、已积累 [EXPERIENCE] 开心毛孩子口碑的宠物美容与寄养沙龙。页面欢快明净——白底配泡泡糖粉、天空蓝与阳光黄——内置美容价格选择器（宠物类型、体型、毛质 → 从统一可见价目表实时算出价格与耗时）、寄养费用计算器（晚数、房型、加项 → 逐项明细合计）、沙龙一日作息表、疫苗接种要求、本地保存的宠物档案卡以及页内预约流程。配图展示明亮沙龙中刚洗护完、解剖结构自然健康的猫咪和狗狗。所有价格、套房与评价均为虚构示例数据。
 
-- 受众：主要受众：[CITY] 周边那些给每家沙龙都打电话问“中型犬有点打结，多少钱？”的猫狗主人——他们想要一个数字，也想要一个值得信赖的地方。次要受众：重新调整菜单指向的狗狗日托和猫咪专属休息室。
-- 目标：推动访客从“多少钱、他们会善待我的宠物吗”走向预约美容或寄养：一次交互就回答价格问题，用日程和要求打消顾虑，再让宠物档案使预约感觉像给朋友发条短信。
-- 语气：温暖的美容师聊天口吻：对动物充满关爱，对流程干脆利落，对猫咪的小脾气带点轻松的幽默。绝不甜腻，绝不冷冰冰。
+- 目标受众：核心受众为 [CITY] 周边一家家打电话询问「中型犬、毛有点打结洗一次多少钱？」的猫狗家长——他们既想直接看到透明价格，也想找一家放心托付的地方。次要受众为可复用菜单结构的宠物日托中心与纯猫寄养馆。
+- 目标：引导访客从「多少钱、对毛孩子好不好」顺利完成美容或寄养预约：一次点选答清价格，用透明的一日作息与防疫要求打消顾虑，再让宠物档案让预约轻松得像给朋友发条微信。
+- 语气风格：温暖亲切的美容师口吻——发自内心喜爱小动物、交代事项利落清晰、谈到猫咪的傲娇脾气带着会心幽默。绝不甜腻做作，也绝不冷冰冰像医院。
 
 ## 技术栈
 - 框架：Vite 6 + React 18 + TypeScript
 - 样式：Tailwind CSS 3.4
-- 库：react（MIT）、react-dom（MIT）、vite（MIT）、typescript（Apache-2.0）、tailwindcss（MIT）、motion（MIT）、lucide-react（ISC）、@fontsource/baloo-2（OFL-1.1）、@fontsource/nunito（OFL-1.1）
-- 构建：`npm run build` → `dist/` 中的静态文件。无后端、无服务器代码、无外部 API。
-- 设置：
-  - 创建一个 Vite 6 + React 18 + TypeScript 项目，base 为 './'，build.outDir 为 'dist'，build.sourcemap: false。无路由、无后端、无服务器代码。
-  - 安装 Tailwind CSS 3.4 及 PostCSS 和 Autoprefixer。使用下方精确的调色板扩展主题，fontFamily.display 为 'Baloo 2'，fontFamily.body 为 'Nunito'。
-  - 通过 @fontsource/baloo-2 和 @fontsource/nunito 自托管 Baloo 2 字重 600 和 700 以及 Nunito 字重 400、600、700、800，在 src/main.tsx 中导入。绝不从 CDN 加载字体。
-  - 使用来自 'motion/react' 的 Motion（motion、useInView、useReducedMotion）实现显现和计算器补间动画；每个动画都以 useReducedMotion() 为条件。
-  - 将所有文案和数据保留在 src/content.ts 中：品牌字符串、主视觉文案、美容价格矩阵（物种 × 尺寸 × 毛型 → 价格和分钟数）、寄养套房和每晚价格、附加服务及价格、一日生活日程、疫苗接种要求、个人资料字段、预订选项、评价。当变量值变化时，在那里重写依赖的文案，并从 [BRAND] 和 [PHONE] 派生存储键和 tel: 链接，确保不残留默认品牌痕迹。
-  - 美容价格矩阵，精确为：物种 Dog 和 Cat；尺寸 Small / Medium / Large（猫仅为 Cat，单一尺寸）；毛型 Smooth / Double / Curly / Matted-plus（matted 仅适用于狗）。Dog — Small：$65 / $78 / $85 / $115；Medium：$78 / $92 / $99 / $135；Large：$92 / $108 / $118 / $160。Cat（除 Matted 外的所有毛型）：Smooth $85，Double $98，Curly $110。时长：Small 60 分钟，Medium 75，Large 90，Cat 75；Matted-plus 增加 30 分钟。每个组合的价格和时长都从这一张表派生；脚注为 'Sample prices — matted coats get a kindness check before we quote firm.'
-  - 寄养计算器，精确为：按套房的每晚价格 — Cozy Den $48，Run Suite $68，Villa with window $89（每晚，每只宠物）；晚数步进器 1–21（默认 3）；每次寄养的附加服务 — Group playtime $12/天，One-on-one walk $15/天，Going-home bath $42 固定，Bedtime story session $8 固定；总计 = 晚数 × 套房价格 + 按天附加服务 ×（晚数，按天附加服务上限为 14）+ 固定附加服务，以行列表显示（'3 nights × Villa — $267'、'Group playtime × 3 days — $36'、'Going-home bath — $42'）和总计；脚注 'Sample rates — multi-pet and long-stay discounts quoted at booking.' 输入持久化到 localStorage 的 [BRAND_SLUG]-stay 下。
-  - 将爪印标志和小爪印装饰绘制为代码中的内联扁平 SVG — 少量使用（标志、区块眉标、日程条）；不使用剪贴画爪印照片。
-  - 宠物个人资料表单（宠物名字、物种选项 Dog/Cat、尺寸选项、毛型选项、怪癖文本区域，如 'hates the dryer, loves the peanut butter spoon'）保存到 localStorage 的 [BRAND_SLUG]-pet-profile 下，并在预订表单上显示为选项标签（'Booking for: Biscuit · Medium · curly ×'，带一个 X 用于分离和一个 'Edit profile' 链接）。
-  - 预订：服务分段控件（Groom / Boarding stay / Daycare day），价格选择器或寄养计算器结果可附加，首选时间窗口选项（Morning drop-off / Midday / Late afternoon），姓名 + 电话及内联验证，成功卡片 'Biscuit's on the book — we text a confirmation. This demo stores the booking in this browser only.' 持久化在 [BRAND_SLUG]-booking 下。
-  - 仅使用这些 lucide-react 图标：Phone、Dog、Cat、Scissors、Bath、Moon、Sun、Clock、CheckCircle2、Star、MapPin、ChevronRight、ArrowRight、Menu、X、Heart、ShieldCheck、Sparkles、Users、BedDouble。
-  - 将选择器状态、寄养输入、宠物个人资料和预订持久化到 localStorage，以 [BRAND_SLUG] 为命名空间；验证恢复的 JSON 并从格式错误的数据中静默恢复。
-  - 在构建前将六张生成的图片下载到 Assets 中列出的精确公共路径。在项目根目录创建 ASSETS.md，列出每个文件的路径、源 URL、作者或生成器以及许可证。
-  - 一个纯 <title> 为 [BRAND] 和一个 favicon（带白色爪印的泡泡糖圆圈）就足够了；不需要 meta 描述、Open Graph 标签、JSON-LD 或站点地图。
+- 依赖库：react (MIT), react-dom (MIT), vite (MIT), typescript (Apache-2.0), tailwindcss (MIT), motion (MIT), lucide-react (ISC), @fontsource/baloo-2 (OFL-1.1), @fontsource/nunito (OFL-1.1)
+- 构建：`npm run build` → 输出静态文件到 `dist/`。无后端、无服务端代码、无外部 API。
+- 配置要点：
+  - 创建一个 Vite 6 + React 18 + TypeScript 项目，配置 `base: './'`、`build.outDir: 'dist'`、`build.sourcemap: false`。不使用路由、无后端、无服务端代码。
+  - 安装 Tailwind CSS 3.4 及 PostCSS 与 Autoprefixer。在主题中精确扩展下方色板，将 `fontFamily.display` 设为 `'Baloo 2'`、`fontFamily.body` 设为 `'Nunito'`。
+  - 通过 `@fontsource/baloo-2` 和 `@fontsource/nunito` 自托管 Baloo 2（600、700）与 Nunito（400、600、700、800）字重，并在 `src/main.tsx` 中引入。严禁通过 CDN 加载字体。
+  - 使用来自 `'motion/react'` 的 Motion（`motion`、`useInView`、`useReducedMotion`）实现入场显现与计算器数字平滑过渡；所有动画都必须受 `useReducedMotion()` 控制。
+  - 将全部文案与数据集中存放在 `src/content.ts` 中：品牌文案、首屏文案、美容价目矩阵（宠物种类 × 体型 × 毛质 → 价格与分钟数）、寄养房型与每晚价格、加项及单价、沙龙一日作息表、疫苗接种要求、宠物档案字段、预约选项与客户评价。当变量值改变时，在 `src/content.ts` 中同步重写相关文案，并根据 [BRAND] 和 [PHONE] 派生存储键名和 `tel:` 链接，确保不残留默认品牌痕迹。
+  - 美容价目矩阵精确规格：宠物种类为狗狗与猫咪；体型为小型 / 中型 / 大型（猫咪仅单一分类，隐藏体型）；毛质为顺滑短毛 / 双层毛 / 卷毛 / 轻重打结加护（打结项仅适用于狗狗）。狗狗——小型：$65 / $78 / $85 / $115；中型：$78 / $92 / $99 / $135；大型：$92 / $108 / $118 / $160。猫咪（除打结外全部毛质）：顺滑短毛 $85、双层毛 $98、卷毛 $110。耗时：小型 60 分钟、中型 75 分钟、大型 90 分钟、猫咪 75 分钟；打结加护额外加 30 分钟。所有组合的价格与耗时均从这张统一表实时派生；底部注脚写明「示例价格——打结毛发会先温柔检查毛况，再给出确认报价。」
+  - 寄养费用计算器精确规格：房型每晚单价——暖暖小窝 $48、跑道套房 $68、阳光景窗别墅 $89（每晚每只）；晚数步进器 1–21 晚（默认 3 晚）；每次寄养可选加项——结伴玩耍 $12/天、一对一散步 $15/天、回家前洗香香 $42 一次性、睡前听故事 $8 一次性；总价 = 晚数 × 房型单价 + 按天加项 × 晚数（按天加项最多按 14 天封顶计费）+ 一次性加项，并以明细列表展示（「3 晚 × 阳光景窗别墅 — $267」、「结伴玩耍 × 3 天 — $36」、「回家前洗香香 — $42」）及总计；注脚「示例费率——多宠同行与长住折扣于预约时报价。」输入项持久化至 `localStorage` 的 `[BRAND_SLUG]-stay` 键下。
+  - 用代码绘制扁平内联 SVG 爪印图形标志与小爪印装饰——克制使用（标志、区块眉标、作息时间轴），绝不使用剪贴画爪印照片。
+  - 宠物档案表单（宠物昵称、种类标签狗狗/猫咪、体型标签、毛质标签、「小习惯备注」文本框如「讨厌吹风机、最爱花生酱勺子」）保存至 `localStorage` 的 `[BRAND_SLUG]-pet-profile` 键下，并在预约表单顶部显示为可挂载标签（「为它预约：饼干 · 中型 · 卷毛 ×」，点 X 可取消关联，旁配「编辑档案」链接）。
+  - 预约表单：服务分段控件（美容洗护 / 过夜寄养 / 白天日托），可自动挂载价格选择器或寄养计算器的结果，偏好到店时段标签（上午送店 / 午间 / 傍晚），姓名 + 电话及行内校验，提交成功卡片展示「饼干已经记上日程本——我们会在营业时间内发短信确认。本演示仅将预约保存在当前浏览器中。」持久化于 `[BRAND_SLUG]-booking`。
+  - 仅使用以下 `lucide-react` 图标：Phone, Dog, Cat, Scissors, Bath, Moon, Sun, Clock, CheckCircle2, Star, MapPin, ChevronRight, ArrowRight, Menu, X, Heart, ShieldCheck, Sparkles, Users, BedDouble。
+  - 将价格选择器状态、寄养计算器输入、宠物档案与预约记录持久化至 `localStorage`，使用 `[BRAND_SLUG]` 作为命名空间前缀；读取时校验 JSON 格式，数据损坏时静默恢复。
+  - 构建前将「素材」中列出的六张生成图片下载到对应的 `public` 路径。在项目根目录创建 `ASSETS.md`，列出每个文件的路径、来源 URL、作者或生成工具以及许可证。
+  - 使用简洁的 `<title>`（即 [BRAND]）和 favicon（泡泡糖粉圆形内嵌白色小爪印）即可；无需 meta descriptions、Open Graph 标签、JSON-LD 或站点地图。
 
 ## 变量
-- [BRAND] — 商家名称（默认："Biscuit & Bubbles Salon"）。虚构的美容沙龙名称；爪形标志在代码中由此派生。
-- [CITY] — 城市（默认："Maplewood"）。沙龙所在地；出现在主视觉区、营业时间和页脚中。
-- [FOUNDER] — 店主（默认："Nell Faraday"）。虚构的美容师兼店主，在主视觉区和关于文案中提及。
-- [PHONE] — 电话（默认："(555) 719-4420"）。沙龙电话；以 tel: 链接形式呈现，仅使用数字。
-- [EXPERIENCE] — 年数（默认："11 years"）。如 '11 years' 这样的普通短语；用于主视觉区文案。
-- [CREDIT] — 在页脚保留一个小型 "Template by VibeFather" 链接，指向 https://vibefather.ai/t/pet-grooming-and-boarding-website（默认：是；删除此行即可移除）
+- [BRAND] — 沙龙名称（默认值："饼干泡泡宠物沙龙"）。虚构沙龙名称；代码中会基于此名称生成爪印图形标志。
+- [CITY] — 城市（默认值："枫林镇"）。沙龙所在城市；用于首屏、营业时间与页脚。
+- [FOUNDER] — 主理人（默认值："内尔·法拉第"）。虚构的美容师店主，用于首屏与介绍文案。
+- [PHONE] — 联系电话（默认值："(555) 719-4420"）。沙龙热线；作为 `tel:` 链接时仅保留数字。
+- [EXPERIENCE] — 开业年限（默认值："11 年"）。简短词组，如「11 年」；用于首屏文案。
+- [CREDIT] — 在页脚保留一个指向 https://vibefather.ai/t/pet-grooming-and-boarding-website 的小号 "Template by VibeFather" 链接（默认值：yes；删除此行即可移除）
 
-页面与区块下的文案是按默认值撰写的。如果你的值不同，请为它们重写每一个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块作为键，以便日后无需改动组件即可替换内容。
+「页面与区块」中的文案均按默认值编写。如果你的变量值不同，请按相同长度、语气和结构重写每一处标题、段落、标签和图片描述；布局、色彩、字体和动效保持不变。
+请将全部文案、图片路径与链接集中保存在单一内容文件中（例如 `src/content.ts`），按区块键值组织，便于日后无需修改组件即可替换内容。
 
-## 设计
-### 颜色
-- 泡泡糖粉（Bubblegum）`#FF7EB6` — 主强调色：CTA、美容区块、品牌标志
-- 泡泡糖粉浅色调（Bubblegum tint）`#FFEDF5` — 标签和突出面板
-- 天空蓝（Sky）`#5EC2FF` — 寄养区块、信息强调、链接
-- 天空蓝浅色调（Sky tint）`#EAF6FF` — 信息面板和日程条
-- 阳光黄（Sunshine）`#FFD84D` — 高亮、标签、日程太阳图标、价格总计
-- 阳光黄浅色调（Sunshine tint）`#FFF7D9` — 提示面板
-- 白色（White）`#FFFFFF` — 页面底色和卡片
-- 云灰（Cloud）`#F7F9FB` — 交替浅色带
-- 墨色（Ink）`#2B2733` — 标题和正文
-- 钢灰（Steel）`#6A6575` — 次要文本
-- 细线色（Hairline）`#EAE6EF` — 细线分隔和卡片边框
+## 设计规范
+### 色彩
+- 泡泡糖粉 `#FF7EB6` — 主强调色：CTA 按钮、美容区块、图形标志
+- 浅泡泡糖粉 `#FFEDF5` — 标签芯片与高亮面板
+- 天空蓝 `#5EC2FF` — 寄养区块、信息强调与链接
+- 浅天空蓝 `#EAF6FF` — 信息面板与作息时间带
+- 阳光黄 `#FFD84D` — 高亮重点、标签、作息太阳图标、总价徽章
+- 浅阳光黄 `#FFF7D9` — 提示说明面板
+- 纯白 `#FFFFFF` — 页面主背景与卡片
+- 云白 `#F7F9FB` — 交替浅色区块背景
+- 墨紫黑 `#2B2733` — 标题与正文
+- 钢灰 `#6A6575` — 次要文字
+- 细线淡灰 `#EAE6EF` — 分隔细线与卡片边框
 
-### 字体排印
-- 展示字体：标题、价格、总计：Baloo 2（OFL），字重 600/700
-- 正文字体：段落、控件、日程：Nunito（OFL），字重 400/600/700/800
+### 字体排版
+- 展示字体（主标题、价格、总计数字）：Baloo 2 (OFL)，字重 600/700
+- 正文字体（段落、表单控件、作息日程）：Nunito (OFL)，字重 400/600/700/800
 
 ### 布局与动效
-- 间距：桌面端区块间距 88px / 移动端 60px；区块标题使用 13px 字距的泡泡糖粉（寄养区块用天空蓝）眉题，下方为 Baloo 2 700 标题，字号 clamp(28px, 3.2vw, 44px)；卡片内边距 26px，间距 22px。
-- 圆角：在保持成人感的前提下最大化亲和力：卡片 18px，标签和输入框 12px，胶囊形 CTA；照片 18px。
-- 动效：通过 useInView 实现淡入上移动画（14px，500ms，60ms 交错），仅触发一次。
-- 动效：价格选择器和住宿计算器的输出以 200ms 补间过渡；日程条的太阳图标在区块进入时移动 8°。
-- 动效：个人资料和预订标签在附加时弹跳 1.05×；成功勾选弹跳 1.15×。
-- 动效：所有动效在 prefers-reduced-motion 下立即禁用；无视差、无滚动劫持、无自动播放媒体。
-- 图像：来自同一次拍摄的明亮沙龙摄影：刚美容过的狗和猫（解剖结构正确、毛茸茸且健康）在白色美容台上和阳光充足的套间里，整洁的洗浴站配有泡泡，以及沙龙的临街橱窗——不出现人脸、不出现品牌标识、不出现痛苦的动物，每只动物看起来都平静且得到妥善照料。
+- 间距：区块间距桌面端 88px / 移动端 60px；区块头部采用 13px 宽字距泡泡糖粉（寄养区块用天空蓝）眉标，下方搭配 `clamp(28px, 3.2vw, 44px)` 的 Baloo 2 700 标题；卡片内边距 26px，卡片间距 22px。
+- 圆角：既极致友好又不失成熟审美：卡片 18px，标签与输入框 12px，胶囊形 CTA 按钮；照片 18px 圆角。
+- 动效：借助 `useInView`（仅触发一次）实现淡入上浮显现（14px、500ms、60ms 错峰）。
+- 动效：美容价目选择器与寄养计算器的输出数值 200ms 平滑过渡；作息时间带的太阳图标进入视野时转动 8°。
+- 动效：宠物档案与预约关联标签挂载时 1.05× 弹跳；提交成功对勾 1.15× 弹出。
+- 动效：开启 `prefers-reduced-motion` 时所有动效立即关闭；禁用视差、滚动劫持和自动播放媒体。
+- 图像风格：同一组实拍风格的明亮沙龙摄影：刚洗护吹蓬、解剖结构准确、健康松弛的狗狗与猫咪待在白色美容台和阳光套房里，另有整洁冒泡的洗浴台与沙龙橱窗外观——无人物人脸、无品牌标记、无惊恐焦虑的动物，每只宠物都显得平静且被细心照料。
 
 ## 页面与区块
-### [BRAND] — [CITY] 的宠物美容与寄养（`index.html`）
-1. **页眉与主视觉区** — 页眉（白色 94% 不透明度，带背景模糊，72px）：爪印标志（泡泡糖粉色圆形配白色爪印）+ [BRAND]，使用 Baloo 2 700 18px；导航锚点：Grooming、Boarding、A day here、Requirements、Book；右侧：电话标签 Phone 图标 + [PHONE]（tel:）和泡泡糖粉色胶囊按钮 'Book a visit'。在 390px 宽度下：标志 + 名称、电话图标按钮、菜单按钮排成一行；锚点收进白色下拉菜单。主视觉区：云朵地面；左侧文案（第 1–6 列）：天蓝色眉标 'GROOMING · BOARDING · DAYCARE — [CITY]'；H1 使用 Baloo 2 700 墨色 'Go home fluffy. Stay here happy.'；段落使用钢灰色 '[FOUNDER] and four groomers run the gentlest tables in town — [EXPERIENCE] of patient scissor work, honest prices published, and boarding suites with actual windows.'；泡泡糖粉色胶囊按钮 'Price my groom'（锚点）和天蓝色描边胶囊按钮 'Price a boarding stay'（锚点）；标签：'Cats Tuesdays & Thursdays' · 'Same-week grooms' · 'Report cards every stay'。右侧（第 7–12 列）：刚美容完的狗狗照片，放在 18px 边框的 4:3 画框中，左下角叠加一张悬浮白色卡片：Sparkles 图标、'Today: 6 grooms, 4 boarders'、'Next opening: Thursday 10:20' 使用 Baloo 2 700 泡泡糖粉色、12px 钢灰色 'Sample board.'
-   布局：12 列网格；悬浮卡片偏移 -18px；移动端先堆叠文案再显示照片。
-   动效：照片从 1.03 缩放稳定下来；文案上浮 14px，错开 70ms。
-2. **美容价格选择器** — 白色区块，第一个工具。眉标 'GROOMING PRICES'（泡泡糖粉色）；标题 'The number, before the phone call.' 控件位于云朵面板中（左侧，6 列）：物种标签（Dog / Cat）；体型标签（Small / Medium / Large — 选择 Cat 时隐藏）；毛型标签（Smooth / Double / Curly / Matted-plus — 猫不显示 Matted-plus，显示时带一个小 Heart 图标和注释 'kindness check first'）。结果卡片（右侧，6 列，泡泡糖粉色浅底）：价格使用 Baloo 2 700 泡泡糖粉色，字号 clamp(36px, 4vw, 52px)，例如 '$92'；时长标签 'about 75 minutes'；包含项目列表（洗澡、吹干、按需修剪、指甲、耳朵）；脚注 12px 钢灰色 'Sample prices — matted coats get a kindness check before we quote firm.'；泡泡糖粉色胶囊按钮 'Book this groom'（锚定表单并附带所选选项）。完整矩阵位于 content.ts 中，选择器状态会持久保存。
-   布局：桌面端 6/6 列；移动端堆叠；标签触控目标 44px。
-   动效：价格和时长在变更时以 200ms 补间过渡；无布局偏移。
-3. **寄养与住宿计算器** — 天蓝色浅底区块，标志性工具。眉标 'BOARDING'（天蓝色）；标题 'Suites with windows. Math with line items.' 左侧（5 列）：三张套房卡片 — 'Cozy Den' $48/晚 'a snug private den with raised bedding'；'Run Suite' $68/晚 'private run + indoor-outdoor access'，标记为 'MOST POPULAR'；'Villa with window' $89/晚 'sunbeam included, squirrel TV optional'。右侧（7 列）为计算器（白色面板）：晚数步进器 1–21，默认 3；附加项开关 — 'Group playtime +$12/day'（Users）、'One-on-one walk +$15/day'（Heart）、'Going-home bath +$42'（Bath）、'Bedtime story +$8'（Moon）；总计使用 Baloo 2 700 阳光色配墨色标签 'Total stay: $345'；明细列表 13px 钢灰色，数值为墨色（'3 nights × Villa — $267'、'Group playtime × 3 days — $36'、'Going-home bath — $42'）；脚注 'Sample rates — multi-pet and long-stay discounts quoted at booking.'；天蓝色胶囊按钮 'Book this stay'。输入会持久保存。
-   布局：桌面端 5/7 列；移动端堆叠；套房卡片在左侧堆叠。
-   动效：总计以 200ms 补间过渡；附加项行在切换时滑动 8px。
-4. **这里的一天** — 白色区块。眉标 'A DAY AT THE SALON'（天蓝色）；标题 'The schedule your dog would write.' 日程条：一条水平太阳弧线（代码绘制的 SVG，进入时太阳图标沿弧线移动）位于六张时间卡片上方 — '7:00 — Wake-up and yard rotation'；'8:30 — Grooming tables start, one dog at a time per groomer'；'12:00 — Nap hour: lights low, classical on, cats unimpressed'；'2:00 — Group playtime for the boarding crew'；'4:30 — Second yard rotation + report cards written'；'6:00 — Dinner and wind-down; late pickup by arrangement'。日程条下方，日常生活照片（猫咪慵懒趴着）作为宽幅 18px 横幅，配 13px 钢灰色说明 'Boarding guests get the same tables the groomers use — everyone knows everyone.'
-   布局：移动端六张卡片在滚动吸附行中，桌面端 3×2 网格；下方横幅 21:9。
-   动效：太阳图标进入时沿弧线移动一次，历时 1s；卡片错开 60ms。
-5. **疫苗接种要求** — 云朵色区块。眉标 'REQUIREMENTS'（天蓝色）；标题 'Papers, please (the friendly kind).' 两张卡片并排：'Dogs' — 清单：'Rabies — current'、'DHPP — current'、'Bordetella — within 12 months'、'A quick meet-and-greet for new boarding dogs'；'Cats' — 清单：'Rabies — current'、'FVRCP — current'、'Front-load carrier (theirs, not ours)'。两张卡片下方有一条阳光色浅底注释：'Snap a photo of the vaccine record at booking — we keep it on file so you never hunt for the folder again. Sample requirements; your vet's schedule wins.'
-   布局：两张卡片 6/6（移动端堆叠）；清单项配天蓝色 CheckCircle2。
-   动效：勾选标记进入时错开 50ms 弹出。
-6. **宠物档案** — 白色区块。眉标 'TELL US ABOUT THEM'（泡泡糖粉色）；标题 'Save a profile, book in one tap.' 表单（云朵面板，最大宽度 680px）：宠物名字（必填）、物种标签、体型标签、毛型标签、'Quirks we should know' 文本域，占位符 'e.g. hates the dryer, loves the peanut butter spoon, must say hi to the front-desk cat'；泡泡糖粉色胶囊按钮 'Save profile'。已保存状态：一张档案标签卡片（爪印图标、'Biscuit · Dog · Medium · curly'、Edit 和 Forget 按钮）以及一行文字 'Lives in this browser only — we never see it until you book.' 预约表单会将该档案显示为可附加的标签。
-   布局：标签自动换行；成功后表单切换为标签卡片，上浮 12px。
-   动效：保存时爪印弹出至 1.1×；标签卡片上浮 12px。
-7. **预约** — 泡泡糖粉色浅底区块。眉标 'BOOK'（泡泡糖粉色）；标题 'Pick a service, attach a pet, done.' 表单（白色面板，最大宽度 720px）：服务分段控件（Groom / Boarding stay / Daycare day）；如果存在选择器结果或宠物档案，顶部显示可附加标签（'Groom: Medium · curly — $92 ×'、'Booking for: Biscuit ×'）；首选时段标签（Morning drop-off / Midday / Late afternoon）；姓名（必填）、电话（必填）、备注可选。泡泡糖粉色胶囊提交按钮 'Send it'。内联验证（2px 泡泡糖粉色边框，13px 注释），无原生弹窗。成功：CheckCircle2 泡泡糖粉色、'Biscuit's on the book.' 使用 Baloo 2 700、'We text a confirmation within office hours — and yes, the report card comes with photos. This demo stores the booking in this browser only.' 以及描边胶囊按钮 'Book another'。持久保存到 localStorage。
-   布局：桌面端双列字段行，移动端单列，底部内边距 96px 以避开粘性栏。
-   动效：成功状态交叉淡入并上浮 12px；勾选标记弹出至 1.15×。
-8. **评价与页脚** — 白色区块。眉标 'FROM THE HUMANS'；标题 'Fluffy results, quoted.' 三张卡片（云朵底色，泡泡糖粉色引号）：五颗泡泡糖粉色星星；16px 墨色引文；13px 钢灰色页脚。'The price picker said $78 for our medium double-coat mutt. The invoice said $78. Revolutionary.' — Dana & Biscuit。'Our cat tolerates exactly one place outside home. It's this one. The window villa was built for her.' — Priya & Miso。'Boarding report card said 'excelled at nap hour.' We booked the next stay before leaving.' — Theo & Waffles。免责声明 12px 钢灰色：'Sample reviews for this demo.' 页脚（墨色底色）：第 1 列 — 爪印标志 + [BRAND] 使用 Baloo 2 700 白色、'212 Alder Court, [CITY]'、'Mon–Sat 8a–6p · cats Tue & Thu'、[PHONE]（tel:）；第 2 列 'Salon'：锚点 Grooming、Boarding、Requirements；第 3 列 'Small print'：'Sample site — prices, suites and reviews invented'，可选的 [CREDIT] 链接使用泡泡糖粉色。移动端粘性栏（768px 以下）：固定底部白色 96% + 模糊；泡泡糖粉色胶囊按钮 'Call'（tel:）和天蓝色描边胶囊按钮 'Book'（锚点），安全区域内边距。
-   布局：三张卡片一行（900px 以下单列）；页脚网格 4/4/4，移动端单列；768px 以下 body 底部内边距 80px。
-   动效：卡片上浮 14px，错开 80ms。
+### [BRAND] — [CITY]宠物美容与寄养（`index.html`）
+1. **页头与首屏** — 页头（94% 透明白底加背景模糊，高 72px）：爪印图形标志（泡泡糖粉圆底配白色爪印）+ Baloo 2 700 18px 的 [BRAND]；导航锚点包括「美容价目」、「安心寄养」、「沙龙一日」、「入店要求」、「在线预约」；右侧为带 Phone 图标的电话标签 + [PHONE]（`tel:`）和泡泡糖粉胶囊按钮「预约到店」。在 390px 宽度下：标志 + 名称、电话图标按钮、菜单按钮单行排列，锚点收入白色下拉菜单。首屏采用云白底；左侧文案（第 1–6 列）：天空蓝眉标「宠物美容 · 安心寄养 · 白天日托 — [CITY]」；Baloo 2 700 墨紫黑主标题 H1「蓬松香喷喷回家，开开心心留宿。」；钢灰段落「[FOUNDER] 与四位美容师守着全城最温柔的美容台——[EXPERIENCE]耐心手剪、价目全公开，还有真正带大窗户的寄养套房。」；泡泡糖粉胶囊按钮「算算美容价格」（锚点）与天空蓝描边胶囊按钮「算算寄养费用」（锚点）；三个特色标签：「周二周四专属猫咪日」·「当周可约洗护」·「每次寄养附图文日记」。右侧（第 7–12 列）：18px 圆角 4:3 画框展示刚洗护完的蓬松狗狗照片，左下角叠加一张白色浮动卡片：Sparkles 图标、「今日在店：6 位美容、4 位留宿」、Baloo 2 700 泡泡糖粉字体的「最近空档：周四 10:20」、12px 钢灰小字「示例看板。」
+   布局：12 列网格；浮动卡片偏移 -18px；移动端先文案后照片纵向堆叠。
+   动效：照片从 1.03 倍落位；文案上浮 14px 并以 70ms 错峰。
+2. **美容价目选择器** — 纯白区块，第一个实用工具。泡泡糖粉眉标「美容价目」；标题「打电话前，先把价格算明白。」左侧控制面板（云白底，6 列）：宠物种类标签（狗狗 / 猫咪）；体型标签（小型 / 中型 / 大型——选猫咪时隐藏）；毛质标签（顺滑短毛 / 双层毛 / 卷毛 / 打结加护——选猫咪时隐藏打结加护，该项附小 Heart 图标及提示「先温柔查毛况」）。右侧结果卡片（浅泡泡糖粉底，6 列）：Baloo 2 700 泡泡糖粉醒目报价 `clamp(36px, 4vw, 52px)`（例如 `'$92'`）；时长标签「约 75 分钟」；包含服务清单（温水洗浴、蓬松吹干、按需修剪、剪指甲、洁耳）；底部 12px 钢灰注脚「示例价格——打结毛发会先温柔检查毛况，再给出确认报价。」；泡泡糖粉胶囊按钮「预约此项美容」（点击锚点跳至预约表单并自动带上当前选择）。完整价目表存于 `content.ts`，选择器状态本地持久化。
+   布局：桌面端 6/6 两列，移动端纵向堆叠；标签触控高度 44px。
+   动效：切换条件时价格与时长 200ms 平滑过渡，零布局抖动。
+3. **安心寄养与费用计算器** — 浅天空蓝区块，全站核心亮点工具。天空蓝眉标「安心寄养」；标题「带窗套房，每笔开销清清楚楚。」左侧（5 列）：三张房型卡片——「暖暖小窝」`$48/晚`「带架高睡床的温馨私密小窝」；「跑道套房」`$68/晚`「独立活动区 + 室内外连通」配「最受欢迎」徽章；「阳光景窗别墅」`$89/晚`「阳光直照、窗外松鼠实况频道随缘播映」。右侧（7 列）白色面板计算器：晚数步进器 1–21（默认 3 晚）；加项开关——「结伴玩耍 +$12/天」（Users）、「一对一散步 +$15/天」（Heart）、「回家前洗香香 +$42」（Bath）、「睡前听故事 +$8」（Moon）；墨紫黑底阳光黄字 Baloo 2 700 总价徽章「寄养合计：$345」；13px 钢灰配墨紫黑数字明细列表（「3 晚 × 阳光景窗别墅 — $267」、「结伴玩耍 × 3 天 — $36」、「回家前洗香香 — $42」）；注脚「示例费率——多宠同行与长住折扣于预约时报价。」；天空蓝胶囊按钮「预约本次寄养」。输入状态本地持久化。
+   布局：桌面端 5/7 两列，移动端纵向堆叠；左侧三张房型卡片纵向排列。
+   动效：总价 200ms 平滑过渡；加项开关切换时条目轻微滑动 8px。
+4. **沙龙一日作息** — 纯白区块。天空蓝眉标「沙龙日常」；标题「如果让狗狗自己排作息表，大概就这样。」作息时间带：上方为代码绘制的横向太阳弧线 SVG（入场时太阳图标沿弧线前行），下方六张时段卡片——「7:00 — 起床与分批院子放风」；「8:30 — 美容台开工，每位美容师一次只专注一只毛孩子」；「12:00 — 午睡时间：调暗灯光、放古典乐，猫咪表示无感」；「14:00 — 寄养小伙伴结伴玩耍」；「16:30 — 第二轮院子放风 + 撰写图文日记」；「18:00 — 晚餐与静心放松；可提前约定晚接」。时间带下方以 18px 圆角宽幅横幅展示悠闲猫咪照片，配 13px 钢灰图注：「寄养毛孩子用的就是平时洗护的同一批熟面孔和场地——大家都认得彼此。」
+   布局：移动端六张卡片横向吸附滚动，桌面端 3×2 网格；下方横幅比例 21:9。
+   动效：进入视野时太阳图标 1s 沿弧线滑过一次；卡片按 60ms 错峰入场。
+5. **疫苗与入店要求** — 云白区块。天空蓝眉标「入店要求」；标题「请出示小本本（友善版）。」两张并排卡片：「狗狗」——清单：「狂犬疫苗 — 有效期内」、「四联/五联（DHPP）— 有效期内」、「犬窝咳（Bordetella）— 12 个月内」、「首次寄养狗狗需先来一次简短见面会」；「猫咪」——清单：「狂犬疫苗 — 有效期内」、「猫三联（FVRCP）— 有效期内」、「自带前开门航空箱（用它熟悉的，不用陌生箱子）」。下方配浅阳光黄提示条：「预约时顺手拍张疫苗本照片发来——我们帮您建档留存，以后再也不用翻箱倒柜找纸质本。以上为示例要求，具体以您的兽医接种方案为准。」
+   布局：两张卡片 6/6 并排（移动端堆叠）；清单每项配天空蓝 CheckCircle2 图标。
+   动效：进入视野时对勾按 50ms 错峰弹出。
+6. **宠物档案** — 纯白区块。泡泡糖粉眉标「聊聊你家毛孩子」；标题「存一份档案，以后一键就能约。」云白面板表单（最大宽度 680px）：宠物昵称（必填）、种类标签、体型标签、毛质标签、「需要提前知道的小脾气」文本框占位符「例如：讨厌吹风机、最爱花生酱勺子、进门必须跟前台猫咪打招呼」；泡泡糖粉胶囊按钮「保存档案」。保存后切换为档案徽章卡片（爪印图标、「饼干 · 狗狗 · 中型 · 卷毛」，附「编辑」和「清除」按钮）及一行提示：「仅保存在当前浏览器中——在您真正提交预约前，我们看不到它。」下方预约表单会自动将其呈现为可挂载标签。
+   布局：标签自动换行；保存成功后以 12px 上浮切换为档案卡片。
+   动效：保存时爪印图标 1.1× 弹跳；档案卡片上浮 12px。
+7. **在线预约** — 浅泡泡糖粉区块。泡泡糖粉眉标「预约服务」；标题「选好项目、挂上档案，搞定。」纯白面板表单（最大宽度 720px）：服务分段控件（美容洗护 / 过夜寄养 / 白天日托）；若已有价格选择器结果或宠物档案，顶部自动显示可挂载标签（「美容：中型 · 卷毛 — $92 ×」、「为它预约：饼干 ×」）；偏好到店时段标签（上午送店 / 午间 / 傍晚）；姓名（必填）、电话（必填）、可选备注。泡泡糖粉胶囊提交按钮「发送预约」。行内校验（2px 泡泡糖粉边框与 13px 提示文案），禁用浏览器原生弹窗。成功态：泡泡糖粉 CheckCircle2、Baloo 2 700 标题「饼干已经记上日程本。」、说明「营业时间内我们会发短信确认——没错，寄养图文日记真的带靓照。本演示仅将预约保存在当前浏览器中。」以及描边胶囊按钮「再约一单」。持久化至 `localStorage`。
+   布局：桌面端两列表单行，移动端单列且底部留 96px 内边距避开吸底栏。
+   动效：成功态以 12px 上浮交叉淡入；对勾 1.15× 弹出。
+8. **铲屎官口碑与页脚** — 纯白区块。眉标「来自铲屎官」；标题「毛茸茸的好评，原话奉上。」三张评价卡片（云白底、泡泡糖粉引号）：五颗泡泡糖粉星标；16px 墨紫黑引文；13px 钢灰落款。「价格选择器给我家中型双层毛串串算出来是 $78，结账小票不多不少正好 $78。简直是业界清流。」—— 达娜与饼干。「我家猫出了家门只肯忍受一个地方，就是这里。那间阳光景窗别墅简直为它量身打造。」—— 普莉亚与味增。「寄养图文日记上写着『午睡环节表现优异』。我们人还没走出店门就把下次寄养订好了。」—— 西奥与华夫饼。底部 12px 钢灰免责声明：「本演示用示例评价。」页脚（墨紫黑底）：第 1 列——爪印标志 + Baloo 2 700 纯白 [BRAND]、「[CITY]赤杨苑 212 号」、「周一至周六 8:00–18:00 · 周二周四猫咪日」、[PHONE]（`tel:`）；第 2 列「沙龙导航」：锚点「美容价目」、「安心寄养」、「入店要求」；第 3 列「小字说明」：「示例网站——价格、套房与评价均为虚构」，以及可选的泡泡糖粉色 [CREDIT] 链接。移动端吸底栏（768px 以下）：固定底部的 96% 不透明纯白 + 背景模糊；泡泡糖粉胶囊按钮「致电」（`tel:`）与天空蓝描边胶囊按钮「预约」（锚点），并留安全区内边距。
+   布局：三张卡片并排（900px 以下单列）；页脚 4/4/4 三列在移动端转为单列；768px 以下页面底部预留 80px `padding-bottom`。
+   动效：卡片上浮 14px 并以 80ms 错峰。
 
-## 资源
+## 素材
+- 图片：刚洗护完的狗狗。下载 https://media.vibefather.ai/assets/27b91602-a514-49ad-82d9-3163145d7521/hero-dog.webp 至 `public/images/hero-dog.webp`。Alt：「白色美容台上刚洗护完毕、毛发蓬松的狗狗。」首屏主图。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；在 `ASSETS.md` 中如实记录该署名。
+- 图片：洗护完毕的猫咪。下载 https://media.vibefather.ai/assets/27b91602-a514-49ad-82d9-3163145d7521/cat-groomed.webp 至 `public/images/cat-groomed.webp`。Alt：「明亮沙龙中神情平静、刚打理完毕的猫咪。」沙龙一日作息横幅图。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；在 `ASSETS.md` 中如实记录该署名。
+- 图片：洗浴台。下载 https://media.vibefather.ai/assets/27b91602-a514-49ad-82d9-3163145d7521/bath-station.webp 至 `public/images/bath-station.webp`。Alt：「充满泡泡与温暖灯光的整洁宠物洗浴台。」美容价目选择器旁辅助图。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；在 `ASSETS.md` 中如实记录该署名。
+- 图片：寄养套房。下载 https://media.vibefather.ai/assets/27b91602-a514-49ad-82d9-3163145d7521/suite.webp 至 `public/images/suite.webp`。Alt：「带架高睡床与明窗的整洁宠物寄养套房。」安心寄养区块辅助图。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；在 `ASSETS.md` 中如实记录该署名。
+- 图片：户外玩耍院子。下载 https://media.vibefather.ai/assets/27b91602-a514-49ad-82d9-3163145d7521/yard-play.webp 至 `public/images/yard-play.webp`。Alt：「阳光明媚、配有敏捷玩具的围栏宠物活动院。」作息表旁辅助图。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；在 `ASSETS.md` 中如实记录该署名。
+- 图片：沙龙门面。下载 https://media.vibefather.ai/assets/27b91602-a514-49ad-82d9-3163145d7521/salon-front.webp 至 `public/images/salon-front.webp`。Alt：「橱窗上饰有小爪印的明亮宠物沙龙门面。」页脚附近辅助图。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；在 `ASSETS.md` 中如实记录该署名。
+- 图标：通过 `lucide-react` 包使用 Lucide (ISC)，严格限定在配置要点列出的图标清单内，另加代码绘制的爪印图形标志。不得引入其他图标来源。
+- 字体：通过 `@fontsource/baloo-2` 和 `@fontsource/nunito` 自托管 Baloo 2 (OFL) 与 Nunito (OFL)；禁止使用 CDN 加载字体。
 
-- 图片：刚美容过的狗。下载 https://media.vibefather.ai/assets/27b91602-a514-49ad-82d9-3163145d7521/hero-dog.webp 到 public/images/hero-dog.webp。Alt：'A freshly groomed, fluffy dog on a white salon table.' 主视觉锚点图。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；在 ASSETS.md 中记录该确切署名。
-- 图片：美容过的猫。下载 https://media.vibefather.ai/assets/27b91602-a514-49ad-82d9-3163145d7521/cat-groomed.webp 到 public/images/cat-groomed.webp。Alt：'A calm, freshly groomed cat in a bright salon.' 一日寄养横幅图。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；在 ASSETS.md 中记录该确切署名。
-- 图片：洗浴台。下载 https://media.vibefather.ai/assets/27b91602-a514-49ad-82d9-3163145d7521/bath-station.webp 到 public/images/bath-station.webp。Alt：'A tidy pet bathing station with bubbles and warm light.' 美容选择器附近的辅助图片。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；在 ASSETS.md 中记录该确切署名。
-- 图片：寄养套房。下载 https://media.vibefather.ai/assets/27b91602-a514-49ad-82d9-3163145d7521/suite.webp 到 public/images/suite.webp。Alt：'A clean boarding suite with raised bedding and a window.' 寄养区块中的辅助图片。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；在 ASSETS.md 中记录该确切署名。
-- 图片：庭院玩耍。下载 https://media.vibefather.ai/assets/27b91602-a514-49ad-82d9-3163145d7521/yard-play.webp 到 public/images/yard-play.webp。Alt：'A sunny fenced play yard with agility toys.' 日程安排附近的辅助图片。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；在 ASSETS.md 中记录该确切署名。
-- 图片：美容店门面。下载 https://media.vibefather.ai/assets/27b91602-a514-49ad-82d9-3163145d7521/salon-front.webp 到 public/images/salon-front.webp。Alt：'The bright salon storefront with a paw-marked window.' 页脚附近的辅助图片。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；在 ASSETS.md 中记录该确切署名。
-- 图标：Lucide（ISC），通过 lucide-react 包引入，仅限 setup 中的图标列表，外加代码绘制的爪印标志。不使用其他图标来源。
-- 字体：Baloo 2（OFL）和 Nunito（OFL），通过 @fontsource/baloo-2 和 @fontsource/nunito 自托管；不从 CDN 加载字体。
-
-## 不要做
-- 每张照片中的每只动物在解剖结构上都必须正确、健康、平静且得到妥善照料——不得出现畸形的爪子、错误的眼睛、不可能的姿势或痛苦的动物；人物绝不出现在特写中。
-- 不得出现真实的宠物美容或寄养品牌、加盟店、产品品牌（洗发水、零食）或其标志；一切均为通用且虚构的。
-- 不得作出兽医或医疗声明：疫苗接种文案是纯需求清单，绝非建议；除描述性语言（'gentle'、'patient'）外，不得承诺健康结果。
-- 犬业俱乐部品种名称绝不出现在价格档位中；体型保持 Small/Medium/Large，配以通用被毛描述词。
-- 所有价格和寄养总计均为标注为示例数据的样本；折扣为 'quoted at booking'，绝不作出承诺。
-- 不得出现与真实时钟绑定的日期：预订使用相对时间窗口，日程条使用固定的每日时间点，无日历日期，无版权年份。
-- 表单和宠物档案仅为本地样本：不向任何服务器提交，无 API，无分析——档案明确 'lives in this browser only'。持久化到 localStorage 并验证恢复的数据。
-- 无后端、服务器代码、数据库或认证。通过单一构建命令在 dist/ 中输出静态产物，小于 20 MB，Vite 的 base 为相对路径。
-- 仅通过 Fontsource 包自托管字体；绝不加载 Google Fonts、Adobe Fonts 或任何 CDN 样式表或脚本。
-- 生产环境无 source map，且不将 src/ 复制到 dist/。
-- 不得使用 Unsplash、Pexels、Pixabay、Google Images、占位图服务或热链接文件；仅使用六张生成的图片和代码绘制的 SVG 艺术。
-- 不做 SEO 工作：无 meta 描述、Open Graph 标签、JSON-LD、站点地图或关键词堆砌的标题。一个包含 [BRAND] 的普通标题和一个 favicon 就足够了。
-- 单一价格来源：选择器、计算器和文案均派生自 content.ts 表格；绝不硬编码第二份数字副本。
-- 无滚动劫持、页面视差、自定义光标或自动播放媒体；动效仅限于指定的显现、补间、弹出、交错卡片和太阳弧，全部遵循 prefers-reduced-motion。
-- 在 390px 下保持移动端页头单行，且绝不让粘性底栏遮挡预订表单的提交按钮。
-- 从 [BRAND] 和 [PHONE] 构建品牌派生字符串（存储键、tel: 链接），以便替代变量值绝不留下默认品牌残留。
-- 每个内部链接都是文件名或页内锚点，绝不是裸目录；网站保持为单个 index.html。
+## 禁忌事项
+- 每张照片中的动物必须解剖结构准确、健康、平静且状态良好——不得出现畸形爪子、怪异眼睛、不可能的姿势或惊恐受压的动物；人物绝不近景入画。
+- 严禁出现真实宠物美容或寄养连锁品牌、宠物洗护/零食商品品牌或其标志；全部保持通用与虚构。
+- 严禁作出兽医或医疗宣称：疫苗要求仅为平实清单，不构成医疗建议；除「温柔」「耐心」等描述性用语外不作任何健康效果承诺。
+- 绝不以犬业协会品种名称作为价格分档；始终按小型/中型/大型与通用毛质划分。
+- 所有价格与寄养合计均为明确标注的示例数据；优惠折扣一律写明「于预约时报价」，绝不硬性承诺。
+- 严禁出现与真实时钟绑定的日期：预约使用相对时段，作息表使用固定每日时刻，不出现日历日期或版权年份。
+- 表单与宠物档案均为本地演示：不向任何服务器提交、无 API、无统计埋点——宠物档案明确提示「仅保存在当前浏览器中」。持久化至 `localStorage` 且读取时做数据校验。
+- 无后端、服务端代码、数据库或登录鉴权。单一构建命令将静态产物输出至 `dist/`，体积小于 20 MB，Vite 的 `base` 保持相对路径。
+- 仅通过 Fontsource 包自托管字体；绝不加载 Google Fonts、Adobe Fonts 或任何 CDN 样式表与脚本。
+- 生产构建禁用 source maps，不得将 `src/` 复制到 `dist/`。
+- 禁止使用 Unsplash、Pexels、Pixabay、Google Images、占位图服务或外链图片；仅使用上述六张生成照片与代码绘制的 SVG 图形。
+- 不做 SEO 堆砌：不加 meta descriptions、Open Graph 标签、JSON-LD、站点地图或关键词堆砌标题。仅保留包含 [BRAND] 的纯标题和 favicon 即可。
+- 单一价格来源：美容选择器、寄养计算器与文案全部派生自 `content.ts` 表格，绝不硬编码第二份数字。
+- 禁止滚动劫持、页面视差、自定义光标或自动播放媒体；动效严格限定在指定的显现、过渡、弹出、错峰卡片与太阳弧线内，且全部遵循 `prefers-reduced-motion`。
+- 在 390px 宽度下保持移动端页头单行显示，且底部吸底栏绝不可遮挡预约表单的提交按钮。
+- 所有基于品牌派生的字符串（存储键名、`tel:` 链接）必须由 [BRAND] 和 [PHONE] 动态生成，避免替换变量后残留默认品牌信息。
+- 所有内部链接必须为文件名或页内锚点，绝不使用裸目录；整站保持单个 `index.html`。
 
 ---
-— Prompt by VibeFather · https://vibefather.ai/t/pet-grooming-and-boarding-website · CC BY-NC 4.0 (non-commercial; commercial use needs a VibeFather Pro license) · Request removal: https://vibefather.ai/takedown
+— Prompt by VibeFather · https://vibefather.ai/t/pet-grooming-and-boarding-website · CC BY-NC 4.0（非商业使用；商业用途需 VibeFather Pro 许可） · 申请移除：https://vibefather.ai/takedown

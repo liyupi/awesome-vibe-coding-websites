@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/hand-drawn-scroll-explainer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/hand-drawn-scroll-explainer/7fffdce7-d15e-4f7f-ac4e-952bdaf67a84/webp.a4ecbcd345.webp" width="100%" alt="Hand-Drawn Scroll Explainer — Hand-Drawn Scroll Storytelling Explainer Page with Animated SVG Stick Figure built by MiniMax M4, GLM-5.4, Kimi K3.1 Pro and Claude Opus 5.5"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/hand-drawn-scroll-explainer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/hand-drawn-scroll-explainer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 Scribbl is a single-page scroll explainer drawn entirely in code. A stick-figure narrator stands beside an index card pinned to ruled paper. As the visitor scrolls, each of six scenes draws itself stroke by stroke: the main doodle, a highlighter scribble filling it, labels with curved arrows, and a speech bubble that writes itself out one letter at a time. The default content explains photosynthesis in six steps (sunlight, leaf, water, carbon dioxide, glucose and oxygen), then brings every doodle together in a recap diagram with the full equation, a short cheat sheet and a hand-drawn button that starts the page over.
 

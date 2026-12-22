@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/urban-micro-mobility-proposal-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/urban-micro-mobility-proposal-deck/10c3f57b-e51b-4247-8c3f-e3f82409fabd/webp.07ac2a076f.webp" width="100%" alt="Urban Micro Mobility Proposal Deck — Interactive 16:9 Urban Mobility Transit Deck built by MiniMax M4 and Gemini 4 Neon"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/urban-micro-mobility-proposal-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/urban-micro-mobility-proposal-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A 10-slide 16:9 municipal partnership and Series A proposal presentation built for docked e-bike and cargo-trike urban micro-mobility operators. Crafted in a crisp Scandinavian civic-transit palette of Crisp Cloud, Signal Cobalt, Bike-Lane Lime, and Asphalt Slate, it elevates municipal pitches with an interactive SVG City District Fleet Rebalancing & Ridership Simulator, a clickable Swappable-Battery E-Bike Hardware Cutaway, and a live Municipal CO2 Offset & Transit ROI Calculator, plus full keyboard navigation, speaker notes timer, overview grid, fullscreen mode, and 16:9 PDF export.
 

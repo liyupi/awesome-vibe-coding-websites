@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/ski-resort-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/ski-resort-website/1c38fc44-3da0-4d1a-93c0-6dd8ffcc4e74/webp.1fe09a6a41.webp" width="100%" alt="Ski Resort Website — Ski Resort Website with Interactive Trail Map built by Gemini 4 Neon, Kimi K3.1 Pro and DeepSeek V4.1 Flash"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/ski-resort-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/ski-resort-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 Ski Resort Website is a four-page site for a fictional mountain resort, built around the decisions a visitor makes before a ski trip. The homepage pairs a panoramic alpine photograph with a clearly labeled sample conditions report, then moves into an original interactive SVG trail map. Difficulty filters, selectable trails, lift status, and route details make the map useful rather than decorative. Dedicated tickets and rentals, lessons, and lodging pages continue the same planning journey with working client-side calculators and request states.
 

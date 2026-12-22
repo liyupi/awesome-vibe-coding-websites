@@ -1,187 +1,187 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
 # 纹身工作室网站
 
-完全按照以下描述构建此网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
+严格按照以下说明构建本网站。请将 [VARIABLES] 替换为你自己的值；其余内容全部保持不变。
 
 ## 简介
-为 [BRAND] 构建一个完整的静态多页面网站。[BRAND] 是一家虚构的纹身工作室，位于 [CITY]，专为 [AUDIENCE] 提供 [STUDIO_FOCUS]。请逐字使用下方默认文案及默认值。当变量发生变化时，重写所有艺术家简介、风格标签、闪图标题、价格、客户评价、地址详情和行动号召，以适配新值，同时保持设计不变。将每个字符串、艺术家记录、闪图设计记录、价格、政策和 FAQ 都保留在 src/content.ts 中。
+为位于 [CITY]、面向 [AUDIENCE] 且专长于 [STUDIO_FOCUS] 的虚构纹身工作室 [BRAND] 构建一套完整的静态多页网站。使用默认值时，请原样采用下方默认文案。当变量值发生变化时，请重写全部纹身师简介、风格标签、手稿（Flash）标题、价格、客户评价、地址信息与行动号召文案以适配新变量，同时保留原有设计规范。将全部文案字符串、纹身师档案、手稿设计记录、价目、预约政策与常见问题集中存放在 `src/content.ts` 中。
 
-- 受众：正在比较纹身艺术家的成年人、需要清晰指引的首次客户，以及寻找特定风格或可预约闪图设计的回头客。
-- 目标：帮助访客选择艺术家或闪图设计，了解单次会话价格与政策，准备一份有用的咨询请求，并找到可信赖的护理说明。
-- 语气：沉静自信、以工艺为主导、直接、包容且令人安心。避免摩托车手陈词滥调、攻击性语言、神秘伪灵性和夸大宣传。
+- 目标受众：正在对比纹身师的成年访客、需要清晰指引的初次纹身顾客，以及寻找特定风格或可认领原创手稿的资深纹身爱好者。
+- 核心目标：帮助访客挑选合适的纹身师或手稿作品，清楚了解单次起做价与定金政策，准备一份信息完整的预约咨询表单，并获取可信赖的术后护理指南。
+- 语气风格：沉稳自信、注重工艺、直率坦诚、包容且令人安心。杜绝机车党刻板印象、挑衅措辞、故弄玄虚的伪灵性表达以及夸大宣传。
 
 ## 技术栈
 - 框架：Vite 6 + React 19 + TypeScript
 - 样式：Tailwind CSS 3.4
-- 库：Motion 12 for React（MIT）、Lucide React（ISC）
-- 构建：`npm run build` → `dist/` 中的静态文件。无后端、无服务器代码、无外部 API。
-- 设置：
-  - 创建真实的 index.html、artists.html、artist.html、flash.html、consult.html 和 aftercare.html 入口文件，每个文件挂载其页面特定的 React 入口；将全部六个配置为 Rollup 输入。
-  - 将 vite.config.ts 的 base 设置为 './'，build.sourcemap 设置为 false；全程使用相对资源 URL，并保持生产输出低于 20 MB。
-  - 使用下方精确的颜色令牌和字体家族配置 Tailwind；将全局规则、选择颜色、焦点状态和关键帧放入 src/index.css。
-  - 将所有可编辑文案和示例数据集中到 src/content.ts；在页面间共享 Header、Footer、Button、SectionHeading、StyleTag、FlashCard 和 Reveal 组件。
-  - 使用 URLSearchParams 读取 artist.html 和 flash 查询参数；无需路由器或服务器，缺失或未知的 artist id 必须渲染第一个艺术家。
-  - 使用指定的 Fontsource 包和特定字重的导入自托管 Cormorant Garamond 和 Manrope；不要使用字体 CDN。
-  - 使用 Motion for React 实现揭示、筛选布局变化、模态过渡和移动导航；调用 useReducedMotion 并提供非动画等效项。
-  - 仅使用 lucide-react 作为界面图标；从两条相交线段创建一个简单的原创 favicon，而不是复制的工作室标记。
+- 依赖库：Motion 12 for React (MIT), Lucide React (ISC)
+- 构建：`npm run build` → 输出静态文件至 `dist/`。无后端、无服务端代码、无外部 API。
+- 项目配置：
+  - 创建真实的 `index.html`、`artists.html`、`artist.html`、`flash.html`、`consult.html` 与 `aftercare.html` 六个入口文件，各自挂载对应的页面级 React 入口；在 Rollup inputs 中配置全部六个入口。
+  - 将 `vite.config.ts` 的 `base` 设为 `'./'`，`build.sourcemap` 设为 `false`；全程使用相对资源路径，生产构建体积控制在 20 MB 以下。
+  - 按下文精确色彩 token 与字体族配置 Tailwind；将全局样式、选中高亮色、焦点状态与 keyframes 写在 `src/index.css` 中。
+  - 将全部可编辑文案与示例数据集中于 `src/content.ts`；在各页面间共享 `Header`、`Footer`、`Button`、`SectionHeading`、`StyleTag`、`FlashCard` 与 `Reveal` 组件。
+  - 使用 `URLSearchParams` 读取 `artist.html` 与 `flash.html` 的查询参数；无需路由库或服务端支持，缺失或未知的 `artist id` 必须默认渲染第一位纹身师。
+  - 通过指定的 Fontsource 包及按字重导入的方式本地自托管 Cormorant Garamond 与 Manrope；严禁使用字体 CDN。
+  - 使用 Motion for React 实现入场显现、筛选布局切换、弹窗过渡与移动端导航；调用 `useReducedMotion` 并提供无动画等效方案。
+  - 仅使用 `lucide-react` 作为界面图标；使用两条相交线段绘制简洁原创 favicon，切勿模仿任何现有工作室标志。
 
 ## 变量
-- [BRAND] — 工作室名称（默认：“Duskhaven Tattoo”）。一个虚构的两到三个单词的工作室名称；在页眉、页脚、页面标题和咨询确认中使用它。
-- [CITY] — 工作室所在城市（默认：“Portland, Oregon”）。城市和州或地区；更改时调整虚构的街道地址和本地引用。
-- [STUDIO_FOCUS] — 工作室专长（默认：“ornamental blackwork, fine-line botanicals, and small illustrative pieces”）。纹身风格的简明列表；重写艺术家标签、闪图类别和作品集描述以匹配。
-- [AUDIENCE] — 理想客户（默认：“adults seeking thoughtful custom tattoos and collaborative artist-led design”）。文案应欢迎和引导的客户群体。
-- [BOOKING_DEPOSIT] — 预约定金（默认：“$150”）。货币和金额；在咨询、政策和 FAQ 文案中一致复用。
-- [CREDIT] — 在页脚保留一个小型“Template by VibeFather”链接指向 https://vibefather.ai/t/tattoo-studio-website（默认：是；删除此行以移除它）
+- [BRAND] — 工作室名称（默认：「暮港纹身」）。虚构的二至四字工作室名称；用于页眉、页脚、页面标题与预约确认提示。
+- [CITY] — 所在城市（默认：「浙江杭州」）。城市及省份或地区；变更时同步改写虚构街道地址与本地细节。
+- [STUDIO_FOCUS] — 擅长风格（默认：「装饰性黑灰、细线植物与小型插画纹身」）。精炼的纹身风格列表；同步改写纹身师标签、手稿分类与作品描述。
+- [AUDIENCE] — 目标客群（默认：「寻求走心定制纹身、注重与纹身师协作设计的成年人」）。文案面向并引导的核心客户群体。
+- [BOOKING_DEPOSIT] — 预约定金（默认：「¥1,000」）。货币符号及金额；在预约咨询、政策条款与常见问题文案中保持一致复用。
+- [CREDIT] — 在页脚保留一个低调的「Template by VibeFather」链接，指向 https://vibefather.ai/t/tattoo-studio-website（默认：是；删除此行即可移除）
 
-页面与区块下的文案是为默认值编写的。如果你的值不同，请为它们重写每个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块键控，以便之后无需改动组件即可替换内容。
+「页面与区块」中的文案基于默认值撰写。若你的变量值不同，请相应重写所有标题、段落、标签与画面描述——保持相同的篇幅、语气与结构。布局、色彩、字体与动效维持不变。
+将全部文案、图片路径与链接集中保存在单个内容文件（例如 `src/content.ts`）中并按区块索引，以便日后替换内容而无需修改组件。
 
-## 设计
-### 颜色（Colors）
-- 墨色（Ink）`#0C0B0B` — 页面主背景，以及浅色面板上的深色文字
-- 烟灰（Soot）`#161313` — 卡片、导航背景，以及交替区块
-- 骨白（Bone）`#E9E0D2` — 主标题、深色背景上的正文，以及反色面板
-- 灰烬（Ash）`#A79C90` — 次要文案、元数据，以及非活动控件
-- 牛血红（Oxblood）`#963B40` — 主按钮、活动筛选器、焦点环，以及小面积点缀
-- 赭石线（Umber Line）`#3A302D` — 边框、分隔线、输入框轮廓，以及 SVG 网格细节
-- 羊皮纸（Parchment）`#D8CBB8` — 偶尔用作浅色编辑区块背景，配墨色文字
+## 设计规范
+### 色彩
+- 墨黑 Ink `#0C0B0B` — 主页面背景及浅色面板上的深色文字
+- 炭灰 Soot `#161313` — 卡片表面、导航背景与交替区块底色
+- 骨白 Bone `#E9E0D2` — 深色背景上的主标题、正文及反色面板
+- 烟灰 Ash `#A79C90` — 次要文案、元数据与非激活控件
+- 绛红 Oxblood `#963B40` — 主行动按钮、激活筛选标签、焦点环与克制点缀
+- 暗褐线 Umber Line `#3A302D` — 边框、分割线、输入框描边与 SVG 网格线细节
+- 羊皮纸 Parchment `#D8CBB8` — 偶尔穿插的浅色编辑感区块背景，搭配墨黑文字
 
-### 字体排印
-- 展示与编辑标题：Cormorant Garamond（OFL），字重 500/600
-- 正文、导航、表单与标签：Manrope（OFL），字重 400/500/600/700
+### 字体排版
+- 展示与编辑大标题：Cormorant Garamond (OFL)，字重 500/600
+- 正文、导航、表单与标签：Manrope (OFL)，字重 400/500/600/700
 
 ### 布局与动效
-- 间距：使用 8 px 基准比例。内容最大宽度为 1440 px，桌面端页面边距 64 px，移动端 20 px。使用 12 列网格，列间距 24 px。区块内边距桌面端为 112–136 px，移动端为 64–80 px。页头高度为 80 px。展示标题使用 clamp(64px, 8vw, 124px)，行高 0.88；页面标题使用 clamp(52px, 6vw, 88px)；正文为 16–18 px，行高 1.65。
-- 圆角：以利落的编辑式边缘为主：卡片、图片、输入框和按钮为 2 px；999 px 仅用于风格标签和小型状态胶囊。不使用柔和悬浮卡片或大而圆润的圆角。
-- 动效：首页主视觉照片以自下而上的 clip-path 在 1000 ms 内揭示，随后标题行以 24 px 向上淡入，错开 90 ms。
-- 动效：区块标题和内容行在进入视口 15% 时揭示一次，向上位移 28 px，时长 650 ms，子元素错开 80 ms；向上滚动时绝不重播。
-- 动效：在艺术家卡片和闪图卡片上，图片在 450 ms 内缩放至 1.035，箭头图标右移 4 px，标题下划线从左向右绘制。
-- 动效：闪图筛选变化以 220 ms 不透明度和 12 px 缩放过渡进行动画；保持网格稳定，并向屏幕阅读器播报结果数量。
-- 动效：移动端菜单、闪图对话框、手风琴答案和咨询步骤使用 180–240 ms 的淡入滑动过渡；不使用滚动劫持或自定义光标。
-- 动效：启用 prefers-reduced-motion 时，移除视差、裁剪揭示、平滑滚动、布局动画和大尺寸变换；立即显示所有内容。
-- 图像：使用六张风格连贯的 AI 生成纪实照片：一张宽幅工作室室内用于首页，三张各不相同的虚构艺术家肖像，一张工作台细节，以及一张护理后场景。全部采用炭黑、暖骨白和牛血红调，低调钨丝实用光、柔和侧光，以及微妙的 35 mm 胶片颗粒。绝不生成文字、标志、设备品牌或可识别的真实人物。闪图作品为独立的原创黑线 SVG，由代码在暖羊皮纸网格上以简单几何路径绘制：三张图中共九个小图案，统一 2 px 描边，除墨色外无填充，不描摹或使用外部纹身图像。
+- 间距规范：采用 8 px 基准尺度。内容最大宽度 1440 px，桌面端页边距 64 px，移动端页边距 20 px。12 列网格，列间距 24 px。区块上下内边距桌面端为 112–136 px，移动端为 64–80 px。页眉高度 80 px。展示大标题采用 `clamp(64px, 8vw, 124px)`、行高 0.88；二级页标题采用 `clamp(52px, 6vw, 88px)`；正文 16–18 px、行高 1.65。
+- 圆角规范：保持利落的编辑感直角边缘：卡片、图像、输入框与按钮均为 2 px；仅风格标签与小型状态胶囊使用 999 px。禁止出现圆润蓬松的浮动卡片或大圆角。
+- 动效：首页首屏主图以自下而上的 `clip-path` 在 1000 ms 内展开显现，随后标题逐行向上淡入 24 px，行间错峰 90 ms。
+- 动效：区块标题与内容行在进入视口 15% 时触发一次显现：向上位移 28 px、时长 650 ms、子项错峰 80 ms；向上回滚时绝不重复播放。
+- 动效：纹身师与手稿卡片悬停时，画面在 450 ms 内缩放至 1.035，箭头图标向右位移 4 px，标题下划线自左向右绘出。
+- 动效：手稿筛选变化采用 220 ms 透明度与 12 px 缩放过渡；保持网格稳定，并通过屏幕阅读器播报结果数量。
+- 动效：移动端菜单、手稿详情弹窗、手风琴回答与预约分步切换均使用 180–240 ms 淡入滑动过渡；禁止劫持滚动与自定义鼠标指针。
+- 动效：启用 `prefers-reduced-motion` 时，移除视差、裁切显现、平滑滚动、布局动画与大幅位移，全部内容立即展示。
+- 图像与视觉风格：使用六张风格统一的 AI 生成纪实摄影照片：一张宽幅工作室室内图用于首页，三张各具辨识度的虚构纹身师肖像，一张操作台细节图，以及一张术后护理场景图。画面统一采用炭黑、暖骨白与绛红色调、低调钨丝灯实用光源、柔和侧光与细微 35 mm 胶片颗粒。严禁在画面中生成文字、标志、器材商标或可辨识的真实人物。手稿（Flash）艺术为独立编写的原创黑色线条 SVG，以简洁几何路径绘制在暖羊皮纸网格底上：共三组九枚小型图案，统一 2 px 描边、除墨黑色外不设其他填充，绝不描摹或引入外部纹身图。
 
 ## 页面与区块
 ### 首页（`index.html`）
-1. **共享页眉和页脚** — 页眉品牌为 [BRAND]。桌面导航为 Artists（./artists.html）、Flash（./flash.html）、Aftercare（./aftercare.html），以及一个实心 Oxblood（牛血红）色的 Start a consultation 按钮（./consult.html）。页眉在英雄区上方初始为透明，滚动 24 px 后变为 92% Ink（墨色）并带底部 Umber Line（赭色线），并具有全屏移动端菜单。页脚文案：'214 Bellwether Avenue, [CITY]'，街道在一行，城市变量在下一行替换；'Tuesday–Saturday, 11:00–19:00'；'Consultations by appointment · 18+ only'。包含相同的文件名导航、默认品牌的可访问电子邮件链接 hello@duskhaventattoo.example，以及可选的 [CREDIT] 链接。当 BRAND 或 CITY 变化时，重写电子邮件域名和地址。
-   布局：固定 80 px 页眉，左侧为宽字标，右侧为紧凑的 13 px 大写导航，移动端菜单目标最小 44 px。页脚为 12 列网格：品牌和地址跨 5 列，营业时间跨 3 列，导航跨 2 列，鸣谢跨 2 列，全部位于一条细顶线之上。
-   动效：背景和边框在 220 ms 内过渡。移动端链接以 40 ms 交错进入；减少动效时立即显示菜单。
-2. **电影感英雄区** — 眉题：'[CITY] · CUSTOM TATTOOING'。标题严格为：'A mark with a life of its own.' 辅助文案：'Thoughtful tattoos shaped around your story, your placement, and the way you move.' 主 CTA：'Start a consultation'；次 CTA：'Meet the artists'。底部元数据：'Custom work'、'Flash available'、'18+ only'。使用 hero-studio.webp 作为主导首屏视觉，而非紧凑的面部图像。
-   布局：英雄区填充 calc(100svh - 0px)，桌面端最小高度 720 px。照片为绝对定位且全出血，带有从左到右 96% 到 18% 的 Ink 渐变和微妙的底部渐变。内容位于左侧第 1–7 列，垂直居中；CTA 位于文案下方，间距 12 px。元数据在左下角形成三项一行。移动端使用 74 svh 的图像背景英雄区、56 px 标题、降低的叠加不透明度，以及堆叠的全宽 CTA。
-   动效：照片裁剪揭示和标题交错如设计中所指定。仅在桌面端滚动时添加 3% 的缓慢图像缩放；在移动端和减少动效时禁用。
-3. **工作室介绍与事实** — 标题：'The idea comes first. The ink follows.' 正文：'[BRAND] is a private tattoo studio for [AUDIENCE]. We specialize in [STUDIO_FOCUS], with unhurried consultations and original designs drawn for the person wearing them.' 事实：'3 resident artists'、'$180 studio minimum'、'7–14 days typical design lead time'。
-   布局：Ink 上 Bone（骨白）文字的双栏编辑区块：标题跨第 1–7 列，正文跨第 8–12 列。事实在下方形成三列带线行，使用大号 Cormorant 数字和小号大写标签。
-   动效：标题和正文一起揭示；事实的顶线从左到右绘制，交错 120 ms。
-4. **驻场艺术家预览** — 区块标签：'RESIDENT ARTISTS'。标题：'Find your hand.' 卡片：Mara Voss — Ornamental、Blackwork、Dotwork；Theo Bennett — Fine line、Botanical、Illustrative；Inez Park — Abstract、Bold blackwork、Miniature。每个链接到 ./artist.html?id=mara、./artist.html?id=theo 和 ./artist.html?id=inez。网格下方链接：'Compare all artists'。
-   布局：三张等宽肖像卡片，3:4 图像，名字为 36 px Cormorant，下方为风格标签，无包围的厚重卡片背景。桌面端将中间卡片偏移 48 px，同时保持行在其文本基线对齐；移动端移除偏移。
-   动效：卡片按顺序揭示，并使用指定的图像缩放和下划线悬停。
-5. **Flash 库预览** — 标签：'READY TO WEAR'。标题：'Small designs. Original lines.' 正文：'A rotating set of one-off pieces, drawn in-house and tattooed once.' 展示四个示例：Moth Orbit、Split Thorn、Fern Study 和 Orbit Signet，包含风格、大致尺寸和来自共享 flash 记录的价格。CTA：'Browse all flash'。
-   布局：四列羊皮纸色调网格，原始 SVG 图案居中于微妙的套准十字背景上。每个图块为 4:5，底部元数据行位于艺术区域之外。移动端使用两列网格，间距 12 px。
-   动效：SVG 路径在可见时使用 stroke-dashoffset 在 700 ms 内绘制一次；减少动效时跳过路径动画。
-6. **咨询流程** — 标题：'From first thought to final session.' 四个步骤：01 Tell us the idea — 'Share placement, size, references, and the artist you have in mind.' 02 Shape the design — 'Your artist confirms scope, timing, and a quote before drawing.' 03 Reserve the session — 'A [BOOKING_DEPOSIT] deposit is credited to your final session.' 04 Heal with guidance — 'Leave with written aftercare and a direct route to follow-up questions.'
-   布局：羊皮纸背景，Ink 文字。标题占据左侧四列；四个步骤占据右侧八列作为水平带线行，每行带有小号数字、粗体标题和简洁正文。移动端折叠为一列。
-   动效：行按顺序揭示；无固定滚动。
-7. **工作室参观与客户留言** — 使用 studio-detail.webp。参观标题：'A quiet room for focused work.' 文案：'Private stations, unhurried appointments, and time to check placement before the session begins.' 地址：'214 Bellwether Avenue, [CITY]'。营业时间：'Tuesday–Saturday, 11:00–19:00'。引语：'Mara turned a loose idea into something that felt like it had always belonged on my arm.' 署名：'Rowan K. · ornamental forearm piece'，一位虚构客户。CTA：'Plan your consultation'。
-   布局：全宽双栏构图：工作台照片跨七列，4:3 裁剪；参观文案和引语在 Soot（烟灰）色上跨五列。地址和营业时间位于引语上方的紧凑带线定义列表中。
-   动效：图像从右侧擦入，同时文字向上淡入；无自动播放媒体。
-8. **护理与政策条** — 两个链接面板：'Healing, step by step' — 'Bandage timing, washing, moisturizing, and what to avoid.' 链接到 ./aftercare.html；'Deposits without surprises' — 'What your [BOOKING_DEPOSIT] reserves, rescheduling windows, and design revisions.' 链接到 ./consult.html#deposit。最终横幅文案：'Ready when the idea feels right.' CTA：'Tell us what you’re imagining'。
-   布局：两个等宽带边框面板，带有大号 Cormorant 标题和 ArrowUpRight 图标，随后是全宽 Oxblood 横幅，Ink 或 Bone 文字根据可访问对比度选择。移动端堆叠面板。
-   动效：面板箭头悬停时移动 4 px；最终横幅以简单的透明度过渡揭示。
+1. **共享页眉与页脚** — 页眉品牌为 [BRAND]。桌面端导航包含：纹身师（`./artists.html`）、原创手稿（`./flash.html`）、术后护理（`./aftercare.html`），以及绛红色实心按钮「发起预约咨询」（`./consult.html`）。页眉初始透明悬浮于首屏之上，滚动超过 24 px 后变为 92% 不透明度墨黑背景并出现底部暗褐线，移动端配备全屏菜单。页脚文案：地址「钟声大道 214 号，[CITY]」（街道占一行，城市变量替换在下一行）；营业时间「周二至周六，11:00–19:00」；「仅接受预约咨询 · 仅限年满 18 周岁」。提供与页眉一致的显式文件名导航、无障碍邮箱链接 `hello@duskhaventattoo.example`（默认品牌使用；当 BRAND 或 CITY 变更时同步改写邮箱域名与地址），以及可选的 [CREDIT] 链接。
+   布局：固定 80 px 页眉，左侧宽幅字标，右侧紧凑 13 px 大写导航，移动端菜单按钮点击区域不小于 44 px。页脚置于细顶线之上，采用 12 列网格：品牌与地址占 5 列、营业时间占 3 列、导航占 2 列、署名占 2 列。
+   动效：背景与边框在 220 ms 内过渡。移动端菜单链接以 40 ms 错峰入场；减少动态效果模式下直接显示菜单。
+2. **电影感首屏** — 眉标：「[CITY] · 私人定制纹身」。主标题精准文案：「一道拥有自己生命的印记。」辅助说明：「围绕你的故事、身体部位与日常姿态，细致雕琢耐看的纹身作品。」主按钮：「发起预约咨询」；次按钮：「认识纹身师」。底部元数据：「私人定制」「限量手稿」「仅限 18+」。以 `hero-studio.webp` 作为首屏主导视觉，而非面部特写。
+   布局：桌面端首屏撑满 `calc(100svh - 0px)` 且最小高度 720 px。照片绝对定位全出血铺满，叠加自左向右 96% 至 18% 的墨黑渐变与柔和底部渐变。文案区块居左占第 1–7 列并垂直居中；双按钮位于说明下方、间距 12 px。底部元数据排成三项横列居左下。移动端采用 74 svh 带图首屏、56 px 主标题、降低遮罩浓度，双按钮全宽堆叠。
+   动效：照片裁切显现与标题错峰严格遵循「设计规范」。桌面端滚动时仅施加 3% 缓慢画面缩放；移动端与减少动态效果模式禁用。
+3. **工作室简介与核心数据** — 标题：「先有想法，再落针墨。」正文：「[BRAND] 是一家面向 [AUDIENCE] 的私人纹身工作室。我们专攻 [STUDIO_FOCUS]，坚持从容充分的前期沟通，为每位佩戴者量身绘制原创手稿。」核心数据：「3 位驻店纹身师」「¥1,200 工作室起做价」「7–14 天常见出稿周期」。
+   布局：墨黑底骨白字双栏编辑布局：标题占第 1–7 列，正文占第 8–12 列。下方为带顶线的三列数据行，以大号 Cormorant 数字搭配小号大写标签。
+   动效：标题与正文同步显现；三项数据的顶线以 120 ms 错峰自左向右绘出。
+4. **驻店纹身师预览** — 区块标签：「驻店纹身师」。标题：「找到契合你的那一双手。」三张卡片：玛拉·沃斯（Mara Voss）— 装饰纹样、黑灰、点刺；西奥·贝内特（Theo Bennett）— 细线、植物写生、插画；伊内斯·帕克（Inez Park）— 抽象几何、粗线黑灰、微刺青。分别链接至 `./artist.html?id=mara`、`./artist.html?id=theo` 与 `./artist.html?id=inez`。网格下方链接：「对比全部纹身师」。
+   布局：三张等宽 3:4 肖像卡片，下方配 36 px Cormorant 姓名与风格标签，不包裹厚重卡片底框。桌面端将中间卡片向下错落偏移 48 px，同时保持整体文字基线协调；移动端取消偏移。
+   动效：卡片依次显现，悬停触发规定的画面缩放与下划线绘制。
+5. **原创手稿库预览** — 标签：「即选即纹」。标题：「小幅画稿，原创线条。」正文：「定期更新的一对一原创手稿，由驻店纹身师绘制，每幅仅纹一次。」展示四幅示例：飞蛾星轨（Moth Orbit）、裂棘（Split Thorn）、蕨叶习作（Fern Study）与轨印（Orbit Signet），从共享手稿数据中读取风格、约略尺寸与价格。按钮：「浏览全部手稿」。
+   布局：四列羊皮纸色调网格，原创 SVG 图案居中置于细微套准十字线底纹上。每张画幅为 4:5，底部元数据行置于画框之外。移动端转为双列网格，间距 12 px。
+   动效：进入视口时 SVG 路径通过 `stroke-dashoffset` 在 700 ms 内描边绘制一次；减少动态效果模式跳过描边动画。
+6. **预约与创作流程** — 标题：「从最初灵感，到最终落成。」四个步骤：01 告诉我们你的想法 —「分享部位、尺寸、参考图以及你心仪的纹身师。」02 打磨专属设计 —「纹身师会在动笔前与你确认方案范围、排期与报价。」03 锁定专属档期 —「[BOOKING_DEPOSIT] 定金将在最终结账时全额抵扣。」04 安心完成恢复 —「离店时附赠书面护理说明，后续有疑问随时直接联系。」
+   布局：羊皮纸浅色背景配墨黑文字。标题占左侧 4 列；四步流程占右侧 8 列，呈带细横线的水平行，每行包含小号序号、醒目标题与简明正文。移动端收起为单列。
+   动效：各行依次显现；禁止吸顶滚动劫持。
+7. **探访工作室与顾客寄语** — 使用 `studio-detail.webp`。标题：「安静的空间，留给专注的手艺。」文案：「私密独立操作位、不催促的预约节奏，落针前留足时间反复核对位置与比例。」地址：「钟声大道 214 号，[CITY]」。营业时间：「周二至周六，11:00–19:00」。顾客评语：「玛拉把我脑海里零散的念头，变成了一件仿佛原本就长在我手臂上的作品。」署名：「罗文 K. · 前臂装饰性黑灰」（虚构顾客）。按钮：「规划你的预约咨询」。
+   布局：通栏双栏构图：操作台细节照占 7 列（4:3 裁切）；探访信息与评语占 5 列、底色为炭灰。地址与营业时间以紧凑横线定义列表排布在评语上方。
+   动效：图片自右向左擦除显现，文字向上淡入；无自动播放媒体。
+8. **护理与政策双联入口** — 两张链接面板：「分步恢复指南」—「揭膜时机、清洁、保湿与恢复期禁忌。」链接 `./aftercare.html`；「透明定金政策」—「[BOOKING_DEPOSIT] 定金说明、改期时限与设计修改规则。」链接 `./consult.html#deposit`。底部收尾横幅文案：「当想法成熟时，我们随时在。」按钮：「告诉我们你的构想」。
+   布局：两张等宽带边框面板，配大号 Cormorant 标题与 `ArrowUpRight` 图标，下方紧接通栏绛红横幅，选用满足无障碍对比度的墨黑或骨白文字。移动端纵向堆叠面板。
+   动效：悬停时面板箭头移动 4 px；收尾横幅采用简洁透明度显现。
 
-### 艺术家（`artists.html`）
-1. **艺术家目录介绍** — 眉题：'THREE ARTISTS · THREE APPROACHES'。标题：'Choose the work, then the hand.' 正文：'Every artist at [BRAND] works across a distinct set of styles. Filter by what you are looking for, or bring us the beginning of an idea.' 筛选器：All、Ornamental、Blackwork、Fine line、Botanical、Illustrative、Abstract、Miniature。
-   布局：大标题在左侧八列，正文在右侧四列。筛选标签位于全宽线下方，移动端可水平滚动，具有可见的焦点状态。
-   动效：标题和筛选器以 60 ms 交错揭示。
-2. **可筛选艺术家网格** — Mara Voss：'Ornamental compositions that follow the body'，专长 Ornamental、Blackwork、Dotwork，单次最低 $220。Theo Bennett：'Fine-line studies of plants and small natural forms'，专长 Fine line、Botanical、Illustrative，单次最低 $180。Inez Park：'Compact abstractions with a bold, economical line'，专长 Abstract、Bold blackwork、Miniature，单次最低 $180。为每位使用匹配的生成肖像，并链接到艺术家详情查询 URL。
-   布局：三列大号 3:4 肖像卡片网格，间距 32 px。每张图像下方显示名字、一行方法、风格标签、单次最低价和 'View profile'。筛选隐藏不匹配的卡片而不留下空白列；显示实时结果计数。移动端使用一列和 20 px 图像边距。
-   动效：使用 220 ms 透明度和布局过渡动画筛选；肖像使用共享悬停处理。
-3. **艺术家引导 CTA** — 标题：'Not sure who fits?' 正文：'Choose “No preference” in the consultation form. We will route your idea to the artist whose work best matches the subject, placement, and scale.' CTA：'Start with your idea'。
-   布局：羊皮纸条带，标题在左，正文和按钮在右，桌面端由垂直线分隔。
-   动效：简单的共享区块揭示。
+### 纹身师名录（`artists.html`）
+1. **名录导语** — 眉标：「三位纹身师 · 三种笔触」。标题：「先看作品，再定人选。」正文：「[BRAND] 的每位驻店纹身师都深耕各自独特的风格方向。按你心仪的风格筛选，或带着一个初步念头来聊聊。」筛选标签：全部、装饰纹样、黑灰、细线、植物写生、插画、抽象几何、微刺青。
+   布局：左侧 8 列大标题，右侧 4 列导语正文。筛选胶囊位于通栏细线下方，移动端支持横向滚动并保留清晰焦点态。
+   动效：标题与筛选条以 60 ms 错峰显现。
+2. **可筛选纹身师网格** — 玛拉·沃斯：「顺应身体曲线生长的装饰性构图」，专长 装饰纹样、黑灰、点刺，单次起做价 ¥1,500。西奥·贝内特：「以细腻线条定格植物与自然小物」，专长 细线、植物写生、插画，单次起做价 ¥1,200。伊内斯·帕克：「精炼凝练的线条，构成紧凑抽象画幅」，专长 抽象几何、粗线黑灰、微刺青，单次起做价 ¥1,200。使用对应生成的肖像图，并链接至带查询参数的详情页 URL。
+   布局：三列大尺寸 3:4 肖像卡片网格，间距 32 px。每张图下方显示姓名、一句话风格概括、风格标签、单次起做价与「查看档案」。筛选时隐藏不匹配卡片且不留空白列，同时显示实时结果计数。移动端为单列、图片左右留白 20 px。
+   动效：筛选采用 220 ms 透明度与布局过渡；肖像沿用共享悬停动效。
+3. **选师引导横条** — 标题：「不确定该选哪位？」正文：「在预约咨询表单中选择「暂不指定」，我们会根据你的题材、部位与尺幅，为你匹配最契合的纹身师。」按钮：「从你的想法开始」。
+   布局：羊皮纸底色横条，左侧标题、右侧正文与按钮，桌面端以竖线分隔。
+   动效：使用共享区块显现动效。
 
-### 艺术家档案（`artist.html`）
-1. **查询驱动的档案主视觉** — 读取 id=mara、id=theo 或 id=inez；若无 id 或 id 未知，则显示 Mara Voss，而不是空白或未找到状态。Mara 默认文案：眉题 'RESIDENT ARTIST · ORNAMENTAL BLACKWORK'；姓名 'Mara Voss'；介绍 'I build rhythmic, ornamental pieces around the body’s natural lines, from quiet wrist bands to full shoulder compositions.'。信息项：'Session minimum $220'、'Custom and flash'、'Booking by consultation'。Theo 和 Inez 使用其共享记录及对应的肖像、理念和最低消费。
-   布局：共享页头下方为 7:5 两栏分割。肖像以 4:5 裁切填充左侧七栏；右侧包含指向 ./artists.html 的小型返回链接、大号 Cormorant 姓名、介绍、风格标签、信息列表，以及链接到 ./consult.html?artist=mara 的 'Consult with Mara' 按钮。移动端在 3:4 肖像之后堆叠文本。
-   动效：肖像裁切显现与档案文本交错；切换查询状态绝不引入加载屏。
-2. **理念与工作细节** — Mara 的标题：'Ornament with room to breathe.'。正文：'Mara works in measured lines and repeated forms, using negative space to keep detailed pieces readable. A consultation covers placement, symmetry, and how the composition will move with you.'。适合列表：'Forearm and shoulder compositions'、'Dotwork and geometric ornament'、'Cover-up assessments after an in-person consult'。流程说明：'One focused revision is included before the session; substantial changes may require a new quote.'。根据 Theo 或 Inez 的内容记录为本节做适配。
-   布局：Soot 区块，左侧三栏为粘性小号区块标签，右侧七栏为可读的 65 字符文本列。适合项在下方形成三行带分隔线的行。
-   动效：文本行仅显现一次；移动端禁用粘性行为。
-3. **精选原创 flash** — 展示属于所选艺术家的三件 SVG 作品。Mara 使用 Moth Orbit（5 × 7 in，$420）、Split Thorn（3 × 6 in，$320）和 Orbit Signet（2.5 × 2.5 in，$220）。每件链接到 ./flash.html?design=<slug>，并在 flash 页面打开对应设计对话框。
-   布局：三个等大的 1:1 羊皮纸艺术面板，居中放置原创 SVG，随后是标题、尺寸和价格组成的紧凑元数据行。线稿保持足够粗，以便在移动端仍可读。
-   动效：首次进入时顺序描边绘制；卡片悬停仅移动箭头。
-4. **预约条与下一位艺术家** — 文案：'Have a placement in mind?' CTA：'Request a consultation with Mara'。次级链接：'Next artist: Theo Bennett'。根据当前记录更新姓名和目标。
-   布局：全宽带分隔线的横条，文本在左，咨询按钮在中右，下一位艺术家文本链接在最右。移动端宽度下堆叠。
-   动效：简单透明度显现。
+### 纹身师档案（`artist.html`）
+1. **参数驱动的档案首屏** — 读取 `id=mara`、`id=theo` 或 `id=inez`；若无 `id` 或为未知 `id`，默认展示玛拉·沃斯，切勿出现空白或报错页。玛拉默认文案：眉标「驻店纹身师 · 装饰性黑灰」；姓名「玛拉·沃斯」；简介「我擅长顺着人体自然线条构筑富有韵律感的装饰纹样，从克制的腕部环带到完整肩臂构图皆可驾驭。」事实条：「单次起做价 ¥1,500」「支持定制与手稿」「需经咨询预约」。西奥与伊内斯读取各自共享档案及对应肖像、理念与起做价。
+   布局：共享页眉下方为 7:5 双栏拆分。左侧 7 列放置 4:5 肖像图；右侧放置返回 `./artists.html` 的小链接、大号 Cormorant 姓名、简介、风格标签、事实列表及「向玛拉发起咨询」按钮（链接 `./consult.html?artist=mara`）。移动端先展示 3:4 肖像再堆叠文字。
+   动效：肖像裁切显现与简介文字错峰入场；切换查询参数绝不出现加载白屏。
+2. **创作理念与合作细节** — 玛拉标题：「留白，让装饰更有呼吸感。」正文：「玛拉以克制的线条与重复几何构建节奏，善用负空间确保精细图案历久弥清晰。前期咨询会细细沟通位置、对称感，以及图案随肢体舒展时的动态形态。」适合需求列表：「前臂与肩部连贯构图」「点刺与几何装饰纹样」「经面谈评估后的遮盖改造」。修改说明：「正式纹身前包含一次聚焦修改；若大幅调整构想或尺寸，可能需重新报价。」切换至西奥或伊内斯时由其内容档案动态替换。
+   布局：炭灰底色区块，左侧 3 列为吸顶小型区块标签，右侧 7 列为单行约 65 字符宽度的舒适阅读栏。适合需求列表以三条横线行排在下方。
+   动效：文字行仅触发一次显现；移动端禁用吸顶。
+3. **精选原创手稿** — 展示当前纹身师名下的三幅 SVG 作品。玛拉作品为：飞蛾星轨（5 × 7 英寸，¥2,800）、裂棘（3 × 6 英寸，¥2,100）与轨印（2.5 × 2.5 英寸，¥1,500）。每幅均链接至 `./flash.html?design=<slug>`，并在手稿页直接打开对应详情弹窗。
+   布局：三张等宽 1:1 羊皮纸画幅面板居中呈现原创 SVG，下方紧接紧凑元数据行（标题、尺寸、价格）。线条需足够清晰，保证移动端可读性。
+   动效：首次进入视口时顺序描边绘制；卡片悬停仅轻移箭头。
+4. **预约横带与下一位纹身师** — 文案：「心里已有中意的部位了吗？」按钮：「向玛拉申请预约咨询」。次级链接：「下一位纹身师：西奥·贝内特」。姓名与链接随当前档案动态更新。
+   布局：通栏细线分隔横带，左文、中右咨询按钮、最右为下一位纹身师文字链。移动端纵向堆叠。
+   动效：简洁透明度显现。
 
-### Flash 作品库（`flash.html`）
-1. **Flash 介绍** — 眉题：'ORIGINAL DESIGNS · TATTOOED ONCE'。标题：'Choose a line to make your own.'。正文：'Each piece is drawn by a resident artist and retired after it is claimed. Dimensions are starting points; final scale and placement are confirmed together.'。说明：'All artwork on this demo is original SVG drawn in code.'。
-   布局：编辑式页面标题，九栏标题与三栏说明。右下角放置一张小型羊皮纸设计索引卡，显示 '9 designs · 3 artists'。
-   动效：标题显现与一处克制的线条绘制点缀。
-2. **筛选器与九件设计画廊** — 提供风格筛选 All、Ornamental、Fine line、Botanical、Abstract、Miniature；艺术家筛选 All artists、Mara、Theo、Inez；以及排序控件 Featured、Price low to high、Size small to large。Mara 设计：Moth Orbit — ornamental，5 × 7 in，$420；Split Thorn — ornamental，3 × 6 in，$320；Orbit Signet — miniature，2.5 × 2.5 in，$220。Theo 设计：Fern Study — botanical，3 × 5 in，$280；Mothwing Sketch — fine line，4 × 4 in，$300；Seed Arc — botanical，2 × 4 in，$240。Inez 设计：Folded Sun — abstract，3 × 3 in，$240；Twin Current — abstract，2 × 5 in，$260；Small Ritual — miniature，1.5 × 2 in，$180。每个图案均使用新的 SVG 路径数据创建；不使用外部插图。
-   布局：两行紧凑筛选控件位于实时计数上方。画廊为三栏网格，4:5 羊皮纸艺术区域、细 Ink 边框，元数据在下方。激活筛选为 Oxblood 配 Bone 文本。移动端使用两栏，将次级筛选折叠进展开控件，并保持标签至少 12 px。
-   动效：使用共享的 220 ms 筛选过渡。保留键盘焦点，筛选时不对单个 SVG 做动画。
-3. **设计详情对话框** — 点击卡片打开无障碍模态框，包含放大的 SVG、标题、艺术家、风格、尺寸、价格和两个建议位置。Moth Orbit 示例：'Suggested placement: outer forearm or upper arm'。按钮：'Request this design'，链接到 ./consult.html?flash=moth-orbit&artist=mara。直接打开 flash.html?design=moth-orbit 会打开同一对话框；未知设计 id 显示完整画廊且不报错。
-   布局：居中对话框最大宽度 920 px，3:2 分割：左侧大号羊皮纸艺术，右侧详情。使用深色遮罩、可见关闭按钮、Escape 支持、焦点陷阱和焦点返回。移动端使用底部抽屉，艺术在上、详情在下。
-   动效：遮罩在 180 ms 内淡入，对话框在 220 ms 内上升 16 px；减少动态效果时使用即时显示。
-4. **定制设计说明** — 标题：'Nothing here is quite it?'。正文：'Flash is a starting point, not a limitation. Ask for a custom piece in the consultation form and include the subject, placement, approximate size, and any references you have.'。CTA：'Start a custom request'。
-   布局：Soot 两栏横条，左侧大标题，右侧正文加按钮。
+### 原创手稿库（`flash.html`）
+1. **手稿库导语** — 眉标：「原创手稿 · 一图一纹」。标题：「挑一道线条，让它归属于你。」正文：「每幅作品均由驻店纹身师原创绘制，一经认领即永久封存。标注尺寸为参考基准，最终比例与位置将在现场共同确认。」说明：「本演示站点中的所有手稿图案均为代码绘制的原创 SVG。」
+   布局：编辑风页头，左侧 9 列标题、右侧 3 列说明。右下角附一枚小型羊皮纸索引卡，标注「9 幅手稿 · 3 位纹身师」。
+   动效：标题显现配合一处克制的线条绘制点缀。
+2. **筛选器与九幅手稿画廊** — 提供风格筛选（全部、装饰纹样、细线、植物写生、抽象几何、微刺青）、纹身师筛选（全部纹身师、玛拉、西奥、伊内斯）以及排序控件（精选推荐、价格从低到高、尺寸从小到大）。玛拉手稿：飞蛾星轨（Moth Orbit）— 装饰纹样，5 × 7 英寸，¥2,800；裂棘（Split Thorn）— 装饰纹样，3 × 6 英寸，¥2,100；轨印（Orbit Signet）— 微刺青，2.5 × 2.5 英寸，¥1,500。西奥手稿：蕨叶习作（Fern Study）— 植物写生，3 × 5 英寸，¥1,900；蛾翼素描（Mothwing Sketch）— 细线，4 × 4 英寸，¥2,000；种籽弧线（Seed Arc）— 植物写生，2 × 4 英寸，¥1,600。伊内斯手稿：折日（Folded Sun）— 抽象几何，3 × 3 英寸，¥1,600；双流（Twin Current）— 抽象几何，2 × 5 英寸，¥1,800；微仪（Small Ritual）— 微刺青，1.5 × 2 英寸，¥1,200。每一幅图案均由全新 SVG 路径数据原创编写，严禁引入外部插画。
+   布局：两行紧凑筛选控件位于实时结果计数之上。画廊为三列网格，每张卡含 4:5 羊皮纸画幅、细墨黑边框及下方元数据。激活筛选为绛红底配骨白字。移动端转为双列，将次要筛选折叠进展开面板，并保持标签字号不小于 12 px。
+   动效：采用共享 220 ms 筛选过渡。保持键盘焦点稳定，筛选过程中不对单个 SVG 重复播放描边动画。
+3. **手稿详情弹窗** — 点击任意手稿卡片打开无障碍模态弹窗，呈现放大版 SVG、标题、纹身师、风格、参考尺寸、价格与两个推荐部位。飞蛾星轨示例：「推荐部位：前臂外侧或上臂」。按钮：「申请认领此手稿」，链接至 `./consult.html?flash=moth-orbit&artist=mara`。直接访问 `flash.html?design=moth-orbit` 会自动打开对应弹窗；遇到未知 design id 时平静显示完整画廊而不报错。
+   布局：居中弹窗最大宽度 920 px，采用 3:2 拆分：左侧大图羊皮纸画幅，右侧详情信息。配备深色遮罩、醒目关闭按钮、Escape 键关闭、焦点锁定与关闭后焦点归还。移动端转为底部抽屉，画幅在上、详情在下。
+   动效：遮罩 180 ms 淡入，弹窗 220 ms 向上升起 16 px；减少动态效果模式即时显示。
+4. **定制设计提示条** — 标题：「还没看到正好击中你的图案？」正文：「手稿只是灵感的起点，而非边界。欢迎在预约咨询表单中提出定制需求，并附上题材、部位、大致尺寸与参考图。」按钮：「发起定制咨询」。
+   布局：炭灰双栏横带，左侧大标题，右侧正文与按钮。
    动效：共享区块显现。
 
-### 咨询（`consult.html`）
-1. **咨询介绍** — 眉题：'START WITH THE DETAILS'。标题：'Tell us what you’re imagining.' 正文：'A few useful details help us match the right artist, estimate session time, and reply with next steps. No artwork needs to be final at this stage.' 侧注：'Completing this demo form stores a draft in your browser only. It does not send a request or take payment.'
-   布局：标题和正文占左侧八列，小型带边框的隐私说明占右侧四列。移动端上，说明位于介绍之后、表单之前。
+### 预约咨询（`consult.html`）
+1. **咨询导语** — 眉标：「从细节开始」。标题：「告诉我们你的构想。」正文：「几项关键信息能帮我们匹配最合适的纹身师、估算耗时并给出下一步建议。现阶段无需提供定稿图。」侧边说明：「填写本演示表单仅会将草稿保存在你的浏览器本地，不会发送任何请求，也不会收取任何费用。」
+   布局：左侧 8 列标题与正文，右侧 4 列带边框隐私说明框。移动端将说明框排在导语与表单之间。
    动效：共享标题显现。
-2. **三步咨询表单** — 第 1 步 艺术家与想法：艺术家选择（No preference、Mara、Theo、Inez）、Custom 或 Flash 单选、风格选择、设计想法文本域（要求 40–1200 个字符）；从 artist 和 flash 查询参数预选。第 2 步 身体与预算：位置选择（Forearm、Upper arm、Shoulder、Back、Chest、Thigh、Calf、Ankle、Other）、以英寸为单位的近似宽度和高度数字输入并带实时尺寸摘要、Black and grey 或 Color 单选、预算选择（$180–350、$350–600、$600–1000、$1000+、Not sure）、首选星期复选框。第 3 步 联系方式与复核：姓名、邮箱、可选代词、附加备注、必选确认项 'I am 18 or older'，以及所有先前答案的复核摘要。每一步都将有效的部分输入保存到 localStorage，并提供 Edit 按钮。最终按钮：'Save consultation request'。成功标题：'Your request is saved on this device.' 成功正文：'This static demo has not transmitted your details. In a production site, the studio would review the request before offering a session time.' 包含一个清除草稿的 Start another request 按钮。
-   布局：双栏工作区：左侧三列包含编号步骤导航和联系预期；右侧八列包含一个 Soot 表单面板，内边距 28 px，字段间距 12 px。输入框高 52 px，使用 Ink 背景、Umber Line 边框和清晰的错误文本。进度显示为 'Step 1 of 3'，使用三个短条，而非加载指示器。移动端使用单列、底部粘性 Continue 按钮，且无水平溢出。
-   动效：步骤滑动 16 px 并在 200 ms 内淡入；错误出现时不引起布局跳动。仅在允许动效时，成功状态使用简单的对勾图标缩放。
-3. **预订定金政策** — 设置 id='deposit'。标题：'A clear reservation, before the drawing begins.' 在所有位置使用 [BOOKING_DEPOSIT]；默认文案：'A $150 booking deposit reserves your session and is credited to the final session total.' 政策行：'Deposits are nonrefundable once a session is reserved.' 'Reschedule once with at least 72 hours’ notice and keep the same deposit.' 'Less than 72 hours’ notice requires a new deposit.' 'One focused design revision is included; a new concept or major size change may require a new quote and deposit.' 'No payment is collected in this static demo.'
-   布局：Parchment 区块配 Ink 文字，标题占左侧四列，五条带分隔线的政策行占右侧八列。在政策行上方以 48 px Cormorant 突出显示定金金额。
-   动效：政策行依次显现，不使用手风琴隐藏关键政策文本。
-4. **预订常见问题** — 手风琴问答：'Do I need a consultation for flash?' — 'Yes. It confirms fit, placement, and timing, but it is usually shorter than a custom consult.' 'What is the studio minimum?' — 'The default studio minimum is $180; each artist’s minimum appears on their profile.' 'Can I bring someone?' — 'One support person is welcome, but the working station stays limited to the artist and client.' 'Will I see the design before my session?' — 'Your artist shares the design with enough time for the included revision; exact timing is confirmed with your quote.' 'Do you tattoo minors with permission?' — 'No. All clients must be 18 or older with valid government-issued identification.' 'Is the deposit a separate fee?' — 'No. The [BOOKING_DEPOSIT] deposit is credited to the final session total under the policy above.'
-   布局：标题占左侧四列，手风琴占右侧八列。每个问题是全宽带分隔线的按钮，配 Plus 图标，答案最大宽度 65 个字符。
-   动效：手风琴高度和透明度在 200 ms 内动画；允许多项同时展开，并尊重减少动效设置。
+2. **三步预约咨询表单** — 第 1 步「纹身师与构想」：纹身师下拉框（暂不指定、玛拉、西奥、伊内斯）、定制或手稿单选、风格选择、构想描述文本域（要求 40–1200 字）；若 URL 携带 `artist` 与 `flash` 查询参数则自动预选。第 2 步「部位与预算」：部位选择（前臂、上臂、肩部、背部、胸部、大腿、小腿、脚踝、其他）、大致宽度与高度（英寸数字输入，附带实时尺寸汇总）、黑灰或彩色单选、预算范围选择（¥1,200–2,400、¥2,400–4,000、¥4,000–7,000、¥7,000+、暂不确定）、偏好工作日复选框。第 3 步「联系方式与核对」：姓名、邮箱、选填称谓、补充说明、必选勾选确认「我已年满 18 周岁」，以及前两步全部填写项的核对摘要。每步校验通过后自动将部分草稿存入 `localStorage`，并提供各步「编辑」按钮。最终按钮：「保存预约咨询草稿」。成功标题：「你的咨询单已保存至本设备。」成功正文：「本静态演示网站未传输你的任何信息。在正式网站中，工作室会在审阅你的需求后再提供可选档期。」提供「发起另一份咨询」按钮以清除本地草稿。
+   布局：双栏工作区：左侧 3 列为带序号的步骤导航与沟通预期说明；右侧 8 列为单个炭灰表单面板，内边距 28 px、字段间距 12 px。输入框高 52 px、墨黑背景、暗褐线边框与清晰校验报错提示。进度条显示「第 1 步，共 3 步」并配三条短进度杠（不使用转圈加载图标）。移动端转为单列，底部吸顶「继续」按钮，无横向溢出。
+   动效：分步切换以 200 ms 平移 16 px 并淡入；错误提示平滑出现不引发页面跳动。成功态仅在允许动效时对勾选图标做轻微缩放。
+3. **预约定金政策** — 设置 `id='deposit'`。标题：「动笔之前，规则先说清楚。」全处复用 [BOOKING_DEPOSIT]；默认文案：「支付 [BOOKING_DEPOSIT] 预约定金即可锁定档期，该笔费用将在最终纹身结算时全额抵扣。」五条政策行：「档期一经锁定，定金不予退还。」「提前至少 72 小时通知，可免费改期一次并沿用原定金。」「不足 72 小时改期需重新支付定金。」「费用包含一次聚焦修改；若更换全新概念或大幅改动尺寸，可能需要重新报价并补交定金。」「本静态演示站点不收取任何款项。」
+   布局：羊皮纸浅色区块配墨黑文字，左侧 4 列标题，右侧 8 列五条带细横线的政策行。政策行上方以 48 px Cormorant 醒目突出定金金额。
+   动效：各行依次显现，绝不用手风琴折叠隐藏关键政策条款。
+4. **预约常见问题** — 手风琴问答：「认领手稿也需要先咨询吗？」—「需要。我们要确认图案比例、身体部位与耗时，但通常比全定制咨询简短很多。」「工作室的最低起做价是多少？」—「工作室默认起做价为 ¥1,200；每位纹身师各自的起做价详见其个人档案。」「可以带朋友陪同吗？」—「欢迎带一位亲友陪伴等候，但操作工位内仅限纹身师与顾客本人。」「纹身前能提前看到设计稿吗？」—「纹身师会在留有修改余地的时间点与你核对画稿，具体出稿节奏会在报价时一并确认。」「未成年人经家长同意可以纹身吗？」—「不可以。所有顾客均须年满 18 周岁并出示有效身份证件。」「定金是额外收取的服务费吗？」—「不是。按照上述政策，[BOOKING_DEPOSIT] 定金将全额抵扣最终纹身总价。」
+   布局：左侧 4 列标题，右侧 8 列手风琴列表。每个问题均为全宽带横线按钮配 `Plus` 图标，回答栏单行最大宽度 65 字符。
+   动效：手风琴高度与透明度在 200 ms 内平滑展开；允许同时展开多项，并尊重减少动态效果设置。
 
-### 护理指南（`aftercare.html`）
-1. **护理首屏** — 眉题：'AFTER YOUR SESSION'。标题：'Good healing is part of the work.' 正文：'Follow the instructions from your artist, keep the area clean, and give the tattoo time. This general guide supports—not replaces—the directions given for your specific session.' CTA：'Read the healing steps'；次级链接：'Ask the studio a question' 指向 ./consult.html。使用 aftercare-hands.webp。
-   布局：5:7 分栏，文案在左，4:3 纪实护理照片在右，全部位于共享页眉下方并留有充裕顶部空间。移动端将照片紧接标题之后、正文之前。
-   动效：照片和文字使用标准首屏显现；无自动播放或循环效果。
-2. **愈合时间线** — 标题：'A simple routine, stage by stage.' 阶段 1 'First 24 hours' — 'Wash your hands before touching the area. Remove the bandage only when your artist’s instructions say to, then wash gently with lukewarm water and mild unscented soap.' 阶段 2 'Days 2–5' — 'Pat dry with a clean towel and apply a very thin layer of the aftercare product recommended by your artist. Do not over-moisturize.' 阶段 3 'Weeks 2–4' — 'Light flaking and itching can occur. Do not pick or scratch; continue gentle cleaning and let flakes lift naturally.' 阶段 4 'After the surface settles' — 'Protect the tattoo from prolonged sun exposure and use broad-spectrum sunscreen once fully healed.'
-   布局：Parchment 背景配 Ink 文字的四列时间线，由细顶部分隔线和编号节点连接。每个阶段有小时间标签、Cormorant 标题和易读正文。移动端转为垂直时间线。
-   动效：时间线分隔线随四个节点显现而横向绘制；减少动效时显示完整线条。
-3. **应做、避免与警示信号** — 应做列表：'Keep clothing clean and loose around the area'、'Use clean hands and fresh towels'、'Contact your artist if you are unsure about a product'。避免列表：'Soaking in baths, pools, lakes, or hot tubs until healed'、'Picking flakes or scratching'、'Direct sun and tanning during healing'。警示标题：'When to seek medical care'。警示文案：'Contact a qualified healthcare professional for spreading redness, increasing pain or swelling, unusual discharge, fever, or any symptom that concerns you. The studio cannot diagnose or treat an infection.'
-   布局：两个等宽的带边框应做与避免栏，后接全宽 Oxblood 描边警示面板。使用 18 px 的 Check、X 和 CircleAlert Lucide 图标，绝不单靠颜色传达含义。
-   动效：简单交错显现；警示面板不脉冲或闪烁。
-4. **护理常见问题与结尾 CTA** — 问题：'Can I work out?' — 'Avoid workouts that stretch, soak, or rub the area until your artist says it is ready.' 'Why does the tattoo look cloudy?' — 'A temporary dull or cloudy appearance can occur while the surface settles; follow your artist’s guidance rather than adding extra product.' 'When can I shave?' — 'Wait until the surface is fully healed and there is no flaking or tenderness.' 'What if I react to a bandage or product?' — 'Stop using it and contact the studio; seek medical advice for a significant reaction.' 结尾文案：'Something does not look or feel right?' CTA：'Send a follow-up question' 指向 ./consult.html。小注：'This demo does not transmit messages.'
-   布局：双栏常见问题手风琴，后接紧凑的 Soot CTA 条带。无论手风琴状态如何，警示和医疗免责声明始终可见。
-   动效：共享手风琴和 CTA 过渡，支持减少动效。
+### 术后护理指南（`aftercare.html`）
+1. **护理页首屏** — 眉标：「纹身之后」。标题：「好好恢复，也是作品的一部分。」正文：「请遵照纹身师的叮嘱，保持创面洁净并给予皮肤充分恢复时间。本通用指南仅作辅助参考，不能替代针对你个人情况的当面嘱咐。」主按钮：「阅读恢复步骤」；次链接：「向工作室提问」指向 `./consult.html`。配图使用 `aftercare-hands.webp`。
+   布局：共享页眉下方留足顶部呼吸空间，采用 5:7 双栏拆分：左侧文案、右侧 4:3 纪实护理照片。移动端将照片紧排在主标题之后、正文之前。
+   动效：照片与文字沿用标准首屏显现；无自动播放或循环特效。
+2. **恢复时间线** — 标题：「分阶段，简明照护。」第 1 阶段「最初 24 小时」—「触碰纹身部位前务必洗净双手。按纹身师嘱咐的时间揭除保护膜，随后用温水与温和无香皂轻柔清洗。」第 2 阶段「第 2–5 天」—「用干净纸巾或毛巾轻轻拍干，极薄地涂抹一层纹身师推荐的修护膏，切勿过度厚涂。」第 3 阶段「第 2–4 周」—「表皮可能出现轻微脱屑与发痒。切勿抠抓挠痒，继续温和清洁，让死皮自然脱落。」第 4 阶段「表皮稳定之后」—「避免长时间暴晒，待皮肤完全愈合后坚持涂抹广谱防晒霜以保护色泽。」
+   布局：羊皮纸浅色背景配墨黑文字的四列时间线，由顶部细线与编号节点串联。每阶段含小号时间标签、Cormorant 标题与易读正文。移动端转为纵向时间线。
+   动效：时间线细线随四个节点显现自左向右绘出；减少动态效果模式直接呈现完整线条。
+3. **建议、禁忌与就医警示** — 建议清单：「穿着干净宽松的衣物，减少摩擦」「接触创面前洗净双手，使用洁净毛巾」「对某款护理产品不确定时，随时联系纹身师」。禁忌清单：「完全愈合前禁止泡澡、游泳、温泉或桑拿」「切勿抠撕皮屑或抓挠」「恢复期内避免阳光直射与美黑」。警示标题：「何时需要及时就医」。警示正文：「如出现红肿范围持续扩散、疼痛或肿胀加剧、异常渗液、发热，或任何令你担忧的症状，请立即联系具备资质的医疗专业人员。工作室无法诊断或治疗感染。」
+   布局：两列等宽带边框的「建议」与「禁忌」栏，下方紧接通栏绛红描边警示面板。使用 18 px `Check`、`X` 与 `CircleAlert` Lucide 图标辅助传达，绝不单靠颜色区分含义。
+   动效：简洁错峰显现；警示面板严禁闪烁或脉冲跳动。
+4. **护理常见问题与收尾行动栏** — 问答：「什么时候可以恢复运动？」—「在纹身师确认可行之前，避免会拉扯、闷汗或摩擦纹身部位的剧烈运动。」「为什么图案看起来有点发雾发灰？」—「表皮新生的过渡期可能暂时显得暗淡发雾，这是正常现象，遵循原有护理步骤即可，不要盲目加涂药膏。」「什么时候可以刮毛？」—「待表皮完全愈合、不再脱屑且按压无触痛后再进行。」「如果对保护膜或护理膏过敏怎么办？」—「立即停用并联系工作室；如出现明显过敏反应，请及时就医咨询。」收尾文案：「发现恢复情况不太对劲？」按钮：「发送后续咨询」指向 `./consult.html`。小字提示：「本演示站点不会发送任何消息。」
+   布局：双栏常见问题手风琴下方紧接紧凑炭灰行动横带。无论手风琴是否展开，就医警示与免责说明始终保持可见。
+   动效：共享手风琴与按钮过渡，完整支持减少动态效果模式。
 
-## 资源
+## 素材
+- 图像：下载 https://media.vibefather.ai/assets/526d4e34-f7e1-4746-ba77-ba7603fab3a7/hero-studio.webp 至 `public/images/hero-studio.webp`。Alt：「一间炭黑墙面、独立操作位与暖色工作照明的静谧纹身工作室」。用作首页全出血首屏主图，亦可选作窄幅探访横幅。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请在 `ASSETS.md` 中记录路径、URL、作者与许可。
+- 图像：下载 https://media.vibefather.ai/assets/526d4e34-f7e1-4746-ba77-ba7603fab3a7/artist-mara.webp 至 `public/images/artist-mara.webp`。Alt：「暖色工作室光线下站在操作台旁的虚构纹身师玛拉·沃斯」。用于纹身师卡片与玛拉档案页。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请记录于 `ASSETS.md`。
+- 图像：下载 https://media.vibefather.ai/assets/526d4e34-f7e1-4746-ba77-ba7603fab3a7/artist-theo.webp 至 `public/images/artist-theo.webp`。Alt：「暖色工作室光线下坐在绘图桌旁的虚构纹身师西奥·贝内特」。用于纹身师卡片与西奥档案页。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请记录于 `ASSETS.md`。
+- 图像：下载 https://media.vibefather.ai/assets/526d4e34-f7e1-4746-ba77-ba7603fab3a7/artist-inez.webp 至 `public/images/artist-inez.webp`。Alt：「柔和侧光炭黑工作室中的虚构纹身师伊内斯·帕克」。用于纹身师卡片与伊内斯档案页。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请记录于 `ASSETS.md`。
+- 图像：下载 https://media.vibefather.ai/assets/526d4e34-f7e1-4746-ba77-ba7603fab3a7/studio-detail.webp 至 `public/images/studio-detail.webp`。Alt：「无品牌标识的纹身操作台，陈列包裹完善的器材、绘图工具与深色皮椅」。用于首页探访区块及按需用于咨询侧栏。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请记录于 `ASSETS.md`。
+- 图像：下载 https://media.vibefather.ai/assets/526d4e34-f7e1-4746-ba77-ba7603fab3a7/aftercare-hands.webp 至 `public/images/aftercare-hands.webp`。Alt：「戴手套的双手轻柔检查顾客前臂上洁净的防护贴膜」。用作术后护理页首屏图。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请记录于 `ASSETS.md`。
+- 图标：使用本地打包的 `lucide-react` 图标（ISC）提供 `ArrowUpRight`, `ArrowRight`, `Menu`, `X`, `Plus`, `Check`, `CircleAlert` 及表单控件图标。九幅纹身手稿图案全部在 `src/content.ts` 或 `src/components/FlashArt.tsx` 中以原创内联 SVG 绘制，严禁导入外部纹身素材。在 `ASSETS.md` 中列出 Lucide。
+- 字体：安装 `@fontsource/cormorant-garamond`，仅本地自托管 500 与 600 字重用于展示标题。协议为 OFL；在 `ASSETS.md` 中列出包名、字体作者与许可证。
+- 字体：安装 `@fontsource/manrope`，仅本地自托管 400、500、600 与 700 字重用于正文与界面文字。协议为 OFL；在 `ASSETS.md` 中列出包名、字体作者与许可证。
 
-- 图片：将 https://media.vibefather.ai/assets/526d4e34-f7e1-4746-ba77-ba7603fab3a7/hero-studio.webp 下载到 public/images/hero-studio.webp。Alt：'A quiet tattoo studio with charcoal walls, private workstations, and warm task lighting'。用作全出血首页主视觉，也可选作窄幅到访横幅。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；在 ASSETS.md 中记录路径、URL、作者和许可证。
-- 图片：将 https://media.vibefather.ai/assets/526d4e34-f7e1-4746-ba77-ba7603fab3a7/artist-mara.webp 下载到 public/images/artist-mara.webp。Alt：'Fictional tattoo artist Mara Voss standing beside her workstation in warm studio light'。用于纹身师卡片和 Mara 的个人资料页。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；在 ASSETS.md 中记录。
-- 图片：将 https://media.vibefather.ai/assets/526d4e34-f7e1-4746-ba77-ba7603fab3a7/artist-theo.webp 下载到 public/images/artist-theo.webp。Alt：'Fictional tattoo artist Theo Bennett seated near a drawing table in warm studio light'。用于纹身师卡片和 Theo 的个人资料页。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；在 ASSETS.md 中记录。
-- 图片：将 https://media.vibefather.ai/assets/526d4e34-f7e1-4746-ba77-ba7603fab3a7/artist-inez.webp 下载到 public/images/artist-inez.webp。Alt：'Fictional tattoo artist Inez Park in a charcoal studio with soft side lighting'。用于纹身师卡片和 Inez 的个人资料页。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；在 ASSETS.md 中记录。
-- 图片：将 https://media.vibefather.ai/assets/526d4e34-f7e1-4746-ba77-ba7603fab3a7/studio-detail.webp 下载到 public/images/studio-detail.webp。Alt：'An unbranded tattoo workstation with wrapped equipment, drawing tools, and a dark leather chair'。用于首页到访区块，如有需要也用于咨询侧边栏。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；在 ASSETS.md 中记录。
-- 图片：将 https://media.vibefather.ai/assets/526d4e34-f7e1-4746-ba77-ba7603fab3a7/aftercare-hands.webp 下载到 public/images/aftercare-hands.webp。Alt：'Gloved hands gently checking a clean protective bandage on a client’s forearm'。用作护理页主视觉。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；在 ASSETS.md 中记录。
-- 图标：使用本地打包的 lucide-react 图标（ISC）用于 ArrowUpRight、ArrowRight、Menu、X、Plus、Check、CircleAlert 和表单控件。在 src/content.ts 或 src/components/FlashArt.tsx 中以原创内联 SVG 绘制全部九个纹身图样（tattoo flash）母题；切勿导入纹身 artwork。在 ASSETS.md 中列出 Lucide。
-- 字体：安装 @fontsource/cormorant-garamond，并仅自托管 500 和 600 字重用于展示文本。许可证 OFL；在 ASSETS.md 中列出包名、字体作者和许可证。
-- 字体：安装 @fontsource/manrope，并仅自托管 400、500、600 和 700 字重用于正文和界面文本。许可证 OFL；在 ASSETS.md 中列出包名、字体作者和许可证。
-
-## 禁止事项
-- 不要使用任何后端、服务器代码、API 路由、数据库、身份验证、分析、第三方表单服务、真实支付流程或网络提交。咨询草稿和成功状态仅存储在 localStorage 中，且 UI 必须说明未传输任何内容。
-- 不要热链图片、字体、脚本、图标或其他资源，也不要使用 CDN 标签或第三方 API。将六张指定的生成图片下载到 public/images，并在本地打包所有依赖。
-- 不要使用 Unsplash、Pexels、Pixabay、Google Images、占位图服务、CC BY-NC 或 CC BY-SA 资产、可识别的标志、品牌设备或真实人物的肖像。
-- 不要复制现有工作室的名称、标志、标语、文案、艺术家传记、客户评价、政策、纹身图稿、标志性插画或独特图标。保留虚构品牌，并用全新的路径数据创建每一个 SVG 图案。
-- 不要加载商业字体或使用 Google Fonts CDN。仅自托管指定的 Cormorant Garamond 和 Manrope Fontsource 包，并在 ASSETS.md 中保留其 OFL 致谢。
-- 不要更改固定的 Vite、React、TypeScript、Tailwind、Motion 和 Lucide 技术栈。不要添加路由、组件库、动画框架或其他依赖。
-- 不要生成 source map、将 src 复制到 dist、超过 20 MB、使用绝对部署根路径资产路径，或省略 Vite base './'。生产构建必须是 dist/ 中的压缩静态文件。
-- 不要将内部导航链接到裸目录。使用显式的 ./ 文件名。没有有效 id 的 artist.html 必须显示 Mara，未知的 flash 设计必须显示画廊而不是错误。
-- 不要使用滚动劫持、自动播放音频或视频、自定义光标、闪烁警告、过度视差或隐藏内容的动画。在每个页面和交互中尊重 prefers-reduced-motion。
-- 不要做出医疗声明、将术后护理呈现为诊断、鼓励未成年人纹身，或暗示咨询已实际发送或押金已支付。
-- 不要允许控制台错误、损坏的查询链接、无法访问的模态框、键盘焦点丢失、水平溢出或不可读的对比度。在 1440×900 和 390×844 下用键盘和触摸尺寸控件验证所有页面。
-- 不要在生成的摄影作品中放置可读文本或标志，不要使用紧凑的面部特写作为主页主视觉，也不要用仅首字母卡片替换三张虚构艺术家肖像。
+## 禁忌事项
+- 严禁使用任何后端、服务端代码、API 路由、数据库、认证、统计分析、第三方表单服务、真实支付流程或网络提交。预约草稿与成功状态仅限 `localStorage` 本地存储，且界面必须明确说明未发送任何数据。
+- 严禁外链图片、字体、脚本、图标或其他资源，严禁使用 CDN 标签或第三方 API。请将指定的六张生成图下载至 `public/images` 并在本地打包全部依赖。
+- 严禁使用 Unsplash、Pexels、Pixabay、Google Images、占位图服务、CC BY-NC 或 CC BY-SA 素材、可辨识标志、带商标的纹身器材或真实人物肖像。
+- 严禁抄袭任何真实工作室的名称、标志、口号、文案、纹身师履历、评价、政策、纹身手稿、标志性插画或独特图标体系。坚持使用虚构品牌，每幅 SVG 图案均用全新路径数据创作。
+- 严禁加载商业字体或使用 Google Fonts CDN。仅自托管指定的 Cormorant Garamond 与 Manrope Fontsource 包，并在 `ASSETS.md` 中保留其 OFL 署名。
+- 严禁更改既定的 Vite、React、TypeScript、Tailwind、Motion 与 Lucide 技术栈。不得额外添加路由库、组件库、动画框架或其他依赖。
+- 严禁生成 source maps、将 `src` 复制进 `dist`、超过 20 MB 体积、使用绝对部署根路径或省略 Vite `base './'`。生产构建必须为 `dist/` 下的压缩静态文件。
+- 站内导航严禁指向裸目录，必须使用显式 `./` 文件名。无有效 `id` 访问 `artist.html` 时必须默认显示玛拉；访问未知手稿 `design` 时必须显示完整画廊而非报错页。
+- 严禁使用滚动劫持、自动播放音视频、自定义鼠标指针、闪烁警示、过度视差或导致内容隐藏的动画。所有页面与交互均须尊重 `prefers-reduced-motion`。
+- 严禁作出医疗宣称、将术后护理描述为医学诊断、鼓励未成年人纹身，或暗示预约咨询已真实发送、定金已实际支付。
+- 严禁出现控制台错误、失效查询链接、无障碍缺陷弹窗、键盘焦点丢失、横向溢出或不可读对比度。须在 1440×900 与 390×844 下逐页校验键盘导航与触控点击区域尺寸。
+- 严禁在生成照片中出现可读文字或标志，严禁使用面部大特写作为首页首屏，也不得以纯首字母卡片替代三位虚构纹身师肖像。
 
 ---
-— Prompt by VibeFather · https://vibefather.ai/t/tattoo-studio-website · CC BY-NC 4.0 (non-commercial; commercial use needs a VibeFather Pro license) · Request removal: https://vibefather.ai/takedown
+— Prompt by VibeFather · https://vibefather.ai/t/tattoo-studio-website · CC BY-NC 4.0（非商业使用；商业用途需获得 VibeFather Pro 许可） · 移除请求：https://vibefather.ai/takedown

@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/mobile-app-vertical-promo-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/mobile-app-vertical-promo-studio/fde7fefd-fb31-4935-9326-24cfeab23a45/webp.8be7bea31d.webp" width="100%" alt="Mobile App Vertical Promo Studio — 9:16 Mobile App Promo Trailer Studio built by GPT-6.3 Astra"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/mobile-app-vertical-promo-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/mobile-app-vertical-promo-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A commercial mobile-app launch trailer studio crafted for indie developers and growth teams shipping vertical social ads and product showcases. Drop customizable, procedurally animated mobile UI screens into floating titanium smartphones across six dynamic choreography scenes—from Hero Tilt Reveals and Fan-Out Phone Stacks to Notification Bursts, Feature Zooms, Dark-Mode Sweeps, and Download Closers. Edit headlines, app palettes, and hardware finishes in real time, flip seamlessly between 9:16 vertical and 16:9 widescreen layouts with crisp Web Audio cues, and export playable WebM promo trailers or 2x storefront PNGs offline.
 

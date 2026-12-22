@@ -1,39 +1,40 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
 # 3D 水晶圣诞音乐盒
 
-完全按照以下描述构建此网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
+请严格按照下方说明构建本网站。将 [VARIABLES] 替换为你自己的内容，其余细节全部保持不变。
 
 ## 简介
-由 [ATELIER_NAME] 打造、为 [RECIPIENT_NAME] 定制并由 [SENDER_NAME] 题刻（'[ENGRAVING_LINE]'）的璀璨珠宝般 **Three.js 3D 水晶与发条黄铜圣诞音乐盒**。风格仿若瑞士钟表珠宝展柜（`#090C14` 午夜蓝宝石天鹅绒、`#121724` 深色阳极氧化表圈面板、`#E6C27A` 抛光香槟黄铜、`#A8D4FF` 切割水晶棱镜折射高光、`#F5F2EB` 暖象牙色衬线文案、`#C43A4A` 天鹅绒缎带点缀），打造一件令人难忘的机械视听乐器：(1) **精细的程序化 Three.js 3D 音乐盒装配** —— 倒角透明水晶外壳（`MeshPhysicalMaterial` 透射/清漆/棱镜边缘），配有可交互的**铰链水晶盒盖**（打开 / 半开 / 关闭的声学共鸣！），内嵌黄铜铭牌刻有 `For [RECIPIENT_NAME] — [ENGRAVING_LINE]`，旋转的 3D 镀金瓷**冬季旋转木马**（雕塑般的腾跃驯鹿、水晶雪花与微型松树环绕于镜面基座之上），可见的**18 齿钢梳与钉齿黄铜滚筒**，微小黄铜销钉从各梳齿下方经过，使每根被拨动的梳齿物理振动并迸发上升的金色光火花，啮合的黄铜擒纵齿轮 + 旋转的空气制动飞轮调速器，以及侧面可交互的**可转动黄铜上弦钥匙**；(2) **上弦物理 + 真正 1:1 同步 Web Audio 音铃引擎** —— 点击/拖动黄铜钥匙（或点击 `Wind Key`）为主发条上弦（`0% → 100%`），伴随清脆的机械棘轮咔嗒声；播放时，滚筒平滑旋转，拨动出闪烁的 FM/谐波 Web Audio **瑞士音乐盒音铃**（明亮的金属音齿起音 + 温暖的桃花心木盒共鸣，盒盖关闭时声音会微妙地变闷！），驱动 5 首精选节日旋律（`Silent Starlight`、`Sugar Plum Waltz`、`Alpine Sleigh Chime`、`Solstice Lullaby`、`Cathedral Bells`）+ 可切换的 `Auto-Wind` 循环；(3) **交互式钉辊旋律作曲器** —— 打开一个时尚的浮动 16 步 × 12 音五声/大调**黄铜滚筒钉编辑器**，发送者可点击在滚筒上放置/移除黄铜销钉，并立即在 3D 中看到并听到他们个人旋律被拨奏出来！；(4) **4 种水晶版本、相机预设与 `#gift=` 分享链接** —— 在 `Sapphire & Champagne Brass`、`Ruby Velvet & Antique Gold`、`Glacier Frost & Silver` 和 `Emerald & Rose Brass` 之间切换；切换相机视角（`Hero Showcase`、`Comb & Pins Macro`、`Carousel Close-Up`、`Top Engraving`）；自定义收件人/发件人/题刻，并复制一个编码了自定义旋律 + 铭牌的 `#gift=` URL；以及 (5) **真正的离线 60fps 同步音频 WebM 影片与 2x 纪念 PNG 导出** —— 捕获一段 15 秒的电影级环绕 `.webm`，包含真实的 Web Audio 音铃 + 2x 高 DPI 纪念卡 PNG。
+构建一座璀璨如珠宝般的 **Three.js 3D 水晶与黄铜发条圣诞音乐盒**，由 [ATELIER_NAME] 打造，并由 [SENDER_NAME] 铭刻赠予 [RECIPIENT_NAME]（铭文：「[ENGRAVING_LINE]」）。整体视觉犹如瑞士高级制表珠宝展柜（`#090C14` 午夜蓝宝石天鹅绒、`#121724` 深色阳极氧化表圈面板、`#E6C27A` 抛光香槟黄铜、`#A8D4FF` 切面水晶棱镜折射高光、`#F5F2EB` 暖象牙白衬线文案、`#C43A4A` 天鹅绒丝带点缀），打造令人难忘的机械视听乐器：(1) **精细程序化 Three.js 3D 音乐盒结构** —— 带斜切面的透明水晶盒身（采用 `MeshPhysicalMaterial` 透射/清漆/棱镜边缘效果），配备可交互的**铰链水晶盒盖**（支持全开 / 半开 / 闭合声学共鸣！）、镌刻着 `献给 [RECIPIENT_NAME] — [ENGRAVING_LINE]` 的内置黄铜铭牌、在镜面展台上旋转的 3D 鎏金瓷器**冬日旋转木马**（精雕跃步驯鹿、水晶雪花与迷你冷杉）、清晰可见的 **18 齿精钢音梳与音钉黄铜滚筒**（细小黄铜音钉依次拨过各枚音齿，令被拨动的音齿产生真实物理颤动并绽放上升的金色光点）、相互咬合的黄铜擒纵齿轮 + 高速旋转的空气阻尼调速风轮，以及盒身侧面可交互的**旋转黄铜上链钥匙**；(2) **上链物理机制 + 真正的 1:1 同步 Web Audio 八音盒音色引擎** —— 点击/拖动黄铜钥匙（或点击「拧动发条」）伴随清脆机械棘轮咔嗒声为发条蓄力（`0% → 100%`）；播放时，滚筒平稳旋转并拨响流光溢彩的 FM/泛音 Web Audio **瑞士八音盒清音**（清亮金属音齿起振 + 温润桃花心木琴箱共鸣，合盖时音色自然转为柔和闷润！），内置 5 首精选圣诞曲目（`静夜星光`、`糖梅仙子圆舞曲`、`阿尔卑斯雪橇铃声`、`冬至摇篮曲`、`大教堂钟声`）以及可开关的「自动上链」循环模式；(3) **交互式音钉滚筒编曲器** —— 打开精致悬浮的 16 步 × 12 音五声/大调**黄铜滚筒音钉编辑器**，送礼人只需点击即可在滚筒上增减黄铜音钉，并立刻在 3D 场景中看到并听到自己的专属旋律被实时拨响！；(4) **4 款水晶典藏配色、镜头预设与 `#gift=` 分享链接** —— 自由切换「蓝宝石与香槟黄铜」、「红宝石绒与古董金」、「冰川霜雪与秘银」和「祖母绿与玫瑰黄铜」；切换机位视角（「主展台全景」、「音梳音钉微距」、「旋转木马特写」、「顶部铭牌俯视」）；自定义收礼人/送礼人/铭文并复制编码了专属旋律与铭牌的 `#gift=` 分享链接；以及 (5) **真正的离线 60fps 音画同步 WebM 影片与 2 倍典藏卡片 PNG 导出** —— 录制附带真实 Web Audio 八音盒清音的 15 秒电影级环绕 `.webm` 影片，以及 2 倍高 DPI 典藏礼卡 PNG。
 
-- 受众：礼物赠送者、设计爱好者、音乐家，以及任何寻求一件拥有真实音乐灵魂、令人着迷的交互式 3D 圣诞纪念品的人。
-- 目标：在第一帧就创造令人瞬间惊叹的奇观——闪耀的水晶、发光的黄铜钟表机械、旋转的旋转木马——然后通过触感十足的钥匙上弦、实时音齿拨奏和自定义旋律赠礼来吸引访客。
-- 基调：钟表珠宝般的奢华：明亮的水晶焦散、拉丝黄铜的精密、私密的天鹅绒暗调，以及水晶般纯净的音铃。
+- 受众：节礼赠予者、设计爱好者、音乐人，以及渴望拥有一座真正具音乐灵魂的迷人 3D 圣诞互动珍藏品的人士。
+- 目标：在首帧便带来令人屏息的惊艳——璀璨水晶、闪耀黄铜发条机芯、旋转瓷偶木马——再以富有触感的钥匙上链、实时音齿拨动与定制旋律传情牢牢吸引访客。
+- 调性：高级制表珠宝奢华美学：澄澈水晶焦散、拉丝黄铜精密质感、幽深静谧的天鹅绒夜色与晶莹剔透的八音盒清音。
 
 ## 技术栈
 - 框架：Vite 5 + React 18 + TypeScript
 - 样式：Tailwind CSS 3.4
-- 库：three（MIT）、@types/three（MIT）、lucide-react（ISC）、@fontsource/cinzel（OFL-1.1）、@fontsource/inter（OFL-1.1）、@fontsource/jetbrains-mono（OFL-1.1）
-- 构建：`npm run build` → `dist/` 中的静态文件。无后端、无服务器代码、无外部 API。
-- 设置：
-  - 配置 vite.config.ts，设置 base: './' 和 build: { sourcemap: false }。将 three 拆分为独立的 vendor chunk。
-  - 在 src/main.tsx 中本地打包纯拉丁字符的 @fontsource/cinzel（500、600、700）、@fontsource/inter（400、500、600）和 @fontsource/jetbrains-mono（400、500）。
-  - 在 src/scene/ 下架构 18+ 个模块化 TypeScript 文件（crystalBoxBuilder.ts 程序化 Three.js 倒角水晶外壳、铰链盖与黄铜铭牌 canvas 纹理，clockworkBuilder.ts 18 齿钢梳及逐齿弯曲动画、固定黄铜圆柱网格、啮合齿状黄铜齿轮、空气制动调速器与侧面发条钥匙，carouselBuilder.ts 雕塑式 3D 驯鹿/雪花/松树转盘 + 上升闪光音符 + 环境飘落雪花/星尘，musicBoxController.ts Three.js PMREM 环境光照、OrbitControls、平滑相机预设、射线投射钥匙/盖子交互与 60fps 物理循环），src/audio/（chimeSynth.ts 金属齿 FM + 响应盖子角度的体共振滤波器 + 机械棘轮咔嗒声 + 5 首节日钉辊乐谱 + MediaStreamDestination），src/store/（boxStore.ts 含 #gift= URL base64url 状态与自定义钉辊持久化），src/exporters/（exportMedia.ts 60fps 带音频 WebM + 2x Keepsake PNG），以及 src/components/（TopBar.tsx、StageViewport.tsx、TransportAndWindDeck.tsx、PinRollComposer.tsx、GiftEngravingDrawer.tsx、ExportModal.tsx）。
-  - 打开时水晶盖优雅地倾斜打开，发条预紧至 85%，黄铜鼓与驯鹿转盘轻柔旋转，闪烁的金色音符微粒向上飘移，雕刻有 '[ENGRAVING_LINE]' 的黄铜铭牌在温暖的工作室轮廓光下清晰可读。
-  - 如果 WebGL2 被禁用，提供干净的 Canvas2D 回退方案，零控制台错误、零日历年份、零 <a href='./'> 链接。
-  - 在 Playwright 中于 1440x900、1920x1080、390x844 移动端以及 prefers-reduced-motion 下彻底验证发条钥匙、切换旋律、切换盖子开/关、编辑钉辊音符、更换水晶版本、相机预设、#gift= 分享和导出模态框。
+- 依赖库：three (MIT)、@types/three (MIT)、lucide-react (ISC)、@fontsource/cinzel (OFL-1.1)、@fontsource/inter (OFL-1.1)、@fontsource/jetbrains-mono (OFL-1.1)
+- 构建：`npm run build` → 输出静态文件至 `dist/`。无后端、无服务端代码、无外部 API。
+- 配置要点：
+  - 在 vite.config.ts 中配置 base: './' 与 build: { sourcemap: false }，并将 three 拆分为独立的 vendor chunk。
+  - 在 src/main.tsx 中本地打包纯拉丁字体 @fontsource/cinzel (500, 600, 700)、@fontsource/inter (400, 500, 600) 与 @fontsource/jetbrains-mono (400, 500)。
+  - 规划 18 个以上模块化 TypeScript 文件，覆盖 src/scene/（crystalBoxBuilder.ts 程序化 Three.js 斜切水晶盒体、铰链盒盖与黄铜铭牌 Canvas 纹理；clockworkBuilder.ts 具备单齿弯曲动画的 18 齿精钢音梳、带钉黄铜滚筒网格、咬合齿轮、空气阻尼调速器与侧面上链钥匙；carouselBuilder.ts 雕塑感 3D 驯鹿/雪花/冷杉转盘 + 上升星光音符 + 飘落雪花星尘；musicBoxController.ts Three.js PMREM 环境光照、OrbitControls、平滑镜头预设、射线检测钥匙/盒盖交互与 60fps 物理循环）、src/audio/（chimeSynth.ts 金属音齿 FM 合成 + 随盒盖开合角度响应的琴箱共鸣滤波 + 机械棘轮咔嗒声 + 5 首圣诞音钉曲谱 + MediaStreamDestination）、src/store/（支持 #gift= URL base64url 状态与自定义音钉曲谱持久化的 boxStore.ts）、src/exporters/（exportMedia.ts 60fps 带音轨 WebM 与 2 倍典藏 PNG）以及 src/components/（TopBar.tsx、StageViewport.tsx、TransportAndWindDeck.tsx、PinRollComposer.tsx、GiftEngravingDrawer.tsx、ExportModal.tsx）。
+  - 打开时水晶盒盖优雅斜启、主发条预上链至 85%、黄铜滚筒与驯鹿旋转木马轻柔转动并飘散金色音符微光，同时镌刻着「[ENGRAVING_LINE]」的黄铜铭牌在温暖棚拍轮廓光下清晰可读。
+  - 当 WebGL2 不可用时提供清晰的 Canvas2D 降级方案，确保零控制台报错、零公历年份、零 <a href='./'> 链接。
+  - 在 Playwright 中针对 1440x900、1920x1080、390x844 移动端及 prefers-reduced-motion 全面验收：上链钥匙、切换曲目、开合水晶盖、编辑音钉旋律、切换水晶配色、切换镜头预设、#gift= 分享与导出弹窗。
 
 ## 变量
-- [ATELIER_NAME] — 音乐盒工坊名称（默认：“Maison Carillon”）。虚构的发条音乐盒工坊
-- [RECIPIENT_NAME] — 镌刻的收礼人姓名（默认：“Elise”）。蚀刻在内侧黄铜铭牌上的名字
-- [SENDER_NAME] — 赠礼人姓名（默认：“Clara”）。铭牌下方的赠礼人签名
-- [ENGRAVING_LINE] — 镌刻的节日祝福（默认：“Winter Light & Endless Music”）。蚀刻在黄铜上的简短诗意短句
-- [CREDIT] — 在页脚保留一个小型“Template by VibeFather”链接，指向 https://vibefather.ai/t/3d-crystal-christmas-music-box（默认：是；删除此行即可移除）
+- [ATELIER_NAME] — 音乐盒工坊名称（默认：「星铃机械工坊」）。虚构的发条音乐盒工坊
+- [RECIPIENT_NAME] — 铭刻收礼人姓名（默认：「安雅」）。镌刻于内部黄铜铭牌上的姓名
+- [SENDER_NAME] — 送礼人姓名（默认：「林舒」）。铭牌下方的送礼人落款
+- [ENGRAVING_LINE] — 铭刻节日寄语（默认：「冬日星光，乐声不息」）。镌刻在黄铜上的简短诗意赠言
+- [CREDIT] — 在页脚保留一个低调的「Template by VibeFather」链接，指向 https://vibefather.ai/t/3d-crystal-christmas-music-box（默认：保留；删除此行即可移除）
 
-“页面与区块”下的文案是按默认值撰写的。如果你的取值不同，请为它们重写每一个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块作为键，以便日后无需改动组件即可替换内容。
+下方「页面与区块」中的文案均基于上述默认值撰写。如果你的变量值不同，请相应重写所有标题、段落、标签与图片说明——保持相同篇幅、调性与结构。布局、配色、字体与动效则保持原样不变。
+请将所有文案、图片路径与链接集中保存在单个内容文件（例如 `src/content.ts`）中并按区块索引，方便日后无需改动组件即可替换内容。
 
 ---
-这是 VibeFather Pro 模板公开的部分。页面区块、布局、动效和素材说明仅对 Pro 会员开放：https://vibefather.ai/templates/3d-crystal-christmas-music-box?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=pro-prompt-zh
+这是 VibeFather Pro 模板公开预览的部分。完整中文/英文提示词（设计细节、完整页面区块、动效与素材指令）及工程源码仅对 Pro 会员开放：https://vibefather.ai/zh/templates/3d-crystal-christmas-music-box?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=pro-prompt-zh

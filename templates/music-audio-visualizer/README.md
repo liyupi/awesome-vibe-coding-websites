@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/music-audio-visualizer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/music-audio-visualizer/6b44b8bd-118d-4a64-8bb3-681074957785/webp.6f398a63b8.webp" width="100%" alt="Music Audio Visualizer — Reactive 3D WebGL Music Audio Visualizer built by GPT-6.2 Sol and Gemini 4 Neon"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/music-audio-visualizer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/music-audio-visualizer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 Transform sound into luminous Three.js geometry right in the browser. Start the built-in procedural 124 BPM Web Audio synth track with one click—or switch to live microphone input—to drive five reactive 3D scenes: Neon Tunnel, Wireframe Terrain, Particle Galaxy, Pulsing Rings, and Liquid Chrome Sphere. Features real FFT beat and onset detection, Auto Scene-Switch on energy drops, an interactive Bass / Mid / High Frequency Band Mixer with live level meters, four neon color themes (default Midnight #0B0820 with Magenta #FF2E88 and Cyan #29E3FF), Fullscreen mode, one-click PNG screenshot download, and a Keyboard Shortcut Sheet.
 

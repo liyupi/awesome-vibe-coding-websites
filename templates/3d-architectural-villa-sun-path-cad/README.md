@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/3d-architectural-villa-sun-path-cad?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-architectural-villa-sun-path-cad/9db81fa8-a2b7-44f5-8b41-0f8eaf058153/webp.1dec28530b.webp" width="100%" alt="3D Architectural Villa Sun-Path CAD — 3D Modernist Villa CAD &amp; Solar Sun-Path built by GPT-6.3 Astra"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-architectural-villa-sun-path-cad?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-architectural-villa-sun-path-cad?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A titan-class architectural massing and solar-heliodon studio built in Three.js and TypeScript. Edit two-story modernist villa rooms, cantilevered slabs, glazing walls, timber louvers, and reflecting pools on an interactive 2D blueprint synced instantaneously to a photorealistic 3D architectural model with animated water caustics and PBR concrete, cedar, and travertine finishes. Scrub an astronomical sun-path heliodon across latitude, season, and hour to inspect real-time shadows and floorplan lux heatmaps, calculate glazing ratios and structural BOMs, and export 20-second twilight WebM films, dimensioned SVG blueprints, or 3D OBJ meshes offline.
 

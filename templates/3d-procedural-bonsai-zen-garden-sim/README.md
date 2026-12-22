@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/3d-procedural-bonsai-zen-garden-sim?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-procedural-bonsai-zen-garden-sim/e4d960b6-b112-4340-acb8-c4c320f85ff6/webp.c71850780c.webp" width="100%" alt="3D Procedural Bonsai Zen Garden Sim — 3D Procedural Bonsai &amp; Zen Garden Studio built by GPT-6.3 Astra"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-procedural-bonsai-zen-garden-sim?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-procedural-bonsai-zen-garden-sim?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A meditative Three.js botanical and zen courtyard studio powered by a live L-system 3D Bonsai growth engine. Cultivate four procedural species—Black Pine, Mountain Maple, Spring Cherry, and Twisted Juniper—inside glazed stoneware trays set within a sunlit timber veranda and gravel garden. Prune live 3D branches to reshape canopy balance, drag a multi-tine rake directly across the gravel to carve real-time normal-mapped karesansui ripples around mossy stones, scrub seamlessly through all four seasons with drifting petals, rain, crimson leaves, or snow accompanied by bamboo fountain and wind-chime audio, and export 20-second WebM timelapses.
 

@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/editorial-restaurant-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/larder/f00ec6bf-1927-4e03-af39-033d97a6118e/webp.46b8f7204d.webp" width="100%" alt="Editorial Restaurant Website — Editorial Restaurant Website Template with Serif Typography and Parallax Image Strips built by Claude Opus 5.5"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/editorial-restaurant-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/editorial-restaurant-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 Larder is a three-page website template for a small restaurant whose cooking follows the season. It has a home page, a menu page with prices and a visit page with opening hours and a drawn street map. It suits small-plates dining rooms, wine bars, bakeries, cafés and any place whose menu changes often and whose bookings come in by phone or email rather than through a booking widget.
 

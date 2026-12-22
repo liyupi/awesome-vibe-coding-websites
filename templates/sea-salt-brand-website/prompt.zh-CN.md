@@ -1,37 +1,38 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
 # 海盐品牌网站
 
-完全按照以下描述构建此网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
+请严格按照以下规范构建本网站。将 `[VARIABLES]` 替换为你自己的内容；其余部分保持不变。
 
 ## 简介
-为 [BRAND] 在虚构的 [COAST] 打造一个原创的、有触感的、海盐店面。首屏是可互动的水面；滚动后展现黏土与成簇的盐。随后是插画风格的收获故事、三款摄影风格的盐产品、一个沼泽地参观请求，以及一个可用的、仅限本地的购物车。
+为位于虚构海岸 [COAST] 的手工海盐品牌 [BRAND] 打造一座富于触感的原创官网商店。首屏是一片可交互的海水场景；随页面滚动，潮水退去，逐渐显露出灰陶盐田池底与成簇结盐晶体。其后依次展开图解采盐工艺故事、三款实拍海盐产品陈列、盐田探访预约表单，以及纯本地运行的交互式购物车。
 
-- 受众：家庭厨师、小型餐厅采购者，以及在意质感、产地和朴素手工过程的访客。
-- 目标：让访客感受到材质，了解三个收获步骤，选择实用的盐，并尝试一个清晰标注的演示订单或参观请求。
-- 语气：安静、具体、不慌不忙的美式英语。温暖的手工艺感，不夸大其词。
+- 目标受众：注重食材肌理、产地风土与质朴手作工艺的家庭料理爱好者、小型精品餐厅采购与美食访客。
+- 核心目标：让访客指尖感受盐与潮水的材质肌理，了解三步采盐工序，挑选契合烹饪场景的海盐，并体验标识清晰的本地演示订单或盐田探访预约。
+- 语调风格：沉静、具体、从容不迫的中文表达。温暖的手作气息，不作夸大宣传。
 
 ## 技术栈
 - 框架：Vite + TypeScript
 - 样式：Vanilla CSS
-- 库：three（MIT）、@fontsource/fraunces（OFL-1.1）、@fontsource/manrope（OFL-1.1）
-- 构建：`npm run build` → `dist/` 中的静态文件。无后端、无服务器代码、无外部 API。
-- 设置：
-  - 使用 Vite，base 设为 ./，build.sourcemap 设为 false；在本地安装所有依赖并添加构建脚本。
-  - 创建一个 src/content.ts，包含所有变量、产品数据、导航、表单和图片路径。变量变化时重写特定文案；B 不得保留 A 的品牌或海岸。
-  - 使用 Three.js 加上你自己的 GLSL/CanvasTexture 水景场景、requestAnimationFrame 和原生滚动进度。不使用其他 WebGL 引擎。场景必须立即出现，并在加载时提供可见的降级方案。
+- 依赖库：three (MIT)、@fontsource/fraunces (OFL-1.1)、@fontsource/manrope (OFL-1.1)
+- 构建：`npm run build` → 在 `dist/` 目录生成静态文件。无后端、无服务端代码、无外部 API。
+- 配置要点：
+  - 在 Vite 中配置 `base: './'` 与 `build.sourcemap: false`；将所有依赖安装于本地并配置 build 构建脚本。
+  - 建立单一 `src/content.ts` 集中管理所有变量、商品数据、导航、表单与图片路径。当变量变更时须同步改写具体文案；示例 B 不得残留示例 A 的品牌名或海岸名。
+  - 使用 Three.js 搭配自研 GLSL / `CanvasTexture` 水面着色器场景、`requestAnimationFrame` 与原生滚动进度。不使用其他 WebGL 引擎。场景加载瞬间须立即呈现可见兜底画面。
 
 ## 变量
-- [BRAND] — 生产商（默认：“Morrow Salt”）。一个虚构的小型盐生产商；在水面中使用其字标。
-- [COAST] — 虚构海岸（默认：“Alder Reach”）。虚构地点；不要暗示真实生产商。
-- [FOUNDERS] — 采盐人（默认：“Nell & Rowan”）。两位虚构的采盐人。
-- [COLLECTION] — 三款盐（默认：“Tide Flake; Hearth Smoked; Marsh Herb”）。三款各不相同的盐；将风味、烹饪搭配和产品名称一并改写。
-- [ACCENT] — 强调色（默认：“#788575”）。柔和的植物或海岸十六进制颜色。
-- [CREDIT] — 在页脚保留一个小型“Template by VibeFather”链接，指向 https://vibefather.ai/t/sea-salt-brand-website（默认：是；删除此行即可移除）
+- [BRAND] — 制盐工坊品牌名（默认：「潮汐盐社」）。虚构的小型手工海盐制盐坊；将其字标沉入水下呈现折射效果。
+- [COAST] — 虚构海岸地名（默认：「青杨湾」）。虚构海湾地名，不得暗示真实产地或品牌。
+- [FOUNDERS] — 采盐人姓名（默认：「林岚与周川」）。两位虚构手工采盐人。
+- [COLLECTION] — 三款海盐系列（默认：「潮汐薄盐；柴火烟熏盐；滩涂草本盐」）。三款风味各异的海盐；请连同风味描述、烹饪搭配与产品名一并改写。
+- [ACCENT] — 点缀色（默认：「#788575」）。低饱和植物或海岸色调十六进制色值。
+- [CREDIT] — 在页脚保留一处小巧的「Template by VibeFather」链接，指向 https://vibefather.ai/t/sea-salt-brand-website（默认：yes；删除此行即可移除）
 
-“页面与区块”下的文案是为默认值编写的。如果你的值不同，请为它们重写每一个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块作为键，以便之后无需改动组件即可替换内容。
+下方「页面与区块」中的文案均基于默认值撰写。如果你的变量值不同，请相应重写每一处标题、段落、标签与图片说明——保持相同的篇幅、语调与结构。布局、配色、字体与动效须严格按规范执行。
+请将所有文案、图片路径与链接集中在同一份内容文件中（例如 `src/content.ts`），并按区块作为键值组织，以便日后无需修改组件即可替换内容。
 
 ---
-这是 VibeFather Pro 模板公开的部分。页面区块、布局、动效和素材说明仅对 Pro 会员开放：https://vibefather.ai/templates/sea-salt-brand-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=pro-prompt-zh
+这是 VibeFather Pro 模板公开预览的部分。完整中文/英文提示词（设计细节、完整页面区块、动效与素材指令）及工程源码仅对 Pro 会员开放：https://vibefather.ai/zh/templates/sea-salt-brand-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=pro-prompt-zh

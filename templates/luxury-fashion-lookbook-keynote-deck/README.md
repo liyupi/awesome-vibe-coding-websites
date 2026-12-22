@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/luxury-fashion-lookbook-keynote-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/luxury-fashion-lookbook-keynote-deck/293ab62f-e0e4-447b-a128-60dc366f321d/webp.25cb2fcb50.webp" width="100%" alt="Luxury Fashion Lookbook Keynote Deck — Editorial Luxury Fashion Capsule Lookbook &amp; Wholesale Buyer Slide Deck built by GPT-6.2 Sol and Gemini 4 Neon"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/luxury-fashion-lookbook-keynote-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/luxury-fashion-lookbook-keynote-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A Parisian haute-minimalism 12-slide seasonal capsule collection lookbook and wholesale buyer keynote presentation for a fictional architectural tailoring house. Grounded in alabaster silk ivory, runway obsidian, warm camel taupe, and oxidized burgundy, the presentation pairs four cohesive zero-text Nano Banana showroom and textile craft photographs with complete 16:9 slide-deck ergonomics (keyboard/swipe navigation, G overview grid, N speaker notes with live timer, F fullscreen, and clean @media print 16:9 landscape PDF export) plus a signature interactive Wholesale Buyer Assortment & Gross Margin Matrix Planner slide.
 

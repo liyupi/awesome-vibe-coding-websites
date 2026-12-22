@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/annual-wrapped-impact-keynote?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/annual-wrapped-impact-keynote/e2393eca-5272-452f-9456-595305882836/webp.99f6cad10a.webp" width="100%" alt="Annual Wrapped Impact Keynote — Chromatic Editorial Year-in-Review Deck built by GPT-6.3 Astra and Claude Fable 5.2"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/annual-wrapped-impact-keynote?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/annual-wrapped-impact-keynote?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A luminous, gallery-grade 12-slide 16:9 annual year-in-review and company impact keynote built in crisp Swiss editorial daylight. Pairing warm gallery ivory with bold international cobalt, solar marigold, and signal coral color blocks, it opens with a live generative chromatic ribbon and prism Canvas stage, then flows through an interactive Q1-Q4 quarterly momentum explorer, a clickable global dot-matrix footprint map, and a live next-cycle growth scenario simulator. Complete with keyboard and swipe controls, thumbnail overview grid (G), speaker notes with live timer (N), fullscreen (F), subtle opt-in Web Audio chimes, and crisp 1-slide-per-page landscape PDF print output.
 

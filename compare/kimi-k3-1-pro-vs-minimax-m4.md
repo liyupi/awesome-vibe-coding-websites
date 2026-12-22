@@ -167,6 +167,20 @@
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/kimi-k3-1-pro-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/single-estate-olive-oil-grove-mill/6c86b48d-63d0-486c-9017-a201b4509d0a/shot_desktop.1f354b8ba3.webp" width="100%" alt="Single-Estate Olive Oil Grove &amp; Mill built by MiniMax M4"></a><br><sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · MiniMax Code</sub></td>
 </tr>
 <tr>
+<td colspan="2"><b><a href="../templates/habit-tracker-app-landing-page">Habit Tracker App Landing Page</a></b> — <sub>A pastel app landing page with a CSS phone that changes screens as you scroll and a tappable streak demo.</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://vibefather.ai/compare/kimi-k3-1-pro-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/habit-tracker-app-landing-page/4eb3b6be-d4f2-4237-bb3d-b18c7537d74c/shot_desktop.a03399f984.webp" width="100%" alt="Habit Tracker App Landing Page built by Kimi K3.1 Pro"></a><br><sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="12" height="12" alt=""></picture>&nbsp;Kimi K3.1 Pro · Kimi Code</sub></td>
+<td width="50%" valign="top"><a href="https://vibefather.ai/compare/kimi-k3-1-pro-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/habit-tracker-app-landing-page/3c6b5f5d-3281-4e8f-8f43-66becb572344/shot_desktop.636eaa5ddf.webp" width="100%" alt="Habit Tracker App Landing Page built by MiniMax M4"></a><br><sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · MiniMax Code</sub></td>
+</tr>
+<tr>
+<td colspan="2"><b><a href="../templates/interactive-3d-globe-travel-journal">Interactive 3D Globe Travel Journal</a></b> — <sub>A travel writer's journal where routes arc across a dotted 3D globe as readers scroll from stop to stop.</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://vibefather.ai/compare/kimi-k3-1-pro-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/interactive-3d-globe-travel-journal/e2c5df8b-4184-4a4f-a5b8-a6e154157cf0/shot_desktop.63cd2a9110.webp" width="100%" alt="Interactive 3D Globe Travel Journal built by Kimi K3.1 Pro"></a><br><sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="12" height="12" alt=""></picture>&nbsp;Kimi K3.1 Pro · Kimi Code</sub></td>
+<td width="50%" valign="top"><a href="https://vibefather.ai/compare/kimi-k3-1-pro-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/interactive-3d-globe-travel-journal/88f653ff-2923-4a3a-8542-a9bbe3a3d703/shot_desktop.0cb7955b68.webp" width="100%" alt="Interactive 3D Globe Travel Journal built by MiniMax M4"></a><br><sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · MiniMax Code</sub></td>
+</tr>
+<tr>
 <td colspan="2"><b><a href="../templates/artisan-sake-brewery-tasting-house">Artisan Sake Brewery Tasting House</a></b> — <sub>Mountain sake kura brewery and cedar tasting room with atmospheric photography, SVG rice-polishing flavor explorer, and flight booking.</sub></td>
 </tr>
 <tr>
@@ -181,25 +195,11 @@
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/kimi-k3-1-pro-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/bespoke-leather-saddlery-trunk-atelier/f9dad608-801d-4cc9-ad72-7ca432fbd96c/shot_desktop.7a9361f24e.webp" width="100%" alt="Bespoke Leather Saddlery Trunk Atelier built by MiniMax M4"></a><br><sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · MiniMax Code</sub></td>
 </tr>
 <tr>
-<td colspan="2"><b><a href="../templates/interactive-3d-globe-travel-journal">Interactive 3D Globe Travel Journal</a></b> — <sub>A travel writer's journal where routes arc across a dotted 3D globe as readers scroll from stop to stop.</sub></td>
-</tr>
-<tr>
-<td width="50%" valign="top"><a href="https://vibefather.ai/compare/kimi-k3-1-pro-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/interactive-3d-globe-travel-journal/e2c5df8b-4184-4a4f-a5b8-a6e154157cf0/shot_desktop.63cd2a9110.webp" width="100%" alt="Interactive 3D Globe Travel Journal built by Kimi K3.1 Pro"></a><br><sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="12" height="12" alt=""></picture>&nbsp;Kimi K3.1 Pro · Kimi Code</sub></td>
-<td width="50%" valign="top"><a href="https://vibefather.ai/compare/kimi-k3-1-pro-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/interactive-3d-globe-travel-journal/88f653ff-2923-4a3a-8542-a9bbe3a3d703/shot_desktop.0cb7955b68.webp" width="100%" alt="Interactive 3D Globe Travel Journal built by MiniMax M4"></a><br><sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · MiniMax Code</sub></td>
-</tr>
-<tr>
 <td colspan="2"><b><a href="../templates/solar-system-3d-explainer">Solar System 3D Explainer</a></b> — <sub>Fly through a 3D solar system, flip to true scale and watch the planets vanish into the dark.</sub></td>
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/kimi-k3-1-pro-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/solar-system-3d-explainer/951d56f8-a76d-433a-a592-471d3d693ba6/shot_desktop.af7df2d87f.webp" width="100%" alt="Solar System 3D Explainer built by Kimi K3.1 Pro"></a><br><sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="12" height="12" alt=""></picture>&nbsp;Kimi K3.1 Pro · Kimi Code</sub></td>
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/kimi-k3-1-pro-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/solar-system-3d-explainer/2458a5d9-5c88-4671-ac54-d4f335a30bea/shot_desktop.4779107816.webp" width="100%" alt="Solar System 3D Explainer built by MiniMax M4"></a><br><sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · MiniMax Code</sub></td>
-</tr>
-<tr>
-<td colspan="2"><b><a href="../templates/habit-tracker-app-landing-page">Habit Tracker App Landing Page</a></b> — <sub>A pastel app landing page with a CSS phone that changes screens as you scroll and a tappable streak demo.</sub></td>
-</tr>
-<tr>
-<td width="50%" valign="top"><a href="https://vibefather.ai/compare/kimi-k3-1-pro-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/habit-tracker-app-landing-page/4eb3b6be-d4f2-4237-bb3d-b18c7537d74c/shot_desktop.a03399f984.webp" width="100%" alt="Habit Tracker App Landing Page built by Kimi K3.1 Pro"></a><br><sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="12" height="12" alt=""></picture>&nbsp;Kimi K3.1 Pro · Kimi Code</sub></td>
-<td width="50%" valign="top"><a href="https://vibefather.ai/compare/kimi-k3-1-pro-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/habit-tracker-app-landing-page/3c6b5f5d-3281-4e8f-8f43-66becb572344/shot_desktop.636eaa5ddf.webp" width="100%" alt="Habit Tracker App Landing Page built by MiniMax M4"></a><br><sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · MiniMax Code</sub></td>
 </tr>
 <tr>
 <td colspan="2"><b><a href="../templates/3d-colosseum-history-explorer">3D Colosseum History Explorer</a></b> — <sub>Explore an ancient amphitheater through arches, cutaways and changing construction states.</sub></td>
@@ -279,13 +279,6 @@
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/kimi-k3-1-pro-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/ai-chat-app-interface/ca0c25ff-0d88-41a6-b94a-dc6532205455/shot_desktop.e0bfbe4dae.webp" width="100%" alt="AI Chat App Interface built by MiniMax M4"></a><br><sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · MiniMax Code</sub></td>
 </tr>
 <tr>
-<td colspan="2"><b><a href="../templates/mechanical-watchmaker-atelier">Mechanical Watchmaker Atelier</a></b> — <sub>Independent Swiss horology flagship with macro movement photography, interactive SVG caliber explorer, and dial configurator.</sub></td>
-</tr>
-<tr>
-<td width="50%" valign="top"><a href="https://vibefather.ai/compare/kimi-k3-1-pro-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/mechanical-watchmaker-atelier/d0b42c54-0b58-4524-8346-8ae40f07f525/shot_desktop.d3fa95256c.webp" width="100%" alt="Mechanical Watchmaker Atelier built by Kimi K3.1 Pro"></a><br><sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="12" height="12" alt=""></picture>&nbsp;Kimi K3.1 Pro · Kimi Code</sub></td>
-<td width="50%" valign="top"><a href="https://vibefather.ai/compare/kimi-k3-1-pro-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/mechanical-watchmaker-atelier/2f975fa3-707b-4bd7-be76-3873ee0e2abb/shot_desktop.d08ef9d5eb.webp" width="100%" alt="Mechanical Watchmaker Atelier built by MiniMax M4"></a><br><sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · MiniMax Code</sub></td>
-</tr>
-<tr>
 <td colspan="2"><b><a href="../templates/cinematic-scroll-product-story">Cinematic Scroll Product Story</a></b> — <sub>A film-style scroll story for a hardware launch: pinned scenes, typed captions, counting specs and preorder.</sub></td>
 </tr>
 <tr>
@@ -293,11 +286,25 @@
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/kimi-k3-1-pro-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/cinematic-scroll-product-story/4a1b05a9-8953-4ec9-b7c3-ee56ab3ac47d/shot_desktop.52ed86bd78.webp" width="100%" alt="Cinematic Scroll Product Story built by MiniMax M4"></a><br><sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · MiniMax Code</sub></td>
 </tr>
 <tr>
+<td colspan="2"><b><a href="../templates/mechanical-watchmaker-atelier">Mechanical Watchmaker Atelier</a></b> — <sub>Independent Swiss horology flagship with macro movement photography, interactive SVG caliber explorer, and dial configurator.</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://vibefather.ai/compare/kimi-k3-1-pro-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/mechanical-watchmaker-atelier/d0b42c54-0b58-4524-8346-8ae40f07f525/shot_desktop.d3fa95256c.webp" width="100%" alt="Mechanical Watchmaker Atelier built by Kimi K3.1 Pro"></a><br><sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="12" height="12" alt=""></picture>&nbsp;Kimi K3.1 Pro · Kimi Code</sub></td>
+<td width="50%" valign="top"><a href="https://vibefather.ai/compare/kimi-k3-1-pro-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/mechanical-watchmaker-atelier/2f975fa3-707b-4bd7-be76-3873ee0e2abb/shot_desktop.d08ef9d5eb.webp" width="100%" alt="Mechanical Watchmaker Atelier built by MiniMax M4"></a><br><sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · MiniMax Code</sub></td>
+</tr>
+<tr>
 <td colspan="2"><b><a href="../templates/cloud-hosting-edge-platform-website">Cloud Hosting Edge Platform Website</a></b> — <sub>Developer edge-compute platform with live CLI deploy preview, interactive global latency map, pricing calculator, and docs quickstart.</sub></td>
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/kimi-k3-1-pro-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/cloud-hosting-edge-platform-website/41d3caa2-7bbe-48af-8e59-c51d7838dfe2/shot_desktop.78a84dfb3d.webp" width="100%" alt="Cloud Hosting Edge Platform Website built by Kimi K3.1 Pro"></a><br><sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="12" height="12" alt=""></picture>&nbsp;Kimi K3.1 Pro · Kimi Code</sub></td>
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/kimi-k3-1-pro-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/cloud-hosting-edge-platform-website/3c397060-f1b1-400b-832b-441a208f5231/shot_desktop.683f35d878.webp" width="100%" alt="Cloud Hosting Edge Platform Website built by MiniMax M4"></a><br><sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · MiniMax Code</sub></td>
+</tr>
+<tr>
+<td colspan="2"><b><a href="../templates/online-learning-platform">Online Learning Platform</a></b> — <sub>Course platform opening mid-course on a learner dashboard with animated visual lessons, captions, notes, quizzes, and certificates.</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://vibefather.ai/compare/kimi-k3-1-pro-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/online-learning-platform/08d9b47c-3900-4a62-b70e-1d715587cdb0/shot_desktop.b49465f353.webp" width="100%" alt="Online Learning Platform built by Kimi K3.1 Pro"></a><br><sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="12" height="12" alt=""></picture>&nbsp;Kimi K3.1 Pro · Kimi Code</sub></td>
+<td width="50%" valign="top"><a href="https://vibefather.ai/compare/kimi-k3-1-pro-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/online-learning-platform/0b27d891-35e4-4b76-9efd-5eef9cdd3013/shot_desktop.de94f2b52f.webp" width="100%" alt="Online Learning Platform built by MiniMax M4"></a><br><sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · MiniMax Code</sub></td>
 </tr>
 <tr>
 <td colspan="2"><b><a href="../templates/hand-forged-culinary-knife-atelier">Hand-Forged Culinary Knife Atelier</a></b> — <sub>Damascus folded-steel chef knife atelier with macro forge photography, interactive SVG blade bevel inspector, and handle customizer.</sub></td>
@@ -312,13 +319,6 @@
 <tr>
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/kimi-k3-1-pro-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/nordic-architectural-timber-cabin-studio/f8402d87-e2b6-4094-a3b4-bf49d4ee48e9/shot_desktop.e92833088c.webp" width="100%" alt="Nordic Architectural Timber Cabin Studio built by Kimi K3.1 Pro"></a><br><sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="12" height="12" alt=""></picture>&nbsp;Kimi K3.1 Pro · Kimi Code</sub></td>
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/kimi-k3-1-pro-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/nordic-architectural-timber-cabin-studio/21a7900a-fb50-4e57-97de-3785320baeb0/shot_desktop.46693cdbfd.webp" width="100%" alt="Nordic Architectural Timber Cabin Studio built by MiniMax M4"></a><br><sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · MiniMax Code</sub></td>
-</tr>
-<tr>
-<td colspan="2"><b><a href="../templates/online-learning-platform">Online Learning Platform</a></b> — <sub>Course platform opening mid-course on a learner dashboard with animated visual lessons, captions, notes, quizzes, and certificates.</sub></td>
-</tr>
-<tr>
-<td width="50%" valign="top"><a href="https://vibefather.ai/compare/kimi-k3-1-pro-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/online-learning-platform/08d9b47c-3900-4a62-b70e-1d715587cdb0/shot_desktop.b49465f353.webp" width="100%" alt="Online Learning Platform built by Kimi K3.1 Pro"></a><br><sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="12" height="12" alt=""></picture>&nbsp;Kimi K3.1 Pro · Kimi Code</sub></td>
-<td width="50%" valign="top"><a href="https://vibefather.ai/compare/kimi-k3-1-pro-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/online-learning-platform/0b27d891-35e4-4b76-9efd-5eef9cdd3013/shot_desktop.de94f2b52f.webp" width="100%" alt="Online Learning Platform built by MiniMax M4"></a><br><sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · MiniMax Code</sub></td>
 </tr>
 <tr>
 <td colspan="2"><b><a href="../templates/stock-trading-dashboard">Stock Trading Dashboard</a></b> — <sub>Explore a fictional market, read its tape, and follow a paper order from ticket to fill.</sub></td>
@@ -363,13 +363,6 @@
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/kimi-k3-1-pro-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/interactive-apartment-floor-plan-tour/00b22b59-af4c-4de3-8d73-1a3d8ca7c31c/shot_desktop.91b8b66510.webp" width="100%" alt="Interactive Apartment Floor Plan Tour built by MiniMax M4"></a><br><sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · MiniMax Code</sub></td>
 </tr>
 <tr>
-<td colspan="2"><b><a href="../templates/mobile-digital-wallet-banking-app">Mobile Digital Wallet Banking App</a></b> — <sub>Mobile-first digital wallet &amp; neobank PWA with 3D-tilting virtual cards, quick peer transfer, multi-currency pockets and insights.</sub></td>
-</tr>
-<tr>
-<td width="50%" valign="top"><a href="https://vibefather.ai/compare/kimi-k3-1-pro-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/mobile-digital-wallet-banking-app/7b16ea07-9bda-4f71-8007-e62a0af68fdf/shot_desktop.9527593e97.webp" width="100%" alt="Mobile Digital Wallet Banking App built by Kimi K3.1 Pro"></a><br><sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="12" height="12" alt=""></picture>&nbsp;Kimi K3.1 Pro · Kimi Code</sub></td>
-<td width="50%" valign="top"><a href="https://vibefather.ai/compare/kimi-k3-1-pro-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/mobile-digital-wallet-banking-app/cb28bcaf-98e7-43c1-8952-62bc99375639/shot_desktop.df1eb96607.webp" width="100%" alt="Mobile Digital Wallet Banking App built by MiniMax M4"></a><br><sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · MiniMax Code</sub></td>
-</tr>
-<tr>
 <td colspan="2"><b><a href="../templates/sales-crm-dashboard">Sales CRM Dashboard</a></b> — <sub>Working CRM app screens: drag-and-drop pipeline kanban, contacts table, deal drawer and revenue charts — all in localStorage.</sub></td>
 </tr>
 <tr>
@@ -377,11 +370,11 @@
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/kimi-k3-1-pro-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/sales-crm-dashboard/c955b481-23a2-4566-a993-fa0521dda10f/shot_desktop.3067124a65.webp" width="100%" alt="Sales CRM Dashboard built by MiniMax M4"></a><br><sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · MiniMax Code</sub></td>
 </tr>
 <tr>
-<td colspan="2"><b><a href="../templates/salon-fitness-membership-booking-app">Salon Fitness Membership Booking App</a></b> — <sub>Mobile-first boutique movement &amp; wellness studio booking PWA with class schedule, credit pass, QR check-in and waitlist.</sub></td>
+<td colspan="2"><b><a href="../templates/mobile-digital-wallet-banking-app">Mobile Digital Wallet Banking App</a></b> — <sub>Mobile-first digital wallet &amp; neobank PWA with 3D-tilting virtual cards, quick peer transfer, multi-currency pockets and insights.</sub></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="https://vibefather.ai/compare/kimi-k3-1-pro-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/salon-fitness-membership-booking-app/acf3304f-e7fb-4667-8a00-8e279340e41d/shot_desktop.75d817faa0.webp" width="100%" alt="Salon Fitness Membership Booking App built by Kimi K3.1 Pro"></a><br><sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="12" height="12" alt=""></picture>&nbsp;Kimi K3.1 Pro · Kimi Code</sub></td>
-<td width="50%" valign="top"><a href="https://vibefather.ai/compare/kimi-k3-1-pro-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/salon-fitness-membership-booking-app/8f8a8a1b-5f6f-481a-83e4-205ab001858c/shot_desktop.28242180c8.webp" width="100%" alt="Salon Fitness Membership Booking App built by MiniMax M4"></a><br><sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · MiniMax Code</sub></td>
+<td width="50%" valign="top"><a href="https://vibefather.ai/compare/kimi-k3-1-pro-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/mobile-digital-wallet-banking-app/7b16ea07-9bda-4f71-8007-e62a0af68fdf/shot_desktop.9527593e97.webp" width="100%" alt="Mobile Digital Wallet Banking App built by Kimi K3.1 Pro"></a><br><sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="12" height="12" alt=""></picture>&nbsp;Kimi K3.1 Pro · Kimi Code</sub></td>
+<td width="50%" valign="top"><a href="https://vibefather.ai/compare/kimi-k3-1-pro-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/mobile-digital-wallet-banking-app/cb28bcaf-98e7-43c1-8952-62bc99375639/shot_desktop.df1eb96607.webp" width="100%" alt="Mobile Digital Wallet Banking App built by MiniMax M4"></a><br><sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · MiniMax Code</sub></td>
 </tr>
 <tr>
 <td colspan="2"><b><a href="../templates/video-production-company-website">Video Production Company Website</a></b> — <sub>A cinematic studio site with a still-frame reel, filterable work, and a practical project brief.</sub></td>
@@ -391,6 +384,13 @@
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/kimi-k3-1-pro-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/video-production-company-website/a6af2d8b-246e-4ca8-be1e-7c2d5aa72d8a/shot_desktop.b95de7c87e.webp" width="100%" alt="Video Production Company Website built by MiniMax M4"></a><br><sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · MiniMax Code</sub></td>
 </tr>
 <tr>
+<td colspan="2"><b><a href="../templates/salon-fitness-membership-booking-app">Salon Fitness Membership Booking App</a></b> — <sub>Mobile-first boutique movement &amp; wellness studio booking PWA with class schedule, credit pass, QR check-in and waitlist.</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://vibefather.ai/compare/kimi-k3-1-pro-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/salon-fitness-membership-booking-app/acf3304f-e7fb-4667-8a00-8e279340e41d/shot_desktop.75d817faa0.webp" width="100%" alt="Salon Fitness Membership Booking App built by Kimi K3.1 Pro"></a><br><sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="12" height="12" alt=""></picture>&nbsp;Kimi K3.1 Pro · Kimi Code</sub></td>
+<td width="50%" valign="top"><a href="https://vibefather.ai/compare/kimi-k3-1-pro-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/salon-fitness-membership-booking-app/8f8a8a1b-5f6f-481a-83e4-205ab001858c/shot_desktop.28242180c8.webp" width="100%" alt="Salon Fitness Membership Booking App built by MiniMax M4"></a><br><sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · MiniMax Code</sub></td>
+</tr>
+<tr>
 <td colspan="2"><b><a href="../templates/cafe-boba-mobile-ordering-app">Cafe Boba Mobile Ordering App</a></b> — <sub>Mobile-first specialty coffee &amp; boba pickup PWA with drink customizer, loyalty stamp card and live pickup queue ticket.</sub></td>
 </tr>
 <tr>
@@ -398,18 +398,18 @@
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/kimi-k3-1-pro-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/cafe-boba-mobile-ordering-app/296e99bb-b236-4793-b42f-91f8ed76e2f7/shot_desktop.55f66286be.webp" width="100%" alt="Cafe Boba Mobile Ordering App built by MiniMax M4"></a><br><sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · MiniMax Code</sub></td>
 </tr>
 <tr>
-<td colspan="2"><b><a href="../templates/pet-care-vaccine-tracker-mobile-app">Pet Care Vaccine Tracker Mobile App</a></b> — <sub>Mobile-first pet health &amp; vaccine tracker PWA with studio pet portraits, multi-pet switcher, reminders, weight chart, and vet card.</sub></td>
-</tr>
-<tr>
-<td width="50%" valign="top"><a href="https://vibefather.ai/compare/kimi-k3-1-pro-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/pet-care-vaccine-tracker-mobile-app/18a55b57-0026-4c99-b464-707ebce526ec/shot_desktop.b7fa48d813.webp" width="100%" alt="Pet Care Vaccine Tracker Mobile App built by Kimi K3.1 Pro"></a><br><sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="12" height="12" alt=""></picture>&nbsp;Kimi K3.1 Pro · Kimi Code</sub></td>
-<td width="50%" valign="top"><a href="https://vibefather.ai/compare/kimi-k3-1-pro-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/pet-care-vaccine-tracker-mobile-app/ffe9ba79-c55e-48bf-adbb-e6ee6280dd2d/shot_desktop.1c5f0dc562.webp" width="100%" alt="Pet Care Vaccine Tracker Mobile App built by MiniMax M4"></a><br><sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · MiniMax Code</sub></td>
-</tr>
-<tr>
 <td colspan="2"><b><a href="../templates/interactive-science-explainer">Interactive Science Explainer</a></b> — <sub>A calm, science-magazine scrollytelling explainer with a live canvas wave, a phase slider and a quiz.</sub></td>
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/kimi-k3-1-pro-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/interactive-science-explainer/c4364403-d9b2-46c8-9198-b407b1151482/shot_desktop.47580af3c6.webp" width="100%" alt="Interactive Science Explainer built by Kimi K3.1 Pro"></a><br><sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="12" height="12" alt=""></picture>&nbsp;Kimi K3.1 Pro · Kimi Code</sub></td>
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/kimi-k3-1-pro-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/interactive-science-explainer/902b156f-02c7-4aeb-9cfd-0ff439221dc0/shot_desktop.a47242fb55.webp" width="100%" alt="Interactive Science Explainer built by MiniMax M4"></a><br><sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · MiniMax Code</sub></td>
+</tr>
+<tr>
+<td colspan="2"><b><a href="../templates/pet-care-vaccine-tracker-mobile-app">Pet Care Vaccine Tracker Mobile App</a></b> — <sub>Mobile-first pet health &amp; vaccine tracker PWA with studio pet portraits, multi-pet switcher, reminders, weight chart, and vet card.</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://vibefather.ai/compare/kimi-k3-1-pro-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/pet-care-vaccine-tracker-mobile-app/18a55b57-0026-4c99-b464-707ebce526ec/shot_desktop.b7fa48d813.webp" width="100%" alt="Pet Care Vaccine Tracker Mobile App built by Kimi K3.1 Pro"></a><br><sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="12" height="12" alt=""></picture>&nbsp;Kimi K3.1 Pro · Kimi Code</sub></td>
+<td width="50%" valign="top"><a href="https://vibefather.ai/compare/kimi-k3-1-pro-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/pet-care-vaccine-tracker-mobile-app/ffe9ba79-c55e-48bf-adbb-e6ee6280dd2d/shot_desktop.1c5f0dc562.webp" width="100%" alt="Pet Care Vaccine Tracker Mobile App built by MiniMax M4"></a><br><sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · MiniMax Code</sub></td>
 </tr>
 <tr>
 <td colspan="2"><b><a href="../templates/student-grad-school-academic-cv">Student Grad School Academic CV</a></b> — <sub>Dual-mode grad school CV &amp; 1-page industry resume with live mode toggle, copy-BibTeX papers, projects, and A4/Letter PDF.</sub></td>
@@ -426,18 +426,18 @@
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/kimi-k3-1-pro-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/3d-product-launch-page/2a03b64f-bf26-4ee8-b8d7-0aeb507e1fcd/shot_desktop.17d51ec7e5.webp" width="100%" alt="3D Product Launch Page built by MiniMax M4"></a><br><sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · MiniMax Code</sub></td>
 </tr>
 <tr>
-<td colspan="2"><b><a href="../templates/nonprofit-impact-fundraising-deck">Nonprofit Impact Fundraising Deck</a></b> — <sub>11-slide coastal reforestation fundraising deck with editorial photography, interactive grant impact calculator, and print PDF.</sub></td>
-</tr>
-<tr>
-<td width="50%" valign="top"><a href="https://vibefather.ai/compare/kimi-k3-1-pro-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/nonprofit-impact-fundraising-deck/53b57c33-b983-4b42-9899-79c189a0cdba/shot_desktop.63ced1babb.webp" width="100%" alt="Nonprofit Impact Fundraising Deck built by Kimi K3.1 Pro"></a><br><sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="12" height="12" alt=""></picture>&nbsp;Kimi K3.1 Pro · Kimi Code</sub></td>
-<td width="50%" valign="top"><a href="https://vibefather.ai/compare/kimi-k3-1-pro-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/nonprofit-impact-fundraising-deck/8461c94a-568a-4cef-8e1c-629ed151418b/shot_desktop.a43db362ac.webp" width="100%" alt="Nonprofit Impact Fundraising Deck built by MiniMax M4"></a><br><sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · MiniMax Code</sub></td>
-</tr>
-<tr>
 <td colspan="2"><b><a href="../templates/ai-agent-startup-landing-page">AI Agent Startup Landing Page</a></b> — <sub>A dark agent-platform landing page where task cards travel a live node graph and steps pin on scroll.</sub></td>
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/kimi-k3-1-pro-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/ai-agent-startup-landing-page/f70ce44a-4fff-4402-b446-068888a3dcb4/shot_desktop.b44d63a278.webp" width="100%" alt="AI Agent Startup Landing Page built by Kimi K3.1 Pro"></a><br><sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="12" height="12" alt=""></picture>&nbsp;Kimi K3.1 Pro · Kimi Code</sub></td>
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/kimi-k3-1-pro-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/ai-agent-startup-landing-page/f93c558d-eb9f-4aef-8ed4-36fc90b4e9e7/shot_desktop.3308f3364b.webp" width="100%" alt="AI Agent Startup Landing Page built by MiniMax M4"></a><br><sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · MiniMax Code</sub></td>
+</tr>
+<tr>
+<td colspan="2"><b><a href="../templates/nonprofit-impact-fundraising-deck">Nonprofit Impact Fundraising Deck</a></b> — <sub>11-slide coastal reforestation fundraising deck with editorial photography, interactive grant impact calculator, and print PDF.</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://vibefather.ai/compare/kimi-k3-1-pro-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/nonprofit-impact-fundraising-deck/53b57c33-b983-4b42-9899-79c189a0cdba/shot_desktop.63ced1babb.webp" width="100%" alt="Nonprofit Impact Fundraising Deck built by Kimi K3.1 Pro"></a><br><sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="12" height="12" alt=""></picture>&nbsp;Kimi K3.1 Pro · Kimi Code</sub></td>
+<td width="50%" valign="top"><a href="https://vibefather.ai/compare/kimi-k3-1-pro-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/nonprofit-impact-fundraising-deck/8461c94a-568a-4cef-8e1c-629ed151418b/shot_desktop.a43db362ac.webp" width="100%" alt="Nonprofit Impact Fundraising Deck built by MiniMax M4"></a><br><sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · MiniMax Code</sub></td>
 </tr>
 <tr>
 <td colspan="2"><b><a href="../templates/audiobook-chapter-player-mobile-app">Audiobook Chapter Player Mobile App</a></b> — <sub>Mobile-first audiobook library &amp; chapter player PWA with Web Audio previews, speed/sleep controls, clip bookmarks, and shelves.</sub></td>

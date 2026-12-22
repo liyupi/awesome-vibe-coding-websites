@@ -1,37 +1,38 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
-# 剧院演出票务网站
+# 剧院演出购票网站
 
-完全按照以下描述构建此网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
+严格按照以下说明构建此网站。请将 [VARIABLES] 替换为你自己的值，其余内容保持不变。
 
 ## 简介
-为 [SHOW] 打造一个英文票房页面，这是一部原创音乐剧，演出地点在 [BRAND]，一座位于 [CITY] 的虚构 1,100 座剧场。页面直接进入灯光亮起的演出场景及其前三场可预订的演出。界面应让人感觉像在天黑后翻开一本印刷精美的剧院节目册。
+为位于 [CITY] 的虚构 1,100 座大剧院 [BRAND] 所上演的原创新编音乐剧《[SHOW]》打造一座典雅的官方售票网站。首屏直接敞开在灯光璀璨的剧目舞台与最近三场可售场次面前，整体界面质感犹如入夜后在剧场翻开一本印制精良的纸质节目册。
 
-- 受众：比较座位、无障碍安排和演出时间的观众，以及组织团体观演的主办方。
-- 目标：将特定演出和一组座位转化为限时保留、逐项列明的模拟订单和可验证的本地电子票。每个可见操作都可用。
-- 语气：节目册文案文雅而热情。关于库存、无障碍和价格则直接而具体。
+- 目标受众：需要对比座次视野、无障碍观演设施与演出场次的观众，以及组织多人观剧的团体负责人。
+- 核心目标：将选定的演出场次与座位转化为限时锁座、分项清晰的模拟订单与可验证的本地电子票。界面上每一个可见操作均真实可用。
+- 品牌基调：节目册叙事典雅且热情待客；涉及余票库存、无障碍服务与票价信息时则直接明了、严谨准确。
 
 ## 技术栈
 - 框架：Vite + React
-- 样式：Vanilla CSS
-- 库：qrcode（MIT）、lucide-react（ISC）
-- 构建：`npm run build` → `dist/` 中的静态文件。无后端、无服务器代码、无外部 API。
-- 设置：
-  - 将 Vite base 设为 './'；打包本地字体、照片和 JavaScript，不生成 source map。
-  - 将支持变量的英文文案以及演员阵容、评论和访问详情放在一个内容文件中。在 A 中逐字使用这些默认值。
-  - 将确定性排期、座位库存、带绝对过期时间戳的保留、购物篮、结账和团体请求放在一个由 localStorage 支持的 box-office 适配器中。将预订绑定到演出 ID。按演出持久化已确认库存；防止重复结账。无网络或真实支付。
-  - 使用 hash 路由。直接进入时默认选择第一场演出进行选座，并在购物篮或订单缺失时包含一条返回演出列表的恢复路径。
+- 样式：原生 Vanilla CSS
+- 依赖库：qrcode (MIT)、lucide-react (ISC)
+- 构建：`npm run build` → 输出静态文件至 `dist/`。无后端、无服务端代码、无外部 API。
+- 项目配置：
+  - 将 Vite 的 base 设置为 './'；本地打包字体、实拍照片与 JavaScript，不输出 source map。
+  - 将支持变量替换的文案、演职员表、媒体剧评与无障碍信息集中保存在单个内容文件中，并在默认构建中原样采用下述默认值。
+  - 将确定性演出排期、座位库存、带绝对过期时间戳的锁座记录、购票篮、结账订单与团体预订请求统一封装至一个基于 localStorage 的票务适配器中。所有预订均与场次 ID 绑定；按场次持久化已售库存；防止重复提交结账。无任何网络请求或真实支付。
+  - 采用 hash 路由。直接进入选座页时默认加载首个演出场次；当购票篮或订单为空时提供清晰的返回演出排期引导路径。
 
 ## 变量
-- [BRAND] — 剧院名称（默认：“Vesper Arch Theatre”）
-- [SHOW] — 演出剧目名称（默认：“The Gilded Hour”）
-- [CITY] — 地点（默认：“Bellcross”）
-- [ADDRESS] — 入口地址（默认：“18 Orison Lane”）
-- [CREDIT] — 在页脚保留一个小的“Template by VibeFather”链接，指向 https://vibefather.ai/t/theater-show-ticketing-website（默认：是；删除此行即可移除）
+- [BRAND] — 剧院名称（默认值：「暮拱大剧院」）
+- [SHOW] — 剧目名称（默认值：「鎏金时刻」）
+- [CITY] — 所在城市（默认值：「钟溪市」）
+- [ADDRESS] — 剧场入口地址（默认值：「钟楼巷 18 号」）
+- [CREDIT] — 在页脚保留一行小字「Template by VibeFather」链接至 https://vibefather.ai/t/theater-show-ticketing-website（默认：保留；删除此行即可移除）
 
-“页面与区块”下的文案是按默认值撰写的。如果你的取值不同，请为它们重写每一个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块作为键，以便之后无需改动组件即可替换内容。
+「页面与区块」中的文案均针对默认值编写。若你的变量值不同，请按相同长度、语气与结构重写每一处标题、段落、标签和图像文案。布局、色彩、字体排版与动效保持原样不变。
+将所有文案、图片路径与链接集中存放在单个内容文件（例如 `src/content.ts`）中并按区块分键管理，以便日后无需改动组件即可替换内容。
 
 ---
-这是 VibeFather Pro 模板公开的部分。页面区块、布局、动效和素材说明仅对 Pro 会员开放：https://vibefather.ai/templates/theater-show-ticketing-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=pro-prompt-zh
+这是 VibeFather Pro 模板公开预览的部分。完整中文/英文提示词（设计细节、完整页面区块、动效与素材指令）及工程源码仅对 Pro 会员开放：https://vibefather.ai/zh/templates/theater-show-ticketing-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=pro-prompt-zh

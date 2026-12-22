@@ -1,58 +1,59 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
-# 乐理互动课程
+# 乐理互动课
 
-完全按照以下描述构建此网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
+请严格按照以下说明构建此网站。将其中的 [VARIABLES] 替换为你自己的值，其余内容保持不变。
 
 ## 简介
-为 [BRAND]（一所虚构的夜间音乐学校）构建一个单页交互式乐理课程，主题为“[LESSON_TOPIC]”。页面是一段长滚动，重复固定的节奏：简短概念、动手小工具、小小成就。页面包含一架由 Web Audio 振荡器发声的可弹奏双八度钢琴、一个旋转的 SVG 五度圈、一个会点亮音符并命名音程的和弦构建器、一个带评分的八轮听力训练测验，以及一个关于讲师和学校的收尾部分。所有小工具读取同一份共享状态，十二个音级颜色在各处保持一致，因此颜色本身就在传授音程关系。以下文案按默认值撰写。如果这些值发生变化，请在一个内容文件中重写所有文案以适配它们，并保持小工具、布局、颜色和动效完全不变。
+为虚构的晚间音乐学校 [BRAND] 构建一页围绕主题「[LESSON_TOPIC]」的互动乐理课程。页面采用单页长滚动结构，重复固定的教学节奏：简短概念、动手小组件、阶段小成就。页面包含一架由 Web Audio 振荡器发声的可演奏双八度钢琴、可旋转的 SVG 五度圈、能点亮音符并标出音程的和弦构建器、带计分功能的八轮听音测验，以及介绍讲师与学校的收尾区块。所有组件共用同一份全局状态，且十二个音级色彩在全页始终保持一致，让色彩本身直接传达音高关系。下方文案基于默认值编写；当变量值变更时，请在单一内容文件中改写全部文案以贴合新值，而组件、布局、配色与动效严格保持不变。
 
-- 受众：[AUDIENCE]。他们可能不识五线谱，也可能没有乐器；一台笔记本电脑键盘或一部手机就足够。
-- 目标：访客在十秒内按下琴键，听到声音并看到乐理作出响应。到页面结束时，他们能凭听觉说出常见音程和和弦的名称，已获得四个小小成就和一个测验分数，并了解 [BRAND] 晚间课程提供什么。
-- 语气：俏皮、大胆、直白，像一位在夜晚小舞台上的好老师。句子简短。用日常语言描述声音听起来如何。绝不学术化，绝不为了可爱而可爱。
+- 目标受众：[AUDIENCE]。他们可能不会识五线谱，也可能没有乐器；一台笔记本键盘或一部手机就足够。
+- 核心目标：十秒内让访客按下一个琴键、听见声音并看到乐理图示同步响应。浏览至页面末尾时，他们能靠听觉辨认常见音程与和弦，赢得四项阶段小成就与一份测验成绩，并了解 [BRAND] 晚间课程的内容。
+- 语气风格：生动、果敢、直白易懂，就像深夜小舞台上讲得透彻的好老师。句子简短，用日常语言描述声音听感，既不学院派，也不刻意卖萌。
 
 ## 技术栈
 - 框架：Vite 5 + React 18 + TypeScript
 - 样式：Tailwind CSS 3.4
-- 库：react (MIT)、react-dom (MIT)、motion (MIT)、lucide-react (ISC)、@fontsource-variable/unbounded (OFL-1.1)、@fontsource-variable/figtree (OFL-1.1)、@fontsource-variable/jetbrains-mono (OFL-1.1)、vite (MIT)、@vitejs/plugin-react (MIT)、tailwindcss (MIT)、postcss (MIT)、autoprefixer (MIT)、typescript (Apache-2.0)
-- 构建：`npm run build` → 静态文件输出到 `dist/`。无后端、无服务端代码、无外部 API。
-- 设置：
-  - vite.config.ts：将 base 设为 './'，build.sourcemap 设为 false。从 'motion/react' 导入 Motion。
-  - 文件布局：src/content.ts（所有文案、示例数据、胜利任务、测验轮次）、src/theory.ts（音符表、音阶、和弦拼写）、src/audio.ts（Web Audio 引擎）、src/store.tsx（React context 加 useReducer，不使用状态库）、src/components/（Piano、CircleOfFifths、IntervalPicker、ChordBuilder、ChordShape、Quiz、WinBar、Dock、TopBar）、src/App.tsx。图片放在 public/images/。
-  - 将设计部分中的颜色和字体按给定名称添加到 tailwind.config 的 theme.extend 中，并从 src/theory.ts 导出相同的音高颜色表，作为按音级 0 到 11 索引的类型化数组。
-  - 音符表：按音级的 DEFAULT_NAMES = C、Db、D、Eb、E、F、F#、G、Ab、A、Bb、B。所有地方都用普通 # 和 b 字符书写变音记号，不使用音乐符号。从顶部顺时针的 FIFTHS_ORDER = C、G、D、A、E、B、F#、Db、Ab、Eb、Bb、F。相同顺序的 RELATIVE_MINORS = Am、Em、Bm、F#m、C#m、G#m、D#m、Bbm、Fm、Cm、Gm、Dm。
-  - 音阶拼写表：C = C D E F G A B；G = G A B C D E F#；D = D E F# G A B C#；A = A B C# D E F# G#；E = E F# G# A B C# D#；B = B C# D# E F# G# A#；F# = F# G# A# B C# D# E#；Db = Db Eb F Gb Ab Bb C；Ab = Ab Bb C Db Eb F G；Eb = Eb F G Ab Bb C D；Bb = Bb C D Eb F G A；F = F G A Bb C D E。调号：C 无；G 1 个升号；D 2 个升号；A 3 个升号；E 4 个升号；B 5 个升号；F# 6 个升号；Db 5 个降号；Ab 4 个降号；Eb 3 个降号；Bb 2 个降号；F 1 个降号。
-  - 和弦拼写函数：从根音名开始，每个音级向上取相应步数的字母（2 度 +1，3 度 +2，4 度 +3，5 度 +4，7 度 +6），然后添加所需的 # 或 b 字符以达到该音级。重降写作 bb，例如 Ebdim = Eb Gb Bbb。
-  - src/audio.ts：在首次 pointerdown 或 keydown 处理程序中惰性创建一个 AudioContext，并在那里调用 resume()；页面加载时绝不触碰音频。图：各声部 → 低通 BiquadFilter（3200 Hz，Q 0.6）→ 主 GainNode（0.7）→ DynamicsCompressor → destination。每个声部是一个音符频率的三角波振荡器加上一个高八度的正弦波（增益 0.25），通过声部增益，起音 0.008 s 到峰值 0.5，衰减 0.25 s 到延音 0.28，释放 0.35 s。十二平均律，A4 = 440 Hz。限制为 10 个声部，抢占最旧的。静音时在 20 ms 内将主增益渐变到 0，取消静音时恢复到 0.7。
-  - src/audio.ts 中的播放辅助函数：playNote(midi, ms)；playMelodic(midis)，音符之间间隔 450 ms，然后所有音符一起持续 900 ms；strum(midis)，音符之间间隔 45 ms，保持 1200 ms；playScale(midis)，音符之间间隔 170 ms；tick(midi)，一个 60 ms 的音符，增益 0.15。每个辅助函数还向 store 报告音符的开和关，以便每个钢琴同步点亮。每个都接受一个 silent 标志来跳过此报告；测验播放使用它直到该轮被回答，这样 dock 就无法泄露答案。
-  - src/store.tsx 状态：selectedKey（FIFTHS_ORDER 的索引，从 [START_KEY] 开始）、activeNotes（当前发声的 midi 编号集合）、interval {rootMidi, semitones: 7}、chord {rootName, quality: 'major'}、lastEvent {label, midis, playback}、wins [false, false, false, false]、muted false、heroPlayed（在 hero 钢琴上按下的最后两个 midi 音符）。dock、顶栏和所有钢琴都从这个单一 store 读取。
-  - 链接规则：(1) 更改 selectedKey 将 interval.rootMidi 设置为第 4 八度的主音，并将 chord.rootName 设置为主音，保持品质不变。(2) 在和弦构建器中选择根音芯片或品质会旋转圆圈：对于大调、属 7 和弦、大 7 和弦、增和弦和挂留和弦，旋转到根音自己的扇区；对于小调、小 7 和弦和减和弦，旋转到其内部扇区具有该根音的大调（根音 + 3 个半音）。此旋转不得覆盖触发它的和弦，因此传递一个 source 标志。(3) 圆圈面板中的自然音阶和弦芯片设置和弦构建器并保持圆圈位置不变。(4) 在 hero 钢琴上按下会将 selectedKey 设置为该音级。在 Chapter 1 钢琴上按下会将 interval.rootMidi 设置为第 4 八度的该音级，并保持 selectedKey 不变。在其他钢琴上按下仅播放并脉冲匹配的圆圈扇区。
-  - 窗口 keydown 上的键盘映射，忽略 e.repeat、任何修饰键以及输入框内的焦点：A=C、W=C#、S=D、E=D#、D=E、F=F、T=F#、G=G、Y=G#、H=A、U=A#、J=B、K=C 高一个八度、O=C# 高、L=D 高、P=D# 高、;=E 高、'=F 高。基础八度从 4 开始；Z 将其设为 4，X 将其设为 5；高于 B5 的音符被忽略。按下算作在当前视图中的 hero 或 chapter 钢琴上按下（用 IntersectionObserver 跟踪）；在其他任何地方仅播放音符。
-  - npm 脚本：dev、build（tsc --noEmit && vite build）、preview。添加 public/favicon.svg，一个使用音符颜色的 12 扇区风车，以及一个纯标题 '[BRAND] | [LESSON_TOPIC]'。
+- 依赖库：react (MIT)、react-dom (MIT)、motion (MIT)、lucide-react (ISC)、@fontsource-variable/unbounded (OFL-1.1)、@fontsource-variable/figtree (OFL-1.1)、@fontsource-variable/jetbrains-mono (OFL-1.1)、vite (MIT)、@vitejs/plugin-react (MIT)、tailwindcss (MIT)、postcss (MIT)、autoprefixer (MIT)、typescript (Apache-2.0)
+- 构建：`npm run build` → 输出静态文件至 `dist/`。无后端、无服务端代码、无外部 API。
+- 项目配置：
+  - vite.config.ts：将 `base` 设为 `'./'`，`build.sourcemap` 设为 `false`。从 `'motion/react'` 导入 Motion。
+  - 文件结构：src/content.ts（全部文案、示例数据、小成就任务、测验题目）；src/theory.ts（音名表、音阶、和弦拼写）；src/audio.ts（Web Audio 引擎）；src/store.tsx（React context 加 useReducer，不引入状态管理库）；src/components/（Piano、CircleOfFifths、IntervalPicker、ChordBuilder、ChordShape、Quiz、WinBar、Dock、TopBar）；src/App.tsx。图片放在 public/images/。
+  - 将「设计规范」中的颜色与字体以对应命名添加到 tailwind.config 的 `theme.extend` 中，并在 src/theory.ts 中导出同一套按音级 0 至 11 索引的类型化颜色数组。
+  - 音名表：按音级索引的 `DEFAULT_NAMES` = C, Db, D, Eb, E, F, F#, G, Ab, A, Bb, B。全站升降号一律使用纯文本 `#` 与 `b`，不使用乐谱特殊字形。自顶部顺时针排列的 `FIFTHS_ORDER` = C, G, D, A, E, B, F#, Db, Ab, Eb, Bb, F。同顺序的关系小调 `RELATIVE_MINORS` = Am, Em, Bm, F#m, C#m, G#m, D#m, Bbm, Fm, Cm, Gm, Dm。
+  - 音阶拼写表：C = C D E F G A B；G = G A B C D E F#；D = D E F# G A B C#；A = A B C# D E F# G#；E = E F# G# A B C# D#；B = B C# D# E F# G# A#；F# = F# G# A# B C# D# E#；Db = Db Eb F Gb Ab Bb C；Ab = Ab Bb C Db Eb F G；Eb = Eb F G Ab Bb C D；Bb = Bb C D Eb F G A；F = F G A Bb C D E。调号：C 无升降号；G 1 个升号；D 2 个升号；A 3 个升号；E 4 个升号；B 5 个升号；F# 6 个升号；Db 5 个降号；Ab 4 个降号；Eb 3 个降号；Bb 2 个降号；F 1 个降号。
+  - 和弦拼写函数：从根音字母出发，按音级度数向上取对应字母（二度 +1、三度 +2、四度 +3、五度 +4、七度 +6），再补足所需的 `#` 或 `b` 以匹配目标音级。重降号写作 `bb`，例如 Ebdim = Eb Gb Bbb。
+  - src/audio.ts：仅在首次 `pointerdown` 或 `keydown` 回调中惰性创建一个 AudioContext 并调用 `resume()`；绝不在页面加载时初始化音频。音频链路：各复音声部 -> 低通 BiquadFilter（3200 Hz，Q 0.6）-> 主 GainNode（0.7）-> DynamicsCompressor -> destination。每个声部由一个基频三角波振荡器加一个高八度、增益 0.25 的正弦波组成，经过声部增益包络：起音 0.008 s 至峰值 0.5，衰减 0.25 s 至延音 0.28，释放 0.35 s。十二平均律以 A4 = 440 Hz 为准。复音上限 10 声部，超限时抢占最早声部。静音时在 20 ms 内将主增益平滑降至 0，取消静音时恢复至 0.7。
+  - src/audio.ts 中的播放辅助函数：`playNote(midi, ms)`；`playMelodic(midis)`（音符间隔 450 ms 依次奏响，随后全部音符齐奏 900 ms）；`strum(midis)`（45 ms 间隔琶音扫弦并保持 1200 ms）；`playScale(midis)`（170 ms 间隔依次奏响）；`tick(midi)`（60 ms、增益 0.15 的轻点提示音）。每个函数同步向 store 上报音符开关状态，让页面所有钢琴同步点亮；同时支持 `silent` 标志以跳过上报——测验在作答前使用该标志，防止底部 Dock 提前泄题。
+  - src/store.tsx 状态：`selectedKey`（FIFTHS_ORDER 索引，初始为 [START_KEY]）、`activeNotes`（当前发声的 MIDI 编号集合）、`interval`（`{rootMidi, semitones: 7}`）、`chord`（`{rootName, quality: 'major'}`）、`lastEvent`（`{label, midis, playback}`）、`wins`（`[false, false, false, false]`）、`muted`（`false`）、`heroPlayed`（在首屏钢琴上按下的最近两个 MIDI 音符）。底部 Dock、顶栏与所有钢琴均读取此唯一 store。
+  - 联动规则：(1) 切换 `selectedKey` 会将 `interval.rootMidi` 设为第 4 八度的主音，并将 `chord.rootName` 设为主音（保持原有和弦性质）。(2) 在和弦构建器中选择根音或性质会旋转五度圈：大三、属七、大七、增三与挂留和弦转至根音自身扇区；小三、小七与减三和弦转至内圈包含该根音的大调扇区（根音 + 3 个半音）。此旋转不可反向覆盖触发它的和弦，因此需传入来源标志。(3) 点击五度圈面板中的自然音阶和弦胶囊会更新和弦构建器，同时保持五度圈位置不变。(4) 按下首屏钢琴键会将 `selectedKey` 设为该音级；按下第 1 章钢琴键会将 `interval.rootMidi` 设为第 4 八度的该音级而不改 `selectedKey`；按下其他钢琴仅发声并令五度圈对应扇区闪烁一次。
+  - window `keydown` 键盘映射（忽略 `e.repeat`、组合修饰键以及输入框获焦态）：A=C、W=C#、S=D、E=D#、D=E、F=F、T=F#、G=G、Y=G#、H=A、U=A#、J=B、K=高八度 C、O=高八度 C#、L=高八度 D、P=高八度 D#、;=高八度 E、'=高八度 F。基准八度默认为 4；按 Z 设为 4，按 X 设为 5；高于 B5 的音忽略。按键视为点击当前视口内首屏或章节的钢琴（由 IntersectionObserver 追踪）；若视口内无钢琴则仅发声。
+  - npm 脚本：`dev`、`build`（`tsc --noEmit && vite build`）、`preview`。添加 `public/favicon.svg`（12 色音级风车徽标）与简洁标题 `'[BRAND] | [LESSON_TOPIC]'`。
 
 ## 变量
-- [BRAND] — 学校或课程品牌（默认："Overtone Night School"）。一个虚构名称。显示在顶部栏、讲师部分、最终横幅和页脚中。
-- [LESSON_TOPIC] — 课程主题（默认："Intervals and chords"）。设置主视觉眉题和章节文案。钢琴、圆圈、和弦构建器和测验保持不变；根据需要重新排列和弦列表和测验轮次。
-- [AUDIENCE] — 课程面向的人群（默认："Beginners who play by ear and want to name what they hear"）。影响主视觉引导语和 FAQ。
-- [START_KEY] — 起始调（默认："C"）。可选 C、G、D、A、E、B、F#、Db、Ab、Eb、Bb、F 之一。圆圈、音程根音和和弦构建器从此处开始。
-- [INSTRUCTOR_NAME] — 讲师姓名（默认："Marisol Adeyemi"）。一个虚构人物。如果使用真实姓名，请将肖像替换为你自己的照片。
-- [CREDIT] — 在页脚保留一个小型 "Template by VibeFather" 链接指向 https://vibefather.ai/t/music-theory-interactive-lesson（默认：是；删除此行即可移除）
+- [BRAND] — 学校或课程品牌（默认：「泛音夜校」）。虚构品牌名，显示于顶栏、讲师区块、收尾横幅与页脚。
+- [LESSON_TOPIC] — 课程主题（默认：「音程与和弦」）。决定首屏眉标与章节文案。钢琴、五度圈、和弦构建器与测验保持不变；可按主题调整和弦列表与测验题目顺序。
+- [AUDIENCE] — 适用人群（默认：「凭听觉弹奏、想为听到的声音叫出名字的初学者」）。影响首屏导语与常见问答文案。
+- [START_KEY] — 起始调性（默认：「C」）。须为 C、G、D、A、E、B、F#、Db、Ab、Eb、Bb、F 之一。五度圈、音程根音与和弦构建器初始均落于该调。
+- [INSTRUCTOR_NAME] — 讲师姓名（默认：「林苏禾」）。虚构人物；若替换为真实姓名请同步更换为你自己的照片。
+- [CREDIT] — 在页脚保留一枚小号「Template by VibeFather」链接，指向 https://vibefather.ai/t/music-theory-interactive-lesson（默认：yes；删除此行即可移除）
 
-页面与区块下的文案是为默认值编写的。如果你的值不同，请为它们重写每个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块作为键，以便日后无需改动组件即可替换内容。
+「页面与区块」下的文案均基于默认值编写。如果你的变量值不同，请按相同篇幅、语气与结构重写每一处标题、段落、标签与画面描述。布局、色彩、字体与动效须严格保持不变。
+请将所有文案、图片路径与链接集中保存在单一内容文件中（例如 `src/content.ts`），并按区块键值组织，便于日后在不改动组件代码的情况下替换内容。
 
-## 设计
-### 颜色
-- stage `#1B0B4B` — 深紫外色页面底色；hero 遮罩色调与奇数章节
-- pit `#120634` — 顶栏、dock 和页脚的最深底色，以及所有亮色填充上的文字色
-- curtain `#2A0F73` — 偶数章节的高饱和紫罗兰底色
-- panel `#351A8C` — 小组件面板与卡片
-- coral `#FF5A47` — 电光珊瑚色：次要按钮、错误答案、最终条带、第 1 章强调色。必须在 hero 中大面积出现
-- acid `#E6FF2E` — 酸性黄：主要按钮、胜利条、正确答案、圆形指针、焦点环。必须在 hero 中大面积出现
-- text `#F6F1FF` — 深色底色上的正文与标题文字
-- muted `#C9BEF2` — 深色底色上的次要文字
-- ivory-key `#F1EBFF` — 淡丁香色的自然钢琴键
+## 设计规范
+### 色彩
+- stage `#1B0B4B` — 深紫外页面主底色；首屏遮罩色调与奇数章节底色
+- pit `#120634` — 最深底色，用于顶栏、底部 Dock、页脚，以及所有高饱和亮色上的深色文字
+- curtain `#2A0F73` — 高饱和紫罗兰底色，用于偶数章节
+- panel `#351A8C` — 互动组件面板与卡片底色
+- coral `#FF5A47` — 电光珊瑚红：次级按钮、答错反馈、收尾横幅、第 1 章强调色，必须在首屏大面积呈现
+- acid `#E6FF2E` — 酸柠檬黄：主按钮、成就条、答对反馈、五度圈指针、焦点环，必须在首屏大面积呈现
+- text `#F6F1FF` — 暗色底上的正文与标题文字色
+- muted `#C9BEF2` — 暗色底上的次级文字色
+- ivory-key `#F1EBFF` — 浅丁香白自然钢琴白键
 - pc-C `#FF5A47` — 音级 C
 - pc-G `#FF8A2B` — 音级 G
 - pc-D `#FFC21F` — 音级 D
@@ -66,90 +67,90 @@
 - pc-Bb `#E872FF` — 音级 A#/Bb
 - pc-F `#FF5CB0` — 音级 F
 
-### 字体排印
-- 展示字体：标题、章节数字、和弦与调名。字重 800，行高 1.04，字距 -0.02em。：Unbounded Variable（OFL），字重 500/800
-- 正文字体：桌面端正文 18px、移动端 16px，行高 1.55；按钮字重 700。：Figtree Variable（OFL），字重 400/500/700
-- 等宽字体：琴键上的音名、半音数、得分、键帽、12 至 14px 的小标签，标签为单词时使用大写并加 0.08em 字距。：JetBrains Mono Variable（OFL），字重 500/700
+### 字体排版
+- 展示字：主标题、章节大编号、和弦与调性名称。字重 800，行高 1.04，字距 -0.02em。：Unbounded Variable (OFL)，字重 500/800
+- 正文字：正文桌面端 18px、移动端 16px，行高 1.55；按钮字重 700。：Figtree Variable (OFL)，字重 400/500/700
+- 等宽字：琴键音名、半音数、分数、键帽字母、12 至 14px 小标签（英文标签全大写配 0.08em 字距）。：JetBrains Mono Variable (OFL)，字重 500/700
 
 ### 布局与动效
-- 间距：基础单位 8px。页面容器最大宽度 1320px，桌面端两侧留白 40px，移动端 16px。章节在桌面端使用 120px 垂直内边距，移动端 72px。小组件面板在桌面端使用 32px 内边距，移动端 16px。面板组之间的间距为 24px。
-- 圆角：面板 28px，卡片 20px，按钮与标签完全圆角（999px），钢琴键顶部为直角、白键底部 10px、黑键底部 6px。
-- 动效：舞台光束：每次按下 hero 钢琴键时，一道该音符颜色的垂直光束从琴键升至 hero 顶部，宽度为 2 个键宽，带线性渐变淡出至透明，scaleY 从 0 到 1 用时 120 ms，随后在 600 ms 内淡出。多道光束可以重叠。这是标志性效果。
-- 动效：按键：按下的琴键在 60 ms 内下移 3px，其填充变为该音级颜色，并带有该颜色的柔和外发光。松开后在 140 ms 内复位。
-- 动效：圆形旋转：使用 Motion 弹簧，刚度 180、阻尼 22，吸附到最近的 30 度，走最短路径。拖动时，旋转直接跟随指针，每当新的扇形越过指针时播放一次 tick()。扇形标签反向旋转以保持直立。
-- 动效：胜利条：虚线轮廓在 350 ms 内以酸性黄从左向右填充，对勾图标以弹簧效果弹出（scale 0.4 到 1），顶栏的胜利计数弹到 scale 1.2 再恢复。
-- 动效：和弦变化：标签以 40 ms 错峰动画进入，上移 8px 并淡入；和弦形状多边形以弹簧效果（刚度 140，阻尼 18）变形到新的顶点。
-- 动效：滚动显现：章节文字与面板在进入视口时上移 24px 并淡入一次，用时 500 ms。
-- 动效：hero 待机：加载时，一道 2.4 s 的光波从左向右扫过钢琴的色条，仅一次，无声音。
-- 动效：在 prefers-reduced-motion 下：无光束、光波或滚动显现。圆形无弹簧直接跳到其位置，按键仅改变颜色。声音和所有小组件仍然可用。
-- 图像：夜晚的舞台。四张风格统一的照片（紫外薄雾、珊瑚色主光、细酸性黄点缀）为 hero、讲师、晚间课程和最终条带定下基调。所有可交互元素均以 SVG 和 HTML 绘制：钢琴、圆形、和弦形状和色条。乐器不带有制作者名称。
+- 间距：基准单位 8px。页面容器最大宽度 1320px，桌面端左右留白 40px，移动端 16px。章节上下内边距桌面端 120px、移动端 72px。组件面板内边距桌面端 32px、移动端 16px。面板组间距 24px。
+- 圆角：面板 28px，卡片 20px，按钮与胶囊全圆角（999px），钢琴键顶部直角，白键底部 10px，黑键底部 6px。
+- 动效：舞台光束：每次按下首屏钢琴键时，一道与该音级同色的垂直光束自该键升至首屏顶部，宽 2 个键宽，线性渐变向上淡至透明，120 ms 内 scaleY 从 0 伸展至 1，随后 600 ms 淡出。多道光束可重叠出现。这是全站标志性效果。
+- 动效：按键反馈：被按下的琴键在 60 ms 内下沉 3px，填充变为对应音级色并泛起柔和同色外发光；松开后 140 ms 复原。
+- 动效：五度圈旋转：Motion 弹簧动画（stiffness 180，damping 22），沿最短路径吸附至最近的 30 度刻度。拖拽时直接跟随指针，每当新扇区经过指针即触发一次 `tick()`。扇区文字反向旋转以始终保持正向直立。
+- 动效：成就条：虚线边框内部在 350 ms 内自左向右填满酸柠檬黄，勾选图标弹簧弹出（scale 0.4 至 1），顶栏成就计数弹跳放大至 1.2 再回弹。
+- 动效：和弦切换：音符胶囊以 40 ms 错峰上移 8px 并淡入；和弦几何多边形通过弹簧（stiffness 140，damping 18）形变至新顶点。
+- 动效：滚动显影：章节文字与面板进入视口时在 500 ms 内上移 24px 并淡入，仅触发一次。
+- 动效：首屏待机光波：加载时一道持续 2.4 s 的光波自左向右扫过钢琴色带，仅播放一次且不出声。
+- 动效：在 prefers-reduced-motion 下：取消光束、待机光波与滚动显影；五度圈无弹簧直接跳转至目标角度；按键仅变色不位移。发声与全部互动组件仍正常工作。
+- 图像与视觉：深夜演出舞台。四张同一拍摄风格的摄影图（紫外雾光、珊瑚红主光、细微酸柠檬黄点缀）营造首屏、讲师、晚间课堂与收尾横幅氛围。所有交互图形均用 SVG 与 HTML 绘制：钢琴、五度圈、和弦几何环与色带。乐器上不出现任何品牌标识。
 
 ## 页面与区块
 ### [BRAND] | [LESSON_TOPIC] (`index.html`)
-1. **共享布局：顶栏与停靠栏** — 顶栏：左侧，一个 24px 的风车图案，由十二个音符色楔形组成，加上 Unbounded 500 字体的 '[BRAND]'。中间，锚点链接 'Intervals'（#intervals）、'Circle'（#circle）、'Chords'（#chords）、'Quiz'（#quiz）。右侧，一个等宽字体胶囊显示 '0/4 wins' 并递增计数，以及一个圆形声音按钮，使用 Lucide Volume2 或 VolumeX，可见标签为 'Sound on' 或 'Sound off'。停靠栏：固定底部栏，包含一个静态迷你键盘，显示当前点亮或发声的音符，一个等宽字体读数显示 lastEvent.label，例如 'C major chord: C E G' 或 'G major scale' 或 'E4'，一个圆形 Lucide Play 按钮用于重放 lastEvent，以及同样的声音按钮。在任何事件之前，读数显示 'Press any key'。
-   布局：顶栏为粘性定位，桌面端高 64px，移动端高 56px，pit 背景 85% 不透明度并带背景模糊。移动端隐藏中间链接和 'Sound on' 标签，保留图标和胜利胶囊。停靠栏桌面端高 64px，移动端高 56px，带 pit 背景和 1px 面板色顶部边框。迷你键盘桌面端为 SVG 336x40，移动端为 150x32。Body 获得匹配的底部内边距，使停靠栏永不覆盖内容。
-   动效：停靠栏在 hero 离开视口后 200 ms 滑入（IntersectionObserver），hero 返回时滑走。停靠栏的迷你键立即变色。
-2. **Hero** — 等宽字体 acid 色眉题：'[LESSON_TOPIC] · a free lesson from [BRAND]'。标题强制换行：'Press a key. / Hear why / it works.'，其中 'Hear why' 为 acid 色，其余为文本色。导语：'For beginners who play by ear and want to name what they hear. Four short chapters, about 20 minutes, no sign-up.' 主按钮 'Start the lesson'（acid 色，链接到 #intervals）。次按钮 'Jump to the quiz'（coral 填充配 pit 墨色，链接到 #quiz）。按钮下方的等宽字体标签仅在桌面端显示：'4 chapters'、'20 minutes'、'Keyboard, mouse or touch'。右侧：五度圈。所有内容下方：完整的两个八度钢琴，从 C4 到 B5，正上方有一行实时读数。任何按键前的读数：'Press any key, or try A S D F G H J on your keyboard.' 按一次后：'E4. Now press another key.' 按两次后：'E4 to B4: perfect fifth, 7 half steps.' 使用第 1 章的音程名称。以任一方向计算距离。超过一个八度时，将音程缩减到一个八度内并加上 'plus an octave'。同一个音两次读数 'E4 again: same note.'
-   布局：最小高度 100svh。全出血背景照片 hero-stage.webp，object-fit cover 并带遮罩：线性渐变从左侧 pit 88% 到右侧 stage 45%，以及底部 40% 区域 pit 90%。在圆圈后方添加一个大的模糊 coral 径向光晕（600px），在照片左上角添加一个 acid 光晕（360px），两者都清晰可见。在 1440x900 下：钢琴上方两列，左列 58% 放置文本，标题字号 clamp(36px, 4.6vw, 66px)，右列 42% 放置一个 440px 的圆圈居中。钢琴横跨容器全宽位于屏幕底部，高度 clamp(170px, 23vh, 210px)，使整个构图在 900px 内无需滚动即可容纳。移动端 390x844：单列，顺序为眉题、标题、导语、仅主按钮、216px 圆圈（仅外环）、读数，然后钢琴分两行（C4 到 B4，然后 C5 到 B5），每行高 88px，7 个自然键横跨全宽。所有内容必须在约 844px 内容纳。
-   动效：每次按键时舞台光束，加上加载时的空闲波浪。第一次按键还使圆圈转到该音级，因此构图可见地响应。标题行在加载时以 60 ms 交错显现。
-3. **钢琴组件（用于 hero 和全部四个章节）** — 24 个键，C4 到 B5。自然键为 ivory-key，底部有 14px 色条，颜色为其音高色，并在色条上方以等宽字体 pit 墨色显示音符字母。升号为 pit 色，带 8px 色条，仅在点亮时显示其名称。点亮的音符（音阶、音程或和弦）填充音高色，并显示当前音阶或和弦的拼写，例如 G 大调中的 F# 或 C 小调中的 Eb。正在发声的音符也获得光晕。在桌面端且存在支持悬停的指针时，在每个键上以微小等宽字体帽显示计算机键字母，并带当前八度映射。
-   布局：一个圆角 pit 托盘，12px 内边距。自然键各占宽度的 1/14；升号为自然键宽度的 62% 和高度的 62%，居中于间隙并带通常的轻微偏移。章节钢琴桌面端高 180px。移动端，两行各 7 个自然键，每行高 110px，间隙 8px。
-   动效：使用 Pointer Events 而不使用 setPointerCapture：跟踪每个 pointerId 到 midi 音符，使多点触控和弦工作，并让鼠标滑奏在 pointermove 上使用 elementFromPoint。在键上应用 touch-action: none。每个键是真实按钮，带 aria-label 例如 'C sharp 4'；Enter 或 Space 播放它。
-4. **颜色键带** — 小标题：'Every note has a color.' 行：'It keeps that color on this whole page. Neighbors in this row are a perfect fifth apart, so colors that look close also sound close.' 然后 12 个圆形芯片按 FIFTHS_ORDER 排列，填充其音高色并以等宽字体 pit 墨色命名。点击芯片播放该音符的第 4 八度。
-   布局：全宽 pit 带，48px 垂直内边距。桌面端文本位于左侧 4 列，12 个芯片在剩余 8 列中排成一行，每个宽 56px。移动端文本堆叠在 6x2 芯片网格上方。
-   动效：芯片在播放时以弹簧效果缩放到 1.12。
-5. **第 1 章：音程（id intervals）** — coral 色描边数字 '01'。标题：'Intervals are distances.' 概念：'An interval is the gap between two notes, counted in half steps. One half step is the very next key, black or white. Count seven from C and you land on G.' 第二行：'Each gap has its own feel. Learn the feel first and the names follow.' 组件：12 个芯片按顺序排列，每个带等宽字体半音数、短名称和感觉：1 小二度，紧张如屏息；2 大二度，向前一步；3 小三度，柔和略带忧伤；4 大三度，明亮而安定；5 纯四度，开阔如呼唤；6 三全音，不安且想要移动；7 纯五度，宽广而稳定；8 小六度，苦甜参半；9 大六度，温暖而开阔；10 小七度，蓝调且未解决；11 大七度，梦幻，几乎到家；12 八度，同一个音，更高。选择芯片在根音和高音上调用 playMelodic。芯片下方一个大读数例如 'C to G · 7 half steps'，使用 Unbounded 字体，两个音符以各自颜色显示，然后是钢琴。按下钢琴键使其成为新的底音。辅助提示：'Press any key to move the bottom note.' 胜利任务：'Small win: play a perfect fifth. Press any key, then the key seven half steps above it.' 成功时，对于此钢琴上连续两次恰好相隔 7 的按键：'Win 1. You found a perfect fifth: C up to G.' 使用真实音符。
-   布局：12 列网格。左侧 4 列在顶部 96px 处粘性定位，放置 120px 描边数字（透明填充，2px 描边）、44px 标题和概念。右侧 8 列放置面板色组件面板：芯片在 4x3 网格中，然后读数，然后钢琴。胜利栏横跨容器全宽位于下方，高 72px，虚线 2px acid 描边，带 Lucide Trophy 图标和任务文本。章节地面为 stage。移动端，单列，芯片在 2x6 网格中，感觉文本在选择前隐藏，左列不粘性。钢琴上方一个 SVG 弧线连接根音和高音，标记为 '7 half steps'；移动端，当两个音符落在不同行时，用钢琴上方的胶囊替代弧线。
-   动效：弧线以 pathLength 在 300 ms 内以高音的颜色绘制。选中的芯片填充该音符的颜色。左侧文本和面板滚动显现。
-6. **第 2 章：五度圈（id circle）** — 酸色的描边数字 '02'。标题：'Fifths go in a circle.' 概念：'Start anywhere and climb by perfect fifths. After twelve steps you are back where you began. Each step clockwise adds one sharp to the key; each step the other way adds one flat.' 第二行：'Keys next to each other share almost all their notes, which is why they sound like family.' 圆环：SVG viewBox 600x600，中心 300,300。外环半径 200 到 290，包含 12 个楔形，对应 FIFTHS_ORDER 中的大调，每个 30 度，间隔 1.5 度，用音高颜色填充。内环半径 130 到 200，包含 RELATIVE_MINORS，使用与其自身根音相同的音高颜色。中心圆盘半径 124，颜色为 pit，用 Unbounded 显示所选调名，下方用 mono 显示其调号（'3 sharps'），并作为音阶的播放按钮。圆环上方一个固定的酸色三角形在 12 点钟方向标记所选调。选中的、相邻的大调和三个相邻的小调保持完整填充，使用 pit 墨色；所有其他楔形降至 28% 填充不透明度，标签使用文本色。信息面板：调名 'A major'；行 'Relative minor: F# minor'；调号 'Sharps: F# C# G#'；7 个音阶音符色块；'Play scale' 按钮（酸色）；7 个自然音阶和弦色块，标记为 I、ii、iii、IV、V、vi、vii°，下方为和弦名，例如 'V · E'。点击和弦色块会扫弦并设置和弦构建器。下方钢琴显示点亮的音阶。在圆环上任意位置拖动可旋转，点击楔形将其转到顶部，或在聚焦时使用左右方向键（role slider，aria-valuetext 'A major, 3 sharps'）。胜利任务：'Small win: turn the circle to the key with three sharps.' 成功时，来自本章中的用户回合：'Win 2. A major: three sharps, F#, C# and G#.'
-   布局：镜像：小组件在左侧占 8 列，文本在右侧占 4 列，位于 curtain 底色上。面板内部，520px 的圆环在左，信息面板在右，钢琴横跨面板下方全宽。移动端为单列，文本在前，340px 圆环，然后信息，然后钢琴。Hero 使用同一组件，尺寸 440px；移动端 216px 时隐藏内环。胜利栏横跨下方整个容器。
-   动效：如设计所述，带刻度的弹簧旋转。圆环上 touch-action none。选中的楔形外半径增大到 298。按下任意钢琴上的音符会使匹配的楔形脉冲至完全不透明度，持续 300 ms。
-7. **第 3 章：和弦构建器（id chords）** — pc-F 粉色的描边数字 '03'。标题：'Stack notes, change the mood.' 概念：'A chord is three or more notes played together. Move one note by one half step and the whole mood flips.' 小组件：根音行有 12 个色块，按半音顺序使用 DEFAULT_NAMES。性质行有 9 个色块：Major（0 4 7，明亮而稳定）、Minor（0 3 7，柔和而内敛）、Diminished（0 3 6，紧张而不稳定）、Augmented（0 4 8，漂浮而未解决）、Sus2（0 2 7，开放，既不快乐也不悲伤）、Sus4（0 5 7，倾斜，想要落地）、Dominant 7th（0 4 7 10，不安，推动回家）、Major 7th（0 4 7 11，温暖而梦幻）、Minor 7th（0 3 7 10，醇厚而顺滑）。结果块：大号和弦名 'C major' 使用 Unbounded，情绪行，音符色块（C E G），每个下方有音程标签（Root、Major 3rd、Perfect 5th；其他为 Major 2nd、Minor 3rd、Perfect 4th、Diminished 5th、Augmented 5th、Minor 7th、Major 7th），然后 mono 公式 'Half steps: 4 + 3'。'Strum' 按钮（酸色）。和弦形状：240px SVG 圆环，12 个点按 FIFTHS_ORDER 排列，多边形连接和弦的音符，用根音颜色以 35% 填充，酸色描边；说明文字 'The same chord type makes the same shape in every key.' 下方钢琴显示点亮的和弦，根音在八度 4，其他音符在上方。进行行：'Try it in [the selected key]'，三个按钮，'I V vi IV'、'ii V I'、'I IV V'。每个按钮以所选调播放其和弦，每个和弦 700 ms，播放时更新和弦块和钢琴。根音或性质的任何变化都会自动扫弦。胜利任务：'Small win: turn a major chord into a minor one.' 成功时，当同一根音上性质从大调变为小调：'Win 3. You lowered one note by a half step, E to Eb, and the mood changed.' 使用真实音符。
-   布局：与第 1 章相同的左文本、右面板布局，位于 stage 底色上。面板中：根音行全宽，性质行全宽，3×3 网格；然后两列行，结果块在左，和弦形状在右；然后钢琴；然后进行。移动端为单列，根音色块 6×2 网格，性质色块 2 列网格，和弦形状 200px 居中于结果下方。
-   动效：如设计所述，色块交错和 polygon 变形。三和弦重复最后一个顶点，使 polygon 始终有 4 个点可变形。
-8. **第 4 章：听力训练测验（id quiz）** — pc-Gb 青色的描边数字 '04'。标题：'Now use your ears.' 行：'Eight rounds. Listen, then answer. You can replay each sound as often as you like.' 开始按钮 'Start the quiz'（酸色）。轮次在 content.ts 中采用此数据形状，每次尝试打乱，根音在 C4 到 G4 之间随机。1 音程 Major third，选项 Minor third、Major third、Perfect fourth、Perfect fifth；注释 'A major third: four half steps, bright and settled.' 2 音程 Perfect fifth，选项 Perfect fourth、Perfect fifth、Major sixth、Octave；注释 'A perfect fifth: seven half steps, wide and stable.' 3 和弦 Major，选项 Major、Minor、Diminished、Augmented；注释 'A major chord: a major third with a minor third on top.' 4 音程 Minor third，选项 Minor third、Major third、Perfect fifth、Minor seventh；注释 'A minor third: three half steps, soft and a little sad.' 5 和弦 Minor，选项 Major、Minor、Diminished、Augmented；注释 'A minor chord: same outer notes as major, with the middle note a half step lower.' 6 音程 Octave，选项 Perfect fifth、Major sixth、Minor seventh、Octave；注释 'An octave: twelve half steps, the same note name, higher.' 7 音程 Perfect fourth，选项 Major second、Perfect fourth、Tritone、Perfect fifth；注释 'A perfect fourth: five half steps, open like a call.' 8 和弦 Dominant 7th，选项 Major 7th、Dominant 7th、Minor 7th、Sus4；注释 'A dominant seventh: a major chord with a minor seventh on top, restless and ready to move.' 每轮：一个大的圆形 'Play the sound' 按钮，带 Lucide Play 图标，mono 'Round 3 of 8 · Score 2'，一个 8 段条，4 个答案按钮。钢琴在轮次回答前保持隐藏，以免泄露答案；然后显示音符及其颜色。轮次未回答时，dock 读数显示 'Quiz: listen and answer'，其迷你键盘保持不亮。回答时，所选按钮若正确变为酸色并带 Lucide Check，若错误变为珊瑚色并带 Lucide X，正确答案也变为酸色。显示注释和 'Next round' 按钮。若静音，显示 'Sound is off'，并在播放按钮位置显示内联 'Turn sound on' 按钮。结果卡：大分数 '6/8'；标题 0 到 3 'Warming up'，4 到 6 'Your ears are waking up'，7 到 8 'Sharp ears'；错过轮次列表，每个带重播按钮；'Play again'（酸色）重新打乱。完成八轮获得胜利 4：'Win 4. You trained your ears for eight rounds.'
-   布局：单个居中面板，最大宽度 880px，位于 curtain 底色上，数字和标题居中在上方。播放按钮直径 96px 并居中。答案按钮桌面端单行 4 个，移动端 2×2，高 64px。段条横跨面板宽度；每段正确填充酸色，错误填充珊瑚色。结果卡以相同尺寸替换轮次视图，分数桌面端 120px、移动端 72px，使用 Unbounded，酸色。
-   动效：轮次使用 AnimatePresence 向左滑动并淡入 250 ms。错误答案在 240 ms 内抖动 6px 两次。播放按钮在声音播放时发出珊瑚色扩散环。结果分数在 600 ms 内从 0 计数上升。
-9. **保留此页：速查表** — 标题：'Keep this page open while you play.' 两个列表。左侧 'Intervals' 包含第 1 章的全部 12 个：半音数、名称和感觉。右侧 'Chords' 包含全部 9 种性质：名称、半音公式和情绪。每行有一个小播放按钮，从所选调的主音播放并更新 dock。
-   布局：stage 底色，桌面端两列，移动端一列。行高 52px，带细面板色分隔线。半音数字以 mono 显示在 32px 圆形色块中，色块着色为从当前主音到达的音符颜色。
-   动效：行悬停背景在 120 ms 内变为 panel。
-10. **讲师与学校** — 眉题：'Who wrote this lesson'。标题：'Taught by [INSTRUCTOR_NAME]。' 简介：'[INSTRUCTOR_NAME] 在组建巡演乐队弹了十一年键盘，之后在 Eastfield 的 Marlow Street 418 号一家自行车店楼上开了 [BRAND]。她教的方式就是她学的方式：先靠耳朵，随后再记名称。' 数据：'2,140 students since the first class'、'10 seats per room'、'86% finish all six classes'。课程标题：'Six evenings on real keyboards。' 事实：'Tuesdays and Thursdays, 7:30 to 9:00 pm'、'Room 2B, 418 Marlow Street'、'$186 for all six, or $34 drop-in'。编号课程：1 Intervals by ear；2 Triads and inversions；3 Keys and the circle；4 Seventh chords；5 Common progressions；6 Write your own eight bars。引语：'I stopped guessing at chords after two weeks. Now I name them on the bus.' Theo Lindqvist，夜班护士。'I had played for years without knowing why anything worked. Class three fixed that.' Priya Venkataraman，婚礼乐队吉他手。
-   布局：Curtain 底色。第 1 行：instructor-portrait.webp 居左占 5 列，比例 3:4，圆角 28px，后方有 6px 珊瑚色偏移块；简介和 3 个大型数据居右占 7 列。第 2 行：evening-class.webp 居左占 6 列，比例 4:3，圆角 28px；右侧是课程事实和 2×3 网格的编号课程卡片，使用 panel 色。第 3 行：两张引语卡片并排，一张 acid 填充配 pit 墨色，一张 coral 填充配 pit 墨色。移动端全部堆叠。
-   动效：仅滚动显现。
-11. **FAQ** — 标题：'Before you ask。' 问 'Do I need a piano?' 答 'No. A laptop keyboard, a mouse or a phone screen is enough. If you own a keyboard, try each exercise on it afterward.' 问 'Do I have to read music?' 答 'No. This lesson uses note names and half steps only, with no staff notation.' 问 'I hear nothing. What now?' 答 'Browsers keep sound off until your first tap, so press a key once. Then check the Sound button at the top and the silent switch on your phone.' 问 'What does the evening course add?' 答 'Real keyboards, a teacher listening to you, and live ear training in a room of ten. You also leave with eight bars you wrote yourself.'
-   布局：Stage 底色，最大宽度 880px，原生 details 和 summary 行，带一个 Lucide Plus 图标，旋转后变成叉号。第一项默认展开。
-   动效：答案高度以 200 ms 动画展开；图标旋转 45 度。
-12. **末尾色带与页脚** — Coral 色带标题，pit 墨色：'Come play it in the room。' 文案：'New groups start the first Tuesday of each month. Call or write to save a seat.' 联系方式为纯文本，无表单：'(555) 014-2277' 和 'hello@overtonenight.example'，品牌变更时重写。按钮 'Replay the quiz'（pit 填充配 text 色）链接到 #quiz。页脚为 pit 色：[BRAND]、地址、营业时间 'Office open Monday to Friday, 4 to 7 pm'、锚点链接、'All sounds in this lesson are made live in your browser.'，然后是可选 [CREDIT] 链接。
-   布局：色带为全出血 coral，桌面端两栏布局：文字居左占 55%，keys-closeup.webp 居右占 45%，色带全高、无圆角。移动端照片位于文字上方，比例 16:9。页脚桌面端 3 列，移动端堆叠，内边距避开 dock。
-   动效：仅标题滚动显现。
+1. **共享布局：顶栏与底部 Dock** — 顶栏：左侧为 24px 十二色音级风车徽标加 Unbounded 500 字体「[BRAND]」；中部为锚点导航「音程」(#intervals)、「五度圈」(#circle)、「和弦」(#chords)、「测验」(#quiz)；右侧为显示「0/4 成就」并递增的等宽胶囊，以及配 Lucide Volume2/VolumeX 图标与可见文案「声音已开」/「声音已关」的圆形音频按钮。底部 Dock：固定底栏，含同步展示当前点亮/发声音符的静态迷你键盘、显示 `lastEvent.label` 的等宽读数（如「C 大三和弦：C E G」「G 大调音阶」或「E4」）、重播 `lastEvent` 的圆形 Lucide Play 按钮，以及同款音频按钮。尚无操作时读数显示「按下任意琴键」。
+   布局：顶栏吸顶，桌面端高 64px、移动端高 56px，85% 不透明度 pit 底色配背景模糊。移动端隐藏中部导航与「声音已开」文字，保留图标与成就胶囊。底部 Dock 桌面端高 64px、移动端高 56px，pit 底色配 1px panel 色顶边框。迷你键盘为 SVG，桌面端 336x40、移动端 150x32。页面 body 预留等高底部内边距，确保 Dock 绝不遮挡内容。
+   动效：首屏滚出视口 200 ms 后 Dock 上滑出现（IntersectionObserver），首屏回到视口时收起。Dock 迷你琴键即时变色。
+2. **首屏** — acid 色等宽眉标：「[LESSON_TOPIC] · [BRAND] 免费互动课」。强制换行主标题：「按下一个键。 / 听懂它为何 / 如此悦耳。」，其中「听懂它为何」用 acid 色，其余为 text 色。导语：「献给凭听觉弹奏、想为听到的声音叫出名字的初学者。四个短章，约 20 分钟，无需注册。」主按钮「开始课程」（acid 底，链接至 #intervals）；次按钮「直达测验」（coral 底配 pit 深字，链接至 #quiz）。桌面端按钮下方显示等宽标签：「4 个章节」「20 分钟」「键盘、鼠标或触控」。右侧放置五度圈。下方通栏放置 C4 至 B5 的完整双八度钢琴，正上方附单行实时读数：按键前显示「按下任意琴键，或试试电脑键盘上的 A S D F G H J。」；按下一键后显示「E4。现在再按另一个键。」；按下两键后按第 1 章音程名称显示「E4 到 B4：纯五度，7 个半音。」双向计算音距；超过八度时折算至八度内并附注「再加一个八度」；连续两次按同一音时显示「又是 E4：同一个音。」
+   布局：最小高度 100svh。通栏背景图 hero-stage.webp（object-fit: cover），叠加渐变遮罩：左侧 88% pit 过渡至右侧 45% stage，底部 40% 叠加 90% pit。在五度圈后方叠加一块清晰可见的 600px 模糊 coral 径向光晕，照片左上角叠加 360px acid 光晕。1440x900 下钢琴上方为两列：左 58% 放文案，主标题字号 clamp(36px, 4.6vw, 66px)；右 42% 居中放置 440px 五度圈。钢琴铺满底部容器宽度，高度 clamp(170px, 23vh, 210px)，使整幅构图在 900px 高度内无需滚动即可完整展示。390x844 移动端为单列，顺序为眉标、主标题、导语、仅保留主按钮、216px 五度圈（仅外圈）、读数，以及分两行排布的钢琴（C4 至 B4、C5 至 B5，每行高 88px，7 枚白键铺满宽度），整体恰好容纳于约 844px 内。
+   动效：每次按键触发舞台光束，加载时播放待机光波。首次按键同时令五度圈旋至该音级，实现整体构图的直观响应。加载时主标题逐行错峰 60 ms 显影。
+3. **钢琴组件（复用于首屏与全部四章）** — 共 24 键（C4 至 B5）。白键采用 ivory-key 底色，底部带 14px 对应音级色带，色带上方以 pit 深色等宽字标出音名。黑键为 pit 底色配 8px 音级色带，仅在点亮时显示音名。被点亮的音符（音阶、音程或和弦）整键填充对应音级色，并按当前音阶或和弦规则正确拼写（例如 G 大调显示 F#，C 小调显示 Eb）。正在发声的键同时获得外发光。在支持悬停的桌面端设备上，每键以微小等宽键帽标出当前八度映射对应的电脑键位字母。
+   布局：置于圆角 pit 琴槽内，内边距 12px。每枚白键占 1/14 宽度；黑键宽为白键的 62%、高为 62%，按真实钢琴微偏移居中于白键缝隙。桌面端章节钢琴高 180px；移动端分两行（每行 7 枚白键），每行高 110px，行距 8px。
+   动效：使用 Pointer Events 且不调用 setPointerCapture：为每个 pointerId 追踪对应的 MIDI 音符以支持多指和弦触控，并在 pointermove 时借助 elementFromPoint 支持鼠标滑奏（glissando）。琴键设置 `touch-action: none`。每键都是原生 button，带如「升 C4」的 aria-label，支持 Enter 或 Space 弹奏。
+4. **音色对照带** — 小标题：「每个音符都有自己的颜色。」说明：「它在整页中始终保持这一颜色。这一排相邻的两个音相差纯五度，因此颜色相近的音，听起来也彼此亲近。」其后按 FIFTHS_ORDER 排列 12 枚圆形胶囊，填充对应音级色并以 pit 深色等宽字标名。轻触任意胶囊即播放第 4 八度的该音。
+   布局：通栏 pit 底色，上下内边距 48px。桌面端左 4 列放文字，右 8 列单行排列 12 枚胶囊（每枚宽 56px）。移动端文字置顶，下方为 6x2 胶囊网格。
+   动效：播放时胶囊以弹簧缩放至 1.12。
+5. **第 1 章：音程（id 为 intervals）** — coral 色空心描边大编号「01」。标题：「音程就是音与音的距离。」概念说明：「音程是两个音之间的跨度，按半音计算。相邻的下一个键（无论黑白）就是一个半音。从 C 往上数七个半音，就落在 G 上。」第二句：「每种跨度都有独特的听感。先记住听感，名称自然水到渠成。」组件：按序排列 12 枚音程胶囊，标明等宽半音数、简称与听感：1 小二度，像屏住呼吸般紧张；2 大二度，向前迈出一步；3 小三度，柔和且略带忧伤；4 大三度，明亮而笃定；5 纯四度，开阔如一声呼唤；6 三全音，躁动不安、亟待解决；7 纯五度，宽广而稳固；8 小六度，苦乐参半；9 大六度，温暖而舒展；10 小七度，布鲁斯味十足、意犹未尽；11 大七度，梦幻绵长、近在咫尺；12 纯八度，更高的同一个音。选中胶囊会以 `playMelodic` 奏响根音与上方音。胶囊下方以 Unbounded 显示大号读数（如「C 到 G · 7 个半音」，两音分别着对应音级色），其下接钢琴。点击钢琴键即将其设为新的底音，附提示「按任意键移动底音。」阶段成就任务：「小成就：弹奏一个纯五度。先按任意键，再按它上方第七个半音的键。」当用户在该钢琴上连续按下恰好相距 7 个半音的两键时达成：「成就 1：你找到了纯五度：C 上行到 G。」（填入真实音名）。
+   布局：12 列网格。左 4 列在 top 96px 吸顶，展示 120px 空心描边大编号（透明填充、2px 描边）、44px 标题与概念说明。右 8 列为 panel 底色组件面板：4x3 胶囊网格、读数、钢琴。下方通栏放置 72px 高成就条，配 2px acid 虚线框、Lucide Trophy 图标与任务文案。本章节底色为 stage。移动端单列排布，胶囊改为 2x6 网格且未选中时隐藏听感说明，左侧不再吸顶。钢琴上方绘制连接底音与上方音的 SVG 弧线，标注「7 个半音」；移动端若两音落在不同行，则改为钢琴上方的胶囊标签。
+   动效：弧线以上方音的颜色在 300 ms 内通过 pathLength 绘出。选中胶囊填充该音颜色。左侧文字与面板支持滚动显影。
+6. **第 2 章：五度圈（id 为 circle）** — acid 色空心描边大编号「02」。标题：「五度绕成一个圆。」概念说明：「从任意音出发，每次向上攀升一个纯五度，十二步之后便会回到原点。顺时针每走一步多一个升号，逆时针每走一步多一个降号。」第二句：「相邻的两个调共享几乎全部音符，所以听起来像一家人。」五度圈：SVG viewBox `600x600`，圆心 (300,300)。外圈半径 200 至 290，按 FIFTHS_ORDER 分 12 个大调扇区，每扇 30 度并留 1.5 度间隙，填充对应音级色。内圈半径 130 至 200，按同序排列 RELATIVE_MINORS，填充各自根音的音级色。中心圆盘半径 124，pit 底色，内以 Unbounded 显示当前选中调名、下方等宽字显示调号（如「3 个升号」），点击圆盘直接播放该调音阶。12 点方向固定一枚 acid 色三角指针标示当前调。当前调、相邻两个大调及三个相邻小调保持 100% 实色配 pit 深字；其余扇区降至 28% 填充不透明度配 text 浅字。信息面板：调名「A 大调」；「关系小调：F# 小调」；调号「升号：F# C# G#」；7 枚彩色音阶音符胶囊；「播放音阶」按钮（acid）；7 枚自然音阶和弦胶囊，标明 I、ii、iii、IV、V、vi、vii° 及下方和弦名（如「V · E」），轻触即扫弦并同步至和弦构建器。下方钢琴点亮当前音阶。支持在圆环任意处拖拽旋转、轻触扇区转至顶部，或获焦后用左右方向键调节（`role="slider"`，`aria-valuetext="A 大调，3 个升号"`）。阶段成就任务：「小成就：将五度圈转到带有三个升号的调。」当用户在本章手动转到该调时达成：「成就 2：A 大调——三个升号，F#、C# 与 G#。」
+   布局：镜像排布：左 8 列组件，右 4 列文案，章节底色 curtain。面板内部左侧为 520px 五度圈，右侧为信息面板，下方钢琴通栏铺满面板。移动端单列：文案置顶、340px 五度圈、信息面板、钢琴。首屏复用同一组件（桌面 440px，移动端 216px 且隐藏内圈）。下方通栏放置成就条。
+   动效：按设计规范实现弹簧旋转与刻度轻点音。圆环设置 `touch-action: none`。选中扇区外半径延展至 298。在页面任意钢琴按键时，五度圈对应扇区闪烁至 100% 不透明度持续 300 ms。
+7. **第 3 章：和弦构建器（id 为 chords）** — pc-F 粉红色空心描边大编号「03」。标题：「叠起音符，扭转情绪。」概念说明：「和弦是三个或更多同时奏响的音。只要把其中一个音挪动半个音，整段情绪就会彻底翻转。」组件：根音行按半音阶顺序使用 DEFAULT_NAMES 列出 12 枚彩色胶囊；性质行包含 9 枚胶囊：大三和弦 Major（0 4 7，明亮而笃定）、小三和弦 Minor（0 3 7，柔和而内敛）、减三和弦 Diminished（0 3 6，紧绷而不稳定）、增三和弦 Augmented（0 4 8，漂浮而悬而未决）、挂二和弦 Sus2（0 2 7，开阔中性、不悲不喜）、挂四和弦 Sus4（0 5 7，前倾悬停、渴望落地）、属七和弦 Dominant 7th（0 4 7 10，充满张力、推向主音）、大七和弦 Major 7th（0 4 7 11，温暖而梦幻）、小七和弦 Minor 7th（0 3 7 10，醇厚而顺滑）。结果块：大号 Unbounded 和弦名「C 大三和弦」、情绪短语、彩色音符胶囊（C E G）及下方音程标注（根音、大三度、纯五度；其余含大二度、小三度、纯四度、减五度、增五度、小七度、大七度），以及等宽结构公式「半音间距：4 + 3」与「扫弦试听」按钮（acid）。和弦形状图：240px SVG 圆环，按 FIFTHS_ORDER 分布 12 个圆点，用多边形连接当前和弦各音，以 35% 根音色填充并配 acid 描边；附说明「同一种和弦类型在任何调里都呈现相同形状。」下方钢琴点亮该和弦（根音在第 4 八度，其余音向上排列）。进行试听行：「在当前所选调性中试听」配三枚按钮「I V vi IV」「ii V I」「I IV V」，每枚以每个和弦 700 ms 的速度按当前调性依次播放，同时实时刷新和弦块与钢琴。切换任意根音或性质都会自动扫弦试听。阶段成就任务：「小成就：把一个大三和弦变成小三和弦。」当用户在同一根音下将性质由大三切换为小三时达成：「成就 3：你把一个音降了半音，E 变成 Eb，情绪立刻转变。」（填入真实音名）。
+   布局：沿用第 1 章的左文右面板结构，章节底色 stage。面板内依次为通栏根音行、通栏 3x3 性质网格、左结果右形状图的两列区、钢琴与和弦进行行。移动端单列：根音 6x2 网格、性质 2 列网格、200px 形状图居中置于结果块下方。
+   动效：按设计规范实现胶囊错峰与多边形形变。三和弦重复最后一个顶点，确保多边形始终拥有 4 个顶点以平滑形变。
+8. **第 4 章：听音测验（id 为 quiz）** — pc-Gb 青绿色空心描边大编号「04」。标题：「现在交给你的耳朵。」副文案：「共八轮。先听声音，再作答。每道题都可以无限次重播。」开始按钮「开始测验」（acid）。在 content.ts 中按以下数据结构配置八道题，每次挑战随机打乱顺序，并在 C4 至 G4 之间随机抽取根音：1 音程 大三度（选项：小三度、大三度、纯四度、纯五度；解析：「大三度：四个半音，明亮而笃定。」）；2 音程 纯五度（选项：纯四度、纯五度、大六度、纯八度；解析：「纯五度：七个半音，宽广而稳固。」）；3 和弦 大三和弦（选项：大三和弦、小三和弦、减三和弦、增三和弦；解析：「大三和弦：大三度上面叠一个小三度。」）；4 音程 小三度（选项：小三度、大三度、纯五度、小七度；解析：「小三度：三个半音，柔和且略带忧伤。」）；5 和弦 小三和弦（选项：大三和弦、小三和弦、减三和弦、增三和弦；解析：「小三和弦：外侧两音与大三和弦相同，中间音低了一个半音。」）；6 音程 纯八度（选项：纯五度、大六度、小七度、纯八度；解析：「纯八度：十二个半音，更高的同一个音名。」）；7 音程 纯四度（选项：大二度、纯四度、三全音、纯五度；解析：「纯四度：五个半音，开阔如一声呼唤。」）；8 和弦 属七和弦（选项：大七和弦、属七和弦、小七和弦、挂四和弦；解析：「属七和弦：大三和弦上面叠一个小七度，充满张力、蓄势待发。」）。每轮包含：大号圆形「播放声音」按钮（Lucide Play 图标）、等宽进度「第 3 / 8 轮 · 得分 2」、8 段式进度条与 4 个选项按钮。作答前隐藏钢琴以防泄题，作答后立即显示并点亮彩色音符。未作答期间，底部 Dock 读数显示「测验中：请先聆听并作答」且迷你键盘保持熄灭。作答后：若答对，所选按钮变为 acid 底配 Lucide Check；若答错，所选按钮变为 coral 底配 Lucide X，同时正确答案变为 acid 底；随后展示解析文案与「下一轮」按钮。若当前处于静音状态，以「声音已关闭」加行内「开启声音」按钮替代播放按钮。成绩单卡片：超大分数「6/8」；评语 0–3 分「正在热身」、4–6 分「你的耳朵正在苏醒」、7–8 分「敏锐好耳力」；列出答错题目并每题附带重播按钮；「再玩一次」（acid）重新洗牌。完成全部八轮即可赢得成就 4：「成就 4：你完成了整整八轮听音训练。」
+   布局：curtain 底色上单一居中面板，最大宽度 880px，编号与标题居中置于上方。播放按钮直径 96px 并居中。四个选项按钮桌面端单行四列、移动端 2x2，高 64px。8 段进度条铺满面板宽度，答对填 acid、答错填 coral。成绩单以同等尺寸替换答题界面，分数采用 Unbounded 字体 acid 色，桌面端 120px、移动端 72px。
+   动效：轮次切换借助 AnimatePresence 在 250 ms 内向左滑入并淡入。答错按钮在 240 ms 内左右晃动 6px 两次。声音播放时播放按钮向外扩散 coral 色光环。成绩单分数在 600 ms 内从 0 滚动计数至最终得分。
+9. **随手速查表** — 标题：「练琴时把这页常开着。」两栏列表：左栏「音程」涵盖第 1 章全部 12 项（半音数、名称与听感）；右栏「和弦」涵盖全部 9 种性质（名称、半音公式与情绪）。每行附带小播放按钮，以当前所选调的主音为基准奏响并同步更新底部 Dock。
+   布局：stage 底色，桌面端两列，移动端单列。每行高 52px，配细 panel 色分隔线。半音数字以等宽字置于 32px 圆形色点中，颜色自动取自当前主音向上推算所落音级的颜色。
+   动效：行悬停背景在 120 ms 内切换为 panel 色。
+10. **讲师与学校** — 眉标：「谁编写了这堂课」。标题：「由 [INSTRUCTOR_NAME] 亲授。」简介：「[INSTRUCTOR_NAME] 曾作为巡演乐队键盘手奔走十一年，之后在东原区马洛街 418 号一家自行车店楼上创办了 [BRAND]。她用当年自己学会音乐的方式教学：先靠耳朵听懂，再记住名称。」核心数据：「开课以来累计 2,140 名学员」「每间教室仅设 10 个席位」「86% 的学员完结全部六节晚课」。课程标题：「六个夜晚，在真实键盘上练透。」课程信息：「每周二与周四 19:30 至 21:00」「马洛街 418 号 2B 室」「全套六节 $186，或单次体验 $34」。编号课表：1 靠耳朵听懂音程；2 三和弦与转位；3 调性与五度圈；4 七和弦；5 常见和弦进行；6 写下属于你的八小节。学员评价：「两周后我不再瞎猜和弦了，现在坐公交车听歌都能报出名字。」——周明远，夜班护士。「我弹了好多年琴，却一直不知道为什么好听。第三节课彻底打通了。」——陈诗雅，婚礼乐队吉他手。
+   布局：curtain 底色。第 1 行：左侧 5 列放 3:4 比例、28px 圆角的 instructor-portrait.webp，背后垫 6px 偏移 coral 色块；右侧 7 列放简介与三项大号数据。第 2 行：左侧 6 列放 4:3 比例、28px 圆角的 evening-class.webp；右侧放课程信息与 panel 底色的 2x3 编号课程卡片网格。第 3 行：两张并排学员评价卡，一张 acid 底配 pit 深字，一张 coral 底配 pit 深字。移动端全部纵向堆叠。
+   动效：仅保留滚动显影。
+11. **常见问答** — 标题：「你可能会问。」Q「我需要准备一架钢琴吗？」A「不需要。一台笔记本键盘、鼠标或手机屏幕就够了。如果你手边有琴，课后也可以在琴上把每个练习再弹一遍。」Q「我必须会识五线谱吗？」A「完全不用。本课全程只用音名和半音数，不涉及五线谱。」Q「为什么我听不到声音？怎么办？」A「浏览器会在你首次点击前保持静音，请先按一下任意琴键，再检查顶栏的声音按钮以及手机的静音开关。」Q「线下晚间课还会多教什么？」A「真实实体键盘、老师现场倾听指导、十人小班实时听音训练，结课时你还会带走一段自己写出的八小节乐曲。」
+   布局：stage 底色，最大宽度 880px，使用原生 details 与 summary 行，右侧配可旋转为叉号的 Lucide Plus 图标。第一项默认展开。
+   动效：答案区域高度在 200 ms 内平滑过渡；加号图标旋转 45 度。
+12. **收尾横幅与页脚** — coral 横幅配 pit 深色主标题：「来教室里亲手弹一遍。」副文案：「每月第一个周二开启新班。致电或写信即可预留席位。」以纯文本展示联系方式，不使用表单：「(555) 014-2277」与「hello@overtonenight.example」（品牌变更时同步改写）。按钮「重玩听音测验」（pit 底配 text 浅字）链接至 #quiz。pit 底色页脚：[BRAND]、地址、办公时间「周一至周五 16:00 至 19:00」、页内锚点链接、「本课所有声音均在你的浏览器内实时合成。」，以及可选的 [CREDIT] 链接。
+   布局：通栏 coral 横幅，桌面端两列：左 55% 放文案，右 45% 放通高无圆角的 keys-closeup.webp；移动端照片以 16:9 置于文案上方。页脚桌面端 3 列，移动端堆叠，底部预留足够内边距以避开 Dock。
+   动效：仅主标题应用滚动显影。
 
-## 资产
-- 图片：下载 https://media.vibefather.ai/assets/cf319907-f8d2-4e65-990a-90703b5a0bec/hero-stage.webp 到 public/images/hero-stage.webp。替代文本：'An empty small club stage at night, hazy with ultraviolet light and crossed by a coral beam'。用作主视觉背景。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发。
-- 图片：下载 https://media.vibefather.ai/assets/cf319907-f8d2-4e65-990a-90703b5a0bec/instructor-portrait.webp 到 public/images/instructor-portrait.webp。替代文本：'The instructor at a keyboard on a small stage, seen from behind under violet and coral light'。一个虚构的 AI 生成人物，在讲师区块中用作占位图，可替换为真实照片。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发。
-- 图片：下载 https://media.vibefather.ai/assets/cf319907-f8d2-4e65-990a-90703b5a0bec/evening-class.webp 到 public/images/evening-class.webp。替代文本：'Adult students seen from behind, practicing at small keyboards in a dim violet rehearsal room'。用于课程信息旁边。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发。
-- 图片：下载 https://media.vibefather.ai/assets/cf319907-f8d2-4e65-990a-90703b5a0bec/keys-closeup.webp 到 public/images/keys-closeup.webp。替代文本：'A close view of piano keys glowing under coral and ultraviolet stage light'。用于最后的乐队区块。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发。
-- 图片：所有交互式图形均以代码绘制为内联 SVG 或 HTML：钢琴、五度圈、和弦形状环、舞台光束、迷你键盘、风车标志和 favicon。为本模板的原创作品；在 ASSETS.md 中注明它们为代码绘制。
-- 图标：通过 lucide-react 包（ISC）使用 Lucide 图标：Volume2、VolumeX、Play、Check、X、Plus、Trophy、RotateCcw。
-- 字体：通过列出的 @fontsource-variable 包（OFL-1.1）自托管 Unbounded、Figtree 和 JetBrains Mono，在 src/main.tsx 中导入。在 ASSETS.md 中逐一列出。
+## 素材
+- image：下载 https://media.vibefather.ai/assets/cf319907-f8d2-4e65-990a-90703b5a0bec/hero-stage.webp 至 public/images/hero-stage.webp。Alt：「夜晚空无一人的小型演出舞台，弥漫紫外雾光并斜贯一道珊瑚红光束」。用作首屏背景。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发。
+- image：下载 https://media.vibefather.ai/assets/cf319907-f8d2-4e65-990a-90703b5a0bec/instructor-portrait.webp 至 public/images/instructor-portrait.webp。Alt：「在紫光与珊瑚红光映照下背对镜头弹奏小舞台键盘的讲师」。AI 生成的虚构人物，用作讲师区块占位图，可替换为真实照片。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发。
+- image：下载 https://media.vibefather.ai/assets/cf319907-f8d2-4e65-990a-90703b5a0bec/evening-class.webp 至 public/images/evening-class.webp。Alt：「在昏暗紫光排练室内背对镜头使用小型键盘练习的成年学员」。用于课程信息旁侧配图。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发。
+- image：下载 https://media.vibefather.ai/assets/cf319907-f8d2-4e65-990a-90703b5a0bec/keys-closeup.webp 至 public/images/keys-closeup.webp。Alt：「在珊瑚红与紫外舞台灯光下泛光的钢琴键特写」。用于收尾横幅。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发。
+- image：全部交互图形均以代码通过内联 SVG 或 HTML 绘制：钢琴、五度圈、和弦形状环、舞台光束、迷你键盘、风车徽标与 favicon。均为本模板原创作品，须在 ASSETS.md 中注明为代码绘制。
+- icon：通过 lucide-react 包（ISC）引入 Lucide 图标：Volume2、VolumeX、Play、Check、X、Plus、Trophy、RotateCcw。
+- font：通过列出的 `@fontsource-variable` 包（OFL-1.1）在 src/main.tsx 中本地自托管 Unbounded、Figtree 与 JetBrains Mono，并在 ASSETS.md 中逐一列明。
 
-## 不要做
-- 无后端：没有服务器代码、API 路由、数据库、认证、第三方 API、分析工具，也没有任何会提交到某处的表单。联系方式为纯文本。
-- 仅静态输出到 dist/，用 npm run build 构建，使用相对资源路径（Vite base './'）。压缩，无 source map，不把 src/ 复制进 dist/，总大小低于 20 MB。
-- 保持为单页 index.html。页内链接使用锚点（#quiz）；任何指向文件的链接都使用文件名，绝不用裸目录。
-- 通过列出的 Fontsource 包自托管所有字体。绝不从 fonts.googleapis.com、fonts.gstatic.com 或任何其他 CDN 加载字体。不使用 CDN 脚本或 link 标签。将每张图片下载到项目中；绝不外链。
-- 将所有文案、示例数据、获胜任务和测验轮次保留在 src/content.ts 中。当变量值变化时，重写该文件，确保不残留任何默认品牌、人物或主题。组件、布局、颜色和动效保持不变。
-- 不包含任何类型的音频文件：没有采样、录音或声音字体。所有声音都在浏览器中用振荡器合成。
-- 不要在用户手势之前创建或恢复 AudioContext，绝不在加载时自动播放声音。页面必须在 1440x900 和 390x844 下以零控制台错误或警告运行。
-- 钢琴上、图片中或任何其他地方不得出现乐器制造商名称或标志。
-- 不得使用现有歌曲的旋律、riff 或和弦进行，无论是作为示例还是在测验中，也不得出现“听起来像……的开头”这类歌曲引用。只使用音程、音阶和通用进行。
-- 不得使用现有理论网站、书籍或课程的课程文本、图表或练习措辞。使用本提示词中的文案。
-- 不使用商业音乐记谱字体，不使用五线谱记谱，不使用音乐字形字符；变音记号写作 # 和 b。
-- 不使用 Aceternity UI、Tailwind Plus 或其他受限 UI 库源码，不使用音频或钢琴组件库；自行编写组件。
-- 不得出现真实音乐家或教师的肖像。讲师图片展示的是虚构的 AI 生成人物。不得出现音乐教育应用或游戏中的具名吉祥物或角色。
-- 不使用灰白色或奶油色页面区块。除珊瑚色条带外，整个页面保持在紫外色和紫色底色上。
-- 按设计部分所述遵循 prefers-reduced-motion，并保持正文文本达到 WCAG AA 对比度。绝不在明亮音符颜色上放置文字色标签；在那里使用 pit ink #120634。
-- 任何宽度下都不得出现页面水平滚动，不得有固定停靠栏遮挡钢琴或答案按钮。
-- 在项目根目录的 ASSETS.md 中列出每个第三方文件，包含路径、来源 URL、作者和许可证。除可选的 [CREDIT] 页脚链接外，站点内不得提及 VibeFather。
+## 禁忌事项
+- 无后端：严禁服务端代码、API 路由、数据库、鉴权、第三方 API、统计分析或任何可提交的表单。联系方式仅以纯文本展示。
+- 仅通过 `npm run build` 在 dist/ 输出纯静态文件，使用相对资源路径（Vite base `'./'`）。代码需压缩，不输出 source map，不将 src/ 复制进 dist/，总大小低于 20 MB。
+- 保持 index.html 单页结构。页内跳转用锚点（#quiz）；任何文件链接必须带文件名，严禁裸目录路径。
+- 通过指定 Fontsource 包本地自托管全部字体。严禁从 fonts.googleapis.com、fonts.gstatic.com 或任何 CDN 加载字体，不使用任何 CDN script/link 标签。全部图片下载至项目本地，严禁盗链。
+- 将全部文案、示例数据、成就任务与测验题集中保存在 src/content.ts。替换变量值时须重写该文件，确保不残留任何默认品牌、人物或主题词。组件、布局、配色与动效保持不变。
+- 严禁引入任何音频文件：无采样、无录音、无音色库。所有声音均在浏览器中由振荡器实时合成。
+- 严禁在用户手势之前创建或恢复 AudioContext，严禁页面加载时自动发声。页面在 1440x900 与 390x844 下必须零控制台报错或警告。
+- 钢琴、图片及页面任何位置严禁出现真实乐器品牌名称或标志。
+- 严禁在示例或测验中使用现有歌曲的旋律、乐句或和弦谱，也不得出现「听起来像某首歌开头」的引用。仅使用音程、音阶与通用和弦进行。
+- 严禁照搬现有乐理网站、教材或课程的文案、图示或练习措辞，必须使用本提示词中的文案。
+- 严禁使用商业乐谱字体、五线谱渲染或乐谱特殊字形字符；升降号一律使用 `#` 与 `b`。
+- 严禁引入 Aceternity UI、Tailwind Plus 或其他受限 UI 库源码，也不得引入现成音频或钢琴组件库；所有互动组件须自行手写。
+- 严禁使用真实音乐人或教师的肖像。讲师图片为 AI 生成的虚构人物。严禁使用音乐教育应用或游戏的具名吉祥物或角色。
+- 严禁使用米白或奶油色区块。除收尾珊瑚红横幅外，全页始终保持深紫外与紫罗兰暗调底色。
+- 严格按设计规范尊重 prefers-reduced-motion，正文保持 WCAG AA 对比度。绝不在高亮音级色上使用浅色文字，亮色底上必须使用 pit 深色 #120634。
+- 任意屏幕宽度下均无横向页面滚动，固定底部 Dock 绝不遮挡钢琴或测验选项按钮。
+- 在项目根目录的 ASSETS.md 中列出每个第三方文件的路径、来源 URL、作者与许可证。除可选的 [CREDIT] 页脚链接外，网站内部不得提及 VibeFather。
 
 ---
 — Prompt by VibeFather · https://vibefather.ai/t/music-theory-interactive-lesson · CC BY-NC 4.0 (non-commercial; commercial use needs a VibeFather Pro license) · Request removal: https://vibefather.ai/takedown

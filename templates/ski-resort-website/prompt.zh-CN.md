@@ -1,44 +1,45 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
-# 滑雪度假村网站
+# 滑雪场网站
 
-完全按照以下描述构建此网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
+严格按照以下说明构建此网站。请将 [VARIABLES] 替换为您自己的值；其余部分保持不变。
 
 ## 简介
-为 [BRAND] 构建一个四页静态网站，[BRAND] 是位于 [LOCATION] 的一家虚构滑雪度假村，面向 [AUDIENCE]。首屏使用 [TAGLINE] 这句话。网站包含一个明确标注为示例的山地状况报告、一张原创的交互式 SVG 雪道地图（带难度筛选和可选路线详情）、缆车票和租赁价格（带可用的纯浏览器估算器）、一个课程查找器和请求表单，以及带住宿估算的住宿页面。页面为 index.html、tickets.html、lessons.html 和 lodging.html。每个内部链接都使用真实文件名。所有状况、可用性、价格和请求均为示意性且仅限本地；没有任何内容是实时的、收费的、预订的或发送的。
+为虚构滑雪场 [BRAND]（位于 [LOCATION]）构建一个面向 [AUDIENCE] 的四页静态网站。首屏使用标语 [TAGLINE]。网站包含清晰标注为示例数据的山地雪况报告、带有难度筛选和可选雪道详情的原创交互式 SVG 雪道图、具备纯浏览器端估算功能的缆车票与雪具租赁定价、课程查找器与预约意向表单，以及带有住宿费用估算的住宿页面。四个页面分别为 index.html、tickets.html、lessons.html 和 lodging.html。所有站内链接必须使用真实文件名。所有雪况、房态、价格与请求均为本地示例数据；不存在任何实时数据、扣款、预订或网络发送行为。
 
-- 受众：访客受众是 [AUDIENCE]：在桌面端或移动端比较地形、天气、课程选项、装备以及山地旅行总成本的人。该模板本身适合度假村运营商和酒店营销人员，他们需要的是具体的规划体验，而不是宣传册。
-- 目标：让访客在十秒内了解这座山，找到合适的雪道，估算票务和装备费用，选择课程，并为住宿定价，同时不会遇到失效的控件或虚构的实时服务声明。
-- 语气：清晰、干练且温和内敛，像一位优秀的山地主人。使用精确的地形、时间、包含项和价格。避免奢华陈词滥调、夸大的粉雪宣称、虚假紧迫感和感叹号。所有网站文案均为美式英语。
+- 目标受众：访客受众为 [AUDIENCE]——在桌面端或移动端对比雪道地形、天气、课程方案、雪具以及山地出行总预算的人群。该模板本身也适用于需要具体行程规划体验而非单纯宣传册的雪场运营方与度假酒店营销团队。
+- 核心目标：让访客在十秒内了解雪山概况、找到合适雪道、估算缆车票与雪具费用、选择合适课程并预览住宿花费，全程不出现无效控件或虚构的实时服务宣称。
+- 语气风格：清晰、干练且温和从容，宛如一位经验丰富的雪山向导。提供精确的地形数据、时间、包含项与价格。避免奢华套话、夸张的粉雪宣传、虚假紧迫感以及感叹号。全站文案使用自然地道的简体中文。
 
 ## 技术栈
 - 框架：Vite 5 + React 18 + TypeScript
 - 样式：Tailwind CSS 3.4
-- 库：react（MIT）、react-dom（MIT）、motion（motion.dev，从 'motion/react' 导入）（MIT）、lucide-react（ISC）、tailwindcss（MIT）、postcss（MIT）、autoprefixer（MIT）、vite（MIT）、@vitejs/plugin-react（MIT）、typescript（Apache-2.0）、@fontsource-variable/bricolage-grotesque（OFL-1.1）、@fontsource-variable/inter（OFL-1.1）、@fontsource/ibm-plex-mono（OFL-1.1）
-- 构建：`npm run build` → 静态文件输出到 `dist/`。无后端、无服务端代码、无外部 API。
-- 设置：
-  - 使用 react-ts 模板通过 npm create vite@latest 搭建脚手架。保留四个根 HTML 入口文件：index.html、tickets.html、lessons.html 和 lodging.html。每个文件加载 /src/main.tsx，并将 body 的 data-page 设置为 home、tickets、lessons 或 lodging；main.tsx 在不使用路由器的情况下选择匹配的页面组件。
-  - vite.config.ts：base './'，plugins [react()]，build.outDir 'dist'，build.sourcemap false，assetsInlineLimit 0，以及 rollupOptions.input 包含所有四个根 HTML 文件的绝对解析路径。不要将 src/ 复制到 dist/ 中。
-  - 通过 PostCSS 使用 Tailwind 3.4，content 覆盖所有根 HTML 文件和 src/**/*.{ts,tsx}。将每个 Design 颜色添加为 kebab-case 主题颜色，fontFamily display ['Bricolage Grotesque Variable','system-ui','sans-serif']、sans ['Inter Variable','system-ui','sans-serif']、mono ['IBM Plex Mono','monospace']，以及一个 1360px 容器。
-  - 在 src/fonts.ts 中导入 '@fontsource-variable/bricolage-grotesque'、'@fontsource-variable/inter'、'@fontsource/ibm-plex-mono/400.css' 和 '@fontsource/ibm-plex-mono/500.css'。从 main.tsx 导入字体和 src/index.css。
-  - 将每个可见字符串、价格、时间、雪道记录、缆车记录、状况、FAQ、图片路径和变量默认值放入带类型的 src/content.ts 中。通过将 [BRAND] 转为小写并将非字母数字连续段替换为连字符来派生 brandSlug；将虚构电子邮件派生为 hello@ 加上不含连字符的 brandSlug 加上 .example。组件中不包含硬编码的默认品牌文案。
-  - 使用 src/pages/Home.tsx、Tickets.tsx、Lessons.tsx 和 Lodging.tsx。共享组件包括 Header、Footer、Reveal、SectionHeading、Accordion 和 PhotoFrame。功能组件包括 ConditionsBar、TrailMap、TicketEstimator、RentalPicker、LessonFinder、LessonRequest 和 StayEstimator。将所有计算保留在纯函数中，并进行整美元舍入。
-  - 构建之前，使用指定的文件名将 Assets 下的六个精确图片 URL 下载到 public/images/ 中。从 content.ts 中以 ./images/<file> 引用它们，以便所有四个根级页面在 Vite base './' 下都能解析它们。构建过程从不获取资源。
-  - 按 Assets 下所述创建 public/favicon.svg。每个 HTML 文件获得 lang='en'、一个本地 favicon 链接和一个纯标题：index 上为 '[BRAND] — [TAGLINE]'，其他文件上为 '[BRAND] — Lift Tickets & Rentals'、'[BRAND] — Ski & Snowboard Lessons' 或 '[BRAND] — Lodging'。
-  - 在项目根目录编写 ASSETS.md，包含每个图片、字体和图标包，其来源、作者和许可证，与 Assets 下所述完全一致。
-  - 生产 dist/ 必须包含所有四个 HTML 文件、带哈希的本地 JS/CSS、woff2 字体、favicon.svg 和六个本地图片，无 source map，总大小低于 20 MB。
+- 依赖库：react (MIT)、react-dom (MIT)、motion (motion.dev，从 'motion/react' 导入) (MIT)、lucide-react (ISC)、tailwindcss (MIT)、postcss (MIT)、autoprefixer (MIT)、vite (MIT)、@vitejs/plugin-react (MIT)、typescript (Apache-2.0)、@fontsource-variable/bricolage-grotesque (OFL-1.1)、@fontsource-variable/inter (OFL-1.1)、@fontsource/ibm-plex-mono (OFL-1.1)
+- 构建：`npm run build` → 在 `dist/` 生成静态文件。无后端、无服务端代码、无外部 API。
+- 项目配置：
+  - 使用 `npm create vite@latest` 的 `react-ts` 模板初始化项目。保留四个根目录 HTML 入口文件：index.html、tickets.html、lessons.html 和 lodging.html。每个文件均加载 `/src/main.tsx`，并将 `body` 的 `data-page` 分别设为 `home`、`tickets`、`lessons` 或 `lodging`；`main.tsx` 根据该属性直接挂载对应页面组件，无需引入前端路由库。
+  - `vite.config.ts` 配置：`base: './'`、`plugins: [react()]`、`build.outDir: 'dist'`、`build.sourcemap: false`、`assetsInlineLimit: 0`，并在 `rollupOptions.input` 中配置全部四个根目录 HTML 文件的绝对解析路径。不要将 `src/` 复制到 `dist/` 中。
+  - 通过 PostCSS 集成 Tailwind 3.4，`content` 需覆盖全部根目录 HTML 文件及 `src/**/*.{ts,tsx}`。将设计规范中的每种颜色以 kebab-case 形式添加到主题色中，配置 `fontFamily`：`display` 为 `['Bricolage Grotesque Variable','system-ui','sans-serif']`，`sans` 为 `['Inter Variable','system-ui','sans-serif']`，`mono` 为 `['IBM Plex Mono','monospace']`，并设置 1360px 容器宽度。
+  - 在 `src/fonts.ts` 中导入 `'@fontsource-variable/bricolage-grotesque'`、`'@fontsource-variable/inter'`、`'@fontsource/ibm-plex-mono/400.css'` 和 `'@fontsource/ibm-plex-mono/500.css'`。在 `main.tsx` 中导入字体文件与 `src/index.css`。
+  - 将所有可见文本、价格、时间、雪道记录、缆车记录、雪况、常见问题、图片路径和变量默认值统一存放在带类型定义的 `src/content.ts` 中。将 [BRAND] 转为小写并把连续非字母数字字符替换为连字符以生成 `brandSlug`（若为中文品牌名则提供对应的拉丁拼音/英文 slug）；虚构邮箱由 `hello@` 拼接去掉连字符的 `brandSlug` 再加 `.example` 构成。组件内部不得硬编码默认品牌文案。
+  - 页面文件采用 `src/pages/Home.tsx`、`Tickets.tsx`、`Lessons.tsx` 和 `Lodging.tsx`。共享组件包括 `Header`、`Footer`、`Reveal`、`SectionHeading`、`Accordion` 和 `PhotoFrame`。功能组件包括 `ConditionsBar`、`TrailMap`、`TicketEstimator`、`RentalPicker`、`LessonFinder`、`LessonRequest` 和 `StayEstimator`。所有费用计算逻辑放在纯函数中，最终金额按整数美元四舍五入。
+  - 构建前，将「素材」章节中列出的六张精确图片 URL 下载到 `public/images/` 并使用指定文件名。在 `content.ts` 中以 `./images/<file>` 路径引用，确保四个根目录页面在 Vite `base: './'` 下均能正确解析。构建过程本身不得发起远程资源抓取。
+  - 按「素材」章节要求创建 `public/favicon.svg`。每个 HTML 文件设置 `lang='zh-CN'`、本地 favicon 链接以及简洁标题：首页为 `'[BRAND] — [TAGLINE]'`，其余三页分别为 `'[BRAND] — 缆车票与雪具租赁'`、`'[BRAND] — 单双板滑雪课程'` 和 `'[BRAND] — 山脚住宿'`。
+  - 在项目根目录编写 `ASSETS.md`，按「素材」章节要求完整列出每张图片、字体及图标包的来源、作者与许可证。
+  - 生产构建产物 `dist/` 必须包含全部四个 HTML 文件、带哈希值的本地 JS/CSS、woff2 字体文件、`favicon.svg` 及六张本地图片，不含 source map，总大小控制在 20 MB 以内。
 
 ## 变量
-- [BRAND] — 度假村名称（默认："Alderpeak Resort"）。一个虚构的度假村名称，用于字标、标题、页脚、示例邮件和 localStorage 键前缀。切勿使用真实度假村或 VibeFather。
-- [LOCATION] — 度假村位置（默认："Juniper Valley, Colorado"）。一个虚构的城镇或山谷，搭配真实的州名。用于主视觉区、住宿地址、路线指引和页脚。
-- [TAGLINE] — 主视觉标语（默认："Find your line above the valley."）。一句简短的度假村专属语句，用作首页 H1，并针对不同取值进行适配。
-- [AUDIENCE] — 主要访客（默认："Skiers, snowboarders, and mountain families"）。一个通俗语言的受众短语，用于介绍性文案；课程和雪道推荐应适合该受众。
-- [TICKET_PRICE] — 成人日票（默认："129"）。仅数字，单位为美元。驱动所有票种和 multiday 费率：青少年为成人的 0.80，儿童为 0.55，老年人为 0.75；两日票为对应单日票价的 1.85，三日票为 2.55；将每个最终每人费率四舍五入到整数美元。
-- [CREDIT] — 在页脚保留一个小型 "Template by VibeFather" 链接指向 https://vibefather.ai/t/ski-resort-website（默认：是；删除此行即可移除）
+- [BRAND] — 雪场名称（默认：「赤杨峰滑雪场」）。用于文字标识、页面标题、页脚、示例邮箱和 `localStorage` 键名前缀的虚构雪场名称。切勿使用真实雪场名称或 VibeFather。
+- [LOCATION] — 雪场位置（默认：「科罗拉多州杜松谷」）。包含虚构小镇或山谷名与真实州/省名的地名，用于首屏、住宿地址、交通指引及页脚。
+- [TAGLINE] — 首屏标语（默认：「在山谷之上，滑出你的雪线。」）。用于首页 H1 的简短雪场主题句，替换变量时应同步改写。
+- [AUDIENCE] — 主要访客（默认：「双板与单板滑雪者及山地亲子家庭」）。用于引导文案的平实受众描述；课程与雪道推荐应与该受众相契合。
+- [TICKET_PRICE] — 成人单日票价（默认：「129」）。仅填数字，单位美元（USD）。驱动所有票种与多日票价格计算：青少年为成人的 0.80 倍、儿童为 0.55 倍、长者为 0.75 倍；两日票与三日票分别为对应单日票价的 1.85 倍与 2.55 倍；每项最终人均票价四舍五入为整数美元。
+- [CREDIT] — 在页脚保留指向 https://vibefather.ai/t/ski-resort-website 的小号「Template by VibeFather」链接（默认：保留；删除本行即可移除）
 
-页面与区块下的文案按默认值编写。如果你的取值不同，请为它们重写每个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块作为键，以便日后无需改动组件即可替换内容。
+「页面与区块」中的文案均基于上述默认值撰写。如果您的变量值不同，请按相同的字数篇幅、语气和结构改写每一处标题、段落、标签与图片；布局、配色、字体排版与动效保持不变。
+请将所有文案、图片路径和链接集中在同一个内容文件（例如 `src/content.ts`）中并按区块分键管理，以便日后无需修改组件即可替换内容。
 
 ---
-这是 VibeFather Pro 模板公开的部分。页面区块、布局、动效和素材说明仅对 Pro 会员开放：https://vibefather.ai/templates/ski-resort-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=pro-prompt-zh
+这是 VibeFather Pro 模板公开预览的部分。完整中文/英文提示词（设计细节、完整页面区块、动效与素材指令）及工程源码仅对 Pro 会员开放：https://vibefather.ai/zh/templates/ski-resort-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=pro-prompt-zh

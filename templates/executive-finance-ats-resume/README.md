@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/executive-finance-ats-resume?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/executive-finance-ats-resume/fc999e17-ccd3-43d0-86e0-14c699c4936d/webp.876c34df62.webp" width="100%" alt="Executive Finance ATS Resume — Dual-Mode Executive Finance ATS Online Resume built by MiniMax M4 and Kimi K3.1 Pro"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/executive-finance-ats-resume?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/executive-finance-ats-resume?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A commanding dual-mode online resume and executive brief for a VP of Finance & Corporate Strategy in cotton paper, obsidian slate, sovereign navy, and brushed bronze. Web mode delivers Swiss-grid authority, quantified P&L/M&A impact highlights, board advisory seats, and a filterable deal ledger; Print / Save PDF triggers a strict single-column ATS-compliant A4/Letter layout.
 

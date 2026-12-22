@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/minimalist-swiss-typography-cv?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/minimalist-swiss-typography-cv/993fb698-ed42-411a-a3fe-9f13418ad538/webp.28739cb4a7.webp" width="100%" alt="Minimalist Swiss Typography CV — Swiss 12-Column Grid Dual-Mode ATS Resume built by MiniMax M4, GPT-6.2 Sol and Gemini 4 Neon"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/minimalist-swiss-typography-cv?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/minimalist-swiss-typography-cv?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A museum-grade International Typographic Style online curriculum vitae engineered on a strict 12-column Swiss grid with crisp 1px horizontal hairline rules, grotesque typography, tabular metrics, and a bold signal-red accent. Built for design directors, architects, engineers, and senior strategists who want both a striking interactive web resume (live Compact 1-Page vs Detailed 2-Page density toggle, 4 Swiss pigment accent swatches, interactive category filter for selected works, expandable impact breakdowns, and quick copy-email/contact drawer) and a razor-sharp ATS-compliant A4/US Letter @media print stylesheet that prints cleanly on white paper with zero broken page splits.
 

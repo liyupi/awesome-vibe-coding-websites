@@ -1,131 +1,131 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
 # 殡仪馆网站
 
-完全按照以下描述构建此网站。将 [VARIABLES] 替换为您自己的值；其余内容保持不变。
+请严格按照以下说明构建此网站。用你自己的内容替换 [VARIABLES]；其余部分保持不变。
 
 ## 简介
-为 [BRAND] 构建一个单页网站，这是一家家族殡仪馆，由馆长 [FOUNDER] 在 [CITY] 经营，已为家庭服务 [EXPERIENCE]。页面风格温和而庄重——鼠尾草绿（sage）、石板灰（slate）、暖象牙色（warm ivory），搭配优雅的衬线字体，展示教堂、花园和花卉的摄影作品，特写中不出现棺木。网站以家庭化的语言提供安排选项、透明的示例价目表、可本地保存的五步预先规划清单、包含示例悼词的讣告列表、带蜡烛的浏览器本地留言簿、哀伤支持资源、教堂与花园一览，以及 24/7 联系区块。所有家庭、价格和悼词均为虚构的示例数据。
+为位于 [CITY]、由馆长 [FOUNDER] 主持、服务本地家庭已逾 [EXPERIENCE] 的家族殡仪馆 [BRAND] 打造单页网站。页面气质温润而庄重——鼠尾草绿、深石板灰、暖象牙白、优雅衬线体，搭配礼堂、花园与鲜花摄影，绝不出现棺木特写。站点提供以家常平实语言阐释的治丧方式、公开透明的示例价目表、可保存于本地的五步生前规划清单、附示例追思文与点烛留言簿的悼念名录、哀伤陪伴资源、礼堂与纪念花园实景，以及全天候 24/7 联系电话区块。所有家庭、价格与追思文均为虚构示例数据。
 
-- 受众：两类处于截然不同时刻的访客：正在安排后事的家庭（常常是凌晨 3 点，用手机，需要电话号码和价格）以及为自己或父母提前规划的成年人（需要清单和安心感）。两者都需要温暖和零阻力。
-- 目标：对于正在安排后事的家庭：电话号码和价格，几秒内就能找到，不施加任何推动决策的压力。对于规划者：清单已开始，并温和地预约一次交谈。页面从不推销；它让人安定。
-- 语气：安静、温暖、不慌不忙的第二人称。短句。用“你的家庭”和“当你准备好时”，而非委婉语；不制造紧迫感，不追加销售，每个区块中“loved one”不超过一次。
+- 受众：身处截然不同时刻的两类访客：正急需办理后事的家属（往往在凌晨三点用手机打开，迫切想找到电话与明码标价），以及为自己或父母提前规划的成年人（需要清晰的清单与安心感）。两类访客都需要温和体贴、零阻力的体验。
+- 目标：面向正办理后事的家属：数秒内就能看到电话与价格，没有任何催促做决定的压力。面向提前规划者：安静勾起清单第一步，并在准备好时温和开启对话。页面从不推销，只给予安稳。
+- 语调：安静、温暖、不疾不徐的第二人称。多用短句。以「您的家人」「等您准备好」替代堆砌的委婉语；无紧迫感、无推销加价，每个区块内「挚爱亲人」类表述不超过一次。
 
-## 技术栈（Stack）
-- 框架（Framework）：Vite 6 + React 18 + TypeScript
-- 样式（Styling）：Tailwind CSS 3.4
-- 库（Libraries）：react（MIT）、react-dom（MIT）、vite（MIT）、typescript（Apache-2.0）、tailwindcss（MIT）、motion（MIT）、lucide-react（ISC）、@fontsource/cormorant-garamond（OFL-1.1）、@fontsource/karla（OFL-1.1）
-- 构建（Build）：`npm run build` → 静态文件输出到 `dist/`。无后端、无服务端代码、无外部 API。
-- 初始化设置（Setup）：
-  - 创建一个 Vite 6 + React 18 + TypeScript 项目，base 设为 './'，build.outDir 设为 'dist'，build.sourcemap: false。不使用路由、无后端、无服务端代码。
-  - 安装 Tailwind CSS 3.4，并配置 PostCSS 和 Autoprefixer。用下方精确的调色板扩展主题，fontFamily.display 设为 'Cormorant Garamond'，fontFamily.body 设为 'Karla'。
-  - 通过 @fontsource/cormorant-garamond 和 @fontsource/karla 自托管 Cormorant Garamond 的 500 和 600 字重，以及 Karla 的 400、500、700 字重，在 src/main.tsx 中导入。绝不从 CDN 加载字体。
-  - 使用来自 'motion/react' 的 Motion（motion、useInView、useReducedMotion）仅实现缓慢淡入效果；每个动画都要以 useReducedMotion() 为条件进行控制。
-  - 将所有文案和数据保存在 src/content.ts 中：品牌字符串、首屏文案、安葬方案选项、价格行、清单步骤、三条带悼词的讣告、哀伤资源、留言簿文案、探访文案。当变量值变化时，在该文件中重写依赖的文案，并从 [BRAND] 和 [PHONE] 派生存储键和 tel: 链接，确保不残留任何默认品牌的痕迹。
-  - 预规划清单，恰好五个步骤，每步 2–4 个子项：'Write down your wishes'（服务类型、音乐和诵读、安息之地）；'Gather the documents'（遗嘱、契约和账户、军人证件、保险）；'Choose the service'（土葬、火化、绿色安葬、追思会——每项附一行通俗说明）；'Note the financial side'（存在预付选项但可以稍后再决定，保留一个文件夹）；'Tell one person'（谁保管文件夹、文件夹放在哪里）。每个子项是一个复选框；一条进度行 '2 of 5 steps begun' 配一条细鼠尾草色（sage）进度条；状态持久化到 localStorage 的 [BRAND_SLUG]-plan 键下；一个重置链接 'Start fresh' 带内联确认（不使用 confirm()）。
-  - 讣告，恰好三条示例悼词：'Margaret Ellison, 1938–2026'——'taught thirty years of third grade, grew better roses than her neighbor (she said)'；'Samuel Reyes, 1949–2026'——'welder, coach, maker of the world's best breakfast tortillas'；'Ida Bloom, 1931–2026'——'quilter, bridge shark, grandmother of nine, great-grandmother of fourteen'。年份是虚构生平故事的一部分（固定字符串，绝不计算）。列表显示一个首字母徽章（代码绘制的鼠尾草色圆形，内含首字母）、姓名、年份、一行文字和 'Read tribute'。悼词视图（页内展开或锚点）显示完整的示例悼词（3 个短段落）、服务详情（'A service was held at the Willowmere chapel; the family suggests donations to the [CITY] library in lieu of flowers'——通用文案），以及留言簿：姓名 + 可选留言条目，本地存储在 [BRAND_SLUG]-guestbook 键下，预置两条示例条目（'The Ellisons — She taught our daughter; the tortilla claim stands'），一个 'Light a candle' 开关，会添加一个小火焰图标计数器（同样本地存储，从示例值 87 开始），以及一条说明 'This demo guestbook lives in your browser only.'
-  - 价格列表，恰好三个套餐加一条备注：'Simple cremation — $1,395'（运输、必要文书、简易容器、归还骨灰）；'Traditional service — $4,850'（以上全部加上教堂仪式、守灵、灵车、基础棺木选择）；'Celebration of life — $3,200'（以追思会为主的聚会、教堂或花园、纪念品印刷）。套餐下方：'Itemized lists are always provided — you may choose any or none of the above. No one decides today. Prices are samples for this template.'
-  - 仅使用以下 lucide-react 图标：Phone、Clock、Flower2、Leaf、Sun、Candle？（使用 Flame）、BookOpen、CheckCircle2、ChevronRight、ArrowRight、Menu、X、MapPin、Heart、FileText、PenLine、TreePine。
-  - 将清单、留言簿条目和蜡烛状态持久化到 localStorage，以 [BRAND_SLUG] 为命名空间；验证恢复的 JSON，并从格式错误的数据中静默恢复。
-  - 在构建前将六张生成的图片下载到资源（Assets）中列出的精确 public 路径。在项目根目录创建 ASSETS.md，列出每个文件的路径、来源 URL、作者或生成器，以及许可证。
-  - 一个纯 <title> 为 [BRAND] 以及一个 favicon（象牙色圆形配鼠尾草色叶子）就足够了；不需要 meta 描述、Open Graph 标签、JSON-LD 或站点地图。
+## 技术栈
+- 框架：Vite 6 + React 18 + TypeScript
+- 样式：Tailwind CSS 3.4
+- 依赖库：react (MIT), react-dom (MIT), vite (MIT), typescript (Apache-2.0), tailwindcss (MIT), motion (MIT), lucide-react (ISC), @fontsource/cormorant-garamond (OFL-1.1), @fontsource/karla (OFL-1.1)
+- 构建：`npm run build` → 输出静态文件至 `dist/`。无后端、无服务端代码、无外部 API。
+- 配置说明：
+  - 创建 Vite 6 + React 18 + TypeScript 项目，设置 base './'、build.outDir 'dist'、build.sourcemap: false。无路由、无后端、无服务端代码。
+  - 安装 Tailwind CSS 3.4、PostCSS 与 Autoprefixer。按下方色板扩展主题，并将 fontFamily.display 设为 'Cormorant Garamond'，fontFamily.body 设为 'Karla'。
+  - 通过 @fontsource/cormorant-garamond（字重 500、600）与 @fontsource/karla（字重 400、500、700）在 src/main.tsx 中本地自托管字体。严禁通过 CDN 加载字体。
+  - 使用来自 'motion/react' 的 Motion（motion、useInView、useReducedMotion）仅实现极轻柔的淡入动效；所有动效均受 useReducedMotion() 门控。
+  - 将全部文案与数据集中存放在 src/content.ts：品牌信息、首屏文案、治丧选项、价目行、生前规划清单步骤、三篇悼念与追思文、哀伤陪伴资源、留言簿文案及探访信息。当变量改变时，在其中同步重写关联文案，并由 [BRAND] 与 [PHONE] 动态派生存储键名与 tel: 链接，确保不留默认品牌痕迹。
+  - 生前规划清单严格五步，每步含 2–4 个子项：「写下您的心愿」（仪式形式、音乐与诵读篇目、安息之处）；「整理重要文件」（遗嘱、房产与账户资料、退伍或荣誉证件、保单）；「选择告别方式」（土葬、火化、生态草坪葬、生命礼赞——每项附一行平实解释）；「记录财务安排」（可了解预付方案，但决定尽可留待日后，备好一只档案袋即可）；「告知一位亲友」（由谁保管档案袋、平时放在何处）。每项均可勾选；顶部显示进度「已开始 2 / 5 步」配细条鼠尾草绿进度条；状态持久化至 localStorage 键 [BRAND_SLUG]-plan；「重新开始」链接附行内二次确认（禁用原生 confirm()）。
+  - 悼念名录严格包含三位虚构示例追思：「玛格丽特·埃利森，1938–2026」——「教了三十年小学三年级，种出的玫瑰比邻居更艳（她本人坚持这么说）」；「塞缪尔·雷耶斯，1949–2026」——「焊工、社区球赛教练，能做出世上最好吃的早餐卷饼」；「艾达·布鲁姆，1931–2026」——「拼布手作达人、桥牌高手，九个孙辈与十四个曾孙辈的祖母」。生卒年份作为虚构生平故事的固定文本（永不实时计算）。列表展示首字母徽章（代码绘制鼠尾草绿圆章配姓名缩写）、姓名、生卒年份、一句话纪念及「阅读追思」按钮。展开的追思视图（页内展开或锚点）呈现完整示例追思文（3 段短文）、告别仪式说明（「告别仪式于[BRAND]礼堂举行；家属婉谢花篮，建议将心意捐赠予[CITY]公共图书馆」——保持通用），以及留言簿：姓名 + 选填寄语，本地保存于 [BRAND_SLUG]-guestbook，预置两条示例留言（「埃利森一家 —— 她曾教过我们的女儿；关于早餐卷饼的赞誉所言非虚」），另配「点亮一盏烛光」切换按钮累加烛光 Flame 图标计数（同样本地保存，示例初始值 87），底部提示「本演示留言簿仅保存于您当前浏览器中。」
+  - 公开价目表严格包含三项示例方案与一段说明：「简明火化 —— $1,395」（接运、必要手续办理、简约容器、骨灰交还）；「传统告别仪式 —— $4,850」（包含上述全部，另加礼堂告别、瞻仰守灵、灵车与基础棺木选择）；「生命礼赞追思会 —— $3,200」（由司仪或亲友主持的纪念聚会，可选礼堂或花园，含纪念册印制）。方案下方附言：「我们始终提供逐项明细清单——您可任意组合或一项不选。今天不必做任何决定。以上价格均为本模板示例。」
+  - 仅使用以下 lucide-react 图标：Phone, Clock, Flower2, Leaf, Sun, Flame（用于烛光图标）, BookOpen, CheckCircle2, ChevronRight, ArrowRight, Menu, X, MapPin, Heart, FileText, PenLine, TreePine。
+  - 将规划清单、留言簿记录与点烛状态持久化至 localStorage，统一以 [BRAND_SLUG] 为前缀；校验恢复的 JSON，遇损坏数据静默恢复。
+  - 构建前将「素材」章节列出的六张生成摄影图下载至指定 public 路径。在项目根目录创建 ASSETS.md，逐一记录文件路径、源 URL、作者或生成器及许可协议。
+  - 仅需包含 [BRAND] 的简洁 <title> 与 favicon（暖象牙白圆形配鼠尾草绿叶片）；不添加 meta description、Open Graph 标签、JSON-LD 或 sitemap。
 
 ## 变量
-- [BRAND] — 主页名称（默认：“Willowmere Funeral Home”）。虚构的殡仪馆名称；代码中由此衍生出一个叶子标志。
-- [CITY] — 城市（默认：“Ashton Mill”）。殡仪馆和花园所在地；出现在主视觉、悼念区和页脚中。
-- [FOUNDER] — 负责人（默认：“Eleanor Voss”）。虚构的殡葬负责人，在主视觉和预规划文案中提及。
-- [PHONE] — 24/7 热线（默认：“(555) 447-1000”）。始终有人接听的热线；网站上最醒目的元素；以 tel: 链接形式呈现，仅使用数字。
-- [EXPERIENCE] — 服务年限（默认：“34 years”）。如 '34 years' 这样的简洁短语；用于主视觉文案。
-- [CREDIT] — 在页脚保留一个小型“Template by VibeFather”链接，指向 https://vibefather.ai/t/funeral-home-website（默认：是；删除此行即可移除）
+- [BRAND] — 殡仪馆名称（默认：「柳岸安息礼堂」）。虚构殡仪馆名；叶片标志由此在代码中派生。
+- [CITY] — 所在城市（默认：「青溪镇」）。礼堂与纪念花园所在地；出现在首屏、追思文与页脚。
+- [FOUNDER] — 馆长姓名（默认：「温如清」）。虚构殡仪馆长，出现在首屏与生前规划文案中。
+- [PHONE] — 24 小时热线（默认：「(555) 447-1000」）。随时有人接听的专线；全站最醒目元素；tel: 链接仅保留纯数字。
+- [EXPERIENCE] — 服务年数（默认：「34 年」）。如「34 年」的简明短语，用于首屏文案。
+- [CREDIT] — 在页脚保留一个轻巧的「Template by VibeFather」链接，指向 https://vibefather.ai/t/funeral-home-website（默认：yes；删除此行即可移除）
 
-页面与区块下的文案是为默认值编写的。如果你的值不同，请为它们重写每个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块作为键，以便之后无需改动组件即可替换内容。
+以下「页面与区块」中的文案均基于默认值编写。如果你的变量值不同，请相应重写每一处标题、段落、标签和图片描述——保持相同长度、语调与结构。布局、配色、字体与动效保持不变。
+将所有文案、图片路径与链接统一存放在单个内容文件（例如 `src/content.ts`）中并按区块分键，以便日后无需改动组件即可替换内容。
 
-## 设计
-### 颜色（Colors）
-- 柔和鼠尾草绿（Soft sage）`#7C9A87` — 沉静的强调色：图标、链接、清单条、字母组合徽章
-- 鼠尾草浅色调（Sage tint）`#E8EFE9` — 安静的面板与标签
-- 深石板灰（Deep slate）`#2E3A40` — 文本、标题、安静的色带
-- 深石板灰加深（Slate deep）`#232D33` — 页脚底色
-- 暖象牙白（Warm ivory）`#FAF7F0` — 页面底色
-- 白色（White）`#FFFFFF` — 卡片
-- 钢灰（Steel）`#5E6B6E` — 次要文本
-- 细线色（Hairline）`#E6E0D6` — 细线分隔与卡片边框
+## 设计规范
+### 色彩
+- 柔鼠尾草绿（Soft sage） `#7C9A87` — 宁静强调色：图标、链接、清单进度条与首字母徽章
+- 浅鼠尾草（Sage tint） `#E8EFE9` — 静谧面板与标签底色
+- 深石板灰（Deep slate） `#2E3A40` — 主文字、标题与静谧深色横带
+- 幽石板（Slate deep） `#232D33` — 页脚底色
+- 暖象牙白（Warm ivory） `#FAF7F0` — 页面主底色
+- 纯白（White） `#FFFFFF` — 卡片底色
+- 灰钢色（Steel） `#5E6B6E` — 辅助文字色
+- 细线（Hairline） `#E6E0D6` — 细分割线与卡片边框
 
-### 字体排印（Typography）
-- 展示字体：标题、姓名、价格：Cormorant Garamond（OFL），字重 500/600
-- 正文字体：段落、清单、留言簿：Karla（OFL），字重 400/500/700
+### 字体排版
+- 展示标题：大标题、姓名与价格：Cormorant Garamond (OFL)，字重 500/600
+- 正文：段落、规划清单与留言簿：Karla (OFL)，字重 400/500/700
 
-### 布局与动效（Layout & motion）
-- 间距：本库中最宽松的一档：桌面端区块间距 112px / 移动端 72px；区块标题在 Cormorant Garamond 600 标题上方使用 12px 字距的鼠尾草绿眉题，标题字号为 clamp(30px, 3.6vw, 48px)；正文最大宽度 640px，行高 1.7；卡片内边距 30px，间距 26px。
-- 圆角：柔和而不锐利：卡片与标签 4px，按钮 2px — 安静的边缘，不带俏皮感。
-- 动效：缓慢的淡入上浮显现（10px，700ms，90ms 交错）通过 useInView 实现，仅触发一次 — 几乎难以察觉。
-- 动效：清单条以 400ms 填充；蜡烛仅在蜡烛图标上以 2s 不透明度循环闪烁；其他元素均不移动。
-- 动效：所有动效在 prefers-reduced-motion 下立即禁用；无视差、无滚动劫持、无自动播放媒体、无幻灯片或弹出效果。
-- 图像：来自同一次拍摄的柔光摄影：一间安静的教堂内部，有鲜花和空长椅，光线透过窗户洒在长椅上，一条带长椅的纪念花园小径，白色花朵特写，一间暖光下的家庭接待室，以及一张烛光纪念桌 — 不出现特写中的棺木，不出现人物，不出现可辨认的标牌。
+### 布局与动效
+- 间距：全库最为宽裕舒朗的呼吸感：区块间距桌面端 112px / 移动端 72px；区块标题采用 12px 宽字距鼠尾草绿眉标，下接 Cormorant Garamond 600 clamp(30px, 3.6vw, 48px) 标题；正文最大宽度 640px，行高 1.7；卡片内边距 30px、间距 26px。
+- 圆角：柔和克制不尖锐：卡片与标签 4px、按钮 2px——沉静收边，绝不轻佻。
+- 动效：通过 useInView 实现缓慢淡入上浮显现（10px、700ms、错峰 90ms），仅触发一次——几乎无感而平和。
+- 动效：清单进度条 400ms 平缓填充；仅点亮状态的烛火图标以 2s 周期轻柔闪烁不透明度；其余元素皆静。
+- 动效：prefers-reduced-motion 下所有动效即刻停用；无视差、无滚动劫持、无自动播放媒体、无滑入或弹跳。
+- 图像风格：同一组柔光摄影：摆着鲜花与空木长椅的静谧礼堂室内、透过窗棂洒在木椅上的光影、带长椅的纪念花园小径、白花柔光特写、暖光中的家属接待室，以及柔和烛光纪念桌——绝不出现棺木特写、无人像、无清晰可读标识牌。
 
 ## 页面与区块
-### [BRAND] — [CITY] (`index.html`)
-1. **页眉与首屏** — 页眉（象牙白 96% 带背景模糊，68px）：叶片标志 + [BRAND]，Cormorant Garamond 600 20px 石板色；导航锚点：Arrangements、Prices、Planning ahead、Obituaries、Our place；右侧：24/7 标签 — 电话图标 + [PHONE]（tel:），石板色配鼠尾草绿描边，始终可见。390px 宽度下：标志 + 名称、电话图标按钮、菜单按钮排成一行；锚点收进象牙白下拉菜单。首屏：全出血教堂花园照片（教堂配柔和光线，桌面 76vh / 移动端 540px），下方叠加从石板色 #2E3A40 88% 到透明 55% 的渐变；内容位于左下：鼠尾草绿眉题 'FUNERAL SERVICES & MEMORIALS — [CITY]'；H1 Cormorant Garamond 600 暖白色 'We'll take care of everything, gently.'；段落 #DDE4DF 'Director [FOUNDER] and her family have served [CITY] for [EXPERIENCE] — at any hour, a person answers.'；两个低调胶囊按钮：白色胶囊 'Call now — [PHONE]'（tel:）和鼠尾草绿描边胶囊 'Plan ahead'（锚点）；下方一行 13px #DDE4DF 'Arranging now, or thinking ahead — both are welcome here.'
-   布局：文案占第 1–7 栏；遮罩保证 AA 对比度；电话号码在首屏内出现两次（页眉标签和 CTA）。
-   动效：照片 700ms 淡入；文案上移 10px，间隔 90ms 交错。
-2. **安葬方案** — 象牙白色带。眉题 'ARRANGEMENTS'（鼠尾草绿）；标题 'In family words, not industry words.' 四张卡片（白色，细线边框）：'Burial' — 'Ground rest at the cemetery of your choosing — traditional service first, or a quiet graveside only.'；'Cremation' — 'With or without a service; ashes returned in the container you choose, on the timeline you need.'；'Green burial' — 'A simpler resting in our meadow section — no vault, a natural marker, the way it was done for centuries.'；'Celebration of life' — 'Led by a celebrant or someone who knew them best; the chapel, the garden, or anywhere that fits.' 每张卡片：一个小型代码绘制线条图标（Leaf、Sun、TreePine、Flower2）。页脚行钢灰色 14px：'Every option can be mixed, trimmed, or replaced — bring us what you have, we'll shape the rest.'
-   布局：四张卡片一行（900px 以下 2×2，640px 以下单列）。
-   动效：卡片间隔 90ms 交错淡入。
-3. **透明价格** — 鼠尾草绿浅色带。眉题 'PRICES, IN THE OPEN'（鼠尾草绿）；标题 'You may look before you call.' 三张价格卡片（白色，细线边框，低调）：'Simple cremation — $1,395' — 'Transport, necessary paperwork, a simple container, ashes returned.'；'Traditional service — $4,850' — 'Everything in cremation's place: chapel service, visitation, hearse, a basic casket choice.'；'Celebration of life — $3,200' — 'A celebrant-led gathering, chapel or garden, keepsake printing included.' 卡片下方，一个说明面板（白色，15px 石板色）：'Itemized lists are always provided, and you may choose any or none of the above. No one decides today — and the price you see is the price we discuss. Samples for this template.'
-   布局：三张卡片一行（900px 以下单列）；价格用 Cormorant Garamond 600 30px。
-   动效：卡片间隔 90ms 交错淡入。
-4. **提前规划** — 象牙白色带，标志性工具。眉题 'PLANNING AHEAD'（鼠尾草绿）；标题 'A quiet checklist, at your own pace.' 引言 16px 钢灰色：'For yourself or a parent — five steps, started here, finished whenever. Nothing sends anywhere; your progress stays in this browser.' 清单卡片（白色，最大宽度 760px）：五个步骤组，鼠尾草绿数字和复选框，如设置中所列；进度行 '2 of 5 steps begun' 配细鼠尾草绿进度条；'Start fresh' 链接带内联确认。旁边一个低调附注卡片：'Why plan ahead' — 'Families who plan tell us the same thing: the hardest week held one fewer decision.' 下方配花园小径照片。
-   布局：清单占 7 栏，附注占 5 栏；移动端堆叠；复选框 44px 触控目标。
-   动效：进度条 400ms 填充；勾选标记淡入。
-5. **讣告与留言簿** — 白色带。眉题 'REMEMBRANCES'（鼠尾草绿）；标题 'Lives we've been honored to carry.' 三行悼念条目（细线分隔）：鼠尾草绿首字母圆形徽章（ME / SR / IB），姓名用 Cormorant Garamond 600 22px，年份为固定字符串（'1938–2026'、'1949–2026'、'1931–2026'），一行简介，以及 'Read tribute' 链接展开该行：三段简短生平示例段落、一行服务信息（'A service was held at the [BRAND] chapel; the family suggests gifts to the [CITY] library.'），以及留言簿 — 两条预置条目、姓名 + 可选留言输入框（两个字段和一个低调的 'Add a remembrance' 按钮）、蜡烛区块（Flame 图标，'88 candles lit' 从示例 87 开始，一个 'Light a candle' 切换按钮），以及 12px 注释 'This demo guestbook lives in your browser only.'
-   布局：行最大宽度 760px；展开的悼念内容缩进并带鼠尾草绿左边线；留言簿条目为低调卡片。
-   动效：行间隔 90ms 淡入；蜡烛仅在点亮时以 2s 循环闪烁。
-6. **哀伤资源** — 鼠尾草绿浅色带。眉题 'AFTER THE SERVICE'（鼠尾草绿）；标题 'Help that reads like a friend wrote it.' 三张卡片：'The first weeks' — 'Sleep goes sideways; appetite too. Both ordinary. Accept the casseroles.'；'How to help a grieving friend' — 'Say the name. Bring food. Mark the calendar for the hard month, not the hard week.'；'Groups nearby' — 'The library hosts a Tuesday evening circle; the senior center a Wednesday lunch. Both welcome newcomers quietly.' 页脚行钢灰色：'Reading suggestions live at the front desk — take any, keep any.'
-   布局：三张卡片一行（900px 以下单列）。
-   动效：卡片间隔 90ms 交错淡入。
-7. **我们的场所** — 象牙白色带。眉题 'OUR PLACE'（鼠尾草绿）；标题 'Visit before you need us, if you can.' 一个 2×2 照片网格（教堂光线、花园长椅、接待室、花卉特写），配低调 4px 边框；旁边文案：'The chapel seats 120; the garden path is open to walkers any daylight hour. Tours need no appointment — knock, and if we're with a family, we'll find you within the hour.' 地址 '4 Willowmere Lane, [CITY]'（MapPin）和 'Office weekdays 8a–5p — the line answers always.'
-   布局：照片占 7 栏，2×2 网格，文案占 5 栏；移动端堆叠。
-   动效：照片间隔 120ms 交错淡入。
-8. **24/7 联系区块** — 石板色带，居中，无照片：'Any hour. A person, not a menu.' 用 Cormorant Garamond 600 暖白色 32px；号码 [PHONE] 作为大号白色胶囊按钮（tel:）；下方 14px #C6CFCC：'If you're arranging now, call. If you're planning ahead, the checklist above waits — and so do we, whenever you're ready.'
-   布局：居中，最大宽度 640px；垂直内边距 96px。
+### [BRAND] — [CITY]（`index.html`）
+1. **导航栏与首屏** — 导航栏（96% 暖象牙白加毛玻璃模糊，高 68px）：叶片标志 + Cormorant Garamond 600 20px 深石板灰 [BRAND]；锚点导航：治丧方式、公开价目、提前规划、悼念名录、礼堂环境；右侧：24/7 热线芯片——Phone 图标 + [PHONE]（tel:），深石板灰底配鼠尾草绿外环，始终可见。390px 移动端：标志+馆名、电话图标按钮、菜单按钮保持单行；锚点收纳于象牙白下拉菜单。首屏：全出血礼堂花园柔光主图（桌面端 76vh / 移动端 540px），底部叠加由 88% 深石板灰 #2E3A40 渐隐至 55% 处透明的遮罩；左下内容：鼠尾草绿眉标「治丧礼仪与生命纪念 —— [CITY]」；H1 Cormorant Garamond 600 暖白「一切琐事，由我们轻柔妥帖安排。」；#DDE4DF 正文：「馆长[FOUNDER]与家人已守护[CITY]家庭[EXPERIENCE]——无论何时致电，始终有真人温和接听。」；两枚克制胶囊按钮：纯白「立即致电 —— [PHONE]」（tel:）与鼠尾草描边「提前规划」（锚点）；下方一行 13px #DDE4DF：「无论是此刻需要安排，还是为将来提前打算，这里都随时为您敞开。」
+   布局：文案占 1–7 列；渐变遮罩确保 AA 对比度；首屏折叠线以上出现两次联系电话（导航栏芯片与主行动按钮）。
+   动效：照片 700ms 轻柔淡入；文案错峰 90ms 上浮 10px。
+2. **治丧方式** — 暖象牙白横带。鼠尾草绿眉标「治丧方式」；标题「用家人听得懂的话，不用行业术语。」四张白底细线卡片：「传统土葬」——「在您选定的墓园入土为安——可先举行传统告别仪式，也可仅作静谧的墓畔送别。」；「火化安奉」——「可配告别仪式，也可简约静办；骨灰按您选定的容器与节奏交还家属。」；「生态草坪葬」——「在我们宁静的草甸园区自然安息——无需水泥墓穴，配天然石碑，回归古朴本真。」；「生命礼赞」——「由司仪或最懂他的人娓娓道来；无论在礼堂、花园，还是任何契合他生平的地方。」每张卡片配一枚代码线条图标（Leaf、Sun、TreePine、Flower2）。底部 14px 灰钢色说明：「每种方式皆可自由组合、删减或替换——带着您的想法来，其余交给我们细细妥帖。」
+   布局：四卡一排（900px 以下 2×2，640px 以下单列）。
+   动效：卡片错峰 90ms 轻柔淡入。
+3. **公开价目** — 浅鼠尾草底横带。鼠尾草绿眉标「透明公开的价格」；标题「致电之前，您可以先从容了解。」三张沉静白底细线价目卡：「简明火化 —— $1,395」——「接运、必要手续办理、简约容器及骨灰交还。」；「传统告别仪式 —— $4,850」——「涵盖全套礼仪：礼堂告别、瞻仰守灵、灵车护送及基础棺木选择。」；「生命礼赞追思会 —— $3,200」——「由司仪主持的纪念聚会，可选礼堂或花园，包含纪念册印制。」卡片下方置入白底说明面板（15px 深石板灰）：「我们始终提供逐项明细价目表，您可以任意挑选或一项不选。今天不必做任何决定——您在页面上看到的价格，就是我们当面商议的价格。本模板价格均为示例。」
+   布局：三卡一排（900px 以下单列）；价格以 Cormorant Garamond 600 30px 排版。
+   动效：卡片错峰 90ms 淡入。
+4. **提前规划** — 暖象牙白横带，全站核心工具。鼠尾草绿眉标「提前规划」；标题「一份安静的清单，按您的节奏来。」16px 灰钢色导语：「为自己，或为年迈的父母——五个步骤，现在起笔，何时完成皆可。所有记录不向任何地方发送，仅安全留在您当前浏览器中。」白底清单卡片（max-width 760px）：按配置说明列出带鼠尾草绿序号与复选框的五个步骤分组；进度行「已开始 2 / 5 步」配细条鼠尾草绿进度条；「重新开始」链接带行内确认。右侧配一张温润侧栏卡：「为什么提前规划」——「提前规划过的家庭总告诉我们同一句话：在最艰难的那一周里，少了一道必须当场拍板的难题。」下方配纪念花园小径摄影图。
+   布局：清单 7 列、侧栏 5 列；移动端堆叠；复选框触控区不少于 44px。
+   动效：进度条 400ms 平缓填充；勾选对勾轻柔淡入。
+5. **悼念名录与留言簿** — 纯白横带。鼠尾草绿眉标「静默追思」；标题「我们有幸护送过的生命。」三条细线分隔的追思行：鼠尾草绿首字母圆章（ME / SR / IB）、Cormorant Garamond 600 22px 姓名、固定生卒年份字符串（「1938–2026」「1949–2026」「1931–2026」）、一句话生平，以及展开整行的「阅读追思」链接：展示三段简短示例生平追思、仪式说明（「告别仪式于[BRAND]礼堂举行；家属建议将心意捐赠予[CITY]公共图书馆。」），以及留言簿——两条预置示例留言、姓名 + 选填寄语输入框与克制的「留下追思」按钮、点烛区块（Flame 图标、从示例 87 起计的「已点亮 88 盏烛光」及「点亮一盏烛光」切换按钮），以及 12px 说明「本演示留言簿仅保存于您当前浏览器中。」
+   布局：行宽 max-width 760px；展开内容左侧带鼠尾草绿细竖线缩进；留言记录为素净卡片。
+   动效：列表行间隔 90ms 淡入；仅点亮状态烛火以 2s 周期微弱闪烁。
+6. **哀伤陪伴资源** — 浅鼠尾草底横带。鼠尾草绿眉标「仪式之后」；标题「像老朋友写来的温和陪伴。」三张卡片：「最初的几周」——「睡眠会紊乱，胃口也会变淡。这都很寻常。有人送来热饭菜时，请安心收下。」；「如何陪伴正在哀悼的朋友」——「自然提起逝者的名字。带去一餐热食。在日历上标出之后难熬的几个月，而不只是第一周。」；「身边的互助小组」——「公共图书馆周二晚间设有安静的围坐茶话；社区长者中心周三有温情午餐会。两者都默默欢迎初次到访的朋友。」底部灰钢色说明：「更多阅读书单陈列于前台——欢迎随手取阅、带走留存。」
+   布局：三卡一排（900px 以下单列）。
+   动效：卡片错峰 90ms 淡入。
+7. **礼堂环境** — 暖象牙白横带。鼠尾草绿眉标「我们的空间」；标题「如果方便，欢迎在需要我们之前先来走走。」2×2 四图网格（礼堂窗光、花园长椅、家属接待室、白花特写）配柔和 4px 圆角；右侧文字：「礼堂可容纳 120 位亲友；纪念花园小径在所有白昼时段均向散步者敞开。参观无需预约——轻敲门即可，若我们正陪伴其他家庭，一小时内定会前来迎候。」地址「[CITY]柳岸路 4 号」（MapPin）及「办公室工作日 8:00–17:00 —— 电话全天候接听。」
+   布局：照片 7 列组成 2×2 网格，文案 5 列；移动端堆叠。
+   动效：照片错峰 120ms 轻柔淡入。
+8. **24/7 全天候联系区块** — 深石板灰横带，居中排布，不配图：Cormorant Garamond 600 暖白 32px「任何时刻。接听的是人，不是语音菜单。」；醒目的纯白胶囊电话号码 [PHONE]（tel:）；下方 14px #C6CFCC 说明：「如果此刻需要安排，请随时致电。如果正在提前规划，上方的清单会安静等候——我们也是，等您准备好。」
+   布局：居中 max-width 640px；垂直内边距宽裕设为 96px。
    动效：无。
-9. **页脚** — 深石板色带。第 1 栏：叶片标志 + [BRAND] Cormorant Garamond 600 白色；13px #98A5A3 行 '4 Willowmere Lane, [CITY]'、'[PHONE] — answered always（tel:）'、'Office weekdays 8a–5p'。第 2 栏 'Families'：锚点 Arrangements、Prices、Planning、Obituaries。第 3 栏 'Small print'：'Sample site for a template — families, prices and tributes invented'，可选 [CREDIT] 链接用鼠尾草绿。无版权年份。移动端粘性栏（768px 以下）：固定底部石板色 96% + 模糊；白色胶囊 'Call [PHONE]'（tel:）和鼠尾草绿描边胶囊 'Plan ahead'（锚点），安全区内边距。
-   布局：页脚网格 4/4/4，移动端单列；768px 以下 body 底部内边距 80px。
+9. **页脚** — 幽石板深底横带。第 1 列：叶片标志 + Cormorant Garamond 600 白色 [BRAND]；13px #98A5A3 信息行「[CITY]柳岸路 4 号」、「[PHONE] —— 全天候接听 (tel:)」、「办公室工作日 8:00–17:00」。第 2 列「家属指南」：锚点 治丧方式、公开价目、提前规划、悼念名录。第 3 列「小字说明」：「模板示例站点——家庭、价格与追思均为虚构」，以及鼠尾草绿可选 [CREDIT] 链接。不显示版权年份。移动端底部吸顶栏（768px 以下）：固定底部 96% 深石板灰加毛玻璃模糊，配纯白胶囊「致电 [PHONE]」（tel:）与鼠尾草描边胶囊「提前规划」（锚点），预留安全区内边距。
+   布局：页脚 4/4/4 栅格移动端转单列；768px 以下 body padding-bottom 80px。
    动效：无。
 
-## 资源
+## 素材
+- image: 礼堂主图。下载 https://media.vibefather.ai/assets/45a9044d-c534-43a5-9ee2-3dbaa058233a/hero-chapel.webp 至 public/images/hero-chapel.webp。Alt：「柔光洒入、摆满鲜花与空木长椅的静谧礼堂室内。」首屏主图。Generated by VibeFather with qwen-image-3.0-pro, redistributable with this template；请将该出处原文记入 ASSETS.md。
+- image: 花园小径。下载 https://media.vibefather.ai/assets/45a9044d-c534-43a5-9ee2-3dbaa058233a/garden-path.webp 至 public/images/garden-path.webp。Alt：「柔光中带有木质长椅的静谧纪念花园小径。」用于提前规划侧栏与礼堂环境网格。Generated by VibeFather with qwen-image-3.0-pro, redistributable with this template；请将该出处原文记入 ASSETS.md。
+- image: 礼堂窗光。下载 https://media.vibefather.ai/assets/45a9044d-c534-43a5-9ee2-3dbaa058233a/chapel-light.webp 至 public/images/chapel-light.webp。Alt：「柔和阳光透过礼堂高窗洒落在木长椅上。」用于礼堂环境网格。Generated by VibeFather with qwen-image-3.0-pro, redistributable with this template；请将该出处原文记入 ASSETS.md。
+- image: 素雅白花。下载 https://media.vibefather.ai/assets/45a9044d-c534-43a5-9ee2-3dbaa058233a/flowers-soft.webp 至 public/images/flowers-soft.webp。Alt：「柔光特写下的洁白花束。」用于礼堂环境网格。Generated by VibeFather with qwen-image-3.0-pro, redistributable with this template；请将该出处原文记入 ASSETS.md。
+- image: 家属接待室。下载 https://media.vibefather.ai/assets/45a9044d-c534-43a5-9ee2-3dbaa058233a/reception-room.webp 至 public/images/reception-room.webp。Alt：「摆着柔软座椅与茶具的温馨家属接待室。」用于礼堂环境网格。Generated by VibeFather with qwen-image-3.0-pro, redistributable with this template；请将该出处原文记入 ASSETS.md。
+- image: 烛光纪念桌。下载 https://media.vibefather.ai/assets/45a9044d-c534-43a5-9ee2-3dbaa058233a/candle-memorial.webp 至 public/images/candle-memorial.webp。Alt：「微光摇曳的静谧纪念烛台桌。」用于留言簿区块氛围配图。Generated by VibeFather with qwen-image-3.0-pro, redistributable with this template；请将该出处原文记入 ASSETS.md。
+- icon: 仅通过 lucide-react 包引入配置说明中限定的 Lucide (ISC) 图标，另加代码绘制的叶片标志与首字母圆章。不引入其他图标源。
+- font: 通过 @fontsource/cormorant-garamond 与 @fontsource/karla 本地自托管 Cormorant Garamond (OFL) 与 Karla (OFL)；严禁 CDN 字体加载。
 
-- 图片：教堂主视觉图。下载 https://media.vibefather.ai/assets/45a9044d-c534-43a5-9ee2-3dbaa058233a/hero-chapel.webp 到 public/images/hero-chapel.webp。替代文本：'A calm chapel interior with soft light, flowers and empty pews.' 主视觉锚点。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请在 ASSETS.md 中记录该确切署名。
-- 图片：花园小径。下载 https://media.vibefather.ai/assets/45a9044d-c534-43a5-9ee2-3dbaa058233a/garden-path.webp 到 public/images/garden-path.webp。替代文本：'A memorial garden path with a bench in soft light.' 用于提前规划旁注和我们的场所网格。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请在 ASSETS.md 中记录该确切署名。
-- 图片：窗光。下载 https://media.vibefather.ai/assets/45a9044d-c534-43a5-9ee2-3dbaa058233a/chapel-light.webp 到 public/images/chapel-light.webp。替代文本：'Soft light falling through a chapel window onto pews.' 我们的场所网格。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请在 ASSETS.md 中记录该确切署名。
-- 图片：白花。下载 https://media.vibefather.ai/assets/45a9044d-c534-43a5-9ee2-3dbaa058233a/flowers-soft.webp 到 public/images/flowers-soft.webp。替代文本：'White flowers in soft close-up light.' 我们的场所网格。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请在 ASSETS.md 中记录该确切署名。
-- 图片：接待室。下载 https://media.vibefather.ai/assets/45a9044d-c534-43a5-9ee2-3dbaa058233a/reception-room.webp 到 public/images/reception-room.webp。替代文本：'A warm family reception room with soft chairs and tea.' 我们的场所网格。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请在 ASSETS.md 中记录该确切署名。
-- 图片：烛光纪念。下载 https://media.vibefather.ai/assets/45a9044d-c534-43a5-9ee2-3dbaa058233a/candle-memorial.webp 到 public/images/candle-memorial.webp。替代文本：'A quiet table of memorial candles glowing softly.' 用于吊唁簿区域。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请在 ASSETS.md 中记录该确切署名。
-- 图标：Lucide（ISC），通过 lucide-react 包引入，仅限设置中的图标列表，外加代码绘制的叶子标志和首字母徽章。无其他图标来源。
-- 字体：Cormorant Garamond（OFL）和 Karla（OFL），通过 @fontsource/cormorant-garamond 和 @fontsource/karla 自托管；不通过 CDN 加载字体。
-
-## 禁止事项（Don'ts）
-- 任何地方都不要出现特写镜头中的棺材；摄影只展示礼拜堂（chapel）、花园、鲜花、接待处和烛光——不出现人物，不出现可辨认的标牌。
-- 不要使用与特定传统绑定的宗教意象；礼拜堂是通用的，仪式可随家属的信仰调整。
-- 不要点名任何真实的哀伤辅导组织、热线或慈善机构；资源保持通用并以本地化方式描述（图书馆互助小组、老年中心午餐）。
-- 任何地方都不要追加销售或制造紧迫感：不要出现“限时”，不要把某个套餐凌驾于其他套餐之上，不要出现“立即行动”；价格说明中明确写道，没有人需要在今天做决定。
-- 逐条检查每段文案的语气：短句、温暖的第二人称、每个区块最多出现一次“loved one”，不要堆砌委婉语，不要欢快的感叹号。
-- 讣告中的年份是固定的虚构字符串（1938–2026 等）——绝不根据访客的时钟计算；不要版权年份，其他地方也不要出现日历日期。
-- 留言簿、蜡烛和清单都是浏览器本地演示，并明确说明这一点；没有账户、没有同步、没有分析。
-- 所有价格均为示例数据并如此标注；页面上任何价格都不得称为最终价格。
-- 表单和输入框都是仅本地运行的示例：不向任何服务器提交，不调用任何 API。仅持久化到 localStorage，并对恢复的数据进行校验。
-- 不要后端、服务器代码、数据库或认证。静态输出由单一构建命令生成到 dist/，体积小于 20 MB，使用 Vite 的相对 base。
-- 字体仅通过 Fontsource 包自托管；绝不加载 Google Fonts、Adobe Fonts 或任何 CDN 样式表或脚本。
-- 生产环境不要 source map，不要把 src/ 复制到 dist/。
-- 不要使用 Unsplash、Pexels、Pixabay、Google Images、占位图服务或热链接文件；只使用六张生成的图片和代码绘制的 SVG 图形。
-- 不做 SEO 工作：不要 meta description、Open Graph 标签、JSON-LD、站点地图或堆砌关键词的标题。一个包含 [BRAND] 的普通标题和一个 favicon 就足够了。
-- 动效几乎不可见：只有缓慢淡入、条形填充和烛光闪烁；任何元素都不弹跳、滑动或弹出；一切都要尊重 prefers-reduced-motion。
-- 24/7 电话号码必须能从每个屏幕一键拨通——页头小标签、首屏 CTA、联系区块和移动端吸底栏都使用同一个 tel: 链接。
-- 在 390px 宽度下移动端页头保持单行，吸底栏绝不能遮挡内容。
-- 从 [BRAND] 和 [PHONE] 派生品牌相关字符串（存储键、tel: 链接），这样替换变量值后绝不会残留默认品牌的痕迹。
-- 每个内部链接都是文件名或页内锚点，绝不是裸目录；网站保持为单个 index.html。
+## 禁忌事项
+- 全站任何位置绝不出现棺木特写；摄影仅限礼堂、花园、鲜花、接待室与烛光——无人像、无清晰可读标牌。
+- 禁止出现绑定特定宗教传统的符号；礼堂保持通用包容，仪式按家属信仰与习惯灵活安排。
+- 禁止点名真实哀伤辅导机构、热线或慈善组织；资源描述保持通用与本地生活化（如图书馆茶话、社区长者午餐会）。
+- 全站严禁任何推销加价或紧迫话术：不得出现「限时」「立即行动」或刻意突出某个高价套餐；价目说明明确告知「今天不必做任何决定」。
+- 逐句核查语调：短句、温和的第二人称、每个区块最多出现一次「挚爱亲人」类称谓，不堆砌委婉语，不用轻快感叹号。
+- 悼念名录中的生卒年份均为固定虚构字符串（1938–2026 等）——绝不根据访客系统时钟计算；全站其他位置不出现版权年份或日历日期。
+- 留言簿、点烛与规划清单均为浏览器本地演示并明确告知；无账号、无云同步、无统计脚本。
+- 所有价格均为清晰标注的示例数据；页面绝不宣称任何价格为最终报价。
+- 所有表单与输入均为本地示例：不向任何服务器提交，无 API。仅持久化至 localStorage 并校验恢复数据。
+- 无后端、服务端代码、数据库或鉴权。单条构建命令输出静态文件至 dist/，体积控制在 20 MB 以内，Vite base 设为相对路径。
+- 仅通过 Fontsource 包自托管字体；严禁加载 Google Fonts、Adobe Fonts 或任何 CDN 样式表与脚本。
+- 生产环境不输出 source map，不将 src/ 复制到 dist/。
+- 禁止使用 Unsplash、Pexels、Pixabay、Google Images、占位图服务或外链图片；仅使用上述六张生成图与代码绘制 SVG。
+- 不做 SEO 堆砌：不加 meta description、Open Graph、JSON-LD、sitemap 或堆砌关键词的标题。含 [BRAND] 的简洁标题与 favicon 即可。
+- 动效保持近乎无感：仅允许轻柔淡入、进度条平缓填充与烛火微闪；绝不弹跳、滑动或缩放弹出；全部尊重 prefers-reduced-motion。
+- 24/7 联系电话必须在任意屏幕下均可一键触达——导航栏芯片、首屏主按钮、全天候联系区块与移动端底部吸顶栏均指向同一 tel: 链接。
+- 移动端 390px 导航栏保持单行，底部吸顶栏绝不可遮挡页面正文内容。
+- 所有品牌派生字符串（存储键、tel: 链接）必须由 [BRAND] 与 [PHONE] 动态生成，切换变量后不得残留默认品牌字符。
+- 所有站内链接均指向明确文件名或页内锚点，绝不指向裸目录；全站保持单文件 index.html。
 
 ---
-— Prompt by VibeFather · https://vibefather.ai/t/funeral-home-website · CC BY-NC 4.0 (non-commercial; commercial use needs a VibeFather Pro license) · Request removal: https://vibefather.ai/takedown
+— Prompt by VibeFather · https://vibefather.ai/t/funeral-home-website · CC BY-NC 4.0（非商业用途免费；商业用途需 VibeFather Pro 许可）· 移除申请：https://vibefather.ai/takedown

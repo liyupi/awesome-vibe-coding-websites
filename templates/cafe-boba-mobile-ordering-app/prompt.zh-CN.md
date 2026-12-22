@@ -1,37 +1,38 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
-# Cafe Boba 移动点单应用
+# 咖啡与波霸茶饮移动点单应用
 
-完全按照以下描述构建此网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
+严格按照以下说明构建此网站。请将 [VARIABLES] 替换为你自己的值，其余内容保持不变。
 
 ## 简介
-一个真正的全出血响应式移动优先精品咖啡与波霸茶自取订购 PWA，名为 [BRAND]（'[STORE_LOCATION]'），重点展示招牌饮品 '[HERO_DRINK]' 和 '[LOYALTY_CLUB]'。移动端使用简洁的 4 标签底部栏（Order、Rewards、Orders、Profile）；桌面端使用简洁的顶部栏 + 宽敞的菜单网格 + 粘性右侧 Order Bag 与 Active Queue 侧栏（绝不使用假手机边框）。以 6 张风格统一的棚拍饮品与糕点照片为锚点（每张在菜单上唯一使用，相邻照片零重复！）。包含分类跳转胶囊、交互式饮品定制底部抽屉/模态框（杯型、热/冰、冰量、甜度 %、奶替换、配料并实时计算价格）、交互式 8 印章集点卡、持久化 localStorage Order Bag 与模拟 Checkout，以及动画化的 Live Pickup Queue Ticket 屏幕（'#A-204 · Crafting -> Ready'）。
+一款真正全宽响应式的移动优先精品咖啡与手作波霸茶饮到店自提点单 PWA 应用，品牌名为 [BRAND]（位于「[STORE_LOCATION]」），重点推介当季招牌饮品「[HERO_DRINK]」及「[LOYALTY_CLUB]」。移动端配备简洁的 4 标签底部导航栏（点单、积分礼遇、订单、我的）；桌面端采用清爽顶栏 + 宽敞菜单网格 + 粘性右侧购物袋与实时排队进度栏（绝不使用虚假手机外框）。视觉上以 6 张风格统一的影棚级饮品与烘焙摄影作品为锚点（每张照片在菜单中各自独立使用，绝不相邻重复！）。核心功能包括：分类快速跳转胶囊、互动式饮品客制化底部抽屉/弹窗（杯型、冰/热、冰度、甜度百分比、换奶选项、小料加选，并实时汇总价格）、互动式 8 枚印章会员集点卡、基于 localStorage 持久化的购物袋与模拟结算，以及动态实时自提取餐号牌界面（「#A-204 · 制作中 -> 可取餐」）。
 
-- 受众：精品咖啡馆、抹茶吧、波霸茶品牌、食品科技构建者和酒店业设计师，正在发布移动自取应用。
-- 目标：交付一个开胃、有触感的自取订购 PWA 起步模板，开箱即用，具备逼真的饮品定制和自取跟踪。
-- 基调：温暖的手工咖啡馆式待客之道，清爽的现代清晰感，开胃的棚拍质感。
+- 目标受众：精品咖啡馆、抹茶茶室、手作波霸茶饮品牌、餐饮科技开发者以及打造移动自提点单应用的体验设计师。
+- 核心目标：交付一款令人垂涎且触感温润的移动自提点单 PWA 起始模板，开箱即带真实的饮品客制化加价逻辑与实时取餐进度追踪。
+- 品牌基调：温暖的匠心咖啡馆待客之道、利落清透的现代秩序、令人食欲大开的影棚精修质感。
 
 ## 技术栈
 - 框架：Vite 5 + React 18 + TypeScript
 - 样式：Tailwind CSS 3.4
-- 库：lucide-react（ISC）、@fontsource/plus-jakarta-sans（OFL-1.1）、@fontsource/inter（OFL-1.1）、@fontsource/jetbrains-mono（OFL-1.1）
-- 构建：`npm run build` → `dist/` 中的静态文件。无后端、无服务器代码、无外部 API。
-- 设置：
-  - 配置 Vite，base: './' 和 build: { sourcemap: false }。
-  - 在 src/main.tsx 中导入 @fontsource/plus-jakarta-sans（600、700、800）、@fontsource/inter（400、500、600）和 @fontsource/jetbrains-mono（400、500）。
-  - 从 Assets 下载全部 6 张风格统一的饮品与糕点 webp 照片到 public/assets/，并严格通过相对路径 ./assets/<file> 加载它们。
-  - 将 6 个独特的旗舰照片菜单项、自定义选项与加价、忠诚印章奖励和 2 个预置的历史订单存储在 src/content.ts 中；在 Order Bag 中预置 1 个可自定义项，并在 localStorage 中持久化一个活跃的示例取货单选项。
+- 依赖库：lucide-react (ISC)、@fontsource/plus-jakarta-sans (OFL-1.1)、@fontsource/inter (OFL-1.1)、@fontsource/jetbrains-mono (OFL-1.1)
+- 构建：`npm run build` → 输出静态文件至 `dist/`。无后端、无服务端代码、无外部 API。
+- 项目配置：
+  - 在 Vite 配置中设置 base: './' 与 build: { sourcemap: false }。
+  - 在 src/main.tsx 中引入 @fontsource/plus-jakarta-sans (600, 700, 800)、@fontsource/inter (400, 500, 600) 与 @fontsource/jetbrains-mono (400, 500)。
+  - 从「素材」部分将全部 6 张风格统一的饮品与烘焙 webp 照片下载至 public/assets/，并严格通过相对路径 ./assets/<file> 加载。
+  - 在 src/content.ts 中存储 6 款独立实拍招牌菜单单品、客制化选项及加价规则、会员集点奖励以及 2 条预置历史订单；预先在购物袋中放入 1 件可客制化饮品，并提供保存在 localStorage 中的实时自提取餐示例号牌。
 
 ## 变量
-- [BRAND] — 咖啡馆与茶饮店名称（默认：“Sora Tea & Espresso”）。虚构的特色咖啡馆/波霸奶茶店名
-- [STORE_LOCATION] — 取货地点与预计送达时间（默认：“Capitol Hill · Pickup in 4 min”）。紧凑的门店取货栏副标题
-- [HERO_DRINK] — 招牌季节特饮（默认：“Ceremonial Oat Matcha Cloud”）。主视觉区主推饮品名称
-- [LOYALTY_CLUB] — 会员计划标题（默认：“Leaf & Bean Stamp Card”）。8 次集章奖励俱乐部的名称
-- [CREDIT] — 在页脚保留一个小型“Template by VibeFather”链接，指向 https://vibefather.ai/t/cafe-boba-mobile-ordering-app（默认：是；删除此行即可移除）
+- [BRAND] — 咖啡馆与茶饮店名称（默认值：「云岚茶咖」）。原创精品咖啡/波霸茶饮品牌名
+- [STORE_LOCATION] — 自提门店与预计取餐时间（默认值：「安福路店 · 约 4 分钟可取」）。精炼的门店自提副标题
+- [HERO_DRINK] — 当季招牌饮品（默认值：「宇治抹茶燕麦云顶」）。主推招牌饮品名称
+- [LOYALTY_CLUB] — 会员集点计划名称（默认值：「茶豆集章礼遇卡」）。8 枚印章积分俱乐部名称
+- [CREDIT] — 在页脚保留一行小字「Template by VibeFather」链接至 https://vibefather.ai/t/cafe-boba-mobile-ordering-app（默认：保留；删除此行即可移除）
 
-“页面与区块”下的文案是按默认值撰写的。如果你的取值不同，请为它们重写每一个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块作为键，以便之后无需改动组件即可替换内容。
+「页面与区块」中的文案均针对默认值编写。若你的变量值不同，请按相同长度、语气与结构重写每一处标题、段落、标签和图像文案。布局、色彩、字体排版与动效保持原样不变。
+将所有文案、图片路径与链接集中存放在单个内容文件（例如 `src/content.ts`）中并按区块分键管理，以便日后无需改动组件即可替换内容。
 
 ---
-这是 VibeFather Pro 模板公开的部分。页面区块、布局、动效和素材说明仅对 Pro 会员开放：https://vibefather.ai/templates/cafe-boba-mobile-ordering-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=pro-prompt-zh
+这是 VibeFather Pro 模板公开预览的部分。完整中文/英文提示词（设计细节、完整页面区块、动效与素材指令）及工程源码仅对 Pro 会员开放：https://vibefather.ai/zh/templates/cafe-boba-mobile-ordering-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=pro-prompt-zh

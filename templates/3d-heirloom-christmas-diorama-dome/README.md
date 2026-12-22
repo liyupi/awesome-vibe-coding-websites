@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/3d-heirloom-christmas-diorama-dome?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-heirloom-christmas-diorama-dome/f80b3442-e3b6-41ac-b903-7f9aa850130c/webp.e8b735d9d3.webp" width="100%" alt="3D Heirloom Christmas Diorama Dome — 3D Interactive Glass Cloche Christmas Diorama &amp; Shake Dome built by GPT-6.3 Astra and Claude Fable 5.2"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-heirloom-christmas-diorama-dome?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-heirloom-christmas-diorama-dome?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 Hold an heirloom glass cloche winter diorama in real-time Three.js 3D. Mounted on a turned walnut and brushed-brass pedestal with a custom engraved nameplate, this tall refractive glass dome houses four intricately sculpted miniature worlds—Alpine Starlight Chapel, Winter Harbor Lighthouse, Midnight Toy Shoppe, and Reindeer Aurora Clearing. Shake the dome with your mouse or button to whip 1,500 buoyant snowflakes and gold-leaf glitter into a gentle fluid vortex accompanied by music-box celesta chimes, customize the dedication via a shareable #gift= URL, and export a 20-second shake-reveal video.
 

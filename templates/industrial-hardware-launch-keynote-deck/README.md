@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/industrial-hardware-launch-keynote-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/industrial-hardware-launch-keynote-deck/5ba9f2e5-a13d-4d09-a203-254ff4e10899/webp.e4d4bb9838.webp" width="100%" alt="Industrial Hardware Launch Keynote Deck — Industrial Hardware Launch 16:9 Keynote Deck built by GPT-6.2 Sol and Gemini 4 Neon"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/industrial-hardware-launch-keynote-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/industrial-hardware-launch-keynote-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A precision-engineered 12-slide 16:9 interactive keynote deck crafted for hardware startups, industrial design studios, and acoustic/spatial device launches. Built in a disciplined matte-obsidian, bead-blasted titanium, and signal-orange aesthetic anchored by 4 original studio hardware photographs, featuring an interactive acoustic frequency & battery-endurance simulator slide, CNC tolerance breakdowns, exploded BoM matrices, full keyboard/touch navigation, G thumbnail grid, N speaker notes with live timer, F fullscreen mode, and crisp 1-slide-per-page @media print PDF export.
 

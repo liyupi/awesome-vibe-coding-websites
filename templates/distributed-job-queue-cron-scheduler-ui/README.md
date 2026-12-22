@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/distributed-job-queue-cron-scheduler-ui?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/distributed-job-queue-cron-scheduler-ui/3b1bc3ae-43a4-458d-8d25-1112b64b13bb/webp.bff142f423.webp" width="100%" alt="Distributed Job Queue Cron Scheduler UI — Backend Worker Queue &amp; Cron Scheduler UI built by Gemini 4 Neon"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/distributed-job-queue-cron-scheduler-ui?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/distributed-job-queue-cron-scheduler-ui?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A precision B2B backend infrastructure console for orchestrating distributed worker queues and scheduled cron jobs. Pairs an interactive 5-field visual Cron Expression Builder (computing plain-English translations and the next 8 upcoming execution timestamps purely in TypeScript) with a multi-queue job throughput and dead-letter retry workbench supporting Active, Delayed, Completed, and Failed Dead-Letter tabs, one-click Trigger Run Now, Retry Job, Retry All Dead-Letter, Pause/Resume Queue, formatted JSON payload and stack-trace inspection, worker concurrency monitors, and localStorage persistence.
 

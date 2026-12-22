@@ -1,39 +1,40 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
-# 3D 节日树与装饰品工作室
+# 3D 节日树与挂饰工作室
 
-完全按照以下描述构建此网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
+请严格按照以下说明构建本网站。将 [VARIABLES] 替换为你自己的内容，其余部分保持不变。
 
 ## 简介
-由 [ATELIER_NAME] 打造终极、值得画廊收藏的 **Three.js 3D 互动圣诞树装饰与礼物拆封工坊**，为 [RECIPIENT_NAME] 精心装饰，来自 [SENDER_NAME]（'[TREE_DEDICATION]'）。风格仿若精致的巴黎假日工坊（`#09120E` 深天鹅绒常青沙龙、`#111E18` 深松木 UI 玻璃、`#E6C478` 香槟箔金、`#C42B37` 猩红漆器彩球、`#FAF6EE` 暖奶油象牙墨、`#9CD8FF` 霜晶微光），打造一场格外繁茂、欢欣的 20+ 模块 Three.js 体验：(1) **体积感繁茂 3D 云杉树与沙龙布景** — 丰富层叠的有机松枝（数百个带角度的实例化枝条/针叶簇，配有细微雪霜撒粉滑块，绝非扁平光滑的圆锥体！）、螺旋缎面香槟丝带花环、180+ 暖光闪烁小灯，由自定义柔和散景叠加辉光着色器驱动，含 4 种实时闪烁模式（`Candlelight Breathe`、`Spiral Cascade`、`Starlight Twinkle`、`Steady Warmth`）、一盏点亮的多点 **水晶星树顶**、编织象牙树裙铺于温暖人字拼花地板上、柔和漂浮的金色散景尘埃，以及 4 个精美包装的 3D 礼盒依偎在下层枝条下；(2) **直接射线投射点击悬挂 3D 装饰品放置** — 初始加载时预装饰 28 个精选装饰品，让主视觉镜头如编辑杂志般惊艳！访客从 6 种程序化 PBR 装饰品类型中选择（`Hand-Blown Glass Bauble` 含 5 种漆色、`Faceted Crystal Snowflake`、`Burnished Brass Bell`、`Vintage Candy Cane`、`Velvet Ribbon Bow`、`Golden Wish Medallion` 承载简短自定义心愿词！），并点击 3D 树冠的任意位置，在该精确 3D 点悬挂新装饰品，带逼真的轻柔钟摆摆动、闪光迸发，以及细腻的 Web Audio 玻璃叮当声 + 竖琴泛音；还支持 `Undo`、`Clear Extras` 和 `Auto-Trim Signature` 预设；(3) **树下 4 个可点击拆封礼物** — 点击树下任意 3D 礼盒，其盒盖在金色纸屑雨中升起，并打开一张由 [SENDER_NAME] 撰写的温暖纪念卡/礼券（可在 Gift Customizer 中编辑！）；(4) **5 种精选灯光主题与程序化竖琴/铃声音轨** — 即时全场景氛围变换（`Warm Candlelight Gold`、`Nordic Frosted White`、`Royal Emerald & Ruby`、`Sugarplum Vintage`、`Midnight Aurora`），搭配轻柔的程序化 Web Audio 假日竖琴/钢片琴环境音、彩球叮当声、丝带沙沙声和风铃闪光声；以及 (5) **可分享的 `#gift=` 装饰树 URL + 360° 转台 WebM 与 2x 贺卡 PNG 导出** — 将精确的自定义装饰品位置、灯光氛围、树献词和 4 个礼盒备注序列化为可分享的 `#gift=` 链接，并导出带音乐的 15 秒丝滑 **360° 转台树 `.webm` 视频**和 **2x 高 DPI 假日贺卡 PNG**！
+由 [ATELIER_NAME] 倾心打造、专为 [RECIPIENT_NAME] 定制并署名为 [SENDER_NAME] 的画廊级 **Three.js 3D 互动圣诞树装扮与拆礼工坊**（「[TREE_DEDICATION]」）。整体视觉宛如一座雅致的巴黎假日沙龙（`#09120E` 深丝绒常青沙龙底色、`#111E18` 深松林玻璃拟态控件、`#E6C478` 香槟金箔、`#C42B37` 绯红漆面挂球、`#FAF6EE` 暖奶油象牙文字、`#9CD8FF` 霜晶微光），通过 20+ 模块化 Three.js 架构呈现极尽丰盈愉悦的节日体验：（1）**丰茂立体 3D 云杉树与沙龙布景**——层叠舒展的有机松枝结构（数百组带角度实例化松枝与针叶簇，配备精细的积雪霜覆滑块，绝非呆板光滑的圆锥体！）、螺旋缠绕的香槟缎面丝带花环、180+ 盏由自定义柔焦散景叠加辉光着色器驱动的暖色串灯，支持 4 种实时闪烁韵律（`烛光呼吸`、`螺旋流瀑`、`星光闪烁`、`恒温暖光`），顶端矗立流光溢彩的多芒**水晶树顶星**，底部铺设编织象牙白树裙于人字拼暖木地板之上，空气中飘浮柔和金色散景光尘，低枝下静卧 4 只精致丝带包装的 3D 礼盒；（2）**射线投射直点挂饰 3D 装扮系统**——初始加载即已精心装点 28 件精选挂饰，确保首屏定格即达杂志封面级美感！访客可从 6 种程序化 PBR 材质挂饰中自由挑选（5 种漆面配色的`手工吹制玻璃挂球`、`多面体水晶雪花`、`抛光黄铜铃铛`、`复古拐杖糖`、`丝绒蝴蝶结`以及可镌刻短祝词的`金色心愿徽章`），点击 3D 树冠枝叶任意位置即可精准挂上新挂饰，并伴随自然轻柔的钟摆晃动、星尘迸发与清脆细腻的 Web Audio 玻璃轻碰加竖琴泛音；同时支持`撤销`、`清除新增`与`一键大师配饰`预设；（3）**树下 4 只可点击拆封的 3D 礼盒**——点击树下任意礼盒，盒盖伴随金色纸屑飞舞轻盈掀开，弹出由 [SENDER_NAME] 亲笔撰写的暖心纪念卡/心愿券（支持在礼盒定制抽屉中实时编辑！）；（4）**5 套精选光影主题与程序化竖琴铃音配乐**——一键切换整场氛围光影（`暖烛香槟金`、`北欧霜雪白`、`皇家祖母绿与红宝石`、`复古糖梅梦境`、`午夜极光`），配合温润的 Web Audio 程序化节日竖琴/钢片琴氛围音景、挂球清脆轻响、丝带摩挲声与星光风铃；（5）**可分享的 `#gift=` 装扮树链接 + 360° 旋转展台 WebM 视频与 2x 贺卡 PNG 导出**——将精确的自定义挂饰三维坐标、光影主题、圣诞树题词及 4 份礼盒寄语完整序列化至 `#gift=` 分享链接，并支持导出 15 秒丝滑配乐 **360° 旋转展示 `.webm` 视频**与 **2x 高清节日贺卡 PNG**！
 
-- 受众：所有庆祝圣诞节的人——情侣、家庭、远程团队，以及想要装饰并发送个性化 3D 圣诞树礼物的设计爱好者。
-- 目标：带来即时的“我必须把这个发给朋友”的反应：第一帧即杂志封面级的 3D 树之美、令人上瘾的点击悬挂装饰品物理效果，以及轻松自如的礼物分享。
-- 基调：编辑式奢华温暖：天鹅绒常青阴影、香槟金光、闪耀的手吹玻璃，以及轻柔的竖琴闪光。
+- 目标受众：所有欢度圣诞的群体——情侣、家庭、远程团队与热爱设计的朋友，希望亲手装扮并寄出一棵独一无二的 3D 圣诞树礼物。
+- 建设目标：在第一眼即触发「我一定要发给朋友看看」的分享冲动：第一帧即达杂志封面级 3D 圣诞树美学、令人爱不释手的点击挂饰物理反馈，以及零门槛的礼赠分享体验。
+- 风格基调：编辑级奢华暖意——深丝绒常青幽影、香槟金光晕、晶莹手工吹制玻璃与轻盈竖琴星芒。
 
 ## 技术栈
 - 框架：Vite 5 + React 18 + TypeScript
 - 样式：Tailwind CSS 3.4
-- 库：three（MIT）、@types/three（MIT）、lucide-react（ISC）、@fontsource/playfair-display（OFL-1.1）、@fontsource/plus-jakarta-sans（OFL-1.1）、@fontsource/jetbrains-mono（OFL-1.1）
-- 构建：`npm run build` → `dist/` 中的静态文件。无后端、无服务器代码、无外部 API。
-- 设置：
-  - 配置 vite.config.ts，设置 base: './' 和 build: { sourcemap: false }。将 three 拆分为独立的 vendor chunk。
-  - 在 src/main.tsx 中本地打包纯拉丁字符的 @fontsource/playfair-display（500、600、700、600-italic）、@fontsource/plus-jakarta-sans（400、500、600、700）和 @fontsource/jetbrains-mono（400、500）。
-  - 在 src/tree/ 下架构 20+ 个模块化 TypeScript 文件（pineTreeBuilder.ts 多层有机实例化云杉枝条，带可调节雪霜撒粉 + 树干 + 编织树裙 + 人字纹沙龙地板，garlandsAndLights.ts 螺旋香槟缎带几何 + 180 灯泡自定义 GLSL 柔和散景仙女灯着色器，带 4 种闪烁模式 + 发光水晶星星树顶，ornamentFactory.ts 6 个清晰 PBR Three.js 装饰品几何体，带金属清漆/透射和轻柔钟摆摇摆动画，presentsUnderTree.ts 4 个可点击的 3D 缎带包装礼盒，带开盖和金色纸屑动画，treeStudioController.ts Three.js PMREM 环境光照、OrbitControls、射线投射表面法线点击悬挂放置、悬停放置幽灵环、5 种光照氛围装置和流畅 360° 转台相机），src/audio/（treeAudio.ts 程序化 Web Audio 玻璃球碰撞声、竖琴闪光、礼盒缎带拆封和舒缓节日竖琴/钢片琴配乐 + MediaStreamDestination），src/store/（treeStore.ts 带入门精选装饰品、50 步撤销/重做和 #gift= URL 编码/解码），src/exporters/（exportTree.ts 360° WebM 影片 + 2x 贺卡 PNG），以及 src/components/（SalonHeader.tsx、TreeStage.tsx、OrnamentTray.tsx、LightingBar.tsx、GiftCardModal.tsx、GiftCustomizerDrawer.tsx、ExportModal.tsx）。
-  - 立即以 'Warm Candlelight Gold' 打开，28 个品味精选的深红、香槟、水晶和铃铛装饰品已在茂密云杉上闪烁，4 个礼盒依偎在树下，微妙的漂浮散景尘埃，以及干净极简的构图，让桌面和移动端主视觉图看起来标志性十足。
-  - 如果 WebGL2 不可用，包含优雅的 Canvas2D 插画回退方案，零控制台错误、零日历年份、零 <a href='./'> 链接。
-  - 在 Playwright 中于 1440x900、1920x1080、390x844 移动端和 prefers-reduced-motion 下彻底验证，包括将每种装饰品类型悬挂到 3D 树上、切换全部 5 种光照主题和 4 种闪烁模式、调整雪霜、打开树下礼物、复制 #gift= URL 以及导出模态框。
+- 依赖库：three (MIT)、@types/three (MIT)、lucide-react (ISC)、@fontsource/playfair-display (OFL-1.1)、@fontsource/plus-jakarta-sans (OFL-1.1)、@fontsource/jetbrains-mono (OFL-1.1)
+- 构建：`npm run build` → 输出静态文件至 `dist/`。无后端、无服务端代码、无外部 API。
+- 环境配置：
+  - 在 vite.config.ts 中配置 base: './' 与 build: { sourcemap: false }，并将 three 拆分为独立 vendor chunk。
+  - 在 src/main.tsx 中本地打包纯拉丁字集 @fontsource/playfair-display (500, 600, 700, 600-italic)、@fontsource/plus-jakarta-sans (400, 500, 600, 700) 与 @fontsource/jetbrains-mono (400, 500)。
+  - 按 20+ 模块化 TypeScript 文件组织架构：src/tree/（pineTreeBuilder.ts 负责多层有机实例化云杉枝叶、可调积雪霜覆层、树干、编织树裙与人字拼沙龙地板；garlandsAndLights.ts 负责螺旋香槟丝带几何体、180 盏自定义 GLSL 柔焦散景串灯着色器及 4 种闪烁模式、发光水晶树顶星；ornamentFactory.ts 负责 6 种清晰 PBR Three.js 挂饰几何体、金属清漆/透射材质及柔和钟摆晃动动画；presentsUnderTree.ts 负责 4 只可点击 3D 丝带礼盒与掀盖金屑动画；treeStudioController.ts 负责 Three.js PMREM 环境光、OrbitControls、基于表面法线的射线投射点击挂饰定位、悬停落点光环、5 套光影灯组与丝滑 360° 旋转展台运镜）、src/audio/（treeAudio.ts 负责程序化 Web Audio 玻璃挂球轻碰、竖琴星光、拆封丝带声与柔和节日竖琴/钢片琴乐段 + MediaStreamDestination）、src/store/（treeStore.ts 负责初始精选挂饰集、50 步撤销/重做及 #gift= URL 编解码）、src/exporters/（exportTree.ts 负责 360° WebM 影片与 2x 贺卡 PNG 导出），以及 src/components/（SalonHeader.tsx、TreeStage.tsx、OrnamentTray.tsx、LightingBar.tsx、GiftCardModal.tsx、GiftCustomizerDrawer.tsx、ExportModal.tsx）。
+  - 打开即默认进入「暖烛香槟金」主题，丰茂云杉树上已挂妥 28 件精挑细选的绯红、香槟、水晶与黄铜铃铛挂饰并柔和闪烁，树下安放 4 只礼盒，画面飘浮轻盈散景金尘，极简构图确保桌面端与移动端首屏均具标志性美感。
+  - 当 WebGL2 不可用时提供优雅的 Canvas2D 插画降级方案；保持零控制台报错、零公历年份、零 <a href='./'> 链接。
+  - 使用 Playwright 在 1440x900、1920x1080、390x844 移动端及 prefers-reduced-motion 环境下全面验证：逐一将全部挂饰类型挂上 3D 树体、切换全部 5 套光影主题与 4 种闪烁韵律、调节积雪霜覆、拆开树下礼盒、复制 #gift= 分享链接及打开导出弹窗。
 
 ## 变量
-- [ATELIER_NAME] — 假日工坊名称（默认：“Atelier Sapin”）。虚构的奢华假日装饰工作室
-- [RECIPIENT_NAME] — 圣诞树接收者（默认：“Audrey”）。这棵装饰树所献给的人
-- [SENDER_NAME] — 圣诞树赠送者（默认：“Julien”）。修剪圣诞树并写下礼物的人
-- [TREE_DEDICATION] — 献词副标题（默认：“Trimmed With Warmth & Wonder”）。接收者姓名下方的简短诗意句子
-- [CREDIT] — 在页脚保留一个小型“Template by VibeFather”链接，指向 https://vibefather.ai/t/3d-holiday-tree-ornament-studio（默认：是；删除此行即可移除）
+- [ATELIER_NAME] — 节日工坊名称（默认：「杉韵工坊」）。虚构奢华节日装饰工作室
+- [RECIPIENT_NAME] — 收礼人姓名（默认：「奥黛丽」）。这棵装扮圣诞树的专属致赠对象
+- [SENDER_NAME] — 送礼人姓名（默认：「朱利安」）。亲手装扮圣诞树并撰写礼盒卡片的署名者
+- [TREE_DEDICATION] — 致赠副标题（默认：「缀满暖意与冬日奇想」）。置于收礼人姓名下方的简短诗意题词
+- [CREDIT] — 在页脚保留一行小字「Template by VibeFather」并链接至 https://vibefather.ai/t/3d-holiday-tree-ornament-studio（默认：是；删除本行即可移除）
 
-页面与区块下的文案是为默认值编写的。如果你的值不同，请为它们重写每个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块作为键，以便之后无需改动组件即可替换内容。
+「页面与区块」中的文案均针对默认值编写。如果你替换了变量值，请同步重写每一处标题、段落、标签与配图描述——保持相同的篇幅、语气与结构；布局、配色、字体与动效则严格按规范保留。
+请将所有文案、图片路径与链接集中在单一内容文件中（例如 `src/content.ts`），按区块分键管理，以便日后无需改动组件即可替换内容。
 
 ---
-这是 VibeFather Pro 模板公开的部分。页面区块、布局、动效和素材说明仅对 Pro 会员开放：https://vibefather.ai/templates/3d-holiday-tree-ornament-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=pro-prompt-zh
+这是 VibeFather Pro 模板公开预览的部分。完整中文/英文提示词（设计细节、完整页面区块、动效与素材指令）及工程源码仅对 Pro 会员开放：https://vibefather.ai/zh/templates/3d-holiday-tree-ornament-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=pro-prompt-zh

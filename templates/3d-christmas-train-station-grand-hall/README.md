@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/3d-christmas-train-station-grand-hall?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-christmas-train-station-grand-hall/3d325583-6d81-4af1-905a-2a756692b140/webp.6ec3bec678.webp" width="100%" alt="3D Christmas Train Station Grand Hall — 3D Beaux-Arts Christmas Train Station &amp; Split-Flap Board built by GPT-6.3 Astra"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-christmas-train-station-grand-hall?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-christmas-train-station-grand-hall?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 Step inside a soaring Beaux-Arts marble railway concourse dressed for Christmas in real-time Three.js 3D. Golden winter sunbeams slant through towering arched windows beneath a celestial constellation ceiling onto an iconic four-faced brass central clock, evergreen balcony garlands, and a giant twinkling spruce. Customize the monumental mechanical Split-Flap Departure Board and hear it clack-clack-clack character-by-character into any friend's holiday greeting via a shareable #gift= link, explore four cinematic cameras with warm station piano reverb, and export a 20-second concourse film or vintage boarding pass.
 

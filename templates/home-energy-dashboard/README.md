@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/home-energy-dashboard?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/home-energy-dashboard/8582df9a-5a8e-42b4-adad-913ec0b7c6a0/webp.efa9003889.webp" width="100%" alt="Home Energy Dashboard — Dark Energy Monitoring Dashboard with Animated SVG Charts built by Gemini 4 Carbon and Claude Opus 5.5"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/home-energy-dashboard?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/home-energy-dashboard?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 Wattline is a dark analytics dashboard template for a home energy-monitoring app, built with Vite, React, TypeScript and Tailwind CSS. It is a single static page with a fixed sidebar, a sticky top bar with a Day / Week / Month / Year switcher, four KPI tiles, a consumption-versus-solar line chart, a live load gauge, a breakdown by room or by hour, a device list with working toggles, a time-of-use tariff strip and an activity feed. Every chart is hand-written SVG, so you can change a curve, color or animation without working around a chart library.
 

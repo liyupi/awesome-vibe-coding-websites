@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/podcast-audiogram-caption-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/podcast-audiogram-caption-studio/4113f43e-2719-4062-a390-6e40c4f87960/webp.9f51b92bc5.webp" width="100%" alt="Podcast Audiogram Caption Studio — Podcast Audiogram &amp; Kinetic Caption Lab built by GPT-6.3 Astra"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/podcast-audiogram-caption-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/podcast-audiogram-caption-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A browser-native podcast and voice-clip audiogram studio designed for creators shipping social video teasers without subscriptions or uploads. Preview immediately with four synthesized studio interview tracks or drop in your own MP3 or WAV audio file, pair six real-time FFT reactive waveform visualizers with word-by-word karaoke kinetic captions across four entrance styles, edit timed transcripts and episode artwork badges inline, switch effortlessly between 9:16 vertical, 1:1 square, and 16:9 widescreen layouts, and record playable WebM videos with synced audio completely offline.
 

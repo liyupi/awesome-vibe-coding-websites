@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/annual-recap-story-card-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/annual-recap-story-card-studio/7baf8d38-5375-465b-8ea1-92589a014dcb/webp.0036ea547b.webp" width="100%" alt="Annual Recap Story Card Studio — Offline 9:16 &amp; 1:1 Annual Recap PNG Studio built by Gemini 4 Neon"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/annual-recap-story-card-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/annual-recap-story-card-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 An offline-first viral visual-asset studio built for creators, indie developers, and SaaS teams designing shareable 9:16 Story and 1:1 Square annual recap posters. Features a pre-populated 5-card season-in-review story deck (Headline Milestone, Top Projects Ranked Bars, Peak Focus Rhythm, Signature Streak Badge, and Shareable Builder Archetype Card), 6 bold visual style presets (Holographic Prism, Acid Brutalist, Midnight Cyber Grid, Warm Risograph Coral, Bauhaus Cobalt, Obsidian Gold), genuine client-side high-DPI 2x HTML5 Canvas PNG export, Print-to-PDF sheet, and localStorage autosave.
 

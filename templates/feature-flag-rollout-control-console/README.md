@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/feature-flag-rollout-control-console?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/feature-flag-rollout-control-console/fdef7b19-b614-4c87-a0ed-87de06024aab/webp.046fda60c1.webp" width="100%" alt="Feature Flag Rollout Control Console — B2B DevOps Feature Flag Rollout SaaS UI built by Gemini 4 Neon"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/feature-flag-rollout-control-console?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/feature-flag-rollout-control-console?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A precision B2B DevOps and release-engineering feature flag management workspace built for software teams shipping progressively. Pairs a crisp high-density studio interface with distinct color-coded environments (Production Crimson-Guarded, Staging Amber, Development Indigo), guarded live kill switches, interactive percentage rollout sliders, conditional targeting rule builders (Region, Plan Tier, Beta Cohort), a live SDK Flag Evaluation Sandbox displaying JSON resolution traces, chronological audit history, and seamless localStorage persistence.
 

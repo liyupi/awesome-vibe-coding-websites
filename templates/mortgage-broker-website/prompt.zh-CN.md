@@ -1,128 +1,129 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
-# 抵押贷款经纪人网站
+# 房贷经纪网站
 
-完全按照以下描述构建此网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
+请严格按照以下说明构建本网站。将 [VARIABLES] 替换为你自己的值，其余内容保持不变。
 
 ## 简介
-为 [BRAND] 打造一个精致的单页网站。[BRAND] 是一家虚构的抵押贷款经纪公司，由虚构的 [BROKER] 领导，位于 [LOCATION]，服务于 [AUDIENCE]。首屏包含一个可用的固定利率还款计算器，其初始值来自 [HOME_PRICE]，而非静态模型。共享的计算器状态驱动一个示例利率比较、一张年度本金与利息摊销图，以及一份完整且无障碍的还款计划表。四张贷款类型卡片、四个预审批步骤、一个以肖像为主的经纪人简介、一个三步申请启动表单，以及五个常见问题解答，共同构成整个页面。所有利率和财务数字均为示例性内容，绝不构成要约；申请草稿保留在浏览器中，绝不传输。
+为由虚构经纪人 [BROKER] 领衔、位于 [LOCATION]、服务 [AUDIENCE] 的虚构房贷经纪机构 [BRAND] 打造一款精致的单页网站。首屏内置由 [HOME_PRICE] 初始化的可运行固定利率月供计算器，而非静态示意界面。共享计算器状态实时驱动示例利率对比表、年度本金与利息摊还图表以及完整的无障碍逐年还款明细表。页面同时包含四张贷款类型卡片、四个预批步骤、肖像领衔的经纪人简介、三步申请起草表单与五则常见问题。所有利率与财务数字均为示意示例，绝非贷款要约；申请草稿仅保存在本地浏览器中，绝不向外传输。
 
-- 受众：[AUDIENCE]，他们希望在分享文件之前了解月供并准备与经纪人沟通。他们可能正在比较首付、试图解读贷款术语，或想了解预审批涉及哪些内容。次要访客是独立经纪人，他们需要一个可信的教育型网站，而非通用的线索收集页面。
-- 目标：让访客无需信用查询即可探索一个真实的还款场景，理解本金和利息如何随时间变化，并留下一个本地保存的申请启动草稿。信任必须来自可见的假设和有用的解释，而非保证获批或最低利率的声称。
-- 语气：温暖、精确、从容。使用平实的美国英语、短句和具体示例。解释必要术语时不居高临下。绝不使用紧迫感、施压、术语堆砌的销售文案，或关于梦想成真的房主陈词滥调。
+- 目标受众：希望在提交个人资料前先弄清月供构成、并为与经纪人沟通做好准备的 [AUDIENCE]。他们可能在比较不同首付比例、厘清贷款术语，或想了解预批流程包含哪些环节。次要访客为需要可信赖科普型网站而非泛泛留资页的独立房贷经纪人。
+- 核心目标：让访客无需信用查询即可探索真实的月供测算场景，看懂本金与利息随时间的变化规律，并带走一份保存在本地的申请起草草稿。信任感源于公开透明的计算假设与实用讲解，而非「保证获批」或「全网最低利率」的承诺。
+- 语气风格：温暖、精准且从容不迫。使用平实清晰的简体中文、简短句式与具体示例，在不居高临下的前提下解释必要术语。切勿使用紧迫感施压、堆砌行话的推销话术，或「圆梦安家」一类的房产陈词滥调。
 
 ## 技术栈
 - 框架：Vite 5 + React 18 + TypeScript
 - 样式：Tailwind CSS 3.4
-- 库：react（MIT）、react-dom（MIT）、motion（motion.dev，从 'motion/react' 导入）（MIT）、lucide-react（ISC）、tailwindcss（MIT）、postcss（MIT）、autoprefixer（MIT）、vite（MIT）、@vitejs/plugin-react（MIT）、typescript（Apache-2.0）、@fontsource-variable/newsreader（OFL-1.1）、@fontsource-variable/manrope（OFL-1.1）
-- 构建：`npm run build` → 静态文件输出到 `dist/`。无后端、无服务端代码、无外部 API。
-- 设置：
-  - 使用 npm create vite@latest 以 react-ts 模板搭建脚手架。在项目根目录交付一个独立的 index.html，入口为 src/main.tsx；使用区块锚点，不使用路由器。
-  - 在 vite.config.ts 中设置 base './'、plugins [react()]、build.outDir 'dist'、build.sourcemap false、build.assetsInlineLimit 0。不要将 src/ 复制到 dist/。
-  - 通过 PostCSS 使用 Tailwind 3.4，content 为 ['./index.html', './src/**/*.{ts,tsx}']。将设计颜色添加为 parchment、paper、ink、muted、pine、pinelight、sand、rule 和 footer；添加 fontFamily display ['Newsreader Variable', 'Georgia', 'serif'] 和 sans ['Manrope Variable', 'system-ui', 'sans-serif']；添加 maxWidth container 1180px。
-  - 在 src/fonts.ts 中导入 '@fontsource-variable/newsreader' 和 '@fontsource-variable/manrope'；从 src/main.tsx 导入 src/fonts.ts 和 src/index.css。在每个金额、利率、表格和计算器结果上启用 font-variant-numeric: tabular-nums。
-  - 将每个标题、段落、标签、示例利率、贷款类型、流程步骤、FAQ、图片路径和披露声明放入带类型的 src/content.ts，按区块键控。在 src/lib/brand.ts 中，通过将 [BRAND] 转为小写并将每段非字母数字字符替换为 '-' 来派生 brandSlug；brandSlug 仅用于 localStorage 键前缀，绝不作为外部服务名称。
-  - 将 src/lib/mortgage.ts 实现为纯函数（通过检查测试），不依赖金融库：loanAmount = price * (1 - downPercent / 100)；r = annualRate / 100 / 12；n = years * 12；monthlyPayment = loanAmount === 0 ? 0 : r === 0 ? loanAmount / n : loanAmount * r * (1 + r)^n / ((1 + r)^n - 1)。生成每月行，其中 interest = balance * r，principal = min(monthlyPayment - interest, balance)，将最终余额钳制为零，然后按年聚合行。内部保持完整精度，仅在显示时使用 Intl.NumberFormat('en-US', currency USD) 进行舍入。处理零利率，并拒绝负数或非有限输入。
-  - 在 src/state/CalculatorContext.tsx 中使用 CalculatorProvider 管理 { price, downPercent, annualRate, years }。默认值为 [HOME_PRICE]（数字）、20、6.25 和 30。价格允许 25000–2000000，步长 5000；首付 0–90，步长 1；利率 0–15，步长 0.05；期限 30/20/15。将每个范围输入与带标签的数字输入同步。Hero 结果、示例还款、图表、还款计划和申请场景都必须从这一个状态派生。
-  - src/components/ 中的组件：Header.tsx、Reveal.tsx、Hero.tsx、PaymentCalculator.tsx、MoneyInput.tsx、RateTable.tsx、AmortizationChart.tsx（手写响应式 SVG）、YearlySchedule.tsx、LoanTypes.tsx、Process.tsx、BrokerProfile.tsx、ApplicationStarter.tsx、Faq.tsx、Footer.tsx 和 Disclaimer.tsx。src/pages/Home.tsx 组合它们。src/lib/storage.ts 将 localStorage 读写包装在 try/catch 中。
-  - 在首次构建之前，使用 curl -L -o 将 Assets 下列出的三张生成图片下载到 public/images/，并使用完全相同的文件名。构建和运行中的站点绝不能获取这些源 URL。
-  - 从 Assets 下的代码绘制几何图形创建 public/favicon.svg。index.html 具有 lang='en'、meta theme-color '#F4F0E6'、本地 favicon 链接和 <title>[BRAND] — Mortgage guidance in [LOCATION]</title>。不要添加 SEO 元数据、分析或第三方标签。
-  - 在项目根目录编写 ASSETS.md，包含 Assets 下指定的每个照片、字体和图标依赖。保持 dist/ 低于 8 MB，仅包含 index.html、favicon.svg、带哈希的本地 JS/CSS、woff2 字体和三张本地图片。
+- 依赖库：react（MIT）、react-dom（MIT）、motion（motion.dev，从 `'motion/react'` 导入）（MIT）、lucide-react（ISC）、tailwindcss（MIT）、postcss（MIT）、autoprefixer（MIT）、vite（MIT）、@vitejs/plugin-react（MIT）、typescript（Apache-2.0）、@fontsource-variable/newsreader（OFL-1.1）、@fontsource-variable/manrope（OFL-1.1）
+- 构建：`npm run build` → 输出静态文件至 `dist/`。无后端、无服务端代码、无外部 API。
+- 项目配置：
+  - 使用 `npm create vite@latest` 的 `react-ts` 模板初始化。在项目根目录交付单一独立 `index.html`，入口为 `src/main.tsx`；使用区块锚点跳转，不引入路由库。
+  - 在 `vite.config.ts` 中设置 `base: './'`、`plugins: [react()]`、`build.outDir: 'dist'`、`build.sourcemap: false` 以及 `build.assetsInlineLimit: 0`。不要将 `src/` 复制到 `dist/`。
+  - 通过 PostCSS 配置 Tailwind 3.4，`content: ['./index.html', './src/**/*.{ts,tsx}']`。将设计色彩注册为 `parchment`、`paper`、`ink`、`muted`、`pine`、`pinelight`、`sand`、`rule` 与 `footer`；配置 `fontFamily`：`display: ['Newsreader Variable', 'Georgia', 'serif']` 与 `sans: ['Manrope Variable', 'system-ui', 'sans-serif']`；`maxWidth.container` 为 `1180px`。
+  - 在 `src/fonts.ts` 中导入 `'@fontsource-variable/newsreader'` 与 `'@fontsource-variable/manrope'`；在 `src/main.tsx` 中导入 `src/fonts.ts` 与 `src/index.css`。为所有金额、利率、表格与计算结果启用 `font-variant-numeric: tabular-nums`。
+  - 将全部标题、段落、标签、示例利率、贷款类型、流程步骤、FAQ、图片路径与免责声明集中存放在强类型的 `src/content.ts` 中并按区块键值组织。在 `src/lib/brand.ts` 中根据 `[BRAND]` 派生 `brandSlug`（转为小写并将连续非字母数字字符替换为 `'-'`）；`brandSlug` 仅用于 `localStorage` 键前缀，绝不作为外部服务名。
+  - 在 `src/lib/mortgage.ts` 中编写无第三方金融库依赖、逻辑清晰可验证的纯函数：`loanAmount = price * (1 - downPercent / 100)`；`r = annualRate / 100 / 12`；`n = years * 12`；`monthlyPayment = loanAmount === 0 ? 0 : r === 0 ? loanAmount / n : loanAmount * r * (1 + r)^n / ((1 + r)^n - 1)`。逐月生成记录，其中 `interest = balance * r`、`principal = min(monthlyPayment - interest, balance)`，并将末期余额归零，再按年汇总。内部全程保持高精度，仅在展示时使用 `Intl.NumberFormat('en-US', currency USD)` 四舍五入格式化。正确处理零利率分支，并拒绝负数或非有限数值输入。
+  - 在 `src/state/CalculatorContext.tsx` 中创建 `CalculatorProvider`，管理 `{ price, downPercent, annualRate, years }`。默认值为数值化的 `[HOME_PRICE]`、首付 `20`、利率 `6.25`、期限 `30`。房价范围 `25000–2000000`（步进 `5000`），首付比例 `0–90`（步进 `1`），利率 `0–15`（步进 `0.05`），期限可选 `30/20/15`。每个滑块均与带标签的数值输入框双向同步。首屏测算结果、示例利率月供、摊还图表、年度明细表与申请方案均须派生自这一统一状态。
+  - `src/components/` 包含：`Header.tsx`、`Reveal.tsx`、`Hero.tsx`、`PaymentCalculator.tsx`、`MoneyInput.tsx`、`RateTable.tsx`、`AmortizationChart.tsx`（手写响应式 SVG）、`YearlySchedule.tsx`、`LoanTypes.tsx`、`Process.tsx`、`BrokerProfile.tsx`、`ApplicationStarter.tsx`、`Faq.tsx`、`Footer.tsx` 与 `Disclaimer.tsx`。`src/pages/Home.tsx` 负责组合这些组件。`src/lib/storage.ts` 使用 `try/catch` 封装 `localStorage` 读写。
+  - 首次构建前，使用 `curl -L -o` 将「素材」中列出的三张生成照片按完全一致的文件名下载至 `public/images/`。构建过程与运行中的站点绝不发起对原始 URL 的网络请求。
+  - 按「素材」章节的代码几何规范创建 `public/favicon.svg`。`index.html` 设置 `lang="zh-CN"`、`meta theme-color` 为 `#F4F0E6`、本地 favicon 链接，以及 `<title>[BRAND] — [LOCATION] 房贷指南</title>`。不要添加 SEO 元数据、统计脚本或第三方标签。
+  - 在项目根目录编写 `ASSETS.md`，按「素材」说明列出每一张照片、字体与图标依赖。将 `dist/` 控制在 8 MB 以下，仅包含 `index.html`、`favicon.svg`、带哈希的本地 JS/CSS、`woff2` 字体以及三张本地图片。
 
 ## 变量
-- [BRAND] — 经纪品牌（默认：“Cedar & Slate Mortgage”）。一个虚构的经纪名称，用于字标、标题、主视觉、个人资料、表单、页脚和 localStorage 前缀。切勿使用真实贷款机构或 VibeFather。
-- [BROKER] — 经纪人姓名（默认：“Maya Chen”）。虚构经纪人的姓名。用于个人资料、肖像替代文本、表单介绍和页脚；生成的肖像是可替换的占位符，绝非真实个人。
-- [LOCATION] — 服务地点（默认：“Bend, Oregon”）。用于眉题、标题、个人资料和页脚的城市及州或地区。当其变化时，调整周边文案。
-- [AUDIENCE] — 主要受众（默认：“first-time home buyers”）。一个小写受众短语，驱动主视觉、流程示例、经纪人简介和常见问题。更改时保持相同的长度和教育性语气。
-- [HOME_PRICE] — 示例房屋价格（默认：“420000”）。仅数字，无货币符号。初始化计算器和示例申请场景；推导默认 20% 首付和每个显示付款，而非硬编码结果。
-- [CREDIT] — 在页脚保留一个小型“Template by VibeFather”链接至 https://vibefather.ai/t/mortgage-broker-website（默认：是；删除此行以移除）
+- [BRAND] — 房贷经纪品牌名（默认：「雪松与青石房贷」）。用于文字徽标、标题、首屏、简介、表单、页脚与 localStorage 前缀的虚构机构名；切勿使用真实放贷机构或 VibeFather。
+- [BROKER] — 经纪人姓名（默认：「陈玛雅」）。虚构的房贷经纪人姓名，用于个人简介、肖像替代文本、表单导语与页脚；生成的肖像为可替换占位图，不对应任何真实个人。
+- [LOCATION] — 服务地区（默认：「俄勒冈州本德市」）。用于眉标、标题、个人简介与页脚的城市及州/地区名称；变更时请同步调整周边文案。
+- [AUDIENCE] — 主要受众（默认：「首次购房者」）。驱动首屏、流程示例、经纪人履历与常见问题的受众表述；替换时保持相近篇幅与科普语气。
+- [HOME_PRICE] — 示例房价（默认：「420000」）。仅填数字，不含货币符号。用于初始化计算器与申请示例方案；默认的 20% 首付及全部展示月供均应实时计算，切勿硬编码结果。
+- [CREDIT] — 在页脚保留一个指向 https://vibefather.ai/t/mortgage-broker-website 的小号「Template by VibeFather」链接（默认：是；删除此行可移除）。
 
-页面与区块下的文案为默认值编写。若您的值不同，请为它们重写每个标题、段落、标签和图像——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图像路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块键控，以便日后无需触碰组件即可替换内容。
+下方「页面与区块」中的文案均按默认值撰写。如果你的变量值不同，请相应重写所有标题、段落、标签与图片说明——保持相同篇幅、语气与结构。布局、色彩、字体与动效保持不变。
+请将所有文案、图片路径与链接集中存放在单一内容文件中（例如 `src/content.ts`），按区块键值组织，便于日后替换内容而无需修改组件。
 
-## 设计
-### 颜色
-- Parchment（羊皮纸色）`#F4F0E6` — 主页面背景和大量留白。
-- Paper（纸白色）`#FCFAF5` — 计算器、表单、表格和个人资料卡片的表面。
-- Ink（墨色）`#1E2924` — 标题、主要正文文本和深色图标。
-- Muted（柔和灰）`#667169` — 次要文案、标签、说明文字和假设条件；切勿用于 13px 以下的文本。
-- Pine（松绿色）`#285844` — 主按钮、链接、选中控件、图表主区域和焦点环。
-- Pine Light（浅松绿）`#DDE8DE` — 选中的标签片、计算结果底色和柔和的分区色带。
-- Sand（沙色）`#D7B98A` — 仅用于摊销图表中的利息系列和小型数据高亮。
-- Rule（分隔线色）`#D9D4C8` — 一像素边框、表格线、输入框轮廓和图表网格线。
-- Footer（页脚色）`#1D332B` — 页脚背景，配 Paper 色文本和 Pine Light 色次要文本。
+## 设计规范
+### 色彩
+- 羊皮纸米 `#F4F0E6` — 页面主背景与充裕留白空间。
+- 暖纸白 `#FCFAF5` — 计算器、表单、表格与简介卡片表面。
+- 深墨绿 `#1E2924` — 主标题、主要正文与深色图标。
+- 柔和灰绿 `#667169` — 辅助文案、标签、图注与假设说明；切勿用于小于 13px 的文字。
+- 松针绿 `#285844` — 主按钮、链接、选中控件、图表本金面积与焦点环。
+- 浅松绿 `#DDE8DE` — 选中标签、计算器结果底色与柔和区块背景带。
+- 暖沙色 `#D7B98A` — 仅用于摊还图表中的利息序列与小面积数据点缀。
+- 细线米灰 `#D9D4C8` — 1px 边框、表格线、输入框描边与图表网格线。
+- 深松页脚 `#1D332B` — 页脚背景，配暖纸白主字与浅松绿辅助字。
 
-### 字体排印
-- H1、H2、H3、文字标识和大型月供金额使用展示字体：Newsreader Variable (OFL)，字重 400/500/600
-- 导航、标签、按钮、表格、披露说明和表单控件使用界面与正文字体：Manrope Variable (OFL)，字重 400/500/600/700
+### 字体排版
+- 用于 H1、H2、H3、文字徽标与大号月供金额的展示字体：Newsreader Variable（OFL），字重 400/500/600
+- 用于导航、标签、按钮、表格、声明与表单控件的界面及正文字体：Manrope Variable（OFL），字重 400/500/600/700
 
 ### 布局与动效
-- 间距：以 8px 为基本单位。居中容器最大宽度 1180px，桌面端左右内边距 40px，平板端 28px，640px 以下 20px；12 列网格，列间距 24px。页头高 72px。Hero 区顶部内边距 48px、底部 80px；其他区块桌面端 96px、平板端 72px、移动端 56px。H1 使用 Newsreader 500，clamp(46px, 5.2vw, 68px)，行高 1.02，字距 -0.035em；H2 为 clamp(34px, 3.6vw, 48px)，行高 1.08，字距 -0.025em；H3 为 24px / 1.2；导语 18px / 1.65；正文 16px / 1.7，最大 65ch；标签 13px / 1.4，字重 700；眉题 11px 大写，字距 0.17em。计算器月供金额使用 Newsreader 500，52px，Pine 色。按钮和输入框最小高度 48px；主按钮为 Pine 色配 Paper 色文本，次按钮为透明背景配 Ink 色 1px 边框。所有交互元素获得 2px Pine 色焦点轮廓，偏移 3px。
-- 圆角：主要卡片和照片为 18px，输入框和小面板为 12px，999px 仅用于标签片、分段控件和胶囊形元素。使用 1px Rule 色边框，几乎不使用阴影；仅 Hero 区计算器使用 0 18px 50px rgba(30,41,36,0.08)。
-- 动效：入场使用 --ease-out cubic-bezier(0.22, 0.61, 0.36, 1)，界面变化使用 --ease-io cubic-bezier(0.65, 0, 0.35, 1)。运动服务于功能且克制。
-- 动效：主要区块标题和卡片在 15% 可见时，从 opacity 0 和 translateY(16px) 过渡到静止状态，历时 600ms，仅触发一次，同级元素使用 Motion 的 whileInView 以 70ms 错开。
-- 动效：Hero 区文案和照片依次淡入上升；计算器在 120ms 后从 translateY(12px) 进入。不使用视差、光标跟随、自动播放轮播或循环环境动画。
-- 动效：计算器结果数字通过 Motion animate 在 250ms 内补间到更新后的值，新输入时取消上一个补间。SVG 图表路径立即更新，并在 180ms 内从 65% 到 100% 不透明度交叉淡入；除这些短暂过渡外，切勿在每次按键时播放动画。
-- 动效：利率行在悬停时以 150ms 过渡高亮为 Pine Light 背景；贷款卡片图标位移不超过 2px。仅在未请求减少动效时，锚点滚动使用平滑行为。
-- 动效：申请步骤在 220ms 内交叉淡入并 translateX(10px)；验证错误出现时不抖动。FAQ 箭头在 180ms 内旋转 180 度。
-- 动效：对于 prefers-reduced-motion: reduce，禁用入场显示、平滑滚动、数字补间、图表淡入和步骤变换；立即显示最终值，同时保留颜色和边框状态变化。
-- 图像：恰好使用三张温暖的编辑风格生成照片，带有柔和晨光，色调为奶油色、雪松色、松绿色和沙色。hero-home.webp 是一张宽敞的通用住宅外观，绝非地标；broker-maya.webp 是一张虚构人物的中等工作肖像，不似任何真实个人，作为 [BROKER] 的可替换占位图提供；planning-desk.webp 是一张无人静物，带有空白纸张。应用 18px 圆角、object-fit cover，以及 Assets 下指定的 object-position。不要在面部上方放置文字或标志。摊销图表、favicon、小型步骤数字和 UI 装饰用 SVG/CSS 绘制。使用 lucide-react 图标，描边 1.6px，切勿使用品牌或政府图标。
+- 间距：8px 基准单位。居中容器最大宽 1180px，桌面左右内边距 40px、平板 28px、640px 以下 20px；12 列网格、列间距 24px。顶栏高 72px。首屏上内边距 48px、下内边距 80px；其余区块上下内边距桌面 96px、平板 72px、移动 56px。H1 为 Newsreader 500、`clamp(46px, 5.2vw, 68px)`、行高 1.02、字距 `-0.035em`；H2 `clamp(34px, 3.6vw, 48px)`、行高 1.08、字距 `-0.025em`；H3 24px / 1.2；导语 18px / 1.65；正文 16px / 1.7、最大宽 65ch；标签 13px / 1.4 字重 700；眉标 11px 大写、字距 `0.17em`。计算器月供为松针绿 Newsreader 500 52px。按钮与输入框最小高度 48px；主按钮松针绿底暖纸白字，次按钮透明底配 1px 深墨绿边框。所有交互元素配 2px 松针绿焦点外框（偏移 3px）。
+- 圆角：主要卡片与照片使用 18px，输入框与小型面板使用 12px，仅芯片标签、分段控件与胶囊使用 999px。以 1px 细线米灰边框为主、几乎不用阴影；仅首屏计算器带有 `0 18px 50px rgba(30,41,36,0.08)`。
+- 动效：入场使用 `--ease-out` `cubic-bezier(0.22, 0.61, 0.36, 1)`，界面切换使用 `--ease-io` `cubic-bezier(0.65, 0, 0.35, 1)`。动效克制且服务于功能。
+- 动效：主要区块标题与卡片在可见度达 15% 时以 Motion `whileInView` 触发一次显现，从 `opacity: 0` 与 `translateY(16px)` 在 600ms 内归位，同级元素错峰 70ms。
+- 动效：首屏文案与照片依次淡入上浮；计算器延迟 120ms 从 `translateY(12px)` 进入。不使用视差滚动、光标跟随、自动轮播或循环环境动效。
+- 动效：计算器结果数字使用 Motion `animate` 在 250ms 内补间过渡至新值，新输入到来时取消前一次补间。SVG 图表路径立即更新并在 180ms 内从 65% 不透明度淡入至 100%；除这些短过渡外，不要在每次按键时触发冗余动画。
+- 动效：利率行悬停时在 150ms 内高亮为浅松绿背景；贷款卡片图标位移不超过 2px。仅在未开启减少动态偏好时启用锚点平滑滚动。
+- 动效：申请步骤在 220ms 内伴随 `translateX(10px)` 淡入淡出切换；校验错误平稳显示、绝不抖动。FAQ 折叠箭头在 180ms 内旋转 180 度。
+- 动效：在 `prefers-reduced-motion: reduce` 下禁用显现动画、平滑滚动、数字补间、图表淡入与步骤位移；立即呈现最终数值，同时保留色彩与边框状态反馈。
+- 图像与视觉：严格使用三张带柔和晨光、奶油白、雪松木、松针绿与暖沙色调的温暖编辑风生成照片。`hero-home.webp` 为宽敞的通用住宅外观，绝非地标建筑；`broker-maya.webp` 为不似任何真人的虚构人物中景工作肖像，用作 [BROKER] 的可替换占位图；`planning-desk.webp` 为摆有空白规划纸张的无人物静物照。统一采用 18px 圆角、`object-fit: cover` 以及「素材」中指定的 `object-position`。不要在人脸上叠加文字或标志。摊还图表、favicon、步骤序号与 UI 装饰由 SVG/CSS 绘制。`lucide-react` 图标线宽 1.6px，绝不使用品牌或政府机构图标。
 
 ## 页面与区块
-### 经纪服务、计算器与申请入口（`index.html`）
-1. **内容、默认值与财务行为** — 从 src/content.ts 渲染所有文案，其中 [BRAND] = Cedar & Slate Mortgage，[BROKER] = Maya Chen，[LOCATION] = Bend, Oregon，[AUDIENCE] = first-time home buyers，[HOME_PRICE] = 420000。若任一变量发生变化，需针对新值重写所有依赖的标题、示例、简介、FAQ 和替代文本，同时保留区块顺序、数量、布局与设计。默认计算器：房价 $420,000，首付 20%（$84,000），贷款额 $336,000，示例票面利率 6.25%，期限 30 年；正确计算得出的本金加利息月供为每月 $2,069，全期利息约为 $408,772。切勿将这些结果作为静态文案写死：应从状态中计算，以便其他数值也能正常工作。示例利率清单（均使用当前贷款额）：30 年固定 6.25% / 30 年 / 默认月供 $2,069 / 'Same note rate for the full term'；15 年固定 5.70% / 15 年 / 默认月供 $2,781 / 'Higher payment, less total interest'；7/6 ARM 初始 5.80% / 30 年摊还 / 默认初始月供 $1,971 / 'Fixed for seven years, then adjusts every six months'；FHA 30 年 6.00% / 30 年 / 默认本金加利息 $2,014 / 'Mortgage insurance is not included'。贷款清单：Conventional、FHA、VA、USDA。流程清单：Share the outline；Verify the numbers；Compare written scenarios；Request the letter。FAQ 数量为五条。申请流程为三个步骤。联系展示使用预留的虚构号码 (555) 014-7286，不包含真实贷款机构邮箱或链接。
-   布局：不适用
-   动效：不适用
-2. **页头** — 左侧：[BRAND] 旁配一个原创的代码绘制账本与钥匙标志，链接至 ./index.html。桌面导航：'Sample rates' → ./index.html#rates，'Amortization' → ./index.html#amortization，'Loan options' → ./index.html#loans，'Pre-approval' → ./index.html#process，'Your broker' → ./index.html#broker。右侧主按钮 'Start an application' → ./index.html#apply。低于 820px 时仅显示文字标识和更短的 'Start' 按钮；其余所有目标保留在页脚中。
-   布局：粘性顶部，z-index 30，高 72px，Parchment（羊皮纸色）94% 不透明度并带背景模糊和 Rule（分隔线色）底边框。文字标识保持单行；导航使用 Manrope 600 13px，间距 20px。
-   动效：滚动时不隐藏。当前锚点链接获得一个小号 Pine（松绿色）下划线；悬停下划线在 180ms 内绘制。
-3. **带可用月供计算器的首屏** — 左侧眉题：'MORTGAGE GUIDANCE · [LOCATION]'。H1：'The numbers behind your next front door.' 导语：'[BRAND] helps [AUDIENCE] compare payments, understand loan options, and prepare for pre-approval—before committing to a lender.' 主 CTA 'Start an application' → #apply；次级文字链接 'Explore loan options' → #loans。CTA 下方放置三条紧凑的安心提示，配通用对勾图标：'Example figures, clearly labeled'、'No credit check to calculate'、'Inputs stay in this browser'。在这些行下方放置 hero-home.webp，配说明文字 'A place to begin, not a property listing.' 右侧：PaymentCalculator，标题为 'Payment sketch'，带常驻的 Pine Light（浅松绿色）'EXAMPLE · NOT A LOAN OFFER' 徽章。输入项：Home price、Down payment (%)、Sample note rate (%)、Loan term 分段选择 30/20/15 年。输出标签 'Estimated monthly principal & interest'；默认 $2,069。辅助行：默认 'Loan amount' $336,000 和 'Down payment' $84,000。说明文字：'Principal and interest only. Taxes, homeowners insurance, HOA dues, and mortgage insurance are not included.' 若首付低于 20%，追加 'Mortgage insurance may apply and is not included in this example.' 链接 'See the yearly amortization' → #amortization。
-   布局：Parchment 背景。桌面网格：左侧 5 列，右侧 6 列并留一列空白间隔；顶部对齐。左侧 H1 最大宽度 560px，CTA 排成一行，安心提示以紧凑的两列换行排列，房屋照片宽度 100%，16:9，最小高度 170px。右侧 Paper（纸白色）计算器卡片，内边距 28px；两列字段网格，结果面板除外（占满整行）。移动端依次堆叠文案、CTA、安心提示、照片，然后是计算器；字段保持单列，月供完整显示不被裁切。
-   动效：首屏按 Design 中所述进入。每个控件即时更新所有依赖数值；结果补间 250ms，选中期限 chip 填充 150ms。
-4. **示例利率表** — 区块 id='rates'。眉题 'SAMPLE RATE TABLE'；H2 'Compare the structure, not just the rate.' 引言：'Four illustrative scenarios use the same loan amount so the trade-offs are easier to see. These are not live rates, offers, or commitments to lend.' 表格列：'Loan type'、'Example note rate'、'Example monthly P&I'、'What changes'。严格填入内容规则中的四行清单。正下方重复：'Examples use your current calculator loan amount. Payments exclude taxes, insurance, HOA dues, mortgage insurance, points, and fees. The ARM payment is initial only and can change after the fixed period. Eligibility and actual terms depend on a lender.'
-   布局：Paper 区块，带边框表格，无外层浮动卡片。表头行 Pine Light，Manrope 700 12px 大写；行最小高度 64px，带 Rule 分隔线和右对齐的等宽数字金额。移动端将每行转换为两列带标签的网格，避免页面水平溢出。披露文字最大宽度 80ch。
-   动效：区块一次性显现。行悬停仅使用背景色；贷款额变化时月供补间。
-5. **摊还图表与年度计划** — 区块 id='amortization'。眉题 'THE LONG VIEW'；H2 'Watch the balance shift, year by year.' 说明：'Early payments send more toward interest. Over time, more of the same fixed principal-and-interest payment goes toward principal.' 摘要 chip：'Principal' 当前贷款额，'Interest if held to term' 计算得出的计划总额，'Term' 所选年数。默认 chip 显示 $336,000、约 $408,772 和 30 年。AmortizationChart 为手工编写的 SVG 堆叠面积图，展示年度还款构成：底部为 Sand（沙色）利息，上方为 Pine（松绿色）本金；x 轴为第 1 年至所选期限，y 轴为年度本金加利息金额。提供可见图例和网格标签。指针悬停或键盘聚焦某一年时，更新一个小详情卡，显示该年的本金、利息和期末余额。相同数据出现在 YearlySchedule 的列 'Year'、'Principal'、'Interest'、'Ending balance' 中；包含每一年，而不仅是前五年。将表格包裹在默认展开的 <details> 中，标题为 'Yearly payment schedule'。说明：'Rounded for display. Assumes on-time payments, no extra payments, no rate changes, and no fees. Fixed-rate examples only; the separate ARM table row does not change this fixed-rate chart.'
-   布局：Parchment 背景。图表和年度详情卡分别占 8 列和 4 列；图表 viewBox 0 0 760 360，宽度响应式，高度约 16:9，绝不使用纯 canvas。详情卡为 Paper，内边距 20px。计划表在下方占满全宽，Paper 表面，最大高度 380px 并内部垂直滚动、表头粘性；移动端仅允许表格容器内部水平滚动。
-   动效：输入变化时图表交叉淡入淡出 180ms。悬停详情即时切换；无滚动擦除。减少动效时立即显示最终图表。
-6. **贷款类型说明** — 区块 id='loans'。眉题 'LOAN OPTIONS'；H2 'Four routes, explained without the alphabet soup.' 四张卡片：Conventional — 'A common fixed- or adjustable-rate option. Some eligible buyers can put less than 20% down; mortgage insurance may apply.' 可询问：'How long would mortgage insurance remain?' FHA — 'A government-insured loan program with flexible qualification rules for eligible borrowers, plus upfront and ongoing mortgage insurance.' 可询问：'What does mortgage insurance add to this scenario?' VA — 'A program for eligible service members, veterans, and some surviving spouses. Funding-fee and occupancy rules can apply.' 可询问：'Am I exempt from the funding fee?' USDA — 'A program for eligible rural properties and qualifying households, with location and income limits.' 可询问：'Does both the property and my household qualify?' 页脚注：'Program names describe general categories, not eligibility decisions. A lender verifies current requirements.' 使用通用的 House、FileText、ShieldCheck 和 MapPin 线性图标，绝不使用官方印章。
-   布局：Paper 背景。四张卡片呈两行两列网格，间距 24px，内边距 24px，图标位于左上角，'Ask about' 行以 Rule 边框分隔。桌面端卡片高度一致；移动端单列。
-   动效：卡片进入时错开 70ms。无手风琴，无自动轮播内容。
-7. **预审批步骤** — 区块 id='process'。眉题 'FROM QUESTIONS TO A LETTER'；H2 'Pre-approval, one understandable step at a time.' 四个编号步骤：01 'Share the outline' — 'Discuss your goal, approximate price range, down payment, and timing. A first conversation is not an approval.' 02 'Verify the numbers' — 'With your consent, a real intake process reviews income, assets, debts, identity, and credit. Common documents include pay stubs or business records, bank statements, and tax returns.' 03 'Compare written scenarios' — 'Review payment, cash to close, mortgage insurance, and rate-adjustment trade-offs before choosing a direction.' 04 'Request the letter' — 'After documentation and lender review, ask for a pre-approval letter with its amount and conditions. It is still not a final loan commitment.' 添加一条 Pine Light 侧注：'For [AUDIENCE], [BROKER] starts with a document list tailored to the scenario—not a generic demand for every file at once.'
-   布局：Parchment 背景，配一条垂直四行时间线。编号列宽 72px，中央一条竖线，说明文字最大 62ch；侧注在桌面端跨第 8–12 列、位于前两步旁边，在移动端移到下方。
-   动效：步骤按顺序以 70ms 交错显现；时间线竖线在 600ms 内绘制一次，在减少动态效果下禁用。
-8. **经纪人简介** — 区块 id='broker'。左侧：broker-maya.webp，配图注 '[BROKER] · fictional broker portrait · replace with your own photo'。右侧眉题 'YOUR BROKER'；H2 'A person to ask, not a pipeline to enter.' 简介：'[BROKER] is the invented broker behind [BRAND] in [LOCATION]. Her approach is simple: translate lender jargon, show the trade-offs, and leave enough room to think. With 12 years across mortgage operations and brokerage, she has learned that a useful first call starts with listening.' 三项承诺：'A payment range before a sales pitch'、'A written document list and closing-cost outline'、'A clear answer when a scenario is not a good fit'。个人细节：'Outside the office, she keeps a shelf of trail guides and a very patient sourdough starter.' 联系方式行：'A fictional practice for demonstration · (555) 014-7286'。当变量变化时，将她的简介和示例调整为面向 [AUDIENCE]；绝不可将虚构的经历变成真实的资质或执照声明。
-   布局：Paper 背景。图片跨 5 列、比例 3:4，文字跨 6 列、间隔一列。承诺为三行 border-top 行，配小号 Pine 对勾图标。移动端图片位于标题之后、简介之前，最大高度 560px。
-   动效：肖像和文案只显现一次；无图片缩放或面部跟随效果。
-9. **申请开始表单** — 区块 id='apply'。眉题 'A LOW-PRESSURE START'；H2 'Start with the shape of your plan.' 引言：'Three short steps create a private draft in this browser. No Social Security number, bank details, document upload, credit pull, or lender submission.' 在左侧表单引言上方放置 planning-desk.webp。右侧 ApplicationStarter 有可见的 'Step 1 of 3' 指示器和三步进度条。第 1 步 'Your goal'：单选卡片 'Buy a home'、'Refinance'、'Buy an investment property'；时间线选项 'Just exploring'、'Within 3–6 months'、'Ready to talk now'。第 2 步 'Your scenario'：房产用途选择 'Primary home'、'Second home'、'Investment'；价格和首付从计算器状态初始化，值可编辑且同步；首选贷款类型选择 'Not sure yet'、'Conventional'、'FHA'、'VA'、'USDA'、'Fixed or ARM guidance'。第 3 步 'Your contact preferences'：姓名、邮箱、首选联系方式 'Email'、'Phone'、'Either'，以及仅在相关时显示的可选电话；一个必填确认复选框 'I understand this preview stores my draft only on this device and does not send it.' 逐步内联校验，并聚焦第一个无效字段。最终按钮文字为 'Save my draft'，绝不用 Submit。确认信息：'Your draft is saved on this device. Nothing has been sent to [BRAND] or a lender.' 显示非敏感选择的简要回顾、一个 'Edit my draft' 按钮，以及带确认的 'Clear this draft'。将非敏感字段持久化到 localStorage 的 brandSlug + ':application-draft' 下；不持久化电话字段。无成功动画暗示申请已传输。
-   布局：Pine Light 背景。左侧 5 列包含引言和 4:3 规划照片；右侧 6 列包含一个 Paper 表单卡片，内边距 28px，留一列间隔。进度条有三等分段。单选卡片桌面端两列、移动端一列。按钮为 Back 次要按钮和 Continue 主要按钮，对齐在卡片底部。
-   动效：步骤内容在 220ms 内交叉淡入并位移 10px。确认仅使用静态 Check 图标和 180ms 淡入。减少动态效果时移除所有变换。
-10. **FAQ 和页脚** — 五个 FAQ 使用原生按钮，配键盘可访问的手风琴面板：'Does using the calculator affect my credit?' → 'No. It is arithmetic in your browser. There is no credit pull, lender connection, or data transmission.' 'Are the rates available right now?' → 'No. Every rate is an invented example for comparing structures. Ask a lender for a current written quote and its assumptions.' 'How much down payment do I need?' → 'It depends on the program, property, and your eligibility. Less than 20% can be possible for some buyers, but mortgage insurance and other costs may change the comparison.' 'How does a mortgage broker get paid?' → 'Compensation can come from the borrower, the lender, or a combination depending on the arrangement. Ask for it in writing before proceeding.' 'What happens after I save this draft?' → 'Nothing leaves your device in this preview. A production brokerage would need a secure, compliant intake system before requesting real documents or sensitive information.' 页脚使用 Footer 颜色：[BRAND]、'Mortgage guidance for [AUDIENCE] in [LOCATION]'、指向 Calculator、Rates、Loan options、Pre-approval、Broker 和 Start 的锚点链接，以及虚构电话 (555) 014-7286。底部披露：'All brands, people, rates, and figures shown are illustrative examples, not offers, approvals, or commitments to lend. Calculations exclude taxes, insurance, fees, and mortgage insurance unless explicitly stated. © [BRAND].' 在该披露之后仅包含可选的 [CREDIT] 链接；不包含当前年份。
-   布局：FAQ 区块为 Paper，内容最大宽度 820px，配 Rule 行分隔线和 20px 垂直内边距。页脚紧随其后，桌面端三列，内边距 64px，以及一条由半透明 Paper 分隔线隔开的全宽披露。移动端堆叠链接，并保持最小 16px 文字。
-   动效：同一时间只需打开一个 FAQ；第一项默认打开。Chevron 旋转 180ms，答案淡入 160ms，在减少动态效果下均为即时。
+### 经纪机构、月供计算器与申请起草（`index.html`）
+1. **内容、默认值与金融计算行为** — 从 `src/content.ts` 渲染全部文案，对应默认变量 `[BRAND]` = 雪松与青石房贷、`[BROKER]` = 陈玛雅、`[LOCATION]` = 俄勒冈州本德市、`[AUDIENCE]` = 首次购房者、`[HOME_PRICE]` = 420000。任一变量变化时，同步重写所有相关标题、示例、简介、FAQ 与图片替代文本，并保持区块顺序、数量、布局与设计不变。默认计算器参数：房价 $420,000、首付 20%（$84,000）、贷款额 $336,000、示例名义年利率 6.25%、期限 30 年；正确计算的月供本息为每月 $2,069，全期总利息约为 $408,772。切勿将这些结果写成静态文本，必须从状态实时计算以确保替换变量后正确联动。示例利率清单均基于当前贷款额：30 年期固定利率 6.25% / 30 年 / 默认月供 $2,069 /「全期限利率固定不变」；15 年期固定利率 5.70% / 15 年 / 默认月供 $2,781 /「月供更高，总利息更少」；7/6 ARM 初始 5.80% / 30 年摊还 / 默认初始月供 $1,971 /「前七年固定，之后每六个月调整一次」；FHA 30 年期 6.00% / 30 年 / 默认本息 $2,014 /「不含按揭保险费」。贷款类型清单：常规贷款（Conventional）、FHA、VA、USDA。流程清单：梳理大致规划；核验财务数字；对比书面方案；申请预批信。FAQ 共 5 条。申请表单共 3 步。联系电话展示预留虚构号码 `(555) 014-7286`，不附带任何真实放贷机构邮箱或链接。
+   布局：无单独界面布局（内容与逻辑层规范）
+   动效：无
+2. **顶栏** — 左侧：原创代码绘制的账簿与钥匙徽标紧邻 [BRAND]，链接至 `./index.html`。桌面导航：「示例利率」→ `./index.html#rates`、「摊还计划」→ `./index.html#amortization`、「贷款选项」→ `./index.html#loans`、「预批流程」→ `./index.html#process`、「你的经纪人」→ `./index.html#broker`。右侧主按钮「开始申请」→ `./index.html#apply`。低于 820px 时仅显示文字徽标与简短的「开始」按钮，其余导航入口保留在页脚中。
+   布局：顶部吸顶（`z-index: 30`），高 72px，94% 不透明度羊皮纸米背景配背景模糊与细线米灰底边框。文字徽标保持单行；导航使用 Manrope 600 13px、项间距 20px。
+   动效：滚动时不隐藏。当前激活锚点链接带细小松针绿下划线；悬停下划线在 180ms 内展开。
+3. **首屏与可运行月供计算器** — 左侧眉标：「房贷指南 · [LOCATION]」。H1：「推开下一扇家门之前，先把数字算清。」导语：「[BRAND] 帮助 [AUDIENCE] 在选定放贷机构之前，先对比月供、看懂贷款选项并理清预批准备。」主 CTA「开始申请」→ `#apply`；次级文字链接「了解贷款选项」→ `#loans`。CTA 下方放三行紧凑的安心提示配通用对勾图标：「示例数字清晰标明」、「测算不查个人信用」、「输入仅留在当前浏览器」。其下方放置 `hero-home.webp`，图注为「开启规划的起点，而非真实挂牌房源。」右侧：`PaymentCalculator`，标题为「月供速算草图」，常驻浅松绿徽章「示例测算 · 非贷款要约」。输入项：房屋价格、首付比例（%）、示例名义利率（%）、贷款期限分段按钮 30/20/15 年。输出标签「预估每月本息」；默认 $2,069。辅助行：默认「贷款金额」$336,000、「首付金额」$84,000。说明文字：「仅含本金与利息，不包含房产税、房屋保险、物业费（HOA）与按揭保险。」若首付低于 20%，追加提示：「可能需要缴纳按揭保险，本示例未计入该项费用。」底部链接「查看逐年摊还计划」→ `#amortization`。
+   布局：羊皮纸米背景。桌面网格：左 5 列、右 6 列，中间留 1 列空白，顶部对齐。左侧 H1 最大宽 560px，CTA 横排，安心提示紧凑双列折行，住宅照片宽 100%、比例 16:9、最小高 170px。右侧暖纸白计算器卡片内边距 28px，除通栏结果区外采用双列字段网格。移动端依次堆叠文案、CTA、安心提示、照片与计算器；字段改为单列，月供金额完整显示不被裁切。
+   动效：首屏按「设计规范」入场。每个控件均即时更新全部关联数字；结果补间 250ms，选中期限标签填充 150ms。
+4. **示例利率对比表** — 区块 `id='rates'`。眉标「示例利率表」；H2「不只看利率高低，更要看清结构差异。」导语：「以下四种示意方案采用相同的贷款金额，方便你直观比较各自取舍。这些数字并非实时报价、贷款要约或放贷承诺。」表格列：「贷款类型」、「示例名义利率」、「示例每月本息」、「主要变化」。严格按内容规范填充四行清单。表格正下方重申：「所有示例均采用你当前计算器中的贷款金额。月供不含税费、保险、物业费、按揭保险、点数及其他费用。ARM 仅显示初始月供，固定期结束后可能发生调整。具体资格与实际条款以放贷机构核定为准。」
+   布局：暖纸白区块，配带边框表格，不套外层浮动卡片。表头为浅松绿底、Manrope 700 12px 大写；数据行最小高 64px、细线米灰分隔，金额右对齐等宽显示。移动端将每行转为带标签的双列网格，避免横向溢出。免责声明最大宽 80ch。
+   动效：区块单次显现。行悬停仅变底色；贷款额变更时月供数字平滑补间。
+5. **摊还图表与年度明细表** — 区块 `id='amortization'`。眉标「长远视角」；H2「逐年看清余额如何变化。」说明：「还款初期，月供中更大比例用于支付利息；随着时间推移，同样一笔固定本息月供里，归还本金的比重会不断上升。」汇总标签：「贷款本金」（当前贷款额）、「持有至期满总利息」（计算所得计划总利息）、「期限」（所选年数）。默认汇总为 $336,000、约 $408,772 与 30 年。`AmortizationChart` 为手写 SVG 堆叠面积图，展示每年还款构成：底部暖沙色为利息，上方松针绿为本金；X 轴为第 1 年至所选期限，Y 轴为年度本息总额。提供清晰图例与网格刻度标签。鼠标悬停或键盘聚焦某一年份时，更新右侧小型详情卡，显示该年的本金、利息与期末余额。完全一致的数据同步呈现于 `YearlySchedule`，列为「年份」、「本金」、「利息」、「期末余额」；须包含完整每一年，不可只显示前五年。将表格包在默认展开的 `<details>` 内，标题为「逐年还款明细表」。声明：「金额经四舍五入展示。假设按期足额还款、无提前还款、无利率变动且不含额外费用。仅适用于固定利率示例；利率表中的 ARM 方案不改变此固定利率图表。」
+   布局：羊皮纸米背景。图表与年份详情卡分占 8 列与 4 列；图表 `viewBox="0 0 760 360"`，自适应宽度、近 16:9 高度，不可仅用 Canvas。详情卡为暖纸白表面、内边距 20px。明细表在下方通栏展开，暖纸白底、最大高度 380px，内部纵向滚动并吸顶表头；移动端仅允许表格容器内部横向滚动。
+   动效：输入变更时图表 180ms 淡入切换；悬停详情即时更新，不做滚动联动。减少动态下立即呈现最终图表。
+6. **贷款类型详解** — 区块 `id='loans'`。眉标「贷款选项」；H2「四条常见路径，去掉晦涩缩写一次讲清。」四张卡片：常规贷款（Conventional）—「常见的固定利率或可调利率方案。部分符合条件的购房者可低于 20% 首付，届时可能涉及按揭保险。」可以追问：「按揭保险通常需要缴纳多久？」；FHA —「由政府承保的贷款项目，对符合条件的借款人审核门槛相对灵活，需缴纳首期与持续性按揭保险。」可以追问：「按揭保险会让当前方案增加多少成本？」；VA —「面向符合条件的现役军人、退伍军人及部分遗属的贷款项目，可能涉及融资费与自住要求。」可以追问：「我是否符合融资费豁免条件？」；USDA —「面向符合条件的乡村地区房产及达标家庭的贷款项目，设有区位与收入上限要求。」可以追问：「这套房产与我的家庭收入是否同时达标？」底部注释：「项目名称仅代表常见类别，不构成资格判定；现行条件由放贷机构核实。」使用通用 `House`、`FileText`、`ShieldCheck` 与 `MapPin` 线性图标，切勿使用官方印章。
+   布局：暖纸白背景。四张卡片排成 2×2 网格，间距 24px、内边距 24px，图标居左上角，「可以追问」行以细线米灰边框分隔。桌面端卡片等高，移动端单列。
+   动效：卡片入场按 70ms 错峰，不使用手风琴或自动轮播。
+7. **预批步骤** — 区块 `id='process'`。眉标「从提问到预批信」；H2「把预批拆解为清晰易懂的四步。」四项编号步骤：01「梳理大致规划」—「沟通你的购房目标、大致预算区间、首付准备与时间安排。初次交流并不等同于贷款获批。」；02「核验财务数字」—「在你知情同意的前提下，正式受理流程会审核收入、资产、负债、身份与信用。常见材料包括工资单或经营记录、银行流水与纳税申报表。」；03「对比书面方案」—「在确定方向前，对照审阅月供、交割所需现金、按揭保险以及利率调整带来的取舍。」；04「申请预批信」—「完成材料核验与放贷方审核后，申请载明额度与附加条件的预批信。它仍不是最终放款承诺。」配一块浅松绿侧边提示：「针对 [AUDIENCE]，[BROKER] 会先根据具体情况整理专属材料清单，而非一上来就索要全部文件。」
+   布局：羊皮纸米背景，采用四行纵向时间轴。编号列宽 72px，中轴竖线贯通，说明文字最大宽 62ch；桌面端侧边提示位于前两步旁的第 8–12 列，移动端移至下方。
+   动效：步骤按 70ms 错峰显现；时间轴竖线单次绘制 600ms，减少动态下禁用。
+8. **经纪人简介** — 区块 `id='broker'`。左侧：`broker-maya.webp`，图注「[BROKER] · 虚构经纪人肖像 · 请替换为你自己的照片」。右侧眉标「你的经纪人」；H2「可以安心发问的人，而不是流水线般的推销漏斗。」简介：「[BROKER] 是位于 [LOCATION] 的虚构经纪机构 [BRAND] 的主理人。她的方法很直接：把银行术语翻译成大白话，摆明不同方案的利弊，留出充裕的思考空间。在房贷运营与经纪领域积累 12 年经验后，她深知一通真正有帮助的初次通话始于倾听。」三项承诺：「先给出月供参考区间，再谈具体方案」、「提供书面材料清单与交割费用概览」、「若某个方案并不适合，坦诚直说」。生活细节：「工作之余，她的书架上摆满徒步路线指南，厨房里还养着一罐极有耐心的酸面团酵种。」联系行：「用于演示的虚构执业机构 · (555) 014-7286」。变量替换时须同步调整简介与示例以契合 [AUDIENCE]；切勿将虚构经历包装为真实执业资质或牌照声明。
+   布局：暖纸白背景。照片占 5 列（比例 3:4），文字占 6 列，中间隔 1 列。三项承诺为带顶边框的三行列表，配小号松针绿对勾图标。移动端照片置于标题之后、简介正文之前，最大高度 560px。
+   动效：肖像与文案单次显现；不加图片缩放或视线跟随效果。
+9. **申请起草表单** — 区块 `id='apply'`。眉标「无压力起步」；H2「先勾勒出你的购房轮廓。」导语：「短短三步即可在当前浏览器生成一份私密草稿。无需填写社会安全号、银行账户信息、上传证件，也不会查询信用或发送给放贷机构。」左侧导语上方放置 `planning-desk.webp`。右侧 `ApplicationStarter` 顶部显示清晰的「第 1 步，共 3 步」指示器与三段式进度条。第 1 步「你的目标」：单选卡片「购买住宅」、「现有房贷再融资」、「购置投资房产」；时间线标签「先了解一下」、「3–6 个月内」、「准备好立刻沟通」。第 2 步「你的方案」：房产用途下拉选择「主要自住房」、「第二居所」、「投资房产」；房价与首付从计算器状态初始化并支持编辑同步；偏好贷款类型下拉「暂不确定」、「常规贷款」、「FHA」、「VA」、「USDA」、「固定或可调利率咨询」。第 3 步「联系偏好」：姓名、邮箱、偏好联系方式「邮件」、「电话」、「均可」，仅在相关时展示选填电话字段；必选确认复选框「我已知悉此预览仅将草稿保存在本设备中，不会对外发送。」每步均执行行内校验并将焦点移至首个无效字段。最终按钮文案为「保存我的草稿」，绝不用「提交」。确认态文案：「你的草稿已保存在本设备中，未向 [BRAND] 或任何放贷机构发送。」展示非敏感选项的简洁汇总，附「编辑草稿」按钮与需二次确认的「清除此草稿」按钮。使用 `brandSlug + ':application-draft'` 将非敏感字段持久化至 `localStorage`，切勿存储电话字段。不出现暗示已提交申请的成功动画。
+   布局：浅松绿背景。左侧 5 列放导语与 4:3 规划静物照；右侧 6 列放内边距 28px 的暖纸白表单卡片，中间隔 1 列。进度条由三段等宽横条组成。单选卡片桌面双列、移动单列。底部对齐次按钮「上一步」与主按钮「继续」。
+   动效：步骤内容在 220ms 内伴随 10px 横移淡入淡出。确认态仅用静态 Check 图标与 180ms 淡入。减少动态下移除全部位移。
+10. **常见问题与页脚** — 五则常见问题使用原生按钮与键盘无障碍折叠面板：「使用计算器会影响我的信用评分吗？」→「不会。所有计算都在你的浏览器本地完成，不涉及信用查询、放贷方连接或任何数据传输。」；「页面上的利率现在就能申请到吗？」→「不能。所有利率均为用于对比结构的虚构示例，实际利率与假设条件请向放贷机构获取最新书面报价。」；「我需要准备多少首付？」→「这取决于贷款项目、房产类型与个人资格。部分购房者可以低于 20% 首付，但按揭保险与其他费用会改变综合成本对比。」；「房贷经纪人如何收取报酬？」→「根据合作方式不同，报酬可能来自借款人、放贷机构或两者兼有。在正式推进前务必索取书面说明。」；「保存这份草稿之后会发生什么？」→「在这个演示版本中，所有内容都不会离开你的设备。实际投产的经纪机构在收集真实证件或敏感信息前，需要配备安全合规的受理系统。」深松页脚区显示：[BRAND]、「为 [LOCATION] 的 [AUDIENCE] 提供房贷指南」、指向计算器、示例利率、贷款选项、预批流程、经纪人与开始申请的锚点链接，以及虚构电话 `(555) 014-7286`。底部声明：「本页展示的所有品牌、人物、利率与数字均为示意示例，不构成放贷要约、审批结论或贷款承诺。除非明确注明，计算均不含税费、保险、手续费与按揭保险。© [BRAND]。」仅在声明后附带可选的 [CREDIT] 链接；不显示当前年份。
+    布局：FAQ 区块暖纸白背景，内容最大宽 820px，细线米灰行分隔、上下内边距 20px。页脚紧随其后，桌面三列布局、内边距 64px，通栏声明以半透明暖纸白细线分隔。移动端链接纵向堆叠且正文字号不小于 16px。
+    动效：同一时间仅需展开一条 FAQ，默认展开第一条。箭头旋转 180ms、答案淡入 160ms，减少动态下均即时切换。
 
-## 资产
-- 图片：三张生成的图片，每张均标注“Generated by VibeFather with qwen-image-3.0-pro, redistributable with this template”。构建前用 curl -L -o 下载：https://media.vibefather.ai/assets/a4ca6feb-c9a2-4a50-a5a1-12ad817574bb/hero-home.webp → public/images/hero-home.webp，用于 Hero 区块，object-position 50% 58%，alt 为 'Sunlit cedar-sided home with a deep green front door'；https://media.vibefather.ai/assets/a4ca6feb-c9a2-4a50-a5a1-12ad817574bb/broker-maya.webp → public/images/broker-maya.webp，用于 Broker 资料区，object-position 50% 35%，alt 为 '[BROKER], a fictional mortgage broker, seated at a sunlit desk'；https://media.vibefather.ai/assets/a4ca6feb-c9a2-4a50-a5a1-12ad817574bb/planning-desk.webp → public/images/planning-desk.webp，用于 Application start 旁，object-position 50% 50%，alt 为 'Blank planning papers, a pencil and keys on a light oak desk'。将路径和改写后的 alt 文本存入 src/content.ts；切勿在运行中的站点里热链媒体 URL。
-- 图片：在项目根目录写入 ASSETS.md，包含 path、source URL、author、license 列。每张照片一行，附其确切的 media.vibefather.ai 源 URL 及作者/许可文本 'Generated by VibeFather with qwen-image-3.0-pro, redistributable with this template'。将 @fontsource-variable/newsreader 和 @fontsource-variable/manrope 列为 OFL-1.1，将 lucide-react 列为 ISC。说明该经纪人为虚构的 AI 生成人物，与任何真实个人无关，该照片为占位图，用户可自行替换。
-- 图标：仅对 ArrowRight、ArrowLeft、Check、Calculator、House、FileText、ShieldCheck、MapPin、KeyRound、ChevronDown 和 Trash2 使用 lucide-react。描边宽度 1.6，18–22px，颜色继承。不得使用贷款机构、卡组织、政府、社交媒体或其他品牌图标。创建 public/favicon.svg 为原创几何图形：32x32 圆角方块填充 Pine #285844，一个 Paper 三线账本形状和一个小 Sand 钥匙圆；不得复制任何现有 logo。
-- 字体：安装并自托管 @fontsource-variable/newsreader 和 @fontsource-variable/manrope，在 src/fonts.ts 中导入。Vite 必须将 woff2 文件本地输出到 dist/。不得使用 Google Fonts 或其他字体 CDN。
-- 图片：用 SVG/CSS 绘制摊销面积图、坐标轴、图例标记、进度条、账本与钥匙 favicon 以及步骤编号。不得使用图表图片、地图瓦片、占位图服务、额外位图、库存照片、签名插画或可识别地标。
+## 素材
+- 图像：三张生成照片，均署明 `'Generated by VibeFather with qwen-image-3.0-pro, redistributable with this template'`。构建前使用 `curl -L -o` 下载：`https://media.vibefather.ai/assets/a4ca6feb-c9a2-4a50-a5a1-12ad817574bb/hero-home.webp` → `public/images/hero-home.webp`，用于首屏，`object-position: 50% 58%`，alt「阳光洒落的雪松木外墙住宅与深绿色前门」；`https://media.vibefather.ai/assets/a4ca6feb-c9a2-4a50-a5a1-12ad817574bb/broker-maya.webp` → `public/images/broker-maya.webp`，用于经纪人简介，`object-position: 50% 35%`，alt「虚构房贷经纪人 [BROKER] 坐在洒满阳光的书桌前」；`https://media.vibefather.ai/assets/a4ca6feb-c9a2-4a50-a5a1-12ad817574bb/planning-desk.webp` → `public/images/planning-desk.webp`，用于申请起草表单旁，`object-position: 50% 50%`，alt「浅橡木桌面上摆放着空白规划纸、铅笔与钥匙」。将本地路径与重写后的替代文本存入 `src/content.ts`；运行中的站点切勿直接外链媒体 URL。
+- 图像：在项目根目录编写 `ASSETS.md`，包含路径、来源 URL、作者与许可四列。每张照片占一行，写明准确的 `media.vibefather.ai` 来源 URL 及作者/许可文本 `'Generated by VibeFather with qwen-image-3.0-pro, redistributable with this template'`。同时列出 `@fontsource-variable/newsreader` 与 `@fontsource-variable/manrope`（OFL-1.1）及 `lucide-react`（ISC）。明确说明经纪人为 AI 生成的虚构人物、不似任何真实个体，肖像仅为可供用户替换的占位图。
+- 图标：仅使用 `lucide-react` 中的 `ArrowRight`、`ArrowLeft`、`Check`、`Calculator`、`House`、`FileText`、`ShieldCheck`、`MapPin`、`KeyRound`、`ChevronDown` 与 `Trash2`。线宽 1.6、尺寸 18–22px、继承文字颜色。不使用放贷机构、银行卡组织、政府、社交媒体或其他品牌图标。以原创几何创建 `public/favicon.svg`：32x32 松针绿 `#285844` 圆角方块，内含暖纸白三线账簿图形与一枚小号暖沙色钥匙圆环；切勿仿造既有标志。
+- 字体：安装并自托管 `@fontsource-variable/newsreader` 与 `@fontsource-variable/manrope`，在 `src/fonts.ts` 中引入。Vite 必须将 `woff2` 文件打包输出至本地 `dist/`。禁用 Google Fonts 或其他字体 CDN。
+- 图像：使用 SVG/CSS 绘制摊还面积图、坐标轴、图例标记、进度条、账簿钥匙 favicon 与步骤编号。不使用图表位图、地图瓦片、占位图服务、额外照片、图库素材、签名插画或可辨识地标。
 
-## 不要做
-- 不要后端、服务器代码、API 路由、数据库、身份验证、外部 API 调用、表单传输、文档上传或第三方服务。计算在本地运行，申请草稿保留在设备上，并明确说明不会发送任何内容。
-- 在这个静态演示中，绝不要索取社会安全号码、完整银行详情、信用卡数据、身份证件、账户密码或精确的信用报告。不要声称申请已提交、已收到、已批准或已审核。
-- 每个利率、还款额、利息总额和财务场景都必须明确标注为示例。绝不要将数字呈现为实时利率、个性化报价、优惠、保证节省、资格决定、预批准或贷款承诺。
-- 使用 Setup 中精确的摊销公式和零利率分支，在显示前保持完整精度，并处理无效或极端输入，不出现 NaN、Infinity、负余额或控制台错误。税费、保险、费用和抵押贷款保险绝不能悄悄包含在内。
-- 不要使用真实贷款机构名称、贷款产品品牌、贷款机构徽标、政府印章、官方样式的徽章、认证标志或暗示机构背书。FHA、VA 和 USDA 等项目名称只能作为纯解释性文本出现。
-- 经纪人、经纪公司、类似推荐语的陈述、历史和电话号码都是虚构的。绝不要使用真实人物的身份或肖像；肖像必须保持为虚构生成的占位符，不 resemblance 任何真实个人。
-- 不要复制任何参考网站的代码、文案、提示词文本、图像、徽标、自定义字体、标志性插图、独特图标或精确调色板。保持所有网站文案为原创美国英语。
-- 自行托管每个字体、图像、图标和脚本。不要 CDN 脚本或链接标签、Google Fonts、热链接媒体、分析、跟踪像素、占位图服务、Unsplash、Pexels、Pixabay、CC BY-NC 资产或受限 UI 源。
-- 生产环境必须使用 npm run build 构建到压缩的 dist/ 下，小于 8 MB，没有源映射，也不复制 src/。使用 Vite base './' 和相对本地资产路径；将所有三张下载的图像保留在 public/images/ 中。
-- 这是一个 index.html 页面。内部导航仅使用 ./index.html#section 或本地 #section 锚点；不要裸目录链接、路由器依赖、死按钮、虚假外部贷款机构链接或当前年份/日期显示。
-- 除了可选的 [CREDIT] 页脚链接外，绝不要在网站内提及 VibeFather。不要添加 SEO 元数据、Open Graph 标签、JSON-LD、关键词堆砌的标题，或关于模板许可证、定价或受众数量的内容。
-- 尊重 prefers-reduced-motion。确保 1440x900 桌面和 390x844 移动布局没有裁剪或水平页面溢出，所有控件可通过键盘操作且焦点可见，图表同时具有可访问的 SVG 标签和完整的等效年度表格。
-- 不要添加戏剧性动效、玻璃拟态、渐变、发光的金融陈词滥调、股市行情条、倒计时、紧迫性横幅、虚假实时活动或装饰性卡片网格，以免稀释计算器和指导内容。
+## 禁忌事项
+- 无后端、服务端代码、API 路由、数据库、身份认证、外部 API 调用、表单传输、文件上传或第三方服务。全部计算本地运行，申请草稿留存设备本地并清晰标注「未对外发送」。
+- 本静态演示绝不可索取社会安全号、完整银行账户、信用卡信息、身份证件、账号密码或精确信用报告。切勿声称申请已提交、已受理、已获批或已审核。
+- 所有利率、月供、总利息与财务方案必须清晰标明为示例。绝不可将其表述为实时利率、个性化报价、贷款要约、保证省钱、资格判定、预批结果或放贷承诺。
+- 严格使用「项目配置」中的摊还公式与零利率分支，计算全程保留精度直至展示阶段，妥善处理非法或极端输入以避免出现 NaN、Infinity、负余额或控制台报错。切勿隐式计入税费、保险、手续费或按揭保险。
+- 禁止出现真实放贷机构名称、真实贷款产品品牌、放贷方标志、政府印章、仿官方徽章、认证标识或暗示机构背书。FHA、VA、USDA 等项目名称仅作为平实科普文字出现。
+- 经纪人、经纪机构、类评价表述、履历与电话号码均为虚构。切勿使用真人身份或肖像；人物照片必须保持为不似任何真实个体的虚构生成占位图。
+- 切勿抄袭任何参考网站的代码、文案、提示词、图片、标志、定制字体、招牌插画、专属图标或精确配色。保持全部站内文案为原创自然简体中文。
+- 全部字体、图片、图标与脚本须本地自托管。禁止 CDN 脚本或链接标签、Google Fonts、外链媒体、统计分析、追踪像素、占位图服务、Unsplash、Pexels、Pixabay、CC BY-NC 素材或受限 UI 源码。
+- 生产环境必须通过 `npm run build` 构建为小于 8 MB 的压缩静态 `dist/`，不含 source map 且不复制 `src/`。使用 Vite `base: './'` 与相对本地路径，并将三张下载照片保留在 `public/images/` 中。
+- 本项目为单一 `index.html` 页面。站内导航仅用 `./index.html#section` 或本地 `#section` 锚点；禁止裸目录链接、路由依赖、无效按钮、虚假外部放贷方链接以及当前年份/日期显示。
+- 除可选的页脚 [CREDIT] 链接外，切勿在站点内部提及 VibeFather。不要添加 SEO 元数据、Open Graph 标签、JSON-LD、堆砌关键词的标题，或任何关于模板许可、价格与受众规模的说明。
+- 尊重 `prefers-reduced-motion`。确保 1440x900 桌面端与 390x844 移动端均无裁切或横向页面溢出，所有控件支持键盘操作且焦点可见，图表同时具备无障碍 SVG 标签与完整的等效逐年明细表。
+- 切勿加入浮夸动效、毛玻璃效果、渐变、发光金融俗套、股市行情条、倒计时、紧迫感横幅、虚假实时动态或冲淡计算器与科普核心的装饰卡片网格。
 
 ---
 — Prompt by VibeFather · https://vibefather.ai/t/mortgage-broker-website · CC BY-NC 4.0 (non-commercial; commercial use needs a VibeFather Pro license) · Request removal: https://vibefather.ai/takedown

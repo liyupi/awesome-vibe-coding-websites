@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/living-impasto-gallery-film-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/living-impasto-gallery-film-studio/1e6996e1-d873-47c1-a695-962b08b14fd7/webp.c280d3fd65.webp" width="100%" alt="Living Impasto Gallery Film Studio — 3D Living Impasto Gallery Film Studio built by GPT-6.3 Astra"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/living-impasto-gallery-film-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/living-impasto-gallery-film-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 An immersive Three.js and WebGL2 fine-art cinema director set inside a quiet concrete museum darkroom. A monumental framed impasto canvas comes alive through a custom curl-flow oil-brushstroke shader with sculptural relief lighting, shedding luminous starlight and pigment particles that drift out of the gilt frame and shimmer across the polished gallery floor. Switch across five original living paintings, tune brushstroke viscosity, spotlight warmth, and particle spill, run an automated eighteen-second museum camera dolly synced to procedural classical piano arpeggios, and export playable WebM exhibition films or high-resolution gallery stills.
 

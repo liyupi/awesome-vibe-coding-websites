@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/flight-search-booking-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/flight-search-booking-website/8b53cd3c-f997-4e61-a287-4b6a4d2649c1/webp.8af66c5592.webp" width="100%" alt="Flight Search Booking Website — Boutique Airline Flight Search &amp; Seat Map built by GLM-5.4, GPT-6.2 Sol and Gemini 4 Neon"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/flight-search-booking-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/flight-search-booking-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A refined boutique airline search and booking experience in midnight aviation navy, warm cloud linen, champagne brass, and horizon cobalt. Anchored by six cohesive golden-hour aviation, cabin, and destination photographs, featuring round-trip/one-way/multi-city search, an interactive 7-day flexible fare matrix, stops & cabin filters, a signature interactive SVG aircraft cabin seat-map selector, dining & baggage add-ons, and a printable digital boarding pass.
 

@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/3d-christmas-toy-factory-assembly?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-christmas-toy-factory-assembly/c6426cf5-1526-4409-908c-1a6cbd8835b0/webp.d1eb695087.webp" width="100%" alt="3D Christmas Toy Factory Assembly — 3D Interactive Santa Toy Workshop &amp; Gift Assembly Line built by GPT-6.3 Astra and MiniMax M4"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-christmas-toy-factory-assembly?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-christmas-toy-factory-assembly?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 Step onto the lively floor of Santa's mechanical toy factory in real-time Three.js 3D. Watch miniature wooden trains, nutcrackers, rocking horses, starlight robots, and cozy bears ride brass-and-oak conveyor belts through four animated stations—a craft chute, color enamel spray arch, automated satin-ribbon wrapper, and pneumatic golden wax-stamp press—before sliding into the sleigh dispatch bin. Choose toy blueprints, paint colors, and wrapping styles, dispatch a personalized Golden-Tag Gift Crate for someone special via a shareable #gift= link while tracking it in Follow Crate Cam, enjoy procedural workshop marimba and pneumatic foley audio, and export a 20-second factory tour film.
 

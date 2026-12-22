@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/how-large-language-models-work?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/how-large-language-models-work/06ce9f05-3be3-4785-9d7d-b3f828de0d42/webp.63a7499a94.webp" width="100%" alt="How Large Language Models Work — Scroll Explainer of How LLMs Generate Text built by Claude Opus 5.5, Claude Sonnet 5.5 and DeepSeek V4.1 Flash"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/how-large-language-models-work?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/how-large-language-models-work?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 This is a single long-scroll explainer that walks a reader through how a language model turns an unfinished sentence into its next word. A sticky drawing stage sits beside a column of short caption cards, and as each card scrolls into view the stage does exactly one thing. The sentence splits into colored token chips with numbers underneath, the chips fly onto a two-dimensional map where related words cluster, curved lines show which earlier words each token pays attention to, and a bar chart lays out the odds for the next word. The last step hands the reader a temperature slider and a sample-again button, so they can watch a seeded dice roll pick a different ending.
 

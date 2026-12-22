@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/cyber-rain-pixel-city-cinema-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/cyber-rain-pixel-city-cinema-lab/aec838e2-9e50-42e0-a6a3-2e9ae17b9b70/webp.e86b5636f4.webp" width="100%" alt="Cyber Rain Pixel City Cinema Lab — 16-Bit Cyber Rain Pixel Cinema Studio built by GPT-6.3 Astra"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/cyber-rain-pixel-city-cinema-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/cyber-rain-pixel-city-cinema-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A handcrafted 16-bit pixel-art cinema engine rendered natively onto a razor-crisp integer-scaled pixel framebuffer. Watch towering neon stilt buildings shimmer in pouring rain while glowing signs reflect across wet puddles, an illuminated elevated monorail glides across arched viaducts, steam drifts from street-level noodle stalls, and umbrella pedestrians cross beneath glowing bridges. Choose from five rainy neon districts, dial storm intensity, monorail frequency, CRT scanline glow, and camera drift, layer procedural 8-bit lo-fi chiptune over ambient rain soundscapes, and export seamless WebM video loops or pixel-crisp wallpapers.
 

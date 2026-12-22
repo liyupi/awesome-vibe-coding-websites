@@ -1,101 +1,102 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
 # 个人博客网站
 
-完全按照以下描述构建此网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
+请严格按照以下说明构建此网站。将 [VARIABLES] 替换为你自己的内容，其余细节全部保持不变。
 
 ## 简介
-为 [AUTHOR_NAME] 构建一个以排版为驱动的个人博客与随笔日志，标题为 [BRAND]（位于 [LOCATION]）。由 12 个带 front matter 的真实本地 Markdown 文件驱动，为首页（Home）、归档（Archive）、随笔阅读器（Essay Reader）、标签（Tags）、关于（About）和近况（Now）提供 hash 路由，另含读者可控的浅色/深色/棕褐色（Light/Dark/Sepia）主题、S/M/L 字号控制、阅读进度条、自动目录（TOC）、带复制功能的代码块、脚注、引言块（pull quotes）、系列链接、RSS 预览和本地新闻通讯订阅。
+为 [AUTHOR_NAME] 构建一座以排印为核心的个人博客与随笔刊物网站，名为 [BRAND]（常驻 [LOCATION]）。全站由 12 篇带 YAML front matter 的真实本地 Markdown 文件驱动，通过 Hash 路由串联首页、归档、随笔阅读器、标签、关于与近况六大页面，并内置读者可控的纸白/复古棕/暗夜三套阅读主题、小/中/大字号调节、顶部阅读进度条、自动目录 TOC、带一键复制的代码块、可点击脚注、引文强调块、系列文章导航、RSS 预览弹窗以及本地订阅表单。
 
-- 受众：独立写作者、开发者博主、设计师和工程师，他们想要一个可自主拥有、快速、带有文学质感的静态个人博客。
-- 目标：让阅读长篇技术与个人随笔真正成为一种享受，同时通过衬线字体层级、暖色纸张质感、番茄色（tomato）点缀和定制的木刻版画风格 SVG 编辑插图，让首屏拥有 unmistakable 的编辑气质。
-- 基调：深思熟虑、善于观察、脚踏实地、以第一人称书写的关于手艺、小工具和慢旅行的随笔——绝不企业化，绝不标题党。
+- 目标受众：希望拥有自主可控、极速加载且兼具文学出版美感的静态个人博客的独立写作者、开发者博主、设计师与工程师。
+- 核心目标：让阅读长篇技术与个人随笔成为真正的享受，同时凭借衬线字阶、暖调纸感、番茄红点缀与定制麻胶版画风格 SVG 编辑插图，在首屏即确立鲜明的出版物气质。
+- 整体调性：深思熟虑、敏锐克制、脚踏实地的第一人称随笔风格，围绕手艺、小工具与慢旅行展开——绝不流于企业腔或标题党。
 
 ## 技术栈
 - 框架：Vite 6 + React 18 + TypeScript
 - 样式：Tailwind CSS 4
-- 库：lucide-react（ISC）、@fontsource/newsreader（OFL-1.1）、@fontsource/inter（OFL-1.1）、@fontsource/jetbrains-mono（OFL-1.1）
-- 构建：`npm run build` → `dist/` 中的静态文件。无后端、无服务器代码、无外部 API。
-- 设置：
-  - 在 vite.config.ts 中设置 base: './' 和 build: { sourcemap: false }。
-  - 在 src/main.tsx 中导入 @fontsource/newsreader（400、500、600、700，外加 400-italic）、@fontsource/inter（400、500、600）和 @fontsource/jetbrains-mono（400、500）。
-  - 将 12 个真实的 Markdown 文章文件存储在 src/content/posts/*.md 下，带有 YAML front matter（slug、title、volume、issueNum、readingMins、tags、series、seriesPart、figureKey、excerpt），并通过 import.meta.glob('./content/posts/*.md', { query: '?raw', import: 'default', eager: true }) 加载它们。
-  - 在 src/data/readerStorage.ts 中持久化阅读主题（'paper' | 'sepia' | 'dark'）、字体大小（'sm' | 'md' | 'lg'）和本地 newsletter 注册状态。
+- 依赖库：lucide-react (ISC)、@fontsource/newsreader (OFL-1.1)、@fontsource/inter (OFL-1.1)、@fontsource/jetbrains-mono (OFL-1.1)
+- 构建：`npm run build` → 在 `dist/` 目录生成静态文件。无后端、无服务端代码、无外部 API。
+- 初始化：
+  - 在 vite.config.ts 中设置 base: './' 与 build: { sourcemap: false }。
+  - 在 src/main.tsx 中引入 @fontsource/newsreader (400, 500, 600, 700 以及 400-italic)、@fontsource/inter (400, 500, 600) 与 @fontsource/jetbrains-mono (400, 500)。
+  - 在 src/content/posts/*.md 目录下存放 12 篇真实 Markdown 随笔文件，包含 YAML front matter（slug、title、volume、issueNum、readingMins、tags、series、seriesPart、figureKey、excerpt），并通过 import.meta.glob('./content/posts/*.md', { query: '?raw', import: 'default', eager: true }) 加载。
+  - 在 src/data/readerStorage.ts 中持久化保存阅读主题（'paper' | 'sepia' | 'dark'）、字号偏好（'sm' | 'md' | 'lg'）以及本地邮件订阅状态。
 
 ## 变量
-- [BRAND] — 出版物标题（默认：“Fieldwork & Fold”）。个人博客刊头标题
-- [AUTHOR_NAME] — 作者姓名（默认：“Clara Lindqvist”）。虚构的作家兼开发者姓名
-- [LOCATION] — 作者所在城市（默认：“Gothenburg, Sweden”）。显示在 About 和 Now 页面上的城市
-- [BIO_LINE] — 作者简短介绍（默认：“Writer-developer crafting small local-first software, riding slow night trains, and documenting bookbinding workshops.”）。首页刊头的一句话介绍
-- [CREDIT] — 在页脚保留一个小型“Template by VibeFather”链接，指向 https://vibefather.ai/t/personal-blog-website（默认：是；删除此行即可移除）
+- [BRAND] — 个人刊物标题（默认：「田野与折页」）。个人博客报头主名称
+- [AUTHOR_NAME] — 作者姓名（默认：「克拉拉·林德奎斯特」）。虚构的写作者/开发者姓名
+- [LOCATION] — 作者常驻城市（默认：「瑞典哥德堡」）。展示在「关于」与「近况」页面的城市
+- [BIO_LINE] — 一句话作者简介（默认：「写代码的散文作者，专注打造本地优先的小工具，热衷搭乘慢速夜班列车，并记录手工装帧作坊的点滴。」）。首页报头单句个人介绍
+- [CREDIT] — 在页脚保留一个指向 https://vibefather.ai/t/personal-blog-website 的小号「Template by VibeFather」链接（默认：是；删除此行即可移除）
 
-Pages & Sections 下的文案是按默认值撰写的。如果你的取值不同，请为它们重写每一个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块作为键，以便日后无需改动组件即可替换内容。
+「页面与区块」中的文案基于默认值编写。如果你的变量值不同，请按相同长度、调性与结构重写每一处标题、段落、标签和图片描述。布局、色彩、字体与动效保持原规范。
+将所有文案、图片路径和链接集中在同一个内容文件（例如 `src/content.ts`）中并按区块索引，方便后续替换内容而无需修改组件代码。
 
-## 设计
-### 颜色
-- 暖纸色（Warm Paper）`#FBF8F1` — 默认阅读画布背景
-- 纸卡色（Paper Card）`#F3EDE0` — 用于细微交替的标注框、引文凹槽和插图衬底
-- 编辑墨色（Editorial Ink）`#1B1B1B` — 主展示衬线字体与正文阅读文本
-- 柔和石墨色（Muted Graphite）`#5A564E` — 图注、阅读时长、脚注和次级元数据
-- 番茄强调色（Tomato Accent）`#E5533D` — 阅读进度条、活动导航标线、首字下沉强调、标签胶囊和链接
-- 深褐纸色（Sepia Paper）`#F3E8D2` — 深褐阅读主题画布，搭配 #2E2418 墨色和 #C9442E 强调色
-- 夜墨色（Night Ink）`#171717` — 深色阅读主题画布，搭配 #EFECE6 文本和 #FF6F59 强调色
+## 设计规范
+### 色彩
+- 暖调纸白 `#FBF8F1` — 默认阅读画布底色
+- 纸感卡片 `#F3EDE0` — 柔和交替的提示框、引文区与插图衬底
+- 编辑墨黑 `#1B1B1B` — 主展示衬线标题与正文阅读文字
+- 柔灰石墨 `#5A564E` — 图注、阅读时长、脚注与次级元数据
+- 番茄红点缀 `#E5533D` — 阅读进度条、当前导航下划线、首字下沉装饰、标签胶囊与链接
+- 复古棕纸 `#F3E8D2` — 复古棕阅读主题画布，配 #2E2418 墨色正文与 #C9442E 强调色
+- 暗夜墨底 `#171717` — 暗色阅读主题画布，配 #EFECE6 浅色文字与 #FF6F59 强调色
 
 ### 字体排印
-- 编辑展示与随笔正文：Newsreader（OFL），字重 400/500/600/700
-- 导航、标签与控件：Inter（OFL），字重 400/500/600
-- 代码块与期号：JetBrains Mono（OFL），字重 400/500
+- 编辑展示标题与随笔正文：Newsreader (OFL)，字重 400/500/600/700
+- 导航栏、标签与阅读控件：Inter (OFL)，字重 400/500/600
+- 代码块与期号标识：JetBrains Mono (OFL)，字重 400/500
 
 ### 布局与动效
-- 间距：文学杂志节奏：64px 顶栏，集成阅读主题/字号控件，1080px 外壳宽度，68ch 最佳随笔阅读行宽，宽裕的 48px–64px 垂直节奏。
-- 圆角：4px 用于细微纸标签和按钮；8px 用于代码框、插图和新闻通讯框。
-- 动效：随笔页面上，视口顶部固定一条连续的、随滚动联动的 3px 番茄色阅读进度条。
-- 动效：平滑的 140ms 悬停下划线和主题切换过渡。
-- 动效：所有过渡均遵循 prefers-reduced-motion。
-- 图像：以代码绘制的定制木刻风格编辑插图 SVG（匹配暖纸色、编辑墨色和番茄强调色），描绘海岸夜行列车、手工装订笔记本印刷机、黄铜袖珍指南针和极简终端长椅——每幅均带有印刷套准标记和编辑图注，使每个页面都富有作者感与视觉丰富度。
+- 间距：文学期刊排印韵律：64px 顶部导航栏集成阅读主题与字号控件、1080px 页面外壳宽度、68ch 最佳随笔阅读行宽，以及舒展的 48px–64px 纵向节奏。
+- 圆角：纸感标签与按钮采用 4px 微圆角；代码块框架、插图卡片与订阅盒采用 8px 圆角。
+- 动效：随笔阅读页顶部固定 3px 番茄红滚动联动阅读进度条。
+- 动效：140ms 柔和悬停下划线与阅读主题切换过渡。
+- 动效：所有过渡动效严格遵循 prefers-reduced-motion。
+- 图像风格：纯代码绘制的定制麻胶版画风格编辑 SVG 插图（呼应暖调纸白、编辑墨黑与番茄红点缀），分别描绘海岸夜班列车、手工线装压书机、黄铜袖珍指南针与极简终端工作台——每幅均配印刷套准十字标与编辑图注，让每一页都充满作者气韵与视觉质感。
 
 ## 页面与区块
-### [BRAND] · [AUTHOR_NAME] 的随笔（`#/home`）
-1. **编辑报头、阅读器控件与精选随笔聚焦** — 简洁的顶部页眉，包含 [BRAND] 衬线字标、导航链接（Home、Archive、Tags、About、Now）、交互式阅读主题分段胶囊（`Paper` / `Sepia` / `Dark`）、字号切换（`A-` / `A` / `A+`），以及 RSS 订阅按钮（打开一个简洁、可复制的 XML 预览模态框）。下方：为 [AUTHOR_NAME]（[BIO_LINE]）设置的双栏编辑报头简介，搭配一张带边框的精选随笔聚焦卡片，展示第 12 篇随笔（'Notes on Software That Fits in a Weekend'），并配有一幅丰富的木刻版画风格 SVG 插图（`figureKey: 'press'`）和一个 'Read essay' Tomato 按钮。
-   布局：1080px 居中容器；双栏报头聚焦区在移动端折叠为单栏。
-2. **最新随笔索引与本地新闻通讯框** — 按时间顺序列出最新 6 篇随笔，显示期号（`No. 12`）、卷标签（`Volume IV`）、阅读时间（`7 min read`）、衬线标题、两行摘要，以及可点击的主题标签胶囊（`craft`、`travel`、`small-software`、`tools`）。下方是一张暖纸色新闻通讯订阅卡片（'One dispatch per month, no tracking pixels'），将订阅保存在 localStorage 本地存储中并即时确认，另有带 RSS 链接和可选 [CREDIT] 链接的简洁页脚。
-   布局：简洁的编辑台账行，以 1px 细线分隔；新闻通讯卡片在桌面端采用双栏分栏，在移动端为堆叠表单。
+### [BRAND] · [AUTHOR_NAME] 随笔集 (`#/home`)
+1. **编辑报头、阅读器控件与精选随笔聚焦** — 清爽顶栏包含 [BRAND] 衬线字标、导航链接（首页、归档、标签、关于、近况）、交互式阅读主题分段胶囊（`纸白` / `复古棕` / `暗夜`）、字号调节开关（`A-` / `A` / `A+`）以及 RSS 订阅按钮（打开可复制的清爽 XML 预览弹窗）。下方为两栏式编辑报头：展示 [AUTHOR_NAME] 简介（[BIO_LINE]），并搭配带框精选随笔聚焦卡，呈现第 12 期随笔（「关于一个周末就能写完的软件笔记」）、精致麻胶版画风 SVG 插图（`figureKey: 'press'`）以及番茄红「阅读全文」按钮。
+   布局：1080px 居中容器；双栏报头聚焦区在移动端平滑折叠为单栏。
+2. **最新随笔目录与本地通讯订阅盒** — 按时间倒序排列的最新 6 篇随笔清单，显示期号（`No. 12`）、卷次标签（`第 IV 卷`）、阅读时长（`预计 7 分钟`）、衬线标题、两行摘要以及可点击主题标签胶囊（`手艺`、`旅行`、`小软件`、`工具`）。下方放置暖调纸白通讯订阅卡片（「每月一封来信，无任何追踪像素」），订阅记录保存至本地 localStorage 并给出即时确认反馈；最底部配有克制页脚，含 RSS 链接及可选 [CREDIT] 署名链接。
+   布局：1px 细线分隔的利落编辑账簿行；订阅卡片在桌面端为双栏分列，移动端转为垂直表单。
 
-### 归档 · [BRAND]（`#/archive`）
-1. **按卷与标签的可搜索归档** — 全部 12 篇预置 Markdown 随笔的完整列表，带有即时关键词搜索输入框、卷筛选胶囊（`All Volumes`、`Volume IV`、`Volume III`、`Volume II` — 无日历年），以及标签筛选胶囊（`All`、`craft`、`small-software`、`travel`、`typography`、`tools`）。按卷进行视觉分组并显示随笔数量。
-   布局：筛选工具栏位于分组随笔归档行上方。
+### 归档 · [BRAND] (`#/archive`)
+1. **按卷次与标签可检索归档** — 完整列出全部 12 篇预置 Markdown 随笔，配备即时关键词搜索框、卷次筛选胶囊（`全部卷次`、`第 IV 卷`、`第 III 卷`、`第 II 卷`——严禁公历年份）与标签筛选胶囊（`全部`、`手艺`、`小软件`、`旅行`、`排印`、`工具`）。按卷次视觉分组并标注各卷篇数。
+   布局：筛选工具条置于分组随笔归档列表上方。
 
-### 随笔 · [BRAND]（`#/post/software-that-fits-in-a-weekend`）
-1. **带自动目录、代码、脚注与系列导航的长篇随笔阅读器** — 顶部边缘固定 3px Tomato 阅读进度条。不带 slug 打开时自动默认到最新预置随笔。包含随笔眉题（`Volume IV · No. 12 · 7 min read`）、大号 Newsreader 标题、系列横幅（'Part 3 of 3 in Small Software Series'，带第 1–3 部分的直接链接）、跟踪滚动的粘性右侧自动目录、随阅读器 S/M/L 字号设置缩放的格式化段落、带 Tomato 左侧竖线的编辑式引文、带说明的木刻版画 SVG 插图、带一键 Copy 按钮的深墨色语法着色代码块、可点击的上标脚注（`[1]`、`[2]`）平滑跳转到末尾的脚注部分，以及 3 卡片相关随笔条。
-   布局：居中的 68ch 随笔栏，在桌面端（`>=1080px`）搭配粘性 210px 右侧目录；移动端为单栏。
+### 随笔 · [BRAND] (`#/post/software-that-fits-in-a-weekend`)
+1. **长文随笔阅读器：自动目录、代码块、脚注与系列导航** — 视口顶端固定 3px 番茄红阅读进度条。若访问未携带文章 slug，则自动默认打开最新一篇预置随笔。页面包含文章眉标（`第 IV 卷 · No. 12 · 预计 7 分钟`）、大号 Newsreader 标题、系列文章横幅（「小软件系列 第 3 / 3 篇」，含第 1–3 篇直达链接）、右侧吸顶式滚动追踪自动目录 TOC、随读者 S/M/L 字号偏好实时缩放的正文段落、带番茄红左竖线的编辑引文块、带图注的麻胶版画 SVG 插图、带一键复制按钮的深色语法着色代码块、可点击跳转至文末脚注区的上标脚注（`[1]`、`[2]`），以及文末三卡相关随笔推荐条。
+   布局：桌面端（`>=1080px`）采用居中 68ch 正文栏搭配右侧 210px 吸顶目录；移动端转为单栏阅读。
 
-### 主题 · [BRAND]（`#/tags`）
-1. **标签目录与筛选后的随笔集合** — 交互式标签索引，显示每个主题的帖子数量（`small-software`、`craft`、`travel`、`typography`、`tools`）；选择任意标签会筛选下方匹配的随笔。
-   布局：标签胶囊云位于匹配随笔列表上方。
+### 主题 · [BRAND] (`#/tags`)
+1. **标签目录与按主题筛选随笔合集** — 交互式标签索引，展示每个主题对应的文章数量（`小软件`、`手艺`、`旅行`、`排印`、`工具`）；点击任意标签即可在下方筛选出匹配随笔列表。
+   布局：标签胶囊云置于匹配随笔列表上方。
 
-### 关于 · [BRAND]（`#/about`）
-1. **作者随笔、版本记录与 RSS** — 来自 [LOCATION] 的 [AUTHOR_NAME] 的个人说明，搭配一幅编辑式木刻版画工作室书桌 SVG 插图、一份列出自托管 Newsreader/Inter/JetBrains Mono 字体栈和本地 Markdown 架构的版本记录，以及一个直接的 RSS XML 模态框触发器。
-   布局：双栏编辑式简介 + 版本记录卡片。
+### 关于 · [BRAND] (`#/about`)
+1. **作者自述、出版版权记与 RSS** — 来自常驻 [LOCATION] 的 [AUTHOR_NAME] 的个人自述，配一幅麻胶版画风格工作室书桌 SVG 插图；另设出版版权记（Colophon），列出自托管 Newsreader/Inter/JetBrains Mono 字体栈与本地 Markdown 架构，并提供直达 RSS XML 预览弹窗的触发按钮。
+   布局：两栏式作者简介 + 出版版权记卡片。
 
-### 现在 · [BRAND]（`#/now`）
-1. **当前项目、阅读书架与工作坊笔记** — 一个聚焦的 'What I am working on right now' 页面，组织为 Currently Building、On the Desk（书籍装订与印刷笔记）和 Reading List（4 本虚构/经典手工艺书籍），使用 'Current season' 状态标签，不含日历日期。
-   布局：单栏编辑式布局，搭配结构化的双栏阅读书架卡片。
+### 近况 · [BRAND] (`#/now`)
+1. **近期项目、在读书架与作坊手记** — 聚焦「当下正在做的事」的近况页，划分为「正在构建」、「案头手记（手工装帧与印刷笔记）」和「阅读清单（4 本虚构/经典工艺类书籍）」，采用「当季更新」状态标签且不出现任何公历日期。
+   布局：单栏编辑主文配合结构化双栏在读书架卡片。
 
-## 资产
-- 图标：安装 lucide-react（ISC），用于阅读器主题切换器、搜索、RSS、复制代码和导航图标。
-- 字体：安装 @fontsource/newsreader、@fontsource/inter 和 @fontsource/jetbrains-mono（OFL），并在 src/main.tsx 中导入。
-- 图像：直接在代码中为精选文章、文章插图和“关于”页面绘制定制的双色油毡版画风格编辑类 SVG 插图。
+## 素材
+- 图标：安装 lucide-react (ISC)，用于阅读主题切换、搜索、RSS、代码复制与导航图标。
+- 字体：安装 @fontsource/newsreader、@fontsource/inter 与 @fontsource/jetbrains-mono (OFL)，并在 src/main.tsx 中本地引入。
+- 图片：直接在代码中绘制双色麻胶版画风定制编辑 SVG 插图，用于精选随笔、正文配图与「关于」页面。
 
-## 不要做的事
-- 不使用真实作家姓名、真实博客出版物或抄袭的文章正文。
-- 渲染页面上任何地方都不出现日历日期、月份或四位数年份（档案按 Volume IV / III / II 和 Essay No. 01–12 组织）。
-- 提示词或应用中不包含 SEO meta description、Open Graph 或 JSON-LD 样板内容。
-- 不使用后端 newsletter 服务、远程分析或外部 CDN 字体/脚本。
-- 生产构建中不生成 source maps（build.sourcemap: false），并保持 dist/ 在 20 MB 以下。
-- 不使用可能在 Chromium 中导致区块不可见的 clip-path 滚动隐藏。
-- 在 1440x900 桌面端或 390x844 移动端不出现页面水平溢出。
+## 禁忌事项
+- 严禁使用真实作家姓名、真实博客刊物名称或抄袭已有文章正文。
+- 严禁在页面任何渲染位置出现公历日期、月份或四位年份（归档一律使用第 IV / III / II 卷与 No. 01–12 期号组织）。
+- 严禁在提示词或应用中堆砌 SEO meta description、Open Graph 或 JSON-LD 样板代码。
+- 严禁接入后端邮件服务、远程统计脚本或外部 CDN 字体/脚本。
+- 严禁在生产构建中生成源码映射（必须 build.sourcemap: false），并将 dist/ 体积控制在 20 MB 以内。
+- 严禁使用可能导致 Chromium 中区块不可见的 clip-path 滚动隐藏动画。
+- 严禁在 1440x900 桌面端或 390x844 移动端产生横向页面溢出。
 
 ---
-— Prompt by VibeFather · https://vibefather.ai/t/personal-blog-website · CC BY-NC 4.0 (non-commercial; commercial use needs a VibeFather Pro license) · Request removal: https://vibefather.ai/takedown
+— Prompt by VibeFather · https://vibefather.ai/t/personal-blog-website · CC BY-NC 4.0（非商业用途免费；商业用途需 VibeFather Pro 授权）· 版权移除申请：https://vibefather.ai/takedown

@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/fintech-cross-border-payments-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/fintech-cross-border-payments-deck/17059bb0-735d-43a8-a8ce-22c71de1e41f/webp.11b7b721fc.webp" width="100%" alt="Fintech Cross Border Payments Deck — Interactive 16:9 Cross-Border Fintech Deck built by MiniMax M4 and Gemini 4 Neon"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/fintech-cross-border-payments-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/fintech-cross-border-payments-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A 10-slide 16:9 Series B investor presentation built for B2B cross-border payment rails and institutional FX treasury platforms. Styled in an unmistakable Swiss treasury palette contrasting Deep Forest Treasury anchor frames against Crisp Ledger data slides accented in Mint Settlement and Bullion Gold, it ships with an interactive Global FX Corridor & Settlement Speed Simulator, a clickable Multi-Rail Liquidity & Compliance Architecture schematic, and a live Enterprise TPV & Net Take-Rate Unit Economics Calculator, alongside complete keyboard controls, speaker notes timer, overview grid, fullscreen mode, and single-slide-per-page PDF export.
 

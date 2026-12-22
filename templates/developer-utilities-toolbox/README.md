@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/developer-utilities-toolbox?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/developer-utilities-toolbox/1d175a60-c7f8-4a4b-a287-ea49b16d69ee/webp.725d6310d1.webp" width="100%" alt="Developer Utilities Toolbox — Local Developer Utilities &amp; Converters Suite built by GPT-6.2 Sol and Gemini 4 Neon"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/developer-utilities-toolbox?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/developer-utilities-toolbox?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A fast, offline-first developer utilities web app featuring 15 genuinely functional tools on individual hash routes: JSON formatter & validator, Base64 encoder/decoder, URL parser, JWT decoder, live regex highlighter, line-by-line diff viewer, UUID & password generator, color converter with WCAG contrast checker, Unix timestamp converter, cron explainer, Markdown preview, image-to-Data-URI encoder, case converter, lorem ipsum generator, and Web Crypto hash generator. Includes localStorage favorites and history, Cmd+K command jumper, paper-white and ink-black aesthetic with lime accents, and full dark mode.
 

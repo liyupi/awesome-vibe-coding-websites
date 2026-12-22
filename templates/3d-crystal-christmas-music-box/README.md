@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/3d-crystal-christmas-music-box?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-crystal-christmas-music-box/3f29f23b-c675-4bca-a0cb-060d768f93d3/webp.9c570866b2.webp" width="100%" alt="3D Crystal Christmas Music Box — Interactive 3D Crystal Christmas Music Box Gift built by MiniMax M4 and Claude Opus 5.5"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-crystal-christmas-music-box?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-crystal-christmas-music-box?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 An exquisite Three.js 3D cut-crystal and brushed-brass wind-up Christmas music box engineered as a sendable heirloom gift. Turn the gleaming brass winding key to build spring tension with realistic ratchet clicks, watch the revolving pinned brass drum pluck individual steel comb tines in lockstep with shimmering Web Audio music-box chimes, and admire the spinning porcelain reindeer carousel beneath a hinged beveled crystal lid. Choose from five holiday melodies or write your own custom tune on the interactive pin-roll composer, engrave a brass lid dedication for someone special, share a #gift= link, or record a 60fps music-box keepsake WebM film with synchronized audio.
 

@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/retro-desktop-os-portfolio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/retro-desktop-os-portfolio/e411c82e-b135-4649-b865-c1384d5c5cdd/webp.a6cb29f5a7.webp" width="100%" alt="Retro Desktop OS Portfolio — Retro Desktop OS Portfolio Template with Draggable Windows and Start Menu built by MiniMax M4, GLM-5.4, Gemini 4 Carbon, Kimi K3.1 Pro, Claude Opus 5.5 and GPT-6 Astra"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/retro-desktop-os-portfolio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/retro-desktop-os-portfolio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 Pixelshell is a portfolio template built as a fictional desktop operating system from the late nineties. It is made for motion designers who want visitors to play with the site before they read it. A short typed boot log gives way to a teal-gray desktop with a column of pixel icons, a taskbar with a live clock, and cream windows with chunky warm-gray bevels. You drag windows by their title bars. Clicking a window brings it to the front and dims the others. Windows minimize to the taskbar and maximize on a double-click. The start menu has About, Work, Showreel, Contact, a wallpaper switcher and a shut-down item that ends on a goodbye screen.
 

@@ -1,118 +1,118 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
 # 食谱博客网站
 
-完全按照下面的描述构建这个网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
+请严格按照以下说明构建此网站。将其中的 [VARIABLES] 替换为你自己的内容，其余部分保持不变。
 
 ## 简介
-一个由 [COOK] 制作的双页食谱博客，[COOK] 是一位家庭厨师，写作主题是 [ANGLE]：一个可筛选的家庭食谱网格，以及食谱页面（?r=<slug>），带有实时份量缩放器、食材清单、分步计时器、打印视图、厨师简介区块和一句诚实的订阅文案。页面：index.html、recipe.html?r=<slug>（第一个食谱不带参数）。一切都在浏览器中运行；不会向任何地方提交数据。
+为专注书写 [ANGLE] 的家庭料理人 [COOK] 打造一座双页食谱博客：包含可筛选的首页食谱网格，以及带实时份量换算器、食材勾选清单、分步计时器、打印视图、作者介绍与坦诚订阅栏的食谱详情页（`?r=<slug>`）。页面为 `index.html` 与 `recipe.html?r=<slug>`（缺少参数时默认展示第一道食谱）。所有交互完全运行在浏览器本地，不向任何服务器提交数据。
 
-- 受众：今晚就要做饭的人，手机靠在面粉罐上：他们点两下就能缩放份量，购物时逐项勾选食材，不用离开页面就能设置计时器。
-- 目标：做出这道菜。访客在十秒内看到一道自己愿意吃的菜；在两分钟内把食谱缩放到四人份并启动一个计时器。
-- 语气：餐桌旁的温暖：每个食谱配一个小故事，精确到克，不啰嗦。关于洗碗开一个玩笑。
+- 目标受众：今晚正把手机靠在面粉罐旁照着做饭的人——轻点两下换算份量、买菜时逐项勾选食材，无需离开页面就能开启步骤计时器。
+- 核心目标：立刻下厨做出这道菜。访客在十秒内便能看到想吃的家常好菜；两分钟内即可把份量换算成四人份并启动第一个计时器。
+- 语气风格：餐桌般的温暖平实：每道菜附一段小故事、精确到克的配方、绝不啰嗦，再顺手抖一个关于洗碗的小包袱。
 
 ## 技术栈
 - 框架：Vite 5 + React 18 + TypeScript
 - 样式：Tailwind CSS 3.4
-- 库：react（MIT）、react-dom（MIT）、motion（motion.dev，从 'motion/react' 导入）（MIT）、lucide-react（ISC）、tailwindcss（MIT）、postcss（MIT）、autoprefixer（MIT）、vite（MIT）、@vitejs/plugin-react（MIT）、typescript（Apache-2.0）、@fontsource/fraunces（OFL-1.1）、@fontsource-variable/inter（OFL-1.1）
-- 构建：`npm run build` → 静态文件输出到 `dist/`。无后端、无服务端代码、无外部 API。
-- 设置：
-  - 使用 npm create vite@latest 并选择 react-ts 模板进行脚手架搭建（如果最新模板面向更新的主版本，请固定版本）。项目根目录下有两个真实的 HTML 页面：index.html（入口 src/main-index.tsx）、recipe.html（入口 src/main-recipe.tsx）。
-  - vite.config.ts：base './'，plugins [react()]，build { outDir 'dist', sourcemap false, assetsInlineLimit 0, rollupOptions { input { index: resolve(__dirname, 'index.html'), recipe: resolve(__dirname, 'recipe.html') } } }。不要将 src/ 复制到 dist/ 中。
-  - 通过 PostCSS 使用 Tailwind 3.4，content ['./index.html', './recipe.html', './src/**/*.{ts,tsx}']。在 tailwind.config.ts 中，将设计（Design）下的所有颜色添加到 theme.extend.colors 中，使用 kebab-case 键名（cream、panel、line、ink、softink、tomato、tomato-deep、tomato-mist、sage、slateink、good），并设置 fontFamily display ['Fraunces', 'Georgia', 'serif']、sans ['Inter Variable', 'system-ui', 'sans-serif']。将 borderRadius DEFAULT 设置为 12px，并添加 maxWidth { container: '1200px', read: '760px' }。
-  - 在 src/fonts.ts 中导入 '@fontsource/fraunces/400.css'、'@fontsource/fraunces/600.css'、'@fontsource/fraunces/400-italic.css' 和 '@fontsource-variable/inter'；从两个入口文件导入 src/fonts.ts 和 src/index.css。
-  - 文件布局：src/content.ts（厨师档案、食谱 — { slug, title, blurb, course: 'mains'|'pasta'|'salads'|'baking', diets: string[], time: minutes, difficulty: 'easy'|'medium', serves, heroImage, heroAlt, story: string[], ingredients: { qty?: number, unit?: string, item: string }[], steps: { text, minutes?: number }[] }，每个字符串都有类型）、src/lib/brand.ts（cookSlug = [COOK] 转为小写，并将每一段非字母数字字符替换为 '-'，emailDomain = cookSlug 去掉连字符 + '.com'）、src/lib/storage.ts（安全的 localStorage get/set，包裹在 try/catch 中，键为 cookSlug + ':checks:<recipe>' 和 ':sub'）、src/lib/scale.ts（scaleQty(qty, factor) 带有合理的舍入 — 克和毫升在接近 10 时取整数，勺取半，可计数取整数；绝不渲染 0.87 个鸡蛋）、src/lib/route.ts（读取 ?r=，解析或回退到第一个食谱 — 绝不出现未找到）。
-  - 状态：src/store/checks.ts 是一个小型外部存储（useSyncExternalStore），保存每个食谱已勾选的食材索引，持久化到 localStorage；src/store/timers.ts 保存每步计时器状态 { remaining, running }，由一个 1 秒间隔驱动（滴答是信息性的 — 它在减少动态效果下继续，无动画）；src/store/sub.ts 保存订阅行状态。
-  - 组件位于 src/components/：Header.tsx、Footer.tsx、SubscribeLine.tsx；首页：LeadCard.tsx、FiltersBar.tsx（CourseChips、DietChips）、RecipeGrid.tsx（RecipeCard.tsx 带有 TimeChip.tsx、DifficultyDots.tsx、DietTag.tsx）、AboutCook.tsx；食谱页：RecipeHero.tsx、ServingsScaler.tsx（步进器 +/-）、IngredientList.tsx（CheckRow.tsx）、MethodList.tsx（StepRow.tsx 带有 StepTimer.tsx）、PrintButton.tsx、RelatedRecipes.tsx。页面：src/pages/Home.tsx、Recipe.tsx。
-  - ServingsScaler：一个步进器（− / 数量 / +，范围 1–12），带有实时标签 'Serves 4'；随着步进器移动，每个食材数量通过 scaleQty 重新计算；无法取分数的项目向上取整，数量高亮一次（140ms 弹出）。
-  - StepTimer：当步骤有分钟数时，旁边的标签 '12 min' 在点击时启动计时器 — 标签变为等宽倒计时（mm:ss），带有暂停/重置；归零时翻转为 Good 的 'Done — check it' 状态，并带有一次轻柔的环形动画（在减少动态效果下跳过）。
-  - 打印视图：专用的打印样式表（index.css 中的 @media print），隐藏页眉、筛选器、计时器 UI、缩放步进器和页脚，并将食谱输出为一张干净的纸：标题、元信息行、两栏食材、编号步骤；页边距 15mm。PrintButton（window.print()）位于食谱页眉中。
-  - 在首次构建之前，使用 curl -L -o 将资源（Assets）下列出的每张图片下载到 public/images/ 中，使用给定的确切文件名。构建本身从不获取任何内容。
-  - public/favicon.svg 如资源（Assets）下所述。index.html：lang en，<meta name='theme-color' content='#FBF6EC'>，<link rel='icon' href='./favicon.svg' type='image/svg+xml'>，<title>[COOK] — recipes</title>；recipe.html 在加载时设置 document.title。
-  - 在项目根目录下编写 ASSETS.md，如资源（Assets）下所述。
-  - dist/ 包含两个 HTML 文件、带哈希的 JS/CSS、woff2 字体、favicon.svg 和六张图片。保持在 9 MB 以下。
+- 依赖库：react (MIT)、react-dom (MIT)、motion (motion.dev，从 `'motion/react'` 导入) (MIT)、lucide-react (ISC)、tailwindcss (MIT)、postcss (MIT)、autoprefixer (MIT)、vite (MIT)、@vitejs/plugin-react (MIT)、typescript (Apache-2.0)、@fontsource/fraunces (OFL-1.1)、@fontsource-variable/inter (OFL-1.1)
+- 构建：`npm run build` → 静态文件输出至 `dist/`。无后端、无服务端代码、无外部 API。
+- 配置要点：
+  - 使用 `npm create vite@latest` 配合 `react-ts` 模板初始化项目（如最新模板指向更新的主版本，请锁定对应版本）。项目根目录建两个真实 HTML 页面：`index.html`（入口 `src/main-index.tsx`）与 `recipe.html`（入口 `src/main-recipe.tsx`）。
+  - `vite.config.ts`：`base: './'`，`plugins: [react()]`，`build: { outDir: 'dist', sourcemap: false, assetsInlineLimit: 0, rollupOptions: { input: { index: resolve(__dirname, 'index.html'), recipe: resolve(__dirname, 'recipe.html') } } }`。切勿将 `src/` 复制到 `dist/`。
+  - 通过 PostCSS 配置 Tailwind 3.4，`content: ['./index.html', './recipe.html', './src/**/*.{ts,tsx}']`。在 `tailwind.config.ts` 的 `theme.extend.colors` 中以 kebab-case 键名添加「设计规范」下的全部色彩（`cream`、`panel`、`line`、`ink`、`softink`、`tomato`、`tomato-deep`、`tomato-mist`、`sage`、`slateink`、`good`），配置 `fontFamily`: `display: ['Fraunces', 'Georgia', 'serif']`、`sans: ['Inter Variable', 'system-ui', 'sans-serif']`。设置 `borderRadius.DEFAULT` 为 `12px`，新增 `maxWidth: { container: '1200px', read: '760px' }`。
+  - 在 `src/fonts.ts` 中导入 `'@fontsource/fraunces/400.css'`、`'@fontsource/fraunces/600.css'`、`'@fontsource/fraunces/400-italic.css'` 与 `'@fontsource-variable/inter'`；在两个入口文件中分别导入 `src/fonts.ts` 与 `src/index.css`。
+  - 文件结构：`src/content.ts`（强类型保存作者档案与食谱数据——`{ slug, title, blurb, course: 'mains'|'pasta'|'salads'|'baking', diets: string[], time: minutes, difficulty: 'easy'|'medium', serves, heroImage, heroAlt, story: string[], ingredients: { qty?: number, unit?: string, item: string }[], steps: { text, minutes?: number }[] }`）；`src/lib/brand.ts`（`cookSlug` 为 [COOK] 转小写并将连续非字母数字字符替换为 `'-'`，`emailDomain` 为去掉连字符的 `cookSlug + '.com'`）；`src/lib/storage.ts`（带 `try/catch` 的安全 `localStorage` 读写，键名为 `cookSlug + ':checks:<recipe>'` 与 `':sub'`）；`src/lib/scale.ts`（`scaleQty(qty, factor)` 执行合理取整——克与毫升向近 10 整数取整、勺类取半勺、可数食材取整，绝不渲染 `0.87 个鸡蛋`）；`src/lib/route.ts`（读取 `?r=` 参数并匹配食谱，缺失或无效时回退到第一道食谱——永不 404）。
+  - 状态管理：`src/store/checks.ts` 为轻量外部 store（`useSyncExternalStore`），按食谱存储已勾选食材索引并持久化到 `localStorage`；`src/store/timers.ts` 维护各步骤计时器 `{ remaining, running }`，由单一 1s 定时器驱动（倒计时读数属于实用信息，减弱动态模式下仍正常走时但关闭动画）；`src/store/sub.ts` 管理订阅栏状态。
+  - `src/components/` 组件：`Header.tsx`、`Footer.tsx`、`SubscribeLine.tsx`；首页：`LeadCard.tsx`、`FiltersBar.tsx`（`CourseChips`、`DietChips`）、`RecipeGrid.tsx`（`RecipeCard.tsx` 含 `TimeChip.tsx`、`DifficultyDots.tsx`、`DietTag.tsx`）、`AboutCook.tsx`；详情页：`RecipeHero.tsx`、`ServingsScaler.tsx`（`−` / `+` 步进器）、`IngredientList.tsx`（`CheckRow.tsx`）、`MethodList.tsx`（`StepRow.tsx` 含 `StepTimer.tsx`）、`PrintButton.tsx`、`RelatedRecipes.tsx`。页面文件：`src/pages/Home.tsx`、`Recipe.tsx`。
+  - `ServingsScaler`：提供 `− / 人份数 / +` 步进器（范围 1–12）及实时标签「4 人份」；增减人份时每条食材用量均经 `scaleQty` 即时重算；不可拆分的整数食材向上取整时，对应数字轻弹一次（140ms pop）。
+  - `StepTimer`：当步骤包含分钟数时，步骤旁显示「12 分钟」计时芯片，点击后化作等宽数字倒计时（`mm:ss`）并附暂停/重置；归零时翻转为香草绿成功态「时间到——去看看锅」并伴随一次轻柔光环脉冲（减弱动态模式下跳过）。
+  - 打印视图：在 `index.css` 中编写专属 `@media print` 样式表，隐藏导航栏、筛选条、计时器界面、份量步进器与页脚，仅输出整洁单页食谱：标题、元信息行、双栏食材清单与编号步骤，页边距 15mm。`PrintButton`（调用 `window.print()`）置于食谱页眉右侧。
+  - 首次构建前，使用 `curl -L -o` 按「素材」中给出的精确文件名将全部图片下载至 `public/images/`。构建过程本身绝不发起网络请求。
+  - 按「素材」要求创建 `public/favicon.svg`。`index.html` 设置 `lang`、`<meta name='theme-color' content='#FBF6EC'>`、`<link rel='icon' href='./favicon.svg' type='image/svg+xml'>` 与 `<title>[COOK] — 家常食谱</title>`；`recipe.html` 加载后同步设置 `document.title`。
+  - 按「素材」说明在项目根目录创建 `ASSETS.md`。
+  - `dist/` 包含两个 HTML 文件、带哈希的 JS/CSS、woff2 字体、`favicon.svg` 与六张图片，总大小控制在 9 MB 以内。
 
 ## 变量
-- [COOK] — 厨师姓名（默认："June Halloran"）。虚构厨师的姓名。用于字标、关于区块、页脚和电子邮件（hello@ + cookSlug 去掉连字符 + '.com'）。绝不是真实厨师或美食作家。
-- [ANGLE] — 博客角度（默认："weeknight cooking that survives a Tuesday"）。一个小写短语，命名博客的角度。重写主视觉文案、关于区块和每个食谱的故事，使其契合。保持具体。
-- [CREDIT] — 在页脚保留一个小型 "Template by VibeFather" 链接指向 https://vibefather.ai/t/recipe-blog-website（默认：是；删除此行以移除）
+- [COOK] — 作者姓名（默认：「琼·哈洛兰」）。虚构的家庭料理人名字，用于品牌字标、关于作者区、页脚与邮箱（`hello@` + 去除连字符的 `cookSlug` + `.com`）。绝不使用真实厨师或美食作家。
+- [ANGLE] — 博客主题定位（默认：「撑得住周二晚上的工作日家常菜」）。一句具体直白的短语，用于同步改写首屏文案、作者简介与每道食谱的小故事。
+- [CREDIT] — 在页脚保留一行小号「Template by VibeFather」链接，指向 https://vibefather.ai/t/recipe-blog-website（默认：yes；删除此行可移除）
 
-页面与区块下的文案是为默认值编写的。如果你的值不同，请为它们重写每个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块作为键，以便之后无需改动组件即可替换内容。
+下方「页面与区块」中的文案均针对默认值编写。如果你的变量值不同，请按相同的篇幅、语气与结构重写每一处标题、段落、标签和图片描述；布局、色彩、字体与动效保持不变。
+请将所有文案、图片路径与链接集中在同一个内容文件（例如 `src/content.ts`）中并按区块分组，便于后续替换内容而无需修改组件代码。
 
-## 设计
-### 颜色
-- 奶油色（Cream）`#FBF6EC` — 全站页面背景 — 温暖的厨房光线。
-- 面板色（Panel）`#FFFFFF` — 卡片、食材面板、份量调节器。
-- 线条色（Line）`#E7DECB` — 1px 细线：卡片边框、分隔线、已勾选行。
-- 墨色（Ink）`#26221A` — 标题与正文文字、图标。
-- 柔墨色（Soft Ink）`#6E6656` — 简介、元信息、说明文字、眉题。
-- 番茄色（Tomato）`#C8442E` — 唯一强调色：主按钮、激活的标签片、勾选标记、计时器运行中、焦点环、链接。
-- 深番茄色（Tomato Deep）`#A63623` — 主按钮的悬停与按下态。
-- 番茄雾色（Tomato Mist）`#F9E8E1` — 选中标签片的填充、饮食标签、计时器完成态的底色。
-- 鼠尾草色（Sage）`#7C8A5A` — 饮食标签绿色（素食）、难度圆点的填充态。
-- 石板墨色（Slate Ink）`#231109` — 番茄色填充上的文字。
-- 成功色（Good）`#4C8A54` — 计时器完成、订阅成功、勾选标记。
+## 设计规范
+### 色彩
+- 奶油暖白 `#FBF6EC` — 全站主背景色，如温暖的厨房自然光。
+- 面板纯白 `#FFFFFF` — 食谱卡片、食材面板与份量换算器。
+- 纸线米黄 `#E7DECB` — 1px 细分隔线：卡片边框、分隔线与已勾选行。
+- 炭墨深棕 `#26221A` — 标题、正文与图标主色。
+- 柔墨灰褐 `#6E6656` — 简介、元信息、图注与眉标。
+- 番茄红 `#C8442E` — 唯一主强调色：主按钮、激活芯片、勾选对号、运行中计时器、焦点环与链接。
+- 深番茄红 `#A63623` — 主按钮悬停态与按压态。
+- 番茄浅雾 `#F9E8E1` — 选中芯片底色、饮食标签与计时完成浅底。
+- 鼠尾草绿 `#7C8A5A` — 素食饮食标签绿、难度圆点实心填充态。
+- 岩墨深褐 `#231109` — 番茄底色上的深色文字。
+- 鲜叶绿 `#4C8A54` — 计时完成、订阅成功与勾选状态。
 
-### 字体排印
-- 展示字体：H1、食谱标题、字标、斜体故事行 — Fraunces，温暖的厨房衬线体：Fraunces (OFL)，字重 400/600
-- 文本与界面：正文、步骤、表单、计时器；数量与倒计时使用等宽数字：Inter (OFL)，字重 400/500/600
+### 字体排版
+- 展示字体（H1、食谱标题、品牌字标、斜体故事段落——温暖厨房衬线体 Fraunces）：Fraunces (OFL)，字重 400/600
+- 正文与界面（正文、步骤、表单、计时器；份量与倒计时采用等宽数字）：Inter (OFL)，字重 400/500/600
 
 ### 布局与动效
-- 间距：8px 基准单位。容器最大宽度 1200px，居中，侧边内边距桌面端 48px、平板端 32px、640px 以下 20px；阅读栏最大 760px。区块垂直内边距桌面端 88px、1024px 以下 64px、640px 以下 48px。字号阶梯：H1 clamp(34px, 4.8vw, 58px) Fraunces 600，行高 1.06；食谱标题 clamp(28px, 3.8vw, 44px) Fraunces 600；卡片标题 Fraunces 600 20px；导语 17px Inter 400 / 1.65，宽度 90%；正文 15.5px / 1.7；故事段落 Fraunces 斜体 18px / 1.7；眉题 12px 600 大写 字距 0.14em 柔墨色；元信息与说明文字 13px 柔墨色；数量 Inter 600 15px 等宽数字。按钮：高度 46px，Inter 600 14px；主按钮番茄色填充配白色文字，幽灵按钮为面板色上的 1px 线条色边框。输入框：高度 46px，面板色填充，1px 线条色边框，聚焦时番茄色边框 + 2px 偏移环。全局焦点：2px 番茄色轮廓，3px 偏移。
-- 圆角：卡片与面板 12px；按钮、输入框、标签片 10px；胶囊与计时器标签片 999px。
-- 动效：缓动：--ease-out cubic-bezier(0.22, 0.61, 0.36, 1)。厨房式平静：快速、小幅移动。
-- 动效：显现：卡片与区块进入时在 500ms 内上浮 10px（Motion whileInView，仅一次）；网格每张卡片错开 50ms。
-- 动效：LeadCard：其照片在 1200ms 内从 scale 1.02 落定，仅一次。
-- 动效：筛选：标签片以 140ms 缓动填充番茄雾色；被筛掉的卡片变暗 20% 并下沉 2px（180ms）；计数行交叉淡入淡出。
-- 动效：ServingsScaler：数量变化交叉淡入淡出 120ms；向上取整的条目其计数弹跳一次（140ms）。
-- 动效：CheckRow：勾选标记绘制（SVG 描边，160ms），文字呈现柔和删除线；取消勾选则反向。
-- 动效：StepTimer：倒计时的数字无动画切换（等宽宽度保持）；“Done”将标签片翻转为番茄雾色并伴随单次环形脉冲（在减少动态效果下跳过）。
-- 动效：订阅：交叉淡入淡出至成功色行（240ms）。
-- 动效：链接：.link-draw 在悬停与 focus-visible 时以 240ms 生长出 1px currentColor 下划线。
-- 动效：prefers-reduced-motion: reduce — 无显现、落定、弹跳或脉冲；勾选标记继续计数（信息性）；颜色/边框悬停保留。在 index.css 中使用 CSS @media 以及 Motion 的 useReducedMotion。
-- 图像：为本模板制作的六张编辑风格食物照片，风格统一：自然日光、亚麻与陶瓷表面、完成的家庭菜肴 — 一道炖番茄黄油意面、一盘烤鸡、一碗谷物沙拉、一锅绿叶煎蛋、一片李子蛋糕。无人物（厨师的肖像除外），无可读文字，无标识，无品牌包装。厨师肖像为 AI 生成的虚构人物（一位 30 多岁的女性在厨房台面前，自然工作照，不似任何真实个人）。照片 object-fit cover，12px 圆角；卡片加 1px 线条色轮廓。图标：仅 lucide-react，描边宽度 1.75。favicon 为绘制的 SVG。
+- 间距：8px 基础网格。主容器最大宽度 1200px 居中，左右内边距桌面端 48px、平板 32px、640px 以下 20px；阅读栏最大宽度 760px。区块上下内边距桌面端 88px、1024px 以下 64px、640px 以下 48px。字号体系：H1 `clamp(34px, 4.8vw, 58px)` Fraunces 600、行高 1.06；食谱页标题 `clamp(28px, 3.8vw, 44px)` Fraunces 600；卡片标题 Fraunces 600 20px；导语 Inter 400 17px / 1.65（90% 不透明度）；正文 15.5px / 1.7；故事段落 Fraunces italic 18px / 1.7；眉标 12px 600 全大写、字距 0.14em、柔墨灰褐；元信息与图注 13px 柔墨灰褐；食材用量 Inter 600 15px 等宽数字。按钮：高 46px，Inter 600 14px，主按钮番茄红填充配白字，幽灵按钮面板纯白底配 1px 纸线米黄边框。输入框：高 46px，面板纯白底、1px 纸线米黄边框，聚焦时番茄红边框配 2px 偏移环。全局焦点环：2px 番茄红轮廓、3px 偏移。
+- 圆角：卡片与面板 12px；按钮、输入框与芯片 10px；胶囊与计时器芯片 999px。
+- 动效：缓动曲线 `--ease-out` `cubic-bezier(0.22, 0.61, 0.36, 1)`，如厨房般从容轻捷。
+- 动效：区块显隐——卡片与区块进入视口时上移 10px、500ms 显现（Motion `whileInView`，仅一次）；网格卡片按 50ms 逐张交错。
+- 动效：`LeadCard`——主推食谱大图首次加载时从 scale 1.02 在 1200ms 内轻缓落位。
+- 动效：筛选——芯片以 140ms 柔和填充番茄浅雾；被筛出的卡片在 180ms 内变淡 20% 并下沉 2px；计数行交叉淡变。
+- 动效：`ServingsScaler`——用量数值变化 120ms 交叉淡变；向上取整的食材用量单次轻弹（140ms）。
+- 动效：`CheckRow`——勾选对号以 SVG 描边 160ms 绘出，食材文字加上柔和删除线；取消勾选则反向还原。
+- 动效：`StepTimer`——倒计时数字无跳动直接切换（等宽数字保持宽度稳定）；归零「时间到」翻转至番茄浅雾底并伴随单次光环脉冲（减弱动态模式下跳过）。
+- 动效：订阅栏——240ms 交叉淡变为鲜叶绿成功提示行。
+- 动效：链接——`.link-draw` 在悬停与 `focus-visible` 时用 240ms 展开 1px `currentColor` 下划线。
+- 动效：`prefers-reduced-motion: reduce`——关闭显隐、缩放落位、轻弹与光环脉冲；计时器继续读秒（属实用信息）；保留色彩与边框悬停状态。在 `index.css` 中结合 CSS `@media` 与 Motion 的 `useReducedMotion` 实现。
+- 图像与视觉：六张风格统一的厨房编辑实拍摄影图：自然日光、亚麻桌布与手作陶盘、烹好的家常成品菜——番茄黄油意面、烤柠檬整鸡、法罗麦青蔬沙拉、一锅青菜煎蛋，以及李子蛋糕切片。除作者肖像外绝不出现人物，无可读文字、无 Logo、无品牌包装。作者肖像为 AI 生成的虚构人物（三十多岁女性在厨房台面自然忙碌的实拍感，不神似任何真实个人）。照片统一 `object-fit: cover`、12px 圆角，卡片加 1px 纸线米黄边框。图标仅用 `lucide-react`（描边宽度 1.75），favicon 为纯代码 SVG。
 
 ## 页面与区块
 ### 食谱首页（`index.html`）
-1. **内容文件与文案规则** — 以下所有文案均按默认值撰写（[COOK] = June Halloran，[ANGLE] = weeknight cooking that survives a Tuesday）。将每个字符串、食谱和步骤都放入 src/content.ts 并从中渲染。若任何变量不同，请重写主视觉文案、关于区块、全部六个食谱（标题、故事、食材、步骤），使其对该博客具体且可信，同时保持相同结构和数量（5 个食谱，每个 6–9 种食材，每个 4–6 个步骤，至少四个步骤带有计时分钟数）。食谱（slug · 标题 · 类别 · 饮食 · 时间 · 难度 · 份数 · 图片）：'tomato-butter-pasta' 'Tomato Butter Pasta for Tired People' pasta ['vegetarian'] 25 easy 4 pasta.webp；'sheet-pan-chicken' 'Sheet-Pan Chicken, Two Lemons' mains [] 50 easy 4 chicken.webp；'farro-salad' 'Farro Salad with Everything Green' salads ['vegetarian'] 35 medium 4 salad.webp；'greens-eggs' 'Greens and Eggs, One Skillet' mains ['vegetarian','gluten-free'] 20 easy 2 skillet.webp；'plum-cake' 'Brown Butter Plum Cake' baking ['vegetarian'] 65 medium 8 cake.webp。每个食谱的故事：2 段简短的 Fraunces 斜体段落，以厨师的语气撰写（示例：意面的故事以 'The title is the recipe.' 开头）。食材以克/毫升/可计数单位表示，以便份量缩放器发挥作用（例如 400 g rigatoni；60 g butter；3 cloves garlic；1 lemon）。步骤在需要计时器处标注分钟数（例如意面：'boil the pasta 11 min'，'crisp the butter 3 min'）。所有数量、时间和故事均为虚构的示例内容。AboutCook：肖像、'[COOK]'（Fraunces 600 22px）、一行 'Home cook. Writes about [ANGLE].' 以及两句话（'I cook in a small kitchen with one good knife and strong opinions about Tuesday.' / 'Everything here is tested at least twice — once for us, once for you (sample).'），外加 SubscribeLine。
+1. **内容文件与文案规范** — 以下全部文案按默认值编写（[COOK] = 琼·哈洛兰，[ANGLE] = 撑得住周二晚上的工作日家常菜）。将所有文案、食谱与步骤统一放在 `src/content.ts` 并由此渲染。若变量改变，须重写首屏文案、作者介绍与全部食谱（标题、故事、食材、步骤），使其贴合新定位且真实可信，同时保持结构与数量（5 道食谱，每道 6–9 项食材、4–6 个步骤，且至少 4 个步骤带计时分钟数）。五道食谱（slug · 标题 · 餐类 · 饮食标签 · 耗时 · 难度 · 人份 · 配图）：`'tomato-butter-pasta'`「写给疲惫大人的番茄黄油意面」`pasta` `['vegetarian']` 25 分钟 简单 4 人份 `pasta.webp`；`'sheet-pan-chicken'`「双柠檬烤盘鸡」`mains` `[]` 50 分钟 简单 4 人份 `chicken.webp`；`'farro-salad'`「满眼翠绿法罗麦沙拉」`salads` `['vegetarian']` 35 分钟 中等 4 人份 `salad.webp`；`'greens-eggs'`「一锅青菜煎蛋」`mains` `['vegetarian','gluten-free']` 20 分钟 简单 2 人份 `skillet.webp`；`'plum-cake'`「焦化黄油李子蛋糕」`baking` `['vegetarian']` 65 分钟 中等 8 人份 `cake.webp`。每道食谱附 2 段 Fraunces 斜体口吻小故事（例如意面开头：「菜名本身就是配方。」）。食材采用克/毫升/可数单位以便份量换算大展身手（如 `400 g 粗管意面`、`60 g 黄油`、`3 瓣蒜`、`1 个柠檬`）。需要计时的步骤标注分钟数（如意面：「煮意面 11 分钟」「小火融化焦香黄油 3 分钟」）。所有用量、时间与故事均为虚构示例内容。`AboutCook`：作者肖像、「[COOK]」（Fraunces 600 22px）、「家庭料理人，专注书写[ANGLE]。」及两句话（「我在一间小厨房里，用一把好刀和对周二晚餐的执念做饭。」/「这里的每道菜至少试做过两次——一次给我们自己，一次留给你（示例内容）。」），以及 `SubscribeLine`。
    布局：不适用
    动效：不适用
-2. **页头** — 左侧：字标 '[COOK]'（Fraunces 600 20px），其下为 'RECIPES · [ANGLE]'（10px 大写 Soft Ink）。右侧（Inter 500 14px）：'Recipes' → #recipes，'About' → #about。低于 720px：仅显示字标。
-   布局：吸顶，64px，Cream 95% 带背景模糊，Line 底边框。
-3. **主视觉与引导卡片** — 眉题 'COOKED THIS WEEK'；H1 'Dinner, without the drama.'；导语 'Five recipes that respect a weeknight — exact grams, honest times, and one pan where one pan will do.' LeadCard（tomato-butter-pasta）：左侧宽幅 16:9 照片（7 列），右侧食谱区块（5 列）——类别标签、标题（Fraunces 600 34px）、简介、元信息行（TimeChip 25 min · DifficultyDots easy · Serves 4 · DietTag vegetarian）、主按钮 'Cook this one' → ./recipe.html?r=tomato-butter-pasta，以及幽灵按钮 'Jump to all recipes' → #recipes。
-   布局：Cream 背景；LeadCard 为 Panel 卡片，Line 边框，16px 圆角；顶部内边距 96px。
-4. **带筛选的食谱网格** — 区块 id='recipes'。眉题 'THE RECIPE BOX'；H2 'Five keepers, filterable.' FiltersBar：CourseChips（All / Mains / Pasta / Salads / Baking）和 DietChips（Vegetarian / Gluten-free），饮食多选，类别单选；计数行 'Showing 5 of 5'。RecipeGrid：3 列 RecipeCards（5 张卡片）（照片 4:3、类别标签、标题、简介、含 TimeChip 和 DifficultyDots 及 DietTags 的元信息行），链接到食谱页面。
-   布局：Cream 背景；3 列 24px 间距（低于 1000px 为 2 列，低于 640px 为 1 列）。
-5. **关于与页脚** — 区块 id='about'：肖像（3:4，4 列），配文 'June, mid-tasting (fictional cook, real opinions)'；简介区块（7 列，偏移 1）按名册撰写，以 SubscribeLine 结尾（'One email when a new keeper lands' — 输入框 + 'Subscribe'，小字 'Demo: saved in this browser only'，成功 Good 行）。页脚：左侧字标 + 'hello@' + emailDomain；右侧 '© [COOK]. Recipes are invented sample content — cook them anyway.' 以及 'Built with a VibeFather template' 链接到 https://vibefather.ai。
-   布局：关于为两栏；页脚 72px，Line 顶边框。
+2. **导航栏** — 左侧：[COOK] 文字标识（Fraunces 600 20px），下方小号全大写柔墨灰褐字「食谱 · [ANGLE]」（10px）。右侧（Inter 500 14px）：「全部食谱」→ `#recipes`、「关于作者」→ `#about`。720px 以下仅保留品牌字标。
+   布局：顶部吸顶、高 64px、95% 不透明度奶油暖白配背景模糊与纸线米黄底边。
+3. **首屏与主推食谱卡** — 眉标「本周开火」；H1「好好吃顿晚饭，不必折腾。」；导语「五道尊重工作日晚间的食谱——精确到克、诚实标注耗时，能用一口锅绝不洗两口。」`LeadCard`（`tomato-butter-pasta`）：左侧 7 栏宽幅 16:9 照片，右侧 5 栏食谱信息——餐类芯片、标题（Fraunces 600 34px）、简介、元信息行（`TimeChip` 25 分钟 · `DifficultyDots` 简单 · 4 人份 · `DietTag` 素食）、主按钮「就做这道」→ `./recipe.html?r=tomato-butter-pasta`，以及幽灵按钮「查看全部食谱」→ `#recipes`。
+   布局：奶油暖白底色；`LeadCard` 为面板纯白卡片配纸线米黄边框与 16px 圆角；顶部内边距 96px。
+4. **可筛选食谱网格** — 区块 `id='recipes'`。眉标「食谱盒」；H2「五道常备好菜，随心筛选。」`FiltersBar`：`CourseChips`（全部 / 主菜 / 意面 / 沙拉 / 烘焙，单选）与 `DietChips`（素食 / 无麸质，可多选）；实时计数行「当前显示 5 / 5 道」。`RecipeGrid`：3 栏 `RecipeCard`（共 5 张，含 4:3 照片、餐类芯片、标题、简介，以及 `TimeChip`、`DifficultyDots` 与 `DietTag` 元信息行），点击跳转对应食谱详情页。
+   布局：奶油暖白底色；3 栏网格、间距 24px（1000px 以下 2 栏，640px 以下 1 栏）。
+5. **关于作者与页脚** — 区块 `id='about'`：左侧 4 栏 3:4 肖像，图注「琼正在试味（虚构料理人，真实好胃口）」；右侧 7 栏（偏移 1 栏）作者简介与 `SubscribeLine`（「有新私房菜上线时发一封邮件给你」——输入框 +「订阅」，小字「演示：仅保存于本浏览器」，提交后显示鲜叶绿成功行）。页脚：左侧字标 + `hello@` + `emailDomain`；右侧「© [COOK]。食谱为虚构示例内容——照样放心做吧。」及指向 https://vibefather.ai 的「基于 VibeFather 模板构建」链接。
+   布局：关于作者区为两栏排布；页脚高 72px，顶部设纸线米黄分隔线。
 
-### 食谱（`recipe.html`）
-1. **食谱视图** — 读取 ?r=<slug>；无查询参数时渲染第一个食谱（tomato-butter-pasta）。RecipeHero：面包屑 '← All recipes' → ./index.html#recipes；标题（H1）；元信息行（TimeChip · DifficultyDots · Serves base · DietTags）；故事段落（Fraunces 斜体）；PrintButton（幽灵按钮，'Print this recipe'）右对齐。下方为 5:7 分栏：IngredientList（桌面端吸顶）——顶部为 ServingsScaler，然后是 CheckRows（'400 g' 等宽数字 + 条目）、'Clear checks' 幽灵链接，以及脚注 'Checks save in this browser'；MethodList——StepRows（编号 01–06、文本、有分钟数时显示 StepTimer 标签），最后一行以洗碗玩笑收尾（'Done. The dishes still exist — sorry.'）。底部 RelatedRecipes：'Also good'——三张来自其余食谱的 RecipeCards。加载时根据食谱标题设置 document.title。
-   布局：Cream 背景；食材 5 列（吸顶，Panel 卡片），步骤 7 列；低于 900px 时堆叠，食材在前；页脚同首页。
+### 食谱详情页（`recipe.html`）
+1. **食谱视图** — 读取 `?r=<slug>`，若无参数默认渲染第一道食谱（`tomato-butter-pasta`）。`RecipeHero`：面包屑「← 返回全部食谱」→ `./index.html#recipes`；食谱标题（H1）；元信息行（`TimeChip` · `DifficultyDots` · 默认人份 · `DietTag`）；故事段落（Fraunces 斜体）；右对齐的幽灵 `PrintButton`（「打印本食谱」）。下方为 5:7 分栏：左侧 `IngredientList`（桌面端吸顶）——顶部为 `ServingsScaler`，其下为可勾选 `CheckRow`（如等宽数字 `400 g` + 食材名）、「清除勾选」幽灵链接与小注「勾选状态保存于本浏览器」；右侧 `MethodList`——编号 `01`–`06` 的 `StepRow`（含步骤文案与对应分钟数的 `StepTimer` 芯片），最后一行以洗碗小玩笑收尾（「完成。不过碗还是得洗——抱歉啦。」）。底部 `RelatedRecipes`：「同样值得一试」——展示其余食谱中的 3 张 `RecipeCard`。页面加载后按当前食谱标题更新 `document.title`。
+   布局：奶油暖白底色；食材区占 5 栏（吸顶面板纯白卡片），步骤区占 7 栏；900px 以下堆叠且食材区在前；页脚同首页。
 
-## 资源
+## 素材
+- image：本设计专属模板摄影图（可随模板自由再分发），统一厨房编辑风格：自然日光、亚麻与陶瓷器皿，无可读文字、无 Logo、无人物。请用 `curl -L -o` 逐一下载至 `public/images/`：https://media.vibefather.ai/assets/d17895a8-3d7c-4ccb-aa04-bff0648842dc/pasta.webp → `public/images/pasta.webp`（主推卡与食谱首图；alt「盛在陶瓷碗中的番茄黄油意面」）；https://media.vibefather.ai/assets/d17895a8-3d7c-4ccb-aa04-bff0648842dc/chicken.webp → `public/images/chicken.webp`（双柠檬烤盘鸡卡片与首图；alt「烤盘上的双柠檬烤鸡」）；https://media.vibefather.ai/assets/d17895a8-3d7c-4ccb-aa04-bff0648842dc/salad.webp → `public/images/salad.webp`（法罗麦沙拉卡片与首图；alt「点缀香草与绿叶的法罗麦谷物沙拉」）；https://media.vibefather.ai/assets/d17895a8-3d7c-4ccb-aa04-bff0648842dc/skillet.webp → `public/images/skillet.webp`（一锅青菜煎蛋卡片与首图；alt「铸铁煎锅里的青菜与煎蛋」）；https://media.vibefather.ai/assets/d17895a8-3d7c-4ccb-aa04-bff0648842dc/cake.webp → `public/images/cake.webp`（李子蛋糕卡片与首图；alt「陶瓷盘中的一块焦化黄油李子蛋糕」）；https://media.vibefather.ai/assets/d17895a8-3d7c-4ccb-aa04-bff0648842dc/cook-portrait.webp → `public/images/cook-portrait.webp`（关于作者区；alt「立于厨房操作台旁的料理人肖像」）。共六张文件；肖像为 AI 生成的虚构人物，不神似任何真实个人。
+- image：在项目根目录编写 `ASSETS.md`，以表格列出 path、source URL、author、license——每张照片占一行（source 填 `'media.vibefather.ai, made for this template'`，author 填 `'VibeFather'`，license 填 `'Distributed with the template'`），外加 `@fontsource/fraunces`、`@fontsource-variable/inter`（OFL-1.1）与 `lucide-react`（ISC）记录，并注明作者肖像为 AI 生成虚构人物、食谱均为原创虚构内容。
+- icon：仅使用 `lucide-react`：`ArrowLeft`、`Check`、`Clock`、`Minus`、`Pause`、`Play`、`Plus`、`Printer`、`RotateCcw`、`Timer`。描边宽度 1.75，尺寸 14–22px，颜色继承。`public/favicon.svg`：`viewBox='0 0 32 32'`，32×32 圆角方块填充 `#C8442E`，内绘带锅盖把手的白色汤锅图标。无外部品牌 Logo。
+- font：安装 `@fontsource/fraunces` 与 `@fontsource-variable/inter`，并按「技术栈」说明在 `src/fonts.ts` 中导入。Vite 会将 woff2 字体打包进 `dist/`。
+- image：纯代码绘制元素包括：勾选对号、难度圆点、计时器芯片与 favicon。除上述照片外不再引入其他位图。
 
-- 图片：为本设计制作的模板照片（可随模板自由再分发），统一为厨房编辑风格：自然日光、亚麻与陶瓷，无可读文字、无标识、无人物。用 curl -L -o 将每张图片下载到 public/images/：https://media.vibefather.ai/assets/d17895a8-3d7c-4ccb-aa04-bff0648842dc/pasta.webp → public/images/pasta.webp（主图 + 食谱主视觉；alt 'Tomato butter pasta in a ceramic bowl'）；https://media.vibefather.ai/assets/d17895a8-3d7c-4ccb-aa04-bff0648842dc/chicken.webp → public/images/chicken.webp（烤盘鸡肉卡片 + 主视觉；alt 'Roast chicken with lemons on a sheet pan'）；https://media.vibefather.ai/assets/d17895a8-3d7c-4ccb-aa04-bff0648842dc/salad.webp → public/images/salad.webp（法罗沙拉卡片 + 主视觉；alt 'A grain salad with herbs and greens'）；https://media.vibefather.ai/assets/d17895a8-3d7c-4ccb-aa04-bff0648842dc/skillet.webp → public/images/skillet.webp（青菜鸡蛋卡片 + 主视觉；alt 'Greens and eggs in a cast-iron skillet'）；https://media.vibefather.ai/assets/d17895a8-3d7c-4ccb-aa04-bff0648842dc/cake.webp → public/images/cake.webp（李子蛋糕卡片与主视觉；alt 'A slice of plum cake on a ceramic plate'）；https://media.vibefather.ai/assets/d17895a8-3d7c-4ccb-aa04-bff0648842dc/cook-portrait.webp → public/images/cook-portrait.webp（关于区块；alt 'Portrait of the cook at her kitchen counter'）。共六个文件；该人像为 AI 生成的虚构人物，与任何真实个人无关。
-- 图片：在项目根目录写入 ASSETS.md，包含一张表格：路径、来源 URL、作者、许可证——每张照片一行（来源 'media.vibefather.ai, made for this template'，作者 'VibeFather'，许可证 'Distributed with the template'），另加 @fontsource/fraunces 与 @fontsource-variable/inter（OFL-1.1）以及 lucide-react（ISC）的行。注明厨师人像为 AI 生成的虚构人物，食谱为虚构的原创内容。
-- 图标：仅使用 lucide-react：ArrowLeft、Check、Clock、Minus、Pause、Play、Plus、Printer、RotateCcw、Timer。描边宽度 1.75，14–22px，颜色继承。public/favicon.svg：viewBox 0 0 32 32，一个 32x32 的圆角方块填充 #C8442E，一个白色绘制的锅形图标带锅盖把手。无品牌标识。
-- 字体：安装 @fontsource/fraunces 与 @fontsource-variable/inter，并按 Setup 中所列在 src/fonts.ts 中导入它们。Vite 会将 woff2 文件打包进 dist/。
-- 图片：以代码绘制：对勾、难度圆点、计时器标签、favicon。除这七张照片外不使用其他位图。
-
-## 不要做
-- 不要后端、不要表单提交、不要向 API 发起 fetch 请求：勾选状态、计时器状态和订阅行仅持久化在 localStorage 中，且文案需说明这一点；打印功能通过样式表实现，而非服务。
-- 每个内部链接都指向文件名或锚点（./index.html、./index.html#recipes、./recipe.html?r=plum-cake）——绝不指向裸目录；recipe.html 不带查询参数时显示第一个食谱，绝不报错。
-- 不要使用真实的美食博主、厨师、出版物或其食谱；所有食谱、故事、用量和时间均为虚构原创，使用普通技法。
-- 不要营养或健康声明；不要医学用语；'gluten-free' 仅作为食谱标签出现在不含麸质成分的食谱上。
-- 厨师肖像为 AI 生成的虚构人物，不 resemblance 任何真实个体；其他照片不含人物、无可读文字、无标识、无品牌包装。
-- 不要使用真实时钟的日期或时间戳（'Cooked this week' 为静态示例文案）；任何内容都不打印今天的日期或年份。
-- 一切自托管：字体通过 Fontsource，图标作为 npm 包或内联 SVG，图片下载到 public/images/。不要 CDN 的 <script> 或 <link> 标签，不要 Google Fonts，不要分析工具。
-- 生产构建：压缩、无 source map、不将 src/ 复制到 dist/、单条命令 npm run build、输出在 dist/ 下且小于 9 MB。
-- 除页脚署名链接外，绝不在站内提及 VibeFather；所有文案均为虚构的美式英语。
-- 尊重 prefers-reduced-motion：不要出现显现、弹出或脉冲动画；计时器继续计数并翻动数字（信息性）；颜色/边框悬停效果保留。
-- 网站必须在 1440x900 桌面端和 390x844 移动端正常工作，控制台零错误；缩放器、勾选、计时器、打印和筛选器仅用键盘即可操作，且焦点环可见。
-- 缩放时保持用量合理：绝不要 0.87 个鸡蛋或 13 g 藏红花——scaleQty 将可数项四舍五入为整数，小用量香料设有合理上限；每个字符串都存放在 src/content.ts 中。
+## 禁忌事项
+- 无后端、无表单提交、无 API 请求：食材勾选、计时器状态与订阅栏仅保存在 `localStorage`，且文案如实说明；打印视图通过纯 CSS 样式表实现，不依赖任何服务。
+- 所有内部链接均指向具体文件名或锚点（`./index.html`、`./index.html#recipes`、`./recipe.html?r=plum-cake`）——绝不使用裸目录链接；无查询参数访问 `recipe.html` 时展示第一道食谱，绝不报错。
+- 禁止使用真实美食博主、主厨、出版物及其食谱；全部食谱、故事、用量与时间均须为采用日常技法的原创虚构内容。
+- 禁止做出营养或健康功效宣称，禁止使用医疗术语；「无麸质」仅作为不含麸质原料食谱的饮食标签出现。
+- 作者肖像须为不神似任何真人的 AI 生成虚构人物；其余照片不得出现人物、可读文字、Logo 或品牌包装。
+- 禁止渲染来自真实时钟的日期或时间戳（「本周开火」为静态示例文案）；任何地方均不打印今日日期或年份。
+- 所有资源本地托管：字体通过 Fontsource 引入，图标使用 npm 包或内联 SVG，图片下载至 `public/images/`。禁止 CDN `<script>` 或 `<link>` 标签、Google Fonts 及任何统计分析。
+- 生产构建须压缩代码、不输出 source map、不将 `src/` 复制到 `dist/`，通过单条 `npm run build` 输出至 `dist/` 且总大小小于 9 MB。
+- 除页脚署名链接外，站内绝不提及 VibeFather；所有文案保持虚构且地道的简体中文。
+- 尊重 `prefers-reduced-motion`：关闭显隐、轻弹与脉冲动画；计时器仍保持读秒与数字刷新（属有效信息）；保留色彩与边框悬停状态。
+- 站点须在 1440×900 桌面端与 390×844 移动端零控制台报错运行；份量换算器、勾选清单、计时器、打印与筛选均支持纯键盘操作及清晰焦点环。
+- 换算份量时保持用量合乎常识：绝不出现 `0.87 个鸡蛋` 或 `13 g 藏红花`——`scaleQty` 将可数食材取整，并对微量香料合理封顶；所有文案统一存于 `src/content.ts`。
 
 ---
-— Prompt by VibeFather · https://vibefather.ai/t/recipe-blog-website · CC BY-NC 4.0 (non-commercial; commercial use needs a VibeFather Pro license) · Request removal: https://vibefather.ai/takedown
+— 提示词由 VibeFather 提供 · https://vibefather.ai/t/recipe-blog-website · CC BY-NC 4.0（非商业使用；商业用途需 VibeFather Pro 许可）· 移除申请：https://vibefather.ai/takedown

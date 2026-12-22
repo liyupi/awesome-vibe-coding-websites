@@ -1,122 +1,122 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
 # 披萨订购网站
 
-完全按照以下描述构建此网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
+请严格按照以下说明构建此网站。将其中的 [VARIABLES] 替换为你自己的内容，其余部分保持不变。
 
 ## 简介
-为 [BRAND] 构建一个完整的响应式单页订餐网站，[BRAND] 是一家虚构的披萨店，在 [CITY] 供应 [PIZZA_STYLE]。该体验包括以照片为主的店面展示、按类别筛选的菜单、带实时 SVG 预览和价格的 DIY 披萨工作台、共享购物车抽屉、自取或配送时间段、客户详情，以及客户端确认页面。使用下方完全一致的默认内容，然后在变量值变化时，连贯地重写名称、详情和辅助文案。
+为虚构的社区披萨店 [BRAND] 构建一个完整的响应式单页订购网站，该店在 [CITY] 供应 [PIZZA_STYLE]。整体体验包含以摄影作品为主导的门店首页、可按分类筛选的菜单、带实时 SVG 预览与价格计算的自定义披萨工作台、全局共享购物车抽屉、自取或外送时段选择、顾客信息填写，以及纯前端订单确认页。先使用下方精确的默认文案；当变量值变更时，再连贯地重写名称、细节和配套文案。
 
-- 受众：独立披萨店店主、小型餐厅团队、幽灵厨房，以及需要一套完全以静态站点运行、贴近真实餐饮场景的订餐流程的前端开发者。
-- 目标：让访客从产生食欲，顺畅走到一份可定制、已定价、已排期的演示订单，全程没有死胡同，同时为餐厅赋予温暖、可信的本地身份。
-- 语气：温暖、诱人、简洁，并聚焦邻里感。使用具体的食材和服务细节，而不是泛泛的餐厅宣传语。让界面俏皮但不过于幼稚。
+- 目标受众：独立披萨店主、小型餐饮团队、云厨房，以及需要一套完全作为静态站点运行的真实餐饮订购流程的前端开发者。
+- 核心目标：让访客从“想吃披萨”顺畅过渡到定制、计价并预约演示订单，全程无断链，同时赋予餐厅温暖可信的社区品牌气质。
+- 语气风格：温暖、诱人、简洁且富有社区感。多用具体的食材与服务细节，避免空泛的餐饮宣传语；界面轻快有趣但不幼稚。
 
 ## 技术栈
 - 框架：Vite 5 + React 18 + TypeScript
 - 样式：Tailwind CSS 3.4
-- 库：motion（MIT）、lucide-react（ISC）、@fontsource-variable/fraunces（OFL-1.1）、@fontsource/dm-sans（OFL-1.1）
-- 构建：`npm run build` → `dist/` 中的静态文件。无后端、无服务器代码、无外部 API。
-- 设置：
-  - 将 Vite base 设为 './'，build.outDir 设为 'dist'，build.sourcemap 设为 false，emptyOutDir 设为 true。
-  - 为 index.html 和 src/**/*.{ts,tsx} 配置 Tailwind；将指定的颜色和字体系列添加到主题中，并将全局关键帧保留在 src/index.css 中。
-  - 从 motion/react 导入 Motion，并使用 lucide-react 作为界面图标；不要添加组件库或其他动画库。
-  - 通过在 src/main.tsx 中导入 Fontsource 包来自托管 Fraunces Variable 和 DM Sans，仅包含所使用的字重。
-  - 将所有变量值、标题、标签、菜单项、价格、营业时间、时间段、验证消息和替代文本放入 src/content.ts，以便新案例只需更改一个内容模块，而不是分散在 JSX 中。
-  - 在 src/App.tsx 中使用一个类型化的订单状态，用于菜单、自定义披萨、购物车、履约方式、时间段、客户详情和确认；从该状态派生每个显示的总计。
-  - 将金额存储为整数分。通过共享函数计算小计、配送费、税费和总计，以便构建器、购物车、结账和确认永远不会不一致。
-  - 将购物车和当前自定义披萨持久化到 localStorage 中，使用从 slugified 的 BRAND 值派生的稳定键；在渲染之前验证存储的数据。
-  - 对 Menu、Pizza Lab 和 Visit 导航使用带 scrollIntoView 的按钮，并将整个体验保留在 index.html 中，不使用路由器。
+- 依赖库：motion (MIT)、lucide-react (ISC)、@fontsource-variable/fraunces (OFL-1.1)、@fontsource/dm-sans (OFL-1.1)
+- 构建：`npm run build` → 静态文件输出至 `dist/`。无后端、无服务端代码、无外部 API。
+- 配置要点：
+  - 将 Vite 的 base 设为 `'./'`，build.outDir 设为 `'dist'`，build.sourcemap 设为 `false`，emptyOutDir 设为 `true`。
+  - 为 `index.html` 与 `src/**/*.{ts,tsx}` 配置 Tailwind；在主题中加入指定色彩与字体族，并将全局 keyframes 保留在 `src/index.css` 中。
+  - 从 `motion/react` 导入 Motion，使用 `lucide-react` 渲染界面图标；不要额外引入组件库或其他动效库。
+  - 在 `src/main.tsx` 中通过 Fontsource 包本地托管 Fraunces Variable 与 DM Sans，仅引入实际使用的字重。
+  - 将所有变量值、标题、标签、菜品、价格、营业时间、配送时段、校验提示与 alt 文本统一放在 `src/content.ts` 中，确保切换案例时只需修改单一内容模块，无需在 JSX 中四处改动。
+  - 在 `src/App.tsx` 中使用一套带类型的订单状态统一管理菜单、自定义披萨、购物车、取餐方式、时段、顾客信息与确认页；页面上展示的每一处金额都必须由此状态派生。
+  - 金额统一以整数“分”存储。通过共享函数计算小计、配送费、税费与总计，确保自定义工作台、购物车、结账页与确认页之间绝不出现金额不一致。
+  - 使用基于 slug 化 [BRAND] 值生成的稳定键名，将购物车与当前自定义披萨持久化到 localStorage；渲染前须对读取的数据做校验。
+  - 导航栏中的「菜单」「披萨实验室」「到店信息」使用按钮配合 `scrollIntoView` 实现跳转，整个体验保持在 `index.html` 内，不引入路由。
 
 ## 变量
-- [BRAND] — 披萨店名称（默认："Juniper & Crust"）。一个虚构的社区披萨店名称，绝不是真实存在的连锁餐厅。
-- [CITY] — 城市和地区（默认："Portland, Oregon"）。用于公告、主视觉、服务文案和页脚。
-- [TAGLINE] — 主视觉标语（默认："A little wild. A lot wood-fired."）。一句简短的原创文案，可作为主视觉的大标题。
-- [PIZZA_STYLE] — 披萨风格（默认："wood-fired neighborhood pizza"）。一段简洁的描述，用于调整故事和菜单细节。
-- [ADDRESS] — 自取地址（默认："418 Alder Finch Street, Portland, Oregon"）。一个虚构的街道地址，用于自取和到店信息。
-- [CREDIT] — 在页脚保留一个小型 "Template by VibeFather" 链接，指向 https://vibefather.ai/t/pizza-ordering-website（默认：是；删除此行即可移除）
+- [BRAND] — 披萨店名称（默认：「松果与脆边」）。虚构的社区披萨店名，绝不使用真实连锁餐厅品牌。
+- [CITY] — 所在城市与地区（默认：「波特兰，俄勒冈州」）。用于公告栏、首屏、服务说明及页脚。
+- [TAGLINE] — 首屏标语（默认：「一点野趣，十足窑烤。」）。简短原创的口号，用作首屏大标题。
+- [PIZZA_STYLE] — 披萨风格（默认：「社区窑烤手工披萨」）。简洁的风格描述，用于调整品牌故事与菜单细节。
+- [ADDRESS] — 自取地址（默认：「俄勒冈州波特兰市桤木雀街 418 号」）。虚构街道地址，用于自取及到店信息。
+- [CREDIT] — 在页脚保留一行小号「Template by VibeFather」链接，指向 https://vibefather.ai/t/pizza-ordering-website（默认：yes；删除此行可移除）
 
-Pages & Sections 下的文案是按默认值撰写的。如果你的值不同，请为它们重写每一个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块作为键，以便之后无需改动组件即可替换内容。
+下方「页面与区块」中的文案均针对默认值编写。如果你的变量值不同，请按相同的篇幅、语气与结构重写每一处标题、段落、标签和图片描述；布局、色彩、字体与动效保持不变。
+请将所有文案、图片路径与链接集中在同一个内容文件（例如 `src/content.ts`）中并按区块分组，便于后续替换内容而无需修改组件代码。
 
-## 设计
-### 颜色
-- 烤箱奶油色（Oven Cream）`#F6EFE3` — 主页面背景和确认页面
-- 面粉白色（Flour White）`#FFFaf2` — 菜单卡片、抽屉、输入框和凸起表面
-- 烘焙墨色（Roasted Ink）`#2B1B17` — 标题、正文、深色按钮和图标描边
-- 番茄红（Tomato）`#B9402A` — 主要操作、激活的分类标签、价格和小型高亮；在其上使用白色文字
-- 罗勒绿（Basil）`#35543D` — 次要按钮、饮食标签、成功状态和页脚背景
-- 饼皮金色（Crust Gold）`#E2A44B` — 仅用于装饰性饼皮色调、星星和焦点强调，绝不用于小号正文
+## 设计规范
+### 色彩
+- 窑炉奶油 `#F6EFE3` — 页面主背景与订单确认页底色
+- 面粉白 `#FFFaf2` — 菜单卡片、抽屉、输入框与浮起表面
+- 烘烤墨褐 `#2B1B17` — 标题、正文、深色按钮与图标描边
+- 番茄红 `#B9402A` — 主操作按钮、激活分类标签、价格与小型高亮；其上使用白色文字
+- 罗勒绿 `#35543D` — 次要按钮、饮食标签、成功状态与页脚背景
+- 脆边金 `#E2A44B` — 仅用于饼边装饰色调、星标与焦点点缀，绝不用于小号正文
 
-### 字体排印
-- 展示和章节标题：Fraunces Variable（OFL），字重 600/700/900
-- 正文、导航、控件、价格和表单标签：DM Sans（OFL），字重 400/500/600/700
+### 字体排版
+- 展示与区块标题：Fraunces Variable (OFL)，字重 600/700/900
+- 正文、导航、控件、价格与表单标签：DM Sans (OFL)，字重 400/500/600/700
 
 ### 布局与动效
-- 间距：使用 8px 基础网格，最大内容宽度 1280px，桌面端 32px 或移动端 20px 侧边留白。章节的垂直内边距为桌面端 96px、移动端 64px。卡片内容使用 24px 内边距；控件组使用 16px 间距；正文每行保持在 62 个字符以下。
-- 圆角：摄影图片和主卡片使用 24px 圆角，输入框和紧凑行使用 16px，小型控件使用 12px，标签、徽章和主按钮使用完全圆角的胶囊形。边框为 1px 实线 Roasted Ink，不透明度 12%；阴影柔和温暖，而非黑色。
-- 动效：初始加载时，将 hero 区域的眉题、标题、文案和按钮以 70ms 的间隔依次错开，以 20px 向上淡入；以 500ms 的 clip-path 擦除效果展示 hero 照片，不使用视差。
-- 动效：主要章节标题和菜单卡片在进入视口时以 16px 向上淡入、持续 350ms 展示一次；不要在每次滚动时重复播放。
-- 动效：分类切换以 160ms 交叉淡入和 8px 垂直位移进行动画，同时保持网格高度足够稳定以避免跳动。
-- 动效：新选中的 SVG 配料组从 0.7 缩放到 1，使用 160ms ease-out，并对实时价格进行微妙的 120ms 高亮动画，而非滚动数字。
-- 动效：购物车抽屉从右侧滑入，使用阻尼弹簧、持续 320ms，并淡入其背景遮罩；锁定焦点，按 Escape 关闭，并将焦点恢复到下单按钮。
-- 动效：结账到确认页面的过渡使用 180ms 淡入和小的对勾图标缩放。在 prefers-reduced-motion 下，移除变换和错开展示，立即显示所有状态变化。
-- 图像：仅使用列出的六张生成的编辑风格照片，不使用其他摄影图片。它们共享浅色石材表面或温暖奶油色室内、番茄和罗勒点缀、来自左上方的柔和午后窗光，以及克制的自然餐厅风格。将 hero.webp 裁剪为大幅横向场景，以一致的 4:3 卡片展示四张披萨照片，并将 dining-room.webp 放置在到访文案旁边。披萨配置器是用代码绘制的清晰原创 SVG，而非生成图像。不得出现人物、烘焙进图像的文字、标志、品牌包装或可识别的连锁餐厅。
+- 间距：采用 8px 基础网格，内容区最大宽度 1280px，桌面端左右留白 32px，移动端 20px。区块上下内边距在桌面端为 96px，移动端为 64px。卡片内容内边距 24px；控件组间距 16px；正文每行控制在 62 字符以内。
+- 圆角：摄影图与主卡片使用 24px 圆角，输入框与紧凑列表行使用 16px，小控件使用 12px，标签页、徽章与主按钮使用全圆角胶囊造型。边框为 1px 实线烘烤墨褐（12% 透明度）；阴影采用柔和暖色调，而非纯黑。
+- 动效：首次加载时，首屏眉标、主标题、正文与按钮以 70ms 交错淡入并上移 20px；首屏主图以 500ms clip-path 擦除显现，不使用视差效果。
+- 动效：主要区块标题与菜单卡片进入视口时仅触发一次 16px 上移淡入（350ms），不随每次滚动重复播放。
+- 动效：切换菜单分类时使用 160ms 交叉淡变与 8px 垂直位移，同时保持网格高度稳定以避免页面跳动。
+- 动效：新选中的 SVG 配料图层以 160ms ease-out 从 0.7 缩放到 1，实时价格以柔和的 120ms 高亮提示变化，不使用数字滚动动画。
+- 动效：购物车抽屉使用 320ms 阻尼弹簧从右侧滑入并淡入遮罩层；抽屉打开时锁定键盘焦点，按 Escape 关闭并将焦点归还给订购按钮。
+- 动效：从结账切换到订单确认页时使用 180ms 淡入及小型勾选图标缩放。在 `prefers-reduced-motion` 开启时，移除所有位移与交错显隐，直接呈现全部状态变化。
+- 图像与视觉：仅使用下方列出的六张生成编辑风格摄影图，不额外添加其他照片。所有照片均统一采用浅色石材台面或暖奶油色室内背景、番茄与罗勒点缀、来自左上方的柔和午后窗光，以及克制自然的餐厅陈设。`hero.webp` 裁切为大幅横向场景，四张披萨照片以统一的 4:3 卡片展示，`dining-room.webp` 置于到店信息旁。披萨配置器采用纯代码绘制的清晰原创 SVG，而非生成图片。画面中不得出现人物、内嵌文字、Logo、品牌包装或可辨识的连锁餐厅元素。
 
 ## 页面与区块
-### 披萨店店面与订购流程（`index.html`）
-1. **公告栏与共享页头** — 一条纤细的罗勒绿（Basil）公告条写着 'Wood-fired in [CITY] · Pickup 20–30 min · Delivery 35–45 min'。其下方，吸顶的面粉白（Flour White）页头包含 Fraunces 字体的 [BRAND] 字标、三个文字按钮（Menu、Pizza Lab 和 Visit），以及一个带购物袋图标和实时商品计数的番茄红（Tomato）下单按钮。在移动端，保持字标和下单按钮可见，并将三个导航按钮放入一个可访问的紧凑菜单中。
-   布局：公告条高 32px 并居中。页头高 76px，带底部细线、1280px 内层行，导航组之间留有充裕间距。滚动时保持吸顶，并带微妙的奶油色模糊。移动端菜单在页头下方展开，而不是覆盖下单按钮。
-   动效：吸顶页头在滚动 24px 后获得淡淡的阴影。每当添加商品时，购物车计数短暂缩放至 1.12；在减少动态效果模式下移除所有运动。
-2. **照片主导的订购主视觉** — 使用一个小号番茄红眉题 'NEIGHBORHOOD PIZZA, MADE YOUR WAY'。H1 为 [TAGLINE]，默认情况下恰为 'A little wild. A lot wood-fired.'。辅助文案为 'Slow-fermented dough, bright produce, and pies built your way. Order pickup or delivery from [BRAND] in [CITY].'。主 CTA：'Start an order'，滚动至菜单。次 CTA：'Build your own'，滚动至 Pizza Lab。下方三条简洁事实为 '48-hour dough'、'Local pickup'、'No app needed'。使用 hero.webp，替代文本取自资源清单，并配一个小型整合说明 'Hot from the oven · ready when you are'。
-   布局：在 1440px 下，在 1280px 容器内使用 5/7 两栏网格，最小高度为 calc(100svh - 108px)，内容垂直居中，栏间距 64px。左侧 H1 为 clamp(56px, 6vw, 88px)，字重 900，行高 0.94，字距紧凑。右侧照片填充 24px 圆角边框，比例约为 4:3，并略微超出容器边缘而不引起水平滚动。在移动端，文案堆叠在 4:3 图片之前，H1 缩小至 48px，两个 CTA 仅在能完整显示而不截断时并排全宽。
-   动效：使用指定的主视觉入场序列和图片擦除效果。CTA 悬停时上浮 2px，主视觉说明随照片淡入；无持续漂浮或光标效果。
-3. **分类菜单** — 标题：'Tonight's lineup'。引言：'Start with a house favorite, then make it yours. Every pizza is stretched to order.'。提供分类胶囊按钮 Pizzas、Sides 和 Drinks，并显示可见计数。默认 Pizzas：Ember Margherita，$16，'Crushed tomato, fior di latte, basil, olive oil'，素食徽章，ember-margherita.webp；Forest Floor，$19，'Roasted mushrooms, caramelized onion, thyme, smoked provolone'，素食徽章，forest-floor.webp；Hot Honey Pepperoni，$19，'Pepperoni, mozzarella, chili honey, oregano'，辣味徽章，hot-honey-pepperoni.webp；Green Orchard，$18，'Zucchini ribbons, roasted leeks, basil pesto, ricotta, lemon'，素食徽章，green-orchard.webp。Sides：Rosemary Dough Knots，$8，'Six knots, roasted garlic butter, parsley'；Charred Little Gems，$9，'Little Gem lettuce, lemon dressing, toasted breadcrumbs'，素食徽章。Drinks：Blood Orange Fizz，$5，'Blood orange, sparkling water, rosemary'；Basil Lime Cooler，$5，'Lime, basil, cucumber, sparkling water'。每个商品都有 Add 按钮和清晰的价格。分类选择仅筛选菜单；不会重置购物车。
-   布局：桌面端区块标题和引言居左，分类胶囊按钮居右。披萨以两栏网格呈现为厚实的水平卡片：4:3 照片在上，24px 内容区在下，名称和价格同一行，配料在下方，Add 按钮对齐在底部。Sides 和 Drinks 使用两栏紧凑的面粉白行，不带空图片占位符。在移动端所有卡片变为单栏，分类胶囊按钮水平滚动而不换行。菜单卡片在每行内等高。
-   动效：使用分类过渡动画筛选项目。点击 Add 时，按钮中短暂显示对勾图标和 'Added' 700ms，同时购物车计数更新；绝不阻止重复添加。
-4. **Pizza Lab 配置器** — 标题：'Your pizza, in the making'。引言：'Choose a size, pick a sauce, and tap toppings to see them land.'。第 1 步 尺寸：12 英寸 $14 或 16 英寸 $18。第 2 步 酱料：Crushed Tomato 包含在内，Garlic Cream +$1，Spicy Arrabbiata +$1。第 3 步 配料：Basil、Mushroom、Red Onion、Roasted Pepper、Olive、Pepperoni 和 Jalapeño，各 +$1.50；mozzarella 包含在内。配料按钮暴露按下状态，允许任意组合，包括不选。实时 SVG 显示俯视披萨，含饼边、酱料、奶酪，以及每种配料类型的确定性固定位置。显示配方摘要和公式 'Base + sauce + toppings'。实时价格从 $14.00 开始并立即更新。控件：Reset 恢复 12 英寸、Crushed Tomato、无配料；'Add custom pizza · $14.00' 更新自身价格并向共享购物车添加唯一标识的自定义商品。
-   布局：使用罗勒绿着色区块背景，配两栏工作台：左侧控件分三个编号组，右侧为吸顶的面粉白预览面板。SVG 占据最大 480px 的正方形，实时价格作为大号 Fraunces 数字在其下方，添加按钮全宽。在移动端，先显示 SVG 预览（最大 280px），然后是三个控件组和吸底添加栏，该栏绝不覆盖最后的控件。
-   动效：配料以指定的缩放过渡出现和消失，选择胶囊按钮在 140ms 内响应，Reset 温和地将预览淡回基础状态。保持 SVG 几何稳定，仅所选图层移动。
-5. **到店与服务详情** — 标题：'The oven is on'。正文：'Come for a quick slice at the counter or order ahead for a relaxed night in. Our small dining room keeps things simple: good dough, careful ingredients, and a table when you need one.'。显示 dining-room.webp、自取地址 [ADDRESS]、电话 '(503) 555-0148'，以及营业时间：Monday Closed；Tuesday–Thursday 4–10 PM；Friday–Saturday 12–11 PM；Sunday 12–9 PM。添加三条服务说明：'Pickup · Usually ready in 20–30 minutes'、'Delivery · Within 3 miles, $3.50 fee'、'Questions · Call us for allergy information before ordering'。电话和菜单内容位于 src/content.ts 中，并重写以适应变更的变量集。
-   布局：两栏网格将 4:3 餐厅照片放在左侧，内容堆栈放在右侧。营业时间使用紧凑的两栏定义列表，值对齐。服务说明在地址下方形成三个分隔行，而不是三张浮动卡片。在移动端，图片在前，随后是故事、营业时间和服务说明，间距 16px。
-   动效：对图片和文案使用单次视口显现；无地图动画或环境视频。
-6. **页脚** — 页脚标题：'Good pizza. No waiting room.'。包含 [BRAND]、[CITY]、三个导航按钮、电话号码，以及 'Demo ordering experience · no payment collected'。使用基于简单三角形和圆形的小型代码绘制披萨切片 favicon，而非从任何餐厅复制的标志。
-   布局：罗勒绿背景配面粉白文字，1280px 内层容器，垂直内边距 40px。品牌和标题居左；导航和服务详情居右，小字上方有细的半透明分隔线。在移动端干净堆叠，16px 可读文本和大点击目标。
-   动效：除标准区块显现外无入场动画。
-7. **购物车抽屉与结账** — 下单按钮打开模态购物车抽屉。空状态：袋子图标、'Your pizza is waiting'，以及 'Browse the menu' 以关闭并滚动至菜单。填充状态列出每个标准或自定义披萨及其选项、数量步进器、行总计和 Remove 操作。显示 Subtotal、Delivery fee（配送 $3.50，自取 $0）、Estimated tax（食品小计的 8.75%）和 Total；不对配送费征税。结账有两个大型分段选择：Pickup 和 Delivery。自取时段：'ASAP · 20–30 min'、'5:45–6:00 PM'、'6:15–6:30 PM'、'6:45–7:00 PM'。配送时段：'ASAP · 35–45 min'、'6:00–6:15 PM'、'6:30–6:45 PM'、'7:00–7:15 PM'。两者均要求 Name 和 Phone；仅 Delivery 要求 Street address 和 ZIP。使用内联错误并在切换方式时保留已输入的值。最终按钮为 'Place demo order'，在购物车、时段和必填字段有效之前禁用。相邻说明：'Demo only — no payment is collected and no order is sent.'
-   布局：桌面端抽屉宽 480px，占满视口高度，右对齐，带半透明遮罩和三个内部区域：固定头部、可滚动的商品项或结账表单、固定的合计/页脚。从结账返回商品项时不丢失状态。在 390px 宽度下占满视口。输入框高度至少 48px，错误提示具体明确，键盘焦点在抽屉关闭前始终保持在抽屉内。
-   动效：使用抽屉弹簧和遮罩淡入。支付方式和时段变更时其详情交叉淡入淡出，不导致合计不可预测地变化；禁用按钮绝不呈现可点击的动画效果。
-8. **订单确认屏幕** — 提交有效的演示订单后，对购物车和选择项进行快照，用 [BRAND] 的大写首字母加 '-1048' 生成订单参考号（默认 'JC-1048'），清空当前购物车，并用确认页替换结账页。显示 Basil 对勾图标、'Your demo order is in the books'、参考号、所选支付方式和时段、客户姓名、商品摘要、费用、税费和最终合计。自取显示 [ADDRESS]；配送显示输入的配送地址。辅助文案：'This is a demonstration. No payment was taken and nothing was sent to a kitchen.' 主按钮 'Start another order' 重置履约和客户详情，关闭确认页，并滚动到菜单。次按钮 'Back to site' 关闭确认页但不开始新订单。
-   布局：使用占满视口的 Oven Cream 覆盖层，居中 640px 栏，留白充裕，采用一个连续的确认面板而非分散的卡片。订单摘要为带边框的列表，合计右对齐。移动端保持所有操作可见，边距 20px，并允许垂直滚动。
-   动效：覆盖层淡入，对勾图标缩放一次。开始另一订单时返回干净的菜单状态，不再次对每个区块做动画。
+### 披萨门店与订购流程（`index.html`）
+1. **公告栏与全局导航栏** — 顶部纤细的罗勒绿公告栏显示「[CITY] 现烤出炉 · 自取 20–30 分钟 · 外送 35–45 分钟」。其下为吸顶的面粉白导航栏，包含 Fraunces 字体的 [BRAND] 文字标识、三个文本导航按钮「菜单」「披萨实验室」「到店信息」，以及一个番茄红订购按钮（带购物袋图标和实时商品数量）。移动端保持品牌标识与订购按钮常驻可见，将三个导航按钮收纳进无障碍紧凑菜单中。
+   布局：公告栏高 32px 并居中排布。导航栏高 76px，带底部细分隔线、1280px 内容器，导航组之间留白充裕。滚动时保持吸顶并呈现轻微奶油色毛玻璃模糊效果。移动端菜单在导航栏下方展开，不得遮挡订购按钮。
+   动效：页面滚动超过 24px 后吸顶导航栏浮现轻微阴影。每次加入商品时购物车数量短暂缩放至 1.12；减弱动态模式下移除全部动效。
+2. **摄影主导订购首屏** — 小号番茄红眉标为「社区手工披萨，按你心意现做」。H1 为 [TAGLINE]，默认示例严格为「一点野趣，十足窑烤。」。辅助文案为「低温慢发酵面团、鲜亮时令食材，按你喜好定制每一张披萨。立即向位于 [CITY] 的 [BRAND] 预订自取或外送。」主 CTA「开始点单」平滑滚动至菜单；次 CTA「自选定制」滚动至披萨实验室。下方列出三条精炼亮点：「48 小时慢发面团」「社区门店自取」「无需下载 App」。配图使用 `hero.webp`，alt 文本取自素材清单，并附带一行简洁融合图注「窑炉刚出炉 · 随时为你备好」。
+   布局：1440px 桌面端在 1280px 容器内采用 5/7 两栏网格，最小高度为 `calc(100svh - 108px)`，内容垂直居中，栏间距 64px。左侧 H1 字号为 `clamp(56px, 6vw, 88px)`，字重 900，行高 0.94，紧凑字距。右侧照片置于约 4:3 比例的 24px 圆角画框内，可微微探出容器右边缘但不触发横向滚动。移动端改为文案在上、4:3 照片在下，H1 缩至 48px，仅在不截断文字时让两个 CTA 并排占满宽度。
+   动效：使用规定的首屏入场交错序列与图片擦除效果。CTA 悬停时上浮 2px，图片图注随照片一同淡入；不使用持续漂浮或鼠标跟随特效。
+3. **分类菜单** — 标题：「今晚菜单」。导语：「先挑一款招牌经典，再按口味自由搭配。每张披萨均现场手拍现烤。」提供「披萨」「小食」「饮品」三个胶囊分类标签，并显示各自数量。默认披萨：余烬玛格丽特，$16，「碎番茄酱、新鲜水牛马苏里拉、罗勒叶、橄榄油」，素食徽章，`ember-margherita.webp`；林间菌菇，$19，「烤综合菌菇、焦糖洋葱、百里香、烟熏波伏洛芝士」，素食徽章，`forest-floor.webp`；辣蜜意式辣肠，$19，「意式辣肠、马苏里拉、辣椒蜂蜜、牛至叶」，微辣徽章，`hot-honey-pepperoni.webp`；青绿果园，$18，「西葫芦丝、烤大葱、罗勒青酱、瑞可塔芝士、柠檬屑」，素食徽章，`green-orchard.webp`。小食：迷迭香蒜香面团结，$8，「六个面团结，配烤蒜黄油与欧芹」；炙烤小宝石生菜，$9，「小宝石生菜、柠檬油醋汁、烤面包碎」，素食徽章。饮品：血橙气泡饮，$5，「血橙汁、气泡水、迷迭香」；罗勒青柠冰饮，$5，「青柠、罗勒、黄瓜、气泡水」。每项菜品均配备「加入」按钮与清晰价格。切换分类仅筛选菜单列表，不会清空购物车。
+   布局：桌面端标题与导语居左，分类胶囊居右。披萨以两栏大卡片网格呈现：上方 4:3 摄影图，下方 24px 内边距内容区，名称与价格同行排布，配料说明在下，「加入」按钮对齐卡片底部。小食与饮品以两栏紧凑面粉白行卡片呈现，不放空白占位图。移动端全部转为单栏，分类胶囊横向滚动且不换行。同行菜单卡片保持等高。
+   动效：筛选菜品时应用分类切换过渡。点击「加入」后按钮内短暂显示勾选图标与「已加入」持续 700ms，同时更新购物车计数，且绝不阻止连续点击加购。
+4. **披萨实验室配置器** — 标题：「你的专属披萨，正在成形」。导语：「选好尺寸、挑一款酱底，轻点配料即可实时落盘。」第一步 尺寸：12 英寸 $14 或 16 英寸 $18。第二步 酱底：手捣番茄酱（已含）、蒜香奶油酱 +$1、香辣阿拉比亚塔酱 +$1。第三步 配料：罗勒叶、菌菇、红洋葱、烤甜椒、橄榄、意式辣肠与墨西哥辣椒，每项 +$1.50；马苏里拉芝士已默认包含。配料按钮需暴露按压状态，支持任意组合（包括不选任何额外配料）。实时 SVG 从正上方俯视展示饼边、酱底、芝士以及各配料在固定坐标上的落位。展示配方摘要与计价公式「基础饼底 + 酱底 + 配料」。实时价格从 $14.00 起步并即时刷新。控制项：「重置」恢复为 12 英寸、手捣番茄酱、无额外配料；「加入自定义披萨 · $14.00」同步更新按钮内价格，并将带有唯一标识的自定义商品加入共享购物车。
+   布局：使用淡罗勒绿底色区块，采用两栏工作台布局：左侧为三个带编号的选项组，右侧为吸顶的面粉白预览面板。SVG 占据最大 480px 的正方形区域，下方以大号 Fraunces 数字显示实时价格，底部放置全宽加入按钮。移动端先展示最大 280px 的 SVG 预览，再依次排布三个选项组，并在底部提供不遮挡末尾选项的吸顶加购栏。
+   动效：配料按规定缩放过渡出现与消失，选项胶囊在 140ms 内响应状态变化，「重置」令预览柔和淡回基础形态。保持 SVG 几何结构稳定，仅让所选图层产生变化。
+5. **到店与服务信息** — 标题：「窑炉正旺」。正文：「欢迎随时来吧台点一片趁热吃，或提前下单把美味带回家。我们的小餐室追求纯粹：好面团、讲究的食材，还有随时为你留好的座位。」展示 `dining-room.webp`、自取地址 [ADDRESS]、电话 `(503) 555-0148`，以及营业时间：周一 店休；周二至周四 16:00–22:00；周五至周六 12:00–23:00；周日 12:00–21:00。附带三条服务说明：「自取 · 通常 20–30 分钟备好」「外送 · 3 英里范围内，配送费 $3.50」「咨询 · 下单前如有过敏原疑问请致电确认」。电话与菜单内容均存于 `src/content.ts`，变量变更时一并重写。
+   布局：两栏网格左侧放置 4:3 餐室照片，右侧纵向堆叠文字内容。营业时间采用紧凑两栏定义列表且数值对齐。服务说明以三条分隔行置于地址下方，而非三张悬浮卡片。移动端图片居上，随后依次为门店介绍、营业时间与服务说明，间距 16px。
+   动效：图片与文案仅在进入视口时显现一次；不添加地图动画或环境视频。
+6. **页脚** — 页脚标题：「好披萨，不必久候。」包含 [BRAND]、[CITY]、三个导航按钮、电话号码，以及「演示订购体验 · 不收取任何费用」。使用由简单三角形与圆形纯代码绘制的披萨切片 favicon，不挪用任何真实餐厅 Logo。
+   布局：罗勒绿背景配面粉白文字，1280px 内容器，上下内边距 40px。品牌与标语居左，导航与服务信息居右，小字声明上方设一条半透明细分隔线。移动端整洁堆叠，正文 16px 清晰易读，触控热区充裕。
+   动效：除标准区块显隐外无额外入场动效。
+7. **购物车抽屉与结账** — 点击订购按钮打开模态购物车抽屉。空状态：购物袋图标、「你的披萨正在等你」，以及点击后关闭抽屉并滚动至菜单的「浏览菜单」按钮。有商品状态：列出每份标准或自定义披萨及其配置项、数量步进器、行小计与「移除」操作。展示小计、配送费（外送 $3.50，自取 $0）、预估税费（餐品小计的 8.75%）与总计；配送费不计税。结账区提供「自取」与「外送」两个大号分段选项。自取时段：「尽快取餐 · 20–30 分钟」「17:45–18:00」「18:15–18:30」「18:45–19:00」。外送时段：「尽快送达 · 35–45 分钟」「18:00–18:15」「18:30–18:45」「19:00–19:15」。两种方式均必填「姓名」与「电话」；仅外送必填「街道地址」与「邮编」。采用行内报错提示，切换取餐方式时保留已填内容。最终按钮文案为「提交演示订单」，在购物车、时段与必填字段全部有效前保持禁用。按钮旁注明：「仅作演示——不会扣款，也不会向后厨发送订单。」
+   布局：桌面端抽屉宽 480px、占满视口高度、右对齐并配半透明暗色遮罩，内部分三段：固定头部、可滚动商品或结账表单区、固定汇总/底部区。「返回」可从结账回到商品列表且不丢失已填信息。390px 移动端铺满视口。输入框高度不低于 48px，错误提示具体明确，抽屉关闭前键盘焦点锁定在内部。
+   动效：应用抽屉弹簧与遮罩淡入。切换取餐方式与时段时详情柔和交叉淡变，金额不出现突兀跳动；禁用状态的按钮绝不呈现可点击动效。
+8. **订单确认页** — 提交有效演示订单后，对购物车与选项做快照，生成以 [BRAND] 英文首字母大写（或品牌缩写）加 `-1048` 组成的订单号（默认 `JC-1048`），清空当前购物车，并将结账界面替换为确认页。展示罗勒绿勾选图标、「你的演示订单已记录」、订单编号、所选取餐方式与时段、顾客姓名、商品明细、配送费、税费与最终总计。自取显示 [ADDRESS]；外送显示用户填写的收货地址。补充说明：「本页仅作演示，未发生真实扣款，也未向后厨下单。」主按钮「再来一单」重置取餐方式与顾客信息、关闭确认页并滚动至菜单；次按钮「返回网站」直接关闭确认页而不开启新订单。
+   布局：使用全视口窑炉奶油色浮层，居中 640px 单栏，留白舒展，采用一块连续的确认面板而非零散卡片。订单摘要为带边框列表且金额右对齐。移动端保持 20px 左右边距，允许纵向滚动并确保所有操作按钮清晰可见。
+   动效：浮层淡入并让勾选图标单次缩放。「再来一单」返回干净的菜单状态，不重新触发全页区块入场动画。
 
-## 资源
+## 素材
+- image：下载 https://media.vibefather.ai/assets/48136723-c752-4085-9636-8de8c41cde5a/hero.webp 至 `public/images/hero.webp`。Alt：「温暖窗光下盛于奶油色陶瓷盘中的罗勒窑烤披萨」。用作首屏主摄影图。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发。
+- image：下载 https://media.vibefather.ai/assets/48136723-c752-4085-9636-8de8c41cde5a/ember-margherita.webp 至 `public/images/ember-margherita.webp`。Alt：「配以番茄、马苏里拉芝士与新鲜罗勒的玛格丽特披萨」。用于余烬玛格丽特菜单卡片。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发。
+- image：下载 https://media.vibefather.ai/assets/48136723-c752-4085-9636-8de8c41cde5a/forest-floor.webp 至 `public/images/forest-floor.webp`。Alt：「铺满烤菌菇、焦糖洋葱与百里香的乡野风味披萨」。用于林间菌菇菜单卡片。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发。
+- image：下载 https://media.vibefather.ai/assets/48136723-c752-4085-9636-8de8c41cde5a/hot-honey-pepperoni.webp 至 `public/images/hot-honey-pepperoni.webp`。Alt：「融化马苏里拉芝士并淋上晶亮辣椒蜂蜜的意式辣肠披萨」。用于辣蜜意式辣肠菜单卡片。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发。
+- image：下载 https://media.vibefather.ai/assets/48136723-c752-4085-9636-8de8c41cde5a/green-orchard.webp 至 `public/images/green-orchard.webp`。Alt：「点缀西葫芦丝、烤大葱、青酱与瑞可塔芝士的鲜蔬披萨」。用于青绿果园菜单卡片。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发。
+- image：下载 https://media.vibefather.ai/assets/48136723-c752-4085-9636-8de8c41cde5a/dining-room.webp 至 `public/images/dining-room.webp`。Alt：「奶油色与赤陶色调的小型披萨餐室，摆有橡木餐桌与开放式窑炉」。置于到店与服务信息旁。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发。
+- image：在 `src/components/PizzaPreview.tsx` 中用原创分层 SVG 绘制配置器披萨：同心饼边与芝士圆层、酱底色层，以及固定坐标的可复用配料图形。在本地以 SVG 绘制简洁披萨切片 favicon。两者均不依赖外部图片文件。
+- icon：仅使用本地打包的 `lucide-react` 图标实现购物袋、加号、减号、删除、时钟、定位、电话、勾选、箭头、菜单与关闭操作。纯图标按钮必须具备无障碍名称，且不绘制替代品牌标志。
+- font：通过 `@fontsource-variable/fraunces` 本地托管 Fraunces Variable（字重 600、700、900），许可证 OFL-1.1。在本地通过 Fontsource 导入并将该包记录在 `ASSETS.md` 中。
+- font：通过 `@fontsource/dm-sans` 本地托管 DM Sans（字重 400、500、600、700），许可证 OFL-1.1。在本地通过 Fontsource 导入并将该包记录在 `ASSETS.md` 中。
 
-- 图片：将 https://media.vibefather.ai/assets/48136723-c752-4085-9636-8de8c41cde5a/hero.webp 下载到 public/images/hero.webp。Alt：'A wood-fired pizza with basil on a cream ceramic plate in warm window light'。用作大幅主视觉照片。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发。
-- 图片：将 https://media.vibefather.ai/assets/48136723-c752-4085-9636-8de8c41cde5a/ember-margherita.webp 下载到 public/images/ember-margherita.webp。Alt：'A margherita pizza with tomato, mozzarella, and fresh basil'。用于 Ember Margherita 菜单卡片。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发。
-- 图片：将 https://media.vibefather.ai/assets/48136723-c752-4085-9636-8de8c41cde5a/forest-floor.webp 下载到 public/images/forest-floor.webp。Alt：'A rustic pizza topped with roasted mushrooms, caramelized onion, and thyme'。用于 Forest Floor 菜单卡片。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发。
-- 图片：将 https://media.vibefather.ai/assets/48136723-c752-4085-9636-8de8c41cde5a/hot-honey-pepperoni.webp 下载到 public/images/hot-honey-pepperoni.webp。Alt：'A pepperoni pizza with melted mozzarella and a glossy chili-honey drizzle'。用于 Hot Honey Pepperoni 菜单卡片。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发。
-- 图片：将 https://media.vibefather.ai/assets/48136723-c752-4085-9636-8de8c41cde5a/green-orchard.webp 下载到 public/images/green-orchard.webp。Alt：'A vegetable pizza with zucchini, roasted leeks, pesto, and ricotta'。用于 Green Orchard 菜单卡片。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发。
-- 图片：将 https://media.vibefather.ai/assets/48136723-c752-4085-9636-8de8c41cde5a/dining-room.webp 下载到 public/images/dining-room.webp。Alt：'A small cream and terracotta pizzeria dining room with oak tables and an open oven'。用于 Visit 和服务详情旁。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发。
-- 图片：在 src/components/PizzaPreview.tsx 中将配置器披萨绘制为原创的分层 SVG：同心饼皮和奶酪圆、酱色层，以及位于固定坐标的可复用配料符号。在本地将简单的披萨切片 favicon 绘制为 SVG。两者均不需要外部资源文件。
-- 图标：购物袋、加号、减号、垃圾桶、时钟、地图图钉、电话、对勾、chevron、菜单和关闭操作仅使用本地打包的 lucide-react 图标。为仅含图标的按钮提供可访问名称，不要绘制替代品牌标识。
-- 字体：通过 @fontsource-variable/fraunces 自托管 Fraunces Variable，字重为 600、700 和 900；许可证 OFL-1.1。通过 Fontsource 在本地导入，并在 ASSETS.md 中记录该包。
-- 字体：通过 @fontsource/dm-sans 自托管 DM Sans，字重为 400、500、600 和 700；许可证 OFL-1.1。通过 Fontsource 在本地导入，并在 ASSETS.md 中记录该包。
-
-## 不要做
-- 不要使用任何真实的披萨店名称、标志、口号、吉祥物、品牌配色、复制的菜单文案、可识别的餐厅摄影、品牌包装或标志性插画。
-- 不要获取图库图片，也不要使用 Unsplash、Pexels、Pixabay、Google Images、占位图服务、渲染站点中的外部图片 URL，或除列出的六个生成文件和代码绘制的 SVG 之外的任何图像。
-- 不要加载 Google Fonts、Adobe Fonts、CDN 脚本、CDN 样式表、远程图标、分析工具或任何第三方 API。所有运行时资源都要自托管。
-- 不要添加后端、数据库、身份验证、无服务器函数、支付字段、支付处理器、真实订单提交，或声称厨房收到了演示订单。
-- 不要让菜单、自定义披萨、购物车、结账和确认页各自维护独立的总计或相互矛盾的选项状态；所有部分都必须使用共享的类型化订单状态和整数分计算。
-- 不要在切换菜单分类或打开 Pizza Lab 时重置购物车，也不要在自取和配送之间切换时丢失结账详情。
-- 不要创建额外路由或裸目录链接。将站点保持在 index.html 中，使用相对资源路径，并且只将静态生产站点输出到 dist/。
-- 不要生成 source map、将 src/ 复制到 dist/、让 dist/ 超过 20 MB，或在 1440×900 和 390×844 下留下控制台错误。
-- 不要将文案或价格分散在 JSX 中、将默认品牌硬编码到存储键中，或在变量值变化时让仅默认值的详情保持不变。
-- 不要使用商业字体、受限的 UI 源码、未授权的依赖、可识别的人物肖像、动漫或游戏角色，或第三方标志。
-- 不要添加 SEO 元数据、Open Graph 标签、JSON-LD、站点地图工作、分析工具或堆砌关键词的文案；一个普通的 [BRAND] 标题和本地 favicon 就足够了。
-- 不要忽略键盘操作、可见焦点、可访问名称、表单错误、模态框焦点管理、颜色对比度或 prefers-reduced-motion。
-- 将所有界面文案、示例数据、验证消息和替代文本保持为美式英语。除可选的署名链接外，不要在站点内提及 VibeFather。
+## 禁忌事项
+- 禁止使用任何真实披萨店名称、Logo、口号、吉祥物、品牌配色、抄袭菜单文案、可辨识的餐厅照片、品牌包装或标志性插画。
+- 禁止抓取图库图片或使用 Unsplash、Pexels、Pixabay、Google Images、占位图服务、渲染页面中的外部图片 URL，或超出所列六张生成图及代码绘制 SVG 之外的任何图像。
+- 禁止加载 Google Fonts、Adobe Fonts、CDN 脚本、CDN 样式表、远程图标、统计分析或任何第三方 API。所有运行时资源必须本地托管。
+- 禁止添加后端、数据库、身份认证、无服务器函数、支付表单字段、支付渠道、真实订单提交，或声称后厨已收到演示订单。
+- 禁止让菜单、自定义披萨、购物车、结账页与确认页维护各自独立的金额或相互矛盾的选项状态；所有模块必须共用同一份带类型订单状态与整数分计价逻辑。
+- 禁止在切换菜单分类或打开披萨实验室时清空购物车，也禁止在自取与外送之间切换时丢失已填结账信息。
+- 禁止创建额外路由或裸目录链接。保持单页 `index.html`、使用相对资源路径，并仅向 `dist/` 输出静态生产构建产物。
+- 禁止输出 source map、将 `src/` 复制到 `dist/`、令 `dist/` 体积超过 20 MB，或在 1440×900 与 390×844 分辨率下留有控制台报错。
+- 禁止将文案或价格散落硬编码在 JSX 中、把默认品牌名写死在存储键名里，或在变量值更改后仍残留默认品牌的专属细节。
+- 禁止使用商业收费字体、受限 UI 源码、无许可证依赖、可辨识的真人肖像、动漫/游戏角色或第三方 Logo。
+- 禁止添加 SEO 元数据、Open Graph 标签、JSON-LD、站点地图、统计代码或堆砌关键词的文案；简单的 [BRAND] 页面标题与本地 favicon 即可。
+- 禁止忽视键盘操作、可见焦点环、无障碍命名、表单报错、模态框焦点管理、色彩对比度或 `prefers-reduced-motion` 支持。
+- 所有界面文案、示例数据、校验提示与 alt 文本均保持地道简体中文。除可选页脚署名链接外，站内不得提及 VibeFather。
 
 ---
-— Prompt by VibeFather · https://vibefather.ai/t/pizza-ordering-website · CC BY-NC 4.0 (non-commercial; commercial use needs a VibeFather Pro license) · Request removal: https://vibefather.ai/takedown
+— 提示词由 VibeFather 提供 · https://vibefather.ai/t/pizza-ordering-website · CC BY-NC 4.0（非商业使用；商业用途需 VibeFather Pro 许可）· 移除申请：https://vibefather.ai/takedown

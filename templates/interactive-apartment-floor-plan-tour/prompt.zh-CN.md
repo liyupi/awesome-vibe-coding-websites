@@ -1,43 +1,44 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
 # 交互式公寓户型图导览
 
-完全按照以下描述构建此网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
+请严格按照以下说明构建此网站。将 [VARIABLES] 替换为你自己的内容；保留其余所有设计、布局与交互细节。
 
 ## 简介
-为 [BRAND]、[UNIT] 构建一个原创、精致、可立即探索的单页公寓展示。一张标注尺寸的 2D 图纸平滑过渡为带家具的 Three.js 公寓。场景是主角，而不是冗长销售标题下方的插图。使用一个全新的、由代码构建的示例公寓；这是建筑概念研究，不是真实的房产广告。
+为 [BRAND] 的 [UNIT] 构建一个原创、精致、打开即可直接探索的单页公寓空间展示网站。一张带精准尺寸标注的 2D 建筑平面图能够丝滑变形为一座陈设齐全的 Three.js 3D 公寓。空间场景本身即是首屏主角，绝不是垫在冗长推销标题下方的配图。整套公寓由代码全新程序化搭建；这是一项建筑空间概念研究，而非真实房产销售广告。
 
-- 受众：室内设计师、住宅团队，以及希望在请求看房前了解房间之间关系的访客。
-- 目标：让访客查看平面图、飞入任意房间、播放导览、比较光照和两套材质调色板、下载平面图并保存本地看房请求。
-- 语气：精确、平静且热情的美式英语。编辑式建筑语言、具体的房间细节和诚实的演示状态。为变更的变量重写每一句住宅相关语句；将所有文案、房间记录、材质和单元事实集中放在 src/content.ts 中。
+- 目标受众：室内设计师、住宅项目团队，以及希望在预约看房前先理清各房间空间关系的访客。
+- 核心目标：让访客自由审视平面图、飞入任意房间细看、播放自动导览路线、对比不同时段采光与两套材质配色、下载矢量户型图，并在本地保存预约看房记录。
+- 语气风格：精准、沉静且亲切的自然简体中文。采用建筑杂志编辑语言、扎实具体的房间细节与坦诚的本地演示状态。当变量变更时，重写所有与住宅相关的语句；将全部文案、房间记录、材质信息与户型参数集中存放在 `src/content.ts`。
 
-## 技术栈（Stack）
-- 框架（Framework）：Vite + TypeScript + Three.js
-- 样式（Styling）：原生 CSS（Vanilla CSS）
-- 库（Libraries）：three（MIT）、@fontsource/dm-sans（OFL-1.1）、@fontsource/cormorant-garamond（OFL-1.1）
-- 构建（Build）：`npm run build` → 静态文件输出到 `dist/`。无后端、无服务端代码、无外部 API。
-- 配置（Setup）：
-  - 在项目中安装 Vite、TypeScript、three、@types/three 以及两个 Fontsource 包。从已安装的 three/addons 路径导入 OrbitControls。打包所有依赖；不使用远程脚本、字体或 import maps。
-  - 配置 Vite base：./，build.outDir：dist，开启压缩并关闭 source maps。创建 npm run build（使用 vite build）以及一个本地开发脚本。
-  - 将房间矩形、墙体分段、家具摆放、房间描述、材质色板（material swatches）和下载标签保存在 src/content.ts 中。平面图和 3D 几何体均从这些记录派生，以确保房间选择、尺寸和可下载平面图之间不会出现不一致。
-  - 直接使用 Three.js、HTML 控件和内联 SVG 尺寸标注层。所有表面和家具均使用原创的程序化几何体构建；通过本地生成的 canvas 纹理或材质着色创建细微的木纹和石材变化。不使用图像生成、库存照片、外部加载的 3D 模型或远程纹理。
-  - 使用单一渲染器，开启抗锯齿、暖色色彩管理、柔和阴影贴图、环境光和平行光，处理窗口尺寸变化，设备像素比上限为桌面端 1.75 / 移动端 1.5。页面隐藏时暂停渲染。目标为流畅的触摸交互，且生产环境 dist 总大小小于 20 MB。
-  - 平面图和类透视等轴测视图均使用正交相机，同时改变位置、目标和缩放。保持稳定的地面轮廓，并为平面图到房间的过渡动画化相机以及墙体/家具高度。
-  - 为 canvas 提供有用的无障碍描述，并提供等效的 HTML 房间选择按钮。如果 WebGL 不可用，则显示可读的内联 SVG 平面图，并保持事实信息、色板描述、下载和查看表单可用，且不抛出控制台错误。
-  - 提供从同一几何体生成的本地可下载 SVG 平面图，下载文件名由 [BRAND] 和 [UNIT] 派生。包含 ASSETS.md，记录原创几何体、着色器和线条图标、字体、Three.js 及其许可证。
+## 技术栈
+- 框架：Vite + TypeScript + Three.js
+- 样式：原生 CSS
+- 依赖库：three (MIT), @fontsource/dm-sans (OFL-1.1), @fontsource/cormorant-garamond (OFL-1.1)
+- 构建：`npm run build` → 输出静态文件至 `dist/`。无后端、无服务端代码、无外部 API。
+- 项目配置：
+  - 在项目中安装 Vite、TypeScript、`three`、`@types/three` 以及两套 Fontsource 字体包。从已安装的 `three/addons` 路径导入 `OrbitControls`。所有依赖全部本地打包；不使用远程脚本、字体 CDN 或 import maps。
+  - 配置 Vite：`base: './'`、`build.outDir: 'dist'`、开启代码压缩并关闭 source maps。配置 `npm run build` 运行 `vite build` 及本地开发脚本。
+  - 将房间矩形坐标、墙段数据、家具摆位、房间描述、材质色板与下载文件名标签统一维护在 `src/content.ts` 中。2D 平面图与 3D 几何体同源派生自同一份数据，确保房间选中高亮、尺寸标注与可下载户型图绝无出入。
+  - 直接使用 Three.js、HTML 控件与内联 SVG 尺寸标注层。全部建筑表面与家具均通过原创程序化几何体构建；利用本地 Canvas 生成的纹理或材质着色呈现细腻木纹与石材肌理。绝不使用图像生成、摄影图库、外部加载的 3D 模型或远程贴图。
+  - 使用单个开启抗锯齿、暖色调色彩管理、柔和阴影贴图、环境光与方向光的渲染器，做好窗口尺寸自适应，并将设备像素比上限控制在桌面端 `1.75` / 移动端 `1.5`。页面隐藏时自动暂停渲染。目标实现顺滑的触屏交互，且生产包 `dist/` 总大小小于 20 MB。
+  - 平面模式与类等轴测 3D 视图共用同一个正交相机（`OrthographicCamera`），同步过渡位置、观察目标与缩放倍率。在平面到立体的形变过渡中保持地面投影边界稳固，并同步驱动相机角度与墙体/家具高度生长。
+  - 为画布提供清晰的无障碍描述，并配套等效的 HTML 房间选择按钮。若设备不支持 WebGL，则降级展示清晰可读的内联 SVG 平面图，并确保户型参数、材质说明、图纸下载与看房预约表单全部正常可用且零控制台报错。
+  - 基于同一套房间几何数据在本地生成可下载的 SVG 户型图，下载文件名动态派生自 [BRAND] 与 [UNIT]。编写 `ASSETS.md`，完整记录原创几何体、着色器与线性图标、字体及 Three.js 及其许可证。
 
 ## 变量
-- [BRAND] — 住宅名称（默认：“Alder House”）。虚构的项目标识；请更新字标、下载文件名和表单文案。
-- [UNIT] — 单元名称（默认：“Apartment 4B”）。简短的单元或套房标签。
-- [SETTING] — 位置故事（默认：“A quiet upper-floor home above the fictional Alder Lane gardens”）。虚构的场景，不是真实地址。
-- [MATERIAL_STORY] — 室内材料（默认：“Warm oak, chalk plaster, olive wool, cream linen and honed limestone”）。请相应调整两个场景的配色、标签和描述，同时保留平面图。
-- [PALETTE_NAMES] — 两个材料配色名称（默认：“Warm Oak | Soft Clay”）。必须正好是两个简短名称，用 | 分隔。第一个为默认。
-- [CONTACT_NAME] — 看房接待人（默认：“Mara Ellis”）。用于看房对话框的虚构接待人姓名。
-- [CREDIT] — 在页脚保留一个小型“Template by VibeFather”链接，指向 https://vibefather.ai/t/interactive-apartment-floor-plan-tour（默认：是；删除此行即可移除）
+- [BRAND] — 住宅项目名称（默认：「赤杨居」）。虚构项目标识；同步更新字标、下载文件名与表单文案。
+- [UNIT] — 户型单元名称（默认：「4B 公寓」）。简短的户型或套间编号。
+- [SETTING] — 空间选址设定（默认：「坐落于虚构的赤杨巷花园之上的一处静谧高区居所」）。虚构选址背景，切勿使用真实地址。
+- [MATERIAL_STORY] — 室内材质叙事（默认：「温润橡木、白垩灰泥、橄榄色羊毛、米白亚麻与哑光莱姆石」）。在保持户型平面不变的前提下，据此调整两套场景材质配色、标签与描述。
+- [PALETTE_NAMES] — 两套材质方案名称（默认：「温润橡木 | 柔雅陶土」）。恰好两个简短名称并以 `|` 分隔，前者为默认方案。
+- [CONTACT_NAME] — 看房接待人（默认：「沈舒宁」）。用于预约看房弹窗中的虚构接待人姓名。
+- [CREDIT] — 在页脚保留一个小巧的「Template by VibeFather」链接，指向 https://vibefather.ai/t/interactive-apartment-floor-plan-tour（默认：yes；删除本行即可移除）
 
-页面与区块下的文案是按默认值编写的。如果你的取值不同，请为它们重写每个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块作为键，以便之后无需改动组件即可替换内容。
+「页面与区块」中的文案均按默认值编写。如果你的变量值不同，请按相同长度、语气与结构重写每一条标题、段落、标签与图片说明。布局、色彩、排版与动效保持不变。
+请将所有文案、图片路径和链接集中存放在同一个内容文件（例如 `src/content.ts`）中并按区块组织，方便后续无需改动组件即可替换内容。
 
 ---
-这是 VibeFather Pro 模板公开的部分。页面区块、布局、动效和素材说明仅对 Pro 会员开放：https://vibefather.ai/templates/interactive-apartment-floor-plan-tour?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=pro-prompt-zh
+这是 VibeFather Pro 模板公开预览的部分。完整中文/英文提示词（设计细节、完整页面区块、动效与素材指令）及工程源码仅对 Pro 会员开放：https://vibefather.ai/zh/templates/interactive-apartment-floor-plan-tour?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=pro-prompt-zh

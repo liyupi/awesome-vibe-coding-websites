@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/running-shoe-product-launch-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/running-shoe-product-launch-page/083aed4c-0ee7-47ff-8803-02569420e9e8/webp.6e02431491.webp" width="100%" alt="Running Shoe Product Launch Page — Electric shoe launch with original 3D built by Gemini 4 Neon, GPT-6.1 Sol and GLM-5.3"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/running-shoe-product-launch-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/running-shoe-product-launch-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 An oversized electric-blue and volt-yellow composition gives this running shoe launch a clear identity before a visitor scrolls. The centerpiece is an original procedural shoe model with a squared toe, a sculpted two-arch sole, an exposed lace bridge, and small oval ventilation details. It rotates through side, front, heel, and top views as the page moves. Dedicated angle buttons provide the same views without requiring a mouse gesture or scroll effect.
 

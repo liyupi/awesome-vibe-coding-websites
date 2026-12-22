@@ -125,24 +125,24 @@
 <sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/restaurant-pos-interface?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/restaurant-pos-interface/prompt.md">Prompt</a></sub>
 </td>
 <td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/annual-performance-promotion-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/annual-performance-promotion-deck/e72109f1-9e29-4fe3-bf86-d4da3ed47f3b/shot_desktop.7d56e0ed2c.webp" width="100%" alt="Annual Performance Promotion Deck website template — live demo built by MiniMax M4"></a><br>
+<b><a href="../templates/annual-performance-promotion-deck">Annual Performance Promotion Deck</a></b><br>
+<sub>Crisp Silicon-Valley bento 11-slide annual review and staff promotion packet with interactive impact matrix.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · <a href="https://vibefather.ai/templates/annual-performance-promotion-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/annual-performance-promotion-deck/prompt.md">Prompt</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/group-expense-split-bill-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/group-expense-split-bill-app/3079bde7-8eb0-46bc-aeff-e11ab01d7646/shot_desktop.a8550ee627.webp" width="100%" alt="Group Expense Split Bill App website template — live demo built by Gemini 4 Neon"></a><br>
 <b><a href="../templates/group-expense-split-bill-app">Group Expense Split Bill App</a></b><br>
 <sub>Zero-bezel mobile group bill-split PWA with exact debt simplification, split modes, and settle up.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/group-expense-split-bill-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/group-expense-split-bill-app/prompt.md">Prompt</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/theme-park-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/theme-park-website/0cc7257f-810d-4e76-8c56-b2266bd8db0c/shot_desktop.1043596bd8.webp" width="100%" alt="Theme Park Website website template — live demo built by DeepSeek V4.1 Flash and GLM-5.3"></a><br>
 <b><a href="../templates/theme-park-website">Theme Park Website</a></b><br>
 <sub>A candy-colored theme park site with a filterable illustrated map and a plan-your-day checklist.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/deepseek.svg" width="12" height="12" alt="">&nbsp;DeepSeek V4.1 Flash · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.3 · <a href="https://vibefather.ai/templates/theme-park-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/theme-park-website/prompt.md">Prompt</a></sub>
-</td>
-<td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/annual-performance-promotion-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/annual-performance-promotion-deck/e72109f1-9e29-4fe3-bf86-d4da3ed47f3b/shot_desktop.7d56e0ed2c.webp" width="100%" alt="Annual Performance Promotion Deck website template — live demo built by MiniMax M4"></a><br>
-<b><a href="../templates/annual-performance-promotion-deck">Annual Performance Promotion Deck</a></b><br>
-<sub>Crisp Silicon-Valley bento 11-slide annual review and staff promotion packet with interactive impact matrix.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · <a href="https://vibefather.ai/templates/annual-performance-promotion-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/annual-performance-promotion-deck/prompt.md">Prompt</a></sub>
 </td>
 </tr>
 <tr>

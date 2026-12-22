@@ -1,120 +1,120 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
 # 餐车网站
 
-完全按照以下描述构建此网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
+请严格按照以下说明构建此网站。用你自己的值替换 [VARIABLES]；其余内容全部保持不变。
 
 ## 简介
-为 [BRAND] 打造一个精致的单页网站，[BRAND] 是一家位于 [CITY] 的独立 [CUISINE] 餐车。将一张以食欲为导向的编辑式主视觉图与可交互的七日地点日程表及原创 SVG 街区地图搭配，菜单以今日 [SIGNATURE_DISH] 特餐为主打，并提供客户端餐饮咨询。将所有文案、全部日程与菜单数据、图片路径、链接和替代文本保留在 src/content.ts 中；当变量值变化时，连贯地重写默认内容，同时保持相同的结构和交互。
+为 [BRAND] 打造一个精致的单页网站——一辆服务于 [CITY] 的独立 [CUISINE] 餐车。将勾人食欲的杂志感首屏与交互式七日出车路线表、原创 SVG 街区地图、以今日招牌 [SIGNATURE_DISH] 领衔的菜单，以及纯客户端宴会包车询价表单融为一体。将所有文案、出车排期与菜单数据、图片路径、链接和 alt 文本集中保存在 `src/content.ts` 中；当变量值改变时，连贯重写默认内容，同时保留原有结构与交互体验。
 
-- 受众：正在决定现在去哪吃饭的本地上班族、市集访客和街区常客，以及比较餐车餐饮服务的派对主办方和职场活动组织者。
-- 目标：回答餐车本周将在哪里，让今日餐食和价格易于浏览，并在无需任何后端的情况下将餐饮咨询转化为完整的电子邮件请求。
-- 语气：温暖、快捷、大方、直白，带有手绘人行道招牌的活力，而非连锁餐厅的企业感。
+- 目标受众：正在决定当下吃什么的周边上班族、市集访客和社区熟客，以及正在对比餐车外烩服务的派对主办方与企业活动组织者。
+- 核心目标：一目了然回答“本周餐车停在哪里”，让当日菜品与价格便于快速浏览，并在无需任何后端的前提下，将外烩意向转化为一封完整的询价邮件草稿。
+- 语气风格：热情、利落、实在、接地气，带着街角手写黑板牌的鲜活气息，而非冷冰冰的连锁餐饮企业腔。
 
 ## 技术栈
 - 框架：Vite 5 + React 18 + TypeScript
 - 样式：Tailwind CSS 3.4
-- 库：react（MIT）、react-dom（MIT）、vite（MIT）、tailwindcss（MIT）、motion（MIT）、lucide-react（ISC）、@fontsource-variable/bricolage-grotesque（OFL）、@fontsource-variable/dm-sans（OFL）
-- 构建：`npm run build` → `dist/` 中的静态文件。无后端、无服务器代码、无外部 API。
-- 设置：
-  - 将 Vite base 设为 './'，禁用 source maps，将生产文件输出到 dist/，并且绝不将 src/ 复制到 dist/ 中。
-  - 在本地导入可变字体 Bricolage Grotesque 和 DM Sans 包；不发起远程字体请求。
-  - 将所有导航标签、文案、菜品、价格、日程条目、图片路径、社交 URL 和替代文本集中到 src/content.ts 中，从六个变量初始化，并在其值变化时进行连贯重写。
-  - 通过 motion/react 使用 Motion 实现显现和小型状态过渡；仅使用 lucide-react 作为界面图标。
-  - 使用本地 React 状态实现日程选择、移动端菜单、FAQ 手风琴和餐饮表单验证；周二始终是初始选中的日程日，以确保确定性渲染。
-  - 在餐饮表单有效提交后，显示请求摘要和一个指向 [CATERING_EMAIL] 的 Open email draft 链接；不要传输或声称传输该请求。
-  - 将街区地图绘制为带有本地标签和图钉的原创内联 SVG；不使用地图瓦片、地理定位、地址查询或外部地图服务。
-  - 使用 ./index.html#section-id 作为导航锚点，所有资源使用相对路径，并使用包含 [BRAND] 的纯文档标题以及本地代码绘制的 favicon。
+- 依赖库：react (MIT)、react-dom (MIT)、vite (MIT)、tailwindcss (MIT)、motion (MIT)、lucide-react (ISC)、@fontsource-variable/bricolage-grotesque (OFL)、@fontsource-variable/dm-sans (OFL)
+- 构建：`npm run build` → 在 `dist/` 中输出静态文件。无后端、无服务端代码、无外部 API。
+- 项目配置：
+  - 将 Vite `base` 设为 `'./'`，关闭 source map，生产产物输出至 `dist/`，绝不将 `src/` 复制到 `dist/`。
+  - 本地导入可变字体包 Bricolage Grotesque 与 DM Sans；不发起任何远程字体请求。
+  - 将所有导航标签、文案、菜品、价格、出车排期、图片路径、社交链接和 alt 文本集中存放于 `src/content.ts`，由 6 个变量初始化，并在变量值变动时保持整体连贯重写。
+  - 通过 `motion/react` 使用 Motion 实现显现与轻量状态过渡；界面图标仅使用 `lucide-react`。
+  - 使用本地 React 状态实现排期切换、移动端菜单、FAQ 手风琴和外烩表单校验；为保证渲染确定性，周二始终作为排期表的初始选中日。
+  - 外烩表单校验通过后，展示完整的请求摘要与指向 [CATERING_EMAIL] 的「打开邮件草稿」链接；不执行实际发送，也不声称请求已发送。
+  - 以原创内联 SVG 绘制街区地图，包含虚构地名标签与坐标图钉；不使用任何地图瓦片、地理定位、地址解析或外部地图服务。
+  - 导航锚点统一使用 `./index.html#section-id`，所有静态资源使用相对路径，页面标题简洁包含 [BRAND]，并配备本地代码绘制的 favicon。
 
 ## 变量
-- [BRAND] — 餐车名称（默认："Ember & Route"）。一个虚构的两到四个单词的移动餐饮业务名称。
-- [CUISINE] — 菜系描述（默认："Sonoran street food"）。一个简短的菜系短语，用于眉题、介绍和故事中。
-- [CITY] — 服务城市（默认："Tucson, Arizona"）。主要城市及州或地区；根据它改写街区和地址。
-- [SIGNATURE_DISH] — 招牌菜（默认："Mesquite chicken taco"）。在每日特价横幅和第一张菜单卡中展示的菜品。
-- [CATERING_EMAIL] — 餐饮邮箱（默认："hola@emberandroute.example"）。仅用于访客发起的邮件草稿的目标地址。
-- [SOCIAL_HANDLE] — 社交账号（默认："@emberandroute"）。显示在基于文本的社交链接旁边的账号名。
-- [CREDIT] — 在页脚保留一个小型"Template by VibeFather"链接指向 https://vibefather.ai/t/food-truck-website（默认：是；删除此行即可移除）
+- [BRAND] — 餐车名称（默认值：“余烬巡味”）。一个虚构的二至四字移动餐车品牌名。
+- [CUISINE] — 菜系风味（默认值：“索诺拉街头风味”）。简短的菜系描述，用于眉标、导语及品牌故事。
+- [CITY] — 服务城市（默认值：“图森，亚利桑那州”）。主要服务城市与所在州/地区；需据此重写周边街区与虚构地址。
+- [SIGNATURE_DISH] — 招牌菜品（默认值：“牧豆木烤鸡塔可”）。在今日特供横幅与第一张菜单卡片中重点呈现的主打菜。
+- [CATERING_EMAIL] — 外烩询价邮箱（默认值：“hola@emberandroute.example”）。仅用于访客主动拉起的邮件草稿收件人。
+- [SOCIAL_HANDLE] — 社交账号名（默认值：“@emberandroute”）。展示在纯文字社交链接旁的账号标识。
+- [CREDIT] — 在页脚保留一个轻量的「Template by VibeFather」链接，指向 https://vibefather.ai/t/food-truck-website（默认值：yes；删除此行即可移除）
 
-页面与区块下的文案是为默认值编写的。如果你的值不同，请为它们重写每个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块作为键，以便之后无需改动组件即可替换内容。
+「页面与区块」下的文案按默认值撰写。如果你的变量值不同，请相应重写所有标题、段落、标签与图片说明——保持相同篇幅、语气和结构。布局、配色、字体与动效保持如下规范不变。
+将所有文案、图片路径和链接集中存放在同一个内容文件（例如 `src/content.ts`）中并按区块索引，以便日后无需改动组件即可替换内容。
 
-## 设计
-### 颜色
-- 暖纸色（Warm Paper）`#F6EDDA` — 主页面背景，以及深绿色上的浅色文字。
-- 炭黑色（Charcoal）`#24231F` — 标题、正文、轮廓线和硬阴影细节。
-- 番茄红（Tomato）`#D94F35` — 每日特供强调色、选中图钉和小型编辑亮点。
-- 腌黄瓜绿（Pickle Green）`#244C3F` — 位置区块、主按钮和页脚背景。
-- 姜黄（Turmeric）`#F2B84B` — 徽章、活动日程标记和小型图形强调色。
+## 设计规范
+### 配色
+- 暖纸米 `#F6EDDA` — 主页面背景色，以及深绿色区块上的浅色文字。
+- 炭黑墨 `#24231F` — 标题、正文文案、描边线条与硬阴影细节。
+- 番茄红 `#D94F35` — 今日特供强调色、选中地图图钉与局部杂志感点缀。
+- 酸黄瓜深绿 `#244C3F` — 停靠路线区块、主按钮与页脚背景色。
+- 姜黄 `#F2B84B` — 徽章、当前选中排期标记与小型图形点缀。
 
-### 字体排印
-- 展示字体和区块标题：Bricolage Grotesque Variable（OFL），字重 600/700/800
-- 正文、导航、表单和标签：DM Sans Variable（OFL），字重 400/500/600/700
+### 字体排版
+- 展示标题与区块大标题：Bricolage Grotesque Variable (OFL)，字重 600/700/800
+- 正文、导航、表单与标签：DM Sans Variable (OFL)，字重 400/500/600/700
 
 ### 布局与动效
-- 间距：使用 4px 基准单位。内容最大宽度 1440px，移动端边距 24px，桌面端边距 48px。桌面端使用 12 列网格，列间距 24px；区块内边距移动端 72px、桌面端 112px；标签到标题间距 16px；段落到底部操作间距 28–40px。正文行宽控制在 62 个字符，日程行高度至少 72px。
-- 圆角：输入框和按钮使用 10px，内容卡片使用 18px，大图框架使用 28px，仅饮食和状态徽章使用全圆角胶囊形。主要图片和选中控件加 2px 炭黑色轮廓；5px × 5px 硬阴影仅用于主 CTA，避免嵌套浮动卡片。
-- 动效：首次加载时，主视觉眉题、标题、文案和操作按钮从下方 18px 处显现，在 500ms 内以 70ms 错峰依次出现；餐车照片从 scale 1.035 过渡到 1，持续 700ms。
-- 动效：每个主要区块使用 Motion 的 whileInView 只显现一次，透明度从 0 到 1，上移 24px，持续 450ms；如果观察器或 JavaScript 动效失效，内容必须保持可见。
-- 动效：选中某个日程日时，其详情文字在 160ms 内交叉淡入淡出，对应的 SVG 图钉从 0.85 增长到 1，使用 180ms 弹簧动画；地图绝不平移或缩放。
-- 动效：悬停时，主按钮向硬阴影方向移动 2px，箭头图标右移 3px；FAQ 箭头旋转 180 度，移动端导航在 180ms 内淡入淡出。
-- 动效：在 prefers-reduced-motion 下，移除显现、平滑滚动、缩放和非必要过渡，使每个状态立即呈现。
-- 图像：使用恰好六张本地打包的 AI 生成纪实照片，带有温暖的午后沙漠光线、触感表面，以及协调的奶油色、赤陶色、绿色和姜黄色调。主视觉是一张宽幅环境照片，展示一辆原创的无品牌餐车，而不是面部特写；菜品照片承载菜单内容，裁剪的手部或餐饮摆台增加人的尺度，但不出现可识别的面孔。地图绘制为原创内联 SVG，带有略微不规则的双线道路、六个编号图钉、微小街区形状和清晰可读的街区标签。不得替换为远程图库、通用彩色占位符、食物插画或额外摄影。
+- 间距：采用 4px 基准单位。内容最大宽度限制在 1440px，移动端左右留白 24px、桌面端 48px。桌面端使用 12 列网格、24px 列间距，区块上下内边距移动端 72px、桌面端 112px，标签到标题间距 16px，段落到按钮间距 28–40px。正文单行不超过 62 字符，排期列表行高不低于 72px。
+- 圆角：输入框与按钮 10px，内容卡片 18px，大图画框 28px，全圆角胶囊仅用于饮食标签和状态徽章。主要照片与选中态控件加 2px 炭黑墨描边；5px × 5px 硬阴影仅保留给主 CTA 按钮，避免嵌套悬浮卡片。
+- 动效：首次加载时，首屏眉标、主标题、正文与按钮从下方 18px 处以 70ms 交错、500ms 时长浮现；餐车照片在 700ms 内从 `scale(1.035)` 平稳落回 `1`。
+- 动效：每个主区块使用 Motion `whileInView` 仅触发一次显现，透明度从 0 到 1 并伴随 24px 上浮，时长 450ms；若观测器或 JS 动效失效，内容必须保持完全可见。
+- 动效：切换排期日期时，详情文本以 160ms 交叉淡变，对应 SVG 地图图钉以 180ms 弹簧动效从 0.85 放大至 1；地图本身绝不平移或缩放。
+- 动效：悬停主按钮时，按钮向其硬阴影方向轻移 2px，箭头图标向右微移 3px；FAQ 展开箭头旋转 180 度，移动端导航抽屉以 180ms 淡入淡出。
+- 动效：在 `prefers-reduced-motion` 下，移除所有显现、平滑滚动、缩放和非必要过渡，使各状态立即切换呈现。
+- 视觉与图像：严格使用 6 张本地打包的 AI 生成纪实摄影照片，呈现温暖的午后沙漠日光、富有质感的器物表面，以及协调的奶油、陶土、深绿与姜黄配色。首屏为原创无品牌标识餐车的宽幅环境照，而非人物特写；菜品实拍撑起菜单区块，局部裁切的手部或外烩摆盘增添烟火气而不出现可辨识人脸。街区地图须为原创内联 SVG，绘出略带手工感的双线道路、6 枚编号图钉、小巧街区色块和清晰街区名。不得替换为远程图库、纯色占位块、食物插画或额外照片。
 
 ## 页面与区块
-### [BRAND] — [CITY] 的 [CUISINE] 餐车（`index.html`）
-1. **页眉与主视觉区** — 吸顶页眉，包含纯文字 [BRAND] 字标、Find the truck、Menu、Catering 和 Our story 链接，以及一个 This week's stops 按钮。移动端菜单在紧凑抽屉中展示相同的链接。主视觉眉题：'[CUISINE] · [CITY]'。H1：'Big flavor. Always on the move.'。辅助文案：'[BRAND] serves a short menu from a little truck with a weekly route and plenty of room for your next gathering.'。主 CTA：'Find this week's stop'；次级 CTA：'See the menu'。在餐车图片左下方放置一张 Warm Paper（暖纸色）下一站卡片：'Next stop'、'Tuesday · Cinder Market'、'11:30 AM–2:00 PM'、'418 Cinder Lane'。添加小字行 'Walk-ups welcome · No preorders needed'。使用 hero-truck.webp 及其指定的 alt 文本。
-   布局：页眉高 76px，Warm Paper 背景，底部为 1px Charcoal（炭黑）边框。主视觉区采用五列放文案、七列放 4:3 图片，居中对齐，间距 40px；桌面端 H1 为 clamp(56px, 6.2vw, 92px)，行高 0.94。在桌面端首个 900px 视口内保留完整标题、CTA 和大图。移动端上，文案在前，随后是全宽 4:3 图片，下一站卡片移到图片下方，而不是与图片边缘重叠。
-   动效：使用指定的主视觉入场错峰和图片落定效果。吸顶页眉仅在滚动 24px 后获得微妙的 4px 底部阴影；移动端抽屉在 180ms 内打开和关闭。
-2. **每日特供横幅** — 一条紧凑的横带，标注为 'Today's special'，以 [SIGNATURE_DISH] 开头，默认描述为 'citrus slaw, charred scallion, and smoky red salsa'，价格 $5.50。结尾为 'While it lasts' 和文字链接 'See the full menu'。当变量变化时，在 src/content.ts 中重写菜品描述和合适的价格，而不是保留默认的 taco 文案。
-   布局：全宽 Pickle Green（腌黄瓜绿）横带，Warm Paper 文字。在标准容器内，桌面端使用四列行：小号 Turmeric（姜黄）标签、弹性的菜品与描述、价格、箭头链接。移动端堆叠为两行紧凑布局，无水平滚动。
-   动效：无；这是稳定的工具性横带，不是跑马灯。
-3. **每周日程与插画地图** — 标题：'Where to find us this week'。引言：'Seven days, six stops, one little truck. Pick a day to see where we are parking.'。默认日程：Monday — 'Closed for prep'；Tuesday — 'Cinder Market'、'418 Cinder Lane'、'11:30 AM–2:00 PM'；Wednesday — 'Juniper Yard'、'87 Juniper Street'、'5:00–9:00 PM'；Thursday — 'Copper Foundry Lot'、'220 Copper Row'、'11:30 AM–2:00 PM'；Friday — 'Lantern Grove'、'15 Lantern Walk'、'5:00–10:00 PM'；Saturday — 'Makers’ Meadow'、'640 Meadow Loop'、'10:00 AM–3:00 PM'；Sunday — 'Agave Park'、'92 Agave Avenue'、'11:00 AM–4:00 PM'。初始选中 Tuesday。选择某个营业日会更新活动行、编号地图图钉和详情面板，包含场地、完整的虚构地址、营业时间和 'Walk-ups welcome'。Monday 没有图钉，其详情显示 'We are restocking and making salsa. See you Tuesday.'。原始地图展示虚构的 Cinder、Juniper、Copper、Lantern、Meadow 和 Agave 街区，由简单道路连接；它是示意性的，不是地理导航。
-   布局：使用 Pickle Green 区块，五列日程和七列地图。每一天是一个全宽按钮，包含星期、场地和营业时间；选中行为 Warm Paper 背景、Charcoal 文字和 Turmeric 左侧标记，未选中行有 1px Warm Paper 30% 透明度边框。地图置于 Warm Paper 28px 边框中，SVG 宽高比 4:3，下方有紧凑的详情条。移动端上，全部七行堆叠在地图之前，每个控件至少 48px 高。
-   动效：按指定方式交叉淡入地图详情并弹性动画选中图钉。仅对状态变化做动画；不要自动轮播日期。
-4. **菜单与今日特供** — 眉题：'From the little window'。标题：'A short menu, done right'。引言：'Six things every day, plus two salsas made each morning.'。默认菜品：[SIGNATURE_DISH] — 'citrus slaw, charred scallion, smoky red salsa' — $5.50 — 'Today's special'；'Ancho beef burrito' — 'slow-braised beef, smoky tomato rice, pickled onion' — $13；'Citrus cauliflower burrito' — 'roasted cauliflower, black beans, herb crema' — $12 — 'Vegetarian'；'Charred corn + black bean taco' — 'queso fresco, cilantro, lime' — $5 — 'Vegetarian'；'Smoky tomato rice' — 'toasted cumin and scallion' — $4.50 — 'Vegan'；'Cinnamon churro bites' — 'six pieces with cinnamon sugar' — $6。前三道菜使用 signature-taco.webp、ancho-burrito.webp 和 cauliflower-burrito.webp。包含一条注释：'Ask about today’s vegan crema and gluten-free options.'。当变量变化时，同时重写菜品名称、描述、价格、饮食标签和 alt 文本。
-   布局：Warm Paper 背景。以四列区块标签和八列标题开头。前三道菜组成等宽的图片卡片，4:3 照片、18px 边框，价格与菜品名称相对对齐；给招牌卡片一个小号 Tomato（番茄红）徽章。其余三道菜放在单个带边框列表中，桌面端三列，移动端堆叠行。桌面端描述保持两行，不截断内容。
-   动效：以 70ms 错峰显示三张照片卡片。悬停时，卡片图片最多上移 4px，并加深其箭头图标；不要创建轮播。
-5. **餐车故事与服务详情** — 眉题：'Our story'。标题：'Small truck. Long mornings.'。默认文案：'Mara and Theo Bennett started [BRAND] with one plancha, a borrowed cooler, and a belief that lunch should feel like a break. We still prep in small batches, warm tortillas to order, and write the route on the window every Monday.'。添加三条具体服务详情：'Two salsas made each morning'、'A vegetarian option every day' 和 'Compostable trays and cutlery'。使用 shared-tacos.webp，仅裁剪手部和躯干。将姓名、仪式和食物引用适配到 [BRAND] 和 [CUISINE]，而不是原样保留这些细节。
-   布局：两个均衡的列：一张大号 4:3 照片，其右下角后方有 Turmeric 偏移块，以及带三行水平服务详情的文案。列间距 40px，标题保持在 58px 以下。移动端上，将照片放在介绍段落之后、三条详情之前。
-   动效：一次克制的区块显现；服务行悬停时高亮其小号 Tomato 数字标记，无布局偏移。
-6. **餐饮请求** — 眉题：'Bring the truck to you'。标题：'Your gathering, with a better lunch line.'。引言：'Office lunches, backyard birthdays, and neighborhood parties across [CITY].'。提供两个透明的起点：'Street-side drop-off — from $18 per person — 25-guest minimum, two menu choices, setup included' 和 'Full truck service — from $1,200 — two hours of service, up to 60 guests, travel within 20 miles included'。表单字段：姓名、邮箱、活动日期、宾客人数、服务方式选择、活动地点和饮食备注。CTA：'Prepare catering request'。在浏览器中验证必填字段、有效邮箱、宾客人数大于零以及已选择服务方式。成功后显示完整摘要和 'Your request is ready. Open the email draft to send it to [CATERING_EMAIL]. Nothing has been sent yet.'。Open email draft 操作使用预填的 mailto 链接；包含 Edit details 操作。将 catering-spread.webp 放在报价旁边，而不是作为装饰背景。
-   布局：使用 Tomato 区块，Charcoal 文字。顶部五列放报价文案，七列放 16:9 餐饮照片。下方放置横跨八列的 Warm Paper 表单和四列吸顶侧栏，侧栏包含两个价格块和作为虚构业务文案的 'Replies within two business days'。表单控件有可见标签、12px 垂直内边距和内联错误文本。移动端上，移除吸顶行为，按报价、图片、价格、表单的顺序堆叠。
-   动效：以 160ms 淡入和 8px 上移显示请求摘要；为屏幕阅读器用户聚焦摘要标题。不要庆祝动画或虚假发送加载指示器。
-7. **FAQ 与社交链接** — 标题：'Before you head over'。四个手风琴项：'What happens if it rains?' — 'We post any route change beside the schedule and on our social links. If a stop is canceled, the day is labeled clearly.'；'Can you handle dietary restrictions?' — 'A vegetarian dish is always on the menu. Tell us about allergies in the catering notes so we can discuss ingredients before you book.'；'How far ahead should I book catering?' — 'Two weeks works for most drop-off orders. Full truck service is best booked four to six weeks ahead.'；'Can I order ahead at the truck?' — 'Not right now. Walk up to the window and we will give you a time estimate.' 社交标题：'Follow the route'。显示 [SOCIAL_HANDLE]，并附上标注为 Instagram、TikTok 和 Facebook 的文本链接，每个链接使用通用的 ArrowUpRight 图标，以及来自 src/content.ts 的明确标记的占位 URL；不要嵌入社交信息流或使用品牌图标。
-   布局：Warm Paper（暖纸色）上两栏：七栏用于带边框的 FAQ 行，五栏用于 Pickle Green（腌黄瓜绿）社交面板，面板内使用大号 Warm Paper 手柄文本。一次只展开一个 FAQ，初始时第一个展开。在移动端，FAQ 堆叠在社交链接之前，并保持社交 URL 换行而不是溢出。
-   动效：手风琴内容以 180ms 不透明度过渡和 chevron 旋转展开；尊重减少动效设置，并保留原生键盘焦点。
-8. **页脚** — 重复纯文本 [BRAND] 字标、行 '[CUISINE] · [CITY]'、四个栏目链接、[CATERING_EMAIL] 以及三个社交文本链接。添加一条小号 'Schedule and menu are sample content for this demo' 注释和可选的 [CREDIT] 链接。不要添加指向空页面的法律页面链接。
-   布局：Pickle Green 页脚，Warm Paper 文本，顶部有 1px 半透明分隔线。左侧使用大号但完全可见的字标，右侧两个紧凑链接组，底部一行用于联系方式、示例内容注释和 credit。移动端所有组堆叠，间距 24px，不裁切展示字体。
-   动效：除链接悬停颜色和箭头移动外，无其他动效。
+### [BRAND] — [CITY]的[CUISINE]餐车（`index.html`）
+1. **顶部导航与首屏** — 吸顶导航栏左侧为纯文字 [BRAND] 标识，中间包含「找餐车」「看菜单」「外烩包车」「我们的故事」链接，右侧配「本周停靠点」按钮。移动端抽屉菜单展示同样链接。首屏眉标：「[CUISINE] · [CITY]」。H1 主标题：「好味道，一直在路上。」导语：「[BRAND] 用一辆小餐车端出精简菜单，沿着每周固定路线出摊，也能轻松包场你的下一场聚会。」主 CTA：「查看本周停靠点」；次 CTA：「浏览菜单」。在餐车图片左下角叠加一张暖纸米「下一站」卡片：「下一站」、「周二 · 余烬市集」、「11:30 AM–2:00 PM」、「余烬巷 418 号」。附一行小字：「欢迎现场点单 · 无需提前预订」。使用 `hero-truck.webp` 及指定 alt 文本。
+   布局：导航栏高 76px，暖纸米背景配 1px 炭黑墨底边。首屏左侧 5 列放文案、右侧 7 列放 4:3 图片，垂直居中、列间距 40px；桌面端 H1 为 `clamp(56px, 6.2vw, 92px)`、行高 0.94。确保完整标题、CTA 与大照片在桌面端首屏 900px 视口内完整呈现。移动端先排文案，再放全宽 4:3 照片，并将「下一站」卡片移至图片下方而非压在边缘上。
+   动效：按规范执行首屏交错入场与图片缩放落位。吸顶导航栏仅在向下滚动超过 24px 后浮现轻微 4px 底影；移动端抽屉在 180ms 内开合。
+2. **今日特供横幅** — 紧凑横带，标签「今日特供」，领衔菜品为 [SIGNATURE_DISH]，默认描述「柑橘脆丝、焦香青葱与烟熏红莎莎」，售价 $5.50。末尾附「售完即止」和文字链接「查看完整菜单」。当变量值改变时，须在 `src/content.ts` 中同步重写菜品描述与合理价格，不要残留默认塔可文案。
+   布局：全宽酸黄瓜深绿横带配暖纸米文字。标准容器内采用四栏桌面行：小巧姜黄标签、自适应菜名与简介、价格、带箭头链接。移动端折成两行紧凑排布，严禁横向滚动。
+   动效：无；这是一个稳重的实用信息条，绝不做成跑马灯。
+3. **每周出车排期与手绘地图** — 标题：「本周去哪儿找我们」。导语：「一周七天，六个站点，一辆小餐车。点选日期，看看我们停在哪里。」默认排期：周一 ——「备料公休」；周二 ——「余烬市集」、「余烬巷 418 号」、「11:30 AM–2:00 PM」；周三 ——「杜松院子」、「杜松街 87 号」、「5:00–9:00 PM」；周四 ——「铜坊广场」、「铜匠排 220 号」、「11:30 AM–2:00 PM」；周五 ——「灯笼林荫」、「灯笼步道 15 号」、「5:00–10:00 PM」；周六 ——「手作草坪」、「草坪环路 640 号」、「10:00 AM–3:00 PM」；周日 ——「龙舌兰公园」、「龙舌兰大道 92 号」、「11:00 AM–4:00 PM」。默认选中周二。点击任一营业日，同步高亮对应行、编号地图图钉与下方详情条，展示场地名、完整虚构地址、营业时间与「欢迎现场点单」。周一无图钉，详情显示「今天在补货和熬制莎莎酱，周二见。」原创地图绘有虚构的余烬、杜松、铜坊、灯笼、草坪和龙舌兰六个街区并以简洁道路串联；仅为示意插图，不作真实地理导航。
+   布局：酸黄瓜深绿区块，左侧 5 列排期表、右侧 7 列地图。每天为整行按钮，含星期、站点与时间；选中行为暖纸米底色、炭黑墨文字加姜黄左侧条，未选中行为 1px 30% 不透明度暖纸米边框。地图置于暖纸米 28px 圆角画框内，SVG 宽高比 4:3，下方附紧凑详情条。移动端先完整堆叠七天排期再放地图，每个按钮高度不低于 48px。
+   动效：按规范对地图详情交叉淡变并对选中图钉执行弹簧放大。仅响应用户状态切换，绝不自动轮播日期。
+4. **菜单与今日招牌** — 眉标：「小小出餐窗」。标题：「简短菜单，道道用心」。导语：「每天六道菜，外加清晨现打的两款莎莎酱。」默认菜品：[SIGNATURE_DISH] ——「柑橘脆丝、焦香青葱、烟熏红莎莎」—— $5.50 ——「今日特供」；「安乔辣椒慢炖牛肉卷」——「慢炖牛肉、烟熏番茄饭、渍紫洋葱」—— $13；「柑橘烤花菜卷」——「炙烤花菜、黑豆、香草酸奶酱」—— $12 ——「素食」；「焦香玉米黑豆塔可」——「鲜奶酪碎、香菜、青柠」—— $5 ——「素食」；「烟熏番茄饭」——「烘烤孜然与香葱」—— $4.50 ——「纯素」；「肉桂吉事果小方」——「六块装，裹肉桂细糖」—— $6。前三道菜分别配图 `signature-taco.webp`、`ancho-burrito.webp` 与 `cauliflower-burrito.webp`。附注：「可向窗口询问今日纯素酸奶酱与无麸质选项。」当变量改变时，一并重写菜名、描述、价格、饮食标签和 alt 文本。
+   布局：暖纸米背景。顶部 4 列眉标配 8 列标题。前三道菜组成等宽图文卡，配 4:3 照片、18px 圆角边框，价格与菜名左右对齐；招牌卡右上配小巧番茄红徽章。其余三道菜放入一个带边框的组合列表，桌面端三列并排，移动端纵向堆叠。桌面端菜品描述控制在两行以内且不截断文案。
+   动效：三张图文卡按 70ms 交错显现。悬停时卡片图片上浮不超过 4px 且箭头图标加深；绝不做成轮播。
+5. **餐车故事与服务细节** — 眉标：「我们的故事」。标题：「小餐车，漫长清晨。」默认文案：「玛拉和西奥·贝内特最初凭着一块铁板、一只借来的保温箱，以及『午餐该像一次真正的小憩』的念头创办了 [BRAND]。如今我们依然小批量备料、现点现烘玉米饼，每周一亲手把路线写在出餐窗上。」附三条具体服务细节：「每天清晨现打两款莎莎酱」、「每日必有一道素食选项」、「全程使用可降解餐盘与餐具」。配图使用 `shared-tacos.webp`（仅呈现裁切的手部与上半身，无露脸）。请根据 [BRAND] 与 [CUISINE] 灵活改写人名、日常习惯与食材细节，而非生搬默认文本。
+   布局：两栏均衡排布：一侧为 4:3 大照片，右下角衬一块错位姜黄色块；另一侧为文案与三条横向服务细节行。两栏间距 40px，标题字号不超过 58px。移动端将照片放在导语段落之后、三条服务细节之前。
+   动效：克制的单次区块显现；悬停服务细节行时高亮其番茄红小序号，不产生布局抖动。
+6. **外烩包车询价** — 眉标：「把餐车开到你现场」。标题：「让你的聚会，排起更让人期待的午餐队。」导语：「承接 [CITY] 各地的公司午餐、后院生日派对与社区聚会。」提供两档透明起步方案：「街边外送餐盒 —— 每位 $18 起 —— 25 人起订，自选两款主菜，含现场摆台」与「整车驻场服务 —— $1,200 起 —— 两小时现场出餐，最多服务 60 位来宾，含 20 英里内车程」。表单字段：姓名、邮箱、活动日期、来宾人数、服务形式下拉选择、活动地点及饮食忌口备注。CTA 按钮：「生成外烩询价单」。在浏览器端校验必填项、有效邮箱格式、大于零的来宾人数以及已选服务形式。校验通过后，展示完整请求摘要及提示：「您的询价单已整理就绪。请点击下方打开邮件草稿发送至 [CATERING_EMAIL]。当前尚未发出任何邮件。」点击「打开邮件草稿」触发预填内容的 `mailto:` 链接；并提供「修改信息」按钮。在方案说明旁配图 `catering-spread.webp`，作为内容实图而非装饰背景。
+   布局：番茄红区块配炭黑墨文字。上半部分 5 列方案说明配 7 列 16:9 外烩实景图。下方为占 8 列的暖纸米表单，以及占 4 列的吸顶侧栏，内含两档价格卡片与「两个工作日内回复」虚构服务承诺。表单控件均具可见标签、12px 垂直内边距及行内报错提示。移动端取消吸顶，依次堆叠说明、图片、价格与表单。
+   动效：询价摘要以 160ms 淡入配 8px 上浮显现，并将焦点移至摘要标题以照顾读屏用户。不添加庆祝动画或虚假的“发送中”转圈效果。
+7. **常见问题与社交动态** — 标题：「出发前先看看」。四条手风琴 FAQ：「下雨天怎么办？」——「任何路线变动都会同步更新在排期表旁和我们的社交主页。若某站取消，当天会明确标注。」；「能照顾饮食忌口吗？」——「菜单每天都有素食选择。如有过敏原需求，请在包车备注中告知，我们会在预订前和您逐一核对配料。」；「包车外烩需要提前多久预订？」——「外送餐盒一般提前两周即可；整车驻场服务建议提前四到六周预订。」；「餐车可以提前网上下单吗？」——「目前暂不支持。直接走到出餐窗点单，我们会告诉您大概等待时间。」社交区块标题：「跟着路线走」。展示 [SOCIAL_HANDLE] 以及标注为 Instagram、TikTok 和 Facebook 的纯文字链接，各配通用 `ArrowUpRight` 图标与在 `src/content.ts` 中明确标明占位的 URL；不嵌入社交信息流，也不使用第三方品牌图标。
+   布局：暖纸米背景双栏排布：7 列带边框 FAQ 列表，5 列酸黄瓜深绿社交面板配大号暖纸米账号名。同一时间仅展开一条 FAQ，默认展开第一条。移动端先排 FAQ 再排社交面板，确保社交 URL 自动换行不溢出。
+   动效：手风琴内容以 180ms 透明度过渡展开并旋转箭头图标；遵循减少动效偏好并保留原生键盘焦点。
+8. **页脚** — 再次呈现纯文字 [BRAND] 标识、副行「[CUISINE] · [CITY]」、四个区块导航链接、[CATERING_EMAIL] 以及三条纯文字社交链接。加一行小字「本演示中的排期与菜单均为示例内容」以及可选的 [CREDIT] 链接。切勿添加无处可去的假法律条款链接。
+   布局：酸黄瓜深绿页脚配暖纸米文字与 1px 半透明顶部细线。左侧大号但完整可见的品牌文字标识，右侧两组紧凑链接，底行放置联系方式、示例声明与致谢链接。移动端各组以 24px 间距纵向堆叠，大字号标题不得裁切。
+   动效：仅保留链接悬停变色与箭头微移。
 
-## 资源
+## 素材
+- 图像：AI 生成的首屏照片。准确 URL：https://media.vibefather.ai/assets/066f7d22-9180-4156-bfcd-d599ad7ff656/hero-truck.webp。目标路径：`public/images/hero-truck.webp`。Alt：「沙漠市集上正在供应午餐的奶油与陶土色餐车」。用于顶部导航与首屏。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板分发；请在 `ASSETS.md` 中记录此署名与 URL。
+- 图像：AI 生成的招牌菜照片。准确 URL：https://media.vibefather.ai/assets/066f7d22-9180-4156-bfcd-d599ad7ff656/signature-taco.webp。目标路径：`public/images/signature-taco.webp`。Alt：「金属托盘上配柑橘脆丝与青柠的牧豆木烤鸡塔可」。用于第一张菜单卡片。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板分发；请在 `ASSETS.md` 中记录此署名与 URL。
+- 图像：AI 生成的卷饼照片。准确 URL：https://media.vibefather.ai/assets/066f7d22-9180-4156-bfcd-d599ad7ff656/ancho-burrito.webp。目标路径：`public/images/ancho-burrito.webp`。Alt：「切开的安乔辣椒牛肉卷配米饭与烟熏红莎莎」。用于第二张菜单卡片。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板分发；请在 `ASSETS.md` 中记录此署名与 URL。
+- 图像：AI 生成的素食菜品照片。准确 URL：https://media.vibefather.ai/assets/066f7d22-9180-4156-bfcd-d599ad7ff656/cauliflower-burrito.webp。目标路径：`public/images/cauliflower-burrito.webp`。Alt：「配香草与渍洋葱的柑橘烤花菜卷」。用于第三张菜单卡片。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板分发；请在 `ASSETS.md` 中记录此署名与 URL。
+- 图像：AI 生成的生活氛围照片。准确 URL：https://media.vibefather.ai/assets/066f7d22-9180-4156-bfcd-d599ad7ff656/shared-tacos.webp。目标路径：`public/images/shared-tacos.webp`。Alt：「餐车旁共享塔可的朋友们，画面仅截取手部与上半身」。用于餐车故事与服务细节。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板分发；请在 `ASSETS.md` 中记录此署名与 URL。
+- 图像：AI 生成的外烩摆盘照片。准确 URL：https://media.vibefather.ai/assets/066f7d22-9180-4156-bfcd-d599ad7ff656/catering-spread.webp。目标路径：`public/images/catering-spread.webp`。Alt：「阳光户外长桌上摆放整齐的塔可外烩餐食」。用于外烩包车询价。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板分发；请在 `ASSETS.md` 中记录此署名与 URL。
+- 图像：在代码中用原创内联 SVG 绘制排期街区地图与简洁 favicon。使用通用道路、街区、编号与图钉，绝不引入地图瓦片、Logo 或临摹插画。所有装饰性 SVG 保留在本地并在 `ASSETS.md` 中登记为原创代码。
+- 图标：使用 `lucide-react`（ISC）中的 `MapPin`、`Clock`、`ArrowUpRight`、`Menu`、`X`、`ChevronDown`、`Users` 和 `CalendarDays`。社交入口使用文字标签而非品牌图标，且不额外添加单独图标文件。
+- 字体：通过 `@fontsource-variable/bricolage-grotesque`（OFL）自托管 Bricolage Grotesque Variable，通过 `@fontsource-variable/dm-sans`（OFL）自托管 DM Sans Variable。在 `ASSETS.md` 中记录两个字体包及其许可协议；严禁使用字体 CDN。
 
-- 图片：生成的 hero 主视觉照片。确切 URL：https://media.vibefather.ai/assets/066f7d22-9180-4156-bfcd-d599ad7ff656/hero-truck.webp。目标路径：public/images/hero-truck.webp。替代文本：'A cream and terracotta food truck open for lunch at a desert market'。用于 Header 和 hero 区域。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请在 ASSETS.md 中记录此来源信息和 URL。
-- 图片：生成的招牌菜照片。确切 URL：https://media.vibefather.ai/assets/066f7d22-9180-4156-bfcd-d599ad7ff656/signature-taco.webp。目标路径：public/images/signature-taco.webp。替代文本：'Mesquite chicken tacos with citrus slaw and lime on a metal tray'。用于第一张菜单卡片。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请在 ASSETS.md 中记录此来源信息和 URL。
-- 图片：生成的 burrito 照片。确切 URL：https://media.vibefather.ai/assets/066f7d22-9180-4156-bfcd-d599ad7ff656/ancho-burrito.webp。目标路径：public/images/ancho-burrito.webp。替代文本：'Sliced ancho beef burrito with rice and smoky red salsa'。用于第二张菜单卡片。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请在 ASSETS.md 中记录此来源信息和 URL。
-- 图片：生成的素食菜品照片。确切 URL：https://media.vibefather.ai/assets/066f7d22-9180-4156-bfcd-d599ad7ff656/cauliflower-burrito.webp。目标路径：public/images/cauliflower-burrito.webp。替代文本：'Citrus cauliflower burrito with herbs and pickled onion'。用于第三张菜单卡片。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请在 ASSETS.md 中记录此来源信息和 URL。
-- 图片：生成的生活方式照片。确切 URL：https://media.vibefather.ai/assets/066f7d22-9180-4156-bfcd-d599ad7ff656/shared-tacos.webp。目标路径：public/images/shared-tacos.webp。替代文本：'Friends sharing tacos beside a food truck, visible only as cropped hands and torsos'。用于 Truck story 和 service details 区域。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请在 ASSETS.md 中记录此来源信息和 URL。
-- 图片：生成的餐饮服务照片。确切 URL：https://media.vibefather.ai/assets/066f7d22-9180-4156-bfcd-d599ad7ff656/catering-spread.webp。目标路径：public/images/catering-spread.webp。替代文本：'A taco catering spread arranged on a sunlit outdoor table'。用于 Catering request 区域。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请在 ASSETS.md 中记录此来源信息和 URL。
-- 图片：在代码中以原创内联 SVG 绘制日程地图和一个简单的 favicon。使用通用的道路、街区、数字和地图标记，不使用地图瓦片、标识或复制的插图。将所有装饰性 SVG 保留在本地，并在 ASSETS.md 中将其列为原创代码。
-- 图标：使用 lucide-react（ISC）提供 MapPin、Clock、ArrowUpRight、Menu、X、ChevronDown、Users 和 CalendarDays。使用文本标签而非社交品牌图标，不要添加单独的图标文件。
-- 字体：通过 @fontsource-variable/bricolage-grotesque（OFL）自托管 Bricolage Grotesque Variable，并通过 @fontsource-variable/dm-sans（OFL）自托管 DM Sans Variable。在 ASSETS.md 中记录这两个包及其许可证；切勿使用字体 CDN。
-
-## 不要做
-- 不要使用现有的餐车名称、标志、车身涂装、口号、照搬的菜单措辞、价格、故事、社交简介或可识别的产品品牌。
-- 不要创建吉祥物、模仿标志性插画风格、复制现有地图、使用品牌化的位置图形，或包含可识别的人物肖像。
-- 不要在照片内生成或放置可读的文字、字母、数字或标志；保持餐车面板无品牌标识，并使用 HTML 文字字标来呈现 [BRAND]。
-- 不要使用 Unsplash、Pexels、Pixabay、Google Images、占位图服务、社交嵌入或远程图库；只使用指定的六张生成图片、原创代码绘制的 SVG 和 Lucide 图标，全部本地打包。
-- 不要热链资源、加载 CDN 脚本或样式、使用商业字体，或从 Google Fonts 或任何其他远程主机请求字体。
-- 不要添加后端、API 路由、数据库、身份验证、分析、地图服务、地理定位、第三方表单端点、真实下单、支付或实际的表单提交。
-- 绝不要声称餐饮请求已发送或已预订；只在本地验证、显示摘要，并让访客打开一封预填好的邮件草稿发送至 [CATERING_EMAIL]。
-- 不要在 src/content.ts 之外硬编码默认特定的文案，或在变量要求不同内容时保留 Sonoran 名称、Tucson 地点、taco 描述、账号名或电子邮件地址不变。
-- 不要引入额外页面、购物车、结账、菜单轮播、自动播放的日程标签、视差、3D 或连续跑马灯。
-- 不要生成 source map、将 src/ 复制到 dist/、使用绝对部署路径、使 dist/ 超过 20 MB，或要求超过单条 npm run build 命令。
-- 不要使用裸目录链接、损坏的占位锚点、空的 FAQ 答案、隐藏的焦点指示器或小于 44px 的控件；每个导航链接必须指向 ./index.html 并带有其区块哈希，每个交互控件必须支持键盘和触摸操作。
-- 不要在 1440×900 或 390×844 下出现水平溢出、首屏内容被裁剪、移动端卡片重叠、对比度不可读或忽略 prefers-reduced-motion 的动效。
-- 不要添加 SEO 元数据、Open Graph 标签、JSON-LD、站点地图工作、分析或关键词堆砌的文案；一个简单的 [BRAND] 标题和本地 favicon 就足够了。
-- 除可选的 [CREDIT] 页脚链接外，不要在演示中提及 VibeFather。
+## 禁忌事项
+- 禁止使用真实存在的餐车名称、Logo、车身涂装、口号、照搬的菜单文案、价格、品牌故事、社交简介或可辨识的商业产品标识。
+- 禁止设计吉祥物、模仿某品牌标志性插画风格、复制真实地图、使用带品牌特色的地点图标，或包含可辨识人物肖像。
+- 禁止在照片中生成或叠加可读文字、字母、数字或 Logo；保持餐车车身无品牌涂装，[BRAND] 仅通过 HTML 文字标识呈现。
+- 禁止使用 Unsplash、Pexels、Pixabay、Google Images、占位图服务、社交嵌入组件或远程图库；严格使用指定的 6 张本地生成照片、原创代码绘制 SVG 与 Lucide 图标，且全部本地打包。
+- 禁止热链资源、加载 CDN 脚本或样式、使用商业付费字体，或向 Google Fonts 及任何远程服务器请求字体。
+- 禁止添加后端、API 路由、数据库、登录鉴权、统计分析、地图服务、地理定位、第三方表单接口、真实点餐、支付或实际提交表单。
+- 绝不能声称外烩请求“已发送”或“已预订”；仅在本地校验、展示摘要，并由访客自行点击打开指向 [CATERING_EMAIL] 的预填邮件草稿。
+- 禁止在 `src/content.ts` 之外硬编码默认示例文案，也不要在变量变更后仍残留索诺拉菜名、图森地点、塔可描述、账号名或邮箱地址。
+- 禁止新增多余页面、购物车、结账流程、菜单轮播、自动切换的排期标签、视差滚动、3D 效果或持续滚动的跑马灯。
+- 禁止输出 source map、将 `src/` 复制到 `dist/`、使用绝对部署路径、让 `dist/` 超过 20 MB，或需要除单条 `npm run build` 之外的其他构建步骤。
+- 禁止使用裸目录链接、失效占位锚点、空白 FAQ 回答、隐藏焦点指示器或小于 44px 的交互控件；所有导航链接必须指向 `./index.html` 加对应区块锚点，所有交互控件均须支持键盘与触屏操作。
+- 在 1440×900 与 390×844 视口下，禁止出现横向溢出、首屏内容裁切、移动端卡片重叠、对比度不足或无视 `prefers-reduced-motion` 的动效。
+- 禁止添加 SEO meta、Open Graph 标签、JSON-LD、sitemap、统计分析或堆砌关键词的文案；简洁的 [BRAND] 标题与本地 favicon 即可。
+- 除可选的 [CREDIT] 页脚链接外，演示站点内部绝不提及 VibeFather。
 
 ---
-— Prompt by VibeFather · https://vibefather.ai/t/food-truck-website · CC BY-NC 4.0 (non-commercial; commercial use needs a VibeFather Pro license) · Request removal: https://vibefather.ai/takedown
+— Prompt by VibeFather · https://vibefather.ai/t/food-truck-website · CC BY-NC 4.0（非商业用途；商业使用需购买 VibeFather Pro 许可）· 下架申诉：https://vibefather.ai/takedown

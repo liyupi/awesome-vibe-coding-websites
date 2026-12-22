@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/enterprise-data-lakehouse-pitch-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/enterprise-data-lakehouse-pitch-deck/2022799e-f969-4a7a-b694-998a0912045d/webp.a6f6d4bdb6.webp" width="100%" alt="Enterprise Data Lakehouse Pitch Deck — Interactive 16:9 Data Lakehouse Pitch Deck built by GPT-6.2 Sol and Gemini 4 Neon"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/enterprise-data-lakehouse-pitch-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/enterprise-data-lakehouse-pitch-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A 10-slide 16:9 Series B enterprise infrastructure presentation crafted for open-table real-time analytical lakehouse platforms. Styled in a sharp industrial-engineering palette of Deep Carbon, Machined Panel, Compute Tangerine, Query Cyan, and Lake Emerald, it pairs high-signal systems diagrams with three genuinely interactive slides — a Live 10TB–500TB Query Latency & Scan-Cost Simulator, a Clickable Storage-Compute Decoupling Architecture Schematic, and a Legacy Warehouse Migration TCO Calculator — plus full keyboard controls, speaker notes timer, overview grid, fullscreen mode, and single-slide-per-page PDF export.
 

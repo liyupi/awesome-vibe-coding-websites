@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/git-rebase-merge-graph-visualizer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/git-rebase-merge-graph-visualizer/6c41cf01-7e80-43be-9c8f-50fe978f741d/webp.be52c153b6.webp" width="100%" alt="Git Rebase Merge Graph Visualizer — Interactive Git Rebase &amp; Merge Graph Lab built by Gemini 4 Neon"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/git-rebase-merge-graph-visualizer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/git-rebase-merge-graph-visualizer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A crystal-clear daylight Swiss engineering simulator where developers execute real Git graph operations — **`commit`**, **`branch`**, **`checkout`**, **`merge --no-ff`**, **`rebase`**, **`cherry-pick`**, **`squash`**, and **`reset --hard`** — via tactile buttons OR a live interactive CLI command bar and watch smooth SVG commit rails, `HEAD` pointers, brand-new rebased SHA hashes, and dashed ghost links to orphaned commits animate live. Includes **5 Interactive Scenarios & Challenges** (*Clean Linear Rebase*, *3-Way Merge Diamond*, *Hotfix Cherry-Pick*, *Recover Lost Commit via Reflog*, *Squash Messy WIP Commits*), a clickable **Commit Inspector**, and a **Time-Travel Reflog Panel** proving why almost nothing in Git is truly lost.
 

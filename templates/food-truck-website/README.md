@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/food-truck-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/food-truck-website/f0a156d0-f605-45dd-acea-b1437bee0527/webp.e2a9d432be.webp" width="100%" alt="Food Truck Website — Food Truck Website with Weekly Schedule built by Kimi K3.1 Pro and DeepSeek V4.1 Flash"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/food-truck-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/food-truck-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 Food Truck Website is a single-page template for mobile food businesses that need to make their changing whereabouts as clear as their menu. It suits taco trucks, sandwich trailers, and other small teams that rotate between markets, office districts, and private events. The design combines sun-washed editorial photography, bold Bricolage Grotesque headings, warm paper tones, and an original illustrated neighborhood map. A large truck photograph and next-stop card establish the business immediately, while a daily-special banner gives returning visitors a quick reason to scan the menu.
 

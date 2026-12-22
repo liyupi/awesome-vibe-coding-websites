@@ -1,181 +1,181 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
-# 无限画布情绪板（Infinite Canvas Moodboard）
+# 无限画布情绪板
 
-请完全按照以下描述构建此网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
+请严格按照以下规范构建该网站。将 [VARIABLES] 替换为你自己的值，其余设计与实现细节保持不变。
 
 ## 简介
-[BRAND] 为 [PROJECT] 打造的 studio table：一个全视口、可平移可缩放的世界，打开时就已经铺满五块有名字的 moodboard。照片、便利贴和色卡以轻微旋转、相互重叠的方式摆在一张高饱和绿色切割垫上。没有滚动页面，也没有营销区块：画布就是首屏，也是整个产品。访客可以带惯性拖动任何东西，通过缓动镜头在板之间跳转，查看实时小地图，并按一个按钮让所有碎片飞入带标签的分组，再飞回原位。如果变量值与默认值不同，请重写所有文案（板名、便签、说明文字、色卡名称、alt 文本）以适配它们，全部保留在 src/content.ts 中，并保留每个条目的 id、位置、尺寸、旋转、图片文件和标签槽位。
+[BRAND] 为 [PROJECT] 铺开的工作室大桌面：一个全视口、可自由平移缩放的平面世界，打开时便已错落铺满五组具名情绪板。照片、便利贴与色卡带着微倾角度与叠压层次，静置于一块高饱和度绿色切割垫之上。没有可滚动的长页面，也没有营销落地区块：画布本身就是第一屏，也是全部产品。访客可带惯性拖拽任何物件、通过缓动镜头在各组情绪板间切换、查看实时小地图，并一键将所有素材按标签飞散归类，或再次原位归巢。如果变量值与默认值不同，请重写所有文案（板名、便签、图注、色卡名、alt 描述）以契合新主题，全部收纳于 src/content.ts 中，同时保持每个条目的 id、坐标、尺寸、旋转角度、图片文件名与标签槽位不变。
 
-- 受众：创意工作室、艺术总监、室内与品牌设计师，以及希望把一批视觉研究呈现为一个可探索空间的作品集搭建者，面向 [PROJECT]。
-- 目标：在第一次拖动后的几秒内，网站就应该感觉像工作室每天都在用的真实工具：访客平移、放大到某一块板、甩出一张照片、按标签聚类，再把一切归位。
-- 语气：工作状态中的工作室：干练、具体、带一点主见。便签读起来像同事隔着桌子聊天，带有真实的数量和价格。工具标签简短直白。
+- 目标受众：创意工作室、艺术总监、室内与品牌设计师，以及希望把视觉调研成果以沉浸探索空间形式呈现给 [PROJECT] 团队的作品集创作者。
+- 核心目标：在第一次拖拽的几秒内，便让网站手感宛如工作室日日使用的真实工具：平移桌面、拉近某块情绪板、顺手甩出一张照片、按标签聚类，再令所有物件精准飞回原位。
+- 语气风格：真实工作台口吻：干练、具体、略带主见。便利贴读起来像同事隔着工作台互相商讨，带着确切的数量与报价；工具标签则简短平实。
 
 ## 技术栈
 - 框架：Vite 5 + React 18 + TypeScript
 - 样式：Tailwind CSS 3.4
-- 库：react（MIT）、react-dom（MIT）、vite（MIT）、@vitejs/plugin-react（MIT）、typescript（Apache-2.0）、tailwindcss（MIT）、postcss（MIT）、autoprefixer（MIT）、gsap（GSAP Standard License（免费，包括商业使用））、lucide-react（ISC）、@fontsource-variable/bricolage-grotesque（OFL-1.1）、@fontsource-variable/instrument-sans（OFL-1.1）、@fontsource/dm-mono（OFL-1.1）
-- 构建：`npm run build` → 静态文件输出到 `dist/`。无后端、无服务器代码、无外部 API。
-- 设置：
-  - 创建一个 Vite 5 + React 18 + TypeScript 项目，base 设为 './'，build.outDir 设为 'dist'，build.sourcemap 设为 false。单一入口 index.html，不使用路由。
-  - 用下面这些精确的颜色和字体族扩展 Tailwind 主题：display 为 'Bricolage Grotesque Variable'，body 为 'Instrument Sans Variable'，mono 为 'DM Mono'。
-  - 在 src/main.tsx 中导入 Fontsource 包：Bricolage Grotesque variable、Instrument Sans variable、DM Mono 400 和 500。
-  - 文件布局：src/content.ts（所有文案和条目数据）、src/camera.ts（相机状态、屏幕/世界坐标转换、适配、惯性）、src/items.ts（条目位置、抛掷物理、弹簧）、src/cluster.ts（聚类布局和弧线）、src/Minimap.tsx、src/Panels.tsx、src/App.tsx。
-  - 手写相机和物理逻辑。世界：一个绝对定位的 div，transform-origin 为 0 0，transform 为 translate3d(x, y, 0) scale(k)，will-change 为 transform。所有逐帧写入都通过 refs 从单个 requestAnimationFrame 循环直接写入 DOM 样式；React state 只保存缓慢变化的 UI 状态（选中条目、聚类模式、活动看板、搜索文本、取整后的缩放百分比）。
-  - 将 html、body 和 #root 的高度设为 100dvh，overflow 设为 hidden，overscroll-behavior 设为 none。画布根节点设置 touch-action 为 none、user-select 为 none。以 passive false 附加 wheel 监听器并调用 preventDefault。
-  - 将图片放在 public/images 中，并使用相对路径引用。为每个 img 设置 draggable 为 false、pointer-events 为 none。
-  - 在项目根目录编写 ASSETS.md，列出每个下载的图片，以及 Lucide 和字体。
+- 依赖库：react (MIT), react-dom (MIT), vite (MIT), @vitejs/plugin-react (MIT), typescript (Apache-2.0), tailwindcss (MIT), postcss (MIT), autoprefixer (MIT), gsap (GSAP Standard License，免费含商用), lucide-react (ISC), @fontsource-variable/bricolage-grotesque (OFL-1.1), @fontsource-variable/instrument-sans (OFL-1.1), @fontsource/dm-mono (OFL-1.1)
+- 构建：`npm run build` → 在 `dist/` 中输出静态文件。无后端、无服务端代码、无外部 API。
+- 项目配置：
+  - 创建 Vite 5 + React 18 + TypeScript 项目，设置 base 为 './'、build.outDir 为 'dist'、build.sourcemap 为 false。单一入口 index.html，不引入路由库。
+  - 在 Tailwind 主题中扩展下方精确色彩，并设置 fontFamily：display 为 'Bricolage Grotesque Variable'，body 为 'Instrument Sans Variable'，mono 为 'DM Mono'。
+  - 在 src/main.tsx 中导入 Fontsource 字体包：Bricolage Grotesque 可变字体、Instrument Sans 可变字体，以及 DM Mono 400 与 500。
+  - 文件结构：src/content.ts（全部文案与物件数据）、src/camera.ts（相机状态、屏幕与世界坐标换算、视口适配、惯性衰减）、src/items.ts（物件坐标、抛掷物理、弹簧回弹）、src/cluster.ts（聚类排版与贝塞尔弧线）、src/Minimap.tsx、src/Panels.tsx、src/App.tsx。
+  - 手写相机与物理引擎。世界容器为单个绝对定位 div，设置 transform-origin 0 0、transform translate3d(x, y, 0) scale(k) 与 will-change transform。所有逐帧变换通过单个 requestAnimationFrame 循环结合 refs 直接写入 DOM 样式；React state 仅保存低频 UI 状态（当前选中项、聚类模式、当前情绪板、搜索词、取整后的缩放百分比）。
+  - 将 html、body 与 #root 设为 height 100dvh、overflow hidden、overscroll-behavior none。画布根节点设置 touch-action none 与 user-select none。滚轮监听须配置 passive false 并调用 preventDefault。
+  - 图片存放于 public/images 并以相对路径引用。为每张 img 设置 draggable false 与 pointer-events none。
+  - 在项目根目录编写 ASSETS.md，列出全部下载的图片以及 Lucide 和字体包的署名与许可信息。
 
 ## 变量
-- [BRAND] — 工作室名称（默认：“Quince Yard”）。虚构的工作室；显示在索引卡和页面标题中。
-- [PROJECT] — 桌面上的项目（默认：“Samphire Point Hotel”）。这些画板所服务的项目。注释、说明文字和色板名称都跟随它。
-- [DIRECTION] — 创意方向语句（默认：“Salt, rope and low light: a hotel that feels like the tide just went out.”）。项目名称下方的一句话。
-- [BOARDS] — 五个画板名称（默认：“Arrival, Rooms, Tide Bar, Print, Uniforms”）。逗号分隔，恰好五个，按顺序从 b1 到 b5。
-- [TAGS] — 五个标签名称（默认：“Texture, Light, Objects, Pattern, Color”）。逗号分隔，恰好五个。各槽位保持其含义：表面、氛围、物品、重复母题、调色板。
-- [CREDIT] — 在页脚保留一个小型“Template by VibeFather”链接，指向 https://vibefather.ai/t/infinite-canvas-moodboard（默认：是；删除此行即可移除）
+- [BRAND] — 工作室名称（默认值："青桲院"）。虚构创意工作室名，显示在索引卡与页面标题中。
+- [PROJECT] — 桌面项目名称（默认值："海蓬湾酒店"）。这组情绪板所服务的委托项目；便签、图注与色卡名称随之联动。
+- [DIRECTION] — 创意方向简述（默认值："海盐、麻绳与低垂微光：一座宛如潮水刚刚退去的酒店。"）。置于项目名称下方的一句话定位。
+- [BOARDS] — 五组情绪板名称（默认值："抵达, 客房, 潮汐酒吧, 印刷物, 制服"）。英文逗号分隔，严格五项，按 b1 至 b5 顺序对应。
+- [TAGS] — 五个标签名称（默认值："肌理, 光线, 器物, 纹样, 色彩"）。英文逗号分隔，严格五项。五个槽位含义固定：材质表面、氛围光线、实体物件、重复纹样、色板体系。
+- [CREDIT] — 在索引卡最底部保留一行小字「Template by VibeFather」链接至 https://vibefather.ai/t/infinite-canvas-moodboard（默认：保留；删除此行即可移除）
 
-Pages & Sections 下的文案是为默认值编写的。如果你的值不同，请为它们重写每个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块作为键，以便之后无需改动组件即可替换内容。
+「页面与区块」中的文案基于默认值编写。如果你的变量值不同，请按相同的篇幅、语气与结构重写所有标题、段落、标签与图片说明；布局、色彩、字体与动效规范保持不变。
+将全部文案、图片路径和链接集中存放在单个内容文件（例如 `src/content.ts`）中并按区块分键，以便日后无需改动组件即可替换内容。
 
-## 设计
-### 颜色
-- 垫子绿（Mat Green）`#0A5C4B` — 桌面：全视口背景，一块自愈切割垫。人们记住的颜色。
-- 垫子深绿（Mat Deep）`#074537` — 视口边缘的径向暗角，从 55% 处的透明渐变到 100% 处的此颜色。
-- 次要点（Dot Minor）`#2F8B75` — 细网格点。
-- 主要点（Dot Major）`#7CCDB5` — 每第 8 个网格点，略大。
-- 朱红（Vermilion）`#FF4A1C` — 唯一的行动色：主按钮填充配 Ink 文字、选中环、小地图视口矩形、活动画板标记、Objects 标签圆点。
-- 纸白（Paper）`#FFF8E8` — 照片垫、色卡说明、浮动面板、画板标题和垫子上的裁切标记、Color 标签圆点。
-- 墨色（Ink）`#10231E` — 纸白、便签和朱红上的所有文字。
-- 柔墨（Ink Soft）`#4A5C55` — 仅纸白上的次要文字。
-- 万寿菊黄（Marigold）`#FFC21F` — 便签、70% 不透明度的胶带条、Texture 标签圆点。
-- 泡泡糖粉（Bubblegum）`#FF9CC7` — 便签、Pattern 标签圆点。
-- 天蓝（Sky）`#86D2FF` — 便签、Light 标签圆点。
+## 设计规范
+### 色彩
+- 切割垫绿 `#0A5C4B` — 整张工作台：全视口自愈合切割垫背景，极具辨识度的核心记忆色。
+- 深垫绿 `#074537` — 视口四周径向暗角，由 55% 处的透明平滑过渡至 100% 边缘的此色。
+- 次级网格点 `#2F8B75` — 细密点阵网格。
+- 主网格点 `#7CCDB5` — 每隔 8 格一颗略大的主定位点。
+- 朱砂橙 `#FF4A1C` — 唯一行动强调色：主按钮底色（配墨绿字）、选中光环、小地图视口框、当前情绪板侧标、「器物」标签圆点。
+- 暖纸白 `#FFF8E8` — 照片卡纸、色卡底纸、悬浮面板、桌面上的板名大字与裁切角标、「色彩」标签圆点。
+- 墨绿 `#10231E` — 暖纸白、便利贴与朱砂橙上的主文字。
+- 柔墨绿 `#4A5C55` — 仅用于暖纸白上的次要文字。
+- 万寿菊黄 `#FFC21F` — 便利贴底色、70% 不透明度纸胶带条、「肌理」标签圆点。
+- 泡泡糖粉 `#FF9CC7` — 便利贴底色、「纹样」标签圆点。
+- 天青蓝 `#86D2FF` — 便利贴底色、「光线」标签圆点。
 
 ### 字体排印
-- 展示字体：画板标题、项目名称、分组标签、便签文字（字重 500）：Bricolage Grotesque（OFL），字重 500/700/800
-- 界面文字：面板行、按钮、标签片、搜索框：Instrument Sans（OFL），字重 400/500/600
-- 等宽字体：照片说明、十六进制色值、计数、缩放百分比、便签签名：DM Mono（OFL），字重 400/500
+- 展示字体：情绪板大标题、项目名、聚类组标题、便利贴正文（字重 500）：Bricolage Grotesque (OFL)，字重 500/700/800
+- 界面文字：面板列表行、按钮、标签胶囊、搜索框：Instrument Sans (OFL)，字重 400/500/600
+- 等宽字体：照片图注、十六进制色值、计数、缩放百分比、便签署名：DM Mono (OFL)，字重 400/500
 
 ### 布局与动效
-- 间距：世界单位在 100% 缩放下即 CSS 像素。浮动面板距视口边缘 16px，间隙 8px；面板内边距 14px；桌面端行高 40px，768px 以下最小点击目标 44px。
-- 圆角：纸白元素近乎方形：照片垫和色卡 3px，便签 2px。浮动面板 14px，按钮 9px，标签片为完整胶囊形。
-- 动效：平移惯性：释放时取最后 80ms 指针采样的速度，上限 3 px/ms，每 16.67ms 乘以 0.94，低于 0.02 px/ms 时停止。
-- 动效：缩放：k 限制在 0.08 到 2.5。滚轮和捏合保持光标或手指中点下的世界点固定。
-- 动效：元素拖拽：抓取时在 120ms 内抬起（缩放 1.035，旋转缓动至 0，阴影加深，置于顶层）。释放时以最后 80ms 的速度抛出（上限 1.8 px/ms），每 16.67ms 摩擦 0.90，然后弹簧回到静止缩放 1 和原始旋转（刚度 220，阻尼 18，质量 1），带有轻微可见的过冲。
-- 动效：相机移动（画板、适配、小地图点击、元素）：对进度 t 做 GSAP 补间，缓动 power2.inOut，时长 0.6s + 0.5s * min(1, 距离 / 2500)（世界单位）。世界中心线性插值，log(k) 线性插值，然后将 k 乘以 1 - dip * sin(pi * t)，其中 dip = min(0.35, 距离 / 8000)，使长距离移动在飞行中途略微拉远。画布上任何指针或滚轮输入都会终止正在运行的补间。
-- 动效：聚合：每个元素在 0.85s 内补间一个进度值，缓动 power3.inOut，沿从其当前位置到目标的二次贝塞尔曲线移动。控制点为中点沿垂直方向偏移 120 + (index % 5) * 30 世界单位，符号按 index 交替。旋转补间至目标。延迟 = groupIndex * 0.06s + itemIndexInGroup * 0.035s。返回使用相同的弧线，时长 0.7s，偏移方向相反。
-- 动效：加载：元素从透明度 0 和缩放 0.96 淡入至静止状态，按数组顺序错开 0.02s，每个 0.4s，缓动 power2.out。提示胶囊在 1s 后淡入。
-- 动效：prefers-reduced-motion：无惯性、抛出、弹簧或错开；相机移动和聚合变化为即时切换；抬起仅改变阴影。
-- 图像：纸白垫上的 18 张照片：6 张来自项目的一次拍摄，12 张来自克利夫兰艺术博物馆开放获取的 CC0 博物馆作品（海岸画、日本波浪版画、纺织品、碗）。它们与便签和色卡一起构成首屏视觉锚点。其他一切，包括网格、裁切标记、胶带和便签卷角，均用 CSS 绘制。
+- 间距规范：在 100% 缩放下，1 世界单位等于 1 CSS 像素。悬浮面板距视口边缘 16px，面板间距 8px；面板内边距 14px；列表行桌面端高 40px，768px 以下触控目标不低于 44px。
+- 圆角规范：纸质物件近乎直角：照片卡纸与色卡 3px，便利贴 2px。悬浮面板 14px，按钮 9px，标签胶囊全圆角。
+- 动效：平移惯性：松手时取最后 80ms 指针采样计算速度，上限 3 px/ms，每 16.67ms 乘以 0.94 衰减，低于 0.02 px/ms 时停止。
+- 动效：缩放控制：缩放倍率 k 限制在 0.08 至 2.5 之间。滚轮与双指捏合始终锁定光标或双指中点所对应的世界坐标不动。
+- 动效：物件拖拽：抓取时在 120ms 内抬起（放大至 1.035、旋转回正至 0、投影加深、置顶层级）。松手后按最后 80ms 速度惯性抛掷（上限 1.8 px/ms），每 16.67ms 乘以 0.90 摩擦减速，随后经弹簧回落至缩放 1 与初始倾角（stiffness 220, damping 18, mass 1），带有一丝清晰可见的轻微过冲。
+- 动效：相机运镜（切板、适配全览、点击小地图、定位物件）：使用 GSAP 对进度 t 补间，缓动 power2.inOut，时长 0.6s + 0.5s * min(1, distance / 2500)（以世界单位计）。对世界中心线性插值、对 log(k) 线性插值，再将 k 乘以 1 - dip * sin(pi * t)（其中 dip = min(0.35, distance / 8000)），使长距离跳转在飞行中段自然略微拉远。画布上的任意指针或滚轮输入均立即中止当前补间。
+- 动效：标签聚类：每件素材在 0.85s 内按 power3.inOut 沿二次贝塞尔曲线从当前位置飞向目标点。控制点取起终点中点沿法线偏移 120 + (index % 5) * 30 世界单位，正负方向随索引交替。旋转同步补间至目标角度。延迟 = groupIndex * 0.06s + itemIndexInGroup * 0.035s。归位时沿反方向偏移弧线在 0.7s 内飞回。
+- 动效：初次加载：所有物件按数组顺序错峰 0.02s，自 opacity 0、scale 0.96 在 0.4s 内按 power2.out 显现。顶部操作提示胶囊延迟 1s 后淡入。
+- 动效：prefers-reduced-motion：关闭惯性、抛掷、弹簧与错峰；相机跳转与聚类切换改为瞬间直切；抓取抬升仅改变投影深浅。
+- 视觉与图像风格：18 张裱于暖纸白卡纸上的照片：6 张为本项目同一组视觉风格定制生成，12 张源自克利夫兰艺术博物馆开放获取（Cleveland Museum of Art Open Access）的 CC0 馆藏名作（海岸油画、日本浪花木版画、织物与陶碗）。它们与便利贴和色卡共同构成第一屏的核心视觉锚点。其余所有细节——网格点阵、裁切角标、纸胶带与便签卷角——均由纯 CSS 绘制。
 
 ## 页面与区块
-### [BRAND]、[PROJECT]（`index.html`）
-1. **桌面（世界与网格）** — 页面无滚动、无页头横带。视口即绿色桌垫。五块板位于世界坐标（x, y, w, h）中，按 [BOARDS] 的顺序命名：
-b1 'Arrival' 0, 0, 1080, 960
-b2 'Rooms' 1200, -40, 1070, 960
-b3 'Tide Bar' 2380, 20, 900, 930
-b4 'Print' 120, 1040, 1320, 900
-b5 'Uniforms' 1620, 1010, 1310, 900
-板无填充。它在四角显示 Paper 裁切标记（L 形，长 44，粗 3，70% 不透明度），并在左上角显示标题：一个 DM Mono 500 的等宽数字（'01'），位于名称上方 26 世界单位处，名称为 Bricolage Grotesque 800、84 世界单位、Paper 色，名称右侧是 DM Mono 400、26 单位的件数。标题位于世界内部，因此随世界缩放。
-   布局：Canvas 根节点填满视口。网格层是一个固定的全视口 div，位于世界之后，使用两个径向渐变背景：小点半径 1.2px，大点半径 2px，间距为 8 倍。基础间距为 32 世界单位乘以 k，background-position 跟随相机。当 k 低于 0.5 时，间距乘以 4，使点不会变成噪点。暗角层位于网格之上、世界之下，pointer-events 为 none。
-初始视图：桌面端将所有板适配到一个安全矩形内（左 336，右 48，上 48，下 104）。低于 768px 时，将 b1 适配到安全矩形内（上 76，两侧 12，下 176）。
-   动效：平移：用单指或鼠标左键拖拽空白桌面；也可按住空格 + 拖拽，或在任意位置按鼠标中键拖拽。桌面上光标为 grab，平移时为 grabbing。滚轮：ctrlKey 或 metaKey 为捏合，按 exp(-deltaY * 0.01) 缩放。deltaMode 为 1，或整数 |deltaY| 为 40 及以上且 deltaX 为 0，视为鼠标滚轮，按 exp(-deltaY * 0.0016) 缩放。其他情况按 deltaX 和 deltaY 平移。两个触摸指针同时捏合和平移，并取消任何条目拖拽。将视图中心保持在按 1200 单位扩展的世界边界内。
-2. **桌面上的条目** — 36 个条目，按此精确数组顺序排列，这也是初始堆叠顺序。位置相对于板原点。格式：id | kind | board | tag | x,y | width | rotation | file or color | caption or note text。
-p-marsh | photo | b1 | Light | 0,120 | w660 | -1.2 deg | marsh.webp | Marsh at first light
-p-lobby | photo | b1 | Texture | 620,150 | w440 | +2 deg | lobby.webp | Lobby plaster and terrazzo
-p-pourville | photo | b1 | Light | 60,500 | w400 | +1.4 deg | low-tide-pourville.jpg | Low Tide at Pourville, Monet
-n-1 | note | b1 | Light | 470,510 | w240 | -2.5 deg | marigold | Guests arrive after two hours of gravel road. The first room has to say: slow down, the tide sets the schedule. (Ines)
-s-sand | swatch | b1 | Color | 730,520 | w150 | -4 deg | #D9C49A | Low-Tide Sand
-s-samphire | swatch | b1 | Color | 860,560 | w150 | +5 deg | #6F8F3A | Samphire
-n-2 | note | b1 | Texture | 720,700 | w240 | +3 deg | pink | Terrazzo with shell chips for the lobby floor. Ardley Stoneworks quoted $38 per sq ft, 6 weeks. (Tomas)
-p-room | photo | b2 | Light | 0,120 | w360 | -1.5 deg | room.webp | Marsh-facing room
-p-linen | photo | b2 | Texture | 330,140 | w300 | +2.2 deg | linen.webp | Washed linen, two dyes
-p-smallwaves | photo | b2 | Pattern | 610,130 | w460 | -1 deg | small-waves.jpg | Small Waves, Sekka
-p-teabowl | photo | b2 | Objects | 360,470 | w320 | -2 deg | tea-bowl.jpg | Tea bowl, Momoyama period
-s-seaglass | swatch | b2 | Color | 680,480 | w150 | +3 deg | #8CC7B8 | Sea Glass
-s-kiln | swatch | b2 | Color | 820,500 | w150 | -3 deg | #B8AC93 | Kiln Ash
-n-3 | note | b2 | Color | 60,640 | w240 | +2 deg | sky | 22 rooms, 9 face the marsh. Those get the blue headboard, the other 13 get ochre. (Priya)
-n-4 | note | b2 | Texture | 690,700 | w240 | -3 deg | marigold | Washed linen only, no throw pillows. Tomas, I mean it. (Priya)
-p-bar | photo | b3 | Light | 0,120 | w500 | +1.2 deg | bar.webp | Tide Bar at dusk
-p-nocturne | photo | b3 | Light | 460,160 | w440 | -2 deg | nocturne.jpg | Nocturne, Whistler
-p-marbled | photo | b3 | Objects | 40,540 | w340 | -1.5 deg | marbled-bowl.jpg | Marbled bowl, Northern Song
-n-5 | note | b3 | Objects | 380,500 | w240 | +2.5 deg | pink | 14 seats at the zinc counter. The one-sheet menu gets printed daily, so it has to survive a tired copier. (Tomas)
-n-6 | note | b3 | Objects | 640,540 | w240 | -2 deg | marigold | This glaze for oyster service? Hollis Kiln needs 6 weeks for 120 pieces, $22 each. (Ines)
-s-night | swatch | b3 | Color | 360,720 | w150 | -4 deg | #1F2A33 | Night Harbor
-s-rope | swatch | b3 | Color | 510,740 | w150 | +4 deg | #B98B4E | Rope
-p-rising | photo | b4 | Pattern | 0,120 | w600 | -1.4 deg | rising-waves.jpg | Rising Waves, Sekka
-p-hiroshige | photo | b4 | Pattern | 560,120 | w440 | +1.8 deg | shellfish-susaki.jpg | Shellfish at Susaki, Hiroshige
-p-feathered | photo | b4 | Texture | 520,460 | w560 | -1 deg | feathered-panel.jpg | Feathered panel, Peru
-p-shawl | photo | b4 | Pattern | 40,590 | w420 | +2 deg | shawl-border.jpg | Shawl border, Kashmir
-s-yellow | swatch | b4 | Color | 1000,130 | w150 | +5 deg | #F2B90F | Feather Yellow
-s-red | swatch | b4 | Color | 1110,290 | w150 | -3 deg | #B3341E | Oxide Red
-n-7 | note | b4 | Pattern | 1050,520 | w240 | +3 deg | sky | Key-card sleeve: crop into this wave, drop the moon. Two inks keep it under $0.40 a sleeve. (Ines)
-p-jacket | photo | b5 | Objects | 0,130 | w340 | -1.8 deg | jacket.webp | Indigo chore jacket
-p-riga | photo | b5 | Objects | 300,120 | w540 | +1.5 deg | prestige-robe.jpg | Prestige robe, Nigeria
-p-munisak | photo | b5 | Pattern | 800,130 | w500 | -1.2 deg | robe-bukhara.jpg | Woman's robe, Bukhara
-p-loom | photo | b5 | Pattern | 360,470 | w320 | -2.4 deg | leaf-loom.jpg | Leaf loom width, Alsace
-s-indigo | swatch | b5 | Color | 700,470 | w150 | +3 deg | #17305E | Tide Indigo
-s-zinc | swatch | b5 | Color | 850,520 | w150 | -4 deg | #8E9A9C | Zinc
-n-8 | note | b5 | Color | 1040,530 | w240 | +2.4 deg | pink | Indigo jackets for front of house, undyed aprons in the kitchen. 34 staff at $180 each. (Priya)
-备注签名：括号中的名字单独一行渲染为 '— Ines'，DM Mono 400、15 单位。标签位于名称上方，对应 [TAGS] 的第 1 到第 5 个槽位。
-   布局：照片：Paper 衬底，宽度 w，上边和两侧内边距 10，图像按自然比例填满内部宽度并使用 object-fit cover，然后是一个 34 单位的说明行，DM Mono 400、15 单位、Ink 色，单行带省略号，右侧有一个 9 单位的标签圆点。胶带：p-marsh、p-rising、p-bar、p-jacket 和 p-smallwaves 在顶部中央横跨一条 96x28 的 Marigold 条带，70% 不透明度，旋转 -3 度。
-备注：正方形 w x w，纯色填充（marigold、pink 或 sky），内边距 20，Bricolage Grotesque 500、20 单位、行高 1.2、Ink 色。重写的备注文本保持在 120 字符以内以便适配。右下角卷边来自 26 单位的 linear-gradient 角。
-色卡：Paper 卡片 150 x 190，圆角 3，内边距 8。上部 124 单位为纯色，下方是 Instrument Sans 600、15 单位的名称和 DM Mono 400、13 单位的十六进制色值，Ink Soft 色。
-所有条目共享分层阴影：0 1px 1px rgba(3,30,24,.35), 0 6px 12px rgba(3,30,24,.28), 0 18px 32px rgba(3,30,24,.18)。按住时：0 4px 6px rgba(3,30,24,.3), 0 18px 32px rgba(3,30,24,.35), 0 44px 70px rgba(3,30,24,.35)。每个条目是一个 button 元素，其 aria-label 来自其说明或备注文本。
-   动效：拖拽阈值 4px。低于阈值时释放为点击：选中条目，显示 3 单位的 Vermilion 圆环，偏移 4 单位，外缘加 1 单位 Paper 线，使其在绿色桌垫上清晰可读；点击色卡还会将其十六进制色值复制到剪贴板，并显示一个小提示 'Copied #17305E'，持续 1.4s，若剪贴板不可用则静默失败。双击将相机缓动至适配该条目，留 15% 内边距。在板模式下拖拽会更新条目的原位。在集群模式下拖拽只改变其集群位置，因此 Return 仍可恢复原位。当 k 低于 0.45 时，照片说明在 150ms 内淡出至 0 不透明度。
-3. **索引卡（左上角面板）** — 眉题 DM Mono 500、12px、大写：'[BRAND] / STUDIO TABLE'。项目名 '[PROJECT]' 为 Bricolage Grotesque 700、26px。[DIRECTION] 为 Instrument Sans 400、14px、Ink Soft 色。元信息行 DM Mono 400、12px：'Round 2 of 3 · 36 pieces · 5 boards'。搜索框带 Search 图标和占位符 'Search boards and pieces'。板行：等宽数字、名称、右对齐的件数（'01 Arrival 7'）。行下方是一个全宽行 'Fit all'，带 Maximize 图标。空搜索状态：'Nothing on the table matches.'。可选的 [CREDIT] 链接位于此卡片最底部，DM Mono 400、11px，因为网站没有页脚。
-   布局：固定在顶部 16、左侧 16，宽度 288，Paper，圆角 14，阴影如同手持纸片。搜索会实时筛选看板名称和纸片标题或便签文本：匹配的看板保留为行，匹配的纸片以带标签圆点的行显示在其下方。点击纸片行会缓动到该纸片并选中它。视图中心下方所在看板对应的行会获得 3px Vermilion（朱红）左侧标记和 Ink 600 文本。
-在 768px 以下，卡片折叠：顶部 12、两侧 12 处有一条 52px 高的顶栏，显示 [BRAND]、当前看板名称和一个 PanelLeft 的 'Boards' 按钮。该按钮会打开一个底部抽屉（最大高度 62dvh，顶部圆角 14，带拖拽手柄，X 关闭），内容相同。选择一行会关闭抽屉，然后移动相机。
-   动效：行悬停：背景 rgba(16,35,30,.06)。点击看板会执行相机移动，以 8% 内边距将看板适配到安全矩形内。按键：1 到 5 跳转到对应看板，0 适配全部，/ 聚焦搜索，Esc 取消选择并清空搜索。底部抽屉以 240ms 滑入。
-4. **标签栏（左下）** — 主按钮 'Cluster by tag'，带 Shapes 图标，Vermilion 填充，Ink 文本，Instrument Sans 600。然后是五个 chip，每个标签一个，各带其圆点颜色和计数：Texture 5、Light 6、Objects 6、Pattern 7、Color 12。聚类时主按钮显示为 'Return to boards'，带 Undo2 图标。
-   布局：固定在底部 16、左侧 16，单行，Paper 面板，圆角 14，内边距 6，间距 4。Chip 是 36px 高的胶囊形。标签圆点：Texture 为 Marigold，Light 为 Sky，Objects 为 Vermilion，Pattern 为 Bubblegum，Color 为 Paper 并带 1px Ink 描边。在 768px 以下，标签栏横跨底部 12、两侧 12，按钮固定为图标加短标签（'Cluster' / 'Return'），chip 可横向滚动且隐藏滚动条。
-聚类布局，在运行时根据测量到的纸片尺寸计算：分组使用 [TAGS] 顺序，分两行（槽位 1、2、3，然后 4、5）。每组内部，按数组顺序将纸片货架式打包成行，行宽最多 1000 单位，间距 24 单位，缩放 0.8，旋转在 -1 和 +1 度之间交替。列步距为最宽组 + 100；行步距为该行最高组 + 160。将整个布局居中于世界中心。每组上方有一个标签：标签名用 Bricolage Grotesque 800、72 单位、Paper 色，一个 22 单位的标签圆点，计数用 DM Mono 400、26 单位。聚类时隐藏看板标题和裁切标记（不透明度 0）。
-   动效：'Cluster by tag' 或按键 C：纸片沿 Design motion 中的弧线飞入，最后一枚纸片落位后组标签淡入，同时相机适配整个聚类布局。在看板模式下点击 chip 会进入聚类模式并适配该组。在聚类模式下点击 chip 会适配该组，并在 200ms 内将其他所有组的纸片调暗至 0.28 不透明度；再次点击当前激活的 chip 会清除该状态并适配全部。'Return to boards' 或 C 会将每枚纸片送回其精确的原始 x、y、旋转和堆叠顺序，然后相机适配所有看板。飞行过程中的点击会从当前位置反向，而不是跳变。
-5. **小地图和缩放（右下）** — 缩放控件：Minus 按钮、DM Mono 500 的缩放百分比（'32%'）、Plus 按钮、Maximize 按钮。点击百分比会以视口中心为基准回到 100%。按键 + 和 - 以中心为基准缩放 1.25 倍；方向键平移 80px。顶部 16、右侧 16 处有一个提示胶囊，内容为 'Drag the table to pan. Scroll to zoom. Drag anything.'，Instrument Sans 500、13px、Paper 背景；首次平移、缩放或拖拽后淡出且不再出现。
-   布局：堆叠在底部 16、右侧 16 并右对齐，间距 8px：缩放控件在上，小地图在下。小地图是 Paper 面板 232 x 150，圆角 14，内边距 6，内含一个设备像素比画布，带 Mat Green 圆角内矩形。每枚纸片按其当前位置绘制为填充矩形：照片为 Paper，便签为其便签颜色，色板为其自身颜色。视口矩形为 1.5px Vermilion 描边，带 14% Vermilion 填充，描边外有 1px Paper 线。在 768px 以下，小地图为 128 x 88，位于底部 72、右侧 12，缩放控件位于底部 72、左侧 12，按钮 44px。移动端提示为 'Drag to pan. Pinch to zoom.'，位于顶栏下方。
-   动效：仅在相机或纸片发生变化时，在共享 rAF 循环中重绘小地图。其边界为所有纸片和看板的包围盒加 200 单位，聚类变化期间以每帧 12% 缓动到新包围盒。拖拽视口矩形会以 1:1 移动相机，无缓动。点击小地图其他位置会执行相机移动，以当前缩放将该点居中。
+### [BRAND]，[PROJECT]（`index.html`）
+1. **工作台面（世界空间与点阵网格）** — 页面无滚动条，无顶部营销通栏，整个视口即是绿色切割垫。五组情绪板按 [BOARDS] 顺序分布在世界坐标 (x, y, w, h) 中：
+b1 '抵达' 0, 0, 1080, 960
+b2 '客房' 1200, -40, 1070, 960
+b3 '潮汐酒吧' 2380, 20, 900, 930
+b4 '印刷物' 120, 1040, 1320, 900
+b5 '制服' 1620, 1010, 1310, 900
+情绪板本身无底色填充，仅在四角绘有暖纸白裁切角标（L 形，长 44、粗 3、70% 不透明度），左上角为板名标题：上方是 DM Mono 500 26 世界单位的编号（「01」），下方是 Bricolage Grotesque 800 84 世界单位的暖纸白板名，右侧缀以 DM Mono 400 26 世界单位的物件计数。标题位于世界坐标系内，随缩放等比变化。
+   布局：画布根节点撑满全视口。点阵网格层为位于世界容器后方的全视口固定 div，采用两层 radial-gradient 背景：次级点半径 1.2px，主点半径 2px 且间距为 8 倍。基础点距为 32 世界单位乘以 k，background-position 实时跟随相机；当 k 低于 0.5 时将点距乘以 4，避免点阵糊成噪点。暗角层位于网格之上、世界之下，设置 pointer-events none。
+开屏视角：桌面端将全部五块板完整适配进安全矩形（左 336、右 48、上 48、下 104）。768px 以下将 b1 适配进安全矩形（上 76、左右 12、下 176）。
+   动效：平移操作：单指或鼠标左键拖拽空白台面，亦可在任意位置按住 Space + 拖拽或使用鼠标中键。台面悬停呈 grab 光标，平移中呈 grabbing。滚轮操作：按住 ctrlKey 或 metaKey 视为触控板捏合，按 exp(-deltaY * 0.01) 缩放；deltaMode 1 或 deltaX 为 0 且整数 |deltaY| >= 40 视为鼠标滚轮，按 exp(-deltaY * 0.0016) 缩放；其余情况按 deltaX 与 deltaY 平移。双指触控同时支持捏合缩放与平移，并自动取消进行中的物件拖拽。将视口中心限制在世界包围盒外扩 1200 单位以内。
+2. **桌面上的 36 件素材** — 严格按以下数组顺序排布，该顺序同时决定初始叠放层级。坐标相对于所属情绪板原点。格式：id | 类型 | 所属板 | 标签槽 | x,y | 宽度 | 旋转角度 | 文件名或色值 | 图注或便签正文。
+p-marsh | photo | b1 | Light | 0,120 | w660 | -1.2 deg | marsh.webp | 晨光初照的盐沼
+p-lobby | photo | b1 | Texture | 620,150 | w440 | +2 deg | lobby.webp | 大堂石灰抹面与水磨石
+p-pourville | photo | b1 | Light | 60,500 | w400 | +1.4 deg | low-tide-pourville.jpg | 《普尔维尔的退潮》，莫奈
+n-1 | note | b1 | Light | 470,510 | w240 | -2.5 deg | marigold | 客人颠簸两小时碎石路才抵达。第一间厅堂必须传达：慢下来，这里由潮汐定日程。(伊内斯)
+s-sand | swatch | b1 | Color | 730,520 | w150 | -4 deg | #D9C49A | 退潮沙
+s-samphire | swatch | b1 | Color | 860,560 | w150 | +5 deg | #6F8F3A | 海蓬子绿
+n-2 | note | b1 | Texture | 720,700 | w240 | +3 deg | pink | 大堂地面用贝壳骨料水磨石。阿德利石材报价每平方英尺 $38，工期 6 周。(托马斯)
+p-room | photo | b2 | Light | 0,120 | w360 | -1.5 deg | room.webp | 面朝盐沼的客房
+p-linen | photo | b2 | Texture | 330,140 | w300 | +2.2 deg | linen.webp | 双色水洗亚麻布样
+p-smallwaves | photo | b2 | Pattern | 610,130 | w460 | -1 deg | small-waves.jpg | 《细浪》，神坂雪佳
+p-teabowl | photo | b2 | Objects | 360,470 | w320 | -2 deg | tea-bowl.jpg | 桃山时代粗陶茶碗
+s-seaglass | swatch | b2 | Color | 680,480 | w150 | +3 deg | #8CC7B8 | 海玻璃青
+s-kiln | swatch | b2 | Color | 820,500 | w150 | -3 deg | #B8AC93 | 窑灰
+n-3 | note | b2 | Color | 60,640 | w240 | +2 deg | sky | 共 22 间客房，9 间面向盐沼。这 9 间配靛蓝床头板，其余 13 间用赭石色。(普里娅)
+n-4 | note | b2 | Texture | 690,700 | w240 | -3 deg | marigold | 只要水洗亚麻，绝不放装饰抱枕。托马斯，我是认真的。(普里娅)
+p-bar | photo | b3 | Light | 0,120 | w500 | +1.2 deg | bar.webp | 暮色里的潮汐酒吧
+p-nocturne | photo | b3 | Light | 460,160 | w440 | -2 deg | nocturne.jpg | 《夜曲》，惠斯勒
+p-marbled | photo | b3 | Objects | 40,540 | w340 | -1.5 deg | marbled-bowl.jpg | 北宋绞胎陶碗
+n-5 | note | b3 | Objects | 380,500 | w240 | +2.5 deg | pink | 锌面吧台设 14 席。单页酒单每日现印，排版得经得起老旧复印机的折腾。(托马斯)
+n-6 | note | b3 | Objects | 640,540 | w240 | -2 deg | marigold | 牡蛎餐盘就选这支釉色？霍利斯窑厂做 120 件需 6 周，单价 $22。(伊内斯)
+s-night | swatch | b3 | Color | 360,720 | w150 | -4 deg | #1F2A33 | 夜港深蓝
+s-rope | swatch | b3 | Color | 510,740 | w150 | +4 deg | #B98B4E | 麻绳棕
+p-rising | photo | b4 | Pattern | 0,120 | w600 | -1.4 deg | rising-waves.jpg | 《起浪》，神坂雪佳
+p-hiroshige | photo | b4 | Pattern | 560,120 | w440 | +1.8 deg | shellfish-susaki.jpg | 《洲崎拾贝》，歌川广重
+p-feathered | photo | b4 | Texture | 520,460 | w560 | -1 deg | feathered-panel.jpg | 秘鲁羽饰挂毯残片
+p-shawl | photo | b4 | Pattern | 40,590 | w420 | +2 deg | shawl-border.jpg | 克什米尔披肩织边
+s-yellow | swatch | b4 | Color | 1000,130 | w150 | +5 deg | #F2B90F | 羽翎黄
+s-red | swatch | b4 | Color | 1110,290 | w150 | -3 deg | #B3341E | 氧化铁红
+n-7 | note | b4 | Pattern | 1050,520 | w240 | +3 deg | sky | 房卡套：裁取这朵浪花，去掉月亮。双色专墨印刷可把单价压在 $0.40 以内。(伊内斯)
+p-jacket | photo | b5 | Objects | 0,130 | w340 | -1.8 deg | jacket.webp | 靛蓝工装夹克
+p-riga | photo | b5 | Objects | 300,120 | w540 | +1.5 deg | prestige-robe.jpg | 尼日利亚仪礼长袍
+p-munisak | photo | b5 | Pattern | 800,130 | w500 | -1.2 deg | robe-bukhara.jpg | 布哈拉女士伊卡特长袍
+p-loom | photo | b5 | Pattern | 360,470 | w320 | -2.4 deg | leaf-loom.jpg | 阿尔萨斯叶纹印染棉幅
+s-indigo | swatch | b5 | Color | 700,470 | w150 | +3 deg | #17305E | 潮汐靛
+s-zinc | swatch | b5 | Color | 850,520 | w150 | -4 deg | #8E9A9C | 锌灰
+n-8 | note | b5 | Color | 1040,530 | w240 | +2.4 deg | pink | 前厅穿靛蓝夹克，后厨配原色未漂围裙。34 名员工每人 $180。(普里娅)
+便签署名规则：括号内的人名另起一行渲染为「— 伊内斯」，采用 DM Mono 400 15 单位字号。上述标签对应 [TAGS] 的第 1 至 5 号槽位。
+   布局：照片卡：暖纸白卡纸，宽 w，上左右内边距 10，图片以原始比例配合 object-fit cover 铺满内宽，底部为 34 单位高的图注栏，DM Mono 400 15 单位墨绿单行省略显示，右侧缀一枚 9 单位标签圆点。纸胶带：p-marsh、p-rising、p-bar、p-jacket 与 p-smallwaves 顶部正中跨贴一条 96×28、70% 不透明度的万寿菊黄胶带，旋转 -3 deg。
+便利贴：正方形 w × w，平涂底色（marigold、pink 或 sky），内边距 20，Bricolage Grotesque 500 20 单位字号，行高 1.2，墨绿字。改写后的便签请控制在适当长度内以确保不溢出。右下角用 26 单位 linear-gradient 绘制纸角微卷。
+色卡：暖纸白卡片 150 × 190，圆角 3，内边距 8。上部 124 单位为纯色块，下方为 Instrument Sans 600 15 单位色名与 DM Mono 400 13 单位柔墨绿十六进制色码。
+所有物件共用多层投影：0 1px 1px rgba(3,30,24,.35), 0 6px 12px rgba(3,30,24,.28), 0 18px 32px rgba(3,30,24,.18)。抓起时加深为：0 4px 6px rgba(3,30,24,.3), 0 18px 32px rgba(3,30,24,.35), 0 44px 70px rgba(3,30,24,.35)。每个物件都是带 aria-label（取自图注或便签）的 button 元素。
+   动效：拖拽阈值 4px。位移小于 4px 松手视为点击：选中该物件并呈现向外偏移 4 单位的 3 单位朱砂橙选框，外沿再包 1 单位暖纸白描边以便在绿垫上醒目易辨；点击色卡同时将十六进制色值复制至剪贴板，弹出持续 1.4s 的轻提示「已复制 #17305E」（剪贴板不可用时静默忽略）。双击物件时相机缓动聚焦至该物件并保留 15% 留白。在情绪板模式下拖拽会更新物件的原位坐标；在聚类模式下拖拽仅移动其聚类位置，因此点击归位仍会准确恢复原位。当缩放 k 低于 0.45 时，照片图注在 150ms 内淡隐至 opacity 0。
+3. **索引卡（左上角悬浮面板）** — DM Mono 500 12px 大写眉标：「[BRAND] / 工作室桌面」。项目名「[PROJECT]」采用 Bricolage Grotesque 700 26px。[DIRECTION] 采用 Instrument Sans 400 14px 柔墨绿。元信息行采用 DM Mono 400 12px：「第 2 / 3 轮 · 36 件素材 · 5 组情绪板」。带 Search 图标的搜索框，占位符「搜索情绪板与素材」。情绪板列表行：等宽编号、板名、右对齐件数（「01 抵达 7」）。列表下方为通栏按钮「全览视图」配 Maximize 图标。无搜索结果时显示：「桌面上没有匹配的内容。」由于全站不设页脚，可选的 [CREDIT] 链接以 DM Mono 400 11px 置于此卡最底部。
+   布局：固定于左上 top 16、left 16，宽 288，暖纸白底，圆角 14，投影同抓起状态物件。搜索实时过滤板名、图注与便签：匹配的情绪板保留为行，匹配的物件带标签圆点列于其下方。点击物件行即缓动聚焦并选中之。当前处于视口中心的情绪板行左侧显示 3px 朱砂橙竖条，文字加粗为墨绿 600。
+768px 以下收起为顶部 52px 细条（top 12、左右 12），展示 [BRAND]、当前板名以及带 PanelLeft 图标的「情绪板」按钮。点击打开底部抽屉（最大高度 62dvh、顶部圆角 14、顶置拖条、X 关闭），承载全部索引内容。点选任一行后先关闭抽屉再执行相机运镜。
+   动效：列表行悬停背景 rgba(16,35,30,.06)。点击情绪板触发相机运镜，将其以 8% 内边距适配进安全矩形。快捷键：数字键 1–5 跳转至对应情绪板，0 适配全览，/ 聚焦搜索框，Esc 取消选中并清空搜索。底部抽屉在 240ms 内滑入。
+4. **标签操作条（左下角）** — 主按钮「按标签聚类」配 Shapes 图标，朱砂橙填充、墨绿文字、Instrument Sans 600。其后紧跟五枚标签胶囊，各带对应色点与计数：肌理 5、光线 6、器物 6、纹样 7、色彩 12。处于聚类模式时，主按钮文案切换为「返回情绪板」并配 Undo2 图标。
+   布局：固定于左下 bottom 16、left 16，单行暖纸白面板，圆角 14，内边距 6，间距 4。标签胶囊高 36px 全圆角。标签色点：肌理=万寿菊黄、光线=天青蓝、器物=朱砂橙、纹样=泡泡糖粉、色彩=暖纸白加 1px 墨绿描边。768px 以下操作条横跨 bottom 12、左右 12，主按钮固定左侧显示图标与短标签（「聚类」/「返回」），右侧五枚胶囊隐藏滚动条横向滚动。
+聚类排版于运行时依据实测物件尺寸动态计算：各组遵循 [TAGS] 顺序排成两行（上行槽位 1、2、3，下行槽位 4、5）。每组内按数组顺序以货架算法排入最大宽度 1000 单位的行中，物件间距 24 单位，缩放 0.8，倾角在 -1 与 +1 deg 间交替。列步距为最宽组宽 + 100；行步距为该行最高组高 + 160。整体居中于世界中心。每组上方悬置组标题：Bricolage Grotesque 800 72 单位暖纸白标签名、22 单位标签色点与 DM Mono 400 26 单位计数。聚类模式下隐藏情绪板标题与裁切角标（opacity 0）。
+   动效：点击「按标签聚类」或按 C 键：物件沿设计规范中的弧线齐飞，最后一件落位后组标题淡入，同时相机自动适配整个聚类版图。在情绪板状态下点击某枚标签胶囊将直接进入聚类模式并聚焦该分组。在聚类状态下点击某枚胶囊则聚焦该组，并在 200ms 内将其他所有分组的物件淡暗至 0.28 不透明度；再次点击当前激活胶囊则取消高亮并适配全部聚类。点击「返回情绪板」或按 C 键令每件素材精准飞回原位坐标、倾角与叠放层级，随后相机适配全部五组情绪板。若在飞行中途点击切换，须从当前半途位置平滑反向衔接，绝不瞬间跳变。
+5. **小地图与缩放控制（右下角）** — 缩放控件：Minus 缩小按钮、DM Mono 500 缩放百分比（「32%」）、Plus 放大按钮、Maximize 全览按钮。点击百分比数字以视口中心为锚点复归 100%。快捷键 + 与 - 以中心按 1.25 倍缩放；方向键每次平移 80px。右上角 top 16、right 16 置一枚暖纸白提示胶囊（Instrument Sans 500 13px）：「拖动画布平移 · 滚轮缩放 · 任意拖拽素材」；在首次平移、缩放或拖拽后淡出且不再出现。
+   布局：右下 bottom 16、right 16 纵向右对齐叠放，间距 8px：上方缩放条，下方小地图。小地图为 232 × 150 暖纸白面板，圆角 14，内边距 6，内置按 devicePixelRatio 渲染的 canvas，底图为切割垫绿圆角内框。每件素材在当前实时位置绘制为实心矩形：照片用暖纸白，便签用各自底色，色卡用自身色值。当前视口矩形为 1.5px 朱砂橙描边、14% 朱砂橙填充，外沿加 1px 暖纸白线。768px 以下小地图缩至 128 × 88 置于 bottom 72、right 12，缩放条置于 bottom 72、left 12 并配 44px 触控按钮。移动端提示文案为「拖动平移 · 双指捏合缩放」，置于顶栏下方。
+   动效：仅当相机或物件发生变动时在共享 rAF 循环中重绘小地图。小地图视野边界为所有物件与情绪板外框外扩 200 单位，聚类切换期间每帧向新包围盒缓动逼近 12%。拖拽小地图内的视口框可无缓动 1:1 实时拖移相机；点击小地图空白处则触发相机缓动，按当前缩放倍率将点击点移至视口中央。
 
-## 资源
+## 素材
+- 图像：第一组情绪板物件 p-marsh。下载 https://media.vibefather.ai/assets/cc7c93df-a1a1-4517-ba6b-a6c1e8f6c6ca/marsh.webp 至 public/images/marsh.webp。Alt：「黎明橙色天光下，蓝色水道蜿蜒穿过绿色海蓬子盐沼湿地」。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请将该确切署名记录于 ASSETS.md。
+- 图像：第一组情绪板物件 p-lobby。下载 https://media.vibefather.ai/assets/cc7c93df-a1a1-4517-ba6b-a6c1e8f6c6ca/lobby.webp 至 public/images/lobby.webp。Alt：「晨光洒入的酒店大堂，石灰抹墙、贝壳水磨石地面与万寿菊黄软包长凳」。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请将该确切署名记录于 ASSETS.md。
+- 图像：第二组情绪板物件 p-room。下载 https://media.vibefather.ai/assets/cc7c93df-a1a1-4517-ba6b-a6c1e8f6c6ca/room.webp 至 public/images/room.webp。Alt：「配靛蓝床头板与微皱白亚麻床品的客房，高窗望向盐沼」。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请将该确切署名记录于 ASSETS.md。
+- 图像：第二组情绪板物件 p-linen。下载 https://media.vibefather.ai/assets/cc7c93df-a1a1-4517-ba6b-a6c1e8f6c6ca/linen.webp 至 public/images/linen.webp。Alt：「俯拍绿色桌面上折叠整齐的靛蓝与万寿菊黄水洗亚麻布」。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请将该确切署名记录于 ASSETS.md。
+- 图像：第三组情绪板物件 p-bar。下载 https://media.vibefather.ai/assets/cc7c93df-a1a1-4517-ba6b-a6c1e8f6c6ca/bar.webp 至 public/images/bar.webp。Alt：「暮色下的小巧酒吧，锌面吧台、绿釉墙砖与琥珀玻璃吊灯」。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请将该确切署名记录于 ASSETS.md。
+- 图像：第五组情绪板物件 p-jacket。下载 https://media.vibefather.ai/assets/cc7c93df-a1a1-4517-ba6b-a6c1e8f6c6ca/jacket.webp 至 public/images/jacket.webp。Alt：「挂在石灰墙木钉上的黄铜扣靛蓝棉质工装夹克」。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请将该确切署名记录于 ASSETS.md。
+- 图像：物件 p-pourville。下载 https://openaccess-cdn.clevelandart.org/1947.196/1947.196_web.jpg 至 public/images/low-tide-pourville.jpg。Alt：「淡色崖壁下退潮蓝海泛起金色光斑的油画」。来源页 https://clevelandart.org/art/1947.196；作者 Claude Monet；Cleveland Museum of Art Open Access，CC0。在 ASSETS.md 中记录路径、来源 URL、作者与许可证。
+- 图像：物件 p-smallwaves。下载 https://openaccess-cdn.clevelandart.org/1988.23.2.20/1988.23.2.20_web.jpg 至 public/images/small-waves.jpg。Alt：「沙色与浅灰条带层叠起伏的低矮波浪木版画」。来源页 https://clevelandart.org/art/1988.23.2.20；作者 Kamisaka Sekka；Cleveland Museum of Art Open Access，CC0。在 ASSETS.md 中记录路径、来源 URL、作者与许可证。
+- 图像：物件 p-teabowl。下载 https://openaccess-cdn.clevelandart.org/1983.158/1983.158_web.jpg 至 public/images/tea-bowl.jpg。Alt：「灰色背景上一只质朴粗粝的褐色炻器茶碗」。来源页 https://clevelandart.org/art/1983.158；作者 Unknown maker, Japan, Momoyama period；Cleveland Museum of Art Open Access，CC0。在 ASSETS.md 中记录路径、来源 URL、作者与许可证。
+- 图像：物件 p-nocturne。下载 https://openaccess-cdn.clevelandart.org/1941.89/1941.89_web.jpg 至 public/images/nocturne.jpg。Alt：「幽静水面上孤舟独泊、远景小镇朦胧的灰调版画」。来源页 https://clevelandart.org/art/1941.89；作者 James McNeill Whistler；Cleveland Museum of Art Open Access，CC0。在 ASSETS.md 中记录路径、来源 URL、作者与许可证。
+- 图像：物件 p-marbled。下载 https://openaccess-cdn.clevelandart.org/2012.449/2012.449_web.jpg 至 public/images/marbled-bowl.jpg。Alt：「褐白双色泥胎如云纹交织的绞胎陶瓷碗」。来源页 https://clevelandart.org/art/2012.449；作者 Unknown maker, China, Northern Song dynasty；Cleveland Museum of Art Open Access，CC0。在 ASSETS.md 中记录路径、来源 URL、作者与许可证。
+- 图像：物件 p-rising。下载 https://openaccess-cdn.clevelandart.org/1988.23.1.7/1988.23.1.7_web.jpg 至 public/images/rising-waves.jpg。Alt：「深靛蓝底色上米白浪涛卷抱淡月的木版画」。来源页 https://clevelandart.org/art/1988.23.1.7；作者 Kamisaka Sekka；Cleveland Museum of Art Open Access，CC0。在 ASSETS.md 中记录路径、来源 URL、作者与许可证。
+- 图像：物件 p-hiroshige。下载 https://openaccess-cdn.clevelandart.org/1985.315/1985.315_web.jpg 至 public/images/shellfish-susaki.jpg。Alt：「蜜桃色天空下人们在退潮滩涂拾贝的浮世绘木版画」。来源页 https://clevelandart.org/art/1985.315；作者 Utagawa Hiroshige；Cleveland Museum of Art Open Access，CC0。在 ASSETS.md 中记录路径、来源 URL、作者与许可证。
+- 图像：物件 p-feathered。下载 https://openaccess-cdn.clevelandart.org/2002.93/2002.93_web.jpg 至 public/images/feathered-panel.jpg。Alt：「蓝黄双色羽毛拼织成大方格棋盘纹的织物挂饰」。来源页 https://clevelandart.org/art/2002.93；作者 Unknown maker, Peru, Far South Coast；Cleveland Museum of Art Open Access，CC0。在 ASSETS.md 中记录路径、来源 URL、作者与许可证。
+- 图像：物件 p-shawl。下载 https://openaccess-cdn.clevelandart.org/1934.199/1934.199_web.jpg 至 public/images/shawl-border.jpg。Alt：「金底上饰以红绿卷曲佩斯利纹样的梭织披肩花边」。来源页 https://clevelandart.org/art/1934.199；作者 Unknown maker, Kashmir；Cleveland Museum of Art Open Access，CC0。在 ASSETS.md 中记录路径、来源 URL、作者与许可证。
+- 图像：物件 p-riga。下载 https://openaccess-cdn.clevelandart.org/2013.6/2013.6_web.jpg 至 public/images/prestige-robe.jpg。Alt：「平铺展示的宽袖靛蓝刺绣仪礼长袍」。来源页 https://clevelandart.org/art/2013.6；作者 Unknown maker, Nigeria；Cleveland Museum of Art Open Access，CC0。在 ASSETS.md 中记录路径、来源 URL、作者与许可证。
+- 图像：物件 p-munisak。下载 https://openaccess-cdn.clevelandart.org/2009.267/2009.267_web.jpg 至 public/images/robe-bukhara.jpg。Alt：「饰有浓烈梅紫、明黄与朱红伊卡特扎染纹的宽摆长袍」。来源页 https://clevelandart.org/art/2009.267；作者 Unknown maker, Bukhara, Uzbekistan；Cleveland Museum of Art Open Access，CC0。在 ASSETS.md 中记录路径、来源 URL、作者与许可证。
+- 图像：物件 p-loom。下载 https://openaccess-cdn.clevelandart.org/1935.113/1935.113_web.jpg 至 public/images/leaf-loom.jpg。Alt：「深蓝底色上印有淡雅叶枝纹样的棉布织幅」。来源页 https://clevelandart.org/art/1935.113；作者 Unknown maker, Alsace, France；Cleveland Museum of Art Open Access，CC0。在 ASSETS.md 中记录路径、来源 URL、作者与许可证。
+- 图标：仅使用 lucide-react (ISC)：Search、Plus、Minus、Maximize、Shapes、Undo2、PanelLeft、X。默认描边宽度 1.75。在 ASSETS.md 中登记一次即可。
+- 字体：通过 Fontsource 自托管：@fontsource-variable/bricolage-grotesque、@fontsource-variable/instrument-sans 与 @fontsource/dm-mono，在 src/main.tsx 中导入。均遵循 OFL-1.1。
 
-- 图片：第一块板上的条目 p-marsh。将 https://media.vibefather.ai/assets/cc7c93df-a1a1-4517-ba6b-a6c1e8f6c6ca/marsh.webp 下载到 public/images/marsh.webp。替代文本：'A salt marsh at dawn with winding blue channels through green samphire flats under an orange sky.' 由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；在 ASSETS.md 中记录该确切署名。
-- 图片：第一块板上的条目 p-lobby。将 https://media.vibefather.ai/assets/cc7c93df-a1a1-4517-ba6b-a6c1e8f6c6ca/lobby.webp 下载到 public/images/lobby.webp。替代文本：'A hotel lobby with limewashed walls, a shell terrazzo floor and a marigold upholstered bench in morning sun.' 由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；在 ASSETS.md 中记录该确切署名。
-- 图片：第二块板上的条目 p-room。将 https://media.vibefather.ai/assets/cc7c93df-a1a1-4517-ba6b-a6c1e8f6c6ca/room.webp 下载到 public/images/room.webp。替代文本：'A guest room with an indigo headboard, rumpled white linen and a tall window onto the marsh.' 由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；在 ASSETS.md 中记录该确切署名。
-- 图片：第二块板上的条目 p-linen。将 https://media.vibefather.ai/assets/cc7c93df-a1a1-4517-ba6b-a6c1e8f6c6ca/linen.webp 下载到 public/images/linen.webp。替代文本：'Folded washed linen in indigo and marigold, seen from above on a green table.' 由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；在 ASSETS.md 中记录该确切署名。
-- 图片：第三块板上的条目 p-bar。将 https://media.vibefather.ai/assets/cc7c93df-a1a1-4517-ba6b-a6c1e8f6c6ca/bar.webp 下载到 public/images/bar.webp。替代文本：'A small bar at dusk with a zinc counter, green glazed tile and amber glass pendant lights.' 由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；在 ASSETS.md 中记录该确切署名。
-- 图片：第五块板上的条目 p-jacket。将 https://media.vibefather.ai/assets/cc7c93df-a1a1-4517-ba6b-a6c1e8f6c6ca/jacket.webp 下载到 public/images/jacket.webp。替代文本：'An indigo cotton chore jacket with brass buttons hanging from a wooden peg on a limewashed wall.' 由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；在 ASSETS.md 中记录该确切署名。
-- 图片：条目 p-pourville。将 https://openaccess-cdn.clevelandart.org/1947.196/1947.196_web.jpg 下载到 public/images/low-tide-pourville.jpg。替代文本：'Oil painting of low tide below pale cliffs with gold light on blue water.' 来源页面 https://clevelandart.org/art/1947.196；作者 Claude Monet；Cleveland Museum of Art Open Access，CC0。在 ASSETS.md 中记录路径、来源 URL、作者和许可。
-- 图片：条目 p-smallwaves。将 https://openaccess-cdn.clevelandart.org/1988.23.2.20/1988.23.2.20_web.jpg 下载到 public/images/small-waves.jpg。替代文本：'Woodblock print of low, layered waves in sand and pale gray bands.' 来源页面 https://clevelandart.org/art/1988.23.2.20；作者 Kamisaka Sekka；Cleveland Museum of Art Open Access，CC0。在 ASSETS.md 中记录路径、来源 URL、作者和许可。
-- 图片：条目 p-teabowl。将 https://openaccess-cdn.clevelandart.org/1983.158/1983.158_web.jpg 下载到 public/images/tea-bowl.jpg。替代文本：'A rough brown stoneware tea bowl on a gray ground.' 来源页面 https://clevelandart.org/art/1983.158；作者 Unknown maker, Japan, Momoyama period；Cleveland Museum of Art Open Access，CC0。在 ASSETS.md 中记录路径、来源 URL、作者和许可。
-- 图片：条目 p-nocturne。将 https://openaccess-cdn.clevelandart.org/1941.89/1941.89_web.jpg 下载到 public/images/nocturne.jpg。替代文本：'Gray print of a lone boat on still water with a dim town behind it.' 来源页面 https://clevelandart.org/art/1941.89；作者 James McNeill Whistler；Cleveland Museum of Art Open Access，CC0。在 ASSETS.md 中记录路径、来源 URL、作者和许可。
-- 图片：条目 p-marbled。将 https://openaccess-cdn.clevelandart.org/2012.449/2012.449_web.jpg 下载到 public/images/marbled-bowl.jpg。替代文本：'A ceramic bowl with swirling brown and cream marbled clay.' 来源页面 https://clevelandart.org/art/2012.449；作者 Unknown maker, China, Northern Song dynasty；Cleveland Museum of Art Open Access，CC0。在 ASSETS.md 中记录路径、来源 URL、作者和许可。
-- 图片：条目 p-rising。将 https://openaccess-cdn.clevelandart.org/1988.23.1.7/1988.23.1.7_web.jpg 下载到 public/images/rising-waves.jpg。替代文本：'Woodblock print of a cream wave curling around a pale moon on deep navy.' 来源页面 https://clevelandart.org/art/1988.23.1.7；作者 Kamisaka Sekka；Cleveland Museum of Art Open Access，CC0。在 ASSETS.md 中记录路径、来源 URL、作者和许可。
-- 图片：条目 p-hiroshige。将 https://openaccess-cdn.clevelandart.org/1985.315/1985.315_web.jpg 下载到 public/images/shellfish-susaki.jpg。替代文本：'Woodblock print of people gathering shellfish on tidal flats under a peach sky.' 来源页面 https://clevelandart.org/art/1985.315；作者 Utagawa Hiroshige；Cleveland Museum of Art Open Access，CC0。在 ASSETS.md 中记录路径、来源 URL、作者和许可。
-- 图片：条目 p-feathered。将 https://openaccess-cdn.clevelandart.org/2002.93/2002.93_web.jpg 下载到 public/images/feathered-panel.jpg。替代文本：'A textile panel of blue and yellow feathers in large checker blocks.' 来源页面 https://clevelandart.org/art/2002.93；作者 Unknown maker, Peru, Far South Coast；Cleveland Museum of Art Open Access，CC0。在 ASSETS.md 中记录路径、来源 URL、作者和许可。
-- 图片：条目 p-shawl。将 https://openaccess-cdn.clevelandart.org/1934.199/1934.199_web.jpg 下载到 public/images/shawl-border.jpg。替代文本：'A woven shawl border with red and green curving cone motifs on gold.' 来源页面 https://clevelandart.org/art/1934.199；作者 Unknown maker, Kashmir；Cleveland Museum of Art Open Access，CC0。在 ASSETS.md 中记录路径、来源 URL、作者和许可。
-- 图片：条目 p-riga。将 https://openaccess-cdn.clevelandart.org/2013.6/2013.6_web.jpg 下载到 public/images/prestige-robe.jpg。替代文本：'A wide indigo robe with pale embroidered panels, laid flat.' 来源页面 https://clevelandart.org/art/2013.6；作者 Unknown maker, Nigeria；Cleveland Museum of Art Open Access，CC0。在 ASSETS.md 中记录路径、来源 URL、作者和许可。
-- 图片：条目 p-munisak。将 https://openaccess-cdn.clevelandart.org/2009.267/2009.267_web.jpg 下载到 public/images/robe-bukhara.jpg。替代文本：'A flared robe in a bold plum, yellow and red ikat pattern.' 来源页面 https://clevelandart.org/art/2009.267；作者 Unknown maker, Bukhara, Uzbekistan；Cleveland Museum of Art Open Access，CC0。在 ASSETS.md 中记录路径、来源 URL、作者和许可。
-- 图片：条目 p-loom。将 https://openaccess-cdn.clevelandart.org/1935.113/1935.113_web.jpg 下载到 public/images/leaf-loom.jpg。替代文本：'A deep blue printed cotton with pale stylized leaf sprays.' 来源页面 https://clevelandart.org/art/1935.113；作者 Unknown maker, Alsace, France；Cleveland Museum of Art Open Access，CC0。在 ASSETS.md 中记录路径、来源 URL、作者和许可。
-- 图标：仅使用通过 lucide-react 引入的 Lucide（ISC）：Search、Plus、Minus、Maximize、Shapes、Undo2、PanelLeft、X。默认描边宽度 1.75。在 ASSETS.md 中列出一次。
-- 字体：通过 Fontsource 自托管：@fontsource-variable/bricolage-grotesque、@fontsource-variable/instrument-sans 和 @fontsource/dm-mono，在 src/main.tsx 中导入。均为 OFL-1.1。
-
-## 不要做
-- 不要后端、服务器代码、API 路由、数据库、认证、账户、同步或上传：画板是 src/content.ts 中的本地示例数据，刷新后会恢复初始布局。不要添加任何形式的保存功能。
-- 不要 canvas、白板或设计工具 SDK，也不要拖拽或手势库。相机、惯性、抛掷物理和弹簧均为从零编写；GSAP 仅处理相机和集群补间动画。
-- 不要复制任何现有白板或设计工具的 logo、产品名称、工具栏布局、图标集或光标样式。使用此处给出的面板位置和原生抓取光标。
-- 不要使用商业授权 canvas SDK 或受限 UI 库（如 Aceternity UI 或 Tailwind Plus）的代码。
-- 不要复制现有情绪板产品的文案、示例画板或引导文本。不要教程覆盖层；唯一的提示胶囊是唯一的引导。
-- 不要使用真实设计师、广告活动、杂志或社交图片收藏网站上的图片，也不要使用展示可识别品牌、logo、包装或作为品牌使用的地标的照片。
-- 不要使用 Unsplash、Pexels、Pixabay、Google Images、占位图服务或热链接文件。仅使用列出的 18 张图片，下载到 public/images。
-- 不要商业字体，也不要来自 fonts.googleapis.com、fonts.gstatic.com、Adobe Fonts 或任何 CDN 的字体。通过列出的 Fontsource 包自托管。
-- 不要把桌面改成米白色、奶油色或中性灰：绿色垫子配 Paper 碎片和 Vermilion 是此模板的身份。
-- 不要添加滚动页面、落地区块、导航栏、定价或页脚带。画布是唯一的屏幕。
-- 界面中不要出现日期或年份。
-- 不要分析、CDN 脚本或链接标签，或任何形式的外部请求。所有内容都打包在 dist/ 中。
-- 生产构建需压缩，无 source map，dist/ 中无 src/；保持 Vite base './' 且 dist/ 小于 20 MB。
-- 任何内部链接都指向文件名，如 ./index.html，绝不指向裸目录。
-- 必须在 1440x900 和 390x844 下正常工作，零控制台错误，包括触摸，并且必须按指定尊重 prefers-reduced-motion。
-- 除可选的 [CREDIT] 链接外，网站中不得提及 VibeFather。所有文案均为美式英语。
+## 禁忌事项
+- 无后端、无服务端代码、无 API 路由、无数据库、无认证账号、无云同步或上传功能：情绪板为 src/content.ts 中的本地示例数据，刷新即恢复初始布局。切勿添加任何持久化保存功能。
+- 不得引入现成画布、白板或设计工具 SDK，也不得使用第三方拖拽或手势库。相机、惯性、抛掷物理与弹簧全部从零手写；GSAP 仅负责相机与聚类补间动画。
+- 不得抄袭任何现有白板或设计软件的 Logo、产品名、工具栏布局、图标集或自定义光标。严格采用本文指定的面板位置与原生抓手光标。
+- 严禁使用商业授权画布 SDK 或受限 UI 组件库（如 Aceternity UI 或 Tailwind Plus）的源码。
+- 不得借用现有情绪板产品的文案、示例板或新手引导。不加教学浮层；右上角那枚提示胶囊即是全部引导。
+- 严禁使用来自真实设计师、商业广告、杂志或图钉社交网站的图像，也不可使用含可辨识品牌、商标、商品包装或商业地标的照片。
+- 严禁使用 Unsplash、Pexels、Pixabay、Google Images、占位图服务或外链盗链文件。严格使用列出的 18 张图片并下载至 public/images。
+- 严禁使用商业字体，不得从 fonts.googleapis.com、fonts.gstatic.com、Adobe Fonts 或任何 CDN 加载字体；须通过指定 Fontsource 包自托管。
+- 切勿将绿色切割垫台面改为米白、奶油色或中性灰：切割垫绿搭配暖纸白物件与朱砂橙正是本模板的灵魂标识。
+- 不得增加可滚动页面、落地营销区块、顶部导航栏、价格表或页脚色带。画布是唯一的屏幕。
+- 界面中不得出现任何日期或年份。
+- 严禁接入统计分析、CDN script/link 标签或任何外部网络请求。全部资源打包在 dist/ 内交付。
+- 生产构建须经压缩、无 source maps 且不把 src/ 拷入 dist/；保持 Vite base './' 且 dist/ 体积低于 20 MB。
+- 任何内部链接须指向具体文件名（如 ./index.html），绝不使用裸目录。
+- 须在 1440×900 与 390×844（含触控）下零控制台报错运行，并严格按规范遵循 prefers-reduced-motion。
+- 除可选的 [CREDIT] 链接外，站内绝不提及 VibeFather。全部文案采用自然干练的简体中文。
 
 ---
 — Prompt by VibeFather · https://vibefather.ai/t/infinite-canvas-moodboard · CC BY-NC 4.0 (non-commercial; commercial use needs a VibeFather Pro license) · Request removal: https://vibefather.ai/takedown

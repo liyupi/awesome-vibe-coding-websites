@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/apartment-leasing-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/apartment-leasing-website/728c0aa1-8dbd-4404-b389-d5a7b94dc9ea/webp.43ec3a4345.webp" width="100%" alt="Apartment Leasing Website — Apartment Leasing with Floor Plan Filters built by Gemini 4 Neon, Kimi K3.1 Pro and DeepSeek V4.1 Flash"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/apartment-leasing-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/apartment-leasing-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 Apartment Leasing Website is a single-page property site for an invented residential building. It is designed for independent landlords, leasing teams, and property managers who need to present real inventory without burying visitors in a generic listing portal. The experience moves from a strong architectural hero to floor-plan discovery, unit-level availability, interiors, amenities, neighborhood context, and a focused tour request.
 

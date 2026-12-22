@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/bespoke-acoustic-luthier-atelier?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/bespoke-acoustic-luthier-atelier/90c38262-1094-4d4d-bed2-273ca43202c3/webp.7b82bceac9.webp" width="100%" alt="Bespoke Acoustic Luthier Atelier — Bespoke Acoustic Luthier &amp; Violin Atelier Website built by MiniMax M4, GLM-5.4, GPT-6.2 Sol and Kimi K3.1 Pro"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/bespoke-acoustic-luthier-atelier?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/bespoke-acoustic-luthier-atelier?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A chiaroscuro craft flagship for an independent master acoustic luthier studio hand-carving concert violins, violas, cellos, and classical guitars from decades-seasoned Alpine spruce and Bosnian flame maple. Built around dark smoked-walnut shadow, warm spruce parchment, hand-rubbed amber oil varnish, and aged brass accents, the experience pairs six museum-lit workshop photographs with an interactive SVG Tonewood Acoustic Resonance Comparator (switching Alpine Spruce, Bosnian Maple, Western Red Cedar, and Aged Rosewood to morph harmonic overtone curves live), a filterable Instrument Archive, a Custom Commission Waitlist Drawer persisted in localStorage, and an air-dried Timber Vault ledger.
 

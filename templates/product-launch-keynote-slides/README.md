@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/product-launch-keynote-slides?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/product-launch-keynote-slides/59d77659-c3d7-46bb-9b31-40a4ea67c4be/webp.8f7dfc74ff.webp" width="100%" alt="Product Launch Keynote Slides — Black Keynote Slides with Morph Transitions built by Gemini 4 Neon, Claude Opus 5.5 and Claude Sonnet 5.5"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/product-launch-keynote-slides?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/product-launch-keynote-slides?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 Product Launch Keynote Slides is a 14-slide presentation site that runs in a browser tab and paces a launch the way a big-stage event does: an opening tease, the reveal, three feature beats, the numbers, price and date, then a single closing word. Every slide sits on true black with one idea, oversized type and a spotlit product. It suits founders, product marketers and small teams who are announcing something tangible and want to present from a link instead of exporting a deck from a slide tool.
 

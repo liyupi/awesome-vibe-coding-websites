@@ -1,119 +1,120 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
-# 电影院放映时间网站
+# 电影院排片网站
 
-完全按照以下描述构建此网站。将 [VARIABLES] 替换为您自己的值；其余内容保持不变。
+请严格按照以下说明构建此网站。将 [VARIABLES] 替换为你自己的内容，其余部分保持不变。
 
 ## 简介
-为一个虚构的独立影院制作一个两页网站：一个灯泡点亮的招牌式主视觉区、六部正在上映的影片（配有代码绘制的抽象海报）、按星期排列的放映时间、一个带有手绘礼堂座位选择器的影片详情页、三档会员等级，以及一个到访信息页脚——天鹅绒红与黑色，所有视觉元素均以代码绘制。
+为一家虚构的独立影院打造双页网站：灯泡环绕的门头灯箱首屏、六部热映影片及纯代码绘制的抽象几何海报、按星期切换的排片表、带手绘影厅选座图的影片详情页、三档会员方案与到访指南页脚——整体采用丝绒红与深黑配色，所有视觉元素均由代码绘制。
 
-- 受众：查看今晚场次的社区观影者、在7:00和9:30之间做选择的影迷俱乐部常客，以及挑选日间场的家庭观众。
-- 目标：引导访客从“有什么在上映”走向“这些是我的座位”：浏览影片、选择日期和时间、体验座位图，并考虑加入会员。
-- 基调：温暖而略带戏剧感，像一位深受喜爱的引座员：简短的招牌式文案、节目单式的细节，没有企业化的精致感。
+- 目标受众：查看今晚场次的社区影迷、在 19:00 与 21:30 场次间纠结的影协常客，以及挑选日场的亲子家庭。
+- 核心目标：带访客从「今晚演什么」顺畅走到「我就选这几个座」：浏览片单、选择星期与场次、体验影厅选座，并顺便了解会员权益。
+- 语气风格：温暖且略带剧场感，像一位深受喜爱的老检票员：灯箱标语精炼，节目单介绍走心，没有刻板的商业套话。
 
 ## 技术栈
 - 框架：Vite 5 + React 18 + TypeScript
 - 样式：Tailwind CSS 3.4
-- 库：motion（MIT）、lucide-react（ISC）、@fontsource/bungee（MIT）、@fontsource/karla（MIT）、@fontsource/courier-prime（MIT）
-- 构建：`npm run build` → 静态文件输出到 `dist/`。无后端、无服务器代码、无外部 API。
-- 配置：
-  - vite.config.ts：base 设为 './'，build.sourcemap 设为 false，src/ 中的任何内容都不会被复制到 dist/。
-  - tailwind.config.js：扩展颜色 house #150A0E、velvet #5E1520、ticket #C13A47、cream #F2E7CE、bulb #FFD98A、dim #6B5335、line #3A1B22；fontFamily 中 display 为 'Bungee'、body 为 'Karla'、mono 为 'Courier Prime'。
-  - 所有文案、影片、海报构图、场次模式、已占座位模式和票档都作为带类型的对象存放在 src/content.ts 中；组件绝不硬编码文案。
-  - 跑马灯边框：src/components/Marquee.tsx 在招牌周围渲染两行水平排列的灯泡圆点（每行 18 个，10px 圆形，间距均匀）；每个圆点在 2.6s 内于 bulb 与 dim 之间循环，并通过 src/index.css 中的 CSS keyframes 实现 120ms 的错峰。
-  - 胶片颗粒：一个固定的全页面覆盖层 div，使用内联 SVG feTurbulence data-URI，不透明度 5%，pointer-events 为 none，从不播放动画。
-  - 座位保留状态持久化到 localStorage，键为 [BRAND_SLUG]-hold，其中 [BRAND_SLUG] 是 [BRAND] 转为小写并用连字符连接后的形式。
+- 依赖库：motion (MIT)、lucide-react (ISC)、@fontsource/bungee (MIT)、@fontsource/karla (MIT)、@fontsource/courier-prime (MIT)
+- 构建：`npm run build` → 在 `dist/` 生成静态文件。无后端、无服务端代码、无外部 API。
+- 工程配置：
+  - vite.config.ts：设置 base './'，build.sourcemap false，切勿将 src/ 中的任何文件复制到 dist/。
+  - tailwind.config.js：扩展色彩 house #150A0E、velvet #5E1520、ticket #C13A47、cream #F2E7CE、bulb #FFD98A、dim #6B5335、line #3A1B22；设置 fontFamily display 'Bungee'、body 'Karla'、mono 'Courier Prime'。
+  - 全部文案、影片信息、海报构图、排片规律、已占座位分布和会员方案均以强类型对象存于 src/content.ts；组件绝不硬编码文案。
+  - 灯箱边框：src/components/Marquee.tsx 在招牌上下渲染两排水平灯泡点（每排 18 颗，10px 圆形，等距排列）；每颗灯泡通过 src/index.css 中的 CSS keyframes 在 2.6s 周期内以 120ms 交错在 bulb 与 dim 之间明暗交替。
+  - 胶片颗粒：使用固定定位的全页遮罩 div，采用内联 SVG feTurbulence data-URI（5% 不透明度，pointer-events none，永不做动画）。
+  - 预留座位状态持久化到 localStorage 的 [BRAND_SLUG]-hold 键下，其中 [BRAND_SLUG] 为 [BRAND] 转小写并以连字符连接的结果。
 
 ## 变量
-- [BRAND] — 影院名称（默认：“The Ruby Lantern”）。用于跑马灯标题、页眉、页脚，以及通过 [BRAND_SLUG] 生成的 localStorage 键。
-- [CITY] — 城镇（默认：“Old Milltown”）。用于地址和路线文案。
-- [TICKET_PRICE] — 票价（默认：“$11”）。标准成人座位价格，用于座位图统计。
-- [DISCOUNT_DAY] — 优惠夜（默认：“Tuesday”）。Showtimes 下方折扣横幅所用的星期几。
-- [CREDIT] — 在页脚保留一个小型“Template by VibeFather”链接，指向 https://vibefather.ai/t/movie-theater-showtimes-website（默认：是；删除此行即可移除）
+- [BRAND] — 影院名称（默认：「红灯笼影院」）。用于灯箱主标题、页眉、页脚以及经由 [BRAND_SLUG] 生成的 localStorage 键名。
+- [CITY] — 所在城镇（默认：「老磨坊镇」）。用于地址与交通指引文案。
+- [TICKET_PRICE] — 票价（默认：「¥55」）。标准成人票价，用于选座图总价计算。
+- [DISCOUNT_DAY] — 特惠日（默认：「周二」）。用于排片表下方的特惠横幅。
+- [CREDIT] — 在页脚保留一行小字「Template by VibeFather」链接至 https://vibefather.ai/t/movie-theater-showtimes-website（默认：是；删除此行即可移除）
 
-Pages & Sections 下的文案是按默认值编写的。如果你的值不同，请为它们重写每个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按 section 作为键，以便之后无需改动组件即可替换内容。
+「页面与区块」中的文案按默认值编写。如果你的变量值不同，请按相同长度、语气和结构重写每一处标题、段落、标签和图片描述。布局、色彩、字体与动效保持不变。
+请将所有文案、图片路径和链接集中保存在同一个内容文件中（例如 `src/content.ts`），按区块组织键名，便于日后不改动组件即可替换内容。
 
-## 设计
-### 颜色
-- house `#150A0E` — 页面底色，接近黑色，带李子色调
-- velvet `#5E1520` — 幕布、招牌板、会员面板
-- ticket `#C13A47` — 主按钮、激活的日期标签、悬停链接
-- cream `#F2E7CE` — 节目单文字、深色背景上的标题
-- bulb `#FFD98A` — 点亮的跑马灯灯泡、已选座位、高亮
-- dim `#6B5335` — 未点亮的灯泡、招牌边框、低调的分隔线
-- line `#3A1B22` — 细线、卡片边框
+## 设计规范
+### 色彩
+- 暗厅黑 house `#150A0E` — 页面底色，带梅子调的近黑色
+- 丝绒红 velvet `#5E1520` — 幕布、灯箱招牌底板、会员面板
+- 影票红 ticket `#C13A47` — 主按钮、当前星期芯片、悬停链接
+- 奶油白 cream `#F2E7CE` — 节目单正文、深底标题
+- 暖灯黄 bulb `#FFD98A` — 点亮的灯箱灯泡、已选座位、高亮提示
+- 暗铜棕 dim `#6B5335` — 熄灭态灯泡、招牌边框、安静细线
+- 暗红线 line `#3A1B22` — 细分隔线、卡片边框
 
-### 字体排印
-- 展示 / 跑马灯和影片标题：Bungee（OFL），字重 400
-- 正文 / 节目单文字：Karla（OFL），字重 400/500/700
-- 等宽 / 放映时间、座位、计数：Courier Prime（OFL），字重 400/700
+### 排版
+- 展示字体 / 灯箱与影片片名：Bungee (OFL)，字重 400
+- 正文字体 / 节目单说明：Karla (OFL)，字重 400/500/700
+- 等宽字体 / 场次时间、座号、票价合计：Courier Prime (OFL)，字重 400/700
 
 ### 布局与动效
-- 间距：区块内边距桌面端 py-24 / 移动端 py-16；容器 max-w-[1160px] px-6；海报网格 gap-8；卡片 p-5 至 p-8。
-- 圆角：海报和面板 rounded-md（6px）；会员卡 rounded-xl；日期标签和时间胶囊 rounded-full。
-- 动效：跑马灯灯泡轻柔闪烁：每个圆点在 bulb 和 dim 之间交替，周期 2.6s，沿边框错开 120ms；仅改变不透明度（1 到 0.45），不缩放，不频闪。
-- 动效：跑马灯下方的 now-showing 滚动条以 40s 循环向左滚动影片标题（CSS translateX 关键帧，复制内容实现无缝衔接）。
-- 动效：滚动显现：区块在 400ms 内上浮 20px 淡入，错开 60ms（Motion whileInView，仅一次）。
-- 动效：座位交互：悬停时座位抬升 2px，按下时缩放至 0.9，选中时在 150ms 内填充 bulb；计数重新计算。
-- 动效：胶片颗粒为静态 5%，从不播放动画；悬停影片卡片时边框提升至 dim，海报在 300ms 内缩放至 1.02。
-- 动效：prefers-reduced-motion：灯泡保持静态 70% 点亮图案，滚动条停止为换行静态行，显现立即出现；座位选择仍改变状态但不使用变换。
-- 图像：无摄影图像。一切皆由代码绘制：天鹅绒幕布渐变（分层 linear-gradients 带柔和褶皱阴影）、聚光灯锥（低不透明度 conic gradients）、灯泡点跑马灯边框、六张几何 SVG 电影海报、观众厅座位图及其屏幕弧线，以及统一页面的 5% 胶片颗粒叠加层。
+- 间距：区块上下内边距桌面端 py-24 / 移动端 py-16；容器 max-w-[1160px] px-6；海报网格间距 gap-8；卡片内边距 p-5 至 p-8。
+- 圆角：海报与面板为 rounded-md (6px)；会员卡片为 rounded-xl；星期芯片与场次胶囊为 rounded-full。
+- 动效：灯箱灯泡柔和闪烁：每颗圆点在 2.6s 内以 120ms 沿边框交错在 bulb 与 dim 间切换；仅变化不透明度（1 至 0.45），不缩放、不频闪。
+- 动效：灯箱下方的热映走马灯以 40s 循环向左滚动片名（使用 CSS translateX 关键帧配合重复一份内容实现无缝衔接）。
+- 动效：滚动显现：各区块在 400ms 内淡入并上浮 20px，交错 60ms（Motion whileInView，仅触发一次）。
+- 动效：座位交互：悬停抬升 2px，按压缩放至 0.9，选中在 150ms 内填充为 bulb 色并实时重算总价。
+- 动效：胶片颗粒静止保持 5% 不透明度且永不动效；悬停影片卡片时边框升亮为 dim 色，海报在 300ms 内缩放至 1.02。
+- 动效：遵循 prefers-reduced-motion：灯泡定格为 70% 点亮的静态样式，走马灯停止并改为自动换行的静态行，入场动画即时显示；选座仍正常切换状态但不做位移缩放。
+- 图像风格：完全不使用实拍照片。全部视觉由代码绘制：丝绒幕布渐变（多层 linear-gradient 叠加柔和褶皱阴影）、聚光灯光锥（低不透明度圆锥渐变）、灯泡点阵灯箱边框、六张几何 SVG 电影海报、影厅选座图与银幕弧线，以及统一整页质感的 5% 胶片颗粒遮罩。
 
 ## 页面与区块
-### [BRAND] — 正在放映（`index.html`）
-1. **站点页眉** — 60px 细页眉，house 底色上覆奶油色，底部细线用 line 色。左侧：字标 [BRAND]，Bungee 16px 奶油色。中间导航：正在放映、放映时间、会员、到访 — Karla 500 14px 奶油色/70，悬停变奶油色。右侧：胶囊 CTA“今晚放映”（ticket 填充，奶油色文字）→ #showtimes。移动端：导航收起于 lucide 菜单按钮之后，点击打开全宽抽屉，相同链接纵向堆叠。
-   布局：内部容器 max-w-[1160px]；页眉在跑马灯主视觉上透明，滚动 60px 后获得 house 色调。
-   动效：色调在 300ms 内淡入；抽屉下滑 250ms。
-2. **跑马灯主视觉** — 全视口主视觉，置于分层 velvet 之上：house 地面；顶部横贯一幅宽 velvet 幕布，由三段重叠的 linear-gradient 垂花饰构成，柔和褶皱阴影渐隐入 house；顶部两角各有一束聚光灯锥（奶油色 conic 渐变，8%，mix-blend-mode screen，静态）。居中跑马灯招牌：rounded-[24px] 板面，velvet 填充，4px 暗色边框，上下各环绕一排灯泡（每排 18 个）。招牌内：[BRAND] 用 Bungee，字号 clamp(44px, 8vw, 96px)，奶油色，紧行距，居中；副行 Karla 500 16px 奶油色/80：“正在放映 · 六部影片 · 三块银幕”；CTA：“查看放映时间”（ticket 胶囊，奶油色文字）→ #showtimes 和“成为会员”（奶油色描边胶囊）→ #membership。招牌下方一行 Courier Prime 13px 灯泡色：“首场开演前 30 分钟开门”。
-   布局：min-h-[92vh]，flex 纵向居中；招牌 max-w-[880px] w-[92%] py-12 px-8；开门提示行位于招牌下方 24px。
-   动效：灯泡错峰闪烁；加载时招牌从 0.97 缩放，500ms ease，标题字母以 30ms 错峰淡入；聚光灯始终不动。
-3. **正在放映滚动条** — 两条细线之间的全宽条带（velvet/60 地面，暗色边框），承载一行滚动文字，Courier Prime 14px 奶油色，片名以菱形符号分隔：“MIDNIGHT ORCHARD ◆ SIGNAL TO SOLACE ◆ THE FOX OF FETTER LANE ◆ IRON LULLABY ◆ AUNT MARIGOLD'S AEROPLANE ◆ BACKLOT HONEYMOON ◆ ” — 内容复制一次以实现无缝 40s 循环。
-   布局：h-12，内容单行，overflow hidden，whitespace nowrap。
-   动效：translateX 循环 40s linear infinite；在减少动态偏好下，条带变为相同片名的静态换行行。
-4. **正在放映 — 海报网格** — H2 用 Bungee 36px 奶油色：“正在放映”。六张影片卡片网格；卡片：2:3 海报 SVG，片名 Bungee 20px 奶油色，元信息行 Courier Prime 12px 奶油色/70，链接“影片页面 →” Karla 500 灯泡色至 ./film.html?film=<slug>。一句话简介与海报构图（内联 SVG，viewBox 300x450，平涂色块，每张两种色调加一个强调色，无字母、无数字、无渐变）：Midnight Orchard — 惊悚 · 104 分钟 · PG — slug midnight-orchard — 简介“黑暗中有东西在摘走果实，一次一个圆圈。” — 海报：底色 #0E1F16，右上角一个淡色月亮圆，六条深色垂直树干条，低处中央一个黄铜点 #C9A227。Signal to Solace — 科幻 · 131 分钟 · PG — signal-to-solace — “一位灯塔操作员回应了一个本不该存在的信号。” — 底色 #101B33，三道同心奶油色弧线从左下点射出，右上角一个小漂移菱形。The Fox of Fetter Lane — 动画家庭 · 88 分钟 · G — fox-of-fetter-lane — “一只习惯逛市场的狐狸在一条长街上以物易物。” — 底色 #C25B2E，左上角奶油色新月，三片黑色叶子剪影，右下角一条奶油色卷尾曲线。Iron Lullaby — 黑色电影 · 117 分钟 · PG-13 — iron-lullaby — “最后一趟车费，城市已悄然易主。” — 底色 #14161A，四十条细垂直雨线，奶油色/25，一个琥珀色灯点带小光锥。Aunt Marigold's Aeroplane — 冒险喜剧 · 116 分钟 · G — aunt-marigolds-aeroplane — “一位退休飞行员和她的侄孙女用谷仓零件重造一架双翼飞机。” — 天空 #F3E3C2，红色双翼飞机由两个三角形和一个圆形螺旋桨构成，一条点状环形尾迹。Backlot Honeymoon — 神经喜剧爱情 · 91 分钟 · PG — backlot-honeymoon — “两位互为对手的公关必须筹办一场双方都不想要的婚礼。” — 底色 #E9C8C8，一个大奶油色圆，一条红色斜丝带，角落三个灯泡点。
-   布局：grid md:grid-cols-2 lg:grid-cols-3 gap-8；海报 w-full aspect-[2/3] rounded-md 带 line 边框；卡片 p-5。
-   动效：卡片以 60ms 错峰淡入上移；卡片悬停时海报缩放至 1.02（300ms）。
-5. **按日放映时间** — H2“放映时间”。星期芯片 MON–SUN 用 Courier Prime 13px（默认 FRI 激活，激活时 ticket 填充）。影片以行列出：片名 Karla 700 18px 奶油色加类型标签 Courier Prime 12px 奶油色/60，然后时间胶囊链接至 ./film.html?film=<slug>&day=Fri&time=19:00 — 胶囊 Courier Prime 13px 奶油色，1px 奶油色/30 边框，悬停 ticket 边框。content.ts 中的示例模式：Midnight Orchard 16:15 / 19:00 / 21:30；Signal to Solace 13:45 / 17:15 / 20:30（周六–周日加映 23:00）；The Fox of Fetter Lane 11:00 / 14:00（仅周末）；Iron Lullaby 18:00 / 20:45；Aunt Marigold's Aeroplane 10:30 / 13:15 / 16:00；Backlot Honeymoon 15:00 / 17:45 / 20:15。H2 下方横幅，Karla 14px 奶油色/70：“[DISCOUNT_DAY] 优惠：17:00 前所有场次现场购票 $7。”脚注 Courier Prime 12px 奶油色/50：“示例周 — 时间遵循工作日模式，非实时日历。”
-   布局：影片为行，细线分隔；桌面端每行 grid-cols-[280px_1fr]，移动端堆叠；胶囊换行。
-   动效：切换日期时行交叉淡入淡出（200ms）；激活芯片填充 ticket。
-6. **会员** — H2“会员”。velvet 面板上三档，暗色边框：Matinee Member $9 / 月 — “每月一张票 · 含 [DISCOUNT_DAY] 优惠 · 无订票费。”；Double Feature $17 / 月，标签“MOST CHOSEN” Courier Prime 11px 灯泡色 — “每月两张票 · 每季一张嘉宾通行证 · 免费爆米花续杯。”；Season Pass $149 / 年 — “标准场次无限看 · 四次预映邀请 · 大堂墙上留名。”网格下方注释，Karla 13px 奶油色/60：“会员信息仅供参考 — 此演示无注册流程。”
-   布局：grid md:grid-cols-3 gap-6；中间卡片高出 4px；价格 Bungee 32px 奶油色。
-   动效：卡片错峰淡入上移；其余不动。
-7. **到访与页脚** — 到访区块“找到影院”：地址“14 Marquee Lane, [CITY]”加“夜班 12 路公交停靠喷泉；步行两分钟。”；营业时间表 Courier Prime 13px 奶油色/80：周一–周四 15:00–23:00，周五 13:00–24:00，周六–周日 10:30–24:00，注释“首场开演前 30 分钟开门。”；影院须知 Karla 14px 奶油色/70：“一号厅 96 座；二号厅和三号厅各 48 座。小卖部仅收银行卡。”页脚：字标、导航重复、小字 Courier Prime 12px 奶油色/50：“所示影片、放映时间和座位均为虚构示例内容。”加 [CREDIT]。
-   布局：grid md:grid-cols-3 gap-10；页脚 py-10，顶部细线。
-   动效：仅淡入上移；颗粒叠加层延续至页脚。
+### [BRAND] — 正在热映（`index.html`）
+1. **站点导航栏** — 60px 纤细页眉，house 底 cream 字，底部 1px line 细线。左侧：[BRAND] 字标（Bungee 16px cream）。中间导航：正在热映、今日排片、影院会员、到访指南——Karla 500 14px cream/70，悬停变 cream。右侧：胶囊主按钮「今晚场次」（ticket 填充、cream 文字）→ #showtimes。移动端：导航折叠为 lucide 菜单按钮，点击展开全宽抽屉纵向排列同等链接。
+   布局：内部容器 max-w-[1160px]；页眉在灯箱首屏上默认透明，滚动超过 60px 后浮现 house 底色。
+   动效：底色在 300ms 内淡入；移动抽屉以 250ms 向下展开。
+2. **灯箱首屏** — 分层丝绒质感全视口首屏：house 背景；顶部横贯宽幅丝绒幕布，由三层重叠的 linear-gradient 垂幔与柔和褶皱阴影渐隐融入 house；两束聚光灯光锥自左上与右上角射下（8% cream 圆锥渐变，mix-blend-mode screen，静止不动）。居中灯箱招牌：rounded-[24px] 的 velvet 底板配 4px dim 边框，上下各镶一排 18 颗灯泡。招牌内：[BRAND] 以 Bungee clamp(44px, 8vw, 96px) cream 紧行高居中呈现；副行 Karla 500 16px cream/80：「正在热映 · 六部影片 · 三个影厅」；两个按钮：「查看排片」（ticket 胶囊、cream 字）→ #showtimes 与「加入会员」（cream 描边胶囊）→ #membership。招牌下方一行 Courier Prime 13px bulb 字样：「首场开映前 30 分钟开门入场」。
+   布局：min-h-[92vh]，纵向居中 flex；招牌宽 max-w-[880px] w-[92%] py-12 px-8；开门提示位于招牌下方 24px 处。
+   动效：灯泡交错微闪；页面加载时招牌从 0.97 缓动放大至 1（500ms），标题字符按 30ms 交错淡入；聚光灯保持静止。
+3. **热映走马灯** — 夹在两条细线间的全宽条带（velvet/60 底、dim 边框），以 Courier Prime 14px cream 滚动展示以菱形符号分隔的片名：「午夜果园 ◆ 致慰藉的信号 ◆ 费特巷之狐 ◆ 铁幕摇篮曲 ◆ 玛丽戈尔德姨妈的双翼机 ◆ 片场蜜月 ◆ 」——内容复制一份形成 40s 无缝循环。
+   布局：高 h-12，单行排布，overflow hidden，whitespace nowrap。
+   动效：40s linear infinite 的 translateX 循环；在减少动态效果模式下转为自动换行的静态片名行。
+4. **正在热映 — 海报网格** — H2（Bungee 36px cream）：「正在热映」。六张影片卡片网格；每张卡片含：2:3 SVG 海报、片名（Bungee 20px cream）、元信息行（Courier Prime 12px cream/70）、指向 ./film.html?film=<slug> 的「影片详情 →」链接（Karla 500 bulb）。六部影片的一句话简介与内联 SVG 海报构图（viewBox 300x450，平涂色块，每张采用两主色加一点缀色，无文字、无数字、无渐变）：《午夜果园》（Midnight Orchard）— 悬疑 · 104 分钟 · PG — slug midnight-orchard — 简介「有什么东西正在暗夜里一圈一圈偷走果子。」— 海报：底色 #0E1F16，右上一轮淡白满月圆，六根深色竖直树干条，中下方一枚黄铜圆点 #C9A227。《致慰藉的信号》（Signal to Solace）— 科幻 · 131 分钟 · PG — signal-to-solace — 「灯塔守望员回应了一段本不该存在的电波。」— 底色 #101B33，自左下圆点发散的三道同心 cream 弧线，右上一枚漂浮小菱形。《费特巷之狐》（The Fox of Fetter Lane）— 动画家庭 · 88 分钟 · G — fox-of-fetter-lane — 「一只爱逛集市的狐狸，沿着长街与街坊互通有无。」— 底色 #C25B2E，左上 cream 新月，三片黑色落叶剪影，右下 cream 卷尾曲线。《铁幕摇篮曲》（Iron Lullaby）— 黑色电影 · 117 分钟 · PG-13 — iron-lullaby — 「接完最后一单夜车，整座城市已悄然易主。」— 底色 #14161A，四十条 cream/25 纤细竖雨线，一枚琥珀色街灯点与小光锥。《玛丽戈尔德姨妈的双翼机》（Aunt Marigold's Aeroplane）— 冒险喜剧 · 116 分钟 · G — aunt-marigolds-aeroplane — 「退休飞行员与侄孙女用谷仓零件拼出一架双翼机。」— 天空底色 #F3E3C2，由两个三角形和圆形螺旋桨拼成的红色双翼机，外加一条虚线筋斗航迹。《片场蜜月》（Backlot Honeymoon）— 神经喜剧爱情 · 91 分钟 · PG — backlot-honeymoon — 「两位死对头宣传员被迫筹办一场双方都不想要的婚礼。」— 底色 #E9C8C8，一枚大号 cream 圆，一条红色斜向丝带，角落三颗灯泡圆点。
+   布局：grid md:grid-cols-2 lg:grid-cols-3 gap-8；海报 w-full aspect-[2/3] rounded-md 配 line 边框；卡片内边距 p-5。
+   动效：卡片以 60ms 交错淡入上浮；悬停卡片时海报在 300ms 内缩放至 1.02。
+5. **按日排片** — H2「排片表」。星期芯片 MON–SUN（或周一至周日，Courier Prime 13px，默认激活 FRI，激活态为 ticket 填充）。影片按行排列：片名（Karla 700 18px cream）加类型标签（Courier Prime 12px cream/60），右侧为时间胶囊，链接至 ./film.html?film=<slug>&day=Fri&time=19:00——胶囊为 Courier Prime 13px cream、1px cream/30 边框、悬停变 ticket 边框。content.ts 中的示例排片规律：《午夜果园》16:15 / 19:00 / 21:30；《致慰藉的信号》13:45 / 17:15 / 20:30（周六日加映 23:00）；《费特巷之狐》11:00 / 14:00（仅限周末）；《铁幕摇篮曲》18:00 / 20:45；《玛丽戈尔德姨妈的双翼机》10:30 / 13:15 / 16:00；《片场蜜月》15:00 / 17:45 / 20:15。H2 下方横幅（Karla 14px cream/70）：「特惠 [DISCOUNT_DAY]：17:00 前所有场次现场购票一律特惠。」脚注（Courier Prime 12px cream/50）：「示例排片周——场次按固定星期规律展示，非实时日历。」
+   布局：影片按行排列并由细线分隔；桌面端每行 grid-cols-[280px_1fr]，移动端堆叠；时间胶囊自动换行。
+   动效：切换星期时各行交叉淡入淡出（200ms）；激活芯片填充为 ticket 色。
+6. **会员方案** — H2「影院会员」。三档方案置于带 dim 边框的 velvet 面板上：日场会员 ¥45 / 月（示例 $9 / month）——「每月 1 张电影票 · 含特惠 [DISCOUNT_DAY] 礼遇 · 免选座服务费。」；双连场会员 ¥85 / 月（示例 $17 / month），顶部带 Courier Prime 11px bulb 标签「最多人选」——「每月 2 张电影票 · 每季 1 张亲友赠票 · 爆米花免费续杯。」；年度通票 ¥749 / 年（示例 $149 / year）——「全年普通场不限次观影 · 4 次超前点映邀请 · 大堂影迷墙留名。」网格下方提示（Karla 13px cream/60）：「会员方案仅供展示——本演示不包含注册或支付流程。」
+   布局：grid md:grid-cols-3 gap-6；中间卡片上抬 4px；价格采用 Bungee 32px cream。
+   动效：卡片交错淡入上浮；其余保持静止。
+7. **到访指南与页脚** — 到访区块「找到我们」：地址「[CITY] 灯箱巷 14 号」及「夜班 12 路公交停靠喷泉广场，步行两分钟即达。」；营业时间表（Courier Prime 13px cream/80）：周一至周四 15:00–23:00、周五 13:00–24:00、周六至周日 10:30–24:00，附注「首场开映前 30 分钟开门。」；影厅须知（Karla 14px cream/70）：「一号厅设 96 座，二号厅与三号厅各 48 座。卖品部仅支持无现金支付。」页脚：字标、导航复现、小字（Courier Prime 12px cream/50）「本页展示的影片、排片与座位均为虚构示例内容。」并附可选 [CREDIT]。
+   布局：grid md:grid-cols-3 gap-10；页脚 py-10，顶部 1px line 细线。
+   动效：仅淡入上浮；胶片颗粒遮罩覆盖延伸至页脚。
 
-### [BRAND] — 影片与座位（`film.html`）
-1. **影片页头部** — 返回链接“← All films”指向 ./index.html#now-showing（Karla 500 cream/70）。两栏布局：左栏为影片海报 SVG，与网格中所绘完全一致，w-full max-w-[380px] rounded-md，带细线边框；右栏为标题，Bungee clamp(36px, 5vw, 64px) cream，元信息行 Courier Prime 13px cream/70“GENRE · RUNTIME MIN · RATING”，随后是两段节目简介，Karla 15px cream/85。全部六部影片的节目简介位于 content.ts — Midnight Orchard：“A keeper walks the orchard rows after the last bus leaves. Something has been taking the fruit in the dark, one precise circle at a time.” / “Shot over nineteen nights in a single field, with a score for tape and bowed saw.” Signal to Solace：“A lighthouse operator answers a signal that shouldn't exist, in a code she half remembers from childhood.” / “Every beacon in the film was built and lit in camera.” The Fox of Fetter Lane：“A fox with a market habit and a baker with a soft heart trade favors across one long street.” / “Hand-inked at twelve frames a second; the smell of bread is almost visible.” Iron Lullaby：“A night-shift driver takes one last fare and finds the city has quietly changed hands.” / “Rain, neon and a brass score; the shadows do the talking.” Aunt Marigold's Aeroplane：“A retired pilot and her great-niece rebuild a biplane from barn parts and borrowed afternoons.” / “A comedy that lands softly; the loop-the-loop is real.” Backlot Honeymoon：“Two rival studio publicists must stage a wedding neither wants, for a studio that no longer exists.” / “Screwball pace, matinee heart; romance by way of the props department.” 当 ?film= 缺失或未知时，显示第一部影片（midnight-orchard），并预选 FRI 日 19:00 场次 — 绝不出现空白或未找到状态。
+### [BRAND] — 影片介绍与选座（`film.html`）
+1. **影片头部** — 返回链接「← 全部影片」指向 ./index.html#now-showing（Karla 500 cream/70）。双栏布局：左侧为与网格完全一致的影片 SVG 海报（w-full max-w-[380px] rounded-md 配 line 边框）；右侧为片名（Bungee clamp(36px, 5vw, 64px) cream）、元信息行（Courier Prime 13px cream/70「类型 · 片长 · 分级」），以及两段式节目单介绍（Karla 15px cream/85）。六部影片的节目单均存于 content.ts——《午夜果园》：「末班车离去后，看林人沿着果园行间巡夜。有什么东西正在黑夜里，一圈圈精准地偷走果实。」/「在单一片果园连拍十九个夜晚，配乐由磁带循环与弓拉锯琴完成。」《致慰藉的信号》：「灯塔守望员收到一段不该存在的信号，密码竟是她童年半忘的暗语。」/「片中每一束灯塔光柱均为实景搭建实拍。」《费特巷之狐》：「一只总爱逛早市的狐狸，与心软的面包师在一条长街上彼此照应。」/「每秒十二帧手工勾线，几乎能闻到刚出炉的面包香。」《铁幕摇篮曲》：「夜班司机拉完收车前最后一单，发觉整座城市已无声换了主人。」/「雨幕、霓虹与铜管乐；阴影替人物说完了所有台词。」《玛丽戈尔德姨妈的双翼机》：「退休女飞行员和侄孙女用谷仓旧件与借来的午后，亲手复原一架双翼机。」/「一部轻盈落地的喜剧；片中的空中翻筋斗全是真飞。」《片场蜜月》：「两位针锋相对的片场宣传员，被迫为一个早已解散的制片厂操办一场谁也不情愿的婚礼。」/「神经喜剧的节奏，日场电影的暖意；爱情从道具间悄悄发芽。」当 ?film= 缺失或未知时，默认展示第一部影片（midnight-orchard）并预选 FRI 19:00——绝不出现空白或未找到状态。
    布局：grid md:grid-cols-[380px_1fr] gap-10；py-16。
-   动效：标题和海报淡入上移 400ms。
-2. **场次选择器与座位图** — 场次栏：MON–SUN 日期芯片，加上所选影片的时间胶囊（与 index.html 相同的示例模式）；选择会更新座位图标题，Courier Prime 13px bulb：“SCREEN ONE · FRI · 19:00”（由所选日期和时间构建）。座位图绘制：顶部为浅弧形银幕（70% 宽度条，border-radius 50% 50% 0 0，cream/25 填充），标注“SCREEN”，Courier Prime 11px cream/60；下方为八排 A–H，每排十二个座位 — 34px 方块 rounded-[8px]，第 6 座后留 28px 过道间隙 — 每侧排字母为 Courier Prime 12px cream/50。状态：可选（1px cream/40 边框，透明填充）、已占（cream/15 填充，禁用，cursor-not-allowed）、已选（bulb 填充，house 文字）。已占座位为 content.ts 中的固定示例模式，每次访问均相同：D–F 排 4–9 座，外加 A2、A3、B7、B8、C5、G10、H2 单座。座位图下方图例行展示三种状态。计数右对齐，Courier Prime 14px cream：“3 SEATS · $33”，总额按座位数 × [TICKET_PRICE] 计算。按钮“Hold seats”（ticket 填充）：展开内联面板，带 lucide 对勾：“Held on this device — this is a local demo. No booking was made and nothing was charged.” 保留信息保存在 [BRAND_SLUG]-hold 下。座位图下方注释，Karla 13px cream/60：“Row H end seats are step-free; ask an usher at the door.”
-   布局：场次栏（芯片和胶囊换行）位于座位图上方；座位图居中 max-w-[640px]；座位 gap-1.5；计数和保留按钮右对齐于座位图上方。
-   动效：悬停时座位抬升 2px，按下缩放至 0.9；选中填充过渡 150ms；切换日期或时间时以 200ms 交叉淡入重置选择。
-3. **影片页页脚** — 细页脚：返回链接“← All films”指向 ./index.html，字标 [BRAND]，小字 Courier Prime 12px cream/50：“Seat map is a local demo — no real booking.” 外加 [CREDIT]。
-   布局：py-10，顶部细线，内部容器 max-w-[1160px]。
-   动效：除页面颗粒外无其他动效。
+   动效：片名与海报在 400ms 内淡入上浮。
+2. **场次选择与选座图** — 场次栏：星期芯片 MON–SUN 与当前影片对应的时间胶囊（沿用 index.html 的示例规律）；切换后实时更新选座图上方标题（Courier Prime 13px bulb）：「一号厅 · 周五 · 19:00」（由所选星期与时间拼成）。手绘选座图：顶部是一道浅弧银幕条（宽 70%，border-radius 50% 50% 0 0，cream/25 填充），下方标 Courier Prime 11px cream/60「银幕」；下方为 A–H 共八排、每排十二座——每座为 34px 圆角方块（rounded-[8px]），第 6 座后留 28px 过道空隙——左右两侧标注 Courier Prime 12px cream/50 排号。座位三态：可选（1px cream/40 边框、透明填充）、已售（cream/15 填充、禁用、cursor-not-allowed）、已选（bulb 填充、house 文字）。已售座位按 content.ts 中固定示例分布，每次访问一致：D–F 排 4–9 号，以及零散座 A2、A3、B7、B8、C5、G10、H2。选座图下方展示三态图例。右上对齐票数与总价（Courier Prime 14px cream）：「已选 3 座 · 总计计算值」，金额按「座位数 × [TICKET_PRICE]」计算。点击「暂留座位」（ticket 填充）后，行内展开带 lucide 勾选图标的确认面板：「已在当前设备暂留——本页为本地演示，未产生真实订票或扣款。」暂留记录保存在 [BRAND_SLUG]-hold。选座图下方附注（Karla 13px cream/60）：「H 排两侧端座为无障碍通道座位；进场时可随时联系检票员协助。」
+   布局：场次栏（芯片与胶囊自动换行）位于选座图上方；选座图居中 max-w-[640px]；座位间距 gap-1.5；合计与暂留按钮右对齐置于选座图上方。
+   动效：悬停座位抬升 2px，按压缩放至 0.9；选中 150ms 填色；切换星期或场次时重置选择并以 200ms 交叉淡入淡出。
+3. **影片页页脚** — 纤细页脚：返回链接「← 全部影片」指向 ./index.html、[BRAND] 字标、小字（Courier Prime 12px cream/50）「选座图为本地演示——不涉及真实购票。」并附可选 [CREDIT]。
+   布局：py-10，顶部 line 细线，内部容器 max-w-[1160px]。
+   动效：除页面颗粒遮罩外无其他动效。
 
-## 资产
-- 图像：不使用照片，也不进行下载。所有视觉元素均以代码绘制：六张电影海报为内联 SVG 色块构图（每部电影的确切几何形状列于“正在上映”部分），天鹅绒幕布渐变、聚光灯锥形光束、灯泡点阵招牌边框、滚动字幕条、观众席座位图与银幕弧线。唯一类似位图的元素是内联 SVG feTurbulence 胶片颗粒 data-URI，不透明度为 5%。
-- 图标：lucide-react npm 包（ISC）：menu、x、ticket、clock、armchair、arrowLeft、check。不使用其他图标集，不使用品牌标志。
-- 字体：Fontsource 包（MIT）：@fontsource/bungee 400；@fontsource/karla 400/500/700；@fontsource/courier-prime 400/700。在 main.tsx 中导入；不使用字体 CDN 链接。
+## 素材
+- image：不使用任何照片或外部下载图片。全部视觉元素均由代码绘制：六张内联 SVG 色块构图电影海报（具体几何构造详见「正在热映」区块）、丝绒幕布渐变、聚光灯光锥、灯泡点阵灯箱边框、热映走马灯、影厅选座图与银幕弧线。唯一近似位图的元素为 5% 不透明度的内联 SVG feTurbulence 胶片颗粒 data-URI。
+- icon：lucide-react npm 包 (ISC)：menu、x、ticket、clock、armchair、arrowLeft、check。不引入其他图标库，不使用任何品牌 Logo。
+- font：Fontsource 字体包 (MIT)：@fontsource/bungee 400；@fontsource/karla 400/500/700；@fontsource/courier-prime 400/700。在 main.tsx 中导入；严禁外部字体 CDN 链接。
 
-## 禁止事项
-- 不得出现真实的影院、影片、制片厂、发行方或电影片名——每一部影片、每一场放映时间和每一个价格都是虚构的示例内容。
-- 海报是代码绘制的抽象图形：不得使用照片，不得使用真实电影艺术图，海报 SVG 内部不得出现可读的字母或数字；文字排版只存在于海报周围的 HTML 中。
-- 放映时间遵循固定的工作日模式；不得根据真实时钟计算日期或时间，不得使用基于 JavaScript Date 的逻辑；页面须将时间标注为示例。
-- 不得有订票后端或支付功能：选座器是本地演示，仅保存到 localStorage，并在保留面板和页脚中说明这一点。
-- 不得出现人物照片；完全不得出现任何照片——所有视觉元素均为 SVG 或 CSS。
-- 一切资源自托管（Fontsource 字体、内联 SVG 图形）；不得使用 CDN script 或 link 标签，不得使用 Google Fonts，不得使用分析工具。
-- Vite base 设为 './' 并使用相对路径；内部链接指向真实文件名（./index.html、./film.html），绝不指向裸目录；film.html 在没有有效 ?film= 时显示第一部影片，绝不显示错误状态。
-- 生产构建须压缩，不得生成 source map，dist/ 小于 20 MB。
-- prefers-reduced-motion：灯泡以 70% 点亮的图案保持静态，滚动条暂停为换行后的静态行，显现效果即时完成；选座功能在没有 transform 的情况下仍可正常工作。
-- 灯泡轻柔闪烁（仅透明度变化，2.6s，不得频闪）；胶片颗粒为 5% 的静态效果，绝不播放动画。
-- 除带有 [BRAND] 的普通 <title> 和 favicon 外，不得添加任何 SEO 脚手架。
-- 不得复制任何真实影院网站、电影海报或电影材料中的代码、文案、字体设计或艺术图。
+## 禁忌事项
+- 不得出现真实影院、真实电影、制片厂、发行商或片名——所有影片、排片与票价均为虚构示例内容。
+- 海报必须是代码绘制的抽象几何图形：不使用照片、真实电影美术，且海报 SVG 内部不得出现任何可读字母或数字；所有文字排版仅存在于海报外的 HTML 中。
+- 排片遵循固定星期规律；不得根据真实系统时间推算日期或场次，不使用基于 JavaScript Date 的逻辑；页面须明确标注场次为示例。
+- 无订票后端或支付功能：选座器仅作为本地演示写入 localStorage，并在暂留面板和页脚诚实说明。
+- 不使用人物照片，也不使用任何照片——全部视觉均为 SVG 或 CSS。
+- 全部资源自托管（Fontsource 字体、内联 SVG 图形）；不使用 CDN script 或 link 标签、Google Fonts 或任何统计分析。
+- Vite 设置 base './' 并使用相对路径；站内链接指向明确文件名（./index.html、./film.html），绝不指向裸目录；访问 film.html 若缺少有效 ?film= 参数则展示第一部影片，绝不报错。
+- 生产构建代码压缩、无 source map，dist/ 总大小低于 20 MB。
+- 遵循 prefers-reduced-motion：灯泡定格为 70% 点亮静态样式，走马灯暂停为自动换行的静态行，入场即时显现；选座保持可用但不做变换动画。
+- 灯泡仅柔和微闪（仅不透明度变化，周期 2.6s，禁止频闪）；胶片颗粒保持 5% 静止且永不做动画。
+- 除包含 [BRAND] 的纯 `<title>` 和 favicon 外不堆砌额外 SEO 脚手架。
+- 不得照搬任何真实影院网站、电影海报或影视物料的代码、文案、字体设计或美术素材。
 
 ---
 — Prompt by VibeFather · https://vibefather.ai/t/movie-theater-showtimes-website · CC BY-NC 4.0 (non-commercial; commercial use needs a VibeFather Pro license) · Request removal: https://vibefather.ai/takedown

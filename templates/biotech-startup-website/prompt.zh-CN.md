@@ -1,126 +1,127 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
 # 生物科技初创公司网站
 
-完全按照以下描述构建此网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
+请严格按照以下说明构建本网站。将 `[VARIABLES]` 替换为你自己的内容，其余部分保持不变。
 
 ## 简介
-为 [BRAND] 打造的单页营销网站。[BRAND] 是一家虚构的科学公司，其 [PLATFORM] 平台专注于 [FOCUS]。页面以首屏开场，核心是一个由代码绘制的大型分子，在画布上旋转，背景是淡淡的点阵网格，其后有两个漂移的细胞形状。接着分三步介绍平台（问题、三步方法、带绘制示意图的机制），以阶段表格呈现研发管线（Discovery、Preclinical、Phase I、Phase II），配有虚构的 [PROGRAM_PREFIX] 代码和胶囊状状态标签；随后是带数字递增动画的指标带、一份虚构的出版物列表（附通用期刊描述）、一排字母组合方块组成的团队展示，以及一条包含三个职位的招聘条。静态站点，无后端，无表单；两个 CTA 均为 mailto 链接。所有视觉元素均由代码绘制。
+为虚构科学公司 [BRAND] 构建单页品牌营销网站，其自研平台 [PLATFORM] 专注于 [FOCUS]。页面以首屏视觉锚点开篇：一块大幅代码绘制的分子模型在浅淡点阵网格上的 Canvas 中持续旋转，背后衬以两枚缓缓漂移的细胞轮廓。随后页面分三步阐释技术平台（行业痛点、三步法流程、附代码绘制机制示意图的作用机理），以阶段表格呈现研发管线（探索期、临床前、一期、二期），配以虚构的 [PROGRAM_PREFIX] 项目编号与胶囊状状态标签；接着展示带数字递增动画的数据指标带、附带通用期刊描述的虚构论文列表、由姓名首字母徽章构成的团队行，以及包含三个在招岗位的招聘条带。纯静态站点，无后端、无表单，两个行动号召按钮均为 mailto 链接。所有视觉图形均由代码绘制。
 
-- 受众：正在评估该平台的前瞻性制药与农业科技合作伙伴、早期阶段投资者、科学与工程领域的求职者，以及寻找可信深度科技故事的记者。其次是任何科学或材料初创公司的创始人，他们希望拥有一种可信、安静、实验室般干净的品牌形象。
-- 目标：让技术型读者在一次滚动中确信 [BRAND] 运营着一个真实、严谨的平台：他们应能理解三步方法、记住阶段管线、将数字视为示例并予以信任，最终落在招聘或合作伙伴 CTA 上。
-- 语调：精确、冷静、自信。简短陈述句，具体示例数字，不炒作，无感叹号，无营销最高级。标题读起来像排版精良论文中的图注；等宽标签承载数据。
+- 目标受众：正在评估该技术平台的潜在药企与农业科技合作伙伴、早期投资人、科学与工程领域的求职者，以及寻找扎实硬科技选题的媒体记者；其次也适用于希望建立专业、克制、如实验室般洁净品牌形象的各类科学或新材料初创公司创始人。
+- 核心目标：让技术背景读者在一次顺畅浏览中确信 [BRAND] 运营着一套真实且严谨的平台——理解其三步法路径、记住分阶段研发管线、将示例数据视为可信参考，并最终流向招聘或合作联系入口。
+- 语气风格：精准、冷静、笃定。使用简短的陈述句和具体的示例数字，拒绝浮夸宣传、感叹号与营销最高级。标题读起来如精排学术论文的图注，等宽字体标签承载关键数据。
 
 ## 技术栈
 - 框架：Vite 5 + React 18 + TypeScript
 - 样式：Tailwind CSS 3.4
-- 库：react（MIT）、react-dom（MIT）、tailwindcss（MIT）、motion（MIT）、lucide-react（ISC）、vite（MIT）、typescript（Apache-2.0）、@fontsource/sora（OFL-1.1）、@fontsource/inter（OFL-1.1）、@fontsource/ibm-plex-mono（OFL-1.1）
-- 构建：`npm run build` → 静态文件输出到 `dist/`。无后端、无服务端代码、无外部 API。
-- 设置：
-  - 使用 react-ts 模板通过 npm create vite@latest 搭建脚手架，然后安装 tailwindcss 3.4、motion、lucide-react 以及三个 Fontsource 包。
-  - vite.config.ts：base './'，build { outDir: 'dist', sourcemap: false, assetsInlineLimit: 0 }。不要将 src/ 复制到 dist/ 中。
-  - tailwind.config.js：content 覆盖 index.html 和 src/**/*.{ts,tsx}；theme.extend.colors 映射精确的令牌：paper #fcfefd、ink #12262e、slate #5d6f7c、mist #e9f2f1、hairline #d8e5e3、teal #0e7c86、tealdeep #0a5a62、cellsoft #90a4ad；theme.extend.fontFamily：display ['Sora','sans-serif']、text ['Inter','sans-serif']、mono ['IBM Plex Mono','monospace']。
-  - 字体在 src/main.ts 中导入：@fontsource/sora/600.css、@fontsource/sora/700.css、@fontsource/inter/400.css、@fontsource/inter/500.css、@fontsource/inter/600.css、@fontsource/ibm-plex-mono/400.css、@fontsource/ibm-plex-mono/500.css。
-  - 文件布局：src/content.ts 存放所有字符串（hero、platform blocks、programs、metrics、publications、team、roles、footer）；src/molecule-data.ts 导出 ATOMS 和 BONDS；src/components/ 存放 Header、Hero、CellField、Molecule、Platform、Pipeline、Metrics、Publications、Team、Careers、Footer；src/App.tsx 组合它们；src/index.css 包含点阵网格工具类、关键帧和减少动态效果覆盖。
-  - 分子画布：DPR 感知（Math.min(devicePixelRatio, 2)）；动画循环仅在 hero 与视口相交且标签页可见时运行；在 prefers-reduced-motion 下，在 t = 0 时精确渲染一帧并停止。
-  - 滚动显现使用 motion/react 的 whileInView，once: true，viewport { margin: '-15% 0px' }；计数数字在 1.1 秒内以 ease-out 运行一次。
-  - 所有文案位于 src/content.ts。当任何变量值与默认值不同时，重写该处的文案以适配新的品牌、平台、焦点、总部和项目前缀，保持相同的长度、结构和语气。绝不在新值下保留默认文案。
-  - public/favicon.svg 按 Document 部分所述手写。<title>[BRAND]</title>，lang 'en'。在项目根目录编写 ASSETS.md，列出三个 Fontsource 包（OFL-1.1）、lucide-react（ISC）和手写 favicon（原创）。
+- 依赖库：react (MIT)、react-dom (MIT)、tailwindcss (MIT)、motion (MIT)、lucide-react (ISC)、vite (MIT)、typescript (Apache-2.0)、@fontsource/sora (OFL-1.1)、@fontsource/inter (OFL-1.1)、@fontsource/ibm-plex-mono (OFL-1.1)
+- 构建：`npm run build` → 生成静态文件至 `dist/`。无后端、无服务端代码、无外部 API。
+- 配置要点：
+  - 使用 `npm create vite@latest` 及 `react-ts` 模板初始化项目，随后安装 tailwindcss 3.4、motion、lucide-react 与三个 Fontsource 字体包。
+  - `vite.config.ts`：设置 `base: './'`，`build: { outDir: 'dist', sourcemap: false, assetsInlineLimit: 0 }`。切勿将 `src/` 复制到 `dist/` 中。
+  - `tailwind.config.js`：`content` 覆盖 `index.html` 与 `src/**/*.{ts,tsx}`；`theme.extend.colors` 精确映射以下色彩令牌：`paper` `#fcfefd`、`ink` `#12262e`、`slate` `#5d6f7c`、`mist` `#e9f2f1`、`hairline` `#d8e5e3`、`teal` `#0e7c86`、`tealdeep` `#0a5a62`、`cellsoft` `#90a4ad`；`theme.extend.fontFamily`：`display` `['Sora','sans-serif']`、`text` `['Inter','sans-serif']`、`mono` `['IBM Plex Mono','monospace']`。
+  - 在 `src/main.ts` 中引入字体：`@fontsource/sora/600.css`、`@fontsource/sora/700.css`、`@fontsource/inter/400.css`、`@fontsource/inter/500.css`、`@fontsource/inter/600.css`、`@fontsource/ibm-plex-mono/400.css`、`@fontsource/ibm-plex-mono/500.css`。
+  - 文件结构：`src/content.ts` 集中存放全部文案（首屏、平台模块、管线项目、指标、论文、团队、岗位、页脚）；`src/molecule-data.ts` 导出 `ATOMS` 与 `BONDS`；`src/components/` 包含 `Header`、`Hero`、`CellField`、`Molecule`、`Platform`、`Pipeline`、`Metrics`、`Publications`、`Team`、`Careers`、`Footer`；`src/App.tsx` 负责组合；`src/index.css` 包含点阵网格工具类、关键帧动画与减少动态效果覆盖规则。
+  - 分子模型 Canvas：适配 DPR（`Math.min(devicePixelRatio, 2)`）；动画循环仅在首屏进入视口且标签页可见时运行；在 `prefers-reduced-motion` 下仅渲染 `t = 0` 的静态一帧并停止循环。
+  - 滚动显隐采用 `motion/react` 的 `whileInView`（`once: true`，`viewport: { margin: '-15% 0px' }`）；数字递增动画仅在首次进入时以 `ease-out` 曲线在 1.1s 内完成。
+  - 所有文案集中维护在 `src/content.ts`。当任意变量偏离默认值时，必须据此重写全部文案以适配新的品牌、平台、研究方向、总部地址与项目前缀，并保持相同的字数、结构与语气，绝不残留默认文案。
+  - `public/favicon.svg` 按“文档与顶栏”章节说明手写。`<title>[BRAND]</title>`，`lang` 设为 `'zh-CN'`。在项目根目录编写 `ASSETS.md`，列明三个 Fontsource 字体包（OFL-1.1）、lucide-react（ISC）以及原创手写 favicon。
 
 ## 变量
-- [BRAND] — 公司名称（默认："Vantra Biosciences"）。文字标识、<title>、页脚和 mailto 链接都由它生成（partners@<brand-slug>.example）。
-- [PLATFORM] — 平台名称（默认："Loopfold"）。为内部平台自造的一个词；出现在 hero 副标题、approach 步骤和一个出版物标题中。
-- [FOCUS] — 平台所研究的内容（默认："protein circuits"）。小写短语，用于句子内部，例如 'nitrogen-fixing soil consortia'。
-- [HQ_LINE] — 总部地址行（默认："14 Meridian Lane, Cambridge, MA"）。页脚中的地址；其城市部分即团队卡片和职位卡片上显示的地点。
-- [PROGRAM_PREFIX] — 项目代码前缀（默认："VN-"）。管线项目代码由它构建：VN-241、VN-307、VN-318、VN-332、VN-345。
-- [CREDIT] — 在页脚保留一个指向 https://vibefather.ai/t/biotech-startup-website 的小链接 "Template by VibeFather"（默认：是；删除此行即可移除）
+- [BRAND] — 公司名称（默认值：「万萃生物科技」）。用于字标、`<title>`、页脚以及由此生成的 mailto 链接（`partners@<brand-slug>.example`）。
+- [PLATFORM] — 技术平台名称（默认值：「环折引擎」）。用于内部平台的原创词，出现在首屏副文案、三步法流程与一篇论文标题中。
+- [FOCUS] — 平台研究方向（默认值：「蛋白质回路」）。用于句中的短语，例如「固氮土壤菌群」。
+- [HQ_LINE] — 总部地址行（默认值：「上海市浦东新区经纬路 14 号」）。展示在页脚中，其城市部分用于团队成员与在招岗位卡片的地点标注。
+- [PROGRAM_PREFIX] — 项目代码前缀（默认值：「VN-」）。管线项目编号据此生成：VN-241、VN-307、VN-318、VN-332、VN-345。
+- [CREDIT] — 在页脚保留一行小字「Template by VibeFather」，链接至 https://vibefather.ai/t/biotech-startup-website（默认：保留；删除本行即可移除）
 
-Pages & Sections 下的文案是按默认值撰写的。如果你的取值不同，请为它们重写每一个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块作为键，以便之后无需改动组件即可替换内容。
+以下“页面与区块”中的示例文案均基于默认值撰写。若你修改了变量值，请同步重写所有标题、段落、标签与配图说明——保持同等篇幅、语气与结构；布局、配色、字体与动效保持不变。
+请将全部文案、图片路径与链接集中存放在单一内容文件（例如 `src/content.ts`）中并按区块索引，便于后续无需修改组件即可整体替换内容。
 
-## 设计
-### 颜色
-- 纸白（Paper）`#fcfefd` — 全站页面底色；略带冷调的白色
-- 墨色（Ink）`#12262e` — 主文本、Phase II 实心标签、分子碳原子
-- 石板灰（Slate）`#5d6f7c` — 次要文本、Discovery 描边标签、未激活的表格圆点
-- 薄雾色（Mist）`#e9f2f1` — 方法步骤、招聘条带和团队卡片背后的面板底色
-- 细线色（Hairline）`#d8e5e3` — 1px 分隔线、表格网格、点阵圆点、卡片边框
-- 青绿色（Teal）`#0e7c86` — 唯一强调色：链接、按钮、Phase I 实心标签、Preclinical 描边标签、氮原子、焦点环
-- 深青绿色（Teal deep）`#0a5a62` — 按钮悬停状态、分子中的氧原子、强调下划线
-- 柔和细胞色（Cell soft）`#90a4ad` — 分子氢原子、未激活的阶段圆点、弱化的等宽标签
+## 设计规范
+### 色彩
+- 纸白 `#fcfefd` — 全局页面底色，略带冷调的纯净白
+- 墨青 `#12262e` — 主文字、二期实心状态标签、分子模型碳原子
+- 石板灰 `#5d6f7c` — 辅助正文、探索期描边标签、表格未激活圆点
+- 浅雾青 `#e9f2f1` — 三步法卡片、招聘条带与团队区块的浅底面板色
+- 细线灰 `#d8e5e3` — 1px 分隔线、表格网格线、点阵网格圆点、卡片边框
+- 实验室青 `#0e7c86` — 全站唯一强调色：链接、按钮、一期实心标签、临床前描边标签、氮原子、焦点环
+- 深实验室青 `#0a5a62` — 按钮悬停色、分子模型氧原子、强调下划线
+- 柔和细胞灰 `#90a4ad` — 分子模型氢原子、未激活阶段圆点、弱化等宽标签
 
-### 字体排印
-- 展示字体（字标、标题、项目名称、统计数字）：Sora（OFL），字重 600/700
-- 正文字体（正文、按钮、标签、说明文字）：Inter（OFL），字重 400/500/600
-- 等宽字体（眉题、项目代码、技术深度行、表头、小字）：IBM Plex Mono（OFL），字重 400/500
+### 字体排版
+- 展示标题（字标、主标题、项目名、统计数字）：Sora (OFL)，字重 600/700
+- 正文与界面（段落文案、按钮、状态标签、图注）：Inter (OFL)，字重 400/500/600
+- 等宽数据（眉标、项目编号、技术参数行、表头、小号免责声明）：IBM Plex Mono (OFL)，字重 400/500
 
 ### 布局与动效
-- 间距：全程 8px 垂直节奏。区块 py-28（桌面）/ py-16（移动端）；容器 max-w-[1160px]，带 px-6（移动端 px-5）。Hero 区 min-h-[92vh]，内容居中。眉题到标题 16px，标题到正文 20px，正文最大宽度 560px。表格单元格 py-5 px-4；项目列 260px，阶段列等宽。等宽眉题 12px、大写、letter-spacing 0.16em。
-- 圆角：状态标签和页头 CTA 使用 999px 胶囊形；分子卡片和机制面板 12px；按钮和输入框 6px；管线表格、细线分隔线和统计区块为 0。除代码绘制的细胞外，没有其他圆角形状。
-- 动效：分子画布：固定 18 原子模型绕 Y 轴以 0.16 rad/s 旋转，X 轴恒定倾斜 -18 度；正交投影，中心 (280,280)，缩放 80；深度因子为原子半径上的 1 - 0.18*zN，键透明度 0.92 - 0.38*mean(zN)；每帧由远及近绘制；离开屏幕或标签页隐藏时暂停循环。
-- 动效：细胞团块以 26 s 和 34 s 关键帧循环漂移（最多平移 20px、最多旋转 4 度，交替，ease-in-out）；在 prefers-reduced-motion 下停止。
-- 动效：区块入场：眉题、标题和正文上移 20px 并在 0.6 s 内淡入，间隔 90 ms 错开，仅一次，cubic-bezier(.2,.8,.2,1)。
-- 动效：管线：每个阶段列的标题下划线在列进入时以 0.5 s 从 scaleX 0 绘制到 1；其标签从 scale 0.85 弹出并淡入，间隔 80 ms 错开；向上滚动时已过去的列保持点亮。
-- 动效：指标从 0 开始以 1.1 s ease-out 计数一次；在减少动效模式下，最终数字立即渲染。
-- 动效：悬停微交互：按钮变暗为 Teal deep，并将 Lucide 箭头移动 3px；出版物标题绘制 2px Teal 下划线，scaleX 从 0 到 1；团队字母组合环从 40% 提亮到 100% Teal。
-- 动效：prefers-reduced-motion：分子在 t = 0 渲染一帧静态画面（仅倾斜），细胞静止，入场变为纯透明度淡入，计数器渲染最终值，标签渲染为最终状态。
-- 图像：一切均由代码绘制，没有任何位图：Hero 分子（canvas，下方为精确的原子和键数据）、两个漂移的细胞团块（SVG）、机制电路图（SVG）、管线标签和圆点、点阵背景（CSS radial-gradient）以及 favicon（手写 SVG）。没有照片、没有人物、没有标志、除字体和图标包外没有下载文件。调色板严格使用上述八个 token。
+- 间距：全站遵循 8px 垂直节奏。区块内边距桌面端 `py-28` / 移动端 `py-16`；容器最大宽度 `max-w-[1160px]`，左右内边距 `px-6`（移动端 `px-5`）。首屏 `min-h-[92vh]` 垂直居中对齐。眉标至标题 16px，标题至正文 20px，正文最大宽度 560px。表格单元格 `py-5 px-4`；项目列宽 260px，各阶段列等宽。等宽眉标 12px，全大写，字距 `0.16em`。
+- 圆角：状态胶囊标签与顶栏 CTA 按钮 999px 全圆角；分子模型卡片与机制示意图面板 12px；常规按钮与输入框 6px；研发管线表格、细分隔线与数据指标块 0px 直角。除代码绘制的有机细胞外，不使用其他圆润形状。
+- 动效：分子模型 Canvas：将固定的 18 原子模型在恒定 X 轴 -18 度倾角下，以 0.16 rad/s 绕 Y 轴匀速旋转；正交投影，中心 `(280,280)`，缩放系数 80；原子半径深度系数 `1 - 0.18*zN`，化学键透明度 `0.92 - 0.38*mean(zN)`；每帧由远及近绘制；离开视口或标签页隐藏时暂停循环。
+- 动效：细胞轮廓按 26s 与 34s 关键帧循环缓慢漂移（位移最大 20px，旋转最大 4 度，往返交替，`ease-in-out`）；开启 `prefers-reduced-motion` 时静止。
+- 动效：区块入场：眉标、标题与正文上移 20px 并淡入，时长 0.6s，依次错峰 90ms，仅触发一次，缓动 `cubic-bezier(.2,.8,.2,1)`。
+- 动效：研发管线：每个阶段列表头下划线在进入视口时用 0.5s 完成 `scaleX` 0 到 1 绘制；该列标签从 `scale 0.85` 弹出并淡入，错峰 80ms；向上回滚时已点亮的列保持激活态。
+- 动效：数据指标首次进入视口时从 0 递增至目标值，时长 1.1s，`ease-out`；开启减少动态效果时直接呈现最终数字。
+- 动效：悬停微交互：按钮加深至深实验室青且 Lucide 箭头右移 3px；论文标题下方绘制 2px 实验室青下划线（`scaleX` 0 到 1）；团队徽章圆环由 40% 实验室青提亮至 100%。
+- 动效：`prefers-reduced-motion`：分子模型仅渲染 `t = 0` 静态单帧（保留倾角），细胞静止，入场动画降级为纯透明度淡入，计数器直接显示终值，状态标签直接呈现最终状态。
+- 图像风格：全站视觉 100% 由代码绘制，不含任何位图：首屏分子模型（Canvas，严格使用下文给定的原子与化学键坐标数据）、两枚漂移细胞轮廓（SVG）、机制回路示意图（SVG）、管线状态标签与圆点、点阵网格背景（CSS `radial-gradient`）以及手写 SVG favicon。不使用照片、人物、Logo，除字体与图标包外不下载任何外部文件。全站色彩严格限定于上述八个色彩令牌。
 
 ## 页面与区块
 ### 首页（单页）(`index.html`)
-1. **文档与页头** — <title>[BRAND]</title>，lang 'en'。Favicon public/favicon.svg：32x32 圆角方块（rx 7），填充 Paper，带 1.5px Hairline 边框，内含一个微小的六环分子：六个 Teal 圆点 r 2.5 位于 12px 环上，以 1px Ink 键连接。页头：字标 '[BRAND]' 使用 Sora 700 18px Ink，最后一个字母后带一个 6px Teal 圆点；导航链接 Platform、Pipeline、Science、Team、Careers（Inter 500 14px Slate，悬停时 Ink 并带 2px Teal 下划线）；胶囊 CTA 'Partner with us'（Teal 填充，Paper 文字，6px 圆角）链接到 mailto:partners@vantra.example，由 BRAND slug 构建。
-   布局：粘性页头，top 0，z 50，bg paper/85 带 backdrop blur 8px，滚动 24px 后出现 1px Hairline 底部边框。高度 68px，内部容器与页面容器对齐。移动端：导航链接折叠为普通的 details 风格菜单（无需 JS 抽屉）：一个 'Menu' 等宽按钮切换 Paper 面板，五个链接堆叠；CTA 保持可见。
-   动效：滚动 24px 后页头边框和 4px 柔和阴影淡入。导航下划线在悬停时于 0.25 s 内绘制。
-2. **Hero** — 桌面端两列。左侧：等宽 eyebrow 12px 大写 Teal 'PROTEIN CIRCUITS, DESIGNED ON PURPOSE'；标题 Sora 700 clamp(44px, 5.4vw, 76px)，line-height 1.05，letter-spacing -0.02em，Ink：'Biology, compiled / with care.'（第二行自然换行）；正文 Inter 400 17px/1.65 Slate，max-width 520px：'[PLATFORM], our design platform, screens more than forty thousand variants a run, then tunes the winners until they keep their shape where they have to work. No cells are harmed in the making of this paragraph - only measured.'；CTA：实心 'Explore the platform'（Teal，Paper 文字，Lucide ArrowRight 16px）锚定到 #platform，以及描边 'See the pipeline'（1.5px Ink 边框）锚定到 #pipeline；其下方是等宽 12px Cell soft 统计行：'40K VARIANTS / RUN - 5 PROGRAMS - 92% ASSAY REPEATABILITY'。右侧：接下来描述的分子卡片。Hero 底部：等宽 11px 滚动提示 'SCROLL'，带 1px x 40px Hairline 线。
-   布局：Hero 在 >= 1024px 时为 2 列网格（7/5），以下为单列（文案在前，分子在后）。min-h-[92vh]，items center，py-24。背景：点阵网格（radial-gradient(Hairline 1px, transparent 1px)，28px 网格）仅覆盖 hero，以径向渐变遮罩使圆点在区块边缘前消散；两个细胞团块绝对定位在分子卡片后方。
-   动效：入场：eyebrow 淡入（0.5 s），标题行上升 24px 并 0.12 s 错开，正文和 CTA 上升 16px（0.7 s），分子卡片淡入并从 0.97 缩放至 1，历时 0.9 s。滚动时分子卡片以 0.1x 滚动速度上移（细微视差）；文案保持不动。
-3. **分子卡片（hero 锚点）** — 一张 560x560 CSS px 卡片（12px 圆角，Paper 填充，1px Hairline 边框，柔和阴影 0 24px 60px rgba(18,38,46,0.08)），内含居中的 canvas#molecule 520x520。角落标签为等宽 11px Cell soft：左上 'MODEL [PROGRAM_PREFIX]241 - 18 ATOMS'，右下 'ROTATION 0.16 RAD/S'。画布绘制固定的球棍模型：ATOMS (x y z element radius)：(1.00 0.00 0.18 C 16) (0.50 0.87 -0.18 C 16) (-0.50 0.87 0.18 C 16) (-1.00 0.00 -0.18 C 16) (-0.50 -0.87 0.18 C 16) (0.50 -0.87 -0.18 C 16) (1.72 0.51 0.42 N 18) (2.42 0.18 -0.02 C 16) (3.18 0.72 -0.28 O 15) (-1.72 -0.51 -0.42 N 18) (-2.42 -0.18 0.02 C 16) (-3.18 -0.72 0.28 O 15) (0.82 1.62 -0.30 H 9) (-0.82 1.62 0.30 H 9) (0.82 -1.62 -0.30 H 9) (-0.82 -1.62 0.30 H 9) (2.30 -0.55 -0.40 H 9) (-2.30 0.55 0.40 H 9)。BONDS：环 1-2-3-4-5-6-1；侧链 1-7, 7-8, 8-9, 4-10, 10-11, 11-12；氢 2-13, 3-14, 6-15, 5-16, 8-17, 11-18。元素颜色：C Ink，N Teal，O Teal deep，H Cell soft；环键 3.5px，侧键 2.5px，氢键 1.5px；每个原子圆内偏移 -30% -30% 处有小的镜面高光点（white 30%）。
-   布局：卡片位于 hero 右列，max-width 560px，正方形宽高比，移动端 w-full，画布 100% 宽度（触摸：仍为 560 逻辑 px，由 CSS 缩放）。其后的两个细胞团块：420px 和 300px 有机团块（border-radius 46% 54% 48% 52% / 52% 46% 54% 48%），Teal 填充 4%，1.5px Teal 描边 12%，每个带一个偏心细胞核圆点 16% Teal；一个在右上偏移 -40px，一个在左下。
-   动效：按 Design motion 中规定持续旋转；卡片不投射移动阴影。细胞按其关键帧循环漂移。减少动态效果：t = 0 时的一帧静态画面。
-4. **Platform（问题、方法、机制）** — 区块 eyebrow 等宽 'THE PLATFORM'，锚点 id 'platform'。H2 Sora 700 clamp(34px, 3.6vw, 52px)：'Three moves from sequence to working circuit.' 区块 1 - 问题：全宽文本块，正文 Inter 17px/1.65 Slate max-w-[760px]：'Cells decide things with [FOCUS] - groups of proteins that meet, change shape and pass a signal on. Nature stumbles into good ones slowly. Screening them by hand is slower still.' 区块 2 - 方法：三张 Mist 卡片（12px 圆角，1px Hairline 边框），以等宽 Teal 01/02/03 编号，标题 Sora 600 20px：'Design'（'[PLATFORM] samples backbones from a seeded library and proposes binders with the fold already built in'）、'Screen'（'A 96-well dial-out assay pushes forty thousand variants a run and keeps only the ones that fold'）、'Tune'（'Winning variants get stability passes until they hold their shape at the temperatures that matter'）。每张卡片页脚：等宽 11px Cell soft 技术深度行 - 01：'SEARCH SPACE ~10^12 SCAFFOLDS'，02：'40,000 WELLS / RUN'，03：'+18 C MELTING SHIFT, MEDIAN PASS'。区块 3 - 机制面板：全宽 Mist 面板（12px 圆角），带代码绘制的 SVG 图（640x260）：左侧团块 'protein A'（不规则圆角路径，Paper 填充，1.5px Teal 描边，等宽标签），右侧较小团块 'protein B'（Paper 填充，1.5px Ink 描边）；两者之间三个 5px Teal 界面圆点；一个箭头指向响应曲线（先上升后趋平的折线，2px Teal），位于细线坐标轴上，等宽标签 'INPUT'、'COMPLEX'、'OUTPUT'；说明文字 Inter 15px Slate：'Two designed parts meet only where they are told to. The output curve is the point.'
-   布局：垂直堆叠：eyebrow + H2、问题块、然后方法卡片的 3 列网格（移动端 1 列）、然后机制面板。间距：区块之间 40px，内部 24px。
-   动效：区块随滚动以标准上升淡入进入；方法卡片错开 120 ms；机制图在面板进入时以 stroke-dashoffset 在 0.8 s 内绘制其键和曲线，仅一次（减少动态效果：直接显示完整）。
-5. **Pipeline 表格** — 锚点 id 'pipeline'。Eyebrow 等宽 'PIPELINE'，H2 'Five programs, one platform.' 一张全宽表格（无外边框，1px Hairline 行线，列线仅在 program 列与阶段之间）：表头行等宽 12px 大写 Cell soft：'PROGRAM'、'DISCOVERY'、'PRECLINICAL'、'PHASE I'、'PHASE II'。行（program 单元格：等宽 500 15px Ink 代码 + Inter 14px Slate 描述符；阶段单元格各含一个胶囊 chip 或空时一个 4px Hairline 圆点）：[PROGRAM_PREFIX]241 Degrader scaffold - chip 'Phase II'（Ink 填充，Paper 文字）；[PROGRAM_PREFIX]307 Tagged delivery scaffold - chip 'Phase I'（Teal 填充，Paper 文字）；[PROGRAM_PREFIX]318 Stabilized helix library - chip 'Preclinical'（描边 Teal 1.5px，Teal 文字，Mist 填充）；[PROGRAM_PREFIX]332 Conditional binder - chip 'Discovery'（描边 Slate 1.5px，Slate 文字）；[PROGRAM_PREFIX]345 Novel fold family - chip 'Discovery'（描边 Slate）。表格下方图例：四种 chip 样式加一条等宽 11px 脚注 'RESEARCH-STAGE EXAMPLES - NOT APPROVED PRODUCTS'。
-   布局：桌面端：真正的 <table>，program 列 260px 左对齐，四个阶段列等宽居中对齐，单元格 py-5 px-4。移动端（< 768px）：表格变为堆叠的 program 卡片（每张顶部 Hairline 线）：代码 + 描述符、当前 chip，以及四圆点进度行，其中到当前阶段的圆点填充（Discovery 为 Slate，Preclinical 起为 Teal）。
-   动效：每个阶段列标题下划线（2px，Phase I/II 为 Teal，其余为 Hairline）在其列顶部进入视口时以 scaleX 0 到 1 绘制；该列中的 chip 弹出（scale 0.85 到 1，淡入，80 ms 错开）。列亮起为一次性。行以 60 ms 错开上升进入。
-6. **指标带** — Hairline 线之间的全出血带，容器宽度 4 个统计块网格：数字 Sora 700 clamp(40px, 4.6vw, 64px) Ink 带计数动画，每个下方标签等宽 12px 大写 Slate：'40,000' VARIANTS PER SCREENING RUN；'2.1M' DESIGNED BACKBONES IN LIBRARY；'5' PROGRAMS IN PIPELINE；'38%' FIRST-PASS STABILITY RATE。等宽 11px Cell soft 脚注右对齐：'ILLUSTRATIVE PLATFORM FIGURES'。
-   布局：桌面端 4 列网格，移动端 2 列，py-16。数字使用表格衬线数字。
-   动效：首次进入视口时计数一次，历时 1.1 s ease-out（从 0 开始；2.1M 从 0.0M 开始，保留一位小数）。减少动态效果：立即显示最终值。
-7. **Publications（出版物）** — 锚点 id 'science'。眉题 mono 'SELECTED WRITING'，H2 'From the bench, in public.' 四行（行间 Hairline 分隔线）：标题 Sora 600 19px Ink；元信息行 Inter 14px Slate 'L. Marsh, P. Okonkwo et al. - Journal of Directed Protein Design'；右对齐 mono 标签 11px：'PEER-REVIEWED'（Hairline 描边，Slate）或 'PREPRINT'（Teal 描边，Teal）。条目：'Routing binders through constrained helices'（同行评审，作者同上）；'A 96-well dial-out screen for folding stability' - 'S. Iyer, D. Calloway et al. - Assay Engineering Reports'（同行评审）；'[PLATFORM]: sampling conformational space with seeded backbones' - 'E. Varga, M. Nunes et al. - Computational Biology Collective'（预印本）；'Teaching old folds new interfaces' - 'R. Aldana, K. Brandt - Notes in Structural Biochemistry'（同行评审）。期刊名保持通用描述性名称；任何地方都不显示年份。
-   布局：行 py-5，桌面端标题居左、标签居右；移动端标签换行到标题下方。容器宽度，无侧面板。
-   动效：行进入时上移 16px，80 ms 交错；悬停时在标题下方绘制 2px Teal 下划线（scaleX 0 到 1，transform-origin left）并将行上抬 1px。
-8. **Team（团队）** — 锚点 id 'team'。眉题 mono 'PEOPLE'，H2 'Small team, long assays.' 一行六个卡片：字母组合圆形 72px（1.5px Teal 圆环，40% 不透明度，Paper 填充，首字母 Sora 600 20px Teal），姓名 Inter 600 15px Ink，职位 Inter 400 14px Slate，mono 11px Cell soft 地点（[HQ_LINE] 的城市部分）。人员：LM 'Dr. Lena Marsh' 首席执行官；PO 'Dr. Priya Okonkwo' 首席科学官；EV 'Dr. Emre Varga' 平台负责人；RN 'Rosa Nunes' 运营；SI 'Dr. Sam Iyer' 筛选；KB 'Kate Brandt' 业务拓展。结尾行 Inter 15px Slate：'Sixty-two people across the lab and the platform team - most days both.'
-   布局：桌面端 6 卡片网格（3 列 x 2 行），移动端 2 列，间距 32px，卡片居中。字母组合是绘制的点缀；页面上任何地方都不使用照片。
-   动效：卡片进入时 70 ms 交错；悬停时字母组合圆环提亮至全 Teal，圆形填充 Mist。
-9. **Careers strip（招聘条）** — 锚点 id 'careers'。Mist 全出血面板（12px 圆角内嵌容器），眉题 mono 'JOIN'，H2 'Do the most careful work in biology.' 三张职位卡片（Paper 填充，1px Hairline 边框，6px 圆角）：标题 Sora 600 18px Ink，元信息 mono 11px Cell soft 'DEPT - CITY'，其中 CITY 是 [HQ_LINE] 的城市部分，每张一行 Inter 14px Slate：'Scientist, High-Throughput Screening' - 'Own the dial-out assay end to end, forty thousand wells at a time' - 'SCREENING'；'Computational Biologist, [PLATFORM]' - 'Make the sampler braver without making it wrong' - 'PLATFORM'；'Head of Partnering' - 'Turn pharma interest into signed platform work' - 'BUSINESS'。CTA 幽灵胶囊按钮 'All open roles'（1.5px Ink 边框，Ink 文字，Lucide ArrowUpRight），链接到由 BRAND slug 构建的 mailto:careers@vantra.example。
-   布局：桌面端 3 列网格（移动端 1 列），间距 24px，面板 py-20。CTA 居中于网格下方。
-   动效：卡片进入时上移，100 ms 交错；悬停时卡片上抬 2px 并绘制 Teal 顶部边框（scaleX）。
-10. **Footer（页脚）** — Hairline 顶部规则线。四列：(1) 文字标识 + 一句话 Inter 14px Slate '[PLATFORM] is how [BRAND] works on [FOCUS]'；(2) 'Explore' 链接：Platform、Pipeline、Science、Team、Careers（页内锚点）；(3) 'Contact'：[HQ_LINE] 单独成行 Inter 14px，外加 mailto partners 链接；(4) mono 11px Cell soft 小字说明列：'PROGRAM CODES, FIGURES AND PAPERS ON THIS PAGE ARE ILLUSTRATIVE EXAMPLES' 以及可选的 [CREDIT] 链接。底栏：mono 11px Cell soft '[BRAND] - ALL VISUALS DRAWN IN CODE'。
-   布局：py-16，4 列网格（移动端 2 列），底栏位于 Hairline 规则线之间。每列文本左对齐。
-   动效：除链接悬停下划线外无其他动效。
+1. **文档与顶栏** — `<title>[BRAND]</title>`，`lang` 为 `'zh-CN'`。Favicon `public/favicon.svg`：32x32 圆角正方形（`rx 7`），纸白填充配 1.5px 细线灰描边，内部绘有一枚微型六元环分子：六个半径 2.5 的实验室青圆点排布在 12px 环上，以 1px 墨青化学键相连。顶栏：字标「[BRAND]」使用 Sora 700 18px 墨青，末字后紧跟一枚 6px 实验室青圆点；导航链接为「技术平台」「研发管线」「学术发表」「核心团队」「加入我们」（Inter 500 14px 石板灰，悬停变墨青并呈现 2px 实验室青下划线）；胶囊 CTA「商务合作」（实验室青底色、纸白文字、6px 圆角），链接至根据 BRAND slug 生成的 `mailto:partners@vantra.example`。
+   布局：吸顶顶栏，`top 0`，`z 50`，纸白 85% 透明底配 8px 背景模糊，页面向下滚动超过 24px 后浮现 1px 细线灰底边。高度 68px，内部容器与页面主容器对齐。移动端：导航链接收起至朴素的 details 式展开面板（无需复杂 JS 抽屉），通过等宽字体「菜单」按钮切换堆叠五个链接的纸白面板；CTA 保持可见。
+   动效：滚动超过 24px 后顶栏底边与 4px 柔影淡入。导航下划线在悬停时用 0.25s 绘制展开。
+2. **首屏** — 桌面端两栏布局。左栏：12px 大写等宽眉标（实验室青）「以工程精度设计蛋白质回路」；主标题 Sora 700 `clamp(44px, 5.4vw, 76px)`，行高 1.05，字距 `-0.02em`，墨青：「精雕细琢，/ 编译生命。」（第二行自然换行）；正文 Inter 400 `17px/1.65` 石板灰，最大宽度 520px：「我们的自研设计平台 [PLATFORM] 单轮可筛选逾四万种候选变体，随后逐轮精调优胜序列，使其在真实工作环境中稳定维持构象。写下这段话时没有伤害任何细胞——只是严谨测量。」；双 CTA：实心按钮「探索技术平台」（实验室青底、纸白字、16px Lucide `ArrowRight`）锚定 `#platform`，描边按钮「查看研发管线」（1.5px 墨青边框）锚定 `#pipeline`；下方是一行 12px 柔和细胞灰等宽数据条：「单轮 40K 变体 · 5 条在研管线 · 92% 检测可重复性」。右栏：下文详述的分子模型卡片。首屏底部：11px 等宽滚动提示「向下滚动」配 1px × 40px 细线灰竖线。
+   布局：>= 1024px 时采用 7/5 两栏网格，以下切换为单栏（文案在前、分子卡片在后）。`min-h-[92vh]`，垂直居中，`py-24`。背景：仅覆盖首屏的点阵网格（`radial-gradient(Hairline 1px, transparent 1px)`，28px 间距），叠加径向遮罩使圆点在区块边缘自然消隐；两枚细胞轮廓绝对定位于分子卡片后方。
+   动效：入场时眉标淡入（0.5s），标题逐行上移 24px（错峰 0.12s），正文与按钮上移 16px（0.7s），分子卡片在 0.9s 内由 `scale 0.97` 放大至 1 并淡入。页面滚动时分子卡片以 0.1x 速率轻微上移视差，文案区保持静止。
+3. **分子模型卡片（首屏视觉锚点）** — 560×560 CSS px 卡片（12px 圆角，纸白底色，1px 细线灰边框，柔和阴影 `0 24px 60px rgba(18,38,46,0.08)`），居中承载 520×520 的 `canvas#molecule`。边角以 11px 柔和细胞灰等宽字标注：左上「模型 [PROGRAM_PREFIX]241 · 18 原子」，右下「转速 0.16 RAD/S」。Canvas 绘制固定球棍模型：`ATOMS`（x y z 元素 半径）：`(1.00 0.00 0.18 C 16)` `(0.50 0.87 -0.18 C 16)` `(-0.50 0.87 0.18 C 16)` `(-1.00 0.00 -0.18 C 16)` `(-0.50 -0.87 0.18 C 16)` `(0.50 -0.87 -0.18 C 16)` `(1.72 0.51 0.42 N 18)` `(2.42 0.18 -0.02 C 16)` `(3.18 0.72 -0.28 O 15)` `(-1.72 -0.51 -0.42 N 18)` `(-2.42 -0.18 0.02 C 16)` `(-3.18 -0.72 0.28 O 15)` `(0.82 1.62 -0.30 H 9)` `(-0.82 1.62 0.30 H 9)` `(0.82 -1.62 -0.30 H 9)` `(-0.82 -1.62 0.30 H 9)` `(2.30 -0.55 -0.40 H 9)` `(-2.30 0.55 0.40 H 9)`。`BONDS`：六元环 1-2-3-4-5-6-1；侧链 1-7、7-8、8-9、4-10、10-11、11-12；氢键 2-13、3-14、6-15、5-16、8-17、11-18。元素配色：C 为墨青、N 为实验室青、O 为深实验室青、H 为柔和细胞灰；环键宽 3.5px、侧链键宽 2.5px、氢键宽 1.5px；每个原子圆内左上偏移 -30% -30% 处绘制一粒 30% 白色高光点。
+   布局：卡片位于首屏右栏，最大宽度 560px，正方形比例，移动端满宽并令 Canvas 以 CSS 等比缩放到 100% 宽度（逻辑尺寸仍保持 560px）。背后的两枚细胞轮廓为 420px 与 300px 有机形态（`border-radius: 46% 54% 48% 52% / 52% 46% 54% 48%`），4% 实验室青填充、12% 1.5px 实验室青描边，各含一枚偏心 16% 实验室青细胞核圆；一枚位于右上偏移 -40px，一枚位于左下。
+   动效：按设计规范持续旋转，卡片不投射动态阴影。两枚细胞按关键帧循环漂移。减少动态效果模式下停留在 `t = 0` 静态单帧。
+4. **技术平台（痛点、方法与机制）** — 区块等宽眉标「技术平台」，锚点 `id="platform"`。H2 Sora 700 `clamp(34px, 3.6vw, 52px)`：「从序列到可用回路的三步跃迁。」模块 1（行业痛点）：通栏文字块，正文 Inter `17px/1.65` 石板灰 `max-w-[760px]`：「细胞依靠 [FOCUS] 做出决策——一组蛋白质相遇、变构并将信号传递下去。自然演化偶得良解极为漫长，而纯靠人工逐一筛选更是杯水车薪。」模块 2（三步法）：三张浅雾青卡片（12px 圆角，1px 细线灰边框），以实验室青等宽序号 01/02/03 标示，标题 Sora 600 20px：「设计」（「[PLATFORM] 从种子库中采样骨架，直接提出已具备目标折叠构象的结合蛋白候选」）；「筛选」（「96 孔高通量拨号检测每轮推进四万种变体，仅保留稳定折叠的序列」）；「精调」（「优胜变体经过多轮稳定性优化，直至在关键工作温度下依然稳固保形」）。每张卡片底部附 11px 柔和细胞灰等宽技术参数行——01：「搜索空间 ~10^12 骨架」、02：「40,000 孔 / 单轮」、03：「中位熔解温度提升 +18 C」。模块 3（作用机制面板）：通栏浅雾青面板（12px 圆角），内嵌代码绘制的 640×260 SVG 机制图：左侧不规则圆润轮廓「蛋白 A」（纸白填充、1.5px 实验室青描边、等宽标签），右侧较小轮廓「蛋白 B」（纸白填充、1.5px 墨青描边）；两者之间有三枚 5px 实验室青界面接触点；箭头指向细线坐标轴上的响应曲线（上升后趋于平台的 2px 实验室青折线），轴旁标有等宽标签「输入」「复合物」「输出」；图注 Inter 15px 石板灰：「两个经设计的元件仅在指定界面结合，精准可控的输出曲线才是核心所在。」
+   布局：纵向堆叠——眉标与 H2、痛点模块、三列方法卡片网格（移动端单列）、机制面板。模块间距 40px，内部间距 24px。
+   动效：各模块滚动进入时执行标准上移淡入；方法卡片错峰 120ms；机制图面板进入视口时，化学键与响应曲线以 `stroke-dashoffset` 在 0.8s 内单次描边绘制（减少动态效果模式下直接完整显示）。
+5. **研发管线表格** — 锚点 `id="pipeline"`。等宽眉标「研发管线」，H2「五条在研管线，同一底层平台。」通栏表格（无外框，行间 1px 细线灰分隔，仅在项目列与阶段列之间加竖向分隔线）：表头行 12px 全大写柔和细胞灰等宽字：「项目」「探索期」「临床前」「一期」「二期」。各行（项目单元格包含等宽 500 15px 墨青编号 + Inter 14px 石板灰描述；阶段单元格仅在对应阶段放置一枚胶囊标签，其余为空态 4px 细线灰圆点）：`[PROGRAM_PREFIX]241` 降解剂骨架 ——「二期」标签（墨青底、纸白字）；`[PROGRAM_PREFIX]307` 标记递送骨架 ——「一期」标签（实验室青底、纸白字）；`[PROGRAM_PREFIX]318` 稳定螺旋文库 ——「临床前」标签（1.5px 实验室青描边、实验室青字、浅雾青底）；`[PROGRAM_PREFIX]332` 条件响应结合体 ——「探索期」标签（1.5px 石板灰描边、石板灰字）；`[PROGRAM_PREFIX]345` 新型折叠家族 ——「探索期」标签（石板灰描边）。表格下方附四种标签样式图例，以及 11px 等宽脚注：「研究阶段示例数据 · 非获批上市产品」。
+   布局：桌面端使用语义化 `<table>`，项目列宽 260px 左对齐，四个阶段列等宽居中，单元格 `py-5 px-4`。移动端（< 768px）：表格转为纵向堆叠的项目卡片（每张顶部带细线灰横线），展示编号与描述、当前状态标签以及四圆点进度条（直至当前阶段的点填充：探索期用石板灰，临床前及之后用实验室青）。
+   动效：当各阶段列表头顶部进入视口时，表头下方 2px 细线（一期/二期为实验室青，其余为细线灰）执行 `scaleX` 0 到 1 绘制；该列标签按 80ms 错峰从 `scale 0.85` 弹出淡入。列点亮仅触发一次。行以 60ms 错峰上移入场。
+6. **数据指标带** — 通栏区块，上下由细线灰规则线界定，容器宽度内设 4 列数据块：数字采用 Sora 700 `clamp(40px, 4.6vw, 64px)` 墨青并带递增动画，下方配 12px 全大写石板灰等宽标签：「40,000」单轮筛选变体数；「2.1M」文库中已设计骨架数；「5」在研管线项目数；「38%」首轮稳定折叠率。右对齐 11px 柔和细胞灰等宽脚注：「平台能力示例指标」。
+   布局：桌面端 4 列、移动端 2 列，`py-16`。数字启用等宽对齐数字特性（tabular lining figures）。
+   动效：首次进入视口时在 1.1s 内以 `ease-out` 从 0 递增至终值（2.1M 从 0.0M 保留一位小数递增）。减少动态效果模式下直接显示终值。
+7. **学术发表** — 锚点 `id="science"`。等宽眉标「精选文章」，H2「源自实验台，公开可查验。」四行列表（行间以细线灰分隔）：标题 Sora 600 19px 墨青；元信息行 Inter 14px 石板灰；右对齐 11px 等宽标签：「同行评审」（细线灰描边、石板灰字）或「预印本」（实验室青描边、实验室青字）。四条记录：「经由受限螺旋引导结合蛋白构象」——「林默、普丽娅·奥孔科沃 等 · 定向蛋白设计期刊」（同行评审）；「面向折叠稳定性的 96 孔拨号筛选法」——「山姆·艾耶尔、大卫·卡洛韦 等 · 检测工程报告」（同行评审）；「[PLATFORM]：基于种子骨架的构象空间采样」——「埃姆雷·瓦尔加、罗莎·努内斯 等 · 计算生物学合集」（预印本）；「为经典折叠结构赋予全新作用界面」——「R. 阿尔达纳、凯特·勃兰特 · 结构生物化学笔记」（同行评审）。期刊名保持通用虚构描述，全页不出现任何年份。
+   布局：行内边距 `py-5`，桌面端标题居左、标签居右；移动端标签换行置于标题下方。与页面主容器同宽，无侧边栏。
+   动效：各行入场时上移 16px，错峰 80ms；悬停时标题下方自左向右绘制 2px 实验室青下划线（`scaleX` 0 到 1，`transform-origin: left`），整行轻抬 1px。
+8. **核心团队** — 锚点 `id="team"`。等宽眉标「核心成员」，H2「精干团队，长线实验。」六张居中卡片排布：72px 姓名首字母圆环（40% 透明度 1.5px 实验室青环、纸白填充、Sora 600 20px 实验室青字母）、姓名 Inter 600 15px 墨青、职务 Inter 400 14px 石板灰、11px 柔和细胞灰等宽地点（取自 [HQ_LINE] 的城市段）。六位虚构成员：`LM`「林墨 博士」首席执行官；`PO`「普丽娅·奥孔科沃 博士」首席科学官；`EV`「埃姆雷·瓦尔加 博士」平台负责人；`RN`「罗莎·努内斯」运营总监；`SI`「山姆·艾耶尔 博士」高通量筛选负责人；`KB`「凯特·勃兰特」商务拓展负责人。收尾说明 Inter 15px 石板灰：「六十二位同事穿梭在湿实验与计算平台之间——大多数日子两边兼顾。」
+   布局：桌面端 6 格网格（3 列 × 2 行），移动端 2 列，间距 32px，卡片内容居中。首字母徽章即为代码绘制视觉点缀，全页不使用人物照片。
+   动效：卡片错峰 70ms 入场；悬停时圆环提亮至 100% 实验室青，圆内填充浅雾青。
+9. **招聘条带** — 锚点 `id="careers"`。通栏浅雾青面板（内置 12px 圆角容器），等宽眉标「加入我们」，H2「投身生物学中最严谨的工作。」三张岗位卡片（纸白填充、1px 细线灰边框、6px 圆角）：职位标题 Sora 600 18px 墨青，等宽 11px 柔和细胞灰元信息「部门 · 城市」（城市取自 [HQ_LINE] 城市段），各附一行 Inter 14px 石板灰职责简介：「高通量筛选科学家」——「端到端负责拨号筛选实验，一次推进四万孔」——「筛选组」；「计算生物学家（[PLATFORM]）」——「让采样器更有胆识，同时绝不偏离准确」——「平台组」；「商务合作负责人」——「将药企的初步兴趣转化为落地的平台合作」——「商务组」。底部居中幽灵胶囊 CTA「查看全部开放岗位」（1.5px 墨青边框、墨青文字、Lucide `ArrowUpRight`），链接至根据 BRAND slug 生成的 `mailto:careers@vantra.example`。
+   布局：桌面端 3 列网格（移动端 1 列），间距 24px，面板垂直内边距 `py-20`。CTA 居中置于网格下方。
+   动效：卡片错峰 100ms 上移入场；悬停时卡片上抬 2px 并在顶部自左向右绘制实验室青顶边线（`scaleX`）。
+10. **页脚** — 顶部 1px 细线灰分隔线。四栏布局：（1）字标 + 一句话简介 Inter 14px 石板灰「[PLATFORM] 是 [BRAND] 探索 [FOCUS] 的核心方式」；（2）「浏览」锚点链接：技术平台、研发管线、学术发表、核心团队、加入我们；（3）「联系」：分行展示 [HQ_LINE]，并附商务合作 mailto 链接；（4）11px 柔和细胞灰等宽小字栏：「本页所示项目编号、指标与论文均为示意性示例」以及可选的 [CREDIT] 链接。底部通栏（上下细线灰规则线之间）：11px 柔和细胞灰等宽字「[BRAND] · 全部视觉图形均由代码绘制」。
+    布局：`py-16`，4 列网格（移动端 2 列），各列文字左对齐。
+    动效：除链接悬停下划线外无额外动效。
 
-## 资产
-- 字体：通过 Fontsource 自托管，在 src/main.ts 中导入：@fontsource/sora（600、700）、@fontsource/inter（400、500、600）、@fontsource/ibm-plex-mono（400、500）。Vite 将 woff2 文件打包进 dist/。绝不从 CDN 加载字体。
-- 图标：lucide-react（ISC），从 npm 安装：仅使用 ArrowRight 和 ArrowUpRight，尺寸 16px，描边 2，currentColor。不使用其他图标；任何地方都不使用 emoji。
-- 图片：完全不使用图片文件。所有视觉元素均以代码绘制：分子（canvas，精确的 ATOMS/BONDS 数据位于 src/molecule-data.ts）、两个细胞团块和机制图（内联 SVG）、点阵网格（CSS）、标签和线条（CSS）、favicon（public/favicon.svg 中手写的 SVG）。在项目根目录编写 ASSETS.md，列出 Fontsource 包（OFL-1.1）、lucide-react（ISC）和原创 favicon；不存在其他第三方文件。
+## 素材
+- 字体：通过 Fontsource 本地自托管并在 `src/main.ts` 中导入：`@fontsource/sora` (600, 700)、`@fontsource/inter` (400, 500, 600)、`@fontsource/ibm-plex-mono` (400, 500)。由 Vite 将 woff2 文件打包进 `dist/`，绝不通过 CDN 加载字体。
+- 图标：通过 npm 安装 `lucide-react` (ISC)，全站仅使用 16px、描边 2、`currentColor` 的 `ArrowRight` 与 `ArrowUpRight`。不使用其他图标，全站不使用 emoji。
+- 图像：不含任何位图或图片文件。全部视觉元素由代码绘制：分子模型（Canvas，精确的 `ATOMS`/`BONDS` 数据存放于 `src/molecule-data.ts`）、两枚细胞轮廓与机制示意图（内联 SVG）、点阵网格（CSS）、状态标签与规则线（CSS）、favicon（手写 SVG 置于 `public/favicon.svg`）。在项目根目录编写 `ASSETS.md`，列明 Fontsource 字体包（OFL-1.1）、`lucide-react`（ISC）与原创 favicon，不存在其他第三方文件。
 
-## 禁止事项
-- 不得包含任何形式的后端：不得有服务器代码、API 路由、数据库、认证、分析或会提交的表单。两个 CTA 都是由 BRAND slug 构建的 mailto 链接；不会向任何地方提交内容。
-- 不得出现任何真实的生物技术或制药公司、药物、试验、基因名称或期刊名称；项目、论文、阶段、数字和期刊均为虚构示例。期刊描述保持通用（'Journal of Directed Protein Design'、'Assay Engineering Reports'、'Computational Biology Collective'、'Notes in Structural Biochemistry'）。
-- 不得作出任何医疗、治疗或疗效声明：文案保持在平台科学层面。绝不要写 'treats'、'cures'、'patients receive' 或关于任何项目的结果声明；在管线部分保留 'RESEARCH-STAGE EXAMPLES - NOT APPROVED PRODUCTS' 脚注。
-- 所有内容均以代码绘制：不得有照片、位图、人物、外部图片下载、占位图服务。public/ 中唯一的文件是 favicon.svg。
-- 页面任何位置都不得出现日历日期、年份或时间戳，包括出版物和管线部分（规则：前端绝不显示日期）。
-- 不得从 fonts.googleapis.com、fonts.gstatic.com 或任何 CDN 加载字体；仅使用 Fontsource。不得使用 CDN 的 <script> 或 <link> 标签；每个依赖都通过 npm 打包。
-- 生产构建：压缩，build.sourcemap false，dist/ 中无 src/，相对资源路径（Vite base './'）。内部链接是 ./index.html 上的页内锚点。
-- 除非用户要求，否则不得更改技术栈（Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + motion + lucide-react）。不得使用 three.js、WebGL、UI 套件、Aceternity UI 或 Tailwind Plus 源码。
-- 仅使用 Sora、Inter 和 IBM Plex Mono，并且仅使用 Design 中的八个十六进制令牌。Teal 是唯一强调色；除 hero 的径向点状渐隐外不得使用渐变，除分子卡片的单一柔和阴影外不得使用阴影。
-- 分子必须是确定性的：严格使用给定的 ATOMS/BONDS 数据，固定旋转速度，无随机值，以便两次构建产生相同的视觉效果。不得添加随机漂移或粒子。
-- 严格按照规定遵循 prefers-reduced-motion（静态分子帧、无细胞漂移、仅透明度显现、即时计数器）。当 hero 不在屏幕上或标签页隐藏时，暂停 canvas 循环。
-- 必须在 1440x900 和 390x844 下正常工作，零控制台错误，无水平滚动，链接可通过键盘访问，并带有可见的 2px Teal 焦点环。
-- 保持 dist/ 在 20 MB 以下（应远低于 1 MB）；不得有视频、音频。
-- 将所有文案保留在 src/content.ts 中，并在变量值与默认值不同时重写；绝不要在更改了品牌、平台、重点、HQ 或项目前缀的情况下发布默认文案。不得使用 lorem ipsum，不得使用填充内容。
-- 除可选的 [CREDIT] 页脚链接外，站点内不得提及 VibeFather 或任何模板来源。
+## 禁忌事项
+- 严禁任何形式的后端：无服务端代码、API 路由、数据库、身份认证、统计埋点或可提交表单。两处 CTA 均为基于 BRAND slug 生成的 mailto 链接，不向任何地址发送数据。
+- 严禁出现真实生物科技或制药公司、真实药物、临床试验、真实基因名或真实期刊名；所有项目、论文、阶段、数字与期刊均为虚构示例。期刊名称保持通用描述（「定向蛋白设计期刊」「检测工程报告」「计算生物学合集」「结构生物化学笔记」）。
+- 严禁医疗、疗效或治疗承诺：文案严格停留在平台科学层面，绝不出现「治疗」「治愈」「患者获益」或针对任何项目的临床结果宣称；必须在管线表保留「研究阶段示例数据 · 非获批上市产品」脚注。
+- 全部视觉由代码绘制：严禁照片、位图、真实人物、外部图片下载或占位图服务。`public/` 目录中仅包含 `favicon.svg`。
+- 页面任何位置严禁出现日历日期、年份或时间戳，包括论文列表与研发管线（前端绝不展示日期）。
+- 严禁从 `fonts.googleapis.com`、`fonts.gstatic.com` 或任何 CDN 加载字体，仅使用 Fontsource。严禁 CDN `<script>` 或 `<link>` 标签，所有依赖均通过 npm 打包。
+- 生产构建要求：开启代码压缩、`build.sourcemap: false`、`dist/` 中不含 `src/`、资源路径为相对路径（Vite `base: './'`）。内部链接均为 `./index.html` 的页内锚点。
+- 除非用户要求，切勿更改技术栈（Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + motion + lucide-react）。不使用 three.js、WebGL、UI 组件库、Aceternity UI 或 Tailwind Plus 源码。
+- 仅使用 Sora、Inter 与 IBM Plex Mono 三款字体，以及设计规范中的八个十六进制色彩令牌。实验室青为唯一强调色；除首屏点阵径向淡出外不使用渐变；除分子卡片的柔和投影外不使用额外阴影。
+- 分子模型必须严格确定性渲染：使用给定的 `ATOMS`/`BONDS` 数据与固定转速，不含任何随机值，确保两次构建视觉完全一致；不添加随机漂移或粒子。
+- 严格遵循 `prefers-reduced-motion` 规范（静态分子帧、细胞静止、纯透明度显隐、即时呈现数字终值）。首屏滚出视口或标签页隐藏时暂停 Canvas 循环。
+- 在 1440×900 与 390×844 分辨率下均需零控制台报错、无水平滚动条，所有链接均支持键盘导航并具备清晰可见的 2px 实验室青焦点环。
+- 将 `dist/` 体积控制在 20 MB 以内（实际应远小于 1 MB）；不包含视频或音频。
+- 全部文案集中存放于 `src/content.ts`，一旦变量值偏离默认值即须完整重写，绝不在更改品牌、平台、研究方向、总部或项目前缀后残留默认文案。严禁使用 lorem ipsum 或占位灌水文字。
+- 除页脚可选的 [CREDIT] 链接外，站内不得提及 VibeFather 或任何模板来源。
 
 ---
-— Prompt by VibeFather · https://vibefather.ai/t/biotech-startup-website · CC BY-NC 4.0 (non-commercial; commercial use needs a VibeFather Pro license) · Request removal: https://vibefather.ai/takedown
+— Prompt by VibeFather · https://vibefather.ai/t/biotech-startup-website · CC BY-NC 4.0（非商业用途免费；商业使用需购买 VibeFather Pro 许可）· 版权移除申请：https://vibefather.ai/takedown

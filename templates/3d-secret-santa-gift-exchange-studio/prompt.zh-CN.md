@@ -1,39 +1,40 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
-# 3D Secret Santa Gift Exchange Studio
+# 3D 秘密圣诞老人礼物交换工作室
 
-完全按照以下描述构建此网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
+严格按照以下说明构建此网站。请将 [VARIABLES] 替换为你自己的值，其余内容保持不变。
 
 ## 简介
-打造一个令人无法抗拒、实用且高转化的 **Three.js 3D 秘密圣诞老人与节日礼物交换工作室**（'[PARTY_NAME]'），由 [HOST_NAME] 主办，预算为 '[BUDGET_LIMIT]'，内部规则为 '[EXCHANGE_NOTE]'。风格如同温暖喜庆的天鹅绒与黄铜节日客厅游戏（`#130C1A` 李子色午夜客厅、`#21162D` 天鹅绒控制台抽屉、`#F5C156` 抛光抽奖鼓黄铜、`#E11D48` 蜡红丝带与 Spin CTA、`#10B981` 松果球翡翠绿、`#38BDF8` 冬日霜饰玻璃、`#F8F4EC` 清爽象牙白标签），架构 24+ 个模块化 TypeScript 文件：(1) **交互式 Three.js 3D 旋转黄铜抽奖鼓与翻滚玻璃球** —— 雕刻成水平八边形/带肋抛光黄铜丝笼，安装在车削胡桃木与黄铜 A 型支架上，下方是深红天鹅绒跑道，周围环绕散景童话灯；内部翻滚着闪亮的颜色编码 3D 玻璃圣诞装饰球（每位参与者一个，动态纹理印有他们的姓名首字母！），右侧有一个可活动、可点击的 **3D 金色摇柄杠杆**，以及一个天鹅绒落球托盘，抽出的闪亮球会向前滚动，并在揭晓时伴随金色火花弹开！；(2) **带排除项与心愿提示的智能秘密圣诞老人匹配引擎** —— 预置一组有趣的 8 人阵容（`Maya`、`Liam`、`Chloe`、`Noah`、`Priya`、`Lucas`、`Sofia`、`Owen`，每人都有逼真的温馨心愿提示和 1 组示例情侣排除项！），让主办方添加/编辑/删除 3–24 名参与者，切换排除配对（绝不自我匹配，绝不违反排除项，使用回溯哈密顿/错排求解器，因此在数学上可行时总能找到有效交换！），设置 `[BUDGET_LIMIT]` 与 `[EXCHANGE_NOTE]`；(3) **拉动旋转编排与零剧透个人 `#gift=` 揭晓链接** —— 拉动 3D 金色杠杆（或按下 `Spin Brass Drum & Draw!`）会让鼓以逼真的加速度加速旋转，伴随翻滚装饰球的叮当声、节日鼓点，并锁定一次干净的匹配！**揭晓与链接面板** 默认将配对安全隐藏（零剧透！），并为每位参与者提供一键 `Copy Secret Link` 按钮 + `Preview Reveal` 按钮：打开 `#gift=` 链接会让工作室进入 **收礼人揭晓模式**（`'Hello Maya! Tap Your Sealed Ornament'` -> 在彩纸中裂开一个闪亮的 3D 装饰球，仅揭晓 Maya 要送礼给谁、对方的心愿提示、预算与主办方备注！）；(4) **程序化 Web Audio 客厅音景** —— 逼真的金属黄铜笼转动声、有节奏的玻璃装饰球翻滚叮当声、清脆的机械杠杆咔嗒声、胜利的黄铜与铃铛揭晓号角声，以及可选的温馨节日客厅音乐；以及 (5) **官方派对抽签证书 PNG 与 3D 抽奖鼓旋转精彩片段 `.webm` 视频导出**！
+打造一座趣味横生、实用且极具传播力的 **Three.js 3D 秘密圣诞老人与节日礼物交换工作室**（「[PARTY_NAME]」），由 [HOST_NAME] 发起主持，预设礼金预算「[BUDGET_LIMIT]」及派对趣味规则「[EXCHANGE_NOTE]」。整体视觉致敬温暖喜庆的丝绒与黄铜节日沙龙游戏（`#130C1A` 午夜李紫沙龙背景、`#21162D` 丝绒控制台抽屉、`#F5C156` 抛光摇奖滚筒黄铜、`#E11D48` 火漆绯红缎带与摇奖行动按钮、`#10B981` 松针彩球翡翠绿、`#38BDF8` 冬霜琉璃彩球蓝、`#F8F4EC` 清晰象牙白标签），采用 24 个以上模块化 TypeScript 文件精心构建：(1) **互动式 Three.js 3D 旋转黄铜摇奖滚筒与翻滚玻璃彩球** — 精雕水平八角肋条抛光黄铜丝笼，架设于车削胡桃木与黄铜 A 字支架之上，下方铺展绯红丝绒桌旗并点缀柔焦仙女串灯；笼内翻滚着光泽流转的分色 3D 玻璃圣诞彩球（每位参与者专属一枚，动态绘制其姓名首字母纹理！），右侧配有可点击铰链 **3D 金色摇柄拉杆**，揭晓瞬间被抽中的璀璨彩球滚入丝绒托盘并在金色星辉中啵声裂开！；(2) **支持避配规则与心愿单提示的智能秘密圣诞老人配对引擎** — 预置 8 位生动有趣的参与者名单（`苏晴`、`陆鸣`、`知夏`、`周屿`、`安然`、`陈默`、`林语`、`顾川`，每人自带温馨心愿单提示并附 1 组情侣避配示例！），支持主持人增删改 3–24 位参与者、自由勾选避配组合（绝不抽到自己、绝不违背避配规则，采用回溯哈密顿/错位排列求解器确保只要数学上可行就必定找出有效配对！），并自由设定 `[BUDGET_LIMIT]` 与 `[EXCHANGE_NOTE]`；(3) **拉杆摇奖编排与零剧透个人专属 `#gift=` 揭晓链接** — 拉动 3D 金色摇柄（或点击 `转动黄铜滚筒并抽签！`），滚筒以真实惯性加速旋转，伴随彩球翻滚叮当碰撞与节日鼓点，瞬间锁定完整无剧透配对！**揭晓与专属链接面板**默认严密隐藏所有配对结果（零剧透！），为每位参与者提供一键 `复制加密链接` 与 `预览揭晓` 按钮：打开 `#gift=` 链接即进入**收礼人专属揭晓模式**（`「你好，苏晴！轻点你的密封彩球」` -> 彩球在漫天彩纸中裂开，仅展示苏晴的送礼对象、对方的心愿单提示、预算与主持人附言！）；(4) **程序化 Web Audio 沙龙声景** — 逼真的金属黄铜滚笼转动声、错落清脆的玻璃彩球翻滚碰撞声、机械摇柄咔嗒声、欢腾的铜管与铃铛揭晓号角，以及可选的温馨节日沙龙配乐；(5) **官方派对抽签证书 PNG 与 3D 滚筒摇奖高光 `.webm` 视频导出**！
 
-- 受众：办公室团队、朋友群体、家庭、社区主办方，以及寻找令人难忘的秘密圣诞老人生成器的节日派对组织者。
-- 目标：将实用的季节性需求转化为可分享的病毒式喜悦——每个人都能获得自己的 3D 装饰球裂开链接，并想知道主办方是从哪里找到这么棒的工具的。
-- 基调：节日客厅的表演风格：温暖李子色天鹅绒、闪亮翻滚黄铜、闪耀宝石装饰球、清爽零剧透隐私，以及欢乐的期待感。
+- 目标受众：公司团队、好友聚会、大家庭、社群主理人以及寻找难忘秘密圣诞老人抽签工具的节日派对组织者。
+- 核心目标：将刚需的节日抽签变成令人惊艳、主动转发的社交惊喜——每位成员都能收到专属的 3D 彩球裂开揭晓链接，并忍不住追问主持人从哪找到这么酷的工具。
+- 品牌基调：欢腾的节日沙龙舞台感——暖调梅紫丝绒、熠熠生辉的抛光黄铜、璀璨宝石彩球、严谨的零剧透隐私保护与满怀期待的喜悦氛围。
 
 ## 技术栈
 - 框架：Vite 5 + React 18 + TypeScript
 - 样式：Tailwind CSS 3.4
-- 库：three（MIT）、@types/three（MIT）、lucide-react（ISC）、@fontsource/fraunces（OFL-1.1）、@fontsource/plus-jakarta-sans（OFL-1.1）、@fontsource/jetbrains-mono（OFL-1.1）
-- 构建：`npm run build` → `dist/` 中的静态文件。无后端、无服务器代码、无外部 API。
-- 设置：
-  - 配置 vite.config.ts，设置 base: './' 和 build: { sourcemap: false }。将 three 拆分为独立的 vendor chunk。
-  - 在 src/main.tsx 中本地打包纯拉丁字符的 @fontsource/fraunces（600、700）、@fontsource/plus-jakarta-sans（400、500、600、700）和 @fontsource/jetbrains-mono（400、500）。
-  - 在 src/engine/ 中架构 24+ 个模块化 TypeScript 文件（secretSantaSolver.ts 回溯约束满足错排求解器，支持排除项 + 验证诊断；revealCodec.ts 紧凑混淆的 #gift= URL 编码器/解码器，用于单个零剧透参与者链接以及完整主持人派对预设）、src/drum/（raffleDrumBuilder.ts 罗纹黄铜丝鼓、胡桃木/黄铜 A 型支架、可点击的铰接金色曲柄杆和天鹅绒展示托盘；baublePhysics.ts 3D 玻璃装饰球，带动态 canvas 首字母 + 翻滚桶碰撞物理 + 戏剧性裂开盖/彩纸爆发动画；parlorStage.ts 深紫红色天鹅绒桌面和温暖散景童话灯背景；drumEngine.ts Three.js 控制器，pixelRatio <= 1.5、OrbitControls、射线投射杠杆/装饰球点击和 Hero/Tray 相机）、src/audio/（parlorAudio.ts Web Audio 黄铜曲柄转动、翻滚玻璃装饰球叮当声、节日钟声鼓点 & 揭示黄铜号角 + MediaStreamDestination）、src/store/（exchangeStore.ts）、src/exporters/（exportExchange.ts 官方派对名单证书 PNG + 3D 鼓旋转高亮 WebM）和 src/components/（ParlorHeader.tsx、DrumViewport.tsx、RosterAndRulesDrawer.tsx、SecretLinksPanel.tsx、RecipientCrackOpenModal.tsx、ExportModal.tsx）。
-  - 立即在闪亮的 3D Parlor 舞台中打开，8 位客人的彩色玻璃装饰球轻轻安放/闪烁在抛光黄铜抽奖鼓内，一个醒目诱人的 'Pull Lever · Spin & Draw!' CTA，以及一个清晰的右侧派对名单和零剧透链接栏，1 次点击即可使用。
-  - 当 WebGL2 不可用时，包含一个丰富的插图 Canvas2D 旋转鼓回退方案，零控制台错误、零日历年，以及零 <a href='./'> 链接。
-  - 在 Playwright 中于 1440x900、1920x1080、390x844 移动端和 prefers-reduced-motion 下彻底验证：添加参与者、添加排除规则、点击 Spin & Draw、验证零剧透个人 #gift= 揭示预览裂开以仅显示该收件人的有效匹配，并验证 PNG/WebM 导出模态框。
+- 依赖库：three (MIT)、@types/three (MIT)、lucide-react (ISC)、@fontsource/fraunces (OFL-1.1)、@fontsource/plus-jakarta-sans (OFL-1.1)、@fontsource/jetbrains-mono (OFL-1.1)
+- 构建：`npm run build` → 输出静态文件至 `dist/`。无后端、无服务端代码、无外部 API。
+- 项目配置：
+  - 在 vite.config.ts 中配置 base: './' 与 build: { sourcemap: false }，并将 three 拆分为独立 vendor chunk。
+  - 在 src/main.tsx 中本地打包纯拉丁字集 @fontsource/fraunces (600, 700)、@fontsource/plus-jakarta-sans (400, 500, 600, 700) 与 @fontsource/jetbrains-mono (400, 500)。
+  - 将 24 个以上模块化 TypeScript 文件清晰划分至以下目录：src/engine/（secretSantaSolver.ts 支持避配规则与合法性诊断的回溯约束错位排列求解器、revealCodec.ts 面向零剧透个人专属链接与完整主持人派对预设的紧凑混淆 #gift= URL 编解码器）、src/drum/（raffleDrumBuilder.ts 肋条黄铜丝笼、胡桃木与黄铜 A 字支架、可点击铰链金色摇柄与丝绒展示托盘、baublePhysics.ts 带动态画布首字母的 3D 玻璃彩球 + 滚筒内碰撞翻滚物理 + 极具戏剧性的开盖彩纸迸发动画、parlorStage.ts 深梅紫丝绒桌面与暖色散景仙女灯背景、drumEngine.ts pixelRatio <= 1.5 的 Three.js 控制器含 OrbitControls、射线检测摇柄/彩球点击与主舞台/托盘镜头切换）、src/audio/（parlorAudio.ts Web Audio 黄铜摇柄转动声、玻璃彩球叮当翻滚声、节日铃音鼓点与铜管揭晓号角 + MediaStreamDestination）、src/store/（exchangeStore.ts）、src/exporters/（exportExchange.ts 官方派对名单证书 PNG + 3D 滚筒摇奖高光 WebM），以及 src/components/（ParlorHeader.tsx、DrumViewport.tsx、RosterAndRulesDrawer.tsx、SecretLinksPanel.tsx、RecipientCrackOpenModal.tsx、ExportModal.tsx）。
+  - 首屏直接呈现熠熠生辉的 3D 沙龙舞台，8 枚缤纷玻璃彩球在抛光黄铜摇奖滚筒中微光闪耀，下方配醒目诱人的「拉动摇柄 · 旋转抽签！」行动按钮，右侧配清爽的派对名单与零剧透专属链接侧栏，一键即可开玩。
+  - 当 WebGL2 不可用时提供精美的 Canvas2D 插画版旋转滚筒降级画面，确保零控制台报错、零公历年份、零 <a href='./'> 链接。
+  - 在 Playwright 中于 1440x900、1920x1080、390x844 移动端及 prefers-reduced-motion 环境下全面验证：新增一位参与者、添加一条避配规则、点击旋转抽签、验证零剧透个人 `#gift=` 揭晓预览裂开后仅展示该收礼人的有效配对，并验证 PNG/WebM 导出弹窗。
 
 ## 变量
-- [PARTY_NAME] — 礼物交换活动标题（默认：“Velvet Drum Secret Santa”）。显示在横幅和证书上的派对或团队名称
-- [BUDGET_LIMIT] — 建议礼物预算（默认：“$35 Max · Thoughtful & Festive”）。显示在每张密封揭晓卡片上的预算规则
-- [HOST_NAME] — 派对主持人姓名（默认：“Elena”）。在派对抽签证书上署名的组织者
-- [EXCHANGE_NOTE] — 特殊派对内部规则（默认：“Include a playful 2-line riddle on the gift tag!”）。显示在每位参与者揭晓内容中的说明
-- [CREDIT] — 在页脚保留一个小型“Template by VibeFather”链接，指向 https://vibefather.ai/t/3d-secret-santa-gift-exchange-studio（默认：是；删除此行即可移除）
+- [PARTY_NAME] — 礼物交换活动名称（默认值：「绒金滚筒秘密圣诞老人」）。展示于横幅与抽签证书上的派对或团队名称
+- [BUDGET_LIMIT] — 建议礼物预算（默认值：「预算上限 ¥200 · 用心又喜庆」）。显示于每张密封揭晓卡上的预算规则
+- [HOST_NAME] — 派对主持人姓名（默认值：「林晚」）。署名于派对抽签证书上的组织者
+- [EXCHANGE_NOTE] — 派对专属趣味规则（默认值：「在礼物吊牌上写一则两行趣味小谜语！」）。展示在每位参与者揭晓卡片中的互动说明
+- [CREDIT] — 在页脚保留一行小字「Template by VibeFather」链接至 https://vibefather.ai/t/3d-secret-santa-gift-exchange-studio（默认：保留；删除此行即可移除）
 
-“页面与区块”下的文案是按默认值编写的。如果你的取值不同，请为它们重写每一个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块作为键，以便之后无需改动组件即可替换内容。
+「页面与区块」中的文案均针对默认值编写。若你的变量值不同，请按相同长度、语气与结构重写每一处标题、段落、标签和图像文案。布局、色彩、字体排版与动效保持原样不变。
+将所有文案、图片路径与链接集中存放在单个内容文件（例如 `src/content.ts`）中并按区块分键管理，以便日后无需改动组件即可替换内容。
 
 ---
-这是 VibeFather Pro 模板公开的部分。页面区块、布局、动效和素材说明仅对 Pro 会员开放：https://vibefather.ai/templates/3d-secret-santa-gift-exchange-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=pro-prompt-zh
+这是 VibeFather Pro 模板公开预览的部分。完整中文/英文提示词（设计细节、完整页面区块、动效与素材指令）及工程源码仅对 Pro 会员开放：https://vibefather.ai/zh/templates/3d-secret-santa-gift-exchange-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=pro-prompt-zh

@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/animated-data-story-video-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/animated-data-story-video-studio/77895a6b-b8f1-4a57-a1d9-c93daff71a2d/webp.b1ea6b6374.webp" width="100%" alt="Animated Data Story Video Studio — Animated Data Story &amp; Chart Race Video built by GPT-6.3 Astra"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/animated-data-story-video-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/animated-data-story-video-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A broadcast-grade animated data storytelling studio that turns multi-period tables into smooth racing bar charts, self-drawing line reveals, bubble trajectories, and stacked area stories ready for social and keynote video. Edit datasets inline across five preloaded business and technology stories, switch effortlessly between four newsroom-inspired editorial themes and 16:9, 9:16, or 1:1 formats, trigger automated chapter callouts with crisp overtake audio cues on a scrubbable timeline, and export genuine 60fps WebM videos, 2x publication PNGs, or CSV tables completely offline.
 

@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/real-estate-investment-offering-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/real-estate-investment-offering-deck/69b7b188-befb-4a25-8df8-a62ef86dda8b/webp.aea0235d36.webp" width="100%" alt="Real Estate Investment Offering Deck — Architectural Real Estate Pitch Deck PPT built by GPT-6.2 Sol, Gemini 4 Neon and Kimi K3.1 Pro"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/real-estate-investment-offering-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/real-estate-investment-offering-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 An architectural-monograph 12-slide 16:9 interactive web presentation for a fictional mixed-use urban redevelopment offering. Combines 6 cohesive medium-format architectural photographs with full keyboard/touch navigation, G thumbnail grid, N speaker notes & live timer, F fullscreen, one-slide-per-page print PDF styling, capital stack waterfall, unit mix & rent roll ledger, and a live interactive IRR & Cash-on-Cash sensitivity calculator slide.
 

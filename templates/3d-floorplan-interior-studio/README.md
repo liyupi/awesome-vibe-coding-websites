@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/3d-floorplan-interior-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-floorplan-interior-studio/1b2b5039-a1e3-4893-97d0-aa33c52efd34/webp.b753dadecf.webp" width="100%" alt="3D Floorplan &amp; Interior Studio — 2D CAD &amp; 3D Architectural Interior Planner built by GPT-6.3 Astra, MiniMax M4 and Claude Fable 5.2"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-floorplan-interior-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-floorplan-interior-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A flagship browser-native architectural floorplan and interior design studio combining an interactive 2D orthographic CAD drafting board with a live synchronized Three.js 3D architectural renderer. Opens pre-furnished with a sunlit multi-room loft so visitors immediately orbit the extruded 3D cutaway, scrub solar time-of-day shadows across oak and travertine surfaces, drag or snap 24 procedural furniture and architectural fixture blocks in 2D or 3D, switch between four curated interior palettes, review live room areas and material BOM cost estimates, and export crisp 2D blueprint SVGs, 3D studio renders, or printable specification sheets completely offline.
 

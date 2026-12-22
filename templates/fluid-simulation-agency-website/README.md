@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/fluid-simulation-agency-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/fluid-simulation-agency-website/7ad0e959-1dd8-4918-b6c1-7de2aba2ca7f/webp.22a1860971.webp" width="100%" alt="Fluid Simulation Agency Website — Creative Agency Site with WebGL Fluid Hero built by GPT-6.2 Sol and Gemini 4 Neon"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/fluid-simulation-agency-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/fluid-simulation-agency-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A kinetic creative agency website driven by a full-viewport real-time WebGL Navier-Stokes fluid simulation. Cursor movement and touch gestures stir glowing electric dyes beneath a giant cutout studio wordmark, while scrolling smoothly shifts dye color profiles across Selected Work with code-animated previews, Services, Process Timeline, Awards, and Contact. Includes a floating Fluid Settings chip, off-screen pausing, and a graceful reduced-motion gradient fallback.
 

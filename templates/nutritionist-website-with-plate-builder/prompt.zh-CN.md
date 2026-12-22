@@ -1,128 +1,128 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
-# 带餐盘构建器的营养师网站
+# 营养师网站（含餐盘搭配工具）
 
-完全按照以下描述构建此网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
+请严格按照以下说明构建此网站。将 [VARIABLES] 替换为你自己的值；其余部分保持不变。
 
 ## 简介
-为 [BRAND] 打造一个明亮的一页式网站，这是 [PRACTITIONER] 在 [CITY] 的营养教练实践，通过一对一教练、团体项目和 [FOOD_FOCUS] 服务 [AUDIENCE]。页面展示服务内容与教练方式、一个点击即可构建每日餐盘的工具（配有友好的平衡读数）、三道食谱预览、低调的客户评价，以及一个探索通话预约示例。每一个字都停留在厨房层面：页面上任何地方都没有医疗、诊断或减重声明。
+为位于 [CITY] 的 [PRACTITIONER] 营养辅导工作室 [BRAND] 打造一个明亮的单页网站，通过一对一辅导、小组课程与 [FOOD_FOCUS] 服务 [AUDIENCE]。页面展示服务项目与辅导流程、一款带友好均衡度读数的点击式每日餐盘搭配工具、三道食谱预览、平实的客户评价，以及一个初次沟通预约示例。全站措辞均立足日常厨房场景：页面任何位置都不得出现医疗、诊断或减重承诺。
 
-- 受众：主要：[AUDIENCE] —— 想要更从容的采购行程、更快的周中晚餐，以及更稳定的饮食习惯，而不需要节食、羞耻感或临床语言的人。次要：自由职业者和小型工作室，为任何提供套餐服务的教练调整此布局。
-- 目标：让访客从“这看起来就是我的生活”转变为预约好一个探索通话时段：用一屏的农产品优先世界赢得他们，用一次交互中的餐盘构建器证明教练方法，并让预约成为一个简单的工作日与时间选择，可内联完成并保留在浏览器中。
-- 语气：温暖、平实、令人开胃——一位在阳光厨房里的厨师，绝不是诊所。短句、真实的食物词汇、温和的幽默。教练谈技能、购物和习惯；它从不诊断、治疗、开处方，也不承诺体重或医疗结果。
+- 受众：主要受众：[AUDIENCE]——希望买菜更从容、工作日做饭更快、饮食习惯更稳健的人群，拒绝节食、羞辱或临床化说教。次要受众：将该布局套用于各类套餐式辅导工作室的自由职业者与小型设计团队。
+- 目标：引导访客从「这正是我的日常生活」自然过渡到预约一次初次沟通：首屏以生鲜食材为主角的氛围打动访客，通过一次餐盘搭配交互印证辅导理念，并让预约成为简单的星期与时段选择，在页面内即时完成并保存于浏览器本地。
+- 语气：温暖、直白、引人食欲——宛如阳光厨房里的厨师，绝非冰冷诊室。短句为主，使用真实的食物词汇与温和幽默。辅导内容聚焦厨艺技巧、采购节奏与饮食习惯，绝不涉及诊断、治疗、处方或任何体重与医疗结果承诺。
 
 ## 技术栈
 - 框架：Vite 6 + React 18 + TypeScript
 - 样式：Tailwind CSS 3.4
-- 库：react (MIT)、react-dom (MIT)、vite (MIT)、typescript (Apache-2.0)、tailwindcss (MIT)、motion (MIT)、lucide-react (ISC)、@fontsource/baloo-2 (OFL-1.1)、@fontsource/nunito (OFL-1.1)
-- 构建：`npm run build` → `dist/` 中的静态文件。无后端、无服务器代码、无外部 API。
-- 设置：
-  - 创建一个 Vite 6 + React 18 + TypeScript 项目，base 为 './'，build.outDir 为 'dist'，build.sourcemap: false。无路由、无后端、无服务器代码。
-  - 安装 Tailwind CSS 3.4 及 PostCSS 和 Autrefixer。使用下方精确的调色板扩展主题，fontFamily.display 为 'Baloo 2'，fontFamily.body 为 'Nunito'，并将四个餐盘分组颜色作为命名令牌。
-  - 通过 @fontsource/baloo-2 和 @fontsource/nunito 自托管 Baloo 2 字重 600 和 700 以及 Nunito 字重 400、600 和 700，在 src/main.tsx 中导入。绝不从 CDN 加载字体。
-  - 使用来自 'motion/react' 的 Motion（motion、AnimatePresence、useReducedMotion）实现显现、弹簧和数字补间动画；每个动画都以 useReducedMotion() 为条件。
-  - 将所有文案和数据保留在 src/content.ts 中：品牌字符串、主视觉文案、服务、工作原理步骤、餐盘分组（目标、最大值、示例）、食谱、引语、从业者简介、预约日期和时段标签、FAQ。当变量值变化时，在该文件中重写依赖的文案，并从 [BRAND] 派生 slug 和存储键，以确保不残留默认品牌痕迹。
-  - 将餐盘构建为内联 SVG 环形图，由 8 个等分楔形组成，每个分组有各自的填充色，中心为白色圆形；分数、读数等级和建议是 content.ts 中定义的分组计数的纯函数。
-  - 将餐盘和探索通话请求持久化到 localStorage，键名分别为 [BRAND_SLUG] + '-plate' 和 [BRAND_SLUG] + '-discovery-request'；验证恢复的 JSON，并从格式错误的数据中静默恢复。
+- 依赖库：react (MIT), react-dom (MIT), vite (MIT), typescript (Apache-2.0), tailwindcss (MIT), motion (MIT), lucide-react (ISC), @fontsource/baloo-2 (OFL-1.1), @fontsource/nunito (OFL-1.1)
+- 构建：`npm run build` → 在 `dist/` 中输出静态文件。无后端、无服务端代码、无外部 API。
+- 项目配置：
+  - 创建 Vite 6 + React 18 + TypeScript 项目，设置 base 为 './'，build.outDir 为 'dist'，build.sourcemap 为 false。不使用路由、后端或服务端代码。
+  - 安装 Tailwind CSS 3.4 及 PostCSS 与 Autrefixer。在主题中扩展以下精确配色、fontFamily.display 为 'Baloo 2'、fontFamily.body 为 'Nunito'，并将四类餐盘食物组的色彩定义为具名 token。
+  - 通过 @fontsource/baloo-2 自托管 Baloo 2（字重 600 与 700），通过 @fontsource/nunito 自托管 Nunito（字重 400、600 与 700），并在 src/main.tsx 中引入。严禁从 CDN 加载字体。
+  - 使用来自 'motion/react' 的 Motion（motion、AnimatePresence、useReducedMotion）实现显现、弹性过渡与数字缓动；所有动画均须遵循 useReducedMotion()。
+  - 将全部文案与数据集中保存在 src/content.ts 中：品牌文案、首屏文案、服务项目、辅导步骤、餐盘食物组（目标份数、上限、示例）、食谱、客户评价、营养师简介、预约日期与时段标签、常见问题。当变量值变更时，同步改写相关依赖文案，并从 [BRAND] 派生 slug 与存储键，确保不残留默认品牌痕迹。
+  - 将餐盘实现为内联 SVG 环形图，包含 8 个等分扇区（按食物组着色）及白色中心圆；评分、读数档位与建议均为基于 content.ts 中食物组计数的纯函数。
+  - 将餐盘状态与初次沟通预约请求持久化至 localStorage，键名使用命名空间 [BRAND_SLUG] + '-plate' 与 [BRAND_SLUG] + '-discovery-request'；恢复 JSON 时进行校验，若数据损坏则静默恢复默认状态。
   - 仅使用以下 lucide-react 图标：Leaf、Sparkles、MessagesSquare、Users、ChefHat、Salad、Drumstick、Wheat、Droplets、Clock、CalendarCheck、Check、RotateCcw、Star、Quote、MapPin、ChevronDown、ArrowRight。
-  - 在构建前将六张生成的图片下载到资源部分列出的精确公共路径。在项目根目录创建 ASSETS.md，列出每个文件的路径、来源 URL、作者或生成器以及许可证。
-  - 一个纯 <title> 为 [BRAND] 以及一个 favicon（代码绘制的叶子标记）就足够了；不需要元描述、Open Graph 标签、JSON-LD 或站点地图。
+  - 构建前将六张生成照片下载至「素材」中列明的精确 public 路径。在项目根目录创建 ASSETS.md，列出每个文件的路径、来源 URL、作者或生成器及许可协议。
+  - 使用简洁的 `<title>`（即 [BRAND]）和 favicon（代码绘制的叶片标志）即可；无需 meta description、Open Graph 标签、JSON-LD 或站点地图。
 
 ## 变量
-- [BRAND] — 品牌（默认：“Marigold Table”）。虚构的两词练习名称；代码中由此派生出一个叶点标志图形。
-- [PRACTITIONER] — 从业者（默认：“June Calloway”）。虚构教练的名字，用于主视觉、关于区块和预约文案。
-- [CITY] — 城市（默认：“Alder Springs”）。工作室所在地；出现在主视觉眉题、关于、FAQ 和地址中。
-- [AUDIENCE] — 受众（默认：“busy parents who want weeknight dinners to come easily”）。用平实语言描述该教练服务面向的人群。
-- [FOOD_FOCUS] — 食物重点（默认：“Mediterranean-inspired weeknight cooking”）。塑造主视觉文案、食谱和餐盘构建器示例的烹饪风格。
-- [CREDIT] — 在页脚保留一个小型“Template by VibeFather”链接，指向 https://vibefather.ai/t/nutritionist-website-with-plate-builder（默认：是；删除此行即可移除）
+- [BRAND] — 品牌名（默认值：「金盏餐桌」）。虚构的两词工作室名称；叶片圆点标志由代码据此派生。
+- [PRACTITIONER] — 营养师姓名（默认值：「林初夏」）。虚构辅导老师姓名，用于首屏、关于区块及预约文案。
+- [CITY] — 城市（默认值：「青杉谷」）。工作室所在城市，出现在首屏眉标、关于区块、常见问题及地址中。
+- [AUDIENCE] — 目标受众（默认值：「想让工作日餐桌轻松落地的忙碌父母」）。用通俗语言描述辅导面向的人群。
+- [FOOD_FOCUS] — 饮食方向（默认值：「地中海风味的工作日家常菜」）。决定首屏文案、食谱内容与餐盘示例的烹饪风格。
+- [CREDIT] — 在页脚保留一个指向 https://vibefather.ai/t/nutritionist-website-with-plate-builder 的小号「Template by VibeFather」链接（默认：保留；删除此行即可移除）
 
-页面与区块下的文案按默认值撰写。如果你的值不同，请为它们重写每个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块作为键，以便之后无需改动组件即可替换内容。
+「页面与区块」中的文案均按默认值编写。若你的变量值不同，请相应重写所有标题、段落、标签与图片说明——保持相同篇幅、语气与结构。布局、色彩、排版与动效均保持所述不变。
+将全部文案、图片路径与链接统一存放在单个内容文件（例如 `src/content.ts`）中并按区块分键，以便日后无需改动组件即可替换内容。
 
-## 设计
-### 颜色（Colors）
-- 奶油色（Cream）`#FBFAF6` — 页面底色
-- 白色（White）`#FFFFFF` — 卡片、标签和餐盘中心
-- 叶绿色（Leaf green）`#2E7D4F` — 主色：按钮、链接、激活状态、品牌标志
-- 叶绿浅色调（Leaf tint）`#F0F7F1` — 区块色带和柔和标签
-- 柑橘色（Citrus）`#F5A63B` — 强调色：高亮、价格刻度、选中槽位填充
-- 菠菜墨色（Spinach ink）`#26332B` — 标题和正文文本
-- 鼠尾草色（Sage）`#DEE9DD` — 细线边框和分隔线
-- 餐盘蔬菜色（Plate veggie）`#4C9A5F` — 餐盘构建器中蔬菜和水果扇区的填充色
-- 餐盘蛋白质色（Plate protein）`#CC6B4A` — 餐盘构建器中蛋白质扇区的填充色
-- 餐盘谷物色（Plate grain）`#DCA94E` — 餐盘构建器中全谷物扇区的填充色
-- 餐盘脂肪色（Plate fats）`#8FA05C` — 餐盘构建器中优质脂肪和附加项扇区的填充色
+## 设计规范
+### 色彩
+- 奶油白 `#FBFAF6` — 页面底色
+- 纯白 `#FFFFFF` — 卡片、标签与餐盘中心区域
+- 叶绿 `#2E7D4F` — 主色：按钮、链接、激活态与品牌标志
+- 浅叶绿 `#F0F7F1` — 区块底带与柔和标签
+- 柑橘橙 `#F5A63B` — 强调色：高亮、价格点缀与选中时段填充
+- 菠菜墨 `#26332B` — 标题与正文文字
+- 鼠尾草灰 `#DEE9DD` — 细边框与分隔线
+- 餐盘蔬果绿 `#4C9A5F` — 餐盘搭配工具中蔬菜水果扇区填充色
+- 餐盘蛋白红 `#CC6B4A` — 餐盘搭配工具中蛋白质扇区填充色
+- 餐盘谷物金 `#DCA94E` — 餐盘搭配工具中全谷物扇区填充色
+- 餐盘好油橄榄 `#8FA05C` — 餐盘搭配工具中优质脂肪与配料扇区填充色
 
-### 排版（Typography）
-- 展示字体：标题、价格、餐盘读数标题：Baloo 2（OFL），字重 600/700
-- 正文字体：段落、控件、标签、元信息：Nunito（OFL），字重 400/600/700
+### 字体排版
+- 展示字体：大标题、价格、餐盘读数标题：Baloo 2 (OFL)，字重 600/700
+- 正文字体：段落、控件、标签、元信息：Nunito (OFL)，字重 400/600/700
 
-### 布局与动效（Layout & motion）
-- 间距：8px 基础网格。内容外壳最大宽度 1160px，桌面端侧边内边距 32px，移动端 20px。页头 72px。桌面端区块垂直内边距 96px，移动端 64px。卡片网格间距 24px。文本块每行最多 62 个字符。
-- 圆角：按钮、标签、标记和品牌标志使用胶囊形 999px；照片、餐盘卡片和大型面板使用 24px；小型卡片和输入框使用 16px。照片使用 24px 圆角并带 1px 鼠尾草色边框。
-- 动效：区块在滚动时显现一次：上移 14px，伴随 450ms ease-out 淡入，同级卡片错开 60ms。在 prefers-reduced-motion 下禁用。
-- 动效：首屏：农产品照片在 700ms 内从 1.04 缩放至 1，同时文案行上移 16px，错开 80ms。
-- 动效：餐盘构建器：新添加的扇区以弹簧效果弹入（刚度 260，阻尼 20），最新扇区脉冲一次；读数标题在 200ms 内交叉淡入，分数数字在 300ms 内补间。
-- 动效：悬停状态将卡片上移 4px 并带柔和阴影，180ms。无页面漂移、无自定义光标、无自动播放媒体。
-- 动效：在 prefers-reduced-motion: reduce 下，将弹簧、补间和显现替换为 100ms 透明度变化；所有交互保持完全可用。
-- 图像：一组摄影作品，一次拍摄：新鲜农产品和成品菜肴，采用一致的轻盈日光色调——白色大理石和浅橡木表面，柔和的窗户光从左上角照入，高调白色，温和的暖色高光，以绿叶蔬菜和柑橘为主。六张生成照片（首屏农产品摆拍、三道摆盘食谱、教练厨房、市场篮子）；不出现人脸、手、可读包装或标志。餐盘环、图标、品牌标志和装饰弧线均以代码绘制，绝不使用照片。
+### 布局与动效
+- 间距：8px 基准网格。内容容器最大宽度 1160px，桌面端左右内边距 32px，移动端 20px。顶栏高度 72px。桌面端区块上下内边距 96px，移动端 64px。卡片网格间距 24px。正文段落每行不超过 62 个字符。
+- 圆角：按钮、标签、徽章与品牌标志采用 999px 全圆角胶囊形；照片、餐盘卡片与大型面板采用 24px 圆角；小卡片与输入框采用 16px 圆角。照片统一使用 24px 圆角并配 1px 鼠尾草灰边框。
+- 动效：区块随滚动仅显现一次：向上浮起 14px 并配合 450ms ease-out 淡入，同级卡片依次错峰 60ms。在 prefers-reduced-motion 下关闭。
+- 动效：首屏：生鲜食材照片在 700ms 内从 1.04 缩放至 1，同时文案各行上移 16px 并以 80ms 错峰显现。
+- 动效：餐盘搭配工具：新增扇区以弹性动画进入（stiffness 260，damping 20），最新扇区脉冲一次；读数标题在 200ms 内交叉淡化，评分数字在 300ms 内缓动过渡。
+- 动效：悬停状态使卡片上浮 4px 并呈现柔和阴影，时长 180ms。无页面漂移、无自定义光标、无自动播放媒体。
+- 动效：当启用 prefers-reduced-motion: reduce 时，将弹性、缓动与显现动画替换为 100ms 透明度切换；所有交互功能保持完整可用。
+- 图像风格：统一套系的摄影视觉：新鲜食材与成品菜肴采用一致的通透日光色调——白色大理石与浅橡木台面、来自左上方的柔和窗光、高调亮白、温润高光，以绿叶与柑橘色为主调。六张生成照片（首屏食材铺陈、三道装盘食谱、辅导厨房、市集菜篮）；画面中不出现人脸、双手、可辨识包装或品牌标志。餐盘圆环、图标、品牌标志与装饰弧线均以代码绘制，绝不使用照片。
 
 ## 页面与区块
-### [BRAND] — [CITY] 的营养指导（`index.html`）
-1. **页眉与主视觉区** — 吸顶页眉（72px，奶油色 92% 不透明度并带背景模糊，1px 鼠尾草绿底边线）：代码绘制的标志图形——一个叶绿色圆形内嵌白色 Lucide Leaf 图标——旁边是 Baloo 2 700 字重的 [BRAND]；导航锚点：Services、Plate builder、Recipes、About；右对齐的叶绿色胶囊按钮 'Book a discovery call'。主视觉区位于奶油色背景上：眉题 'NUTRITION COACHING IN [CITY]'；H1 'Good food, made doable.'；段落 'Hi, I'm [PRACTITIONER]. I help [AUDIENCE] cook [FOOD_FOCUS] — with calmer grocery runs, a rotation of dinners you actually like, and plates that get eaten.'；主胶囊按钮 'Book a free discovery call'（滚动至预约区）和次级叶绿色描边胶囊按钮 'Try the plate builder'。按钮下方的信任行：'480 households coached · 12-week Table Reset program · 120+ weeknight recipes'。右侧：主视觉农产品照片置于 24px 圆角边框内，其左下角悬浮一张白色小卡片：一个 Sparkles 图标和 'In season this week — oranges, chard, leeks'。
-   布局：12 列网格：文案位于第 1–5 列，照片位于第 6–12 列，4:3 比例，object-cover，最小高度 520px。H1 字号 clamp(40px, 4.6vw, 64px)，行高 1.05，菠菜墨色。悬浮小卡片为白色胶囊，阴影从照片左下角偏移 -16px。移动端：文案先堆叠，照片随后全宽显示，4:3 比例，小卡片位于其左下角内；每个点击目标至少 44px。
-   动效：照片从 scale 1.04 在 700ms 内稳定；眉题、H1、段落、按钮和信任行以 80ms 错峰上升 16px；小卡片最后以相同弹簧效果淡入。
-2. **服务与指导方式** — 白色区块。眉题 'WHAT WE DO TOGETHER'；标题 'Coaching that fits your kitchen.'。三张平静的卡片：'One-to-one coaching' — '$390 / month' — 'Two 50-minute sessions a month, a grocery game plan, and message check-ins between. For people who want a coach in their corner.'；'The Table Reset' — '$249 / 12 weeks' — 'A small-group program: six live cooking classes, a pantry clean-out guide, and weekly habit threads. New groups start each season.'；'Pantry Workshop' — '$85 / one visit' — 'Two hours in your kitchen (or on video). We reorganize, label, and shop-list your staples so weeknights stop being improvised.' 每张卡片页脚链接 'Ask about it on a call' 指向预约锚点。卡片下方是一条 'How coaching works' 三步条带：'01 Discovery call — 20 minutes, no charge. We talk about your weeknights.'；'02 A plan you'll actually cook — three habits, one shopping rhythm.'；'03 Weekly check-ins — we adjust, celebrate, and keep it doable.'
-   布局：卡片在白色背景上呈 3 列网格（16px 圆角，1px 鼠尾草绿边框）：图标圆盘（MessagesSquare、Users、ChefHat）位于叶色浅底上，服务名称 Baloo 2 600 字重，价格行 Baloo 2 700 字重叶绿色，正文，页脚链接带 ArrowRight。下方步骤条带：三列由 1px 鼠尾草绿细线分隔，描边数字 01–03 为 40px 叶绿色。移动端：卡片堆叠；步骤堆叠，左侧数字栏，细线变为水平分隔线。
-   动效：一次性显现：卡片以 60ms 错峰上升 14px；悬停时卡片上浮 4px 并带柔和阴影；步骤数字随区块淡入，无单独的循环动画。
-3. **每日餐盘构建器** — 叶色浅底条带。眉题 'TRY IT NOW'；标题 'Build today's plate.'；引言 'Tap a food group to add a portion. Aim for the simple rule — half the plate veggies and fruit, a quarter protein, a quarter grains, plus a drizzle of something good.' 四行食物组，每行含图标、名称、示例行、计数和减号控件：'Veggies & fruit'（Salad）'roasted broccoli · shaved carrot · orange segments' 最多 5；'Protein'（Drumstick）'eggs · white beans · salmon' 最多 3；'Whole grains'（Wheat）'farro · barley · sourdough' 最多 2；'Good fats & extras'（Droplets）'olive oil · pumpkin seeds · avocado' 最多 2。餐盘是一个绘制的 SVG 甜甜圈，8 个等分扇区围绕白色中心，中心显示 'Your plate · N / 8'。旁边是读数面板：分数仪表、标题和一句建议，外加一个 'Clear the plate' 重置链接。餐盘状态持久化在 localStorage 中。
-   布局：两列：餐盘 SVG 约 380px 在左，控件在右。每个食物组行是 56px 高的按钮：图标圆盘为组颜色，名称加示例，计数 '2 / 5'，以及一个减号圆圈，移除该组最后一份。扇区从 12 点钟方向顺时针按添加顺序填充，按组着色。评分：目标为 4 份蔬菜、2 份蛋白质、1 份谷物、1 份脂肪；分数 = max(0, 100 − 12 × Σ|count − target|)。读数层级：分数 100 'A beautifully balanced plate — the simple rule in action.'；85–99 'Bright and balanced — {suggestion}.'；60–84 'Almost there — {suggestion}.'；低于 60 'Keep building — {suggestion}.'。建议：餐盘未满时，指出缺口最大的组（'add a scoop of whole grains'）；餐盘已满但偏离目标时，指出超出最多的组（'take one off the veggies and make room'）。读数为 aria-live='polite'。移动端：餐盘居中于食物组行上方，读数在下方，无水平滚动。
-   动效：新扇区弹簧进入（stiffness 260，damping 20），最新扇区单次脉冲；移除在 150ms 内淡出；分数补间 300ms，标题交叉淡入淡出 200ms；减少动态效果时全部替换为即时状态变化。
-4. **食谱预览** — 白色区块。眉题 'FROM THE RECIPE LIBRARY'；标题 'Three dinners from this month.'；三张照片卡片：'Charred Lemon & White Bean Bowl' — 标签 '25 min' 和 'weeknight' — 'Crisp-edged beans, soft herbs, and a lemony dressing kids ask for twice.'；'Sheet-Pan Harissa Chicken with Plums' — '35 min' 和 'one pan' — 'Sweet plums, warm spice, and a pan sauce that makes its own glory.'；'Spring Pea & Feta Farro' — '20 min' 和 'meatless' — 'Chewy grains, poppy peas, salty feta — dinner tonight, lunch tomorrow.' 网格下方页脚行：'Full recipes live in the member library — have a taste on a discovery call.' 卡片为视觉元素带元信息标签，非链接。
-   布局：3 列白色卡片网格（16px 圆角，1px 鼠尾草绿边框）：顶部 4:3 照片 24px 圆角，名称 Baloo 2 600 字重，元信息标签带 Clock 图标表示时间，一行描述。平板 2 列；移动端单列。悬停上浮 4px。
-   动效：卡片以 60ms 错峰显现；每张照片在悬停时循环 6s 从 1 到 1.03 的缓慢缩放，减少动态效果时完全跳过。
-5. **客户评价** — 奶油色条带。眉题 'KITCHEN TABLE STORIES'；标题 'What changes, people say.' 三张安静的引用卡片：'Priya S. — parent of two' 'Our Tuesday is no longer cereal. We plan on Sunday, shop once, and actually cook. [PRACTITIONER] made it feel easy, not virtuous.'；'Marcus & Elena T. — Table Reset cohort' 'Six dishes we rotate happily, and a grocery list that alone paid for the program.'；'Dana W. — shift nurse' 'I eat real food on night shifts now. We built a plan around my odd hours, not against them.'
-   布局：3 列白色卡片网格（24px 圆角）：大 Quote 图标为叶色浅底，引用文字 17px 菠菜墨色，然后是姓名行带小鼠尾草绿首字母圆盘。移动端堆叠为一列，间距舒适 16px。
-   动效：仅一次性错峰显现；引用无悬停动画。
-6. **关于指导师** — 白色区块，两列。左：工作室厨房照片（4:3，24px 圆角）。右：眉题 'YOUR COACH'；标题 'Hi, I'm [PRACTITIONER].'；正文 'I trained as a nutrition coach at the Welltable Institute and spent nine years in teaching kitchens before starting [BRAND] in [CITY]. I don't hand out meal plans you abandon in a week — we build food skills: shopping, prep, and a rotation of dinners you like. When I'm not coaching, I'm at the farmers' market deciding between two kinds of chard.' 三个事实标签：'9 years coaching'、'Certified nutrition coach — Welltable Institute'、'Cooking-class teacher'。标签下方一行小 MapPin 文字：'Studio 3, 92 Alder Lane, [CITY]'。
-   布局：照片位于第 1–6 列，4:3；文案位于第 7–12 列，事实标签为叶色浅底胶囊，最多换行两行。移动端：照片在文案上方，标签自由换行。
-   动效：区块级显现；照片从 scale 1.03 在 700ms 内微妙稳定，减少动态效果时跳过。
-7. **Discovery-call booking（探索通话预约）** — 深叶绿色横幅配奶油色文字：眉题 'START HERE'；标题 'Book a free discovery call.'；引言 'Pick a weekday and a time that suits you — 20 minutes, on video or at the studio (Studio 3, 92 Alder Lane, [CITY]). This demo keeps your request in your own browser; nothing is sent anywhere.' 白色卡片内：星期胶囊按钮 Monday–Saturday；时段胶囊按钮 9:00, 10:30, 13:00, 15:30, 17:00；一个双选项分段控件 'Video call' / 'At the studio'；姓名和邮箱输入框；提交胶囊按钮 'Request this slot'。成功后表单替换为确认信息：CalendarCheck 图标、'You're on the list, {name}!'、'We'd see you {day} at {time} ({place}). In a live site this would reach [PRACTITIONER] — in this demo it's saved locally.'，以及一个 'Change my request' 链接，点击后恢复已填写的表单。
-   布局：深叶绿色横幅上居中放置 720px 宽的白色卡片（24px 圆角）。胶囊按钮为 44px；选中胶囊填充叶绿色配白色文字，时段胶囊填充柑橘色配菠菜墨色文字。本地验证：姓名必填，邮箱必须匹配简单模式；错误以字段下方的行内红色文字显示，绝不使用弹窗。将整个请求持久化到以 [BRAND_SLUG] 为键的 localStorage；重新加载时恢复。确认信息为 aria-live='polite'。移动端：卡片保持 20px 侧边内边距；胶囊按钮换行。
-   动效：选中胶囊弹至 1.06 并回落（180ms）；确认信息在 240ms 内交叉淡入；分段控件滑块滑动 200ms。在减少动态效果下全部替换为即时变化。
-8. **FAQ and footer（常见问题与页脚）** — FAQ 'Fair questions.' 以四个 details/summary 项呈现：'Do you write meal plans or give medical advice?' — 'Neither. We work on food skills and habits — shopping, prep, and rotation. I don't diagnose, treat, or prescribe; for medical questions you'll always be pointed back to your clinician.'；'What happens on a discovery call?' — 'Twenty minutes about your weeknights: what works, what collapses, and whether coaching fits. No pressure and no charge.'；'Do you sell supplements or products?' — 'No. The only things I sell are time, programs, and a very opinionated spice-rack diagram.'；'Virtual or in person?' — 'Both. Coaching happens over video anywhere; pantry visits and classes happen at the studio in [CITY].' 页脚为菠菜墨色配奶油色文字：叶子标志和 [BRAND]，一行 'Food skills, not rules.'，锚点导航（Services, Plate builder, Recipes, About, Book a call），以及说明 'This site is food-and-habits coaching, not medical advice.' 加上可选的 [CREDIT] 链接。
-   布局：FAQ 为单列，最大宽度 760px，1px 鼠尾草色分隔线，每项 22px 垂直内边距，以及一个旋转的 ChevronDown。页脚：桌面端两行——品牌块在左，导航在右，说明和 [CREDIT] 在第二行以柔和奶油色显示；移动端堆叠。无社交图标，无新闻订阅表单。
-   动效：切换时 160ms 的箭头旋转，无可能裁切文字的高度动画；页脚为静态。
+### [BRAND] — [CITY] 营养辅导（`index.html`）
+1. **顶栏与首屏** — 吸顶顶栏（高度 72px，92% 透明奶油白底配背景模糊，底部 1px 鼠尾草灰分隔线）：左侧为代码绘制的品牌标志（叶绿圆盘内嵌白色 Lucide Leaf 图标）旁配 Baloo 2 700 字体的 [BRAND]；导航锚点为「服务项目」「餐盘搭配」「食谱预览」「关于我们」；右侧为叶绿胶囊按钮「预约初次沟通」。奶油白底首屏：眉标「[CITY] 营养辅导」；H1 主标题「好好吃饭，其实很轻松。」；正文「你好，我是 [PRACTITIONER]。我陪伴 [AUDIENCE] 一起实践 [FOOD_FOCUS]——让采购更省心，沉淀一套全家都爱吃的日常轮换菜单，让每一盘饭菜都光盘。」；主胶囊按钮「预约免费初次沟通」（滚动至预约区）与叶绿描边次胶囊按钮「试试餐盘搭配」。按钮下方为信任背书行：「已辅导 480 个家庭 · 12 周餐桌焕新计划 · 120+ 道工作日食谱」。右侧：24px 圆角框内的首屏食材照，左下角悬浮白色胶囊标签卡片：带 Sparkles 图标与文案「本周当季好味——甜橙、瑞士甜菜、青蒜」。
+   布局：12 列网格：文案占第 1–5 列，照片占第 6–12 列，4:3 比例配合 object-cover，最小高度 520px。H1 字号 clamp(40px, 4.6vw, 64px)，行高 1.05，菠菜墨色。悬浮标签为带阴影的白色胶囊，自照片左下角向外偏移 -16px。移动端：文案置顶，照片全宽紧随其后（4:3 比例），标签位于照片左下角内部；所有触控目标不小于 44px。
+   动效：照片在 700ms 内自 scale 1.04 缓落至 1；眉标、H1、段落、按钮与背书行上移 16px 并以 80ms 错峰显现；悬浮标签最后以同等弹性淡入。
+2. **服务项目与辅导流程** — 纯白底区块。眉标「我们如何同行」；标题「贴合你家厨房的辅导方式。」三张沉稳卡片：「一对一辅导」—「$390 / 月」—「每月两次 50 分钟深聊、定制采购方案，以及日常随时消息跟进。适合希望身边有位随行顾问的你。」；「餐桌焕新计划」—「$249 / 12 周」—「小班共学项目：六节直播下厨课、储物柜整理指南与每周习惯打卡串。每季开班。」；「储物柜整理工坊」—「$85 / 单次」—「两小时上门厨房（或视频连线），一起重新分区、贴标签并列出常备采购清单，告别工作日临时抓瞎。」每张卡片底部链接「沟通时聊聊这项」跳转至预约锚点。卡片下方为三步「辅导流程」横条：「01 初次沟通 — 20 分钟免费交流，聊聊你的工作日餐桌现状。」；「02 真正能做出来的计划 — 三个核心习惯，一套固定采购节奏。」；「03 每周跟进复盘 — 边做边调，庆祝小进步，让好习惯轻松延续。」
+   布局：白色背景 3 列卡片网格（16px 圆角，1px 鼠尾草灰边框）：浅叶绿圆底图标（MessagesSquare、Users、ChefHat）、Baloo 2 600 服务名、Baloo 2 700 叶绿色价格行、说明正文，以及带 ArrowRight 的底部链接。下方步骤条分三列，以 1px 鼠尾草灰细线分隔，配 40px 叶绿描边数字 01–03。移动端：卡片纵向堆叠；步骤区改为左侧数字纵栏，细线转为水平分隔线。
+   动效：仅显现一次：卡片上浮 14px 并错峰 60ms；悬停时卡片上移 4px 配柔和阴影；步骤数字随区块一同淡入，不设独立循环动画。
+3. **每日餐盘搭配工具** — 浅叶绿底带。眉标「现在就来试试」；标题「搭配今天的餐盘。」；导语「点击食物组添加一份。参考简单法则——半盘蔬果、四分之一蛋白、四分之一全谷物，再淋一点好油点睛。」四行食物组控件，每行含图标、名称、示例行、计数与减号按钮：「蔬菜与水果」（Salad）「烤西兰花 · 刨丝胡萝卜 · 鲜橙瓣」上限 5；「优质蛋白」（Drumstick）「鸡蛋 · 白芸豆 · 三文鱼」上限 3；「全谷物」（Wheat）「法罗麦 · 大麦 · 酸种面包」上限 2；「优质脂肪与配料」（Droplets）「橄榄油 · 南瓜籽 · 牛油果」上限 2。餐盘为代码绘制的内联 SVG 环形图，由 8 个等分扇区围绕白色中心圆组成，中心显示「你的餐盘 · N / 8」。旁侧为读数面板：均衡度进度条、读数标题、一条建议语句，以及「清空餐盘」重置链接。餐盘状态持久化于 localStorage。
+   布局：双列布局：左侧约 380px 宽的餐盘 SVG，右侧为控件与读数。每个食物组行为 56px 高的按钮：对应组别颜色的图标圆盘、名称与示例、计数如「2 / 5」，以及用于移除该组最后一份的圆形减号按钮。扇区按添加顺序从 12 点钟方向顺时针填充，按食物组着色。评分规则：目标配比为 4 份蔬果、2 份蛋白、1 份全谷物、1 份优质脂肪；得分 = max(0, 100 − 12 × Σ|count − target|)。读数档位：100 分「一盘非常均衡的餐盘——简单法则的绝佳示范。」；85–99 分「清爽又均衡——{suggestion}。」；60–84 分「就差一点点——{suggestion}。」；60 分以下「继续搭配——{suggestion}。」建议逻辑：餐盘未满时，指出缺口最大的食物组（如「再加一勺全谷物」）；餐盘已满但未达目标时，指出超出最多的食物组（如「减少一份蔬果，腾出一点空间」）。读数区设置 aria-live='polite'。移动端：餐盘居中置顶，食物组行居中，读数区置底，无横向滚动。
+   动效：新增扇区以弹性进入（stiffness 260，damping 20），最新扇区脉冲一次；移除扇区在 150ms 内淡出；评分数字缓动 300ms，标题交叉淡化 200ms；减弱动态下全部改为即时状态切换。
+4. **食谱预览** — 纯白底区块。眉标「精选自食谱库」；标题「本月的三道家常晚餐。」三张照片卡片：「炭烤柠檬白芸豆碗」— 标签「25 分钟」与「工作日」—「外焦里糯的芸豆拌上清香香草，配上孩子总要续勺的柠檬油醋汁。」；「一盘烤哈里萨鸡肉配李子」—「35 分钟」与「一盘搞定」—「微甜李子与暖香香料同烤，烤盘里自然渗出令人惊艳的酱汁。」；「春豌豆菲达奶酪法罗麦」—「20 分钟」与「无肉料理」—「弹牙谷物、清脆豌豆与咸香菲达——今晚当晚餐，明天带便当。」网格下方页脚说明：「完整食谱收录在会员食谱库中——预约初次沟通时一起来尝鲜。」卡片仅为带元信息标签的视觉展示，不设外跳链接。
+   布局：纯白卡片 3 列网格（16px 圆角，1px 鼠尾草灰边框）：顶部 4:3 照片（24px 圆角）、Baloo 2 600 菜名、带 Clock 图标的耗时元信息标签、一行风味描述。平板端 2 列；移动端单列。悬停上浮 4px。
+   动效：卡片以 60ms 错峰显现；仅在悬停时照片以 6s 缓慢循环从 1 缩放至 1.03，减弱动态下完全跳过。
+5. **客户评价** — 奶油白底带。眉标「餐桌边的真实故事」；标题「听听他们厨房里的变化。」三张平实引语卡片：「Priya S. — 两个孩子的妈妈」「周二晚上终于不再靠麦片凑合了。周日做好计划，一次采买齐全，然后真的下厨做饭。[PRACTITIONER] 让这件事变得轻松，而不是充满道德压力。」；「Marcus & Elena T. — 餐桌焕新班学员」「六道全家百吃不厌的轮换菜，光那份采购清单就已经值回学费。」；「Dana W. — 倒班护士」「现在上夜班也能吃上正经热饭。我们是顺着我的不规律班次定制方案，而不是跟作息硬扛。」
+   布局：3 列白色卡片网格（24px 圆角）：浅叶绿大号 Quote 图标、17px 菠菜墨色引文，以及底部带鼠尾草灰首字母圆标的姓名行。移动端单列堆叠，保持 16px 舒适间距。
+   动效：仅执行一次错峰显现；引语卡片无悬停动画。
+6. **关于营养师** — 纯白底双列区块。左侧：工作室厨房照片（4:3，24px 圆角）。右侧：眉标「你的辅导老师」；标题「你好，我是 [PRACTITIONER]。」；正文「我曾在 Welltable Institute 接受营养辅导专业训练，并在教学厨房深耕九年，之后在 [CITY] 创立了 [BRAND]。我不发那种一周就会放弃的死板食谱表——我们一起练就受用长久的食物技能：采买、备菜，以及一套真正合你胃口的晚餐轮换。不辅导的时候，我多半正在农夫市集里纠结该买哪一种瑞士甜菜。」三个资历标签：「9 年辅导经验」「认证营养辅导顾问 — Welltable Institute」「厨艺课程讲师」。标签下方一行带 MapPin 的地址：「[CITY] 桤木巷 92 号 3 号工作室」。
+   布局：照片占第 1–6 列（4:3）；文案占第 7–12 列，资历标签以浅叶绿胶囊呈现，最多折为两行。移动端：照片在文案上方，标签自由换行。
+   动效：区块级显现；照片在 700ms 内自 scale 1.03 轻柔落定，减弱动态下跳过。
+7. **预约初次沟通** — 深叶绿底带配奶油白文字：眉标「从这里开始」；标题「预约免费初次沟通。」；导语「选一个方便的星期与时段——20 分钟，支持视频连线或到访工作室（[CITY] 桤木巷 92 号 3 号工作室）。本演示仅在你的浏览器本地保存预约请求，不会向任何外部发送数据。」居中白色卡片内：星期选择标签（周一至周六）；时段标签（9:00、10:30、13:00、15:30、17:00）；双选项分段控制器「视频沟通」/「到店面谈」；姓名与电子邮箱输入框；提交胶囊按钮「预约此时段」。提交成功后表单切换为确认视图：CalendarCheck 图标、「已为你预留名额，{name}！」、「我们期待在 {day} {time}（{place}）与你见面。在正式站点中该请求会发送给 [PRACTITIONER]——本演示仅保存于本地。」，以及「修改我的预约」链接（点击后恢复已填好的表单）。
+   布局：深叶绿底带上居中 720px 宽白色卡片（24px 圆角）。选项标签为 44px 高胶囊；选中星期填充叶绿配白字，选中时段填充柑橘橙配菠菜墨字。本地校验：姓名必填，邮箱需符合基本格式；错误以字段下方行内红字提示，绝不使用弹窗 alert。整份预约请求持久化至以 [BRAND_SLUG] 为前缀的 localStorage 键中，刷新后自动恢复。确认区设置 aria-live='polite'。移动端：卡片两侧留 20px 内边距，标签自动换行。
+   动效：选中标签弹至 1.06 后回落（180ms）；确认态在 240ms 内交叉淡入；分段控制器滑块滑动 200ms。减弱动态下全部改为即时切换。
+8. **常见问题与页脚** — 常见问题「诚实作答。」包含四个 details/summary 折叠项：「你会开具食谱处方或提供医疗建议吗？」—「都不会。我们专注饮食技能与生活习惯——采购、备菜与日常轮换。我不做诊断、治疗或开具处方；涉及医疗问题时，我始终建议咨询你的临床医生。」；「初次沟通会聊些什么？」—「20 分钟聊聊你的工作日餐桌：哪些顺手、哪些容易崩盘，以及辅导是否适合你。无推销压力，也不收费用。」；「你们卖保健品或周边产品吗？」—「不卖。我唯一提供的只有时间、辅导课程，以及一张颇有主见的香料架整理图。」；「线上还是线下？」—「两者皆可。一对一辅导可在任何地方视频进行；储物柜整理与线下厨艺课则在 [CITY] 工作室开展。」菠菜墨底配奶油白字页脚：叶片标志与 [BRAND]、副标语「练就饮食技能，而非死守条条框框。」、锚点导航（服务项目、餐盘搭配、食谱预览、关于我们、预约沟通），以及免责声明「本站仅提供饮食与生活习惯辅导，不构成医疗建议。」与可选的 [CREDIT] 链接。
+   布局：常见问题单列最大宽度 760px，每项以 1px 鼠尾草灰线分隔，上下内边距 22px，右侧配可旋转的 ChevronDown。页脚桌面端分两行——第一行左为品牌块、右为导航，第二行为柔淡奶油白免责声明与 [CREDIT]；移动端纵向堆叠。不设社交图标，不设邮件订阅表单。
+   动效：展开/收起时箭头旋转 160ms，不做可能裁剪文字的高度动画；页脚保持静止。
 
-## 资源
+## 素材
+- image：首屏食材铺陈照。下载 https://media.vibefather.ai/assets/e96d06da-c68d-42e7-9fc9-2ae91f028d0f/hero-produce.webp 至 public/images/hero-produce.webp。Alt：「白色大理石桌面上铺陈的新鲜蔬果——绿叶蔬菜、柑橘与香草。」用作首屏视觉锚点。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请在 ASSETS.md 中如实记录该署名。
+- image：食谱照片一。下载 https://media.vibefather.ai/assets/e96d06da-c68d-42e7-9fc9-2ae91f028d0f/recipe-beans.webp 至 public/images/recipe-beans.webp。Alt：「一碗配炭烤柠檬瓣与香草的白芸豆料理。」用于「炭烤柠檬白芸豆碗」卡片。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请在 ASSETS.md 中如实记录该署名。
+- image：食谱照片二。下载 https://media.vibefather.ai/assets/e96d06da-c68d-42e7-9fc9-2ae91f028d0f/recipe-sheetpan.webp 至 public/images/recipe-sheetpan.webp。Alt：「一烤盘烤鸡肉配李子与红洋葱。」用于「一盘烤哈里萨鸡肉配李子」卡片。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请在 ASSETS.md 中如实记录该署名。
+- image：食谱照片三。下载 https://media.vibefather.ai/assets/e96d06da-c68d-42e7-9fc9-2ae91f028d0f/recipe-farro.webp 至 public/images/recipe-farro.webp。Alt：「一盘配青豌豆、菲达奶酪与薄荷的法罗麦沙拉。」用于「春豌豆菲达奶酪法罗麦」卡片。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请在 ASSETS.md 中如实记录该署名。
+- image：辅导厨房照。下载 https://media.vibefather.ai/assets/e96d06da-c68d-42e7-9fc9-2ae91f028d0f/studio-kitchen.webp 至 public/images/studio-kitchen.webp。Alt：「明亮的工作室厨房，陈列着谷物玻璃罐与一碗柑橘。」用于关于区块。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请在 ASSETS.md 中如实记录该署名。
+- image：市集菜篮照。下载 https://media.vibefather.ai/assets/e96d06da-c68d-42e7-9fc9-2ae91f028d0f/market-basket.webp 至 public/images/market-basket.webp。Alt：「浅木台面上装满绿叶菜与柑橘的编织菜篮。」用作辅导流程横条旁的小号方形点缀图。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请在 ASSETS.md 中如实记录该署名。
+- image：餐盘搭配工具完全用代码绘制：内联 SVG 环形图，含 8 个等分扇区（每份 45 度）、120px 白色中心圆显示「你的餐盘 · N / 8」、按四类食物组色彩 token 填充扇区，外圈配细鼠尾草灰圆环。餐盘不使用任何生成图或图库照片。
+- icon：安装 lucide-react 并仅使用 Leaf、Sparkles、MessagesSquare、Users、ChefHat、Salad、Drumstick、Wheat、Droplets、Clock、CalendarCheck、Check、RotateCcw、Star、Quote、MapPin、ChevronDown 与 ArrowRight。ISC 许可。不绘制第三方品牌标志；叶片标志是基于 Leaf 图标的原创代码图形。在 ASSETS.md 中记录包名与许可协议。
+- font：通过 @fontsource/baloo-2 (OFL-1.1) 自托管 Baloo 2 字重 600 与 700。在 ASSETS.md 中记录包名与许可协议；禁止使用字体 CDN。
+- font：通过 @fontsource/nunito (OFL-1.1) 自托管 Nunito 字重 400、600 与 700。在 ASSETS.md 中记录包名与许可协议；禁止使用字体 CDN。
 
-- 图片：主视觉食材铺陈图。将 https://media.vibefather.ai/assets/e96d06da-c68d-42e7-9fc9-2ae91f028d0f/hero-produce.webp 下载到 public/images/hero-produce.webp。Alt：'A spread of fresh produce — leafy greens, citrus, and herbs on a white marble table.' 用作主视觉的视觉锚点。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请将这一确切署名记录在 ASSETS.md 中。
-- 图片：食谱照片一。将 https://media.vibefather.ai/assets/e96d06da-c68d-42e7-9fc9-2ae91f028d0f/recipe-beans.webp 下载到 public/images/recipe-beans.webp。Alt：'A bowl of white beans with charred lemon halves and herbs.' 用于 Charred Lemon & White Bean Bowl 卡片。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请将这一确切署名记录在 ASSETS.md 中。
-- 图片：食谱照片二。将 https://media.vibefather.ai/assets/e96d06da-c68d-42e7-9fc9-2ae91f028d0f/recipe-sheetpan.webp 下载到 public/images/recipe-sheetpan.webp。Alt：'A sheet pan of roasted chicken with plums and red onion.' 用于 Sheet-Pan Harissa Chicken 卡片。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请将这一确切署名记录在 ASSETS.md 中。
-- 图片：食谱照片三。将 https://media.vibefather.ai/assets/e96d06da-c68d-42e7-9fc9-2ae91f028d0f/recipe-farro.webp 下载到 public/images/recipe-farro.webp。Alt：'A plate of farro with green peas, feta, and mint.' 用于 Spring Pea & Feta Farro 卡片。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请将这一确切署名记录在 ASSETS.md 中。
-- 图片：教练厨房。将 https://media.vibefather.ai/assets/e96d06da-c68d-42e7-9fc9-2ae91f028d0f/studio-kitchen.webp 下载到 public/images/studio-kitchen.webp。Alt：'A bright studio kitchen with jars of grains and a bowl of citrus.' 用于关于区块。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请将这一确切署名记录在 ASSETS.md 中。
-- 图片：市集篮。将 https://media.vibefather.ai/assets/e96d06da-c68d-42e7-9fc9-2ae91f028d0f/market-basket.webp 下载到 public/images/market-basket.webp。Alt：'A woven basket filled with greens and citrus on light wood.' 用作教练如何运作条带旁的小方形点缀图。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请将这一确切署名记录在 ASSETS.md 中。
-- 图片：完全用代码绘制餐盘构建器：一个内联 SVG 甜甜圈图，由 8 个等分扇区（每个 45 度）组成，中心有一个 120px 的白色圆形，显示 'Your plate · N / 8'，扇区填充取自四个餐盘分组 token，外圈为细鼠尾草色圆环。餐盘不使用任何生成图或图库图片。
-- 图标：安装 lucide-react，并且仅使用 Leaf、Sparkles、MessagesSquare、Users、ChefHat、Salad、Drumstick、Wheat、Droplets、Clock、CalendarCheck、Check、RotateCcw、Star、Quote、MapPin、ChevronDown 和 ArrowRight。ISC 许可证。不绘制任何品牌 logo；叶子标志是在 Leaf 字形周围用原创代码绘制的。请在 ASSETS.md 中记录该包和许可证。
-- 字体：通过 @fontsource/baloo-2 自托管 Baloo 2 的 600 和 700 字重（OFL-1.1）。请在 ASSETS.md 中记录该包和许可证；不要使用字体 CDN。
-- 字体：通过 @fontsource/nunito 自托管 Nunito 的 400、600 和 700 字重（OFL-1.1）。请在 ASSETS.md 中记录该包和许可证；不要使用字体 CDN。
-
-## 禁止事项
-- 不得在任何文案、工具提示、替代文本或元数据中陈述或暗示诊断、治疗、治愈、预防、排毒或减重效果。每句话都应保持在食物技能层面，并保留页脚中关于食物与习惯的免责声明。
-- 不得提及或暗示真实的营养师、饮食学家、饮食体系或商业项目。[PRACTITIONER]、Welltable Institute、客户评价、食谱、价格和统计数据均为本演示虚构。
-- 照片只能展示农产品、菜肴和厨房——图像中不得出现人脸、手、可读的包装、标签或徽标。
-- 预约流程仅为本地示例：不提交表单、不调用 API、不发送邮件或使用日历服务、不做分析。仅持久化到 localStorage，并校验恢复的数据。
-- 不得使用与真实时钟绑定的日期：使用星期标签和静态示例时段；绝不渲染今天的日期、倒计时，或基于访客时钟的节气日历计算。
-- 不得使用后端、服务器代码、数据库、认证或第三方脚本。通过单一构建命令在 dist/ 中生成静态输出。
-- 仅通过列出的 Fontsource 包自托管字体；绝不加载 Google Fonts、Adobe Fonts 或任何 CDN 样式表或脚本。
-- 生产环境不得包含 source map，不得将 src/ 复制到 dist/，保持 dist/ 在 20 MB 以下，并保持 Vite 的 base 为相对路径。
-- 不得使用 Unsplash、Pexels、Pixabay、Google Images、占位图服务或热链接文件；仅使用六张生成的图片和原创的代码绘制 SVG/CSS 艺术。
-- 不做 SEO 工作：不写 meta 描述、Open Graph 标签、JSON-LD、站点地图，也不使用堆砌关键词的标题。一个包含 [BRAND] 的普通标题和一个 favicon 就足够了。
-- 不得让餐盘构建器出现水平溢出、困住键盘焦点，或以忽略 prefers-reduced-motion 的方式进行动画。
-- 不得使用滚动劫持、自定义光标、自动播放音频、页面视差，或超出指定显现、弹簧、弹出和补间动画范围的运动效果。
-- 所有文案保持美式英语，并基于 [BRAND] 和 [BRAND_SLUG] 构建品牌派生字符串（存储键、slug、替代文本），以便替换变量值后不会残留默认品牌痕迹。
-- 每个内部链接都是文件名或页内锚点，绝不是裸目录；网站必须在 1440×900 和 390×844 下渲染，且控制台零错误。
+## 禁忌事项
+- 严禁在任何文案、提示文字、alt 文本或元数据中声明或暗示诊断、治疗、治愈、预防、排毒或减重效果。每一句话都须立足饮食技能层面，并保留页脚的饮食与习惯辅导免责声明。
+- 禁止提及或影射真实营养师、注册营养师、商业节食体系或品牌项目。[PRACTITIONER]、Welltable Institute、客户评价、食谱、价格与统计数据均为本演示虚构。
+- 照片仅展示食材、菜肴与厨房空间——画面中严禁出现人脸、双手、可读包装文字、标签或商业标志。
+- 预约流程仅为本地示例：不提交远程表单、不调用 API、不接入邮件或日历服务、不埋点统计。仅保存至 localStorage 并校验恢复数据。
+- 不使用绑定真实系统时钟的日期：仅用星期标签与静态示例时段；绝不渲染当天日期、倒计时或基于访客时钟的季节日历运算。
+- 无后端、服务端代码、数据库、登录认证或第三方脚本。通过单一构建命令在 dist/ 输出纯静态文件。
+- 仅通过列出的 Fontsource 包自托管字体；严禁加载 Google Fonts、Adobe Fonts 或任何 CDN 样式表与脚本。
+- 生产环境不生成 source maps，不将 src/ 复制进 dist/，保持 dist/ 体积小于 20 MB，并保持 Vite 的相对路径 base。
+- 禁止使用 Unsplash、Pexels、Pixabay、Google Images、占位图服务或外链热图；仅使用六张指定生成照片与原创代码绘制的 SVG/CSS 图形。
+- 不做 SEO 堆砌：无需 meta descriptions、Open Graph 标签、JSON-LD、站点地图或关键词堆砌标题。含 [BRAND] 的简洁 title 与 favicon 即可。
+- 餐盘搭配工具不得发生横向溢出、陷入键盘焦点陷阱，或无视 prefers-reduced-motion 强行播放动画。
+- 禁止滚动劫持、自定义光标、自动播放音频、整页视差，或超出规范所述显现、弹性、弹跳与缓动之外的多余动效。
+- 保持全站文案语言自然统一，并基于 [BRAND] 与 [BRAND_SLUG] 生成品牌派生字符串（存储键、slug、alt 文本），确保替换变量后不残留任何默认品牌痕迹。
+- 所有站内链接均须为文件名或页内锚点，绝不使用裸目录链接；站点须在 1440×900 与 390×844 下零控制台报错正常渲染。
 
 ---
-— Prompt by VibeFather · https://vibefather.ai/t/nutritionist-website-with-plate-builder · CC BY-NC 4.0 (non-commercial; commercial use needs a VibeFather Pro license) · Request removal: https://vibefather.ai/takedown
+— Prompt by VibeFather · https://vibefather.ai/t/nutritionist-website-with-plate-builder · CC BY-NC 4.0（非商业使用；商业用途需 VibeFather Pro 许可）· 申请下架：https://vibefather.ai/takedown

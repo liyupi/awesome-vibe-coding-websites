@@ -1,44 +1,45 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
 # AI 聊天应用界面
 
-完全按照以下描述构建此网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
+严格按照以下说明构建此网站。将 [VARIABLES] 替换为你自己的内容，其余部分保持不变。
 
 ## 简介
-构建 [BRAND]，一个面向 [WORKSPACE] 的完整浏览器本地 AI 聊天工作区。在初始演示中使用精确的变量默认值。以一段预置对话开场，其中包含一个高亮代码回答和一个 Markdown 表格，一个深梅子色（deep-plum）历史侧边栏，以及一个鲜艳珊瑚色（vivid coral）的输入区操作按钮。实现完整的交互循环、浅色/深色主题、可编辑的助手配置文件和持久化的本地附件。
+为 [WORKSPACE] 构建完整的浏览器本地 AI 聊天工作区 [BRAND]。初始演示严格使用默认变量值。首屏即呈现一段已填充好的完整对话——内含高亮代码回答与 Markdown 对比表格、深梅紫色历史侧边栏以及鲜明珊瑚橙发送操作按钮。实现完整的交互闭环、浅色/深色主题切换、可编辑的助手角色配置以及持久化本地附件。
 
-- 受众：[AUDIENCE]，他们想要一个专注的地方来处理 [PROJECT]。
-- 目标：让 [USER_NAME] 整理对话、向 [ASSISTANT_NAME] 请求有用的本地示例回复、修改请求，并在多次访问之间保留工作区。单一的 sendMessage 适配器是未来唯一的集成点；交付的站点不发起任何外部请求。
-- 语气：温暖、简洁、周到且实用。具体的产品工作示例，克制的幽默，不做宏大的 AI 宣称，不做营销式主视觉。
+- 目标受众：希望在专注环境中推进 [PROJECT] 工作的 [AUDIENCE]。
+- 核心目标：让 [USER_NAME] 能够条理清晰地整理对话、向 [ASSISTANT_NAME] 获取实用的本地示例回复、随时修订提问，并在多次访问间保留工作区状态。唯一预留的未来扩展接口是一个独立的 `sendMessage` 适配器；交付的静态站点不发出任何外部网络请求。
+- 语调风格：温暖、简洁、周到且务实。结合具体的产品开发示例与克制的幽默感，不夸大 AI 能力，不堆砌营销式首屏横幅。
 
 ## 技术栈
 - 框架：Vite + React + TypeScript
 - 样式：Tailwind CSS 4 + CSS 变量
-- 库：react (MIT)、react-dom (MIT)、vite (MIT)、@vitejs/plugin-react (MIT)、typescript (Apache-2.0)、tailwindcss (MIT)、@tailwindcss/vite (MIT)、react-markdown (MIT)、remark-gfm (MIT)、highlight.js (BSD-3-Clause)、lucide-react (ISC)、@fontsource/space-grotesk (OFL-1.1)、@fontsource/dm-sans (OFL-1.1)、@fontsource/ibm-plex-mono (OFL-1.1)
-- 构建：`npm run build` → `dist/` 中的静态文件。无后端、无服务器代码、无外部 API。
-- 设置：
-  - 使用 Vite，配置 base: './'、build.sourcemap:false 以及 React 和 Tailwind 的 Vite 插件；将静态文件直接构建到 dist/ 中。
-  - 将所有文案、变量默认值、预置对话内容、个人资料默认值和本地响应库保留在 src/content.ts 中；组件引用这些数据，而不是重复文案。
-  - 使用带类型的 React reducer 或等效的小型状态层来管理对话、草稿、个人资料、附件和活动流身份。无需状态库。
-  - 在 src/adapters/sendMessage.ts 中实现唯一的响应边界，作为可中止的异步生成器。每次发送、重试、重新生成和编辑后重发都调用它；绝不调用真实模型 API。
-  - 使用 react-markdown 配合 remark-gfm，并使用基于 highlight.js 的自定义代码渲染器，仅对代码文本进行高亮。禁用原始 HTML 和不安全的 URL 协议；绝不高亮或执行任意 HTML。
-  - 仅导入所需的本地字体字重：Space Grotesk 500/600/700、DM Sans 400/500/600/700、IBM Plex Mono 400/500。为精确调色板使用 CSS 变量，并为微小的 UI 过渡使用自定义关键帧。
-  - 使用 index.html 作为唯一页面，工作区的客户端状态；无需路由库。将文档标题设置为 [BRAND]，并创建一个原创的本地 SVG favicon。
-  - 创建 ASSETS.md，记录本地捆绑的图标/字体包和原创代码绘制，包含源 URL、作者和许可证；不包含任何远程视觉资源。
-  - 当变量未更改时，完全使用每个默认值，包括预置的项目文案。如果之后更改了某个值，则连贯地重写所有依赖的可见文案、系统提示、片段、文件名和附件文本，同时保持结构、调色板和功能不变。
+- 依赖库：react (MIT)、react-dom (MIT)、vite (MIT)、@vitejs/plugin-react (MIT)、typescript (Apache-2.0)、tailwindcss (MIT)、@tailwindcss/vite (MIT)、react-markdown (MIT)、remark-gfm (MIT)、highlight.js (BSD-3-Clause)、lucide-react (ISC)、@fontsource/space-grotesk (OFL-1.1)、@fontsource/dm-sans (OFL-1.1)、@fontsource/ibm-plex-mono (OFL-1.1)
+- 构建：`npm run build` → 在 `dist/` 中输出静态文件。无后端、无服务端代码、无外部 API。
+- 项目配置：
+  - Vite 配置 `base: './'`、`build.sourcemap: false`，启用 React 与 Tailwind Vite 插件，直接将静态文件构建到 `dist/`。
+  - 将全部界面文案、变量默认值、预置对话内容、角色默认配置与本地回复语料库集中在 `src/content.ts` 中；组件统一引用该数据源，切勿重复硬编码文案。
+  - 使用强类型的 React reducer 或同等轻量的状态层管理对话列表、草稿、角色配置、附件以及当前活跃流标识，无需引入第三方状态管理库。
+  - 在 `src/adapters/sendMessage.ts` 中将唯一的回复边界实现为可中止的异步生成器（abortable async generator）。所有发送、重试、重新生成与编辑重发均调用该接口；严禁调用真实模型 API。
+  - 使用 `react-markdown` 配合 `remark-gfm`，并通过自定义代码渲染器仅对纯代码文本应用 `highlight.js`。禁用原始 HTML 渲染与不安全 URL 协议，绝不高亮或执行任意 HTML。
+  - 仅按需引入本地字体字重：Space Grotesk 500/600/700、DM Sans 400/500/600/700、IBM Plex Mono 400/500。用 CSS 变量定义两套精确配色方案，并以自定义 keyframes 实现细腻的微动效。
+  - 以 `index.html` 作为唯一页面，用客户端状态驱动整个工作区，无需路由库。将文档标题设为 [BRAND]，并绘制原创本地 SVG favicon。
+  - 创建 `ASSETS.md`，记录本地打包的图标/字体包以及原创代码绘制图形的来源 URL、作者与许可协议；不包含任何远程视觉素材。
+  - 当变量保持默认时，严格沿用全部默认值与预置项目文案；若后续修改了变量，则同步连贯地重写所有相关正文、系统提示词、代码片段、文件名与附件文本，同时保留原有结构、配色与功能。
 
 ## 变量
-- [BRAND] — 助手应用名称（默认：“Plumline”）。一个虚构的产品名称；根据此值推导 favicon 标签和存储命名空间。
-- [WORKSPACE] — 工作区名称（默认：“Juniper Studio”）。侧边栏中显示的虚构团队或个人工作区。
-- [USER_NAME] — 你的显示名称（默认：“Nora Vale”）。一个虚构的工作区成员；在空状态问候语中显示其名字。
-- [ASSISTANT_NAME] — 助手名称（默认：“Mira”）。回复旁显示的虚构助手；将个人资料角色标签分开保留。
-- [AUDIENCE] — 主要受众（默认：“small product teams”）。根据此受众调整示例对话、起始提示词和个人资料描述。
-- [PROJECT] — 示例项目（默认：“a collaborative notes app”）。默认聊天围绕此项目的发布检查清单展开；如果更改，请同步调整代码数据、表格行和文件。
-- [CREDIT] — 在页脚保留一个小型“Template by VibeFather”链接至 https://vibefather.ai/t/ai-chat-app-interface（默认：是；删除此行即可移除）
+- [BRAND] — 助手应用名称（默认值："梅线"）。虚构产品名；由此推导 favicon 标识与本地存储命名空间。
+- [WORKSPACE] — 工作区名称（默认值："杜松工作室"）。显示在侧边栏中的虚构团队或个人工作区名称。
+- [USER_NAME] — 你的显示名称（默认值："林知夏"）。虚构的工作区成员名；空状态问候语中展示其名字简称。
+- [ASSISTANT_NAME] — 助手名称（默认值："米拉"）。显示在助手回复旁的虚构助手名；与角色标签分开呈现。
+- [AUDIENCE] — 核心受众（默认值："小型产品团队"）。据此调整示例对话、快捷开场白与角色简介。
+- [PROJECT] — 示例项目（默认值："一款协作笔记应用"）。默认对话围绕该项目的上线清单展开；若修改该值，请同步调整示例数据、表格行与附件内容。
+- [CREDIT] — 在页脚保留一个低调的「Template by VibeFather」署名链接，指向 https://vibefather.ai/t/ai-chat-app-interface（默认值：yes；删除本行即可移除）
 
-页面与区块下的文案是为默认值编写的。如果你的值不同，请为它们重写每个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块键控，以便之后无需改动组件即可替换内容。
+以下「页面与区块」中的文案均针对默认值编写。如果你的变量值不同，请按相同的长度、语调与结构重写所有标题、段落、标签与图片说明；布局、色彩、字体与动效保持如下规范不变。
+请将所有文案、图片路径和链接集中在同一个内容文件中（例如 `src/content.ts`），按区块建立键名，以便后续无需修改组件即可替换内容。
 
 ---
-这是 VibeFather Pro 模板公开的部分。页面区块、布局、动效和素材说明仅对 Pro 会员开放：https://vibefather.ai/templates/ai-chat-app-interface?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=pro-prompt-zh
+这是 VibeFather Pro 模板公开预览的部分。完整中文/英文提示词（设计细节、完整页面区块、动效与素材指令）及工程源码仅对 Pro 会员开放：https://vibefather.ai/zh/templates/ai-chat-app-interface?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=pro-prompt-zh

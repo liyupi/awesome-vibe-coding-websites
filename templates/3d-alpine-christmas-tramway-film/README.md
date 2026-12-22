@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/3d-alpine-christmas-tramway-film?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-alpine-christmas-tramway-film/325e62ed-b362-415c-814a-752d4387500c/webp.2479cbcf9e.webp" width="100%" alt="3D Alpine Christmas Tramway Film — 3D European Snowy Alpine Christmas Tramway Cinema Simulation built by GPT-6.3 Astra"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-alpine-christmas-tramway-film?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-alpine-christmas-tramway-film?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 Ride through a snow-swept European winter evening in this cinematic Three.js 3D city simulation. A vintage vermilion-and-cream wooden Christmas tram—adorned with an evergreen bumper wreath and custom destination headboard—glides along gleaming steel cobblestone rails and an arched stone canal bridge beneath flickering overhead wire sparks and warm glowing gabled townhouses. Switch across five poetic cameras including Tram Driver Cab POV and Lantern Cafe Window, ring the brass tram bell with procedural rail-clatter and winter accordion audio, personalize the destination signboard via a #gift= link, and export a 20-second 60fps holiday film.
 

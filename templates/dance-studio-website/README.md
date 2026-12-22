@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/dance-studio-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/dance-studio-website/c35c18f8-548e-436f-b6b3-fd7bbc152715/webp.66979b99f6.webp" width="100%" alt="Dance Studio Website — Dance Studio Website with Class Filters built by Kimi K3.1 Pro and DeepSeek V4.1 Flash"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/dance-studio-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/dance-studio-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A two-page website for a dance studio that needs to fill classes without hiding the practical details. The home page pairs a wide, stage-lit dance photograph with a direct free-class invitation, then introduces three dance programs, three instructor profiles, the next recital, class passes and a trial-booking form. A second page presents 24 weekly classes with combined style, age and level filters, clear availability, and a detail drawer that leads back to the trial form.
 

@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/architectural-thermal-spa-retreat?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/architectural-thermal-spa-retreat/dcb57b2e-2389-4358-a9f9-a060f63a123f/webp.2ee5ee8b96.webp" width="100%" alt="Architectural Thermal Spa Retreat — Nordic-Japanese Architectural Thermal Spa Flagship built by MiniMax M4, GLM-5.4, GPT-6.2 Sol and Kimi K3.1 Pro"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/architectural-thermal-spa-retreat?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/architectural-thermal-spa-retreat?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A hushed architectural luxury flagship for a Nordic-Japanese thermal bathhouse and cedar sauna sanctuary in volcanic basalt, warm hinoki cedar, misty limestone, and eucalyptus mineral steam. Pairs six dramatic architectural photographs with an interactive Thermal Circuit Planner & live ritual timer, soaking pass booking drawer persisted in localStorage, and architectural material dossier.
 

@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/coming-soon-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/coming-soon-page/ec9127f6-c0e8-4765-af09-42ba03954ce0/webp.56d0dad4ca.webp" width="100%" alt="Coming Soon Page — Coming Soon Page with Countdown built by DeepSeek V4.1 Flash and GLM-5.3"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/coming-soon-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/coming-soon-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A single 100vh coming-soon page: the brand mark and a one-line promise over a slowly drifting CSS aurora (layered gradients plus a fine grain overlay — no WebGL, no images); a live countdown to a [DATE] variable with tabular digits and a done-state that swaps to a launch line; an email capture with inline validation and an honest client-side-only saved state; and a teaser row of three features as icon chips. A micro-footer carries drawn-generic social chips (no platform logos) and the credit line. The look is quiet night launch: deep indigo ground, bone text, one warm apricot accent, centered and unhurried. Reduced motion freezes the aurora while the countdown keeps ticking. Everything runs locally; nothing leaves the browser.
 

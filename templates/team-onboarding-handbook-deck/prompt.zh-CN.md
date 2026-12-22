@@ -1,75 +1,76 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
 # 团队入职手册演示文稿
 
-完全按照以下描述构建此网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
+请严格按照以下说明构建此网站。用你自己的内容替换 [VARIABLES]；其余部分保持不变。
 
 ## 简介
-一份温暖的 11 页 16:9 新员工入职与文化演示文稿，面向 [BRAND]（“[WELCOME_TITLE]”），由 [BUDDY_NAME]（[STUDIO_LOCATION]）引导。包含可交互的“该问谁”目录、每周固定活动日历、30/60/90 里程碑，以及一个持久化在 localStorage 中的可交互“第一周清单”，另有键盘/滑动导航、G 概览网格、N 演讲者备注 + 计时器、F 全屏，以及打印 CSS。
+为 [BRAND] 打造的温暖 11 页 16:9 新人入职与文化演示文稿（主题：「[WELCOME_TITLE]」），由 [BUDDY_NAME]（[STUDIO_LOCATION]）引导。涵盖交互式「找谁问」通讯录、每周例行节奏日历、30/60/90 天成长里程碑、持久化于 localStorage 的交互式首周入职清单，并支持键盘与手势翻页、G 键总览网格、N 键演讲者备注与计时器、F 键全屏以及横向打印 PDF 样式。
 
-- 受众：加入分布式工作室的新员工、人力运营团队，以及欢迎队友的创始人。
-- 目标：让新员工的第一周平静、清晰且可执行，具备自定进度导航和持久化清单。
-- 语气：温暖、有人情味、透明、令人安心且有条理。
+- 受众：刚加入分布式工作室的新成员、人力与组织运营团队，以及欢迎新伙伴的创始人。
+- 目标：借助可自主掌控节奏的翻页导航与可保存进度的清单，让新人的第一周从容、清晰、有章可循。
+- 语调：温暖、有人情味、透明坦诚、令人安心且条理分明。
 
 ## 技术栈
 - 框架：Vite 5 + React 18 + TypeScript
 - 样式：Tailwind CSS 3.4
-- 库：lucide-react（ISC）、@fontsource/fraunces（OFL）、@fontsource/plus-jakarta-sans（OFL）、@fontsource/jetbrains-mono（OFL）
-- 构建：`npm run build` → `dist/` 中的静态文件。无后端、无服务器代码、无外部 API。
-- 设置：
-  - 在 vite.config.ts 中设置 base: './' 和 build: { sourcemap: false }。
-  - 在 src/main.tsx 中本地导入 @fontsource/fraunces（600、700）、@fontsource/plus-jakarta-sans（400、500、600、700）和 @fontsource/jetbrains-mono（400、500、600）。
-  - 将 Slide 08 交互式 First-Week Checklist 项持久化到 localStorage，以便已勾选的入职任务在重新加载后仍然保留。
-  - 支持 ArrowLeft/ArrowRight/Space/Home/End 导航、触摸滑动、G 概览网格、N 演讲者备注 + 计时器、F 全屏，以及 @media print 横向 PDF 样式。
+- 依赖库：lucide-react (ISC), @fontsource/fraunces (OFL), @fontsource/plus-jakarta-sans (OFL), @fontsource/jetbrains-mono (OFL)
+- 构建：`npm run build` → 输出静态文件至 `dist/`。无后端、无服务端代码、无外部 API。
+- 配置说明：
+  - 在 vite.config.ts 中设置 base: './' 与 build: { sourcemap: false }。
+  - 在 src/main.tsx 中本地引入 @fontsource/fraunces（600、700）、@fontsource/plus-jakarta-sans（400、500、600、700）与 @fontsource/jetbrains-mono（400、500、600）。
+  - 将第 08 页交互式首周入职清单的勾选状态持久化至 localStorage，刷新页面后已完成任务不丢失。
+  - 支持 ArrowLeft/ArrowRight/Space/Home/End 键盘导航、触屏滑动翻页、G 键总览网格、N 键演讲者备注与计时器、F 键全屏以及 @media print 横向 PDF 打印排版。
 
 ## 变量
-- [BRAND] — 工作室名称（默认：“Hearthstone Studio”）。虚构的远程优先工作室
-- [WELCOME_TITLE] — 封面标题（默认：“Welcome Home: Your First 90 Days With Us”）。温暖的入职引导封面标题
-- [BUDDY_NAME] — 入职引导人（默认：“Hannah Lin, People Lead”）。封面上署名的引导者
-- [STUDIO_LOCATION] — 远程分布范围（默认：“Remote-First · 14 Cities”）。显示在封面徽章上
-- [CORE_VALUE] — 文化原则（默认：“Write it down, protect deep work, assume goodwill.”）。突出展示的运营格言
-- [CREDIT] — 在页脚保留一个小型“Template by VibeFather”链接，指向 https://vibefather.ai/t/team-onboarding-handbook-deck（默认：是；删除此行即可移除）
+- [BRAND] — 工作室名称（默认：「炉边工作室」）。虚构远程优先工作室
+- [WELCOME_TITLE] — 封面主标题（默认：「欢迎回家：与我们共度的前 90 天」）。温暖的入职封面大标题
+- [BUDDY_NAME] — 入职引导人（默认：「林汉娜，组织与人才负责人」）。展示在封面的引导人署名
+- [STUDIO_LOCATION] — 远程分布（默认：「远程优先 · 14 座城市」）。展示在封面徽章中
+- [CORE_VALUE] — 文化准则（默认：「写下来，守护深度工作，先假设善意。」）。重点突出的团队运作信条
+- [CREDIT] — 在页脚保留一个轻巧的「Template by VibeFather」链接，指向 https://vibefather.ai/t/team-onboarding-handbook-deck（默认：yes；删除此行即可移除）
 
-“页面与区块”下的文案是按默认值撰写的。如果你的取值不同，请为它们重写每一个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块作为键，以便之后无需改动组件即可替换内容。
+以下「页面与区块」中的文案均基于默认值编写。如果你的变量值不同，请相应重写每一处标题、段落、标签和图片描述——保持相同长度、语调与结构。布局、配色、字体与动效保持不变。
+将所有文案、图片路径与链接统一存放在单个内容文件（例如 `src/content.ts`）中并按区块分键，以便日后无需改动组件即可替换内容。
 
-## 设计
-### 颜色（Colors）
-- 暖奶油色（Warm Cream）`#FAF7F2` — 主编辑纸质感幻灯片背景
-- 浓缩咖啡墨色（Espresso Ink）`#1E1B18` — 标题、深色锚点卡片和高对比度排版
-- 鼠尾草绿（Sage Green）`#2F855A` — 激活的勾选、已完成的里程碑和主强调色
-- 柔杏色（Soft Apricot）`#F6AD55` — 暖色高亮、仪式标签和聚光灯徽章
-- 暖灰褐色（Warm Taupe）`#6B6259` — 次级标签和注释
+## 设计规范
+### 色彩
+- 暖奶油纸（Warm Cream） `#FAF7F2` — 主幻灯片杂志纸感背景色
+- 浓缩咖啡墨（Espresso Ink） `#1E1B18` — 大标题、深色视觉锚点卡与高对比度文字
+- 鼠尾草绿（Sage Green） `#2F855A` — 勾选完成态、达成里程碑与主强调色
+- 柔杏色（Soft Apricot） `#F6AD55` — 温暖高亮、例行活动标签与亮点徽章
+- 暖灰褐（Warm Taupe） `#6B6259` — 辅助标签与注释文字
 
-### 排版
-- 暖色编辑风幻灯片标题：Fraunces（OFL），字重 600/700
-- 易读的手册正文和 UI：Plus Jakarta Sans（OFL），字重 400/500/600/700
-- 幻灯片索引、清单和仪式时间：JetBrains Mono（OFL），字重 400/500/600
+### 字体排版
+- 温暖的杂志感幻灯片标题：Fraunces (OFL)，字重 600/700
+- 易读的手册正文与界面元素：Plus Jakarta Sans (OFL)，字重 400/500/600/700
+- 页码序号、任务清单与例会时刻：JetBrains Mono (OFL)，字重 400/500/600
 
 ### 布局与动效
-- 间距：宽松的 16:9 宽屏构图，搭配醒目的 52px 桌面端衬线标题和暖深浓缩咖啡色的 90 天预览锚点卡片。
-- 圆角：幻灯片画布 20px，目录和清单卡片 14px，胶囊形元素 999px。
-- 动效：平滑的清单完成进度环和幻灯片过渡。
-- 动效：遵循 prefers-reduced-motion；所有内容立即可见。
-- 图像：100% 代码绘制的暖色编辑风视觉：30/60/90 里程碑进度弧、每周仪式网格、清单进度条和 Lucide 图标。
+- 间距：舒展的 16:9 宽屏构图，桌面端醒目的 52px 衬线大标题搭配温润深咖啡色 90 天预览锚点卡片。
+- 圆角：幻灯片画布 20px、通讯录与清单卡片 14px、胶囊徽章 999px。
+- 动效：顺滑的清单完成度环形进度与幻灯片切换过渡。
+- 动效：尊重 prefers-reduced-motion；所有内容即刻可见。
+- 图像风格：100% 代码绘制的温暖杂志风视觉元素：30/60/90 天里程碑弧形进度图、每周节奏日历网格、清单进度条及 Lucide 图标。
 
 ## 页面与区块
 ### [BRAND] — 团队入职手册（`index.html`）
-1. **11 页幻灯片式互动团队入职手册** — 幻灯片 01 封面（'[WELCOME_TITLE]'、[BUDDY_NAME]、[STUDIO_LOCATION]、浓缩咖啡锚点卡片，附 30/60/90 就绪度概览）。幻灯片 02 使命与我们的存在意义。幻灯片 03 四项运营原则（'[CORE_VALUE]'）。幻灯片 04 互动组织架构与“该问谁”目录（可点击的部门筛选：Product、Design、Engineering、Ops）。幻灯片 05 核心工具栈与异步沟通规范。幻灯片 06 每周固定活动日历（周一启动会、周二评审、周四演示、周五安静专注）。幻灯片 07 30 / 60 / 90 天入职里程碑（互动式阶段选择器）。幻灯片 08 互动式第一周清单（8 个可点击任务，持久化于 localStorage，附实时完成进度条）。幻灯片 09 福利、补贴与休假概览。幻灯片 10 反馈与成长评估如何运作。幻灯片 11 实用链接与你的首次咖啡聊天。
-   布局：16:9 宽屏演示文稿，含顶栏、底部分段式进度停靠栏、G 概览网格、N 演讲者备注 + 计时器、F 全屏，以及打印 PDF 支持。
+1. **11 页交互式团队入职手册** — 第 01 页封面（「[WELCOME_TITLE]」、[BUDDY_NAME]、[STUDIO_LOCATION]，配深咖啡色 30/60/90 天就绪概览锚点卡）。第 02 页使命与我们为何存在。第 03 页四条运作原则（「[CORE_VALUE]」）。第 04 页交互式组织架构与「找谁问」通讯录（可点击筛选部门：产品、设计、工程、运营）。第 05 页核心工具栈与异步沟通规范。第 06 页每周节奏日历（周一启动会、周二设计评审、周四成果演示、周五静默专注日）。第 07 页 30 / 60 / 90 天入职里程碑（交互式阶段切换器）。第 08 页交互式首周入职清单（8 项可勾选任务，持久化至 localStorage 并配实时完成度进度条）。第 09 页福利、居家办公津贴与休假制度一览。第 10 页反馈机制与成长评审如何运作。第 11 页常用导航链接与你的前几场咖啡闲聊。
+   布局：16:9 宽屏演示画布，配顶部状态栏、底部段式进度坞、G 键总览网格、N 键演讲者备注与计时器、F 键全屏以及横向打印 PDF 支持。
 
-## 资源
-- 图标：安装 lucide-react（ISC）用于手册导航、对勾标记、咖啡聊天、日历和打印图标。
-- 字体：通过 @fontsource 包自托管 Fraunces、Plus Jakarta Sans 和 JetBrains Mono（OFL）。
-- 图像：所有里程碑图表和进度指示器均以 SVG/CSS 清晰渲染。零外部照片。
+## 素材
+- icon: 安装 lucide-react (ISC) 用于手册翻页导航、勾选标记、咖啡闲聊、日历与打印图标。
+- font: 通过 @fontsource 包本地自托管 Fraunces、Plus Jakarta Sans 与 JetBrains Mono (OFL)。
+- image: 所有里程碑示意图与进度指示器均由 SVG/CSS 清晰绘制。零外部照片。
 
-## 不要做
-- 不要使用真实公司名称、SaaS 商标/标识、日历日期或真实员工照片。
-- 不要使用 CDN 脚本、Google Fonts 或 source maps；始终设置 base: './'。
-- 在 <768px 移动端不要显示键盘快捷键文字提示；改为显示 'Swipe to navigate'。
-- 在 1440x900 桌面端或 390x844 移动端不要出现水平溢出。
-- 除可选的 [CREDIT] 外，不要提及 VibeFather 或竞争对手。
+## 禁忌事项
+- 禁止出现真实公司名、SaaS 商标或 Logo、具体日历日期及真实员工照片。
+- 禁止 CDN 脚本、Google Fonts 或 source map；务必设置 base: './'。
+- 在宽度小于 768px 的移动端不显示键盘快捷键提示，改为提示「左右滑动翻页」。
+- 在 1440x900 桌面端与 390x844 移动端均不得出现水平溢出。
+- 除可选的 [CREDIT] 外，不得提及 VibeFather 或其他竞品。
 
 ---
-— Prompt by VibeFather · https://vibefather.ai/t/team-onboarding-handbook-deck · CC BY-NC 4.0 (non-commercial; commercial use needs a VibeFather Pro license) · Request removal: https://vibefather.ai/takedown
+— Prompt by VibeFather · https://vibefather.ai/t/team-onboarding-handbook-deck · CC BY-NC 4.0（非商业用途免费；商业用途需 VibeFather Pro 许可）· 移除申请：https://vibefather.ai/takedown

@@ -1,38 +1,39 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
-# 当代艺术展览演示文稿
+# 当代艺术展策展提案
 
-完全按照以下描述构建此网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
+请严格按照以下说明构建此网站。仅替换其中的 [VARIABLES] 为你自己的内容，其余部分保持不变。
 
-## 简报
-为 [BRAND] 制作一份 12 页 16:9 的互动策展与文化赞助演示文稿，呈现旗舰专著展览 '[EXHIBITION_TITLE]'（[VENUE_CITY]）。阳光充沛的白立方博物馆瑞士美学：画廊粉笔白（#F8F7F4）、浇筑水磨石雾（#EBE9E3）、碳黑画廊墨（#121316），以及电光国际群青（#1B36E8），并以 4 张原创 Nano Banana 博物馆照片为锚点，照片下载自 https://media.vibefather.ai/assets/adb86e14-6a3d-4b21-ab87-278421ab51fb/。12 页克制的博物馆级幻灯片：(01) 展览封面，使用 art-hero-whitecube-sculpture.webp（右侧三分之一处为凹槽洞石独石，左侧洁净阳光石膏面上为清晰瑞士展示字体 '[EXHIBITION_TITLE]' + [BRAND]）；(02) 策展陈述与三个空间章节（重量、表面、色彩之光）；(03) 材料性与触觉浮雕研究， featuring art-plaster-relief-macro.webp + 文物保护光照规格（50 lux / 3000K）；(04) 色彩之光委任作品， featuring art-cobalt-light-installation.webp，采用全出血戏剧性构图并配简洁空间说明；(05) 互动展览平面图与空间分区（真正可互动：建筑 SVG 画廊平面图，含 5 个可点击翼区——入口中庭、独石大厅、浮雕走廊、群青壁龛、阅览室——实时更新翼区面积 m2、重点作品数量、每小时访客容量、日光控制规格及赞助人冠名机会）；(06) 策展过程与印刷专著样书， featuring art-curatorial-table-maquette.webp + 240 页亚麻布图录拆解；(07) 参与声音与研讨会计划（虚构的国际艺术家、建筑师与随笔作者）；(08) 预计文化影响力与受众画像（博物馆参观量、媒体曝光、学生奖学金 SVG 图表）；(09) 展览制作时间线（借展协议 -> 板条箱制作 -> 吊装 -> 预展，使用周/阶段里程碑，零日历年）；(10) 赞助人与企业赞助层级（首席文化赞助人 / 翼区承保人 / 研讨会合作伙伴——清晰结构化对比矩阵）；(11) 展览预算与资金进度（策展、文物保护、制作、公共项目 SVG 环形图）；(12) 闭幕私人预览与赞助人咨询（[CONTACT_EMAIL]）。完整演示文稿控制：键盘（左/右/空格/Home/End）、触摸滑动、微妙的群青底部进度轨、G 幻灯片概览网格、N 演讲者备注 + 实时计时器、F 全屏，以及专用的 @media print 每页 1 张幻灯片的 PDF 样式表。
+## 简介
+为 [BRAND] 打造一套 12 页 16:9 交互式策展与文化赞助提案演示，隆重呈现旗舰专著大展「[EXHIBITION_TITLE]」（[VENUE_CITY]）。秉承日光白盒子美术馆瑞士美学：展厅粉笔白（#F8F7F4）、现浇水磨石雾灰（#EBE9E3）、画廊碳墨黑（#121316）与国际电光群青（#1B36E8），并由从 https://media.vibefather.ai/assets/adb86e14-6a3d-4b21-ab87-278421ab51fb/ 下载的 4 张原创 Nano Banana 美术馆实景摄影锚定基调。12 页克制的美术馆级幻灯片：(01) 展览封面，采用 art-hero-whitecube-sculpture.webp（右侧三分之一矗立凹槽洞石巨柱雕塑，左侧洁净日光灰泥铺排利落的瑞士展示排版「[EXHIBITION_TITLE]」+ [BRAND]）；(02) 策展陈述与三大空间章节（重量、表层、色彩之光）；(03) 物质性与触感浮雕研究，配 art-plaster-relief-macro.webp 与文物保护光照参数（50 lux / 3000K）；(04) 色彩光影委约装置，以全画幅戏剧构图呈现 art-cobalt-light-installation.webp 并辅以凝练空间图注；(05) 交互式展厅平面图与空间分区（真正可交互：建筑级 SVG 展厅平面涵盖 5 座可点击展翼——入口中庭、巨石大厅、浮雕长廊、群青光龛、文献阅览室——点击即实时刷新展区面积 m2、精选作品件数、每小时观众承载量、自然光控标准与赞助冠名席位）；(06) 策展脉络与纸质专著样书，展示 art-curatorial-table-maquette.webp 与 240 页亚麻精装图录结构；(07) 参展声音与学术论坛计划（虚构国际艺术家、建筑师与艺评学者）；(08) 预计文化触达与观众画像（美术馆观展人次、媒体曝光量与青年学者奖学金 SVG 图表）；(09) 展览制作排期（借展协议 -> 恒温展箱制作 -> 空间吊装 -> 开幕预展，统一采用周次/阶段里程碑，零公历年份）；(10) 赞助人与企业文化支持级别（首席文化赞助人 / 展厅冠名支持方 / 论坛合作伙伴——清晰结构化对比矩阵）；(11) 展览预算与筹资进度（策展、保护修复、制作搭建与公共教育 SVG 环形图）；(12) 终页私享预展与赞助垂询（[CONTACT_EMAIL]）。配备完整演示控制：键盘导航（Left/Right/Space/Home/End）、触控滑动、精致群青底部进度条、G 键缩略图总览网格、N 键演讲者备注 + 实时计时器、F 键全屏，以及专用 @media print 每页一图 PDF 样式表。
 
-- 受众：博物馆策展人、当代画廊总监、双年展组织者、建筑基金会及文化发展团队，用于推介展览与赞助人。
-- 目标：交付一份无可置疑地尊贵的白立方博物馆策展演示文稿，将建筑摄影与互动空间画廊平面图及干净的 PDF 导出相结合。
-- 语调：明亮、权威、文化流畅——Kunsthalle 专著遇上瑞士博物馆建筑。
+- 受众：美术馆策展人、当代画廊总监、双年展组委会、建筑基金会及筹划展览与赞助合作的文化发展团队。
+- 目标：交付一套格调非凡的白盒子美术馆策展提案，融合建筑实景摄影、交互式空间展厅平面图与整洁 PDF 导出。
+- 调性：澄澈、权威、富有文化底蕴——当代艺术馆专著图录与瑞士美术馆建筑哲学的交融。
 
 ## 技术栈
 - 框架：Vite 5 + React 18 + TypeScript
 - 样式：Tailwind CSS 3.4
-- 库：lucide-react（ISC）、@fontsource/syne（OFL-1.1）、@fontsource/inter（OFL-1.1）、@fontsource/ibm-plex-mono（OFL-1.1）
-- 构建：`npm run build` → `dist/` 中的静态文件。无后端、无服务器代码、无外部 API。
-- 设置：
-  - 在 vite.config.ts 中设置 base: './' 和 build: { sourcemap: false }。
-  - 在 src/main.tsx 中导入 @fontsource/syne（500、600、700）、@fontsource/inter（400、500、600）和 @fontsource/ibm-plex-mono（400、500）。
-  - 从 https://media.vibefather.ai/assets/adb86e14-6a3d-4b21-ab87-278421ab51fb/ 下载全部 4 张博物馆照片到 public/images/，并通过 ./images/*.webp 引用——切勿热链。
-  - 在 src/index.css 中编写 @media print CSS，使用 @page { size: 16in 9in; margin: 0; }，每页精确输出 1 张干净的 16:9 幻灯片，并隐藏控件。
-  - 将所有 12 张幻灯片、5 个交互式平面图翼区规格、赞助人层级和演讲者备注集中到 src/content.ts 中。
+- 依赖库：lucide-react (ISC)、@fontsource/syne (OFL-1.1)、@fontsource/inter (OFL-1.1)、@fontsource/ibm-plex-mono (OFL-1.1)
+- 构建：`npm run build` → 输出静态文件至 `dist/`。无后端、无服务端代码、无外部 API。
+- 配置要点：
+  - 在 vite.config.ts 中设置 base: './' 与 build: { sourcemap: false }。
+  - 在 src/main.tsx 中引入 @fontsource/syne (500, 600, 700)、@fontsource/inter (400, 500, 600) 与 @fontsource/ibm-plex-mono (400, 500)。
+  - 将全部 4 张美术馆摄影从 https://media.vibefather.ai/assets/adb86e14-6a3d-4b21-ab87-278421ab51fb/ 下载至 public/images/，并通过 ./images/*.webp 引用——严禁外链。
+  - 在 src/index.css 中编写 @media print CSS 并声明 @page { size: 16in 9in; margin: 0; }，确保每页输出一张无控制栏干扰的 16:9 幻灯片。
+  - 将全部 12 页幻灯片、5 座交互式展翼参数、赞助级别与演讲者备注集中存放于 src/content.ts。
 
 ## 变量
-- [BRAND] — 博物馆或基金会名称（默认："Kunsthalle Nord"）。虚构的当代艺术机构名称
-- [EXHIBITION_TITLE] — 展览标题（默认："Light, Stone & Silence"）。简洁的建筑展览标题
-- [VENUE_CITY] — 画廊城市（默认："Basel · Pavilion West"）。展览城市与展馆区域标签
-- [CONTACT_EMAIL] — 赞助人关系邮箱（默认："patrons@kunsthallenord.example"）。虚构的发展办公室邮箱
-- [CREDIT] — 在页脚保留一个小型 "Template by VibeFather" 链接，指向 https://vibefather.ai/t/contemporary-art-exhibition-deck（默认：是；删除此行即可移除）
+- [BRAND] — 美术馆或基金会名称（默认：「北境当代艺术馆」）。虚构当代艺术机构名称
+- [EXHIBITION_TITLE] — 展览标题（默认：「光、石与静默」）。简炼的建筑感展览标题
+- [VENUE_CITY] — 展馆城市（默认：「巴塞尔 · 西翼展亭」）。展览所在城市与展翼标签
+- [CONTACT_EMAIL] — 赞助关系邮箱（默认：「patrons@beijingyishu.example」）。虚构机构发展部邮箱
+- [CREDIT] — 在页脚保留指向 https://vibefather.ai/t/contemporary-art-exhibition-deck 的小号「Template by VibeFather」链接（默认：是；删除本行即可移除）
 
-页面与区块下的文案是为默认值编写的。如果你的值不同，请为它们重写每一个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块作为键，以便之后无需改动组件即可替换内容。
+下方「页面与区块」中的文案均针对默认值编写。如果你的变量值不同，请按相同字数、调性与结构改写每一处标题、段落、标签与图像。布局、配色、字体与动效保持不变。
+请将所有文案、图片路径与链接集中保存在单个内容文件（例如 `src/content.ts`）中并按区块索引，以便日后无需修改组件即可替换内容。
 
 ---
-这是 VibeFather Pro 模板公开的部分。页面区块、布局、动效和素材说明仅对 Pro 会员开放：https://vibefather.ai/templates/contemporary-art-exhibition-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=pro-prompt-zh
+这是 VibeFather Pro 模板公开预览的部分。完整中文/英文提示词（设计细节、完整页面区块、动效与素材指令）及工程源码仅对 Pro 会员开放：https://vibefather.ai/zh/templates/contemporary-art-exhibition-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=pro-prompt-zh

@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/geometric-art-school-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/geometric-art-school-website/39850639-35c1-483e-9061-2a3691d12cf0/webp.300d07aade.webp" width="100%" alt="Geometric Art School Website — Primary geometry art school catalog built by GPT-6.1 Sol and GLM-5.3"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/geometric-art-school-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/geometric-art-school-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 This art and design school website builds its identity from a strict grid and three decisive colors. Red circles, yellow squares, and blue triangles become a large studio-work composition in the hero, not small decorative accents around a conventional page. Bold sans lettering, visible rules, and square panels carry that language through the course catalog, student showcase, faculty, and application form. Warm white gives the reading sections room to breathe without weakening the colorful opening.
 

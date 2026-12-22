@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/electric-commuter-bicycle-launch-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/electric-commuter-bicycle-launch-deck/62cab031-25b3-4174-b32d-d4a99eb617c8/webp.2607733e90.webp" width="100%" alt="Electric Commuter Bicycle Launch Deck — Urban Electric Bicycle 16:9 Launch Keynote built by MiniMax M4 and Gemini 4 Neon"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/electric-commuter-bicycle-launch-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/electric-commuter-bicycle-launch-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A razor-sharp 12-slide 16:9 Scandinavian electric mobility product launch and Series A keynote deck anchored by 4 original Nano Banana studio & architectural photographs. Built in poured concrete grey, anodized titanium, asphalt obsidian, and glowing amber LED matrix accents, featuring an interactive City Range & Assist Telemetry Simulator, belt-drive hub teardown, direct-to-rider unit economics, fleet sustainability impact, keyboard/touch controls, G thumbnail grid, N speaker notes with timer, F fullscreen, and crisp 1-slide-per-page @media print PDF export.
 

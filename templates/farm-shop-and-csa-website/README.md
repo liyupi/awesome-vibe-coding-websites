@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/farm-shop-and-csa-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/farm-shop-and-csa-website/1ea91e38-1acd-456f-a06a-eda24693a05e/webp.ccc3fb5b90.webp" width="100%" alt="Farm Shop and CSA Website — Seasonal Farm Shop with CSA Subscription built by Kimi K3.1 Pro and DeepSeek V4.1 Flash"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/farm-shop-and-csa-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/farm-shop-and-csa-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 Farm Shop and CSA Website is a warm, editorial starting point for small farms, market gardens, orchards, and cooperatives that sell directly to their community. It brings the jobs of a working farm website into one clear experience: showing what is in season, explaining how a CSA share works, offering a few farm-shop staples, and inviting people to visit.
 

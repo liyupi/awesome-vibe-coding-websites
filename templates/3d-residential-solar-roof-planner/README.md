@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/3d-residential-solar-roof-planner?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-residential-solar-roof-planner/f5257ac3-37f3-4b28-8ed6-9619fafa623d/webp.1a53494f86.webp" width="100%" alt="3D Residential Solar Roof Planner — 3D Solar Array, Sun-Path &amp; 25Y ROI Planner built by GPT-6.3 Astra"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-residential-solar-roof-planner?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-residential-solar-roof-planner?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A clean-tech 3D residential solar array and home energy storage planner pairing a sunlit Three.js architectural roof model with real solar-angle physics and 25-year homeowner financial modeling. Preloaded with four architectural roof geometries, designers tune roof pitch, compass orientation, skylights, and nearby shade trees, auto-pack or click-toggle individual 440W monocrystalline roof panels, scrub time of day and month of year to visualize live tree and chimney shadows along a 3D celestial sun arc, size home battery storage for self-consumption and backup hours, inspect live monthly kWh generation and 25-year cumulative payback curves, and export 2x aerial renders and printable homeowner proposals offline.
 

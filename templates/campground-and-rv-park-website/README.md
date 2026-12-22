@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/campground-and-rv-park-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/campground-and-rv-park-website/c63c517c-06cb-4283-b5df-ecbf728a728d/webp.496048bd2b.webp" width="100%" alt="Campground and RV Park Website — Campground Website with Interactive Site Map built by Kimi K3.1 Pro and DeepSeek V4.1 Flash"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/campground-and-rv-park-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/campground-and-rv-park-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 Campground and RV Park Website is a single-page outdoor hospitality template for an invented woodland park. It suits independent campground owners, RV resorts, cabin operators, and small rural hospitality teams that need to explain both the feeling of a stay and the practical details behind it. The page moves from a scenic photographic hero and quick date search to accommodation choices, an interactive site map, amenities, nearby trails, arrival guidance, park rules, and a focused reservation request.
 

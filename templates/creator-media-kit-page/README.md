@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/creator-media-kit-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/creator-media-kit-page/aaa9b8da-656b-4c93-8be5-c29365011cc1/webp.8c9c78d3d3.webp" width="100%" alt="Creator Media Kit Page — Creator Media Kit with Animated Stats built by Kimi K3.1 Pro and DeepSeek V4.1 Flash"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/creator-media-kit-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/creator-media-kit-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 Creator Media Kit Page is a one-page sponsorship site for independent video makers, newsletter writers, educators, and creative personalities. It gives a prospective partner the whole story in a deliberate sequence: a personal introduction, a compact reach snapshot, animated audience charts, channel formats, campaign examples, transparent packages, and a focused inquiry form. All people, partners, prices, and performance figures are fictional; sample-data labels remain visible wherever numbers appear.
 

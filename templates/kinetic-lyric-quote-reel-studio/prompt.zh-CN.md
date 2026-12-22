@@ -1,38 +1,39 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
-# 动态歌词语录短视频工作室
+# 动态歌词金句短视频工作室
 
-完全按照以下描述构建此网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
+请严格按照以下说明构建此网站。仅替换其中的 [VARIABLES] 为你自己的内容，其余部分保持不变。
 
 ## 简介
-为 [STUDIO_NAME] 打造一个极具表现力、博物馆级的动态歌词引言短片工作室，开场呈现 '[SCRIPT_TITLE]'（'[CHOREO_LABEL]'、'[FORMAT_BADGE]'）。风格如同高阶瑞士排版工坊（`#101115` 静谧工作室黑曜石底色，框衬着经过强烈艺术指导的编辑式画布，衬线/无衬线字号对比锐利）：(1) **6 个独特的逐词动态运动引擎，基于 60fps Canvas2D** — `3D Perspective Flip-In`（单词沿水平基线锐利旋转，带有微妙的深度缩放）、`Elastic Spring Stack`（诗句带着厚重的弹簧过冲落地，并轻轻将前一句向上推）、`Split-Mask Curtain`（每个单词从无形的水平剃刀遮罩中干脆利落地切出）、`Cinematic Blur-Focus`（富有诗意的氛围感由柔到锐的焦点揭示，伴随轻柔的跟踪扩展）、`Orbital Arc Drift`（短语沿微妙的弧形排版基线滑行）、以及 `Rhythmic Scale Punch`（强调词在音乐强拍上爆发出纪念碑式的 2.2 倍斜体展示对比！）；(2) **5 个原创内置脚本（100% 原创文案，零版权歌词，零日历日期！）** — `Minimalist Craft Manifesto`（'Strip away the noise / until only the *signal* remains / craft is *silence* made visible...'）、`Midnight Synthesizer Verse`、`Indie Builder Anthem`、`Rainy Window Poetry` 和 `High-Energy Electronic Hook` — 其中将任意单词包裹在 `*asterisks*` 中，即可将其变为风格化的斜体/强调色动态强调主词！；(3) **6 种编辑式视觉美学**（`Warm Archival Film Paper`、`Swiss Brutalist Ink`、`Liquid Chrome Dark`、`Acid Poster Lime`、`Velvet Indigo Grain`、`Terracotta Editorial`），每种都带有微妙的程序化胶片颗粒、氛围感几何框架线条，以及精心策划的衬线+ grotesk 字体搭配；(4) **实时程序化 Web Audio BPM 律动** — 3 种可选背景氛围（`Lo-Fi Rhodes Chords`、`Midnight Synthwave Pulse`、`Minimal Metronome Click`），与 BPM（`84–136 BPM`）及时间轴上的视觉节拍标记干净同步；(5) **定时脚本编辑器 + 即时 `9:16 / 1:1 / 16:9` 重排** — 编辑任意行、切换 `*emphasis*` 词、添加/删除短语、调整行节拍长度，并在 18s 短片中无缝拖动浏览；以及 (6) **真正的离线导出** — 真实的 `MediaRecorder` `.webm` 视频（画面 + 背景律动！）、2x 排版海报 `.png`，以及 JSON 脚本导出。
+为 [STUDIO_NAME] 打造一座极富表现力、美术馆级的动态歌词金句短视频工作室，默认载入「[SCRIPT_TITLE]」（「[CHOREO_LABEL]」、「[FORMAT_BADGE]」）。整体采用考究的瑞士排版工坊美学（以 `#101115` 沉静影棚黑曜石框起高度艺术指导的编辑画布，呈现凌厉的衬线/无衬线字号反差）：(1) **60fps Canvas2D 上的 6 套独立逐词动态排版引擎** — `3D 透视翻转入场`（词组沿水平基线利落翻转并伴随微景深缩放）、`弹性弹簧堆叠`（词行以沉实弹簧过冲落位，柔和推升上一行金句）、`分割遮罩幕布`（每个词语自隐形水平锐利遮罩中干脆切出）、`电影级虚焦聚实`（诗意柔焦渐锐的氛围显现，伴随字距舒展）、`轨道弧线漂移`（诗句沿优雅的微弧排版基线滑行），以及 `节拍缩放重击`（核心强调词在音乐重拍瞬间以 2.2x 斜体超大展示比例震撼放大！）；(2) **5 套原创内置脚本（100% 原创文案、零版权歌词、零公历日期！）** — `极简匠艺宣言`（「剥离一切喧嚣 / 直至唯有*信号*留存 / 匠艺是看得见的*静默*…」）、`午夜合成器诗篇`、`独立创造者战歌`、`雨窗微光诗行` 与 `高能电子副歌`——任意词组只要用 `*星号*` 包裹，即可瞬间转化为风格化的斜体/强调色动态主角词！；(3) **6 套编辑级视觉美学主题**（`暖调档案胶片纸`、`瑞士粗野墨印`、`液态镀铬暗夜`、`酸性海报青柠`、`丝绒靛蓝颗粒`、`赤陶编辑志`），均配程序化细腻胶片颗粒、环境几何画框线与精选衬线+无衬线字体搭配；(4) **实时程序化 Web Audio BPM 律动伴奏** — 3 套可选背景氛围（`Lo-Fi 电钢琴和弦`、`午夜合成波脉动`、`极简节拍器敲击`），与 BPM（`84–136 BPM`）及时间轴视觉节拍刻度精准锁定；(5) **时间轴脚本编辑器 + 瞬时 `9:16 / 1:1 / 16:9` 画幅重构** — 自由编辑任意词行、切换 `*强调词*`、增删句段、调节单行拍数，并在 18 秒短片中丝滑拖拽预览；(6) **真实离线导出** — 支持真实 `MediaRecorder` `.webm` 视频导出（画面 + 律动伴奏同步封装！）、2x 动态排版海报 `.png` 导出，以及 JSON 脚本导出。
 
-- 受众：独立音乐人、创作者、通讯作者、设计工作室和社交叙事者。
-- 目标：让动态排版视频创作变得轻松自如且堪比艺术画廊——输入一句引言，用 `*stars*` 包裹关键词，选择一种编舞，然后导出一段真实的 WebM 短片。
-- 基调：艺术指导式的排版电影感：戏剧性的衬线/无衬线对比、呼吸般的纸张颗粒、富有节奏的编辑式从容。
+- 受众：独立音乐人、内容创作者、专栏作者、设计工作室与社交媒体叙事者。
+- 目标：让动态排版短视频创作既毫不费力又拥有画廊海报级审美——输入金句、用 `*星号*` 标记关键词、挑选编排引擎即可导出真实 WebM 短片。
+- 调性：高度艺术指导的排版电影感：戏剧化的衬线/无衬线反差、会呼吸的纸张颗粒与富有节奏的编辑气度。
 
 ## 技术栈
 - 框架：Vite 5 + React 18 + TypeScript
 - 样式：Tailwind CSS 3.4
-- 库：lucide-react (ISC)、@fontsource/instrument-serif (OFL-1.1)、@fontsource/space-grotesk (OFL-1.1)、@fontsource/jetbrains-mono (OFL-1.1)
-- 构建：`npm run build` → `dist/` 中的静态文件。无后端、无服务端代码、无外部 API。
-- 设置：
-  - 配置 vite.config.ts，设置 base: './' 和 build: { sourcemap: false }。
-  - 在 src/main.tsx 中本地打包 @fontsource/instrument-serif（400、400 italic）、@fontsource/space-grotesk（500、600、700）和 @fontsource/jetbrains-mono（400、500），并 await document.fonts.ready。
-  - 在 src/kinetic/（scriptTypes.ts *emphasis* 解析器与节拍计时引擎、aesthetics.ts 6 个完整编辑主题，含程序化胶片颗粒与装饰性取景标记、choreographies.ts 全部 6 个数学化单词入场 Canvas2D 渲染器、lyricEngine.ts 60fps 多宽高比画布舞台，带微妙的镜头呼吸感）、src/audio/（beatGroove.ts 3 个程序化 BPM 伴奏合成器，带 MediaStreamDestination）、src/presets/（scripts.ts 5 个原创脚本）、src/exporters/（webmExporter.ts）和 src/components/（TopBar.tsx、LyricStage.tsx、ScriptEditor.tsx、StyleInspector.tsx、BeatTimeline.tsx、ExportModal.tsx）中架构 14+ 个模块化 TypeScript 文件。
-  - 打开时预先定位到一句令人屏息的宣言高潮短语（例如 t=5.4s 的 'craft is *silence* made visible'，带戏剧性的斜体强调词对比、微妙的胶片颗粒和节拍指示器），让首次 QA 截图看起来像博物馆级的动态海报！
-  - 在 Playwright 中于 1440x900、1920x1080 和 390x844 移动端验证全部 6 个动态引擎、全部 6 种视觉美学、全部 5 个脚本、*emphasis* 实时编辑、9:16/1:1/16:9 重排、Audio Beat 播放和 Export 模态框。
+- 依赖库：lucide-react (ISC)、@fontsource/instrument-serif (OFL-1.1)、@fontsource/space-grotesk (OFL-1.1)、@fontsource/jetbrains-mono (OFL-1.1)
+- 构建：`npm run build` → 输出静态文件至 `dist/`。无后端、无服务端代码、无外部 API。
+- 配置要点：
+  - 在 vite.config.ts 中配置 base: './' 与 build: { sourcemap: false }。
+  - 在 src/main.tsx 中本地打包引入 @fontsource/instrument-serif (400, 400 italic)、@fontsource/space-grotesk (500, 600, 700) 与 @fontsource/jetbrains-mono (400, 500)，并等待 document.fonts.ready。
+  - 规划 14+ 个模块化 TypeScript 文件，分布于 src/kinetic/（scriptTypes.ts `*强调词*` 解析器与节拍计时引擎、aesthetics.ts 6 套含程序化胶片颗粒与装饰画框标记的完整编辑主题、choreographies.ts 全部 6 套数学化逐词入场 Canvas2D 渲染器、lyricEngine.ts 带微妙镜头呼吸感的 60fps 多画幅画布舞台）、src/audio/（beatGroove.ts 基于 MediaStreamDestination 的 3 套程序化 BPM 伴奏合成器）、src/presets/（scripts.ts 5 套原创脚本）、src/exporters/（webmExporter.ts），以及 src/components/（TopBar.tsx、LyricStage.tsx、ScriptEditor.tsx、StyleInspector.tsx、BeatTimeline.tsx、ExportModal.tsx）。
+  - 打开页面即预定位至宣言中段令人屏息的高潮句帧（例如 t=5.4s 的「匠艺是看得见的 *静默*」，呈现强烈的斜体强调词对比、细腻胶片颗粒与节拍指示），让首屏截图宛如美术馆级动态海报！
+  - 在 Playwright 的 1440x900、1920x1080 与 390x844 移动端视口下验证全部 6 套动态引擎、6 套视觉美学、5 套脚本、`*强调词*` 实时编辑、9:16/1:1/16:9 画幅重构、音频节拍播放及导出弹窗。
 
 ## 变量
-- [STUDIO_NAME] — 工作室品牌名称（默认："TypePulse"）。虚构的动态歌词工作室名称
-- [SCRIPT_TITLE] — 默认脚本预设（默认："Minimalist Craft · Spoken Manifesto"）。初始加载的引文/歌词卷轴
-- [CHOREO_LABEL] — 编舞徽章（默认："6 Kinetic Engines · BPM Sync"）。动效能力标签
-- [FORMAT_BADGE] — 宽高比徽章（默认："9:16 · 1:1 · 16:9 WebM"）。视频格式标签
-- [CREDIT] — 在页脚保留一个小型 "Template by VibeFather" 链接，指向 https://vibefather.ai/t/kinetic-lyric-quote-reel-studio（默认：是；删除此行即可移除）
+- [STUDIO_NAME] — 工作室品牌名（默认：「字脉工坊」）。虚构动态歌词工作室名称
+- [SCRIPT_TITLE] — 默认脚本预设（默认：「极简匠艺 · 独白宣言」）。初始载入的金句/歌词短片标题
+- [CHOREO_LABEL] — 动效编排徽章（默认：「6 套动态引擎 · BPM 同步」）。动态排版能力标签
+- [FORMAT_BADGE] — 画幅比例徽章（默认：「9:16 · 1:1 · 16:9 WebM」）。视频画幅格式标签
+- [CREDIT] — 在页脚保留指向 https://vibefather.ai/t/kinetic-lyric-quote-reel-studio 的小号「Template by VibeFather」链接（默认：是；删除本行即可移除）
 
-页面与区块下的文案是按默认值撰写的。如果你的取值不同，请为它们重写每一个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块作为键，以便之后无需改动组件即可替换内容。
+下方「页面与区块」中的文案均针对默认值编写。如果你的变量值不同，请按相同字数、调性与结构改写每一处标题、段落、标签与图像。布局、配色、字体与动效保持不变。
+请将所有文案、图片路径与链接集中保存在单个内容文件（例如 `src/content.ts`）中并按区块索引，以便日后无需修改组件即可替换内容。
 
 ---
-这是 VibeFather Pro 模板公开的部分。页面区块、布局、动效和素材说明仅对 Pro 会员开放：https://vibefather.ai/templates/kinetic-lyric-quote-reel-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=pro-prompt-zh
+这是 VibeFather Pro 模板公开预览的部分。完整中文/英文提示词（设计细节、完整页面区块、动效与素材指令）及工程源码仅对 Pro 会员开放：https://vibefather.ai/zh/templates/kinetic-lyric-quote-reel-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=pro-prompt-zh

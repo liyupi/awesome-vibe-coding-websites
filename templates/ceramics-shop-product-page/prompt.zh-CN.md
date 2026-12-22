@@ -1,148 +1,149 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
 # 陶瓷商店产品页
 
-完全按照以下描述构建此网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
+请严格按照以下说明构建此网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
 
 ## 简介
-为 [BRAND] 打造一个平静、极简的单品电商页面。[BRAND] 是位于 [STUDIO_PLACE] 的一家虚构小型陶艺工作室，只售卖一件商品：[PRODUCT_NAME]，一件由 [SET_PIECES] 组成的 [PRODUCT_KIND]，售价 $[PRICE]。页面以双栏产品主视觉为核心：左侧是五张代码绘制的 SVG 视图组成的大图库，支持缩放；右侧是粘性购买面板，带有圆形釉色色块。选择色块会平滑地重新着色页面上产品的每一张 SVG 渲染图。购买流程完全在浏览器中运行：数量步进器、带行项目的滑入式购物车抽屉、一个附加商品、一个免运费进度条，以及一个只显示 toast 提示的模拟结账。主视觉下方依次为：故事条、套装内容、护理手风琴、配送与退货、带评分条的评论、FAQ 和页脚。没有照片。所有产品图均为内联 SVG，带有 SVG 滤镜的炻器斑点效果和纸张纹理叠加层。以下所有文案均按默认变量值撰写。如果变量不同，请重写每一个标题、段落、商品名称、评论、FAQ 和护理条目，使其符合新的品牌和产品，同时保持相同的长度、语气和结构。将所有文案和产品数据放在一个文件中：src/content.ts。
+为位于 [STUDIO_PLACE] 的小型虚构陶艺工作室 [BRAND] 打造的宁静极简单品电商页面，仅售卖一款核心产品：[PRODUCT_NAME]，即一套由 [SET_PIECES] 组成的 [PRODUCT_KIND]，定价 $[PRICE]。页面以双栏产品首屏为核心：左侧是支持缩放的五视角代码绘制 SVG 展示画廊，右侧是配备圆形釉色色卡的吸顶购买面板。点击切换釉色时，全页所有产品 SVG 图形均平滑同步变色。购买流程完全在浏览器本地运行：包含数量步进器、带商品清单与加购项的滑入式购物车抽屉、免运费进度条以及仅弹出轻提示的模拟结账功能。首屏下方依次为：工坊故事带、套装清单、养护手风琴、配送与退换、带评分分布条的买家评价、常见问题与页脚。全站不使用任何摄影照片，全部产品画面均为带 SVG 滤镜粗陶铁点质感与纸纹叠层的内联 SVG。下方文案基于默认变量编写；若变量值改变，请重写每一条标题、段落、单品名称、评价、问答与养护说明，使之契合新品牌与新产品，同时保持一致的篇幅、语调与结构。将全部文案与产品数据集中于单一文件：src/content.ts。
 
-- 受众：陶艺师、手作人、销售单一主打产品多种饰面的小型 DTC 和手作品牌，以及希望获得一个精致静态单品商店来改编的开发者。
-- 目标：让访客选择一种釉色，立即看到产品变色，查看详情（件数、护理、配送、评论），并将套装加入购物车。一切必须感觉像一家真实的商店，同时以静态文件运行。
-- 语气：安静、温暖、平实，像陶艺师在集市摊位上描述自己的作品。短句，具体数字（ml、cm、°C、天），不用炒作词汇，不用感叹号。
+- 目标受众：陶艺师、手作人、主打单一明星单品多色釉面/饰面的小型 DTC 与手作消费品牌，以及希望获得高完成度静态单品商店模板进行二次开发的开发者。
+- 目标：让访客挑选釉色并即时看到器物同步变色，查阅套组明细、养护、配送与评价后将商品加入购物车。在纯静态文件运行的前提下，整体体验需如真实精品网店般细腻流畅。
+- 语调：宁静、温润、朴实自然，仿佛陶艺师在市集摊位前娓娓道来自己的作品。短句为主，多用具体数字（ml、cm、°C、天数），杜绝浮夸营销词与感叹号。
 
 ## 技术栈
 - 框架：Vite 5 + React 18 + TypeScript
 - 样式：Tailwind CSS 3.4
-- 库：react（MIT）、react-dom（MIT）、motion（MIT）、lucide-react（ISC）、@fontsource-variable/fraunces（OFL-1.1）、@fontsource-variable/inter（OFL-1.1）、tailwindcss（MIT）、postcss（MIT）、autoprefixer（MIT）、typescript（Apache-2.0）、vite（MIT）
-- 构建：`npm run build` → 静态文件输出到 `dist/`。无后端、无服务端代码、无外部 API。
-- 设置：
-  - 使用以下命令搭建脚手架：npm create vite@latest kiln -- --template react-ts
-  - 安装：npm i motion lucide-react @fontsource-variable/fraunces @fontsource-variable/inter
-  - 安装开发依赖：npm i -D tailwindcss@3.4 postcss autoprefixer，然后执行 npx tailwindcss init -p
-  - 在 vite.config.ts 中设置 base: './' 和 build: { sourcemap: false, outDir: 'dist' }
-  - 在 main.tsx 中，于 index.css 之前导入 '@fontsource-variable/fraunces' 和 '@fontsource-variable/inter'
-  - 在 tailwind.config.js 中将 content 设置为 ./index.html 和 ./src/**/*.{ts,tsx}。扩展 colors，加入 bone #F4EFE6、paper #FBF8F3、sand #E3D8C6、ink #2B2420、muted #6E625A、clay #B4532F、clayDark #9A4426、foot #C8A27C。扩展 fontFamily，加入 display ['Fraunces Variable', 'Georgia', 'serif'] 和 sans ['Inter Variable', 'system-ui', 'sans-serif']。扩展 boxShadow，加入 soft: '0 1px 2px rgba(43,36,32,0.04), 0 12px 32px -12px rgba(43,36,32,0.18)' 和 lift: '0 2px 4px rgba(43,36,32,0.05), 0 20px 40px -14px rgba(43,36,32,0.24)'
-  - src/content.ts 保存所有字符串、GLAZES 数组、views 数组、pieces、care、shipping、reviews、FAQ、附加项、FREE_SHIPPING_THRESHOLD = 150 和 FLAT_SHIPPING = 9
-  - src/index.css 保存 Tailwind 指令、--glaze-hi、--glaze-base 和 --glaze-lo 的 @property 注册（syntax '<color>'，inherits: true）、steam 关键帧，以及一个禁用 steam 和所有过渡的 prefers-reduced-motion 块
-  - 釉色状态位于 GlazeContext（src/state/GlazeContext.tsx）中。所选釉色的 hi/base/lo 十六进制值作为 CSS 自定义属性设置在 <body> 上，并且 body 具有 transition: --glaze-hi 600ms, --glaze-base 600ms, --glaze-lo 600ms ease
-  - 购物车状态位于使用 useReducer 的 CartContext（src/state/CartContext.tsx）中。持久化到 localStorage 键 'kiln-cart-v1'，并在加载时重新水合。行项目以 productId + glazeId 为键
-  - SVG 产品部件是 src/render/ 中的 React 组件（Dripper.tsx、Server.tsx、Cup.tsx、SetScene.tsx、GlazeMacro.tsx、ScaleDrawing.tsx、Crate.tsx、Defs.tsx）。它们从 var(--glaze-*) 读取颜色，或在购物车中绘制时从显式的 glaze prop 读取颜色
-  - 在 <body> 顶部渲染一次 <Defs />，作为一个隐藏的 0×0 SVG，其中保存共享的渐变和滤镜（glazeGrad、footGrad、speckle、grain、softShadow），通过 id 引用
-  - index.html 的 <title> 是 '[BRAND] — [PRODUCT_NAME]'。favicon 是 public/favicon.svg：一个 32×32 的陶土色 #B4532F 圆形，内部有一个 bone #F4EFE6 的环形描边，描边宽度为 2px，半径为 9
-  - 在项目根目录添加 ASSETS.md，列出 Fontsource 字体和 Lucide 图标及其来源 URL、作者和许可证，并说明所有产品图稿均为原创内联 SVG
+- 依赖库：react (MIT)、react-dom (MIT)、motion (MIT)、lucide-react (ISC)、@fontsource-variable/fraunces (OFL-1.1)、@fontsource-variable/inter (OFL-1.1)、tailwindcss (MIT)、postcss (MIT)、autoprefixer (MIT)、typescript (Apache-2.0)、vite (MIT)
+- 构建：`npm run build` → 输出静态文件至 `dist/`。无后端、无服务端代码、无外部 API。
+- 环境配置：
+  - 使用命令初始化：npm create vite@latest kiln -- --template react-ts
+  - 安装依赖：npm i motion lucide-react @fontsource-variable/fraunces @fontsource-variable/inter
+  - 安装开发依赖：npm i -D tailwindcss@3.4 postcss autoprefixer，随后执行 npx tailwindcss init -p
+  - 在 vite.config.ts 中设置 base: './' 与 build: { sourcemap: false, outDir: 'dist' }
+  - 在 main.tsx 中先于 index.css 导入 '@fontsource-variable/fraunces' 与 '@fontsource-variable/inter'
+  - 在 tailwind.config.js 中将 content 设为 ./index.html 与 ./src/**/*.{ts,tsx}。扩展 colors：bone #F4EFE6、paper #FBF8F3、sand #E3D8C6、ink #2B2420、muted #6E625A、clay #B4532F、clayDark #9A4426、foot #C8A27C。扩展 fontFamily：display ['Fraunces Variable', 'Georgia', 'serif'] 与 sans ['Inter Variable', 'system-ui', 'sans-serif']。扩展 boxShadow：soft 为 '0 1px 2px rgba(43,36,32,0.04), 0 12px 32px -12px rgba(43,36,32,0.18)'，lift 为 '0 2px 4px rgba(43,36,32,0.05), 0 20px 40px -14px rgba(43,36,32,0.24)'
+  - src/content.ts 集中存放所有文案字符串、GLAZES 数组、views 数组、器物列表、养护说明、配送规则、评价、FAQ、加购配件、FREE_SHIPPING_THRESHOLD = 150 与 FLAT_SHIPPING = 9
+  - src/index.css 包含 Tailwind 指令、针对 --glaze-hi / --glaze-base / --glaze-lo 的 @property 注册（syntax '<color>'，inherits: true）、热气关键帧动画，以及禁用热气与全部过渡的 prefers-reduced-motion 规则块
+  - 釉色状态存放于 GlazeContext（src/state/GlazeContext.tsx）。所选釉色的 hi/base/lo 十六进制色值作为 CSS 自定义属性写入 <body>，并为 body 设置 transition: --glaze-hi 600ms, --glaze-base 600ms, --glaze-lo 600ms ease
+  - 购物车状态通过 useReducer 存放于 CartContext（src/state/CartContext.tsx），持久化至 localStorage 键 'kiln-cart-v1' 并在加载时恢复。清单条目以 productId + glazeId 为复合键
+  - 产品 SVG 部件作为 React 组件位于 src/render/ 下（Dripper.tsx、Server.tsx、Cup.tsx、SetScene.tsx、GlazeMacro.tsx、ScaleDrawing.tsx、Crate.tsx、Defs.tsx），默认读取 var(--glaze-*)，在购物车缩略图中则接收显式传入的 glaze prop
+  - 在 <body> 顶部渲染一次隐藏的 0×0 SVG 组件 <Defs />，存放共享渐变与滤镜（glazeGrad、footGrad、speckle、grain、softShadow）供各处按 id 引用
+  - index.html 的 <title> 为 '[BRAND] — [PRODUCT_NAME]'。favicon 为 public/favicon.svg：32×32 赤陶红 #B4532F 实心圆，内部带半径 9、2px 描边的骨白 #F4EFE6 圆环
+  - 在项目根目录添加 ASSETS.md，列出 Fontsource 字体与 Lucide 图标的来源 URL、作者与许可协议，并注明所有产品画面均为原创内联 SVG
 
 ## 变量
-- [BRAND] — 工作室／品牌名称（默认："Ollan Ceramics"）。虚构的制作者或店铺名称；用于页眉字标、标题、页脚和文案中。
-- [PRODUCT_NAME] — 产品名称（默认："The Ridgeline Pour-Over Set"）。页面所销售的单一产品。
-- [PRODUCT_KIND] — 产品类型（默认："handmade stoneware pour-over coffee set"）。用于眉题、引言和故事文案的简短描述。
-- [SET_PIECES] — 套装内含件数（默认："dripper, 600 ml server, two 180 ml cups"）。逗号分隔列表；驱动"套装内含"卡片以及绘制哪些 SVG 部件。
-- [PRICE] — 价格（美元，仅数字）（默认："148"）。保持在 $150 免运费门槛以下，以便进度条有内容可显示。
-- [STUDIO_PLACE] — 工作室所在地（默认："Fernlow Valley"）。虚构地名，用于公告栏、故事条和页脚。
-- [CREDIT] — 在页脚保留一个小型"Template by VibeFather"链接，指向 https://vibefather.ai/t/ceramics-shop-product-page（默认：是；删除此行即可移除）
+- [BRAND] — 工作室 / 品牌名（默认：「奥兰陶坊」）。虚构的陶艺工坊或商店名称，用于页眉字标、标题、页脚与正文。
+- [PRODUCT_NAME] — 产品名称（默认：「山脊手冲咖啡器套组」）。本页面售卖的单一核心产品。
+- [PRODUCT_KIND] — 产品品类（默认：「手工粗陶手冲咖啡器具套组」）。用于顶眉标签、简介与故事文案的简短描述。
+- [SET_PIECES] — 套组包含件数（默认：「滤杯、600 ml 分享壶、两只 180 ml 咖啡杯」）。逗号分隔列表，驱动「套组清单」卡片与对应的 SVG 器物绘制。
+- [PRICE] — 价格（美元，仅填数字）（默认：「148」）。保持低于 $150 免运费门槛，以便免邮进度条呈现直观效果。
+- [STUDIO_PLACE] — 工作室所在地（默认：「蕨谷」）。虚构地名，用于公告栏、故事带与页脚。
+- [CREDIT] — 在页脚保留一小行「Template by VibeFather」链接至 https://vibefather.ai/t/ceramics-shop-product-page（默认：yes；删除此行可移除）
 
-页面与区块下的文案是按默认值撰写的。如果你的值不同，请为它们重写每一个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块作为键，以便日后无需改动组件即可替换内容。
+以下「页面与区块」中的文案基于默认值编写。如果你的变量值不同，请相应重写每条标题、段落、标签与画面说明——保持相同篇幅、语调与结构。布局、配色、字体与动效保持不变。
+将所有文案、图像路径与链接集中在同一个内容文件（例如 `src/content.ts`）中并按区块索引，便于后续无需修改组件即可替换内容。
 
-## 设计
-### 颜色（Colors）
-- Bone `#F4EFE6` — 页面背景
-- Paper `#FBF8F3` — 卡片、画廊舞台、抽屉、手风琴面板
-- Sand `#E3D8C6` — 细线边框（1px）、分隔线、公告栏、评分条轨道、缩略图边框
-- Ink `#2B2420` — 主文本、页脚背景、选中色板圆环、toast 背景
-- Muted `#6E625A` — 次要文本、说明文字、元数据
-- Terracotta `#B4532F` — 唯一强调色：主按钮、星星、进度填充、悬停链接、购物车徽标
-- Terracotta Dark `#9A4426` — 主按钮悬停/激活
-- Clay Foot `#C8A27C` — 每个 SVG 器物上的无釉底足带（阴影侧 #A88560）
-- Coffee `#3B2418` — SVG 渲染中杯子和分享壶内的液面
-- Glaze Oat `#E6D9C2` — 釉色色板：高光 #F6EFE2，基色 #E6D9C2，暗部 #BFAE90
-- Glaze Ember `#B4573A` — 釉色色板（默认选中）：高光 #D98A68，基色 #B4573A，暗部 #7E3622
-- Glaze Moss `#7A8260` — 釉色色板：高光 #A3AA86，基色 #7A8260，暗部 #535A40
-- Glaze Tide `#5B7380` — 釉色色板：高光 #8DA3AE，基色 #5B7380，暗部 #3C4F59
-- Glaze Coal `#3A3330` — 釉色色板：高光 #6A5F59，基色 #3A3330，暗部 #1F1A18
+## 设计规范
+### 色彩
+- 骨白 `#F4EFE6` — 页面背景
+- 宣纸白 `#FBF8F3` — 卡片、画廊展台、购物车抽屉与手风琴面板
+- 细沙 `#E3D8C6` — 1px 细边框、分隔线、公告栏、评分条底轨与缩略图边框
+- 焦墨 `#2B2420` — 主文字、页脚背景、选中色卡外环与轻提示背景
+- 柔和褐 `#6E625A` — 次要文字、图注与元信息
+- 赤陶红 `#B4532F` — 唯一强调色：主按钮、星级评分、进度填充、链接悬停态与购物车角标
+- 深赤陶 `#9A4426` — 主按钮悬停与按压态
+- 素胎足 `#C8A27C` — 每件 SVG 器物底部的未施釉胎足带（阴影侧 #A88560）
+- 咖啡液 `#3B2418` — SVG 渲染中咖啡杯与分享壶内的液面颜色
+- 燕麦釉 `#E6D9C2` — 釉色色卡：高光 #F6EFE2、基色 #E6D9C2、暗部 #BFAE90
+- 余烬釉 `#B4573A` — 釉色色卡（默认选中）：高光 #D98A68、基色 #B4573A、暗部 #7E3622
+- 青苔釉 `#7A8260` — 釉色色卡：高光 #A3AA86、基色 #7A8260、暗部 #535A40
+- 潮汐釉 `#5B7380` — 釉色色卡：高光 #8DA3AE、基色 #5B7380、暗部 #3C4F59
+- 炭黑釉 `#3A3330` — 釉色色卡：高光 #6A5F59、基色 #3A3330、暗部 #1F1A18
 
-### 字体排印（Typography）
-- 展示字体：产品名称、区块标题、价格、大号评分数字、故事陈述：Fraunces Variable（OFL），字重 400/500
-- 正文字体：正文、UI 标签、按钮、导航、说明文字：Inter Variable（OFL），字重 400/500/600
+### 字体排版
+- 展示标题：产品名、区块标题、价格、大号评分数字与工坊宣言：Fraunces Variable (OFL)，字重 400/500
+- 正文文本：段落、UI 标签、按钮、导航与图注：Inter Variable (OFL)，字重 400/500/600
 
-### 布局与动效（Layout & motion）
-- 间距：8px 基础网格。容器最大宽度 1240px，居中，移动端水平内边距 24px，1024px 及以上为 40px。区块垂直内边距桌面端 112px、移动端 72px。卡片内边距 28px（移动端 20px）。网格间距 24px，主视觉列间距 64px。字号比例：H1 产品名称 Fraunces 500 48px/1.05 桌面端、36px 移动端，字距 -0.02em，font-variation-settings 'opsz' 96、'SOFT' 50。区块 H2 Fraunces 400 40px/1.1 桌面端、30px 移动端。卡片标题 Fraunces 500 22px。正文 Inter 400 16px/1.65。小标签 Inter 500 12px 大写，字距 0.12em，使用 Muted 色。
-- 圆角：画廊舞台 28px；卡片、手风琴面板和抽屉行缩略图 20px；缩略图 14px；按钮、步进器、色板、徽标和 toast 全圆角（9999px）。抽屉外缘无圆角。
-- 动效：库：Motion（motion/react）。全局缓动 [0.22, 1, 0.36, 1]。
-- 动效：滚动显现：每个区块的标题块和卡片从 y 24px、opacity 0 淡入上移到 1，历时 700ms，whileInView 配合 once: true 和 amount 0.2。网格中的卡片以 80ms 错峰。
-- 动效：釉色切换：--glaze-hi/base/lo 自定义属性以 600ms ease 过渡，因此每个渲染同时平滑变色。'Glaze —' 旁的釉色名称标签以 200ms 交叉淡入淡出。
-- 动效：画廊视图切换：AnimatePresence 交叉淡入淡出，opacity 加 scale 0.98→1，300ms。
-- 动效：蒸汽：滴滤器和分享壶上方三条波浪形 SVG 路径（在套装和滴滤器视图中）。每条上升 translateY 0→-28px，同时 opacity 从 0→0.55→0，历时 6s，循环，延迟分别为 0s、2s 和 4s。Stroke #FFFFFF，宽度 6，linecap round，经 feGaussianBlur stdDeviation 2 模糊。
-- 动效：悬停抬升：卡片 translateY -4px，并在 200ms 内将 shadow-soft 换成 shadow-lift。色板缩放至 1.08。缩略图边框提升为 Ink、40% 不透明度。
-- 动效：加入购物车：按钮标签切换为 Check 图标加 'Added'，持续 1.4s（交叉淡入淡出 150ms），然后抽屉打开。
-- 动效：购物车抽屉：面板以 380ms 从 x 100%→0 滑入。遮罩以 250ms 淡入至 rgba(43,36,32,0.4)，带 backdrop-blur 2px。新行项目以高度和透明度动画进入，移除的项目折叠退出（布局动画 250ms）。
-- 动效：免运费进度条在每次小计变化时以 500ms 动画改变宽度。
-- 动效：评分条在滚动进入视图时以 900ms 从 0 动画到其数值，错峰 60ms。
-- 动效：手风琴：内容高度以 280ms 自动动画，Plus 图标旋转 45° 以读作关闭标记。
-- 动效：Toast：在底部居中上滑 16px 并以 250ms 淡入，停留 3s，然后淡出。
-- 动效：prefers-reduced-motion: reduce（用 useReducedMotion 和 CSS 媒体查询检查）：无位移或缩放动画，蒸汽路径隐藏，釉色和画廊切换即时完成，抽屉以仅 opacity 的 150ms 淡入出现，评分条以全宽渲染。
-- 图像：完全不用位图。每个产品图都是原创内联 SVG（viewBox 0 0 800 800），构建方式相同。每个器物是一个简单轮廓路径，填充 url(#glazeGrad)，即水平 linearGradient，0% 处 var(--glaze-hi)、45% 处 var(--glaze-base)、100% 处 var(--glaze-lo)。釉面在每个器物约 82% 处沿手绘波浪形“浸釉线”停止，其下方一条无釉底足带以 #C8A27C 显示，阴影侧为 #A88560。'speckle' 滤镜叠加细小深色铁斑：feTurbulence fractalNoise baseFrequency 0.85、numOctaves 2，然后 feColorMatrix 到稀疏 alpha 阈值，着色 #3A2A20，35% 不透明度，裁剪到釉面区域。每条唇边有白色边缘高光（1.5px 描边，50% 不透明度），并有一条窄的垂直高光条纹（白色，18% 不透明度，模糊）。每个器物位于柔和的接地阴影椭圆上（Ink 18%，模糊 14px）。造型通用且原创。滴滤器是光滑、略凸的锥形，带卷边、扁平圆形底座法兰和右侧一个小半圆环把手，无棱纹或签名细节。分享壶是圆腹卡拉夫瓶，带短拉嘴和收窄的瓶颈。杯子是低矮、无柄的平底杯，略有收分。画廊舞台背景是从中心 #FBF8F3 到边缘 #EFE7DA 的径向渐变。固定的全屏纸张颗粒叠加层（feTurbulence baseFrequency 0.9、numOctaves 2、mix-blend-mode multiply、opacity 0.05、pointer-events none）覆盖整个页面。评论头像为圆圈中的首字母，以其釉色着色。没有任何面孔、人物、产品照片或任何形式的标志。
+### 布局与动效
+- 间距：8px 基础网格。容器最大宽度 1240px 居中，移动端水平内边距 24px，1024px 及以上为 40px。区块上下内边距桌面端 112px、移动端 72px。卡片内边距 28px（移动端 20px）。网格间距 24px，首屏双栏间距 64px。字阶规范：H1 产品名 Fraunces 500，桌面端 48px/1.05、移动端 36px，字距 -0.02em，font-variation-settings 'opsz' 96, 'SOFT' 50；区块 H2 Fraunces 400，桌面端 40px/1.1、移动端 30px；卡片标题 Fraunces 500 22px；正文 Inter 400 16px/1.65；小标签 Inter 500 12px 大写、字距 0.12em，颜色「柔和褐」。
+- 圆角：画廊展台 28px；卡片、手风琴面板与购物车缩略图 20px；画廊缩略图 14px；按钮、步进器、色卡、角标与轻提示为全圆角（9999px）。购物车抽屉外边缘无圆角。
+- 动效：动效库采用 Motion（motion/react），全局缓动曲线 [0.22, 1, 0.36, 1]。
+- 动效：滚动显现：各区块标题与卡片从 y 24px、opacity 0 缓动上浮至 1，时长 700ms，使用 whileInView（once: true，amount: 0.2）。网格内卡片依次错开 80ms。
+- 动效：釉色切换：--glaze-hi/base/lo 自定义属性以 600ms ease 平滑过渡，全页器物同步换色。「釉色 —」旁的釉色名称以 200ms 交叉淡入淡出。
+- 动效：画廊视角切换：使用 AnimatePresence 交叉淡入淡出，叠加 scale 0.98→1，时长 300ms。
+- 动效：热气动效：套组视角与滤杯视角的滤杯和分享壶上方各绘制三条波浪状 SVG 路径，每条在 6s 循环内向上位移 translateY 0→-28px、透明度由 0→0.55→0，延迟分别为 0s、2s 与 4s；描边 #FFFFFF、宽 6、圆头端点（linecap round），施加 feGaussianBlur stdDeviation 2 模糊。
+- 动效：悬停微抬：卡片在 200ms 内 translateY -4px 并由 shadow-soft 切换为 shadow-lift；色卡放大至 1.08；缩略图边框加深至 40% 不透明度的「焦墨」。
+- 动效：加入购物车：按钮标签在 150ms 交叉切换为 Check 图标加「已加入」并维持 1.4s，随后自动打开购物车抽屉。
+- 动效：购物车抽屉：面板以 380ms 从 x 100%→0 滑入；遮罩在 250ms 内淡入至 rgba(43,36,32,0.4) 并带 2px 背景模糊。新增条目平滑展开高度与透明度，移除条目以 250ms 布局动画收起。
+- 动效：每当小计变化时，免运费进度条宽度以 500ms 动画过渡。
+- 动效：评分分布条滚动入视口时从 0 增长至目标宽度，耗时 900ms，每条错开 60ms。
+- 动效：手风琴内容高度以 280ms 自动过渡，右侧 Plus 图标旋转 45° 化作关闭符号。
+- 动效：轻提示在底部居中以 250ms 上浮 16px 并淡入，停留 3s 后淡出。
+- 动效：prefers-reduced-motion: reduce（同时使用 useReducedMotion 与 CSS 媒体查询检测）：禁用位移与缩放动画、隐藏热气路径、釉色与画廊视角切换即时生效、抽屉仅用 150ms 纯透明度淡入、评分分布条直接以满宽渲染。
+- 视觉图像：全站零位图。每幅产品图均为统一工艺构建的原创内联 SVG（viewBox 0 0 800 800）：单件器物为简洁轮廓路径，填充 url(#glazeGrad) 水平线性渐变（0% var(--glaze-hi)、45% var(--glaze-base)、100% var(--glaze-lo)）。釉面在距底部约 18%（自顶向下约 82%）处以手绘波浪「浸釉线」收止，下方露出 #C8A27C 素胎足带（暗面 #A88560）。通过 speckle 滤镜叠加细密深色铁点（feTurbulence fractalNoise baseFrequency 0.85、numOctaves 2，再经 feColorMatrix 筛出稀疏透明阈值，着色 #3A2A20，35% 不透明度，裁剪于釉面区域内）。每只器口沿唇缘有一道 1.5px 50% 不透明度白色高光，器身带一条经模糊处理的 18% 不透明度细长竖向高光。每件器物底部坐落于柔和接地阴影椭圆（18% 焦墨，模糊 14px）。器型均为原创通用形态：滤杯为平滑微凸圆锥配卷边口沿、平整圆形底托与右侧半圆环形小耳柄，不含螺旋肋纹或标志性开孔；分享壶为圆腹壶身配短嘴拉口与收窄颈部；咖啡杯为略带锥度的无柄矮杯。画廊展台背景由中心 #FBF8F3 向边缘 #EFE7DA 呈径向渐变。全页覆盖一层固定全屏纸纹叠层（feTurbulence baseFrequency 0.9、numOctaves 2、mix-blend-mode multiply、不透明度 0.05、pointer-events none）。买家头像为对应釉色浅底圆形首字徽标，不包含任何人脸、真人、实物照片或商标。
 
 ## 页面与区块
 ### [BRAND] — [PRODUCT_NAME] (`index.html`)
-1. **公告栏** — 一行，居中：'Free shipping on orders over $150 · Every set thrown by hand in Fernlow Valley'。Inter 500 13px，Ink。
-   布局：全宽栏，高 36px，Sand 背景，文字居中。移动端仅显示 'Free shipping over $150'。
-2. **页头** — 左侧：logo 标记（一个 22px 的 SVG，Ink 圆环，2px 描边，环绕一个半径 5 的小 Terracotta 实心圆），然后是字标 'Ollan Ceramics'，Fraunces 500 22px。中间：锚点链接 'The set'（#the-set）、'Care'（#care）、'Reviews'（#reviews）、'FAQ'（#faq），Inter 500 14px，Muted，悬停时变为 Ink，并有一条从左侧生长的 1px 下划线。右侧：一个 44px 圆形购物车按钮，内含 Lucide ShoppingBag 图标（20px）。一个 Terracotta 徽标（18px 圆形，白色 Inter 600 11px）显示商品总数，变化时以 scale 1→1.25→1 在 300ms 内弹跳。
-   布局：粘性定位 top 0，高 72px，Bone 背景 85% 不透明度，backdrop-blur 8px，滚动 8px 后才出现 1px Sand 底边框。低于 768px 时中间链接隐藏，仅保留 logo 和购物车。购物车按钮打开抽屉。
-3. **产品主视觉** — 画廊：来自 content.views 的五个视图，标注为 'The set'、'Dripper'、'Cup'、'Glaze close-up'、'Scale'。(1) The set：滤杯位于分享壶上方偏左，两个杯子在右侧，略微重叠，带蒸汽。(2) Dripper：滤杯以 3/4 角度放大，内部可见为椭圆边缘和较暗的内渐变，外加蒸汽。(3) Cup：一个杯子放大，咖啡液面为 #3B2418 椭圆，带一小段白色高光弧。(4) Glaze close-up：全画幅微距釉面渐变，带密集斑点，下三分之一处有一条波浪形浸釉线，下方为素坯。(5) Scale：所有部件的线稿，1.5px Ink 描边，釉面填充 30% 不透明度，尺寸线标注为 Inter 500 14px：'Dripper 11 cm'、'Server 14 cm · 600 ml'、'Cup 7.5 cm · 180 ml'。购买面板，从上到下：眉标 'HAND-THROWN STONEWARE · SMALL BATCH'。H1 'The Ridgeline Pour-Over Set'。评分行：五个 16px Lucide Star 图标填充 Terracotta，然后 '4.9 · 128 reviews' 作为指向 #reviews 的链接。价格 '$148'，Fraunces 500 30px，旁边 'Free shipping over $150' 为 Muted 14px。段落：'A dripper, a server and two cups, thrown from the same clay and dipped in the same glaze bath. Made for one slow pour in the morning and a second one you share.' 一条 1px Sand 分隔线。标签 'Glaze — Ember'（名称会更新）。五个 36px 圆形色板（Oat、Ember、Moss、Tide、Coal），每个填充从其 hi 色在 30% 30% 到其 base 色的径向渐变，带 1px 内嵌 Ink 圆环 10%。选中的色板有 2px Ink 圆环偏移 3px。色板具有 role radiogroup 和方向键支持，原生 title 属性显示釉面名称。其下方 Muted 14px：'Each glaze breaks differently in the kiln. No two sets match exactly.' 然后一行：数量步进器（胶囊形，1px Sand 边框，高 52px，Lucide Minus 和 Plus 按钮，1 到 10 之间的数字，aria-live）和 'Add to cart · $148' 按钮（填充剩余宽度，高 52px，Terracotta 背景，Bone Inter 600 15px 文字，悬停 Terracotta Dark；标签中的价格乘以数量）。其下三行卖点，18px Lucide 图标为 Muted：Truck 'Ships in 3–5 business days'、RotateCcw '30-day returns, label on us'、PackageCheck 'Breakage in transit fully covered'。
-   布局：1024px 及以上为 12 列网格。画廊占第 1–7 列，购买面板占第 8–12 列，间距 64px。购买面板 position: sticky，top 96px。画廊舞台：aspect-ratio 1/1，Paper 背景带径向渐变，圆角 28px，shadow-soft，overflow hidden。圆形 40px 上一张/下一张按钮（Lucide ChevronLeft 和 ChevronRight，Paper 背景 90%）距左右边缘 16px，垂直居中。视图说明胶囊位于左下角：Paper 90%，Inter 500 12px，显示如 'The set · 1/5'。舞台下方是一行五个 1:1 缩略图，每个宽 20% 减去间隙（12px 间隙），显示各视图的迷你版本。活动缩略图有 2px Ink 边框，其余为 1px Sand 边框。画廊聚焦时左右方向键切换视图。在 (hover: hover) 和 (pointer: fine) 的设备上缩放：悬停舞台显示一个 180px 圆形镜头（2px Paper 边框，shadow-lift），跟随光标并以 2.5× 比例显示同一 SVG，偏移使光标下区域居中，光标变为 none。触摸缩放：点击舞台将 SVG 缩放到 2×，transform-origin 在点击点，拖动平移，再次点击重置。舞台右上角有一个小的 Lucide ZoomIn 提示芯片。低于 1024px 时主视觉堆叠：画廊在前全宽，然后购买面板不粘性。移动端，一旦主 Add to cart 按钮滚出视野（IntersectionObserver），一个固定底栏滑上来。它高 72px，Paper 背景，带 1px Sand 顶边框和安全区内边距，显示产品名称 Fraunces 16px、价格和一个紧凑的 'Add to cart' 胶囊按钮。
-   动效：购买面板加载时淡入上移（子元素错开 60ms）。画廊视图之间交叉淡入淡出。釉面过渡 600ms。视图 1 和 2 中蒸汽循环。色板悬停缩放 1.08。
-4. **故事条** — 眉标 'FROM THE STUDIO'。陈述句 Fraunces 400 40px/1.15：'Thrown on a kick wheel in Fernlow Valley, one set at a time.' 段落：'We use an iron-rich stoneware, mix five glazes by hand in the studio and fire every set twice. The dripper's single hole keeps the flow slow and even, so the cup tastes of the beans, not of the rush.' 三个统计，每个为大号 Fraunces 500 56px 数字加 Inter 14px Muted 说明：'38 h'、'from wet clay to packed crate'；'2'、'firings, the last at 1240 °C'；'5'、'glazes mixed in-house'。
-   布局：全出血 Paper 带，上下 1px Sand 边框。容器内 12 列网格：陈述和段落占第 1–6 列（段落 max-width 52ch），三个统计位于第 8–12 列，为垂直列表，以 1px Sand 分隔线分隔，每个上下内边距 24px。移动端全部堆叠，统计变为 3 列行，数字 28px。
-   动效：淡入上移显现。统计数字进入视野时从 0 计数到目标值，历时 1.2s（减少动态效果下即时）。
-5. **套装内容** — id 'the-set'。眉标 'IN THE CRATE'。H2 'What's in the set'。四张卡片，每张含当前所选釉面的部件 SVG 插图、Fraunces 标题和 Inter 14px Muted 规格行：'Dripper'、'Single-hole cone · fits #2 filters · 11 cm tall'；'Server'、'600 ml · pulled spout · 14 cm tall'；'Two cups'、'180 ml each · unhandled · 7.5 cm tall'；'The crate'、'Molded-pulp crate with 40 unbleached filters and a care card'。木箱卡片显示代码绘制的箱子，色调 #C8A27C 和 #A88560，带木纹，非釉面。
-   布局：标题块左对齐，max-width 640px，网格上方 48px。桌面 4 列网格，640px 到 1023px 为 2 列，移动端 2 列，间隙 16px。每张卡片为 Paper，圆角 20px，1px Sand 边框。插图区 aspect 4/5，带径向舞台渐变，标题和规格在下方，内边距 20px。
-   动效：卡片错开淡入上移 80ms，悬停上浮，插图悬停缩放到 1.03，历时 400ms。
-6. **保养** — id 'care'。左列：眉标 'CARE'，H2 'Care for it like you plan to keep it.'，段落 'Stoneware is tough, but it remembers sudden heat. A few habits keep the glaze bright for years.' 右列：手风琴四项。'Washing'：'Dishwasher-safe on the top rack. Washing by hand keeps the glaze glossy longer.' 'Heat'：'Warm the pieces with hot tap water before pouring boiling water. Never move a piece straight from the fridge to the stove.' 'Microwave'：'Safe for reheating. The unglazed foot can get hot, so lift by the rim.' 'Patina and crazing'：'Fine lines can appear in lighter glazes over time. They are normal for stoneware and do not affect use.' 第一项默认展开。
-   布局：桌面两列：左列占 5 列，sticky top 120px，右列占 7 列。手风琴项为 Paper，圆角 20px，1px Sand 边框，间隙 12px。标题行为全宽按钮，Inter 600 16px，右侧 20px Lucide Plus，具有 aria-expanded 和 aria-controls。面板水平内边距 28px。可同时展开多项。移动端堆叠。
-   动效：高度自动动画 280ms。展开时 Plus 旋转 45°。区块淡入上移。
-7. **Shipping and returns（配送与退货）** — 眉题 'DELIVERY'。H2 'Shipping and returns'。三张卡片，每张包含一个 24px 的 Lucide 图标，图标为 Terracotta（陶土色），置于 48px 的 Sand（沙色）圆形内，配有 Fraunces 22px 标题和正文。Truck 'Shipping'：'Free over $150, otherwise $9 flat. Packed in molded pulp with no plastic. Ships in 3–5 business days.' RotateCcw 'Returns'：'You have 30 days to return an unused set. We email you a prepaid label.' PackageCheck 'Breakage'：'If anything arrives chipped or cracked, send us a photo and we will ship a replacement piece the same week.'
-   布局：桌面端为 3 列网格，移动端堆叠。Paper（纸色）卡片，圆角 20px，1px Sand 边框，28px 内边距。标题块位于网格上方，间距 48px。
-   动效：卡片以 80ms 错峰淡入上移，悬停时上浮。
-8. **Reviews（评价）** — id 'reviews'。眉题 'REVIEWS'。H2 'What people pour with it'。摘要栏：'4.9' 使用 Fraunces 500 80px，五颗 Terracotta 星星，然后 'Based on 128 reviews' 使用 Muted（弱化色）。五条评分条对应 5 到 1 星，计数为 112、12、3、1、0：标签如 '5★' 使用 Inter 500 13px，8px 全圆角 Sand 轨道，Terracotta 填充按 count/128 比例，计数在右侧。评价卡片各显示一个 44px 首字母圆形（釉色基色 25% 不透明度，Ink Inter 600 14px 首字母）、姓名、'Verified buyer · Glaze: <glaze>' 使用 Muted 13px、星星、Fraunces 500 18px 标题和正文段落。六条评价：(1) Maren A., Moss, 5★, 'The pour is slower, in a good way', 'The single hole makes me wait, and I have stopped rushing my mornings. Moss has tiny iron flecks that catch the window light.' (2) Theo R., Oat, 5★, 'Heavier than it looks', 'It holds heat far better than my old glass carafe. The raw clay foot feels great in the hand.' (3) Priya K., Tide, 5★, 'Used the same day it arrived', 'I bought it for my sister. She sent me a photo of her first cup an hour after opening the crate. Packed very well.' (4) Jonah L., Coal, 4★, 'Lovely, one small note', 'Beautiful set. The cups are smaller than I expected at 180 ml, so check the scale view before you order.' (5) Ines V., Ember, 5★, 'Even better in person', 'Ember shifts from rust to almost pink where the glaze thins at the rim.' (6) Sam O., Oat, 5★, 'A second set for the office', 'The first one lives at home. Now I have the same quiet ritual at my desk.' 初始只显示前四条。一个 'Show more reviews' 按钮（胶囊形，1px Ink 边框，Ink 文字，48px 高）显示其余两条，然后隐藏自身。
-   布局：桌面端为 12 列网格：摘要栏在 1–4 列粘性定位，top 120px，评价填充 6–12 列，为 2 列等高 Paper 卡片网格（非瀑布流）（圆角 20px，1px Sand 边框，24px 内边距，16px 间距）。移动端摘要栏在顶部，评价为单列。按钮居中于网格下方，间距 32px。
-   动效：评分条以 60ms 错峰增长进入视图。卡片淡入上移。展开的卡片以 80ms 错峰淡入上移。
-9. **FAQ（常见问题）** — id 'faq'。眉题 'QUESTIONS'。H2 'Before you order'。五项：'Will my set look exactly like the pictures?'，'No two sets match. Glazes pool and break differently in every firing, so expect small shifts in tone and speckle.' 'What filters does the dripper take?'，'Standard #2 cone filters. We include 40 unbleached ones to start.' 'Is the glaze food-safe?'，'Yes. All five glazes are lead-free and fired to about 1240 °C.' 'Can I buy pieces separately?'，'Not yet. We sell complete sets so every piece comes out of the same firing.' 'How long until it ships?'，'Sets in stock ship in 3–5 business days. Around the holidays, allow up to 10.'
-   布局：单个居中列，max-width 760px，标题居中于上方。手风琴使用与 Care 相同的组件，但一次只能打开一项，且全部初始关闭。各项之间用 1px Sand 分隔线隔开，无卡片背景，24px 垂直内边距。
-   动效：与 Care 相同的手风琴动效，外加区块淡入上移。
-10. **Footer（页脚）** — 字标 'Ollan Ceramics' 配 Bone（骨色）标志图形，以及一行 'Small-batch stoneware for slow mornings.' 使用 Bone 70% 不透明度。三个链接列，均指向本页锚点：Shop（'The set' #the-set、'Glazes' #top、'Reviews' #reviews）；Studio（'Our process' #story、'Care' #care）；Help（'Shipping' #shipping、'FAQ' #faq）。底部一行由 1px Bone 15% 不透明度的分隔线隔开：左侧 '© 2026 Ollan Ceramics. Thrown in Fernlow Valley.'，右侧 'This is a demo store. Nothing here is for sale.'，均为 Inter 13px，Bone 60% 不透明度。
-   布局：全宽 Ink #2B2420 背景配 Bone 文字，顶部 80px、底部 40px 内边距。桌面端为 12 列网格：品牌块跨 5 列，三个链接列各跨 2 列，从第 7 列开始。移动端品牌块堆叠在 2 列链接网格上方。给故事条带设置 id 'story'，给配送区块设置 id 'shipping'，以便链接解析。
-   动效：仅链接悬停下划线。
-11. **Cart drawer and toast（购物车抽屉与提示条，全局覆盖层）** — 抽屉头部：'Your cart (n)' 使用 Fraunces 500 22px，右侧关闭按钮（Lucide X）。免运费区块包含一行 'You're $2 away from free shipping'（计算为 150 − 小计），当小计达到 $150 或以上时变为 'Free shipping unlocked' 并配 Lucide Check 图标，上方为 8px Sand 轨道，Terracotta 填充为 min(subtotal/150, 1)。行项目显示 72px Paper 缩略图，内含该行釉色的迷你 SetScene（作为显式 glaze prop 传入）、产品名 Inter 600 15px、'Glaze: Ember' 使用 Muted 13px、紧凑数量步进器（36px 高，最小 1，最大 10）、右侧行价格，以及一个 'Remove' 文字按钮，Muted 13px，悬停时下划线。再次添加相同釉色会增加该行数量，不同釉色则创建新行。项目下方是虚线 1px Sand 框中的加购行：一个小型代码绘制的折叠亚麻布 SVG，颜色 #E6DCCB，'Linen pour cloth'、'$12' 和一个 'Add' 胶囊按钮。一旦布巾加入购物车，该行隐藏。页脚：'Subtotal' 配金额 Fraunces 500 22px，注释 'Shipping and taxes calculated at checkout.' 使用 Muted 13px，然后是全宽 'Checkout' 按钮（Terracotta，52px，全圆角，Lucide Lock 图标 16px）。点击仅显示提示条 'This is a demo store. Checkout is turned off.' 空状态：一个 80px 轮廓 SVG 杯子，用 Ink 描边 40% 不透明度绘制，'Your cart is empty' 使用 Fraunces 22px，以及一个 'Keep browsing' 轮廓胶囊按钮关闭抽屉。提示条：Ink 胶囊配 Bone Inter 500 14px 文字和 Lucide Info 图标，max-width 90vw。
-   布局：抽屉固定于右侧，全高，桌面端 440px 宽，移动端 100vw，Paper 背景，1px Sand 左边框和 shadow-lift。内部为 flex 列：72px 头部带底部边框；免运费区块 24px 内边距；可滚动项目列表 24px 内边距，项目间 1px Sand 分隔线；加购行；以及固定于底部的页脚，带顶部边框、24px 内边距和安全区内边距。遮罩覆盖页面，点击关闭抽屉。抽屉具有 role dialog、aria-modal true 和焦点陷阱。打开时焦点移至关闭按钮，关闭时返回触发元素。Esc 关闭，打开时锁定 body 滚动。提示条固定于底部居中，距底部 24px（移动端显示粘性栏时为 96px），z-index 高于抽屉。
-   动效：抽屉滑入伴随遮罩淡入，行项目使用布局动画，如 Motion 下所列。提示条上滑并淡入。在减少动态效果下，一切仅使用不透明度。
+1. **公告栏** — 单行居中：「订单满 $150 免运费 · 每套器物均于蕨谷手工拉坯」。Inter 500 13px，「焦墨」文字。
+   布局：全宽 36px 高，「细沙」背景，文字居中。移动端精简显示为「满 $150 免运费」。
+2. **页眉导航** — 左侧为品牌标志（22px SVG：2px 描边的「焦墨」圆环包裹一枚半径 5 的「赤陶红」实心小圆）与字标「奥兰陶坊」（Fraunces 500 22px）。居中为页内锚点链接：「套组清单」（#the-set）、「器物养护」（#care）、「买家评价」（#reviews）、「常见问题」（#faq），Inter 500 14px，「柔和褐」，悬停转为「焦墨」并伴随自左向右展开的 1px 下划线。右侧为 44px 圆形购物车按钮，内嵌 20px Lucide ShoppingBag 图标；右上角带 18px「赤陶红」圆形角标（白色 Inter 600 11px）显示商品总数，数量变动时以 300ms 执行 scale 1→1.25→1 轻弹。
+   布局：顶部 sticky top 0，高 72px，85% 不透明度「骨白」背景配 backdrop-blur 8px，页面向下滚动超过 8px 后显现 1px「细沙」底边框。768px 以下隐藏居中链接，仅保留标志与购物车按钮。点击购物车打开抽屉。
+3. **产品首屏** — 画廊区：来自 content.views 的五个视角，依次标为「整套陈列」「滤杯」「咖啡杯」「釉面微距」「尺寸比例」。（1）整套陈列：滤杯架于中偏左的分享壶上，右侧微叠并立两只咖啡杯，带袅袅热气；（2）滤杯：3/4 视角特写，可见椭圆杯口内部与更深内壁渐变，带热气；（3）咖啡杯：单杯特写，杯内呈 #3B2418 咖啡液面与一抹细白高光弧；（4）釉面微距：满幅釉面渐变特写配密集铁点，下三分之一处穿过手绘浸釉波浪线，下方露出原始素胎；（5）尺寸比例：全套器物 1.5px「焦墨」线稿配 30% 不透明度釉色填充与标注线，Inter 500 14px 标注「滤杯 11 cm」「分享壶 14 cm · 600 ml」「咖啡杯 7.5 cm · 180 ml」。购买面板自上而下：顶眉「手工拉坯粗陶 · 小批量烧制」；H1「山脊手冲咖啡器套组」；评分行含五颗 16px「赤陶红」实心 Lucide Star 图标及锚点链接「4.9 · 128 条评价」（#reviews）；价格「$148」（Fraunces 500 30px）旁注「满 $150 免运费」（「柔和褐」14px）；简介段落：「一只滤杯、一把分享壶与两只咖啡杯，取自同一捧陶泥、浸入同一缸釉水。为清晨的一杯慢手冲而生，也留给下一杯与人分享的时光。」；1px「细沙」分隔线；标签「釉色 — 余烬釉」（名称随选择实时更新）；五枚 36px 圆形色卡（燕麦釉、余烬釉、青苔釉、潮汐釉、炭黑釉），各以 30% 30% 处的高光色向基色径向渐变填充并带 1px 10%「焦墨」内环，选中态外加 2px 偏移 3px 的「焦墨」外环，具备 radiogroup 角色、方向键切换与原生 title 提示；色卡下方以「柔和褐」14px 说明：「每款釉色在窑火中的流变各不相同，世间没有完全相同的两套器物。」；其下并排放置数量步进器（胶囊形、1px「细沙」边框、高 52px、含 Lucide Minus 与 Plus 按钮、范围 1–10、带 aria-live）与「加入购物车 · $148」主按钮（撑满余宽、高 52px、「赤陶红」底「骨白」Inter 600 15px 字、悬停「深赤陶」，标签金额随数量实时相乘）；最下方为三条 18px「柔和褐」Lucide 图标保障行：Truck「3–5 个工作日内发出」、RotateCcw「30 天无理由退换，运费我们承担」、PackageCheck「运输破损全额补发」。
+   布局：1024px 及以上采用 12 列网格，画廊占 1–7 列，购买面板占 8–12 列，栏距 64px，购买面板 sticky top 96px。画廊展台 1:1 比例、「宣纸白」径向渐变背景、28px 圆角、shadow-soft、overflow hidden。左右距边 16px 垂直居中各置 40px 圆形切换按钮（Lucide ChevronLeft 与 ChevronRight，90% 宣纸白底）。左下角置 90% 宣纸白视角胶囊（Inter 500 12px，如「整套陈列 · 1/5」）。展台下方为五枚 1:1 缩略图横排（间距 12px），当前缩略图 2px「焦墨」边框，其余 1px「细沙」边框。画廊获焦时支持左右方向键切图。精细指针设备（(hover: hover) 与 (pointer: fine)）悬停展台时隐藏原生光标，显示跟随指针的 180px 圆形放大镜（2px 宣纸白边框、shadow-lift），以 2.5× 放大居中呈现光标处 SVG 细节；触控设备轻点展台以点击点为 transform-origin 放大至 2×，拖动平移，再次轻点复原。展台右上角显示小型 Lucide ZoomIn 提示标签。1024px 以下改为纵向堆叠，画廊全宽居上，购买面板取消吸顶。移动端主加入购物车按钮滚出视口后（IntersectionObserver），底部滑出 72px 高吸顶购买条（宣纸白底、1px 细沙顶边、安全区内边距），展示 Fraunces 16px 产品名、价格与紧凑型「加入购物车」胶囊按钮。
+   动效：购买面板载入时子元素间隔 60ms 依次上浮淡入；画廊视角交叉淡入；釉色 600ms 过渡；视角 1 与 2 热气循环上升；色卡悬停放大至 1.08。
+4. **工坊故事带** — 顶眉「源自工坊」。宣言（Fraunces 400 40px/1.15）：「在蕨谷的脚踏拉坯机上，一套一套慢慢成型。」段落：「我们选用富含铁质的粗陶泥料，在工坊亲手调配五款釉水，每套器物均经历两次入窑烧制。滤杯底部的单孔设计让水流舒缓均匀，让杯中风味源自咖啡豆本身，而非匆忙。」三组数据以大号 Fraunces 500 56px 数字配 Inter 14px「柔和褐」说明：「38 h」——「从湿泥拉坯到装箱入匣」；「2」——「次入窑烧制，终烧 1240 °C」；「5」——「款工坊自研手作釉色」。
+   布局：全出血「宣纸白」色带，上下各带 1px「细沙」边框。容器内 12 列网格：宣言与段落占 1–6 列（段落最大行宽 52ch），三组数据占 8–12 列，纵向排列并以 1px「细沙」线分隔，每项上下内边距 24px。移动端整体堆叠，三组数据转为 3 列横排、数字缩至 28px。
+   动效：滚动上浮显现。数字进入视口时在 1.2s 内从 0 递增计数（减弱动效模式下直接显示终值）。
+5. **套组清单** — id 为 'the-set'。顶眉「箱中物件」，H2「套组里有什么」。四张卡片各自呈现当前所选釉色的 SVG 器物插画、Fraunces 标题与 Inter 14px「柔和褐」规格行：「滤杯」——「单孔圆锥 · 适配 #2 滤纸 · 高 11 cm」；「分享壶」——「600 ml · 手拉流嘴 · 高 14 cm」；「两只咖啡杯」——「单只 180 ml · 无柄设计 · 高 7.5 cm」；「包装木浆匣」——「模塑纸浆礼盒，内含 40 张原色滤纸与养护卡」。礼盒卡片以 #C8A27C 与 #A88560 色调加纸纹绘制，不随釉色变化。
+   布局：标题块左对齐、最大宽 640px，距下方网格 48px。桌面端 4 列、640px–1023px 与移动端均为 2 列（移动端间距 16px）。卡片为「宣纸白」背景、20px 圆角、1px「细沙」边框；插画区采用 4/5 比例配径向展台渐变，下方标题与规格区设 20px 内边距。
+   动效：卡片以 80ms 错开上浮显现，带悬停微抬，悬停时插画以 400ms 轻柔缩放至 1.03。
+6. **器物养护** — id 为 'care'。左栏：顶眉「养护指南」、H2「像准备长久相伴一样照料它。」与段落「粗陶结实耐用，但会记住骤冷骤热。几个简单习惯，能让釉面历久弥新。」。右栏为四项手风琴：「清洗」——「可置于洗碗机上层清洗；日常手洗更能长久保持釉面光泽。」；「温差」——「注入沸水前先用温热自来水润杯温壶；切勿将刚从冰箱取出的器物直接加热。」；「微波炉」——「可安全用于复热。底部未施釉素胎可能发烫，请捏取杯沿端起。」；「开片与养器」——「浅色釉面随使用时间可能出现细微开片纹，这是粗陶的自然特质，不影响正常使用。」。默认展开第一项。
+   布局：桌面端双栏，左栏占 5 列且 sticky top 120px，右栏占 7 列。手风琴条目为「宣纸白」卡片、20px 圆角、1px「细沙」边框、间距 12px。标题行为撑满宽度的按钮（Inter 600 16px），右侧配 20px Lucide Plus 图标，具备 aria-expanded 与 aria-controls；内容面板左右内边距 28px，允许多项同时展开。移动端单列堆叠。
+   动效：内容高度 280ms 自动过渡，展开时 Plus 图标旋转 45°；区块整体上浮显现。
+7. **配送与退换** — 顶眉「配送服务」，H2「配送与退换」。三张卡片各自包含置于 48px「细沙」圆内的 24px「赤陶红」Lucide 图标、Fraunces 22px 标题与正文：Truck「配送」——「满 $150 免运费，未满统一收取 $9 运费。采用无塑模塑纸浆包装，3–5 个工作日发出。」；RotateCcw「退换」——「未使用套组享 30 天退换期，我们会通过邮件发送预付退货面单。」；PackageCheck「破损赔付」——「若收货时发现任何磕碰或裂纹，拍照发给我们即可在当周补发替换件。」。
+   布局：桌面端 3 列，移动端单列堆叠。「宣纸白」卡片、20px 圆角、1px「细沙」边框、28px 内边距。标题块位于网格上方 48px 处。
+   动效：卡片以 80ms 错开上浮显现，支持悬停微抬。
+8. **买家评价** — id 为 'reviews'。顶眉「买家评价」，H2「大家用它冲出了怎样的晨间」。汇总栏：Fraunces 500 80px 大号数字「4.9」、五颗「赤陶红」星星与「柔和褐」文案「基于 128 条评价」。下方五条 5 星至 1 星分布条，对应数量 112、12、3、1、0：左侧 Inter 500 13px 标签（如「5★」），中间 8px 全圆角「细沙」轨道配按 count/128 比例填充的「赤陶红」条，右侧显示条数。每张评价卡含 44px 首字圆形头像（对应釉色基色 25% 透明底配焦墨 Inter 600 14px 首字）、姓名、「柔和褐」13px「已验证买家 · 釉色：<釉色>」、星级、Fraunces 500 18px 短评标题与正文。六条评价：（1）林慕安（Maren A.），青苔釉，5★，「水流变慢了，反而刚刚好」——「单孔滤杯让我自然慢了下来，不再匆忙应付早晨。青苔釉里细小的铁点在窗光下特别耐看。」（2）周澈（Theo R.），燕麦釉，5★，「比看起来更有分量」——「保温比我以前的玻璃分享壶好得多，底部那一圈素胎握在手里很踏实。」（3）沈清禾（Priya K.），潮汐釉，5★，「收到当天就用上了」——「买来送给姐姐的，她拆箱一小时后就给我发来了第一杯咖啡的照片，包装非常稳妥。」（4）陆景行（Jonah L.），炭黑釉，4★，「很美，有一点小提醒」——「整套器物非常耐看。180 ml 的杯子比我预期的小巧些，下单前建议先看看尺寸比例图。」（5）许知微（Ines V.），余烬釉，5★，「实物比图片更动人」——「余烬釉在口沿较薄的地方会从铁锈红自然过渡到淡淡的粉褐。」（6）顾言（Sam O.），燕麦釉，5★，「给办公室又入了一套」——「第一套放在家里，现在办公桌旁也有了同样安静的手冲仪式。」。初始仅展示前四条，下方居中「查看更多评价」胶囊按钮（1px「焦墨」边框、「焦墨」字、高 48px），点击展开剩余两条并隐藏按钮。
+   布局：桌面端 12 列网格，汇总栏在 1–4 列 sticky top 120px，评价区在 6–12 列呈 2 列等高网格（非瀑布流，「宣纸白」卡片、20px 圆角、1px「细沙」边框、24px 内边距、16px 间距）。移动端汇总居上，评价单列排布；按钮位于网格下方 32px 处居中。
+   动效：评分分布条错开 60ms 增长入场；卡片上浮显现，新展开的两张卡片以 80ms 错开淡入。
+9. **常见问题** — id 为 'faq'。顶眉「常见问题」，H2「下单前或许想了解」。五组问答：「我收到的器物会和图片一模一样吗？」——「没有两套完全相同的器物。釉料在每次窑烧中都会产生细微的流淌与色差，铁点与色调变化正是手作魅力所在。」；「滤杯适配什么型号的滤纸？」——「标准 #2 号锥形滤纸，随箱附赠 40 张原色无漂白滤纸方便上手。」；「釉面符合食品安全标准吗？」——「是的，五款釉水均不含铅，并经约 1240 °C 高温烧成。」；「可以单独购买某一件器物吗？」——「目前暂不支持。我们整套发售，以确保同一套器物出自同一次窑烧、釉色协调。」；「下单后多久发货？」——「现货套组在 3–5 个工作日内发出；节假日期间请预留最多 10 个工作日。」。
+   布局：单列居中、最大宽 760px，标题居中于上方。复用养护区手风琴组件，但限定单选展开且初始全部折叠；条目间以 1px「细沙」线分隔，无卡片底色，上下内边距 24px。
+   动效：与养护手风琴相同，并叠加区块上浮显现。
+10. **页脚** — 展示「奥兰陶坊」字标与「骨白」版标志，配 70% 不透明度「骨白」副句「为慢节奏清晨而作的小批量粗陶。」。三列页内锚点链接：选购（「套组清单」#the-set、「釉色选择」#top、「买家评价」#reviews）；工坊（「制陶工艺」#story、「器物养护」#care）；帮助（「配送与退换」#shipping、「常见问题」#faq）。底栏以 15% 不透明度「骨白」1px 细线分隔，左侧「© 2026 奥兰陶坊 · 蕨谷手工拉坯。」，右侧「此为演示商店，不提供真实商品售卖。」，均采用 60% 不透明度「骨白」Inter 13px。若保留 [CREDIT]，可在底栏低调呈现署名链接。
+   布局：全出血「焦墨」#2B2420 背景配「骨白」文字，上内边距 80px、下内边距 40px。桌面端 12 列网格，品牌块占 5 列，三列链接自第 7 列起各占 2 列。移动端品牌块在上，下方为 2 列链接网格。为工坊故事带添加 id 'story'、为配送区块添加 id 'shipping' 以确保所有锚点有效。
+   动效：仅保留链接悬停下划线过渡。
+11. **购物车抽屉与轻提示（全局浮层）** — 抽屉顶部：「你的购物车 (n)」（Fraunces 500 22px）配右侧关闭按钮（Lucide X）。免运费提示区显示「再添 $2 即可享免运费」（动态计算 150 − 小计），当小计达到或超过 $150 时切换为带 Lucide Check 图标的「已解锁免运费」，下方配 8px 高「细沙」轨道与按 min(subtotal/150, 1) 填充的「赤陶红」进度条。每行商品含 72px「宣纸白」缩略图（渲染显式传入该条目 glaze prop 的迷你 SetScene）、Inter 600 15px 产品名、「柔和褐」13px「釉色：余烬釉」、紧凑数量步进器（高 36px，1–10）、右侧行金额以及悬停带下划线的「柔和褐」13px「移除」文字按钮。同釉色重复加购累加数量，不同釉色独立成行。清单下方为 1px 虚线「细沙」加购框：代码绘制的 #E6DCCB 折叠亚麻滤布 SVG、「亚麻手冲茶巾」、「$12」与「添加」胶囊按钮；加入购物车后该推荐行自动隐藏。底栏展示「小计」与 Fraunces 500 22px 金额、「柔和褐」13px 备注「运费与税费将在结账时计算。」以及通栏「去结账」按钮（「赤陶红」底、高 52px、全圆角、带 16px Lucide Lock 图标），点击仅弹出轻提示「此为演示商店，结账功能已关闭。」。空车状态展示 80px 40%「焦墨」描边空杯 SVG、Fraunces 22px「购物车还是空的」与关闭抽屉的「继续逛逛」描边胶囊按钮。轻提示为「焦墨」胶囊配「骨白」Inter 500 14px 文字与 Lucide Info 图标，最大宽 90vw。
+   布局：抽屉固定右侧通高，桌面端宽 440px、移动端 100vw，「宣纸白」背景、1px「细沙」左边框与 shadow-lift。内部为纵向 Flex：72px 顶栏（带底边框）、24px 内边距免邮区、可滚动商品清单（24px 内边距、条目间 1px 细沙线）、加购行以及底部固定底栏（顶边框、24px 内边距与安全区）。点击遮罩关闭抽屉。抽屉具备 role dialog、aria-modal true 与焦点陷阱，打开时聚焦关闭按钮、关闭时焦点返回触发器，按 Esc 关闭，开启时锁定页面滚动。轻提示固定底部居中，距底 24px（移动端底部吸顶购买条显示时距底 96px），z-index 高于抽屉。
+   动效：抽屉滑入配遮罩淡入，清单条目启用布局动画；轻提示上浮淡入。减弱动效模式下全部降级为纯透明度切换。
 
-## 资产
-- 字体：Fraunces Variable 和 Inter Variable，通过 @fontsource-variable/fraunces 和 @fontsource-variable/inter（OFL-1.1）自托管，在 main.tsx 中导入并由 Vite 打包。在 ASSETS.md 中列出两者，注明来源 https://fontsource.org、作者（Fraunces 为 Undercase Type，Inter 为 Rasmus Andersson）以及许可证。
-- 图标：仅使用 lucide-react（ISC）图标：ShoppingBag、Star、Minus、Plus、Truck、RotateCcw、PackageCheck、ChevronLeft、ChevronRight、ZoomIn、X、Check、Lock、Info。从 npm 包中进行 tree-shaking，并在 ASSETS.md 中列出，注明来源 https://lucide.dev 以及 ISC 许可证。
-- 图像：不使用位图图像。每个产品视图、单品卡片、购物车缩略图、板条箱、亚麻布、空购物车杯子、徽标标记和 favicon 都是在 src/render/ 和 public/favicon.svg 下用代码绘制的原创内联 SVG。炻器斑点（stoneware speckle）和纸张纹理（paper grain）是 SVG 滤镜（feTurbulence）。在 ASSETS.md 中注明所有插图均为原创且由代码绘制。
+## 素材
+- 字体：通过 @fontsource-variable/fraunces 与 @fontsource-variable/inter 自托管 Fraunces Variable 与 Inter Variable（OFL-1.1），在 main.tsx 中导入并由 Vite 打包。在 ASSETS.md 中列出两者，注明来源 https://fontsource.org、作者（Fraunces 为 Undercase Type，Inter 为 Rasmus Andersson）及许可协议。
+- 图标：仅使用 lucide-react（ISC）中的 ShoppingBag、Star、Minus、Plus、Truck、RotateCcw、PackageCheck、ChevronLeft、ChevronRight、ZoomIn、X、Check、Lock、Info。经 npm 本地安装并按需摇树打包，在 ASSETS.md 中注明来源 https://lucide.dev 与 ISC 许可。
+- 图像：不使用任何位图文件。全部产品视角、套组卡片、购物车缩略图、木浆礼盒、亚麻茶巾、空车茶杯、品牌标志与 favicon 均为位于 src/render/ 与 public/favicon.svg 的原创代码绘制内联 SVG。粗陶铁点与纸纹质感采用 SVG 滤镜（feTurbulence）。在 ASSETS.md 中说明所有插画均为原创代码绘制。
 
-## 禁止事项
-- 无后端：不写服务器代码、API 路由、数据库、认证、分析或第三方 API 调用。购物车只存在于 React state 和 localStorage 中。
-- 无可用结账、支付表单、卡号输入或支付组件。Checkout 按钮只显示演示 toast。
-- 无任何会提交到某处的表单。没有 newsletter 注册。
-- 不使用真实支付服务商的 logo 或徽章，也不使用真实陶瓷或咖啡品牌名称、logo、口号或产品名称。
-- 不要复制真实品牌标志性的滤杯轮廓或商标形状。绘制上文描述的通用原创形态：光滑锥体、卷边、平法兰和环形手柄，不带螺旋肋条或独特开孔。
-- 不使用产品照片、图库图片或占位图服务。所有图形均为代码内联 SVG 绘制。
-- 不使用真实人物面孔或肖像。评价者仅以釉色圆圈中的首字母出现，姓名均为虚构。
-- 不要复制现有店铺的文案。仅使用 src/content.ts 中的虚构文案。
-- 不要从 fonts.googleapis.com、fonts.gstatic.com 或任何 CDN 加载字体。通过 Fontsource 自托管 Fraunces 和 Inter。不使用商业或自定义品牌字体。
-- 不使用 CDN 的 <script> 或 <link> 标签。所有内容均本地打包在 dist/ 中。
-- 不要使用 Aceternity UI、Tailwind Plus / Tailwind UI 或购买的模板源码。每个组件都从零构建。
-- 除非用户要求，不要更改技术栈（Vite 5 + React 18 + TypeScript、Tailwind CSS 3.4、Motion、lucide-react）。
-- 生产构建中不生成 source map，且不要将 src/ 复制到 dist/。
-- 使用相对资源路径（Vite base './'）。页内导航仅使用 #anchors，任何其他内部链接必须指向文件名，如 ./index.html，绝不能指向裸目录。
-- 保持 dist/ 在 20 MB 以下。
-- 在 1440×900 或 390×844 下无控制台错误或警告，移动端无横向滚动。
-- 尊重 prefers-reduced-motion：无蒸汽、无变换，釉色和画廊切换即时完成。
-- 无 SEO 附加项：无 meta 描述、Open Graph 标签、JSON-LD 或 sitemap。仅保留 <title> 和 favicon。
-- 除页脚中可选的 credit 链接外，不要在网站任何位置提及 VibeFather。
+## 禁忌事项
+- 禁止引入后端：无服务端代码、API 路由、数据库、登录鉴权、统计埋点或第三方接口调用。购物车仅存于 React 状态与 localStorage。
+- 禁止实现真实结账、支付表单、银行卡输入框或支付挂件。「去结账」按钮仅触发演示轻提示。
+- 禁止任何对外提交表单，不设邮件订阅栏。
+- 禁止出现真实支付机构徽标或徽章，严禁使用真实陶瓷或咖啡品牌名称、标志、口号或商品名。
+- 禁止抄袭真实品牌的标志性滤杯轮廓或注册外观形状。按上述描述绘制原创通用器型：平滑圆锥、卷边口沿、平底圆托与半圆小耳柄，不带螺旋肋纹或辨识性切口。
+- 禁止使用实物摄影照片、图库图片或占位图服务，全部视觉元素由代码内联 SVG 绘制。
+- 禁止使用真人面孔或肖像。评价者仅以对应釉色浅底圆形首字徽标配虚构姓名呈现。
+- 禁止抄袭现有商店文案，仅使用 src/content.ts 中的原创虚构文案。
+- 禁止从 fonts.googleapis.com、fonts.gstatic.com 或任何 CDN 加载字体。通过 Fontsource 自托管 Fraunces 与 Inter，不使用商业或定制品牌字体。
+- 禁止使用 CDN `<script>` 或 `<link>` 标签，所有资源全部本地打包输出至 dist/。
+- 禁止使用 Aceternity UI、Tailwind Plus / Tailwind UI 或市售模板源码，所有组件从零手写。
+- 除非用户主动要求，不要更改既定技术栈（Vite 5 + React 18 + TypeScript、Tailwind CSS 3.4、Motion、lucide-react）。
+- 生产构建禁止生成 source map，不得将 src/ 复制进 dist/。
+- 必须使用相对资源路径（Vite base './'）。页内导航仅使用 #anchor 锚点，其他内部链接必须指向具体文件名（如 ./index.html），严禁指向裸目录。
+- dist/ 体积须控制在 20 MB 以内。
+- 在 1440×900 与 390×844 下须零控制台报错/警告，且移动端无横向滚动。
+- 严格响应 prefers-reduced-motion：隐藏热气、禁用位移缩放，釉色与画廊切换即时生效。
+- 禁止添加多余 SEO 标签：无 meta description、Open Graph、JSON-LD 或 sitemap，仅保留 `<title>` 与 favicon。
+- 除页脚可选署名链接外，站内任何位置不得提及 VibeFather。
 
 ---
-— Prompt by VibeFather · https://vibefather.ai/t/ceramics-shop-product-page · CC BY-NC 4.0 (non-commercial; commercial use needs a VibeFather Pro license) · Request removal: https://vibefather.ai/takedown
+— Prompt by VibeFather · https://vibefather.ai/t/ceramics-shop-product-page · CC BY-NC 4.0（非商业使用；商业使用需获得 VibeFather Pro 授权） · 申请下架：https://vibefather.ai/takedown

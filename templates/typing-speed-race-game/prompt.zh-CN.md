@@ -1,132 +1,133 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
-# 打字速度竞赛游戏
+# 打字竞速游戏
 
-完全按照以下描述构建此网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
+请严格按照以下说明构建此网站。将其中的 [VARIABLES] 替换为你自己的内容，其余部分保持不变。
 
 ## 简介
-为 [BRAND] 构建一个完整的单页打字竞速游戏，使用标语 [TAGLINE]、原创段落合集 [PASSAGE_PACK]，以及一个名为 [GHOST_NAME] 的确定性幽灵。访客通过打字段落来驱动一辆青色赛车与幽灵竞速，界面实时显示 WPM 和准确率，具备明确的错误状态、三个难度等级、本地个人最佳历史记录，以及可下载的成绩卡片。将所有变量值、UI 文案、难度定义和段落都放在 src/content.ts 中。下方的默认文案是精确的；当变量发生变化时，重写每一段段落和依赖内容的标签，以适配新的值，同时保持布局、交互模型和视觉系统不变。
+为 [BRAND] 构建一款完整的单页打字竞速游戏，配备标语 [TAGLINE]、原创段落合集 [PASSAGE_PACK] 以及按恒定配速推进的幽灵对手 [GHOST_NAME]。访客通过敲击文本段落驱动电光青赛车与幽灵车竞速，界面提供实时 WPM 与准确率统计、清晰的错误字符反馈、三档难度等级、本地个人最佳纪录，以及可下载的成绩分享卡。将所有变量值、界面文案、难度定义与竞速段落统一写入 `src/content.ts`。下方默认文案精准可用；变量变更时，须重写全部段落与依赖文案以契合新设定，同时完整保留布局、交互模型与视觉系统。
 
-- 受众：学生、打字学习者、组织短课堂挑战的教育工作者、在键盘前小憩的开发者，以及想要无需登录即可立即上手一款基于技能的游戏的休闲玩家。
-- 目标：让访客从首屏就能理解并开始一场竞速，获得准确且响应迅速的打字反馈，完成一次完整的比赛，并保留可信的本地记录和可携带的成绩卡片。每个控件都必须在桌面和移动尺寸下以静态文件正常工作。
-- 基调：专注、充满活力且精确，像一台友好的赛事控制台。使用简短的赛车运动语言，但不带攻击性、不出现品牌赞助、不虚构在线竞争，也不做夸大宣传。
+- 目标受众：学生、打字练习者、在课堂组织短时挑战的教师、想在编码间隙活动手指的开发者，以及无需注册即可直接开玩技能型小游戏的休闲玩家。
+- 核心目标：让访客在首屏即可看懂规则并一键开赛，获得准确且跟手的输入反馈，跑完完整赛程，并沉淀可信赖的本地成绩记录与便携式成绩分享卡。所有控件须在纯静态环境下同时适配桌面端与移动端。
+- 语气风格：专注、利落且富有节奏感，宛如友善的赛控中心仪表台。使用精炼的赛车术语，避免挑衅口吻、商业赞助感、虚假联机对战或浮夸宣传。
 
 ## 技术栈
 - 框架：Vite 5 + React 18 + TypeScript
 - 样式：原生 CSS（Vanilla CSS）
-- 库：react（MIT）、react-dom（MIT）、lucide-react（ISC）、@fontsource/chakra-petch（OFL-1.1）、@fontsource/ibm-plex-mono（OFL-1.1）
-- 构建：`npm run build` → 静态文件输出到 `dist/`。无后端、无服务端代码、无外部 API。
-- 设置：
-  - 使用一个 index.html 入口，并在 src/ 中放置 React 应用。将 vite.config.ts 的 base 设为 './'，build.sourcemap 设为 false。保持 TypeScript 严格模式，并且只发布生产环境的 dist/ 目录。
-  - 创建 src/content.ts，作为 [BRAND]、[TAGLINE]、[PASSAGE_PACK]、[GHOST_NAME]、导航标签、说明、结果消息、难度设置以及所有段落的唯一来源。为默认段落包中每个难度提供两段原创段落，并在点击 Next passage 时切换到另一段。
-  - 使用难度设置 Easy = 30 ghost WPM、Medium = 45 ghost WPM、Hard = 60 ghost WPM。Easy 段落使用日常词汇和最少标点；Medium 段落增加从句和逗号；Hard 段落包含数字、混合标点和少量符号。不要根据玩家改变幽灵速度。
-  - 将运行建模为 idle、countdown、racing、paused 和 finished 状态。使用 performance.now() 计算经过的活动时间，排除暂停和隐藏标签页时间，并将所有计分逻辑放在与 canvas 渲染器分离的纯 TypeScript 函数中。
-  - 使用一个 Canvas 2D 场景绘制赛道、车辆、起跑灯和分享卡片 artwork。将 canvas 设备像素比上限设为 2，使用 ResizeObserver 调整大小，并且不要添加图形或物理依赖。
-  - 仅安装并打包列出的库和字体。从各自的 Fontsource 包中导入 Chakra Petch 字重 500、600 和 700，以及 IBM Plex Mono 字重 400、500 和 600。
-  - 仅在 localStorage 中存储已完成的运行和每个难度的个人最佳成绩，使用带版本号的 [BRAND] 专属键。验证解析后的数据，在存储不可用或格式错误时安全恢复，并最多保留十条最近运行记录。
+- 依赖库：react (MIT)、react-dom (MIT)、lucide-react (ISC)、@fontsource/chakra-petch (OFL-1.1)、@fontsource/ibm-plex-mono (OFL-1.1)
+- 构建：`npm run build` → 静态文件输出至 `dist/`。无后端、无服务端代码、无外部 API。
+- 配置要点：
+  - 使用单一 `index.html` 入口与 `src/` 下的 React 应用。在 `vite.config.ts` 中将 `base` 设为 `'./'`、`build.sourcemap` 设为 `false`。保持 TypeScript 严格模式，仅发布生产 `dist/` 目录。
+  - 以 `src/content.ts` 作为 [BRAND]、[TAGLINE]、[PASSAGE_PACK]、[GHOST_NAME]、导航标签、操作说明、结果文案、难度参数与所有段落的唯一数据源。为默认段落合集每档难度准备两篇原创段落，点击「下一段」时在两篇间切换。
+  - 难度配速设定为：简单 = 幽灵 30 WPM、中等 = 幽灵 45 WPM、困难 = 幽灵 60 WPM。简单段落采用日常词汇与极少标点；中等段落加入分句与逗号；困难段落包含数字、混合标点与少量符号。绝不根据玩家速度动态调整幽灵车配速。
+  - 将比赛状态建模为 `idle`、`countdown`、`racing`、`paused` 与 `finished`。使用 `performance.now()` 计算有效计时，剔除暂停时间与切出标签页的隐藏时长，并将所有计分逻辑封装在独立于 Canvas 渲染器的纯 TypeScript 函数中。
+  - 使用单个 Canvas 2D 场景绘制赛道、赛车、发车灯与成绩分享卡画面。将 Canvas 的 `devicePixelRatio` 上限设为 2，通过 `ResizeObserver` 响应尺寸变化，不引入任何图形引擎或物理库。
+  - 仅安装并打包所列依赖与字体。通过 Fontsource 导入 Chakra Petch 字重 500、600、700 及 IBM Plex Mono 字重 400、500、600。
+  - 仅在 `localStorage` 中以带版本号的 [BRAND] 专属键名保存已完成场次与各难度个人最佳成绩。读取时校验解析数据，在存储不可用或数据损坏时安全降级，且最多保留最近 10 条完赛记录。
 
 ## 变量
-- [BRAND] — 游戏品牌（默认：“Keyway Circuit”）。一个虚构的两到三个单词的赛车名称，用于页眉、结果、分享卡片、本地存储命名空间和下载文件名。
-- [TAGLINE] — 比赛标语（默认：“Outtype the echo.”）。一段简短的原创邀请语，出现在品牌下方和结果卡片上。
-- [PASSAGE_PACK] — 段落集合（默认：“Night Drive”）。全部六段文本的写作主题，以及打字控制台上方的小集合标签。
-- [GHOST_NAME] — 幽灵对手名称（默认：“Echo”）。一个简短的虚构非人类对手标签；界面始终说明这是一个目标配速，而不是另一个人。
-- [CREDIT] — 在页脚保留一个小型“Template by VibeFather”链接，指向 https://vibefather.ai/t/typing-speed-race-game（默认：是；删除此行即可移除）
+- [BRAND] — 游戏品牌名（默认：「键道赛道」）。虚构的竞速名称，用于页头、成绩单、分享卡、本地存储命名空间与下载文件名。
+- [TAGLINE] — 竞速标语（默认：「用指尖甩开回声。」）。简短原创的号召语，展示于品牌名下方及成绩分享卡上。
+- [PASSAGE_PACK] — 段落合集名（默认：「夜航驰道」）。全部六篇竞速段落的写作主题，亦作为打字控制台上方的小标签。
+- [GHOST_NAME] — 幽灵对手名（默认：「回声」）。简短虚构的非真人对手代号；界面始终明确提示它只是固定目标配速，而非在线真人玩家。
+- [CREDIT] — 在页脚保留一行小号「Template by VibeFather」链接，指向 https://vibefather.ai/t/typing-speed-race-game（默认：yes；删除此行可移除）
 
-“页面与区块”下的文案是为默认值编写的。如果你的值不同，请为它们重写每个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块作为键，以便之后无需改动组件即可替换内容。
+下方「页面与区块」中的文案均针对默认值编写。如果你的变量值不同，请按相同的篇幅、语气与结构重写每一处标题、段落、标签和图片描述；布局、色彩、字体与动效保持不变。
+请将所有文案、图片路径与链接集中在同一个内容文件（例如 `src/content.ts`）中并按区块分组，便于后续替换内容而无需修改组件代码。
 
-## 设计
-### 颜色（Colors）
-- 夜墨（Night Ink）`#080B18` — 页面背景和最深的赛道区域。
-- 赛道蓝（Track Blue）`#111A33` — 控制台和画布面板表面。
-- 电光青（Electric Cyan）`#37E6F5` — 玩家赛车、正确字符、主要控件和实时比赛位置。
-- 信号珊瑚（Signal Coral）`#FF536B` — 错误字符、倒计时灯、路缘条纹和强烈的辅助主视觉色。
-- 圈速金（Lap Gold）`#FFC857` — 幽灵车、个人最佳标记和终点线点缀。
-- 维修区白（Pit White）`#F4F7FF` — 标题和主要正文。
-- 遥测灰（Telemetry Gray）`#A8B3CF` — 次要文案和即将出现的字符；在 Night Ink 和 Track Blue 上保持 AA 对比度。
-- 车道网格（Lane Grid）`#2A3858` — 边框、车道标记、表格线和未激活控件轮廓。
+## 设计规范
+### 色彩
+- 深夜墨蓝 `#080B18` — 页面背景与最深层赛道底色。
+- 赛道深蓝 `#111A33` — 打字控制台与画布面板底面。
+- 电光青 `#37E6F5` — 玩家赛车、正确字符、主操作控件与实时赛况指示。
+- 信号珊瑚红 `#FF536B` — 错误字符、倒计时发车灯、赛道红白路肩与强辅助主色。
+- 圈速金 `#FFC857` — 幽灵赛车、个人最佳徽标与终点线点缀。
+- 维修站白 `#F4F7FF` — 标题与主要正文。
+- 遥测灰蓝 `#A8B3CF` — 辅助文案与待输入字符；在深夜墨蓝与赛道深蓝上须满足 AA 级对比度。
+- 车道网格线 `#2A3858` — 边框、车道标线、表格分隔线与未激活控件描边。
 
-### 字体排印
-- 展示、控件和区块标题：Chakra Petch (OFL)，字重 500/600/700
-- 打字段落、计时器、统计和数据标签：IBM Plex Mono (OFL)，字重 400/500/600
+### 字体排版
+- 展示标题、控件与区块标题：Chakra Petch (OFL)，字重 500/600/700
+- 竞速段落、计时器、统计数值与数据标签：IBM Plex Mono (OFL)，字重 400/500/600
 
 ### 布局与动效
-- 间距：使用 8px 基准单位。桌面内容最大宽度为 1440px，两侧留白 32px，面板间距 24px；移动端留白 16px，间距 12px。桌面端页眉高度保持 64px，移动端 56px。座舱面板桌面端内边距 24px，移动端 16px。下方区块桌面端垂直间距 64px，移动端 40px。
-- 圆角：两个主座舱面板使用裁切的 14px 圆角，按钮和难度标签使用 6px，统计单元格使用 2px。仅对微小的实时状态点和当前位置标记使用完全圆角形状，不要用于通用浮动卡片。
-- 动效：在 Start race 时，居中显示 3、2、1、GO 序列，每步 650ms，伴随 160ms 的不透明度和缩放过渡；在 GO 之前输入保持禁用。
-- 动效：赛车严格根据比赛进度移动。平滑视觉插值可耗时 100ms，但绝不能改变底层进度或结果。幽灵车根据活动经过时间计算，而非随机动画。
-- 动效：当前字符光标每 800ms 脉冲一次，新出现的错误字符获得一次 120ms 的水平轻推。绝不要晃动整个控制台。
-- 动效：以内联方式显示结果面板，伴随 220ms 不透明度和 12px 垂直过渡，然后将焦点移到其标题。不要使用未经请求的模态框。
-- 动效：在 prefers-reduced-motion 下，移除倒计时缩放、光标脉冲、轻推、平滑滚动和插值。更新必要的赛车位置，不使用装饰性补间，并立即显示所有状态变化。
-- 图像：所有视觉元素均为原创并用代码绘制。主视觉画布展示夜间俯视双车道直道赛道、青色和珊瑚色路缘灯、方格终点条纹，以及两辆无品牌几何赛车，由简单梯形、矩形和小圆形车轮构成。使用分层车道标记和微小维修区灯光细节，使场景初看即丰富。玩家赛车为 Electric Cyan，幽灵车为 Lap Gold。不要使用照片、车辆品牌剪影、吉祥物、人物、生成图像或下载的游戏美术。
+- 间距：采用 8px 基础单位。桌面端内容最大宽度 1440px，左右留白 32px，面板间距 24px；移动端留白 16px，间距 12px。导航栏桌面端高 64px、移动端 56px。驾驶舱面板内边距桌面端 24px、移动端 16px。下方区块垂直间距桌面端 64px、移动端 40px。
+- 圆角：两大驾驶舱主面板使用 14px 切角造型，按钮与难度标签使用 6px 圆角，数据格使用 2px 圆角。全圆角仅用于微型实时状态圆点与当前位置标记，绝不用于泛滥的圆角卡片。
+- 动效：点击「开始比赛」后，居中依次播放 `3`、`2`、`1`、`GO` 发车倒计时，每步 650ms，配 160ms 透明度与缩放过渡；在 `GO` 出现前输入框保持禁用。
+- 动效：赛车位移严格由真实赛程进度驱动。视觉平滑插值最多 100ms，但绝不可改变底层进度或比赛结果。幽灵车位置按有效耗时精确计算，绝非随机动画。
+- 动效：当前待敲字符的光标每 800ms 轻柔脉冲一次，新输入的错误字符触发一次 120ms 水平微震。绝不抖动整个控制台。
+- 动效：行内成绩面板以 220ms 透明度与 12px 垂直位移显现，随后将键盘焦点移至其标题。不使用突兀弹窗模态框。
+- 动效：开启 `prefers-reduced-motion` 时，移除倒计时缩放、光标脉冲、错字微震、平滑滚动与插值补间。直接更新关键赛车位置且所有状态变化即刻呈现。
+- 图像与视觉：全部视觉元素均为原创代码绘制。首屏 Canvas 呈现俯视双车道夜间直道赛道、电光青与信号珊瑚红路肩灯、方格终点带，以及两辆由简洁梯形、矩形与小圆形车轮构成的无品牌几何赛车；配以多层车道标线与微型维修区灯光细节，令画面第一眼即具赛道张力。玩家赛车为电光青，幽灵车为圈速金。不使用任何摄影图、真实车型剪影、吉祥物、人物、AI 生成图片或下载的游戏素材。
 
 ## 页面与区块
-### 打字竞速驾驶舱、结果与本地记录（`index.html`）
-1. **页头与可玩的竞速驾驶舱** — 页头：一个小的原创方格线标记，[BRAND] 使用 Chakra Petch 700，[TAGLINE] 使用更小的 Telemetry Gray 文本。右侧锚点文字为 Race、Records 和 How to race，分别指向 ./index.html#race、./index.html#records 和 ./index.html#how-to-race。一个紧凑的 Local play 状态显示 Saved on this device。在移动端，保留品牌和一个 How to race 锚点；不要将游戏玩法隐藏在菜单后面。
+### 打字竞速驾驶舱、成绩单与本地纪录（`index.html`）
+1. **页头与可玩竞速驾驶舱** — 页头：一枚原创方格线标志、Chakra Petch 700 字体的 [BRAND]，以及下方较小号遥测灰蓝字体的 [TAGLINE]。右侧锚点为「开始竞速」「本地纪录」「玩法说明」，分别指向 `./index.html#race`、`./index.html#records` 与 `./index.html#how-to-race`。紧凑本地状态标示「本地游玩 · 记录仅存本设备」。移动端保留品牌名与「玩法说明」锚点，不将游玩主区藏进折叠菜单。
 
-竞速驾驶舱：一个小型上划线文字为 [PASSAGE_PACK] / TYPING CIRCUIT。可见的指令为 Type the passage. Correct characters move your car. Backspace fixes an error. 三个难度标签分别为 Easy · Ghost 30 WPM、Medium · Ghost 45 WPM 和 Hard · Ghost 60 WPM；初始选中 Medium。Next passage 在空闲或完成时循环切换该难度下的两段文本。难度切换和 Next passage 在活动运行期间禁用；Restart race 在倒计时开始后始终可用。
+竞速驾驶舱：顶部眉标为「[PASSAGE_PACK] / 打字赛道」。显眼操作提示：「输入下方段落，正确字符驱动赛车前进，按退格键修正错误。」三枚难度标签为「简单 · 幽灵 30 WPM」「中等 · 幽灵 45 WPM」「困难 · 幽灵 60 WPM」，初始默认选中中等。「下一段」在空闲或完赛时切换当前难度的另一篇段落。比赛进行中禁用难度切换与「下一段」；倒计时开始后「重新开始」始终可用。
 
-画布将青色车道标记为 YOU，金色车道标记为 [GHOST_NAME] · TARGET PACE。两辆车均从左侧起跑线出发。实时位置说明在比赛前显示 Level pace，领先时显示 You lead，落后时显示 Ghost leads，进度相等时显示 Photo finish。这始终是数学上的配速比较，绝不是模拟真人。
+Canvas 画面在青色车道标注「你」，金色车道标注「[GHOST_NAME] · 目标配速」。两车均从左侧起跑线发车。实时赛况说明在赛前显示「齐头并进」，领先时显示「你领先」，落后时显示「幽灵领先」，进度相等时显示「并驾齐驱」。该对比始终基于数学配速计算，绝非模拟真人。
 
-画布下方，三个等宽统计单元格显示 WPM、ACCURACY 和 TIME。初始值为 0、100.0% 和 0:00.0。实时 WPM 为（当前匹配前缀中的正确字符数 / 5）除以活动经过分钟数，四舍五入为整数。准确率为正确可打印字符输入次数除以所有可打印字符输入次数 × 100，显示一位小数；Backspace 不计为可打印输入。已纠正的错误仍保留在基于输入的准确率分母中。
+Canvas 下方三个等宽数据格分别显示「WPM」「准确率」「用时」，初始值分别为 `0`、`100.0%` 与 `0:00.0`。实时 WPM 为 `(当前正确匹配前缀字符数 / 5) / 有效耗时分钟数` 并四舍五入为整数。准确率为 `正确可打印字符输入次数 / 全部可打印字符输入次数 × 100`（保留一位小数）；退格键不计入可打印输入，已修正的错误仍计入输入分母。
 
-打字控制台使用单个原生文本输入框，视觉上定位在屏幕外，但保持可聚焦和可访问，绝不使用 display:none。设置 autocapitalize='none'、autocomplete='off'、autocorrect='off' 和 spellcheck='false'。点击文本或 Tap to type 会使其聚焦并打开移动键盘。不要拦截操作系统或浏览器快捷键。忽略粘贴和拖放输入。逐 Unicode 码点将输入与文本比较：匹配字符为青色，下一个预期字符有明亮的下划线光标，第一个不匹配处有珊瑚色背景并显示预期字符。只允许一个未解决的不匹配；在 Backspace 移除它之前，进一步的可打印输入被阻止。玩家进度为匹配前缀长度除以文本长度。
+打字控制台采用单个视觉移出屏幕但始终可聚焦且无障碍的原生文本输入框（绝不使用 `display: none`），设置 `autocapitalize='none'`、`autocomplete='off'`、`autocorrect='off'`、`spellcheck='false'`。点击段落区或「轻点输入」可聚焦并唤起手机键盘。不拦截系统或浏览器快捷键，忽略粘贴与拖拽输入。按单个 Unicode 码点逐一比对输入与段落：已匹配字符呈电光青，下一个待敲字符带高亮下划线光标，首个错误字符带信号珊瑚红底色并保留预期字符可见。最多允许存在一个未解决的错字，在按退格键清除前阻止后续可打印字符输入。玩家进度等于匹配前缀长度除以段落总长度。
 
-GO 之后，活动计时器在第一次可打印输入时开始。幽灵进度为 min(1, activeElapsedSeconds × ghostWpm × 5 / 60 / passageLength)。如果幽灵先到达终点，显示 Ghost reached the line — keep typing but allow the player to finish。Pause race 和文档可见性丢失会冻结玩家计时和幽灵进度；Resume race 继续且不计入暂停时间。完成需要整个文本完全匹配。
+倒计时进入 `GO` 后，首次敲入可打印字符时启动有效计时器。幽灵进度为 `min(1, activeElapsedSeconds × ghostWpm × 5 / 60 / passageLength)`。若幽灵率先冲线，提示「幽灵已冲线——继续敲完本段」并允许玩家完赛。点击「暂停」或页面切换至后台隐藏时同步冻结玩家计时与幽灵进度；点击「继续比赛」无缝恢复且不计入暂停时间。整篇段落完全精准匹配后方算完赛。
 
-主要按钮为 Start race、Pause race 或适用时的 Resume race、Restart race，以及触摸设备上的 Tap to type。仅当 Restart 会丢弃有进度的运行时，才使用确认二次点击。包含辅助行 No sign-in. No online opponents. Your records stay in this browser.
+主操作按钮包括「开始比赛」、按需切换的「暂停比赛」/「继续比赛」、「重新开始」，以及触屏设备上的「轻点输入」。仅当「重新开始」会丢弃已有进度时要求二次点击确认。附辅助说明：「无需登录 · 无在线对手 · 纪录仅保存于本浏览器。」
 
-默认 Easy 文本 1：The street is quiet before the signal turns green. Cool air moves through the open window. Your hands settle over the keys as the first lane lights appear ahead. Keep your eyes on the words, find a steady rhythm, and let every clean sentence carry you toward the finish.
+默认简单段落 1：The street is quiet before the signal turns green. Cool air moves through the open window. Your hands settle over the keys as the first lane lights appear ahead. Keep your eyes on the words, find a steady rhythm, and let every clean sentence carry you toward the finish.
 
-默认 Easy 文本 2：A silver moon hangs above the empty avenue. The road curves past dark windows and sleeping gardens. There is no need to hurry at the beginning. Relax your shoulders, breathe evenly, and trust the small movements of your fingers. Smooth typing will always take you farther than a rushed start.
+默认简单段落 2：A silver moon hangs above the empty avenue. The road curves past dark windows and sleeping gardens. There is no need to hurry at the beginning. Relax your shoulders, breathe evenly, and trust the small movements of your fingers. Smooth typing will always take you farther than a rushed start.
 
-默认 Medium 文本 1：At the edge of the city, the circuit glows with reflected color. Every correct word sends a pulse through the console, while a small mistake asks for patience rather than panic. Release the wrong key, step back, and repair the line. The best drivers know that control is not the opposite of speed; it is the reason speed can last.
+默认中等段落 1：At the edge of the city, the circuit glows with reflected color. Every correct word sends a pulse through the console, while a small mistake asks for patience rather than panic. Release the wrong key, step back, and repair the line. The best drivers know that control is not the opposite of speed; it is the reason speed can last.
 
-默认 Medium 文本 2：Your rival holds a measured pace through the electric night. You can see the gap change with each phrase, but the track never decides the result for you. Read one word ahead, keep your movements light, and give every comma the same attention as a letter. A clean run is built from hundreds of ordinary choices made well.
+默认中等段落 2：Your rival holds a measured pace through the electric night. You can see the gap change with each phrase, but the track never decides the result for you. Read one word ahead, keep your movements light, and give every comma the same attention as a letter. A clean run is built from hundreds of ordinary choices made well.
 
-默认 Hard 文本 1：By 02:17, the rain had polished the circuit into a mirror of cyan, coral, and gold. The telemetry read 96.8% accuracy; one careless keystroke could still undo a flawless sector. Hold the rhythm through brackets, numbers, and punctuation: (breathe) → read → respond. Precision is a sequence, not a mood, and the finish line rewards the driver who protects it.
+默认困难段落 1：By 02:17, the rain had polished the circuit into a mirror of cyan, coral, and gold. The telemetry read 96.8% accuracy; one careless keystroke could still undo a flawless sector. Hold the rhythm through brackets, numbers, and punctuation: (breathe) → read → respond. Precision is a sequence, not a mood, and the finish line rewards the driver who protects it.
 
-默认 Hard 文本 2：Sector 3 begins where the old tramway crosses the floodlit docks. At 58 WPM, hesitation costs more than a corrected error, yet frantic typing costs both time and control. Watch the next 3 words, keep 2 light fingers near the home row, and do not chase the ghost's signal. Your own clean output is the only engine in this race.
-   布局：将页头横跨顶部。竞速驾驶舱的 id='race'，填充其下方第一个桌面视口，左侧为 5/12 宽度的画布面板，右侧为 7/12 宽度的打字控制台。难度标签横跨两个面板上方的整个驾驶舱宽度。画布面板在 1440×900 下至少 430px 高，并包含指令条和位置说明。打字控制台将三个统计单元格置于大文本区域上方，控件沿其底部对齐。桌面端文本以 27px、1.7 行高渲染。在 390×844 下，将画布堆叠在控制台上方，画布高度减至 168px，文本使用 19px、1.65 行高，统计保持三列，每个触摸目标至少 44px 高。Start race 控件和文本开头必须无需打开任何覆盖层即可到达。
-   动效：起跑灯运行指定的倒计时。车辆仅根据匹配前缀和幽灵计算移动。正确输入可在活动车道发出微小的 120ms 青色滴答；错误仅产生局部字符轻推。玩家空闲时没有持续的速度错觉。
-2. **内联竞速结果与分享卡片** — 在运行完成前保持此区块隐藏。上划线文字为 OFFICIAL RUN COMPLETE，标题为 Race complete。显示最终 WPM、最终准确率、活动经过时间、所选难度，以及玩家或 [GHOST_NAME] 谁先到达终点。如果最终 WPM 超过该难度的先前最佳，添加 Lap Gold New personal best 标签；否则显示与现有最佳的距离，不贬低玩家。按钮文字为 Race again、Next passage、Download PNG 和 Copy result。Race again 在倒计时后重复同一文本；Next passage 加载相同难度下的另一段文本。
+默认困难段落 2：Sector 3 begins where the old tramway crosses the floodlit docks. At 58 WPM, hesitation costs more than a corrected error, yet frantic typing costs both time and control. Watch the next 3 words, keep 2 light fingers near the home row, and do not chase the ghost's signal. Your own clean output is the only engine in this race.
+   布局：页头通栏居顶。竞速驾驶舱设 `id='race'`，填满页头下方的桌面首屏，左侧 5/12 宽度为 Canvas 赛道面板，右侧 7/12 宽度为打字控制台。难度标签通栏跨于两面板上方。1440×900 下 Canvas 面板高度不低于 430px，包含操作提示条与实时赛况说明。打字控制台上方排列三个数据格，中间为宽敞段落显示区，底部对齐操作按钮。桌面端段落字号 27px、行高 1.7。390×844 移动端将画布叠于控制台之上，画布高缩至 168px，段落字号 19px、行高 1.65，数据格维持三栏，所有触控热区高度不低于 44px。无需打开任何浮层即可直接触达「开始比赛」与段落开头。
+   动效：发车灯执行指定倒计时序列。赛车仅依据匹配前缀与幽灵公式推进。每次正确敲击可在玩家车道闪过一次 120ms 微型青色脉冲，错字仅触发局部字符微震。玩家空闲时绝无虚假高速背景流动。
+2. **行内成绩单与分享卡** — 完赛前保持隐藏。眉标为「正式完赛」，主标题「比赛完成」。展示最终 WPM、最终准确率、有效用时、所选难度，以及玩家与 [GHOST_NAME] 谁先冲线。若最终 WPM 刷新该难度历史最佳，显示圈速金「新个人最佳」标签；否则温和展示与现有最佳的差距，绝不贬损玩家。底部按钮为「再跑一次」「下一段」「下载 PNG」「复制成绩」。「再跑一次」经倒计时重跑同段；「下一段」载入同难度的另一篇段落。
 
-使用 Canvas 2D 完全生成一张 1200 × 630 的 PNG，沿用相同的 Night Ink 背景、青色玩家赛车、金色幽灵赛车、珊瑚色终点条纹，在 document.fonts.ready 之后使用本地字体，并使用 [BRAND]、[TAGLINE]、最终 WPM、准确率、时间、难度和个人最佳状态。不包含日期、URL、二维码、人像或外部 logo。将其下载为根据 [BRAND]、难度和最终 WPM 派生的文件名。复制结果会复制这些相同实际值的纯文本摘要。如果 Clipboard API 访问不可用，请在可见字段中选择文本以便手动复制。绝不要声称结果已发布到任何地方。
-   布局：将结果直接放在座舱下方，作为一个宽的 Track Blue 面板，左侧为 1/3 宽度的摘要，右侧为 2/3 宽度的迷你分享卡片预览。在摘要下方放置四个操作按钮。在移动端，堆叠摘要、预览和一个两列按钮网格。预览使用 aspect-ratio 1200/630，并且必须保持完全可见且无水平滚动。完成后将键盘焦点移动到 Race complete 标题，但不要用对话框覆盖比赛。
-   动效：使用指定的 220ms 显示效果，并在减少动态效果时可选地立即滚动到视图内，否则使用短时间的平滑滚动。下载和复制操作会显示 1.5 秒的内联确认文本，不使用 toast 动画。
-3. **个人最佳和最近历史** — 区块上划线：LOCAL RECORDS。标题：Your personal pace。介绍：已完成的比赛仅存储在此浏览器中。个人最佳网格为 Easy、Medium 和 Hard 各一行，列包括 Best WPM、Best accuracy 和 Last time。在任何比赛之前，显示长破折号和诚实的空状态 No finishes yet。你的第一场完整比赛会设置记录。不要预置虚构分数。
+完全通过 Canvas 2D 生成 1200 × 630 PNG 分享卡，沿用深夜墨蓝底色、青色玩家赛车、金色幽灵赛车、珊瑚红终点带、等待 `document.fonts.ready` 后渲染本地字体，并绘入 [BRAND]、[TAGLINE]、最终 WPM、准确率、用时、难度与个人最佳状态。不放日历日期、网址、二维码、头像或外部 Logo。下载文件名由 [BRAND]、难度与最终 WPM 派生。「复制成绩」复制包含同样真实数据的纯文本摘要；若 Clipboard API 不可用，则在可见文本框内选中文本供手动复制。绝不宣称成绩已发布至任何平台。
+   布局：紧接驾驶舱下方展开宽幅赛道深蓝面板，左侧 1/3 为成绩摘要，右侧 2/3 为微缩分享卡预览，摘要下方排布四个操作按钮。移动端纵向堆叠摘要、预览与两栏按钮网格。预览区保持 `1200/630` 宽高比并完整显示无横向滚动。完赛后将键盘焦点移至「比赛完成」标题，绝不以弹窗遮挡赛道。
+   动效：采用规定的 220ms 显现过渡，减弱动态下即时定位滚动，否则柔和滚动入镜。下载与复制按钮在 1.5 秒内以行内文字确认状态，不使用飘浮 Toast 动画。
+3. **个人最佳与近期纪录** — 眉标：「本地纪录」。标题：「你的专属配速。」导语：「已完成的场次仅保存在当前浏览器中。」个人最佳表格含简单、中等、困难三行，列为「最佳 WPM」「最佳准确率」「最近用时」。未完赛前以破折号占位并展示诚实空状态：「尚无完赛记录，你的第一场冲线将写入纪录。」绝不预填虚假分数。
 
-在其下方，Recent runs 最多列出十次实际完成的尝试，最新的在前。每一行包含一个顺序比赛标签、难度、WPM、准确率、活跃时间、文章编号，以及适用时的小型 Personal best 标记。不显示日历日期。Clear history 按钮需要第二次确认点击，标签为 Confirm clear，然后移除 [BRAND] 的所有比赛和最佳记录，并恢复空状态。如果存储不可用，请为当前页面会话保留分数，并显示 Storage is unavailable; these records will last only for this visit。
-   布局：使用 id='records'。在桌面端，三难度最佳表占据左侧 7/12，最近比赛列表占据右侧 5/12，顶部边缘对齐，间距为 24px。使用紧凑的等宽行，而不是单独的浮动卡片。在移动端，堆叠两者，并且仅在需要时让行内部滚动；无页面级水平溢出。Clear history 位于最近列表下方，并使用珊瑚色轮廓，而不是主导按钮。
-   动效：新记录获得一次 400ms 金色背景淡入。列表更新立即生效并尊重减少动态效果；不要为旧行添加动画，也不要使用会延迟实际结果的数字递增。
-4. **如何比赛和计分说明** — 标题：Three steps to the finish。Step 01 是 Pick your pace — 选择 Easy、Medium 或 Hard；幽灵速度会在你开始前显示。Step 02 是 Type clean — 跟随光标，在珊瑚色错误上使用 Backspace，并将视线保持在下一个单词上。Step 03 是 Beat your record — 完成整篇文章，将结果保存在本地，并如果你想分享，下载一张卡片。
+下方「近期场次」按最新优先最多列出 10 条真实完赛记录，每行含顺序场次编号、难度、WPM、准确率、有效用时、段落编号，以及适用时的小型「个人最佳」标记。绝不展示公历日期。「清空纪录」按钮需二次点击「确认清空」方生效，清除 [BRAND] 下的全部纪录与最佳成绩并恢复空状态。若存储不可用，在当前会话期内保留成绩并提示：「本地存储不可用；当前纪录仅在本次访问期间保留。」
+   布局：设 `id='records'`。桌面端左侧 7/12 放置三难度最佳成绩表，右侧 5/12 放置近期场次列表，顶边对齐、间距 24px。采用紧凑等宽字体数据行，而非零散悬浮卡片。移动端纵向堆叠，必要时仅行内微滚，杜绝页面级横向溢出。「清空纪录」置于近期列表下方，采用珊瑚红描边而非抢眼实心按钮。
+   动效：新纪录触发一次 400ms 金色底色淡隐提示。列表即时更新并遵守减弱动态偏好；不对旧行施加动画，不用数字跳动延迟真实成绩呈现。
+4. **玩法说明与计分规则** — 标题：「三步直抵终点。」步骤 01「选定配速」——挑选简单、中等或困难，开赛前即可明确查看幽灵车速度。步骤 02「精准敲击」——紧跟光标，遇到珊瑚红错字按退格修正，视线提前落到下一个词。步骤 03「刷新纪录」——跑完完整段落，本地沉淀成绩，并可下载分享卡留念。
 
-一条紧凑的计分说明写道 WPM counts every five correct characters in the matching prefix as one word。Accuracy includes printable mistakes even after you correct them。Paused time never counts。最后一行写道 [GHOST_NAME] is a fixed target pace, not a live player。
-   布局：使用 id='how-to-race'。将三个步骤排列为等宽列，由细的 Lane Grid 规则分隔，每个步骤都有一个大的珊瑚色步骤编号、Chakra Petch 标题和两行简洁文字。将计分说明放在下方一个全宽等宽条带中。在移动端，垂直堆叠步骤，编号在左，文案在右。
-   动效：不需要滚动劫持或分阶段显示。悬停时简单的 160ms 边框颜色变化就足够了。
-5. **页脚** — 左侧：[BRAND] 和 [TAGLINE]。右侧：Built for local play · No account · No remote leaderboard，后跟可选的 [CREDIT] 链接。所有文本保持英文，所有依赖品牌的文案遵循变量。
-   布局：一条 Lane Grid 顶部边框，28px 垂直内边距，桌面端为水平 space-between 行。在移动端以 8px 间距堆叠。不要添加新闻订阅表单、社交图标或不相关的导航。
+下方紧凑计分说明：「WPM 按正确匹配前缀中每 5 个字符折算 1 个词计。准确率计入全部可打印误击（即便后续已修正）。暂停时段永不计时。」末行注明：「[GHOST_NAME] 为固定目标配速，并非在线真人对手。」
+   布局：设 `id='how-to-race'`。三步骤以等宽三栏排布并用细车道网格线分隔，每栏含大号珊瑚红序号、Chakra Petch 标题与两行简洁说明。计分规则置于下方通栏等宽条带。移动端步骤纵向堆叠，序号居左、说明居右。
+   动效：无需滚动劫持或分段显现动画，悬停时 160ms 边框变色即足够克制。
+5. **页脚** — 左侧：[BRAND] 与 [TAGLINE]。右侧：「专为本地游玩打造 · 无需账号 · 无远程排行榜」，其后附可选的 [CREDIT] 链接。全部界面文案保持简体中文，且所有品牌相关文案随变量同步更新。
+   布局：顶部设一条车道网格线，上下内边距 28px，桌面端左右两端对齐，移动端以 8px 间距纵向堆叠。不添加订阅表单、社交图标或无关导航。
    动效：无。
 
-## 资产
-- 图像：不使用位图图像或生成资产。使用 Canvas 2D 绘制夜间赛道、两辆原创几何赛车、车道灯、方格终点线和 1200 × 630 结果卡片。将渲染代码保留在项目中，不使用下载的游戏美术资源。
-- 图标：仅使用捆绑的 lucide-react 图标，用于 Play、Pause、RotateCcw、Download、Copy、Trash2、Keyboard、Flag 和 ArrowRight。方格线品牌标志为原创 CSS/SVG 几何图形，并非 Lucide 或第三方标志。
-- 字体：通过 @fontsource/chakra-petch 自托管 Chakra Petch 500/600/700，通过 @fontsource/ibm-plex-mono 自托管 IBM Plex Mono 400/500/600，两者均为 OFL-1.1。将这两个包及其许可证与 lucide-react（ISC）一并记录在 ASSETS.md 中；不包含任何第三方媒体文件。
+## 素材
+- image：不使用任何位图或 AI 生成图片。完全用 Canvas 2D 绘制夜间赛道、两辆原创几何赛车、车道灯光、方格终点带以及 1200 × 630 成绩分享卡。渲染代码留在项目中，不引入下载的游戏素材。
+- icon：仅使用本地打包的 `lucide-react` 图标：`Play`、`Pause`、`RotateCcw`、`Download`、`Copy`、`Trash2`、`Keyboard`、`Flag` 与 `ArrowRight`。方格线品牌标志为原创 CSS/SVG 几何图形，不使用 Lucide 或第三方 Logo。
+- font：通过 `@fontsource/chakra-petch` 本地托管 Chakra Petch（字重 500/600/700），通过 `@fontsource/ibm-plex-mono` 本地托管 IBM Plex Mono（字重 400/500/600），均为 OFL-1.1 许可。在 `ASSETS.md` 中一并记录这两个字体包与 `lucide-react` (ISC)；无其他第三方媒体文件。
 
-## 不要做
-- 不要添加后端、API 路由、账户、数据库、分析、远程表单、第三方 API、全球排行榜、实时多人对战，也不要声称 [GHOST_NAME] 是真实的在线玩家。
-- 不要使用从现有打字游戏或竞速系列中复制的名称、标志、口号、吉祥物、布局、段落、代码、图标、声音、音轨或界面元素。
-- 不要使用真实车辆品牌、可识别的量产车设计、赞助商标记、授权角色、真实人物肖像、照片、图库图片、占位服务或下载的游戏精灵图。
-- 不要从 CDN 或外部 URL 加载字体、脚本、样式、图标或媒体。将列出的包本地打包，绝不在运行时请求 Google Fonts。
-- 不要添加超出所列技术栈的依赖、商业字体、受限组件源码，或具有非商业、相同方式共享、不明确或缺失许可证的资产。
-- 不要伪造个人最佳成绩、最近记录、准确率、WPM、在线活动或分享成功。每一项统计数据都必须来自当前运行或有效的本地历史记录。
-- 不要让粘贴、自动更正、隐藏标签页时间、暂停时间或动画计时扭曲分数。不要阻止浏览器快捷键，也不要让移动用户在不自定义的非原生键盘上打字。
-- 不要用宣传性主视觉、纯排版平面场景、通用便当盒式落地页或一系列营销卡片替换可玩的首屏。
-- 不要使用过多的圆角卡片、玻璃拟态、无关的渐变、持续装饰性动画、滚动劫持或闪烁效果。尊重 prefers-reduced-motion。
-- 不要在比赛历史或分享卡片上显示日历日期。内部排序元数据可以存储，但绝不作为前端日期显示。
-- 不要生成 source map、将 src/ 复制到 dist/、超过 20 MB、使用裸目录链接或需要服务器。使用相对资产，并确保 index.html 可从静态对象存储运行。
-- 不要留下失效控件、空结果、控制台错误、水平溢出、不可访问的焦点状态或低于 44px 的触摸目标。在 1440×900 和 390×844 下验证 Easy、Medium、Hard、重启、暂停/恢复、历史清除、PNG 下载和移动端打字。
+## 禁忌事项
+- 禁止添加后端、API 路由、账号系统、数据库、统计分析、远程表单、第三方 API、全球排行榜、实时联机，或宣称 [GHOST_NAME] 是真实在线玩家。
+- 禁止照搬现有打字游戏或赛车系列游戏的名称、Logo、口号、吉祥物、布局、段落、代码、图标、音效、赛道或界面元素。
+- 禁止使用真实汽车品牌、可辨识量产车轮廓、赞助商涂装、授权角色、真人肖像、摄影照片、图库图片、占位图服务或下载的游戏精灵图。
+- 禁止从 CDN 或外部 URL 加载字体、脚本、样式、图标或媒体。本地打包所列依赖，运行时绝不请求 Google Fonts。
+- 禁止引入超出清单的依赖、商业字体、受限组件源码，或非商用、相同方式共享、授权不明及缺失许可证的资源。
+- 禁止伪造个人最佳、近期场次、准确率、WPM、在线活跃度或分享成功提示。所有统计数值均须来自当前真实赛局或有效本地历史。
+- 禁止让粘贴、自动纠错、后台切页时长、暂停时长或动画补间扭曲计分。禁止拦截浏览器快捷键，也不得强迫移动端用户使用非原生自定义软键盘。
+- 禁止用营销宣传首屏、纯排版静态页、通用 Bento 落地页或营销卡片流取代开箱即玩的首屏驾驶舱。
+- 禁止滥用圆角卡片、玻璃拟态、无关渐变、永动装饰动画、滚动劫持或频闪效果。必须尊重 `prefers-reduced-motion`。
+- 禁止在比赛历史或分享卡中展示公历日期。内部排序元数据可存储，但前端绝不显示日期。
+- 禁止输出 source map、将 `src/` 复制到 `dist/`、令 `dist/` 超过 20 MB、使用裸目录链接或依赖后端服务器。采用相对资源路径，确保 `index.html` 可直接托管于静态对象存储。
+- 禁止留有失效控件、空白结果、控制台报错、横向溢出、不可访问焦点态或小于 44px 的触控目标。须在 1440×900 与 390×844 下完整验证简单/中等/困难、重新开始、暂停/继续、清空历史、PNG 下载与移动端打字体验。
 
 ---
-— Prompt by VibeFather · https://vibefather.ai/t/typing-speed-race-game · CC BY-NC 4.0 (non-commercial; commercial use needs a VibeFather Pro license) · Request removal: https://vibefather.ai/takedown
+— 提示词由 VibeFather 提供 · https://vibefather.ai/t/typing-speed-race-game · CC BY-NC 4.0（非商业使用；商业用途需 VibeFather Pro 许可）· 移除申请：https://vibefather.ai/takedown

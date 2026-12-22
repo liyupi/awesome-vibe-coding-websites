@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/freelancer-marketplace-homepage?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/freelancer-marketplace-homepage/5ffef769-18f0-44f5-a7b8-8cc75f349418/webp.95cf652da7.webp" width="100%" alt="Freelancer Marketplace Homepage — Freelancer Marketplace with Talent Search built by Kimi K3.1 Pro and DeepSeek V4.1 Flash"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/freelancer-marketplace-homepage?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/freelancer-marketplace-homepage?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 Freelancer Marketplace Homepage is a people-led directory for an invented two-sided services marketplace. It is designed for teams that need a clear way to discover independent talent and for freelancers who want their skills, rates, and working style presented with care. The default content focuses on creative and technical services, while the alternate values turn the same structure into a marketplace for event professionals.
 

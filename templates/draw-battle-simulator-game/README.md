@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/draw-battle-simulator-game?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/draw-battle-simulator-game/3a770449-ae99-4794-91f7-f34aebc9a3ae/webp.355feb59bf.webp" width="100%" alt="Draw Battle Simulator Game — Cartoon Draw-Line Toy Battle Simulator built by GPT-6.2 Sol and Gemini 4 Neon"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/draw-battle-simulator-game?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/draw-battle-simulator-game?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A playful cartoon battle sandbox set on a bright meadow. Pick from 10 original units (Pikemen, Archers, Catapults, Shield Walls, Goat Cavalry, Orb Wizards, Splitting Slimes, Giant Snowmen, Horn Drummers, and Balloon Bombers), drag lines across the left or right half to deploy formations, paint slowing rivers, hills, and forests, and press Fight to watch hundreds of toy soldiers clash smoothly and pop into festive confetti. Includes slow motion, follow-action camera, instant replay, URL battle sharing, and 12 coin-budget Challenge Puzzles.
 

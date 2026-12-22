@@ -1,133 +1,134 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
 # 公司招聘页面
 
-完全按照以下描述构建此网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
+请严格按照以下说明构建此网站。将 [VARIABLES] 替换为你自己的内容，其余部分保持不变。
 
 ## 简介
-一个虚构气候科技公司的招聘网站：使命与文化、福利网格、团队故事、带部门和地点筛选的开放职位、带结构化申请表和简历标签（CV chip）的职位页面、招聘流程时间线，以及人才社区注册。办公室和团队照片来自同一次拍摄，人物距离较远或背对镜头。白色背景上的森林绿（Forest）#1B4332、薄荷绿（mint）#95D5B2 和阳光黄（sunshine）#FFD23F。
+为一家虚构的气候科技公司打造招聘网站：涵盖使命与文化、福利网格、团队故事、支持按部门与地点筛选的开放职位列表、带结构化投递表单与简历标签的职位详情页、招聘流程时间线以及人才库订阅。办公与团队摄影来自同一场拍摄，人物均处于远景或背影视角。白底搭配森林绿 #1B4332、薄荷绿 #95D5B2 与暖阳黄 #FFD23F。
 
-- 受众：正在考虑加入一家小型气候科技公司的工程师、技术人员、设计师和运营人员。
-- 目标：让访客在一次滚动浏览中具体了解使命与文化，然后引导其找到合适的职位并完成申请。
-- 语气：温暖而平实，像同事在解释这份工作：具体的福利、真实的名字，没有招聘口号。
+- 目标受众：正在考虑加入一家小型气候科技公司的工程师、技术员、设计师和运营人员。
+- 核心目标：在一次顺畅浏览中把使命与文化讲得具体可感，再引导访客找到合适岗位并完成投递。
+- 语气风格：温暖而直白，像未来同事在介绍工作：福利具体实在，同事有血有肉，拒绝空洞的招聘口号。
 
 ## 技术栈
 - 框架：Vite 6 + React 18 + TypeScript
 - 样式：Tailwind CSS 3.4
-- 库：motion（MIT）、lucide-react（ISC）、@fontsource-variable/red-hat-display（OFL-1.1）、@fontsource-variable/manrope（OFL-1.1）、@fontsource/ibm-plex-mono（OFL-1.1）
-- 构建：`npm run build` → 静态文件输出到 `dist/`。无后端、无服务端代码、无外部 API。
-- 配置：
-  - vite.config.ts：base 设为 './'，build.sourcemap 设为 false，src/ 中的内容不会复制到 dist/。
-  - tailwind.config.js：扩展颜色 forest #1B4332、mint #95D5B2、mintTint #E9F5EE、sunshine #FFD23F、white #FFFFFF、ink #12261F、muted #4F6159、line #DDE6E1；fontFamily 中 display 为 'Red Hat Display Variable'，sans 为 'Manrope Variable'，mono 为 'IBM Plex Mono'。
-  - 一个小型 hash 路由器读取 location.hash：#/（首页）、#/roles、#/roles/<slug>、#/stories；不带 slug 的 role 路由显示第一个 role；路由切换时滚动到顶部。不使用路由库。
-  - CV 上传仅在组件状态中保留文件名和大小（不存储、不发送任何文件）；表单和人才注册均为本地示例，并已注明这一点。
-  - 所有文案、roles、benefits、stories、process steps 和表单选项都以带类型的对象形式存放在 src/content.ts 中；组件从不硬编码文案。
+- 依赖库：motion (MIT)、lucide-react (ISC)、@fontsource-variable/red-hat-display (OFL-1.1)、@fontsource-variable/manrope (OFL-1.1)、@fontsource/ibm-plex-mono (OFL-1.1)
+- 构建：`npm run build` → 在 `dist/` 生成静态文件。无后端、无服务端代码、无外部 API。
+- 工程配置：
+  - vite.config.ts：设置 base './'，build.sourcemap false，切勿将 src/ 中的任何文件复制到 dist/。
+  - tailwind.config.js：扩展色彩 forest #1B4332、mint #95D5B2、mintTint #E9F5EE、sunshine #FFD23F、white #FFFFFF、ink #12261F、muted #4F6159、line #DDE6E1；设置 fontFamily display 'Red Hat Display Variable'、sans 'Manrope Variable'、mono 'IBM Plex Mono'。
+  - 轻量级哈希路由读取 location.hash：#/（首页）、#/roles（职位列表）、#/roles/<slug>（职位详情）、#/stories（团队故事）；若职位路由未提供 slug 则默认显示第一个职位；每次路由切换时自动滚回页面顶部。不引入第三方路由库。
+  - 简历上传仅在组件状态中保存文件名与文件大小（不存储也不发送任何文件）；投递表单与人才库订阅均为本地示例，并在文案中明确说明。
+  - 全部文案、职位、福利、团队故事、招聘步骤及表单选项均以强类型对象存于 src/content.ts；组件绝不硬编码文案。
 
 ## 变量
-- [BRAND] — 公司名称（默认："Everwarm"）
-- [CITY] — 办公室所在地（默认："Burlington"）
-- [MISSION] — 一句话使命（默认："Heat every home without heating the planet."）
-- [CREDIT] — 在页脚保留一个小型 "Template by VibeFather" 链接，指向 https://vibefather.ai/t/company-careers-page（默认：是；删除此行即可移除）
+- [BRAND] — 公司名称（默认：「恒暖科技」）
+- [CITY] — 办公地点（默认：「苏州」）
+- [MISSION] — 一句话使命（默认：「温暖每一户家庭，而不给地球升温。」）
+- [CREDIT] — 在页脚保留一行小字「Template by VibeFather」链接至 https://vibefather.ai/t/company-careers-page（默认：是；删除此行即可移除）
 
-页面与区块（Pages & Sections）下的文案是按默认值撰写的。如果你的取值不同，请为它们重写每一个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块作为键，以便日后无需改动组件即可替换内容。
+「页面与区块」中的文案按默认值编写。如果你的变量值不同，请按相同长度、语气和结构重写每一处标题、段落、标签和图片描述。布局、色彩、字体与动效保持不变。
+请将所有文案、图片路径和链接集中保存在同一个内容文件中（例如 `src/content.ts`），按区块组织键名，便于日后不改动组件即可替换内容。
 
-## 设计
-### 颜色
-- forest `#1B4332` — 森林绿（Forest green）：主视觉遮罩、深色区块、薄荷色和阳光黄背景上的文字、配白色文字的主按钮
-- mint `#95D5B2` — 薄荷绿（Mint）：卡片、标签和配森林绿文字的次级按钮
-- mintTint `#E9F5EE` — 浅薄荷色面板
-- sunshine `#FFD23F` — 阳光黄（Sunshine yellow）：主行动号召和高亮，始终配森林绿文字
-- white `#FFFFFF` — 页面底色和卡片
-- ink `#12261F` — 文字
-- muted `#4F6159` — 次级文字
-- line `#DDE6E1` — 边框和分隔线
+## 设计规范
+### 色彩
+- 森林绿 forest `#1B4332` — 森林绿：首屏暗色渐变罩、深色色带、薄荷绿与暖阳黄上的文字、白字主按钮
+- 薄荷绿 mint `#95D5B2` — 薄荷绿：卡片、芯片及配森林绿文字的次级按钮
+- 浅薄荷 mintTint `#E9F5EE` — 淡薄荷色面板
+- 暖阳黄 sunshine `#FFD23F` — 暖阳黄：核心行动号召按钮与高亮元素，始终搭配森林绿文字
+- 纯白 white `#FFFFFF` — 页面底色与卡片背景
+- 墨绿黑 ink `#12261F` — 正文文字
+- 柔和灰绿 muted `#4F6159` — 辅助文字
+- 浅灰绿线 line `#DDE6E1` — 边框与分隔线
 
-### 字体排印
-- 展示 / 标题：Red Hat Display Variable（OFL），字重 600/800
-- 正文 / UI：Manrope Variable（OFL），字重 400/500/600
-- 等宽 / 标签、薪资区间、步骤编号：IBM Plex Mono（OFL），字重 400/500
+### 排版
+- 展示字体 / 标题：Red Hat Display Variable (OFL)，字重 600/800
+- 正文 / 界面文字：Manrope Variable (OFL)，字重 400/500/600
+- 等宽字体 / 标签、薪资范围、步骤编号：IBM Plex Mono (OFL)，字重 400/500
 
 ### 布局与动效
-- 间距：区块内边距桌面端 py-24 / 移动端 py-16；容器 max-w-[1200px] px-6；卡片 p-6，圆角 16px；8px 节奏。
-- 圆角：卡片 16px；按钮胶囊形；标签胶囊形；照片 16px；输入框 10px。
-- 动效：滚动显现：区块淡入上移 20px，历时 450ms，仅一次（Motion whileInView）；内容默认可见。
-- 动效：职位筛选：离场行淡出 150ms，入场行淡入上移 250ms，错开 40ms。
-- 动效：主视觉照片从 scale 1.04 稳定下来，历时 1.2 秒。
-- 动效：prefers-reduced-motion：无显现或缩放；筛选即时切换。
-- 图像：来自同一场拍摄的明亮纪实照片，拍摄对象是一家小型气候科技公司：阳光充足、满是植物的办公室，远处或背影中工作的人，摆放热泵部件的工程工作台，以及装有太阳能板的屋顶。绿色、薄荷色和浅木色调。无正面特写人像，无可读文字，无标识。
+- 间距：区块上下内边距桌面端 py-24 / 移动端 py-16；容器 max-w-[1200px] px-6；卡片 p-6 配 16px 圆角；8px 基准节奏。
+- 圆角：卡片 16px；按钮胶囊形；芯片胶囊形；照片 16px；输入框 10px。
+- 动效：滚动显现：区块在 450ms 内淡入并上浮 20px，仅触发一次（Motion whileInView）；内容默认可见。
+- 动效：职位筛选：离开行 150ms 淡出，进入行以 40ms 交错在 250ms 内淡入上浮。
+- 动效：首屏照片在 1.2 秒内从 scale 1.04 平稳落位至 1.0。
+- 动效：遵循 prefers-reduced-motion：关闭入场与缩放动效；筛选结果即时切换。
+- 图像风格：出自同一场拍摄的明亮纪实摄影，呈现一家小型气候科技公司的日常：阳光充沛、绿植环绕的办公室，远景或背影视角下专注工作的同事，摆满热泵零件的工程实验台，以及装有太阳能板的屋顶。整体为绿、薄荷与浅木色调。无正面特写肖像、无可读文字、无商标。
 
 ## 页面与区块
 ### 首页（`index.html`）
-1. **站点页眉** — 左侧：字标 [BRAND]，Red Hat Display 800 22px forest 色，带一个小太阳圆点。中间导航：Mission（→ #/）、Roles（→ #/roles）、Stories（→ #/stories）、Talent（→ #/talent），Manrope 500 14px muted 色，悬停时 forest 色。右侧：胶囊按钮 'See open roles'（sunshine 填充、forest 文字 → #/roles）。
-   布局：粘性 64px 白色栏，底部 1px 细线；内部 max-w-[1200px]。移动端：字标、紧凑的 'Roles' 胶囊按钮和 lucide 菜单按钮在 390px 宽度下保持在同一行；菜单打开全屏白色抽屉，链接纵向堆叠。
-   动效：链接悬停时以 forest 色下划线，150ms；抽屉淡入 200ms。
-2. **Hero — 工作场景** — 全出血 public/images/hero-office.webp（16:9），alt 'An open, plant-filled office with people working far away at their desks'，底部 65% 覆盖从透明到 forest 的渐变。在遮罩之上，左下角：眉题 IBM Plex Mono 500 12px 大写 tracking-widest mint 色 'CAREERS AT [BRAND] · [CITY]'；H1 Red Hat Display 800 clamp(40px, 5.4vw, 84px) 白色，最多三行：'Do the best work of your career on a problem that matters.'；段落 white/85 18px max-w-[46ch]：'[MISSION] We make home heat pumps that people actually want in their houses, and we need more hands.'；按钮 'See open roles'（sunshine 填充、forest 文字 → #/roles）和 'Meet the team'（mint 描边、白色文字 → #/stories）；一行等宽文字 '8 open roles · On-site, hybrid and remote'。
-   布局：h-[calc(100vh-64px)] min-h-[620px]，文本块位于左下角，max-w-[760px]，内边距 48px。移动端照片裁切为 4:5，文字位于遮罩下部。
-   动效：文字上浮淡入 500ms；照片从 scale 1.04 稳定下来。
-3. **使命与数字** — H2 'Why we do this.' 左侧：两段文字：'Heating is the largest source of emissions in a typical home. We started [BRAND] to make the clean option the easy one: a heat pump that fits an old house, an app that explains it, and an installer who turns up on time.' 'We are 84 people in [CITY] and remote across the country. We measure ourselves on homes heated, not on promises.' 右侧：三个数字，配一行等宽注释 'Sample figures'：'12,400 homes heated'、'38,000 tonnes of CO₂ avoided'、'84 people'。
-   布局：lg:grid-cols-[58%_42%] gap-12 items-center py-24；数字使用 Red Hat Display 800 56px forest 色。
-   动效：淡入上浮 450ms。
-4. **福利网格** — H2 'What you get.' 八张卡片，mintTint 背景，各配一个 lucide 图标和一行具体说明：'A heat pump of your own — Up to $3,000 toward a system for your home.'、'Twenty weeks parental leave — For every parent, birth or adoptive.'、'Summer Fridays — Four-day weeks from June to August.'、'Health from day one — Medical, dental and vision for you and your family.'、'Six percent 401(k) match — Vested immediately.'、'$2,000 to learn — Courses, conferences and books, no approval needed.'、'A carbon budget — $400 a year to spend on lower-carbon choices.'、'Sabbatical — Four weeks after four years.'
-   布局：Grid md:grid-cols-2 lg:grid-cols-4 gap-4；标题使用 Red Hat Display 600 20px forest 色。
-   动效：卡片以 60ms 错峰淡入上浮。
-5. **团队故事** — H2 'The people, in their own words.' 三张故事卡片，各配一张照片和一段引语：public/images/lounge.webp（4:3），alt 'Two colleagues talking by a window in a plant-filled break room' — 'Priya Raman · Installation coordinator' — 'I schedule forty installs a week. The best part is when a customer writes in to say their living room is finally warm.'；public/images/workbench.webp（4:3），alt 'An engineer testing the parts of a heat pump on a workbench' — 'Marcus Osei · Test technician' — 'I break things on purpose so they do not break in someone's basement in January.'；public/images/team-whiteboard.webp（4:3），alt 'Four colleagues gathered at a whiteboard, seen from behind' — 'Elena Novak · Firmware engineer' — 'Our stand-up is ten minutes. The other seven hours are for thinking.' 每张卡片链接到 #/stories。
-   布局：Grid md:grid-cols-3 gap-6；照片 4:3，16px 圆角；引语使用 Red Hat Display 600 20px forest 色。
-   动效：卡片以 90ms 错峰淡入上浮；照片悬停时 scale 1.03。
-6. **开放职位预览** — H2 'Open roles.' 前四个职位以行展示：标题 Red Hat Display 600 22px，随后是等宽行，含部门、地点和类型；右对齐箭头。下方 'See all 8 roles' → #/roles。
-   布局：白色卡片，行 py-5，1px 分隔线。
-   动效：行悬停时 mintTint 背景。
-7. **招聘流程时间线** — H2 'How hiring works here.' 五个步骤，forest 色横带、白色文字和 mint 编号圆圈：'01 Application — We read every one within five working days.'、'02 Intro call — 30 minutes with a recruiter or the hiring manager.'、'03 Practical exercise — A take-home task or a live session, 90 minutes, paid for our time.'、'04 Team interview — Two hours with the people you would work with.'、'05 Offer — A call, then a written offer within two days.'
-   布局：Grid md:grid-cols-5 gap-8 py-20；桌面端圆圈后方一条 1px mint 线，移动端为纵向列表。
-   动效：步骤以 80ms 错峰淡入上浮。
-8. **人才社区与页脚** — id="talent"。H2 'Not the right role yet?'；muted 色一行：'Leave your email and we will send one note a month: what we are building and who we are hiring.' 一个邮箱输入框和 'Sign up'（forest 填充、白色文字）；需要有效邮箱，错误内联显示。成功后：'Thanks. This is a sample form, so nothing was sent.' 页脚：字标、导航、13px muted 小字 '[BRAND] · [CITY] and remote · People, roles, figures and benefits on this site are invented sample content.' 外加 [CREDIT]。
-   布局：注册区 max-w-[560px]；页脚顶部 1px 细线。
-   动效：成功提示淡入 200ms。
+1. **站点导航栏** — 左侧：[BRAND] 字标（Red Hat Display 800 22px forest 色），旁缀一枚小小的 sunshine 圆点。中间导航：使命（→ #/）、热招职位（→ #/roles）、团队故事（→ #/stories）、人才库（→ #/talent），Manrope 500 14px muted 色，悬停变 forest 色。右侧：「查看热招职位」胶囊按钮（sunshine 填充、forest 文字 → #/roles）。
+   布局：64px 吸顶纯白导航栏，底部 1px line 细线；内部容器 max-w-[1200px]。移动端在 390px 宽度下将字标、紧凑型「职位」胶囊与 lucide 菜单按钮保持同一行；点击菜单展开全屏纯白抽屉纵向展示链接。
+   动效：链接悬停时 150ms 浮现 forest 下划线；抽屉 200ms 淡入。
+2. **首屏 — 工作现场** — 全幅出血 public/images/hero-office.webp（16:9，alt「绿植环绕的开放式办公室，远处同事正在工位上专注工作」），底部 65% 叠加自透明过渡到 forest 的渐变遮罩。左下角遮罩上呈现：眉标（IBM Plex Mono 500 12px 大写宽字距 mint 色）「加入 [BRAND] · [CITY]」；H1（Red Hat Display 800 clamp(40px, 5.4vw, 84px) white，最多三行）：「在一件真正重要的大事上，做出你职业生涯最好的作品。」；段落（white/85 18px max-w-[46ch]）：「[MISSION] 我们造人们真正愿意装进家里的家用热泵，现在需要更多同行者。」；两个按钮：「查看热招职位」（sunshine 填充、forest 文字 → #/roles）与「认识团队」（mint 描边、white 文字 → #/stories）；下方一行等宽信息：「8 个在招职位 · 现场、混合及远程办公」。
+   布局：h-[calc(100vh-64px)] min-h-[620px]，文案块置于左下角，max-w-[760px]，内边距 48px。移动端照片裁切为 4:5，文字压在下方渐变罩上。
+   动效：文字 500ms 淡入上浮；照片自 scale 1.04 缓慢落位。
+3. **使命与数字** — H2「我们为何而战。」左侧两段话：「供暖是普通家庭最大的碳排放来源。我们创立 [BRAND]，就是为了让低碳供暖成为最省心的选择：一台适配老房子的热泵、一个把运行讲明白的 App，以及一位准时上门的安装工程师。」「目前我们在 [CITY] 和全国各地远程共有 84 位同事。我们用真实供暖的家庭数量衡量成绩，而不是用口号。」右侧三组关键数字，配等宽注释「示例数据」：「12,400 户家庭已供暖」、「38,000 吨 CO₂ 已减少排放」、「84 位团队成员」。
+   布局：lg:grid-cols-[58%_42%] gap-12 items-center py-24；数字使用 Red Hat Display 800 56px forest。
+   动效：450ms 淡入上浮。
+4. **福利网格** — H2「你将收获什么。」八张 mintTint 卡片，每张配一枚 lucide 图标与一句实打实的福利说明：「自家专属热泵 — 最高 $3,000 补贴，助你为自家换上热泵系统。」、「二十周带薪育儿假 — 覆盖每位新手父母，不分生育或领养。」、「夏日周五休 — 六月至八月实行四天工作制。」、「入职即享全面医保 — 涵盖本人及家人的医疗、牙科与视力保障。」、「6% 退休金全额匹配 — 入职即刻归属，无等待期。」、「$2,000 年度学习金 — 课程、峰会与书籍随心报销，无需审批。」、「低碳生活预算 — 每年 $400，支持日常低碳出行与消费。」、「四年长休假 — 司龄满四年享四周带薪休整。」
+   布局：Grid md:grid-cols-2 lg:grid-cols-4 gap-4；标题使用 Red Hat Display 600 20px forest。
+   动效：卡片以 60ms 交错淡入上浮。
+5. **团队故事** — H2「听听团队成员怎么说。」三张带照片与引语的故事卡片：public/images/lounge.webp（4:3，alt「绿植满屋的休息区窗边，两位同事正在交谈」）—「周晴岚 · 安装调度协调员」—「我每周要排四十户安装日程。最开心的瞬间，就是收到用户留言说客厅终于暖和起来了。」；public/images/workbench.webp（4:3，alt「工程师在实验台上测试热泵零部件」）—「陈默然 · 测试技术员」—「我专门在实验室把机器往坏里测，好让它别在寒冬一月的谁家地下室里掉链子。」；public/images/team-whiteboard.webp（4:3，alt「四位同事背对镜头围在白板前讨论」）—「林舒扬 · 固件工程师」—「我们的每日站会只开十分钟，剩下七小时全部留给深度思考。」每张卡片均链接至 #/stories。
+   布局：Grid md:grid-cols-3 gap-6；照片 4:3、16px 圆角；引语使用 Red Hat Display 600 20px forest。
+   动效：卡片以 90ms 交错淡入上浮；悬停时照片缩放至 1.03。
+6. **开放职位预览** — H2「热招职位。」展示前四个职位行：职位名（Red Hat Display 600 22px），紧接部门、地点与工作性质的等宽信息行，右侧对齐箭头图标。列表下方链接「查看全部 8 个职位」→ #/roles。
+   布局：白色卡片容器，单行 py-5，1px line 分隔线。
+   动效：悬停职位行切换为 mintTint 背景。
+7. **招聘流程时间线** — H2「我们的招聘流程。」五步流程置于 forest 深色色带，白色文字配 mint 编号圆圈：「01 投递简历 — 每份申请都会在五个工作日内认真阅读。」、「02 初次通话 — 与招聘伙伴或用人经理交流 30 分钟。」、「03 实战演练 — 90 分钟的带薪小任务或现场协作，尊重你的时间。」、「04 团队面谈 — 与未来共事的两位伙伴深入交流两小时。」、「05 发放 Offer — 电话沟通后，两天内发出书面录用通知。」
+   布局：Grid md:grid-cols-5 gap-8 py-20；桌面端编号圆圈背后贯穿一条 1px mint 连线，移动端改为纵向列表。
+   动效：步骤以 80ms 交错淡入上浮。
+8. **人才库与页脚** — id="talent"。H2「暂时没看到合适岗位？」；muted 提示行：「留下你的邮箱，我们每月只发一封简信：最近在做的新东西和即将开放的岗位。」配备邮箱输入框与「订阅动态」按钮（forest 填充、white 文字）；需校验合法邮箱并在行内显示错误。提交后显示：「感谢订阅。本表单为演示示例，未实际发送任何信息。」页脚：字标、导航链接、13px muted 小字「[BRAND] · [CITY] 及远程办公 · 本站人物、职位、数据与福利均为虚构示例内容。」及可选 [CREDIT]。
+   布局：订阅区 max-w-[560px]；页脚顶部 1px 细线。
+   动效：提交成功提示在 200ms 内淡入。
 
 ### 开放职位（`#/roles`）
-1. **职位筛选与列表** — H1 'Open roles.'；muted 色一行 '8 roles across [CITY] and remote.' 筛选：'Department' 标签（All、Engineering、Operations、Sales & Support、Design）和 'Location' 标签（All、Burlington、Remote）。列表每行链接到 #/roles/<slug>：Senior heat-pump engineer — Engineering · Burlington · Full-time；Firmware engineer, thermostat — Engineering · Burlington · Hybrid；Test technician — Engineering · Burlington · Full-time；Installation coordinator — Operations · Remote · Full-time；Warehouse lead — Operations · Burlington · Full-time；Home energy advisor — Sales & Support · Remote · Full-time；Customer support specialist — Sales & Support · Remote · Part-time；Product designer, app — Design · Remote · Full-time。无匹配时显示 'No roles match these filters.' 和 'Clear filters' 链接。
-   布局：max-w-[900px]；标签换行；行 py-5，1px 分隔线；计数行跟随筛选（'Engineering · 3 roles'）。
-   动效：筛选变化如动效部分所述。
+1. **职位筛选与列表** — H1「热招职位。」；muted 副行「8 个职位覆盖 [CITY] 与远程办公。」筛选器：「部门」芯片组（全部、工程研发、交付运营、销售与支持、产品设计）与「地点」芯片组（全部、[CITY]、远程）。职位列表每行链接至 #/roles/<slug>：资深热泵机械工程师（senior-heat-pump-engineer）— 工程研发 · [CITY] · 全职；温控器固件工程师 — 工程研发 · [CITY] · 混合办公；硬件测试技术员 — 工程研发 · [CITY] · 全职；安装调度协调员 — 交付运营 · 远程 · 全职；仓储主管 — 交付运营 · [CITY] · 全职；家庭能源顾问 — 销售与支持 · 远程 · 全职；客户支持专员 — 销售与支持 · 远程 · 兼职；App 产品设计师 — 产品设计 · 远程 · 全职。无匹配结果时显示「没有符合当前条件的职位。」并附「清除筛选」链接。
+   布局：max-w-[900px]；芯片自动换行；每行 py-5 配 1px line 分隔线；筛选栏下方显示实时计数行（如「工程研发 · 3 个职位」）。
+   动效：筛选切换遵循动效规范。
 
-### 角色页面（`#/roles/senior-heat-pump-engineer`）
-1. **角色页头** — 显示哈希中 slug 对应的角色（八个角色各自对应 #/roles/<slug>）；以 #/roles/senior-heat-pump-engineer 打开时显示该角色。面包屑 'Roles'；H1 使用 Red Hat Display 800、clamp(36px, 4.6vw, 64px)、forest 色；一行等宽字体文字 'Engineering · Burlington · Full-time · On-site'；薪资范围放在 sunshine 色块中，文字为 forest 色 '$105,000 – $135,000 + equity'；按钮 'Apply now'（forest 填充、白色文字 → #apply）和 'Save role'（描边）。右侧：public/images/workbench.webp（4:3）及其 alt 文本。
+### 职位详情页（`#/roles/senior-heat-pump-engineer`）
+1. **职位头部** — 根据哈希中的 slug 显示对应职位（八个职位均支持 #/roles/<slug>）；直接访问 #/roles/senior-heat-pump-engineer 时展示该岗位。面包屑「热招职位」；H1（Red Hat Display 800 clamp(36px, 4.6vw, 64px) forest）；等宽元信息行「工程研发 · [CITY] · 全职 · 现场办公」；薪资区间置于 sunshine 芯片配 forest 文字「$105,000 – $135,000 + 期权」；按钮「立即申请」（forest 填充、white 文字 → #apply）与「收藏职位」（描边）。右侧放置 public/images/workbench.webp（4:3）及对应 alt 文本。
    布局：lg:grid-cols-[60%_40%] gap-12 items-center py-16。
-   动效：淡入上移 400ms。
-2. **关于该角色** — H2 'What you will do.' 五个要点：'Own the mechanical design of our next outdoor unit, from sketch to production line.'、'Run thermal and acoustic tests and turn the results into design changes.'、'Work with the firmware team on the controls that keep the unit quiet.'、'Visit installers four times a year to see how the units behave in real homes.'、'Mentor two junior engineers.' H2 'What you bring.' 五个要点：'Five or more years in mechanical design of appliances, HVAC or vehicles.'、'Hands-on experience with refrigeration cycles and compressor selection.'、'Comfort making a decision with incomplete data.'、'Clear writing: our design notes are read by the whole company.'、'Care about making low-carbon heating normal.' 其他角色在 content.ts 中有各自的要点。
-   布局：桌面端两个列表分两列，移动端堆叠；要点带 mint 色对勾图标。
-   动效：淡入上移 400ms。
-3. **招聘流程与福利** — 一个紧凑的五步时间线（Application、Intro call、Practical exercise、Team interview、Offer），时长用等宽字体，以及一行四个福利标签：'Heat pump grant'、'Health from day one'、'Six percent 401(k) match'、'$2,000 to learn'。
-   布局：位于 mintTint 面板上，rounded-[16px]，p-8。
+   动效：400ms 淡入上浮。
+2. **职位介绍** — H2「你将负责。」五条要点：「主导下一代室外机机械结构设计，从草图一路推进到量产线。」、「开展热工与声学测试，将实验数据直接转化为设计改进。」、「与固件团队紧密协作，打磨让整机低噪运行的控制逻辑。」、「每季度随访一线安装团队，观察机组在真实家庭中的运行状态。」、「指导两位初级工程师共同成长。」H2「我们期待你具备。」五条要点：「五年以上家电、暖通空调或整车机械结构设计经验。」、「熟悉制冷循环与压缩机选型的实战经验。」、「能够在信息尚不完备时果断做出工程决策。」、「清晰简练的书面表达能力：全公司都会阅读你的设计备忘录。」、「真心认同并致力于让低碳供暖走进千家万户。」其余职位在 content.ts 中各自拥有专属职责与要求。
+   布局：桌面端双栏并列两份清单，移动端纵向堆叠；列表项配 mint 勾选图标。
+   动效：400ms 淡入上浮。
+3. **招聘流程与核心福利** — 紧凑型五步时间线（投递简历、初次通话、实战演练、团队面谈、发放 Offer）附等宽耗时标注，下方一行四枚福利芯片：「热泵补贴」、「入职即享医保」、「6% 退休金匹配」、「$2,000 学习金」。
+   布局：mintTint 圆角面板（rounded-[16px]，p-8）。
    动效：无。
-4. **申请表** — id="apply"。H2 'Apply.' 字段：Name、Email、'Where are you based?' 文本输入框、'Why [BRAND]?' 文本域并带等宽字符计数器（至少 100 个字符）、'LinkedIn or portfolio' URL（可选）、'CV' — 一个文件输入框，样式为带回形针图标的拖放区域 'Add your CV (PDF, DOC or DOCX, up to 10 MB)'；选中的文件显示为一个标签，带文件图标、文件名、等宽字体的文件大小和移除图标；一个同意复选框 'I agree to [BRAND] storing this application.'（必填）。按钮 'Submit application'（sunshine 填充、forest 文字）。Name、有效邮箱、所在地、100+ 字符的文本和同意为必填；错误在字段下方以 forest 文字显示在 sunshine 背景上。成功后表单替换为确认面板：'Application received. This is a sample form, so nothing was sent.' 并附上角色标题。
-   布局：max-w-[720px]；输入框带 1px line 边框、10px 圆角和 3px mint 聚焦环；拖放区域位于 mintTint 上。
-   动效：标签和成功面板淡入 200ms。
+4. **职位申请表单** — id="apply"。H2「投递申请。」字段包括：姓名、邮箱、「你目前所在城市？」文本输入、「为什么选择 [BRAND]？」多行文本框（附等宽字数计数器，至少 100 字符）、「LinkedIn 或个人作品集」URL（选填）、「简历附件」——样式化为拖拽上传区的文件选择框，配回形针图标「上传简历（PDF、DOC 或 DOCX，10 MB 以内）」；选择文件后显示为带文件图标、文件名、等宽文件大小与移除图标的标签芯片；必选同意勾选框「我同意 [BRAND] 为本次招聘留存申请信息。」。提交按钮「提交申请」（sunshine 填充、forest 文字）。姓名、合法邮箱、所在地、100 字符以上自述与同意勾选为必填项；校验错误以 sunshine 底 forest 字行内显示在字段下方。提交成功后表单替换为勾选确认面板：「已收到你的申请。本表单为演示示例，未实际发送任何信息。」并列出所投职位名。
+   布局：max-w-[720px]；输入框 1px line 边框、10px 圆角、3px mint 焦点环；上传区为 mintTint 底色。
+   动效：简历芯片与成功面板在 200ms 内淡入。
 
 ### 团队故事（`#/stories`）
-1. **故事** — H1 'The people, in their own words.' 三篇完整访谈，每篇含一张照片、姓名和角色，以及三组问答。Priya Raman — Installation coordinator（lounge.webp）：'What does a good day look like?' — 'Forty installs scheduled by lunch and no phone call starting with “nobody came”.'；'What surprised you?' — 'How much of the job is listening. People are nervous about ripping up their house.'；'Why [BRAND]?' — 'My parents' house got one of the first units. It is warm now.' Marcus Osei — Test technician（workbench.webp）：'What do you do?' — 'I run the units harder than any winter would and log every failure.'；'What surprised you?' — 'How loud quiet can be. Our target is quieter than a fridge.'；'Why [BRAND]?' — 'I wanted to build something my neighbours can use.' Elena Novak — Firmware engineer（team-whiteboard.webp）：'What do you do?' — 'I write the controls that decide when the unit ramps up and when it waits.'；'What surprised you?' — 'That the hardest problem is a ten-minute stand-up and nothing else.'；'Why [BRAND]?' — 'I like that the measure of my code is a warm room.'
-   布局：故事堆叠，之间用 1px line 分隔线；桌面端照片以 4:3 位于文字旁，移动端位于上方；问题使用 Red Hat Display 600 20px forest 色。
-   动效：故事淡入上移 400ms。
+1. **完整访谈** — H1「听听团队成员怎么说。」三篇完整访谈，每篇含照片、姓名、职位及三组问答。周晴岚 — 安装调度协调员（lounge.webp）：「理想的一天是什么样？」—「午饭前排完四十户安装计划，且一整天都没接到以『师傅还没来』开头的电话。」；「这份工作最让你意外的是什么？」—「倾听占了很大比重。大家对要动家里管线难免紧张，耐心聊透比什么都重要。」；「为什么选择 [BRAND]？」—「我爸妈家装了最早一批样机，现在整个冬天屋里都暖融融的。」陈默然 — 测试技术员（workbench.webp）：「你平时主要做什么？」—「我用比最冷冬天还严苛的条件狂测机器，记下每一次故障。」；「最让你意外的是什么？」—「『安静』其实很吵。我们的静音目标是比家用冰箱更轻。」；「为什么选择 [BRAND]？」—「我想做出连自家邻居都用得上的好产品。」林舒扬 — 固件工程师（team-whiteboard.webp）：「你平时主要做什么？」—「我负责写控制算法，决定机组什么时候提速升温、什么时候轻声待机。」；「最让你意外的是什么？」—「最大的挑战居然只是守住十分钟站会，除此以外全心写代码。」；「为什么选择 [BRAND]？」—「我很喜欢用一间温暖的客厅来衡量我写的代码。」
+   布局：访谈纵向堆叠，以 1px line 分隔线隔开；桌面端 4:3 照片与文字左右并排，移动端照片居上；问题采用 Red Hat Display 600 20px forest。
+   动效：每篇访谈在 400ms 内淡入上浮。
 
-## 资产
-- image：六张由 VibeFather 在同一次拍摄中生成的照片，下载到 public/images/ 中，且不在其他任何地方使用：hero-office.webp（16:9）、rooftop-solar.webp（16:9）、team-whiteboard.webp、workbench.webp、lounge.webp 和 desk-call.webp（4:3）。每张均从 https://media.vibefather.ai/assets/897046cf-ea2f-421c-a4b6-2ad640de3c97/<file> 下载；alt 文本已在上述各节中给出（rooftop-solar.webp 和 desk-call.webp 可用于展示使命部分和职位页面）。在 ASSETS.md 中注明：'Generated by VibeFather with qwen-image-3.0-pro, redistributable with this template.'
-- icon：lucide-react npm 包（ISC）：menu、x、arrowRight、check、paperclip、xCircle、mapPin、clock、briefcase、heart、wallet、bookOpen、sun、users。不使用其他图标集，任何地方都不使用品牌标志。
-- font：Fontsource 可变字体包（OFL-1.1）：@fontsource-variable/red-hat-display、@fontsource-variable/manrope 和 @fontsource/ibm-plex-mono，在 main.tsx 中导入。不使用字体 CDN 链接。
+## 素材
+- image：由 VibeFather 同一场拍摄生成的六张摄影图，下载至 public/images/ 且仅用于本模板：hero-office.webp（16:9）、rooftop-solar.webp（16:9）、team-whiteboard.webp、workbench.webp、lounge.webp 与 desk-call.webp（4:3）。均从 https://media.vibefather.ai/assets/897046cf-ea2f-421c-a4b6-2ad640de3c97/<file> 下载；alt 文本见上文对应区块（rooftop-solar.webp 与 desk-call.webp 可分别用于使命区块与职位列表页配图）。ASSETS.md 中注明：「Generated by VibeFather with qwen-image-3.0-pro, redistributable with this template.」
+- icon：lucide-react npm 包 (ISC)：menu、x、arrowRight、check、paperclip、xCircle、mapPin、clock、briefcase、heart、wallet、bookOpen、sun、users。不引入其他图标集，全站不放任何品牌 Logo。
+- font：Fontsource 可变字体包 (OFL-1.1)：@fontsource-variable/red-hat-display、@fontsource-variable/manrope 与 @fontsource/ibm-plex-mono，在 main.tsx 中导入。禁止使用任何字体 CDN 链接。
 
-## 不要做
-- 无后端：没有服务器代码、API 路由、数据库、认证或对任何服务的请求。申请表仅在内存中保留简历的名称和大小，两个表单都是本地示例，并会注明这一点。
-- 公司、其人员、职位、薪资范围、数字和福利均为虚构的示例内容；不得指名或模仿任何真实雇主、工作场所或人员，数字需附注“Sample figures”。
-- 照片展示的人物距离较远或背对镜头；不得有正面特写肖像；图像中不得有可读文字或标志。
-- 这是一个雇主的招聘网站，不是招聘板：它只列出 [BRAND] 自己的职位。
-- 不得将渐变用作装饰（主视觉遮罩仅用于可读性），不得使用玻璃面板或发光元素；在白色背景上使用平坦的森林绿、薄荷绿和阳光黄，配以 1px 线条。
-- 阳光黄和薄荷绿填充始终搭配森林绿文字；森林绿上的小号文字为白色或薄荷绿。
-- 一切自托管：字体通过 Fontsource 包，图像下载到项目中，不使用 CDN 脚本或链接标签，不使用 Google Fonts，不使用分析工具。
-- Vite base 设为 './'，使用相对资源路径；内部链接为锚点（#/roles、#/stories、#/talent）或真实文件名，绝不使用裸目录；没有 slug 的角色路由显示第一个角色。
-- 生产构建压缩且不生成 source map；dist/ 小于 20 MB。
-- prefers-reduced-motion：无显现或缩放；筛选器即时变化。绝不在等待进入视口触发时用 clip-path 或零不透明度隐藏整个元素。
-- Tailwind 不透明度工具使用默认刻度（例如 /85、/90）；自定义步长写为任意值。
-- 不做 SEO 工作：一个包含 [BRAND] 的普通 <title> 和一个 favicon 就足够了。
-- 不得从任何参考网站复制代码、文案、图像或字体；模板名称、slug、文案或 alt 文本中不得出现品牌名称。
+## 禁忌事项
+- 无后端：无服务端代码、API 路由、数据库、身份认证或向任何服务的网络请求。申请表单仅在内存中保留简历的文件名与大小，且两处表单均诚实标明为本地示例。
+- 公司、人物、职位、薪资范围、统计数字与福利均为虚构示例内容；不得命名或影射任何真实雇主、办公场所或人物，且数据旁须标注「示例数据」。
+- 摄影中人物仅限远景或背影；不得出现正面近景人像，图中不得出现可读文字或商标。
+- 本站是单一雇主的官方招聘页，而非综合招聘网站：仅列出 [BRAND] 自身的岗位。
+- 禁止把渐变当作纯装饰（首屏渐变罩仅用于保证文字可读性），禁止毛玻璃面板或发光特效；坚持白底上扁平的森林绿、薄荷绿、暖阳黄与 1px 细线。
+- 暖阳黄与薄荷绿填充上始终使用森林绿文字；森林绿底上的小字始终使用纯白或薄荷绿。
+- 全部资源自托管：字体通过 Fontsource 包引入，图片下载到项目本地，不使用 CDN script 或 link 标签、Google Fonts 或统计脚本。
+- Vite 设置 base './' 并使用相对资源路径；站内链接使用哈希路由（#/roles、#/stories、#/talent）或明确文件名，绝不指向裸目录；职位路由缺少 slug 时默认展示第一个职位。
+- 生产构建代码压缩、无 source map；dist/ 总大小低于 20 MB。
+- 遵循 prefers-reduced-motion：关闭入场与缩放动效；筛选结果即时变化。等待进入视口触发前绝不用 clip-path 或 0 不透明度隐藏整块元素。
+- Tailwind 不透明度工具类使用默认刻度（例如 /85、/90）；自定义刻度须使用方括号任意值写法。
+- 不做多余 SEO 堆砌：包含 [BRAND] 的简洁 `<title>` 与 favicon 即足够。
+- 不得复制任何参考站点的代码、文案、图像或字体；模板名、slug、文案与 alt 文本中不得出现真实品牌名。
 
 ---
 — Prompt by VibeFather · https://vibefather.ai/t/company-careers-page · CC BY-NC 4.0 (non-commercial; commercial use needs a VibeFather Pro license) · Request removal: https://vibefather.ai/takedown

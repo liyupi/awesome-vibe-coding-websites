@@ -1,150 +1,151 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
 # 带歌词的音乐流媒体应用
 
-完全按照以下描述构建此网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
+严格按照以下说明构建此网站。将 [VARIABLES] 替换为你自己的内容，其余部分保持不变。
 
 ## 简介
-构建 [BRAND]，一个面向 [AUDIENCE] 的原创多视图音乐流媒体 Web 应用，配有 [MUSIC_MOOD] 编辑精选目录和产品承诺“[TAGLINE]”。打开时直接进入实际的资料库（Library），而不是营销页面。包含精选播放列表、编辑精选示例榜单、带旋转黑胶和时间同步歌词的正在播放视图、本地歌曲评论和点赞、可用的队列抽屉，以及跨视图持续存在的迷你播放器。重点呈现虚构播放列表 [FEATURED_PLAYLIST]、六位虚构艺术家、原创歌词预览、六张协调的抽象封面，以及六段原创的本地生成音频预览。
+构建 [BRAND]——一款面向 [AUDIENCE] 的原创多视图音乐流媒体 Web 应用，主打 [MUSIC_MOOD] 编排曲库，产品主张为「[TAGLINE]」。打开即直达真实的「音乐库」，而非营销落地页。应用内置精选歌单、编辑部示例排行榜、配备旋转黑胶与时间轴同步歌词的「正在播放」视图、本地歌曲评论与点赞、可完整操作的待播队列抽屉，以及跨视图持久存在的迷你播放器。包含虚构歌单 [FEATURED_PLAYLIST]、六位虚构音乐人、原创歌词片段、六张风格统一的抽象专辑封面，以及六段本地程序化生成的原创试听音频。
 
-- 受众：产品内的听众是 [AUDIENCE]。该模板本身适合音乐创作者、产品设计师、开发者和独立开发者，他们需要一个精致的静态原型，具备真实音频、同步歌词、社交互动和持续播放状态。
-- 目标：让访客发现一首曲目、播放并拖动进度收听其原创预览、跟随当前高亮的歌词行、阅读并添加本地评论、管理即将播放的队列，并在目录视图之间切换而不丢失当前歌曲。每个可见控件都必须有真实的客户端结果，每首曲目都必须有自己连贯的封面、音频、歌词和评论。
-- 语气：亲密、编辑感、精确，且带着安静的黑夜气息。歌词和听众评论用原创英文片段书写，意象具体、情感克制。功能标签保持直接，并披露示例数据和仅本地行为，但不把界面变成免责声明墙。避免音乐平台陈词滥调、虚假热度宣称和空洞的溢美之词。
+- 目标受众：产品内的听众设定为 [AUDIENCE]。模板本身适合需要高完成度静态原型的音乐创作者、产品设计师、开发者与独立创客——内置真实音频、同步歌词、社交互动与持续不中断的播放状态。
+- 核心目标：让访问者发现曲目、播放并拖动原创试听片段、跟随高亮歌词行、阅读并发表本地评论、管理待播队列，并在不同曲库视图间切换而不断流当前歌曲。界面上每一个可见控件都必须产生真实的客户端效果，且每首歌曲都拥有彼此契合的封面、音频、歌词与评论。
+- 语气风格：亲密、杂志编辑质感、克制精准、带着静谧的深夜气息。歌词与听众评论写成意象具体、情绪克制的原创中文片段。功能标签直白清晰，适度说明示例数据与本地存储特性，但不堆砌冗长免责声明。杜绝音乐平台老套话术、虚假热度宣传与空洞最高级形容词。
 
 ## 技术栈
 - 框架：Vite 5 + React 18 + TypeScript
 - 样式：Tailwind CSS 3.4
-- 库：motion（MIT）、lucide-react（ISC）、@fontsource-variable/fraunces（OFL）、@fontsource-variable/dm-sans（OFL）、@fontsource/ibm-plex-mono（OFL）
-- 构建：`npm run build` → `dist/` 中的静态文件。无后端、无服务器代码、无外部 API。
-- 设置：
-  - 使用 Vite 5、React 18、TypeScript 5、Tailwind CSS 3.4、PostCSS、Autoprefixer、Motion 和 Lucide React。package.json 脚本为 dev='vite'、audio='node scripts/generate-audio.mjs'、build='npm run audio && tsc -b && vite build'、preview='vite preview'。不要添加路由、状态管理、音频、组件或动画依赖。
-  - 在 vite.config.ts 中设置 base='./'、build.outDir='dist'、build.sourcemap=false、assetsInlineLimit=0。生成一个压缩的 index.html 应用，使用相对资源路径，且不将 src/ 复制到 dist/。为 Tailwind 配置设计颜色（Design colors）、字体族、表格数字（tabular numerals）、自定义范围样式、黑胶关键帧（vinyl keyframes）、歌词滚动条、焦点环和减少动态效果覆盖。
-  - 实现一个小型哈希路由，不引入其他依赖。仅支持 '#/'、'#/charts' 和 '#/now-playing'；不带哈希的 index.html 显示 Library，未知哈希回退到 '#/'，浏览器前进和后退正常工作，共享的音频元素和播放器上下文在导航时永不重建。
-  - 将变量值、派生品牌文案、播放列表、六条曲目记录、艺术家、封面和音频路径、合成参数、每首曲目六行定时歌词、评论、图表排名和示例播放次数、搜索关键词、替代文本和 UI 标签保存在带类型的 src/content.ts 中。为提供的变量重写每个依赖值和所有默认专有名词；不要留下不同音乐方向的深夜城市文案。
-  - 仅使用 Node 内置模块创建 scripts/generate-audio.mjs。对于每首曲目，从曲目数据中读取其 BPM、根音、音阶、六音动机和种子，并合成一个原创的 18 秒 22050Hz 单声道 16 位 PCM WAV：带有指数衰减的柔和正弦/三角电钢琴音符、克制的低音底鼓、滤波高频踩镲滴答声和极低种子噪声。应用 40ms 边缘淡入淡出、短接缝交叉淡化、将峰值归一化到 0.78 以下、写入规范 WAV 头，并使重复运行字节完全相同。生成 afterglow-avenue.wav、peach-static.wav、blue-hour-radio.wav、velvet-satellites.wav、glass-garden.wav 和 midnight-orchard.wav 到 public/audio/；它们合计必须保持在 5 MB 以下。
-  - 使用一个 React 播放器上下文和一个隐藏的 HTMLAudioElement。曲目状态包括 currentTrackId、有序队列 ID、isPlaying、currentTime、duration、volume、muted、lyricsEnabled 和 queueOpen。音频在加载或路由变化时从不自动播放。播放、暂停、上一首、下一首、曲目选择、跳转、音量、静音和歌词行跳转控制实际音频；播放结束推进到队列中的下一首曲目并在末尾干净停止。
-  - 从音频 currentTime 和每行的起始秒数派生活动歌词行，在最后一行处钳制。播放时使用 requestAnimationFrame 更新进度，否则使用音频 timeupdate 事件。仅在未请求减少动态效果时，将活动行居中于歌词视口并平滑滚动；点击一行跳转到其精确起始位置且不滚动页面。
-  - 使用一个版本化的 localStorage 命名空间，派生自小写连字符 BRAND slug，用于喜欢的评论 ID、本地发布的评论、关注的播放列表 ID、队列顺序、移除的队列 ID 和最后选择的曲目。根据内容数据验证存储的 ID，处理不可用存储而不报错，并在重新加载时恢复为暂停在 0:00 而不是意外播放声音。提供一个确认的 Reset local demo 操作。
-  - 仅将 Motion 用于短路由、抽屉、toast、评论和队列行过渡。从真实播放状态驱动黑胶旋转和歌词激活，在音频暂停或文档隐藏时暂停动画，并使用 useReducedMotion 加 CSS 媒体查询将旋转和平滑歌词移动替换为静态状态。
-  - 将队列和移动导航实现为可访问的抽屉或对话框，具有可见的 Close 控件、Escape 和遮罩关闭、焦点陷阱、焦点返回和 aria-modal 语义。为每个图标按钮提供可访问名称，对切换使用 aria-pressed，保持 44px 触摸目标，并通过克制的 aria-live 区域宣布曲目、评论、喜欢、队列和播放变化。
-  - 通过 Fontsource 本地导入 Fraunces Variable、DM Sans Variable 和 IBM Plex Mono 400/500。在首次构建前将六张提供的封面图像下载到其精确的 public/images/ 路径；构建本身从不获取远程资源。编写 ASSETS.md，包含每个封面、生成的音频文件、字体、图标包、来源、作者和许可证。
+- 依赖库：motion (MIT)、lucide-react (ISC)、@fontsource-variable/fraunces (OFL)、@fontsource-variable/dm-sans (OFL)、@fontsource/ibm-plex-mono (OFL)
+- 构建：`npm run build` → 输出静态文件至 `dist/`。无后端、无服务端代码、无外部 API。
+- 项目配置：
+  - 使用 Vite 5、React 18、TypeScript 5、Tailwind CSS 3.4、PostCSS、Autoprefixer、Motion 与 Lucide React。`package.json` 脚本固定为：`dev: 'vite'`、`audio: 'node scripts/generate-audio.mjs'`、`build: 'npm run audio && tsc -b && vite build'`、`preview: 'vite preview'`。禁止额外引入路由库、状态管理库、音频库、组件库或动画库。
+  - 在 `vite.config.ts` 中配置 `base: './'`、`build.outDir: 'dist'`、`build.sourcemap: false` 与 `assetsInlineLimit: 0`。输出单个压缩后的 `index.html` 应用，采用相对资源路径且不将 `src/` 复制到 `dist/`。在 Tailwind 中配置「设计规范」下的全部色彩、字体族、等宽表格数字（tabular numerals）、自定义滑块样式、黑胶旋转关键帧、歌词滚动条、焦点环以及减弱动效覆盖规则。
+  - 手写一个轻量哈希路由器，不引入第三方路由依赖。精确支持 `#/`、`#/charts` 和 `#/now-playing` 三个路由；不带哈希的 `index.html` 默认进入「音乐库」，未知哈希回退至 `#/`，浏览器前进后退正常工作，且导航切换时绝不重新创建共享的音频元素与播放器上下文。
+  - 在带类型的 `src/content.ts` 中集中维护变量值、衍生品牌文案、歌单、六条曲目记录、音乐人、封面与音频路径、音频合成参数、每首六行带时间戳的歌词、评论、榜单排名与示例播放次数、搜索关键词、图片 alt 文本以及全部界面标签。当变量值变更时，同步重写所有衍生值与默认专有名词，切勿在新的音乐风格下残留深夜都市文案。
+  - 仅使用 Node 内置模块编写 `scripts/generate-audio.mjs`。读取每首曲目数据中的 BPM、根音、音阶、六音符动机与随机种子，合成一段 18 秒 22050Hz 单声道 16-bit PCM WAV 原创音频：带指数衰减的柔和正弦/三角波电钢琴音符、克制的低频底鼓、滤波高频踩镲滴答声，以及极低电平时序噪声。施加 40ms 首尾淡入淡出与短接缝交叉淡化，峰值归一化至 0.78 以下，写入标准 WAV 头，并保证重复运行输出逐字节一致。将 `afterglow-avenue.wav`、`peach-static.wav`、`blue-hour-radio.wav`、`velvet-satellites.wav`、`glass-garden.wav` 与 `midnight-orchard.wav` 生成至 `public/audio/`，六者总大小须低于 5 MB。
+  - 全应用仅使用一个 React 播放器上下文与一个隐藏的 `HTMLAudioElement`。播放状态包含 `currentTrackId`、有序队列 ID 数组 `queue`、`isPlaying`、`currentTime`、`duration`、`volume`、`muted`、`lyricsEnabled` 与 `queueOpen`。页面加载或路由切换时绝不自动播放音频。播放、暂停、上一首、下一首、切歌、拖拽进度、调节音量、静音及点击歌词行跳转均操作真实音频；播完后自动切至队列下一首，播完队列末尾后干净停止。
+  - 根据音频 `currentTime` 与每行歌词起始秒数推导当前激活歌词行（超过最后一句时钳制在末行）。播放中通过 `requestAnimationFrame` 刷新进度，其余时间依赖音频 `timeupdate` 事件。非减弱动效下使用平滑滚动将激活歌词行居中于歌词视口；点击某行歌词直接跳转至该行精确起始时间，且不引起整页滚动。
+  - 基于由 `[BRAND]` 衍生的小写连字符标识（如 `hush-and-hue`）建立单一带版本号的 `localStorage` 命名空间，用于持久化已点赞评论 ID、本地发布的评论、已收藏歌单 ID、队列顺序、已移除队列 ID 以及上次选中曲目。读取时对照曲库数据校验 ID 合法性，优雅处理存储不可用情况而不报错，重新加载页面时恢复为 `0:00` 暂停态以避免突兀发声。提供带二次确认的「重置本地演示数据」操作。
+  - Motion 仅用于短促的路由切换、抽屉、Toast、评论与队列行过渡动画。黑胶旋转与歌词激活严格由真实播放状态驱动，音频暂停或文档隐藏时立即暂停旋转；结合 `useReducedMotion` 与 CSS 媒体查询，在减弱动效下以静态状态替代旋转与平滑歌词滚动。
+  - 待播队列与移动端导航均实现为无障碍抽屉或弹窗：带清晰可见的关闭控件、支持 `Escape` 键与遮罩关闭、焦点锁定、关闭时归还焦点并设置 `aria-modal` 语义。每个图标按钮配备无障碍名称，切换型按钮使用 `aria-pressed`，保持 44px 触控热区，并通过克制的 `aria-live` 区域播报切歌、评论、点赞、队列及播放状态变化。
+  - 通过 Fontsource 本地导入 Fraunces Variable、DM Sans Variable 与 IBM Plex Mono 400/500。首次构建前将六张提供的封面图下载至指定的 `public/images/` 路径，构建过程绝不发起远程资源请求。编写 `ASSETS.md`，完整记录每张封面图、生成音频文件、字体与图标包的来源、作者与许可证。
 
 ## 变量
-- [BRAND] — 虚构的聆听服务名称（默认：“Hush & Hue”）。用于原始字标、文档标题、播放列表标签、存储命名空间和页脚；为本地键派生一个小写 slug。
-- [MUSIC_MOOD] — 编辑音乐方向（默认：“深夜电子灵魂乐”）。重写艺术家、歌曲标题、原创歌词、播放列表描述、评论和音频主题设置，以适配此方向。
-- [AUDIENCE] — 主要听众群体（默认：“逐字读歌词的夜猫子”）。为这些听众调整曲库推荐和辅助文案，但不要对真实用户做出任何声明。
-- [TAGLINE] — 聆听服务标语（默认：“Every lyric, right on time.”）。一句简洁的原创承诺，用于精选播放列表和文档上下文。
-- [FEATURED_PLAYLIST] — 精选播放列表标题（默认：“Neon After Rain”）。一个虚构的播放列表名称，用于驱动主推合集、封面拼贴、介绍和队列操作。
-- [CREDIT] — 在页脚保留一个小型“Template by VibeFather”链接指向 https://vibefather.ai/t/music-streaming-app-with-lyrics（默认：是；删除此行即可移除）
+- [BRAND] — 虚构音乐服务名称（默认值：「柔声与色」）。用于原创字标、页面标题、歌单标签、本地存储命名空间与页脚；据此衍生小写连字符标识（默认 `hush-and-hue`）用于本地存储键名。
+- [MUSIC_MOOD] — 编排音乐风格（默认值：「深夜电子灵魂乐」）。请据此重写音乐人、歌名、原创歌词、歌单介绍、评论以及音频动机参数。
+- [AUDIENCE] — 核心听众群体（默认值：「逐字细读歌词的夜猫子」）。据此调整曲库推荐语与引导文案，但不对真实用户做任何夸大声明。
+- [TAGLINE] — 音乐服务标语（默认值：「每一句歌词，恰好准点。」）。简练的原创主张，用于精选歌单与文档语境。
+- [FEATURED_PLAYLIST] — 主推精选歌单名（默认值：「雨后霓虹」）。虚构的歌单名称，驱动首屏主推合集、封面拼贴、导语与队列操作。
+- [CREDIT] — 在页脚保留一个低调的「Template by VibeFather」链接，指向 https://vibefather.ai/t/music-streaming-app-with-lyrics（默认值：yes；删除此行即可移除）
 
-页面与区块下的文案是为默认值编写的。如果你的值不同，请为它们重写每个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块作为键，以便之后无需改动组件即可替换内容。
+「页面与区块」中的文案均针对默认值编写。如果你的变量值不同，请按相同长度、语气和结构重写每一处标题、段落、标签与图片说明。布局、色彩、字体与动效保持不变。
+将所有文案、图片路径和链接集中存放在同一个内容文件（例如 `src/content.ts`）中并按区块索引，以便日后无需改动组件即可替换内容。
 
-## 设计
-### 颜色（Colors）
-- 夜梅（Night Plum）`#17121D` — 整体应用画布、最深黑胶背景，以及杏色按钮上的深色文字
-- 面板梅（Panel Plum）`#241B2C` — 侧边栏、播放列表表面、榜单面板、迷你播放器和评论输入区
-- 浮起梅（Raised Plum）`#30233A` — 悬停行、激活导航、抽屉分区和歌词行背景
-- 暖象牙（Warm Ivory）`#FFF4E8` — 主标题、激活歌词、歌曲标题和高对比度图标
-- 柔丁香（Muted Lilac）`#B8A9BC` — 次要文案、非激活歌词、元数据和非激活控件
-- 杏色（Apricot）`#FFB08A` — 播放控件、激活歌词强调、进度填充、榜单高亮和焦点环
-- 尘珊瑚（Dusty Coral）`#D97971` — 已喜欢状态、小型编辑标记和次要封面艺术呼应
-- 柔薄荷（Soft Mint）`#A7C7B5` — 已保存状态、成功的本地操作和队列状态详情
-- 梅线（Plum Line）`#493A51` — 一像素边框、表格分隔线、输入框轮廓和进度轨道
+## 设计规范
+### 色彩
+- 夜梅深紫 Night Plum `#17121D` — 全局应用画布、黑胶最深底色以及杏橘色按钮上的深色文字
+- 梅影面板 Panel Plum `#241B2C` — 侧边栏、歌单卡片表面、榜单面板、迷你播放器与评论输入框
+- 抬升梅紫 Raised Plum `#30233A` — 悬停行、激活导航项、抽屉分区与歌词行高亮底色
+- 暖象牙白 Warm Ivory `#FFF4E8` — 主标题、当前高亮歌词、歌名与高对比图标
+- 柔雾丁香 Muted Lilac `#B8A9BC` — 次级文案、非激活歌词、元信息与非激活控件
+- 暖杏橘 Apricot `#FFB08A` — 播放控件、激活歌词强调色、进度条填充、榜单高亮与焦点环
+- 雾珊瑚红 Dusty Coral `#D97971` — 已点赞状态、编辑部小标记与封面副色呼应
+- 轻薄荷绿 Soft Mint `#A7C7B5` — 已收藏状态、本地操作成功反馈与队列状态细节
+- 梅线分隔 Plum Line `#493A51` — 1px 边框、表格分隔线、输入框描边与进度条轨道
 
-### 字体排印（Typography）
-- 精选播放列表、页面标题、激活歌词行和编辑精选播放列表标题：Fraunces Variable（OFL），字重 500/600/700
-- 导航、曲目行、评论、按钮、表单和通用正文：DM Sans Variable（OFL），字重 400/500/600/700
-- 时间戳、时长、榜单排名、示例播放次数和紧凑标签：IBM Plex Mono（OFL），字重 400/500
+### 字体排版
+- 主推歌单、页面标题、激活歌词行与编排歌单标题：Fraunces Variable (OFL)，字重 500/600/700
+- 导航、曲目行、评论、按钮、表单与常规正文：DM Sans Variable (OFL)，字重 400/500/600/700
+- 时间戳、时长、榜单排名、示例播放量与紧凑标签：IBM Plex Mono (OFL)，字重 400/500
 
-### 布局与动效（Layout & motion）
-- 间距：使用 4px 基础刻度。桌面外壳有 216px 固定侧边栏、minmax(0,1fr) 主列、32px 主边距和 88px 固定迷你播放器。主内容在其可用列内最大宽度为 1320px。页面头部使用 32px 顶部和 24px 底部间距；播放列表卡片使用 18px 内边距，曲目行 12px。正在播放（Now Playing）使用 32px 舞台内边距和 48px 列间距。移动端使用 16px 边距、72px 迷你播放器位于 62px 底部导航之上、150px 组合底部留白，以及至少 44px 的指针目标。
-- 圆角：精选播放列表和正在播放舞台使用 24px，播放列表卡片和队列抽屉使用 18px，标准面板和封面框架使用 14px，按钮和输入框使用 10px，仅紧凑芯片、图标按钮和黑胶使用全圆角。使用一像素梅线（Plum Line）边框，并仅在抽屉和正在播放舞台上使用克制的 0 20px 60px rgba(10,6,14,0.32) 阴影。
-- 动效：路由切换时，主内容在 180ms 内淡出并向上稳定 6px，而侧边栏、迷你播放器、底部导航和当前音频保持不变。将焦点移动到新页面标题，而不重置播放。
-- 动效：黑胶仅在音频播放且允许动效时每 3.2 秒旋转一次。封面标签随唱片旋转；暂停时冻结当前角度，而不是弹回。
-- 动效：激活歌词在 160ms 内改变颜色、不透明度和 3px 杏色侧边线。歌词视口在 240ms 内将激活行滚动到其中心；跳转或切换曲目在任何效果之前立即更新。
-- 动效：播放、喜欢、关注、加入队列和音量控件提供 120–180ms 的颜色或缩放反馈，不产生布局偏移。新的本地评论以 160ms 淡入，评论点赞数每位访客更新一次。
-- 动效：队列抽屉在 220ms 内从右侧进入，并带有渐隐遮罩。重新排序的行使用 180ms 的 Motion 布局过渡；移除的行折叠，而不延迟底层队列状态。
-- 动效：Toast 保留 1800ms，且绝不覆盖迷你播放器。无自动播放、与实际曲目无关的音频可视化、弹跳音符、持续环境粒子或滚动劫持。
-- 动效：在 prefers-reduced-motion: reduce 下，停止黑胶旋转，移除路由位移、平滑歌词滚动、抽屉位移和行插值，同时保留即时的激活行、播放、队列和评论反馈。
-- 图像：使用恰好六张本地生成的方形专辑封面插图，采用一种连贯的混合媒介风格：层叠半透明纸张、干笔水粉、深梅底色、杏色和尘珊瑚形态、克制的丁香和粉蓝点缀、柔和的左上编辑光、细腻的模拟颗粒，以及大胆的全出血抽象构图。无文字、字母、数字、标志、水印、人物、面孔、手、可识别角色、品牌物品、著名地标或现有专辑封面布局。精选播放列表将四张封面组合成大型二乘二拼贴；当前封面填充代码绘制黑胶的中心标签，带有细密同心纹路。使用原创内联 SVG 作为服务的开口椭圆与种子标志和 favicon，以及通用 Lucide 图标作为控件。听众头像是小型原创双色几何 SVG 半身像，绝不是真实肖像或仅首字母的身份占位符。
+### 布局与动效
+- 间距：采用 4px 基础刻度。桌面端外壳包含 216px 固定侧边栏、`minmax(0,1fr)` 主内容列、32px 主栏留白，以及 88px 固定底部迷你播放器。主内容区在其可用列内最大宽度 1320px。页头上下间距分别为 32px / 24px；歌单卡片内边距 18px，曲目行 12px。「正在播放」舞台内边距 32px，双栏间距 48px。移动端采用 16px 两侧留白，72px 迷你播放器叠放于 62px 底部导航栏之上，底部合计预留 150px 避让高度，所有触控目标至少 44px。
+- 圆角：主推歌单与正在播放舞台为 24px，歌单卡片与队列抽屉为 18px，常规面板与封面框为 14px，按钮与输入框为 10px，仅紧凑标签芯片、图标按钮与黑胶唱片使用全圆角。统一使用 1px Plum Line 边框，仅在抽屉与正在播放舞台上施加克制的 `0 20px 60px rgba(10,6,14,0.32)` 投影。
+- 动效：路由切换时主内容区在 180ms 内淡入并向上轻落 6px，侧边栏、迷你播放器、底部导航与当前音频完全不受干扰。切换后焦点移至新页面标题，不重置播放进度。
+- 动效：仅当音频正在播放且允许动效时，黑胶每 3.2 秒旋转一圈。中心封面圆标随黑胶同步旋转；暂停时定格在当前角度而非弹回初始位置。
+- 动效：激活歌词行在 160ms 内过渡文字颜色、透明度与左侧 3px Apricot 强调竖线。歌词视口在 240ms 内将激活行滚动至居中位置；拖动进度或切歌时状态先于过渡动画立即刷新。
+- 动效：播放、点赞、收藏、加入队列与音量控件提供 120–180ms 的颜色或缩放反馈，不触发布局抖动。本地新评论以 160ms 淡入呈现，每条评论的点赞数每位访客仅可增减 1。
+- 动效：待播队列抽屉在 220ms 内自右侧滑入并伴随遮罩淡入。排序调整行采用 180ms 的 Motion layout 过渡；移除行平滑收起而不阻塞底层队列状态更新。
+- 动效：Toast 提示停留 1800ms 且绝不遮挡迷你播放器。禁止自动播放、与真实音频无关的假波形可视化、乱跳的音符、持续漂浮的环境粒子或滚动劫持。
+- 动效：在 `prefers-reduced-motion: reduce` 下，停止黑胶旋转，移除路由位移动画、平滑歌词滚动、抽屉滑行与行位插值，同时保留即时的歌词高亮、播放、队列与评论反馈。
+- 图像与视觉：严格使用六张风格统一的本地生成方形专辑封面插画，呈现一致的混合媒材风格：层叠半透明纸张、刷痕水粉、深梅紫底色、杏橘与雾珊瑚几何形体、克制的丁香紫与粉蓝点缀、柔焦左上编辑布光、细腻模拟胶片颗粒以及饱满通栏抽象构图。画面绝不含任何文字、字母、数字、Logo、水印、人物、面孔、手部、可辨识角色、品牌物品、知名地标或现有专辑封面版式。主推歌单以 2×2 大拼贴展示四张封面；当前曲目封面裁切填满代码绘制、带细腻同心纹路的黑胶中心圆标。服务专属的「开口椭圆与种子」品牌标识与 favicon 使用原创内联 SVG，常规操作图标使用 Lucide。听众头像为小巧原创双色几何 SVG 半身剪影，绝不使用真人肖像或仅放首字母的占位圆圈。
 
 ## 页面与区块
-### 音乐库与播放列表（`#/`）
-1. **共享应用外壳、搜索与迷你播放器** — 将文档标题设为 '[BRAND] · [TAGLINE]'。原始的开口椭圆与种子标志位于 [BRAND] 旁边。桌面端侧边栏链接为 Library '#/'、Charts '#/charts' 和 Now Playing '#/now-playing'，其后是播放列表快捷方式和一个小标签 'Local demo · original previews'。主顶部栏包含全局搜索和一个带有当前即将播放数量的 Queue 按钮。搜索以不区分大小写的方式匹配歌曲标题、虚构艺人和播放列表名称，最多显示六条分组结果，选择歌曲会加载它并打开 Now Playing；清除搜索则恢复当前视图。移动端页头保留品牌、Search 和 Queue，而底部导航提供 Library、Charts 和 Now Playing。共享迷你播放器始终显示当前封面、标题、艺人、上一首、播放/暂停、下一首、一个键盘可访问的进度拖动条、已播放时间和 0:18 时长、桌面端的音量/静音，以及 Queue。在移动端，它显示封面、两行曲目标识、播放/暂停、Expand Now Playing 和 Queue，进度拖动条作为顶部一条细的可交互边缘。音频和进度在所有三个哈希路由间保持不变。侧边栏页脚包含 Reset local demo 和可选的 [CREDIT] 链接。
-   布局：在 1440px 下使用设计中所描述的固定 216px 侧边栏和 88px 底部播放器，主内容需留出内边距，使两者都不会遮挡它。搜索为 minmax(220px,460px)。桌面迷你播放器使用三列网格：minmax(220px,1fr) 曲目标识、minmax(320px,680px) 传输控件与进度拖动条、minmax(180px,1fr) 音量与队列。低于 760px 时，用紧凑页头和固定底部导航替换侧边栏，将迷你播放器直接堆叠在其上方，并遵循安全区域内边距。
-   动效：仅主视图使用路由过渡。迷你播放器在首次绘制时即完全组合完成，且从不卸载。搜索结果、移动端导航和播放器控件使用简短的共享过渡。
-2. **精选播放列表视觉锚点** — 眉题显示为 '[MUSIC_MOOD] · A [BRAND] ORIGINAL MIX'。H1 为 [FEATURED_PLAYLIST]。辅助文案为 '[TAGLINE] Six original lyric previews for [AUDIENCE], pressed into one late-night set.' 当 MUSIC_MOOD 变化时调整 'late-night set'。显示 '6 tracks · 18-second original previews · local audio'。主 Apricot 按钮 'Play playlist' 加载 Afterglow Avenue，按目录顺序将全部六首曲目加入队列，并且仅从该明确手势开始播放。次要按钮 'Add all to queue' 保留当前曲目并仅追加缺失的 ID。Heart 'Save playlist' 切换会持久化并变为 'Saved'。大型视觉是由 afterglow-avenue.webp、blue-hour-radio.webp、velvet-satellites.webp 和 midnight-orchard.webp 组成的二乘二拼贴，艺术图中不烘焙任何文字。
-   布局：使用 12 列 Panel Plum 主视觉区，文案占五列，方形拼贴占七列，桌面端高度约 400px。文案有 36px 内边距，H1 使用 Fraunces 600，字号为 clamp(42px,4.5vw,68px)。在移动端，将文案堆叠在全宽 240px 拼贴上方，H1 保持 40px，并将操作按钮放在两个全宽行中，以便前 844px 仍能展示艺术图和主播放控件。
-   动效：拼贴在 320ms 内以不透明度 0 到 1 和缩放 1.015 到 1 进入一次。播放和保存立即更新；减少动效时移除缩放进入效果。
-3. **精选播放列表集合** — 标题：'Made for [AUDIENCE]'。辅助文案：'Three ways into the same six-song catalog.' 仅使用现有封面渲染三张播放列表卡片：[FEATURED_PLAYLIST] — 'City lights, soft synths, and lines that stay after the preview ends'，使用四封面拼贴和全部六首曲目；'Peach on the Windowsill' — 'Warm static and brighter edges for a slower reset'，使用 peach-static.webp 和 glass-garden.webp，曲目为 Peach Static、Glass Garden 和 Afterglow Avenue；'Side B Satellites' — 'A darker orbit for readers who like the space between lines'，使用 velvet-satellites.webp 和 blue-hour-radio.webp，曲目为 Velvet Satellites、Blue Hour Radio 和 Midnight Orchard。每张卡片都有 Play、Save 和 Add to queue 操作，行为与精选集合相同且真实。不要创建空的播放列表路由。
-   布局：使用三张等宽桌面卡片，间距 18px，方形封面组合位于 20px 文案上方，并配有紧凑操作行。在平板端使用两列，第三张占满全宽；在 390px 下使用一列，并保留完整标题不截断。卡片是编辑性表面，而非带有无关指标的通用 bento 盒子。
-   动效：卡片悬停时最多上浮 2px。播放、保存和队列按钮使用标准控件反馈；无自动轮播。
-4. **完整六曲目录** — 标题：'Tracks worth reading closely'。将时长列标记为 'PREVIEW'。按顺序渲染以下精确默认曲目，每首都有匹配封面、虚构艺人、0:18 时长、Play、Add to queue 和 Open lyrics 操作：01 Afterglow Avenue by Mira & The Paper Moons；02 Peach Static by Theo June；03 Blue Hour Radio by Nia Sola；04 Velvet Satellites by Aster Park；05 Glass Garden by Elio Wren；06 Midnight Orchard by Cass & Clover。Play 选择匹配的本地 WAV，将其设为当前曲目，在其后插入剩余目录曲目且不重复，并从用户手势开始播放。Add to queue 仅在不存在时追加，并通过 toast 确认。Open lyrics 选择该曲目并在其当前存储的零位置暂停，然后导航到 Now Playing。每一行都从内容数据中暴露自己的评论数，而非一个共享计数。
-   布局：使用一个 Panel Plum 表格表面，行间以细线分隔，而非六张浮动卡片。列为 36px 排名、56px 封面、minmax(180px,1fr) 标题与艺人、110px 评论、64px 时长和 152px 操作。在移动端使用两行卡片：封面/标题/艺人/时长位于全宽 Play、Queue 和 Lyrics 操作上方；无水平表格滚动或裁剪控件。
-   动效：当前曲目行具有持久的 Apricot 左侧规则和仅由 isPlaying 驱动的三小节小型均衡器。行在选择时短暂交叉淡入淡出；减少动效时显示静态扬声器图标。
-5. **原创目录与本地数据说明** — 以一条紧凑的编辑性说明结束，标题为 'Made to be listened to, not just looked at'。文案：'Every artist, lyric, comment, cover, chart position, and play count in [BRAND] is invented sample content. Six original procedural previews are bundled with this demo; your likes, comments, saves, and queue changes stay on this device.' 包含 'Read the lyrics' 链接到 Now Playing，以及 'Reset local demo' 打开与侧边栏相同的确认。不要添加定价、账户注册、应用商店徽章、社会证明或营销功能区块。
-   布局：使用 Raised Plum 水平说明，24px 内边距，文本在左、操作在右，移动端堆叠。为迷你播放器和移动端导航保留足够的底部间距。
-   动效：除链接下划线和对话框过渡外为静态。
+### 音乐库与歌单（`#/`）
+1. **共享应用外壳、全局搜索与迷你播放器** — 文档标题设为「[BRAND] · [TAGLINE]」。原创开口椭圆与种子标识置于 `[BRAND]` 旁。桌面侧边栏导航为「音乐库」（`#/`）、「排行榜」（`#/charts`）与「正在播放」（`#/now-playing`），下方列出歌单快捷入口与低调标注「本地演示 · 原创试听」。顶部主栏包含全局搜索框与带当前待播数量的「队列」按钮。搜索不区分大小写，匹配歌名、虚构音乐人与歌单名，最多分组展示 6 条结果，点选歌曲即加载并跳转至「正在播放」；清空输入恢复当前视图。移动端顶部栏精简保留品牌标识、搜索与队列按钮，底部导航栏提供「音乐库」、「排行榜」与「正在播放」。共享迷你播放器始终展示当前封面、歌名、音乐人、上一首、播放/暂停、下一首、支持键盘操作的进度滑块、已播与 `0:18` 总时长、桌面端音量/静音控件及「队列」按钮。移动端展示封面、两行曲目信息、播放/暂停、展开「正在播放」与「队列」，并将进度条集成在迷你播放器顶部纤细可交互边缘。在三个哈希路由间切换时，音频与进度毫不停顿。侧边栏底部放置「重置本地演示」及可选的 `[CREDIT]` 链接。
+   布局：1440px 下采用「设计规范」所述的 216px 固定侧边栏与 88px 底部播放器，主内容区留出对应内边距避免遮挡。搜索框宽 `minmax(220px,460px)`。桌面迷你播放器采用三列网格：`minmax(220px,1fr)` 曲目信息、`minmax(320px,680px)` 播控与进度条、`minmax(180px,1fr)` 音量与队列。760px 以下将侧边栏替换为紧凑顶栏与固定底栏，迷你播放器紧贴底栏上方并适配安全区（safe-area insets）。
+   动效：仅主视图区域执行路由过渡动画。迷你播放器首帧即完整呈现且绝不卸载。搜索结果、移动端导航与播放控件使用统一的短促过渡。
+2. **主推歌单视觉焦点** — 眉标为「[MUSIC_MOOD] · [BRAND] 原创精选」。H1 为 `[FEATURED_PLAYLIST]`。副文案为「[TAGLINE] 为 [AUDIENCE] 压制的一张深夜六曲原创歌词试听集。」（当 `[MUSIC_MOOD]` 改变时同步调整「深夜」等氛围词）。元信息行显示「6 首曲目 · 18 秒原创试听 · 本地音频」。暖杏橘主按钮「播放歌单」加载《余晖大道》（Afterglow Avenue），按曲库顺序将全部六首曲目置入队列，且仅在此次显式点击后开始播放。次按钮「全部加入队列」保留当前曲目并仅追加尚未在队列中的 ID。爱心切换按钮「收藏歌单」持久化状态并切换为「已收藏」。右侧大图为 `afterglow-avenue.webp`、`blue-hour-radio.webp`、`velvet-satellites.webp` 与 `midnight-orchard.webp` 的 2×2 拼贴，画面不叠加烘焙文字。
+   布局：12 列 Panel Plum 首屏容器，左侧 5 列排布文案，右侧 7 列呈现方形拼贴，桌面端整体约 400px 高。文案区 36px 内边距，H1 采用 Fraunces 600，`clamp(42px,4.5vw,68px)`。移动端改为文案在上、全宽 240px 拼贴在下，H1 保持 40px，操作按钮分两行全宽排布，确保首屏 844px 内依然完整露出拼贴封面与主播放按钮。
+   动效：封面拼贴首次入场执行一次 `opacity` 0 至 1 与 `scale` 1.015 至 1（320ms）。播放与收藏状态即时反馈；减弱动效下移除缩放入场。
+3. **精选编排歌单** — 标题：「为 [AUDIENCE] 编排」。副文案：「走进同一张六曲目录的三种方式。」仅使用现有封面渲染三张歌单卡片：`[FEATURED_PLAYLIST]`——「城市灯火、柔和合成器，以及试听结束仍萦绕耳畔的词句」，采用四图拼贴并包含全部六首曲目；「窗台桃色静电」——「温热静电与更明亮的边缘，适合慢节奏重启」，采用 `peach-static.webp` 与 `glass-garden.webp`，收录《桃色静电》、《玻璃花园》与《余晖大道》；「B 面卫星」——「偏暗轨道，献给偏爱词句留白的细读者」，采用 `velvet-satellites.webp` 与 `blue-hour-radio.webp`，收录《丝绒卫星》、《蓝调时刻电台》与《午夜果园》。每张卡片均配备「播放」、「收藏」与「加入队列」按钮，交互逻辑与主推歌单一致。切勿创建空歌单子路由。
+   布局：桌面端三等分卡片，间距 18px，上方为方形封面组合、下方为 20px 内边距文案与紧凑操作行。平板端两列，第三张占满全宽；390px 移动端单列排布并完整显示标题不截断。卡片定位为杂志编辑陈列面，而非塞满无关指标的通用便当盒。
+   动效：卡片悬停最多上浮 2px。播放、收藏与队列按钮沿用标准控件反馈，不使用自动轮播。
+4. **完整六曲目录** — 标题：「值得细读的六首歌」。时长列头标为「试听」。按顺序渲染以下六首默认曲目，每行均配对应封面、虚构音乐人、`0:18` 时长，以及「播放」、「加入队列」与「打开歌词」操作：`01` 《余晖大道》— 纸月米拉（Mira & The Paper Moons）；`02` 《桃色静电》— 西奥·六月（Theo June）；`03` 《蓝调时刻电台》— 妮娅·索拉（Nia Sola）；`04` 《丝绒卫星》— 紫菀公园（Aster Park）；`05` 《玻璃花园》— 艾里奥·鹪鹩（Elio Wren）；`06` 《午夜果园》— 卡丝与三叶草（Cass & Clover）。点击「播放」选中对应本地 WAV，将其设为当前曲目，在不重复的前提下将其余曲库曲目接续其后，并响应此次点击开始播放；点击「加入队列」仅在未入列时追加并弹出 Toast 提示；点击「打开歌词」将该曲选为当前暂停态（进度归零）并跳转至「正在播放」。每行须读取 `content.ts` 中各自真实的评论数，不得共用同一数字。
+   布局：采用一整块 Panel Plum 表格容器配 1px 细线分隔行，而非六张悬浮散卡。桌面列宽依次为：`36px` 序号、`56px` 封面、`minmax(180px,1fr)` 歌名与音乐人、`110px` 评论数、`64px` 时长、`152px` 操作区。移动端切换为双行卡片：上行放封面/歌名/音乐人/时长，下行放全宽「播放」、「队列」与「歌词」按钮，杜绝表格横向滚动或按钮裁切。
+   动效：当前曲目行左侧常驻 Apricot 竖线，并配三根仅由 `isPlaying` 驱动的微型均衡器跳动条。选中行短暂交叉淡显；减弱动效下以静态扬声器图标替代跳动条。
+5. **原创曲库与本地数据说明** — 页面收尾放置紧凑的编辑部说明条，标题为「用来聆听，而非仅仅浏览」。文案：「[BRAND] 中的每一位音乐人、歌词、评论、封面、榜单名次与播放量均为虚构示例内容。本演示内置六段原创程序化试听音频；你的点赞、评论、收藏与队列调整仅保存在当前设备。」附带「阅读歌词」（跳转至「正在播放」）与「重置本地演示」（呼出与侧边栏一致的确认弹窗）。严禁添加定价表、注册登录、应用商店徽章、用户背书或营销特性区块。
+   布局：Raised Plum 横向信息条，内边距 24px，左文右操作，移动端纵向堆叠。底部留足避让迷你播放器与移动端底栏的空间。
+   动效：仅保留链接下划线与弹窗过渡，其余静态呈现。
 
-### 编辑精选榜单（`#/charts`）
-1. **榜单介绍与前三名封面** — 眉题：'[BRAND] LISTENER NOTES'。H1：'Six songs. One very subjective chart.' 文案：'An editorial sample ranking for [MUSIC_MOOD], made for this fictional catalog. Play counts are illustrative, not live.' 将前三名展示为大型可链接封面组合：01 Afterglow Avenue，48,206 次示例播放；02 Blue Hour Radio，41,882；03 Peach Static，37,419。选择封面或其 Play 操作会加载该曲目，按队列顺序保留其他榜单条目，并打开 Now Playing。包含一个低调的 'Play chart' 按钮，从第一名开始并排队全部六首。
-   布局：标题占据左侧三分之二，Play chart 位于右下方。下方，第一名跨越六列两行，第二、三名各占三列；封面保持突出，排名使用 IBM Plex Mono。移动端使用一个横向的前三名列表，112px 封面卡片位于其自身的 snap 容器内，无页面级横向溢出。
-   动效：封面悬停时缩放至 1.015，第一名的 Play 图标交叉淡入淡出。无动画计数或模拟实时播放。
-2. **完整榜单表格与可用的排名操作** — 在单个表格中渲染全部六个排名：01 Afterglow Avenue，Mira & The Paper Moons，48,206 次示例播放，变动 '—'；02 Blue Hour Radio，Nia Sola，41,882，'+2'；03 Peach Static，Theo June，37,419，'—'；04 Velvet Satellites，Aster Park，29,764，'+1'；05 Glass Garden，Elio Wren，24,108，'-2'；06 Midnight Orchard，Cass & Clover，19,530，'NEW'。将变动列标记为 'EDITORIAL NOTE'，以免这些被呈现为真实的基于时间的变化。每一行都有 Play、Add to queue 和 Lyrics 操作。一个小信息按钮打开无障碍说明：'Ranks, movement labels, and play counts are fixed sample data. Playing a preview does not change the editorial chart.'
-   布局：桌面端列为 56px 排名、64px 封面、minmax(200px,1fr) 歌曲、130px 示例播放、130px 编辑注记、72px 预览和 144px 操作。使用等宽数字和细线行。低于 700px 时，将表格替换为堆叠行，显示排名、封面、歌曲、示例播放和三个带标签的操作；编辑注记换行而非隐藏。
-   动效：当前曲目获得 Apricot 规则和真实播放指示器。所有操作立即更新；无实时滚动条或自动行重排。
-3. **队列预览与收听指南** — 一个双面板收尾区域包含 'Up next on this device' 和 'How to listen'。队列面板显示来自实际共享队列状态的前三个即将播放的曲目标题，带有 Open queue 和 Clear upcoming 操作；空状态显示 'Your queue is open. Add a track from the chart.' 指南列出三个简短步骤：'Press Play to unlock audio'、'Open Lyrics to follow or seek a line'、'Use Queue to shape what plays next'。一个次要的 'Reset local demo' 链接使用确认，并仅清除本地访客状态，而非虚构目录。
-   布局：使用 7/5 桌面网格，队列列表在左，指南在右，24px 面板内边距，移动端堆叠。队列抽屉是共享的，并在 Now Playing 中描述，因此 Open queue 在此行为一致。
-   动效：队列更新使用共享行过渡。空状态和填充状态交叉淡入淡出，不延迟状态变化。
+### 编辑部示例排行榜（`#/charts`）
+1. **榜单导语与前三名封面展台** — 眉标：「[BRAND] 听众手记」。H1：「六首歌。一份极其主观的榜单。」导语：「面向 [MUSIC_MOOD] 虚构曲库的编辑部示例排行。播放次数仅为示意，并非实时数据。」以大尺寸可点击封面组合展示前三名：`01` 《余晖大道》`48,206` 次示例播放；`02` 《蓝调时刻电台》`41,882` 次；`03` 《桃色静电》`37,419` 次。点击封面或其播放按钮即加载对应曲目，保持其余榜单曲目按序留在队列中并打开「正在播放」。附带低调的「播放榜单」按钮，从第一名起播并将六首全部入列。
+   布局：标题占左侧三分之二，「播放榜单」居右下方。下方网格中第 1 名跨 6 列 2 行，第 2、3 名各占 3 列；封面醒目，排名使用 IBM Plex Mono。移动端前三名放入独立横向吸附滚动容器（`112px` 封面卡片），绝不引发整页横向溢出。
+   动效：悬停封面轻微缩放至 1.015，第一名播放图标交叉淡显。不做数字滚动累加，也不模拟实时上涨播放量。
+2. **完整榜单表格与真实排名操作** — 在同一表格中呈现全部六名：`01` 《余晖大道》，纸月米拉，`48,206` 次示例播放，编辑注记 `—`；`02` 《蓝调时刻电台》，妮娅·索拉，`41,882`，`+2`；`03` 《桃色静电》，西奥·六月，`37,419`，`—`；`04` 《丝绒卫星》，紫菀公园，`29,764`，`+1`；`05` 《玻璃花园》，艾里奥·鹪鹩，`24,108`，`-2`；`06` 《午夜果园》，卡丝与三叶草，`19,530`，`NEW`。趋势列头标为「编辑注记」，明确其并非实时动态排行。每行配备「播放」、「加入队列」与「歌词」按钮。附带小巧信息图标按钮，点击打开无障碍说明：「名次、升降标注与播放量均为固定示例数据。试听播放不会改变编辑部榜单。」
+   布局：桌面列宽依次为：`56px` 排名、`64px` 封面、`minmax(200px,1fr)` 歌曲、`130px` 示例播放量、`130px` 编辑注记、`72px` 试听时长、`144px` 操作区。数字开启等宽对齐（tabular figures），行间 1px 细线分隔。700px 以下切换为堆叠行卡片，依次展示排名、封面、歌曲、示例播放量与三个带文字的操作按钮；编辑注记自动折行显示而非隐藏。
+   动效：当前曲目行显示 Apricot 左侧竖线与真实播放指示器。所有操作立即生效；不设实时滚动条或自动重排行。
+3. **队列预览与聆听指南** — 底部双面板收尾区包含「本机待播」与「聆听指南」。队列面板从真实共享队列状态读取前三条即将播放的曲目名称，提供「打开队列」与「清空待播」按钮；队列为空时提示「队列暂空，可从榜单添加曲目。」聆听指南列出三步简明指引：「点击播放解锁本地音频」、「打开歌词跟随或点选跳转」、「通过队列编排接下来的顺序」。次级链接「重置本地演示」带二次确认，仅清空本机访客状态，不影响虚构曲库。
+   布局：桌面端 7/5 网格（左队列预览、右聆听指南），面板内边距 24px，移动端堆叠。点击「打开队列」呼出与「正在播放」完全一致的共享队列抽屉。
+   动效：队列变动使用共享行过渡；空态与有内容态交叉淡显而不延迟状态切换。
 
 ### 正在播放：同步歌词与评论（`#/now-playing`）
-1. **黑胶舞台与精确播放控制** — 未选择曲目时默认使用 Afterglow Avenue。显示面包屑 Library / Now Playing、眉题 'NOW PLAYING · ORIGINAL 18-SECOND PREVIEW'、当前 H1 与虚构艺术家，以及 Lyrics 开/关切换。左侧视觉为代码绘制的黑胶，带同心纹路、Apricot 中心环，并将当前方形封面裁切进圆形中心标签。右侧舞台包含播放控制 Previous、Play/Pause、Next；已播与总时长；进度拖动；音量；Add to queue；以及 Open queue。当 currentTime 超过两秒时，Previous 重新开始当前预览，否则选择队列中的前一项。Next 遵循实际队列顺序。切换曲目时，封面、音频、六行歌词、评论和文档副标题一起切换，且不重新挂载共享迷你播放器。包含 'Original procedural audio · no external stream'，且绝不在用户手势之前开始声音。
-   布局：使用 24px 圆角的 Night Plum（夜梅色）舞台，桌面端按 5/7 分栏：黑胶在左，歌词与控制区在右。黑胶为 min(34vw,430px) 正方形，带柔和 Plum（梅色）阴影。移动端将 180px 黑胶置于歌曲标识与控制区上方，播放控制按钮保持单行居中，进度拖动下移，全宽音量放入可展开的 Sound 控件内。固定迷你播放器保持可见，但在 390px 下不重复第二条完整播放控制行。
-   动效：黑胶遵循 Design 中仅播放时旋转的规则。曲目切换时封面与标题在 180ms 内交叉淡入淡出，先暂停，将 currentTime 重置为零，并保持暂停，直到访客按下 Play，除非该切换本身是 Play 操作。
-2. **时间同步滚动歌词预览** — 每首曲目恰好有六行原创歌词，起始时间为 0、3、6、9、12 和 15 秒，结束于 18 秒。Afterglow Avenue：'Streetlights stitch the avenue'；'Your shadow fits between the blue'；'We trade the noise for something true'；'Let every window find its hue'；'Stay till the skyline turns brand-new'；'Meet me where the morning breaks through'。Peach Static：'Peach on the windowsill'；'A soft electric thrill'；'Every wire is standing still'；'Then the room begins to glow'；'Let the quiet current flow'；'Meet me where the warm signals go'。Blue Hour Radio：'Blue on the radio'；'Half a thought and miles to go'；'The harbor hums beneath the glow'；'Keep the dial where the night is slow'；'Every little frequency I know'；'Leads me back through streets of indigo'。Velvet Satellites：'Velvet on the satellite'；'Paper planets circle light'；'We give the dark a shape tonight'；'Silver threads across the floor'；'One small signal, nothing more'；'Still it carries what we are reaching for'。Glass Garden：'Glass around the garden wall'；'Morning makes the petals tall'；'Every color learns to call'；'Through the leaves the daylight bends'；'All the lines we thought were ends'；'Open into rooms that never end'。Midnight Orchard：'Midnight in the orchard rows'；'Citrus on the cooling air'；'Lanterns mark the branches bare'；'We let the heavy daylight go'；'Follow where the slow roots grow'；'Find a little sweetness everywhere'。将每行渲染为带起始时间的真实按钮；点击会将实际音频跳转到该行。活动行跟随 currentTime，上一行和下一行保持可读，Lyrics 关闭时用当前封面、播放列表描述和 Lyrics on 按钮替换列表，而不是留白。对于替代值，用符合改写曲目的新原创六行预览替换全部 36 行，并使用相同时间戳。
-   布局：桌面端歌词视口高 330px，六行位于可垂直滚动、无遮罩的列表中，上下各有 72px 居中空间。活动文本为 Fraunces 600、36px，非活动行为 28px 的 Muted Lilac（淡紫），全部左对齐并舒适换行。移动端使用 300px 视口，活动行 29px、非活动行 23px，时间戳 11px，且无水平裁切。歌词关闭时，替换面板保持相同高度，以免控制区跳动。
-   动效：使用与 currentTime 绑定的共享活动行与居中行为。不要使用独立于音频的 CSS 关键帧计时、伪造的卡拉 OK 逐词高亮，或播放结束后的自动滚动。
-3. **带本地点赞与作曲器的歌曲评论** — 舞台下方显示 'Listener notes' 和当前曲目的评论数。默认 Afterglow Avenue 评论为：NicoPapers，'The second line lands exactly with the soft drum. Tiny detail, big feeling.'，128 个示例点赞；MaraListens，'This preview leaves enough room for the words. I opened the queue before it reached the last line.'，86；JuniperAudio，'Blue Hour Radio next makes a perfect two-song night drive.'，54；SleeveNotes，'That final avenue image deserves the whole skyline.'，31。在 content.ts 中为其他每首曲目提供两条独特的原创评论，使用虚构用户名和类似示例的计数。每条评论都有几何 SVG 半身像、用户名、正文和 Heart 点赞按钮；点赞切换一次，显示计数增减一，并持久保存。排序控件为 Most liked 和 Original order。作曲器将访客标识为 Guest listener，最多接受 240 个字符并实时计数，并声明 'Your comment is posted only on this device.'。发布后追加一条完全可见、标记为 'Posted on this device' 的评论，允许删除，且绝不发送或模拟回复。空状态和超限状态提供内联提示。不要显示日期、相对时间、在线徽章或伪造的传入评论。
-   布局：桌面端使用两栏区域，评论流占八列，粘性作曲器占四列。评论在同一个 Panel Plum（面板梅色）表面上以细线分隔的行共享，而不是嵌套气泡。移动端将作曲器放在可折叠的 'Write a listener note' 展开项中，然后是评论流；所有用户名和长单词换行，点赞控件保持 44px。
-   动效：点赞在 140ms 内交叉淡入淡出填充与计数。新评论使用一次 160ms 入场，删除在 160ms 内折叠。排序交叉淡入淡出列表，但不移动作曲器。
-4. **队列抽屉与确定性下一首行为** — 共享 Queue 按钮打开右侧抽屉，标题为 'Your queue'，包含当前曲目、Up next 列表和 'Audio plays in this order'。初始当前为 Afterglow Avenue，后续为 Peach Static、Blue Hour Radio、Velvet Satellites、Glass Garden、Midnight Orchard。每个后续行包含封面、标题、艺术家、0:18、ArrowUp、ArrowDown、Remove 和 Play next。重新排序交换实际队列 ID；Remove 仅删除该队列条目；Play next 将项目直接移到当前项之后而不开始播放。选择某行标题会使其成为当前项，并保留其新队列位置且不产生重复。包含带确认的 Clear upcoming 和 Add chart，以按排名顺序恢复任何缺失的榜单曲目。音频结束后选择下一个实际队列项，将其从后续列表中移除，并且仅当先前预览已在播放时才播放；最后一项在 18 秒停止，并提供 Replay。队列更改持久保存，而重新加载会恢复暂停的播放器。空状态提供 Add chart 和 Browse library。
-   布局：桌面抽屉为 min(420px,92vw)，全视口高度，Panel Plum（面板梅色），当前曲目固定在顶部，后续列表可滚动。移动端为全宽底部面板，限制为 86dvh，带可见的无拖拽 Close 按钮和安全区内边距。行使用 52px 封面和两行紧凑图标，以便在 390px 下重新排序和删除仍可访问，同时在语义上不覆盖迷你播放器的控件；抽屉位于所有其他 UI 之上。
-   动效：使用标准的 220ms 抽屉和 180ms 行布局过渡。队列状态在动画前更改，音频绝不等待行效果，减少动态效果时所有队列更改立即生效。
+1. **黑胶舞台与精准播控** — 未选中曲目时默认加载《余晖大道》。顶部展示面包屑「音乐库 / 正在播放」、眉标「正在播放 · 18 秒原创试听」、当前曲目 H1 与虚构音乐人，以及「歌词 开/关」切换按钮。左侧视觉为代码绘制的黑胶唱片，带细腻同心沟槽、Apricot 中心圆环，以及将当前方形封面裁切填入的圆形中心纸标。右侧舞台包含播控按钮（上一首、播放/暂停、下一首）、已播与总时长、进度条、音量、加入队列与打开队列。「上一首」在 `currentTime` 大于 2 秒时重播当前试听，否则切换至队列上一项；「下一首」严格遵循当前真实队列顺序。切歌时封面、音频、六行歌词、评论与文档副标题同步切换，绝不重新挂载迷你播放器。注明「原创程序化音频 · 无外部流媒体」，绝不在用户点击前发声。
+   布局：24px 圆角 Night Plum 舞台，桌面端 5/7 分栏：左黑胶、右歌词与播控。黑胶尺寸为 `min(34vw,430px)` 正方形，配柔和深梅阴影。移动端将 `180px` 黑胶置于歌曲信息与播控之上，播控按钮单行居中，进度条置下，全宽音量滑块收纳于可展开的「音量」控件内。底部迷你播放器保持可见，但在 390px 下避免重复堆叠第二套完整播控行。
+   动效：黑胶遵循「设计规范」中的仅播放时旋转机制。切歌时封面与标题以 180ms 交叉淡入淡出，先暂停、将 `currentTime` 归零，除非由「播放」动作触发，否则保持暂停等待访客点击播放。
+2. **时间轴同步滚动歌词预览** — 每首曲目均含精确 6 行原创歌词，起始时间固定为 `0`、`3`、`6`、`9`、`12`、`15` 秒，结束于 `18` 秒。默认六首原创中文歌词如下——《余晖大道》：「街灯把大道细细缝起」；「你的影子落在两抹蓝之间」；「我们用喧嚣换一句真心」；「让每扇窗都找到自己的色调」；「留到天际线焕然一新」；「在晨光破晓处与我相见」。《桃色静电》：「窗台落着一抹桃色」；「电流轻轻颤动微麻」；「每一根导线静止无声」；「随后整间屋子泛起微光」；「让安静的电流缓缓流淌」；「在温暖信号汇集处等我」。《蓝调时刻电台》：「电台里飘着一片深蓝」；「半截思绪与漫长归途」；「海港在微光下低声嗡鸣」；「把旋钮留在夜色放缓之处」；「我熟知的每一段微弱频段」；「都带我穿过靛蓝街巷归来」。《丝绒卫星》：「丝绒覆在卫星表面」；「纸折行星绕着微光公转」；「今晚我们为黑夜勾勒轮廓」；「银色丝线铺过地板」；「只是一道微小信号，别无他求」；「却仍载着我们伸手追寻的一切」。《玻璃花园》：「玻璃围起花园高墙」；「清晨把花瓣照得修长」；「每一种色彩都学会呼唤」；「日光穿过叶隙轻轻弯折」；「所有曾以为是尽头的线条」；「都通往永无止境的房间」。《午夜果园》：「午夜静卧在果园行间」；「凉风里浮着柑橘气息」；「灯笼点亮光秃的枝桠」；「我们放下沉重的白昼」；「沿着缓慢生长的根系前行」；「在每一处角落寻得一点清甜」。每行歌词均渲染为附带起始时间的真实 `<button>`，点击即精准定位真实音频至该秒。激活行实时跟随 `currentTime`，前后相邻行保持清晰可读；关闭歌词后，列表位置以当前封面、歌单简介与「开启歌词」按钮平滑替代，不留大片空白。当变量值变更时，须全部重写 36 行贴合新曲目的原创六行歌词，并沿用相同时间戳。
+   布局：桌面端歌词视口高 330px，六行置于无遮罩可纵向滚动列表中，上下各留 72px 居中缓冲空间。激活歌词为 Fraunces 600 36px，非激活行为 28px Muted Lilac，全部左对齐并自然折行。移动端视口高 300px，激活 29px、非激活 23px，时间戳 11px，无横向裁切。关闭歌词时替代面板保持相同高度，防止下方控件跳动。
+   动效：采用与 `currentTime` 绑定的共享高亮与居中滚动逻辑。严禁使用脱离音频的 CSS 关键帧计时、伪卡拉 OK 逐字染色或播完后的自动滚动。
+3. **歌曲评论：本地点赞与发布器** — 舞台下方展示「听众笔记」与当前曲目评论总数。默认《余晖大道》的四条评论：`纸页尼可`：「第二句正好落在轻鼓点上。细节很小，后劲很大。」，`128` 次示例点赞；`深夜玛拉`：「这段试听给词句留足了呼吸感。还没播到最后一句我就打开了队列。」，`86`；`杜松音频`：「下一首接《蓝调时刻电台》，夜车双曲绝配。」，`54`；`封套手记`：「最后一句大道意象配得上整片天际线。」，`31`。其余五首曲目各自在 `content.ts` 中配置两条独特原创评论、虚构昵称与示例点赞数。每条评论含双色几何 SVG 头像、昵称、正文与爱心点赞按钮；点赞仅支持切换一次，计数增减 1 并本地持久化。提供「按热度」与「按原序」排序控件。评论发布器将访客标识为「访客听众」，支持最多 240 字符并实时计数，附注「你的评论仅保存在当前设备」。提交后立即追加完整可见评论并标注「发布于本机」，支持删除自己发布的评论，绝不模拟他人回复。空输入与超字数给出行内提示。绝不显示日历日期、相对时间、在线徽章或伪造新评论流入。
+   布局：桌面端两栏布局，评论流占 8 列、吸顶发布器占 4 列。评论共用一块 Panel Plum 表面，以 1px 细线分隔而非嵌套气泡。移动端将发布器置顶并收纳为可折叠的「写下听众笔记」面板，其下为评论流；所有昵称与长词自动换行，点赞热区保持 44px。
+   动效：点赞在 140ms 内过渡填充与数字；新评论以 160ms 淡入，删除在 160ms 内收起；排序切换时列表交叉淡显且不移动发布器。
+4. **待播队列抽屉与确定性续播逻辑** — 点击共享「队列」按钮打开右侧抽屉，标题为「你的待播队列」，依次展示当前曲目、「接下来播放」列表与提示「音频将按此顺序播放」。初始当前曲目为《余晖大道》，待播依次为《桃色静电》、《蓝调时刻电台》、《丝绒卫星》、《玻璃花园》、《午夜果园》。每条待播行包含封面、歌名、音乐人、`0:18`、`ArrowUp`（上移）、`ArrowDown`（下移）、移除与「下一首播放」按钮。排序直接交换真实队列 ID；移除仅删除该条队列项；「下一首播放」将该曲移至当前曲目正后方而不打断当前播放。点击某行歌名使其立即成为当前曲目，同时保持队列无重复项。提供带二次确认的「清空待播」以及按榜单顺序补齐缺失曲目的「导入榜单」。曲目自然播完后自动选中实际队列下一项、将其移出待播，并仅在上一首处于播放状态时续播；播完最后一项后停在 18 秒处并提供「重播」。队列变动本地持久化，但刷新页面始终恢复为暂停态。空态提供「导入榜单」与「浏览音乐库」。
+   布局：桌面抽屉宽 `min(420px,92vw)`，全视口高，Panel Plum 背景，顶部固定当前曲目、下方待播区独立滚动。移动端呈现为最大高度 `86dvh` 的全宽底部抽屉，配备明显无需拖拽的关闭按钮与安全区内边距。每行使用 52px 封面与两排紧凑图标操作，确保 390px 下上移/下移/移除顺畅可达；抽屉层级高于全部其他界面元素。
+   动效：沿用标准 220ms 抽屉过渡与 180ms 队列行 layout 过渡。队列数据先于动画即时更新，音频切换绝不等待行动画，减弱动效下所有队列变更瞬间完成。
 
-## 资源（Assets）
-- 图片（image）：将 https://media.vibefather.ai/assets/9726b42a-9387-4af5-b970-450a99dff4e6/afterglow-avenue.webp 下载到 public/images/afterglow-avenue.webp。替代文本（Alt）：'Abstract mixed-media avenue lights in apricot and coral on deep plum.' 用于 Afterglow Avenue、精选播放列表拼贴、排行榜、黑胶唱片标签、迷你播放器和播放队列。在 ASSETS.md 中注明来源：Generated by VibeFather with qwen-image-3.0-pro, redistributable with this template.
-- 图片（image）：将 https://media.vibefather.ai/assets/9726b42a-9387-4af5-b970-450a99dff4e6/peach-static.webp 下载到 public/images/peach-static.webp。替代文本（Alt）：'Abstract peach arcs and soft signal lines in a grainy mixed-media composition.' 用于 Peach Static、Peach on the Windowsill、排行榜、黑胶唱片、迷你播放器和播放队列。在 ASSETS.md 中注明来源：Generated by VibeFather with qwen-image-3.0-pro, redistributable with this template.
-- 图片（image）：将 https://media.vibefather.ai/assets/9726b42a-9387-4af5-b970-450a99dff4e6/blue-hour-radio.webp 下载到 public/images/blue-hour-radio.webp。替代文本（Alt）：'Abstract powder-blue radio waves and a coral moon on textured plum paper.' 用于 Blue Hour Radio、包含它的两个播放列表拼贴、排行榜、黑胶唱片、迷你播放器和播放队列。在 ASSETS.md 中注明来源：Generated by VibeFather with qwen-image-3.0-pro, redistributable with this template.
-- 图片（image）：将 https://media.vibefather.ai/assets/9726b42a-9387-4af5-b970-450a99dff4e6/velvet-satellites.webp 下载到 public/images/velvet-satellites.webp。替代文本（Alt）：'Abstract gouache satellite spheres and lilac orbital ribbons on deep plum.' 用于 Velvet Satellites、精选播放列表和 Side B Satellites 播放列表、排行榜、黑胶唱片、迷你播放器和播放队列。在 ASSETS.md 中注明来源：Generated by VibeFather with qwen-image-3.0-pro, redistributable with this template.
-- 图片（image）：将 https://media.vibefather.ai/assets/9726b42a-9387-4af5-b970-450a99dff4e6/glass-garden.webp 下载到 public/images/glass-garden.webp。替代文本（Alt）：'Abstract translucent botanical shapes with apricot light and powder-blue shadows.' 用于 Glass Garden、Peach on the Windowsill、排行榜、黑胶唱片、迷你播放器和播放队列。在 ASSETS.md 中注明来源：Generated by VibeFather with qwen-image-3.0-pro, redistributable with this template.
-- 图片（image）：将 https://media.vibefather.ai/assets/9726b42a-9387-4af5-b970-450a99dff4e6/midnight-orchard.webp 下载到 public/images/midnight-orchard.webp。替代文本（Alt）：'Abstract orchard circles and dark branches with coral fruit and lilac grain.' 用于 Midnight Orchard、精选播放列表拼贴、排行榜、黑胶唱片、迷你播放器和播放队列。在 ASSETS.md 中注明来源：Generated by VibeFather with qwen-image-3.0-pro, redistributable with this template.
-- 图标（icon）：使用经 tree-shaking 处理的 lucide-react（ISC）来实现 Library、ListMusic、Disc3、Search、X、Play、Pause、SkipBack、SkipForward、Volume2、VolumeX、ListPlus、ListVideo、Heart、MessageCircle、ArrowUp、ArrowDown、Trash2、RotateCcw、ChevronRight、Info、Check、Menu、Music2、Send 和 MoreHorizontal。仅用 SVG 绘制原创的开口椭圆加种子品牌标识、favicon、黑胶唱片纹路和几何听众半身像。在 ASSETS.md 中记录 Lucide 的包来源和 ISC 许可证；不使用任何品牌图标。
-- 字体（font）：通过 @fontsource-variable/fraunces 和 @fontsource-variable/dm-sans 自托管 Fraunces Variable 和 DM Sans Variable，并通过 @fontsource/ibm-plex-mono 自托管 IBM Plex Mono 400/500（均为 OFL）。仅导入实际使用的本地文件，在 ASSETS.md 中列出生成路径和版权持有人，并且不发起任何 Google Fonts 或其他 CDN 请求。
-- 视频（video）：音频资源；无视频。scripts/generate-audio.mjs 会以确定性方式生成 public/audio/afterglow-avenue.wav、peach-static.wav、blue-hour-radio.wav、velvet-satellites.wav、glass-garden.wav 和 midnight-orchard.wav，这些文件是根据每首曲目各自的 BPM、根音、音阶、动机和种子生成的原创 18 秒 22050Hz 单声道 16 位程序化作曲。将生成器和全部六个 WAV 文件打包到本地。在 ASSETS.md 中将它们记录为 'Original procedural audio generated for this template'，以 CC0 1.0 发布，并附上 https://creativecommons.org/publicdomain/zero/1.0/。不使用录音、采样、外部流媒体、可辨识人声，也不模仿现有歌曲。
+## 素材
+- image：下载 https://media.vibefather.ai/assets/9726b42a-9387-4af5-b970-450a99dff4e6/afterglow-avenue.webp 至 `public/images/afterglow-avenue.webp`。Alt：「深梅紫底色上的杏橘与珊瑚色抽象混合媒材街灯光影。」用于《余晖大道》、主推歌单拼贴、榜单、黑胶圆标、迷你播放器与队列。`ASSETS.md` 署名：Generated by VibeFather with qwen-image-3.0-pro, redistributable with this template.
+- image：下载 https://media.vibefather.ai/assets/9726b42a-9387-4af5-b970-450a99dff4e6/peach-static.webp 至 `public/images/peach-static.webp`。Alt：「带模拟颗粒质感的抽象桃色弧线与柔和信号纹混合媒材构图。」用于《桃色静电》、「窗台桃色静电」歌单、榜单、黑胶、迷你播放器与队列。`ASSETS.md` 署名：Generated by VibeFather with qwen-image-3.0-pro, redistributable with this template.
+- image：下载 https://media.vibefather.ai/assets/9726b42a-9387-4af5-b970-450a99dff4e6/blue-hour-radio.webp 至 `public/images/blue-hour-radio.webp`。Alt：「纹理梅紫纸面上的抽象粉蓝电波与珊瑚色满月。」用于《蓝调时刻电台》、包含它的两张歌单拼贴、榜单、黑胶、迷你播放器与队列。`ASSETS.md` 署名：Generated by VibeFather with qwen-image-3.0-pro, redistributable with this template.
+- image：下载 https://media.vibefather.ai/assets/9726b42a-9387-4af5-b970-450a99dff4e6/velvet-satellites.webp 至 `public/images/velvet-satellites.webp`。Alt：「深梅紫底色上的抽象水粉卫星球体与丁香紫轨道丝带。」用于《丝绒卫星》、主推与「B 面卫星」歌单、榜单、黑胶、迷你播放器与队列。`ASSETS.md` 署名：Generated by VibeFather with qwen-image-3.0-pro, redistributable with this template.
+- image：下载 https://media.vibefather.ai/assets/9726b42a-9387-4af5-b970-450a99dff4e6/glass-garden.webp 至 `public/images/glass-garden.webp`。Alt：「带杏橘光线与粉蓝阴影的抽象半透明植物剪影。」用于《玻璃花园》、「窗台桃色静电」歌单、榜单、黑胶、迷你播放器与队列。`ASSETS.md` 署名：Generated by VibeFather with qwen-image-3.0-pro, redistributable with this template.
+- image：下载 https://media.vibefather.ai/assets/9726b42a-9387-4af5-b970-450a99dff4e6/midnight-orchard.webp 至 `public/images/midnight-orchard.webp`。Alt：「抽象果园圆环、深色枝干与珊瑚果实配丁香紫颗粒。」用于《午夜果园》、主推歌单拼贴、榜单、黑胶、迷你播放器与队列。`ASSETS.md` 署名：Generated by VibeFather with qwen-image-3.0-pro, redistributable with this template.
+- icon：按需 tree-shaking 引入 `lucide-react` (ISC)：`Library`、`ListMusic`、`Disc3`、`Search`、`X`、`Play`、`Pause`、`SkipBack`、`SkipForward`、`Volume2`、`VolumeX`、`ListPlus`、`ListVideo`、`Heart`、`MessageCircle`、`ArrowUp`、`ArrowDown`、`Trash2`、`RotateCcw`、`ChevronRight`、`Info`、`Check`、`Menu`、`Music2`、`Send` 与 `MoreHorizontal`。仅手写原创开口椭圆与种子品牌标识、favicon、黑胶沟槽与几何听众头像 SVG。在 `ASSETS.md` 中注明 Lucide 包来源与 ISC 协议；禁用品牌图标。
+- font：通过 `@fontsource-variable/fraunces` 与 `@fontsource-variable/dm-sans` 本地自托管 Fraunces Variable 和 DM Sans Variable，通过 `@fontsource/ibm-plex-mono` 自托管 IBM Plex Mono 400/500（均为 OFL）。仅导入实际使用的本地文件，在 `ASSETS.md` 中列出输出路径与版权方，严禁发起 Google Fonts 或其他 CDN 请求。
+- video：音频素材，无视频。`scripts/generate-audio.mjs` 根据每首曲目的 BPM、根音、音阶、动机与种子确定性生成 `public/audio/afterglow-avenue.wav`、`peach-static.wav`、`blue-hour-radio.wav`、`velvet-satellites.wav`、`glass-garden.wav` 与 `midnight-orchard.wav` 六段原创 18 秒 22050Hz 单声道 16-bit 程序化音频。将生成器脚本与全部六个 WAV 文件打包于项目中，并在 `ASSETS.md` 中标注为「Original procedural audio generated for this template」，以 CC0 1.0 协议发布（https://creativecommons.org/publicdomain/zero/1.0/）。严禁包含真实录音、采样、外部流、可辨识人声或模仿现有歌曲。
 
-## 禁止事项
-- 不要添加后端、服务器代码、API 路由、身份验证、账户、数据库、WebSocket、分析、外部 API、远程表单、真实多用户评论或流媒体服务。播放、点赞、评论、收藏、搜索和队列行为完全在客户端进行。
-- 不要使用任何现有音乐服务的名称、标志、吉祥物、口号、标志性配色、专有图标集、自定义字体、可识别的界面构图、商业外观、源代码或提示词文本。
-- 不要使用真实的录音艺人、乐队、听众、用户名、肖像、名人画像、代言、排行榜历史、评论、歌词或播放次数。每位艺人、人物、歌词、评论、指标和播放列表均为虚构且原创。
-- 不要捆绑或请求商业歌曲、录音、采样音频、受版权保护的歌词、专辑封面、音乐视频、第三方播放组件、远程流或外部音乐 API。仅使用六个原创程序化 WAV 预览和六个提供的生成封面。
-- 不要自动播放音频，不要在路由切换或重新加载时产生意外播放，不要为不同歌曲标题复用同一个音频文件，不要伪造进度条，不要使用独立于实际音频 currentTime 的定时器来动画歌词。
-- 不要将排行榜排名、编辑动态、示例播放次数、评论点赞、听众用户名或本地播放呈现为实时活动。绝不要模拟传入的播放、点赞、评论、回复或在线听众。
-- 不要在封面艺术中添加可识别的品牌标记、文字或标志、现有专辑封面构图、真实人物面孔、动漫或游戏角色、著名地标或品牌物品。保持所有六张图片为抽象风格，并采用指定的共享混合媒体风格。
-- 不要热链接资源，或使用 Unsplash、Pexels、Pixabay、Google Images、占位图服务、CC BY-NC 或 CC BY-SA 媒体。将六张确切的封面下载到其声明的本地路径，并在 ASSETS.md 中列出所有第三方文件和致谢。
-- 不要从 CDN 加载脚本、样式、字体、图标、图片或音频。使用固定技术栈，自托管所有 Fontsource 字体，对 Lucide 进行 tree-shaking，并将六个 WAV 文件和生成器保留在项目中。
-- 不要使用商业字体、受限的 UI 源代码、购买的模板、未授权的依赖项、仅首字母的听众身份、外部头像服务或真实头像照片。仅使用原创几何 SVG 半身像和允许的许可证。
-- 不要将 Library 变成营销落地页、纯排版主视觉、定价漏斗、通用分析仪表板或静态音乐卡片画廊。首屏必须包含丰富的可操作播放列表应用和醒目的封面拼贴。
-- 不要让搜索、播放列表播放/保存/排队、曲目选择、播放、跳转、音量、歌词、歌词跳转、评论、点赞、排序、队列重排/移除/清空、重置或移动端导航失效。每个可见控件都需要有真实的本地结果。
-- 不要允许重复的队列 ID，不要在哈希导航时丢失播放，不要在打开 Queue 时重新开始当前歌曲，不要在暂停的曲目结束后前进，不要自动循环最后一首曲目，不要在重新加载后恢复可听播放。
-- 不要生成 source map，不要将 src/ 复制到 dist/，不要使用绝对根资源 URL，不要超过 20 MB，不要要求服务器回退。单个 npm run build 命令必须重新生成所有六个音频文件，并在 dist/ 中生成压缩的相对路径静态文件。
-- 不要添加 HTML 条目、路由库、裸目录链接或依赖服务器的 URL。保持声明的哈希路由不变，并让未知哈希显示 Library。
-- 不要在 src/content.ts 之外硬编码 BRAND、MUSIC_MOOD、AUDIENCE、TAGLINE 或 FEATURED_PLAYLIST，不要留下可见的变量标记，不要在值更改时保留默认歌曲标题、歌词、艺人、评论、替代文本或主题文案。
-- 不要引入水平溢出、歌词裁剪、无法访问的仅图标控件、过小的触摸目标、键盘陷阱、焦点丢失或控制台错误。在 1440×900 和 390×844 下验证所有三个视图、播放、评论和队列。
-- 不要忽略 prefers-reduced-motion。停止黑胶旋转和非必要移动，禁用平滑歌词滚动，并保留即时的歌词、播放、队列和评论反馈，同时保持用户发起的音频功能正常。
-- 不要添加 SEO 元数据、Open Graph 标签、JSON-LD、站点地图、可见的日历日期、相对评论时间或关键词堆砌的内容。一个普通的 [BRAND] 文档标题和原创 favicon 就足够了。
-- 除了可选的小型 [CREDIT] 侧边栏页脚链接外，不要在产品 UI 内提及 VibeFather。
+## 禁忌事项
+- 严禁添加后端、服务端代码、API 路由、鉴权、账号体系、数据库、WebSocket、统计分析、外部 API、远程表单、真实多用户评论或流媒体服务器。播放、点赞、评论、收藏、搜索与队列行为必须完全在客户端运行。
+- 严禁使用任何真实存在的音乐服务名称、Logo、吉祥物、口号、标志性配色、专有图标集、商业定制字体、可辨识界面版式、商业外观、源码或提示词原文。
+- 严禁使用真实歌手、乐队、听众、用户名、肖像、名人照片、背书、真实榜单历史、评论、歌词或播放量。所有音乐人、人物、歌词、评论、数据与歌单必须完全虚构原创。
+- 严禁打包或请求商业歌曲、录音制品、采样音频、受版权保护歌词、专辑封面、MV、第三方播放插件、远程音频流或外部音乐 API。仅限使用六段原创程序化 WAV 试听音频与六张指定生成封面。
+- 严禁自动播放音频、在路由切换或刷新后意外发声、让不同歌名共用同一音频文件、伪造假进度条，或使用脱离真实音频 `currentTime` 的独立定时器驱动歌词动画。
+- 严禁将榜单名次、编辑注记、示例播放量、评论点赞、听众昵称或本地播放伪装为实时动态。绝不模拟实时上涨的播放、点赞、评论、回复或在线人数。
+- 封面图中严禁出现可辨识品牌标识、文字或 Logo、既有专辑封面构图、真实人脸、动漫或游戏角色、知名地标或品牌物品。六张图片必须保持统一的抽象混合媒材风格。
+- 严禁盗链资源或使用 Unsplash、Pexels、Pixabay、Google Images、占位图服务以及 CC BY-NC / CC BY-SA 媒体。必须将六张指定封面下载至声明的本地路径，并在 `ASSETS.md` 中列出全部第三方文件与署名。
+- 严禁从 CDN 加载脚本、样式、字体、图标、图片或音频。坚持固定技术栈，本地自托管全部 Fontsource 字体，按需引入 Lucide，并将六个 WAV 文件及生成器保留在项目中。
+- 严禁使用商业字体、受限 UI 源码、付费模板、无授权依赖、纯首字母听众占位头像、外部头像服务或真人头像照片。仅使用原创几何 SVG 半身剪影及合规开源协议依赖。
+- 严禁将「音乐库」做成营销落地页、纯文字大标题首屏、定价漏斗、通用数据仪表盘或静态音乐卡片陈列页。首屏必须呈现完整的可用歌单应用与醒目封面拼贴。
+- 严禁让搜索、歌单播放/收藏/入列、选歌、播控、拖动进度、音量、歌词开关、点击歌词跳转、评论、点赞、排序、队列排序/移除/清空、重置或移动端导航沦为摆设。每个可见控件都必须产生真实本地结果。
+- 严禁出现队列 ID 重复、哈希路由切换导致播控中断、打开队列导致当前歌曲重头播放、暂停曲目播完后误自动下一首、播完末曲自动循环，或刷新页面后自动恢复发声。
+- 严禁输出 source map、将 `src/` 复制到 `dist/`、使用根路径绝对资源 URL、超出 20 MB 体积上限或依赖服务端回退路由。单条 `npm run build` 命令必须能重新生成全部六个音频文件并产出相对路径的压缩静态文件至 `dist/`。
+- 严禁新增额外 HTML 入口、路由库、裸目录链接或依赖服务端的 URL。严格保留声明的三个哈希路由，未知哈希统一回退至「音乐库」。
+- 严禁在 `src/content.ts` 之外硬编码 `BRAND`、`MUSIC_MOOD`、`AUDIENCE`、`TAGLINE` 或 `FEATURED_PLAYLIST`，严禁遗留未替换变量占位符，或在变量值更改后仍残留默认歌名、歌词、音乐人、评论、alt 文本或动机文案。
+- 严禁引入横向溢出、歌词裁切、无无障碍标签的纯图标按钮、过小触控目标、键盘焦点陷阱、焦点丢失或控制台报错。须在 1440×900 与 390×844 下完整验证三个视图、播放、评论与队列。
+- 严禁忽视 `prefers-reduced-motion`。开启时须停止黑胶旋转与非必要位移、禁用平滑歌词滚动，同时保留即时歌词高亮、播放、队列与评论反馈，且用户主动触发的音频播放保持可用。
+- 严禁添加 SEO 元信息、Open Graph 标签、JSON-LD、sitemap、页面可见日历日期、相对评论时间或关键词堆砌文案。仅保留简洁的 `[BRAND]` 文档标题与原创 favicon 即可。
+- 除可选的侧边栏页脚低调 `[CREDIT]` 链接外，产品界面任何位置不得提及 VibeFather。
 
 ---
-— Prompt by VibeFather · https://vibefather.ai/t/music-streaming-app-with-lyrics · CC BY-NC 4.0 (non-commercial; commercial use needs a VibeFather Pro license) · Request removal: https://vibefather.ai/takedown
+— 提示词由 VibeFather 提供 · https://vibefather.ai/t/music-streaming-app-with-lyrics · CC BY-NC 4.0（非商业使用；商业用途需 VibeFather Pro 授权）· 申请移除：https://vibefather.ai/takedown

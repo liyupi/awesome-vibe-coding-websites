@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/flower-anatomy-3d-explainer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/flower-anatomy-3d-explainer/01637441-c72d-419e-b271-3244e088a0ae/webp.b65833fff0.webp" width="100%" alt="Flower Anatomy 3D Explainer — Interactive 3D Flower Anatomy Lesson built by Kimi K3.1 Pro and DeepSeek V4.1 Flash"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/flower-anatomy-3d-explainer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/flower-anatomy-3d-explainer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 Flower Anatomy 3D Explainer is a single-page botany lesson built around an original, procedurally modeled flower rather than a video or a downloaded model. Learners can orbit the specimen, zoom into its structures, lift six tepals away in measured steps, and select attached labels to understand the stamens, stigma, style, ovary, and ovules. A dedicated pollination chapter separates pollen transfer from pollen-tube growth and fertilization, while a five-question quiz closes the lesson with immediate feedback and a score.
 

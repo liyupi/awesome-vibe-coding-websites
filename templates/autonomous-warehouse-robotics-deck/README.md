@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/autonomous-warehouse-robotics-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/autonomous-warehouse-robotics-deck/5eafd8d3-a941-4d7d-a3b5-d96b5f535abb/webp.786263e04d.webp" width="100%" alt="Autonomous Warehouse Robotics Deck — Interactive 16:9 AMR Robotics Investor Deck built by GLM-5.4 and Gemini 4 Neon"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/autonomous-warehouse-robotics-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/autonomous-warehouse-robotics-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A 10-slide interactive 16:9 Series B investor presentation built for autonomous fulfillment and mobile robotics companies. Styled in an unmistakable high-contrast industrial telemetry palette of factory-floor graphite, safety amber, and LiDAR laser cyan, it goes far beyond static slides with a real-time SVG warehouse fleet pathfinding simulator, a clickable 4-layer LiDAR and safety sensor stack schematic, and a live Robot-as-a-Service (RaaS) unit-economics payback calculator, plus full keyboard navigation, overview grid, speaker notes with timer, fullscreen mode, and single-slide-per-page PDF print export.
 

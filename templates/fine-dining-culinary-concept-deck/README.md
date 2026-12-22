@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/fine-dining-culinary-concept-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/fine-dining-culinary-concept-deck/00227a63-ec5a-44e7-8a2f-7bd2b6bef195/webp.4dd71ba54a.webp" width="100%" alt="Fine Dining Culinary Concept Deck — Fine Dining Hospitality 16:9 Concept Pitch Deck built by MiniMax M4 and Gemini 4 Neon"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/fine-dining-culinary-concept-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/fine-dining-culinary-concept-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 A deeply atmospheric 12-slide 16:9 interactive investor and hospitality concept deck built for fine-dining restaurateurs, chef-founders, and boutique culinary groups. Crafted in smoked espresso, warm parchment linen, and burnished brass editorial typography paired with 4 real Nano Banana culinary photographs, featuring seasonal tasting-menu progression, an interactive Seat-Turn & Tasting-Menu Unit Economics simulator, capex allocation waterfall, sommelier beverage economics, full keyboard/touch navigation, G thumbnail grid, N speaker notes with timer, F fullscreen mode, and crisp 1-slide-per-page @media print PDF export.
 

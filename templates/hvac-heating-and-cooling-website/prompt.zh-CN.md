@@ -1,139 +1,139 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
-# HVAC 供暖与制冷网站
+# 暖通空调冷暖网站
 
-完全按照以下描述构建此网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
+请严格按照以下说明构建本网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
 
 ## 简介
-为 [BRAND] 构建一个单页网站，这是一家由 [FOUNDER] 创立的供暖与制冷公司，服务范围覆盖 [CITY] 及周边 30 英里，拥有 [EXPERIENCE] 的从业经验。页面采用冷暖双色调——余烬红代表供暖与紧迫感，冰青色代表制冷与数据——并配有一个 SVG 温度表盘图案，从首屏到成果展示反复出现。一个系统选型助手可将平方英尺、气候区和保温情况转化为推荐容量和系统类型，并附上通俗易懂的原因说明；维护计划进行诚实的对比；24/7 紧急横幅承诺响应时间；技术人员、补贴和评价充实了信任故事；一个带时间窗口的预约表单作为收尾。所有价格、补贴和容量数字均为虚构的示例数据。
+为由 [FOUNDER] 创立、服务 [CITY] 及周边 30 英里、拥有 [EXPERIENCE] 行业积淀的冷暖空调公司 [BRAND] 构建一座单页网站。整页贯穿冷暖双色调设计——余烬红代表采暖与急修响应，冰晶青代表制冷与工程数据——并配一枚从首屏延续至测算结果的 SVG 温度表盘母题。交互式系统容量选型助手可根据房屋面积、气候带与保温状况，直接算出推荐冷暖容量、机型类别与通俗原由；维保套餐诚实对比；全天候急修横幅明确响应时限；技师团队、补贴说明与邻里评价补齐信任闭环；最后由带时段选择的预约表单收尾。所有价格、补贴金额与容量数值均为虚构示例数据。
 
-- 受众：主要：[CITY] 的房主，正面临炉子故障或夏季空调更换——他们希望在销售人员上门之前，就得到关于哪种系统适合的直截了当的答案。次要：任何诊断与报价类的行业商家，可将该助手适配到管道、电气或保温业务。
-- 目标：推动访客从“我家不舒服”转变为预约成功：在顶部横幅快速分诊紧急情况，在不强制留资的情况下诚实回答费用和选型问题，然后通过简短的预约表单完成转化。
-- 语气：直率的行业自信——数字、承诺和解释都用短句表达。读起来像一位乐于教学的技师，而非销售话术。
+- 目标受众：核心受众为 [CITY] 当地面临采暖炉故障或夏季空调换新的房主——希望在销售上门前先对自家适配什么机型心里有数；次要受众为可将这套选型助手复用到管道、电工或保温工程的诊断报价类服务商家。
+- 目标：引导访客从「家里冷暖出问题了」顺畅走向预约上门：顶部横幅先快速分流急修需求，不设留资门槛地坦诚解答选型与费用问题，再用精简预约表单完成转化。
+- 语调：朴实自信的技师口吻——用短句讲清数字、承诺与原理。读起来像一位乐于科普的老师傅，绝不像背话术的销售。
 
 ## 技术栈
 - 框架：Vite 6 + React 18 + TypeScript
 - 样式：Tailwind CSS 3.4
-- 库：react（MIT）、react-dom（MIT）、vite（MIT）、typescript（Apache-2.0）、tailwindcss（MIT）、motion（MIT）、lucide-react（ISC）、@fontsource/barlow-condensed（OFL-1.1）、@fontsource/barlow（OFL-1.1）
-- 构建：`npm run build` → `dist/` 中的静态文件。无后端、无服务器代码、无外部 API。
-- 设置：
-  - 创建一个 Vite 6 + React 18 + TypeScript 项目，base 为 './'，build.outDir 为 'dist'，build.sourcemap: false。无路由、无后端、无服务器代码。
-  - 安装 Tailwind CSS 3.4 及 PostCSS 和 Autoprefixer。使用下方精确的调色板扩展主题，fontFamily.display 为 'Barlow Condensed'，fontFamily.body 为 'Barlow'。
-  - 通过 @fontsource/barlow-condensed 和 @fontsource/barlow 自托管 Barlow Condensed 字重 500、600、700 和 Barlow 字重 400、500、600、700，在 src/main.tsx 中导入。绝不从 CDN 加载字体。
-  - 使用来自 'motion/react' 的 Motion（motion、useInView、useReducedMotion）实现区块显现、表盘补间和计数动画；每个动画都以 useReducedMotion() 为条件。
-  - 将所有文案、费率和数据保留在 src/content.ts 中：品牌字符串、主视觉文案、服务卡片、紧急文案、尺寸辅助配置（区域系数、保温系数、每平方英尺 BTU 基数、系统类型阈值和说明）、包含内容和价格的计划层级、包含示例金额的返利步骤、技师档案、评价、无 FAQ 页面、表单选项。当变量值变化时，在那里重写依赖的文案，并从 [BRAND] 和 [PHONE] 派生存储键和 tel: 链接，确保不残留默认品牌痕迹。
-  - 尺寸辅助计算，精确为：制冷 BTU = 占地面积 × zoneFactor × insulationFactor，其中 zoneFactor 为三个区域（温和夏季 / 四季分明 / 炎热夏季）的 22 / 26 / 30 BTU 每平方英尺，insulationFactor 为 0.92 紧密且新建、1.0 一般、1.12 老旧且漏风；吨数 = BTU ÷ 12,000 四舍五入到最接近的 0.5；系统类型：吨数 ≤ 2 为 'Single-stage'，吨数 ≤ 3.5 为 'Two-stage'，否则为 'Two systems, zoned'；供暖行显示 'furnace sized around 40 BTU per sq ft in this zone'，不受制冷系数调整。显示 BTU、吨数、系统类型、使用的三个系数，以及每个系数一句说明。将输入持久化到 localStorage 的 [BRAND_SLUG]-sizing 下。
-  - 将温度表盘绘制为内联 SVG 半圆仪表，每 10° 有刻度线、一个指针、左半部分有炭红色弧线、右半部分有冰青色弧线；主视觉指针闲置时向任一方向漂移 4°（在减少动态效果下暂停），尺寸结果复用该组件，指针设置为从吨数（1–5）映射的位置。
-  - 将气候区域选择器绘制为简单的内联 SVG 地图形状——一个抽象的三带区域（北部 / 中部 / 南部），选中的带填充青色，[CITY] 用点标记——纯粹是装饰性定位，不是真实地图。
-  - 仅使用这些 lucide-react 图标：Phone、Flame、Snowflake、Wind、Wrench、Thermometer、CalendarCheck、ShieldCheck、Clock、CheckCircle2、Star、MapPin、ChevronRight、ArrowRight、Menu、X、Home、AlertTriangle、Leaf。
-  - 将预订请求持久化到 localStorage 的 [BRAND_SLUG]-booking-request 下；验证恢复的 JSON 并从格式错误的数据中静默恢复。
-  - 在构建前将六张生成的照片下载到 Assets 中列出的精确公共路径。在项目根目录创建 ASSETS.md，列出每个文件的路径、源 URL、作者或生成器以及许可证。
-  - 一个纯 <title> 为 [BRAND] 和一个 favicon（海军蓝方块，带半炭红、半青色的表盘标记）就足够了；不需要 meta 描述、Open Graph 标签、JSON-LD 或站点地图。
+- 依赖库：react (MIT)、react-dom (MIT)、vite (MIT)、typescript (Apache-2.0)、tailwindcss (MIT)、motion (MIT)、lucide-react (ISC)、@fontsource/barlow-condensed (OFL-1.1)、@fontsource/barlow (OFL-1.1)
+- 构建：`npm run build` → 在 `dist/` 生成静态文件。无后端、无服务端代码、无外部 API。
+- 初始化配置：
+  - 创建 Vite 6 + React 18 + TypeScript 项目，配置 `base: './'`、`build.outDir: 'dist'`、`build.sourcemap: false`。不使用路由库，无后端、无服务端代码。
+  - 安装 Tailwind CSS 3.4、PostCSS 与 Autoprefixer。将下文精确色板扩展进主题，设置 `fontFamily.display` 为 `'Barlow Condensed'`、`fontFamily.body` 为 `'Barlow'`。
+  - 通过 `@fontsource/barlow-condensed` 与 `@fontsource/barlow` 自托管 Barlow Condensed 500、600、700 与 Barlow 400、500、600、700 字重，在 `src/main.tsx` 中导入。严禁从 CDN 加载字体。
+  - 从 `'motion/react'` 引入 Motion（`motion`、`useInView`、`useReducedMotion`）实现区块显隐、表盘指针补间与数字滚动递增，且全部动画均受 `useReducedMotion()` 门控。
+  - 将所有文案、费率与数据集中放在 `src/content.ts`：品牌字符串、首屏文案、服务卡片、急修文案、选型助手配置（气候系数、保温系数、每平方英尺 BTU 基准、机型阈值与说明文案）、维保套餐分级与价格、补贴步骤与示例金额、技师简介、邻里评价（本页不设 FAQ）、表单选项。变量值变更时在其中同步改写依赖文案，并由 [BRAND] 与 [PHONE] 派生存储键与 `tel:` 链接，确保不留默认品牌残余。
+  - 选型助手精确算法：`cooling BTU = footprint × zoneFactor × insulationFactor`，其中三个气候带的 `zoneFactor` 依次为 `22 / 26 / 30` BTU/平方英尺（温和夏季 / 四季分明 / 炎热夏季），保温系数 `insulationFactor` 依次为 `0.92`（新建严密）、`1.0`（良好）、`1.12`（老旧漏风）；制冷冷吨 `tons = BTU ÷ 12,000` 四舍五入至最接近的 `0.5`；机型判定：`tons ≤ 2` 为「单级定频系统（Single-stage）」，`tons ≤ 3.5` 为「双级变频系统（Two-stage）」，否则为「双系统分区控制（Two systems, zoned）」；采暖参考行显示「本气候带采暖炉通常按约 40 BTU/平方英尺估算」，不受制冷系数调整。页面需展示 BTU、冷吨、机型、所用的三项系数及每项对应的一句说明，并将输入状态持久化至 `localStorage` 键 `[BRAND_SLUG]-sizing`。
+  - 用内联 SVG 绘制温度表盘：半圆仪表盘、每 10° 一条刻度线、指针、左半弧余烬红与右半弧冰晶青；首屏表盘指针在空闲时左右轻摆 `±4°`（减弱动效下暂停），选型结果复用同一组件，指针平滑指向由冷吨（1–5）映射的刻度位置。
+  - 用简洁内联 SVG 绘制气候带选择器：抽象的三带区域地图（北部 / 中部 / 南部），选中色带填充冰晶青并以圆点标出 [CITY]——仅作装饰性示意定位，而非真实地图。
+  - 仅使用以下 `lucide-react` 图标：`Phone`、`Flame`、`Snowflake`、`Wind`、`Wrench`、`Thermometer`、`CalendarCheck`、`ShieldCheck`、`Clock`、`CheckCircle2`、`Star`、`MapPin`、`ChevronRight`、`ArrowRight`、`Menu`、`X`、`Home`、`AlertTriangle`、`Leaf`。
+  - 将预约请求持久化至 `localStorage` 键 `[BRAND_SLUG]-booking-request`；恢复时校验 JSON 格式，数据损坏时静默恢复。
+  - 构建前将「素材」中列出的六张生成照片下载至指定的 `public` 路径，并在项目根目录创建 `ASSETS.md` 列出每项文件的路径、源 URL、作者或生成方式及许可证。
+  - 只需简洁的 `<title>`（含 [BRAND]）与 favicon（深海军蓝方底配半余烬红半冰晶青表盘徽记）；不添加 meta description、Open Graph 标签、JSON-LD 或站点地图。
 
 ## 变量
-- [BRAND] — 品牌（默认："Calder Point Heating & Air"）。虚构的公司名称；表盘标志在代码中由它派生。
-- [CITY] — 城市（默认："Rookfield"）。服务基地；出现在紧急横幅、首屏、区域选择器和页脚中。
-- [FOUNDER] — 创始人（默认："Marta Ellison"）。虚构的创始人和首席技师；在首屏信任行和第一张技师卡片中署名。
-- [PHONE] — 电话（默认："(555) 462-8871"）。紧急和预约电话；以 tel: 链接形式呈现，仅含数字。
-- [EXPERIENCE] — 经验（默认："19 years"）。类似 '19 years' 的简单短语；用于首屏文案和技师卡片。
-- [CREDIT] — 在页脚保留一个小型 "Template by VibeFather" 链接，指向 https://vibefather.ai/t/hvac-heating-and-cooling-website（默认：是；删除此行即可移除）
+- [BRAND] — 品牌名（默认：「北崖冷暖工程」）。虚构公司名称；表盘徽标在代码中由此派生。
+- [CITY] — 服务城市（默认：「青岩镇」）。服务大本营，出现在急修横幅、首屏、气候带选择器与页脚中。
+- [FOUNDER] — 创始人（默认：「林昭明」）。虚构创始人兼首席技师，出现在首屏背书文案与第一位技师卡片中。
+- [PHONE] — 联系电话（默认：「(555) 462-8871」）。急修与预约专线；生成 `tel:` 链接时仅保留纯数字。
+- [EXPERIENCE] — 从业年限（默认：「19 年」）。如「19 年」之类的平实短语，用于首屏文案与技师卡片。
+- [CREDIT] — 在页脚保留一个小巧的 "Template by VibeFather" 链接指向 https://vibefather.ai/t/hvac-heating-and-cooling-website（默认：保留；删除此行即可移除）
 
-页面与区块下的文案是按默认值撰写的。如果你的值不同，请为它们重写每个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块作为键，以便之后无需改动组件即可替换内容。
+「页面与区块」下的文案均按默认值编写。若你的变量值不同，请按相同长度、语调与结构改写所有标题、段落、标签与配图说明；布局、色彩、字体与动效保持如下规范不变。
+将所有文案、图片路径与链接集中保存在同一个内容文件（例如 `src/content.ts`）中并按区块分键管理，便于后续无需修改组件即可替换内容。
 
-## 设计
-### 颜色
-- 深海军蓝（Deep navy）`#0B1F3A` — Hero 区底色、深色区块、页眉、页脚
-- 深海军蓝（Navy deep）`#081729` — 页脚和紧急横幅底色
-- 余烬红（Ember red）`#FF4D2E` — 供暖区块、紧迫感、主 CTA、表盘左弧
-- 余烬浅色（Ember tint）`#FFE7E2` — 浅色背景上的供暖标签和高亮
-- 冰青（Ice cyan）`#3DD6F5` — 制冷区块、数据、链接、表盘右弧
-- 冰浅色（Ice tint）`#E2F6FC` — 信息面板、制冷标签
-- 暖白（Warm white）`#F6F8FA` — 浅色区块底色
-- 白色（White）`#FFFFFF` — 卡片和面板
-- 墨色（Ink）`#10233F` — 浅色背景上的标题和正文
-- 钢色（Steel）`#54627A` — 浅色背景上的次要文本；深色背景上为 #9FB0C6
-- 细线色（Hairline）`#DCE4EC` — 细线分隔和卡片边框
+## 设计规范
+### 色彩
+- 深海军蓝 `#0B1F3A` — 首屏底色、深色区块、顶栏与页脚
+- 极深海蓝 `#081729` — 页脚与急修横幅底色
+- 余烬红 `#FF4D2E` — 采暖区块、紧急提示、主行动按钮与表盘左弧
+- 余烬浅粉 `#FFE7E2` — 浅色背景上的采暖标签与高亮
+- 冰晶青 `#3DD6F5` — 制冷区块、数据指标、链接与表盘右弧
+- 冰晶浅蓝 `#E2F6FC` — 信息说明面板与制冷标签
+- 暖浅灰白 `#F6F8FA` — 浅色区块交替底色
+- 纯白 `#FFFFFF` — 卡片与表单面板
+- 墨蓝 `#10233F` — 浅色背景上的标题与正文
+- 钢青灰 `#54627A` — 浅色背景上的次要文字；深色背景上使用 `#9FB0C6`
+- 细线灰蓝 `#DCE4EC` — 细分隔线与卡片边框
 
-### 字体排印
-- 展示字体：标题、区块标题、统计数据、导航：Barlow Condensed（OFL），字重 500/600/700
-- 正文字体：段落、控件、表格单元格：Barlow（OFL），字重 400/500/600/700
+### 字体排版
+- 展示标题、区块标题、统计数字与导航：Barlow Condensed (OFL)，字重 500/600/700
+- 正文段落、表单控件与表格单元格：Barlow (OFL)，字重 400/500/600/700
 
 ### 布局与动效
-- 间距：桌面端区块间距 96px / 移动端 64px；区块标题使用 14px 字距的 eyebrow（按区块温度选用余烬色或青色），下方为 Barlow Condensed 700 标题，字号 clamp(30px, 3.4vw, 46px)；卡片内边距 28px，网格间距 24px。
-- 圆角：硬边风格：卡片和标签 2px，按钮 0；照片和表盘面板 6px。
-- 动效：区块进入时通过 useInView 触发淡入上浮显现（16px，500ms，60–90ms 错峰），仅一次。
-- 动效：Hero 表盘指针以 4s 循环怠速漂移 ±4°；选型结果表盘在 600ms 内补间到其吨位位置；统计数字在 900ms 内递增。
-- 动效：套餐层级卡片以 200ms 抬升高亮；紧急横幅脉冲为 3s 循环的微妙背景变化，且仅作用于横幅。
-- 动效：在 prefers-reduced-motion 下所有动效立即禁用；无视差、无滚动劫持、无自动播放媒体。
-- 图像：来自一次拍摄的行业摄影：海军蓝暮色下的外景，配有冷凝机组和温暖的窗光；干净日光下的设备间和风管；以及三张影棚布光的技术人员肖像（虚构人物，多样化，制服上无标识）。设备为通用款，任何位置均无可读型号、品牌标记或文字。
+- 间距：区块间距桌面端 96px / 移动端 64px；区块头部采用 14px 宽字距眉标（随区块冷暖属性取余烬红或冰晶青）配 Barlow Condensed 700 标题（`clamp(30px, 3.4vw, 46px)`）；卡片内边距 28px，网格间距 24px。
+- 圆角：硬朗工程风格：卡片与标签芯片 2px，按钮 0px，照片与表盘面板 6px。
+- 动效：区块进入视口时通过 `useInView` 触发一次性淡入上升（16px、500ms、错峰 60–90ms）。
+- 动效：首屏表盘指针以 4s 循环空闲摆动 `±4°`；选型结果表盘指针以 600ms 补间指向对应冷吨位置；统计数字以 900ms 递增滚数。
+- 动效：维保套餐卡片带 200ms 悬停轻抬；急修横幅仅对背景做 3s 循环微弱明暗脉动。
+- 动效：在 `prefers-reduced-motion` 下全部动效立即关闭；不使用视差、滚动劫持或自动播放媒体。
+- 图像与视觉风格：同一拍摄调性的专业工程摄影：深蓝暮色建筑外立面与空调外机及暖色窗灯、明亮洁净的室内设备间与风管工艺，以及三张棚拍技师肖像（虚构人物、年龄与形象多样、工装无任何 Logo）。所有设备均为通用造型，机身不得出现可读型号、品牌标志或文字。
 
 ## 页面与区块
-### [BRAND] — [CITY] 的供暖与制冷（`index.html`）
-1. **紧急横幅与页头** — 顶部横幅（深海军蓝底色，全宽，高 40px，在 390px 宽度下单行显示）：一个 ember 色的 AlertTriangle 图标，白色 14px 文字“24/7 emergency line — on-site within 4 hours across [CITY]:”，以及青色（tel:）的 [PHONE]；最右侧为 12px 的 steel-on-dark 文字“Cooling calls answered first this week.”。下方页头（深海军蓝，76px）：logomark——一个海军蓝方块，内含半 ember／半青色的表盘——旁边是 Barlow Condensed 700 大写 20px 白色的 [BRAND]；导航锚点 Services、Sizing helper、Plans、Technicians；右侧一个 ember 色胶囊按钮“Book now”和一个青色电话 chip，含 Phone 图标 + [PHONE]（tel:）。在 390px 宽度下：横幅单行显示，季节性提示隐藏，页头显示 logomark + 品牌、一个电话图标按钮和一个菜单按钮（44px 触控目标）；锚点收进海军蓝下拉菜单。
-   布局：横幅与页头作为一个整体吸顶；hero 位于其下。海军蓝上的所有文字均满足 AA 对比度。
-   动效：横幅背景以 3s ease 循环在 navy-deep → #0E1F33 之间往返；在 reduced motion 下暂停。
-2. **带表盘的 Hero** — 深海军蓝 hero（桌面 88vh／移动端 640px）。左侧（第 1–7 列）：冰青色 eyebrow“HEATING & COOLING — [CITY] & 30 MILES AROUND”；H1 为 Barlow Condensed 700 大写白色“ONE COMPANY FOR THE HOT AND THE COLD.”；段落文字为 #C9D6E8 的“[FOUNDER] started [BRAND] with one van and a rule that still stands: explain the system before you sell it. [EXPERIENCE] later — 6,400 repairs, 2,100 installs, and a 4.9 from 268 neighbors.”；两个 CTA：ember 色胶囊按钮“Book a visit”（锚定到表单）和青色描边胶囊按钮“What system fits my home?”（锚定到 helper）；证明 chip 行，白色 12px 大写，置于半透明海军蓝上：“EPA-certified refrigerant handling” · “License #HV-20417” · “Same-day diagnostics”。右侧（第 8–12 列）：hero 照片——黄昏时分一栋现代住宅旁一台干净的冷凝器机组，窗户透出暖光——置于 6px 圆角边框内，SVG 温度表盘（140px）作为卡片悬浮并叠压其左下角，指针处于待机状态。
-   布局：12 列网格，表盘卡片相对照片边角偏移 -20px；移动端照片在文案之后全宽显示，比例 4:3，表盘叠压其右上角。
-   动效：照片从 scale 1.04 在 700ms 内落定；文案以 80ms 错峰上移 16px；表盘指针以 4s 循环漂移 ±4°。
-3. **服务，冷与热** — 暖白色区块。Eyebrow“WHAT WE DO”（ember）；标题“Heating on the left. Cooling on the right.”。一行四张卡片，每张顶部有颜色条：“Furnace & heating”（ember 色条，Flame 图标）——“Repairs, replacements and heat-pump conversions for gas and electric systems. Diagnostics $89, waived with the repair.”——chips：“Same-day parts”、“Carbon-monoxide testing”；“AC & cooling”（青色条，Snowflake 图标）——“Repair and replacement of central air and mini-splits, with static-pressure testing so the new unit actually fits your ducts.”——chips：“Refrigerant leak tracing”、“Mini-split installs”；“Indoor air quality”（白色条，Wind 图标）——“Humidity, filtration and fresh-air systems sized to the house, not the catalog.”——chips：“HEPA bypass”、“Whole-home humidifiers”；“Maintenance plans”（海军蓝条，Wrench 图标）——“Two tune-ups a year, priority scheduling and 15% off repairs. Compared in full below.”——chip：“See the plans”锚定到对比表。卡片正文为白色底上的 15px ink 文字，2px 圆角，细线边框；页脚链接使用卡片对应的温度色，文字“Book this”，锚定到表单。
-   布局：4 列网格（1024px 以下 2×2，640px 以下 1 列）；顶部颜色条高 4px。
-   动效：卡片以 70ms 错峰上移 16px；颜色条在进入后 400ms 内从 0 绘制到全宽。
-4. **系统选型助手** — 海军蓝区块，标志性区块。Eyebrow“THE SIZING HELPER”（青色）；标题“What system fits my home?”；副标题 #9FB0C6“Three answers in, one plain-language recommendation out. It's a starting point — the real load calc happens on site.”。控件位于白色面板（左侧，7 列）：1）“Heated & cooled floor area”——滑块 600–4,000 sq ft，默认 1,850，实时显示 condensed 数值；2）“Climate zone”——以内联 SVG 三带区域地图作为选择器（Mild summers / Four full seasons / Hot summers），选中带填充青色，[CITY] 圆点保持可见；3）“Insulation”——三个 chips：“Old and drafty”、“Decent”、“Tight and new”。结果面板（navy-deep，右侧，5 列）：结果表盘（指针映射自 tons 1–5，青色弧线点亮）；“YOUR STARTING POINT” eyebrow 为青色；容量大字为 Barlow Condensed 700 青色——例如“3.0 tons · 36,000 BTU cooling”；系统类型行为白色 600——“Two-stage system”；三行说明为 13px #9FB0C6，数值为白色：“Zone: four full seasons — 26 BTU per sq ft”、“Insulation: decent — no adjustment”、“Heating: furnace around 40 BTU per sq ft here”；脚注 12px“Illustrative sizing from industry rules of thumb. Your quote follows a room-by-room Manual-J-style load calc on site.”；ember 色胶囊按钮“Book the free estimate”。结果实时重新计算并持久保存。
-   布局：桌面 7/5 网格；移动端结果面板堆叠在控件下方；结果面板内表盘为 120px。
-   动效：变更时指针在 600ms 内补间到位置；容量数字补间 200ms；说明行淡入 8px；无布局偏移。
-5. **维护计划对比** — 白色区块。Eyebrow“PLANS”（青色）；标题“Tune-ups, compared honestly.”。三张计划卡片（暖白底，细线边框，28px 内边距；中间卡片为海军蓝底白字，带青色“MOST PICKED”chip）：“Seasonal Check”——“$149 / year”——“One precision tune-up a year, on the season you choose. 21-point checklist, filter included.”；“Comfort Club”——“$249 / year”——“Two tune-ups (heat + cool), priority scheduling, 15% off repairs, no diagnostic fee ever.”；“Total Care”——“$389 / year”——“Everything in Comfort Club plus parts coverage on repairs and no overtime rates — even at 2 a.m.”。卡片下方为包含项矩阵（行：Precision tune-up ×1/×2/×2、Priority scheduling —/check/check、15% off repairs —/check/check、Parts covered —/—/check、No overtime rates —/—/check；勾选标记为青色 CheckCircle2）。算术说明位于冰色调面板，14px：“Bought separately, two tune-ups plus one $89 diagnostic come to $338 — Comfort Club is $249. The math is the pitch.”
-   布局：三张卡片一行（900px 以下 1 列，矩阵横向滚动）；矩阵行使用细线分隔。
-   动效：桌面端中间卡片上浮 12px；矩阵进入视口时勾选标记以 1.15× 弹出，错峰 50ms。
-6. **信任与数据** — Ember 区块（纯色 #FF4D2E 底，白色文字——供暖温度，刻意为之）。Eyebrow 为白色“WHY NEIGHBORS KEEP THE NUMBER”；标题“Promises with numbers behind them.”。四项数据，Barlow Condensed 700 白色数字递增计数：“4 hr”“emergency response, guaranteed” · “6,400”“repairs completed” · “2,100”“systems installed” · “4.9”“from 268 reviews”。下方一行白色 18px 承诺：“If we miss the window, the diagnostic is free. It's in writing on every quote.”。右侧：锅炉房照片（干净的设备间，新的空气处理机）置于 6px 边框内，宽 40%，悬浮并越过区块底边进入下一区块（重叠 -48px）。
-   布局：左侧数据 2×2 网格，右侧照片；移动端数据堆叠，照片内联显示且无重叠。
-   动效：进入时数字在 900ms 内递增计数；照片上移 16px。
-7. **补贴说明** — 白色区块。Eyebrow“REBATES”（ember）；标题“Three places the price comes down.”。三张编号步骤卡片（细线边框，大号青色步骤数字 01/02/03）：01“Utility rebate”——“Most regional utilities pay back part of a high-efficiency swap. Sample: up to $400 back on a qualifying AC. We file the paperwork with your invoice.”；02“Manufacturer seasonal offer”——“Equipment makers run spring and fall promotions — sample: up to $900 off a complete system during the fall campaign. We show you the current sheet with the quote.”；03“Tax credit”——“High-efficiency installs may qualify for a federal credit of up to 30% of the equipment cost. Confirm with your tax preparer — we hand over the spec sheets they'll want.”。页脚注释位于冰色调面板，13px：“Amounts shown are illustrative samples, not offers. Rebates change by season, utility and equipment — your written quote lists what's live right now.”
-   布局：三张卡片一行（900px 以下 1 列）；步骤数字为 Barlow Condensed 700 青色，44px。
-   动效：卡片以 80ms 错峰上移 16px。
-8. **技术人员（Technicians）** — 暖白色区块。眉题 'THE PEOPLE AT THE DOOR'（青色）；标题 'Background-checked, certified, and on time.' 三张卡片，每张配一张 3:4 肖像（生成的虚构技术人员），姓名用 Barlow Condensed 700 20px 墨色，职位用钢色 13px，两个文字标签（无徽章图形）：'[FOUNDER]' — 'Founder & master technician' — '[EXPERIENCE] in the field' — 标签 'EPA-certified refrigerant handling'、'Gas systems'；'Dev Ranganathan' — 'Senior installer' — 'Heat pumps and mini-splits, 11 years' — 标签 'Duct design'、'Mini-splits'；'Lu Chen' — 'Diagnostics lead' — 'Finds the failure others miss' — 标签 'Indoor air quality'、'Controls & thermostats'。每张肖像下方一行 14px 钢色引语：例如 'Measure twice, charge once.' / 'The ducts are half the system.' / 'Comfort is a data problem.'
-   布局：三张卡片一行（900px 以下为 1 列）；肖像按 3:4 裁剪，顶部圆角 6px。
-   动效：卡片上升 16px，错开 90ms。
-9. **评价（Reviews）** — 白色区块。眉题 'NEIGHBORS'；标题 'What the street says.' 三张引语卡片（暖白色、细线、青色引号）：五行青色星星；16px 墨色引语；页脚 13px 钢色。'Furnace died on the coldest night of the year. Tech at 9 p.m., new board installed, house warm by midnight. The 4-hour promise is real.' — Gwen A.，[CITY]，紧急维修。'The sizing helper said 2.5 tons; the load calc on site said 2.5 tons. First company that didn't try to sell me five.' — Tomas W.，Alder Junction，整套系统。'Comfort Club tune-up found a cracked heat exchanger under warranty. They handled the whole claim — I paid $0.' — Riya K.，Foxglove，套餐会员。
-   布局：三张卡片一行；桌面端中间卡片上浮 12px。
-   动效：卡片上升 16px，错开 90ms。
-10. **预约表单（Booking form）** — 深蓝色区块。眉题 'BOOK A VISIT'（青色）；标题 'Pick a window. We'll confirm by phone.' 表单位于白色面板中（max-width 720px，32px 内边距）：服务需求（分段控件，选中时为余烬色：'Emergency — no heat/AC' / 'Estimate for a new system' / 'Tune-up or repair'）；姓名（必填）、电话（tel，必填）、街道地址（必填）；城镇下拉：'[CITY]'、'Alder Junction'、'Foxglove'、'Milldam'、'Rookfield North'、'Stony Hollow'；时间窗口（分段：'Morning 8–12' / 'Afternoon 12–4' / 'Any'）；备注文本域占位符 'e.g. upstairs never cools, unit is 16 years old'。余烬色胶囊提交按钮 'Request the visit'。校验：缺失必填字段显示 2px 余烬色边框和 13px 余烬色提示；不使用浏览器原生弹窗。成功状态替换表单：青色 CheckCircle2、'Got it, [name].' 用 Barlow Condensed 700、'Emergency requests: we call back within 15 minutes, day or night. Everything else: the office confirms your window within one business day. This demo stores the request in this browser only.' 以及一个描边胶囊按钮 'Book another'。持久化到 localStorage。
-   布局：桌面端字段行两列（姓名+电话、地址+城镇），分段控件和文本域占满整宽；移动端 1 列，底部内边距 96px，确保吸底栏不会遮住提交按钮。
-   动效：成功状态交叉淡入并上升 12px；对勾弹出 1.15×。
-11. **页脚（Footer）** — 深海军蓝区块。第 1 列：拨号标志 + [BRAND] 用 Barlow Condensed 700 白色；13px #9FB0C6 行 '42 Kiln Yard Road, Unit 2, [CITY]'、'License #HV-20417 · insured'、'Mon–Sat 7a–6p · emergency line always on'。第 2 列 'Services'：锚点 Services、Sizing helper、Plans、Technicians。第 3 列 'Talk to us'：[PHONE] 用青色（tel:），余烬色胶囊按钮 'Book now'。底部细线行：'[BRAND] · Sample site for a template — all prices, rebates and reviews invented' 用 12px #6B7C93，加上可选的 [CREDIT] 链接。移动端吸底栏（768px 以下）：固定底部海军蓝 96% + 模糊，余烬色胶囊按钮 'Call [PHONE]'（tel:）和青色描边胶囊按钮 'Book now'（锚点），安全区内边距。
-   布局：页脚网格桌面端 4/4/4 到移动端 1 列；768px 以下 body 底部内边距 80px。
+### [BRAND] — [CITY]冷暖空调专家 (`index.html`)
+1. **急修横幅与顶栏** — 顶部通栏急修横幅（极深海蓝底、高 40px，390px 下保持单行）：余烬红 `AlertTriangle` 图标、14px 白色文案「24/7 全天候急修专线 — [CITY]全域 4 小时内上门：」及冰晶青 [PHONE]（`tel:`）；最右侧为 12px 深色底钢青灰提示「本周优先响应制冷急修来电。」下方顶栏（深海军蓝、高 76px）：左侧为深海军蓝方形半余烬红半冰晶青表盘徽标配 Barlow Condensed 700 大写 20px 白色 [BRAND]；中间锚点导航「服务项目」、「选型助手」、「维保套餐」、「技师团队」；右侧为余烬红按钮「立即预约」与冰晶青电话胶囊（`Phone` 图标 + [PHONE]，`tel:`）。390px 下横幅隐藏季节提示保持单行，顶栏展示徽标 + 品牌名、电话图标按钮与菜单按钮（热区不少于 44px），导航收进深海军蓝下拉菜单。
+   布局：急修横幅与顶栏作为一个整体吸顶（sticky），首屏紧接下方。深海军蓝底上全部文字满足 AA 级对比度。
+   动效：横幅底色在极深海蓝与 `#0E1F33` 之间以 3s 缓动往复微变；减弱动效下暂停。
+2. **带表盘的首屏** — 深海军蓝首屏（桌面端 `88vh` / 移动端 `640px`）。左侧（1–7 栏）：冰晶青眉标「采暖与制冷 — [CITY]及周边 30 英里」；Barlow Condensed 700 大写白色 H1「冷暖两季，一家搞定。」；`#C9D6E8` 段落「[FOUNDER] 当年开着一辆工程车创立了 [BRAND]，立下的规矩沿用至今：先讲清系统原理，再谈买不买。[EXPERIENCE]下来——累计维修 6,400 次、安装 2,100 套系统，268 位邻居打出 4.9 分。」；双行动按钮：余烬红「预约上门」（锚至表单）与冰晶青描边「我家适合多大系统？」（锚至选型助手）；下方半透明海蓝底 12px 白色大写资质芯片行：「EPA 认证冷媒操作」·「执业执照 #HV-20417」·「当日上门诊断」。右侧（8–12 栏）：首屏摄影（暮色现代住宅旁洁净的空调外机与温暖窗光），6px 圆角画框，左下角叠压一张 140px SVG 温度表盘浮动卡片，指针微微摆动。
+   布局：12 栏网格，表盘卡片自照片角外探 `-20px`；移动端照片置于文案下方、全宽 4:3，表盘叠压在照片右上角。
+   动效：照片在 700ms 内从 `scale 1.04` 缓落至 `1`；文案以 80ms 错峰上升 16px；表盘指针以 4s 周期摆动 `±4°`。
+3. **冷暖服务项目** — 暖浅灰白区块。余烬红眉标「服务项目」，标题「左侧供暖，右侧制冷。」一行四张卡片，各配顶部色条：「采暖炉与供热」（余烬红顶条、`Flame` 图标）——「燃气与电采暖系统的维修、换新及热泵改造。上门检测费 $89，确认维修即全额免除。」——芯片「当日备件」、「一氧化碳安全检测」；「空调与制冷」（冰晶青顶条、`Snowflake` 图标）——「中央空调与分体多联机维修换新，全程测量风道静压，确保新机真正匹配现有风管。」——芯片「冷媒检漏追踪」、「无风管分体安装」；「室内空气质量」（白色顶条、`Wind` 图标）——「按房屋实际换气需求配比的除湿、过滤与新风系统，绝不照目录盲卖。」——芯片「HEPA 旁通净化」、「全屋加湿系统」；「年度维保套餐」（深海军蓝顶条、`Wrench` 图标）——「每年两次深度保养、优先排单与维修 85 折，下方完整透明对比。」——芯片「查看套餐对比」锚至对比区。卡片正文为纯白底 15px 墨蓝字、2px 圆角、细线灰蓝边框；底部链接按卡片冷暖属性着色，文案「预约此项」锚至表单。
+   布局：4 栏网格（1024px 以下 2×2，640px 以下单栏）；顶部色条高 4px。
+   动效：卡片以 70ms 错峰上升 16px；入场后顶部色条在 400ms 内从 0 展开至全宽。
+4. **系统容量选型助手** — 深海军蓝区块，本页核心亮点。冰晶青眉标「系统选型助手」，标题「我家适合多大系统？」，`#9FB0C6` 副导语「输入三项信息，立刻给出一句人话建议。这是估算起点——正式报价前我们仍会现场实测负荷。」左侧 7 栏白色控件面板：1)「供暖与制冷建筑面积」——滑块 600–4,000 平方英尺，默认 1,850，实时大号窄体读数；2)「气候带」——内联 SVG 三带抽象地图选择器（温和夏季 / 四季分明 / 炎热夏季），选中带填充冰晶青，[CITY] 圆点保持可见；3)「房屋保温状况」——三枚芯片：「老旧易漏风」、「保温良好」、「新建严密」。右侧 5 栏极深海蓝结果面板：复用结果温度表盘（指针按 1–5 冷吨映射，点亮冰晶青弧段）；冰晶青眉标「你的估算起点」；Barlow Condensed 700 冰晶青大号容量读数（如「3.0 制冷吨 · 36,000 BTU 制冷量」）；600 字重白色机型行「双级变频系统」；三条 13px `#9FB0C6` 配白色数值的解释行：「气候带：四季分明 — 26 BTU / 平方英尺」、「保温状况：良好 — 无需修正」、「采暖参考：本区采暖炉约按 40 BTU / 平方英尺估算」；12px 脚注「基于行业经验法则的参考估算。正式方案以现场逐房 Manual-J 级负荷测算为准。」；底部余烬红按钮「预约免费上门评估」。结果随操作实时重算并本地保存。
+   布局：桌面端 7/5 分栏；移动端结果面板叠于控件下方；结果面板内表盘宽 120px。
+   动效：数值变更时指针 600ms 补间指向新刻度；容量数字 200ms 过渡；解释行轻移 8px 淡入；全程无布局跳动。
+5. **维保套餐透明对比** — 纯白区块。冰晶青眉标「维保套餐」，标题「年度保养，明码对比。」三张套餐卡片（暖浅灰白底、细线灰蓝边框、28px 内边距；中间卡片采用深海军蓝底配白字与冰晶青「最多人选」芯片）：「单季巡检」——「$149 / 年」——「任选供暖季或制冷季一次精密保养，含 21 项巡检清单与滤网更换。」；「舒心会员」——「$249 / 年」——「冷暖两季各一次保养、优先排单、维修享 85 折，且永久免收上门检测费。」；「全包守护」——「$389 / 年」——「包含舒心会员全部权益，另加常规维修配件保障及全时段零加班费——哪怕凌晨两点。」卡片下方附权益对照矩阵（行项：精密保养 ×1/×2/×2、优先排单 —/✓/✓、维修 85 折 —/✓/✓、配件保障 —/—/✓、免加班费 —/—/✓；勾选采用冰晶青 `CheckCircle2`）。底部冰晶浅蓝 14px 算账说明：「单独购买两次保养外加一次 $89 上门检测合计 $338——而舒心会员只要 $249。账算明白，就是最好的说服力。」
+   布局：三栏并排（900px 以下单栏，矩阵支持横向滚动）；矩阵行以细线灰蓝分隔。
+   动效：桌面端中间主推卡片向上抬升 12px；矩阵入场时勾选图标以 50ms 错峰轻弹 `1.15×`。
+6. **信任数据与承诺** — 刻意采用整块余烬红（`#FF4D2E`）实底配纯白文字，呼应采暖温度。白色眉标「邻居留下我们号码的理由」，标题「每句承诺，背后都有数字。」四组 Barlow Condensed 700 白色滚数统计：「4 小时」「急修上门时限保障」·「6,400」「累计完成维修」·「2,100」「累计安装系统」·「4.9」「来自 268 条邻里评价」。下方一行 18px 白色硬承诺：「若未能在约定窗口到达，当次检测费全免。白纸黑字写进每一份报价单。」右侧为设备间实拍图（整洁机房与新装空气处理机），6px 圆角框、占 40% 宽，向下越过区块底边探入下一区块（重叠 `-48px`）。
+   布局：左侧 2×2 数据网格，右侧配图；移动端数据纵向堆叠，照片正常文档流排布不重叠。
+   动效：入场时数字 900ms 递增滚数；照片轻升 16px。
+7. **补贴与优惠拆解** — 纯白区块。余烬红眉标「补贴减免」，标题「三处可以省下来的钱。」三张编号步骤卡（细线灰蓝边框、大号 44px Barlow Condensed 700 冰晶青序号 `01/02/03`）：`01`「公用事业节能补贴」——「多数地区能源公司会为高能效设备换新发放返现。示例：符合条件的空调最高返还 $400，我们随发票一并代填申请材料。」；`02`「厂商换季促销」——「设备厂商常在春秋推出季节优惠——示例：秋季活动期间整套系统最高立减 $900。报价时直接附上当期清单。」；`03`「联邦节能税收抵免」——「高能效安装项目可能符合最高达设备费用 30% 的税收抵免。具体请与税务师确认，我们会备齐所需的全套能效规格单。」底部冰晶浅蓝 13px 注释：「以上金额仅为示例参考，并非正式要约。实际补贴随季节、当地能源公司与机型变动，书面报价单将列明当期有效政策。」
+   布局：三栏并排（900px 以下单栏）；步骤大号数字 44px。
+   动效：卡片以 80ms 错峰上升 16px。
+8. **上门技师团队** — 暖浅灰白区块。冰晶青眉标「上门敲门的人」，标题「背调齐全、持证上岗、准点到达。」三张卡片，每张配 3:4 棚拍肖像（虚构技师）、Barlow Condensed 700 20px 墨蓝姓名、13px 钢青灰职务与两枚纯文字技能芯片（不用勋章图标）：「[FOUNDER]」——「创始人兼首席技师」——「一线从业 [EXPERIENCE]」——芯片「EPA 认证冷媒操作」、「燃气采暖系统」；「周德伟」——「资深安装主管」——「热泵与无风管分体机 11 年经验」——芯片「风道系统设计」、「分体多联机」；「陈露」——「故障诊断主管」——「专治别人查不出的疑难故障」——芯片「室内空气质量」、「温控与自控系统」。肖像下方配一句 14px 钢青灰技师口头禅，例如：「量两次，只加一次冷媒。」/「风管好坏决定了一半体验。」/「舒不舒服，归根结底是数据问题。」
+   布局：三栏并排（900px 以下单栏）；肖像 3:4 裁切，顶部圆角 6px。
+   动效：卡片以 90ms 错峰上升 16px。
+9. **邻里真实口碑** — 纯白区块。眉标「街坊评价」，标题「听听邻居怎么说。」三张引用卡片（暖浅灰白底、细线灰蓝边框、冰晶青引号）：顶部五颗冰晶青星标、16px 墨蓝正文、13px 钢青灰署名。「全年最冷那一晚采暖炉罢工了。晚上九点技师到位，换好主板，午夜前屋里就暖了。4 小时承诺是真的。」——温女士，[CITY]，急修服务。「选型助手算出来 2.5 吨，现场逐房负荷算下来也是 2.5 吨。这是第一家没硬推我买 5 吨大机器的公司。」——唐先生，赤杨路口，整套换新。「舒心会员例行保养查出质保期内的换热器裂纹，全程帮我走完厂商理赔——我一分钱没花。」——林女士，狐铃镇，套餐会员。
+   布局：三栏并排；桌面端中间卡片向上抬升 12px。
+   动效：卡片以 90ms 错峰上升 16px。
+10. **预约上门表单** — 深海军蓝区块。冰晶青眉标「预约上门」，标题「挑个时间段，我们电话确认。」白色面板（`max-width: 720px`、内边距 32px）：服务需求分段控件（选中呈余烬红：「急修 — 无暖气/无制冷」/「新系统免费估价」/「常规保养或维修」）；姓名（必填）、电话（`tel`，必填）、街道地址（必填）；所在片区下拉框：`[CITY]`、「赤杨路口」、「狐铃镇」、「磨坊坝」、「青岩北苑」、「石溪谷」；偏好上门时段分段控件：「上午 8–12 点」/「下午 12–4 点」/「任意时段」；备注多行输入框（占位符「例如：楼上一直凉不下来，机器已用 16 年」）。余烬红提交按钮「提交预约请求」。校验：缺失必填项显示 2px 余烬红边框与 13px 余烬红行内提示，不使用浏览器原生报错气泡。提交成功后替换为确认态：冰晶青 `CheckCircle2`、Barlow Condensed 700 标题「收到，[name]。」、说明「急修需求：不论昼夜 15 分钟内回电；其余预约：客服将在一个工作日内致电确认上门窗口。本演示仅将请求保存在当前浏览器本地。」以及描边按钮「再预约一次」。状态持久化至 `localStorage`。
+   布局：桌面端双列输入行（姓名+电话、地址+片区），分段控件与备注框通栏全宽；移动端单列排布并保留 96px 底部内边距，确保悬浮底栏绝不遮挡提交按钮。
+   动效：成功态以 12px 轻升交叉淡入；勾选图标弹跳 `1.15×`。
+11. **页脚** — 极深海蓝区块。第一栏：表盘徽标 + Barlow Condensed 700 白色 [BRAND]；三行 13px `#9FB0C6` 信息：「[CITY]窑厂路 42 号 2 单元」、「执业执照 #HV-20417 · 已购商业责任险」、「周一至周六 7:00–18:00 · 急修专线全年无休」。第二栏「服务导航」：锚点链接「服务项目」、「选型助手」、「维保套餐」、「技师团队」。第三栏「联系我们」：冰晶青 [PHONE]（`tel:`）与余烬红「立即预约」按钮。底部细线行：12px `#6B7C93` 文案「[BRAND] · 模板示例站点——所有价格、补贴与评价均为虚构」以及可选的 [CREDIT] 链接。移动端悬浮底栏（768px 以下）：固定于屏幕底部的 96% 透明深海军蓝毛玻璃条，含余烬红「致电 [PHONE]」（`tel:`）与冰晶青描边「立即预约」（锚点），预留安全区域内边距。
+   布局：桌面端 4/4/4 三栏网格，移动端单栏；768px 以下为 `body` 增加 `padding-bottom: 80px`。
    动效：无。
 
-## 资源
+## 素材
+- 图像：暮色空调外机首屏图。将 https://media.vibefather.ai/assets/a1fd975a-dcee-43b4-aa1c-2c72142544ae/hero-hvac.webp 下载至 `public/images/hero-hvac.webp`。Alt：「暮色下现代住宅旁一台洁净的空调室外冷凝机组。」作为首屏视觉锚点。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请在 `ASSETS.md` 中如实记录该署名。
+- 图像：设备机房实拍。将 https://media.vibefather.ai/assets/a1fd975a-dcee-43b4-aa1c-2c72142544ae/furnace-room.webp 下载至 `public/images/furnace-room.webp`。Alt：「整洁的设备间，配有崭新的空气处理机组与热水器。」用于信任数据区。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请在 `ASSETS.md` 中如实记录该署名。
+- 图像：技师肖像一（创始人）。将 https://media.vibefather.ai/assets/a1fd975a-dcee-43b4-aa1c-2c72142544ae/tech-1.webp 下载至 `public/images/tech-1.webp`。Alt：「身着素色深蓝工装的虚构暖通技师肖像。」用于 [FOUNDER] 技师卡片。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请在 `ASSETS.md` 中如实记录该署名。
+- 图像：技师肖像二。将 https://media.vibefather.ai/assets/a1fd975a-dcee-43b4-aa1c-2c72142544ae/tech-2.webp 下载至 `public/images/tech-2.webp`。Alt：「身着素色工装的虚构资深安装技师肖像。」用于第二位技师卡片。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请在 `ASSETS.md` 中如实记录该署名。
+- 图像：技师肖像三。将 https://media.vibefather.ai/assets/a1fd975a-dcee-43b4-aa1c-2c72142544ae/tech-3.webp 下载至 `public/images/tech-3.webp`。Alt：「身着素色工装的虚构故障诊断技师肖像。」用于第三位技师卡片。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请在 `ASSETS.md` 中如实记录该署名。
+- 图像：风管安装细节。将 https://media.vibefather.ai/assets/a1fd975a-dcee-43b4-aa1c-2c72142544ae/install-detail.webp 下载至 `public/images/install-detail.webp`。Alt：「崭新的镀锌金属风管与风口安装工艺细节。」作为服务区背景或补贴区辅助细节图。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请在 `ASSETS.md` 中如实记录该署名。
+- 图标：仅通过 `lucide-react` 使用 Lucide (ISC) 图标，且严格限定在初始化配置所列清单内，不使用其他图标来源。
+- 字体：通过 `@fontsource/barlow-condensed` 与 `@fontsource/barlow` 自托管 Barlow Condensed (OFL) 与 Barlow (OFL)；禁止从 CDN 加载字体。
 
-- 图片：黄昏时分的主视觉冷凝器。将 https://media.vibefather.ai/assets/a1fd975a-dcee-43b4-aa1c-2c72142544ae/hero-hvac.webp 下载到 public/images/hero-hvac.webp。替代文本：'A clean air-conditioner condenser beside a modern home at dusk.' 主视觉的视觉锚点。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请在 ASSETS.md 中记录该确切署名。
-- 图片：设备间。将 https://media.vibefather.ai/assets/a1fd975a-dcee-43b4-aa1c-2c72142544ae/furnace-room.webp 下载到 public/images/furnace-room.webp。替代文本：'A tidy utility room with a new air handler and water heater.' 用于信任带。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请在 ASSETS.md 中记录该确切署名。
-- 图片：技师肖像一（创始人）。将 https://media.vibefather.ai/assets/a1fd975a-dcee-43b4-aa1c-2c72142544ae/tech-1.webp 下载到 public/images/tech-1.webp。替代文本：'Portrait of a fictional HVAC technician in a plain navy uniform.' 用于 [FOUNDER] 技师卡片。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请在 ASSETS.md 中记录该确切署名。
-- 图片：技师肖像二。将 https://media.vibefather.ai/assets/a1fd975a-dcee-43b4-aa1c-2c72142544ae/tech-2.webp 下载到 public/images/tech-2.webp。替代文本：'Portrait of a fictional senior installer in a plain work uniform.' 用于 Dev Ranganathan 卡片。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请在 ASSETS.md 中记录该确切署名。
-- 图片：技师肖像三。将 https://media.vibefather.ai/assets/a1fd975a-dcee-43b4-aa1c-2c72142544ae/tech-3.webp 下载到 public/images/tech-3.webp。替代文本：'Portrait of a fictional diagnostics technician in a plain work uniform.' 用于 Lu Chen 卡片。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请在 ASSETS.md 中记录该确切署名。
-- 图片：安装细节。将 https://media.vibefather.ai/assets/a1fd975a-dcee-43b4-aa1c-2c72142544ae/install-detail.webp 下载到 public/images/install-detail.webp。替代文本：'New galvanized ductwork and a fresh vent detail.' 服务带背景或返利带中的辅助细节图。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发；请在 ASSETS.md 中记录该确切署名。
-- 图标：Lucide（ISC），通过 lucide-react 包引入，仅限设置中列出的图标列表。不使用其他图标来源。
-- 字体：Barlow Condensed（OFL）和 Barlow（OFL），通过 @fontsource/barlow-condensed 和 @fontsource/barlow 自托管；不从 CDN 加载字体。
-
-## 不要做
-- 不使用真实的 HVAC 制造商、设备品牌名称、型号或保修计划；设备以通用方式描述（single-stage、two-stage、heat pump、mini-split）。
-- 不按名称使用真实公用事业公司、返利计划、税务表格或政府激励措施；返利金额为示例性样本，页面需说明这一点。
-- 不使用真实承包商、加盟商或认证徽章图形；[BRAND]、license #HV-20417、评价和城镇均为虚构样本数据，认证仅以纯文本形式出现。
-- 照片：设备上不得有可读的型号、品牌标记或文字；技师肖像为虚构人物，年龄和族裔多样，不 resemblance 任何真实个人。
-- 所有价格、容量数据和返利均为样本数据：将选型输出标注为经验法则起点，返利标注为示例性——绝不作为负荷计算、报价或要约。
-- 页面任何位置不得出现日期：页脚无年份、无版权年份、无绑定真实时钟的日期选择器；时间引用保持相对表述（'this week'、'within one business day'）。
-- 表单仅为本地样本：不提交到任何服务器、无 API、无分析、无电子邮件或日历服务。仅持久化到 localStorage，并验证恢复的数据。
-- 无后端、服务器代码、数据库或认证。通过单一构建命令输出静态文件到 dist/，小于 20 MB，Vite 的 base 为相对路径。
-- 仅通过 Fontsource 包自托管字体；绝不加载 Google Fonts、Adobe Fonts 或任何 CDN 样式表或脚本。
-- 生产环境无 source maps，不将 src/ 复制到 dist/。
-- 不使用 Unsplash、Pexels、Pixabay、Google Images、占位图服务或热链接文件；仅使用六张生成的图片和代码绘制的 SVG 图形。
-- 不做 SEO 工作：无 meta 描述、Open Graph 标签、JSON-LD、站点地图或关键词堆砌的标题。一个包含 [BRAND] 的普通标题和一个 favicon 就足够了。
-- 选型助手绝不能静默猜测：将系数表保留在 content.ts 中，并在屏幕上显示所使用的系数。
-- 无滚动劫持、页面视差、自定义光标或自动播放媒体；动效仅限于指定的揭示、表盘补间、计数递增和横幅脉冲，均遵循 prefers-reduced-motion。
-- 紧急横幅在 390px 宽度下保持一行，且绝不让粘性底栏遮挡预订表单的提交按钮。
-- 从 [BRAND] 和 [PHONE] 构建品牌派生字符串（存储键、tel: 链接），以便备用变量值不会留下默认品牌残留。
-- 每个内部链接都是文件名或页内锚点，绝不是裸目录；网站保持为单个 index.html。
+## 禁忌事项
+- 严禁出现真实暖通空调制造商、设备品牌名、型号编码或厂商质保项目；设备统一使用通用行业术语描述（单级定频、双级变频、热泵、分体多联机）。
+- 严禁具名提及真实公用事业公司、补贴项目、税务表格或政府激励计划；补贴金额为示例数值，并在页面明确说明。
+- 严禁使用真实工程商、连锁品牌或官方认证徽章图案；[BRAND]、执照号 `#HV-20417`、邻里评价与周边地名均为虚构示例数据，资质认证仅以纯文字呈现。
+- 照片要求：设备上不得出现可读型号、品牌标识或文字；技师肖像均为年龄与族裔多样的虚构人物，不得影射任何真实个人。
+- 所有价格、冷吨容量与补贴均为示例数据：明确标注选型结果为「经验法则估算起点」、补贴为「示例参考」，绝不冒充正式负荷计算、书面报价或要约。
+- 页面中绝不出现任何具体日期：页脚无年份、无版权年份、不使用绑定真实时钟的日期选择器；时间表述保持相对化（「本周」、「一个工作日内」）。
+- 表单仅作本地示例：不向服务器提交、无 API、无埋点统计、无邮件或日历对接；仅持久化至 `localStorage` 并在恢复时校验数据。
+- 无后端、无服务端代码、无数据库或身份认证。通过单条构建命令在 `dist/` 生成小于 20 MB 的静态文件，保持 Vite `base` 相对路径。
+- 仅通过 Fontsource 依赖包自托管字体；严禁加载 Google Fonts、Adobe Fonts 或任何 CDN 样式表与脚本。
+- 生产环境关闭 source map，不得将 `src/` 复制到 `dist/`。
+- 不得使用 Unsplash、Pexels、Pixabay、Google Images、占位图服务或外链热图；仅使用六张生成照片与代码绘制的 SVG 图形。
+- 不做 SEO 堆砌：不加 meta description、Open Graph 标签、JSON-LD、站点地图或关键词堆砌标题。含 [BRAND] 的简洁 `<title>` 与 favicon 即足够。
+- 选型助手绝不黑箱拍脑袋：必须将系数表保留在 `content.ts` 中，并在屏幕上如实展示所采用的各项系数。
+- 禁止滚动劫持、整页视差、自定义光标或自动播放媒体；动效严格限定于规范内的入场显隐、表盘补间、滚数与横幅微变，且全部尊重 `prefers-reduced-motion`。
+- 急修横幅在 390px 下必须保持单行，且移动端底部悬浮栏绝不能遮挡预约表单的提交按钮。
+- 所有品牌派生字符串（存储键、`tel:` 链接）必须由 [BRAND] 与 [PHONE] 动态派生，确保替换变量后不留默认品牌残余。
+- 所有站内链接均采用文件名或页内锚点，绝不使用裸目录；全站保持单一 `index.html`。
 
 ---
-— Prompt by VibeFather · https://vibefather.ai/t/hvac-heating-and-cooling-website · CC BY-NC 4.0 (non-commercial; commercial use needs a VibeFather Pro license) · Request removal: https://vibefather.ai/takedown
+— 提示词由 VibeFather 提供 · https://vibefather.ai/t/hvac-heating-and-cooling-website · CC BY-NC 4.0（非商业用途；商业用途需获得 VibeFather Pro 授权）· 申请下架：https://vibefather.ai/takedown

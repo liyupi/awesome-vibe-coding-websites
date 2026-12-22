@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/terminal-style-docs-site?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/terminal-style-docs-site/225a18de-afff-4c97-a66b-41f58f071275/webp.fbe56211f5.webp" width="100%" alt="Terminal-Style Docs Site — Dark Terminal-Style Documentation Site with Amber Accent and Keyboard Search built by Claude Opus 5.5"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/terminal-style-docs-site?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/terminal-style-docs-site?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 Amberterm is a three-page documentation template for an open-source command-line tool. It has a Getting started page, a Commands reference and a Configuration page. All three share one app shell: a fixed top bar, a left sidebar laid out like a file tree, and a right-hand "on this page" outline that highlights the heading you are reading. The background is near-black and a single amber accent marks links, the active page, focus rings and the blinking block caret. Headings, navigation and code use a monospace face. Longer explanations use a plain sans-serif so they stay easy to read.
 

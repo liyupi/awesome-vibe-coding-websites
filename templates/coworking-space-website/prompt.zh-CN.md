@@ -1,115 +1,116 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
 # 联合办公空间网站
 
-完全按照以下描述构建此网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
+请严格按照以下说明构建此网站。用你自己的值替换 [VARIABLES]；其余内容全部保持不变。
 
 ## 简介
-为 [SPACE] 打造的单页网站，[SPACE] 是位于 [CITY] 的一家 [DESKS] 桌位联合办公空间——[VIBE]。网站必须如实呈现这个空间：一张可交互的楼层地图，标注各区域的可用情况（示例状态）、三档会员方案、配套设施、支持客户端 RSVP 的社区活动、一条如实说明噪音情况的横条，以及一个会带上地图所选区域的参观预约表单。单页：index.html，包含各区块（#map、#plans、#amenities、#events、#tour）。一切都在浏览器中运行；不会向任何地方提交数据。
+为 [SPACE] 打造一个单页网站——一家位于 [CITY]、拥有 [DESKS] 个工位的联合办公空间，整体氛围 [VIBE]。网站需要坦诚呈现空间真实面貌：带分区可用工位（示例状态）的交互式平面图、三档会员方案、楼内配套设施、支持客户端 RSVP 报名的社区活动、实话实说的声学安静度提示带，以及能够承接平面图所选区域的预约参观表单。单页结构：`index.html`，包含区块 `#map`、`#plans`、`#amenities`、`#events`、`#tour`。所有功能均在浏览器端运行，不会向任何服务器提交数据。
 
-- 受众：正在物色桌位的自由职业者和小型团队：逃离家里的远程工作者、两人的初创团队、兼职做副业项目的人。他们想感受空间的噪音水平、看到真实定价，并在无需经历繁琐邮件流程的情况下预约参观。
-- 目标：预约参观。访客在十秒内看到空间、起价和地图；在两分钟内，他们已经悬停过地图、选好了方案并选定了参观日期。
-- 语气：温暖而就事论事，像社区经理的欢迎邮件。真实的数字（桌位、营业时间、价格）、坦诚的噪音说明、一个关于打印机的玩笑。
+- 目标受众：正在物色工位的自由职业者与小团队——想逃离居家办公的远程工作者、两人初创团队、利用业余时间做副业的独立开发者。他们想提前感受空间的安静程度、看到透明真实的报价，并且不用经历繁琐邮件来回就能约上参观。
+- 核心目标：促成参观预约。10 秒内，访客就能看到空间实景、起步价格与平面图入口；2 分钟内，他们已经悬停浏览了平面图、挑中了方案并选好了参观日期。
+- 语气风格：温暖而实事求是，就像社区经理发来的欢迎邮件。有真实具体的数字（工位数、开放时间、价格）、坦诚的噪音说明，外加一句关于打印机的小玩笑。
 
 ## 技术栈
 - 框架：Vite 5 + React 18 + TypeScript
 - 样式：Tailwind CSS 3.4
-- 库：react（MIT）、react-dom（MIT）、motion（motion.dev，从 'motion/react' 导入）（MIT）、lucide-react（MIT）、tailwindcss（MIT）、postcss（MIT）、autoprefixer（MIT）、vite（MIT）、@vitejs/plugin-react（MIT）、typescript（Apache-2.0）、@fontsource-variable/sora（OFL-1.1）、@fontsource-variable/albert-sans（OFL-1.1）
-- 构建：`npm run build` → 静态文件输出到 `dist/`。无后端、无服务端代码、无外部 API。
-- 设置：
-  - 使用 react-ts 模板通过 npm create vite@latest 脚手架创建。项目根目录下有一个 HTML 页面：index.html（入口 src/main.tsx）。
-  - vite.config.ts：base './'，plugins [react()]，build { outDir 'dist'，sourcemap false，assetsInlineLimit 0 }。不要将 src/ 复制到 dist/ 中。
-  - 通过 PostCSS 使用 Tailwind 3.4，content ['./index.html', './src/**/*.{ts,tsx}']。在 tailwind.config.ts 中，将设计（Design）下的每个颜色添加到 theme.extend.colors 中，使用 kebab-case 键名（offwhite、linen、card、walnut、bark、coral、coral-deep、sage、rule），并设置 fontFamily display ['Sora Variable', 'system-ui', 'sans-serif']、sans ['Albert Sans Variable', 'system-ui', 'sans-serif']。将 borderRadius DEFAULT 设为 12px，并添加 maxWidth { container: '1200px' }。
-  - 在 src/fonts.ts 中导入 '@fontsource-variable/sora' 和 '@fontsource-variable/albert-sans'；从入口文件导入 src/fonts.ts 和 src/index.css。
-  - 文件布局：src/content.ts（每个字符串、方案、设施、活动、区域、可用性种子、价格和图片路径，均带类型），src/lib/brand.ts（spaceSlug = [SPACE] 转为小写，并将每一段非字母数字字符替换为 '-'，emailDomain = 去掉连字符的 spaceSlug + '.com'），src/lib/storage.ts（安全的 localStorage 读写，包裹在 try/catch 中，键前缀为 spaceSlug + ':'），src/lib/floorplan.ts（带几何 id 的区域列表、跨刷新稳定的种子可用性计数、takenZones(zoneId) 确定性列表）。
-  - 状态：src/store/tour.ts 是一个小型外部存储（useSyncExternalStore），持有 { zoneId, name, email, day, rsvps: string[] }，持久化到 localStorage 键 spaceSlug + ':tour'。在地图上选择区域会写入 zoneId；参观表单和 RSVP 从中读取。
-  - 组件位于 src/components/：Header.tsx、Reveal.tsx（Motion whileInView 包装器）、Eyebrow.tsx、Footer.tsx；Hero.tsx、FloorMap.tsx（MapZone.tsx、ZoneTip.tsx）、Plans.tsx（PlanCard.tsx）、Amenities.tsx、Events.tsx（EventCard.tsx、RsvpButton.tsx）、NoiseStrip.tsx、TourForm.tsx（DayChips.tsx、Confirmed.tsx）。src/pages/Home.tsx 组合它们。
-  - 在首次构建之前，使用 curl -L -o 将资源（Assets）下列出的每张图片下载到 public/images/ 中，使用给定的确切文件名。构建本身从不获取任何内容。
-  - public/favicon.svg 如资源（Assets）下所述。index.html：lang en，<meta name='theme-color' content='#F8F6F1'>，<link rel='icon' href='./favicon.svg' type='image/svg+xml'>，<title>[SPACE] — Coworking in [CITY]</title>。
-  - 在项目根目录下按资源（Assets）下所述编写 ASSETS.md。
-  - dist/ 包含 index.html、带哈希的 JS/CSS、woff2 字体、favicon.svg 和六张图片。保持在 10 MB 以下。
+- 依赖库：react (MIT)、react-dom (MIT)、motion (motion.dev，从 `'motion/react'` 导入) (MIT)、lucide-react (MIT)、tailwindcss (MIT)、postcss (MIT)、autoprefixer (MIT)、vite (MIT)、@vitejs/plugin-react (MIT)、typescript (Apache-2.0)、@fontsource-variable/sora (OFL-1.1)、@fontsource-variable/albert-sans (OFL-1.1)
+- 构建：`npm run build` → 在 `dist/` 中输出静态文件。无后端、无服务端代码、无外部 API。
+- 项目配置：
+  - 使用 `npm create vite@latest` 的 `react-ts` 模板初始化项目。项目根目录仅有一个 HTML 页面：`index.html`（入口 `src/main.tsx`）。
+  - `vite.config.ts`：`base: './'`，`plugins: [react()]`，`build: { outDir: 'dist', sourcemap: false, assetsInlineLimit: 0 }`。不要将 `src/` 复制到 `dist/`。
+  - 通过 PostCSS 使用 Tailwind 3.4，`content: ['./index.html', './src/**/*.{ts,tsx}']`。在 `tailwind.config.ts` 中，将“设计规范”下的所有颜色以短横线命名键添加到 `theme.extend.colors`（`offwhite`、`linen`、`card`、`walnut`、`bark`、`coral`、`coral-deep`、`sage`、`rule`），并配置 `fontFamily`：`display: ['Sora Variable', 'system-ui', 'sans-serif']`，`sans: ['Albert Sans Variable', 'system-ui', 'sans-serif']`。将 `borderRadius.DEFAULT` 设为 `12px`，并添加 `maxWidth: { container: '1200px' }`。
+  - 在 `src/fonts.ts` 中导入 `'@fontsource-variable/sora'` 和 `'@fontsource-variable/albert-sans'`；在入口文件中导入 `src/fonts.ts` 和 `src/index.css`。
+  - 文件结构：`src/content.ts`（所有文案、会员方案、设施、活动、分区、可用工位种子数据、价格与图片路径，均带类型定义）、`src/lib/brand.ts`（`spaceSlug` = 将 [SPACE] 转为小写并将连续非字母数字字符替换为 `'-'`，`emailDomain` = 去掉连字符的 `spaceSlug` + `'.com'`）、`src/lib/storage.ts`（用 `try/catch` 包裹的安全 `localStorage` 读写，键名以 `spaceSlug + ':'` 为前缀）、`src/lib/floorplan.ts`（含几何 ID 的分区列表、跨刷新稳定的种子可用数量，以及确定性的 `takenZones(zoneId)` 列表）。
+  - 状态管理：`src/store/tour.ts` 是一个轻量级外部 store（`useSyncExternalStore`），保存 `{ zoneId, name, email, day, rsvps: string[] }`，持久化至 `localStorage` 键 `spaceSlug + ':tour'`。在平面图上选中某个区域会写入 `zoneId`，参观表单和活动 RSVP 均从中读取。
+  - `src/components/` 中的组件：`Header.tsx`、`Reveal.tsx`（Motion `whileInView` 封装）、`Eyebrow.tsx`、`Footer.tsx`；核心区块组件：`Hero.tsx`、`FloorMap.tsx`（`MapZone.tsx`、`ZoneTip.tsx`）、`Plans.tsx`（`PlanCard.tsx`）、`Amenities.tsx`、`Events.tsx`（`EventCard.tsx`、`RsvpButton.tsx`）、`NoiseStrip.tsx`、`TourForm.tsx`（`DayChips.tsx`、`Confirmed.tsx`）。由 `src/pages/Home.tsx` 组合。
+  - 首次构建前，使用 `curl -L -o` 将“素材”下清单中的每张图片按指定文件名下载到 `public/images/`。构建过程本身绝不发起网络请求。
+  - 按“素材”说明创建 `public/favicon.svg`。`index.html` 配置：`lang="en"`、`<meta name='theme-color' content='#F8F6F1'>`、`<link rel='icon' href='./favicon.svg' type='image/svg+xml'>`、`<title>[SPACE] — [CITY]联合办公空间</title>`。
+  - 按“素材”说明在项目根目录编写 `ASSETS.md`。
+  - `dist/` 中包含 `index.html`、带哈希的 JS/CSS、woff2 字体、`favicon.svg` 以及 6 张图片，总体积控制在 10 MB 以内。
 
 ## 变量
-- [SPACE] — 空间名称（默认：“The Print Works”）。虚构的联合办公空间名称。用于字标、标题、页脚、电子邮件（hello@ + 不含连字符的 spaceSlug + .com）以及 localStorage 键。绝不是真实的空间或品牌。
-- [CITY] — 城市（默认：“Philadelphia, Pennsylvania”）。空间所在的城市。用于主视觉区、活动的街区行以及页脚。真实城市可以；街道是虚构的。
-- [DESKS] — 工位数量（默认：“40”）。工位总数，以数字表示。驱动主视觉区的信息条、地图的区域容量以及方案的可用性行。保持在 15–80 之间。
-- [VIBE] — 氛围短语（默认：“warm, plant-heavy and quietly busy”）。一个描述氛围的小写短语。驱动主视觉区的文案行、噪音信息条的坦诚表达以及参观表单的安抚语。
-- [CREDIT] — 在页脚保留一个小型“Template by VibeFather”链接，指向 https://vibefather.ai/t/coworking-space-website（默认：是；删除此行即可移除）
+- [SPACE] — 空间名称（默认值：“印厂工坊”）。虚构的联合办公空间名称。用于文字标识、标题、页脚、邮箱（`hello@` + 去除连字符的 `spaceSlug` + `.com`）以及 `localStorage` 键名。切勿使用真实空间或品牌名称。
+- [CITY] — 所在城市（默认值：“费城，宾夕法尼亚州”）。空间所在城市。用于首屏、社区活动街区描述与页脚。可使用真实城市，街道地址须虚构。
+- [DESKS] — 工位总数（默认值：“40”）。以纯数字表示的总工位数。驱动首屏信息条、平面图各区容量及会员方案可用工位说明。建议保持在 15–80 之间。
+- [VIBE] — 空间氛围短语（默认值：“温暖明亮、绿植充盈且安静专注”）。描述空间氛围的短语。驱动首屏导语、声学提示带的坦诚文案以及参观表单的安心提示。
+- [CREDIT] — 在页脚保留一个轻量的「Template by VibeFather」链接，指向 https://vibefather.ai/t/coworking-space-website（默认值：yes；删除此行即可移除）
 
-“页面与区块”下的文案是为默认值编写的。如果你的值不同，请为它们重写每个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块作为键，以便之后无需改动组件即可替换内容。
+「页面与区块」下的文案按默认值撰写。如果你的变量值不同，请相应重写所有标题、段落、标签与图片说明——保持相同篇幅、语气和结构。布局、配色、字体与动效保持如下规范不变。
+将所有文案、图片路径和链接集中存放在同一个内容文件（例如 `src/content.ts`）中并按区块索引，以便日后无需改动组件即可替换内容。
 
-## 设计
-### 颜色（Colors）
-- 米白（Offwhite）`#F8F6F1` — 全站页面背景。
-- 亚麻色（Linen）`#EFEAE0` — 交替区块背景（设施、活动）、悬停填充、标签。
-- 卡片白（Card）`#FFFFFF` — 方案卡片、活动卡片、参观面板、确认信息。
-- 胡桃木色（Walnut）`#3E3227` — 主文字色：标题、正文、主按钮、焦点环。
-- 树皮色（Bark）`#71614F` — 次要文字、说明文字、眉题、区域标签的默认状态。
-- 珊瑚色（Coral）`#E2654A` — 唯一强调色：选中区域、价格、RSVP 勾选、焦点环细节、参观按钮。
-- 深珊瑚色（Coral Deep）`#C24E35` — 悬停和按下状态。
-- 鼠尾草绿（Sage）`#7E9070` — 低调的第二色：可用性圆点、“已包含”勾选、方案亮点。
-- 分隔线色（Rule）`#E0D9CC` — 1px 细线、卡片边框、输入框边框、平面图线条。
+## 设计规范
+### 配色
+- 暖米白 `#F8F6F1` — 全站主背景色。
+- 亚麻浅灰 `#EFEAE0` — 交替区块背景色（设施配套、社区活动）、悬停填充、标签芯片。
+- 纯白卡片 `#FFFFFF` — 方案卡片、活动卡片、参观预约面板、确认面板。
+- 胡桃深棕 `#3E3227` — 主文字色：标题、正文、主按钮、焦点环。
+- 树皮暖褐 `#71614F` — 辅助文字、图注、眉标、平面图分区默认标签色。
+- 珊瑚橙红 `#E2654A` — 唯一强调色：选中区域、价格、RSVP 勾选、焦点细节、预约按钮点缀。
+- 深珊瑚红 `#C24E35` — 悬停与按压状态。
+- 鼠尾草绿 `#7E9070` — 静谧第二辅助色：可用工位圆点、「包含项目」勾选、方案亮点。
+- 细线灰米 `#E0D9CC` — 1px 细分割线、卡片边框、输入框边框、平面图线稿。
 
-### 字体排印（Typography）
-- 展示字体：H1、H2、H3、方案名称、活动标题、字标：Sora（OFL），字重 600/700
-- 文本与界面：正文、眉题、按钮、表单字段、说明文字；价格和可用性使用等宽数字：Albert Sans（OFL），字重 400/600/700
+### 字体排版
+- 展示标题：H1、H2、H3、方案名称、活动标题、品牌文字标识：Sora (OFL)，字重 600/700
+- 正文与界面：正文、眉标、按钮、表单字段、图注；价格与可用工位数采用等宽数字（tabular numerals）：Albert Sans (OFL)，字重 400/600/700
 
-### 布局与动效（Layout & motion）
-- 间距：8px 基准单位。容器最大宽度 1200px，居中，侧边内边距桌面端 48px、平板端 32px、640px 以下 20px。12 列网格，列间距 24px。区块垂直内边距桌面端 96px、1024px 以下 72px、640px 以下 56px。字号阶梯：H1 clamp(42px, 6.2vw, 78px) Sora 700，行高 1.04；H2 clamp(28px, 3.8vw, 46px) Sora 700；H3 21px Sora 600；导语 Albert Sans 400 17.5px / 1.65 Walnut 90% 不透明度；正文 15.5px / 1.7（最大宽度 64ch）；眉题 Albert Sans 700 12px 大写 字距 0.16em Bark；说明文字 13px Bark。按钮：高度 50px，Albert Sans 700 14px。主按钮：Walnut 填充，Card 文字。次按钮：1px Walnut 边框，Walnut 文字。输入框：高度 50px，1px Rule 边框，Card 填充，聚焦时 Walnut 边框。全局焦点环：2px Walnut 轮廓，偏移 3px。
-- 圆角：卡片、按钮、输入框、标签和照片均为 12px。仅胶囊、可用性圆点和 RSVP 勾选使用 999px。
-- 动效：缓动：--ease-out cubic-bezier(0.22, 0.61, 0.36, 1) 用于显现和区域过渡；--ease-io cubic-bezier(0.65, 0, 0.35, 1) 用于地图选择和参观切换。克制——这是一个办公空间推介。
-- 动效：显现：包裹在 <Reveal> 中的区块初始为 opacity 0、translateY(12px)，当 15% 可见时（Motion whileInView，viewport once）在 650ms 内以 --ease-out 落定。同级元素错开 70ms。
-- 动效：首屏：休息区照片从 1.04 缩放至 1.0，历时 2400ms；标题上升；起价数字跳动一次。
-- 动效：平面地图：区域默认以 Rule 描边、Bark 标签呈现；悬停时填充 Linen、上浮 1px 并显示可用性提示框（Sage 圆点“6 of 8 free”等宽数字）；区域内已占工位以暗色小方块显示；点击选中——区域以 12% Coral 填充并加 Coral 描边，图例更新；选择切换以 200ms --ease-io 交叉淡入淡出。平面图首次进入视口时绘制出现（stroke-dashoffset，1000ms）。
-- 动效：方案：推荐卡片永久上浮 6px；悬停时价格跳动 2px；“已包含”勾选错开 40ms。
-- 动效：活动：RSVP 将按钮切换为“Going ✓”（Sage 勾选绘制，300ms）并以等宽数字跳动递增计数；再次点击礼貌取消（悬停时显示“Maybe not”）。
-- 动效：参观表单：日期标签选中时填充 Walnut；无效提交抖动 4px 并显示内联标签；发送后切换为 Confirmed（300ms --ease-io）——一个绘制的平面图片段印章“TOUR BOOKED”从 -5deg 旋转至 -2deg，并回显所选区域（“Asking about: the mezzanine, 3 dedicated desks free”）。
-- 动效：链接：.link-draw 在悬停和 focus-visible 时以 280ms 生长出 1px currentColor 下划线。
-- 动效：prefers-reduced-motion: reduce —— 平面图直接以绘制完成状态渲染，无上浮、跳动、错开或印章；区域选择为即时颜色变化。在 index.css 中使用 CSS @media，并在组件中使用 Motion 的 useReducedMotion。
-- 图像：温暖的工作场所摄影，全部六张为本模板以统一风格制作：大窗户、浅色木材和植物、胡桃木色调配珊瑚色点缀——工位、休息区、电话亭和厨房角落，绝不出现人物（无面孔、无手、无屏幕保护程序是人的笔记本电脑）。无可读文字或标识。每张照片使用 object-fit cover，object-position 见 Assets 部分，12px 圆角，无阴影；Offwhite 背景上的照片加 1px Rule 轮廓。说明文字为 Albert Sans 13px Bark。代码绘制：平面图（线条区域、工位为小方块、门为弧线）、提示框、可用性圆点、印章、标签和 favicon。图标：仅使用 lucide-react，描边宽度 1.75。
+### 布局与动效
+- 间距：以 8px 为基准单位。容器最大宽度 1200px，居中对齐，两侧内边距桌面端 48px、平板端 32px、640px 以下 20px。12 列网格，列间距 24px。区块上下内边距桌面端 96px、1024px 以下 72px、640px 以下 56px。字号阶梯：H1 为 `clamp(42px, 6.2vw, 78px)` Sora 700、行高 1.04；H2 为 `clamp(28px, 3.8vw, 46px)` Sora 700；H3 为 21px Sora 600；导语为 Albert Sans 400 17.5px / 行高 1.65、胡桃深棕 90% 不透明度；正文为 15.5px / 行高 1.7（最大行宽 62ch）；眉标为 Albert Sans 700 12px 全大写、字距 0.16em、树皮暖褐；图注为 13px 树皮暖褐。按钮：高度 50px，Albert Sans 700 14px。主按钮：胡桃深棕填充，纯白卡片文字。次按钮：1px 胡桃深棕边框，胡桃深棕文字。输入框：高度 50px，1px 细线灰米边框，纯白卡片填充，聚焦时变为胡桃深棕边框。全局焦点环：2px 胡桃深棕轮廓线，偏移 3px。
+- 圆角：卡片、按钮、输入框、标签芯片与照片统一使用 12px。999px 仅用于胶囊标签、可用状态圆点和 RSVP 勾选按钮。
+- 动效：缓动曲线：`--ease-out` 为 `cubic-bezier(0.22, 0.61, 0.36, 1)` 用于显现与分区过渡；`--ease-io` 为 `cubic-bezier(0.65, 0, 0.35, 1)` 用于地图选中与参观表单切换。整体沉静从容——这是一份面向办公空间的真诚邀约。
+- 动效：滚动显现：包裹在 `<Reveal>` 中的区块初始为 `opacity: 0`、`translateY(12px)`，在 15% 可见时以 650ms `--ease-out` 落位（Motion `whileInView`，`viewport` 设为 `once`）。同级元素按 70ms 交错。
+- 动效：首屏：共享休息区照片在 2400ms 内从 `scale(1.04)` 缓落至 `1.0`；主标题向上浮现；起步价格轻跳一次。
+- 动效：交互式平面图：各分区默认以细线灰米描边与树皮暖褐标签呈现；悬停时填充亚麻浅灰、上浮 1px 并浮现可用工位提示气泡（鼠尾草绿圆点 + 等宽数字「8 个工位中剩 6 个空闲」）；分区内已占用工位以暗化小方块表示；点击选中后，分区以 12% 珊瑚橙红填充并加珊瑚橙红描边，图例同步更新，选中切换采用 200ms `--ease-io` 交叉淡变。首次进入视口时平面图线稿按 `stroke-dashoffset` 描边绘入（1000ms）。
+- 动效：会员方案：主推卡片常驻上浮 6px；悬停时价格微抬 2px；「包含项目」勾选按 40ms 交错显现。
+- 动效：社区活动：点击 RSVP 按钮切换为「已报名 ✓」（鼠尾草绿对勾绘制，300ms）并以等宽数字轻跳递增人数；再次点击礼貌取消（悬停显示「暂不参加」）。
+- 动效：参观预约表单：日期芯片选中时填充胡桃深棕；校验未通过提交时轻晃 4px 并显示行内提示；提交后在 300ms `--ease-io` 内切换至确认态——一枚手绘平面图局部印章「已约参观」从 `-5deg` 旋转落位至 `-2deg`，并回显所选区域（「意向区域：夹层静区，剩余 3 个固定工位」）。
+- 动效：链接：`.link-draw` 在悬停和 `focus-visible` 时用 280ms 生长出 1px `currentColor` 下划线。
+- 动效：`prefers-reduced-motion: reduce` —— 平面图直接完整呈现，禁用上浮、数字跳动、交错显现和印章旋转；分区选中变为即时切色。在 `index.css` 中使用 CSS `@media`，并在组件中结合 Motion 的 `useReducedMotion`。
+- 视觉与图像：温暖的办公空间实景摄影，全站 6 张图片均为本模板定制、画风高度统一：高大采光窗、浅色原木与茂盛绿植、胡桃木基调配珊瑚色点缀——涵盖工位、休息区、电话亭与茶水厨房角落，绝不出现人物（无面部、无手部、无带人物屏保的笔记本电脑）。画面中无可读文字或标牌。每张照片使用 `object-fit: cover` 并采用“素材”指定的 `object-position`，12px 圆角，无阴影；位于暖米白背景上的照片加 1px 细线灰米描边。图注采用 Albert Sans 13px 树皮暖褐。代码绘制元素：平面图（线稿分区、小方块工位、四分之一圆弧开门轨迹）、提示气泡、可用圆点、印章、标签芯片与 favicon。图标仅使用 `lucide-react`，描边宽度 1.75。
 
 ## 页面与区块
-### 空间（`index.html`）
-1. **内容文件与文案规则** — 以下所有文案均按默认值撰写（[SPACE] = The Print Works，[CITY] = Philadelphia, Pennsylvania，[DESKS] = 40，[VIBE] = warm, plant-heavy and quietly busy）。将每个字符串、价格和列表放入 src/content.ts 并从中渲染。若任何变量值不同，请重写 hero、plans、amenities、events、zones 和 tour 文案，使其对新空间具体且可信，同时保持相同的结构和数量（3 个方案、8 项设施、4 个活动、6 个地图区域、3 条噪音描述）。所有成员、主持人和可用性数字均为虚构；可用性在地图附近标注一次为“sample state”。方案：“Hot desk” $210/月或 $28/天“any free desk, locker included”；“Dedicated desk” $395/月“your desk, your monitor arms, 24/7”；“Private room (2–4)” $980/月“a door, a whiteboard, and a doorbell you can ignore”。营业时间：周一至周五 7:00–19:00，周六 9:00–15:00，周日休息（拥有专属办公桌的成员：24/7 门禁码）。区域（id · 名称 · 容量 · 预置空闲）：'lounge-hot' the lounge hot desks 8/6 free；'window-row' the window row (dedicated) 10/3 free；'mezzanine' the mezzanine (dedicated) 12/5 free；'booths' the phone booths 4/2 free；'studios' the two studios (private) 2/1 free；'kitchen' the kitchen table (hot) 4/4 free。活动（以星期命名，无日期）：'Tuesday · Not-a-networking breakfast' '8:30, kitchen — bagels and deliberate small talk, hosts: June'；'Wednesday · Silent co-working' 'two hours, mezzanine, headphones encouraged'；'Thursday · Show-and-tell' 'one member, ten minutes, zero decks allowed'；'Friday · Fix-it Friday' 'the community toolbox opens; bring the wobbly thing'。
-   布局：不适用
-   动效：不适用
-2. **页眉** — 左侧：字标“[SPACE]”（Sora 700 19px），下方为“Coworking · [CITY] · [DESKS] desks”（10px 大写 Bark），链接到 ./index.html。右侧导航（Albert Sans 600 14px）：“The floor” → #map，“Plans” → #plans，“Events” → #events，以及一个 Walnut 色的“Book a tour” → #tour。低于 820px：字标 + 导览按钮。
-   布局：粘性顶部，高度 72px，Offwhite/94% 模糊，Rule 边框。
-3. **Hero** — 两栏。左侧：眉题“COWORKING IN [CITY]”；H1“A good room” / “*to think in.*”；导语（最大宽度 520px）：“[SPACE] is [VIBE] — [DESKS] desks in a converted print works, plants that survive us, and coffee that deserves the mugs. Hot desks from $210 a month, days from $28.”；主按钮“Book a tour” → #tour 和次按钮“See the floor” → #map；三条带 Sage 勾号的快速事实：“Free trial day, no card”；“Month-to-month, leave anytime”；“Dogs: yes, distractible ones especially”。右侧：lounge-wide.webp（4:3），配文“The lounge, 9:40am — sample of an ordinary Tuesday”。在折叠线下方出现一个快速的“See the floor”提示（或迷你平面条），以便在十秒内发现平面图；照片与标题块顶部对齐；在移动端徽章整齐换行。
-   布局：Offwhite 背景，顶部垂直内边距 104px；左侧 6 列，右侧 5 列偏移 1。
-4. **交互式平面地图** — 区块 id='map'。眉题“THE FLOOR”和 H2“Pick where you''d sit.”。FloorMap：印刷厂的 SVG 平面图（viewBox 0 0 900 540）——六个区域为圆角线稿区域，办公桌为小方块（已占用办公桌填充 Bark 30%），门为四分之一弧开启，一个楼梯符号和一个指北针；悬停任何区域查看可用性工具提示；点击选择（填充 Coral 12%，Coral 描边，图例行更新为该区域的描述：“the mezzanine — 12 dedicated desks, 5 free (sample)”）。地图下方说明：“Availability is sample state for this template — the real space would show it live.” 侧面板（4 列）重述所选区域、其价格行和快捷方式“Tour this spot →” → #tour。低于 1024px 时地图整体水平滚动。
-   布局：Linen 背景。地图 8 列在 Card 上，带 Rule 边框；侧面板 4 列粘性顶部 96px。
-5. **会员方案** — 区块 id='plans'。眉题“PLANS”和 H2“Three ways to belong.”。PlanCards：1）“Hot desk”——“$210/mo”或“$28/day”——“Any free desk, morning pick of the lounge or kitchen table; locker included; Mon–Sat hours.”——“Included: wifi · coffee · lockers · printing (fair-use)”。2）“Dedicated desk”（特色，Coral 描边，标签“Most loved”）——“$395/mo”——“Your own desk in the window row or mezzanine, monitor arms welcome, 24/7 door code.”——“Everything in hot desk, plus: your desk · 24/7 · guest passes (2/mo)”。3）“Private room (2–4)”——“$980/mo”——“A door that closes, a whiteboard that fills, and a doorbell you can ignore; includes three desks.”——“Everything in dedicated, plus: the room · storage · 4 hours of meeting-room credit”。说明：“All month-to-month. Leave with a week''s notice and your plants go with you.”
-   布局：Offwhite 背景。三列 24px 间距；特色卡片上浮 6px，带 2px Coral 边框；勾号用 Sage；价格 Sora 700 34px 表格数字，日票替代价 15px Bark。
-6. **设施与噪音条** — 区块 id='amenities'。眉题“WHAT''S IN THE BUILDING”——八个带图标的设施瓷砖：Wifi“1 Gb up and down, tested weekly, bragged about monthly”；Phone“four phone booths, one famously quiet”；Printer“printer, scanner, and the community stapler (rarely lost)”；Coffee“locally roasted, bottomless, one decaf for the afternoons”；Lockers“lockers with keys that don''t copy themselves”；Utensils“a kitchen you''d cook in, and people who do”；Bike“bike racks inside the door and a pump”；Moon“24/7 codes for dedicated desks and rooms”。下方 NoiseStrip：“Sounds like:”三条诚实的描述——“The lounge: coffee-shop energy until 4, then quiet hour”；“The mezzanine: library rules, enforced by eyebrows”；“The booths: so quiet you can hear your own pitch”。噪音条有独立的视觉处理：逐区域的响度刻度，带 Sage 圆点，更大的文字，旁边是电话亭照片——不是单薄的附加物。
-   布局：Linen 背景。4x2 网格 16px 间距瓷砖在 Card 上；NoiseStrip 为细线分隔的三列条带。
-7. **社区活动** — 区块 id='events'。眉题“THIS WEEK, MOST WEEKS”和 H2“Community, scheduled gently.”。四个 EventCards：“Tuesday · Not-a-networking breakfast”——“Bagels at 8:30 in the kitchen; the name is the rule. Host: June.”——“Going: 11”；“Wednesday · Silent co-working”——“Two focused hours on the mezzanine; headphones encouraged, typing encouraged-er.”——“Going: 7”；“Thursday · Show-and-tell”——“One member, ten minutes, zero decks allowed. The ceramicist and the spreadsheet guy are both regulars.”——“Going: 9”；“Friday · Fix-it Friday”——“The community toolbox opens; bring the wobbly thing, leave with the unwobbly thing.”——“Going: 5”。每张卡的 RsvpButton 在客户端切换（计数跳动）。
-   布局：Offwhite 背景。2x2 网格 20px 间距；卡片在 Card 上，Rule 边框，带星期标签；RSVP 按钮 999px。
-8. **导览表单** — 区块 id='tour'。眉题“COME SEE IT”和 H2“Tours take twenty minutes and end in the lounge.”。一个 Card 面板：首先显示所选区域行（“Asking about: the mezzanine — 5 of 12 free (sample)”，可通过与地图同步的小区域选择更改）；姓名和电子邮件输入；DayChips（下周的周一/周二/周三/周四/周五 + “Saturday morning”）；一个安静的时间选择（“9–11”、“11–1”、“3–5”）；主按钮“Book the tour”，说明“Saved in this browser — the real page would email the host. Nothing is sent here.”。确认后：显示“TOUR BOOKED”印章、“See you [DAY], [WINDOW].”、区域回显、“We''ll have coffee on and the wobbly chair fixed.”以及“Change my tour”返回预填。持久化在 localStorage 中。关键：导览表单必须渲染——Reveal 包装器使用宽松的视口边距（amount 12% 或更小，once:true），任何高于视口的块以 amount 0px 或无 whileInView 显示；在发布前验证构建页面中表单、日期标签和提交按钮在桌面端可见。
-   布局：Linen 背景；面板最大宽度 620px，28px 内边距，Rule 边框；标签换行。
-9. **页脚** — Walnut 背景，Offwhite 色调文字。三列：1）字标 + “[SPACE]”下方为“Coworking · [CITY] · a former print works”。2）“Visit”：“2210 Cadwalader St, [CITY]”，hello@ + emailDomain，“(215) 555-0175”。3）“Hours”：周一至周五 7:00–19:00，周六 9:00–15:00，周日休息；“Dedicated members: 24/7”。底部行：“© [SPACE]. Availability shown as sample; the coffee is real.”
-   布局：垂直内边距 64px，3 列，底部行在 Offwhite/15% 分隔线下方 32px。低于 768px：堆叠。
+### 空间首页（`index.html`）
+1. **内容文件与文案规范** — 以下全部文案基于默认值撰写（[SPACE] = 印厂工坊，[CITY] = 费城，宾夕法尼亚州，[DESKS] = 40，[VIBE] = 温暖明亮、绿植充盈且安静专注）。将所有文案、价格和列表集中在 `src/content.ts` 中渲染。若任意变量值变化，需重写首屏、会员方案、配套设施、社区活动、平面图分区与参观文案，使其贴合新空间且真实可信，同时保持相同结构与数量（3 档方案、8 项设施、4 场活动、6 个平面分区、3 条安静度说明）。所有成员、活动主持人和可用工位数据均为虚构；可用状态须在平面图附近标注一次「示例状态」。3 档方案：「流动工位」$210/月 或 $28/天 ——「任意空位随到随坐，含储物柜」；「固定工位」$395/月 ——「专属工位、支持显示器支架、24/7 门禁」；「独立办公间（2–4 人）」$980/月 ——「可关闭的独立房门、白板墙，以及可以不理会的门铃」。开放时间：周一至周五 7:00–19:00，周六 9:00–15:00，周日休息（固定工位会员：24/7 密码通行）。6 个分区（id · 名称 · 总容量 · 种子空闲数）：`lounge-hot` 共享休息区流动工位 8/6 空闲；`window-row` 临窗排座（固定）10/3 空闲；`mezzanine` 夹层静区（固定）12/5 空闲；`booths` 隔音电话亭 4/2 空闲；`studios` 两间独立工作室（私密）2/1 空闲；`kitchen` 厨房长桌（流动）4/4 空闲。4 场活动（仅按星期命名，不写日期）：「周二 · 非社交早餐会」——「8:30 厨房区——贝果管够，聊不聊全随缘，主理人：June」；「周三 · 静默共作时光」——「两小时，夹层静区，建议戴上耳机」；「周四 · 作品分享会」——「一位成员、十分钟、严禁放 PPT」；「周五 · 修修补补星期五」——「共享工具箱开放；把家里的摇晃物件带来修好」。
+   布局：n/a
+   动效：n/a
+2. **顶部导航栏** — 左侧：品牌文字标识「[SPACE]」（Sora 700 19px），下方副标「联合办公 · [CITY] · [DESKS] 个工位」（10px 大写树皮暖褐），链接至 `./index.html`。右侧导航（Albert Sans 600 14px）：「空间平面图」→ `#map`、「会员方案」→ `#plans`、「社区活动」→ `#events`，以及胡桃深棕按钮「预约参观」→ `#tour`。820px 以下仅显示品牌文字标识 + 预约参观按钮。
+   布局：顶部吸顶（Sticky），高度 72px，94% 不透明度暖米白背景加毛玻璃模糊，底部细线灰米边框。
+3. **首屏** — 双栏布局。左侧：眉标「[CITY] 联合办公」；H1 主标题「一间好屋子，」/「*适合安心思考。*」；导语（最大宽度 520px）：「[SPACE] [VIBE]——由老印刷厂改造而成的 [DESKS] 个工位、顽强存活下来的绿植，以及配得上手工杯的好咖啡。流动工位每月 $210 起，日卡 $28 起。」主按钮「预约参观」→ `#tour`，次按钮「查看平面图」→ `#map`；三条带鼠尾草绿勾选的速览事实：「免费试工一天，无需绑卡」；「按月灵活订阅，随时可退」；「欢迎带狗，尤其欢迎容易分心的小狗」。右侧：`lounge-wide.webp`（4:3 比例），图注「共享休息区，上午 9:40 —— 平常周二的真实一景」。首屏底线下方给出轻巧的「查看平面图」引导（或迷你平面条），确保访客 10 秒内即能发现平面图；照片与标题区顶部对齐；移动端徽章自然换行。
+   布局：暖米白背景，顶部内边距 104px；左侧占 6 列，右侧占 5 列偏移 1 列。
+4. **交互式平面图** — 区块 `id='map'`。眉标「空间平面」，H2 标题「挑一个你想坐的位置。」`FloorMap` 为老印刷厂的 SVG 平面图（`viewBox="0 0 900 540"`）——六个圆角线稿分区，工位以小方块表示（已占用工位以 30% 树皮暖褐填充），房门以四分之一圆弧开启线表示，外加一处楼梯符号和指北针；悬停任意分区显示可用工位气泡；点击即可选中（填充 12% 珊瑚橙红、珊瑚橙红描边，图例文字更新为该区信息：「夹层静区——12 个固定工位，剩余 5 个空闲（示例）」）。平面图下方配图注：「当前可用工位为本模板示例状态——真实运营空间将接入实时数据。」右侧 4 列侧栏重申所选分区、对应价格，并提供快捷跳转「预约参观这个区域 →」→ `#tour`。1024px 以下平面图支持整体横向滚动。
+   布局：亚麻浅灰背景。平面图占 8 列，置于带细线灰米边框的纯白卡片内；右侧 4 列侧栏 `sticky top 96px`。
+5. **会员方案** — 区块 `id='plans'`。眉标「会员方案」，H2 标题「三种加入方式。」三张 `PlanCard`：1）「流动工位」——「$210/月」或「$28/天」——「任意空位随选，清晨可在休息区或厨房长桌落座；含个人储物柜；周一至周六开放。」——「包含：Wi-Fi · 咖啡 · 储物柜 · 打印（合理用量）」。2）「固定工位」（主推卡片，珊瑚橙红描边，标签「最受欢迎」）——「$395/月」——「临窗排座或夹层静区专属工位，欢迎安装显示器支架，24/7 门禁密码通行。」——「包含流动工位全部权益，外加：专属固定桌 · 24/7 全天候 · 访客通行证（每月 2 次）」。3）「独立办公间（2–4 人）」——「$980/月」——「一扇关得上的门、一面写得满的白板墙、一个可以不理会的门铃；内含三张工位。」——「包含固定工位全部权益，外加：独立空间 · 专属储物 · 每月 4 小时会议室额度」。底部附注：「全部按月计费。提前一周告知即可退租，您的绿植也能完好带走。」
+   布局：暖米白背景。三列排布、间距 24px；主推卡片上浮 6px 并配 2px 珊瑚橙红边框；勾选图标为鼠尾草绿；价格采用 Sora 700 34px 等宽数字，日卡备选价采用 15px 树皮暖褐。
+6. **设施配套与声学安静度提示带** — 区块 `id='amenities'`。眉标「楼内配套设施」——8 个带图标的设施瓷砖卡片：`Wifi`「千兆对等光纤，每周测速，每月自夸」；`Phone`「四座隔音电话亭，其中一座安静得出了名」；`Printer`「打印机、扫描仪，以及几乎从不失踪的公共订书机」；`Coffee`「本地烘焙咖啡无限畅饮，下午备有一款低因豆」；`Lockers`「独立储物柜，钥匙不会莫名其妙自我复制」；`Utensils`「真能下厨的共享厨房，也真有人在这里做饭」；`Bike`「进门即有室内自行车架和打气筒」；`Moon`「固定工位与独立办公间享 24/7 门禁密码」。下方为 `NoiseStrip`：「听起来像什么：」三条坦诚说明——「共享休息区：下午四点前是咖啡馆活力感，四点后进入静音时段」；「夹层静区：图书馆级安静，靠眼神自觉维护」；「隔音电话亭：安静到你能听清自己演讲的回声」。声学提示带需具备独立且醒目的视觉编排：以鼠尾草绿圆点标出各区响度刻度、更大字号，并在一旁配电话亭实景图，切忌做成敷衍的细条。
+   布局：亚麻浅灰背景。4x2 网格、16px 间距的纯白卡片瓷砖；`NoiseStrip` 为细线框定的三栏区块并配侧图。
+7. **社区活动** — 区块 `id='events'`。眉标「本周如此，大多数星期亦如此」，H2 标题「轻柔排期的社区日常。」四张 `EventCard`：「周二 · 非社交早餐会」——「早 8:30 厨房区备好贝果；活动名字就是唯一规则。主理人：June。」——「已报名：11」；「周三 · 静默共作时光」——「夹层静区两小时深度专注；鼓励戴耳机，更鼓励清脆敲键盘。」——「已报名：7」；「周四 · 作品分享会」——「一位成员、十分钟、禁止放 PPT。陶艺师和表格达人都是常客。」——「已报名：9」；「周五 · 修修补补星期五」——「社区工具箱敞开使用；带着摇晃的小物件来，带着修好的物件走。」——「已报名：5」。每张卡片的 `RsvpButton` 均在客户端切换报名状态（人数轻跳更新）。
+   布局：暖米白背景。2x2 网格、20px 间距；纯白卡片加细线灰米边框，配星期标签芯片；RSVP 按钮圆角 999px。
+8. **参观预约表单** — 区块 `id='tour'`。眉标「过来坐坐」，H2 标题「参观只需二十分钟，最后一站留在休息区喝杯咖啡。」纯白卡片面板：顶部先显示所选区域（「意向区域：夹层静区——12 个工位中剩 5 个空闲（示例）」，可通过与平面图联动的下拉选择器修改）；姓名与邮箱输入框；`DayChips`（下周一/周二/周三/周四/周五 +「周六上午」）；简洁时段选择（「9–11」、「11–1」、「3–5」）；主按钮「预约参观」，附注「仅保存在当前浏览器——真实页面会发邮件通知主理人。此处不会发送任何数据。」确认态：展示「已约参观」印章、「[DAY] [WINDOW] 见。」、所选分区回显、「届时咖啡已经煮好，那把有点晃的椅子也会修妥。」以及「修改预约」按钮（返回并保留预填值）。持久化至 `localStorage`。关键要求：参观表单必须确保可见——`<Reveal>` 封装须使用宽松的视口触发阈值（`amount` 12% 或更小，`once: true`），任何高于视口的区块应使用 `amount: 0` 或不套用 `whileInView`；上线前务必在桌面端检查构建产物，确认表单、日期芯片与提交按钮全部正常可见。
+   布局：亚麻浅灰背景；面板最大宽度 620px，内边距 28px，细线灰米边框；日期芯片支持换行。
+9. **页脚** — 胡桃深棕背景，暖米白系文字。三栏排布：1）品牌文字标识 +「[SPACE]」，下方副标「联合办公 · [CITY] · 老印刷厂改造空间」。2）「到访」：「[CITY] 卡德瓦拉德街 2210 号」、`hello@` + `emailDomain`、`(215) 555-0175`。3）「开放时间」：周一至周五 7:00–19:00，周六 9:00–15:00，周日休息；「固定会员：24/7 全天通行」。底部一行：「© [SPACE]。工位余量仅为示例数据；但咖啡千真万确。」
+   布局：上下内边距 64px，三栏布局，底部文字位于 15% 不透明度暖米白分割线下方 32px 处。768px 以下垂直堆叠。
 
-## 资源
-- 图片：为本设计制作的模板照片（可随模板自由再分发）。用 curl -L -o 将每张图片下载到 public/images/：https://media.vibefather.ai/assets/0e590ff7-ff46-49c2-b368-2048828d527a/lounge-wide.webp → public/images/lounge-wide.webp（首屏；object-position 50% 55%；alt 'A warm lounge of mixed desks and plants in big-window daylight'）；https://media.vibefather.ai/assets/0e590ff7-ff46-49c2-b368-2048828d527a/window-row.webp → public/images/window-row.webp（方案区侧；alt 'A row of dedicated desks along tall windows'）；https://media.vibefather.ai/assets/0e590ff7-ff46-49c2-b368-2048828d527a/booth-quiet.webp → public/images/booth-quiet.webp（静音区侧；alt 'A plywood phone booth with a bench and a small light'）；https://media.vibefather.ai/assets/0e590ff7-ff46-49c2-b368-2048828d527a/kitchen-table.webp → public/images/kitchen-table.webp（活动区侧；alt 'A long kitchen table with coffee gear and bagels'）；https://media.vibefather.ai/assets/0e590ff7-ff46-49c2-b368-2048828d527a/mezzanine.webp → public/images/mezzanine.webp（地图区侧；alt 'A mezzanine of quiet desks with plants along the rail'）；https://media.vibefather.ai/assets/0e590ff7-ff46-49c2-b368-2048828d527a/studio-door.webp → public/images/studio-door.webp（方案区私人房间卡片；alt 'A private studio door with a glass panel and a whiteboard wall'）。共六个文件。
-- 图片：在项目根目录写入 ASSETS.md，包含一张表：路径、来源 URL、作者、许可证——每张照片一行（来源 'media.vibefather.ai, made for this template'，作者 'VibeFather'，许可证 'Distributed with the template'），另加 @fontsource-variable/sora 和 @fontsource-variable/albert-sans（OFL-1.1）以及 lucide-react（ISC）的行。切勿用图库网站或包含人物、面孔、手部或可读标识的图片替换照片。
-- 图标：仅使用 lucide-react：Wifi、Phone、Printer、Coffee、Lock、Utensils、Bike、Moon、Check、Plus、X、CalendarDays、ArrowRight、MapPin。描边宽度 1.75，16–24px，颜色继承。平面图、工具提示、可用性方块、TOUR BOOKED 印章和 favicon 均为绘制的 SVG。public/favicon.svg：viewBox 0 0 32 32，一个 32x32 的 rect rx 8 填充 #3E3227，一个 Offwhite 桌面网格字形（四个小方块），其中一个是 Coral 方块。无其他标志：空间名称始终以文字排版呈现。
-- 字体：安装 @fontsource-variable/sora 和 @fontsource-variable/albert-sans，并在 src/fonts.ts 中按 Setup 所列导入它们。Vite 会将 woff2 文件打包进 dist/。
-- 图片：以代码绘制：交互式平面图（区域、办公桌、门、楼梯、指北针）、可用性圆点和已占用方块、工具提示、印章、标签和 favicon。除六张照片外无其他位图；无插图；无地图瓦片。
+## 素材
+- 图像：为本设计定制的模板摄影图（可随模板自由分发）。请用 `curl -L -o` 逐一下载到 `public/images/`：https://media.vibefather.ai/assets/0e590ff7-ff46-49c2-b368-2048828d527a/lounge-wide.webp → `public/images/lounge-wide.webp`（首屏；`object-position: 50% 55%`；alt「沐浴在大窗日光下的温暖休息区，错落摆放着办公桌与绿植」）；https://media.vibefather.ai/assets/0e590ff7-ff46-49c2-b368-2048828d527a/window-row.webp → `public/images/window-row.webp`（方案区块配图；alt「沿高大采光窗一字排开的固定办公桌」）；https://media.vibefather.ai/assets/0e590ff7-ff46-49c2-b368-2048828d527a/booth-quiet.webp → `public/images/booth-quiet.webp`（声学提示带配图；alt「配长凳和小壁灯的胶合板隔音电话亭」）；https://media.vibefather.ai/assets/0e590ff7-ff46-49c2-b368-2048828d527a/kitchen-table.webp → `public/images/kitchen-table.webp`（社区活动配图；alt「摆有咖啡器具与贝果的共享厨房长桌」）；https://media.vibefather.ai/assets/0e590ff7-ff46-49c2-b368-2048828d527a/mezzanine.webp → `public/images/mezzanine.webp`（平面图侧栏配图；alt「栏杆旁点缀绿植的安静夹层办公区」）；https://media.vibefather.ai/assets/0e590ff7-ff46-49c2-b368-2048828d527a/studio-door.webp → `public/images/studio-door.webp`（独立办公间卡片配图；alt「带玻璃嵌板的独立工作室房门与白板墙」）。共计 6 个文件。
+- 图像：在项目根目录编写 `ASSETS.md`，以表格列出 path、source URL、author、license——每张照片占一行（来源 `media.vibefather.ai, made for this template`，作者 `VibeFather`，许可 `Distributed with the template`），并列出 `@fontsource-variable/sora` 与 `@fontsource-variable/albert-sans`（OFL-1.1）以及 `lucide-react`（ISC）。切勿用图库网站图片或包含人物、人脸、手部及可读标牌的图片替代。
+- 图标：仅使用 `lucide-react`：`Wifi`、`Phone`、`Printer`、`Coffee`、`Lock`、`Utensils`、`Bike`、`Moon`、`Check`、`Plus`、`X`、`CalendarDays`、`ArrowRight`、`MapPin`。描边宽度 1.75，尺寸 16–24px，颜色继承父级。平面图、提示气泡、工位方块、「已约参观」印章和 favicon 均为代码绘制 SVG。`public/favicon.svg`：`viewBox="0 0 32 32"`，一个 32x32、圆角 `rx="8"`、填充 `#3E3227` 的矩形，内部绘制暖米白色四格工位方阵，其中一格为珊瑚橙红色。不再添加其他 Logo，空间名称始终以纯文字排印。
+- 字体：按“项目配置”安装 `@fontsource-variable/sora` 和 `@fontsource-variable/albert-sans`，并在 `src/fonts.ts` 中导入。Vite 会自动将 woff2 字体文件打包进 `dist/`。
+- 图像：代码绘制元素包括：交互式平面图（分区、工位、房门、楼梯、指北针）、可用圆点与已占方块、提示气泡、印章、标签芯片与 favicon。除上述 6 张照片外不得引入任何位图；不加插画；不引入地图瓦片。
 
-## 禁止事项
-- 无后端、无表单提交、不向任何 API 发起 fetch 请求：地图选择、RSVP 和参观预约仅在浏览器内保存（localStorage）；可用性标注为示例状态；表单声明不会发送任何内容。
-- 此单页上的所有链接均为锚点（./index.html#map、#plans、#amenities、#events、#tour）。
-- 一切资源自托管：字体通过 Fontsource 引入，图标以 npm 包或内联 SVG 形式提供，图片下载至 public/images/。不得使用 CDN 的 <script> 或 <link> 标签，不得使用 Google Fonts，不得使用分析工具。
-- 生产构建：压缩、无 source map、不将 src/ 复制进 dist/、使用单条命令 npm run build、输出位于 dist/ 且小于 10 MB。
-- 不得使用真实共享办公品牌、会员或东道主；不得使用含人物、面部或手部的照片；不得出现可辨识的标牌；所有价格、数量和活动均为虚构。
-- 任何位置不得出现日期或年份：活动以星期几命名，参观选择器仅显示星期几标签而不含完整日期；网站绝不显示当天日期。
-- 除可选的页脚署名链接外，网站内绝不提及 VibeFather 或任何其他品牌；所有文案均为虚构的美式英语。
-- 遵循 prefers-reduced-motion：平面图直接渲染为绘制完成状态，无升起/打勾/盖章/交错动画；区域选择为颜色变化；悬停效果保留。
-- 网站必须在 1440x900 桌面端和 390x844 移动端正常工作，控制台零错误；区域、标签、RSVP 和表单仅用键盘即可操作，且焦点环可见；地图可按区域聚焦（方向键在区域间移动）。
-- 文案保持具体：不得使用 lorem，不得使用“synergy”；每个价格、数量和设施均存放于 src/content.ts 中。
+## 禁忌事项
+- 无后端、无表单提交、不向任何 API 发起 fetch：平面图选择、活动 RSVP 与参观预约均仅在浏览器本地保存（`localStorage`）；可用工位须标注“示例状态”；表单须说明不会发送任何数据。
+- 本单页内所有导航链接均为锚点链接（`./index.html#map`、`#plans`、`#amenities`、`#events`、`#tour`）。
+- 全部资源自托管：字体通过 Fontsource 引入，图标通过 npm 包或内联 SVG，图片下载到 `public/images/`。禁止任何 CDN `<script>` 或 `<link>` 标签、禁止 Google Fonts、禁止统计分析脚本。
+- 生产构建规范：代码压缩、不生成 source map、不将 `src/` 复制进 `dist/`、仅需单条 `npm run build` 命令完成构建，`dist/` 输出体积控制在 10 MB 以内。
+- 不出现真实联合办公品牌、真实会员或主持人姓名；照片中不出现人物、人脸或手部；不出现可读标牌；所有价格、数量和活动均为虚构。
+- 站内任何位置不得出现具体日期或年份：活动仅按星期命名，参观选择器仅展示星期芯片而非完整日期；页面绝不显示当天日期。
+- 除可选的页脚致谢链接外，站点内部绝不提及 VibeFather 或任何其他品牌；全部文案均为虚构原创内容。
+- 严格尊重 `prefers-reduced-motion`：平面图直接完整绘制，禁用上浮、数字跳动、印章旋转与交错显现；分区选中改为直接切色；保留悬停反馈。
+- 网站须在 1440x900 桌面端与 390x844 移动端均无任何控制台报错正常运行；分区、芯片、RSVP 与表单均支持纯键盘操作且焦点环清晰可见；平面图支持按分区聚焦（方向键在各分区间切换）。
+- 文案保持具象实在：禁用 lorem 占位符，禁用「协同赋能」等空洞商业词；所有价格、数量与设施均集中存放在 `src/content.ts` 中。
 
 ---
-— Prompt by VibeFather · https://vibefather.ai/t/coworking-space-website · CC BY-NC 4.0 (non-commercial; commercial use needs a VibeFather Pro license) · Request removal: https://vibefather.ai/takedown
+— Prompt by VibeFather · https://vibefather.ai/t/coworking-space-website · CC BY-NC 4.0（非商业用途；商业使用需购买 VibeFather Pro 许可）· 下架申诉：https://vibefather.ai/takedown

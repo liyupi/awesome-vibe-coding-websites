@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/podcast-episode-companion-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/fieldnotes/f1f0a8ca-cd60-4325-b8c3-3f31f77d2061/webp.a0dbda5a1c.webp" width="100%" alt="Podcast Episode Companion Page — Illustrated Episode Companion with Data Viz built by Claude Opus 5.5 and Claude Sonnet 5.5"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/podcast-episode-companion-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/podcast-episode-companion-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 Fieldnotes is a single-page reading companion for one long podcast episode or book. It breaks the story into five chapters, opens each with a watercolor painting, and carries the numbers in eleven hand-drawn exhibits: bar and line charts with handwritten annotations, a 10×10 unit chart you can switch between storage methods, a rotating order card, a thickness gauge and a two-line chart with a year scrubber that marks the moment a rival becomes cheaper. Archival public-domain photographs sit in the text as taped scrapbook prints, pull quotes carry the hosts' voices with timestamps, and each chapter ends with a lesson card the reader can save to a notes drawer and copy as text.
 

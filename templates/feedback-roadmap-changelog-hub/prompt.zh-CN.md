@@ -1,86 +1,87 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
 # 反馈路线图更新日志中心
 
-完全按照以下描述构建此网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
+请严格按照以下说明构建本网站。将 `[VARIABLES]` 替换为你自己的内容，其余部分保持不变。
 
 ## 简介
-一个面向虚构 SaaS 产品 [BRAND]（'[HUB_SUBTITLE]'，最新版本 '[LATEST_VERSION]'）的公开产品反馈板、3 列路线图和可视化更新日志中心。包含：(1) 带分类/状态筛选、Top/Trending/Newest 排序、有触感的实时点赞、带评论与定制 SVG 作者头像的详情线程抽屉，以及输入时显示实时重复匹配提示的“+ Submit Idea”模态框的反馈板；(2) 3 列公开路线图（Planned / In Progress / Shipped）；(3) 可视化更新日志信息流，每个版本配有代码绘制的微型功能预览卡片；以及 (4) 可切换的管理审核栏，用于更新条目状态、合并重复项和编辑标签——全部持久化在 localStorage 中。
+一款面向虚构 SaaS 产品 [BRAND]（“ [HUB_SUBTITLE] ”，最新发布版本「[LATEST_VERSION]」）的公开产品反馈看板、三列路线图与可视化更新日志中心。核心功能包括：(1) **反馈看板**——支持分类与状态筛选、按最高票/热门趋势/最新排序、富有触感的实时点赞投票、包含讨论评论与定制 SVG 作者肖像的侧滑详情抽屉，以及输入标题时实时弹出相似需求去重提示的「+ 提交建议」弹窗；(2) **三列公开路线图**（规划中 / 开发中 / 已上线）；(3) **可视化更新日志信息流**——每条版本发布均配代码绘制的微型功能界面预览卡片；以及 (4) **可切换的管理员审核栏**——用于即时变更需求状态、合并重复条目与编辑标签，全部数据持久化存储于 `localStorage`。
 
-- 受众：构建透明客户反馈与发布门户的 SaaS 创始人、产品经理、开发者工具团队和独立创作者。
-- 目标：交付一个清晰、可立即交互的面向客户的反馈、路线图和更新日志中心，具备真实的审核与投票工作流。
-- 语气：透明、清晰现代的 SaaS 实用风格，社区友好的精确感。
+- 目标受众：SaaS 创始人、产品经理、开发者工具团队以及构建透明客户反馈与发布门户的独立开发者。
+- 核心目标：交付一款利落清爽、开箱即可交互的面向客户的反馈、路线图与更新日志中心，内置真实的审核管理与投票工作流。
+- 整体调性：开放透明、利落干练的现代 SaaS 实用美学、亲和而精准的社区产品质感。
 
 ## 技术栈
 - 框架：Vite 5 + React 18 + TypeScript
 - 样式：Tailwind CSS 3.4
-- 库：lucide-react (ISC)、@fontsource/plus-jakarta-sans (OFL-1.1)、@fontsource/inter (OFL-1.1)、@fontsource/jetbrains-mono (OFL-1.1)
-- 构建：`npm run build` → `dist/` 中的静态文件。无后端、无服务器代码、无外部 API。
-- 设置：
-  - 配置 Vite，设置 base: './' 和 build: { sourcemap: false }。
-  - 在 src/main.tsx 中导入 @fontsource/plus-jakarta-sans (600, 700)、@fontsource/inter (400, 500, 600) 和 @fontsource/jetbrains-mono (400, 500)。
-  - 在 src/content.ts 中存储 10 条真实的预置功能请求，分布在 Planned/In Progress/Shipped/Under Review 中；14 条真实的用户与创始人嵌套评论；以及 4 个丰富的可视化更新日志版本（以 '[LATEST_VERSION]' 为首）；在 localStorage 中持久化点赞、评论、新想法、管理员状态变更和合并项。
+- 依赖库：lucide-react (ISC)、@fontsource/plus-jakarta-sans (OFL-1.1)、@fontsource/inter (OFL-1.1)、@fontsource/jetbrains-mono (OFL-1.1)
+- 构建：`npm run build` → 输出静态文件至 `dist/`。无后端、无服务端代码、无外部 API。
+- 配置要点：
+  - 在 Vite 中配置 `base: './'` 与 `build: { sourcemap: false }`。
+  - 在 `src/main.tsx` 中引入 `@fontsource/plus-jakarta-sans`（600、700）、`@fontsource/inter`（400、500、600）与 `@fontsource/jetbrains-mono`（400、500）。
+  - 在 `src/content.ts` 中预置 10 条贴近真实场景的功能需求（涵盖规划中/开发中/已上线/评估中）、14 条真实感用户与创始人嵌套评论，以及 4 条图文并茂的可视化更新日志（以「[LATEST_VERSION]」领衔）；将投票状态、新增评论、新提交建议、管理员状态修改与合并记录全部持久化至 `localStorage`。
 
 ## 变量
-- [BRAND] — 虚构的 SaaS 产品名称（默认："Relaystack"）。虚构的 SaaS 平台名称
-- [HUB_SUBTITLE] — 门户副标题（默认："Vote on upcoming capabilities, inspect our public roadmap and follow shipped releases."）。简短的页头社区标语
-- [LATEST_VERSION] — 最新版本亮点（默认："v3.4 · Webhook Replay Studio"）。顶部更新日志版本胶囊标签
-- [CREDIT] — 在页脚保留一个小的 "Template by VibeFather" 链接，指向 https://vibefather.ai/t/feedback-roadmap-changelog-hub（默认：是；删除此行即可移除）
+- [BRAND] — 虚构 SaaS 产品名称（默认：“连栈云”）。虚构的 SaaS 平台名称
+- [HUB_SUBTITLE] — 门户副标题（默认：“为即将推出的能力投票，查看公开产品路线图，追踪每一次功能上线。”）。顶栏简短社区标语
+- [LATEST_VERSION] — 最新发布亮点（默认：“v3.4 · Webhook 回放工作室”）。顶部更新日志发布徽章
+- [CREDIT] — 在页脚保留一处小巧的“Template by VibeFather”链接指向 https://vibefather.ai/t/feedback-roadmap-changelog-hub（默认：保留；删除本行即可移除）
 
-页面与区块下的文案是按默认值编写的。如果你的值不同，请为它们重写每一个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块作为键，以便之后无需改动组件即可替换内容。
+下方「页面与区块」中的文案均基于默认值编写。如果你的变量值不同，请按相同的字数篇幅、语调与结构改写所有标题、段落、标签与画面文案。布局、配色、字体与动效保持不变。
+请将所有文案、图片路径与链接集中保存在单个内容文件（例如 `src/content.ts`）中并按区块索引，以便后续替换内容时无需修改组件代码。
 
-## 设计
-### 颜色（Colors）
-- 雪白画布（Snow Canvas）`#F8FAFC` — 主页面干净底色
-- 纯白卡片（Pure White Card）`#FFFFFF` — 反馈行、路线图列、更新日志卡片和讨论抽屉
-- 炭墨（Charcoal Ink）`#0F172A` — 主标题、投票数和导航激活文字
-- 电光蓝（Electric Blue）`#2563EB` — 主“+ Submit Idea”CTA、激活的点赞填充、进行中徽章和激活的导航标签
-- 已发布翡翠（Shipped Emerald）`#059669` — 已发布状态徽章、最新发布胶囊和管理员保存提示
-- 计划琥珀（Planned Amber）`#D97706` — 计划状态徽章和管理模式高亮横幅
-- 石板细线（Slate Hairline）`#E2E8F0` — 清晰的 1px 结构卡片和行边框
+## 设计规范
+### 色彩
+- 雪白画布 `#F8FAFC` — 主体洁净页面底色
+- 纯白卡片 `#FFFFFF` — 反馈列表行、路线图列、更新日志卡片与评论抽屉
+- 炭黑墨色 `#0F172A` — 主标题、投票数字与激活态导航文字
+- 电光蓝 `#2563EB` — 「+ 提交建议」主按钮、已投票激活填充、开发中徽章与激活导航标签
+- 已上线翡翠绿 `#059669` — 已上线状态徽章、最新版本胶囊与管理员保存轻提示
+- 规划中琥珀 `#D97706` — 规划中状态徽章与管理员模式高亮横幅
+- 岩灰细线 `#E2E8F0` — 锐利 1px 结构卡片与列表边框
 
-### 排版
-- 门户页头、区块标题和更新日志发布标题：Plus Jakarta Sans（OFL），字重 600/700
-- 功能请求标题、描述、评论和路线图卡片：Inter（OFL），字重 400/500/600
-- 投票计数器、发布版本标签（v3.4）、条目 ID 和评论数：JetBrains Mono（OFL），字重 400/500
+### 字体排版
+- 门户顶栏、区块标题与更新日志发布标题：Plus Jakarta Sans (OFL)，字重 600/700
+- 功能需求标题、描述、评论与路线图卡片：Inter (OFL)，字重 400/500/600
+- 票数计数器、发布版本标签（v3.4）、条目 ID 与评论计数：JetBrains Mono (OFL)，字重 400/500
 
 ### 布局与动效
-- 间距：清晰居中的 max-w-[1140px] 容器，由粘性顶部导航栏和主工作区严格共享（零溢出 CTA！）。反馈视图采用平衡的 8:4 桌面分栏（左侧为主反馈板 + 右侧为简洁的“Latest Shipped Visual Highlight”和“Quick Submit / Top Contributors”视觉栏，使首屏具有强烈视觉分量且零尾部空白！）。在 390x844 移动端上干净垂直堆叠。
-- 圆角：清晰的现代 SaaS 曲线：卡片和路线图列为 14px，触感点赞块和按钮为 10px，状态/分类胶囊为 999px。
-- 动效：触感点赞计数器弹跳和蓝色激活高亮切换（在 prefers-reduced-motion 下即时生效）。
-- 动效：平滑滑入的反馈详情与评论抽屉，以及“+ Submit Idea”内的实时重复匹配下拉。
-- 图像：丰富的代码绘制 SaaS UI 视觉锚点：为社区成员和产品负责人定制专属 SVG 编辑肖像头像（零纯首字母圆圈！），以及首屏“Latest Shipped · [LATEST_VERSION]”聚焦组件内和每个更新日志条目上的清晰代码绘制微型功能预览卡片！
+- 间距：吸顶顶部导航栏与主工作区严格共用居中的 `max-w-[1140px]` 容器（零溢出的行动按钮！）。反馈视图采用均衡的 8:4 桌面端分栏（左侧为主反馈看板，右侧为精炼的「最新上线视觉亮点」与「路线图进度脉搏」视觉侧栏，确保首屏视觉重心饱满且无底部大片留白！）。390x844 移动端优雅转为纵向堆叠。
+- 圆角：利落现代 SaaS 弧度：卡片与路线图列 14px、触感投票方块与按钮 10px、状态与分类胶囊 999px。
+- 动效：富有触感的投票数字弹跳与电光蓝激活态切换（在 `prefers-reduced-motion` 模式下瞬时响应）。
+- 动效：顺滑侧滑展开的反馈详情与评论抽屉，以及「+ 提交建议」弹窗内实时显现的重复需求匹配列表。
+- 图像视觉：丰富的代码绘制 SaaS UI 视觉锚点：为社区成员与产品负责人定制温暖的 SVG 编辑风格半身肖像头像（绝不使用单调的纯字母圆圈！），并在首屏「最新上线 · [LATEST_VERSION]」精选卡片及每条更新日志中嵌入精致的代码绘制微型产品功能预览卡！
 
 ## 页面与区块
 ### [BRAND] — 反馈、路线图与更新日志（`index.html`）
-1. **对齐的顶部导航栏与管理员模式开关** — 60px 纯白栏严格对齐至 max-w-[1140px]：左侧显示 [BRAND] 几何蓝色标记 + 'Feedback Hub'；中间有 3 个简洁的主标签页（'Feedback (10)'、'Roadmap'、'Changelog (4)'）；右侧有一个简洁的 'Admin Mode' 切换胶囊（激活时显示琥珀色内联管理员审核栏！）和主色电光蓝 '+ Submit Idea' 按钮。
-   布局：粘性清晰 1px 底边框页头；在 390px 移动端上干净折叠且标签页完全可见。
-   动效：启用管理员模式时，琥珀色管理栏平滑下滑。
-2. **反馈看板视图（含实时投票、筛选器、线程抽屉与最新发布预览栏）** — 紧凑的主视觉介绍条（'[BRAND] Public Product Portal' + '[HUB_SUBTITLE]' + 实时搜索输入框 + 分类筛选胶囊 'All / API / Workflows / UI & UX / Billing / Integrations' + 排序控件 'Top Voted / Trending / Newest'）。下方：均衡的 8:4 桌面分栏。左侧（8 列）：清晰的 10 条真实功能请求列表，每条都有触感垂直投票按钮（V 形箭头 + 实时表格数字，投票后变为电光蓝）、标题、简洁摘要、状态胶囊（'Planned'、'In Progress'、'Shipped'、'Under Review'）、分类标签、作者自定义 SVG 头像和评论数——点击任意条目打开滑入式线程抽屉，用户可在其中阅读评论、发布新回复，并（在管理员模式下）更改状态、编辑分类或合并到另一条目！右侧（4 列）：两张视觉丰富的卡片干净地锚定首屏——(1) 'Just Shipped · [LATEST_VERSION]'，包含 Webhook Replay Studio 的清晰代码绘制微型 UI 预览卡 + 'Read Changelog →' 链接，以及 (2) 'Roadmap Progress Pulse'，显示 Planned / In Progress / Shipped 的实时计数，配有迷你翡翠绿/蓝色进度条和 'Reset Demo' 按钮。
-   布局：均衡的 8:4 桌面分栏，使用 items-start 并匹配视觉密度；移动端上干净堆叠布局。
-   动效：触感投票弹出和滑入式评论线程抽屉。
-3. **3 列公开路线图视图** — 干净的 3 列看板（'Planned' 琥珀色标题、'In Progress' 电光蓝标题、'Shipped' 翡翠绿标题）自动从实时反馈存储填充！每张卡片支持直接一键投票，点击打开评论线程抽屉，并且（当管理员模式开启时）显示即时快速移动状态按钮（'→ In Progress'、'→ Shipped'），使状态在路线图和反馈视图中实时更新。
-   布局：桌面端 3 个等宽均衡列；移动端上水平标签页或干净的垂直堆叠。
-   动效：管理员模式下即时实时列转移。
-4. **可视化更新日志流** — 编辑式按时间顺序的发布流，展示 4 个详细产品发布，以 '[LATEST_VERSION]' 为首，每个都有翡翠绿版本徽章、发布标题、清晰代码绘制的 SVG 微型产品 UI 插图展示已发布内容（例如 Webhook Replay Timeline UI、Role-Based Access Matrix、Dark Mode Tokens、Bulk CSV Export）、结构化的 'New / Improved / Fixed' 项目符号标签和链接的已发布反馈条目。
-   布局：干净的 2 列时间线轨道（版本粘性左侧，丰富视觉发布卡片右侧）位于 max-w-[920px] 内。
-   动效：微妙的悬停边框清晰度。
-5. **智能 '+ Submit Idea' 模态框，带实时重复匹配提示** — 干净的模态表单，包含标题输入框、分类选择器和描述文本区域。当用户在标题字段中输入时（例如输入 'webhook'、'dark'、'slack'、'SSO'、'export'），一个实时 'Similar requests already open — upvote instead?' 琥珀色/蓝色提示托盘会动态列出匹配的现有条目，并直接在模态框内提供一键 'Upvote Existing' 按钮！提交后立即在看板顶部创建一个全新条目。
-   布局：居中的专注对话框，带实时重复匹配面板。
-   动效：用户输入时平滑显示匹配条目。
+1. **严格对齐的顶部导航栏与管理员模式开关** — 60px 纯白顶栏严格对齐 `max-w-[1140px]`：左侧展示 [BRAND] 几何蓝色徽标 + 「反馈中心」；居中排列 3 个清晰主标签（「反馈（10）」「路线图」「更新日志（4）」）；右侧放置简洁的「管理员模式」切换胶囊（开启后滑出琥珀色内联管理员审核条！）与电光蓝主按钮「+ 提交建议」。
+   布局：带 1px 细底边的吸顶清爽顶栏；在 390px 移动端折叠排布且保持全部标签清晰可见。
+   动效：启用管理员模式时琥珀色审核栏平滑下滑展开。
+2. **反馈看板视图（含实时投票、筛选、评论抽屉与最新发布预览侧栏）** — 紧凑的顶部引导条（「[BRAND] 公开产品门户」+「[HUB_SUBTITLE]」+ 实时搜索框 + 分类筛选胶囊「全部 / API / 工作流 / UI 与体验 / 计费 / 集成」+ 排序控件「最高票 / 热门趋势 / 最新」）。下方为均衡的 8:4 桌面端分栏。左侧（8 列）：10 条贴近实战的功能需求列表，每条均配触感纵向投票按钮（向上箭头 + 等宽实时票数，投票后点亮电光蓝）、标题、简明摘要、状态胶囊（「规划中」「开发中」「已上线」「评估中」）、分类标签、作者定制 SVG 肖像与评论数——点击任意条目即打开侧滑详情抽屉，可阅读评论、发表新回复，并在管理员模式下更改状态、修改分类或将其合并至另一条目！右侧（4 列）：两张视觉饱满的卡片稳固首屏重心——(1)「刚刚上线 · [LATEST_VERSION]」，内嵌代码绘制的 Webhook 回放工作室微型 UI 预览卡 + 「阅读更新日志 →」链接；(2)「路线图进度脉搏」，以迷你翡翠绿/电光蓝进度条实时展示规划中 / 开发中 / 已上线的条目计数，并附「重置演示」按钮。
+   布局：采用 `items-start` 且视觉密度匹配的 8:4 桌面端分栏；移动端清晰纵向堆叠。
+   动效：利落的点赞弹跳反馈与侧滑评论讨论抽屉。
+3. **三列公开路线图视图** — 清爽三列看板（「规划中」琥珀色顶条、「开发中」电光蓝顶条、「已上线」翡翠绿顶条），由实时反馈数据仓库自动同步生成！每张卡片支持一键直接点赞、点击打开评论抽屉，且在开启管理员模式时呈现快捷流转状态按钮（「→ 开发中」「→ 已上线」），状态变更即时同步至路线图与反馈看板。
+   布局：桌面端三等宽均衡列；移动端采用横向标签或整洁纵向堆叠。
+   动效：管理员模式下即时平滑跨列迁移。
+4. **可视化更新日志信息流** — 杂志感时间线发布流，展示由「[LATEST_VERSION]」领衔的 4 次详实产品更新，每次发布均配翡翠绿版本徽章、更新标题、精致代码绘制的 SVG 微型产品 UI 插画（直观展现上线功能，如 Webhook 回放时间轴界面、基于角色的权限矩阵、深色模式设计 Token、批量 CSV 导出）、结构化的「新增 / 优化 / 修复」标签要点，以及关联的已上线反馈条目。
+   布局：位于 `max-w-[920px]` 内的清爽双栏时间轴（左侧版本号吸顶，右侧视觉丰富的发布卡片）。
+   动效：悬停时卡片边框呈现细腻锐化高亮。
+5. **带实时重复匹配提示的智能「+ 提交建议」弹窗** — 简洁弹窗表单包含标题输入框、分类选择器与详细描述文本域。当用户在标题框中输入关键词（例如输入「webhook」「深色」「通知」「SSO」「导出」）时，动态浮现琥珀/蓝色提示区「已有相似建议——不如直接投票支持？」，实时列出匹配的现有需求并在弹窗内提供一键「为已有建议投票」按钮！提交后新需求将立刻出现在看板最顶部。
+   布局：聚焦居中的对话框，内置实时相似项匹配面板。
+   动效：随用户输入平滑显现匹配条目。
 
-## 资源
-- 图标：Lucide React 图标（lucide-react，ISC 许可证），用于 chevron 点赞、消息线程、地图/路线图、sparkles 更新日志、shield 管理、搜索、加号和合并。
-- 字体：通过 @fontsource/plus-jakarta-sans、@fontsource/inter 和 @fontsource/jetbrains-mono 自托管（均为 OFL-1.1）。
+## 素材
+- 图标：使用 Lucide React 图标库（`lucide-react`，ISC 协议）呈现向上投票箭头、评论对话、路线图地图、更新日志星芒、管理员盾牌、搜索、加号与合并图标。
+- 字体：通过 `@fontsource/plus-jakarta-sans`、`@fontsource/inter` 与 `@fontsource/jetbrains-mono` 自托管本地打包（均为 OFL-1.1 协议）。
 
-## 不要做的事
-- 不要在页眉、侧边栏或页脚内渲染任何“Template by VibeFather”或第三方水印文字。
-- 不要为用户/团队头像使用纯字母首字母圆圈；改用温暖的自定义 SVG 编辑风格肖像半身像。
-- 不要让顶部栏超出 max-w-[1140px] 容器，也不要在右列下方留下空的尾部空白。
-- 不要使用真实 SaaS 反馈工具品牌名（Canny、Linear、Productboard、Featurebase、GitHub）；只使用 [BRAND]。
-- 不要加载 CDN 字体或生成 source map；将 Vite 配置为 base: './' 和 sourcemap: false。
+## 禁忌事项
+- 严禁在顶栏、侧边栏或页脚中渲染任何“Template by VibeFather”或第三方水印文本。
+- 严禁使用单调的纯字母圆圈作为用户或团队头像；必须绘制温润的定制 SVG 编辑风格人物肖像。
+- 严禁让顶部导航栏超出 `max-w-[1140px]` 容器宽度，或在右侧栏下方留下空荡尾白。
+- 严禁使用真实 SaaS 反馈工具品牌名称（禁止出现 Canny、Linear、Productboard、Featurebase、GitHub）；仅使用 [BRAND]。
+- 严禁加载 CDN 远程字体或输出 source map；必须在 Vite 中配置 `base: './'` 与 `sourcemap: false`。
 
 ---
 — Prompt by VibeFather · https://vibefather.ai/t/feedback-roadmap-changelog-hub · CC BY-NC 4.0 (non-commercial; commercial use needs a VibeFather Pro license) · Request removal: https://vibefather.ai/takedown

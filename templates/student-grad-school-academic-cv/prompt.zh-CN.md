@@ -1,88 +1,89 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
 # 学生研究生院学术简历
 
-完全按照以下描述构建此网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
+请严格按照以下说明构建此网站。将其中的 [VARIABLES] 替换为你自己的内容，其余部分保持不变。
 
 ## 简介
-为 [FULL_NAME] 打造的双模式学术简历与精简 1 页行业实习简历，[FULL_NAME] 是一位虚构的 [DEGREE_TRACK] 申请者，专注于 [RESEARCH_FOCUS]。将所有学术字段——教育背景、GPA 与荣誉、附有 BibTeX 字符串的同行评审论文、研究实验室职位、系统/ML 项目、助教经历、奖学金以及技术技能——集中到单个 `src/content.ts` 文件中，便于 2 分钟内完成编辑。页眉中直接设有醒目的实时分段切换器：**Full Academic CV**（展示全部论文，附 Venue 徽章、Abstract 折叠面板和一键 Copy-BibTeX 按钮，以及 Lab Research Experience、Teaching & Mentorship、Fellowships & Grants、Selected Graduate Coursework 和 Academic References）对比 **1-Page Industry Resume**（自动提炼为一份清晰、招聘者可直接使用的 1 页工程布局，优先呈现 Production Engineering Internships、Top 3 Impact Projects、Condensed Selected Papers 和 Core Systems Stack）。一个醒目的 'Print / Save PDF' 按钮会激活干净的 `@media print` A4/Letter 样式表，以精确分页和零 UI 装饰打印当前激活的模式。
+为虚构的 [DEGREE_TRACK] 申请者 [FULL_NAME]（研究方向聚焦于 [RESEARCH_FOCUS]）打造的双模式学术简历与精炼单页工业界实习简历。将全部学术履历字段——教育背景、GPA 与学术荣誉、附带 BibTeX 引用格式的同行评审论文、研究实验室经历、系统与机器学习项目、助教经历、奖学金资助以及技术栈——集中维护在单个 `src/content.ts` 文件中，实现 2 分钟快速修改。页头正中配备醒目的实时分段切换开关：**完整学术简历**（完整呈现所有论文及会议徽章、可展开摘要抽屉与一键复制 BibTeX 按钮、实验室研究经历、教学与指导、奖学金与科研资助、精选研究生课程及学术推荐人）与 **单页工业界简历**（自动提炼为招募官友好的一页式工程简历排版，优先突出生产级工程实习经历、前 3 项高影响力项目、精选论文浓缩版与核心系统技术栈）。醒目的「打印 / 保存 PDF」按钮会触发干净的 `@media print` A4/Letter 打印样式表，以精准分页与零界面冗余元素完整打印当前激活的模式。
 
-- 受众：MS/PhD Computer Science 申请者、本科生研究者、AI/ML 研究实习生和大学教职候选人。
-- 目标：维护单一事实来源，既能打动 PhD 招生委员会，也能打动硅谷工程招聘者，而无需维护两份独立的 LaTeX/Word 文件。
-- 语气：学术、利落、深度技术化——经典学术专著与现代软件工艺的结合。
+- 目标受众：计算机科学硕士/博士申请者、本科科研人员、AI/ML 研究实习生，以及高校教职候选人。
+- 核心目标：只需维护一份单一数据源，即可同时打动博士招生委员会与硅谷工程团队招聘官，告别两套独立的 LaTeX/Word 文件维护负担。
+- 视觉调性：严谨治学、清晰利落、深具技术质感——经典学术专著美学与现代软件工艺的融合。
 
 ## 技术栈
 - 框架：Vite 5 + React 18 + TypeScript
 - 样式：Tailwind CSS 3.4
-- 库：lucide-react（ISC）、@fontsource/newsreader（OFL-1.1）、@fontsource/inter（OFL-1.1）、@fontsource/jetbrains-mono（OFL-1.1）
-- 构建：`npm run build` → 静态文件输出到 `dist/`。无后端、无服务器代码、无外部 API。
-- 配置：
-  - 在 vite.config.ts 中设置 base: './' 和 build: { sourcemap: false }。
-  - 在 src/main.tsx 中导入 @fontsource/newsreader（400、500、600）、@fontsource/inter（400、500、600、700）以及 @fontsource/jetbrains-mono（400、500）。
-  - 将所有候选人资料数据、4 篇带 BibTeX 的虚构同行评审论文、3 个研究实验室、4 个可筛选的工程项目、教学经历、奖学金、课程作业和技术栈保留在 src/content.ts 中。
-  - 包含一份简洁的 @media print 样式表，将当前模式（完整学术简历或 1 页行业简历）整洁地打印在 A4/US Letter 上，并隐藏浏览器界面元素。
+- 依赖库：lucide-react (ISC)、@fontsource/newsreader (OFL-1.1)、@fontsource/inter (OFL-1.1)、@fontsource/jetbrains-mono (OFL-1.1)
+- 构建：`npm run build` → 输出静态文件至 `dist/`。无后端、无服务端代码、无外部 API。
+- 项目配置：
+  - 在 vite.config.ts 中设置 base: './' 与 build: { sourcemap: false }。
+  - 在 src/main.tsx 中引入 @fontsource/newsreader（字重 400、500、600）、@fontsource/inter（字重 400、500、600、700）与 @fontsource/jetbrains-mono（字重 400、500）。
+  - 将候选人全部资料、4 篇虚构的带 BibTeX 同行评审论文、3 段研究实验室经历、4 个可筛选工程项目、助教经历、奖学金、课程清单及技术栈统一存放在 src/content.ts 中。
+  - 内置干净的 @media print 样式表，隐藏所有交互控件，将当前激活的模式（完整学术简历或单页工业界简历）整洁排版输出至 A4/US Letter 纸张。
 
 ## 变量
-- [FULL_NAME] — 申请人全名（默认："Maya Subramanian"）。虚构的计算机科学研究生申请人姓名
-- [DEGREE_TRACK] — 项目与大学（默认："B.S. / M.S. Computer Science · Alder State University"）。虚构的大学学位路径
-- [RESEARCH_FOCUS] — 研究兴趣（默认："Efficient LLM Inference, Compilers & Distributed Systems"）。主要研究生研究兴趣
-- [GPA_SUMMARY] — GPA 与荣誉（默认："3.96 / 4.00 · Summa Cum Laude · Dean's Fellow"）。GPA 与学术荣誉字符串
-- [EMAIL] — 学术邮箱（默认："maya.subramanian@aldercs.example"）。虚构的大学邮箱
-- [CREDIT] — 在页脚保留一个小型 "Template by VibeFather" 链接，指向 https://vibefather.ai/t/student-grad-school-academic-cv（默认：是；删除此行即可移除）
+- [FULL_NAME] — 申请者姓名（默认值：「苏曼雅」）。虚构的计算机科学研究生申请者姓名
+- [DEGREE_TRACK] — 学位项目与院校（默认值：「计算机科学学士 / 硕士 · 桤木州立大学」）。虚构的大学学位项目
+- [RESEARCH_FOCUS] — 研究兴趣方向（默认值：「高效大语言模型推理、编译器与分布式系统」）。主要研究生阶段研究方向
+- [GPA_SUMMARY] — GPA 与学术荣誉（默认值：「3.96 / 4.00 · 最高荣誉毕业 · 院长奖学金获得者」）。成绩绩点与学术荣誉摘要
+- [EMAIL] — 学术邮箱（默认值：「manya.su@aldercs.example」）。虚构的高校邮箱地址
+- [CREDIT] — 在页脚保留一个轻量的「Template by VibeFather」链接并指向 https://vibefather.ai/t/student-grad-school-academic-cv（默认值：yes；删除此行即可移除）
 
-页面与区块（Pages & Sections）下的文案是为默认值编写的。如果你的值不同，请为它们重写每一个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块作为键，以便之后无需改动组件即可替换内容。
+下方「页面与区块」中的文案均针对默认值编写。如果你替换了变量值，请按相同篇幅、语气与结构重写每一处标题、段落、标签与视觉内容；布局、配色、字体与动效规范保持不变。
+请将所有文案、图片路径与链接集中保存在单一内容文件中（例如 `src/content.ts`）并按区块键名组织，方便后续无需改动组件代码即可替换内容。
 
-## 设计
-### 颜色
-- 档案白（Archival White）`#FCFBF8` — 主暖色学术页面画布
-- 牛津墨（Oxford Ink）`#161B22` — 主展示字体与高对比度印刷文本
-- 学术钴蓝（Scholarly Cobalt）`#1D4E89` — 主 Print/PDF 按钮、激活模式切换与论文链接
-- 学术酒红（Academic Burgundy）`#7D2E3B` — 第一作者 / Best Paper / Fellowship 高亮徽章
-- 羊皮纸色调（Parchment Tint）`#F2F0E9` — BibTeX 代码抽屉、课程胶囊标签与项目指标芯片
-- 细线（Fine Rule）`#E2DFD7` — 清晰的 1px 专著分隔线
+## 设计规范
+### 配色
+- 典藏纸白 `#FCFBF8` — 主色调温润学术纸感画布
+- 牛津墨黑 `#161B22` — 主展示排版与高对比度打印正文
+- 学者钴蓝 `#1D4E89` — 主「打印 / 保存 PDF」按钮、激活态模式切换与论文链接
+- 学院勃艮第红 `#7D2E3B` — 第一作者 / 最佳论文 / 奖学金高亮徽章
+- 羊皮纸浅调 `#F2F0E9` — BibTeX 代码抽屉、课程胶囊与项目指标标签
+- 精细分隔灰 `#E2DFD7` — 利落的 1px 学术专著级分隔细线
 
-### 字体排印
-- 学术衬线体候选人姓名、论文标题与章节标题：Newsreader（OFL），字重 400/500/600
-- 结构化项目符号、项目描述与清晰 UI 控件：Inter（OFL），字重 400/500/600/700
-- GPA、BibTeX 条目、课程代码（CS-642）与基准延迟：JetBrains Mono（OFL），字重 400/500
+### 字体排版
+- 学术衬线体候选人姓名、论文标题与章节标题：Newsreader (OFL)，字重 400/500/600
+- 结构化要点、项目描述与清晰界面控件：Inter (OFL)，字重 400/500/600/700
+- GPA、BibTeX 条目、课程编号（CS-642）与基准延迟数据：JetBrains Mono (OFL)，字重 400/500
 
 ### 布局与动效
-- 间距：桌面端为清晰的 980px 居中学术文档纸张，具有明确的视觉层级，390px 移动端无水平溢出。
-- 圆角：干净的 6px 编辑风格卡片与清晰的胶囊模式切换器。
-- 动效：在 Full Academic CV 与 Concise 1-Page Industry Resume 之间即时平滑切换布局，并提供触感式 Copy-BibTeX 确认；遵循 prefers-reduced-motion。
-- 图像：纯字体排印的学术优雅感，搭配清晰的等宽 BibTeX 抽屉与微妙的行内 SVG 学术引用/项目架构指示符 — 零库存照片。
+- 间距：桌面端采用居中 980px 利落学术文档版心，视觉层级分明；390px 移动端零横向溢出。
+- 圆角：清爽的 6px 编辑卡片圆角与利落的胶囊式模式切换器。
+- 动效：完整学术简历与精炼单页工业界简历之间即时平滑切换，复制 BibTeX 具备明确触感确认反馈；遵循 prefers-reduced-motion。
+- 视觉与图像：纯粹的学术排版美学，搭配清晰等宽字体的 BibTeX 抽屉与克制的内联 SVG 学术引用/项目架构标识——零图库照片。
 
 ## 页面与区块
-### [FULL_NAME] — 学术简历与履历（`index.html`）
-1. **双模式粘性页眉与打印 PDF 栏（打印时隐藏）** — 左侧：[FULL_NAME] 衬线徽标 + 当前模式胶囊标签。中间：高可见度分段切换器，在 **Full Academic CV** 与 **1-Page Industry Resume** 之间实时切换（立即变换可见区块与密度）。右侧：'Print / Save PDF' 学术钴蓝按钮，调用 window.print()，工具提示注明 'Prints active mode cleanly to A4/Letter'。
-   布局：粘性 62px 栏，对齐 980px 容器；在移动端干净堆叠，并在 @media print 中完全隐藏。
-   动效：清晰的分段胶囊滑动。
-2. **学术刊头、教育背景与 GPA 荣誉横幅** — 精致专著式页眉：[FULL_NAME] 使用 Newsreader 字体，[DEGREE_TRACK]、[RESEARCH_FOCUS]、[GPA_SUMMARY]、点击复制 [EMAIL]，以及简洁的个人资料链接标签（Scholar、GitHub、ORCID — 安全的锚点/复制操作）。其后是结构化教育背景区块，列出 B.S./M.S. 学位、论文标题、导师姓名和荣誉徽章。
-   布局：980px 清晰细线边框页眉。
-   动效：复制邮箱确认反馈。
-3. **同行评审论文，带复制 BibTeX 与摘要抽屉** — 展示 4 篇原创虚构系统/ML 论文（学术 CV 模式下显示完整列表；行业简历模式下显示前 2 篇精选亮点），带筛选胶囊（All、First Author、Systems、ML Efficiency）。每篇论文在共同作者中以粗体突出 [FULL_NAME]，会议徽章（例如 'SysML Symposium · Oral'、'MLComp Workshop · Spotlight'），可展开的 'Abstract' 与 'View BibTeX' 抽屉，以及一键 'Copy BibTeX' 按钮，带实时 'Copied!' 状态。
-   布局：980px 编号论文索引（`[P1]`–`[P4]`），配简洁等宽会议标签。
-   动效：平滑的 BibTeX 抽屉展开。
-4. **研究实验室经历与可筛选工程项目** — 结构化研究实验室与系统实习时间线（Systems Optimization Lab、Cloud Runtime Research Intern、Distributed Compilers Group），带量化加速数据与开源产物。其后是 4 张交互式工程项目卡片（可按 Rust/C++、PyTorch/CUDA、Compilers 筛选），带可展开的技术架构摘要、基准加速胶囊和简洁模态预览。
-   布局：上方 1 列时间线，下方 2 列项目卡片网格（在 1-Page Industry Resume 与打印模式下折叠为干净的单列项目符号）。
-   动效：清晰的分类筛选过渡。
-5. **教学、奖学金、精选课程与技术栈** — 完整学术 CV 模式展示研究生助教经历（3 门课程及学生评价评分）、奖学金与研究资助（3 项奖项）、精选研究生课程网格（含课程代码与成绩），以及技术栈（Languages、ML/Systems Frameworks、Profiling Tools）。1-Page Industry Resume 模式干净地精简为技术栈 + 顶级荣誉，使整个导出的 PDF 舒适地容纳在一页清晰页面内。极简页脚含 [FULL_NAME] 与 [EMAIL]。
-   布局：干净的 2 列收尾区块，在打印时无缝线性化。
+### [FULL_NAME] — 学术简历与工程简历 (`index.html`)
+1. **双模式吸顶顶栏与打印 PDF 操作条（打印时隐藏）** — 左侧：[FULL_NAME] 衬线体标识与当前模式胶囊。居中：高辨识度分段切换器，可在 **完整学术简历** 与 **单页工业界简历** 之间实时切换（即时重排可见区块与信息密度）。右侧：学者钴蓝「打印 / 保存 PDF」按钮，调用 window.print()，悬停提示「将当前模式整洁打印为 A4/Letter 规格」。
+   布局：62px 吸顶栏与 980px 文档容器对齐；移动端自然堆叠，并在 @media print 中完全隐藏。
+   动效：清脆的分段胶囊滑动切换。
+2. **学术报头、教育背景与 GPA 荣誉横幅** — 雅致专著风格报头：Newsreader 排版的 [FULL_NAME]、[DEGREE_TRACK]、[RESEARCH_FOCUS]、[GPA_SUMMARY]、点击即复制的 [EMAIL]，以及清爽的学术主页链接标签（Scholar、GitHub、ORCID——安全锚点或复制操作）。紧接结构化教育背景区块，列明学士/硕士学位、毕业论文题目、导师姓名及荣誉徽章。
+   布局：980px 精细细线框定报头。
+   动效：点击复制邮箱后的即时确认反馈。
+3. **带一键复制 BibTeX 与摘要抽屉的同行评审论文** — 展示 4 篇原创虚构的系统/机器学习论文（学术简历模式下全部呈现；工业界简历模式下精选前 2 篇代表作），配筛选胶囊（全部、第一作者、系统、机器学习效率）。每篇论文在共同作者列表中加粗高亮 [FULL_NAME]，附带会议徽章（如「SysML 研讨会 · 口头报告」「MLComp 工作坊 · 亮点论文」）、可展开的「摘要」与「查看 BibTeX」抽屉，以及带实时「已复制！」状态的一键「复制 BibTeX」按钮。
+   布局：980px 编号论文索引（`[P1]`–`[P4]`）配清晰等宽会议标签。
+   动效：顺滑的 BibTeX 抽屉展开效果。
+4. **研究实验室经历与可筛选工程项目** — 结构化的研究实验室与系统实习时间线（系统优化实验室、云运行时研究实习生、分布式编译器课题组），展示量化加速比与开源产出。其下排列 4 张交互式工程项目卡片（可按 Rust/C++、PyTorch/CUDA、编译器筛选），支持展开技术架构摘要、性能加速指标徽章及清爽的弹窗预览。
+   布局：单列时间线下方接 2 列项目卡片网格（在单页工业界简历及打印模式下自动收敛为整洁的单列要点）。
+   动效：利落的分类筛选切换过渡。
+5. **教学经历、奖学金、精选课程与技术栈** — 完整学术简历模式呈现研究生助教经历（3 门课程及学生评教评分）、奖学金与科研资助（3 项奖项）、精选研究生课程网格（含课程编号与成绩）以及技术栈（编程语言、ML/系统框架、性能剖析工具）。单页工业界简历模式则精炼收拢为技术栈与核心荣誉，确保导出的 PDF 舒展落于一页之内。极简页脚仅含 [FULL_NAME] 与 [EMAIL]。
+   布局：清爽的双列收尾区块，在打印模式下无缝线性化排布。
    动效：无。
 
-## 资源
-- 图标：lucide-react（ISC）用于 graduation-cap、book-open、copy、check、printer、code-2、award 和 file-text 图标。
-- 字体：通过 @fontsource/newsreader、@fontsource/inter 和 @fontsource/jetbrains-mono 自托管（均为 OFL-1.1）。
+## 素材
+- icon：lucide-react (ISC) 提供学位帽、打开的书本、复制、勾选、打印机、代码、奖章与文档图标。
+- font：通过 @fontsource/newsreader、@fontsource/inter 与 @fontsource/jetbrains-mono 本地自托管（均为 OFL-1.1 许可）。
 
-## 不要做
-- 不要复制真实的大学名称、真实的学术论文、真实的教授或真实的学生。
-- 不要破坏分页，也不要在 @media print 中让交互按钮保持可见。
-- 不要在简历或 PDF 的任何位置渲染 'Template by VibeFather' 或任何 VibeFather 水印。
-- 不要使用像 href='./' 这样的裸目录链接——每个内部链接都必须是 '#section' 或 './index.html'。
-- 不要加载外部 CDN 字体或外部图片 URL；dist/ 中不要有 source maps。
-- 不要在页脚或徽章上显示版权年份或具体日历年（使用学期标签，如 'Fall Term · Graduate'，或论文索引 `[P1]`–`[P4]`）。
+## 禁忌事项
+- 严禁抄用真实大学名称、真实学术论文、真实教授或真实学生信息。
+- 严禁在 @media print 中破坏分页或遗留任何可见的交互按钮。
+- 严禁在简历页面或导出的 PDF 中渲染「Template by VibeFather」或任何 VibeFather 水印。
+- 严禁使用裸目录链接（如 href='./'）——所有内部链接必须为 '#section' 或 './index.html'。
+- 严禁加载外部 CDN 字体或外部图片链接；dist/ 中禁止包含 source map。
+- 严禁在页脚或徽章上显示版权年份或具体公历年份（请使用学期标签如「秋季学期 · 研究生」或论文编号 `[P1]`–`[P4]`）。
 
 ---
-— Prompt by VibeFather · https://vibefather.ai/t/student-grad-school-academic-cv · CC BY-NC 4.0 (non-commercial; commercial use needs a VibeFather Pro license) · Request removal: https://vibefather.ai/takedown
+— Prompt by VibeFather · https://vibefather.ai/t/student-grad-school-academic-cv · CC BY-NC 4.0（非商业用途；商业使用需获取 VibeFather Pro 授权）· 撤下申请：https://vibefather.ai/takedown

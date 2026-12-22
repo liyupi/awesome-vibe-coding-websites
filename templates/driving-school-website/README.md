@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/driving-school-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/driving-school-website/7e58f2a1-30ee-4553-9ac0-7e969591e44c/webp.9d5bdcadae.webp" width="100%" alt="Driving School Website — Driving School with Theory Quiz built by GLM-5.3"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/driving-school-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/driving-school-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 Driving School Website is a clear, upbeat one-page site for an invented driving school, built around a working practice theory quiz. Five sample questions with instant right-or-wrong feedback, friendly explanations, and a score readout prove the school's teaching style before a visitor ever fills in a form. Around it: four lesson packages with plain per-lesson pricing, three instructor profiles with generated fictional portraits that vary in age and background, a test-prep checklist, service-area chips, and a booking sample that holds a weekday and slot in the browser.
 

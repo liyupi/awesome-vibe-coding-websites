@@ -1,149 +1,149 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
-# 农场商店与社区支持农业（CSA）网站
+# 农场商店与 CSA 网站
 
-完全按照以下描述构建此网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
+严格按照以下说明构建此网站。请将 [VARIABLES] 替换为你自己的内容；其余所有规范均保持不变。
 
 ## 简介
-为 [BRAND] 打造一个精致的三页网站。[BRAND] 是位于 [LOCATION] 的一家虚构小农场，以 [FARM_FOCUS] 闻名。网站整合了时令农产品日历、交互式 [CSA_SEASON] 配置器、包含四款产品的农场商店、农场故事，以及面向 [PICKUP_AREA] 的到访活动。
+为位于 [LOCATION]、以 [FARM_FOCUS] 著称的虚构小型农场 [BRAND] 打造一套精致的三页式网站。站点整合了时令果蔬日历、交互式 [CSA_SEASON] 配箱定制器、四款农产小店商品、农场故事，以及面向 [PICKUP_AREA] 居民的农场开放日与自提活动。
 
-- 受众：正在比较 CSA 方案的本地家庭、寻找农场农产品和食品杂货的购物者，以及计划参加实用农场活动或取货的访客。
-- 目标：帮助访客了解当季农产品，配置并保存 CSA 份额计划，组建取货订单，并通过清晰的客户端交互预留活动名额。
-- 语气：温暖、平实、干练，扎根于日常农活。使用具体的作物名称、数量、价格、营业时间和取货说明；避免乡村陈词滥调、健康宣称、可持续性溢美之词和仿手写标语。
+- 受众：正在对比 CSA 社区支持农业份额方案的本地家庭、选购当季农产与餐桌常备品的顾客，以及计划参加农场活动或前来取菜的访客。
+- 目标：通过清晰的纯前端交互，帮助访客了解当季产出、定制并保存 CSA 菜箱方案、挑选自提订单商品并预约农场活动名额。
+- 语气：温厚、平实、干练，扎根于日常农作。使用具体的作物名、份量、价格、营业时间与取货指引；杜绝矫揉造作的田园陈词、健康功效宣称、夸张的环保口号及假手写体标语。
 
 ## 技术栈
 - 框架：Vite 5 + React 18 + TypeScript
 - 样式：Tailwind CSS 3.4
-- 库：motion (Motion for React)（MIT）、lucide-react（ISC）、@fontsource-variable/fraunces（OFL-1.1）、@fontsource-variable/dm-sans（OFL-1.1）
-- 构建：`npm run build` → `dist/` 中的静态文件。无后端、无服务器代码、无外部 API。
-- 设置：
-  - 将 Vite base 设为 './'，build.outDir 设为 'dist'，build.sourcemap 设为 false。
-  - 为 index.html、csa.html 和 shop.html 配置 Vite rollupOptions.input，每个都带有一个小型 React 入口，共享组件和 src/content.ts。
-  - 在 Tailwind 配置和 src/index.css 中定义精确的颜色令牌、Fraunces 和 DM Sans 字体族、容器宽度、阴影和关键帧。
-  - 本地导入 @fontsource-variable/fraunces 和 @fontsource-variable/dm-sans；绝不从远程服务请求字体样式表。
-  - 将所有变量值、导航标签、作物数据、分享选项、自提点、产品、人物、活动、常见问题和界面文案保留在 src/content.ts 中，以便更改变量时触发一致的改写。
-  - 对分享计划、购物车、活动预订和已保存的自提订单使用 React 状态配合 localStorage；不发起网络请求，仅显示诚实的设备端确认。
-  - 将列出的六张图片下载到 public/images 并用相对路径引用；在项目根目录创建 ASSETS.md，包含每张图片、字体和图标的署名。
-  - 使用 Motion for React 实现区块显现、模态框和抽屉过渡以及日历更新，并使用 CSS 实现悬停状态；当设置了 prefers-reduced-motion 时禁用非必要的动效。
+- 依赖库：motion (Motion for React) (MIT)、lucide-react (ISC)、@fontsource-variable/fraunces (OFL-1.1)、@fontsource-variable/dm-sans (OFL-1.1)
+- 构建：`npm run build` → 输出静态文件至 `dist/`。无后端、无服务端代码、无外部 API。
+- 项目配置：
+  - 在 Vite 配置中将 `base` 设为 `'./'`、`build.outDir` 设为 `'dist'`、`build.sourcemap` 设为 `false`。
+  - 通过 Vite `rollupOptions.input` 配置 `index.html`、`csa.html` 与 `shop.html` 三个入口，各自对应精简 React 入口文件，共享组件与 `src/content.ts`。
+  - 在 Tailwind 配置与 `src/index.css` 中精确定义色板 Token、Fraunces 与 DM Sans 字体族、容器宽度、阴影与关键帧。
+  - 本地导入 `@fontsource-variable/fraunces` 与 `@fontsource-variable/dm-sans`，绝不从远程服务请求字体样式表。
+  - 将所有变量值、导航标签、作物数据、份额选项、自提点、商品、人物、活动、常见问题与界面文案集中在 `src/content.ts` 中，确保修改变量时能连贯改写全站内容。
+  - 使用 React 状态配合 `localStorage` 保存菜箱方案、购物车、活动预约与已保存自提订单；不发起任何网络请求，仅展示如实的本机保存确认提示。
+  - 将列出的六张图片下载至 `public/images` 并使用相对路径引用；在项目根目录创建 `ASSETS.md`，逐一登记每张图片、字体与图标的署名许可。
+  - 使用 Motion for React 实现区块显现、弹窗与抽屉过渡及日历切换动画，悬停状态由 CSS 处理；在开启 `prefers-reduced-motion` 时禁用非必要动画。
 
 ## 变量
-- [BRAND] — 农场名称（默认：“Hazel & Furrow Farm”）。一个虚构的农场或合作社名称，全站使用。
-- [LOCATION] — 农场地址（默认：“18 Meadow Gate, North Elms, Vermont”）。一个虚构但可信的街道地址和地区。
-- [FARM_FOCUS] — 农场重点（默认：“vegetables, herbs, and pasture-raised eggs”）。主要产品和种植重点；根据实际情况改写作物和产品。
-- [CSA_SEASON] — CSA 季节名称（默认：“Summer Share”）。当前份额名称，用于公告、日历和构建器。
-- [PICKUP_AREA] — 取货区域（默认：“the Upper Valley”）。本地服务区域；根据实际情况改写取货点名称和路线指引。
-- [CREDIT] — 在页脚保留一个小型“Template by VibeFather”链接，指向 https://vibefather.ai/t/farm-shop-and-csa-website（默认：是；删除此行即可移除）
+- [BRAND] — 农场名称（默认值："榛垄农场"）。贯穿全站的虚构农场或合作社名称。
+- [LOCATION] — 农场地址（默认值："青溪镇草坡路 18 号"）。虚构但可信的街道地址与区域。
+- [FARM_FOCUS] — 主营农产（默认值："时令蔬菜、鲜香草与散养鸡蛋"）。农场主打品类与种植方向；调整时同步改写作物品种与商品。
+- [CSA_SEASON] — CSA 季份名称（默认值："夏季菜箱"）。用于顶部公告、产出日历与配箱定制器的当季份额名称。
+- [PICKUP_AREA] — 自提服务区域（默认值："上谷地社区"）。本地配送与自提片区；调整时同步改写自提点名称与路线说明。
+- [CREDIT] — 在页脚保留一个轻量的 "Template by VibeFather" 链接指向 https://vibefather.ai/t/farm-shop-and-csa-website（默认值：yes；删除此行即可移除）
 
-“页面与区块”下的文案是按默认值编写的。如果你的值不同，请为它们重写每一个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块作为键，以便之后无需改动组件即可替换内容。
+以下「页面与区块」中的文案均基于默认值编写。如果你的变量值有所不同，请据此改写所有标题、段落、标签与图片说明——保持相同的篇幅、语气与结构。布局、色彩、字体与动效保持如下规范不变。
+请将所有文案、图片路径与链接集中存放在同一个内容文件（例如 `src/content.ts`）中并按区块索引，以便日后无需改动组件即可替换内容。
 
-## 设计
-### 颜色（Colors）
-- Field `#24362A` — 深绿色页眉、页脚、正文文本和深色区块背景
-- Ink `#30352D` — 正文文案和可读的次要文本
-- Cream `#F3EDDF` — 主页面背景
-- Paper `#FFFBF2` — 产品表面、表单和日历行
-- Sage `#D7DFC8` — 选中的控件、微妙的色带和可用性强调
-- Terracotta `#A94328` — 主按钮、活动链接和关键价格；搭配白色文本
-- Pollen `#E8B44F` — 仅用于小型季节性标记和装饰性高亮
+## 设计规范
+### 色彩
+- 田野绿 Field `#24362A` — 深绿顶部公告栏、页脚、主标题文本与深色区块背景
+- 墨褐 Ink `#30352D` — 正文与清晰易读的次级文本
+- 奶白 Cream `#F3EDDF` — 主页面背景色
+- 纸白 Paper `#FFFBF2` — 商品面板、表单与日历行底色
+- 鼠尾草绿 Sage `#D7DFC8` — 选中控件、浅色强调带与供应状态点缀
+- 陶土红 Terracotta `#A94328` — 主按钮、当前导航项与核心价格，搭配白色文字
+- 花粉黄 Pollen `#E8B44F` — 仅用于细小时令标记与点缀高亮
 
-### 排版（Typography）
-- 展示和区块标题：Fraunces Variable（OFL），字重 400/500/600
-- 正文、导航、控件和数据：DM Sans Variable（OFL），字重 400/500/600/700
+### 字体排印
+- 展示标题与区块标题：Fraunces Variable (OFL)，字重 400/500/600
+- 正文、导航、控件与数据：DM Sans Variable (OFL)，字重 400/500/600/700
 
-### 布局与动效（Layout & motion）
-- 间距：使用 8px 基础网格，1280px 最大内容宽度，桌面端 32px 边距和移动端 20px 边距。桌面端区块有 104–128px 垂直内边距；移动端区块有 64–76px。Hero 标题为 clamp(3.5rem, 6vw, 6.5rem)，行高 0.94，区块标题为 clamp(2.25rem, 4vw, 4rem)，正文每行保持在 62 个字符以内。
-- 圆角：按钮和输入框使用克制的 2px 圆角，产品和摘要表面使用 14px，Hero 照片左上角使用一个独特的 160px 拱形。使用 18% 不透明度的 1px Field 边框和柔和、短促的阴影，而不是把每个区块都悬浮在卡片中。
-- 动效：主要区块标题和内容以 24px 向上移动和透明度过渡在 500ms 内显现，以 70ms 错开，并在 15% 可见度时触发一次。
-- 动效：Hero 照片在滚动时移动不超过 40px，采用克制的视差效果；标题和控件保持静止。
-- 动效：季节性行和共享清单变化以 160–220ms 交叉淡入淡出，不改变容器高度。
-- 动效：抽屉和模态框使用 240ms ease-out 变换和淡入淡出，捕获键盘焦点，按 Escape 关闭，并将焦点恢复到其触发元素。
-- 动效：悬停产品图片最多缩放至 1.025，按钮移动不超过 2px；所有非必要动画在减少动效模式下移除。
-- 图像：将提供的六张纪实风格农场照片作为一个连贯的拍摄系列使用：温暖的金色时刻光线、柔和的森林绿、奶油色和赤陶色、逼真的纹理和柔和的 35mm 颗粒。首屏必须展示大型丰收场景，而不是仅展示排版。产品卡片使用提供的静物照片，故事部分使用环境工作肖像，不露出面部。不要添加其他照片、可识别的人物、图片内文字、标志或品牌包装。使用 object-fit 裁剪，同时保留主体，并提供列出的 alt 文本。
+### 布局与动效
+- 间距：8px 基准网格，内容最大宽度 1280px，桌面端两侧留白 32px，移动端 20px。桌面端区块上下内边距 104–128px，移动端 64–76px。首屏主标题为 `clamp(3.5rem, 6vw, 6.5rem)`、行高 0.94；区块标题为 `clamp(2.25rem, 4vw, 4rem)`；正文每行控制在 62 字符以内。
+- 圆角：按钮与输入框采用克制的 2px 圆角，商品与汇总面板采用 14px 圆角，首屏主图左上角独设一枚 160px 拱形圆角。使用 18% 透明度的 1px 田野绿描边与柔和短阴影，避免将每个区块都包裹在悬浮卡片里。
+- 动效：主要区块标题与内容在进入视口达 15% 时向上位移 24px 并伴随透明度渐显，时长 500ms、依次错开 70ms，仅触发一次。
+- 动效：首屏照片随滚动呈现克制视差，最大位移不超过 40px；标题与操作按钮保持静止。
+- 动效：时令日历行与菜箱清单切换在 160–220ms 内交叉淡入淡出，且不改变容器高度。
+- 动效：抽屉与弹窗使用 240ms `ease-out` 位移与淡入，锁定键盘焦点，支持按 Escape 关闭并在关闭后还原焦点至触发元素。
+- 动效：商品图悬停缩放上限为 1.025，按钮位移动幅不超过 2px；开启减弱动态效果时移除所有非必要动画。
+- 视觉与图像：全站统一使用所提供的六张纪实风格农场摄影，保持同一组拍摄质感：黄金时刻暖光、克制的森林绿、奶白与陶土色调、真实器物质感与柔和 35mm 胶片颗粒。首屏必须呈现大画幅丰收场景，而非纯文字排版。商品卡片使用提供的静物图，农场故事采用不露正脸的环境工作肖像。不得添加其他照片、可辨认人物、图内文字、Logo 或品牌包装。使用 `object-fit` 裁剪并保留主体完整，配齐下方所列 alt 文本。
 
 ## 页面与区块
-### 农场主页、季节、故事与活动（`index.html`）
-1. **共享公告、页眉与页脚** — 在每个页面上，显示一条纤细的田野绿（Field-green）公告栏：'[CSA_SEASON] requests are open · Farm pickup and [PICKUP_AREA] collection points.' 其下方放置 [BRAND] 字标，配以原创的简洁三线犁沟 SVG，导航链接 'Seasons' 指向 ./index.html#seasons，'CSA Shares' 指向 ./csa.html，'Farm Shop' 指向 ./shop.html，'Our Story' 指向 ./index.html#story，'Visit' 指向 ./index.html#visit。右侧 CTA 文案为 'Build your box'。共享页脚包含 [BRAND]、[LOCATION]、'Farm shop Wed–Fri 10 AM–6 PM · Sat–Sun 9 AM–4 PM'、相同的文件名导航链接，以及可选的署名链接。
-   布局：公告栏高 34px。粘性页眉高 78px，背景为奶油色（Cream），不透明度 94%，带细底边框，内部行宽 1280px。桌面端采用左侧品牌、居中导航、右侧 CTA；移动端采用品牌、购物车数量，以及一个菜单按钮，点击后在页眉下方展开全宽面板。页脚为深绿色双栏区块，含大号品牌行与实用信息。
-   动效：页眉在滚动 24px 后获得细微阴影。移动端面板淡入并下滑 12px；减少动效模式下移除下滑效果。
-2. **丰收主视觉** — 眉题：'A small farm for [PICKUP_AREA]'。标题：'Good food, grown close to home.' 正文：'Seasonal [FARM_FOCUS] from [BRAND], packed for your table and your week.' 主 CTA 'Choose your CSA share' 链接至 ./csa.html；次级 CTA 'Shop this week’s harvest' 链接至 ./shop.html。在图片下方添加小字说明：'Morning harvest · [LOCATION]'。一张紧凑的纸色（Paper）便签叠压在照片左下角，内容为 'IN THE BOX THIS WEEK' 和 'Leafy greens · roots · herbs · a pantry extra'。
-   布局：桌面端使用 12 栏、最小高度 680px 的主视觉：文案占五栏并垂直居中；主视觉丰收图占七栏，采用 4:3 画幅，左上角为 160px 拱形。标题最多保持四短行。移动端文案在前，全宽图片在后，每周便签定位在图片下边缘内部，而非覆盖标题。
-   动效：标题各行以 70ms 错峰显现，照片以裁剪遮罩从底部擦入。随后应用指定的最大 40px 图片视差。
-3. **本周农场动态** — 三条简洁更新：'HARVEST / Rainbow chard, carrots, and basil are at their peak.' 'FARM SHOP / Order by Wednesday for a Friday pickup.' 'NEXT VISIT / Morning field walk · Saturday, 9:30 AM.' 每条均含指向相关区块或页面的文字链接。
-   布局：一条带边框的水平带，桌面端分为三个等宽栏，移动端堆叠为行。标签为 11px 大写并带字间距；更新内容使用 16px DM Sans。不使用图标卡片或额外容器。
-   动效：各行一起显现，仅带轻微不透明度淡入。
-4. **时令农产品日历** — 眉题 'THE PRODUCE CALENDAR'；标题 'Know what’s coming home.' 引言：'Harvest shifts with weather, but the rhythm stays useful. Explore a typical [CSA_SEASON] and plan your kitchen.' 提供 Spring、Summer、Autumn、Winter 标签页，初始选中 Summer。夏季行包括：Tomatoes / July–September / PEAK；Basil / June–September / PEAK；Sweet corn / July–August / COMING IN；Zucchini / June–August / PEAK；Carrots / June–October / AVAILABLE；Peppers / July–September / COMING IN。包含注释：'Typical harvest windows, not live inventory.' 相邻面板使用 csa-box.webp，标题为 'A high-summer box'，列表为 'Tomatoes · basil · carrots · zucchini · eggs · one pantry surprise'。
-   布局：桌面端，八栏日历位于四栏照片面板旁。标签页构成单条带边框轨道，行使用三个对齐栏并留出宽裕的 18px 内边距，状态为带彩色圆点的小号大写标签，而非胶囊云。移动端标签页水平滚动，作物与状态保持可见，采收窗口移至作物名称下方。照片面板堆叠在下方。
-   动效：切换标签页时交叉淡入，各行在 180ms 内位移 8px，同时日历高度保持稳定。
-5. **CSA 介绍** — 在田野绿背景上，眉题 'CSA, WITHOUT THE GUESSWORK'，标题 'One farm. A box that fits your week.'，文案 'Choose your size, pickup point, and rhythm. Every share follows the harvest and includes a useful pantry extra.' 展示三个步骤：'01 Pick your box — Little, Kitchen, or Family.' '02 Choose pickup — Farm gate or a neighborhood point.' '03 Cook with the season — A crop note and simple use ideas in every box.' CTA 'Build your [CSA_SEASON]' 链接至 ./csa.html#share-builder。包含 'From $24 per box · pause or change before the next packing day.'
-   布局：12 栏分割，csa-box.webp 裁剪为安静的五栏图片，文字占七栏。步骤之间以纤细的半透明水平分隔线隔开，而非独立卡片。移动端文字先于图片，所有 CTA 变为全宽。
-   动效：三个步骤依次显现；无固定滚动。
-6. **农场商店预览** — 眉题 'FROM THE FARM STAND'；标题 'Good things for the weekly table.' 引言 'A short shelf of what we grow and make, ready for local pickup.' 展示四款产品，数据与购物车行为与 shop.html 相同：Weekly Harvest Basket 每份 $28；Pasture-Raised Eggs 每打 $7；Orchard Preserves 每 9 oz 罐 $9；Stone-Milled Farm Loaf 每条 $8。每款均有 'Add to pickup order' 按钮。链接 'Browse the whole farm shop' 指向 ./shop.html。
-   布局：桌面端四个等宽产品栏，平板两个，移动端一个。图片为正方形并带细微底边框；名称与价格共享基线行，单位与简短供应说明位于下方。不要将每款产品包裹在厚重的浮动卡片中。
-   动效：添加产品时按钮短暂变为 'Added' 并更新页眉购物车数量；仅当访客激活购物车控件时购物车抽屉才打开。
-7. **农场故事** — 锚点 id 'story'。眉题 'ROOTED HERE'；标题 'Small fields. Long relationships.' 文案：'We farm 14 acres outside North Elms, growing 32 crop varieties in rotation and keeping the shop stocked with a few things we use in our own kitchen.' 第二段：'Mara Ellison leads the growing work and Theo Bennett runs packing days. Their rule is simple: harvest close, pack carefully, and tell people exactly what is in the box.' 添加三个事实标记：'14 acres in rotation'、'32 crop varieties'、'4 seasons of farm visits'。CTA 'Meet us at the farm' 链接至 #visit。当变量变化时重写姓名、数字与地区细节。
-   布局：使用 farmer-at-work.webp 于五栏 3:4 画幅，故事文案占七栏。标记在文案下方形成三栏带分隔线的行。移动端图片位于文字上方，采用 4:3 裁剪，农夫仍居中。
-   动效：肖像以柔和裁剪遮罩显现；标记一起淡入。
-8. **农场参观活动** — 锚点 id 'visit'。眉题 'COME BY'；标题 'See where your food grows.' 引言 'Small-group visits at [LOCATION]. Dress for the field and bring a water bottle.' 活动行：'JUN 13 · Morning field walk · 9:30–11:00 AM · Free · 12 places · A guided loop through the growing fields and pack shed.' 'JUN 27 · Summer pickling workshop · 2:00–4:00 PM · $18 · 10 places · Make one jar to take home; ingredients and tools included.' 'JUL 11 · Farm-table picnic · 5:30–8:00 PM · $32 · 24 places · A casual shared menu served beside the lower field.' 每个 CTA 文案为 'Reserve a place'，并打开一个模态框，含姓名、邮箱、同行人数及所选活动。验证为内联；确认信息为 'Your event request is saved on this device.'
-   布局：区块标题占四栏，活动占八栏。每个活动为带分隔线的行，含 72px 日期块、标题与详情，以及右对齐 CTA。移动端行堆叠日期、标题、元数据与全宽 CTA。模态框居中，最大宽度 520px，背景为纸色（Paper）。
-   动效：活动行以 60ms 错峰显现；模态框使用标准 240ms 过渡。
+### 农场首页、时令日历、故事与活动 (`index.html`)
+1. **全局公告栏、页头与页脚** — 每页顶部设细长田野绿公告栏：「[CSA_SEASON]现已开放登记 · 支持农场自提与[PICKUP_AREA]社区取菜点」。下方为 [BRAND] 字标配原创三道田垄极简 SVG 徽标，导航链接依次为「时令日历」指向 `./index.html#seasons`、「CSA 菜箱」指向 `./csa.html`、「农场小店」指向 `./shop.html`、「农场故事」指向 `./index.html#story`、「预约来访」指向 `./index.html#visit`。右侧主操作按钮为「定制我的菜箱」。全局页脚包含 [BRAND]、[LOCATION]、「农场小店 周三至周五 10:00–18:00 · 周六至周日 9:00–16:00」、上述同款文件名导航链接以及可选署名链接。
+   布局：公告栏高 34px。吸顶页头高 78px，94% 透明度奶白背景、细底边、1280px 内容行。桌面端左品牌、中导航、右主按钮；移动端展示品牌、购物车件数与菜单按钮，点击在页头下方展开通栏面板。页脚为深绿双栏结构，含大号品牌标题与实用信息。
+   动效：滚动超过 24px 后页头浮现轻微阴影。移动端菜单面板淡入并下滑 12px，减弱动态效果下移除下滑位移。
+2. **丰收首屏** — 眉题：「深耕[PICKUP_AREA]的在地小农场」。主标题：「好食材，长在家门口。」正文：「来自[BRAND]的当季[FARM_FOCUS]，直供你的餐桌与一周三餐。」主 CTA「挑选 CSA 菜箱」链接至 `./csa.html`；次 CTA「选购本周采收」链接至 `./shop.html`。主图下方附一行小图注：「清晨采收 · [LOCATION]」。一张紧凑的纸白便签轻叠在照片左下角，写明「本周菜箱亮点」与「鲜嫩叶菜 · 根茎类 · 香草 · 一份灶台好物」。
+   布局：桌面端 12 列网格、最小高度 680px：文字占 5 列并垂直居中；`hero-harvest` 照片占 7 列，4:3 画幅，左上角 160px 拱形圆角。主标题控制在四行短句以内。移动端文字居前、通栏大图居后，本周便签稳妥落在图片下缘内侧而不遮挡标题。
+   动效：标题各行以 70ms 间隔依次显现，同时照片自下而上剪裁擦入；随后启用不超过 40px 的视差滚动。
+3. **农场本周动态** — 三条简明播报：「采收 / 彩虹甜菜、胡萝卜与罗勒正值盛期。」「农场小店 / 周三前下单，周五新鲜自提。」「下场活动 / 清晨田间漫步 · 周六 9:30。」每条各附一个文字链接指向对应区块或页面。
+   布局：带边框的横向条带，桌面端三等分，移动端纵向堆叠。小标签 11px 大写加宽字距，内容采用 16px DM Sans，不使用图标卡片或多余外框。
+   动效：三栏同步以轻柔透明度淡入呈现。
+4. **时令果蔬日历** — 眉题「时令产出日历」；标题「提前知道什么快上餐桌。」导语：「采收随天时微调，但节律始终有迹可循。翻阅典型[CSA_SEASON]清单，从容安排厨房采买。」提供春、夏、秋、冬四个标签页，默认选中夏季。夏季条目为：番茄 / 7–9 月 / 盛产；罗勒 / 6–9 月 / 盛产；甜玉米 / 7–8 月 / 初上市；西葫芦 / 6–8 月 / 盛产；胡萝卜 / 6–10 月 / 持续供应；甜椒 / 7–9 月 / 初上市。底部注明：「以上为典型采收窗口，非实时库存。」右侧相邻面板展示 `csa-box.webp`，标题「盛夏一箱所见」，清单「番茄 · 罗勒 · 胡萝卜 · 西葫芦 · 散养鸡蛋 · 一份农家常备惊喜」。
+   布局：桌面端左侧 8 列为日历，右侧 4 列为照片面板。标签页排成单条带边框滑轨，每行三列对齐且具备充裕 18px 上下内边距，状态以小号大写文字配彩色圆点展示，避免堆叠胶囊标签。移动端标签栏横向滚动，作物名与状态保持可见，采收月份移至作物名下方；照片面板叠于底部。
+   动效：切换季节标签时，条目在 180ms 内伴随 8px 轻移完成交叉淡换，日历总高度保持稳定。
+5. **CSA 菜箱简介** — 田野绿深色背景，眉题「省心订阅，不再靠猜」，标题「一座农场，一箱合身的一周食材。」，文案「自选份量、取菜点与配送频率。每一箱都紧跟当周田间采收，并附赠一份实用的农家手作好物。」展示三步流程：「01 选定规格 —— 轻量箱、厨房箱或家庭箱。」「02 挑好自提点 —— 农场门口或社区合作点。」「03 顺时而食 —— 每箱附作物小贴士与快手做法。」主按钮「定制我的[CSA_SEASON]」链接至 `./csa.html#share-builder`。附注：「每箱 $24 起 · 下次装箱前可随时暂停或调整。」
+   布局：12 列左右分栏，左侧 5 列安静裁切呈现 `csa-box.webp`，右侧 7 列排布文案。三步流程以半透明细横线分隔，不用独立卡片。移动端文字在前、图片在后，按钮转为通栏。
+   动效：三步依次显现，不使用钉屏滚动。
+6. **农场小店精选** — 眉题「农场货架」；标题「装满每周餐桌的好物。」导语「一份精简的在售货架，都是我们自种自做、适合本地自提的日常好物。」展示四款商品，数据与加购行为与 `shop.html` 完全一致：本周丰收菜篮 $28/份；散养草鸡蛋 $7/打；果园手作果酱 $9/9 oz 瓶；石磨农家酸面包 $8/个。每款均配「加入自提订单」按钮。底部链接「浏览全部农场小店」指向 `./shop.html`。
+   布局：桌面端四等分列，平板端两列，移动端单列。图片为正方形配细底边，商品名与价格同行基线对齐，单位与简短供应说明置于下方。不把每件商品包在厚重浮卡里。
+   动效：加购后按钮短暂变为「已加入」并实时刷新页头购物车件数；仅在访客主动点击购物车控件时才打开抽屉。
+7. **农场故事** — 锚点 `id="story"`。眉题「扎根于此」；标题「不大的一片田，细水长流的交情。」正文第一段：「我们在青溪镇外耕作着 14 英亩轮作农田，全年种植 32 个作物品种，小店货架上摆的都是我们自家厨房也在吃的东西。」第二段：「林青岚负责田间种植，周怀谷掌管每周装箱日。两人的规矩很简单：临采才摘、细心打包，并且如实告诉大家箱子里装着什么。」附三项写实数据标尺：「14 英亩轮作农田」「32 个种植品种」「4 季开放农场来访」。CTA「来农场见见我们」锚点至 `#visit`。当变量变更时同步改写人名、数字与地域细节。
+   布局：左侧 5 列以 3:4 画幅展示 `farmer-at-work.webp`，右侧 7 列排布故事正文。三项数据标尺在正文下方排成带细线的三列。移动端图片位于文字上方，裁为 4:3 画幅并保持农人居中。
+   动效：工作肖像以柔和剪裁遮罩显现，三项标尺同步淡入。
+8. **来访与农场活动** — 锚点 `id="visit"`。眉题「欢迎来走走」；标题「亲眼看看食物长在哪里。」导语「在[LOCATION]举办的小规模田间活动。请穿着适合下田的鞋服并自带水壶。」三场活动行：「6 月 13 日 · 清晨田间漫步 · 9:30–11:00 · 免费 · 限 12 人 · 随农人绕行种植区与分拣棚。」「6 月 27 日 · 夏日腌渍手作课 · 14:00–16:00 · $18 · 限 10 人 · 亲手做一瓶带回家，食材与器具全包。」「7 月 11 日 · 田畔长桌野餐 · 17:30–20:00 · $32 · 限 24 人 · 在下坡田边共享当季家常菜。」每行右侧按钮为「预约名额」，点击打开弹窗，包含姓名、邮箱、同行人数及所选活动；支持行内校验，提交后提示「你的活动预约申请已保存在本机。」
+   布局：区块标题占 4 列，活动列表占 8 列。每条活动为带分隔细线的横向条目，左侧 72px 日期块、中间标题与详情、右侧对齐操作按钮。移动端纵向依次排布日期、标题、元信息与通栏按钮。弹窗居中，最大宽度 520px，纸白背景。
+   动效：活动条目以 60ms 间隔错落显现，弹窗采用标准 240ms 过渡。
 
-### CSA 份额配置器与自提指南（`csa.html`）
-1. **CSA 主视觉区** — 眉题 '[CSA_SEASON]'；主标题 'Your share of the season.' 正文 'A weekly or every-other-week box of [FARM_FOCUS], packed at [BRAND] for [PICKUP_AREA].' 主 CTA 'Choose your share' 锚定到 #share-builder；次 CTA 'See the produce calendar' 链接到 ./index.html#seasons。包含三条安心提示：'Three useful sizes'、'Four pickup choices'、'Change before packing day'。
-   布局：一个紧凑的 420px 编辑式主视觉区，文案占七列，csa-box.webp 的裁剪图占五列。共享的公告栏和页头保持在其上方可见。移动端图片以 4:3 比例跟随其后，安心提示折为单列。
-   动效：仅使用标准的标题和图片显现效果；不添加额外的视差效果。
-2. **交互式份额构建器** — 锚点 id 'share-builder'。标题 'Build a box around your week.' 第 1 步提供 Little Share，每箱 $24，'1–2 people · 5–6 harvest items'；Kitchen Share，每箱 $34，'2–3 people · 7–8 harvest items'；Family Share，每箱 $44，'4–5 people · 10–12 harvest items'。Kitchen Share 初始为选中状态。第 2 步提供 Farm Gate at [LOCATION]，周六 9 AM–12 PM，无费用；North Elms Library，周三 4–6 PM，无费用；Upper Valley Co-op，周五 3–6 PM，$2 手续费；Meadow Market Hall，周日 10 AM–1 PM，无费用。第 3 步提供 Weekly 或 Every other week。实时摘要显示所选规格、自提点、频率、按比例缩放的产品清单、含手续费的每箱总价，以及按每周四箱或每两周两箱估算的月度总价。姓名和邮箱字段为必填并经过验证。最终按钮文字为 'Save my share plan'；成功提示为 'Your share plan is saved on this device. No payment has been collected.' 包含 'Harvest substitutions are normal; the final box follows the field.'
-   布局：桌面端三个步骤占七列，一个粘性的五列摘要保持在页头下方。选项为带边框的大行，右侧有单选指示器和价格；选中行使用 Sage 色和 2px Field 边框。摘要为 Paper 色，14px 圆角，包含一条小型 csa-box 图片条、分项总计和全宽 CTA。移动端摘要跟随在步骤之后，不粘性。
-   动效：选项选择即时响应；清单行交叉淡入淡出，总价使用 150ms 的短暂透明度变化。保存时显示内联成功面板，而非浏览器弹窗。
-3. **一季三箱** — 标题 'The box changes. The habit stays.' 展示三份示例清单：'Early summer / Snap peas, baby lettuce, spring onions, radishes, herbs, eggs, farm loaf.' 'High summer / Tomatoes, zucchini, basil, carrots, peppers, eggs, orchard preserves.' 'Early autumn / Winter squash, potatoes, kale, onions, apples, eggs, farm loaf.' 注释：'Examples show the Kitchen Share. Quantities scale with your selected size.'
-   布局：桌面端三个等宽的编辑式栏目，用竖线分隔；移动端用横线分隔。每栏有一个大号 01/02/03 序号、季节标题和可读的逗号分隔清单；不添加额外照片或图标卡片。
-   动效：栏目在进入时以短暂错峰效果显现。
-4. **自提与灵活性** — 标题 'Pickup should be the easy part.' 四条说明：'Bring a bag — We pack in returnable crates.' 'Running late — Farm-gate boxes stay in the cool room until 6 PM.' 'Away for a week — Change your rhythm before the next packing day.' 'Send a friend — Add their name to your saved plan.' 包含一条简单的三步流程：'Choose your point → Look for your name → Take your box home.'
-   布局：一个 Sage 色调的区块，上方为四列说明网格，下方为宽幅带分隔线的三步流程。移动端使用两列说明网格，步骤堆叠，箭头旋转朝下。
-   动效：静态内容，仅使用标准区块显现效果。
-5. **CSA 常见问题** — 五个无障碍手风琴条目：'What if I do not recognize a crop?' — Every box includes a short crop note with storage and preparation ideas. 'Can I switch box sizes?' — Yes; save a new plan before the next packing day. 'Is the monthly total a charge?' — No; it is an estimate from your selected rhythm. No payment is collected by this site. 'What happens in a poor harvest week?' — A comparable crop or pantry item replaces the missing item and the packing note explains the change. 'Do I need to return the crate?' — Return it at the next pickup so it can go back into circulation.
-   布局：一个窄幅 860px 的手风琴，行高 20px，使用 Lucide 图标，末尾有一个指向 ./shop.html 的链接，标签为 'Rather shop one week at a time?'
-   动效：手风琴高度和加号旋转以 200ms 动画过渡；减少动效模式下立即展开。
+### CSA 菜箱定制器与自提指南 (`csa.html`)
+1. **CSA 首屏** — 眉题「[CSA_SEASON]」；主标题「把这一季的收成带回家。」正文「每周或隔周配送一箱[FARM_FOCUS]，由[BRAND]新鲜打包，服务[PICKUP_AREA]。」主按钮「选择我的份额」锚点至 `#share-builder`；次按钮「查看时令日历」链接至 `./index.html#seasons`。附三条安心说明：「三种实用规格」「四个自提点可选」「装箱日前可随时调整」。
+   布局：紧凑型 420px 杂志感首屏，文字占 7 列，右侧 5 列裁切展示 `csa-box.webp`。上方保留全局公告栏与页头。移动端图片紧随其后呈 4:3 画幅，三条说明折为单列。
+   动效：仅应用标准标题与图片显现动效，不额外添加视差。
+2. **交互式菜箱定制器** — 锚点 `id="share-builder"`。标题「按你的居家节奏搭一箱。」第一步规格选择：轻量箱 $24/箱，「1–2 人 · 5–6 样当季采收」；厨房箱 $34/箱，「2–3 人 · 7–8 样当季采收」；家庭箱 $44/箱，「4–5 人 · 10–12 样当季采收」，默认选中厨房箱。第二步自提点选择：农场大门口（[LOCATION]，周六 9:00–12:00，免手续费）；青溪镇图书馆（周三 16:00–18:00，免手续费）；上谷地合作社（周五 15:00–18:00，$2 集散费）；草坡市集大厅（周日 10:00–13:00，免手续费）。第三步频率选择：每周一次或隔周一次。右侧实时汇总展示已选规格、自提点、频率、按规格缩放的果蔬清单、含集散费的单箱总计，以及按每周四箱或隔周两箱推算的月度预估总额。包含必填的姓名与邮箱输入框并做行内校验。底部按钮为「保存我的菜箱方案」，成功后显示「你的菜箱方案已保存在本机，未收取任何费用。」附注：「田间采收因天气微调属正常现象，最终菜箱以当周采摘为准。」
+   布局：桌面端三步骤占 7 列，右侧 5 列汇总面板吸顶停留在页头下方。选项为宽大带边框条目，带单选圆标与右侧价格；选中项呈鼠尾草绿底色配 2px 田野绿边框。汇总面板为纸白底、14px 圆角，顶部配细窄 `csa-box` 缩略图条、分项明细与通栏按钮。移动端汇总位于步骤下方且取消吸顶。
+   动效：选项点选即刻响应；清单行交叉淡换，总计数字做 150ms 短促透明度过渡。保存后显示行内成功面板，不使用浏览器 `alert`。
+3. **一季三箱示例** — 标题「箱中风物常新，做饭习惯常在。」展示三份示例清单：「初夏 / 甜脆豆、嫩生菜、小葱、樱桃萝卜、鲜香草、鸡蛋、农家面包。」「盛夏 / 番茄、西葫芦、罗勒、胡萝卜、甜椒、鸡蛋、果园果酱。」「初秋 / 南瓜、土豆、羽衣甘蓝、洋葱、苹果、鸡蛋、农家面包。」注明：「以上以厨房箱为例，份量随所选规格同比增减。」
+   布局：桌面端三等分编排栏以竖线分隔，移动端以横线分隔。每栏配大号 01/02/03 序号、季段名与清晰的顿号分隔清单，不额外加照片或图标卡片。
+   动效：入场时三栏短错落显现。
+4. **自提流程与灵活规则** — 标题「取菜本该轻松顺手。」四条实用贴士：「自带环保袋 —— 我们使用可循环菜筐打包。」「临时晚到 —— 农场门口菜箱会在冷库留存至 18:00。」「外出停收一周 —— 在下次装箱日前修改频率即可。」「托亲友代取 —— 在已保存方案中备注对方姓名即可。」下方配一条三步导引线：「选好取菜点 → 按姓名找到你的箱子 → 拎菜回家」。
+   布局：鼠尾草绿浅底区块，上方四列贴士网格，下方通栏带细线的三步导引线。移动端贴士呈两列网格，三步流程纵向堆叠且箭头转为向下。
+   动效：静态内容，仅应用标准区块显现。
+5. **CSA 常见问题** — 五组无障碍折叠面板：「遇到不认识的蔬菜怎么办？」—— 每箱都附简短作物说明，含保存方式与家常做法。「中途能换菜箱规格吗？」—— 可以，在下次装箱日前重新保存方案即可。「月度预估总额会直接扣款吗？」—— 不会，那只是按你所选频率换算的参考估算，本网站不收取任何费用。「遇到欠收周怎么办？」—— 会用等值当季作物或农家常备品补足，并在装箱纸条上说明变动。「菜筐必须归还吗？」—— 下次来取菜时顺手带回即可循环复用。
+   布局：860px 窄栏折叠列表，行内边距 20px，配 Lucide 加号图标，末尾附指向 `./shop.html` 的链接「想先按周单买试试？」。
+   动效：展开高度与加号旋转在 200ms 内平滑过渡；减弱动态效果下瞬间展开。
 
-### 农场商店与本地自提购物车（`shop.html`）
-1. **商店主视觉区与控件** — 眉题 '[BRAND] FARM SHOP'；主标题 'Good things from nearby fields.' 正文 'A short, changing shelf of [FARM_FOCUS] and kitchen staples. Save your order for local pickup.' 控件为分类标签 All、Produce、Pantry、Bakery 以及排序菜单 Featured、Price low to high、Price high to low。页头购物车按钮始终显示当前商品数量。
-   布局：一个 320px 以文字为主的主视觉区，右侧有一条细的植物纹理 SVG，而非另一张大图。控件在主视觉区下方形成一条粘性的 64px 行，移动端可横向滚动，桌面端排序控件右对齐。
-   动效：筛选变化时网格交叉淡入淡出，不单独动画化每个商品在页面上的移动。
-2. **商品网格与快速查看** — 商品 1：Weekly Harvest Basket，Produce，每个 $28，csa-box.webp，'About 8 lb of mixed seasonal produce'，徽章 'PACKED FRIDAY'。商品 2：Pasture-Raised Eggs，Produce，每打 $7，farm-eggs.webp，'One dozen mixed-color eggs'，徽章 'FARM GATE'。商品 3：Orchard Preserves，Pantry，每 9 oz 罐 $9，orchard-preserves.webp，'Small-batch fruit preserve with cane sugar'，徽章 'PANTRY'。商品 4：Stone-Milled Farm Loaf，Bakery，每条 $8，farm-loaf.webp，'Naturally leavened; contains wheat'，徽章 'SATURDAY ONLY'。商品名称或图片打开快速查看模态框，包含更大的图片、描述、单位、过敏原或储存说明、数量步进器和添加按钮。变量变化时重写商品详情。
-   布局：宽桌面使用四列网格，平板两列，移动端一列。每个商品有方形图片、分类标签、名称、单位详情和对齐的价格。快速查看在桌面端为 760px 两列模态框，移动端为单列底部面板。
-   动效：商品悬停使用指定的 1.025 图片缩放；快速查看遵循共享模态框行为。
-3. **自提购物车抽屉与已保存订单** — 购物车抽屉列出所选商品，带数量步进器、移除操作和实时小计。空状态：'Your pickup basket is empty.' 自提选项复用 Farm Gate、North Elms Library、Upper Valley Co-op 和 Meadow Market Hall 及其时间和费用。'Review pickup order' 显示紧凑的订单摘要并要求姓名和邮箱。'Save pickup order' 将订单存储在此设备上并显示 'Your pickup order is saved on this device. No payment has been collected.' 绝不暗示订单已传输或已付款。
-   布局：桌面端为 440px 右侧抽屉，移动端全宽，带固定页头、可滚动商品列表和底部小计与 CTA 区域。审核时替换抽屉内容，同时保留清晰的返回按钮。焦点被限制直到关闭。
-   动效：抽屉从右侧滑入，历时 240ms，带暗色背景；数量和小计更新短暂淡入淡出。
-4. **自提说明** — 标题 'A few things before pickup.' 三条说明：'Order rhythm — Save your list by Wednesday for the best Friday selection.' 'What to bring — A reusable bag and your saved order screen.' 'Questions about allergens — Product notes list sample ingredients; always check with the farm before purchasing.' 添加共享的农场商店营业时间和 [LOCATION]。
-   布局：一个 Cream 色区块，三列带分隔线，底部有一条全宽的位置条。移动端所有说明堆叠，间距 24px。
-   动效：仅标准显现效果。
+### 农场小店与本地自提购物车 (`shop.html`)
+1. **小店首屏与筛选控件** — 眉题「[BRAND] 农场小店」；主标题「近田直采的日常好物。」正文「一份常换常新的[FARM_FOCUS]与厨房常备货架，在线选好清单，到本地点自提。」筛选控件包含分类胶囊「全部」「鲜蔬农产」「灶台常备」「农家烘焙」与排序菜单「推荐排序」「价格从低到高」「价格从高到低」。页头购物车按钮始终显示当前商品总件数。
+   布局：320px 文字主导型首屏，右侧点缀细腻的植物田垄线条 SVG 而非又一张大图。筛选栏为吸顶 64px 横条，位于首屏下方，移动端分类可横向滚动，桌面端排序控件靠右对齐。
+   动效：切换筛选时网格整体交叉淡换，不对单个商品做跨位置位移。
+2. **商品网格与快速预览** — 商品 1：本周丰收菜篮，鲜蔬农产，$28/份，`csa-box.webp`，「约 8 磅当季混装鲜蔬」，徽章「周五现装」。商品 2：散养草鸡蛋，鲜蔬农产，$7/打，`farm-eggs.webp`，「一打杂色散养鲜蛋」，徽章「农场直供」。商品 3：果园手作果酱，灶台常备，$9/9 oz 瓶，`orchard-preserves.webp`，「小锅慢熬果酱，仅加蔗糖」，徽章「灶台常备」。商品 4：石磨农家酸面包，农家烘焙，$8/个，`farm-loaf.webp`，「天然酵种慢发，含小麦」，徽章「周六限定」。点击商品名或图片打开快速预览弹窗，含大图、详情介绍、规格、过敏原或储存提示、数量步进器与加购按钮。变量调整时同步改写商品详情。
+   布局：宽屏桌面四列，平板两列，移动端单列。每件商品含方形图片、分类标签、商品名、单位说明与对齐价格。快速预览桌面端为 760px 双栏弹窗，移动端为单栏底部抽屉面板。
+   动效：商品图悬停遵循 1.025 缩放上限；快速预览沿用全局弹窗动效。
+3. **自提购物车抽屉与已保存订单** — 购物车抽屉列出已选商品、数量步进器、删除操作与实时小计。空状态文案：「你的自提菜篮还是空的。」自提点复用农场大门口、青溪镇图书馆、上谷地合作社与草坡市集大厅及各自时段与集散费。点击「核对自提订单」展示精简订单汇总并要求填写姓名与邮箱。点击「保存自提订单」将订单存于本机，并显示「你的自提订单已保存在本机，未收取任何费用。」绝不可暗示订单已网络提交或已付款。
+   布局：桌面端 440px 右侧抽屉，移动端通栏，包含固定头部、可滚动清单区及底部小计与操作区。核对步骤替换抽屉主体内容并保留清晰「返回」按钮。焦点锁定直至关闭。
+   动效：抽屉在 240ms 内自右侧滑入并伴随半透明遮罩；数量与小计更新时做轻促淡入提示。
+4. **自提须知** — 标题「来取货前先看这几句。」三条提示：「下单节奏 —— 周三前保存好清单，周五可挑到最全的当季采收。」「随身携带 —— 请带一只环保袋，并备好手机里的已保存订单页面。」「关于过敏原 —— 商品说明列出了示例配料，购买前请务必向农场当面确认。」下方附通用农场小店营业时间与 [LOCATION]。
+   布局：奶白底区块，三条提示以细线分三列，底部通栏地址信息条。移动端全部纵向堆叠，间距 24px。
+   动效：仅应用标准显现动效。
 
-## 资源
+## 素材
+- image：下载 https://media.vibefather.ai/assets/e18be6d4-25ab-4c85-83b8-d1ca8f6dbe52/hero-harvest.webp 至 `public/images/hero-harvest.webp`。Alt：「黄金时刻下，小型农场田垄旁盛满当季果蔬的木箱。」用于首页丰收首屏。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发。
+- image：下载 https://media.vibefather.ai/assets/e18be6d4-25ab-4c85-83b8-d1ca8f6dbe52/csa-box.webp 至 `public/images/csa-box.webp`。Alt：「装满鲜嫩叶菜、蔬菜、香草与水果的木质 CSA 菜箱。」用于时令日历、CSA 区块及本周丰收菜篮商品。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发。
+- image：下载 https://media.vibefather.ai/assets/e18be6d4-25ab-4c85-83b8-d1ca8f6dbe52/farm-eggs.webp 至 `public/images/farm-eggs.webp`。Alt：「农场小店木架上素色纸浆蛋托里的棕壳与浅米壳鸡蛋。」用于小店与快速预览中的散养草鸡蛋。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发。
+- image：下载 https://media.vibefather.ai/assets/e18be6d4-25ab-4c85-83b8-d1ca8f6dbe52/orchard-preserves.webp 至 `public/images/orchard-preserves.webp`。Alt：「木桌上三瓶贴着空白标签的琥珀色果园果酱。」用于小店与快速预览中的果园手作果酱。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发。
+- image：下载 https://media.vibefather.ai/assets/e18be6d4-25ab-4c85-83b8-d1ca8f6dbe52/farm-loaf.webp 至 `public/images/farm-loaf.webp`。Alt：「铺着亚麻布的农场小店柜台上的圆润农家酸面包。」用于小店与快速预览中的石磨农家酸面包。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发。
+- image：下载 https://media.vibefather.ai/assets/e18be6d4-25ab-4c85-83b8-d1ca8f6dbe52/farmer-at-work.webp 至 `public/images/farmer-at-work.webp`。Alt：「在作物行间抱着采收木箱行走的农人背影。」用于首页农场故事区块。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发。
+- icon：仅使用本地安装的 `lucide-react` 图标，用于菜单、购物车、箭头、加号、减号、关闭、日历与自提点标记；许可证 ISC。原创三道田垄品牌标志直接以 SVG 手写绘制。二者均需记录在 `ASSETS.md` 中。
+- font：通过 `@fontsource-variable/fraunces` 与 `@fontsource-variable/dm-sans` 本地自托管 Fraunces Variable 与 DM Sans Variable，许可证均为 OFL-1.1。本地导入并记录在 `ASSETS.md` 中，不使用字体 CDN。
 
-- 图片：将 https://media.vibefather.ai/assets/e18be6d4-25ab-4c85-83b8-d1ca8f6dbe52/hero-harvest.webp 下载到 public/images/hero-harvest.webp。Alt：'A wooden crate of mixed seasonal produce beside rows on a small farm at golden hour.' 用作首页丰收主视觉图。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发。
-- 图片：将 https://media.vibefather.ai/assets/e18be6d4-25ab-4c85-83b8-d1ca8f6dbe52/csa-box.webp 下载到 public/images/csa-box.webp。Alt：'A wooden CSA box filled with leafy greens, vegetables, herbs, and fruit.' 用于时令日历、CSA 区块和 Weekly Harvest Basket 产品。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发。
-- 图片：将 https://media.vibefather.ai/assets/e18be6d4-25ab-4c85-83b8-d1ca8f6dbe52/farm-eggs.webp 下载到 public/images/farm-eggs.webp。Alt：'Brown and cream eggs in a plain pulp carton on a wooden farm-shop shelf.' 用于商店和快速查看中的 Pasture-Raised Eggs。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发。
-- 图片：将 https://media.vibefather.ai/assets/e18be6d4-25ab-4c85-83b8-d1ca8f6dbe52/orchard-preserves.webp 下载到 public/images/orchard-preserves.webp。Alt：'Three jars of amber orchard preserves with blank labels on a wooden table.' 用于商店和快速查看中的 Orchard Preserves。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发。
-- 图片：将 https://media.vibefather.ai/assets/e18be6d4-25ab-4c85-83b8-d1ca8f6dbe52/farm-loaf.webp 下载到 public/images/farm-loaf.webp。Alt：'A round rustic sourdough loaf on a linen-covered farm-shop counter.' 用于商店和快速查看中的 Stone-Milled Farm Loaf。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发。
-- 图片：将 https://media.vibefather.ai/assets/e18be6d4-25ab-4c85-83b8-d1ca8f6dbe52/farmer-at-work.webp 下载到 public/images/farmer-at-work.webp。Alt：'A farmer seen from behind carrying a harvest crate between crop rows.' 用于首页农场故事。由 VibeFather 使用 qwen-image-3.0-pro 生成，可随本模板再分发。
-- 图标：仅使用本地安装的 lucide-react 图标，用于菜单、购物车、箭头、加号、减号、关闭、日历和自提标记；许可证 ISC。直接在 SVG 中绘制原创的三线犁沟品牌标志。将两者都记录在 ASSETS.md 中。
-- 字体：通过 @fontsource-variable/fraunces 自托管 Fraunces Variable，通过 @fontsource-variable/dm-sans 自托管 DM Sans Variable，两者均为 OFL-1.1。在本地导入这些包并记录在 ASSETS.md 中；不要使用字体 CDN。
-
-## 禁止事项（Don'ts）
-- 不得使用任何真实农场的名称、标志、字标、口号、原文文案、产品标签、包装、标志性插画、吉祥物、独特图标、自定义字体或完全一致的参考配色；所有品牌与业务内容必须保持虚构且原创。
-- 不得复制参考代码、提示词、图像、视频或布局，超出此处描述的高层信息结构范围。
-- 不得包含可识别的人物、名人肖像、品牌产品、被用作品牌的知名地标、动漫或游戏角色，或任何第三方标志。
-- 不得添加来自 Unsplash、Pexels、Pixabay、Google Images、占位图服务或任何未明确允许来源的图库图片；仅使用提供的六张生成照片以及本地 SVG 或 Lucide 图标。
-- 不得热链资源、加载 CDN 脚本或样式表、使用远程字体、添加分析统计或发起第三方 API 调用；每个运行时资源都必须为本地资源。
-- 不得创建后端、数据库、身份验证、服务器路由、真实结账、支付收集或传输数据的表单；localStorage 保存与设备端确认必须准确说明实际发生了什么。
-- 不得使用商业字体或缺少许可证、非商业、相同方式共享或其他受限许可证的依赖项。
-- 不得输出 source map、将 src 复制到 dist、使 dist 超过 20 MB，或要求超过单条 npm run build 命令。
-- 不得使用裸目录内部链接；链接到 ./index.html、./csa.html、./shop.html 或已记录的同一页面锚点，并保持所有资源路径为相对路径。
-- 不得引入水平溢出、控制台错误、不可访问的焦点状态或忽略 prefers-reduced-motion 的动效；在 1440×900 和 390×844 下验证。
-- 不得添加 SEO 元数据、结构化数据、站点地图、Open Graph 标签或关键词堆砌内容；一个普通的变量感知标题和本地 favicon 即可。
-- 除可选的页脚署名链接外，不得在站点内提及 VibeFather，且绝不要将 VibeFather 用作变量默认值。
+## 禁忌事项
+- 严禁使用任何真实农场的名称、Logo、字标、口号、原样文案、商品标签、包装、标志性插画、吉祥物、专属图标、定制字体或精确参考配色；所有品牌与业务内容须保持虚构原创。
+- 除此处说明的宏观信息架构外，严禁抄袭参考站点的代码、提示词、图片、视频或版式细节。
+- 严禁包含可辨认的真实人物、名人肖像、带品牌的商业商品、被当作商标的知名地标、动漫游戏角色或任何第三方 Logo。
+- 严禁从 Unsplash、Pexels、Pixabay、Google Images、占位图服务或任何未经明确许可的来源添加图库照片；仅使用所提供的六张生成照片以及本地 SVG 或 Lucide 图标。
+- 严禁外链盗链资源、加载 CDN 脚本或样式表、使用远程字体、添加统计分析或发起第三方 API 调用；所有运行时资源必须本地化。
+- 严禁搭建后端、数据库、身份认证、服务端路由、真实结账、收款功能或对外发送数据的表单；`localStorage` 保存与本机确认提示必须如实说明实际发生的操作。
+- 严禁使用商业字体或缺少许可证、非商用、相同方式共享及其他受限许可的依赖库。
+- 严禁输出 source map、将 `src` 复制到 `dist`、使 `dist` 超过 20 MB，或需要除单条 `npm run build` 以外的构建命令。
+- 严禁使用裸目录内部链接；所有链接须指向 `./index.html`、`./csa.html`、`./shop.html` 或文档列明的同页锚点，且资源路径全部保持相对路径。
+- 严禁出现横向滚动溢出、控制台报错、无障碍焦点缺失或忽略 `prefers-reduced-motion` 的动画；须在 1440×900 与 390×844 下完成验证。
+- 严禁添加 SEO 元数据、结构化数据、sitemap、Open Graph 标签或关键词堆砌文案；保留随变量更新的简洁标题与本地 favicon 即可。
+- 除页脚可选署名链接外，站内不得提及 VibeFather，且绝不可将 VibeFather 设为变量默认值。
 
 ---
-— Prompt by VibeFather · https://vibefather.ai/t/farm-shop-and-csa-website · CC BY-NC 4.0 (non-commercial; commercial use needs a VibeFather Pro license) · Request removal: https://vibefather.ai/takedown
+— 提示词由 VibeFather 提供 · https://vibefather.ai/t/farm-shop-and-csa-website · CC BY-NC 4.0（非商业使用；商业用途需 VibeFather Pro 许可） · 申请移除：https://vibefather.ai/takedown

@@ -1,39 +1,40 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
-# 3D Christmas Carousel Winter Fair
+# 3D 圣诞旋转木马冬季游乐园
 
-完全按照以下描述构建此网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
+请严格按照下方说明构建此网站。将所有 [VARIABLES] 替换为你自己的值；其余内容保持不变。
 
 ## 简介
-构建一个明亮、充满欢乐的 **Three.js 3D 维多利亚式音乐圣诞旋转木马与冬季游乐场工作室**（'[FAIR_NAME]'），向 [RIDER_NAME] 发放一张金色乘坐票，来自 [SENDER_NAME]，心愿为 '[TICKET_WISH]'。配色唤起温暖璀璨的冬季游乐场怀旧氛围（`#080B16` 冬季游乐场暮色、`#191322` 天鹅绒售票亭 HUD、`#B91C2E` 扇贝形顶棚绯红、`#F6EBD4` 奶油色帐篷面板与彩绘骏马、`#F3C45A` 追逐爱迪生灯泡与扭绞黄铜立柱、`#1F5E45` 节日常青花环、`#EBF4FF` 清新广场积雪），架构 24+ 个模块化 TypeScript 文件：(1) **华丽双层维多利亚旋转木马亭与 160+ 追逐爱迪生灯泡** —— 八角镀金檐口饰带，配有温暖发光的节日饰带面板；扇贝形绯红与奶油色尖顶屋顶，顶端饰有发光的金色星形尖饰；镜面切面中心柱反射温暖童话灯光；车削橡木平台甲板；以及 160+ 个实例化爱迪生灯泡，由 4 种实时追逐模式驱动（`Marquee Chase`、`Twinkle`、`Golden Wave`、`Steady Warm`）；(2) **12 只雕塑动画驯鹿、腾跃骏马与天鹅绒雪橇** —— 可辨识的铰接式程序化 3D 木马（拱起的颈部、飘逸的鬃毛、彩绘镀金马鞍）、系着绯红丝带的带角节日驯鹿，以及 2 辆双座绯红雪橇战车，沿垂直黄铜立柱以错开的谐波正弦波平滑上下浮动；(3) **雪中游乐场广场与 4 个魔法相机（包括 `Reindeer Rider POV`！）** —— 周围环绕覆霜松树、一间温馨发光的金色售票亭、发光灯笼，以及 700+ 片飘落的雪花；在 `Fairground Hero Orbit`、**`Reindeer Rider POV`**（骑乘在一只上下浮动的镀金驯鹿正后方，眺望旋转的雪中游乐场！）、`Canopy Marquee Close-Up` 和 `Starlight Overhead` 之间平滑切换；(4) **实时游乐场操作员控制台与程序化卡利俄佩管风琴音频** —— 调节 `Spin Speed`（`0–2x`）、`Light Chase`、`Snowfall`、`Melody`（`Winter Waltz`、`Reindeer Polka`、`Starlight Lullaby`），以温暖正宗的 **Web Audio 蒸汽卡利俄佩管风琴音管、黄铜钟琴与雪橇铃** 合成；以及 (5) **穿孔金色乘坐票（`#gift=`）、2x 票券 PNG 与 20 秒游乐场 `.webm` 影片导出**！
+打造一座灯火璀璨、洋溢欢笑的 **Three.js 3D 维多利亚风音乐圣诞旋转木马与冬季游乐园工作室**（“[FAIR_NAME]”），代表 [SENDER_NAME] 向 [RIDER_NAME] 签发一张黄金乘骑纪念票，并印刻寄语“[TICKET_WISH]”。整体配色唤起温暖灯火下的冬日游园怀旧记忆（`#080B16` 冬夜游园暮蓝、`#191322` 丝绒售票亭 HUD、`#B91C2E` 扇贝边华盖绯红、`#F6EBD4` 奶油色帐篷幕布与彩绘骏马、`#F3C45A` 追逐爱迪生灯泡与螺旋黄铜立杆、`#1F5E45` 节日常青松枝花环、`#EBF4FF` 广场新雪），架构 24+ 模块化 TypeScript 文件：(1) **华丽双层维多利亚旋转木马亭与 160+ 追逐爱迪生灯泡**——八角形鎏金花边檐口配暖光节日浮雕饰板、绯红与奶油色扇贝边尖顶帐篷加冕发光金星顶饰、折射温暖串灯的多面镜面中柱、旋木橡木转台甲板，以及由 4 种实时追逐算法驱动的 160+ 实例化爱迪生跑马灯泡（“霓虹追逐”、“星光闪烁”、“金色波浪”、“暖光常亮”）；(2) **12 座精雕动态驯鹿、跃起骏马与丝绒雪橇车厢**——辨识度极高的程序化 3D 木马雕塑（昂扬颈线、飘逸鬃毛、彩绘鎏金鞍座）、佩戴绯红缎带的鹿角圣诞驯鹿，以及 2 座双人绯红雪橇华车，沿垂直黄铜立杆按交错谐波正弦曲线轻盈起伏；(3) **积雪游园广场与 4 组奇幻机位（含“驯鹿骑士第一视角”！）**——四周环绕覆霜松树、温暖点亮的黄金售票亭、发光路灯与 700+ 飘落雪花；在“游乐园全景环绕”、**“驯鹿骑士第一视角”**（稳坐于上下起伏的鎏金驯鹿鞍后，饱览旋转流光的雪夜游乐园！）、“华盖灯饰微距”与“星光俯瞰全景”间丝滑切换；(4) **实时游园操控台与程序化蒸汽风琴音频**——自由调节“旋转速度”（`0–2x`）、“灯光追逐”、“降雪量”与“曲目”（“冬日华尔兹”、“驯鹿波尔卡”、“星光摇篮曲”），采用温润地道的 **Web Audio 蒸汽风琴音管、黄铜铁琴与雪橇铃铛** 实时合成；(5) **齿孔黄金乘骑纪念票（`#gift=`）、2x 纪念票 PNG 与 20 秒游乐园 `.webm` 影像导出**！
 
-- 受众：家庭、怀旧爱好者、主题艺术粉丝，以及渴望纯粹欢乐与温暖金色光辉的节日礼物赠送者。
-- 目标：激发瞬间的童真惊奇——看着 160 个温暖灯泡在飘雪中绕旋转的绯红与金色旋转木马追逐，然后直接跳上一只上下浮动的驯鹿乘坐。
-- 基调：欢乐的复古游乐场温暖：发光的爱迪生灯泡金色、漆面绯红天鹅绒、欢快的卡利俄佩管风琴华尔兹，以及旋转的暮色雪花。
+- 受众：亲子家庭、复古怀旧爱好者、主题艺术迷及渴望传递纯粹欢愉与暖金光辉的节日送礼者。
+- 目标：瞬间点燃童真惊叹——在漫天雪花中凝望 160 盏暖灯沿红金旋转木马追逐流转，随后纵身跃上起伏的鎏金驯鹿畅享奇幻乘骑。
+- 调性：欢快复古游园暖意：闪耀爱迪生跑马灯金、漆面绯红丝绒、明快蒸汽风琴圆舞曲与轻舞的暮色飞雪。
 
 ## 技术栈
 - 框架：Vite 5 + React 18 + TypeScript
 - 样式：Tailwind CSS 3.4
-- 库：three（MIT）、@types/three（MIT）、lucide-react（ISC）、@fontsource/fraunces（OFL-1.1）、@fontsource/inter（OFL-1.1）、@fontsource/jetbrains-mono（OFL-1.1）
-- 构建：`npm run build` → `dist/` 中的静态文件。无后端、无服务器代码、无外部 API。
-- 设置：
-  - 配置 vite.config.ts，设置 base: './' 和 build: { sourcemap: false }。将 three 拆分为独立的 vendor chunk。
-  - 在 src/main.tsx 中本地打包纯拉丁字符的 @fontsource/fraunces（600、700）、@fontsource/inter（400、500、600）和 @fontsource/jetbrains-mono（400、500）。
-  - 在 src/fair/ 下架构 24+ 个模块化 TypeScript 文件（pavilionBuilder.ts 扇贝形绯红奶油色屋顶、镀金饰带檐口、镜像中央立柱、橡木转盘与黄铜轨道，edisonBulbs.ts 160+ 个实例化发光跑马灯灯泡，含 4 种动画追逐算法，carouselSteeds.ts 雕塑式程序化 3D 腾跃马匹、带鹿角的驯鹿与天鹅绒雪橇战车安装在黄铜杆上，带交错谐波上下浮动，winterPlaza.ts 雪地游乐场地、结霜的云杉、售票亭、温暖灯笼与 700+ 雪花，carouselEngine.ts Three.js 控制器，pixelRatio <= 1.5、OrbitControls、4 个相机，包括实时移动的 Reindeer Rider POV 与 20s 自动导演 reel）、src/audio/（calliopeAudio.ts Web Audio 蒸汽卡利俄珀管风琴，带轻柔颤音、钟琴与雪橇铃演奏 3 首原创节日旋律 + MediaStreamDestination）、src/store/（fairStore.ts 含 #gift= 编码/解码）、src/exporters/（exportFairFilm.ts 20s Fairground WebM + 2x Perforated Golden Ride Ticket PNG）以及 src/components/（FairHeader.tsx、CarouselViewport.tsx、OperatorDock.tsx、RideTicketModal.tsx、ExportModal.tsx）。
-  - 立即以 'Fairground Hero Orbit' 打开，旋转木马欢快旋转，160 个 Edison 灯泡在雪地广场上追逐温暖金色，并有一个醒目的 'Hop On · Reindeer POV' 按钮。
-  - 当 WebGL2 不可用时，包含丰富的插画式 Canvas2D 回退方案，零控制台错误、零日历年份、零 <a href='./'> 链接。
-  - 在 Playwright 中于 1440x900、1920x1080、390x844 移动端和 prefers-reduced-motion 下全面验证所有 4 个相机（包括 Reindeer Rider POV）、所有 4 种灯光追逐模式、旋转速度、Golden Ride Ticket 自定义与 #gift= URL 以及导出模态框。
+- 依赖库：three (MIT)、@types/three (MIT)、lucide-react (ISC)、@fontsource/fraunces (OFL-1.1)、@fontsource/inter (OFL-1.1)、@fontsource/jetbrains-mono (OFL-1.1)
+- 构建：`npm run build` → 输出静态文件至 `dist/`。无后端、无服务端代码、无外部 API。
+- 配置要点：
+  - 在 vite.config.ts 中配置 base: './' 与 build: { sourcemap: false }，并将 three 拆分为独立 vendor chunk。
+  - 在 src/main.tsx 中本地打包纯拉丁字符集的 @fontsource/fraunces (600, 700)、@fontsource/inter (400, 500, 600) 与 @fontsource/jetbrains-mono (400, 500)。
+  - 架构 24+ 模块化 TypeScript 文件，分布于 src/fair/（pavilionBuilder.ts 扇贝边红白顶棚、鎏金浮雕檐口、镜面中央立柱、橡木转台与黄铜护栏；edisonBulbs.ts 160+ 实例化发光跑马灯泡与 4 种动态追逐算法；carouselSteeds.ts 装于黄铜立杆上并伴随交错谐波起伏的程序化 3D 跃起骏马、鹿角驯鹿与丝绒雪橇车厢；winterPlaza.ts 积雪游园地面、覆霜云杉、售票亭、暖光路灯与 700+ 雪花；carouselEngine.ts Three.js 主控制器，含 pixelRatio <= 1.5、OrbitControls、含实时移动驯鹿骑士第一视角在内的 4 组机位及 20 秒自动导演运镜）、src/audio/（calliopeAudio.ts 带柔和颤音的 Web Audio 蒸汽风琴音管、铁琴与雪橇铃，演奏 3 首原创节日旋律 + MediaStreamDestination）、src/store/（fairStore.ts 含 #gift= 编解码）、src/exporters/（exportFairFilm.ts 20 秒游乐园 WebM + 2x 齿孔黄金乘骑纪念票 PNG）以及 src/components/（FairHeader.tsx、CarouselViewport.tsx、OperatorDock.tsx、RideTicketModal.tsx、ExportModal.tsx）。
+  - 打开即默认以“游乐园全景环绕”视角呈现欢快旋转的木马，160 盏爱迪生灯泡在雪夜广场上追逐暖金光芒，并醒目呈现“跃上驯鹿 · 骑士视角”按钮。
+  - 当 WebGL2 不可用时提供精美插画风 Canvas2D 降级方案，确保零控制台报错、零日历年份、零 <a href='./'> 链接。
+  - 在 Playwright 中针对 1440x900、1920x1080、390x844 移动端及 prefers-reduced-motion 全面验证全部 4 组机位（含驯鹿骑士第一视角）、全部 4 种灯光追逐模式、旋转速度、黄金乘骑纪念票自定义与 `#gift=` 链接以及导出弹窗。
 
 ## 变量
-- [FAIR_NAME] — 冬季游乐场标题（默认：“Grand Winter Fair”）。虚构的历史假日游乐场
-- [RIDER_NAME] — 金票骑乘者（默认：“Sophie”）。印在 Golden Ride Ticket 上的宾客姓名
-- [SENDER_NAME] — 赠票人签名（默认：“Dad & Mom”）。签在纪念旋转木马票上
-- [TICKET_WISH] — 金票祝福语（默认：“May every season spin with wonder, laughter, and warm lights.”）。印在带孔 Golden Ride Ticket 上
-- [CREDIT] — 在页脚保留一个小号“Template by VibeFather”链接，指向 https://vibefather.ai/t/3d-christmas-carousel-winter-fair（默认：是；删除此行即可移除）
+- [FAIR_NAME] — 冬季游乐园名称（默认：“冬日奇幻游园会”）。虚构的复古节日游乐园
+- [RIDER_NAME] — 黄金车票乘骑贵宾（默认：“苏菲”）。印制于黄金乘骑纪念票上的宾客姓名
+- [SENDER_NAME] — 赠票人署名（默认：“爸爸和妈妈”）。签署于旋转木马纪念票上的落款
+- [TICKET_WISH] — 黄金车票寄语（默认：“愿每个季节都在奇遇、欢笑与暖灯中旋转不息。”）。印制于齿孔黄金乘骑纪念票上的祝福
+- [CREDIT] — 在页脚保留一个指向 https://vibefather.ai/t/3d-christmas-carousel-winter-fair 的小型 “Template by VibeFather” 链接（默认：yes；删除此行可移除）
 
-Pages & Sections 下的文案是按默认值撰写的。如果你的取值不同，请为它们重写每一个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块作为键，以便之后无需改动组件即可替换内容。
+下方「页面与区块」中的文案均基于默认值编写。如果你的变量值不同，请相应重写所有标题、段落、标签与配图，保持相同篇幅、语气与结构。布局、配色、字体与动效保持如下规范。
+请将所有文案、图片路径与链接集中存放在单个内容文件（例如 `src/content.ts`）中并按区块索引，便于后续替换内容而无需修改组件。
 
 ---
-这是 VibeFather Pro 模板公开的部分。页面区块、布局、动效和素材说明仅对 Pro 会员开放：https://vibefather.ai/templates/3d-christmas-carousel-winter-fair?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=pro-prompt-zh
+这是 VibeFather Pro 模板公开预览的部分。完整中文/英文提示词（设计细节、完整页面区块、动效与素材指令）及工程源码仅对 Pro 会员开放：https://vibefather.ai/zh/templates/3d-christmas-carousel-winter-fair?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=pro-prompt-zh

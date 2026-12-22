@@ -1,37 +1,38 @@
-> **参考译文**，帮助理解这份提示词。在线 Demo 由英文原版生成，复制到 AI 编程工具时请用 [prompt.md](prompt.md)。
-> `[VARIABLES]`、代码、命令、包名、色值和字体名保留英文原文。
+> **简体中文提示词**：与英文原版 1:1 对应，可直接复制到 Cursor、Claude Code、Codex、Trae 等 AI 编程工具生成中文网站。
+> 在线 Demo 由英文原版 [prompt.md](prompt.md) 生成，如需 100% 复刻英文原版请使用 `prompt.md`；`[VARIABLES]`、代码、命令、包名、色值和字体名保持英文原样。
+> 独立中文配色与设计系统规范：[DESIGN.zh-CN.md](DESIGN.zh-CN.md)
 
-# 物理手势任务工作区
+# 物理手势任务工作台
 
-完全按照以下描述构建此网站。将 [VARIABLES] 替换为你自己的值；其余内容保持不变。
+请严格按照以下说明构建此网站。将 [VARIABLES] 替换为你自己的内容，其余细节全部保持不变。
 
 ## 简介
-一款由物理驱动、面向个人任务与专注工作区的应用，名为 [BRAND]，服务于 [WORKSPACE_OWNER]（当前冲刺为 '[FOCUS_SPRINT]'，每日目标为 '[DAILY_GOAL]'）。功能包括：弹簧动画的指针拖拽排序任务、横向滑动 / 弹弓拉拽完成手势，并配有清脆的程序化 Web Audio 音效（点击时选择启用，顶栏始终显示静音开关）、带触感刻度的优先级拨盘滑块（P1/P2/P3）、Today / Upcoming / Someday / Archive 视图、可用的 ⌘K 快速捕获命令面板、可交互的 25 分钟 Focus Session 计时器与实时 SVG Daily Momentum Ring，以及日光/暗色主题切换——预置 8 个逼真的虚构任务，并持久化在 localStorage 中。
+打造一款名为 [BRAND]、面向 [WORKSPACE_OWNER] 的物理手势驱动个人任务与专注工作台（当前冲刺「[FOCUS_SPRINT]」，每日目标「[DAILY_GOAL]」）。核心特性包括：弹簧动画驱动的指针拖拽任务排序、向右滑动/弹弓拉动完成手势并配有清脆的程序化 Web Audio 微音效（点击后按需激活，顶栏常驻静音开关）、富有刻度阻尼触感的优先级旋钮滑块（P1/P2/P3）、今日 / 即将到来 / 某日 / 已归档四大视图、完整的 ⌘K 快速记录命令面板、带实时 SVG 每日动能环的 25 分钟深度专注计时器，以及日光/暗夜主题切换——内置 8 条逼真虚构示例任务并持久化存储于 localStorage。
 
-- 受众：打造触感生产力工具和手势丰富网页应用的产品设计师、工程师、创始人和创意技术专家。
-- 目标：展示清脆的弹簧物理、物理手势和克制的 Web Audio 反馈如何将日常任务工作区变成令人难忘的产品。
-- 基调：沉静的工作室工艺、触感精准、愉悦但无干扰。
+- 目标受众：打造高触感效率工具与丰富手势 Web 应用的产品设计师、工程师、创始人与创意技术开发者。
+- 核心目标：展现克制的弹簧物理、直觉化物理手势与精妙 Web Audio 声音反馈如何将日常任务工具升华为令人难忘的产品体验。
+- 整体调性：沉静工作室工艺、精密触感、愉悦而无干扰。
 
 ## 技术栈
 - 框架：Vite 5 + React 18 + TypeScript
 - 样式：Tailwind CSS 3.4
-- 库：lucide-react (ISC)、@fontsource/plus-jakarta-sans (OFL-1.1)、@fontsource/inter (OFL-1.1)、@fontsource/jetbrains-mono (OFL-1.1)
-- 构建：`npm run build` → `dist/` 中的静态文件。无后端、无服务器代码、无外部 API。
-- 设置：
-  - 配置 Vite，设置 base: './' 和 build: { sourcemap: false }。
-  - 在 src/main.tsx 中导入 @fontsource/plus-jakarta-sans（600、700）、@fontsource/inter（400、500、600）和 @fontsource/jetbrains-mono（400、500）。
-  - 创建一个零依赖的 Web Audio 微音效模块（src/soundEngine.ts），在优先级拨盘 / 重新排序拖放时合成柔和的木质棘轮咔嗒声，在弹弓拉伸时合成微妙的弹性张力咔嗒声，在任务完成时合成干净温暖的双音和声提示音——首次点击时惰性初始化，静音时严格静音。
-  - 在 src/content.ts 中存储 8 个真实的预置任务，分布在 Today、Upcoming 和 Someday 以及冲刺元数据中，并将所有添加、重新排序、完成、主题和声音静音状态持久化到 localStorage。
+- 依赖库：lucide-react (ISC)、@fontsource/plus-jakarta-sans (OFL-1.1)、@fontsource/inter (OFL-1.1)、@fontsource/jetbrains-mono (OFL-1.1)
+- 构建：`npm run build` → 在 `dist/` 目录生成静态文件。无后端、无服务端代码、无外部 API。
+- 初始化：
+  - 在 Vite 中配置 base: './' 与 build: { sourcemap: false }。
+  - 在 src/main.tsx 中引入 @fontsource/plus-jakarta-sans (600, 700)、@fontsource/inter (400, 500, 600) 与 @fontsource/jetbrains-mono (400, 500)。
+  - 创建零外部依赖的 Web Audio 微音效模块（src/soundEngine.ts），合成优先级刻度旋钮与排序落位时的柔和木质棘轮轻响、弹弓拉动时的细腻张力咔嗒声，以及完成任务时清澈温暖的双音和声叮咚——仅在首次用户点击时懒初始化，静音时严格无声。
+  - 在 src/content.ts 中存储分布于「今日」、「即将到来」和「某日」的 8 条逼真预置任务及冲刺元数据，并将全部新增、重排、完成状态、主题与静音开关持久化至 localStorage。
 
 ## 变量
-- [BRAND] — 工作区应用名称（默认：“Tactil”）。虚构的触感任务工作区名称
-- [WORKSPACE_OWNER] — 工作区用户名（默认：“Theo Alverez”）。虚构的设计师/工程师所有者
-- [FOCUS_SPRINT] — 当前冲刺标签（默认：“Design System Q3”）。简短的活跃项目标签
-- [DAILY_GOAL] — 每日完成目标（默认：“5 tasks”）。动量环每日目标
-- [CREDIT] — 在页脚保留一个小型“Template by VibeFather”链接，指向 https://vibefather.ai/t/physics-gesture-task-workspace（默认：是；删除此行即可移除）
+- [BRAND] — 工作台应用名称（默认：「触觉清单」）。虚构的高触感任务工作台名称
+- [WORKSPACE_OWNER] — 工作台所有者姓名（默认：「林澈」）。虚构的设计师/工程师用户姓名
+- [FOCUS_SPRINT] — 当前冲刺项目标签（默认：「设计系统 Q3」）。简短的活跃项目标签
+- [DAILY_GOAL] — 每日完成目标（默认：「5 项任务」）。每日动能环的目标完成数
+- [CREDIT] — 在页脚保留一个指向 https://vibefather.ai/t/physics-gesture-task-workspace 的小号「Template by VibeFather」链接（默认：是；删除此行即可移除）
 
-“页面与区块”下的文案是为默认值编写的。如果你的值不同，请为它们重写每一个标题、段落、标签和图片——保持相同的长度、语气和结构。布局、颜色、字体和动效保持所述不变。
-将所有文案、图片路径和链接放在一个内容文件中（例如 `src/content.ts`），按区块作为键，以便之后无需改动组件即可替换内容。
+「页面与区块」中的文案基于默认值编写。如果你的变量值不同，请按相同长度、调性与结构重写每一处标题、段落、标签和图片描述。布局、色彩、字体与动效保持原规范。
+将所有文案、图片路径和链接集中在同一个内容文件（例如 `src/content.ts`）中并按区块索引，方便后续替换内容而无需修改组件代码。
 
 ---
-这是 VibeFather Pro 模板公开的部分。页面区块、布局、动效和素材说明仅对 Pro 会员开放：https://vibefather.ai/templates/physics-gesture-task-workspace?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=pro-prompt-zh
+这是 VibeFather Pro 模板公开预览的部分。完整中文/英文提示词（设计细节、完整页面区块、动效与素材指令）及工程源码仅对 Pro 会员开放：https://vibefather.ai/zh/templates/physics-gesture-task-workspace?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=pro-prompt-zh

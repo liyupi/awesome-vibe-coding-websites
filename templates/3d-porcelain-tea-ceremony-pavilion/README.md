@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/3d-porcelain-tea-ceremony-pavilion?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-porcelain-tea-ceremony-pavilion/f41c416c-ae5e-4321-a2a9-68bae6a8b75e/webp.5b5238bdb0.webp" width="100%" alt="3D Porcelain Tea Ceremony Pavilion — 3D Japanese Wabi-Sabi Tea Ceremony &amp; Matcha Pavilion built by GPT-6.3 Astra and Claude Fable 5.2"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-porcelain-tea-ceremony-pavilion?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-porcelain-tea-ceremony-pavilion?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
 Find quiet winter stillness inside a handcrafted Japanese hinoki timber tea pavilion built in Three.js 3D. Through open shoji screens overlooking a snow-dusted courtyard pond, stone lantern, and blooming plum bough, perform a tactile four-step tea ritual: choose a glazed celadon, raku, or kintsugi tea bowl, scoop vivid emerald matcha, tilt the steaming cast-iron tetsubin kettle to pour hot water, and whisk luminous jade micro-foam with a bamboo chasen. Accompanied by procedural koto melodies and bamboo shishi-odoshi water clacks, customize a hanging scroll invitation via #gift= or export a serene 20-second ceremony film.
 
