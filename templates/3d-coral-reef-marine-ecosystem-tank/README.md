@@ -2,7 +2,7 @@
 
 > Luminous Three.js rimless marine reef aquarium with 60+ Boids schooling fish, swaying GLSL corals, interactive feeding, actinic.
 
-<a href="https://vibefather.ai/templates/3d-coral-reef-marine-ecosystem-tank?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-coral-reef-marine-ecosystem-tank/c9c4e0d0-928b-46f8-9e71-882e8ebf8055/webp.05fdd93ce2.webp" width="100%" alt="3D Coral Reef Marine Ecosystem Tank — 3D Coral Reef Aquarium &amp; Boids Ecosystem built by GPT-6.3 Astra"></a>
+<a href="https://vibefather.ai/templates/3d-coral-reef-marine-ecosystem-tank?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-coral-reef-marine-ecosystem-tank/c9c4e0d0-928b-46f8-9e71-882e8ebf8055/webp.3b425ad6ba.webp" width="100%" alt="3D Coral Reef Marine Ecosystem Tank — 3D Coral Reef Aquarium &amp; Boids Ecosystem built by GPT-6.3 Astra"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-coral-reef-marine-ecosystem-tank?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 

@@ -2,7 +2,7 @@
 
 > Interactive Three.js 3D Night-Earth Santa flight radar & North Pole Mission Control: track the supersonic sleigh across 20 cities, add a.
 
-<a href="https://vibefather.ai/templates/santa-global-flight-radar-command?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/santa-global-flight-radar-command/ab25d019-d728-43ae-9933-e9b194c466e6/webp.8578965b73.webp" width="100%" alt="Santa Global Flight Radar Command — 3D Santa Global Flight Tracker &amp; Mission Control Radar built by GPT-6.3 Astra and MiniMax M4"></a>
+<a href="https://vibefather.ai/templates/santa-global-flight-radar-command?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/santa-global-flight-radar-command/ab25d019-d728-43ae-9933-e9b194c466e6/webp.4feb8b2492.webp" width="100%" alt="Santa Global Flight Radar Command — 3D Santa Global Flight Tracker &amp; Mission Control Radar built by GPT-6.3 Astra and MiniMax M4"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/santa-global-flight-radar-command?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 

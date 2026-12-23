@@ -2,7 +2,7 @@
 
 > Dual-mode ATS-printable and interactive ML Engineer resume with model benchmarks and skill filter.
 
-<a href="https://vibefather.ai/templates/data-scientist-ml-engineer-resume?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/data-scientist-ml-engineer-resume/5d7ab1a3-104e-496c-b244-8fb620fad778/webp.7a63b8f0e1.webp" width="100%" alt="Data Scientist ML Engineer Resume — Dual-Mode ATS &amp; Interactive ML Engineer Resume built by Gemini 4 Neon"></a>
+<a href="https://vibefather.ai/templates/data-scientist-ml-engineer-resume?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/data-scientist-ml-engineer-resume/5d7ab1a3-104e-496c-b244-8fb620fad778/webp.5e8da5e37b.webp" width="100%" alt="Data Scientist ML Engineer Resume — Dual-Mode ATS &amp; Interactive ML Engineer Resume built by Gemini 4 Neon"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/data-scientist-ml-engineer-resume?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 

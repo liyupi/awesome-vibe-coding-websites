@@ -2,7 +2,7 @@
 
 > Three.js 3D CNC milling and 3D-print G-code simulator with live G0/G1/G2/G3 parser, animated spindle, pass scrubbing and cycle-time.
 
-<a href="https://vibefather.ai/templates/3d-cnc-g-code-toolpath-simulator?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-cnc-g-code-toolpath-simulator/fd776158-7de1-4619-b81b-f97011ccdc24/webp.e13a627422.webp" width="100%" alt="3D CNC G-Code Toolpath Simulator — 3D CNC &amp; 3D-Print G-Code Toolpath Studio built by GPT-6.3 Astra and GLM-5.4"></a>
+<a href="https://vibefather.ai/templates/3d-cnc-g-code-toolpath-simulator?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-cnc-g-code-toolpath-simulator/fd776158-7de1-4619-b81b-f97011ccdc24/webp.1d7d4e1219.webp" width="100%" alt="3D CNC G-Code Toolpath Simulator — 3D CNC &amp; 3D-Print G-Code Toolpath Studio built by GPT-6.3 Astra and GLM-5.4"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-cnc-g-code-toolpath-simulator?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 

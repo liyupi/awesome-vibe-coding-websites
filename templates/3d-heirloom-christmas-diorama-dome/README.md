@@ -2,7 +2,7 @@
 
 > Museum-grade Three.js 3D glass cloche bell-jar: switch 4 sculpted miniature winter worlds, shake to swirl 1,500 gold-and-snow flakes.
 
-<a href="https://vibefather.ai/templates/3d-heirloom-christmas-diorama-dome?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-heirloom-christmas-diorama-dome/f80b3442-e3b6-41ac-b903-7f9aa850130c/webp.e8b735d9d3.webp" width="100%" alt="3D Heirloom Christmas Diorama Dome — 3D Interactive Glass Cloche Christmas Diorama &amp; Shake Dome built by GPT-6.3 Astra and Claude Fable 5.2"></a>
+<a href="https://vibefather.ai/templates/3d-heirloom-christmas-diorama-dome?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-heirloom-christmas-diorama-dome/f80b3442-e3b6-41ac-b903-7f9aa850130c/webp.3cebd7b275.webp" width="100%" alt="3D Heirloom Christmas Diorama Dome — 3D Interactive Glass Cloche Christmas Diorama &amp; Shake Dome built by GPT-6.3 Astra and Claude Fable 5.2"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-heirloom-christmas-diorama-dome?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 

@@ -2,7 +2,7 @@
 
 > Parametric Three.js 3D packaging modeling, hinged fold animation, PBR foil customizer, and scaled 2D SVG dieline studio.
 
-<a href="https://vibefather.ai/templates/3d-packaging-mockup-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-packaging-mockup-studio/fce13320-570c-45f2-a813-5e1bc08acf25/webp.b40382645a.webp" width="100%" alt="3D Packaging Mockup Studio — Parametric Three.js 3D Packaging Box Mockup &amp; Print Dieline Generator Studio built by GPT-6.3 Astra, GPT-6.2 Sol, Claude Fable 5.2 and Gemini 4 Neon"></a>
+<a href="https://vibefather.ai/templates/3d-packaging-mockup-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-packaging-mockup-studio/fce13320-570c-45f2-a813-5e1bc08acf25/webp.8ba25dd7ad.webp" width="100%" alt="3D Packaging Mockup Studio — Parametric Three.js 3D Packaging Box Mockup &amp; Print Dieline Generator Studio built by GPT-6.3 Astra, GPT-6.2 Sol, Claude Fable 5.2 and Gemini 4 Neon"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-packaging-mockup-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 

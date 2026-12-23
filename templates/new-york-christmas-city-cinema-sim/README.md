@@ -2,7 +2,7 @@
 
 > Cinematic Three.js 3D Manhattan winter dusk Christmas simulation: towering lit plaza spruce, skating rink, yellow cabs, 5 cinema cameras.
 
-<a href="https://vibefather.ai/templates/new-york-christmas-city-cinema-sim?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/new-york-christmas-city-cinema-sim/199e6cbc-564c-4625-a75b-a48c23992216/webp.75469e908f.webp" width="100%" alt="New York Christmas City Cinema Sim — 3D New York Christmas City Snowfall Simulation Video built by GPT-6.3 Astra and MiniMax M4"></a>
+<a href="https://vibefather.ai/templates/new-york-christmas-city-cinema-sim?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/new-york-christmas-city-cinema-sim/199e6cbc-564c-4625-a75b-a48c23992216/webp.59468c23f7.webp" width="100%" alt="New York Christmas City Cinema Sim — 3D New York Christmas City Snowfall Simulation Video built by GPT-6.3 Astra and MiniMax M4"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/new-york-christmas-city-cinema-sim?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
@@ -24,7 +24,7 @@ A cinematic Three.js 3D simulation of a snowy New York Christmas Eve on an illum
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/new-york-christmas-city-cinema-sim?case=199e6cbc-564c-4625-a75b-a48c23992216&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/new-york-christmas-city-cinema-sim/199e6cbc-564c-4625-a75b-a48c23992216/shot_desktop.1d84d68bb7.webp" width="100%" alt="New York Christmas City Cinema Sim — Midtown Winter Plaza — Holiday Eve Film for Maya, built by GPT-6.3 Astra in Codex"></a><br>
+<a href="https://vibefather.ai/templates/new-york-christmas-city-cinema-sim?case=199e6cbc-564c-4625-a75b-a48c23992216&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/new-york-christmas-city-cinema-sim/199e6cbc-564c-4625-a75b-a48c23992216/shot_desktop.82f6eabb3a.webp" width="100%" alt="New York Christmas City Cinema Sim — Midtown Winter Plaza — Holiday Eve Film for Maya, built by GPT-6.3 Astra in Codex"></a><br>
 <b>Midtown Winter Plaza — Holiday Eve Film for Maya</b><br>
 <sub>Built by <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra in Codex · <a href="https://vibefather.ai/templates/new-york-christmas-city-cinema-sim?case=199e6cbc-564c-4625-a75b-a48c23992216&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
 </td>
@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A boutique hotel group: set PLAZA_NAME to your property, MARQUEE_LINE to your holiday greeting, and export the 20-second film as a seasonal social post.
-- A jewelry or fragrance brand: use CARD_NOTE for a product message and the 2x postcard PNG as a digital gift card cover for loyal customers.
-- A family sending a holiday card: set SENDER_NAME to the household, write a personal CARD_NOTE, and share the #gift= link instead of a paper card.
-- A city tourism office: rename the plaza after a real district and use the Cab Dashcam POV and Midtown Drone Crane shots in a winter destination teaser.
+- A department store holiday campaign: set PLAZA_NAME to your flagship location, MARQUEE_LINE to your seasonal greeting, and export the 20-second film as a social cut.
+- A wedding or engagement gift: put the couple in MARQUEE_LINE, the proposer in SENDER_NAME, and a personal wish in CARD_NOTE, then share the #gift= link.
+- A city tourism board: rename the plaza after your downtown district, switch to Golden Frost lighting, and export the postcard PNG as a press asset.
+- A creative studio portfolio piece: keep the default plaza, set Tree Sparkle Mode to Northern Crystal, and publish the 60fps film as a WebGL showreel.
 
 ## FAQ
 
-### How do I personalize the New York Christmas City Cinema Sim for someone as a gift?
-The New York Christmas City Cinema Sim template has four variables: PLAZA_NAME, MARQUEE_LINE, SENDER_NAME and CARD_NOTE. Set MARQUEE_LINE to the message that glows on the 3D avenue marquee, add the recipient in CARD_NOTE, and sign SENDER_NAME on the postcard and film credit. The live drawer also encodes your values into a #gift= share link, so the recipient opens the scene already personalized.
+### How do I personalize the New York Christmas City Cinema Sim for a friend as a gift?
+The New York Christmas City Cinema Sim template has four variables: PLAZA_NAME, MARQUEE_LINE, SENDER_NAME and CARD_NOTE. Open the gift drawer to rewrite the glowing marquee line and the keepsake card note, then share the generated #gift= link so the recipient opens the scene with your message already set. SENDER_NAME signs the exported postcard and film credit, so put the gift giver there.
 
-### Can I export a video of the 3D New York Christmas scene?
-Yes. The New York Christmas City Cinema Sim template includes an exporter that renders a 20-second multi-shot holiday city film at 60fps as a .webm file with the procedural jazz audio synced in. It also saves a 2x Midtown Holiday Postcard PNG. You can turn on a subtle letterbox option before exporting, and the Cinema Auto-Director choreographs four camera shots automatically.
+### What cameras and film export does the New York Christmas City Cinema Sim include?
+The New York Christmas City Cinema Sim template ships five film-grade camera rigs: Plaza Hero Orbit with drag orbit, Cab Dashcam POV, Ice Rink Low Glide, Midtown Drone Crane and Holiday Window Dolly. A one-click Cinema Auto-Director choreographs a four-shot storyboard, and the exporter renders a 20-second multi-shot 60fps .webm city film with optional letterbox, plus a 2x Midtown Holiday Postcard PNG.
 
-### What camera angles and lighting moods does the New York Christmas City Cinema Sim include?
-The New York Christmas City Cinema Sim template ships with five camera rigs: Plaza Hero Orbit, Cab Dashcam POV, Ice Rink Low Glide, Midtown Drone Crane and Holiday Window Dolly. You can switch between three lighting moods, Blue Hour Dusk, Midnight Blizzard and Golden Frost, and adjust Snowfall Intensity, Traffic and Skater Tempo, and Tree Sparkle Mode from the Director Console.
+### Can I change the lighting, snowfall and music in the New York Christmas City Cinema Sim?
+Yes. The New York Christmas City Cinema Sim template has three lighting moods (Blue Hour Dusk, Midnight Blizzard, Golden Frost), sliders for Snowfall Intensity and Traffic & Skater Tempo, and three Tree Sparkle Modes: Classic Warm, Ruby & Gold and Northern Crystal. Audio is a procedural Web Audio Manhattan winter jazz quartet with upright bass, brushed snare, Rhodes chords, muted brass, sleigh bells and avenue ambience, so there are no audio files to source.
 
-### Do I need a powerful computer to run the New York Christmas City Cinema Sim?
-The New York Christmas City Cinema Sim template runs in the browser on WebGL2 and caps pixel ratio at 1.5 to keep the 3D scene manageable. If WebGL2 is unavailable, the template shows an illustrated Canvas2D fallback instead of the live city. Snowfall Intensity and Traffic and Skater Tempo controls let you reduce the load, and prefers-reduced-motion is supported.
+### Can I use the New York Christmas City Cinema Sim for a client holiday campaign?
+The New York Christmas City Cinema Sim template is a Pro template. Commercial and client use needs Pro, and Pro also gives you the full prompt and the source code of the demos. The brief, stack and variables are shown publicly so you can judge the fit first. Free templates' prompts and every DESIGN.md are for personal, non-commercial use under CC BY-NC 4.0.
 
-### Can I use the New York Christmas City Cinema Sim for a client holiday card or brand campaign?
-The New York Christmas City Cinema Sim template is a Pro template, so commercial and client use is covered by Pro access, which also includes the full prompt and the demo source code. Free templates on VibeFather are limited to personal, non-commercial use under CC BY-NC 4.0. You can rebrand the plaza name, marquee line, sender and card note for each client.
+### What should I change first in the New York Christmas City Cinema Sim template?
+Start with the four variables in the content file: set PLAZA_NAME to your venue or event, MARQUEE_LINE to your greeting, SENDER_NAME to the sender and CARD_NOTE to the message on the postcard. Then adjust the opening framing and default lighting mood so the scene lands on the shot you want, and check the marquee text length reads cleanly on the 3D sign before exporting.
 
 ### How do I build a new york christmas city cinema sim website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add new-york-christmas-city-cinema-sim, replace [PLAZA_NAME], [MARQUEE_LINE], [SENDER_NAME] and [CARD_NOTE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

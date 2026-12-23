@@ -26,6 +26,18 @@
 <sub>Civitas Form — Nordhavn Timber Superblock · Claude Code · <a href="https://vibefather.ai/templates/3d-isometric-urban-block-planner?case=fcb99b65-bb92-42f2-b959-cee23e611c19&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
 </td>
 <td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/artisan-kyoto-wagashi-gift-box-app?case=59363656-95a8-4022-9297-05c297d17e91&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/artisan-kyoto-wagashi-gift-box-app/59363656-95a8-4022-9297-05c297d17e91/shot_desktop.1128fff574.webp" width="100%" alt="Artisan Kyoto Wagashi Gift Box App built by Claude Fable 5.2 in Claude Code"></a><br>
+<b><a href="../templates/artisan-kyoto-wagashi-gift-box-app">Artisan Kyoto Wagashi Gift Box App</a></b> <sup>PRO</sup><br>
+<sub>Kaho Kyoto — Winter Wagashi Gift Box for Mei from Kenji · Claude Code · <a href="https://vibefather.ai/templates/artisan-kyoto-wagashi-gift-box-app?case=59363656-95a8-4022-9297-05c297d17e91&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/paris-champs-christmas-light-cinema?case=000067d1-9871-4140-bd75-ceb2c0f011a9&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/paris-champs-christmas-light-cinema/000067d1-9871-4140-bd75-ceb2c0f011a9/shot_desktop.7aebd52fdc.webp" width="100%" alt="Paris Champs Christmas Light Cinema built by Claude Fable 5.2 in Claude Code"></a><br>
+<b><a href="../templates/paris-champs-christmas-light-cinema">Paris Champs Christmas Light Cinema</a></b> <sup>PRO</sup><br>
+<sub>Grand Boulevard Etoile — Winter Cinema for Theo · Claude Code · <a href="https://vibefather.ai/templates/paris-champs-christmas-light-cinema?case=000067d1-9871-4140-bd75-ceb2c0f011a9&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
+</td>
+<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/3d-custom-kitchen-cabinetry-planner?case=995db88c-8525-40ab-899b-5d68c0142c38&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/3d-custom-kitchen-cabinetry-planner/995db88c-8525-40ab-899b-5d68c0142c38/shot_desktop.fa463486ef.webp" width="100%" alt="3D Custom Kitchen Cabinetry Planner built by Claude Fable 5.2 in Claude Code"></a><br>
 <b><a href="../templates/3d-custom-kitchen-cabinetry-planner">3D Custom Kitchen Cabinetry Planner</a></b> <sup>PRO</sup><br>
 <sub>Køkken Atelier — Sunlit Copenhagen Pavilion · Claude Code · <a href="https://vibefather.ai/templates/3d-custom-kitchen-cabinetry-planner?case=995db88c-8525-40ab-899b-5d68c0142c38&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
@@ -33,9 +45,21 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/3d-heirloom-christmas-diorama-dome?case=aca0c714-1f58-408d-9a52-fbc4c7ffdedf&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/3d-heirloom-christmas-diorama-dome/aca0c714-1f58-408d-9a52-fbc4c7ffdedf/shot_desktop.0ce33ed4a1.webp" width="100%" alt="3D Heirloom Christmas Diorama Dome built by Claude Fable 5.2 in Claude Code"></a><br>
+<b><a href="../templates/3d-heirloom-christmas-diorama-dome">3D Heirloom Christmas Diorama Dome</a></b> <sup>PRO</sup><br>
+<sub>Atelier Verre — Harbor Lighthouse Dome for Ethan · Claude Code · <a href="https://vibefather.ai/templates/3d-heirloom-christmas-diorama-dome?case=aca0c714-1f58-408d-9a52-fbc4c7ffdedf&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
+</td>
+<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/3d-desk-setup-workspace-planner?case=189c3fcd-20ae-4bbb-8688-5c879acd6c5b&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/3d-desk-setup-workspace-planner/189c3fcd-20ae-4bbb-8688-5c879acd6c5b/shot_desktop.93cd370ec7.webp" width="100%" alt="3D Desk Setup Workspace Planner built by Claude Fable 5.2 in Claude Code"></a><br>
 <b><a href="../templates/3d-desk-setup-workspace-planner">3D Desk Setup Workspace Planner</a></b> <sup>PRO</sup><br>
 <sub>KronoDesk — Staff Engineer Walnut Setup · Claude Code · <a href="https://vibefather.ai/templates/3d-desk-setup-workspace-planner?case=189c3fcd-20ae-4bbb-8688-5c879acd6c5b&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/3d-sunlit-ceramic-pottery-wheel-lab?case=77e274b8-f981-4f03-8674-c654e70484ab&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/3d-sunlit-ceramic-pottery-wheel-lab/77e274b8-f981-4f03-8674-c654e70484ab/shot_desktop.dbd4106a8d.webp" width="100%" alt="3D Sunlit Ceramic Pottery Wheel Lab built by Claude Fable 5.2 in Claude Code"></a><br>
+<b><a href="../templates/3d-sunlit-ceramic-pottery-wheel-lab">3D Sunlit Ceramic Pottery Wheel Lab</a></b> <sup>PRO</sup><br>
+<sub>Atelier Kiln — Speckled Oat Vase thrown for Clara · Claude Code · <a href="https://vibefather.ai/templates/3d-sunlit-ceramic-pottery-wheel-lab?case=77e274b8-f981-4f03-8674-c654e70484ab&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/monolithic-architecture-studio-website?case=69e12bab-14ef-474c-828f-1e8dbfc4e464&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/monolithic-architecture-studio-website/69e12bab-14ef-474c-828f-1e8dbfc4e464/shot_desktop.19bab99720.webp" width="100%" alt="Monolithic Architecture Studio Website built by Claude Fable 5.2 in Claude Code"></a><br>
@@ -50,33 +74,9 @@
 <sub>Helios Grid — Autonomous Dev Workspace · Claude Code · <a href="https://vibefather.ai/templates/agentic-ai-workspace-launch-page?case=5108d374-2c1b-44ef-b171-cb618ffaba6e&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/3d-heirloom-christmas-diorama-dome?case=aca0c714-1f58-408d-9a52-fbc4c7ffdedf&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/3d-heirloom-christmas-diorama-dome/aca0c714-1f58-408d-9a52-fbc4c7ffdedf/shot_desktop.0ce33ed4a1.webp" width="100%" alt="3D Heirloom Christmas Diorama Dome built by Claude Fable 5.2 in Claude Code"></a><br>
-<b><a href="../templates/3d-heirloom-christmas-diorama-dome">3D Heirloom Christmas Diorama Dome</a></b> <sup>PRO</sup><br>
-<sub>Atelier Verre — Harbor Lighthouse Dome for Ethan · Claude Code · <a href="https://vibefather.ai/templates/3d-heirloom-christmas-diorama-dome?case=aca0c714-1f58-408d-9a52-fbc4c7ffdedf&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/3d-sunlit-ceramic-pottery-wheel-lab?case=77e274b8-f981-4f03-8674-c654e70484ab&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/3d-sunlit-ceramic-pottery-wheel-lab/77e274b8-f981-4f03-8674-c654e70484ab/shot_desktop.dbd4106a8d.webp" width="100%" alt="3D Sunlit Ceramic Pottery Wheel Lab built by Claude Fable 5.2 in Claude Code"></a><br>
-<b><a href="../templates/3d-sunlit-ceramic-pottery-wheel-lab">3D Sunlit Ceramic Pottery Wheel Lab</a></b> <sup>PRO</sup><br>
-<sub>Atelier Kiln — Speckled Oat Vase thrown for Clara · Claude Code · <a href="https://vibefather.ai/templates/3d-sunlit-ceramic-pottery-wheel-lab?case=77e274b8-f981-4f03-8674-c654e70484ab&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
-</td>
-<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/tactile-analog-hi-fi-radio-console?case=a17268c5-d211-4593-a53f-346b4a3815d7&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/tactile-analog-hi-fi-radio-console/a17268c5-d211-4593-a53f-346b4a3815d7/shot_desktop.44a7324d21.webp" width="100%" alt="Tactile Analog Hi-Fi Radio Console built by Claude Fable 5.2 in Claude Code"></a><br>
 <b><a href="../templates/tactile-analog-hi-fi-radio-console">Tactile Analog Hi-Fi Radio Console</a></b> <sup>PRO</sup><br>
 <sub>Klangwerk — Model T-64 Desk Console · Claude Code · <a href="https://vibefather.ai/templates/tactile-analog-hi-fi-radio-console?case=a17268c5-d211-4593-a53f-346b4a3815d7&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/3d-porcelain-tea-ceremony-pavilion?case=b1212553-5760-45a5-8617-ad9c26b38abb&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/3d-porcelain-tea-ceremony-pavilion/b1212553-5760-45a5-8617-ad9c26b38abb/shot_desktop.c2f2b4e523.webp" width="100%" alt="3D Porcelain Tea Ceremony Pavilion built by Claude Fable 5.2 in Claude Code"></a><br>
-<b><a href="../templates/3d-porcelain-tea-ceremony-pavilion">3D Porcelain Tea Ceremony Pavilion</a></b> <sup>PRO</sup><br>
-<sub>Seiran Pavilion — Winter Matcha Ritual for Hana · Claude Code · <a href="https://vibefather.ai/templates/3d-porcelain-tea-ceremony-pavilion?case=b1212553-5760-45a5-8617-ad9c26b38abb&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
-</td>
-<td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/12-days-of-christmas-interactive-book?case=d2f26f42-6912-4ce4-bf64-cf7cd2e04331&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/12-days-of-christmas-interactive-book/d2f26f42-6912-4ce4-bf64-cf7cd2e04331/shot_desktop.901e9b1d52.webp" width="100%" alt="12 Days of Christmas Interactive Book built by Claude Fable 5.2 in Claude Code"></a><br>
-<b><a href="../templates/12-days-of-christmas-interactive-book">12 Days of Christmas Interactive Book</a></b> <sup>PRO</sup><br>
-<sub>Hearthstone Press — Illuminated 12 Days Folio for Amelia · Claude Code · <a href="https://vibefather.ai/templates/12-days-of-christmas-interactive-book?case=d2f26f42-6912-4ce4-bf64-cf7cd2e04331&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
 </td>
 </tr>
 <tr>
@@ -86,40 +86,40 @@
 <sub>TraceCore — Edge AI Compute Board R4 · Claude Code · <a href="https://vibefather.ai/templates/3d-pcb-circuit-board-inspector?case=f00d754d-573f-42c4-a89b-d8935cad6e6c&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/artisan-kyoto-wagashi-gift-box-app?case=59363656-95a8-4022-9297-05c297d17e91&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/artisan-kyoto-wagashi-gift-box-app/59363656-95a8-4022-9297-05c297d17e91/shot_desktop.1128fff574.webp" width="100%" alt="Artisan Kyoto Wagashi Gift Box App built by Claude Fable 5.2 in Claude Code"></a><br>
-<b><a href="../templates/artisan-kyoto-wagashi-gift-box-app">Artisan Kyoto Wagashi Gift Box App</a></b> <sup>PRO</sup><br>
-<sub>Kaho Kyoto — Winter Wagashi Gift Box for Mei from Kenji · Claude Code · <a href="https://vibefather.ai/templates/artisan-kyoto-wagashi-gift-box-app?case=59363656-95a8-4022-9297-05c297d17e91&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
+<a href="https://vibefather.ai/templates/12-days-of-christmas-interactive-book?case=d2f26f42-6912-4ce4-bf64-cf7cd2e04331&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/12-days-of-christmas-interactive-book/d2f26f42-6912-4ce4-bf64-cf7cd2e04331/shot_desktop.901e9b1d52.webp" width="100%" alt="12 Days of Christmas Interactive Book built by Claude Fable 5.2 in Claude Code"></a><br>
+<b><a href="../templates/12-days-of-christmas-interactive-book">12 Days of Christmas Interactive Book</a></b> <sup>PRO</sup><br>
+<sub>Hearthstone Press — Illuminated 12 Days Folio for Amelia · Claude Code · <a href="https://vibefather.ai/templates/12-days-of-christmas-interactive-book?case=d2f26f42-6912-4ce4-bf64-cf7cd2e04331&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
 </td>
 </tr>
 <tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/3d-porcelain-tea-ceremony-pavilion?case=b1212553-5760-45a5-8617-ad9c26b38abb&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/3d-porcelain-tea-ceremony-pavilion/b1212553-5760-45a5-8617-ad9c26b38abb/shot_desktop.c2f2b4e523.webp" width="100%" alt="3D Porcelain Tea Ceremony Pavilion built by Claude Fable 5.2 in Claude Code"></a><br>
+<b><a href="../templates/3d-porcelain-tea-ceremony-pavilion">3D Porcelain Tea Ceremony Pavilion</a></b> <sup>PRO</sup><br>
+<sub>Seiran Pavilion — Winter Matcha Ritual for Hana · Claude Code · <a href="https://vibefather.ai/templates/3d-porcelain-tea-ceremony-pavilion?case=b1212553-5760-45a5-8617-ad9c26b38abb&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
+</td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/3d-parisian-patisserie-holiday-window?case=bcebc129-59bd-43c8-99b2-6ce2b8a55204&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/3d-parisian-patisserie-holiday-window/bcebc129-59bd-43c8-99b2-6ce2b8a55204/shot_desktop.1cb8725650.webp" width="100%" alt="3D Parisian Patisserie Holiday Window built by Claude Fable 5.2 in Claude Code"></a><br>
 <b><a href="../templates/3d-parisian-patisserie-holiday-window">3D Parisian Patisserie Holiday Window</a></b> <sup>PRO</sup><br>
 <sub>Maison Étoile — Holiday Pastry Gift for Camille from Henri · Claude Code · <a href="https://vibefather.ai/templates/3d-parisian-patisserie-holiday-window?case=bcebc129-59bd-43c8-99b2-6ce2b8a55204&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/3d-concert-harp-celesta-salon?case=aecd49fc-eda7-404b-b91f-8a811f7f149d&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/3d-concert-harp-celesta-salon/aecd49fc-eda7-404b-b91f-8a811f7f149d/shot_desktop.721f0a3e0e.webp" width="100%" alt="3D Concert Harp &amp; Celesta Salon built by Claude Fable 5.2 in Claude Code"></a><br>
 <b><a href="../templates/3d-concert-harp-celesta-salon">3D Concert Harp &amp; Celesta Salon</a></b> <sup>PRO</sup><br>
 <sub>Salle Dorée — Private Harp Recital for Clara · Claude Code · <a href="https://vibefather.ai/templates/3d-concert-harp-celesta-salon?case=aecd49fc-eda7-404b-b91f-8a811f7f149d&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
 </td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/paris-champs-christmas-light-cinema?case=000067d1-9871-4140-bd75-ceb2c0f011a9&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/paris-champs-christmas-light-cinema/000067d1-9871-4140-bd75-ceb2c0f011a9/shot_desktop.7aebd52fdc.webp" width="100%" alt="Paris Champs Christmas Light Cinema built by Claude Fable 5.2 in Claude Code"></a><br>
-<b><a href="../templates/paris-champs-christmas-light-cinema">Paris Champs Christmas Light Cinema</a></b> <sup>PRO</sup><br>
-<sub>Grand Boulevard Etoile — Winter Cinema for Theo · Claude Code · <a href="https://vibefather.ai/templates/paris-champs-christmas-light-cinema?case=000067d1-9871-4140-bd75-ceb2c0f011a9&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
-</td>
-<td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/svg-vector-icon-editor-studio?case=47b9d3c1-db7c-484c-b954-e0fcfa7bad5d&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/svg-vector-icon-editor-studio/47b9d3c1-db7c-484c-b954-e0fcfa7bad5d/shot_desktop.ca1f3436e1.webp" width="100%" alt="SVG Vector Icon Editor Studio built by Claude Fable 5.2 in Claude Code"></a><br>
-<b><a href="../templates/svg-vector-icon-editor-studio">SVG Vector Icon Editor Studio</a></b> <sup>PRO</sup><br>
-<sub>Vectra — Precision Icon Workbench · Claude Code · <a href="https://vibefather.ai/templates/svg-vector-icon-editor-studio?case=47b9d3c1-db7c-484c-b954-e0fcfa7bad5d&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
-</td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/3d-bespoke-fragrance-scent-studio?case=4492d1d7-ecd2-4682-9c8a-577a59403fe9&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/3d-bespoke-fragrance-scent-studio/4492d1d7-ecd2-4682-9c8a-577a59403fe9/shot_desktop.a3cebde1b5.webp" width="100%" alt="3D Bespoke Fragrance Scent Studio built by Claude Fable 5.2 in Claude Code"></a><br>
 <b><a href="../templates/3d-bespoke-fragrance-scent-studio">3D Bespoke Fragrance Scent Studio</a></b> <sup>PRO</sup><br>
 <sub>Maison Vesper — Atelier No. 07 · Claude Code · <a href="https://vibefather.ai/templates/3d-bespoke-fragrance-scent-studio?case=4492d1d7-ecd2-4682-9c8a-577a59403fe9&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/svg-vector-icon-editor-studio?case=47b9d3c1-db7c-484c-b954-e0fcfa7bad5d&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/svg-vector-icon-editor-studio/47b9d3c1-db7c-484c-b954-e0fcfa7bad5d/shot_desktop.ca1f3436e1.webp" width="100%" alt="SVG Vector Icon Editor Studio built by Claude Fable 5.2 in Claude Code"></a><br>
+<b><a href="../templates/svg-vector-icon-editor-studio">SVG Vector Icon Editor Studio</a></b> <sup>PRO</sup><br>
+<sub>Vectra — Precision Icon Workbench · Claude Code · <a href="https://vibefather.ai/templates/svg-vector-icon-editor-studio?case=47b9d3c1-db7c-484c-b954-e0fcfa7bad5d&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/holographic-christmas-scratch-card?case=98566011-4ff4-4ce0-a4d8-6da51cae1688&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/holographic-christmas-scratch-card/98566011-4ff4-4ce0-a4d8-6da51cae1688/shot_desktop.0992df88e3.webp" width="100%" alt="Holographic Christmas Scratch Card built by Claude Fable 5.2 in Claude Code"></a><br>
@@ -159,9 +159,9 @@
 |---|---|---|---|
 | [3D Topographic Route Planner](../templates/3d-topographic-route-planner) | CairnTopo — Valora Alpine Traverse | Claude Code | [Live demo](https://vibefather.ai/templates/3d-topographic-route-planner?case=9a43498c-9102-4b4b-abbe-e3c6ff751cb5&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model) |
 | [3D Modular Shelving Configurator](../templates/3d-modular-shelving-configurator) | Nordframe — System 01 Studio Wall | Claude Code | [Live demo](https://vibefather.ai/templates/3d-modular-shelving-configurator?case=68c819dc-b4dc-481e-988e-f5e95b59d6ee&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model) |
-| [3D Botanical Christmas Wreath Atelier](../templates/3d-botanical-christmas-wreath-atelier) | Kensington Florist — Winter Doorway Wreath for The Ashfords | Claude Code | [Live demo](https://vibefather.ai/templates/3d-botanical-christmas-wreath-atelier?case=d015b76e-532e-48a6-ab0e-39ec2faebc01&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model) |
 | [WebGL Shader Art Wallpaper Studio](../templates/webgl-shader-art-wallpaper-studio) | ChromaGL — Procedural Shader Lab | Claude Code | [Live demo](https://vibefather.ai/templates/webgl-shader-art-wallpaper-studio?case=1a7b1ec4-c1f5-4850-93e2-dec1bae739d3&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model) |
 | [Kinetic Spatial Design Agency](../templates/kinetic-spatial-design-agency) | Forma Kinetic — Zurich Spatial Studio | Claude Code | [Live demo](https://vibefather.ai/templates/kinetic-spatial-design-agency?case=c00e8dda-269d-485b-885f-1d7c586e5815&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model) |
+| [3D Botanical Christmas Wreath Atelier](../templates/3d-botanical-christmas-wreath-atelier) | Kensington Florist — Winter Doorway Wreath for The Ashfords | Claude Code | [Live demo](https://vibefather.ai/templates/3d-botanical-christmas-wreath-atelier?case=d015b76e-532e-48a6-ab0e-39ec2faebc01&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model) |
 | [Wireless Headphones Launch Keynote](../templates/wireless-headphones-launch-keynote) | Solis Audio — Reference One | Claude Code | [Live demo](https://vibefather.ai/templates/wireless-headphones-launch-keynote?case=2db98cab-cab3-4405-bc4b-9f6f123f57c1&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model) |
 | [3D Contemporary Sculpture Museum](../templates/3d-contemporary-sculpture-museum) | Fondazione Sol — Pavilion IV | Claude Code | [Live demo](https://vibefather.ai/templates/3d-contemporary-sculpture-museum?case=d538b18a-f79d-4320-a41e-a06199315384&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model) |
 | [3D Apparel Mockup Studio](../templates/3d-apparel-mockup-studio) | Loomform — Heavyweight Drop 01 | Claude Code | [Live demo](https://vibefather.ai/templates/3d-apparel-mockup-studio?case=51904bbe-7274-4f07-a6ad-46c11dac2a02&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model) |

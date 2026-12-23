@@ -2,7 +2,7 @@
 
 > Venetian Murano glassblowing Three.js 3D Christmas ornament studio: sculpt silhouettes, swirl ruby/cobalt glass & 24K gold leaf, tap for.
 
-<a href="https://vibefather.ai/templates/3d-murano-glass-christmas-bauble-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-murano-glass-christmas-bauble-lab/9cd96684-af55-48bb-9a08-42aaded8afc2/webp.74eeb29525.webp" width="100%" alt="3D Murano Glass Christmas Bauble Lab — 3D Venetian Murano Glass Christmas Ornament Sculptor Studio built by GPT-6.3 Astra and MiniMax M4"></a>
+<a href="https://vibefather.ai/templates/3d-murano-glass-christmas-bauble-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-murano-glass-christmas-bauble-lab/9cd96684-af55-48bb-9a08-42aaded8afc2/webp.971dc3b317.webp" width="100%" alt="3D Murano Glass Christmas Bauble Lab — 3D Venetian Murano Glass Christmas Ornament Sculptor Studio built by GPT-6.3 Astra and MiniMax M4"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-murano-glass-christmas-bauble-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 

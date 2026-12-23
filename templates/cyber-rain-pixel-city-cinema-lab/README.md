@@ -2,7 +2,7 @@
 
 > 16-bit procedural pixel-art rain metropolis cinema director with elevated monorail, puddle reflections, 8-bit chiptune synth and WebM.
 
-<a href="https://vibefather.ai/templates/cyber-rain-pixel-city-cinema-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/cyber-rain-pixel-city-cinema-lab/aec838e2-9e50-42e0-a6a3-2e9ae17b9b70/webp.e86b5636f4.webp" width="100%" alt="Cyber Rain Pixel City Cinema Lab — 16-Bit Cyber Rain Pixel Cinema Studio built by GPT-6.3 Astra"></a>
+<a href="https://vibefather.ai/templates/cyber-rain-pixel-city-cinema-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/cyber-rain-pixel-city-cinema-lab/aec838e2-9e50-42e0-a6a3-2e9ae17b9b70/webp.8318d32d2f.webp" width="100%" alt="Cyber Rain Pixel City Cinema Lab — 16-Bit Cyber Rain Pixel Cinema Studio built by GPT-6.3 Astra"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/cyber-rain-pixel-city-cinema-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 

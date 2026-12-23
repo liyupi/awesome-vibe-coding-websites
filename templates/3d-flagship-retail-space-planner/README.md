@@ -2,7 +2,7 @@
 
 > Three.js architectural flagship retail space planner with stone plinths, track spotlights, foot-traffic heat paths, sales/sqft economics.
 
-<a href="https://vibefather.ai/templates/3d-flagship-retail-space-planner?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-flagship-retail-space-planner/80948fd7-45a6-46cd-850e-6362aee69f48/webp.0d205cf9f0.webp" width="100%" alt="3D Flagship Retail Space Planner — 3D Retail Storefront &amp; Merchandising Studio built by GPT-6.3 Astra"></a>
+<a href="https://vibefather.ai/templates/3d-flagship-retail-space-planner?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-flagship-retail-space-planner/80948fd7-45a6-46cd-850e-6362aee69f48/webp.28d06c2d17.webp" width="100%" alt="3D Flagship Retail Space Planner — 3D Retail Storefront &amp; Merchandising Studio built by GPT-6.3 Astra"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-flagship-retail-space-planner?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 

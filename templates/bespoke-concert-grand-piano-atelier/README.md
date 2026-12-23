@@ -2,7 +2,7 @@
 
 > Hand-built alpine spruce concert grand piano atelier with craft plates and live SVG harmonic overtone studio.
 
-<a href="https://vibefather.ai/templates/bespoke-concert-grand-piano-atelier?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/bespoke-concert-grand-piano-atelier/24e616c9-afc4-44ad-a7ef-8ff2420f50b2/webp.48624f7c31.webp" width="100%" alt="Bespoke Concert Grand Piano Atelier — Hand-Built Alpine Spruce Concert Grand Piano Atelier Website built by GLM-5.4, GPT-6.2 Sol and Kimi K3.1 Pro"></a>
+<a href="https://vibefather.ai/templates/bespoke-concert-grand-piano-atelier?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/bespoke-concert-grand-piano-atelier/24e616c9-afc4-44ad-a7ef-8ff2420f50b2/webp.52459a0510.webp" width="100%" alt="Bespoke Concert Grand Piano Atelier — Hand-Built Alpine Spruce Concert Grand Piano Atelier Website built by GLM-5.4, GPT-6.2 Sol and Kimi K3.1 Pro"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/bespoke-concert-grand-piano-atelier?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 

@@ -2,7 +2,7 @@
 
 > Hypnotic 60fps Canvas physics and Web Audio cymatics lab settling 4,500 quartz sand grains into mathematical Chladni nodal figures.
 
-<a href="https://vibefather.ai/templates/chladni-acoustic-plate-cymatics-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/chladni-acoustic-plate-cymatics-lab/b34a4aa9-3038-4b1c-983a-feff1cfbcab5/webp.aa642a8cc2.webp" width="100%" alt="Chladni Acoustic Plate Cymatics Lab — Chladni Plate Cymatics &amp; Web Audio Lab built by GPT-6.3 Astra and Gemini 4 Neon"></a>
+<a href="https://vibefather.ai/templates/chladni-acoustic-plate-cymatics-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/chladni-acoustic-plate-cymatics-lab/a5caad64-6c60-4253-9556-a4a0c3b0061f/webp.9ef11b010a.webp" width="100%" alt="Chladni Acoustic Plate Cymatics Lab — Chladni Plate Cymatics &amp; Web Audio Lab built by Claude Opus 5.6, GPT-6.3 Astra and Gemini 4 Neon"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/chladni-acoustic-plate-cymatics-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
@@ -16,7 +16,7 @@ A mesmerizing acoustic-physics gallery instrument simulating a vibrating Chladni
 | Effects | Canvas Animation, Tactile Sound, Canvas Export |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
-| Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.3 Astra](../../models/gpt-6-3-astra.md) in Codex, <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity |
+| Built with | <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Opus 5.6](../../models/claude-opus-5-6.md) in Cursor, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.3 Astra](../../models/gpt-6-3-astra.md) in Codex, <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity |
 | Access | Pro — brief, stack and variables are public; [full prompt with VibeFather Pro](https://vibefather.ai/templates/chladni-acoustic-plate-cymatics-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
 
 ## Live demos
@@ -24,10 +24,17 @@ A mesmerizing acoustic-physics gallery instrument simulating a vibrating Chladni
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/chladni-acoustic-plate-cymatics-lab?case=a5caad64-6c60-4253-9556-a4a0c3b0061f&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/chladni-acoustic-plate-cymatics-lab/a5caad64-6c60-4253-9556-a4a0c3b0061f/shot_desktop.188f18d8ac.webp" width="100%" alt="Chladni Acoustic Plate Cymatics Lab — NodalPlate — Chladni Acoustic Cymatics Lab, built by Claude Opus 5.6 in Cursor"></a><br>
+<b>NodalPlate — Chladni Acoustic Cymatics Lab</b><br>
+<sub>Built by <img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 in Cursor · <a href="https://vibefather.ai/templates/chladni-acoustic-plate-cymatics-lab?case=a5caad64-6c60-4253-9556-a4a0c3b0061f&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
+<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/chladni-acoustic-plate-cymatics-lab?case=b34a4aa9-3038-4b1c-983a-feff1cfbcab5&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/chladni-acoustic-plate-cymatics-lab/b34a4aa9-3038-4b1c-983a-feff1cfbcab5/shot_desktop.56c2fb9c6c.webp" width="100%" alt="Chladni Acoustic Plate Cymatics Lab — ResonaSand — Vibrating Plate Wave Physics Studio, built by GPT-6.3 Astra in Codex"></a><br>
 <b>ResonaSand — Vibrating Plate Wave Physics Studio</b><br>
 <sub>Built by <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra in Codex · <a href="https://vibefather.ai/templates/chladni-acoustic-plate-cymatics-lab?case=b34a4aa9-3038-4b1c-983a-feff1cfbcab5&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/chladni-acoustic-plate-cymatics-lab?case=f8295469-fd37-497b-88c2-39ea0d682c45&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/chladni-acoustic-plate-cymatics-lab/f8295469-fd37-497b-88c2-39ea0d682c45/shot_desktop.993643b698.webp" width="100%" alt="Chladni Acoustic Plate Cymatics Lab — NodalPlate — Chladni Acoustic Cymatics Lab, built by Gemini 4 Neon in Antigravity"></a><br>
 <b>NodalPlate — Chladni Acoustic Cymatics Lab</b><br>
@@ -56,33 +63,33 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A physics department or STEM outreach lab: set BRAND to your institution, DEFAULT_MODE to a demo mode, and pair the Auto-Harmonic Sweep with a projector for live lectures.
-- A sound artist or generative designer: use BRAND_SLUG for portfolio-ready PNG filenames, export mandalas from several Mode Indices, and set EXPORT_HINT to your print or gallery call to action.
-- A science museum or interactive exhibit: run the lab on a touchscreen kiosk, set ENGINE_BADGE to your exhibit label, and let visitors trigger the Shake Plate and save Resonances between sessions.
-- A music producer or instrument maker: set DEFAULT_MODE to a resonant figure, use the Web Audio tone generator to audition plate harmonics, and save favorite Resonances for reference during sessions.
+- A physics teacher: set BRAND to your course, DEFAULT_MODE to the mode you cover first, and use Saved Resonances for students to compare nodal figures.
+- A sound artist: rename the brand to your practice, raise the sand grain count, and set EXPORT_HINT to describe the PNG mandala prints you offer.
+- A science museum kiosk: set ENGINE_BADGE to your exhibit name, pick a low drive amplitude, and keep Auto-Harmonic Sweep running unattended.
+- A generative design studio: set BRAND_SLUG to your handle so exported mandalas carry your filename, and rewrite the intro copy around your print work.
 
 ## FAQ
 
-### What exactly does the Chladni Acoustic Plate Cymatics Lab template do?
-The Chladni Acoustic Plate Cymatics Lab template simulates a vibrating square metal plate and settles 4,500 fine golden quartz sand grains onto the mathematical nodal lines of the 2D standing-wave eigenfunction. You adjust the Mode Indices, Symmetry Mix, Drive Amplitude and Sand Grain Count, trigger a Scatter or Shake Plate action, and watch the sand form crisp geometric mandalas in the browser at 60fps.
+### What does the Chladni Acoustic Plate Cymatics Lab actually simulate?
+The Chladni Acoustic Plate Cymatics Lab simulates a vibrating square metal plate covered in fine golden quartz sand. Each animation frame it evaluates the 2D square-plate standing-wave eigenfunction, so up to 6,000 grains bounce away from vibrating antinodes and settle into crisp Chladni nodal figures within a couple of seconds of changing the mode. A faint cyan nodal contour overlay can be toggled on to show the zero-amplitude lines.
 
-### How do I save or download the sand patterns as images?
-The Chladni Acoustic Plate Cymatics Lab template includes a 1-Click High-Res PNG Mandala Snapshot Download that exports directly from the canvas, labeled by the EXPORT_HINT variable and named using BRAND_SLUG. Set EXPORT_HINT to your preferred button text, then use the export action to save a 2x PNG of the current nodal figure. Saved Resonances in localStorage keep your favorite modes for later.
+### How do I change the sand pattern and the tone it makes?
+Set the mode indices (n, m) between 1 and 12, choose Symmetric or Antisymmetric symmetry mix, and adjust drive amplitude and sand grain count from 1,500 to 6,000. The Web Audio tone generator follows the plate frequency, mapped from n² + m² into the 160–1,400 Hz range, and stays off until you switch audio on. Auto-Harmonic Sweep steps through modes for you, and the Scatter trigger shakes the plate clean.
 
-### Can I use the Chladni Acoustic Plate Cymatics Lab template for a client project or commercial site?
-The Chladni Acoustic Plate Cymatics Lab template is a Pro template, so commercial and client use requires a Pro membership. Pro members get the full prompt and the source code of the demos. Free templates on VibeFather allow personal, non-commercial use only, and every DESIGN.md is available under CC BY-NC 4.0.
+### Can I export the Chladni sand pattern as an image?
+Yes. The Chladni Acoustic Plate Cymatics Lab downloads a high-resolution PNG mandala snapshot straight from the canvas with one click, and the filename uses the brand slug variable. The export button label comes from the EXPORT_HINT variable, so you can reword the call to action for your own studio or classroom. Saved resonances in localStorage let you return to patterns you liked without re-entering the settings.
 
-### How do I change the brand name and default mode in the template?
-The Chladni Acoustic Plate Cymatics Lab template exposes five variables: BRAND, BRAND_SLUG, EXPORT_HINT, DEFAULT_MODE and ENGINE_BADGE. Set BRAND to your lab name, BRAND_SLUG to your lowercase handle for exported PNG filenames, and DEFAULT_MODE to the initial resonant mode label such as Mode (3, 5) · Symmetric · 640 Hz. The prompt instructs you to rewrite every headline and label to match your values.
+### Can I use this cymatics lab for a classroom or client project?
+The Chladni Acoustic Plate Cymatics Lab is a Pro template, so commercial, client and teaching use are covered by Pro membership, which also provides the full prompt and the demo source code. It runs as a single static page with no backend, so you can host it on any static host, and the brand name, slug, default mode, engine badge and export hint are all plain variables you replace before publishing.
 
-### How does the sound generation work in the Chladni Acoustic Plate Cymatics Lab template?
-The Chladni Acoustic Plate Cymatics Lab template synthesizes resonant plate tones with the native Web Audio API, mapping the mode to a fundamental sine plus a subtle second harmonic scaled to n² + m² between 160 and 1,400 Hz. Audio is off by default until you click Audio On. An Auto-Harmonic Sweep Mode moves through modes automatically, and the Scatter or Shake Plate trigger restarts the sand.
+### What do I need to change first to make this cymatics page my own?
+Start with the five variables: set BRAND and BRAND_SLUG to your studio or course name, pick a DEFAULT_MODE such as a specific mode and frequency, rewrite ENGINE_BADGE and EXPORT_HINT to match your audience, then update the headlines and paragraphs that describe the default values. All copy lives in one content file, so swapping the text does not touch the physics, audio or canvas export.
 
 ### How do I build a chladni acoustic plate cymatics lab website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add chladni-acoustic-plate-cymatics-lab, replace [BRAND], [BRAND_SLUG], [DEFAULT_MODE] and [ENGINE_BADGE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
 ### Which AI model built the Chladni Acoustic Plate Cymatics Lab website template demo?
-The ResonaSand — Vibrating Plate Wave Physics Studio case was built by GPT-6.3 Astra in Codex; the NodalPlate — Chladni Acoustic Cymatics Lab case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
+The NodalPlate — Chladni Acoustic Cymatics Lab case was built by Claude Opus 5.6 in Cursor; the ResonaSand — Vibrating Plate Wave Physics Studio case was built by GPT-6.3 Astra in Codex; the NodalPlate — Chladni Acoustic Cymatics Lab case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Chladni Acoustic Plate Cymatics Lab website template use?
 Chladni Acoustic Plate Cymatics Lab is a single-page website template tailored for interactive demo and education, built with React, Tailwind CSS and Vite and canvas animation, tactile sound and canvas export. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.

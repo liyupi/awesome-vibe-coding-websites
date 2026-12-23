@@ -2,7 +2,7 @@
 
 > Solar installer site with a live savings calculator, financing options, project gallery and a free assessment form.
 
-<a href="https://vibefather.ai/templates/solar-installer-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/solar-installer-website/62a2662f-f945-4233-b6e8-c463cf756b93/webp.061f44d48d.webp" width="100%" alt="Solar Installer Website — Solar Site with Savings Calculator built by DeepSeek V4.1 Flash and GLM-5.3"></a>
+<a href="https://vibefather.ai/templates/solar-installer-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/solar-installer-website/62a2662f-f945-4233-b6e8-c463cf756b93/webp.20c4455055.webp" width="100%" alt="Solar Installer Website — Solar Site with Savings Calculator built by DeepSeek V4.1 Flash and GLM-5.3"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/solar-installer-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 

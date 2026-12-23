@@ -2,7 +2,7 @@
 
 > Drive a tiny van, follow the tram lines, and finish six cozy harbor deliveries before time runs out.
 
-<a href="https://vibefather.ai/templates/harbor-town-delivery-game?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/harbor-town-delivery-game/ccba294f-395a-4fb1-82bb-c4ad9ef76a2c/webp.7fd069fe1d.webp" width="100%" alt="Harbor Town Delivery Game — Cozy Low-Poly 3D Harbor Driving Game built by MiniMax M4, Kimi K3.1 Pro and DeepSeek V4.1 Flash"></a>
+<a href="https://vibefather.ai/templates/harbor-town-delivery-game?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/harbor-town-delivery-game/ccba294f-395a-4fb1-82bb-c4ad9ef76a2c/webp.94ceb75889.webp" width="100%" alt="Harbor Town Delivery Game — Cozy Low-Poly 3D Harbor Driving Game built by MiniMax M4, Kimi K3.1 Pro and DeepSeek V4.1 Flash"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/harbor-town-delivery-game?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 

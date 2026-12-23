@@ -2,7 +2,7 @@
 
 > Editorial data-journalism 12-slide ESG impact report deck with interactive Scope 1/2/3 net-zero calculator.
 
-<a href="https://vibefather.ai/templates/sustainability-esg-impact-report-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/sustainability-esg-impact-report-deck/b2065bdc-d238-4c02-92b1-02e099075716/webp.f3e9411808.webp" width="100%" alt="Sustainability ESG Impact Report Deck — Editorial Data-Journalism Corporate Sustainability &amp; ESG Impact Slide Deck built by MiniMax M4 and Gemini 4 Neon"></a>
+<a href="https://vibefather.ai/templates/sustainability-esg-impact-report-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/sustainability-esg-impact-report-deck/b2065bdc-d238-4c02-92b1-02e099075716/webp.2477a4070f.webp" width="100%" alt="Sustainability ESG Impact Report Deck — Editorial Data-Journalism Corporate Sustainability &amp; ESG Impact Slide Deck built by MiniMax M4 and Gemini 4 Neon"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/sustainability-esg-impact-report-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 

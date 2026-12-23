@@ -2,7 +2,7 @@
 
 > Monospace type, command prompts, blinking cursors and text-mode layouts.
 
-28 templates, each with a live demo, the exact prompt and a DESIGN.md. [See them live on VibeFather →](https://vibefather.ai/tags/terminal?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles)
+29 templates, each with a live demo, the exact prompt and a DESIGN.md. [See them live on VibeFather →](https://vibefather.ai/tags/terminal?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles)
 
 <table>
 <tr>
@@ -35,24 +35,24 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/3d-autonomous-drone-swarm-show-sim?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/3d-autonomous-drone-swarm-show-sim/f5718e24-4ef3-4232-ac36-5ef55a7ffdec/shot_desktop.db9d0f2586.webp" width="100%" alt="3D Autonomous Drone Swarm Show Sim website template — live demo built by GPT-6.3 Astra"></a><br>
+<b><a href="../templates/3d-autonomous-drone-swarm-show-sim">3D Autonomous Drone Swarm Show Sim</a></b> <sup>PRO</sup><br>
+<sub>Three.js 500-drone night-sky light-show choreographer morphing across 6 3D formations &amp; live custom sky-text with Boids avoidance, synth.</sub><br>
+<sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <a href="https://vibefather.ai/templates/3d-autonomous-drone-swarm-show-sim?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/3d-autonomous-drone-swarm-show-sim/prompt.md">Prompt</a></sub>
+</td>
+<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/open-source-project-homepage?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/open-source-project-homepage/db168576-8894-4359-a96e-b8cecc8bf5dc/shot_desktop.3da2f52492.webp" width="100%" alt="Open Source Project Homepage website template — live demo built by DeepSeek V4.1 Flash and GLM-5.3"></a><br>
 <b><a href="../templates/open-source-project-homepage">Open Source Project Homepage</a></b><br>
 <sub>Homepage for an open-source library: copyable install command, tabbed code example, feature grid, contributors and sponsor tiers.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/deepseek.svg" width="12" height="12" alt="">&nbsp;DeepSeek V4.1 Flash · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.3 · <a href="https://vibefather.ai/templates/open-source-project-homepage?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/open-source-project-homepage/prompt.md">Prompt</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/ev-charging-network-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/ev-charging-network-website/e4dba3c7-d7f4-4088-9a04-985b08839992/shot_desktop.a36d602a2e.webp" width="100%" alt="EV Charging Network Website website template — live demo built by DeepSeek V4.1 Flash and GLM-5.3"></a><br>
 <b><a href="../templates/ev-charging-network-website">EV Charging Network Website</a></b><br>
 <sub>A dark technical EV charging site with a filterable station map, pricing and a host form.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/deepseek.svg" width="12" height="12" alt="">&nbsp;DeepSeek V4.1 Flash · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.3 · <a href="https://vibefather.ai/templates/ev-charging-network-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/ev-charging-network-website/prompt.md">Prompt</a></sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/3d-autonomous-drone-swarm-show-sim?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/3d-autonomous-drone-swarm-show-sim/f5718e24-4ef3-4232-ac36-5ef55a7ffdec/shot_desktop.db9d0f2586.webp" width="100%" alt="3D Autonomous Drone Swarm Show Sim website template — live demo built by GPT-6.3 Astra"></a><br>
-<b><a href="../templates/3d-autonomous-drone-swarm-show-sim">3D Autonomous Drone Swarm Show Sim</a></b> <sup>PRO</sup><br>
-<sub>Three.js 500-drone night-sky light-show choreographer morphing across 6 3D formations &amp; live custom sky-text with Boids avoidance, synth.</sub><br>
-<sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <a href="https://vibefather.ai/templates/3d-autonomous-drone-swarm-show-sim?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/3d-autonomous-drone-swarm-show-sim/prompt.md">Prompt</a></sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/cybersecurity-saas-landing-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/cybersecurity-saas-landing-page/26d457ce-90e7-418d-847a-7d3a67be9d7d/shot_desktop.a9208b3cfb.webp" width="100%" alt="Cybersecurity SaaS Landing Page website template — live demo built by Kimi K3.1 Pro and DeepSeek V4.1 Flash"></a><br>
@@ -133,24 +133,24 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/sci-fi-tactical-3d-arena-hud-sim?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/sci-fi-tactical-3d-arena-hud-sim/916e22a8-3b00-4250-b56e-e0cba223d008/shot_desktop.e9c3742aee.webp" width="100%" alt="Sci-Fi Tactical 3D Arena HUD Sim website template — live demo built by GPT-6.3 Astra"></a><br>
+<b><a href="../templates/sci-fi-tactical-3d-arena-hud-sim">Sci-Fi Tactical 3D Arena HUD Sim</a></b> <sup>PRO</sup><br>
+<sub>Pure-code Three.js sci-fi neon tactical arena &amp; 20s gameplay trailer director with interactive reticle, destructible drones, diegetic HUD.</sub><br>
+<sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <a href="https://vibefather.ai/templates/sci-fi-tactical-3d-arena-hud-sim?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/sci-fi-tactical-3d-arena-hud-sim/prompt.md">Prompt</a></sub>
+</td>
+<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/3d-parametric-gridshell-stress-cad?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/3d-parametric-gridshell-stress-cad/b060281c-3b82-4bd3-a158-fbd5ae68916a/shot_desktop.eab8fbdc88.webp" width="100%" alt="3D Parametric Gridshell Stress CAD website template — live demo built by GPT-6.3 Astra"></a><br>
 <b><a href="../templates/3d-parametric-gridshell-stress-cad">3D Parametric Gridshell Stress CAD</a></b> <sup>PRO</sup><br>
 <sub>Computational Three.js parametric pavilion &amp; live 3D finite-element truss stress/deflection CAD solver with Wind/Snow loads, carbon BOM.</sub><br>
 <sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <a href="https://vibefather.ai/templates/3d-parametric-gridshell-stress-cad?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/3d-parametric-gridshell-stress-cad/prompt.md">Prompt</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/parametric-2d-technical-cad-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/parametric-2d-technical-cad-studio/9f50356c-7395-4a1a-be78-5de94de95997/shot_desktop.43e7689a4c.webp" width="100%" alt="Parametric 2D Technical CAD Studio website template — live demo built by GPT-6.3 Astra and GLM-5.4"></a><br>
 <b><a href="../templates/parametric-2d-technical-cad-studio">Parametric 2D Technical CAD Studio</a></b> <sup>PRO</sup><br>
 <sub>Precision browser 2D engineering CAD workbench with magnetic OSNAP, multi-layer ISO lineweights, live command line and real DXF/SVG export.</sub><br>
 <sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.4 · <a href="https://vibefather.ai/templates/parametric-2d-technical-cad-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/parametric-2d-technical-cad-studio/prompt.md">Prompt</a></sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/sci-fi-tactical-3d-arena-hud-sim?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/sci-fi-tactical-3d-arena-hud-sim/916e22a8-3b00-4250-b56e-e0cba223d008/shot_desktop.e9c3742aee.webp" width="100%" alt="Sci-Fi Tactical 3D Arena HUD Sim website template — live demo built by GPT-6.3 Astra"></a><br>
-<b><a href="../templates/sci-fi-tactical-3d-arena-hud-sim">Sci-Fi Tactical 3D Arena HUD Sim</a></b> <sup>PRO</sup><br>
-<sub>Pure-code Three.js sci-fi neon tactical arena &amp; 20s gameplay trailer director with interactive reticle, destructible drones, diegetic HUD.</sub><br>
-<sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <a href="https://vibefather.ai/templates/sci-fi-tactical-3d-arena-hud-sim?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/sci-fi-tactical-3d-arena-hud-sim/prompt.md">Prompt</a></sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/feature-release-changelog-video-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/feature-release-changelog-video-lab/0f48b0d4-2284-4bb2-9b29-e4f3d4d594da/shot_desktop.0c23e3b0e2.webp" width="100%" alt="Feature Release Changelog Video Lab website template — live demo built by GPT-6.3 Astra"></a><br>
@@ -183,6 +183,7 @@
 | [3D Offshore Wind Turbine Aero Physics](../templates/3d-offshore-wind-turbine-aero-physics) <sup>PRO</sup> | Three.js 15MW floating offshore wind turbine cutaway & BEM aerodynamics lab with helical 3D tip-vortex wakes, blade-pitch feathering. | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture> GPT-6.3 Astra | [Live demo](https://vibefather.ai/templates/3d-offshore-wind-turbine-aero-physics?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles) · [Prompt](../templates/3d-offshore-wind-turbine-aero-physics/prompt.md) |
 | [Broadcast Lower-Third HUD Studio](../templates/broadcast-lower-third-hud-studio) <sup>PRO</sup> | Live broadcast lower-third, ticker & title overlay studio with 6 triggerable graphics, Chroma-Key Green WebM and standalone HTML overlay. | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture> GPT-6.3 Astra | [Live demo](https://vibefather.ai/templates/broadcast-lower-third-hud-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles) · [Prompt](../templates/broadcast-lower-third-hud-studio/prompt.md) |
 | [Data Warehouse DAG Lineage Studio](../templates/data-warehouse-dag-lineage-studio) <sup>PRO</sup> | Interactive data warehouse DAG and column-level lineage studio with schema blast-radius simulator, live SQL CTEs, SLA/cost ops and. | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture> GLM-5.4 | [Live demo](https://vibefather.ai/templates/data-warehouse-dag-lineage-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles) · [Prompt](../templates/data-warehouse-dag-lineage-studio/prompt.md) |
+| [Code & Terminal Demo Motion Kit](../templates/code-terminal-demo-motion-kit) <sup>PRO</sup> | 10 deterministic developer-tool demo video blocks: CLI typing, red/green code diff morph, JSON response cascade, architecture data-flow & W. | <img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt=""> Claude Opus 5.6 | [Live demo](https://vibefather.ai/templates/code-terminal-demo-motion-kit?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles) · [Prompt](../templates/code-terminal-demo-motion-kit/prompt.md) |
 
 ---
 

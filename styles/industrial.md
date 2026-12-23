@@ -2,7 +2,7 @@
 
 > 
 
-16 templates, each with a live demo, the exact prompt and a DESIGN.md. [See them live on VibeFather →](https://vibefather.ai/tags/industrial?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles)
+17 templates, each with a live demo, the exact prompt and a DESIGN.md. [See them live on VibeFather →](https://vibefather.ai/tags/industrial?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles)
 
 <table>
 <tr>
@@ -115,6 +115,14 @@
 <b><a href="../templates/studio-acoustic-room-mode-simulator">Studio Acoustic Room Mode Simulator</a></b> <sup>PRO</sup><br>
 <sub>Tactile studio acoustics lab plotting 30-300Hz room modes, 2D standing-wave pressure heatmaps, bass traps, and Web Audio.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/studio-acoustic-room-mode-simulator?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/studio-acoustic-room-mode-simulator/prompt.md">Prompt</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/audio-player-waveform-ui-kit?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/audio-player-waveform-ui-kit/a93707e8-5149-4568-a0b9-5b83a7ed40a0/shot_desktop.012b872a6c.webp" width="100%" alt="Audio Player &amp; Waveform UI Kit website template — live demo built by Claude Opus 5.6"></a><br>
+<b><a href="../templates/audio-player-waveform-ui-kit">Audio Player &amp; Waveform UI Kit</a></b> <sup>PRO</sup><br>
+<sub>8 Web Audio interactive player &amp; waveform UI widgets: scrubbable canvas waveform, chapter podcast bar, ambient mixer, spectrogram &amp; TSX cop.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/audio-player-waveform-ui-kit?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/audio-player-waveform-ui-kit/prompt.md">Prompt</a></sub>
 </td>
 </tr>
 </table>

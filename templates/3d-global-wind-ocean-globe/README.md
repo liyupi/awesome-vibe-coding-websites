@@ -2,7 +2,7 @@
 
 > Interactive Three.js 3D planetary globe visualizing live animated jet streams, ocean currents, thermal anomalies and ocean buoys.
 
-<a href="https://vibefather.ai/templates/3d-global-wind-ocean-globe?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-global-wind-ocean-globe/9850ec12-7c71-4930-ac2d-e5aae295183c/webp.6fa811551a.webp" width="100%" alt="3D Global Wind &amp; Ocean Globe — Interactive 3D Earth Wind &amp; Current Globe built by GPT-6.3 Astra and Claude Fable 5.2"></a>
+<a href="https://vibefather.ai/templates/3d-global-wind-ocean-globe?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-global-wind-ocean-globe/9850ec12-7c71-4930-ac2d-e5aae295183c/webp.a8156b645c.webp" width="100%" alt="3D Global Wind &amp; Ocean Globe — Interactive 3D Earth Wind &amp; Current Globe built by GPT-6.3 Astra and Claude Fable 5.2"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-global-wind-ocean-globe?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 

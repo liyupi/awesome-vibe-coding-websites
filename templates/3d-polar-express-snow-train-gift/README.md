@@ -2,7 +2,7 @@
 
 > Cinematic Three.js 3D Christmas Eve steam train snow diorama with Cab POV, brass whistle audio, clickable 3D gift car unboxing and WebM.
 
-<a href="https://vibefather.ai/templates/3d-polar-express-snow-train-gift?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-polar-express-snow-train-gift/7192a690-1fa7-4ad3-b207-e4a22d7f66ef/webp.a4dd709cfa.webp" width="100%" alt="3D Polar Express Snow Train Gift — 3D Polar Steam Train Christmas Gift Diorama built by GPT-6.3 Astra and MiniMax M4"></a>
+<a href="https://vibefather.ai/templates/3d-polar-express-snow-train-gift?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-polar-express-snow-train-gift/7192a690-1fa7-4ad3-b207-e4a22d7f66ef/webp.d7d55f0b20.webp" width="100%" alt="3D Polar Express Snow Train Gift — 3D Polar Steam Train Christmas Gift Diorama built by GPT-6.3 Astra and MiniMax M4"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-polar-express-snow-train-gift?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 

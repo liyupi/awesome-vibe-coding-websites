@@ -2,7 +2,7 @@
 
 > Photorealistic Three.js 3D hardcover book launch trailer director with foil-stamped linen covers, curved 3D page turns, foley audio and.
 
-<a href="https://vibefather.ai/templates/3d-hardcover-book-trailer-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-hardcover-book-trailer-studio/32cd47c6-f43a-410f-a566-05d6d6019a4b/webp.3d43e35956.webp" width="100%" alt="3D Hardcover Book Trailer Studio — 3D Hardcover Book Trailer &amp; Mockup Studio built by GPT-6.3 Astra"></a>
+<a href="https://vibefather.ai/templates/3d-hardcover-book-trailer-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-hardcover-book-trailer-studio/32cd47c6-f43a-410f-a566-05d6d6019a4b/webp.c5f2aa74a1.webp" width="100%" alt="3D Hardcover Book Trailer Studio — 3D Hardcover Book Trailer &amp; Mockup Studio built by GPT-6.3 Astra"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-hardcover-book-trailer-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 

@@ -2,7 +2,7 @@
 
 > Sunlit 3D displaced elevation terrain and trail planner with contour shaders, live elevation profile, sun shadows and PNG export.
 
-<a href="https://vibefather.ai/templates/3d-topographic-route-planner?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-topographic-route-planner/12123f0d-133b-467f-9974-c45a2e94ae7f/webp.2ded03e5ec.webp" width="100%" alt="3D Topographic Route Planner — Interactive 3D Terrain &amp; Trail Route Map built by GPT-6.3 Astra and Claude Fable 5.2"></a>
+<a href="https://vibefather.ai/templates/3d-topographic-route-planner?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-topographic-route-planner/12123f0d-133b-467f-9974-c45a2e94ae7f/webp.4bf9531785.webp" width="100%" alt="3D Topographic Route Planner — Interactive 3D Terrain &amp; Trail Route Map built by GPT-6.3 Astra and Claude Fable 5.2"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-topographic-route-planner?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 

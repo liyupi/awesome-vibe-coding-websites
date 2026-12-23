@@ -2,7 +2,7 @@
 
 > Interactive 3D Christmas tree decorating atelier with click-to-hang glass baubles, wish tags, unwrappable gifts under the tree and 360°.
 
-<a href="https://vibefather.ai/templates/3d-holiday-tree-ornament-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-holiday-tree-ornament-studio/38be69db-b97d-4aa0-a0e7-2dd25a80cfd7/webp.cb2dd5d03b.webp" width="100%" alt="3D Holiday Tree &amp; Ornament Studio — Interactive 3D Christmas Tree &amp; Gift Decorator built by GPT-6.3 Astra and GLM-5.4"></a>
+<a href="https://vibefather.ai/templates/3d-holiday-tree-ornament-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-holiday-tree-ornament-studio/38be69db-b97d-4aa0-a0e7-2dd25a80cfd7/webp.ca048643a3.webp" width="100%" alt="3D Holiday Tree &amp; Ornament Studio — Interactive 3D Christmas Tree &amp; Gift Decorator built by GPT-6.3 Astra and GLM-5.4"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-holiday-tree-ornament-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 

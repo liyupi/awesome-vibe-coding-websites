@@ -2,7 +2,7 @@
 
 > Dark frosted connected-home PWA with live lighting sliders, circular thermostat dial, and scenes.
 
-<a href="https://vibefather.ai/templates/smart-home-control-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/smart-home-control-app/ca93c67d-0aff-4829-8ddc-fd85de297421/webp.eb8536f46f.webp" width="100%" alt="Smart Home Control App — Dark Connected Smart Home Control PWA built by GLM-5.4 and Gemini 4 Neon"></a>
+<a href="https://vibefather.ai/templates/smart-home-control-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/smart-home-control-app/ca93c67d-0aff-4829-8ddc-fd85de297421/webp.a1946adca3.webp" width="100%" alt="Smart Home Control App — Dark Connected Smart Home Control PWA built by GLM-5.4 and Gemini 4 Neon"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/smart-home-control-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 

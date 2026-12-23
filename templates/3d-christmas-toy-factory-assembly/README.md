@@ -2,7 +2,7 @@
 
 > Interactive Three.js 3D Santa's Toy Workshop conveyor line: paint, ribbon-wrap & wax-stamp sculpted 3D toys, dispatch a custom gift crate.
 
-<a href="https://vibefather.ai/templates/3d-christmas-toy-factory-assembly?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-christmas-toy-factory-assembly/c6426cf5-1526-4409-908c-1a6cbd8835b0/webp.d1eb695087.webp" width="100%" alt="3D Christmas Toy Factory Assembly — 3D Interactive Santa Toy Workshop &amp; Gift Assembly Line built by GPT-6.3 Astra and MiniMax M4"></a>
+<a href="https://vibefather.ai/templates/3d-christmas-toy-factory-assembly?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-christmas-toy-factory-assembly/c6426cf5-1526-4409-908c-1a6cbd8835b0/webp.0fd7ad7941.webp" width="100%" alt="3D Christmas Toy Factory Assembly — 3D Interactive Santa Toy Workshop &amp; Gift Assembly Line built by GPT-6.3 Astra and MiniMax M4"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-christmas-toy-factory-assembly?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 

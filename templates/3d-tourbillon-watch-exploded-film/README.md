@@ -2,7 +2,7 @@
 
 > Pure-code Three.js macro tourbillon watch film studio with meshing involute gears, 18s exploded disassembly timeline, escapement ticks.
 
-<a href="https://vibefather.ai/templates/3d-tourbillon-watch-exploded-film?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-tourbillon-watch-exploded-film/0d613695-d467-4801-98a6-217e262f767b/webp.211424dfbf.webp" width="100%" alt="3D Tourbillon Watch Exploded Film — 3D Mechanical Tourbillon &amp; Exploded Cinema built by GPT-6.3 Astra"></a>
+<a href="https://vibefather.ai/templates/3d-tourbillon-watch-exploded-film?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-tourbillon-watch-exploded-film/0d613695-d467-4801-98a6-217e262f767b/webp.cef29fac5a.webp" width="100%" alt="3D Tourbillon Watch Exploded Film — 3D Mechanical Tourbillon &amp; Exploded Cinema built by GPT-6.3 Astra"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-tourbillon-watch-exploded-film?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 

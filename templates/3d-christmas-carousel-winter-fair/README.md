@@ -2,7 +2,7 @@
 
 > Gleaming Three.js 3D Victorian musical Christmas carousel: 160+ chasing Edison bulbs, bobbing reindeer & stallions, Reindeer Rider POV.
 
-<a href="https://vibefather.ai/templates/3d-christmas-carousel-winter-fair?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-christmas-carousel-winter-fair/c5056b80-494b-45be-ac16-c7df765e55df/webp.ff4767bc82.webp" width="100%" alt="3D Christmas Carousel Winter Fair — 3D Victorian Christmas Carousel &amp; Musical Winter Fairground built by GPT-6.3 Astra and GLM-5.4"></a>
+<a href="https://vibefather.ai/templates/3d-christmas-carousel-winter-fair?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-christmas-carousel-winter-fair/c5056b80-494b-45be-ac16-c7df765e55df/webp.41ad3f8ece.webp" width="100%" alt="3D Christmas Carousel Winter Fair — 3D Victorian Christmas Carousel &amp; Musical Winter Fairground built by GPT-6.3 Astra and GLM-5.4"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-christmas-carousel-winter-fair?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 

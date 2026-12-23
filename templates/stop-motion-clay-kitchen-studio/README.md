@@ -2,7 +2,7 @@
 
 > Tactile Three.js matte-clay miniature kitchen stop-motion film studio with 12fps stepped cadence toggle, rising clay steam, foley audio.
 
-<a href="https://vibefather.ai/templates/stop-motion-clay-kitchen-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/stop-motion-clay-kitchen-studio/40e7af47-e3ad-46a5-a505-c2347ba36ee6/webp.895333f314.webp" width="100%" alt="Stop-Motion Clay Kitchen Studio — 3D Stop-Motion Clay Kitchen Film Studio built by GPT-6.3 Astra"></a>
+<a href="https://vibefather.ai/templates/stop-motion-clay-kitchen-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/stop-motion-clay-kitchen-studio/40e7af47-e3ad-46a5-a505-c2347ba36ee6/webp.688672bff4.webp" width="100%" alt="Stop-Motion Clay Kitchen Studio — 3D Stop-Motion Clay Kitchen Film Studio built by GPT-6.3 Astra"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/stop-motion-clay-kitchen-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 

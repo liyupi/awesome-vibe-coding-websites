@@ -2,7 +2,7 @@
 
 > An instant-play low-poly Three.js island flight game with ring courses, mail drops, scored landings, and ghost replay.
 
-<a href="https://vibefather.ai/templates/browser-flight-simulator-game?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/browser-flight-simulator-game/7d56e1cc-5ba7-408f-91f4-4c3fe212eccd/webp.7331533cc0.webp" width="100%" alt="Browser Flight Simulator Game — Low-Poly 3D Three.js Island Flight Game built by GLM-5.4, GPT-6.2 Sol and Gemini 4 Neon"></a>
+<a href="https://vibefather.ai/templates/browser-flight-simulator-game?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/browser-flight-simulator-game/7d56e1cc-5ba7-408f-91f4-4c3fe212eccd/webp.de016899d6.webp" width="100%" alt="Browser Flight Simulator Game — Low-Poly 3D Three.js Island Flight Game built by GLM-5.4, GPT-6.2 Sol and Gemini 4 Neon"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/browser-flight-simulator-game?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 

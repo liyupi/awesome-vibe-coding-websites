@@ -2,7 +2,7 @@
 
 > Three.js Nordic off-grid prefab cabin configurator with 4 footprints, 4 seasonal biomes, cutaway interior, thermal R-value and turnkey BOM.
 
-<a href="https://vibefather.ai/templates/3d-modular-tiny-cabin-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-modular-tiny-cabin-studio/8c8d868a-9d3d-4beb-aebd-1278c77471ec/webp.7f92306305.webp" width="100%" alt="3D Modular Tiny Cabin Studio — 3D Off-Grid Prefab Cabin &amp; Biome Studio built by GPT-6.3 Astra"></a>
+<a href="https://vibefather.ai/templates/3d-modular-tiny-cabin-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-modular-tiny-cabin-studio/8c8d868a-9d3d-4beb-aebd-1278c77471ec/webp.947ec9b327.webp" width="100%" alt="3D Modular Tiny Cabin Studio — 3D Off-Grid Prefab Cabin &amp; Biome Studio built by GPT-6.3 Astra"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-modular-tiny-cabin-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 

@@ -2,7 +2,7 @@
 
 > Interactive developer resume with skill filter, contribution heatmap, architecture cases and clean A4 ATS PDF print.
 
-<a href="https://vibefather.ai/templates/software-ai-engineer-dual-mode-resume?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/software-ai-engineer-dual-mode-resume/ca8f0d5b-2277-453f-bb43-54c35d5ffcd5/webp.d485431ca0.webp" width="100%" alt="Software AI Engineer Dual Mode Resume — Dual-Mode Developer Resume with A4 PDF built by MiniMax M4 and Gemini 4 Neon"></a>
+<a href="https://vibefather.ai/templates/software-ai-engineer-dual-mode-resume?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/software-ai-engineer-dual-mode-resume/ca8f0d5b-2277-453f-bb43-54c35d5ffcd5/webp.5c7454bdd7.webp" width="100%" alt="Software AI Engineer Dual Mode Resume — Dual-Mode Developer Resume with A4 PDF built by MiniMax M4 and Gemini 4 Neon"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/software-ai-engineer-dual-mode-resume?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 

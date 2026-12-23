@@ -2,7 +2,7 @@
 
 > Dual-mode interactive compiler and MLIR/JIT systems engineer dossier with IR pass speedup visualizer and print-clean ATS resume.
 
-<a href="https://vibefather.ai/templates/staff-compiler-engineer-ats-resume?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/staff-compiler-engineer-ats-resume/d519d062-aee3-4f9e-b564-bec6702434a6/webp.036fccc8fe.webp" width="100%" alt="Staff Compiler Engineer ATS Resume — Dual-Mode Staff Compiler Engineer Resume built by Gemini 4 Neon"></a>
+<a href="https://vibefather.ai/templates/staff-compiler-engineer-ats-resume?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/staff-compiler-engineer-ats-resume/d519d062-aee3-4f9e-b564-bec6702434a6/webp.a6267c20e9.webp" width="100%" alt="Staff Compiler Engineer ATS Resume — Dual-Mode Staff Compiler Engineer Resume built by Gemini 4 Neon"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/staff-compiler-engineer-ats-resume?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 

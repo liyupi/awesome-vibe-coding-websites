@@ -2,7 +2,7 @@
 
 > Shape a glowing lattice lamp with live 3D controls, curated presets, and a downloadable spec sheet.
 
-<a href="https://vibefather.ai/templates/parametric-lamp-designer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/parametric-lamp-designer/3734c37a-222c-45e2-9be5-e3eda4088389/webp.07da5beddd.webp" width="100%" alt="Parametric Lamp Designer — Real-Time 3D Parametric Lamp Studio built by Kimi K3.1 Pro and DeepSeek V4.1 Flash"></a>
+<a href="https://vibefather.ai/templates/parametric-lamp-designer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/parametric-lamp-designer/3734c37a-222c-45e2-9be5-e3eda4088389/webp.d4e5d79783.webp" width="100%" alt="Parametric Lamp Designer — Real-Time 3D Parametric Lamp Studio built by Kimi K3.1 Pro and DeepSeek V4.1 Flash"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/parametric-lamp-designer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 

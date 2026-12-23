@@ -2,7 +2,7 @@
 
 > Monumental Three.js 3D midnight harbor skyline with crystal ball-drop tower, 16 global city modes, interactive 10-second countdown, wish.
 
-<a href="https://vibefather.ai/templates/new-year-eve-global-countdown-cinema?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/new-year-eve-global-countdown-cinema/56699070-baa9-42fe-ac66-cd3b5b760d66/webp.ec806a5315.webp" width="100%" alt="New Year Eve Global Countdown Cinema — 3D New Year Eve Midnight Harbor Countdown &amp; Ball-Drop Cinema built by GPT-6.3 Astra"></a>
+<a href="https://vibefather.ai/templates/new-year-eve-global-countdown-cinema?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/new-year-eve-global-countdown-cinema/56699070-baa9-42fe-ac66-cd3b5b760d66/webp.055edad4b5.webp" width="100%" alt="New Year Eve Global Countdown Cinema — 3D New Year Eve Midnight Harbor Countdown &amp; Ball-Drop Cinema built by GPT-6.3 Astra"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/new-year-eve-global-countdown-cinema?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 

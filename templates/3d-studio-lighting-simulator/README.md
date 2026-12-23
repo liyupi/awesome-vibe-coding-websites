@@ -2,7 +2,7 @@
 
 > Interactive Three.js 3-point studio lighting lab with live Kelvin/gel rigs, sculpted subjects, RGB histogram and lighting plot PNG.
 
-<a href="https://vibefather.ai/templates/3d-studio-lighting-simulator?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-studio-lighting-simulator/aabc6d74-f736-4c4d-a1ac-dfb6fb0f450c/webp.cf8be80eaf.webp" width="100%" alt="3D Studio Lighting Simulator — Interactive Three.js Photography Lighting Lab built by GPT-6.3 Astra and Claude Fable 5.2"></a>
+<a href="https://vibefather.ai/templates/3d-studio-lighting-simulator?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-studio-lighting-simulator/aabc6d74-f736-4c4d-a1ac-dfb6fb0f450c/webp.5c8c7eac40.webp" width="100%" alt="3D Studio Lighting Simulator — Interactive Three.js Photography Lighting Lab built by GPT-6.3 Astra and Claude Fable 5.2"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-studio-lighting-simulator?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 

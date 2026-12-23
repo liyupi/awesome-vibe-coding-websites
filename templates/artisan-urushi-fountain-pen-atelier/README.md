@@ -2,7 +2,7 @@
 
 > Hand-turned ebonite and tamenuri urushi fountain pen atelier with craft plates and live SVG nib-grind stroke studio.
 
-<a href="https://vibefather.ai/templates/artisan-urushi-fountain-pen-atelier?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/artisan-urushi-fountain-pen-atelier/834e6443-bbba-4c6f-a395-d95981114291/webp.248cfef012.webp" width="100%" alt="Artisan Urushi Fountain Pen Atelier — Hand-Turned Ebonite &amp; Urushi Lacquer Fountain Pen Atelier Website built by GLM-5.4, GPT-6.2 Sol, Gemini 4 Neon and Kimi K3.1 Pro"></a>
+<a href="https://vibefather.ai/templates/artisan-urushi-fountain-pen-atelier?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/artisan-urushi-fountain-pen-atelier/834e6443-bbba-4c6f-a395-d95981114291/webp.38b1dae3c3.webp" width="100%" alt="Artisan Urushi Fountain Pen Atelier — Hand-Turned Ebonite &amp; Urushi Lacquer Fountain Pen Atelier Website built by GLM-5.4, GPT-6.2 Sol, Gemini 4 Neon and Kimi K3.1 Pro"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/artisan-urushi-fountain-pen-atelier?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 

@@ -2,7 +2,7 @@
 
 > Responsive FIRE and retirement Monte Carlo PWA with draggable life-events timeline, 1,000-trial wealth fan chart and PDF export.
 
-<a href="https://vibefather.ai/templates/retirement-monte-carlo-wealth-planner?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/retirement-monte-carlo-wealth-planner/3a360cfc-6d54-431e-8f5d-ff164bb4c487/webp.92daef7547.webp" width="100%" alt="Retirement Monte Carlo Wealth Planner — Responsive FIRE &amp; Monte Carlo Wealth PWA built by MiniMax M4"></a>
+<a href="https://vibefather.ai/templates/retirement-monte-carlo-wealth-planner?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/retirement-monte-carlo-wealth-planner/3a360cfc-6d54-431e-8f5d-ff164bb4c487/webp.2326fac90a.webp" width="100%" alt="Retirement Monte Carlo Wealth Planner — Responsive FIRE &amp; Monte Carlo Wealth PWA built by MiniMax M4"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/retirement-monte-carlo-wealth-planner?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 

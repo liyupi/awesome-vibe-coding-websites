@@ -2,7 +2,7 @@
 
 > 16:9 Scandinavian coastal maritime pitch deck for zero-wake electric hydrofoil ferries with route savings and fleet TCO model.
 
-<a href="https://vibefather.ai/templates/electric-hydrofoil-commuter-ferry-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/electric-hydrofoil-commuter-ferry-deck/8e21a6a5-c7dd-4dd1-92e9-2c7662ce6cf2/webp.e6a8015f4d.webp" width="100%" alt="Electric Hydrofoil Commuter Ferry Deck — 16:9 Electric Hydrofoil Ferry Pitch Deck built by Gemini 4 Neon"></a>
+<a href="https://vibefather.ai/templates/electric-hydrofoil-commuter-ferry-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/electric-hydrofoil-commuter-ferry-deck/8e21a6a5-c7dd-4dd1-92e9-2c7662ce6cf2/webp.aed484db21.webp" width="100%" alt="Electric Hydrofoil Commuter Ferry Deck — 16:9 Electric Hydrofoil Ferry Pitch Deck built by Gemini 4 Neon"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/electric-hydrofoil-commuter-ferry-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 

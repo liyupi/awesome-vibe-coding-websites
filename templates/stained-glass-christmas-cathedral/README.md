@@ -2,7 +2,7 @@
 
 > Interactive GLSL Gothic stained-glass Christmas rose window with sweeping volumetric god-rays, clickable blessing petals, organ chords.
 
-<a href="https://vibefather.ai/templates/stained-glass-christmas-cathedral?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/stained-glass-christmas-cathedral/c30c4c47-dac7-4c0a-85f5-37dfc6794d81/webp.22ef0b51a0.webp" width="100%" alt="Stained Glass Christmas Cathedral — Interactive Stained Glass Christmas Rose Window built by GLM-5.4 and Claude Opus 5.5"></a>
+<a href="https://vibefather.ai/templates/stained-glass-christmas-cathedral?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/stained-glass-christmas-cathedral/c30c4c47-dac7-4c0a-85f5-37dfc6794d81/webp.d53a7647e6.webp" width="100%" alt="Stained Glass Christmas Cathedral — Interactive Stained Glass Christmas Rose Window built by GLM-5.4 and Claude Opus 5.5"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/stained-glass-christmas-cathedral?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 

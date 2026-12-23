@@ -2,7 +2,7 @@
 
 > 16:9 interactive botanical glasshouse proposal deck with real photography, biome explorer, and PDF print.
 
-<a href="https://vibefather.ai/templates/botanical-conservatory-proposal-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/botanical-conservatory-proposal-deck/51d9f859-2552-414c-8ddd-6525428382c4/webp.a70e2c4720.webp" width="100%" alt="Botanical Conservatory Proposal Deck — Interactive 16:9 Botanical Conservatory Proposal Deck built by GLM-5.4 and Gemini 4 Neon"></a>
+<a href="https://vibefather.ai/templates/botanical-conservatory-proposal-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/botanical-conservatory-proposal-deck/51d9f859-2552-414c-8ddd-6525428382c4/webp.5b47a3ea29.webp" width="100%" alt="Botanical Conservatory Proposal Deck — Interactive 16:9 Botanical Conservatory Proposal Deck built by GLM-5.4 and Gemini 4 Neon"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/botanical-conservatory-proposal-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 

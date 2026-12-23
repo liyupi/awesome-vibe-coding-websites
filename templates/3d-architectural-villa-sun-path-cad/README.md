@@ -2,7 +2,7 @@
 
 > Multi-floor Three.js modernist villa CAD & astronomical sun-path studio with live 2D blueprint sync, lux heatmaps, OBJ/SVG and 20s WebM.
 
-<a href="https://vibefather.ai/templates/3d-architectural-villa-sun-path-cad?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-architectural-villa-sun-path-cad/9db81fa8-a2b7-44f5-8b41-0f8eaf058153/webp.1dec28530b.webp" width="100%" alt="3D Architectural Villa Sun-Path CAD — 3D Modernist Villa CAD &amp; Solar Sun-Path built by GPT-6.3 Astra"></a>
+<a href="https://vibefather.ai/templates/3d-architectural-villa-sun-path-cad?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-architectural-villa-sun-path-cad/9db81fa8-a2b7-44f5-8b41-0f8eaf058153/webp.bf0f0b3bda.webp" width="100%" alt="3D Architectural Villa Sun-Path CAD — 3D Modernist Villa CAD &amp; Solar Sun-Path built by GPT-6.3 Astra"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-architectural-villa-sun-path-cad?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 

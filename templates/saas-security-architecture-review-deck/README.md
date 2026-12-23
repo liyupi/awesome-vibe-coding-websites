@@ -2,7 +2,7 @@
 
 > Dark technical-blueprint 12-slide CISO security review deck with interactive clickable zero-trust topology.
 
-<a href="https://vibefather.ai/templates/saas-security-architecture-review-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/saas-security-architecture-review-deck/737df4d9-c6b6-400e-8305-67dff833e7f3/webp.11216649aa.webp" width="100%" alt="SaaS Security Architecture Review Deck — Dark Technical Enterprise SaaS Security &amp; Zero-Trust Architecture Slide Deck built by MiniMax M4 and Gemini 4 Neon"></a>
+<a href="https://vibefather.ai/templates/saas-security-architecture-review-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/saas-security-architecture-review-deck/737df4d9-c6b6-400e-8305-67dff833e7f3/webp.ba28b308dc.webp" width="100%" alt="SaaS Security Architecture Review Deck — Dark Technical Enterprise SaaS Security &amp; Zero-Trust Architecture Slide Deck built by MiniMax M4 and Gemini 4 Neon"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/saas-security-architecture-review-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 

@@ -2,7 +2,7 @@
 
 > Three.js custom mechanical keyboard CAD & physical acoustic synthesizer with 4 layouts, exploded gasket layers, live typing test and WebM.
 
-<a href="https://vibefather.ai/templates/3d-mechanical-keyboard-acoustic-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-mechanical-keyboard-acoustic-studio/cc8617a2-0660-479e-a4ba-3f8060972fe0/webp.5811d5dc27.webp" width="100%" alt="3D Mechanical Keyboard Acoustic Studio — 3D Custom Mechanical Keyboard &amp; Sound Lab built by GPT-6.3 Astra"></a>
+<a href="https://vibefather.ai/templates/3d-mechanical-keyboard-acoustic-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-mechanical-keyboard-acoustic-studio/cc8617a2-0660-479e-a4ba-3f8060972fe0/webp.06c6e6b2c9.webp" width="100%" alt="3D Mechanical Keyboard Acoustic Studio — 3D Custom Mechanical Keyboard &amp; Sound Lab built by GPT-6.3 Astra"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-mechanical-keyboard-acoustic-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 

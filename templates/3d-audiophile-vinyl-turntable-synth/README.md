@@ -2,7 +2,7 @@
 
 > Three.js direct-drive turntable & vinyl synth studio with splatter 180g records, damped S-tonearm, platter scratch physics, tube VU.
 
-<a href="https://vibefather.ai/templates/3d-audiophile-vinyl-turntable-synth?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-audiophile-vinyl-turntable-synth/d20dad77-2ef8-4925-87f1-7c469a87fe75/webp.2f1cfbadff.webp" width="100%" alt="3D Audiophile Vinyl Turntable Synth — 3D Audiophile Turntable &amp; Vinyl Reel Studio built by GPT-6.3 Astra"></a>
+<a href="https://vibefather.ai/templates/3d-audiophile-vinyl-turntable-synth?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-audiophile-vinyl-turntable-synth/d20dad77-2ef8-4925-87f1-7c469a87fe75/webp.e94d401073.webp" width="100%" alt="3D Audiophile Vinyl Turntable Synth — 3D Audiophile Turntable &amp; Vinyl Reel Studio built by GPT-6.3 Astra"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-audiophile-vinyl-turntable-synth?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 

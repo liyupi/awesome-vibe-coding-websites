@@ -2,7 +2,7 @@
 
 > Interactive 3D hoodie, tee, cap and tote mockup studio with procedural fabric PBR, live artwork decals and offline 2x PNG export.
 
-<a href="https://vibefather.ai/templates/3d-apparel-mockup-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-apparel-mockup-studio/57f3261f-61f5-4040-a7ca-f8214e99092c/webp.6bb08e73d7.webp" width="100%" alt="3D Apparel Mockup Studio — Interactive 3D Merch &amp; Hoodie Mockup Tool built by GPT-6.3 Astra and Claude Fable 5.2"></a>
+<a href="https://vibefather.ai/templates/3d-apparel-mockup-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-apparel-mockup-studio/57f3261f-61f5-4040-a7ca-f8214e99092c/webp.433338021d.webp" width="100%" alt="3D Apparel Mockup Studio — Interactive 3D Merch &amp; Hoodie Mockup Tool built by GPT-6.3 Astra and Claude Fable 5.2"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-apparel-mockup-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 

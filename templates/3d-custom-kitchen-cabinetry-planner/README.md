@@ -2,7 +2,7 @@
 
 > Synchronized Three.js 3D architectural kitchen studio and 2D floor/elevation CAD planner with animated cabinets, NKBA triangle and BOM.
 
-<a href="https://vibefather.ai/templates/3d-custom-kitchen-cabinetry-planner?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-custom-kitchen-cabinetry-planner/f234023d-9b56-40a4-8db6-3656f28e9b19/webp.bde0e22ccb.webp" width="100%" alt="3D Custom Kitchen Cabinetry Planner — 3D Kitchen Configurator &amp; 2D Elevation CAD built by GPT-6.3 Astra and Claude Fable 5.2"></a>
+<a href="https://vibefather.ai/templates/3d-custom-kitchen-cabinetry-planner?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-custom-kitchen-cabinetry-planner/f234023d-9b56-40a4-8db6-3656f28e9b19/webp.599c79f7fc.webp" width="100%" alt="3D Custom Kitchen Cabinetry Planner — 3D Kitchen Configurator &amp; 2D Elevation CAD built by GPT-6.3 Astra and Claude Fable 5.2"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-custom-kitchen-cabinetry-planner?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 

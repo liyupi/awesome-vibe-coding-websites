@@ -2,7 +2,7 @@
 
 > Frosted translucent panels over color, with blur, thin highlights and depth.
 
-17 templates, each with a live demo, the exact prompt and a DESIGN.md. [See them live on VibeFather →](https://vibefather.ai/tags/glass?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles)
+18 templates, each with a live demo, the exact prompt and a DESIGN.md. [See them live on VibeFather →](https://vibefather.ai/tags/glass?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles)
 
 <table>
 <tr>
@@ -123,6 +123,12 @@
 <b><a href="../templates/saas-product-walkthrough-video-maker">SaaS Product Walkthrough Video Maker</a></b> <sup>PRO</sup><br>
 <sub>Browser SaaS walkthrough video studio with spring cursor glides, smart 2.2x zoom-pan focus, click ripples, captions, click SFX and WebM.</sub><br>
 <sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <a href="https://vibefather.ai/templates/saas-product-walkthrough-video-maker?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/saas-product-walkthrough-video-maker/prompt.md">Prompt</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/liquid-glass-optical-ui-kit?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/liquid-glass-optical-ui-kit/5a00d31d-1b44-450b-b2e6-1fe28c3053ac/shot_desktop.5275e5e96b.webp" width="100%" alt="Liquid Glass Optical UI Kit website template — live demo built by Claude Opus 5.6"></a><br>
+<b><a href="../templates/liquid-glass-optical-ui-kit">Liquid Glass Optical UI Kit</a></b> <sup>PRO</sup><br>
+<sub>12 original optical liquid-glass web components with live refraction controls, backdrop switcher, Web Audio feedback &amp; TSX/Tailwind copy.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/liquid-glass-optical-ui-kit?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/liquid-glass-optical-ui-kit/prompt.md">Prompt</a></sub>
 </td>
 </tr>
 </table>

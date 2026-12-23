@@ -2,7 +2,7 @@
 
 > Mathematical Three.js rigid-fold origami studio synced 1:1 with 2D Mountain/Valley crease patterns across 6 sculptures, 8 washi papers.
 
-<a href="https://vibefather.ai/templates/3d-mathematical-origami-folding-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-mathematical-origami-folding-studio/bcb39a8b-1df0-4575-8ffa-45aeea37e61c/webp.79a8ae551c.webp" width="100%" alt="3D Mathematical Origami Folding Studio — 3D Rigid-Fold Origami &amp; Crease Studio built by GPT-6.3 Astra"></a>
+<a href="https://vibefather.ai/templates/3d-mathematical-origami-folding-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-mathematical-origami-folding-studio/bcb39a8b-1df0-4575-8ffa-45aeea37e61c/webp.38861b787f.webp" width="100%" alt="3D Mathematical Origami Folding Studio — 3D Rigid-Fold Origami &amp; Crease Studio built by GPT-6.3 Astra"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-mathematical-origami-folding-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 

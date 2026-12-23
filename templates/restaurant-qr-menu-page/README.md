@@ -2,7 +2,7 @@
 
 > A warm mobile-first QR menu with allergen filters, a server tally and call-waiter.
 
-<a href="https://vibefather.ai/templates/restaurant-qr-menu-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/restaurant-qr-menu-page/6503b8cd-d92e-43d7-8c9b-de6d87ea5386/webp.4479970f92.webp" width="100%" alt="Restaurant QR Menu Page — QR Menu with Allergen Filters built by DeepSeek V4.1 Flash and GLM-5.3"></a>
+<a href="https://vibefather.ai/templates/restaurant-qr-menu-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/restaurant-qr-menu-page/6503b8cd-d92e-43d7-8c9b-de6d87ea5386/webp.abfd5a1e27.webp" width="100%" alt="Restaurant QR Menu Page — QR Menu with Allergen Filters built by DeepSeek V4.1 Flash and GLM-5.3"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/restaurant-qr-menu-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 

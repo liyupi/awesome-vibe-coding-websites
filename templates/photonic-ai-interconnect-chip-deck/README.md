@@ -2,7 +2,7 @@
 
 > 16:9 silicon-photonics AI interconnect Series B deck with cluster power simulator, waveguide die SVG, and foundry yield tracker.
 
-<a href="https://vibefather.ai/templates/photonic-ai-interconnect-chip-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/photonic-ai-interconnect-chip-deck/af0ee2e9-eb55-4663-a8ba-f9ecc7d8ffb9/webp.2d58fe98cd.webp" width="100%" alt="Photonic AI Interconnect Chip Deck — 16:9 Silicon Photonics AI Chip Series B Deck built by Gemini 4 Neon"></a>
+<a href="https://vibefather.ai/templates/photonic-ai-interconnect-chip-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/photonic-ai-interconnect-chip-deck/af0ee2e9-eb55-4663-a8ba-f9ecc7d8ffb9/webp.70f5b743f9.webp" width="100%" alt="Photonic AI Interconnect Chip Deck — 16:9 Silicon Photonics AI Chip Series B Deck built by Gemini 4 Neon"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/photonic-ai-interconnect-chip-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 

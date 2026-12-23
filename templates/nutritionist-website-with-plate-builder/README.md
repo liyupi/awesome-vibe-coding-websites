@@ -2,7 +2,7 @@
 
 > Fresh, practical nutrition coaching with a build-a-plate tool that turns good intentions into dinner.
 
-<a href="https://vibefather.ai/templates/nutritionist-website-with-plate-builder?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/nutritionist-website-with-plate-builder/c9c69e2d-dbfd-4211-bb7c-ac1bd539914f/webp.da4f167ca7.webp" width="100%" alt="Nutritionist Website with Plate Builder — Nutritionist Site with Plate Builder built by DeepSeek V4.1 Flash and GLM-5.3"></a>
+<a href="https://vibefather.ai/templates/nutritionist-website-with-plate-builder?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/nutritionist-website-with-plate-builder/c9c69e2d-dbfd-4211-bb7c-ac1bd539914f/webp.589efb8134.webp" width="100%" alt="Nutritionist Website with Plate Builder — Nutritionist Site with Plate Builder built by DeepSeek V4.1 Flash and GLM-5.3"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/nutritionist-website-with-plate-builder?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 

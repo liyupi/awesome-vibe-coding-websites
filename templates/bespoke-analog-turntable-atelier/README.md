@@ -2,7 +2,7 @@
 
 > Precision solid-slate and phosphor-bronze analog turntable workshop with live SVG tonearm tracking geometry studio.
 
-<a href="https://vibefather.ai/templates/bespoke-analog-turntable-atelier?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/bespoke-analog-turntable-atelier/7c0babd9-55c0-47f3-8df5-32d8eea2560f/webp.485c02c242.webp" width="100%" alt="Bespoke Analog Turntable Atelier — Precision Machined Slate &amp; Phosphor-Bronze Analog Turntable Atelier Website built by GLM-5.4 and Gemini 4 Neon"></a>
+<a href="https://vibefather.ai/templates/bespoke-analog-turntable-atelier?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/bespoke-analog-turntable-atelier/7c0babd9-55c0-47f3-8df5-32d8eea2560f/webp.46a380fb5d.webp" width="100%" alt="Bespoke Analog Turntable Atelier — Precision Machined Slate &amp; Phosphor-Bronze Analog Turntable Atelier Website built by GLM-5.4 and Gemini 4 Neon"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/bespoke-analog-turntable-atelier?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 

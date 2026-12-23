@@ -2,7 +2,7 @@
 
 > Monumental Three.js 3D Beaux-Arts Christmas railway concourse: celestial vaulted ceiling, 4-faced brass clock, volumetric sunbeams & live.
 
-<a href="https://vibefather.ai/templates/3d-christmas-train-station-grand-hall?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-christmas-train-station-grand-hall/3d325583-6d81-4af1-905a-2a756692b140/webp.6ec3bec678.webp" width="100%" alt="3D Christmas Train Station Grand Hall — 3D Beaux-Arts Christmas Train Station &amp; Split-Flap Board built by GPT-6.3 Astra"></a>
+<a href="https://vibefather.ai/templates/3d-christmas-train-station-grand-hall?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-christmas-train-station-grand-hall/3d325583-6d81-4af1-905a-2a756692b140/webp.77e2a12b69.webp" width="100%" alt="3D Christmas Train Station Grand Hall — 3D Beaux-Arts Christmas Train Station &amp; Split-Flap Board built by GPT-6.3 Astra"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-christmas-train-station-grand-hall?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 

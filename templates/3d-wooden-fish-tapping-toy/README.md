@@ -2,7 +2,7 @@
 
 > Tap a sculpted wooden fish and settle into a small, resonant ritual.
 
-<a href="https://vibefather.ai/templates/3d-wooden-fish-tapping-toy?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-wooden-fish-tapping-toy/d3bc2f9f-cb50-4ade-8588-14b00d133402/webp.368126bbd1.webp" width="100%" alt="3D Wooden Fish Tapping Toy — Tactile Three.js Stress Relief Toy built by MiniMax M4 and GPT-6.1 Sol"></a>
+<a href="https://vibefather.ai/templates/3d-wooden-fish-tapping-toy?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-wooden-fish-tapping-toy/d3bc2f9f-cb50-4ade-8588-14b00d133402/webp.158fe7b450.webp" width="100%" alt="3D Wooden Fish Tapping Toy — Tactile Three.js Stress Relief Toy built by MiniMax M4 and GPT-6.1 Sol"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-wooden-fish-tapping-toy?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 

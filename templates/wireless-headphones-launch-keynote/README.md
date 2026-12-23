@@ -2,7 +2,7 @@
 
 > Cinematic 12-slide 16:9 hardware launch keynote with live 3D driver hero, exploded cutaway inspector, ANC lab and margin model.
 
-<a href="https://vibefather.ai/templates/wireless-headphones-launch-keynote?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/wireless-headphones-launch-keynote/66b70e73-c8cd-423f-abda-eb6e8d5eac61/webp.176fdf4069.webp" width="100%" alt="Wireless Headphones Launch Keynote — Dark 3D Hardware Launch Slide Deck built by GPT-6.3 Astra and Claude Fable 5.2"></a>
+<a href="https://vibefather.ai/templates/wireless-headphones-launch-keynote?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/wireless-headphones-launch-keynote/66b70e73-c8cd-423f-abda-eb6e8d5eac61/webp.ae9561e514.webp" width="100%" alt="Wireless Headphones Launch Keynote — Dark 3D Hardware Launch Slide Deck built by GPT-6.3 Astra and Claude Fable 5.2"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/wireless-headphones-launch-keynote?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 

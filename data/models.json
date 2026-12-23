@@ -3,8 +3,8 @@
     "slug": "claude-opus-5-6",
     "name": "Claude Opus 5.6",
     "vendor": "Anthropic",
-    "sites": 5,
-    "templates": 5,
+    "sites": 45,
+    "templates": 45,
     "tools": [
       "Cursor"
     ],

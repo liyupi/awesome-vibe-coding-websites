@@ -2,7 +2,7 @@
 
 > 16:9 maritime climate pitch deck for wind-assisted electric cargo vessels with interactive ocean wind-route and charter IRR model.
 
-<a href="https://vibefather.ai/templates/autonomous-wind-assist-cargo-ship-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/autonomous-wind-assist-cargo-ship-deck/156e6a05-c28e-4548-b910-0fbfd3b00b80/webp.8d72576670.webp" width="100%" alt="Autonomous Wind-Assist Cargo Ship Deck — 16:9 Wind-Assist Cargo Ship Pitch Deck built by Gemini 4 Neon"></a>
+<a href="https://vibefather.ai/templates/autonomous-wind-assist-cargo-ship-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/autonomous-wind-assist-cargo-ship-deck/156e6a05-c28e-4548-b910-0fbfd3b00b80/webp.c9e698ae7f.webp" width="100%" alt="Autonomous Wind-Assist Cargo Ship Deck — 16:9 Wind-Assist Cargo Ship Pitch Deck built by Gemini 4 Neon"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/autonomous-wind-assist-cargo-ship-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 

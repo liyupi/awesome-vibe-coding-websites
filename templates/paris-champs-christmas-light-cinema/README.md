@@ -2,7 +2,7 @@
 
 > Cinematic Three.js 3D snowy Paris boulevard: ruby-and-gold illuminated trees leading to a glowing triumphal arch, bistro POV, French.
 
-<a href="https://vibefather.ai/templates/paris-champs-christmas-light-cinema?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/paris-champs-christmas-light-cinema/45a2cec6-7ee4-4f94-8929-fecea593d228/webp.1026009883.webp" width="100%" alt="Paris Champs Christmas Light Cinema — 3D Paris Christmas Boulevard Illumination Snowfall Cinema built by Claude Opus 5.6, GPT-6.3 Astra and Claude Fable 5.2"></a>
+<a href="https://vibefather.ai/templates/paris-champs-christmas-light-cinema?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/paris-champs-christmas-light-cinema/45a2cec6-7ee4-4f94-8929-fecea593d228/webp.e161c6f26c.webp" width="100%" alt="Paris Champs Christmas Light Cinema — 3D Paris Christmas Boulevard Illumination Snowfall Cinema built by Claude Opus 5.6, GPT-6.3 Astra and Claude Fable 5.2"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/paris-champs-christmas-light-cinema?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 

@@ -2,7 +2,7 @@
 
 > Walkable sunlit Three.js brutalist travertine sculpture pavilion with 5 kinetic 3D installations, skylight moods and guided tour.
 
-<a href="https://vibefather.ai/templates/3d-contemporary-sculpture-museum?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-contemporary-sculpture-museum/33dfe3f8-af69-4e06-a76a-12cf99607b40/webp.903fa07c1a.webp" width="100%" alt="3D Contemporary Sculpture Museum — Interactive 3D Sunlit Art Gallery Pavilion built by GPT-6.3 Astra and Claude Fable 5.2"></a>
+<a href="https://vibefather.ai/templates/3d-contemporary-sculpture-museum?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-contemporary-sculpture-museum/33dfe3f8-af69-4e06-a76a-12cf99607b40/webp.6c6838b812.webp" width="100%" alt="3D Contemporary Sculpture Museum — Interactive 3D Sunlit Art Gallery Pavilion built by GPT-6.3 Astra and Claude Fable 5.2"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-contemporary-sculpture-museum?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 

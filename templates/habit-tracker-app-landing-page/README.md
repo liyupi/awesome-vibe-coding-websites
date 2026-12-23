@@ -2,7 +2,7 @@
 
 > A pastel app landing page with a CSS phone that changes screens as you scroll and a tappable streak demo.
 
-<a href="https://vibefather.ai/templates/habit-tracker-app-landing-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/habit-tracker-app-landing-page/3c6b5f5d-3281-4e8f-8f43-66becb572344/webp.1bca7c89df.webp" width="100%" alt="Habit Tracker App Landing Page — Pastel Habit Tracker App Landing Page built by MiniMax M4, Gemini 4 Carbon, Kimi K3.1 Pro and Claude Opus 5.5"></a>
+<a href="https://vibefather.ai/templates/habit-tracker-app-landing-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/habit-tracker-app-landing-page/3c6b5f5d-3281-4e8f-8f43-66becb572344/webp.90645c761a.webp" width="100%" alt="Habit Tracker App Landing Page — Pastel Habit Tracker App Landing Page built by MiniMax M4, Gemini 4 Carbon, Kimi K3.1 Pro and Claude Opus 5.5"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/habit-tracker-app-landing-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 

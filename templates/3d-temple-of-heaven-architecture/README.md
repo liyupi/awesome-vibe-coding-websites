@@ -2,7 +2,7 @@
 
 > Photorealistic 3D Temple of Heaven Hall of Prayer: triple cobalt roofs, 3-tier white marble altar, interactive timber cutaway X-ray.
 
-<a href="https://vibefather.ai/templates/3d-temple-of-heaven-architecture?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-temple-of-heaven-architecture/b13e1438-7bfc-4de4-9838-e8921371954f/webp.79d7c2f87d.webp" width="100%" alt="3D Temple of Heaven Architecture — Interactive 3D Temple of Heaven Hall of Prayer &amp; Cutaway Model built by Claude Opus 5.6"></a>
+<a href="https://vibefather.ai/templates/3d-temple-of-heaven-architecture?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-temple-of-heaven-architecture/b13e1438-7bfc-4de4-9838-e8921371954f/webp.e3d870dc57.webp" width="100%" alt="3D Temple of Heaven Architecture — Interactive 3D Temple of Heaven Hall of Prayer &amp; Cutaway Model built by Claude Opus 5.6"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-temple-of-heaven-architecture?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 

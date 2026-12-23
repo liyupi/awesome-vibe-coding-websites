@@ -2,7 +2,7 @@
 
 > Swiss Black-Forest Three.js 3D Christmas cuckoo & automata clock: pull pinecone weights to wind, strike the hour for the singing cuckoo &.
 
-<a href="https://vibefather.ai/templates/3d-christmas-clockwork-cuckoo-chalet?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-christmas-clockwork-cuckoo-chalet/8a44e536-1c02-4c2d-abe0-a6668e843ecf/webp.fbd7fae9f9.webp" width="100%" alt="3D Christmas Clockwork Cuckoo Chalet — 3D Swiss Black-Forest Christmas Cuckoo &amp; Automata Clock built by GPT-6.3 Astra and MiniMax M4"></a>
+<a href="https://vibefather.ai/templates/3d-christmas-clockwork-cuckoo-chalet?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-christmas-clockwork-cuckoo-chalet/8a44e536-1c02-4c2d-abe0-a6668e843ecf/webp.298c5c0104.webp" width="100%" alt="3D Christmas Clockwork Cuckoo Chalet — 3D Swiss Black-Forest Christmas Cuckoo &amp; Automata Clock built by GPT-6.3 Astra and MiniMax M4"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-christmas-clockwork-cuckoo-chalet?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 

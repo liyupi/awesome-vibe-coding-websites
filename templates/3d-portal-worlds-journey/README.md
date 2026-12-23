@@ -2,7 +2,7 @@
 
 > A hands-off drift through eight code-drawn 3D worlds linked by portals, with generated ambient sound.
 
-<a href="https://vibefather.ai/templates/3d-portal-worlds-journey?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-portal-worlds-journey/358dc16a-c6f4-4ff9-9080-7d8ad849a2f1/webp.8da8adbaea.webp" width="100%" alt="3D Portal Worlds Journey — Ambient 3D Portal Worlds Drawn in Code built by Claude Fable 5.2 and Claude Opus 5.5"></a>
+<a href="https://vibefather.ai/templates/3d-portal-worlds-journey?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-portal-worlds-journey/358dc16a-c6f4-4ff9-9080-7d8ad849a2f1/webp.e48459130a.webp" width="100%" alt="3D Portal Worlds Journey — Ambient 3D Portal Worlds Drawn in Code built by Claude Fable 5.2 and Claude Opus 5.5"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-portal-worlds-journey?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 

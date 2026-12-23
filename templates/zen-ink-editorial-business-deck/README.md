@@ -2,7 +2,7 @@
 
 > East-meets-West rice-paper and vermilion-seal 12-slide cultural brand keynote with interactive spatial simulator.
 
-<a href="https://vibefather.ai/templates/zen-ink-editorial-business-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/zen-ink-editorial-business-deck/3cb30604-cb92-4c4d-9a47-456026e69567/webp.bffd8864ad.webp" width="100%" alt="Zen Ink Editorial Business Deck — Minimalist Rice-Paper &amp; Sumi-Ink Editorial Keynote Slide Deck Template built by Gemini 4 Neon and Claude Opus 5.5"></a>
+<a href="https://vibefather.ai/templates/zen-ink-editorial-business-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/zen-ink-editorial-business-deck/3cb30604-cb92-4c4d-9a47-456026e69567/webp.a40f20c67c.webp" width="100%" alt="Zen Ink Editorial Business Deck — Minimalist Rice-Paper &amp; Sumi-Ink Editorial Keynote Slide Deck Template built by Gemini 4 Neon and Claude Opus 5.5"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/zen-ink-editorial-business-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 

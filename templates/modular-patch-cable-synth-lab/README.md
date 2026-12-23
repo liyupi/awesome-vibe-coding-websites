@@ -2,7 +2,7 @@
 
 > Interactive Web Audio Eurorack modular synth where you drag drooping patch cables between VCO, VCF, LFO, sequencer, and oscilloscope.
 
-<a href="https://vibefather.ai/templates/modular-patch-cable-synth-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/modular-patch-cable-synth-lab/fa656f45-f4c3-47c5-be2c-317d6718a7f6/webp.84cabf14c7.webp" width="100%" alt="Modular Patch Cable Synth Lab — Interactive Eurorack Patch Cable Synth Lab built by GPT-6.3 Astra and Gemini 4 Neon"></a>
+<a href="https://vibefather.ai/templates/modular-patch-cable-synth-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/modular-patch-cable-synth-lab/0a4b60ef-02e1-4784-b042-1c2d07bfb958/webp.10781defd6.webp" width="100%" alt="Modular Patch Cable Synth Lab — Interactive Eurorack Patch Cable Synth Lab built by Claude Opus 5.6, GPT-6.3 Astra and Gemini 4 Neon"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/modular-patch-cable-synth-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
@@ -16,7 +16,7 @@ An irresistible, studio-grade brushed-aluminum 3U Eurorack modular synthesizer f
 | Effects | Tactile Sound, Audio |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
-| Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.3 Astra](../../models/gpt-6-3-astra.md) in Codex, <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity |
+| Built with | <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Opus 5.6](../../models/claude-opus-5-6.md) in Cursor, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.3 Astra](../../models/gpt-6-3-astra.md) in Codex, <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity |
 | Access | Pro — brief, stack and variables are public; [full prompt with VibeFather Pro](https://vibefather.ai/templates/modular-patch-cable-synth-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
 
 ## Live demos
@@ -24,10 +24,17 @@ An irresistible, studio-grade brushed-aluminum 3U Eurorack modular synthesizer f
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/modular-patch-cable-synth-lab?case=0a4b60ef-02e1-4784-b042-1c2d07bfb958&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/modular-patch-cable-synth-lab/0a4b60ef-02e1-4784-b042-1c2d07bfb958/shot_desktop.0adc8db614.webp" width="100%" alt="Modular Patch Cable Synth Lab — PatchSkiff — Interactive Eurorack Modular Synth, built by Claude Opus 5.6 in Cursor"></a><br>
+<b>PatchSkiff — Interactive Eurorack Modular Synth</b><br>
+<sub>Built by <img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 in Cursor · <a href="https://vibefather.ai/templates/modular-patch-cable-synth-lab?case=0a4b60ef-02e1-4784-b042-1c2d07bfb958&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
+<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/modular-patch-cable-synth-lab?case=fa656f45-f4c3-47c5-be2c-317d6718a7f6&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/modular-patch-cable-synth-lab/fa656f45-f4c3-47c5-be2c-317d6718a7f6/shot_desktop.d5a96e5a11.webp" width="100%" alt="Modular Patch Cable Synth Lab — VoltRack — Web Audio Patch Cable Synthesizer Lab, built by GPT-6.3 Astra in Codex"></a><br>
 <b>VoltRack — Web Audio Patch Cable Synthesizer Lab</b><br>
 <sub>Built by <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra in Codex · <a href="https://vibefather.ai/templates/modular-patch-cable-synth-lab?case=fa656f45-f4c3-47c5-be2c-317d6718a7f6&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/modular-patch-cable-synth-lab?case=11319fea-9b2d-4cf4-a7a7-2cef504ca816&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/modular-patch-cable-synth-lab/11319fea-9b2d-4cf4-a7a7-2cef504ca816/shot_desktop.4c8f38dc8d.webp" width="100%" alt="Modular Patch Cable Synth Lab — PatchSkiff — Interactive Eurorack Modular Synth, built by Gemini 4 Neon in Antigravity"></a><br>
 <b>PatchSkiff — Interactive Eurorack Modular Synth</b><br>
@@ -54,33 +61,33 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A boutique Eurorack maker: set BRAND to your skiff name, make DEFAULT_PATCH your signature patch and use the sequencer to demo your module lineup.
-- A music production school: set BRAND to the course name and DEFAULT_PATCH to a teaching patch so students learn CV, Gate and Audio routing by repatching cables.
-- A sound design portfolio: set BRAND to your studio and DEFAULT_PATCH to an ambient drone, then record the oscilloscope and patch cables for your showreel.
-- A synth plugin launch page: set BRAND to the plugin name and DEFAULT_BPM to your demo tempo, and use the 5 presets as interactive feature walkthroughs.
+- A boutique Eurorack maker: set BRAND to your company name, replace the preset names with your own module patches and point the footer link at your shop.
+- A music school or synth workshop: set DEFAULT_PATCH to a simple teaching patch and DEFAULT_BPM to a slow tempo so students can trace each cable on the oscilloscope.
+- A sound designer's portfolio: use the Modular Patch Cable Synth Lab as a live demo of your sound work, with BRAND set to your studio and your signature patch as the starting preset.
+- A hardware synth launch page: keep the six modules and oscilloscope, set BRAND to the product name and swap the preset list for the sounds your instrument is known for.
 
 ## FAQ
 
-### How does the patch cable system work in the Modular Patch Cable Synth Lab template?
-The Modular Patch Cable Synth Lab template lets you patch modules two ways: click a source jack and then a destination jack, or drag from one jack to the other. Drooping catenary SVG cables connect color-coded CV, Gate and Audio jacks across the Dual VCO, VCF, LFO, ADSR, sequencer and delay modules. Click an existing cable to unplug it, and the Web Audio routing engine updates the sound and oscilloscope immediately.
+### Does the Modular Patch Cable Synth Lab template actually make sound in the browser, or is it just a visual mockup?
+The Modular Patch Cable Synth Lab template is a working synth: it runs on the Web Audio API, so oscillators, filters, envelopes, the sequencer and the stereo tape delay are real audio nodes, not images. Dragging a patch cable between the color-coded CV, Gate and Audio jacks re-routes the signal and changes both the sound and the live oscilloscope. Browsers require one click before audio starts, so the first interaction unlocks playback.
 
-### Can I save my own patches and presets in the Modular Patch Cable Synth Lab template?
-Yes. The Modular Patch Cable Synth Lab template saves custom patches to localStorage in the browser, so your cable routing survives a page reload on the same device. It also ships with 5 instant patched presets, including Berlin Arpeggio, Acid 303 Squelch, Ambient Drift Drone, FM Metallic Bell and Dub Chord Pulse. Loading a preset re-routes the visible cables across the faceplate and updates the sound.
+### What modules and preset patches come with the Modular Patch Cable Synth Lab?
+The Modular Patch Cable Synth Lab template ships with six hardware-style modules: a Dual VCO Oscillator, a Resonant Low-Pass VCF, a Multi-Wave LFO, an ADSR Envelope Generator, an 8-Step Pitch/Gate Sequencer, and a Stereo Tape Delay with a live phosphor CRT oscilloscope. Five presets are pre-patched and re-route the cables on screen when selected: Berlin Arpeggio, Acid 303 Squelch, Ambient Drift Drone, FM Metallic Bell and Dub Chord Pulse.
 
-### What do the BRAND, DEFAULT_PATCH and DEFAULT_BPM variables change in this template?
-BRAND sets the boutique Eurorack skiff name shown on the faceplate and in the page copy. DEFAULT_PATCH chooses which of the 5 presets is pre-cabled on first load, and DEFAULT_BPM sets the sequencer tempo label. The defaults are PatchSkiff, Berlin Arpeggio and 118 BPM. If you change them, rewrite the headlines, labels and paragraphs that mention the old values so the copy stays consistent.
+### Can I save my own patch and change the brand name, tempo or starting preset?
+Custom patches you build in the Modular Patch Cable Synth Lab template are saved to the browser's localStorage, so they persist between visits on that device. Three variables let you rebrand it: BRAND sets the synthesizer name, DEFAULT_PATCH chooses which preset is cabled on first load, and DEFAULT_BPM sets the sequencer tempo label. Changing them means rewriting the matching copy so headlines and labels stay consistent.
 
-### Can I use the Modular Patch Cable Synth Lab template for a client project or commercial synth site?
-Commercial and client use of the Modular Patch Cable Synth Lab template requires Pro. The template is a Pro template: its brief, stack and variables are public, while the full prompt and the demo source code come with Pro membership. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use only. Every site built from the template is in English.
+### How do you patch cables and play notes in the Modular Patch Cable Synth Lab?
+In the Modular Patch Cable Synth Lab template you can either click a source jack and then a destination jack, or drag straight from one jack to another; the drooping SVG cable follows the pointer. Clicking an existing cable unplugs it, and a cable opacity control keeps the faceplate readable. Rotary knobs respond to vertical drag, and the built-in one-octave keyboard plays from the Z to M keys.
 
-### What can I change first to make the Modular Patch Cable Synth Lab fit my own synth brand?
-Start with the BRAND variable to put your own synthesizer name on the brushed-aluminum faceplate, then pick DEFAULT_PATCH and DEFAULT_BPM so the lab opens on the patch and tempo you want to show. Keep all copy, image paths and links in one content file so labels, module legends and preset descriptions can be swapped later without touching the components. The rotary knobs, cable translucency and 1-octave keyboard stay as built.
+### Can I use the Modular Patch Cable Synth Lab for a client project or a commercial music product?
+Commercial and client use of the Modular Patch Cable Synth Lab template requires Pro. Pro shows the brief, stack and variables publicly and gives members the full prompt plus the source code of the demos, which is what you need to adapt it for a paid product or client. Free prompts and every DESIGN.md are licensed for personal, non-commercial use only.
 
 ### How do I build a modular patch cable synth lab website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add modular-patch-cable-synth-lab, replace [BRAND], [DEFAULT_PATCH] and [DEFAULT_BPM] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
 ### Which AI model built the Modular Patch Cable Synth Lab website template demo?
-The VoltRack — Web Audio Patch Cable Synthesizer Lab case was built by GPT-6.3 Astra in Codex; the PatchSkiff — Interactive Eurorack Modular Synth case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
+The PatchSkiff — Interactive Eurorack Modular Synth case was built by Claude Opus 5.6 in Cursor; the VoltRack — Web Audio Patch Cable Synthesizer Lab case was built by GPT-6.3 Astra in Codex; the PatchSkiff — Interactive Eurorack Modular Synth case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Modular Patch Cable Synth Lab website template use?
 Modular Patch Cable Synth Lab is a single-page website template tailored for interactive demo and interactive lab, built with React, Tailwind CSS and Vite and tactile sound and audio. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.

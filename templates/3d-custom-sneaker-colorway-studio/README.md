@@ -2,7 +2,7 @@
 
 > Interactive 3D sneaker customizer with 7 colorable PBR zones, exploded carbon-plate sole stack, heel monogram and 2x PNG export.
 
-<a href="https://vibefather.ai/templates/3d-custom-sneaker-colorway-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-custom-sneaker-colorway-studio/ff75620b-29a2-4997-8a03-364e0c3cb1a6/webp.0610f91ac5.webp" width="100%" alt="3D Custom Sneaker Colorway Studio — Interactive 3D Shoe &amp; Colorway Customizer built by GPT-6.3 Astra and Claude Fable 5.2"></a>
+<a href="https://vibefather.ai/templates/3d-custom-sneaker-colorway-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-custom-sneaker-colorway-studio/ff75620b-29a2-4997-8a03-364e0c3cb1a6/webp.acc94b0a90.webp" width="100%" alt="3D Custom Sneaker Colorway Studio — Interactive 3D Shoe &amp; Colorway Customizer built by GPT-6.3 Astra and Claude Fable 5.2"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-custom-sneaker-colorway-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 

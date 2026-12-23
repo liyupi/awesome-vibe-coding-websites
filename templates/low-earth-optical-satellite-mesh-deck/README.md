@@ -2,7 +2,7 @@
 
 > 16:9 aerospace Series B pitch deck for laser inter-satellite optical comms with live orbital latency SVG and terminal ARR model.
 
-<a href="https://vibefather.ai/templates/low-earth-optical-satellite-mesh-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/low-earth-optical-satellite-mesh-deck/28a5ccf6-de41-40c7-92db-ee81a5e0c0c9/webp.f7adfd9111.webp" width="100%" alt="Low-Earth Optical Satellite Mesh Deck — 16:9 LEO Optical Satellite Mesh Pitch Deck built by Gemini 4 Neon"></a>
+<a href="https://vibefather.ai/templates/low-earth-optical-satellite-mesh-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/low-earth-optical-satellite-mesh-deck/28a5ccf6-de41-40c7-92db-ee81a5e0c0c9/webp.883aa85b48.webp" width="100%" alt="Low-Earth Optical Satellite Mesh Deck — 16:9 LEO Optical Satellite Mesh Pitch Deck built by Gemini 4 Neon"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/low-earth-optical-satellite-mesh-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 

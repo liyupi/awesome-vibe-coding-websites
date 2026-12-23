@@ -2,7 +2,7 @@
 
 > Three.js 3D roof solar array and home battery planner with click-to-pack panels, 12-month live sun-path shadows, kWh yield and 25-year ROI.
 
-<a href="https://vibefather.ai/templates/3d-residential-solar-roof-planner?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-residential-solar-roof-planner/f5257ac3-37f3-4b28-8ed6-9619fafa623d/webp.1a53494f86.webp" width="100%" alt="3D Residential Solar Roof Planner — 3D Solar Array, Sun-Path &amp; 25Y ROI Planner built by GPT-6.3 Astra"></a>
+<a href="https://vibefather.ai/templates/3d-residential-solar-roof-planner?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-residential-solar-roof-planner/f5257ac3-37f3-4b28-8ed6-9619fafa623d/webp.0e6a264a8d.webp" width="100%" alt="3D Residential Solar Roof Planner — 3D Solar Array, Sun-Path &amp; 25Y ROI Planner built by GPT-6.3 Astra"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-residential-solar-roof-planner?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 

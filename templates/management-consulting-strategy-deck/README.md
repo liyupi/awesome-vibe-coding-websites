@@ -2,7 +2,7 @@
 
 > 12-slide boardroom strategy deck with interactive EBITDA waterfall bridge, MECE issue tree and 16:9 PDF print.
 
-<a href="https://vibefather.ai/templates/management-consulting-strategy-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/management-consulting-strategy-deck/89c9f7bf-42e5-466c-9fe9-b57a6a0c3f51/webp.e43745307f.webp" width="100%" alt="Management Consulting Strategy Deck — 12-Slide Consulting Strategy Deck Web PPT built by MiniMax M4 and Gemini 4 Neon"></a>
+<a href="https://vibefather.ai/templates/management-consulting-strategy-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/management-consulting-strategy-deck/89c9f7bf-42e5-466c-9fe9-b57a6a0c3f51/webp.efa639c9e2.webp" width="100%" alt="Management Consulting Strategy Deck — 12-Slide Consulting Strategy Deck Web PPT built by MiniMax M4 and Gemini 4 Neon"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/management-consulting-strategy-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 

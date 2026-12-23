@@ -2,7 +2,7 @@
 
 > A crisp navy-and-brass yacht charter site with fleet filters, SVG deck plans and route maps.
 
-<a href="https://vibefather.ai/templates/yacht-charter-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/yacht-charter-website/8ddc6d25-0731-4d65-8622-3c60cf6747c3/webp.b331944a26.webp" width="100%" alt="Yacht Charter Website — Yacht Charter with Deck Plans built by Kimi K3.1 Pro, DeepSeek V4.1 Flash and GLM-5.3"></a>
+<a href="https://vibefather.ai/templates/yacht-charter-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/yacht-charter-website/8ddc6d25-0731-4d65-8622-3c60cf6747c3/webp.3f57852e49.webp" width="100%" alt="Yacht Charter Website — Yacht Charter with Deck Plans built by Kimi K3.1 Pro, DeepSeek V4.1 Flash and GLM-5.3"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/yacht-charter-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 

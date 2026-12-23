@@ -2,7 +2,7 @@
 
 > Three.js museum darkroom & living impasto painting film studio where swirling oil strokes spill glowing starlight across concrete floors.
 
-<a href="https://vibefather.ai/templates/living-impasto-gallery-film-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/living-impasto-gallery-film-studio/1e6996e1-d873-47c1-a695-962b08b14fd7/webp.c280d3fd65.webp" width="100%" alt="Living Impasto Gallery Film Studio — 3D Living Impasto Gallery Film Studio built by GPT-6.3 Astra"></a>
+<a href="https://vibefather.ai/templates/living-impasto-gallery-film-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/living-impasto-gallery-film-studio/1e6996e1-d873-47c1-a695-962b08b14fd7/webp.4ff7d64cb6.webp" width="100%" alt="Living Impasto Gallery Film Studio — 3D Living Impasto Gallery Film Studio built by GPT-6.3 Astra"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/living-impasto-gallery-film-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 

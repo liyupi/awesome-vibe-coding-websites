@@ -2,7 +2,7 @@
 
 > Punchy 10-slide 16:9 angel-investor teaser deck with clickable product preview, live market sizing math, and PDF export.
 
-<a href="https://vibefather.ai/templates/pre-seed-startup-teaser-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/pre-seed-startup-teaser-deck/68bc785c-5fff-42c3-a61c-c617a2bd5b85/webp.a96b34830c.webp" width="100%" alt="Pre Seed Startup Teaser Deck — Pre-Seed Startup 16:9 Angel Teaser Deck built by MiniMax M4 and Gemini 4 Neon"></a>
+<a href="https://vibefather.ai/templates/pre-seed-startup-teaser-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/pre-seed-startup-teaser-deck/68bc785c-5fff-42c3-a61c-c617a2bd5b85/webp.3b2d75e858.webp" width="100%" alt="Pre Seed Startup Teaser Deck — Pre-Seed Startup 16:9 Angel Teaser Deck built by MiniMax M4 and Gemini 4 Neon"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/pre-seed-startup-teaser-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 

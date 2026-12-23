@@ -2,7 +2,7 @@
 
 > Modular founder milestone & MRR bento card designer with 6 editorial themes, aspect ratios, and offline 2x PNG Canvas export.
 
-<a href="https://vibefather.ai/templates/bento-milestone-metric-card-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/bento-milestone-metric-card-studio/3a712062-404a-45b8-8bc2-0c2c8bb2e299/webp.7741fbc344.webp" width="100%" alt="Bento Milestone Metric Card Studio — Modular Startup Milestone Bento Card Studio built by Gemini 4 Neon"></a>
+<a href="https://vibefather.ai/templates/bento-milestone-metric-card-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/bento-milestone-metric-card-studio/3a712062-404a-45b8-8bc2-0c2c8bb2e299/webp.ee01fa9754.webp" width="100%" alt="Bento Milestone Metric Card Studio — Modular Startup Milestone Bento Card Studio built by Gemini 4 Neon"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/bento-milestone-metric-card-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 

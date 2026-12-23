@@ -2,7 +2,7 @@
 
 > Walk a dusk grid, take a pool car, and finish a porch run or a lap as night falls.
 
-<a href="https://vibefather.ai/templates/open-world-city-driving-game?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/open-world-city-driving-game/475630c5-e954-42fa-b310-b0dd71c0ba66/webp.f3ead01f99.webp" width="100%" alt="Open World City Driving Game — Low-Poly Dusk City Driving Game built by MiniMax M4, Kimi K3.1 Pro and Grok 4.7"></a>
+<a href="https://vibefather.ai/templates/open-world-city-driving-game?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/open-world-city-driving-game/475630c5-e954-42fa-b310-b0dd71c0ba66/webp.97d80270de.webp" width="100%" alt="Open World City Driving Game — Low-Poly Dusk City Driving Game built by MiniMax M4, Kimi K3.1 Pro and Grok 4.7"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/open-world-city-driving-game?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 

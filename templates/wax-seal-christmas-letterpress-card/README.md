@@ -2,7 +2,7 @@
 
 > Tactile heritage letterpress Christmas card with physical wax-seal unsealing ritual, gold-foil shimmer, secret gift voucher and #gift=.
 
-<a href="https://vibefather.ai/templates/wax-seal-christmas-letterpress-card?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/wax-seal-christmas-letterpress-card/6d51f3a6-c8ec-4e5c-a489-282f182d0fac/webp.ee559322e8.webp" width="100%" alt="Wax-Seal Christmas Letterpress Card — Interactive Wax-Seal Christmas Letterpress Greeting Card built by MiniMax M4 and Gemini 4 Neon"></a>
+<a href="https://vibefather.ai/templates/wax-seal-christmas-letterpress-card?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/wax-seal-christmas-letterpress-card/6d51f3a6-c8ec-4e5c-a489-282f182d0fac/webp.daf6ce2b3a.webp" width="100%" alt="Wax-Seal Christmas Letterpress Card — Interactive Wax-Seal Christmas Letterpress Greeting Card built by MiniMax M4 and Gemini 4 Neon"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/wax-seal-christmas-letterpress-card?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 

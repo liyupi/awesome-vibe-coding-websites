@@ -2,7 +2,7 @@
 
 > Cinematic Three.js 3D snowy London avenue: sweeping golden angel-wing light canopies, red double-decker Christmas bus, Upper-Deck POV.
 
-<a href="https://vibefather.ai/templates/london-christmas-regent-bus-cinema?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/london-christmas-regent-bus-cinema/d079ce1d-68d9-4538-a815-4355a1826f27/webp.8e43da78b3.webp" width="100%" alt="London Christmas Regent Bus Cinema — 3D London Christmas Double-Decker Bus Snowfall Cinema built by GPT-6.3 Astra and MiniMax M4"></a>
+<a href="https://vibefather.ai/templates/london-christmas-regent-bus-cinema?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/london-christmas-regent-bus-cinema/d079ce1d-68d9-4538-a815-4355a1826f27/webp.0be67afbcd.webp" width="100%" alt="London Christmas Regent Bus Cinema — 3D London Christmas Double-Decker Bus Snowfall Cinema built by GPT-6.3 Astra and MiniMax M4"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/london-christmas-regent-bus-cinema?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 

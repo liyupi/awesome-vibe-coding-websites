@@ -2,7 +2,7 @@
 
 > Photorealistic Three.js 3D folding titanium phone and hardware launch ad studio with live custom screen UI, camera dolly timeline and.
 
-<a href="https://vibefather.ai/templates/3d-product-commercial-video-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-product-commercial-video-studio/474f1476-2194-487d-bb1c-677f540f7221/webp.491a3a4afe.webp" width="100%" alt="3D Product Commercial Video Studio — 3D Hardware Reveal Ad &amp; WebM Video Studio built by GPT-6.3 Astra"></a>
+<a href="https://vibefather.ai/templates/3d-product-commercial-video-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-product-commercial-video-studio/474f1476-2194-487d-bb1c-677f540f7221/webp.9f80e3ce23.webp" width="100%" alt="3D Product Commercial Video Studio — 3D Hardware Reveal Ad &amp; WebM Video Studio built by GPT-6.3 Astra"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-product-commercial-video-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 

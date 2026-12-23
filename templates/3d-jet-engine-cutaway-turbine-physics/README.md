@@ -2,7 +2,7 @@
 
 > Three.js high-bypass turbofan cutaway & Brayton thermodynamics lab with dual-spool spinning rotors, GLSL plasma combustor, airflow.
 
-<a href="https://vibefather.ai/templates/3d-jet-engine-cutaway-turbine-physics?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-jet-engine-cutaway-turbine-physics/ec0b1c55-a038-4cdc-a494-77102064f91e/webp.199b0622ad.webp" width="100%" alt="3D Jet Engine Cutaway Turbine Physics — 3D Turbofan Jet Engine Cutaway &amp; Physics built by GPT-6.3 Astra"></a>
+<a href="https://vibefather.ai/templates/3d-jet-engine-cutaway-turbine-physics?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-jet-engine-cutaway-turbine-physics/ec0b1c55-a038-4cdc-a494-77102064f91e/webp.3ecaf1c75c.webp" width="100%" alt="3D Jet Engine Cutaway Turbine Physics — 3D Turbofan Jet Engine Cutaway &amp; Physics built by GPT-6.3 Astra"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-jet-engine-cutaway-turbine-physics?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 

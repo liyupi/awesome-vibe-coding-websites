@@ -2,7 +2,7 @@
 
 > A bold Memphis product launch with a draggable 3D gadget, tactile demos, and a local preorder.
 
-<a href="https://vibefather.ai/templates/quirky-gadget-product-launch-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/quirky-gadget-product-launch-page/689a12d9-5564-4018-9af1-6dbe4d6be6eb/webp.3bfff3542c.webp" width="100%" alt="Quirky Gadget Product Launch Page — Memphis Gadget Page with Draggable 3D built by Kimi K3.1 Pro, GPT-6.1 Sol and GLM-5.3"></a>
+<a href="https://vibefather.ai/templates/quirky-gadget-product-launch-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/quirky-gadget-product-launch-page/689a12d9-5564-4018-9af1-6dbe4d6be6eb/webp.38cdb78907.webp" width="100%" alt="Quirky Gadget Product Launch Page — Memphis Gadget Page with Draggable 3D built by Kimi K3.1 Pro, GPT-6.1 Sol and GLM-5.3"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/quirky-gadget-product-launch-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 

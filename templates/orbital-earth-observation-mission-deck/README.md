@@ -2,7 +2,7 @@
 
 > 16:9 dark aerospace satellite mission deck with real orbital photography, swath explorer, and PDF print.
 
-<a href="https://vibefather.ai/templates/orbital-earth-observation-mission-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/orbital-earth-observation-mission-deck/96bc4ac7-b385-4436-bbe4-1a92ec203c6b/webp.cf3205ee80.webp" width="100%" alt="Orbital Earth Observation Mission Deck — 16:9 Dark Aerospace Satellite Mission Deck built by MiniMax M4 and Gemini 4 Neon"></a>
+<a href="https://vibefather.ai/templates/orbital-earth-observation-mission-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/orbital-earth-observation-mission-deck/96bc4ac7-b385-4436-bbe4-1a92ec203c6b/webp.49c5e95d79.webp" width="100%" alt="Orbital Earth Observation Mission Deck — 16:9 Dark Aerospace Satellite Mission Deck built by MiniMax M4 and Gemini 4 Neon"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/orbital-earth-observation-mission-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 

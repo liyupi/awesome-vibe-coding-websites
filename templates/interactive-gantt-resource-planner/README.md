@@ -2,7 +2,7 @@
 
 > Interactive critical-path Gantt and capacity planner with draggable bars, auto-cascading SVG dependencies, heatmap and PDF export.
 
-<a href="https://vibefather.ai/templates/interactive-gantt-resource-planner?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/interactive-gantt-resource-planner/d5c2e49d-59d0-422a-9f40-8c7d4db36559/webp.1b2112950f.webp" width="100%" alt="Interactive Gantt Resource Planner — Critical-Path Gantt &amp; Capacity Workbench built by GLM-5.4"></a>
+<a href="https://vibefather.ai/templates/interactive-gantt-resource-planner?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/interactive-gantt-resource-planner/d5c2e49d-59d0-422a-9f40-8c7d4db36559/webp.01244a9234.webp" width="100%" alt="Interactive Gantt Resource Planner — Critical-Path Gantt &amp; Capacity Workbench built by GLM-5.4"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/interactive-gantt-resource-planner?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 

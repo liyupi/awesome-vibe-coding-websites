@@ -2,7 +2,7 @@
 
 > Three.js dual-boiler espresso machine cutaway & extraction physics studio with live copper boiler routing, 9-bar pressure profiling.
 
-<a href="https://vibefather.ai/templates/3d-espresso-machine-cutaway-physics?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-espresso-machine-cutaway-physics/02c3ea8d-1042-4d91-9390-53b849772c2e/webp.f5c65f433d.webp" width="100%" alt="3D Espresso Machine Cutaway Physics — 3D Dual-Boiler Espresso Cutaway &amp; Physics built by GPT-6.3 Astra"></a>
+<a href="https://vibefather.ai/templates/3d-espresso-machine-cutaway-physics?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-espresso-machine-cutaway-physics/02c3ea8d-1042-4d91-9390-53b849772c2e/webp.a6e5ff48e4.webp" width="100%" alt="3D Espresso Machine Cutaway Physics — 3D Dual-Boiler Espresso Cutaway &amp; Physics built by GPT-6.3 Astra"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-espresso-machine-cutaway-physics?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 

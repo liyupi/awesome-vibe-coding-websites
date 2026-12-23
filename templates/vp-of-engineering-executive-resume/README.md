@@ -2,7 +2,7 @@
 
 > Dual-mode interactive web dossier and 1-page ATS print PDF executive resume for VPs of Engineering & CTOs with lens filter.
 
-<a href="https://vibefather.ai/templates/vp-of-engineering-executive-resume?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/vp-of-engineering-executive-resume/f1ac171b-c262-4962-b025-97ba1c3661ed/webp.f98176d43f.webp" width="100%" alt="VP of Engineering Executive Resume — Dual-Mode ATS VP Engineering Executive Resume built by Gemini 4 Neon"></a>
+<a href="https://vibefather.ai/templates/vp-of-engineering-executive-resume?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/vp-of-engineering-executive-resume/f1ac171b-c262-4962-b025-97ba1c3661ed/webp.bf8ad4ca99.webp" width="100%" alt="VP of Engineering Executive Resume — Dual-Mode ATS VP Engineering Executive Resume built by Gemini 4 Neon"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/vp-of-engineering-executive-resume?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 

@@ -2,7 +2,7 @@
 
 > Place four structures, ride the dust storms, and house 50 colonists.
 
-<a href="https://vibefather.ai/templates/mars-colony-builder-game?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/mars-colony-builder-game/5f787637-e0bf-460e-aeb8-9abdb3b13dc7/webp.06930970e1.webp" width="100%" alt="Mars Colony Builder Game — Isometric Mars Colony Strategy Game built by Grok 4.7"></a>
+<a href="https://vibefather.ai/templates/mars-colony-builder-game?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/mars-colony-builder-game/5f787637-e0bf-460e-aeb8-9abdb3b13dc7/webp.fc71303f7e.webp" width="100%" alt="Mars Colony Builder Game — Isometric Mars Colony Strategy Game built by Grok 4.7"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/mars-colony-builder-game?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 

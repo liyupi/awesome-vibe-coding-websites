@@ -2,7 +2,7 @@
 
 > Interactive Three.js 6-DOF industrial robot arm studio with real inverse kinematics, waypoint sequencer, torque scopes and export.
 
-<a href="https://vibefather.ai/templates/3d-robotic-arm-kinematics-workbench?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-robotic-arm-kinematics-workbench/e441e716-70da-449f-855e-21f5f9906297/webp.49181b1b58.webp" width="100%" alt="3D Robotic Arm Kinematics Workbench — 6-DOF Robot IK Solver &amp; 3D Workcell Studio built by GPT-6.3 Astra and GLM-5.4"></a>
+<a href="https://vibefather.ai/templates/3d-robotic-arm-kinematics-workbench?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-robotic-arm-kinematics-workbench/e441e716-70da-449f-855e-21f5f9906297/webp.b927c21806.webp" width="100%" alt="3D Robotic Arm Kinematics Workbench — 6-DOF Robot IK Solver &amp; 3D Workcell Studio built by GPT-6.3 Astra and GLM-5.4"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-robotic-arm-kinematics-workbench?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 

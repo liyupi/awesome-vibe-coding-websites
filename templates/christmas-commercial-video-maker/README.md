@@ -2,7 +2,7 @@
 
 > Apple-caliber 6-scene 60fps Christmas promo commercial & greeting video maker: beat-synced kinetic type, 16:9 & 9:16 switcher, timeline.
 
-<a href="https://vibefather.ai/templates/christmas-commercial-video-maker?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/christmas-commercial-video-maker/b068d85c-3dc0-4e21-b65c-9827e29772c9/webp.e5fa9933ee.webp" width="100%" alt="Christmas Commercial Video Maker — Interactive Christmas Promo Commercial &amp; Motion Video Studio built by GPT-6.3 Astra and MiniMax M4"></a>
+<a href="https://vibefather.ai/templates/christmas-commercial-video-maker?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/christmas-commercial-video-maker/b068d85c-3dc0-4e21-b65c-9827e29772c9/webp.4ef9c74d53.webp" width="100%" alt="Christmas Commercial Video Maker — Interactive Christmas Promo Commercial &amp; Motion Video Studio built by GPT-6.3 Astra and MiniMax M4"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/christmas-commercial-video-maker?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 

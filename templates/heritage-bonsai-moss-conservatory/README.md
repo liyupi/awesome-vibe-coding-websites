@@ -2,7 +2,7 @@
 
 > Architectural hinoki cedar bonsai and moss conservatory with botanical plates and live SVG 4-season care planner.
 
-<a href="https://vibefather.ai/templates/heritage-bonsai-moss-conservatory?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/heritage-bonsai-moss-conservatory/58396027-ab79-4b94-bf27-1f298dfee4a1/webp.9fe1c2de10.webp" width="100%" alt="Heritage Bonsai &amp; Moss Conservatory — Architectural Bonsai Nursery &amp; Living Moss Conservatory Website built by GLM-5.4, GPT-6.2 Sol, Gemini 4 Neon and Kimi K3.1 Pro"></a>
+<a href="https://vibefather.ai/templates/heritage-bonsai-moss-conservatory?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/heritage-bonsai-moss-conservatory/58396027-ab79-4b94-bf27-1f298dfee4a1/webp.2bc2a908e1.webp" width="100%" alt="Heritage Bonsai &amp; Moss Conservatory — Architectural Bonsai Nursery &amp; Living Moss Conservatory Website built by GLM-5.4, GPT-6.2 Sol, Gemini 4 Neon and Kimi K3.1 Pro"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/heritage-bonsai-moss-conservatory?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 

@@ -2,7 +2,7 @@
 
 > Poke, pull, and drop a glossy jelly with springy physics and a soft little squelch.
 
-<a href="https://vibefather.ai/templates/jelly-squish-physics-toy?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/jelly-squish-physics-toy/1f01bcdc-6923-465d-967a-b1b6315e33b9/webp.25073c8fd1.webp" width="100%" alt="Jelly Squish Physics Toy — Soft-body Dessert Playground built by MiniMax M4 and GPT-6.1 Sol"></a>
+<a href="https://vibefather.ai/templates/jelly-squish-physics-toy?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/jelly-squish-physics-toy/1f01bcdc-6923-465d-967a-b1b6315e33b9/webp.d6727f09c1.webp" width="100%" alt="Jelly Squish Physics Toy — Soft-body Dessert Playground built by MiniMax M4 and GPT-6.1 Sol"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/jelly-squish-physics-toy?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 

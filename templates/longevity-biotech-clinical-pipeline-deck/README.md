@@ -2,7 +2,7 @@
 
 > 16:9 Swiss biotech Series B clinical deck with interactive biomarker cohort chart, molecular pathway SVG, and runway model.
 
-<a href="https://vibefather.ai/templates/longevity-biotech-clinical-pipeline-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/longevity-biotech-clinical-pipeline-deck/db6c39fe-8389-419d-a70f-171bc4bd4f20/webp.0b92530ae7.webp" width="100%" alt="Longevity Biotech Clinical Pipeline Deck — 16:9 Swiss Biotech Series B Clinical Pitch Deck built by Gemini 4 Neon"></a>
+<a href="https://vibefather.ai/templates/longevity-biotech-clinical-pipeline-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/longevity-biotech-clinical-pipeline-deck/db6c39fe-8389-419d-a70f-171bc4bd4f20/webp.9d6200a5ad.webp" width="100%" alt="Longevity Biotech Clinical Pipeline Deck — 16:9 Swiss Biotech Series B Clinical Pitch Deck built by Gemini 4 Neon"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/longevity-biotech-clinical-pipeline-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 

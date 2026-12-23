@@ -2,7 +2,7 @@
 
 > Explore an ancient amphitheater through arches, cutaways and changing construction states.
 
-<a href="https://vibefather.ai/templates/3d-colosseum-history-explorer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-colosseum-history-explorer/09136cc4-8a8c-4406-9fa3-b303960cdc35/webp.1ac3b96268.webp" width="100%" alt="3D Colosseum History Explorer — Interactive Roman Amphitheater Study built by MiniMax M4, Kimi K3.1 Pro and GPT-6.1 Sol"></a>
+<a href="https://vibefather.ai/templates/3d-colosseum-history-explorer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-colosseum-history-explorer/09136cc4-8a8c-4406-9fa3-b303960cdc35/webp.3f87bd99c3.webp" width="100%" alt="3D Colosseum History Explorer — Interactive Roman Amphitheater Study built by MiniMax M4, Kimi K3.1 Pro and GPT-6.1 Sol"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-colosseum-history-explorer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 

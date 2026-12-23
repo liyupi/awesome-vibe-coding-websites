@@ -2,7 +2,7 @@
 
 > Interactive 5-chapter Victorian cut-paper pop-up Christmas theater with 7-layer depth parallax, backlit glow, celesta audio and gift.
 
-<a href="https://vibefather.ai/templates/christmas-pop-up-paper-theater?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/christmas-pop-up-paper-theater/ea613abf-32c9-445b-8b0b-4b13ff5f880b/webp.4f1fc6121f.webp" width="100%" alt="Christmas Pop-Up Paper Theater — 3D Layered Pop-Up Christmas Paper Theater Gift built by MiniMax M4 and Gemini 4 Neon"></a>
+<a href="https://vibefather.ai/templates/christmas-pop-up-paper-theater?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/christmas-pop-up-paper-theater/ea613abf-32c9-445b-8b0b-4b13ff5f880b/webp.617f1a0b90.webp" width="100%" alt="Christmas Pop-Up Paper Theater — 3D Layered Pop-Up Christmas Paper Theater Gift built by MiniMax M4 and Gemini 4 Neon"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/christmas-pop-up-paper-theater?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 

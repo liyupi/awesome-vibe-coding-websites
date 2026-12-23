@@ -2,7 +2,7 @@
 
 > Three.js architectural home theater and acoustic room studio with 7.1.4/9.2.6 speaker cones, viewing sightlines, 6-band RT60 and BOM export.
 
-<a href="https://vibefather.ai/templates/3d-home-cinema-acoustics-planner?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-home-cinema-acoustics-planner/2225ac01-c151-46d5-994e-38c30ea4ea9e/webp.06318462af.webp" width="100%" alt="3D Home Cinema Acoustics Planner — 3D Home Theater &amp; RT60 Acoustics Studio built by GPT-6.3 Astra"></a>
+<a href="https://vibefather.ai/templates/3d-home-cinema-acoustics-planner?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-home-cinema-acoustics-planner/2225ac01-c151-46d5-994e-38c30ea4ea9e/webp.ab3e254069.webp" width="100%" alt="3D Home Cinema Acoustics Planner — 3D Home Theater &amp; RT60 Acoustics Studio built by GPT-6.3 Astra"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-home-cinema-acoustics-planner?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 

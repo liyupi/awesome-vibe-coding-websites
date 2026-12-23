@@ -2,7 +2,7 @@
 
 > Gilded Three.js 3D crimson-velvet proscenium opera theater with parting curtains, 3 choreographed Nutcracker ballet acts, celesta Web.
 
-<a href="https://vibefather.ai/templates/3d-nutcracker-ballet-theater-box?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-nutcracker-ballet-theater-box/9c14cf9d-00be-4388-912e-d8f80d74aa74/webp.a79eae149e.webp" width="100%" alt="3D Nutcracker Ballet Theater Box — 3D Nutcracker Christmas Ballet Opera Theater Diorama built by GPT-6.3 Astra and MiniMax M4"></a>
+<a href="https://vibefather.ai/templates/3d-nutcracker-ballet-theater-box?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-nutcracker-ballet-theater-box/9c14cf9d-00be-4388-912e-d8f80d74aa74/webp.38f2cafc32.webp" width="100%" alt="3D Nutcracker Ballet Theater Box — 3D Nutcracker Christmas Ballet Opera Theater Diorama built by GPT-6.3 Astra and MiniMax M4"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-nutcracker-ballet-theater-box?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 

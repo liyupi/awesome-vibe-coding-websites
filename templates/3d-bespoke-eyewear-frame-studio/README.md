@@ -2,7 +2,7 @@
 
 > Luxury Three.js bespoke eyewear configurator with procedural tortoiseshell PBR, transmissive lenses, folding temples and mm optical fit.
 
-<a href="https://vibefather.ai/templates/3d-bespoke-eyewear-frame-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-bespoke-eyewear-frame-studio/68f8e17b-b4bc-4ac3-af9a-2826377e4858/webp.cf07ea6dc9.webp" width="100%" alt="3D Bespoke Eyewear Frame Studio — 3D Luxury Eyewear &amp; Optical Fit Studio built by GPT-6.3 Astra and Claude Fable 5.2"></a>
+<a href="https://vibefather.ai/templates/3d-bespoke-eyewear-frame-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-bespoke-eyewear-frame-studio/68f8e17b-b4bc-4ac3-af9a-2826377e4858/webp.9e7af6e624.webp" width="100%" alt="3D Bespoke Eyewear Frame Studio — 3D Luxury Eyewear &amp; Optical Fit Studio built by GPT-6.3 Astra and Claude Fable 5.2"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-bespoke-eyewear-frame-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 

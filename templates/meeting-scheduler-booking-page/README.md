@@ -2,7 +2,7 @@
 
 > A polished personal booking flow with time zone-aware slots, visitor details, and calendar downloads.
 
-<a href="https://vibefather.ai/templates/meeting-scheduler-booking-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/meeting-scheduler-booking-page/e5638a86-5e2d-4203-9074-9d5e89ecb0a9/webp.6ed9be8b6e.webp" width="100%" alt="Meeting Scheduler Booking Page — Personal Booking Page with Time Zone Calendar built by Kimi K3.1 Pro and DeepSeek V4.1 Flash"></a>
+<a href="https://vibefather.ai/templates/meeting-scheduler-booking-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/meeting-scheduler-booking-page/e5638a86-5e2d-4203-9074-9d5e89ecb0a9/webp.d3d7bd337b.webp" width="100%" alt="Meeting Scheduler Booking Page — Personal Booking Page with Time Zone Calendar built by Kimi K3.1 Pro and DeepSeek V4.1 Flash"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/meeting-scheduler-booking-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 

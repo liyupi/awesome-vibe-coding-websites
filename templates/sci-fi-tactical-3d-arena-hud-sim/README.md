@@ -2,7 +2,7 @@
 
 > Pure-code Three.js sci-fi neon tactical arena & 20s gameplay trailer director with interactive reticle, destructible drones, diegetic HUD.
 
-<a href="https://vibefather.ai/templates/sci-fi-tactical-3d-arena-hud-sim?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/sci-fi-tactical-3d-arena-hud-sim/916e22a8-3b00-4250-b56e-e0cba223d008/webp.bc432ed2aa.webp" width="100%" alt="Sci-Fi Tactical 3D Arena HUD Sim — 3D Sci-Fi Tactical Arena &amp; HUD Cinema built by GPT-6.3 Astra"></a>
+<a href="https://vibefather.ai/templates/sci-fi-tactical-3d-arena-hud-sim?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/sci-fi-tactical-3d-arena-hud-sim/916e22a8-3b00-4250-b56e-e0cba223d008/webp.3c1601aaa4.webp" width="100%" alt="Sci-Fi Tactical 3D Arena HUD Sim — 3D Sci-Fi Tactical Arena &amp; HUD Cinema built by GPT-6.3 Astra"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/sci-fi-tactical-3d-arena-hud-sim?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 

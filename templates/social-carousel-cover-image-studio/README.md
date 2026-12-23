@@ -2,7 +2,7 @@
 
 > Browser carousel and cover generator with 6 art-directed themes, live multi-slide editor and 2x PNG Canvas export.
 
-<a href="https://vibefather.ai/templates/social-carousel-cover-image-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/social-carousel-cover-image-studio/72746272-0fe1-461d-a164-566af2a73e33/webp.59c9bebba3.webp" width="100%" alt="Social Carousel Cover Image Studio — Browser Social Carousel &amp; Cover PNG Studio built by MiniMax M4 and Gemini 4 Neon"></a>
+<a href="https://vibefather.ai/templates/social-carousel-cover-image-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/social-carousel-cover-image-studio/72746272-0fe1-461d-a164-566af2a73e33/webp.391ead1ce7.webp" width="100%" alt="Social Carousel Cover Image Studio — Browser Social Carousel &amp; Cover PNG Studio built by MiniMax M4 and Gemini 4 Neon"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/social-carousel-cover-image-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 

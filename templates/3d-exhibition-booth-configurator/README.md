@@ -2,7 +2,7 @@
 
 > Parametric 3D trade-show booth designer with modular backlit walls, kiosks, sightlines, power/BOM quote and floor spec PNG.
 
-<a href="https://vibefather.ai/templates/3d-exhibition-booth-configurator?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-exhibition-booth-configurator/4905926e-bf99-486f-b49d-cbf6a0e7f5fe/webp.70e2bd22c3.webp" width="100%" alt="3D Exhibition Booth Configurator — Parametric 3D Trade Show Booth Designer built by GPT-6.3 Astra and Claude Fable 5.2"></a>
+<a href="https://vibefather.ai/templates/3d-exhibition-booth-configurator?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-exhibition-booth-configurator/4905926e-bf99-486f-b49d-cbf6a0e7f5fe/webp.f726c55f9c.webp" width="100%" alt="3D Exhibition Booth Configurator — Parametric 3D Trade Show Booth Designer built by GPT-6.3 Astra and Claude Fable 5.2"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-exhibition-booth-configurator?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 

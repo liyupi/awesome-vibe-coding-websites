@@ -2,7 +2,7 @@
 
 > Cozy 16-bit interactive pixel-art Christmas cabin with stokeable fireplace, clickable tree & cat, chiptune music mixer and gift sharing.
 
-<a href="https://vibefather.ai/templates/pixel-art-christmas-cabin-hearth?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/pixel-art-christmas-cabin-hearth/4fea24ac-0679-49bd-a1a5-de28631ded96/webp.7490e641a6.webp" width="100%" alt="Pixel Art Christmas Cabin Hearth — 16-Bit Pixel Art Christmas Cabin &amp; Gift Card built by GLM-5.4 and Gemini 4 Neon"></a>
+<a href="https://vibefather.ai/templates/pixel-art-christmas-cabin-hearth?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/pixel-art-christmas-cabin-hearth/4fea24ac-0679-49bd-a1a5-de28631ded96/webp.5923a21ab5.webp" width="100%" alt="Pixel Art Christmas Cabin Hearth — 16-Bit Pixel Art Christmas Cabin &amp; Gift Card built by GLM-5.4 and Gemini 4 Neon"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/pixel-art-christmas-cabin-hearth?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 

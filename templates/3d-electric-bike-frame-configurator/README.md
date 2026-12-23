@@ -2,7 +2,7 @@
 
 > Industrial Three.js custom e-bike configurator with 3 frame architectures, belt/motor/rack options, halo LED dusk mode and range/grade.
 
-<a href="https://vibefather.ai/templates/3d-electric-bike-frame-configurator?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-electric-bike-frame-configurator/4216001d-34ab-4792-a2fa-a91e538a265d/webp.f944b3d139.webp" width="100%" alt="3D Electric Bike Frame Configurator — 3D Custom E-Bike &amp; Range Physics Studio built by GPT-6.3 Astra"></a>
+<a href="https://vibefather.ai/templates/3d-electric-bike-frame-configurator?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-electric-bike-frame-configurator/4216001d-34ab-4792-a2fa-a91e538a265d/webp.f688637e64.webp" width="100%" alt="3D Electric Bike Frame Configurator — 3D Custom E-Bike &amp; Range Physics Studio built by GPT-6.3 Astra"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-electric-bike-frame-configurator?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 

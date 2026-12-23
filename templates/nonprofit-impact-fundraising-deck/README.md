@@ -2,7 +2,7 @@
 
 > 11-slide coastal reforestation fundraising deck with editorial photography, interactive grant impact calculator, and print PDF.
 
-<a href="https://vibefather.ai/templates/nonprofit-impact-fundraising-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/nonprofit-impact-fundraising-deck/8461c94a-568a-4cef-8e1c-629ed151418b/webp.58f7aec14c.webp" width="100%" alt="Nonprofit Impact Fundraising Deck — Coastal Reforestation Nonprofit Fundraising Deck built by MiniMax M4 and Kimi K3.1 Pro"></a>
+<a href="https://vibefather.ai/templates/nonprofit-impact-fundraising-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/nonprofit-impact-fundraising-deck/8461c94a-568a-4cef-8e1c-629ed151418b/webp.24bde772b2.webp" width="100%" alt="Nonprofit Impact Fundraising Deck — Coastal Reforestation Nonprofit Fundraising Deck built by MiniMax M4 and Kimi K3.1 Pro"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/nonprofit-impact-fundraising-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 

@@ -2,7 +2,7 @@
 
 > Serene Pomodoro focus timer PWA with Web Audio ambient mixer, micro-habits, and reflection log.
 
-<a href="https://vibefather.ai/templates/focus-timer-habit-companion-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/focus-timer-habit-companion-app/44cf8afc-1049-4a22-bd4e-8e38452baae1/webp.682519a0bd.webp" width="100%" alt="Focus Timer &amp; Habit Companion App — Serene Pomodoro &amp; Habit Companion PWA built by GLM-5.4 and Gemini 4 Neon"></a>
+<a href="https://vibefather.ai/templates/focus-timer-habit-companion-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/focus-timer-habit-companion-app/44cf8afc-1049-4a22-bd4e-8e38452baae1/webp.afe7fb98e3.webp" width="100%" alt="Focus Timer &amp; Habit Companion App — Serene Pomodoro &amp; Habit Companion PWA built by GLM-5.4 and Gemini 4 Neon"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/focus-timer-habit-companion-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 

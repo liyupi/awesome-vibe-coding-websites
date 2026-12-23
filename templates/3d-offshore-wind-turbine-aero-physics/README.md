@@ -2,7 +2,7 @@
 
 > Three.js 15MW floating offshore wind turbine cutaway & BEM aerodynamics lab with helical 3D tip-vortex wakes, blade-pitch feathering.
 
-<a href="https://vibefather.ai/templates/3d-offshore-wind-turbine-aero-physics?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-offshore-wind-turbine-aero-physics/a92a1aed-cc17-4024-a121-1c2c19beac71/webp.6ef1ffb0ee.webp" width="100%" alt="3D Offshore Wind Turbine Aero Physics — 3D Offshore Wind Turbine &amp; Aero Physics built by GPT-6.3 Astra"></a>
+<a href="https://vibefather.ai/templates/3d-offshore-wind-turbine-aero-physics?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-offshore-wind-turbine-aero-physics/a92a1aed-cc17-4024-a121-1c2c19beac71/webp.2d77c4e3e2.webp" width="100%" alt="3D Offshore Wind Turbine Aero Physics — 3D Offshore Wind Turbine &amp; Aero Physics built by GPT-6.3 Astra"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-offshore-wind-turbine-aero-physics?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 

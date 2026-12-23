@@ -2,7 +2,7 @@
 
 > Handcrafted 3D polymer-clay gingerbread village builder with 12fps stop-motion toggle, icing signboard, glockenspiel audio and WebM.
 
-<a href="https://vibefather.ai/templates/claymation-gingerbread-village-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/claymation-gingerbread-village-lab/c21de809-9157-4ae9-8ada-aa89fca65ce4/webp.6bc1a98c17.webp" width="100%" alt="Claymation Gingerbread Village Lab — 3D Claymation Gingerbread Village Builder &amp; Card built by GLM-5.4 and Claude Opus 5.5"></a>
+<a href="https://vibefather.ai/templates/claymation-gingerbread-village-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/claymation-gingerbread-village-lab/c21de809-9157-4ae9-8ada-aa89fca65ce4/webp.efc6755eef.webp" width="100%" alt="Claymation Gingerbread Village Lab — 3D Claymation Gingerbread Village Builder &amp; Card built by GLM-5.4 and Claude Opus 5.5"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/claymation-gingerbread-village-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 

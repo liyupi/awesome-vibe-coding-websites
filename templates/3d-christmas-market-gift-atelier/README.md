@@ -2,7 +2,7 @@
 
 > Isometric 3D European Christmas Market plaza paired with a close-up 3D silk-ribbon gift-wrapping and unboxing studio with plaza carols.
 
-<a href="https://vibefather.ai/templates/3d-christmas-market-gift-atelier?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-christmas-market-gift-atelier/6a719fac-4792-4d90-9403-3c62e57b9c59/webp.e289412899.webp" width="100%" alt="3D Christmas Market Gift Atelier — 3D European Christmas Market &amp; Gift Wrap Atelier built by GPT-6.3 Astra and GLM-5.4"></a>
+<a href="https://vibefather.ai/templates/3d-christmas-market-gift-atelier?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-christmas-market-gift-atelier/6a719fac-4792-4d90-9403-3c62e57b9c59/webp.b1ee443c17.webp" width="100%" alt="3D Christmas Market Gift Atelier — 3D European Christmas Market &amp; Gift Wrap Atelier built by GPT-6.3 Astra and GLM-5.4"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-christmas-market-gift-atelier?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 

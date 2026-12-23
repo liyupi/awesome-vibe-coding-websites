@@ -2,7 +2,7 @@
 
 > Mobile-first pet health & vaccine tracker PWA with studio pet portraits, multi-pet switcher, reminders, weight chart, and vet card.
 
-<a href="https://vibefather.ai/templates/pet-care-vaccine-tracker-mobile-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/pet-care-vaccine-tracker-mobile-app/ffe9ba79-c55e-48bf-adbb-e6ee6280dd2d/webp.a5ff46b556.webp" width="100%" alt="Pet Care Vaccine Tracker Mobile App — Mobile-First Pet Health &amp; Vaccine Tracker PWA built by MiniMax M4 and Kimi K3.1 Pro"></a>
+<a href="https://vibefather.ai/templates/pet-care-vaccine-tracker-mobile-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/pet-care-vaccine-tracker-mobile-app/ffe9ba79-c55e-48bf-adbb-e6ee6280dd2d/webp.89033afa18.webp" width="100%" alt="Pet Care Vaccine Tracker Mobile App — Mobile-First Pet Health &amp; Vaccine Tracker PWA built by MiniMax M4 and Kimi K3.1 Pro"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/pet-care-vaccine-tracker-mobile-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 

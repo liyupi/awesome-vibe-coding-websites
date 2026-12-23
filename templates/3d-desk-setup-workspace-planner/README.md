@@ -2,7 +2,7 @@
 
 > Parametric Three.js standing desk configurator with animated sit-stand elevation, posture telemetry, studio lighting and BOM export.
 
-<a href="https://vibefather.ai/templates/3d-desk-setup-workspace-planner?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-desk-setup-workspace-planner/88682f81-e1c1-4d1e-81a7-5ed706ca2888/webp.e31c674973.webp" width="100%" alt="3D Desk Setup Workspace Planner — 3D Standing Desk &amp; Ergonomic Gear Studio built by GPT-6.3 Astra and Claude Fable 5.2"></a>
+<a href="https://vibefather.ai/templates/3d-desk-setup-workspace-planner?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-desk-setup-workspace-planner/88682f81-e1c1-4d1e-81a7-5ed706ca2888/webp.692350b3c3.webp" width="100%" alt="3D Desk Setup Workspace Planner — 3D Standing Desk &amp; Ergonomic Gear Studio built by GPT-6.3 Astra and Claude Fable 5.2"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-desk-setup-workspace-planner?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 

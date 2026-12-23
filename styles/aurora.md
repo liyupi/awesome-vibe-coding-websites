@@ -2,7 +2,7 @@
 
 > Soft moving light behind the content: blurred color fields that drift slowly on a dark base.
 
-14 templates, each with a live demo, the exact prompt and a DESIGN.md. [See them live on VibeFather →](https://vibefather.ai/tags/aurora?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles)
+17 templates, each with a live demo, the exact prompt and a DESIGN.md. [See them live on VibeFather →](https://vibefather.ai/tags/aurora?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles)
 
 <table>
 <tr>
@@ -101,6 +101,28 @@
 <b><a href="../templates/3d-portal-worlds-journey">3D Portal Worlds Journey</a></b><br>
 <sub>A hands-off drift through eight code-drawn 3D worlds linked by portals, with generated ambient sound.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Fable 5.2 · <img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.5 · <a href="https://vibefather.ai/templates/3d-portal-worlds-journey?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/3d-portal-worlds-journey/prompt.md">Prompt</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/shader-backgrounds-motion-kit?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/shader-backgrounds-motion-kit/eac379bc-b2b7-4c18-b27d-cb85a7f999fe/shot_desktop.3d5d062e31.webp" width="100%" alt="Shader Backgrounds Motion Kit website template — live demo built by Claude Opus 5.6"></a><br>
+<b><a href="../templates/shader-backgrounds-motion-kit">Shader Backgrounds Motion Kit</a></b> <sup>PRO</sup><br>
+<sub>12 deterministic WebGL GLSL procedural motion backdrops: aurora silk, liquid chrome, topo contours, prism caustics &amp; seamless loop WebM/GLS.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/shader-backgrounds-motion-kit?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/shader-backgrounds-motion-kit/prompt.md">Prompt</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/product-launch-reveal-motion-kit?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/product-launch-reveal-motion-kit/0c688c4e-c9a8-41e3-83d7-5518c8600b1f/shot_desktop.519a9a3e5c.webp" width="100%" alt="Product Launch Reveal Motion Kit website template — live demo built by Claude Opus 5.6"></a><br>
+<b><a href="../templates/product-launch-reveal-motion-kit">Product Launch Reveal Motion Kit</a></b> <sup>PRO</sup><br>
+<sub>12 flagship SaaS &amp; app launch video scenes: 3D browser dolly-in, mobile frame fan-out, feature callout zoom, bento wall &amp; WebM/Remotion exp.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/product-launch-reveal-motion-kit?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/product-launch-reveal-motion-kit/prompt.md">Prompt</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/3d-tilt-holographic-cards-kit?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/3d-tilt-holographic-cards-kit/6d5edd3e-d8d8-4331-8d71-868c00fcf9bd/shot_desktop.94549b5f41.webp" width="100%" alt="3D Tilt Holographic Cards Kit website template — live demo built by Claude Opus 5.6"></a><br>
+<b><a href="../templates/3d-tilt-holographic-cards-kit">3D Tilt Holographic Cards Kit</a></b> <sup>PRO</sup><br>
+<sub>10 pointer-tracking 3D tilt, iridescent foil &amp; brushed-metal collector cards with live glare/tilt sliders, Web Audio ticks &amp; TSX copy.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/3d-tilt-holographic-cards-kit?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/3d-tilt-holographic-cards-kit/prompt.md">Prompt</a></sub>
 </td>
 </tr>
 </table>

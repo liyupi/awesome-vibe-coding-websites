@@ -2,7 +2,7 @@
 
 > Dreamy Three.js 3D snowing Tokyo illumination boulevard: 1,800+ champagne-gold LED trees, glossy crosswalk reflections, umbrella stroll.
 
-<a href="https://vibefather.ai/templates/tokyo-ginza-christmas-snow-cinema?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/tokyo-ginza-christmas-snow-cinema/f0389fcd-f629-463d-b347-ccad2936fe71/webp.3d30ee937e.webp" width="100%" alt="Tokyo Ginza Christmas Snow Cinema — 3D Tokyo Ginza Champagne-Gold Christmas Illumination Cinema built by GPT-6.3 Astra and MiniMax M4"></a>
+<a href="https://vibefather.ai/templates/tokyo-ginza-christmas-snow-cinema?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/tokyo-ginza-christmas-snow-cinema/f0389fcd-f629-463d-b347-ccad2936fe71/webp.6a8bae1229.webp" width="100%" alt="Tokyo Ginza Christmas Snow Cinema — 3D Tokyo Ginza Champagne-Gold Christmas Illumination Cinema built by GPT-6.3 Astra and MiniMax M4"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/tokyo-ginza-christmas-snow-cinema?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 

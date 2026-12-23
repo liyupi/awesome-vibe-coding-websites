@@ -2,7 +2,7 @@
 
 > Editorial Three.js 3D evergreen Christmas wreath & heritage doorway studio: place dried oranges, pinecones, velvet bows & fairy lights.
 
-<a href="https://vibefather.ai/templates/3d-botanical-christmas-wreath-atelier?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-botanical-christmas-wreath-atelier/c7a7eaa2-35a7-4c7f-ae91-1737ead7b805/webp.52417d882f.webp" width="100%" alt="3D Botanical Christmas Wreath Atelier — 3D Botanical Christmas Wreath &amp; Heritage Doorway Designer built by MiniMax M4 and Claude Fable 5.2"></a>
+<a href="https://vibefather.ai/templates/3d-botanical-christmas-wreath-atelier?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-botanical-christmas-wreath-atelier/c7a7eaa2-35a7-4c7f-ae91-1737ead7b805/webp.33a501d6c4.webp" width="100%" alt="3D Botanical Christmas Wreath Atelier — 3D Botanical Christmas Wreath &amp; Heritage Doorway Designer built by MiniMax M4 and Claude Fable 5.2"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-botanical-christmas-wreath-atelier?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 

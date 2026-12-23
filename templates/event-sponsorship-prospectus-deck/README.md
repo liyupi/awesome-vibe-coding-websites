@@ -2,7 +2,7 @@
 
 > High-contrast pitch-black and acid-volt 11-slide conference sponsorship deck with interactive expo floorplan ROI.
 
-<a href="https://vibefather.ai/templates/event-sponsorship-prospectus-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/event-sponsorship-prospectus-deck/230c18f4-d181-42a5-b11b-e95720282be8/webp.69be604e78.webp" width="100%" alt="Event Sponsorship Prospectus Deck — High-Contrast Developer Conference Sponsorship Prospectus Interactive Slide Deck built by Gemini 4 Neon"></a>
+<a href="https://vibefather.ai/templates/event-sponsorship-prospectus-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/event-sponsorship-prospectus-deck/230c18f4-d181-42a5-b11b-e95720282be8/webp.0aba050f90.webp" width="100%" alt="Event Sponsorship Prospectus Deck — High-Contrast Developer Conference Sponsorship Prospectus Interactive Slide Deck built by Gemini 4 Neon"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/event-sponsorship-prospectus-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 

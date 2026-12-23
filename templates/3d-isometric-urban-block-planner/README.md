@@ -2,7 +2,7 @@
 
 > Three.js architectural urbanism block sandbox with 14 mixed-use typologies, live solar shadow studies, FAR/green KPIs, section cut and.
 
-<a href="https://vibefather.ai/templates/3d-isometric-urban-block-planner?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-isometric-urban-block-planner/dcd37fc5-be2a-4e3e-b547-b91faeef44a4/webp.80f9460817.webp" width="100%" alt="3D Isometric Urban Block Planner — 3D Isometric Urbanism &amp; Solar Block Studio built by GPT-6.3 Astra and Claude Fable 5.2"></a>
+<a href="https://vibefather.ai/templates/3d-isometric-urban-block-planner?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-isometric-urban-block-planner/dcd37fc5-be2a-4e3e-b547-b91faeef44a4/webp.40f0a262e8.webp" width="100%" alt="3D Isometric Urban Block Planner — 3D Isometric Urbanism &amp; Solar Block Studio built by GPT-6.3 Astra and Claude Fable 5.2"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-isometric-urban-block-planner?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 

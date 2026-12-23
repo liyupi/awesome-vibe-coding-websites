@@ -2,7 +2,7 @@
 
 > 
 
-14 templates, each with a live demo, the exact prompt and a DESIGN.md. [See them live on VibeFather →](https://vibefather.ai/tags/tool?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types)
+17 templates, each with a live demo, the exact prompt and a DESIGN.md. [See them live on VibeFather →](https://vibefather.ai/tags/tool?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types)
 
 <table>
 <tr>
@@ -101,6 +101,28 @@
 <b><a href="../templates/swiss-kinetic-typography-poster-studio">Swiss Kinetic Typography Poster Studio</a></b> <sup>PRO</sup><br>
 <sub>International Typographic Style kinetic poster studio with 6 Swiss grids, motion scrubber, 2x PNG Canvas &amp; SVG export.</sub><br>
 <sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/swiss-kinetic-typography-poster-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/swiss-kinetic-typography-poster-studio/prompt.md">Prompt</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/button-control-styles-museum?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/button-control-styles-museum/04203d8b-ca42-4427-8141-cc3d89f9235b/shot_desktop.9983236b38.webp" width="100%" alt="Button &amp; Control Styles Museum website template — live demo built by Claude Opus 5.6"></a><br>
+<b><a href="../templates/button-control-styles-museum">Button &amp; Control Styles Museum</a></b> <sup>PRO</sup><br>
+<sub>Compare 5 core UI controls across 16 iconic visual styles with tactile material sound, By-Component/By-Style views &amp; DESIGN.md export.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/button-control-styles-museum?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/button-control-styles-museum/prompt.md">Prompt</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/browser-vector-canvas-design-ide?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/browser-vector-canvas-design-ide/0e483921-3f7a-431b-acfd-bb327a09ebcb/shot_desktop.2665fcb19c.webp" width="100%" alt="Browser Vector Canvas Design IDE website template — live demo built by Claude Opus 5.6"></a><br>
+<b><a href="../templates/browser-vector-canvas-design-ide">Browser Vector Canvas Design IDE</a></b> <sup>PRO</sup><br>
+<sub>Zero-backend infinite-canvas vector UI design IDE: pan/zoom, shape/pen/text tools, layer tree, live design tokens &amp; SVG/React export.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/browser-vector-canvas-design-ide?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/browser-vector-canvas-design-ide/prompt.md">Prompt</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/vibe-motion-transitions-kit?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/vibe-motion-transitions-kit/2122c32d-5658-4ea1-95f9-41d2a48696ed/shot_desktop.9ee15b1a68.webp" width="100%" alt="Vibe Motion Transitions Kit website template — live demo built by Claude Opus 5.6"></a><br>
+<b><a href="../templates/vibe-motion-transitions-kit">Vibe Motion Transitions Kit</a></b> <sup>PRO</sup><br>
+<sub>24 deterministic 60fps video transitions, kinetic titles &amp; chart overlays with sequence stitcher, WebM export &amp; Remotion/GSAP copy.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/vibe-motion-transitions-kit?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/vibe-motion-transitions-kit/prompt.md">Prompt</a></sub>
 </td>
 </tr>
 </table>

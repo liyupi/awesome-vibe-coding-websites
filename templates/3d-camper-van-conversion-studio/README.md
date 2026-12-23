@@ -2,7 +2,7 @@
 
 > Three.js high-roof camper van cutaway configurator with snap-grid modules, axle weight CoG, solar Wh autonomy and build-sheet export.
 
-<a href="https://vibefather.ai/templates/3d-camper-van-conversion-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-camper-van-conversion-studio/59f25193-4eae-448b-a9ff-f2fbea4653d2/webp.fdf23c4775.webp" width="100%" alt="3D Camper Van Conversion Studio — 3D Overland Van Cutaway &amp; Off-Grid Planner built by GPT-6.3 Astra and Claude Fable 5.2"></a>
+<a href="https://vibefather.ai/templates/3d-camper-van-conversion-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-camper-van-conversion-studio/59f25193-4eae-448b-a9ff-f2fbea4653d2/webp.80242b05e5.webp" width="100%" alt="3D Camper Van Conversion Studio — 3D Overland Van Cutaway &amp; Off-Grid Planner built by GPT-6.3 Astra and Claude Fable 5.2"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-camper-van-conversion-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 

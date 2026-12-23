@@ -2,7 +2,7 @@
 
 > Three.js bespoke anodized aluminum and leather luggage configurator with animated clamshell interior, live monogram tag and airline cabin.
 
-<a href="https://vibefather.ai/templates/3d-luxury-luggage-atelier-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-luxury-luggage-atelier-studio/7237d650-1a55-43a4-8fb2-62c14fe53134/webp.1422165c0c.webp" width="100%" alt="3D Luxury Luggage Atelier Studio — 3D Bespoke Aluminum &amp; Leather Luggage Studio built by GPT-6.3 Astra"></a>
+<a href="https://vibefather.ai/templates/3d-luxury-luggage-atelier-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-luxury-luggage-atelier-studio/7237d650-1a55-43a4-8fb2-62c14fe53134/webp.360b515a1d.webp" width="100%" alt="3D Luxury Luggage Atelier Studio — 3D Bespoke Aluminum &amp; Leather Luggage Studio built by GPT-6.3 Astra"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-luxury-luggage-atelier-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 

@@ -2,7 +2,7 @@
 
 > Three.js 500-drone night-sky light-show choreographer morphing across 6 3D formations & live custom sky-text with Boids avoidance, synth.
 
-<a href="https://vibefather.ai/templates/3d-autonomous-drone-swarm-show-sim?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-autonomous-drone-swarm-show-sim/f5718e24-4ef3-4232-ac36-5ef55a7ffdec/webp.9f2ec66945.webp" width="100%" alt="3D Autonomous Drone Swarm Show Sim — 3D 500-Drone Night Light-Show Choreographer built by GPT-6.3 Astra"></a>
+<a href="https://vibefather.ai/templates/3d-autonomous-drone-swarm-show-sim?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-autonomous-drone-swarm-show-sim/f5718e24-4ef3-4232-ac36-5ef55a7ffdec/webp.b52f356ca1.webp" width="100%" alt="3D Autonomous Drone Swarm Show Sim — 3D 500-Drone Night Light-Show Choreographer built by GPT-6.3 Astra"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-autonomous-drone-swarm-show-sim?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 

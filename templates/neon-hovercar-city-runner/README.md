@@ -2,7 +2,7 @@
 
 > Pilot a hovercar up a wet neon canyon, thread surge arches, and reach the berth.
 
-<a href="https://vibefather.ai/templates/neon-hovercar-city-runner?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/neon-hovercar-city-runner/be2d0b0f-b80b-42f4-afa0-e023ce17c1d9/webp.a9a3a8cf5c.webp" width="100%" alt="Neon Hovercar City Runner — Neon Canyon Hovercar Racing Game built by MiniMax M4 and Grok 4.7"></a>
+<a href="https://vibefather.ai/templates/neon-hovercar-city-runner?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/neon-hovercar-city-runner/be2d0b0f-b80b-42f4-afa0-e023ce17c1d9/webp.764c0242fb.webp" width="100%" alt="Neon Hovercar City Runner — Neon Canyon Hovercar Racing Game built by MiniMax M4 and Grok 4.7"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/neon-hovercar-city-runner?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 

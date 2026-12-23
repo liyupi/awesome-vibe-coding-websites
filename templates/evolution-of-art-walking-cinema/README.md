@@ -2,7 +2,7 @@
 
 > Continuous walking animation morphing seamlessly through 8 eras of civilization & art styles—from cave ochre and ink wash to impasto &.
 
-<a href="https://vibefather.ai/templates/evolution-of-art-walking-cinema?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/evolution-of-art-walking-cinema/6e81fd55-361a-4628-93c3-b316f0801b35/webp.01a211fd44.webp" width="100%" alt="Evolution of Art Walking Cinema — Interactive Art Style Evolution Walking Animation Cinema built by Claude Opus 5.6"></a>
+<a href="https://vibefather.ai/templates/evolution-of-art-walking-cinema?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/evolution-of-art-walking-cinema/6e81fd55-361a-4628-93c3-b316f0801b35/webp.1a58208976.webp" width="100%" alt="Evolution of Art Walking Cinema — Interactive Art Style Evolution Walking Animation Cinema built by Claude Opus 5.6"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/evolution-of-art-walking-cinema?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 

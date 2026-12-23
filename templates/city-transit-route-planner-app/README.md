@@ -2,7 +2,7 @@
 
 > Swiss-style responsive coastal metro & bus route planner PWA with interactive SVG map.
 
-<a href="https://vibefather.ai/templates/city-transit-route-planner-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/city-transit-route-planner-app/206d9c8d-f7a0-42de-a0d6-9ed5c5af3739/webp.21975dcbaf.webp" width="100%" alt="City Transit &amp; Route Planner App — Swiss Style Urban Metro Route Planner PWA built by GLM-5.4 and Gemini 4 Neon"></a>
+<a href="https://vibefather.ai/templates/city-transit-route-planner-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/city-transit-route-planner-app/206d9c8d-f7a0-42de-a0d6-9ed5c5af3739/webp.6c1946c839.webp" width="100%" alt="City Transit &amp; Route Planner App — Swiss Style Urban Metro Route Planner PWA built by GLM-5.4 and Gemini 4 Neon"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/city-transit-route-planner-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 

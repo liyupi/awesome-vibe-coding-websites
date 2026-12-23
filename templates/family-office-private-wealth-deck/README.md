@@ -2,7 +2,7 @@
 
 > 16:9 multi-generational family office mandate deck with 20-year endowment simulator, correlation heatmap, and print PDF.
 
-<a href="https://vibefather.ai/templates/family-office-private-wealth-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/family-office-private-wealth-deck/95705023-fcea-4523-bac9-ee99992733f8/webp.a01bcbb2a9.webp" width="100%" alt="Family Office Private Wealth Deck — 16:9 Family Office Endowment Investment Deck built by Gemini 4 Neon"></a>
+<a href="https://vibefather.ai/templates/family-office-private-wealth-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/family-office-private-wealth-deck/95705023-fcea-4523-bac9-ee99992733f8/webp.08c83405a7.webp" width="100%" alt="Family Office Private Wealth Deck — 16:9 Family Office Endowment Investment Deck built by Gemini 4 Neon"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/family-office-private-wealth-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 

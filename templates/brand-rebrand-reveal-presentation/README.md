@@ -2,7 +2,7 @@
 
 > Swiss-Bauhaus 12-slide brand rebrand reveal deck with interactive before/after split curtain and live token sandbox.
 
-<a href="https://vibefather.ai/templates/brand-rebrand-reveal-presentation?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/brand-rebrand-reveal-presentation/1917984b-7ee9-41b1-be51-6bc11c1d70d8/webp.62ba2c0a6b.webp" width="100%" alt="Brand Rebrand Reveal Presentation — Swiss Editorial Brand Identity Rebrand Reveal Interactive Slide Deck built by Gemini 4 Neon and Claude Opus 5.5"></a>
+<a href="https://vibefather.ai/templates/brand-rebrand-reveal-presentation?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/brand-rebrand-reveal-presentation/1917984b-7ee9-41b1-be51-6bc11c1d70d8/webp.3ec3e82024.webp" width="100%" alt="Brand Rebrand Reveal Presentation — Swiss Editorial Brand Identity Rebrand Reveal Interactive Slide Deck built by Gemini 4 Neon and Claude Opus 5.5"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/brand-rebrand-reveal-presentation?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 

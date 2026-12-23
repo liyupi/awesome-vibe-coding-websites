@@ -2,7 +2,7 @@
 
 > Three.js 50mm T1.2 cinema lens cutaway & 3D ray-tracing optics lab with 11 coated glass elements, 9-blade iris diaphragm, DoF/MTF curves.
 
-<a href="https://vibefather.ai/templates/3d-cinema-camera-lens-cutaway-optics?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-cinema-camera-lens-cutaway-optics/4450223e-9fde-42aa-9a46-0d9babc3c2a2/webp.96561351f8.webp" width="100%" alt="3D Cinema Camera Lens Cutaway Optics — 3D Cinema Lens Cutaway &amp; Ray Optics Lab built by GPT-6.3 Astra"></a>
+<a href="https://vibefather.ai/templates/3d-cinema-camera-lens-cutaway-optics?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-cinema-camera-lens-cutaway-optics/4450223e-9fde-42aa-9a46-0d9babc3c2a2/webp.d382a22ab2.webp" width="100%" alt="3D Cinema Camera Lens Cutaway Optics — 3D Cinema Lens Cutaway &amp; Ray Optics Lab built by GPT-6.3 Astra"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-cinema-camera-lens-cutaway-optics?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 

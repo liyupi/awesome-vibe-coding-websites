@@ -2,7 +2,7 @@
 
 > Crisp Silicon-Valley bento 11-slide annual review and staff promotion packet with interactive impact matrix.
 
-<a href="https://vibefather.ai/templates/annual-performance-promotion-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/annual-performance-promotion-deck/e72109f1-9e29-4fe3-bf86-d4da3ed47f3b/webp.7b5a65ff3b.webp" width="100%" alt="Annual Performance Promotion Deck — Modern Staff Engineer Annual Performance Review &amp; Promotion Packet Slide Deck built by MiniMax M4"></a>
+<a href="https://vibefather.ai/templates/annual-performance-promotion-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/annual-performance-promotion-deck/e72109f1-9e29-4fe3-bf86-d4da3ed47f3b/webp.56018cb000.webp" width="100%" alt="Annual Performance Promotion Deck — Modern Staff Engineer Annual Performance Review &amp; Promotion Packet Slide Deck built by MiniMax M4"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/annual-performance-promotion-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 

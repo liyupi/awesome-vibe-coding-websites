@@ -2,7 +2,7 @@
 
 > 16:9 warm architectural mass-timber housing pitch deck with live CLT vs concrete carbon simulator and mixed-use floorplan SVG.
 
-<a href="https://vibefather.ai/templates/mass-timber-urban-housing-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/mass-timber-urban-housing-deck/43ec14aa-8618-4a60-99f0-da859cacccbe/webp.4dcae738d5.webp" width="100%" alt="Mass-Timber Urban Housing Deck — 16:9 Mass-Timber Urban Housing Pitch Deck built by Gemini 4 Neon"></a>
+<a href="https://vibefather.ai/templates/mass-timber-urban-housing-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/mass-timber-urban-housing-deck/43ec14aa-8618-4a60-99f0-da859cacccbe/webp.bb2358959b.webp" width="100%" alt="Mass-Timber Urban Housing Deck — 16:9 Mass-Timber Urban Housing Pitch Deck built by Gemini 4 Neon"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/mass-timber-urban-housing-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
