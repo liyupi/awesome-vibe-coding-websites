@@ -147,10 +147,10 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/mobile-crypto-defi-swap-wallet-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/mobile-crypto-defi-swap-wallet-app/4e6248cb-4a14-4f47-9722-baf4a66a99f8/shot_desktop.46835060fa.webp" width="100%" alt="Mobile Crypto DeFi Swap Wallet App website template — live demo built by GPT-6.3 Astra"></a><br>
+<a href="https://vibefather.ai/templates/mobile-crypto-defi-swap-wallet-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/mobile-crypto-defi-swap-wallet-app/3a0c6d37-0054-4fcf-b3b6-a44b376c36a5/shot_desktop.66e2207cfa.webp" width="100%" alt="Mobile Crypto DeFi Swap Wallet App website template — live demo built by Claude Opus 5.6 and GPT-6.3 Astra"></a><br>
 <b><a href="../templates/mobile-crypto-defi-swap-wallet-app">Mobile Crypto DeFi Swap Wallet App</a></b> <sup>PRO</sup><br>
 <sub>Multi-chain portfolio &amp; instant swap mobile wallet with live routing, privacy mask, and biometric send.</sub><br>
-<sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <a href="https://vibefather.ai/templates/mobile-crypto-defi-swap-wallet-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/mobile-crypto-defi-swap-wallet-app/prompt.md">Prompt</a></sub>
+<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <a href="https://vibefather.ai/templates/mobile-crypto-defi-swap-wallet-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/mobile-crypto-defi-swap-wallet-app/prompt.md">Prompt</a></sub>
 </td>
 </tr>
 </table>

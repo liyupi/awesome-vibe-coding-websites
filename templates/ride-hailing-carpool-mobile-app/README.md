@@ -2,7 +2,7 @@
 
 > Monochrome obsidian-and-white ride-hailing and carpool mobile app with interactive vector map, fare sheet, and live driver tracking.
 
-<a href="https://vibefather.ai/templates/ride-hailing-carpool-mobile-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/ride-hailing-carpool-mobile-app/8158aea4-447e-4adf-a3aa-18cba35d28aa/webp.3e8d7e026c.webp" width="100%" alt="Ride-Hailing &amp; Carpool Mobile App — Monochrome Ride-Hailing &amp; Carpool Mobile App built by GPT-6.3 Astra"></a>
+<a href="https://vibefather.ai/templates/ride-hailing-carpool-mobile-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/ride-hailing-carpool-mobile-app/aa0f4e75-a4c1-42ac-840a-63742c0b8f52/webp.e7490d2298.webp" width="100%" alt="Ride-Hailing &amp; Carpool Mobile App — Monochrome Ride-Hailing &amp; Carpool Mobile App built by Claude Opus 5.6 and GPT-6.3 Astra"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/ride-hailing-carpool-mobile-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
@@ -16,13 +16,18 @@ This mobile-first urban ride-hailing and commuter carpool application is designe
 | Effects | Micro-interactions, Page Transitions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 4 |
-| Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.3 Astra](../../models/gpt-6-3-astra.md) in Codex |
+| Built with | <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Opus 5.6](../../models/claude-opus-5-6.md) in Claude Code, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.3 Astra](../../models/gpt-6-3-astra.md) in Codex |
 | Access | Pro — brief, stack and variables are public; [full prompt with VibeFather Pro](https://vibefather.ai/templates/ride-hailing-carpool-mobile-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
 
 ## Live demos
 
 <table>
 <tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/ride-hailing-carpool-mobile-app?case=aa0f4e75-a4c1-42ac-840a-63742c0b8f52&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/ride-hailing-carpool-mobile-app/aa0f4e75-a4c1-42ac-840a-63742c0b8f52/shot_desktop.a0d25ca8f3.webp" width="100%" alt="Ride-Hailing &amp; Carpool Mobile App — Campus shuttle carpool app, built by Claude Opus 5.6 in Claude Code"></a><br>
+<b>Campus shuttle carpool app</b><br>
+<sub>Built by <img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 in Claude Code · <a href="https://vibefather.ai/templates/ride-hailing-carpool-mobile-app?case=aa0f4e75-a4c1-42ac-840a-63742c0b8f52&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/ride-hailing-carpool-mobile-app?case=8158aea4-447e-4adf-a3aa-18cba35d28aa&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/ride-hailing-carpool-mobile-app/8158aea4-447e-4adf-a3aa-18cba35d28aa/shot_desktop.83874822ad.webp" width="100%" alt="Ride-Hailing &amp; Carpool Mobile App — Urban EV mobility app, built by GPT-6.3 Astra in Codex"></a><br>
 <b>Urban EV mobility app</b><br>
@@ -51,33 +56,33 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- An electric shuttle operator: set the brand to your service, rename the city zone to your district and replace the neighborhood presets with your real stop names.
-- A commuter carpool collective: point the Carpool fare tier at your corridor rules and rewrite the safety contact to your group's coordinator.
-- A mobility startup founder pitching investors: change the brand and city zone, then use the desktop dispatch rail to walk through matching, tracking and safety sharing live.
-- A city transit pilot: swap the default pickup landmark for a station entrance and edit the saved places to list park-and-ride lots and transit hubs.
+- An electric scooter or bike-share operator: set BRAND to your fleet name, swap the Eco and Comfort tiers for scooter and e-bike rates, and rename the carpool corridors to your docking zones.
+- A university campus shuttle service: set CITY_ZONE to your campus district, replace neighborhood presets with dorm and library stops, and point the Carpool tier at student ride sharing.
+- A corporate commuter program: set DEFAULT_PICKUP to your office address, add employee shuttle corridors, and set SAFETY_CONTACT to your facilities desk for trip safety sharing.
+- A city transit collective: rewrite the corridor cards for your bus and rail lines, keep the fare sheet for feeder ride pricing, and use the receipts tab as a trip log for riders.
 
 ## FAQ
 
-### Does the Ride-Hailing & Carpool Mobile App template need a real map API or backend to work?
-No. The Ride-Hailing & Carpool Mobile App template draws its entire city street grid, patrolling vehicles, route path and driver markers in inline SVG, so it makes no external map tile requests. Everything runs in the browser with no backend and no server code. Active ride state, saved places, quick messages and completed receipts are kept in localStorage under a brand key, and a Reset Demo button in the desktop stage panel clears them.
+### Does the Ride-Hailing & Carpool Mobile App template need a real map API or backend?
+No. The Ride-Hailing & Carpool Mobile App template draws its entire city street grid, patrolling vehicles, route polyline and driver markers in inline SVG, with no external map tile requests and no backend or server code. Ride state, saved places, quick messages and receipts persist in the browser, so the demo runs as static files you can host anywhere.
 
-### How do I change the brand name, city district and default pickup address in this ride-hailing template?
-Set the brand name, operating city zone, confirm-ride button label, default pickup landmark and trusted safety contact in the template's variables. The Ride-Hailing & Carpool Mobile App ships with MetroGlide, Harbor Metro Core, Confirm Ride, Cedar Loft · 412 Pine Ave and Claire Lin as defaults. If your values differ, rewrite the headlines, labels and paragraphs that mention them so the copy stays consistent with your brand.
+### What do I change first to make this ride-hailing app my own?
+Set BRAND to your mobility company name, CITY_ZONE to the district you operate in, and DEFAULT_PICKUP to your default origin landmark. Then update PRIMARY_CTA for your confirm button label and SAFETY_CONTACT for the trusted contact shown when Trip Safety Share is on. All copy lives in one content file, so headlines and corridor cards can be rewritten for your city without touching the layout.
 
-### Can I use the Ride-Hailing & Carpool Mobile App template for a client project or a commercial mobility startup?
-Commercial and client use of the Ride-Hailing & Carpool Mobile App template requires Pro. Pro templates publish their brief, stack and variables to everyone, while the full prompt and the demo source code are available to Pro members. Free templates on VibeFather, along with every DESIGN.md, are licensed for personal, non-commercial use.
+### Can I use the Ride-Hailing & Carpool Mobile App template for a client's mobility startup?
+Commercial and client work needs a VibeFather Pro membership. The Ride-Hailing & Carpool Mobile App template is a Pro template: its brief, stack and variables are shown publicly, while the full prompt and the demo source code come with Pro. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use only.
 
-### What does the desktop view of the Ride-Hailing & Carpool Mobile App template show?
-On desktop viewports the Ride-Hailing & Carpool Mobile App places the interactive mobile viewport inside an architectural studio stage beside a live scenario dispatch rail. The rail lets reviewers test route presets, carpool matching, driver approach phases and safety sharing without phone bezels. On screens at or below 640px the app renders edge-to-edge with the full-bleed vector map, floating origin and destination controls, and a four-tab bottom navigation bar.
+### How does the carpool and fare comparison work in the demo?
+The Ride-Hailing & Carpool Mobile App template opens an expandable bottom sheet that compares Eco, Comfort and Carpool fares with ETAs and carbon savings. Tapping a tier and confirming matches you with a fictional driver, plays an approaching vehicle animation along the emerald route line, and shows a four-digit boarding PIN. Carpool matching and corridor cards are driven by the route presets and fleet data in the content file.
 
-### Which AI tools can build a mobile ride-hailing app from this prompt?
-The live demo of the Ride-Hailing & Carpool Mobile App was built by GPT-6.3 Astra in Codex from the published prompt. The prompt is plain instruction text, so you can hand it to other coding agents such as Claude Code, Cursor, GitHub Copilot or Windsurf. VibeFather's model comparison pages show how different models handled the same prompts if you want to pick a tool before starting.
+### Which AI coding agents can build this mobile app template?
+The two live demos of the Ride-Hailing & Carpool Mobile App were built from the same published prompt by GPT-6.3 Astra in Codex and Claude Opus 5.6 in Claude Code. Any agent that can run a Vite and React project should follow the prompt, and you can install the template into your project with the VibeFather CLI. Comparison pages on VibeFather show how models differ on these prompts.
 
 ### How do I build a Ride-Hailing & carpool mobile app template with AI?
-Copy the full prompt (Pro) from this page or run npx vibefather add ride-hailing-carpool-mobile-app, replace [BRAND], [CITY_ZONE], [PRIMARY_CTA] and [DEFAULT_PICKUP] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
+Copy the full prompt (Pro) from this page or run npx vibefather add ride-hailing-carpool-mobile-app, replace [BRAND], [CITY_ZONE], [PRIMARY_CTA] and [DEFAULT_PICKUP] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
 ### Which AI model built the Ride-Hailing & Carpool Mobile App template demo?
-The Urban EV mobility app case was built by GPT-6.3 Astra in Codex. Each build used the published prompt with nothing added.
+The Campus shuttle carpool app case was built by Claude Opus 5.6 in Claude Code; the Urban EV mobility app case was built by GPT-6.3 Astra in Codex. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Ride-Hailing & Carpool Mobile App template use?
 Ride-Hailing & Carpool Mobile App is a 4-page website template tailored for bookings & reservations, built with React and Tailwind CSS and micro-interactions and page transitions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.

@@ -2,7 +2,7 @@
 
 > Interactive Three.js creator and gaming desk configurator with sit-stand height, RGB wall wash, and live gear cart.
 
-<a href="https://vibefather.ai/templates/3d-gaming-desk-setup-builder-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-gaming-desk-setup-builder-studio/6d0701b7-7ee5-451a-a2fe-aa1de7675086/webp.2f98ebe38f.webp" width="100%" alt="3D Gaming Desk Setup Builder Studio — 3D Creator &amp; Gaming Desk Configurator built by GPT-6.3 Astra"></a>
+<a href="https://vibefather.ai/templates/3d-gaming-desk-setup-builder-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-gaming-desk-setup-builder-studio/41dc0783-fd62-4ef7-a245-f44da7a50a88/webp.908a25247b.webp" width="100%" alt="3D Gaming Desk Setup Builder Studio — 3D Creator &amp; Gaming Desk Configurator built by Claude Opus 5.6 and GPT-6.3 Astra"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-gaming-desk-setup-builder-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
@@ -16,13 +16,18 @@ A flagship 3D creator and gaming desk setup configurator engineered for modular 
 | Effects | 3D / WebGL, Micro-interactions, Scroll Animation |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + three + lucide-react |
 | Pages | 1 |
-| Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.3 Astra](../../models/gpt-6-3-astra.md) in Codex |
+| Built with | <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Opus 5.6](../../models/claude-opus-5-6.md) in Claude Code, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.3 Astra](../../models/gpt-6-3-astra.md) in Codex |
 | Access | Pro — brief, stack and variables are public; [full prompt with VibeFather Pro](https://vibefather.ai/templates/3d-gaming-desk-setup-builder-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
 
 ## Live demos
 
 <table>
 <tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/3d-gaming-desk-setup-builder-studio?case=41dc0783-fd62-4ef7-a245-f44da7a50a88&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/3d-gaming-desk-setup-builder-studio/41dc0783-fd62-4ef7-a245-f44da7a50a88/shot_desktop.78f9de032e.webp" width="100%" alt="3D Gaming Desk Setup Builder Studio — ApexForge modular workstation studio, built by Claude Opus 5.6 in Claude Code"></a><br>
+<b>ApexForge modular workstation studio</b><br>
+<sub>Built by <img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 in Claude Code · <a href="https://vibefather.ai/templates/3d-gaming-desk-setup-builder-studio?case=41dc0783-fd62-4ef7-a245-f44da7a50a88&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/3d-gaming-desk-setup-builder-studio?case=6d0701b7-7ee5-451a-a2fe-aa1de7675086&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/3d-gaming-desk-setup-builder-studio/6d0701b7-7ee5-451a-a2fe-aa1de7675086/shot_desktop.9eb3781acc.webp" width="100%" alt="3D Gaming Desk Setup Builder Studio — Monolith Desk creator battlestation, built by GPT-6.3 Astra in Codex"></a><br>
 <b>Monolith Desk creator battlestation</b><br>
@@ -51,33 +56,33 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A custom desk studio: set [BRAND] to your workshop name, use [STUDIO_SERIES] for your standing desk line and keep the tabletop material switch as your finish picker.
-- An ergonomic hardware maker: lead with the blueprint calculator, set [CHAIR_SERIES] to your task chair and let the height slider show your lift range.
-- A streaming room outfitter: set [LIGHT_SYSTEM] to your RGB bar, keep the monitor layout switch and pair wall slats with your acoustic panel range.
-- A PC builder storefront: rename [BRAND] to your shop, replace the gear manifest items with your own peripherals and keep the printable spec sheet at checkout.
+- An ergonomic furniture brand: set BRAND and STUDIO_SERIES to your standing desk line, then rewrite the engineering bento grid around your own frame specs and warranty.
+- A streaming and studio retailer: point CHAIR_SERIES at your seating range and lead with the triple stacked creator rig and RGB wall-wash presets on the hero scene.
+- An acoustic interior studio: keep the desk configurator but make the fluted oak and charcoal wall slat options the headline, with LIGHT_SYSTEM set to your own lighting range.
+- A custom desk workshop: use STUDIO_SERIES for your made-to-order frame and edit the gear manifest so each tabletop material carries its own lead time and price.
 
 ## FAQ
 
-### What can visitors actually change in the 3D desk configurator?
-Visitors drag the sit-to-stand height slider from 72 cm to 122 cm and watch the telescopic legs and desktop gear lift in the 3D scene. They also switch tabletop slabs between solid American walnut, matte carbon obsidian and smoked ash, choose a curved ultrawide, dual or triple stacked monitor layout, pick fluted acoustic oak or charcoal wall slats, set RGB wall-wash presets and match desk mats and chair colorways.
+### What can visitors actually change in the 3D Gaming Desk Setup Builder Studio configurator?
+Visitors move the motorized sit-to-stand height slider to lift the desk and its equipment, switch the tabletop between solid American walnut, matte carbon obsidian and smoked ash, and toggle between a curved ultrawide, dual displays or a triple stacked creator rig. They also pick fluted acoustic oak or charcoal wall slats, set bias RGB wall-wash presets, and choose desk mat and chair colorways, with every change updating the 3D scene immediately.
 
-### How does the ergonomics blueprint calculator work on this desk configurator?
-The 3D Gaming Desk Setup Builder Studio includes an interactive ergonomics blueprint calculator beneath the 3D scene. It takes your body measurements and computes ideal sitting and standing desk heights, then applies those heights directly to the 3D rig so you can see the position before buying. The calculator is one of the sections that sits between the configurator and the hardware engineering bento grid.
+### How does the ergonomics blueprint calculator work in this desk configurator?
+The 3D Gaming Desk Setup Builder Studio includes an interactive ergonomics blueprint calculator beneath the 3D scene. It works out a visitor's ideal sitting and standing heights and then applies those heights directly to the 3D rig, so the desk lifts to the computed position. It is a practical tool for showing buyers why a motorized standing desk matters before they add the desk to the gear cart.
 
-### Does the live gear cart calculate bundle pricing automatically?
-Yes. Every hardware choice you make in the 3D configurator feeds a live itemized gear manifest that updates in real time and applies automatic complete-rig bundle pricing. The cart can be exported as a printable spec sheet at checkout, and the confirmation shows the studio support email, so a buyer can send the configuration to a sales team or keep it as a build reference.
+### Can I use the 3D Gaming Desk Setup Builder Studio for a client storefront?
+Commercial and client use of the 3D Gaming Desk Setup Builder Studio requires Pro, which is the access level this template is published at. Pro members see the brief, stack and variables publicly and get the full prompt plus the source code of the demos. Free templates on VibeFather are for personal, non-commercial use under CC BY-NC 4.0.
 
-### Can I use this 3D configurator for my own furniture or hardware brand?
-The 3D Gaming Desk Setup Builder Studio is built for modular furniture brands, ergonomic hardware makers and custom desk storefronts. The prompt exposes variables for the brand name, the motorized desk series, the chair series, the RGB lighting system and the contact email, and all copy lives in one content file. Commercial and client use requires Pro, which also includes the full prompt and demo source code.
+### What do I need to change first to make this configurator my own desk brand?
+Start with the variables: set BRAND to your studio name, STUDIO_SERIES to your motorized desk model, CHAIR_SERIES to your chair, LIGHT_SYSTEM to your RGB backlighting system and CONTACT_EMAIL to your support address. Those five values drive the headlines, hardware labels, cart items and checkout confirmation, so the storefront reads as your brand across the whole page.
 
-### Does the 3D scene need a backend or external assets to run?
-No. Every 3D material, monitor interface texture and schematic blueprint in the 3D Gaming Desk Setup Builder Studio is generated procedurally with Three.js, Canvas and SVG, so the page makes zero external requests and has no backend. If WebGL is unavailable, visitors get an interactive isometric SVG fallback, and the build outputs static files you can host anywhere.
+### Does the 3D desk configurator need a backend or external assets to run?
+The 3D Gaming Desk Setup Builder Studio runs with no backend and no external requests. Materials, monitor interface textures and schematic blueprints are generated procedurally in Three.js, Canvas and SVG, and the build outputs static files. If WebGL is unavailable, the scene falls back to an interactive isometric SVG drawing, so the configurator still shows the desk and its parts.
 
 ### How do I build a 3D gaming desk setup builder studio website template with AI?
-Copy the full prompt (Pro) from this page or run npx vibefather add 3d-gaming-desk-setup-builder-studio, replace [BRAND], [STUDIO_SERIES], [CHAIR_SERIES] and [LIGHT_SYSTEM] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
+Copy the full prompt (Pro) from this page or run npx vibefather add 3d-gaming-desk-setup-builder-studio, replace [BRAND], [STUDIO_SERIES], [CHAIR_SERIES] and [LIGHT_SYSTEM] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
 ### Which AI model built the 3D Gaming Desk Setup Builder Studio website template demo?
-The Monolith Desk creator battlestation case was built by GPT-6.3 Astra in Codex. Each build used the published prompt with nothing added.
+The ApexForge modular workstation studio case was built by Claude Opus 5.6 in Claude Code; the Monolith Desk creator battlestation case was built by GPT-6.3 Astra in Codex. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the 3D Gaming Desk Setup Builder Studio website template use?
 3D Gaming Desk Setup Builder Studio is a single-page website template tailored for selling online and product launches, built with React, Tailwind CSS and Three.js and 3d / webgl, micro-interactions and scroll animation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.

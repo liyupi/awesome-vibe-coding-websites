@@ -2,7 +2,7 @@
 
 > 
 
-8 templates, each with a live demo, the exact prompt and a DESIGN.md. [See them live on VibeFather →](https://vibefather.ai/tags/monochrome?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles)
+9 templates, each with a live demo, the exact prompt and a DESIGN.md. [See them live on VibeFather →](https://vibefather.ai/tags/monochrome?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles)
 
 <table>
 <tr>
@@ -41,19 +41,27 @@
 <sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/redacted-classified-dossier-reveal-fx?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/redacted-classified-dossier-reveal-fx/prompt.md">Prompt</a></sub>
 </td>
 <td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/countdown-3-2-1-cinema-leader-fx?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/countdown-3-2-1-cinema-leader-fx/854d87e9-1f0b-47ef-bcfa-45fc66e21ec0/shot_desktop.3c49a2b765.webp" width="100%" alt="Countdown 3-2-1 Cinema Leader FX website template — live demo built by Claude Opus 5.6"></a><br>
+<b><a href="../templates/countdown-3-2-1-cinema-leader-fx">Countdown 3-2-1 Cinema Leader FX</a></b> <sup>PRO</sup><br>
+<sub>60fps modern monochrome 3-2-1 cinema countdown opener with radar sweep, shutter headline reveal &amp; alpha WebM.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/countdown-3-2-1-cinema-leader-fx?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/countdown-3-2-1-cinema-leader-fx/prompt.md">Prompt</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/self-photo-booth-studio-mini-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/self-photo-booth-studio-mini-app/d540a9b5-5a86-4a2c-8688-7d9eefb8c1ec/shot_desktop.67ef6bb67d.webp" width="100%" alt="Self Photo Booth Studio Mini-App website template — live demo built by Claude Opus 5.6"></a><br>
 <b><a href="../templates/self-photo-booth-studio-mini-app">Self Photo Booth Studio Mini-App</a></b> <sup>PRO</sup><br>
 <sub>Editorial monochrome self-shoot portrait mini-app with backdrop previewer, 15/30m booking, 4-cut strip studio, and prints.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/self-photo-booth-studio-mini-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/self-photo-booth-studio-mini-app/prompt.md">Prompt</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/film-strip-contact-sheet-reel-fx?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/film-strip-contact-sheet-reel-fx/4fef6750-f729-4e74-84be-280a3dab818d/shot_desktop.d636162673.webp" width="100%" alt="Film Strip Contact Sheet Reel FX website template — live demo built by GPT-6.3 Astra"></a><br>
 <b><a href="../templates/film-strip-contact-sheet-reel-fx">Film Strip Contact Sheet Reel FX</a></b> <sup>PRO</sup><br>
 <sub>60fps analog 35mm film-strip contact sheet opener with grease-pencil circle select, zoom reveal &amp; WebM export.</sub><br>
 <sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <a href="https://vibefather.ai/templates/film-strip-contact-sheet-reel-fx?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/film-strip-contact-sheet-reel-fx/prompt.md">Prompt</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/mobile-ai-flash-photo-editor-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/mobile-ai-flash-photo-editor-app/f4fe2882-836f-44a9-913f-c87e7e0bb350/shot_desktop.63f3e3df44.webp" width="100%" alt="Mobile AI Flash Photo Editor App website template — live demo built by GPT-6.3 Astra"></a><br>
 <b><a href="../templates/mobile-ai-flash-photo-editor-app">Mobile AI Flash Photo Editor App</a></b> <sup>PRO</sup><br>

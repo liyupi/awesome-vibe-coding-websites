@@ -2,7 +2,7 @@
 
 > 
 
-41 templates, each with a live demo, the exact prompt and a DESIGN.md. [See them live on VibeFather →](https://vibefather.ai/tags/warm-paper?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles)
+42 templates, each with a live demo, the exact prompt and a DESIGN.md. [See them live on VibeFather →](https://vibefather.ai/tags/warm-paper?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles)
 
 <table>
 <tr>
@@ -69,24 +69,38 @@
 <sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/paper-rip-collage-evidence-board-fx?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/paper-rip-collage-evidence-board-fx/prompt.md">Prompt</a></sub>
 </td>
 <td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/fresh-seafood-butcher-box-mini-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/fresh-seafood-butcher-box-mini-app/29ee885b-9fd1-489a-8305-818b90453e61/shot_desktop.4ad7cddb13.webp" width="100%" alt="Fresh Seafood Butcher Box Mini-App website template — live demo built by Claude Opus 5.6"></a><br>
+<b><a href="../templates/fresh-seafood-butcher-box-mini-app">Fresh Seafood Butcher Box Mini-App</a></b> <sup>PRO</sup><br>
+<sub>Warm-paper editorial morning-catch seafood &amp; craft butcher mini-app with stock counters, cut prep &amp; chef recipes.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/fresh-seafood-butcher-box-mini-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/fresh-seafood-butcher-box-mini-app/prompt.md">Prompt</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/pilates-yoga-studio-booking-mini-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/pilates-yoga-studio-booking-mini-app/0b0e1b2f-26e4-4aab-9597-6bcc89cd7b64/shot_desktop.c3bf56ad4b.webp" width="100%" alt="Pilates Yoga Studio Booking Mini-App website template — live demo built by Claude Opus 5.6"></a><br>
 <b><a href="../templates/pilates-yoga-studio-booking-mini-app">Pilates Yoga Studio Booking Mini-App</a></b> <sup>PRO</sup><br>
 <sub>Boutique pilates and yoga booking mini-app with reformer bed picker, credit wallet, waitlist, and check-in QR.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/pilates-yoga-studio-booking-mini-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/pilates-yoga-studio-booking-mini-app/prompt.md">Prompt</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/mobile-smart-tip-split-calculator-card?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/mobile-smart-tip-split-calculator-card/3b745a8c-3713-4e22-b317-6d347c54cd67/shot_desktop.5bdd0bd2d9.webp" width="100%" alt="Mobile Smart Tip Split Calculator Card website template — live demo built by Claude Opus 5.6"></a><br>
 <b><a href="../templates/mobile-smart-tip-split-calculator-card">Mobile Smart Tip Split Calculator Card</a></b> <sup>PRO</sup><br>
 <sub>Zero-chrome tactile mobile tip &amp; split-bill receipt card with spring tip pills, serrated slip preview &amp; rolling odometer.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/mobile-smart-tip-split-calculator-card?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/mobile-smart-tip-split-calculator-card/prompt.md">Prompt</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/barber-grooming-chair-booking-mini-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/barber-grooming-chair-booking-mini-app/0d6bc994-6fda-4a60-b91f-6e0cf264cbfd/shot_desktop.057553d3a8.webp" width="100%" alt="Barber Grooming Chair Booking Mini App website template — live demo built by Claude Opus 5.6"></a><br>
 <b><a href="../templates/barber-grooming-chair-booking-mini-app">Barber Grooming Chair Booking Mini App</a></b> <sup>PRO</sup><br>
 <sub>Editorial espresso-and-cognac barbershop booking mini-app with service bundling, live chairs, and loyalty card.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/barber-grooming-chair-booking-mini-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/barber-grooming-chair-booking-mini-app/prompt.md">Prompt</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/3d-modular-vinyl-hifi-turntable-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/3d-modular-vinyl-hifi-turntable-lab/db74d0a6-c7c6-46fd-984b-e8ca1a6fdb0b/shot_desktop.1d61708df5.webp" width="100%" alt="3D Modular Vinyl HiFi Turntable Lab website template — live demo built by Claude Opus 5.6"></a><br>
+<b><a href="../templates/3d-modular-vinyl-hifi-turntable-lab">3D Modular Vinyl HiFi Turntable Lab</a></b> <sup>PRO</sup><br>
+<sub>Mid-century warm-paper Three.js 3D audiophile belt-drive turntable &amp; tube-amp configurator with Web Audio groove preview.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/3d-modular-vinyl-hifi-turntable-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/3d-modular-vinyl-hifi-turntable-lab/prompt.md">Prompt</a></sub>
 </td>
 </tr>
 <tr>
@@ -111,66 +125,52 @@
 <sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/3d-architectural-pergola-patio-builder?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/3d-architectural-pergola-patio-builder/prompt.md">Prompt</a></sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/fresh-seafood-butcher-box-mini-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/fresh-seafood-butcher-box-mini-app/29ee885b-9fd1-489a-8305-818b90453e61/shot_desktop.4ad7cddb13.webp" width="100%" alt="Fresh Seafood Butcher Box Mini-App website template — live demo built by Claude Opus 5.6"></a><br>
-<b><a href="../templates/fresh-seafood-butcher-box-mini-app">Fresh Seafood Butcher Box Mini-App</a></b> <sup>PRO</sup><br>
-<sub>Warm-paper editorial morning-catch seafood &amp; craft butcher mini-app with stock counters, cut prep &amp; chef recipes.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/fresh-seafood-butcher-box-mini-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/fresh-seafood-butcher-box-mini-app/prompt.md">Prompt</a></sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/mobile-expandable-ticket-stub-pass?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/mobile-expandable-ticket-stub-pass/152439de-61c1-4137-b848-580c6b068e3b/shot_desktop.c0d303a0f8.webp" width="100%" alt="Mobile Expandable Ticket Stub Pass website template — live demo built by Claude Opus 5.6"></a><br>
 <b><a href="../templates/mobile-expandable-ticket-stub-pass">Mobile Expandable Ticket Stub Pass</a></b> <sup>PRO</sup><br>
 <sub>Zero-chrome Swiss warm-paper perforated mobile ticket stub expanding into a high-contrast QR gate pass.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/mobile-expandable-ticket-stub-pass?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/mobile-expandable-ticket-stub-pass/prompt.md">Prompt</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/art-workshop-pottery-class-mini-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/art-workshop-pottery-class-mini-app/26f47855-5bb4-445a-b50e-8e72c9059b30/shot_desktop.a41e4aeca9.webp" width="100%" alt="Art Workshop Pottery Class Mini-App website template — live demo built by Claude Opus 5.6"></a><br>
 <b><a href="../templates/art-workshop-pottery-class-mini-app">Art Workshop Pottery Class Mini-App</a></b> <sup>PRO</sup><br>
 <sub>Wabi-sabi warm-paper craft studio mini-app with weekend class slots, live ceramic glaze swatches, solo/duo bundles, and kiln pickup status.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/art-workshop-pottery-class-mini-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/art-workshop-pottery-class-mini-app/prompt.md">Prompt</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/3d-modular-tiny-sauna-barrel-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/3d-modular-tiny-sauna-barrel-studio/fbdc6286-eae1-49db-820e-9b62580fa3ed/shot_desktop.8553bcfddc.webp" width="100%" alt="3D Modular Tiny Sauna Barrel Studio website template — live demo built by Claude Opus 5.6"></a><br>
 <b><a href="../templates/3d-modular-tiny-sauna-barrel-studio">3D Modular Tiny Sauna Barrel Studio</a></b> <sup>PRO</sup><br>
 <sub>Interactive Three.js 3D Nordic cedar barrel &amp; panoramic cube sauna configurator with live stove glow, snow/forest moods &amp; quote drawer.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/3d-modular-tiny-sauna-barrel-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/3d-modular-tiny-sauna-barrel-studio/prompt.md">Prompt</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/bouldering-climbing-gym-pass-mini-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/bouldering-climbing-gym-pass-mini-app/da4814c0-f3f4-4fcb-b9fd-70a3e477a5de/shot_desktop.44e3580e4d.webp" width="100%" alt="Bouldering Climbing Gym Pass Mini-App website template — live demo built by Claude Opus 5.6"></a><br>
 <b><a href="../templates/bouldering-climbing-gym-pass-mini-app">Bouldering Climbing Gym Pass Mini-App</a></b> <sup>PRO</sup><br>
 <sub>Industrial warm-paper bouldering gym mini-app with interactive wall sector map, V0–V10 Flash/Send log, shoe rentals, and check-in QR.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/bouldering-climbing-gym-pass-mini-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/bouldering-climbing-gym-pass-mini-app/prompt.md">Prompt</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/mobile-fridge-pantry-expiry-mini-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/mobile-fridge-pantry-expiry-mini-app/2cd3894b-2824-4e3d-bd75-a8e6b821b099/shot_desktop.f5bf1dd718.webp" width="100%" alt="Mobile Fridge Pantry Expiry Mini-App website template — live demo built by Claude Opus 5.6"></a><br>
 <b><a href="../templates/mobile-fridge-pantry-expiry-mini-app">Mobile Fridge Pantry Expiry Mini-App</a></b><br>
 <sub>Warm-paper biophilic fridge and pantry freshness tracker with Use-Soon bars, quick-add drawer, consume streak, and rescue recipes.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/mobile-fridge-pantry-expiry-mini-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/mobile-fridge-pantry-expiry-mini-app/prompt.md">Prompt</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/cat-cafe-lounge-ticket-mini-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/cat-cafe-lounge-ticket-mini-app/7656dc21-1617-4fe3-8271-2a33ead64fea/shot_desktop.faae681e84.webp" width="100%" alt="Cat Cafe Lounge Ticket Mini-App website template — live demo built by Claude Opus 5.6"></a><br>
 <b><a href="../templates/cat-cafe-lounge-ticket-mini-app">Cat Cafe Lounge Ticket Mini-App</a></b> <sup>PRO</sup><br>
 <sub>Warm pastel cat cafe mini-app with resident cat bios, hourly lounge slots, matcha and treat bundles, and QR pass.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/cat-cafe-lounge-ticket-mini-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/cat-cafe-lounge-ticket-mini-app/prompt.md">Prompt</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/liquid-ink-brush-transition-wipe-fx?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/liquid-ink-brush-transition-wipe-fx/2fbaf7bd-da3e-4291-9334-4986f1d54087/shot_desktop.2fc3f6e42b.webp" width="100%" alt="Liquid Ink Brush Transition Wipe FX website template — live demo built by Claude Opus 5.6"></a><br>
 <b><a href="../templates/liquid-ink-brush-transition-wipe-fx">Liquid Ink Brush Transition Wipe FX</a></b> <sup>PRO</sup><br>
 <sub>60fps East-Asian calligraphy ink-wash &amp; multi-bristle brush sweep transition studio with alpha WebM export &amp; swoosh foley.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/liquid-ink-brush-transition-wipe-fx?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/liquid-ink-brush-transition-wipe-fx/prompt.md">Prompt</a></sub>
-</td>
-<td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/home-plant-balcony-sunlight-mini-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/home-plant-balcony-sunlight-mini-app/5fb8997f-9d42-44ca-9657-469bb6e007de/shot_desktop.327765cc39.webp" width="100%" alt="Home Plant Balcony Sunlight Mini-App website template — live demo built by Claude Opus 5.6"></a><br>
-<b><a href="../templates/home-plant-balcony-sunlight-mini-app">Home Plant Balcony Sunlight Mini-App</a></b> <sup>PRO</sup><br>
-<sub>Warm-paper balcony garden &amp; indoor plant mini-app with sunlight arc simulator, daily care pills, leaf diagnosis, and shelf gallery.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/home-plant-balcony-sunlight-mini-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/home-plant-balcony-sunlight-mini-app/prompt.md">Prompt</a></sub>
 </td>
 </tr>
 </table>
@@ -179,6 +179,7 @@
 
 | Template | What it is | Built with | |
 |---|---|---|---|
+| [Home Plant Balcony Sunlight Mini-App](../templates/home-plant-balcony-sunlight-mini-app) <sup>PRO</sup> | Warm-paper balcony garden & indoor plant mini-app with sunlight arc simulator, daily care pills, leaf diagnosis, and shelf gallery. | <img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt=""> Claude Opus 5.6 | [Live demo](https://vibefather.ai/templates/home-plant-balcony-sunlight-mini-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles) · [Prompt](../templates/home-plant-balcony-sunlight-mini-app/prompt.md) |
 | [Polaroid Photo Stack Drop FX](../templates/polaroid-photo-stack-drop-fx) <sup>PRO</sup> | 60fps tactile instant-photo stack drop motion studio with linen cast shadows, handwritten captions, cardstock foley & WebM export. | <img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt=""> Claude Opus 5.6 | [Live demo](https://vibefather.ai/templates/polaroid-photo-stack-drop-fx?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles) · [Prompt](../templates/polaroid-photo-stack-drop-fx/prompt.md) |
 | [Wine Cellar Tasting Notes Mobile App](../templates/wine-cellar-tasting-notes-mobile-app) <sup>PRO</sup> | Editorial wine cellar & tasting ledger app with 4x6 rack visualizer, 5-axis SVG flavor radar, pairing chips, and log drawer. | <img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt=""> Claude Opus 5.6 | [Live demo](https://vibefather.ai/templates/wine-cellar-tasting-notes-mobile-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles) · [Prompt](../templates/wine-cellar-tasting-notes-mobile-app/prompt.md) |
 | [Mobile Scratch Card Prize Reveal](../templates/mobile-scratch-card-prize-reveal) <sup>PRO</sup> | Tactile HTML5 Canvas metallic brushed-gold foil scratch-off reward card with foil dust, 55% auto-reveal confetti, and voucher copy. | <img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt=""> Claude Opus 5.6 | [Live demo](https://vibefather.ai/templates/mobile-scratch-card-prize-reveal?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles) · [Prompt](../templates/mobile-scratch-card-prize-reveal/prompt.md) |

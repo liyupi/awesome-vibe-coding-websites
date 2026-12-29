@@ -11,7 +11,7 @@ An executive 11-slide 16:9 brand growth & omnichannel strategy deck for a fictio
 | | |
 |---|---|
 | Category | [Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) |
-| Site type | [Slide Deck](../../types/slides.md), Presentation, [E-commerce](../../types/ecommerce.md) |
+| Site type | [Slide Deck](../../types/slides.md), [Presentation](../../types/presentation.md), [E-commerce](../../types/ecommerce.md) |
 | Style | [Editorial](../../styles/editorial.md), [Luxury](../../styles/luxury.md), [Minimal](../../styles/minimal.md) |
 | Effects | Micro-interactions, Custom SVG, Print PDF |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |

@@ -41,102 +41,102 @@
 <sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/floating-3d-social-comment-pop-fx?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/floating-3d-social-comment-pop-fx/prompt.md">Prompt</a></sub>
 </td>
 <td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/community-group-buy-fresh-mini-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/community-group-buy-fresh-mini-app/ac00b0dd-a8c7-431d-a567-f502071299b2/shot_desktop.6f6e9fe97e.webp" width="100%" alt="Community Group Buy Fresh Mini App website template — live demo built by Claude Opus 5.6"></a><br>
+<b><a href="../templates/community-group-buy-fresh-mini-app">Community Group Buy Fresh Mini App</a></b> <sup>PRO</sup><br>
+<sub>Neighborhood farm-fresh group-buy mini-app with pickup hub switcher, flash deals, wholesale pools, and pickup QR.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/community-group-buy-fresh-mini-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/community-group-buy-fresh-mini-app/prompt.md">Prompt</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/mobile-intermittent-water-hydration-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/mobile-intermittent-water-hydration-app/79b47bb7-3273-40e3-b56c-6c40749fb6f6/shot_desktop.b52966b44a.webp" width="100%" alt="Mobile Intermittent Water Hydration App website template — live demo built by Claude Opus 5.6"></a><br>
 <b><a href="../templates/mobile-intermittent-water-hydration-app">Mobile Intermittent Water Hydration App</a></b><br>
 <sub>Frosted daylight mobile hydration tracker with live sloshing liquid wave tank, cup-size logging, caffeine offset, and 7-day streak.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/mobile-intermittent-water-hydration-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/mobile-intermittent-water-hydration-app/prompt.md">Prompt</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/creator-subscribe-bell-cta-overlay-fx?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/creator-subscribe-bell-cta-overlay-fx/e98bc048-5ac2-42e6-ba6d-7bdf8203facd/shot_desktop.7744802730.webp" width="100%" alt="Creator Subscribe Bell CTA Overlay FX website template — live demo built by Claude Opus 5.6"></a><br>
 <b><a href="../templates/creator-subscribe-bell-cta-overlay-fx">Creator Subscribe Bell CTA Overlay FX</a></b><br>
 <sub>60fps frosted-glass subscribe pill, ringing bell physics, and odometer counter studio with WebM &amp; PNG export.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/creator-subscribe-bell-cta-overlay-fx?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/creator-subscribe-bell-cta-overlay-fx/prompt.md">Prompt</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/swimming-pool-lane-pass-mini-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/swimming-pool-lane-pass-mini-app/f3afe35e-ab72-469a-aa6b-535b75b2ad2d/shot_desktop.18b79891e4.webp" width="100%" alt="Swimming Pool Lane &amp; Pass Mini-App website template — live demo built by Claude Opus 5.6"></a><br>
 <b><a href="../templates/swimming-pool-lane-pass-mini-app">Swimming Pool Lane &amp; Pass Mini-App</a></b> <sup>PRO</sup><br>
 <sub>Frosted aquatic center mini-app with 8-lane live occupancy diagram, 27.5°C water telemetry, 10-swim punch card, and locker QR.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/swimming-pool-lane-pass-mini-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/swimming-pool-lane-pass-mini-app/prompt.md">Prompt</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/interactive-16x9-mobile-app-launch-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/interactive-16x9-mobile-app-launch-deck/84dae1b3-0d86-4c9c-b9ac-f509f16a6200/shot_desktop.26225516df.webp" width="100%" alt="Interactive 16x9 Mobile App Launch Deck website template — live demo built by GPT-6.3 Astra"></a><br>
 <b><a href="../templates/interactive-16x9-mobile-app-launch-deck">Interactive 16x9 Mobile App Launch Deck</a></b><br>
 <sub>12-slide 16:9 consumer mobile app launch deck with viral calculator, budget mixer, speaker notes and PDF print.</sub><br>
 <sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <a href="https://vibefather.ai/templates/interactive-16x9-mobile-app-launch-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/interactive-16x9-mobile-app-launch-deck/prompt.md">Prompt</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/mobile-horizontal-snap-promo-carousel?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/mobile-horizontal-snap-promo-carousel/b3553d0b-b808-42f0-b0e5-c2499a6dbcdf/shot_desktop.de5ce61a9c.webp" width="100%" alt="Mobile Horizontal Snap Promo Carousel website template — live demo built by Claude Opus 5.6"></a><br>
 <b><a href="../templates/mobile-horizontal-snap-promo-carousel">Mobile Horizontal Snap Promo Carousel</a></b> <sup>PRO</sup><br>
 <sub>Standalone zero-chrome horizontal scroll-snap promo carousel with center-scale parallax, vector cards, and morphing pill dots.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/mobile-horizontal-snap-promo-carousel?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/mobile-horizontal-snap-promo-carousel/prompt.md">Prompt</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/social-poll-vote-bar-surge-fx?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/social-poll-vote-bar-surge-fx/7da053c8-559b-4376-a28b-23851f046847/shot_desktop.c65bb3a0ff.webp" width="100%" alt="Social Poll Vote Bar Surge FX website template — live demo built by Claude Opus 5.6"></a><br>
 <b><a href="../templates/social-poll-vote-bar-surge-fx">Social Poll Vote Bar Surge FX</a></b> <sup>PRO</sup><br>
 <sub>60fps frosted-glass short-form video poll overlay studio with tap ripple, surging bars, checkmark burst &amp; WebM export.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/social-poll-vote-bar-surge-fx?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/social-poll-vote-bar-surge-fx/prompt.md">Prompt</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/floating-testimonial-bubbles-orbit-fx?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/floating-testimonial-bubbles-orbit-fx/af4e56bc-00e5-4014-8f1d-c6ae29d8bf99/shot_desktop.73284629e5.webp" width="100%" alt="Floating Testimonial Bubbles Orbit FX website template — live demo built by GPT-6.3 Astra"></a><br>
 <b><a href="../templates/floating-testimonial-bubbles-orbit-fx">Floating Testimonial Bubbles Orbit FX</a></b> <sup>PRO</sup><br>
 <sub>60fps airy 3D frosted review bubbles orbiting a central brand badge with glass chimes, WebM &amp; 2x PNG export.</sub><br>
 <sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <a href="https://vibefather.ai/templates/floating-testimonial-bubbles-orbit-fx?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/floating-testimonial-bubbles-orbit-fx/prompt.md">Prompt</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/mobile-onboarding-card-carousel-dots?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/mobile-onboarding-card-carousel-dots/dd503087-33cb-4688-8184-436235f41f83/shot_desktop.155c034640.webp" width="100%" alt="Mobile Onboarding Card Carousel Dots website template — live demo built by GPT-6.3 Astra"></a><br>
 <b><a href="../templates/mobile-onboarding-card-carousel-dots">Mobile Onboarding Card Carousel Dots</a></b><br>
 <sub>Zero-chrome daylight 3-step mobile onboarding carousel with geometric SVG art, morphing dots, and progress-ring CTA.</sub><br>
 <sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <a href="https://vibefather.ai/templates/mobile-onboarding-card-carousel-dots?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/mobile-onboarding-card-carousel-dots/prompt.md">Prompt</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/mobile-app-feature-sizzle-reel-fx?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/mobile-app-feature-sizzle-reel-fx/a89a64d0-edec-497b-8e13-7f8f0b6bbd04/shot_desktop.18fdd7572a.webp" width="100%" alt="Mobile App Feature Sizzle Reel FX website template — live demo built by GPT-6.3 Astra"></a><br>
 <b><a href="../templates/mobile-app-feature-sizzle-reel-fx">Mobile App Feature Sizzle Reel FX</a></b> <sup>PRO</sup><br>
 <sub>60fps 3-act mobile app sizzle reel studio with swipe wipes, 4.9-star burst, and WebM/PNG export.</sub><br>
 <sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <a href="https://vibefather.ai/templates/mobile-app-feature-sizzle-reel-fx?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/mobile-app-feature-sizzle-reel-fx/prompt.md">Prompt</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/shared-powerbank-rental-map-mini-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/shared-powerbank-rental-map-mini-app/76d8cd0c-551c-42af-bbb6-420f9584122c/shot_desktop.223a5c4018.webp" width="100%" alt="Shared Powerbank Rental Map Mini-App website template — live demo built by GPT-6.3 Astra"></a><br>
 <b><a href="../templates/shared-powerbank-rental-map-mini-app">Shared Powerbank Rental Map Mini-App</a></b> <sup>PRO</sup><br>
 <sub>Frosted-daylight mobile mini-app for urban power-bank kiosk maps, animated slot-eject unlock, and live rental tracking.</sub><br>
 <sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <a href="https://vibefather.ai/templates/shared-powerbank-rental-map-mini-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/shared-powerbank-rental-map-mini-app/prompt.md">Prompt</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/miniapp-qr-scan-promo-card-fx?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/miniapp-qr-scan-promo-card-fx/a0ab8342-80cc-46c8-983c-1e5f6b0163b3/shot_desktop.64b8b4b712.webp" width="100%" alt="Miniapp QR Scan Promo Card FX website template — live demo built by Claude Opus 5.6"></a><br>
 <b><a href="../templates/miniapp-qr-scan-promo-card-fx">Miniapp QR Scan Promo Card FX</a></b><br>
 <sub>60fps frosted glass QR scan outro card with emerald laser beam, Web Audio, WebM/2x PNG, and code export.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/miniapp-qr-scan-promo-card-fx?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/miniapp-qr-scan-promo-card-fx/prompt.md">Prompt</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/mobile-tear-off-coupon-voucher-card?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/mobile-tear-off-coupon-voucher-card/30b6b58a-c2b4-4b19-b457-0a5165397b0c/shot_desktop.ae8bbf7632.webp" width="100%" alt="Mobile Tear-Off Coupon Voucher Card website template — live demo built by GPT-6.3 Astra"></a><br>
 <b><a href="../templates/mobile-tear-off-coupon-voucher-card">Mobile Tear-Off Coupon Voucher Card</a></b><br>
 <sub>Zero-chrome perforated paper voucher with draggable tear-off stub, paper-angle rotation, CLAIMED ink stamp, and copyable code.</sub><br>
 <sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <a href="https://vibefather.ai/templates/mobile-tear-off-coupon-voucher-card?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/mobile-tear-off-coupon-voucher-card/prompt.md">Prompt</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/restaurant-live-queue-waitlist-mini-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/restaurant-live-queue-waitlist-mini-app/109f85b9-3468-46ee-9b8e-25138c26cb98/shot_desktop.8bc1fe70ec.webp" width="100%" alt="Restaurant Live Queue Waitlist Mini-App website template — live demo built by GPT-6.3 Astra"></a><br>
 <b><a href="../templates/restaurant-live-queue-waitlist-mini-app">Restaurant Live Queue Waitlist Mini-App</a></b><br>
 <sub>Warm mobile restaurant waitlist mini-app with live table queues, ticket tear-in, and starter pre-order.</sub><br>
 <sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <a href="https://vibefather.ai/templates/restaurant-live-queue-waitlist-mini-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/restaurant-live-queue-waitlist-mini-app/prompt.md">Prompt</a></sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/community-group-buy-fresh-mini-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/community-group-buy-fresh-mini-app/ac00b0dd-a8c7-431d-a567-f502071299b2/shot_desktop.6f6e9fe97e.webp" width="100%" alt="Community Group Buy Fresh Mini App website template — live demo built by Claude Opus 5.6"></a><br>
-<b><a href="../templates/community-group-buy-fresh-mini-app">Community Group Buy Fresh Mini App</a></b> <sup>PRO</sup><br>
-<sub>Neighborhood farm-fresh group-buy mini-app with pickup hub switcher, flash deals, wholesale pools, and pickup QR.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/community-group-buy-fresh-mini-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/community-group-buy-fresh-mini-app/prompt.md">Prompt</a></sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/mobile-stories-tap-hold-progress-viewer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/mobile-stories-tap-hold-progress-viewer/ddf16c0e-492e-478b-a2ba-52011d263621/shot_desktop.e451ce0b84.webp" width="100%" alt="Mobile Stories Tap Hold Progress Viewer website template — live demo built by GPT-6.3 Astra"></a><br>

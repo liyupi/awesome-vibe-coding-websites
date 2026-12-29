@@ -237,6 +237,13 @@
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/gemini-4-neon-vs-gpt-6-2-sol?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/event-ticket-digital-invite-studio/b355f0ed-8e5e-41e6-9fbb-71abe7379359/shot_desktop.927f632158.webp" width="100%" alt="Event Ticket Digital Invite Studio built by GPT-6.2 Sol"></a><br><sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.2 Sol · Codex</sub></td>
 </tr>
 <tr>
+<td colspan="2"><b><a href="../templates/visual-ai-agent-workflow-builder">Visual AI Agent Workflow Builder</a></b> — <sub>Draggable node-graph AI workflow canvas with curved SVG connectors, live node inspector, animated execution trace and JSON export.</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://vibefather.ai/compare/gemini-4-neon-vs-gpt-6-2-sol?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/visual-ai-agent-workflow-builder/214ae6c4-a326-4db7-b597-7b6f5d1a6d8d/shot_desktop.be6cf08b7f.webp" width="100%" alt="Visual AI Agent Workflow Builder built by Gemini 4 Neon"></a><br><sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · Antigravity</sub></td>
+<td width="50%" valign="top"><a href="https://vibefather.ai/compare/gemini-4-neon-vs-gpt-6-2-sol?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/visual-ai-agent-workflow-builder/d50e5db2-bd17-43fb-8a18-3489504deee0/shot_desktop.ecadbb72db.webp" width="100%" alt="Visual AI Agent Workflow Builder built by GPT-6.2 Sol"></a><br><sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.2 Sol · Codex</sub></td>
+</tr>
+<tr>
 <td colspan="2"><b><a href="../templates/product-documentation-website">Product Documentation Website</a></b> — <sub>A guides-first three-column SDK documentation site with synced code tabs, version switching, and live try-it requests.</sub></td>
 </tr>
 <tr>
@@ -249,13 +256,6 @@
 <tr>
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/gemini-4-neon-vs-gpt-6-2-sol?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/weather-forecast-app/37f386ec-a4a0-4e2d-bed9-c44e8c8f6fc7/shot_desktop.c2cd3bca47.webp" width="100%" alt="Weather Forecast App built by Gemini 4 Neon"></a><br><sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · Antigravity</sub></td>
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/gemini-4-neon-vs-gpt-6-2-sol?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/weather-forecast-app/dde3ed94-1f57-47db-ba84-1b321162e232/shot_desktop.15e702e7c7.webp" width="100%" alt="Weather Forecast App built by GPT-6.2 Sol"></a><br><sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.2 Sol · Codex</sub></td>
-</tr>
-<tr>
-<td colspan="2"><b><a href="../templates/visual-ai-agent-workflow-builder">Visual AI Agent Workflow Builder</a></b> — <sub>Draggable node-graph AI workflow canvas with curved SVG connectors, live node inspector, animated execution trace and JSON export.</sub></td>
-</tr>
-<tr>
-<td width="50%" valign="top"><a href="https://vibefather.ai/compare/gemini-4-neon-vs-gpt-6-2-sol?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/visual-ai-agent-workflow-builder/214ae6c4-a326-4db7-b597-7b6f5d1a6d8d/shot_desktop.be6cf08b7f.webp" width="100%" alt="Visual AI Agent Workflow Builder built by Gemini 4 Neon"></a><br><sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · Antigravity</sub></td>
-<td width="50%" valign="top"><a href="https://vibefather.ai/compare/gemini-4-neon-vs-gpt-6-2-sol?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/visual-ai-agent-workflow-builder/d50e5db2-bd17-43fb-8a18-3489504deee0/shot_desktop.ecadbb72db.webp" width="100%" alt="Visual AI Agent Workflow Builder built by GPT-6.2 Sol"></a><br><sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.2 Sol · Codex</sub></td>
 </tr>
 <tr>
 <td colspan="2"><b><a href="../templates/minimalist-swiss-typography-cv">Minimalist Swiss Typography CV</a></b> — <sub>International Typographic Style CV on a 12-column Swiss grid with 1/2-page density toggle, accents, and ATS A4 print CSS.</sub></td>

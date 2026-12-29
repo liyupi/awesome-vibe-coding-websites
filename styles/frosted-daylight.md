@@ -2,7 +2,7 @@
 
 > 
 
-82 templates, each with a live demo, the exact prompt and a DESIGN.md. [See them live on VibeFather →](https://vibefather.ai/tags/frosted-daylight?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles)
+83 templates, each with a live demo, the exact prompt and a DESIGN.md. [See them live on VibeFather →](https://vibefather.ai/tags/frosted-daylight?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles)
 
 <table>
 <tr>
@@ -133,30 +133,30 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/flash-cut-typography-sizzle-fx?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/flash-cut-typography-sizzle-fx/feb0d8b0-4213-4eed-8a93-1076e5d27ed4/shot_desktop.ef2782190b.webp" width="100%" alt="Flash Cut Typography Sizzle FX website template — live demo built by Claude Opus 5.6"></a><br>
+<b><a href="../templates/flash-cut-typography-sizzle-fx">Flash Cut Typography Sizzle FX</a></b> <sup>PRO</sup><br>
+<sub>Beat-synced keynote flash-cut kinetic typography opener with polarity inversions, punch zooms, Web Audio beats, and 60fps WebM export.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/flash-cut-typography-sizzle-fx?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/flash-cut-typography-sizzle-fx/prompt.md">Prompt</a></sub>
+</td>
+<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/3d-exploded-ui-layers-reveal-fx?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/3d-exploded-ui-layers-reveal-fx/9097e5a2-2f2a-4edb-a2c1-184158949650/shot_desktop.674a446cf9.webp" width="100%" alt="3D Exploded UI Layers Reveal FX website template — live demo built by Claude Opus 5.6"></a><br>
 <b><a href="../templates/3d-exploded-ui-layers-reveal-fx">3D Exploded UI Layers Reveal FX</a></b> <sup>PRO</sup><br>
 <sub>Isometric 3D frosted-glass UI stack exploding along the Z-axis with elevation ticks, feature pins, and 60fps WebM export.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/3d-exploded-ui-layers-reveal-fx?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/3d-exploded-ui-layers-reveal-fx/prompt.md">Prompt</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/mobile-tactile-volume-brightness-hud?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/mobile-tactile-volume-brightness-hud/97f48c21-d474-46c2-99ce-039086600025/shot_desktop.9b8d808ffd.webp" width="100%" alt="Mobile Tactile Volume Brightness HUD website template — live demo built by GPT-6.3 Astra"></a><br>
 <b><a href="../templates/mobile-tactile-volume-brightness-hud">Mobile Tactile Volume Brightness HUD</a></b> <sup>PRO</sup><br>
 <sub>Zero-chrome frosted glass vertical volume and brightness sliders with rubber-band stretch, morphing icons, and audio ticks.</sub><br>
 <sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <a href="https://vibefather.ai/templates/mobile-tactile-volume-brightness-hud?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/mobile-tactile-volume-brightness-hud/prompt.md">Prompt</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/floating-3d-social-comment-pop-fx?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/floating-3d-social-comment-pop-fx/0d449fde-ed5a-4761-9681-bad3509f7612/shot_desktop.dd4448ba99.webp" width="100%" alt="Floating 3D Social Comment Pop FX website template — live demo built by Claude Opus 5.6"></a><br>
 <b><a href="../templates/floating-3d-social-comment-pop-fx">Floating 3D Social Comment Pop FX</a></b> <sup>PRO</sup><br>
 <sub>60fps frosted 3D perspective comment pop-in motion studio with marker highlight sweep, reaction ticks, WebM and code export.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/floating-3d-social-comment-pop-fx?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/floating-3d-social-comment-pop-fx/prompt.md">Prompt</a></sub>
-</td>
-<td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/flash-cut-typography-sizzle-fx?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/flash-cut-typography-sizzle-fx/feb0d8b0-4213-4eed-8a93-1076e5d27ed4/shot_desktop.ef2782190b.webp" width="100%" alt="Flash Cut Typography Sizzle FX website template — live demo built by Claude Opus 5.6"></a><br>
-<b><a href="../templates/flash-cut-typography-sizzle-fx">Flash Cut Typography Sizzle FX</a></b> <sup>PRO</sup><br>
-<sub>Beat-synced keynote flash-cut kinetic typography opener with polarity inversions, punch zooms, Web Audio beats, and 60fps WebM export.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/flash-cut-typography-sizzle-fx?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/flash-cut-typography-sizzle-fx/prompt.md">Prompt</a></sub>
 </td>
 </tr>
 <tr>
@@ -182,6 +182,7 @@
 | [Mobile Intermittent Water Hydration App](../templates/mobile-intermittent-water-hydration-app) | Frosted daylight mobile hydration tracker with live sloshing liquid wave tank, cup-size logging, caffeine offset, and 7-day streak. | <img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt=""> Claude Opus 5.6 | [Live demo](https://vibefather.ai/templates/mobile-intermittent-water-hydration-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles) · [Prompt](../templates/mobile-intermittent-water-hydration-app/prompt.md) |
 | [3D Solar Home Roof Battery Estimator](../templates/3d-solar-home-roof-battery-estimator) <sup>PRO</sup> | Interactive Three.js rooftop solar and home battery configurator with live sun-path shadows and payback telemetry. | <img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt=""> Claude Opus 5.6, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture> GPT-6.3 Astra | [Live demo](https://vibefather.ai/templates/3d-solar-home-roof-battery-estimator?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles) · [Prompt](../templates/3d-solar-home-roof-battery-estimator/prompt.md) |
 | [Mobile Live Delivery Rider Tracker Card](../templates/mobile-live-delivery-rider-tracker-card) <sup>PRO</sup> | Frosted daylight live delivery tracking card with animated vector street route, ETA pulse pill, 4 milestones, and rider scrub bar. | <img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt=""> Claude Opus 5.6 | [Live demo](https://vibefather.ai/templates/mobile-live-delivery-rider-tracker-card?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles) · [Prompt](../templates/mobile-live-delivery-rider-tracker-card/prompt.md) |
+| [Interactive 16x9 Seed Pitch Deck](../templates/interactive-16x9-seed-pitch-deck) | Swiss frosted-daylight 12-slide 16:9 startup fundraising deck with live ARR runway slider, architecture map, and PDF print mode. | <img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt=""> Claude Opus 5.6 | [Live demo](https://vibefather.ai/templates/interactive-16x9-seed-pitch-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles) · [Prompt](../templates/interactive-16x9-seed-pitch-deck/prompt.md) |
 | [Indie Mobile App Press Kit Showcase](../templates/indie-mobile-app-press-kit-showcase) | Frosted-daylight indie app launch page with interactive mobile frames, theme switcher, and press kit. | <img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt=""> Claude Opus 5.6 | [Live demo](https://vibefather.ai/templates/indie-mobile-app-press-kit-showcase?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles) · [Prompt](../templates/indie-mobile-app-press-kit-showcase/prompt.md) |
 | [Mobile Warranty Receipt Vault App](../templates/mobile-warranty-receipt-vault-app) | Frosted minimal electronics warranty vault app with coverage bars, serial receipt drawer, claim checklist, and resale value. | <img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt=""> Claude Opus 5.6 | [Live demo](https://vibefather.ai/templates/mobile-warranty-receipt-vault-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles) · [Prompt](../templates/mobile-warranty-receipt-vault-app/prompt.md) |
 | [Mobile Audio Trim Voice Note Bubble](../templates/mobile-audio-trim-voice-note-bubble) <sup>PRO</sup> | Zero-chrome frosted-daylight mobile voice-note bubble with waveform scrubbing, trim handles, speed cycle & audio. | <img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt=""> Claude Opus 5.6 | [Live demo](https://vibefather.ai/templates/mobile-audio-trim-voice-note-bubble?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles) · [Prompt](../templates/mobile-audio-trim-voice-note-bubble/prompt.md) |

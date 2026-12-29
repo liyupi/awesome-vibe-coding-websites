@@ -12,7 +12,7 @@ Mid-Century Vinyl Spin Intro is a pure-stage, zero-chrome 60fps deterministic go
 |---|---|
 | Category | [Landing Pages & Product Launches](../../README.md#landing-pages--product-launches) |
 | Site type | [Visual Generator](../../types/visual-asset.md) |
-| Style | Mid Century, [Retro](../../styles/retro.md), [Warm](../../styles/warm.md) |
+| Style | [Mid Century](../../styles/mid-century.md), [Retro](../../styles/retro.md), [Warm](../../styles/warm.md) |
 | Effects | Generative / Canvas, Micro-interactions, Tactile Sound |
 | Stack | Vite 6 + React 19 + TypeScript + Tailwind CSS 4 + lucide-react + @tailwindcss/vite |
 | Pages | 1 |

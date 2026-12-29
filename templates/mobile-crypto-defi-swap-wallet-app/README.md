@@ -2,7 +2,7 @@
 
 > Multi-chain portfolio & instant swap mobile wallet with live routing, privacy mask, and biometric send.
 
-<a href="https://vibefather.ai/templates/mobile-crypto-defi-swap-wallet-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/mobile-crypto-defi-swap-wallet-app/4e6248cb-4a14-4f47-9722-baf4a66a99f8/webp.cad92259f2.webp" width="100%" alt="Mobile Crypto DeFi Swap Wallet App — Volt-Lime Dark Mobile DeFi Swap Wallet built by GPT-6.3 Astra"></a>
+<a href="https://vibefather.ai/templates/mobile-crypto-defi-swap-wallet-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/mobile-crypto-defi-swap-wallet-app/3a0c6d37-0054-4fcf-b3b6-a44b376c36a5/webp.312cb37846.webp" width="100%" alt="Mobile Crypto DeFi Swap Wallet App — Volt-Lime Dark Mobile DeFi Swap Wallet built by Claude Opus 5.6 and GPT-6.3 Astra"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/mobile-crypto-defi-swap-wallet-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
@@ -16,13 +16,18 @@ This mobile-first non-custodial wallet template combines a deep obsidian fintech
 | Effects | Micro-interactions, Generative / Canvas, Tactile Sound |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
-| Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.3 Astra](../../models/gpt-6-3-astra.md) in Codex |
+| Built with | <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Opus 5.6](../../models/claude-opus-5-6.md) in Claude Code, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.3 Astra](../../models/gpt-6-3-astra.md) in Codex |
 | Access | Pro — brief, stack and variables are public; [full prompt with VibeFather Pro](https://vibefather.ai/templates/mobile-crypto-defi-swap-wallet-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
 
 ## Live demos
 
 <table>
 <tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/mobile-crypto-defi-swap-wallet-app?case=3a0c6d37-0054-4fcf-b3b6-a44b376c36a5&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/mobile-crypto-defi-swap-wallet-app/3a0c6d37-0054-4fcf-b3b6-a44b376c36a5/shot_desktop.66e2207cfa.webp" width="100%" alt="Mobile Crypto DeFi Swap Wallet App — Kestrel Ledger treasury vault, built by Claude Opus 5.6 in Claude Code"></a><br>
+<b>Kestrel Ledger treasury vault</b><br>
+<sub>Built by <img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 in Claude Code · <a href="https://vibefather.ai/templates/mobile-crypto-defi-swap-wallet-app?case=3a0c6d37-0054-4fcf-b3b6-a44b376c36a5&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/mobile-crypto-defi-swap-wallet-app?case=4e6248cb-4a14-4f47-9722-baf4a66a99f8&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/mobile-crypto-defi-swap-wallet-app/4e6248cb-4a14-4f47-9722-baf4a66a99f8/shot_desktop.46835060fa.webp" width="100%" alt="Mobile Crypto DeFi Swap Wallet App — Helix Vault multi-chain wallet, built by GPT-6.3 Astra in Codex"></a><br>
 <b>Helix Vault multi-chain wallet</b><br>
@@ -51,33 +56,33 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- An indie wallet builder: set the brand, flagship token ticker, and vault handle to your product, then replace the fictional token list with your supported assets.
-- A Web3 product team prototyping a swap flow: keep the routing calculator and slippage pills, and swap the chain suite for the networks your users actually bridge across.
-- A fintech founder pitching self-custody ergonomics: use the privacy mask, biometric send sheet, and activity ledger as the demo path in investor walkthroughs.
-- A mobile UI engineer studying tactile finance interactions: keep the press-and-hold confirmation and Web Audio micro-sounds, and restyle the obsidian palette for your own app.
+- A loyalty points wallet for a retail brand: set BRAND and PRIMARY_TOKEN to your rewards currency, rename the chains to store regions and keep the privacy mask for balance privacy.
+- A treasury dashboard for a startup finance team: set VAULT_HANDLE to your company handle, swap the token list for internal accounts and use the activity ledger as a spend log.
+- A savings app for a neobank: rename NETWORK_SUITE to your account tiers, replace the swap view with transfers and keep the hold-to-confirm biometric send as the payout step.
+- A portfolio demo for a fintech founder pitching investors: set HERO_NOTE to your positioning line and edit the fictional balances so the scenario buttons show a realistic account.
 
 ## FAQ
 
-### How do I add a token swap calculator or routing preview to my own wallet app?
-The Mobile Crypto DeFi Swap Wallet App template already includes a live multi-hop routing calculator on its Swap view. It supports instant pair flipping, slippage tolerance pills, simulated network fee estimation, price impact warnings, and a receipt that appends to the Activity ledger. To reuse it, change the token list, chains, and route hops in the central content module, then connect the quote step to your own pricing source.
+### What can I actually change in the Mobile Crypto DeFi Swap Wallet App template?
+The Mobile Crypto DeFi Swap Wallet App template exposes five variables: BRAND for the wallet name, PRIMARY_TOKEN for the flagship ticker, VAULT_HANDLE for the short account handle, NETWORK_SUITE for the four supported chain names, and HERO_NOTE for the desktop stage subtitle. Every token, chain, route hop, contact address and activity entry lives in one content file, so changing those values rewrites the portfolio, swap pairs, receive QR sheet and activity ledger together.
 
-### Can I change the fictional tokens and chain names in the Mobile Crypto DeFi Swap Wallet App?
-Yes. The Mobile Crypto DeFi Swap Wallet App keeps all protocol names, tokens, chains, and vector emblems in one TypeScript content module. The template names variables for the wallet brand, flagship token ticker, vault handle, supported chain suite, and desktop stage subtitle. Update those values and the portfolio, swap pairs, chain filters, receive QR sheet, and route previews rewrite together.
+### Can I use the Mobile Crypto DeFi Swap Wallet App template for a client project or a real wallet product?
+The Mobile Crypto DeFi Swap Wallet App template is a Pro template, so commercial and client use is covered, and the source code of the demos comes with Pro. The full prompt is available to Pro members, while the brief, stack and variables are public. Treat the tokens, chains and balances as fictional sample data and connect your own routing and custody logic before showing it to real users.
 
-### Does the Mobile Crypto DeFi Swap Wallet App include a privacy mask and biometric send confirmation?
-The Mobile Crypto DeFi Swap Wallet App includes a one-tap privacy balance mask toggle that hides portfolio figures, plus a press-and-hold biometric send confirmation in a slide-up bottom sheet. The send sheet pairs with optional Web Audio micro-sounds, and the receive flow uses a deterministic SVG QR drawer with copy feedback. All of these states are reachable from the desktop scenario controls.
+### How do I add a wine club signup or my own onboarding flow to a mobile wallet built with AI?
+The Mobile Crypto DeFi Swap Wallet App template ships as a single interactive wallet screen with a fixed four-tab bottom navigation, so an extra flow fits best as a slide-up bottom sheet opened from one of those tabs. Add the form fields and copy to the content file, then extend the swap and send sheets that already handle validation, copy feedback and local saving, keeping the same obsidian and lime styling.
 
-### Can I use the Mobile Crypto DeFi Swap Wallet App for a client fintech or Web3 product?
-Commercial and client use of the Mobile Crypto DeFi Swap Wallet App requires a VibeFather Pro membership. The template is a Pro template: the brief, stack, and variables are public, while the full prompt and demo source code come with Pro. Free templates and every DESIGN.md are available for personal, non-commercial use under CC BY-NC 4.0.
+### Does the Mobile Crypto DeFi Swap Wallet App template need a backend or real blockchain connection?
+The Mobile Crypto DeFi Swap Wallet App template runs with no backend, no server code and no external APIs. Market quotes, multi-hop routing, network fee estimates, the receive QR matrix and the send confirmation are all simulated in the browser, and balances plus the activity ledger persist in local storage keyed by the brand name. That makes it usable as a static build on any host while you design the real integration.
 
-### What should I change first in the Mobile Crypto DeFi Swap Wallet App to match my own brand?
-Start with the brand name, flagship token ticker, vault handle, and supported chain suite in the content module, because those values drive the header, portfolio, swap pairs, and receive QR sheet. Then replace the fictional token list and initial activity items. The obsidian fintech palette, lime accents, tabular numerals, and mobile shell layout can stay as they are.
+### What should I check first if I adapt the Mobile Crypto DeFi Swap Wallet App template to my own token ecosystem?
+Start with the content file: set BRAND, PRIMARY_TOKEN, VAULT_HANDLE and NETWORK_SUITE, then rewrite the token names, chain labels, route hops and activity entries so no sample data survives. Check the swap calculator pairs and the receive sheet address after the swap, and confirm long token names and chain labels still fit the tabular figures without wrapping on a narrow phone screen.
 
 ### How do I build a mobile crypto DeFi swap wallet app template with AI?
-Copy the full prompt (Pro) from this page or run npx vibefather add mobile-crypto-defi-swap-wallet-app, replace [BRAND], [PRIMARY_TOKEN], [VAULT_HANDLE] and [NETWORK_SUITE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
+Copy the full prompt (Pro) from this page or run npx vibefather add mobile-crypto-defi-swap-wallet-app, replace [BRAND], [PRIMARY_TOKEN], [VAULT_HANDLE] and [NETWORK_SUITE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
 ### Which AI model built the Mobile Crypto DeFi Swap Wallet App template demo?
-The Helix Vault multi-chain wallet case was built by GPT-6.3 Astra in Codex. Each build used the published prompt with nothing added.
+The Kestrel Ledger treasury vault case was built by Claude Opus 5.6 in Claude Code; the Helix Vault multi-chain wallet case was built by GPT-6.3 Astra in Codex. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Mobile Crypto DeFi Swap Wallet App template use?
 Mobile Crypto DeFi Swap Wallet App is a single-page website template tailored for data & metrics and product launches, built with React and Tailwind CSS and micro-interactions, generative / canvas and tactile sound. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.

@@ -12,7 +12,7 @@ Mid-Century Modern Hi-Fi Showroom is a warm, architecturally disciplined design 
 |---|---|
 | Category | [E-commerce & Product Pages](../../README.md#e-commerce--product-pages) |
 | Site type | [E-commerce](../../types/ecommerce.md), [Landing Page](../../types/landing-page.md) |
-| Style | Mid Century, [Retro](../../styles/retro.md), [Warm](../../styles/warm.md) |
+| Style | [Mid Century](../../styles/mid-century.md), [Retro](../../styles/retro.md), [Warm](../../styles/warm.md) |
 | Effects | Tactile Sound, Micro-interactions |
 | Stack | Vite 6 + React 19 + TypeScript + Tailwind CSS v4 + @tailwindcss/vite + lucide-react |
 | Pages | 1 |

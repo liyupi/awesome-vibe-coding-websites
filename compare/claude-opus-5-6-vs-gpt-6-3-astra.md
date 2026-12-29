@@ -1,6 +1,6 @@
 # Claude Opus 5.6 vs GPT-6.3 Astra: same prompt, two websites
 
-> 36 templates built by both Claude Opus 5.6 (Anthropic) and GPT-6.3 Astra (OpenAI) from the identical published prompt. Left: Claude Opus 5.6. Right: GPT-6.3 Astra.
+> 39 templates built by both Claude Opus 5.6 (Anthropic) and GPT-6.3 Astra (OpenAI) from the identical published prompt. Left: Claude Opus 5.6. Right: GPT-6.3 Astra.
 
 [Compare them live on VibeFather →](https://vibefather.ai/compare/claude-opus-5-6-vs-gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare)
 
@@ -97,6 +97,13 @@
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/claude-opus-5-6-vs-gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/boutique-cinema-snack-seat-mini-app/ad6499bd-7720-4e9e-83aa-55c5546d26d2/shot_desktop.8a3dcedbf7.webp" width="100%" alt="Boutique Cinema Snack &amp; Seat Mini-App built by GPT-6.3 Astra"></a><br><sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · Codex</sub></td>
 </tr>
 <tr>
+<td colspan="2"><b><a href="../templates/3d-gaming-desk-setup-builder-studio">3D Gaming Desk Setup Builder Studio</a></b> — <sub>Interactive Three.js creator and gaming desk configurator with sit-stand height, RGB wall wash, and live gear cart.</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://vibefather.ai/compare/claude-opus-5-6-vs-gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/3d-gaming-desk-setup-builder-studio/41dc0783-fd62-4ef7-a245-f44da7a50a88/shot_desktop.78f9de032e.webp" width="100%" alt="3D Gaming Desk Setup Builder Studio built by Claude Opus 5.6"></a><br><sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · Claude Code</sub></td>
+<td width="50%" valign="top"><a href="https://vibefather.ai/compare/claude-opus-5-6-vs-gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/3d-gaming-desk-setup-builder-studio/6d0701b7-7ee5-451a-a2fe-aa1de7675086/shot_desktop.9eb3781acc.webp" width="100%" alt="3D Gaming Desk Setup Builder Studio built by GPT-6.3 Astra"></a><br><sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · Codex</sub></td>
+</tr>
+<tr>
 <td colspan="2"><b><a href="../templates/3d-audiophile-vinyl-turntable-synth">3D Audiophile Vinyl Turntable Synth</a></b> — <sub>Three.js direct-drive turntable &amp; vinyl synth studio with splatter 180g records, damped S-tonearm, platter scratch physics, tube VU.</sub></td>
 </tr>
 <tr>
@@ -123,6 +130,13 @@
 <tr>
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/claude-opus-5-6-vs-gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/clear-aligner-dental-clinic-site/bec89528-6ded-4a8d-9b1c-39c1613dbac1/shot_desktop.4f489e6b37.webp" width="100%" alt="Clear Aligner Dental Clinic Site built by Claude Opus 5.6"></a><br><sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · Claude Code</sub></td>
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/claude-opus-5-6-vs-gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/clear-aligner-dental-clinic-site/2767d9df-7063-4fcd-b0c9-cc26f3942e37/shot_desktop.b205c16e5e.webp" width="100%" alt="Clear Aligner Dental Clinic Site built by GPT-6.3 Astra"></a><br><sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · Codex</sub></td>
+</tr>
+<tr>
+<td colspan="2"><b><a href="../templates/ride-hailing-carpool-mobile-app">Ride-Hailing &amp; Carpool Mobile App</a></b> — <sub>Monochrome obsidian-and-white ride-hailing and carpool mobile app with interactive vector map, fare sheet, and live driver tracking.</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://vibefather.ai/compare/claude-opus-5-6-vs-gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/ride-hailing-carpool-mobile-app/aa0f4e75-a4c1-42ac-840a-63742c0b8f52/shot_desktop.a0d25ca8f3.webp" width="100%" alt="Ride-Hailing &amp; Carpool Mobile App built by Claude Opus 5.6"></a><br><sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · Claude Code</sub></td>
+<td width="50%" valign="top"><a href="https://vibefather.ai/compare/claude-opus-5-6-vs-gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/ride-hailing-carpool-mobile-app/8158aea4-447e-4adf-a3aa-18cba35d28aa/shot_desktop.83874822ad.webp" width="100%" alt="Ride-Hailing &amp; Carpool Mobile App built by GPT-6.3 Astra"></a><br><sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · Codex</sub></td>
 </tr>
 <tr>
 <td colspan="2"><b><a href="../templates/3d-pcb-circuit-board-inspector">3D PCB Circuit Board Inspector</a></b> — <sub>Interactive 3D 4-layer PCB visualizer with immersion-gold traces, stackup explode slider, thermal heatmap and BOM sheet export.</sub></td>
@@ -193,6 +207,13 @@
 <tr>
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/claude-opus-5-6-vs-gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/ev-smart-car-remote-key-mobile-app/84487125-c770-4955-a75a-d760b30593a3/shot_desktop.e8a5ab2411.webp" width="100%" alt="EV Smart Car Remote-Key Mobile App built by Claude Opus 5.6"></a><br><sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · Claude Code</sub></td>
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/claude-opus-5-6-vs-gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/ev-smart-car-remote-key-mobile-app/c9bfee4e-4a8d-44a1-a7c7-abc1d1caa921/shot_desktop.286f0e3b54.webp" width="100%" alt="EV Smart Car Remote-Key Mobile App built by GPT-6.3 Astra"></a><br><sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · Codex</sub></td>
+</tr>
+<tr>
+<td colspan="2"><b><a href="../templates/mobile-crypto-defi-swap-wallet-app">Mobile Crypto DeFi Swap Wallet App</a></b> — <sub>Multi-chain portfolio &amp; instant swap mobile wallet with live routing, privacy mask, and biometric send.</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://vibefather.ai/compare/claude-opus-5-6-vs-gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/mobile-crypto-defi-swap-wallet-app/3a0c6d37-0054-4fcf-b3b6-a44b376c36a5/shot_desktop.66e2207cfa.webp" width="100%" alt="Mobile Crypto DeFi Swap Wallet App built by Claude Opus 5.6"></a><br><sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · Claude Code</sub></td>
+<td width="50%" valign="top"><a href="https://vibefather.ai/compare/claude-opus-5-6-vs-gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/mobile-crypto-defi-swap-wallet-app/4e6248cb-4a14-4f47-9722-baf4a66a99f8/shot_desktop.46835060fa.webp" width="100%" alt="Mobile Crypto DeFi Swap Wallet App built by GPT-6.3 Astra"></a><br><sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · Codex</sub></td>
 </tr>
 <tr>
 <td colspan="2"><b><a href="../templates/solar-system-3d-explainer">Solar System 3D Explainer</a></b> — <sub>Fly through a 3D solar system, flip to true scale and watch the planets vanish into the dark.</sub></td>
