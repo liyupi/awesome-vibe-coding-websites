@@ -132,6 +132,13 @@
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/deepseek-v4-1-flash-vs-kimi-k3-1-pro?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/3d-product-configurator-page/e0043b88-aca0-46c2-ae0e-d76313aee341/shot_desktop.7aacc2c67c.webp" width="100%" alt="3D Product Configurator Page built by Kimi K3.1 Pro"></a><br><sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="12" height="12" alt=""></picture>&nbsp;Kimi K3.1 Pro · Kimi Code</sub></td>
 </tr>
 <tr>
+<td colspan="2"><b><a href="../templates/freelancer-marketplace-homepage">Freelancer Marketplace Homepage</a></b> — <sub>A warm, people-first marketplace with talent search, category filters, and a guided project brief.</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://vibefather.ai/compare/deepseek-v4-1-flash-vs-kimi-k3-1-pro?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/freelancer-marketplace-homepage/93f1909b-c7ec-4d42-8b7e-92686638369d/shot_desktop.aa462ff332.webp" width="100%" alt="Freelancer Marketplace Homepage built by DeepSeek V4.1 Flash"></a><br><sub><img src="https://vibefather.ai/icons/tools/deepseek.svg" width="12" height="12" alt="">&nbsp;DeepSeek V4.1 Flash · DeepSeek Harness</sub></td>
+<td width="50%" valign="top"><a href="https://vibefather.ai/compare/deepseek-v4-1-flash-vs-kimi-k3-1-pro?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/freelancer-marketplace-homepage/5ffef769-18f0-44f5-a7b8-8cc75f349418/shot_desktop.4b1b7e6df1.webp" width="100%" alt="Freelancer Marketplace Homepage built by Kimi K3.1 Pro"></a><br><sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="12" height="12" alt=""></picture>&nbsp;Kimi K3.1 Pro · Kimi Code</sub></td>
+</tr>
+<tr>
 <td colspan="2"><b><a href="../templates/3d-cathedral-light-tour">3D Cathedral Light Tour</a></b> — <sub>Walk through a procedural Gothic nave and reshape its colored daylight, one architectural stop at a time.</sub></td>
 </tr>
 <tr>
@@ -160,32 +167,18 @@
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/deepseek-v4-1-flash-vs-kimi-k3-1-pro?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/food-delivery-app/cf8aaf90-b408-438c-a978-f184b6fafca7/shot_desktop.1dc1f70e07.webp" width="100%" alt="Food Delivery App built by Kimi K3.1 Pro"></a><br><sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="12" height="12" alt=""></picture>&nbsp;Kimi K3.1 Pro · Kimi Code</sub></td>
 </tr>
 <tr>
-<td colspan="2"><b><a href="../templates/campground-and-rv-park-website">Campground and RV Park Website</a></b> — <sub>A campground site with an interactive map, date availability, trails, and reservation requests.</sub></td>
-</tr>
-<tr>
-<td width="50%" valign="top"><a href="https://vibefather.ai/compare/deepseek-v4-1-flash-vs-kimi-k3-1-pro?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/campground-and-rv-park-website/fef956db-4a8d-43e9-bbfc-a0645178511a/shot_desktop.2586743461.webp" width="100%" alt="Campground and RV Park Website built by DeepSeek V4.1 Flash"></a><br><sub><img src="https://vibefather.ai/icons/tools/deepseek.svg" width="12" height="12" alt="">&nbsp;DeepSeek V4.1 Flash · DeepSeek Harness</sub></td>
-<td width="50%" valign="top"><a href="https://vibefather.ai/compare/deepseek-v4-1-flash-vs-kimi-k3-1-pro?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/campground-and-rv-park-website/c63c517c-06cb-4283-b5df-ecbf728a728d/shot_desktop.4865217ea8.webp" width="100%" alt="Campground and RV Park Website built by Kimi K3.1 Pro"></a><br><sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="12" height="12" alt=""></picture>&nbsp;Kimi K3.1 Pro · Kimi Code</sub></td>
-</tr>
-<tr>
-<td colspan="2"><b><a href="../templates/apartment-leasing-website">Apartment Leasing Website</a></b> — <sub>A warm leasing site with live floor-plan filters, clear availability, and simple tour scheduling.</sub></td>
-</tr>
-<tr>
-<td width="50%" valign="top"><a href="https://vibefather.ai/compare/deepseek-v4-1-flash-vs-kimi-k3-1-pro?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/apartment-leasing-website/a8a78feb-6fe2-4d85-95b5-4663751ba32b/shot_desktop.0610c9d9ba.webp" width="100%" alt="Apartment Leasing Website built by DeepSeek V4.1 Flash"></a><br><sub><img src="https://vibefather.ai/icons/tools/deepseek.svg" width="12" height="12" alt="">&nbsp;DeepSeek V4.1 Flash · DeepSeek Harness</sub></td>
-<td width="50%" valign="top"><a href="https://vibefather.ai/compare/deepseek-v4-1-flash-vs-kimi-k3-1-pro?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/apartment-leasing-website/6c7aa740-d2c6-412d-aa7d-6fee8f186b83/shot_desktop.8d9ff17027.webp" width="100%" alt="Apartment Leasing Website built by Kimi K3.1 Pro"></a><br><sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="12" height="12" alt=""></picture>&nbsp;Kimi K3.1 Pro · Kimi Code</sub></td>
-</tr>
-<tr>
-<td colspan="2"><b><a href="../templates/fashion-online-store">Fashion Online Store</a></b> — <sub>Four-page fashion storefront with filterable collections, variant product pages, a cart drawer and a mock checkout.</sub></td>
-</tr>
-<tr>
-<td width="50%" valign="top"><a href="https://vibefather.ai/compare/deepseek-v4-1-flash-vs-kimi-k3-1-pro?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/fashion-online-store/106e7582-2eb4-4e08-8635-cce354cb7848/shot_desktop.d46d1129ac.webp" width="100%" alt="Fashion Online Store built by DeepSeek V4.1 Flash"></a><br><sub><img src="https://vibefather.ai/icons/tools/deepseek.svg" width="12" height="12" alt="">&nbsp;DeepSeek V4.1 Flash · DeepSeek Harness</sub></td>
-<td width="50%" valign="top"><a href="https://vibefather.ai/compare/deepseek-v4-1-flash-vs-kimi-k3-1-pro?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/fashion-online-store/a7891bc5-8e33-464c-9cb7-e96bbab6c73b/shot_desktop.4e4498c931.webp" width="100%" alt="Fashion Online Store built by Kimi K3.1 Pro"></a><br><sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="12" height="12" alt=""></picture>&nbsp;Kimi K3.1 Pro · Kimi Code</sub></td>
-</tr>
-<tr>
 <td colspan="2"><b><a href="../templates/music-streaming-app-with-lyrics">Music Streaming App with Lyrics</a></b> — <sub>A complete listening room with original previews, synchronized lyrics, charts, comments, and a persistent queue.</sub></td>
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/deepseek-v4-1-flash-vs-kimi-k3-1-pro?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/music-streaming-app-with-lyrics/3a80162e-4f64-4ae5-b977-65c0a3e1d648/shot_desktop.95d545c5bc.webp" width="100%" alt="Music Streaming App with Lyrics built by DeepSeek V4.1 Flash"></a><br><sub><img src="https://vibefather.ai/icons/tools/deepseek.svg" width="12" height="12" alt="">&nbsp;DeepSeek V4.1 Flash · DeepSeek Harness</sub></td>
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/deepseek-v4-1-flash-vs-kimi-k3-1-pro?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/music-streaming-app-with-lyrics/61089e68-59ef-473b-8b45-62b8846d9dfd/shot_desktop.821db1147e.webp" width="100%" alt="Music Streaming App with Lyrics built by Kimi K3.1 Pro"></a><br><sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="12" height="12" alt=""></picture>&nbsp;Kimi K3.1 Pro · Kimi Code</sub></td>
+</tr>
+<tr>
+<td colspan="2"><b><a href="../templates/campground-and-rv-park-website">Campground and RV Park Website</a></b> — <sub>A campground site with an interactive map, date availability, trails, and reservation requests.</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://vibefather.ai/compare/deepseek-v4-1-flash-vs-kimi-k3-1-pro?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/campground-and-rv-park-website/fef956db-4a8d-43e9-bbfc-a0645178511a/shot_desktop.2586743461.webp" width="100%" alt="Campground and RV Park Website built by DeepSeek V4.1 Flash"></a><br><sub><img src="https://vibefather.ai/icons/tools/deepseek.svg" width="12" height="12" alt="">&nbsp;DeepSeek V4.1 Flash · DeepSeek Harness</sub></td>
+<td width="50%" valign="top"><a href="https://vibefather.ai/compare/deepseek-v4-1-flash-vs-kimi-k3-1-pro?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/campground-and-rv-park-website/c63c517c-06cb-4283-b5df-ecbf728a728d/shot_desktop.4865217ea8.webp" width="100%" alt="Campground and RV Park Website built by Kimi K3.1 Pro"></a><br><sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="12" height="12" alt=""></picture>&nbsp;Kimi K3.1 Pro · Kimi Code</sub></td>
 </tr>
 <tr>
 <td colspan="2"><b><a href="../templates/single-property-listing-page">Single Property Listing Page</a></b> — <sub>A photo-led listing with room hotspots, a mortgage estimator, and open-house RSVP.</sub></td>
@@ -195,6 +188,13 @@
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/deepseek-v4-1-flash-vs-kimi-k3-1-pro?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/single-property-listing-page/1c450602-4ae5-433b-a46f-6cffc55c8d2b/shot_desktop.664e928b24.webp" width="100%" alt="Single Property Listing Page built by Kimi K3.1 Pro"></a><br><sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="12" height="12" alt=""></picture>&nbsp;Kimi K3.1 Pro · Kimi Code</sub></td>
 </tr>
 <tr>
+<td colspan="2"><b><a href="../templates/apartment-leasing-website">Apartment Leasing Website</a></b> — <sub>A warm leasing site with live floor-plan filters, clear availability, and simple tour scheduling.</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://vibefather.ai/compare/deepseek-v4-1-flash-vs-kimi-k3-1-pro?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/apartment-leasing-website/a8a78feb-6fe2-4d85-95b5-4663751ba32b/shot_desktop.0610c9d9ba.webp" width="100%" alt="Apartment Leasing Website built by DeepSeek V4.1 Flash"></a><br><sub><img src="https://vibefather.ai/icons/tools/deepseek.svg" width="12" height="12" alt="">&nbsp;DeepSeek V4.1 Flash · DeepSeek Harness</sub></td>
+<td width="50%" valign="top"><a href="https://vibefather.ai/compare/deepseek-v4-1-flash-vs-kimi-k3-1-pro?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/apartment-leasing-website/6c7aa740-d2c6-412d-aa7d-6fee8f186b83/shot_desktop.8d9ff17027.webp" width="100%" alt="Apartment Leasing Website built by Kimi K3.1 Pro"></a><br><sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="12" height="12" alt=""></picture>&nbsp;Kimi K3.1 Pro · Kimi Code</sub></td>
+</tr>
+<tr>
 <td colspan="2"><b><a href="../templates/cybersecurity-saas-landing-page">Cybersecurity SaaS Landing Page</a></b> — <sub>A dark security landing page with an animated threat map, product tabs, trust controls, and a demo form.</sub></td>
 </tr>
 <tr>
@@ -202,11 +202,11 @@
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/deepseek-v4-1-flash-vs-kimi-k3-1-pro?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/cybersecurity-saas-landing-page/26d457ce-90e7-418d-847a-7d3a67be9d7d/shot_desktop.a9208b3cfb.webp" width="100%" alt="Cybersecurity SaaS Landing Page built by Kimi K3.1 Pro"></a><br><sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="12" height="12" alt=""></picture>&nbsp;Kimi K3.1 Pro · Kimi Code</sub></td>
 </tr>
 <tr>
-<td colspan="2"><b><a href="../templates/freelancer-marketplace-homepage">Freelancer Marketplace Homepage</a></b> — <sub>A warm, people-first marketplace with talent search, category filters, and a guided project brief.</sub></td>
+<td colspan="2"><b><a href="../templates/fashion-online-store">Fashion Online Store</a></b> — <sub>Four-page fashion storefront with filterable collections, variant product pages, a cart drawer and a mock checkout.</sub></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="https://vibefather.ai/compare/deepseek-v4-1-flash-vs-kimi-k3-1-pro?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/freelancer-marketplace-homepage/93f1909b-c7ec-4d42-8b7e-92686638369d/shot_desktop.aa462ff332.webp" width="100%" alt="Freelancer Marketplace Homepage built by DeepSeek V4.1 Flash"></a><br><sub><img src="https://vibefather.ai/icons/tools/deepseek.svg" width="12" height="12" alt="">&nbsp;DeepSeek V4.1 Flash · DeepSeek Harness</sub></td>
-<td width="50%" valign="top"><a href="https://vibefather.ai/compare/deepseek-v4-1-flash-vs-kimi-k3-1-pro?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/freelancer-marketplace-homepage/5ffef769-18f0-44f5-a7b8-8cc75f349418/shot_desktop.4b1b7e6df1.webp" width="100%" alt="Freelancer Marketplace Homepage built by Kimi K3.1 Pro"></a><br><sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="12" height="12" alt=""></picture>&nbsp;Kimi K3.1 Pro · Kimi Code</sub></td>
+<td width="50%" valign="top"><a href="https://vibefather.ai/compare/deepseek-v4-1-flash-vs-kimi-k3-1-pro?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/fashion-online-store/106e7582-2eb4-4e08-8635-cce354cb7848/shot_desktop.d46d1129ac.webp" width="100%" alt="Fashion Online Store built by DeepSeek V4.1 Flash"></a><br><sub><img src="https://vibefather.ai/icons/tools/deepseek.svg" width="12" height="12" alt="">&nbsp;DeepSeek V4.1 Flash · DeepSeek Harness</sub></td>
+<td width="50%" valign="top"><a href="https://vibefather.ai/compare/deepseek-v4-1-flash-vs-kimi-k3-1-pro?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/fashion-online-store/a7891bc5-8e33-464c-9cb7-e96bbab6c73b/shot_desktop.4e4498c931.webp" width="100%" alt="Fashion Online Store built by Kimi K3.1 Pro"></a><br><sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="12" height="12" alt=""></picture>&nbsp;Kimi K3.1 Pro · Kimi Code</sub></td>
 </tr>
 <tr>
 <td colspan="2"><b><a href="../templates/senior-living-community-website">Senior Living Community Website</a></b> — <sub>A warm, accessible senior living site with care comparisons, floor plans, dining, and tour booking.</sub></td>
@@ -258,18 +258,18 @@
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/deepseek-v4-1-flash-vs-kimi-k3-1-pro?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/fashion-lookbook-website/725dee07-0c9f-4d75-a6f7-8f50d881bec5/shot_desktop.2451396a86.webp" width="100%" alt="Fashion Lookbook Website built by Kimi K3.1 Pro"></a><br><sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="12" height="12" alt=""></picture>&nbsp;Kimi K3.1 Pro · Kimi Code</sub></td>
 </tr>
 <tr>
-<td colspan="2"><b><a href="../templates/startup-pitch-deck-website">Startup Pitch Deck Website</a></b> — <sub>A 12-slide investor deck as a website: keyboard and swipe slides, live charts, presenter notes, PDF print.</sub></td>
-</tr>
-<tr>
-<td width="50%" valign="top"><a href="https://vibefather.ai/compare/deepseek-v4-1-flash-vs-kimi-k3-1-pro?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/startup-pitch-deck-website/4eebe086-da2d-4d44-ae08-a0716dc01894/shot_desktop.ac625097c5.webp" width="100%" alt="Startup Pitch Deck Website built by DeepSeek V4.1 Flash"></a><br><sub><img src="https://vibefather.ai/icons/tools/deepseek.svg" width="12" height="12" alt="">&nbsp;DeepSeek V4.1 Flash · DeepSeek Harness</sub></td>
-<td width="50%" valign="top"><a href="https://vibefather.ai/compare/deepseek-v4-1-flash-vs-kimi-k3-1-pro?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/startup-pitch-deck-website/1627b558-3d4a-41e9-a798-df9ef42543bb/shot_desktop.e7eda9414f.webp" width="100%" alt="Startup Pitch Deck Website built by Kimi K3.1 Pro"></a><br><sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="12" height="12" alt=""></picture>&nbsp;Kimi K3.1 Pro · Kimi Code</sub></td>
-</tr>
-<tr>
 <td colspan="2"><b><a href="../templates/light-beam-lens-puzzle-game">Light Beam Lens Puzzle Game</a></b> — <sub>A calm 3D optics puzzle with twelve handcrafted levels, glowing crystals, and thoughtful controls.</sub></td>
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/deepseek-v4-1-flash-vs-kimi-k3-1-pro?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/light-beam-lens-puzzle-game/df96bbfb-78ca-4475-aece-da2093871b69/shot_desktop.017f681f46.webp" width="100%" alt="Light Beam Lens Puzzle Game built by DeepSeek V4.1 Flash"></a><br><sub><img src="https://vibefather.ai/icons/tools/deepseek.svg" width="12" height="12" alt="">&nbsp;DeepSeek V4.1 Flash · DeepSeek Harness</sub></td>
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/deepseek-v4-1-flash-vs-kimi-k3-1-pro?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/light-beam-lens-puzzle-game/3258c5c0-5ac5-4839-b604-2aacb16b271e/shot_desktop.6005e92553.webp" width="100%" alt="Light Beam Lens Puzzle Game built by Kimi K3.1 Pro"></a><br><sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="12" height="12" alt=""></picture>&nbsp;Kimi K3.1 Pro · Kimi Code</sub></td>
+</tr>
+<tr>
+<td colspan="2"><b><a href="../templates/startup-pitch-deck-website">Startup Pitch Deck Website</a></b> — <sub>A 12-slide investor deck as a website: keyboard and swipe slides, live charts, presenter notes, PDF print.</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://vibefather.ai/compare/deepseek-v4-1-flash-vs-kimi-k3-1-pro?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/startup-pitch-deck-website/4eebe086-da2d-4d44-ae08-a0716dc01894/shot_desktop.ac625097c5.webp" width="100%" alt="Startup Pitch Deck Website built by DeepSeek V4.1 Flash"></a><br><sub><img src="https://vibefather.ai/icons/tools/deepseek.svg" width="12" height="12" alt="">&nbsp;DeepSeek V4.1 Flash · DeepSeek Harness</sub></td>
+<td width="50%" valign="top"><a href="https://vibefather.ai/compare/deepseek-v4-1-flash-vs-kimi-k3-1-pro?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/startup-pitch-deck-website/1627b558-3d4a-41e9-a798-df9ef42543bb/shot_desktop.e7eda9414f.webp" width="100%" alt="Startup Pitch Deck Website built by Kimi K3.1 Pro"></a><br><sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="12" height="12" alt=""></picture>&nbsp;Kimi K3.1 Pro · Kimi Code</sub></td>
 </tr>
 <tr>
 <td colspan="2"><b><a href="../templates/travel-agency-tour-packages-website">Travel Agency Tour Packages Website</a></b> — <sub>Three-page tour operator site with filterable packages, day-by-day itineraries, drawn route maps and booking requests.</sub></td>
@@ -321,6 +321,13 @@
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/deepseek-v4-1-flash-vs-kimi-k3-1-pro?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/team-chat-app-interface/6f8ba19b-242c-4263-8f67-b6780b46fe38/shot_desktop.831034aedc.webp" width="100%" alt="Team Chat App Interface built by Kimi K3.1 Pro"></a><br><sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="12" height="12" alt=""></picture>&nbsp;Kimi K3.1 Pro · Kimi Code</sub></td>
 </tr>
 <tr>
+<td colspan="2"><b><a href="../templates/crypto-wallet-landing-page">Crypto Wallet Landing Page</a></b> — <sub>A precise self-custody wallet page with interactive device mockups and original network icons.</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://vibefather.ai/compare/deepseek-v4-1-flash-vs-kimi-k3-1-pro?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/crypto-wallet-landing-page/2c63b336-f27e-4ce4-b9a0-571c5e6d3e1d/shot_desktop.5909d9219a.webp" width="100%" alt="Crypto Wallet Landing Page built by DeepSeek V4.1 Flash"></a><br><sub><img src="https://vibefather.ai/icons/tools/deepseek.svg" width="12" height="12" alt="">&nbsp;DeepSeek V4.1 Flash · DeepSeek Harness</sub></td>
+<td width="50%" valign="top"><a href="https://vibefather.ai/compare/deepseek-v4-1-flash-vs-kimi-k3-1-pro?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/crypto-wallet-landing-page/95592897-de2f-4a96-8a6b-d33becfd542f/shot_desktop.a43006bc03.webp" width="100%" alt="Crypto Wallet Landing Page built by Kimi K3.1 Pro"></a><br><sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="12" height="12" alt=""></picture>&nbsp;Kimi K3.1 Pro · Kimi Code</sub></td>
+</tr>
+<tr>
 <td colspan="2"><b><a href="../templates/pizza-ordering-website">Pizza Ordering Website</a></b> — <sub>A warm pizzeria menu with a live pizza builder, cart, time slots, and a complete demo order flow.</sub></td>
 </tr>
 <tr>
@@ -347,13 +354,6 @@
 <tr>
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/deepseek-v4-1-flash-vs-kimi-k3-1-pro?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/yacht-charter-website/74ee13d5-b7d3-41a6-8141-d33834efb5c9/shot_desktop.026fe98a90.webp" width="100%" alt="Yacht Charter Website built by DeepSeek V4.1 Flash"></a><br><sub><img src="https://vibefather.ai/icons/tools/deepseek.svg" width="12" height="12" alt="">&nbsp;DeepSeek V4.1 Flash · DeepSeek Harness</sub></td>
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/deepseek-v4-1-flash-vs-kimi-k3-1-pro?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/yacht-charter-website/8ddc6d25-0731-4d65-8622-3c60cf6747c3/shot_desktop.c867d3132a.webp" width="100%" alt="Yacht Charter Website built by Kimi K3.1 Pro"></a><br><sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="12" height="12" alt=""></picture>&nbsp;Kimi K3.1 Pro · Kimi Code</sub></td>
-</tr>
-<tr>
-<td colspan="2"><b><a href="../templates/crypto-wallet-landing-page">Crypto Wallet Landing Page</a></b> — <sub>A precise self-custody wallet page with interactive device mockups and original network icons.</sub></td>
-</tr>
-<tr>
-<td width="50%" valign="top"><a href="https://vibefather.ai/compare/deepseek-v4-1-flash-vs-kimi-k3-1-pro?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/crypto-wallet-landing-page/2c63b336-f27e-4ce4-b9a0-571c5e6d3e1d/shot_desktop.5909d9219a.webp" width="100%" alt="Crypto Wallet Landing Page built by DeepSeek V4.1 Flash"></a><br><sub><img src="https://vibefather.ai/icons/tools/deepseek.svg" width="12" height="12" alt="">&nbsp;DeepSeek V4.1 Flash · DeepSeek Harness</sub></td>
-<td width="50%" valign="top"><a href="https://vibefather.ai/compare/deepseek-v4-1-flash-vs-kimi-k3-1-pro?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/crypto-wallet-landing-page/95592897-de2f-4a96-8a6b-d33becfd542f/shot_desktop.a43006bc03.webp" width="100%" alt="Crypto Wallet Landing Page built by Kimi K3.1 Pro"></a><br><sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="12" height="12" alt=""></picture>&nbsp;Kimi K3.1 Pro · Kimi Code</sub></td>
 </tr>
 <tr>
 <td colspan="2"><b><a href="../templates/jet-engine-interactive-explainer">Jet Engine Interactive Explainer</a></b> — <sub>A scroll-driven 3D turbofan with cutaways, relative rotor speeds, live airflow, and a working throttle.</sub></td>
@@ -482,6 +482,13 @@
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/deepseek-v4-1-flash-vs-kimi-k3-1-pro?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/wedding-photographer-portfolio/09f040b9-49d6-42ad-a218-8a44b36122e3/shot_desktop.bae08354d5.webp" width="100%" alt="Wedding Photographer Portfolio built by Kimi K3.1 Pro"></a><br><sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="12" height="12" alt=""></picture>&nbsp;Kimi K3.1 Pro · Kimi Code</sub></td>
 </tr>
 <tr>
+<td colspan="2"><b><a href="../templates/interactive-product-tour-page">Interactive Product Tour Page</a></b> — <sub>A guided SaaS tour with chapter tabs, interactive hotspots, autoplay, and a polished code-drawn app.</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://vibefather.ai/compare/deepseek-v4-1-flash-vs-kimi-k3-1-pro?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/interactive-product-tour-page/0a196985-8968-4032-bc60-b60ad73c93d6/shot_desktop.be22fbc8c7.webp" width="100%" alt="Interactive Product Tour Page built by DeepSeek V4.1 Flash"></a><br><sub><img src="https://vibefather.ai/icons/tools/deepseek.svg" width="12" height="12" alt="">&nbsp;DeepSeek V4.1 Flash · DeepSeek Harness</sub></td>
+<td width="50%" valign="top"><a href="https://vibefather.ai/compare/deepseek-v4-1-flash-vs-kimi-k3-1-pro?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/interactive-product-tour-page/cf555c73-30a6-4c58-9e37-1c01a352e7dc/shot_desktop.edf943e7fa.webp" width="100%" alt="Interactive Product Tour Page built by Kimi K3.1 Pro"></a><br><sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="12" height="12" alt=""></picture>&nbsp;Kimi K3.1 Pro · Kimi Code</sub></td>
+</tr>
+<tr>
 <td colspan="2"><b><a href="../templates/cozy-isometric-farm-game">Cozy Isometric Farm Game</a></b> — <sub>Grow a tiny garden through gentle days, with every crop and coin saved in your browser.</sub></td>
 </tr>
 <tr>
@@ -501,13 +508,6 @@
 <tr>
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/deepseek-v4-1-flash-vs-kimi-k3-1-pro?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/api-reference-docs-site/e6c5490b-64ce-4ecc-94a1-787dc84d5d24/shot_desktop.c092c1251d.webp" width="100%" alt="API Reference Docs Site built by DeepSeek V4.1 Flash"></a><br><sub><img src="https://vibefather.ai/icons/tools/deepseek.svg" width="12" height="12" alt="">&nbsp;DeepSeek V4.1 Flash · DeepSeek Harness</sub></td>
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/deepseek-v4-1-flash-vs-kimi-k3-1-pro?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/api-reference-docs-site/60d7164d-e8f4-4764-99d4-22aed458a628/shot_desktop.6b143ec509.webp" width="100%" alt="API Reference Docs Site built by Kimi K3.1 Pro"></a><br><sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="12" height="12" alt=""></picture>&nbsp;Kimi K3.1 Pro · Kimi Code</sub></td>
-</tr>
-<tr>
-<td colspan="2"><b><a href="../templates/interactive-product-tour-page">Interactive Product Tour Page</a></b> — <sub>A guided SaaS tour with chapter tabs, interactive hotspots, autoplay, and a polished code-drawn app.</sub></td>
-</tr>
-<tr>
-<td width="50%" valign="top"><a href="https://vibefather.ai/compare/deepseek-v4-1-flash-vs-kimi-k3-1-pro?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/interactive-product-tour-page/0a196985-8968-4032-bc60-b60ad73c93d6/shot_desktop.be22fbc8c7.webp" width="100%" alt="Interactive Product Tour Page built by DeepSeek V4.1 Flash"></a><br><sub><img src="https://vibefather.ai/icons/tools/deepseek.svg" width="12" height="12" alt="">&nbsp;DeepSeek V4.1 Flash · DeepSeek Harness</sub></td>
-<td width="50%" valign="top"><a href="https://vibefather.ai/compare/deepseek-v4-1-flash-vs-kimi-k3-1-pro?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/interactive-product-tour-page/cf555c73-30a6-4c58-9e37-1c01a352e7dc/shot_desktop.edf943e7fa.webp" width="100%" alt="Interactive Product Tour Page built by Kimi K3.1 Pro"></a><br><sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="12" height="12" alt=""></picture>&nbsp;Kimi K3.1 Pro · Kimi Code</sub></td>
 </tr>
 <tr>
 <td colspan="2"><b><a href="../templates/youth-sports-club-website">Youth Sports Club Website</a></b> — <sub>Youth soccer site with fixtures, sortable standings, coaches, fees, registration, and parent information.</sub></td>
@@ -545,6 +545,13 @@
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/deepseek-v4-1-flash-vs-kimi-k3-1-pro?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/ink-wash-mountain-adventure/fd13cc6e-9f38-4665-bfa5-7b9d5de395ed/shot_desktop.187eacb401.webp" width="100%" alt="Ink Wash Mountain Adventure built by Kimi K3.1 Pro"></a><br><sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="12" height="12" alt=""></picture>&nbsp;Kimi K3.1 Pro · Kimi Code</sub></td>
 </tr>
 <tr>
+<td colspan="2"><b><a href="../templates/car-rental-booking-website">Car Rental Booking Website</a></b> — <sub>A polished rental flow with live vehicle filtering, flexible protection options, and transparent pricing.</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://vibefather.ai/compare/deepseek-v4-1-flash-vs-kimi-k3-1-pro?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/car-rental-booking-website/32649a83-3ecf-42d4-8410-1964aec1e57b/shot_desktop.519a55de0a.webp" width="100%" alt="Car Rental Booking Website built by DeepSeek V4.1 Flash"></a><br><sub><img src="https://vibefather.ai/icons/tools/deepseek.svg" width="12" height="12" alt="">&nbsp;DeepSeek V4.1 Flash · DeepSeek Harness</sub></td>
+<td width="50%" valign="top"><a href="https://vibefather.ai/compare/deepseek-v4-1-flash-vs-kimi-k3-1-pro?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/car-rental-booking-website/c9bf72c6-58e7-4ffc-ae9c-baed276cffb0/shot_desktop.d9f3b0ff01.webp" width="100%" alt="Car Rental Booking Website built by Kimi K3.1 Pro"></a><br><sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="12" height="12" alt=""></picture>&nbsp;Kimi K3.1 Pro · Kimi Code</sub></td>
+</tr>
+<tr>
 <td colspan="2"><b><a href="../templates/language-school-website">Language School Website</a></b> — <sub>A warm school website with course filters, a placement quiz, clear tuition, and easy enrollment.</sub></td>
 </tr>
 <tr>
@@ -566,13 +573,6 @@
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/deepseek-v4-1-flash-vs-kimi-k3-1-pro?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/personality-quiz-funnel-page/fb03588a-8416-40f4-bf26-f74ef03467b2/shot_desktop.e8d5202413.webp" width="100%" alt="Personality Quiz Funnel Page built by Kimi K3.1 Pro"></a><br><sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="12" height="12" alt=""></picture>&nbsp;Kimi K3.1 Pro · Kimi Code</sub></td>
 </tr>
 <tr>
-<td colspan="2"><b><a href="../templates/car-rental-booking-website">Car Rental Booking Website</a></b> — <sub>A polished rental flow with live vehicle filtering, flexible protection options, and transparent pricing.</sub></td>
-</tr>
-<tr>
-<td width="50%" valign="top"><a href="https://vibefather.ai/compare/deepseek-v4-1-flash-vs-kimi-k3-1-pro?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/car-rental-booking-website/32649a83-3ecf-42d4-8410-1964aec1e57b/shot_desktop.519a55de0a.webp" width="100%" alt="Car Rental Booking Website built by DeepSeek V4.1 Flash"></a><br><sub><img src="https://vibefather.ai/icons/tools/deepseek.svg" width="12" height="12" alt="">&nbsp;DeepSeek V4.1 Flash · DeepSeek Harness</sub></td>
-<td width="50%" valign="top"><a href="https://vibefather.ai/compare/deepseek-v4-1-flash-vs-kimi-k3-1-pro?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/car-rental-booking-website/c9bf72c6-58e7-4ffc-ae9c-baed276cffb0/shot_desktop.d9f3b0ff01.webp" width="100%" alt="Car Rental Booking Website built by Kimi K3.1 Pro"></a><br><sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="12" height="12" alt=""></picture>&nbsp;Kimi K3.1 Pro · Kimi Code</sub></td>
-</tr>
-<tr>
 <td colspan="2"><b><a href="../templates/live-shopping-stream-page">Live Shopping Stream Page</a></b> — <sub>A cinematic live-shopping simulation with timed products, audience chat, coupons and a working cart.</sub></td>
 </tr>
 <tr>
@@ -587,18 +587,18 @@
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/deepseek-v4-1-flash-vs-kimi-k3-1-pro?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/movie-rating-community/d8c2b3ba-0102-4aef-8833-dfb297b8ccf1/shot_desktop.219ae68ae8.webp" width="100%" alt="Movie Rating Community built by Kimi K3.1 Pro"></a><br><sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="12" height="12" alt=""></picture>&nbsp;Kimi K3.1 Pro · Kimi Code</sub></td>
 </tr>
 <tr>
-<td colspan="2"><b><a href="../templates/dance-studio-website">Dance Studio Website</a></b> — <sub>Dance studio site with class filters, instructor profiles, a recital countdown and free-trial booking.</sub></td>
-</tr>
-<tr>
-<td width="50%" valign="top"><a href="https://vibefather.ai/compare/deepseek-v4-1-flash-vs-kimi-k3-1-pro?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/dance-studio-website/23d6d009-9d81-486b-ba29-ee7a32de3b74/shot_desktop.2ed26b7759.webp" width="100%" alt="Dance Studio Website built by DeepSeek V4.1 Flash"></a><br><sub><img src="https://vibefather.ai/icons/tools/deepseek.svg" width="12" height="12" alt="">&nbsp;DeepSeek V4.1 Flash · DeepSeek Harness</sub></td>
-<td width="50%" valign="top"><a href="https://vibefather.ai/compare/deepseek-v4-1-flash-vs-kimi-k3-1-pro?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/dance-studio-website/c35c18f8-548e-436f-b6b3-fd7bbc152715/shot_desktop.ecf31bec48.webp" width="100%" alt="Dance Studio Website built by Kimi K3.1 Pro"></a><br><sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="12" height="12" alt=""></picture>&nbsp;Kimi K3.1 Pro · Kimi Code</sub></td>
-</tr>
-<tr>
 <td colspan="2"><b><a href="../templates/lo-fi-room-ambience-mixer">Lo-fi Room Ambience Mixer</a></b> — <sub>Mix rain, fire, café murmur, vinyl, and birds in a cozy room that responds to every slider.</sub></td>
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/deepseek-v4-1-flash-vs-kimi-k3-1-pro?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/lo-fi-room-ambience-mixer/63de01d9-a617-4e92-b432-4eb70e7526ce/shot_desktop.e440a2b06a.webp" width="100%" alt="Lo-fi Room Ambience Mixer built by DeepSeek V4.1 Flash"></a><br><sub><img src="https://vibefather.ai/icons/tools/deepseek.svg" width="12" height="12" alt="">&nbsp;DeepSeek V4.1 Flash · DeepSeek Harness</sub></td>
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/deepseek-v4-1-flash-vs-kimi-k3-1-pro?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/lo-fi-room-ambience-mixer/7dc34230-9e80-4337-96e3-88603926f8bf/shot_desktop.a1f2d94a10.webp" width="100%" alt="Lo-fi Room Ambience Mixer built by Kimi K3.1 Pro"></a><br><sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="12" height="12" alt=""></picture>&nbsp;Kimi K3.1 Pro · Kimi Code</sub></td>
+</tr>
+<tr>
+<td colspan="2"><b><a href="../templates/dance-studio-website">Dance Studio Website</a></b> — <sub>Dance studio site with class filters, instructor profiles, a recital countdown and free-trial booking.</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://vibefather.ai/compare/deepseek-v4-1-flash-vs-kimi-k3-1-pro?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/dance-studio-website/23d6d009-9d81-486b-ba29-ee7a32de3b74/shot_desktop.2ed26b7759.webp" width="100%" alt="Dance Studio Website built by DeepSeek V4.1 Flash"></a><br><sub><img src="https://vibefather.ai/icons/tools/deepseek.svg" width="12" height="12" alt="">&nbsp;DeepSeek V4.1 Flash · DeepSeek Harness</sub></td>
+<td width="50%" valign="top"><a href="https://vibefather.ai/compare/deepseek-v4-1-flash-vs-kimi-k3-1-pro?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/dance-studio-website/c35c18f8-548e-436f-b6b3-fd7bbc152715/shot_desktop.ecf31bec48.webp" width="100%" alt="Dance Studio Website built by Kimi K3.1 Pro"></a><br><sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="12" height="12" alt=""></picture>&nbsp;Kimi K3.1 Pro · Kimi Code</sub></td>
 </tr>
 <tr>
 <td colspan="2"><b><a href="../templates/constellation-story-map">Constellation Story Map</a></b> — <sub>Drag through an illustrated night, trace old myths, and connect a constellation of your own.</sub></td>

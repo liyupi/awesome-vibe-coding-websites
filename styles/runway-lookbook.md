@@ -21,24 +21,24 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/3d-luxury-yacht-charter-deck-explorer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/3d-luxury-yacht-charter-deck-explorer/c4222404-3cbc-4891-b385-b946f7f5e125/shot_desktop.9886d8d00f.webp" width="100%" alt="3D Luxury Yacht Charter Deck Explorer website template — live demo built by Claude Opus 5.6 and GPT-6.3 Astra"></a><br>
+<b><a href="../templates/3d-luxury-yacht-charter-deck-explorer">3D Luxury Yacht Charter Deck Explorer</a></b> <sup>PRO</sup><br>
+<sub>Interactive Three.js 3D sailing catamaran deck explorer with live ocean shader, lighting modes &amp; Mediterranean charter configurator.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <a href="https://vibefather.ai/templates/3d-luxury-yacht-charter-deck-explorer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/3d-luxury-yacht-charter-deck-explorer/prompt.md">Prompt</a></sub>
+</td>
+<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/private-aviation-jet-charter-booking?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/private-aviation-jet-charter-booking/b05549ab-6ac6-4dab-8e19-2697ad757f93/shot_desktop.2d0443424e.webp" width="100%" alt="Private Aviation Jet Charter Booking website template — live demo built by GPT-6.3 Astra"></a><br>
 <b><a href="../templates/private-aviation-jet-charter-booking">Private Aviation Jet Charter Booking</a></b> <sup>PRO</sup><br>
 <sub>Dark editorial private jet charter site with vector route planner, cabin seating blueprints, and empty-leg desk.</sub><br>
 <sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <a href="https://vibefather.ai/templates/private-aviation-jet-charter-booking?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/private-aviation-jet-charter-booking/prompt.md">Prompt</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/indie-film-festival-seat-booking-site?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/indie-film-festival-seat-booking-site/e48efa6f-f30b-4b84-b1c3-7de11e08cc27/shot_desktop.72d6482ebe.webp" width="100%" alt="Indie Film Festival Seat Booking Site website template — live demo built by Claude Opus 5.6"></a><br>
 <b><a href="../templates/indie-film-festival-seat-booking-site">Indie Film Festival Seat Booking Site</a></b> <sup>PRO</sup><br>
 <sub>Runway-lookbook cinema festival site with 4-venue timetable, interactive theater seat map, and collectible pass.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/indie-film-festival-seat-booking-site?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/indie-film-festival-seat-booking-site/prompt.md">Prompt</a></sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/3d-luxury-yacht-charter-deck-explorer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/3d-luxury-yacht-charter-deck-explorer/c4222404-3cbc-4891-b385-b946f7f5e125/shot_desktop.9886d8d00f.webp" width="100%" alt="3D Luxury Yacht Charter Deck Explorer website template — live demo built by Claude Opus 5.6 and GPT-6.3 Astra"></a><br>
-<b><a href="../templates/3d-luxury-yacht-charter-deck-explorer">3D Luxury Yacht Charter Deck Explorer</a></b> <sup>PRO</sup><br>
-<sub>Interactive Three.js 3D sailing catamaran deck explorer with live ocean shader, lighting modes &amp; Mediterranean charter configurator.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <a href="https://vibefather.ai/templates/3d-luxury-yacht-charter-deck-explorer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/3d-luxury-yacht-charter-deck-explorer/prompt.md">Prompt</a></sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/interactive-16x9-agency-proposal-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/interactive-16x9-agency-proposal-deck/8284b4aa-2fd6-481e-be52-23f3b45e18f3/shot_desktop.5162cee476.webp" width="100%" alt="Interactive 16x9 Agency Proposal Deck website template — live demo built by GPT-6.3 Astra"></a><br>

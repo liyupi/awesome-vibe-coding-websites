@@ -49,24 +49,24 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/3d-gaming-desk-setup-builder-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/3d-gaming-desk-setup-builder-studio/41dc0783-fd62-4ef7-a245-f44da7a50a88/shot_desktop.78f9de032e.webp" width="100%" alt="3D Gaming Desk Setup Builder Studio website template — live demo built by Claude Opus 5.6 and GPT-6.3 Astra"></a><br>
+<b><a href="../templates/3d-gaming-desk-setup-builder-studio">3D Gaming Desk Setup Builder Studio</a></b> <sup>PRO</sup><br>
+<sub>Interactive Three.js creator and gaming desk configurator with sit-stand height, RGB wall wash, and live gear cart.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <a href="https://vibefather.ai/templates/3d-gaming-desk-setup-builder-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/3d-gaming-desk-setup-builder-studio/prompt.md">Prompt</a></sub>
+</td>
+<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/zero-trust-api-gateway-security-saas?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/zero-trust-api-gateway-security-saas/5fc7ca88-ffde-4c23-b41a-550e6629de8f/shot_desktop.7a42d8a399.webp" width="100%" alt="Zero Trust API Gateway Security SaaS website template — live demo built by GPT-6.3 Astra"></a><br>
 <b><a href="../templates/zero-trust-api-gateway-security-saas">Zero Trust API Gateway Security SaaS</a></b> <sup>PRO</sup><br>
 <sub>Tactical dark zero-trust API gateway site with live threat-inspection console, WAF toggles, and policy workbench.</sub><br>
 <sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <a href="https://vibefather.ai/templates/zero-trust-api-gateway-security-saas?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/zero-trust-api-gateway-security-saas/prompt.md">Prompt</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/go-kart-racing-track-pass-mini-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/go-kart-racing-track-pass-mini-app/19f23986-498c-45e2-b4e6-600464da365f/shot_desktop.b4bb4871d9.webp" width="100%" alt="Go-Kart Racing Track Pass Mini-App website template — live demo built by Claude Opus 5.6"></a><br>
 <b><a href="../templates/go-kart-racing-track-pass-mini-app">Go-Kart Racing Track Pass Mini-App</a></b> <sup>PRO</sup><br>
 <sub>Dark electric go-kart mini-app with SVG corner telemetry map, heat booking, PB delta leaderboard, and group pass.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/go-kart-racing-track-pass-mini-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/go-kart-racing-track-pass-mini-app/prompt.md">Prompt</a></sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/3d-gaming-desk-setup-builder-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/3d-gaming-desk-setup-builder-studio/41dc0783-fd62-4ef7-a245-f44da7a50a88/shot_desktop.78f9de032e.webp" width="100%" alt="3D Gaming Desk Setup Builder Studio website template — live demo built by Claude Opus 5.6 and GPT-6.3 Astra"></a><br>
-<b><a href="../templates/3d-gaming-desk-setup-builder-studio">3D Gaming Desk Setup Builder Studio</a></b> <sup>PRO</sup><br>
-<sub>Interactive Three.js creator and gaming desk configurator with sit-stand height, RGB wall wash, and live gear cart.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <a href="https://vibefather.ai/templates/3d-gaming-desk-setup-builder-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/3d-gaming-desk-setup-builder-studio/prompt.md">Prompt</a></sub>
 </td>
 </tr>
 </table>

@@ -13,24 +13,24 @@
 <sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="12" height="12" alt=""></picture>&nbsp;Kimi K3.1 Pro · <a href="https://vibefather.ai/templates/nonprofit-impact-fundraising-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/nonprofit-impact-fundraising-deck/prompt.md">Prompt</a></sub>
 </td>
 <td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/biophilic-conservatory-eco-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/biophilic-conservatory-eco-studio/8fc5f69f-94d5-4138-9b4b-6fd2b6c032ca/shot_desktop.27a4ff2777.webp" width="100%" alt="Biophilic Conservatory Eco Studio website template — live demo built by Claude Opus 5.6"></a><br>
+<b><a href="../templates/biophilic-conservatory-eco-studio">Biophilic Conservatory Eco Studio</a></b><br>
+<sub>Sunlit living-architecture studio with dappled leaf-shadow light, organic arches, live biome planner, and raindrop audio.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/biophilic-conservatory-eco-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/biophilic-conservatory-eco-studio/prompt.md">Prompt</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/solarpunk-botanical-microgrid-specimen?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/solarpunk-botanical-microgrid-specimen/b695d532-1962-4c4a-a976-8a18642ac049/shot_desktop.d3a59bbb96.webp" width="100%" alt="Solarpunk Botanical Microgrid Specimen website template — live demo built by Claude Opus 5.6"></a><br>
 <b><a href="../templates/solarpunk-botanical-microgrid-specimen">Solarpunk Botanical Microgrid Specimen</a></b><br>
 <sub>Eco-futurist Solarpunk commons specimen with Art Nouveau botanical arches, live weather microgrid simulator, and harvest calendar.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/solarpunk-botanical-microgrid-specimen?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/solarpunk-botanical-microgrid-specimen/prompt.md">Prompt</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/watercolor-botanical-atelier-site?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/watercolor-botanical-atelier-site/bf2fe140-d22d-4b0d-a457-096dbda53eda/shot_desktop.7eb832328c.webp" width="100%" alt="Watercolor Botanical Atelier Site website template — live demo built by Claude Opus 5.6"></a><br>
 <b><a href="../templates/watercolor-botanical-atelier-site">Watercolor Botanical Atelier Site</a></b><br>
 <sub>Wet-on-wet botanical watercolor atelier with Canvas pigment blooms, SVG wash edges, live stationery studio, and harp audio.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/watercolor-botanical-atelier-site?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/watercolor-botanical-atelier-site/prompt.md">Prompt</a></sub>
-</td>
-<td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/biophilic-conservatory-eco-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/biophilic-conservatory-eco-studio/8fc5f69f-94d5-4138-9b4b-6fd2b6c032ca/shot_desktop.27a4ff2777.webp" width="100%" alt="Biophilic Conservatory Eco Studio website template — live demo built by Claude Opus 5.6"></a><br>
-<b><a href="../templates/biophilic-conservatory-eco-studio">Biophilic Conservatory Eco Studio</a></b><br>
-<sub>Sunlit living-architecture studio with dappled leaf-shadow light, organic arches, live biome planner, and raindrop audio.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/biophilic-conservatory-eco-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/biophilic-conservatory-eco-studio/prompt.md">Prompt</a></sub>
 </td>
 </tr>
 <tr>

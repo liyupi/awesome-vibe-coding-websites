@@ -2,7 +2,7 @@
 
 > Restaurants, cafes, hotels, tours and places people book.
 
-**24 original website templates**, each with a live demo, the exact prompt and a `DESIGN.md`. [Browse them live on VibeFather →](https://vibefather.ai/templates?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=cat-food-travel) · [简体中文](food-travel.zh-CN.md)
+**25 original website templates**, each with a live demo, the exact prompt and a `DESIGN.md`. [Browse them live on VibeFather →](https://vibefather.ai/templates?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=cat-food-travel) · [简体中文](food-travel.zh-CN.md)
 
 <table>
 <tr>
@@ -35,16 +35,16 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/nordic-wooden-clinker-boatyard-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=cat-food-travel"><img src="https://media.vibefather.ai/t/nordic-wooden-clinker-boatyard-deck/89c84ca4-7141-4520-a249-4526af3a0d16/shot_desktop.2467e4170a.webp" width="100%" alt="Nordic Wooden Clinker Boatyard Deck website template — live demo built by GPT-6.2 Sol and Gemini 4 Neon"></a><br>
-<b><a href="../templates/nordic-wooden-clinker-boatyard-deck">Nordic Wooden Clinker Boatyard Deck</a></b> <sup>PRO</sup><br>
-<sub>Real-photo 16:9 Nordic clinker oak boatyard heritage deck with interactive lapstrake hull curves and custom commission budgeter.</sub><br>
-<sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.2 Sol · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/nordic-wooden-clinker-boatyard-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=cat-food-travel">Live demo</a> · <a href="../templates/nordic-wooden-clinker-boatyard-deck/prompt.md">Prompt</a></sub>
-</td>
-<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/chalkboard-cafe-studio-menu?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=cat-food-travel"><img src="https://media.vibefather.ai/t/chalkboard-cafe-studio-menu/ece41522-b588-47e6-ada2-ae86e3c01e4b/shot_desktop.7e6437bc89.webp" width="100%" alt="Chalkboard Cafe &amp; Studio Menu website template — live demo built by Claude Opus 5.6"></a><br>
 <b><a href="../templates/chalkboard-cafe-studio-menu">Chalkboard Cafe &amp; Studio Menu</a></b><br>
 <sub>Tactile matte slate bakery and espresso menu with pastel chalk art, live order slip, and chalk-doodle wall.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/chalkboard-cafe-studio-menu?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=cat-food-travel">Live demo</a> · <a href="../templates/chalkboard-cafe-studio-menu/prompt.md">Prompt</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/nordic-wooden-clinker-boatyard-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=cat-food-travel"><img src="https://media.vibefather.ai/t/nordic-wooden-clinker-boatyard-deck/89c84ca4-7141-4520-a249-4526af3a0d16/shot_desktop.2467e4170a.webp" width="100%" alt="Nordic Wooden Clinker Boatyard Deck website template — live demo built by GPT-6.2 Sol and Gemini 4 Neon"></a><br>
+<b><a href="../templates/nordic-wooden-clinker-boatyard-deck">Nordic Wooden Clinker Boatyard Deck</a></b> <sup>PRO</sup><br>
+<sub>Real-photo 16:9 Nordic clinker oak boatyard heritage deck with interactive lapstrake hull curves and custom commission budgeter.</sub><br>
+<sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.2 Sol · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/nordic-wooden-clinker-boatyard-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=cat-food-travel">Live demo</a> · <a href="../templates/nordic-wooden-clinker-boatyard-deck/prompt.md">Prompt</a></sub>
 </td>
 </tr>
 <tr>
@@ -69,18 +69,18 @@
 <sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="12" height="12" alt=""></picture>&nbsp;Kimi K3.1 Pro · <img src="https://vibefather.ai/icons/tools/deepseek.svg" width="12" height="12" alt="">&nbsp;DeepSeek V4.1 Flash · <a href="https://vibefather.ai/templates/ski-resort-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=cat-food-travel">Live demo</a> · <a href="../templates/ski-resort-website/prompt.md">Prompt</a></sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/gelato-shop-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=cat-food-travel"><img src="https://media.vibefather.ai/t/gelato-shop-website/2d868fd9-c951-4da6-8dff-195dda1677dd/shot_desktop.6d2bed276f.webp" width="100%" alt="Gelato Shop Website website template — live demo built by DeepSeek V4.1 Flash and GLM-5.3"></a><br>
-<b><a href="../templates/gelato-shop-website">Gelato Shop Website</a></b><br>
-<sub>A pastel gelato shop site with a flavor wall, dietary filters and a build-a-cup SVG configurator.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/deepseek.svg" width="12" height="12" alt="">&nbsp;DeepSeek V4.1 Flash · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.3 · <a href="https://vibefather.ai/templates/gelato-shop-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=cat-food-travel">Live demo</a> · <a href="../templates/gelato-shop-website/prompt.md">Prompt</a></sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/campground-and-rv-park-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=cat-food-travel"><img src="https://media.vibefather.ai/t/campground-and-rv-park-website/c63c517c-06cb-4283-b5df-ecbf728a728d/shot_desktop.4865217ea8.webp" width="100%" alt="Campground and RV Park Website website template — live demo built by Kimi K3.1 Pro and DeepSeek V4.1 Flash"></a><br>
 <b><a href="../templates/campground-and-rv-park-website">Campground and RV Park Website</a></b><br>
 <sub>A campground site with an interactive map, date availability, trails, and reservation requests.</sub><br>
 <sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="12" height="12" alt=""></picture>&nbsp;Kimi K3.1 Pro · <img src="https://vibefather.ai/icons/tools/deepseek.svg" width="12" height="12" alt="">&nbsp;DeepSeek V4.1 Flash · <a href="https://vibefather.ai/templates/campground-and-rv-park-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=cat-food-travel">Live demo</a> · <a href="../templates/campground-and-rv-park-website/prompt.md">Prompt</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/gelato-shop-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=cat-food-travel"><img src="https://media.vibefather.ai/t/gelato-shop-website/2d868fd9-c951-4da6-8dff-195dda1677dd/shot_desktop.6d2bed276f.webp" width="100%" alt="Gelato Shop Website website template — live demo built by DeepSeek V4.1 Flash and GLM-5.3"></a><br>
+<b><a href="../templates/gelato-shop-website">Gelato Shop Website</a></b><br>
+<sub>A pastel gelato shop site with a flavor wall, dietary filters and a build-a-cup SVG configurator.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/deepseek.svg" width="12" height="12" alt="">&nbsp;DeepSeek V4.1 Flash · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.3 · <a href="https://vibefather.ai/templates/gelato-shop-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=cat-food-travel">Live demo</a> · <a href="../templates/gelato-shop-website/prompt.md">Prompt</a></sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/editorial-restaurant-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=cat-food-travel"><img src="https://media.vibefather.ai/t/larder/f00ec6bf-1927-4e03-af39-033d97a6118e/shot_desktop.d0d5c59e88.webp" width="100%" alt="Editorial Restaurant Website website template — live demo built by Claude Opus 5.5"></a><br>
@@ -174,6 +174,12 @@
 </td>
 </tr>
 </table>
+
+### More
+
+| Template | What it is | Built with | |
+|---|---|---|---|
+| [New Year Hotel Rooftop Booking Site](../templates/new-year-hotel-rooftop-countdown-booking) <sup>PRO</sup> | Luxury rooftop New Year gala booking site with interactive SVG floorplan, sightlines, tasting menus, and 2x PNG QR passes. | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture> GPT-6.3 Astra | [Live demo](https://vibefather.ai/templates/new-year-hotel-rooftop-countdown-booking?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=cat-food-travel) · [Prompt](../templates/new-year-hotel-rooftop-countdown-booking/prompt.md) |
 
 ---
 

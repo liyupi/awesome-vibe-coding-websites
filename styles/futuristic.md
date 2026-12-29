@@ -2,7 +2,7 @@
 
 > 
 
-6 templates, each with a live demo, the exact prompt and a DESIGN.md. [See them live on VibeFather →](https://vibefather.ai/tags/futuristic?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles)
+8 templates, each with a live demo, the exact prompt and a DESIGN.md. [See them live on VibeFather →](https://vibefather.ai/tags/futuristic?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles)
 
 <table>
 <tr>
@@ -45,6 +45,20 @@
 <b><a href="../templates/thermal-infrared-optics-lab">Thermal Infrared Optics Lab</a></b> <sup>PRO</sup><br>
 <sub>Infrared thermography optics lab with real-time Canvas heat plumes, calibrated Kelvin scale, switchable palettes, and sonar audio.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/thermal-infrared-optics-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/thermal-infrared-optics-lab/prompt.md">Prompt</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/3d-singapore-marina-bay-new-year-cinema?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/3d-singapore-marina-bay-new-year-cinema/a537a9ef-e49c-4743-a37b-8ea99a9e1085/shot_desktop.2aef3197ff.webp" width="100%" alt="3D Singapore Marina Bay New Year Cinema website template — live demo built by GPT-6.3 Astra"></a><br>
+<b><a href="../templates/3d-singapore-marina-bay-new-year-cinema">3D Singapore Marina Bay New Year Cinema</a></b> <sup>PRO</sup><br>
+<sub>Three.js 3D Marina Bay sky-garden skyline, floating wish spheres, laser-fountain countdown, audio &amp; export.</sub><br>
+<sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <a href="https://vibefather.ai/templates/3d-singapore-marina-bay-new-year-cinema?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/3d-singapore-marina-bay-new-year-cinema/prompt.md">Prompt</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/3d-dubai-burj-skyline-laser-new-year?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/3d-dubai-burj-skyline-laser-new-year/f33baba3-bb25-4668-bb90-0ebb0e7ff52c/shot_desktop.b77d8109c4.webp" width="100%" alt="3D Dubai-Skyline Laser New Year Show website template — live demo built by GPT-6.3 Astra"></a><br>
+<b><a href="../templates/3d-dubai-burj-skyline-laser-new-year">3D Dubai-Skyline Laser New Year Show</a></b> <sup>PRO</sup><br>
+<sub>Three.js 3D supertall glass spire LED facade, sky lasers, dancing fountains, countdown, audio, and export.</sub><br>
+<sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <a href="https://vibefather.ai/templates/3d-dubai-burj-skyline-laser-new-year?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/3d-dubai-burj-skyline-laser-new-year/prompt.md">Prompt</a></sub>
 </td>
 </tr>
 </table>

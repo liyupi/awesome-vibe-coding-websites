@@ -111,6 +111,13 @@
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/glm-5-4-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/cinematic-scroll-product-story/4a1b05a9-8953-4ec9-b7c3-ee56ab3ac47d/shot_desktop.52ed86bd78.webp" width="100%" alt="Cinematic Scroll Product Story built by MiniMax M4"></a><br><sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · MiniMax Code</sub></td>
 </tr>
 <tr>
+<td colspan="2"><b><a href="../templates/interactive-3d-globe-travel-journal">Interactive 3D Globe Travel Journal</a></b> — <sub>A travel writer's journal where routes arc across a dotted 3D globe as readers scroll from stop to stop.</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://vibefather.ai/compare/glm-5-4-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/interactive-3d-globe-travel-journal/46b05adf-8cfa-4195-b069-115835103813/shot_desktop.0f4d5d8e35.webp" width="100%" alt="Interactive 3D Globe Travel Journal built by GLM-5.4"></a><br><sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.4 · ZCode</sub></td>
+<td width="50%" valign="top"><a href="https://vibefather.ai/compare/glm-5-4-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/interactive-3d-globe-travel-journal/88f653ff-2923-4a3a-8542-a9bbe3a3d703/shot_desktop.0cb7955b68.webp" width="100%" alt="Interactive 3D Globe Travel Journal built by MiniMax M4"></a><br><sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · MiniMax Code</sub></td>
+</tr>
+<tr>
 <td colspan="2"><b><a href="../templates/architectural-stone-quarry-studio">Architectural Stone Quarry Studio</a></b> — <sub>Monolithic marble, travertine, and basalt quarry showcase with interactive surface finish comparator and architect sample crate.</sub></td>
 </tr>
 <tr>
@@ -123,13 +130,6 @@
 <tr>
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/glm-5-4-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/lever-espresso-machine-atelier/bf2a498f-590c-4efb-9775-84bbb30c5dd7/shot_desktop.384f40e790.webp" width="100%" alt="Lever Espresso Machine Atelier built by GLM-5.4"></a><br><sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.4 · ZCode</sub></td>
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/glm-5-4-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/lever-espresso-machine-atelier/449b2937-b035-4b4f-971b-4effa84f0a79/shot_desktop.bf0038fd14.webp" width="100%" alt="Lever Espresso Machine Atelier built by MiniMax M4"></a><br><sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · MiniMax Code</sub></td>
-</tr>
-<tr>
-<td colspan="2"><b><a href="../templates/interactive-3d-globe-travel-journal">Interactive 3D Globe Travel Journal</a></b> — <sub>A travel writer's journal where routes arc across a dotted 3D globe as readers scroll from stop to stop.</sub></td>
-</tr>
-<tr>
-<td width="50%" valign="top"><a href="https://vibefather.ai/compare/glm-5-4-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/interactive-3d-globe-travel-journal/46b05adf-8cfa-4195-b069-115835103813/shot_desktop.0f4d5d8e35.webp" width="100%" alt="Interactive 3D Globe Travel Journal built by GLM-5.4"></a><br><sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.4 · ZCode</sub></td>
-<td width="50%" valign="top"><a href="https://vibefather.ai/compare/glm-5-4-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/interactive-3d-globe-travel-journal/88f653ff-2923-4a3a-8542-a9bbe3a3d703/shot_desktop.0cb7955b68.webp" width="100%" alt="Interactive 3D Globe Travel Journal built by MiniMax M4"></a><br><sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · MiniMax Code</sub></td>
 </tr>
 <tr>
 <td colspan="2"><b><a href="../templates/horn-speaker-tube-audio-atelier">Horn Speaker &amp; Tube Audio Atelier</a></b> — <sub>Hand-laminated birch acoustic horn speakers and 300B tube amps with twilight photography and live SVG room acoustics studio.</sub></td>

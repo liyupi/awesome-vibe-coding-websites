@@ -2,7 +2,7 @@
 
 > 
 
-4 templates, each with a live demo, the exact prompt and a DESIGN.md. [See them live on VibeFather →](https://vibefather.ai/tags/architectural?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles)
+5 templates, each with a live demo, the exact prompt and a DESIGN.md. [See them live on VibeFather →](https://vibefather.ai/tags/architectural?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles)
 
 <table>
 <tr>
@@ -26,6 +26,14 @@
 <sub>Geometric folded-surface architecture and acoustic origami-panel studio with a live Miura-ori crease-fold daylight simulator.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/origami-fold-architectural-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/origami-fold-architectural-studio/prompt.md">Prompt</a></sub>
 </td>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/3d-year-in-review-memory-museum?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/3d-year-in-review-memory-museum/f19c1718-1a1c-45b2-a54b-7eab3a2b3d7b/shot_desktop.8426e5eec2.webp" width="100%" alt="3D Year in Review Memory Museum website template — live demo built by GPT-6.3 Astra"></a><br>
+<b><a href="../templates/3d-year-in-review-memory-museum">3D Year in Review Memory Museum</a></b> <sup>PRO</sup><br>
+<sub>Walkable Three.js travertine &amp; glass 12-month memory museum with custom art, brass plaques, audio, and export.</sub><br>
+<sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <a href="https://vibefather.ai/templates/3d-year-in-review-memory-museum?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/3d-year-in-review-memory-museum/prompt.md">Prompt</a></sub>
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/3d-architectural-pergola-patio-builder?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/3d-architectural-pergola-patio-builder/d6057767-e6ab-4448-85a7-eda9f4ea6d67/shot_desktop.7e6270579a.webp" width="100%" alt="3D Architectural Pergola Patio Builder website template — live demo built by Claude Opus 5.6"></a><br>
 <b><a href="../templates/3d-architectural-pergola-patio-builder">3D Architectural Pergola Patio Builder</a></b> <sup>PRO</sup><br>

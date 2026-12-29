@@ -2,7 +2,7 @@
 
 > Blogs and publications: article lists, readable long-form typography, tags and author pages.
 
-17 templates, each with a live demo, the exact prompt and a DESIGN.md. [See them live on VibeFather →](https://vibefather.ai/tags/blog?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types)
+18 templates, each with a live demo, the exact prompt and a DESIGN.md. [See them live on VibeFather →](https://vibefather.ai/tags/blog?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types)
 
 <table>
 <tr>
@@ -123,6 +123,12 @@
 <b><a href="../templates/editorial-documentary-podcast-network">Editorial Documentary Podcast Network</a></b> <sup>PRO</sup><br>
 <sub>Warm archival podcast network with live Web Audio player, synced transcript, show catalog, and editions.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/editorial-documentary-podcast-network?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/editorial-documentary-podcast-network/prompt.md">Prompt</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/new-year-editorial-digital-desk-magazine?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/new-year-editorial-digital-desk-magazine/c2e3be4d-17dd-43b2-9b3d-e85108d98159/shot_desktop.5dfddee7f6.webp" width="100%" alt="New Year Editorial Digital Desk Magazine website template — live demo built by Claude Opus 5.6"></a><br>
+<b><a href="../templates/new-year-editorial-digital-desk-magazine">New Year Editorial Digital Desk Magazine</a></b> <sup>PRO</sup><br>
+<sub>Museum-grade inaugural New Year digital almanac with gold-foil cover, margin notes, SVG plates, and print monograph mode.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/new-year-editorial-digital-desk-magazine?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/new-year-editorial-digital-desk-magazine/prompt.md">Prompt</a></sub>
 </td>
 </tr>
 </table>

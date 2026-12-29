@@ -17,7 +17,7 @@ To adapt it, replace the values in one content file: names, figures, chapter cla
 | | |
 |---|---|
 | Category | [Interactive Explainers & Slides](../../categories/explainers-slides.md) |
-| Site type | Annual Report, [Interactive Explainer](../../types/explainer.md) |
+| Site type | [Annual Report](../../types/annual-report.md), [Interactive Explainer](../../types/explainer.md) |
 | Style | [Editorial](../../styles/editorial.md), [Swiss](../../styles/swiss.md) |
 | Effects | Scroll Animation, Micro-interactions |
 | Stack | Vite 5 + TypeScript + Tailwind CSS 3.4 + gsap + pdf-lib |

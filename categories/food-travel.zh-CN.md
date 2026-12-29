@@ -2,7 +2,7 @@
 
 > 餐厅咖啡馆、精品酒店、旅行路线与在线预订页面。
 
-本分类共收录 **24 个原创网站模板**，每个都附带在线 Demo、原版中英提示词与 `DESIGN.md`。[在 VibeFather 官网在线浏览 →](https://vibefather.ai/zh/templates?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=cat-food-travel) · [English](food-travel.md)
+本分类共收录 **25 个原创网站模板**，每个都附带在线 Demo、原版中英提示词与 `DESIGN.md`。[在 VibeFather 官网在线浏览 →](https://vibefather.ai/zh/templates?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=cat-food-travel) · [English](food-travel.md)
 
 <table>
 <tr>
@@ -35,16 +35,16 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/zh/templates/nordic-wooden-clinker-boatyard-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=cat-food-travel"><img src="https://media.vibefather.ai/t/nordic-wooden-clinker-boatyard-deck/89c84ca4-7141-4520-a249-4526af3a0d16/shot_desktop.2467e4170a.webp" width="100%" alt="北欧木制搭接船船坞甲板 website template — live demo built by GPT-6.2 Sol and Gemini 4 Neon"></a><br>
-<b><a href="../templates/nordic-wooden-clinker-boatyard-deck">北欧木制搭接船船坞甲板</a></b> <sup>PRO</sup><br>
-<sub>真实照片 16:9 北欧搭接橡木船坞传承甲板，带交互式搭接船体曲线和定制委托预算器。</sub><br>
-<sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.2 Sol · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/zh/templates/nordic-wooden-clinker-boatyard-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=cat-food-travel">在线 Demo</a> · <a href="../templates/nordic-wooden-clinker-boatyard-deck/prompt.zh-CN.md">提示词</a> · <a href="../templates/nordic-wooden-clinker-boatyard-deck/DESIGN.zh-CN.md">设计规范</a></sub>
-</td>
-<td width="50%" valign="top">
 <a href="https://vibefather.ai/zh/templates/chalkboard-cafe-studio-menu?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=cat-food-travel"><img src="https://media.vibefather.ai/t/chalkboard-cafe-studio-menu/ece41522-b588-47e6-ada2-ae86e3c01e4b/shot_desktop.7e6437bc89.webp" width="100%" alt="黑板咖啡馆与工作室菜单 website template — live demo built by Claude Opus 5.6"></a><br>
 <b><a href="../templates/chalkboard-cafe-studio-menu">黑板咖啡馆与工作室菜单</a></b><br>
 <sub>触感哑光板岩面包店与浓缩咖啡菜单，配有柔和粉笔艺术、实时点单小票和粉笔涂鸦墙。</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/zh/templates/chalkboard-cafe-studio-menu?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=cat-food-travel">在线 Demo</a> · <a href="../templates/chalkboard-cafe-studio-menu/prompt.zh-CN.md">提示词</a> · <a href="../templates/chalkboard-cafe-studio-menu/DESIGN.zh-CN.md">设计规范</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/zh/templates/nordic-wooden-clinker-boatyard-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=cat-food-travel"><img src="https://media.vibefather.ai/t/nordic-wooden-clinker-boatyard-deck/89c84ca4-7141-4520-a249-4526af3a0d16/shot_desktop.2467e4170a.webp" width="100%" alt="北欧木制搭接船船坞甲板 website template — live demo built by GPT-6.2 Sol and Gemini 4 Neon"></a><br>
+<b><a href="../templates/nordic-wooden-clinker-boatyard-deck">北欧木制搭接船船坞甲板</a></b> <sup>PRO</sup><br>
+<sub>真实照片 16:9 北欧搭接橡木船坞传承甲板，带交互式搭接船体曲线和定制委托预算器。</sub><br>
+<sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.2 Sol · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/zh/templates/nordic-wooden-clinker-boatyard-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=cat-food-travel">在线 Demo</a> · <a href="../templates/nordic-wooden-clinker-boatyard-deck/prompt.zh-CN.md">提示词</a> · <a href="../templates/nordic-wooden-clinker-boatyard-deck/DESIGN.zh-CN.md">设计规范</a></sub>
 </td>
 </tr>
 <tr>
@@ -69,18 +69,18 @@
 <sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="12" height="12" alt=""></picture>&nbsp;Kimi K3.1 Pro · <img src="https://vibefather.ai/icons/tools/deepseek.svg" width="12" height="12" alt="">&nbsp;DeepSeek V4.1 Flash · <a href="https://vibefather.ai/zh/templates/ski-resort-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=cat-food-travel">在线 Demo</a> · <a href="../templates/ski-resort-website/prompt.zh-CN.md">提示词</a> · <a href="../templates/ski-resort-website/DESIGN.zh-CN.md">设计规范</a></sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/zh/templates/gelato-shop-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=cat-food-travel"><img src="https://media.vibefather.ai/t/gelato-shop-website/2d868fd9-c951-4da6-8dff-195dda1677dd/shot_desktop.6d2bed276f.webp" width="100%" alt="冰淇淋店网站 website template — live demo built by DeepSeek V4.1 Flash and GLM-5.3"></a><br>
-<b><a href="../templates/gelato-shop-website">冰淇淋店网站</a></b><br>
-<sub>一个粉彩风格的冰淇淋店网站，包含口味墙、饮食筛选和可自建杯子的 SVG 配置器。</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/deepseek.svg" width="12" height="12" alt="">&nbsp;DeepSeek V4.1 Flash · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.3 · <a href="https://vibefather.ai/zh/templates/gelato-shop-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=cat-food-travel">在线 Demo</a> · <a href="../templates/gelato-shop-website/prompt.zh-CN.md">提示词</a> · <a href="../templates/gelato-shop-website/DESIGN.zh-CN.md">设计规范</a></sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
 <a href="https://vibefather.ai/zh/templates/campground-and-rv-park-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=cat-food-travel"><img src="https://media.vibefather.ai/t/campground-and-rv-park-website/c63c517c-06cb-4283-b5df-ecbf728a728d/shot_desktop.4865217ea8.webp" width="100%" alt="露营地和房车公园网站 website template — live demo built by Kimi K3.1 Pro and DeepSeek V4.1 Flash"></a><br>
 <b><a href="../templates/campground-and-rv-park-website">露营地和房车公园网站</a></b><br>
 <sub>一个带交互式地图、日期可用性、步道和预订请求的露营地网站。</sub><br>
 <sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="12" height="12" alt=""></picture>&nbsp;Kimi K3.1 Pro · <img src="https://vibefather.ai/icons/tools/deepseek.svg" width="12" height="12" alt="">&nbsp;DeepSeek V4.1 Flash · <a href="https://vibefather.ai/zh/templates/campground-and-rv-park-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=cat-food-travel">在线 Demo</a> · <a href="../templates/campground-and-rv-park-website/prompt.zh-CN.md">提示词</a> · <a href="../templates/campground-and-rv-park-website/DESIGN.zh-CN.md">设计规范</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/zh/templates/gelato-shop-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=cat-food-travel"><img src="https://media.vibefather.ai/t/gelato-shop-website/2d868fd9-c951-4da6-8dff-195dda1677dd/shot_desktop.6d2bed276f.webp" width="100%" alt="冰淇淋店网站 website template — live demo built by DeepSeek V4.1 Flash and GLM-5.3"></a><br>
+<b><a href="../templates/gelato-shop-website">冰淇淋店网站</a></b><br>
+<sub>一个粉彩风格的冰淇淋店网站，包含口味墙、饮食筛选和可自建杯子的 SVG 配置器。</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/deepseek.svg" width="12" height="12" alt="">&nbsp;DeepSeek V4.1 Flash · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.3 · <a href="https://vibefather.ai/zh/templates/gelato-shop-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=cat-food-travel">在线 Demo</a> · <a href="../templates/gelato-shop-website/prompt.zh-CN.md">提示词</a> · <a href="../templates/gelato-shop-website/DESIGN.zh-CN.md">设计规范</a></sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/zh/templates/editorial-restaurant-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=cat-food-travel"><img src="https://media.vibefather.ai/t/larder/f00ec6bf-1927-4e03-af39-033d97a6118e/shot_desktop.d0d5c59e88.webp" width="100%" alt="编辑风格餐厅网站 website template — live demo built by Claude Opus 5.5"></a><br>
@@ -174,6 +174,12 @@
 </td>
 </tr>
 </table>
+
+### 更多列表
+
+| 模板 | 简介 | 模型 | |
+|---|---|---|---|
+| [新年酒店屋顶预订网站](../templates/new-year-hotel-rooftop-countdown-booking) <sup>PRO</sup> | 豪华屋顶新年晚宴预订网站，配有交互式 SVG 平面图、视线分析、品鉴菜单和 2 倍 PNG 二维码通行证。 | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture> GPT-6.3 Astra | [在线 Demo](https://vibefather.ai/zh/templates/new-year-hotel-rooftop-countdown-booking?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=cat-food-travel) · [提示词](../templates/new-year-hotel-rooftop-countdown-booking/prompt.zh-CN.md) · [设计规范](../templates/new-year-hotel-rooftop-countdown-booking/DESIGN.zh-CN.md) |
 
 ---
 

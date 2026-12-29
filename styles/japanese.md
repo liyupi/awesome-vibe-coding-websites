@@ -2,7 +2,7 @@
 
 > 
 
-4 templates, each with a live demo, the exact prompt and a DESIGN.md. [See them live on VibeFather →](https://vibefather.ai/tags/japanese?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles)
+5 templates, each with a live demo, the exact prompt and a DESIGN.md. [See them live on VibeFather →](https://vibefather.ai/tags/japanese?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles)
 
 <table>
 <tr>
@@ -31,6 +31,14 @@
 <b><a href="../templates/woodblock-ukiyo-e-print-press">Woodblock Ukiyo-e Print Press</a></b><br>
 <sub>Japanese woodblock printmaking studio on mulberry washi paper with 4-block SVG color-registration explorer and koto audio.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/woodblock-ukiyo-e-print-press?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/woodblock-ukiyo-e-print-press/prompt.md">Prompt</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/3d-tokyo-shibuya-shrine-new-year-sim?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/3d-tokyo-shibuya-shrine-new-year-sim/563809b2-46d4-4360-a22e-79d93de00bc5/shot_desktop.8704d4c273.webp" width="100%" alt="3D Tokyo Shibuya Shrine New Year Sim website template — live demo built by GPT-6.3 Astra"></a><br>
+<b><a href="../templates/3d-tokyo-shibuya-shrine-new-year-sim">3D Tokyo Shibuya Shrine New Year Sim</a></b> <sup>PRO</sup><br>
+<sub>Dual-world Three.js Tokyo New Year shrine bell, omikuji, and neon crossing with audio and export.</sub><br>
+<sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <a href="https://vibefather.ai/templates/3d-tokyo-shibuya-shrine-new-year-sim?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/3d-tokyo-shibuya-shrine-new-year-sim/prompt.md">Prompt</a></sub>
 </td>
 </tr>
 </table>

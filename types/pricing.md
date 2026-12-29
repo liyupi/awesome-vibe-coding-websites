@@ -2,7 +2,7 @@
 
 > Pricing pages with plan comparison, billing toggles, feature tables and FAQs.
 
-3 templates, each with a live demo, the exact prompt and a DESIGN.md. [See them live on VibeFather →](https://vibefather.ai/tags/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types)
+4 templates, each with a live demo, the exact prompt and a DESIGN.md. [See them live on VibeFather →](https://vibefather.ai/tags/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types)
 
 <table>
 <tr>
@@ -20,6 +20,12 @@
 </td>
 </tr>
 <tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/new-year-saas-annual-pricing-campaign?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/new-year-saas-annual-pricing-campaign/dfc833c4-2c42-41bf-99e2-e93f1b0badee/shot_desktop.b2a4c55c77.webp" width="100%" alt="New Year SaaS Annual Pricing Campaign website template — live demo built by GPT-6.3 Astra"></a><br>
+<b><a href="../templates/new-year-saas-annual-pricing-campaign">New Year SaaS Annual Pricing Campaign</a></b> <sup>PRO</sup><br>
+<sub>Obsidian and champagne-volt SaaS annual pricing campaign with live ROI seat calculator, 4-tier matrix, and quote preview.</sub><br>
+<sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <a href="https://vibefather.ai/templates/new-year-saas-annual-pricing-campaign?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/new-year-saas-annual-pricing-campaign/prompt.md">Prompt</a></sub>
+</td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/clear-aligner-dental-clinic-site?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/clear-aligner-dental-clinic-site/bec89528-6ded-4a8d-9b1c-39c1613dbac1/shot_desktop.4f489e6b37.webp" width="100%" alt="Clear Aligner Dental Clinic Site website template — live demo built by Claude Opus 5.6 and GPT-6.3 Astra"></a><br>
 <b><a href="../templates/clear-aligner-dental-clinic-site">Clear Aligner Dental Clinic Site</a></b> <sup>PRO</sup><br>

@@ -160,6 +160,13 @@
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/gpt-6-2-sol-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/architectural-thermal-spa-retreat/dcb57b2e-2389-4358-a9f9-a060f63a123f/shot_desktop.eab5bbd1f4.webp" width="100%" alt="Architectural Thermal Spa Retreat built by MiniMax M4"></a><br><sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · MiniMax Code</sub></td>
 </tr>
 <tr>
+<td colspan="2"><b><a href="../templates/corporate-company-website">Corporate Company Website</a></b> — <sub>An enterprise corporate site for a diversified industrial group with investor charts, global map, and newsroom.</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://vibefather.ai/compare/gpt-6-2-sol-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/corporate-company-website/faf9f86b-f892-4ea7-966b-e2528600f9d3/shot_desktop.35d4e637bf.webp" width="100%" alt="Corporate Company Website built by GPT-6.2 Sol"></a><br><sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.2 Sol · Codex</sub></td>
+<td width="50%" valign="top"><a href="https://vibefather.ai/compare/gpt-6-2-sol-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/corporate-company-website/812fe3db-fbb4-4962-845c-8b6ad34c8d2b/shot_desktop.28793e4568.webp" width="100%" alt="Corporate Company Website built by MiniMax M4"></a><br><sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · MiniMax Code</sub></td>
+</tr>
+<tr>
 <td colspan="2"><b><a href="../templates/bespoke-acetate-eyewear-atelier">Bespoke Acetate Eyewear Atelier</a></b> — <sub>Hand-carved cellulose-acetate optical and mineral sun-lens atelier with live SVG bridge-fit and tint studio.</sub></td>
 </tr>
 <tr>
@@ -186,13 +193,6 @@
 <tr>
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/gpt-6-2-sol-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/hand-hammered-copper-cookware-atelier/fb2de398-e5a7-4c5c-94f7-b179991cded4/shot_desktop.49a09622ea.webp" width="100%" alt="Hand-Hammered Copper Cookware Atelier built by GPT-6.2 Sol"></a><br><sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.2 Sol · Codex</sub></td>
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/gpt-6-2-sol-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/hand-hammered-copper-cookware-atelier/1b5c0235-d103-4388-a0b5-6ab83b6c0089/shot_desktop.96a14c694d.webp" width="100%" alt="Hand-Hammered Copper Cookware Atelier built by MiniMax M4"></a><br><sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · MiniMax Code</sub></td>
-</tr>
-<tr>
-<td colspan="2"><b><a href="../templates/corporate-company-website">Corporate Company Website</a></b> — <sub>An enterprise corporate site for a diversified industrial group with investor charts, global map, and newsroom.</sub></td>
-</tr>
-<tr>
-<td width="50%" valign="top"><a href="https://vibefather.ai/compare/gpt-6-2-sol-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/corporate-company-website/faf9f86b-f892-4ea7-966b-e2528600f9d3/shot_desktop.35d4e637bf.webp" width="100%" alt="Corporate Company Website built by GPT-6.2 Sol"></a><br><sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.2 Sol · Codex</sub></td>
-<td width="50%" valign="top"><a href="https://vibefather.ai/compare/gpt-6-2-sol-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/corporate-company-website/812fe3db-fbb4-4962-845c-8b6ad34c8d2b/shot_desktop.28793e4568.webp" width="100%" alt="Corporate Company Website built by MiniMax M4"></a><br><sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · MiniMax Code</sub></td>
 </tr>
 <tr>
 <td colspan="2"><b><a href="../templates/bean-to-bar-chocolate-atelier">Bean-to-Bar Chocolate Atelier</a></b> — <sub>Single-origin craft chocolate storefront with macro cacao photography, interactive SVG flavor radar, and tasting-flight builder.</sub></td>
@@ -279,18 +279,18 @@
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/gpt-6-2-sol-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/ai-prompt-playground-eval-studio/a8815147-f96f-4101-a61a-cbbc83bdbd22/shot_desktop.37bdf832dd.webp" width="100%" alt="AI Prompt Playground Eval Studio built by MiniMax M4"></a><br><sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · MiniMax Code</sub></td>
 </tr>
 <tr>
-<td colspan="2"><b><a href="../templates/feedback-roadmap-changelog-hub">Feedback Roadmap Changelog Hub</a></b> — <sub>Public SaaS feature voting board, 3-column Kanban roadmap and visual changelog with live duplicate hints and admin bar.</sub></td>
-</tr>
-<tr>
-<td width="50%" valign="top"><a href="https://vibefather.ai/compare/gpt-6-2-sol-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/feedback-roadmap-changelog-hub/adefbe18-93c3-42c1-af94-0af9197bcca2/shot_desktop.a854c870e4.webp" width="100%" alt="Feedback Roadmap Changelog Hub built by GPT-6.2 Sol"></a><br><sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.2 Sol · Codex</sub></td>
-<td width="50%" valign="top"><a href="https://vibefather.ai/compare/gpt-6-2-sol-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/feedback-roadmap-changelog-hub/9b81bd80-f2e6-4bc6-8f90-7f5e410c36c5/shot_desktop.92cbd6d781.webp" width="100%" alt="Feedback Roadmap Changelog Hub built by MiniMax M4"></a><br><sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · MiniMax Code</sub></td>
-</tr>
-<tr>
 <td colspan="2"><b><a href="../templates/freelancer-agency-client-portal">Freelancer Agency Client Portal</a></b> — <sub>Client delivery portal with milestones, clickable pinned deliverable feedback, files, printable invoices and chat.</sub></td>
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/gpt-6-2-sol-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/freelancer-agency-client-portal/12952a65-8fb4-4195-8fa1-2b6df21e0d72/shot_desktop.fd6f0cb900.webp" width="100%" alt="Freelancer Agency Client Portal built by GPT-6.2 Sol"></a><br><sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.2 Sol · Codex</sub></td>
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/gpt-6-2-sol-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/freelancer-agency-client-portal/24be3784-0e65-45a7-a8d3-0ebc08b8fee6/shot_desktop.36ade56e90.webp" width="100%" alt="Freelancer Agency Client Portal built by MiniMax M4"></a><br><sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · MiniMax Code</sub></td>
+</tr>
+<tr>
+<td colspan="2"><b><a href="../templates/feedback-roadmap-changelog-hub">Feedback Roadmap Changelog Hub</a></b> — <sub>Public SaaS feature voting board, 3-column Kanban roadmap and visual changelog with live duplicate hints and admin bar.</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://vibefather.ai/compare/gpt-6-2-sol-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/feedback-roadmap-changelog-hub/adefbe18-93c3-42c1-af94-0af9197bcca2/shot_desktop.a854c870e4.webp" width="100%" alt="Feedback Roadmap Changelog Hub built by GPT-6.2 Sol"></a><br><sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.2 Sol · Codex</sub></td>
+<td width="50%" valign="top"><a href="https://vibefather.ai/compare/gpt-6-2-sol-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/feedback-roadmap-changelog-hub/9b81bd80-f2e6-4bc6-8f90-7f5e410c36c5/shot_desktop.92cbd6d781.webp" width="100%" alt="Feedback Roadmap Changelog Hub built by MiniMax M4"></a><br><sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · MiniMax Code</sub></td>
 </tr>
 </table>
 

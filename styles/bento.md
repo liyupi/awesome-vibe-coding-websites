@@ -2,7 +2,7 @@
 
 > Content packed into a grid of tiles of different sizes, each tile one idea.
 
-31 templates, each with a live demo, the exact prompt and a DESIGN.md. [See them live on VibeFather →](https://vibefather.ai/tags/bento?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles)
+32 templates, each with a live demo, the exact prompt and a DESIGN.md. [See them live on VibeFather →](https://vibefather.ai/tags/bento?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles)
 
 <table>
 <tr>
@@ -161,16 +161,16 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/baby-growth-parenting-log-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/baby-growth-parenting-log-app/373cd42b-349e-48b5-9d06-1066c900f792/shot_desktop.48ba76a9f1.webp" width="100%" alt="Baby Growth Parenting Log App website template — live demo built by Claude Opus 5.6"></a><br>
+<b><a href="../templates/baby-growth-parenting-log-app">Baby Growth Parenting Log App</a></b><br>
+<sub>Warm tactile infant feeding, sleep, diaper, and growth percentile PWA with live timers and local storage.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/baby-growth-parenting-log-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/baby-growth-parenting-log-app/prompt.md">Prompt</a></sub>
+</td>
+<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/ai-voice-dubbing-cloud-saas-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/ai-voice-dubbing-cloud-saas-website/fd49b2b1-13c3-4064-ba43-8cf9c02b18b1/shot_desktop.99181f4e66.webp" width="100%" alt="AI Voice Dubbing Cloud SaaS Website website template — live demo built by Claude Opus 5.6"></a><br>
 <b><a href="../templates/ai-voice-dubbing-cloud-saas-website">AI Voice Dubbing Cloud SaaS Website</a></b> <sup>PRO</sup><br>
 <sub>Warm humanist AI voice dubbing SaaS with live Web Audio synthesis, lip-sync scrubber, and usage calculator.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/ai-voice-dubbing-cloud-saas-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/ai-voice-dubbing-cloud-saas-website/prompt.md">Prompt</a></sub>
-</td>
-<td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/3d-compact-home-gym-space-planner?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/3d-compact-home-gym-space-planner/332139b5-a8ea-4c6c-aa86-1f8de974c570/shot_desktop.777f379c6c.webp" width="100%" alt="3D Compact Home Gym Space Planner website template — live demo built by Claude Opus 5.6"></a><br>
-<b><a href="../templates/3d-compact-home-gym-space-planner">3D Compact Home Gym Space Planner</a></b> <sup>PRO</sup><br>
-<sub>Interactive Three.js dark tactical strength-room planner with snap-to-grid racks, clearance alerts, and equipment BOM.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/3d-compact-home-gym-space-planner?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/3d-compact-home-gym-space-planner/prompt.md">Prompt</a></sub>
 </td>
 </tr>
 </table>
@@ -180,12 +180,13 @@
 | Template | What it is | Built with | |
 |---|---|---|---|
 | [WebSocket Stream Debugger Workbench](../templates/websocket-stream-debugger-workbench) <sup>PRO</sup> | Daylight Swiss console for WebSocket & SSE inspection, payload diffs, latency waterfalls, and NDJSON replay. | <img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt=""> Claude Opus 5.6 | [Live demo](https://vibefather.ai/templates/websocket-stream-debugger-workbench?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles) · [Prompt](../templates/websocket-stream-debugger-workbench/prompt.md) |
+| [3D Compact Home Gym Space Planner](../templates/3d-compact-home-gym-space-planner) <sup>PRO</sup> | Interactive Three.js dark tactical strength-room planner with snap-to-grid racks, clearance alerts, and equipment BOM. | <img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt=""> Claude Opus 5.6 | [Live demo](https://vibefather.ai/templates/3d-compact-home-gym-space-planner?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles) · [Prompt](../templates/3d-compact-home-gym-space-planner/prompt.md) |
 | [UX Research Findings Insights Deck](../templates/ux-research-findings-insights-deck) | Warm synthesis-lab 11-slide UX research readout deck with interactive checkout usability funnel explorer. | <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt=""> Gemini 4 Neon | [Live demo](https://vibefather.ai/templates/ux-research-findings-insights-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles) · [Prompt](../templates/ux-research-findings-insights-deck/prompt.md) |
 | [Bento Milestone Metric Card Studio](../templates/bento-milestone-metric-card-studio) <sup>PRO</sup> | Modular founder milestone & MRR bento card designer with 6 editorial themes, aspect ratios, and offline 2x PNG Canvas export. | <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt=""> Gemini 4 Neon | [Live demo](https://vibefather.ai/templates/bento-milestone-metric-card-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles) · [Prompt](../templates/bento-milestone-metric-card-studio/prompt.md) |
 | [Serverless Edge Database Cloud Platform](../templates/serverless-edge-database-cloud-platform) <sup>PRO</sup> | Precision Dark SaaS site with a luminous edge circuit hero, live SQL branching playground, and usage calculator. | <img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt=""> Claude Opus 5.6 | [Live demo](https://vibefather.ai/templates/serverless-edge-database-cloud-platform?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles) · [Prompt](../templates/serverless-edge-database-cloud-platform/prompt.md) |
-| [Baby Growth Parenting Log App](../templates/baby-growth-parenting-log-app) | Warm tactile infant feeding, sleep, diaper, and growth percentile PWA with live timers and local storage. | <img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt=""> Claude Opus 5.6 | [Live demo](https://vibefather.ai/templates/baby-growth-parenting-log-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles) · [Prompt](../templates/baby-growth-parenting-log-app/prompt.md) |
 | [Personal Wealth Net Worth Tracker App](../templates/personal-wealth-net-worth-tracker-app) <sup>PRO</sup> | A dark electric-volt mobile-first wealth PWA for net worth, asset allocation, and compound growth modeling. | <img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt=""> Claude Opus 5.6 | [Live demo](https://vibefather.ai/templates/personal-wealth-net-worth-tracker-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles) · [Prompt](../templates/personal-wealth-net-worth-tracker-app/prompt.md) |
 | [Infinite Canvas Team Whiteboard SaaS](../templates/infinite-canvas-team-whiteboard-saas) <sup>PRO</sup> | Calm modular whiteboard SaaS with a live draggable infinite canvas, connector arrows, and teammate cursors. | <img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt=""> Claude Opus 5.6 | [Live demo](https://vibefather.ai/templates/infinite-canvas-team-whiteboard-saas?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles) · [Prompt](../templates/infinite-canvas-team-whiteboard-saas/prompt.md) |
+| [New Year Career Pivot Bento Portfolio](../templates/new-year-career-pivot-bento-portfolio) <sup>PRO</sup> | Frosted-daylight Bento personal brand hub with 6-axis skill radar, 3 live skins, booking drawer, and printable resume. | <img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt=""> Claude Opus 5.6 | [Live demo](https://vibefather.ai/templates/new-year-career-pivot-bento-portfolio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles) · [Prompt](../templates/new-year-career-pivot-bento-portfolio/prompt.md) |
 
 ---
 

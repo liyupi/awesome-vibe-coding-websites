@@ -2,7 +2,7 @@
 
 > 
 
-27 templates, each with a live demo, the exact prompt and a DESIGN.md. [See them live on VibeFather →](https://vibefather.ai/tags/web-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types)
+34 templates, each with a live demo, the exact prompt and a DESIGN.md. [See them live on VibeFather →](https://vibefather.ai/tags/web-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types)
 
 <table>
 <tr>
@@ -111,66 +111,66 @@
 <sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/llm-prompt-eval-model-arena-workbench?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/llm-prompt-eval-model-arena-workbench/prompt.md">Prompt</a></sub>
 </td>
 <td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/3d-annual-gala-lucky-draw-stage?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/3d-annual-gala-lucky-draw-stage/a1eb6f68-90a9-47d9-9370-d8e6d872a91e/shot_desktop.66a0973b60.webp" width="100%" alt="3D Annual Gala Lucky Draw Stage website template — live demo built by GPT-6.3 Astra"></a><br>
+<b><a href="../templates/3d-annual-gala-lucky-draw-stage">3D Annual Gala Lucky Draw Stage</a></b> <sup>PRO</sup><br>
+<sub>Interactive Three.js 3D gilded name nebula raffle stage with CSV rosters, prize tiers, and Web Audio fanfare.</sub><br>
+<sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <a href="https://vibefather.ai/templates/3d-annual-gala-lucky-draw-stage?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/3d-annual-gala-lucky-draw-stage/prompt.md">Prompt</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/multi-currency-treasury-cashflow-console?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/multi-currency-treasury-cashflow-console/4046f8c7-20bb-4f47-947f-5a76670cb431/shot_desktop.c7b6b0a894.webp" width="100%" alt="Multi-Currency Treasury Cashflow Console website template — live demo built by GPT-6.3 Astra and Gemini 4 Neon"></a><br>
 <b><a href="../templates/multi-currency-treasury-cashflow-console">Multi-Currency Treasury Cashflow Console</a></b> <sup>PRO</sup><br>
 <sub>Editorial daylight CFO treasury console with 5-currency accounts, 13-week cashflow waterfall, FX shock slider, and CSV export.</sub><br>
 <sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/multi-currency-treasury-cashflow-console?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/multi-currency-treasury-cashflow-console/prompt.md">Prompt</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/multi-cloud-ai-gpu-finops-spend-console?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/multi-cloud-ai-gpu-finops-spend-console/dcfe9418-5f72-411f-8fb4-d1c2e4c81e46/shot_desktop.0d654ff582.webp" width="100%" alt="Multi-Cloud AI GPU FinOps Spend Console website template — live demo built by GPT-6.3 Astra and Gemini 4 Neon"></a><br>
 <b><a href="../templates/multi-cloud-ai-gpu-finops-spend-console">Multi-Cloud AI GPU FinOps Spend Console</a></b> <sup>PRO</sup><br>
 <sub>Daylight Swiss AI GPU FinOps workbench tracking cluster utilization, idle node waste, and live reserved vs spot savings.</sub><br>
 <sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/multi-cloud-ai-gpu-finops-spend-console?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/multi-cloud-ai-gpu-finops-spend-console/prompt.md">Prompt</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/saas-cohort-retention-ndr-analytics-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/saas-cohort-retention-ndr-analytics-lab/50300962-8333-4afe-83dc-87f439abc96f/shot_desktop.2df361c97b.webp" width="100%" alt="SaaS Cohort Retention NDR Analytics Lab website template — live demo built by Gemini 4 Neon"></a><br>
 <b><a href="../templates/saas-cohort-retention-ndr-analytics-lab">SaaS Cohort Retention NDR Analytics Lab</a></b> <sup>PRO</sup><br>
 <sub>Daylight Swiss SaaS CFO console with 12-month triangular NDR cohort heatmap, ARR bridge waterfall, and LTV:CAC simulator.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/saas-cohort-retention-ndr-analytics-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/saas-cohort-retention-ndr-analytics-lab/prompt.md">Prompt</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/ab-experimentation-stats-console?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/ab-experimentation-stats-console/4991a655-4ff1-4d47-a4bc-85cec4b6423a/shot_desktop.fdc3537b3c.webp" width="100%" alt="AB Experimentation Stats Console website template — live demo built by Gemini 4 Neon"></a><br>
 <b><a href="../templates/ab-experimentation-stats-console">AB Experimentation Stats Console</a></b> <sup>PRO</sup><br>
 <sub>Daylight Swiss Bayesian A/B experimentation console with posterior uplift curves, sample-size power calculator, and guardrails.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/ab-experimentation-stats-console?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/ab-experimentation-stats-console/prompt.md">Prompt</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/websocket-event-stream-debugger?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/websocket-event-stream-debugger/659dde21-5c45-4fa2-8e82-dd7e4036bcaf/shot_desktop.5a187b4b4e.webp" width="100%" alt="WebSocket Event Stream Debugger website template — live demo built by Gemini 4 Neon"></a><br>
 <b><a href="../templates/websocket-event-stream-debugger">WebSocket Event Stream Debugger</a></b> <sup>PRO</sup><br>
 <sub>Daylight Swiss WebSocket &amp; SSE stream debugger with live JSON frame filtering, payload diffs, p99 jitter SVG, and NDJSON export.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/websocket-event-stream-debugger?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/websocket-event-stream-debugger/prompt.md">Prompt</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/api-rate-limit-policy-burst-simulator?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/api-rate-limit-policy-burst-simulator/fdb4d1fa-9086-46b4-a020-92a2d2b9f60d/shot_desktop.72808801ad.webp" width="100%" alt="API Rate-Limit Policy &amp; Burst Simulator website template — live demo built by GPT-6.3 Astra and Gemini 4 Neon"></a><br>
 <b><a href="../templates/api-rate-limit-policy-burst-simulator">API Rate-Limit Policy &amp; Burst Simulator</a></b> <sup>PRO</sup><br>
 <sub>Daylight Swiss developer console comparing Token Bucket, Sliding Window, and Leaky Bucket rate limits with live burst charts.</sub><br>
 <sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/api-rate-limit-policy-burst-simulator?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/api-rate-limit-policy-burst-simulator/prompt.md">Prompt</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/sql-query-plan-index-optimizer-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/sql-query-plan-index-optimizer-studio/419a9b1e-6178-4073-b85d-e35cea459997/shot_desktop.358654c2cc.webp" width="100%" alt="SQL Query Plan Index Optimizer Studio website template — live demo built by Gemini 4 Neon"></a><br>
 <b><a href="../templates/sql-query-plan-index-optimizer-studio">SQL Query Plan Index Optimizer Studio</a></b> <sup>PRO</sup><br>
 <sub>Daylight Swiss SQL workbench to inspect EXPLAIN ANALYZE plan trees, simulate composite indexes, and export concurrent DDL.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/sql-query-plan-index-optimizer-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/sql-query-plan-index-optimizer-studio/prompt.md">Prompt</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/offline-flight-boarding-pass-trip-wallet?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/offline-flight-boarding-pass-trip-wallet/5da2e8be-d6dc-4e46-b95c-0cfd83d2eae1/shot_desktop.f3b7d32fb0.webp" width="100%" alt="Offline Flight Boarding Pass Trip Wallet website template — live demo built by Gemini 4 Neon"></a><br>
 <b><a href="../templates/offline-flight-boarding-pass-trip-wallet">Offline Flight Boarding Pass Trip Wallet</a></b> <sup>PRO</sup><br>
 <sub>Zero-bezel offline mobile boarding pass wallet PWA with perforated passes, interactive cabin seat map, and layover timeline.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/offline-flight-boarding-pass-trip-wallet?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/offline-flight-boarding-pass-trip-wallet/prompt.md">Prompt</a></sub>
-</td>
-<td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/team-year-end-award-trophy-stage?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/team-year-end-award-trophy-stage/23484e1e-0f48-493d-a663-4589e8a80491/shot_desktop.f6f1099b20.webp" width="100%" alt="Team Year-End Award Trophy Stage website template — live demo built by GPT-6.3 Astra"></a><br>
-<b><a href="../templates/team-year-end-award-trophy-stage">Team Year-End Award Trophy Stage</a></b> <sup>PRO</sup><br>
-<sub>Three.js 3D crystal trophy engraving stage with ceremony reveal, #gift links, and PNG/WebM exports.</sub><br>
-<sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <a href="https://vibefather.ai/templates/team-year-end-award-trophy-stage?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/team-year-end-award-trophy-stage/prompt.md">Prompt</a></sub>
 </td>
 </tr>
 </table>
@@ -179,9 +179,16 @@
 
 | Template | What it is | Built with | |
 |---|---|---|---|
-| [3D New Year Vision Board Atelier](../templates/3d-new-year-vision-board-atelier) <sup>PRO</sup> | Sunlit Three.js 3D cork-and-linen vision board atelier with draggable cards, polaroids, progress rings, and 4K wallpaper PNG export. | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture> GPT-6.3 Astra | [Live demo](https://vibefather.ai/templates/3d-new-year-vision-board-atelier?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types) · [Prompt](../templates/3d-new-year-vision-board-atelier/prompt.md) |
-| [3D Annual Gala Lucky Draw Stage](../templates/3d-annual-gala-lucky-draw-stage) <sup>PRO</sup> | Interactive Three.js 3D gilded name nebula raffle stage with CSV rosters, prize tiers, and Web Audio fanfare. | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture> GPT-6.3 Astra | [Live demo](https://vibefather.ai/templates/3d-annual-gala-lucky-draw-stage?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types) · [Prompt](../templates/3d-annual-gala-lucky-draw-stage/prompt.md) |
+| [New Year OKR Quarterly War Room](../templates/new-year-okr-quarterly-war-room) <sup>PRO</sup> | Precision dark Q1-Q4 OKR war room with live KR sliders, confidence gauges, weekly check-ins, and exports. | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture> GPT-6.3 Astra | [Live demo](https://vibefather.ai/templates/new-year-okr-quarterly-war-room?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types) · [Prompt](../templates/new-year-okr-quarterly-war-room/prompt.md) |
+| [Year in Pixels 365 Habit Mosaic App](../templates/year-in-pixels-365-habit-mosaic-app) <sup>PRO</sup> | Warm-linen 365-day mood and multi-habit luminous pixel mosaic tracker with live streaks and 2x PNG poster export. | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture> GPT-6.3 Astra | [Live demo](https://vibefather.ai/templates/year-in-pixels-365-habit-mosaic-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types) · [Prompt](../templates/year-in-pixels-365-habit-mosaic-app/prompt.md) |
 | [Interactive Personal Year Wrapped Story](../templates/interactive-personal-year-wrapped-story) <sup>PRO</sup> | Luxury obsidian-and-gold 7-chapter personal Year Wrapped story studio with live editor, share links, and PNG/WebM export. | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture> GPT-6.3 Astra | [Live demo](https://vibefather.ai/templates/interactive-personal-year-wrapped-story?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types) · [Prompt](../templates/interactive-personal-year-wrapped-story/prompt.md) |
+| [3D New Year Vision Board Atelier](../templates/3d-new-year-vision-board-atelier) <sup>PRO</sup> | Sunlit Three.js 3D cork-and-linen vision board atelier with draggable cards, polaroids, progress rings, and 4K wallpaper PNG export. | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture> GPT-6.3 Astra | [Live demo](https://vibefather.ai/templates/3d-new-year-vision-board-atelier?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types) · [Prompt](../templates/3d-new-year-vision-board-atelier/prompt.md) |
+| [New Year Job Offer Negotiation Planner](../templates/new-year-job-offer-negotiation-planner) | Swiss job offer total-comp comparator with 0.7x-1.5x equity toggle, commute-adjusted hourly rate, SVG chart, and CSV export. | <img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt=""> Claude Opus 5.6 | [Live demo](https://vibefather.ai/templates/new-year-job-offer-negotiation-planner?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types) · [Prompt](../templates/new-year-job-offer-negotiation-planner/prompt.md) |
+| [New Year Side Hustle Launch Planner](../templates/new-year-side-hustle-launch-planner) <sup>PRO</sup> | 90-day side hustle launchpad with 12-week Gantt roadmap, reverse MRR calculator, and Markdown export. | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture> GPT-6.3 Astra | [Live demo](https://vibefather.ai/templates/new-year-side-hustle-launch-planner?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types) · [Prompt](../templates/new-year-side-hustle-launch-planner/prompt.md) |
+| [New Year Savings Net Worth Goal Lab](../templates/new-year-savings-net-worth-goal-lab) <sup>PRO</sup> | Frosted-daylight 52-week savings ladder, liquid goal jars, compound-growth curve lab, and offline CSV/JSON/PNG export. | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture> GPT-6.3 Astra | [Live demo](https://vibefather.ai/templates/new-year-savings-net-worth-goal-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types) · [Prompt](../templates/new-year-savings-net-worth-goal-lab/prompt.md) |
+| [3D Desk Flip Calendar Goal Studio](../templates/3d-desk-flip-calendar-goal-studio) <sup>PRO</sup> | Sunlit 3D brass tear-off flip calendar with cotton paper physics, Web Audio rip foley, 3 Must-Wins, and Pomodoro. | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture> GPT-6.3 Astra | [Live demo](https://vibefather.ai/templates/3d-desk-flip-calendar-goal-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types) · [Prompt](../templates/3d-desk-flip-calendar-goal-studio/prompt.md) |
+| [New Year 90-Day Fitness Body Planner](../templates/new-year-90-day-fitness-body-planner) <sup>PRO</sup> | 90-day fitness planner with Mifflin-St Jeor macro calculator, 12-week workout logger, and print sheet. | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture> GPT-6.3 Astra | [Live demo](https://vibefather.ai/templates/new-year-90-day-fitness-body-planner?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types) · [Prompt](../templates/new-year-90-day-fitness-body-planner/prompt.md) |
+| [Team Year-End Award Trophy Stage](../templates/team-year-end-award-trophy-stage) <sup>PRO</sup> | Three.js 3D crystal trophy engraving stage with ceremony reveal, #gift links, and PNG/WebM exports. | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture> GPT-6.3 Astra | [Live demo](https://vibefather.ai/templates/team-year-end-award-trophy-stage?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types) · [Prompt](../templates/team-year-end-award-trophy-stage/prompt.md) |
 
 ---
 

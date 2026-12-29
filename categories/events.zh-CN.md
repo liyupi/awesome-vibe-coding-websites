@@ -2,7 +2,7 @@
 
 > 音乐节、技术大会、俱乐部与兴趣社群网站。
 
-本分类共收录 **14 个原创网站模板**，每个都附带在线 Demo、原版中英提示词与 `DESIGN.md`。[在 VibeFather 官网在线浏览 →](https://vibefather.ai/zh/templates?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=cat-events) · [English](events.md)
+本分类共收录 **16 个原创网站模板**，每个都附带在线 Demo、原版中英提示词与 `DESIGN.md`。[在 VibeFather 官网在线浏览 →](https://vibefather.ai/zh/templates?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=cat-events) · [English](events.md)
 
 <table>
 <tr>
@@ -101,6 +101,20 @@
 <b><a href="../templates/art-deco-gilded-concert-hall">装饰艺术鎏金音乐厅</a></b> <sup>PRO</sup><br>
 <sub>黑曜石祖母绿装饰艺术交响乐宫殿，配鎏金几何装饰、分层声学探索器和曲目卡片。</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/zh/templates/art-deco-gilded-concert-hall?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=cat-events">在线 Demo</a> · <a href="../templates/art-deco-gilded-concert-hall/prompt.zh-CN.md">提示词</a> · <a href="../templates/art-deco-gilded-concert-hall/DESIGN.zh-CN.md">设计规范</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/zh/templates/client-new-year-thank-you-microsite?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=cat-events"><img src="https://media.vibefather.ai/t/client-new-year-thank-you-microsite/9d5b78a8-7084-426a-b317-1dff8c19d20e/shot_desktop.b74837bd17.webp" width="100%" alt="客户新年感谢微站 website template — live demo built by Claude Opus 5.6"></a><br>
+<b><a href="../templates/client-new-year-thank-you-microsite">客户新年感谢微站</a></b> <sup>PRO</sup><br>
+<sub>温暖棉纸质感的独立工作室客户感谢站，支持 #client 个性化、Q1–Q4 里程碑，以及 2x PNG 礼券。</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/zh/templates/client-new-year-thank-you-microsite?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=cat-events">在线 Demo</a> · <a href="../templates/client-new-year-thank-you-microsite/prompt.zh-CN.md">提示词</a> · <a href="../templates/client-new-year-thank-you-microsite/DESIGN.zh-CN.md">设计规范</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/zh/templates/luxury-new-year-gala-rsvp-invitation?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=cat-events"><img src="https://media.vibefather.ai/t/luxury-new-year-gala-rsvp-invitation/e9ed5890-e040-43b9-b1ed-7be6aeadb81f/shot_desktop.ae27866e32.webp" width="100%" alt="奢华新年晚宴 RSVP 邀请函 website template — live demo built by Claude Opus 5.6"></a><br>
+<b><a href="../templates/luxury-new-year-gala-rsvp-invitation">奢华新年晚宴 RSVP 邀请函</a></b> <sup>PRO</sup><br>
+<sub>鎏金黑领结新年晚宴电子邀请函，包含信封展开、造型手册、场地地图和可扫描的二维码宾客通行证。</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/zh/templates/luxury-new-year-gala-rsvp-invitation?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=cat-events">在线 Demo</a> · <a href="../templates/luxury-new-year-gala-rsvp-invitation/prompt.zh-CN.md">提示词</a> · <a href="../templates/luxury-new-year-gala-rsvp-invitation/DESIGN.zh-CN.md">设计规范</a></sub>
 </td>
 </tr>
 </table>

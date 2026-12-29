@@ -91,24 +91,24 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/qr-table-ordering-restaurant-mini-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/qr-table-ordering-restaurant-mini-app/39202180-c8eb-47fa-85e6-1e530dc2ade7/shot_desktop.26417cb44e.webp" width="100%" alt="QR Table Ordering Restaurant Mini-App website template — live demo built by Claude Opus 5.6 and GPT-6.3 Astra"></a><br>
+<b><a href="../templates/qr-table-ordering-restaurant-mini-app">QR Table Ordering Restaurant Mini-App</a></b> <sup>PRO</sup><br>
+<sub>QR table ordering mini-app with shared diner cart, dish customization, kitchen prep tracker, and split bill.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <a href="https://vibefather.ai/templates/qr-table-ordering-restaurant-mini-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/qr-table-ordering-restaurant-mini-app/prompt.md">Prompt</a></sub>
+</td>
+<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/artisanal-matcha-tea-tasting-room?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/artisanal-matcha-tea-tasting-room/997fad06-1e99-4f3d-9879-3784ff3a2a59/shot_desktop.c4f0dcd3c0.webp" width="100%" alt="Artisanal Matcha Tea Tasting Room website template — live demo built by MiniMax M4 and Gemini 4 Neon"></a><br>
 <b><a href="../templates/artisanal-matcha-tea-tasting-room">Artisanal Matcha Tea Tasting Room</a></b> <sup>PRO</sup><br>
 <sub>Kyoto ceremonial matcha tasting room with real photography, cultivar explorer, and whisk timer.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/artisanal-matcha-tea-tasting-room?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/artisanal-matcha-tea-tasting-room/prompt.md">Prompt</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/velvet-luxury-private-club-site?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/velvet-luxury-private-club-site/33b5d6bc-d605-400c-9031-2fe8bb6ecf33/shot_desktop.310da43b0e.webp" width="100%" alt="Velvet Luxury Private Club Site website template — live demo built by Claude Opus 5.6"></a><br>
 <b><a href="../templates/velvet-luxury-private-club-site">Velvet Luxury Private Club Site</a></b> <sup>PRO</sup><br>
 <sub>Sumptuous dark-burgundy velvet listening salon with pointer light sheen, rose-brass serifs, booth bookings, and warm chord audio.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/velvet-luxury-private-club-site?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/velvet-luxury-private-club-site/prompt.md">Prompt</a></sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/qr-table-ordering-restaurant-mini-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/qr-table-ordering-restaurant-mini-app/39202180-c8eb-47fa-85e6-1e530dc2ade7/shot_desktop.26417cb44e.webp" width="100%" alt="QR Table Ordering Restaurant Mini-App website template — live demo built by Claude Opus 5.6 and GPT-6.3 Astra"></a><br>
-<b><a href="../templates/qr-table-ordering-restaurant-mini-app">QR Table Ordering Restaurant Mini-App</a></b> <sup>PRO</sup><br>
-<sub>QR table ordering mini-app with shared diner cart, dish customization, kitchen prep tracker, and split bill.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <a href="https://vibefather.ai/templates/qr-table-ordering-restaurant-mini-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/qr-table-ordering-restaurant-mini-app/prompt.md">Prompt</a></sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/artisan-gelato-pastry-maison-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/artisan-gelato-pastry-maison-website/091eb9a2-a70f-4308-9221-c8f254610dc9/shot_desktop.13fc5cb02f.webp" width="100%" alt="Artisan Gelato Pastry Maison Website website template — live demo built by Claude Opus 5.6"></a><br>

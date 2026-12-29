@@ -2,7 +2,7 @@
 
 > 
 
-3 templates, each with a live demo, the exact prompt and a DESIGN.md. [See them live on VibeFather →](https://vibefather.ai/tags/business?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types)
+5 templates, each with a live demo, the exact prompt and a DESIGN.md. [See them live on VibeFather →](https://vibefather.ai/tags/business?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types)
 
 <table>
 <tr>
@@ -25,6 +25,20 @@
 <b><a href="../templates/dermatology-aesthetic-clinic-website">Dermatology Aesthetic Clinic Website</a></b><br>
 <sub>Serene modern dermatology clinic with architectural photography, filterable treatment menu, skin consultation quiz, and booking.</sub><br>
 <sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.4 · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="12" height="12" alt=""></picture>&nbsp;Kimi K3.1 Pro · <a href="https://vibefather.ai/templates/dermatology-aesthetic-clinic-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/dermatology-aesthetic-clinic-website/prompt.md">Prompt</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/new-year-freelance-proposal-rate-card?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/new-year-freelance-proposal-rate-card/690f4f59-803f-434c-8ca6-0b0ab4208953/shot_desktop.b0f5099f35.webp" width="100%" alt="New Year Freelance Proposal Rate Card website template — live demo built by Claude Opus 5.6"></a><br>
+<b><a href="../templates/new-year-freelance-proposal-rate-card">New Year Freelance Proposal Rate Card</a></b> <sup>PRO</sup><br>
+<sub>Warm-paper Swiss rate card and live scope builder with real-time pricing, sprint timeline, and PDF export.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/new-year-freelance-proposal-rate-card?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/new-year-freelance-proposal-rate-card/prompt.md">Prompt</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/startup-year-in-review-investor-memo?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/startup-year-in-review-investor-memo/64e91368-8938-4015-9092-efda0e7b8644/shot_desktop.3762a1013a.webp" width="100%" alt="Startup Year in Review Investor Memo website template — live demo built by Claude Opus 5.6"></a><br>
+<b><a href="../templates/startup-year-in-review-investor-memo">Startup Year in Review Investor Memo</a></b> <sup>PRO</sup><br>
+<sub>Swiss-editorial annual shareholder memo with live ARR &amp; cohort charts, scenario toggles, and PDF export.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/startup-year-in-review-investor-memo?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/startup-year-in-review-investor-memo/prompt.md">Prompt</a></sub>
 </td>
 </tr>
 </table>
