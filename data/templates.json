@@ -50972,6 +50972,371 @@
     ]
   },
   {
+    "slug": "team-year-end-award-trophy-stage",
+    "asset_kind": "site",
+    "title": "Team Year-End Award Trophy Stage",
+    "tagline": "Three.js 3D crystal trophy engraving stage with ceremony reveal, #gift links, and PNG/WebM exports.",
+    "title_zh": "团队年终奖杯颁奖舞台",
+    "tagline_zh": "Three.js 3D 水晶奖杯雕刻舞台，支持颁奖揭晓、#gift 链接和 PNG/WebM 导出。",
+    "category": "saas-ai-apps",
+    "access": "pro",
+    "types": [
+      "3d-experience",
+      "web-app"
+    ],
+    "styles": [
+      "luxury",
+      "cinematic",
+      "dark"
+    ],
+    "effects": [
+      "3d",
+      "web-audio",
+      "confetti"
+    ],
+    "stack": "Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + three + lucide-react",
+    "pages": 1,
+    "url": "https://vibefather.ai/templates/team-year-end-award-trophy-stage",
+    "url_zh": "https://vibefather.ai/zh/templates/team-year-end-award-trophy-stage",
+    "prompt": "templates/team-year-end-award-trophy-stage/prompt.md",
+    "prompt_zh": "templates/team-year-end-award-trophy-stage/prompt.zh-CN.md",
+    "design": "templates/team-year-end-award-trophy-stage/DESIGN.md",
+    "design_zh": "templates/team-year-end-award-trophy-stage/DESIGN.zh-CN.md",
+    "demos": [
+      {
+        "label": "Corporate annual honors gala",
+        "model": "gpt-6-3-astra",
+        "tool": "Codex",
+        "url": "https://vibefather.ai/templates/team-year-end-award-trophy-stage",
+        "image": "https://media.vibefather.ai/t/team-year-end-award-trophy-stage/23484e1e-0f48-493d-a663-4589e8a80491/shot_desktop.f6f1099b20.webp"
+      }
+    ]
+  },
+  {
+    "slug": "3d-sky-lantern-new-year-wish-studio",
+    "asset_kind": "site",
+    "title": "3D Sky Lantern New Year Wish Studio",
+    "tagline": "Poetic Three.js 3D glowing sky-lantern wish studio with mulberry paper sketching, chimes, and video export.",
+    "title_zh": "3D 孔明灯新年许愿工作室",
+    "tagline_zh": "富有诗意的 Three.js 3D 发光孔明灯许愿工作室，支持桑皮纸手绘、风铃音效和视频导出。",
+    "category": "landing",
+    "access": "pro",
+    "types": [
+      "interactive"
+    ],
+    "styles": [
+      "warm-paper",
+      "cinematic",
+      "neo-chinese"
+    ],
+    "effects": [
+      "3d",
+      "generative",
+      "web-audio"
+    ],
+    "stack": "Vite 6 + React 19 + TypeScript + Tailwind CSS 3.4 + three + lucide-react",
+    "pages": 1,
+    "url": "https://vibefather.ai/templates/3d-sky-lantern-new-year-wish-studio",
+    "url_zh": "https://vibefather.ai/zh/templates/3d-sky-lantern-new-year-wish-studio",
+    "prompt": "templates/3d-sky-lantern-new-year-wish-studio/prompt.md",
+    "prompt_zh": "templates/3d-sky-lantern-new-year-wish-studio/prompt.zh-CN.md",
+    "design": "templates/3d-sky-lantern-new-year-wish-studio/DESIGN.md",
+    "design_zh": "templates/3d-sky-lantern-new-year-wish-studio/DESIGN.zh-CN.md",
+    "demos": [
+      {
+        "label": "Lantern Vale Atelier",
+        "model": "gpt-6-3-astra",
+        "tool": "Codex",
+        "url": "https://vibefather.ai/templates/3d-sky-lantern-new-year-wish-studio",
+        "image": "https://media.vibefather.ai/t/3d-sky-lantern-new-year-wish-studio/934acedf-25c0-46e1-850b-55d9467643e9/shot_desktop.fbff62194c.webp"
+      }
+    ]
+  },
+  {
+    "slug": "3d-sydney-harbour-fireworks-cinema",
+    "asset_kind": "site",
+    "title": "3D Sydney Harbour Fireworks Cinema",
+    "tagline": "Three.js 3D harbour bridge golden waterfall and fireworks symphony with countdown, Web Audio, and export.",
+    "title_zh": "3D 悉尼港烟花影院",
+    "tagline_zh": "Three.js 3D 海港大桥金色瀑布与烟花交响，带倒计时、Web Audio 和导出功能。",
+    "category": "landing",
+    "access": "pro",
+    "types": [
+      "interactive"
+    ],
+    "styles": [
+      "cinematic",
+      "luxury",
+      "dark"
+    ],
+    "effects": [
+      "3d",
+      "web-audio",
+      "generative"
+    ],
+    "stack": "React 18 + Vite 5 + TypeScript + Tailwind CSS 3.4 + three + lucide-react",
+    "pages": 1,
+    "url": "https://vibefather.ai/templates/3d-sydney-harbour-fireworks-cinema",
+    "url_zh": "https://vibefather.ai/zh/templates/3d-sydney-harbour-fireworks-cinema",
+    "prompt": "templates/3d-sydney-harbour-fireworks-cinema/prompt.md",
+    "prompt_zh": "templates/3d-sydney-harbour-fireworks-cinema/prompt.zh-CN.md",
+    "design": "templates/3d-sydney-harbour-fireworks-cinema/DESIGN.md",
+    "design_zh": "templates/3d-sydney-harbour-fireworks-cinema/DESIGN.zh-CN.md",
+    "demos": [
+      {
+        "label": "Cove Sovereign Gala",
+        "model": "gpt-6-3-astra",
+        "tool": "Codex",
+        "url": "https://vibefather.ai/templates/3d-sydney-harbour-fireworks-cinema",
+        "image": "https://media.vibefather.ai/t/3d-sydney-harbour-fireworks-cinema/8ac75e3e-2adf-440a-8350-5957090b6334/shot_desktop.439292c476.webp"
+      }
+    ]
+  },
+  {
+    "slug": "3d-new-year-firecracker-confetti-cannon",
+    "asset_kind": "site",
+    "title": "3D New Year Firecracker Confetti Cannon",
+    "tagline": "Pull the silk cord, fire dual 3D brass confetti cannons, and export custom New Year video greetings offline.",
+    "title_zh": "3D 新年爆竹彩带礼炮",
+    "tagline_zh": "拉动丝绳，引爆双门 3D 黄铜彩带礼炮，离线导出定制的新年祝福视频。",
+    "category": "landing",
+    "access": "free",
+    "types": [
+      "interactive"
+    ],
+    "styles": [
+      "cinematic",
+      "playful",
+      "dark"
+    ],
+    "effects": [
+      "3d",
+      "confetti",
+      "web-audio",
+      "canvas-physics"
+    ],
+    "stack": "Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + three + lucide-react",
+    "pages": 1,
+    "url": "https://vibefather.ai/templates/3d-new-year-firecracker-confetti-cannon",
+    "url_zh": "https://vibefather.ai/zh/templates/3d-new-year-firecracker-confetti-cannon",
+    "prompt": "templates/3d-new-year-firecracker-confetti-cannon/prompt.md",
+    "prompt_zh": "templates/3d-new-year-firecracker-confetti-cannon/prompt.zh-CN.md",
+    "design": "templates/3d-new-year-firecracker-confetti-cannon/DESIGN.md",
+    "design_zh": "templates/3d-new-year-firecracker-confetti-cannon/DESIGN.zh-CN.md",
+    "demos": [
+      {
+        "label": "Crimson & gold 3D celebration",
+        "model": "gpt-6-3-astra",
+        "tool": "Codex",
+        "url": "https://vibefather.ai/templates/3d-new-year-firecracker-confetti-cannon",
+        "image": "https://media.vibefather.ai/t/3d-new-year-firecracker-confetti-cannon/91e5b9e6-daff-4ffa-9070-dcf7793dd820/shot_desktop.0afd31ac44.webp"
+      }
+    ]
+  },
+  {
+    "slug": "3d-new-year-vision-board-atelier",
+    "asset_kind": "site",
+    "title": "3D New Year Vision Board Atelier",
+    "tagline": "Sunlit Three.js 3D cork-and-linen vision board atelier with draggable cards, polaroids, progress rings, and 4K wallpaper PNG export.",
+    "title_zh": "3D 新年愿景板工作台",
+    "tagline_zh": "阳光下的 Three.js 3D 软木与亚麻愿景板工作台，支持拖拽卡片、拍立得、进度环，并可导出 4K 壁纸 PNG。",
+    "category": "saas-ai-apps",
+    "access": "pro",
+    "types": [
+      "interactive",
+      "web-app"
+    ],
+    "styles": [
+      "warm-paper",
+      "tactile",
+      "editorial"
+    ],
+    "effects": [
+      "3d",
+      "drag",
+      "web-audio"
+    ],
+    "stack": "Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + three + lucide-react",
+    "pages": 1,
+    "url": "https://vibefather.ai/templates/3d-new-year-vision-board-atelier",
+    "url_zh": "https://vibefather.ai/zh/templates/3d-new-year-vision-board-atelier",
+    "prompt": "templates/3d-new-year-vision-board-atelier/prompt.md",
+    "prompt_zh": "templates/3d-new-year-vision-board-atelier/prompt.zh-CN.md",
+    "design": "templates/3d-new-year-vision-board-atelier/DESIGN.md",
+    "design_zh": "templates/3d-new-year-vision-board-atelier/DESIGN.zh-CN.md",
+    "demos": [
+      {
+        "label": "Clara Lindholm — Creative Studio Board",
+        "model": "gpt-6-3-astra",
+        "tool": "Codex",
+        "url": "https://vibefather.ai/templates/3d-new-year-vision-board-atelier",
+        "image": "https://media.vibefather.ai/t/3d-new-year-vision-board-atelier/d4a20fa3-1639-4d6e-8eab-e15a71d57168/shot_desktop.ef3fff81b4.webp"
+      }
+    ]
+  },
+  {
+    "slug": "3d-shanghai-bund-new-year-drone-cinema",
+    "asset_kind": "site",
+    "title": "3D Shanghai Bund New Year Drone Cinema",
+    "tagline": "Interactive Three.js 3D riverfront 500-drone New Year light show with custom 3D sky text, live countdown, Web Audio, and WebM/PNG export.",
+    "title_zh": "3D 上海外滩新年无人机影院",
+    "tagline_zh": "基于 Three.js 的互动 3D 滨江 500 架无人机新年灯光秀，支持自定义 3D 天空文字、实时倒计时、Web Audio 以及 WebM/PNG 导出。",
+    "category": "landing",
+    "access": "pro",
+    "types": [
+      "interactive"
+    ],
+    "styles": [
+      "cinematic",
+      "dark",
+      "neo-chinese"
+    ],
+    "effects": [
+      "3d",
+      "generative",
+      "web-audio"
+    ],
+    "stack": "Vite 6 + React 19 + TypeScript + Tailwind CSS 3.4 + three + lucide-react",
+    "pages": 1,
+    "url": "https://vibefather.ai/templates/3d-shanghai-bund-new-year-drone-cinema",
+    "url_zh": "https://vibefather.ai/zh/templates/3d-shanghai-bund-new-year-drone-cinema",
+    "prompt": "templates/3d-shanghai-bund-new-year-drone-cinema/prompt.md",
+    "prompt_zh": "templates/3d-shanghai-bund-new-year-drone-cinema/prompt.zh-CN.md",
+    "design": "templates/3d-shanghai-bund-new-year-drone-cinema/DESIGN.md",
+    "design_zh": "templates/3d-shanghai-bund-new-year-drone-cinema/DESIGN.zh-CN.md",
+    "demos": [
+      {
+        "label": "Jade Bund Lumiere",
+        "model": "gpt-6-3-astra",
+        "tool": "Codex",
+        "url": "https://vibefather.ai/templates/3d-shanghai-bund-new-year-drone-cinema",
+        "image": "https://media.vibefather.ai/t/3d-shanghai-bund-new-year-drone-cinema/caa7069d-d7f9-44cf-8980-a3892f04613f/shot_desktop.f5ead263d2.webp"
+      }
+    ]
+  },
+  {
+    "slug": "3d-annual-gala-lucky-draw-stage",
+    "asset_kind": "site",
+    "title": "3D Annual Gala Lucky Draw Stage",
+    "tagline": "Interactive Three.js 3D gilded name nebula raffle stage with CSV rosters, prize tiers, and Web Audio fanfare.",
+    "title_zh": "3D 年会抽奖舞台",
+    "tagline_zh": "基于 Three.js 的交互式 3D 鎏金姓名星云抽奖舞台，支持 CSV 名单、奖项等级和 Web Audio 颁奖号角。",
+    "category": "saas-ai-apps",
+    "access": "pro",
+    "types": [
+      "3d-experience",
+      "web-app"
+    ],
+    "styles": [
+      "luxury",
+      "dark",
+      "cinematic"
+    ],
+    "effects": [
+      "3d",
+      "web-audio",
+      "confetti"
+    ],
+    "stack": "Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + three + lucide-react",
+    "pages": 1,
+    "url": "https://vibefather.ai/templates/3d-annual-gala-lucky-draw-stage",
+    "url_zh": "https://vibefather.ai/zh/templates/3d-annual-gala-lucky-draw-stage",
+    "prompt": "templates/3d-annual-gala-lucky-draw-stage/prompt.md",
+    "prompt_zh": "templates/3d-annual-gala-lucky-draw-stage/prompt.zh-CN.md",
+    "design": "templates/3d-annual-gala-lucky-draw-stage/DESIGN.md",
+    "design_zh": "templates/3d-annual-gala-lucky-draw-stage/DESIGN.zh-CN.md",
+    "demos": [
+      {
+        "label": "Corporate banquet gala raffle",
+        "model": "gpt-6-3-astra",
+        "tool": "Codex",
+        "url": "https://vibefather.ai/templates/3d-annual-gala-lucky-draw-stage",
+        "image": "https://media.vibefather.ai/t/3d-annual-gala-lucky-draw-stage/a1eb6f68-90a9-47d9-9370-d8e6d872a91e/shot_desktop.66a0973b60.webp"
+      }
+    ]
+  },
+  {
+    "slug": "3d-times-square-ball-drop-cinema",
+    "asset_kind": "site",
+    "title": "3D Times Square Ball Drop Cinema",
+    "tagline": "Three.js 3D crystal ball drop countdown with custom skyscraper LED billboards, confetti, Web Audio, and export.",
+    "title_zh": "3D 时代广场水晶球降落影院",
+    "tagline_zh": "基于 Three.js 的 3D 水晶球降落倒计时，支持自定义摩天大楼 LED 广告牌、彩纸、Web Audio 音效和导出。",
+    "category": "landing",
+    "access": "pro",
+    "types": [
+      "interactive"
+    ],
+    "styles": [
+      "cinematic",
+      "dark",
+      "luxury"
+    ],
+    "effects": [
+      "3d",
+      "web-audio",
+      "generative"
+    ],
+    "stack": "React 18 + Vite 5 + TypeScript + Tailwind CSS 3.4 + three + lucide-react",
+    "pages": 1,
+    "url": "https://vibefather.ai/templates/3d-times-square-ball-drop-cinema",
+    "url_zh": "https://vibefather.ai/zh/templates/3d-times-square-ball-drop-cinema",
+    "prompt": "templates/3d-times-square-ball-drop-cinema/prompt.md",
+    "prompt_zh": "templates/3d-times-square-ball-drop-cinema/prompt.zh-CN.md",
+    "design": "templates/3d-times-square-ball-drop-cinema/DESIGN.md",
+    "design_zh": "templates/3d-times-square-ball-drop-cinema/DESIGN.zh-CN.md",
+    "demos": [
+      {
+        "label": "Aurelia Plaza Gala",
+        "model": "gpt-6-3-astra",
+        "tool": "Codex",
+        "url": "https://vibefather.ai/templates/3d-times-square-ball-drop-cinema",
+        "image": "https://media.vibefather.ai/t/3d-times-square-ball-drop-cinema/40e412c4-7c28-422c-a6ca-b82d28bfd14e/shot_desktop.3e1ae4288e.webp"
+      }
+    ]
+  },
+  {
+    "slug": "interactive-personal-year-wrapped-story",
+    "asset_kind": "site",
+    "title": "Interactive Personal Year Wrapped Story",
+    "tagline": "Luxury obsidian-and-gold 7-chapter personal Year Wrapped story studio with live editor, share links, and PNG/WebM export.",
+    "title_zh": "交互式个人年度回顾故事",
+    "tagline_zh": "黑曜石与金色奢华风格的 7 章个人年度回顾故事工作室，带实时编辑器、分享链接和 PNG/WebM 导出。",
+    "category": "saas-ai-apps",
+    "access": "pro",
+    "types": [
+      "interactive",
+      "web-app"
+    ],
+    "styles": [
+      "editorial",
+      "luxury",
+      "dark"
+    ],
+    "effects": [
+      "page-transitions",
+      "web-audio",
+      "generative"
+    ],
+    "stack": "Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react",
+    "pages": 1,
+    "url": "https://vibefather.ai/templates/interactive-personal-year-wrapped-story",
+    "url_zh": "https://vibefather.ai/zh/templates/interactive-personal-year-wrapped-story",
+    "prompt": "templates/interactive-personal-year-wrapped-story/prompt.md",
+    "prompt_zh": "templates/interactive-personal-year-wrapped-story/prompt.zh-CN.md",
+    "design": "templates/interactive-personal-year-wrapped-story/DESIGN.md",
+    "design_zh": "templates/interactive-personal-year-wrapped-story/DESIGN.zh-CN.md",
+    "demos": [
+      {
+        "label": "Soren Halvorsen — Product Architect",
+        "model": "gpt-6-3-astra",
+        "tool": "Codex",
+        "url": "https://vibefather.ai/templates/interactive-personal-year-wrapped-story",
+        "image": "https://media.vibefather.ai/t/interactive-personal-year-wrapped-story/29e942de-8379-4616-a338-3e9a72668b30/shot_desktop.81ffcf9a6d.webp"
+      }
+    ]
+  },
+  {
     "slug": "new-year-bingo-resolution-card-studio",
     "asset_kind": "site",
     "title": "New Year Bingo Resolution Card Studio",

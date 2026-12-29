@@ -55,18 +55,18 @@
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/gemini-4-neon-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/corporate-company-website/812fe3db-fbb4-4962-845c-8b6ad34c8d2b/shot_desktop.28793e4568.webp" width="100%" alt="Corporate Company Website built by MiniMax M4"></a><br><sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · MiniMax Code</sub></td>
 </tr>
 <tr>
-<td colspan="2"><b><a href="../templates/modular-timber-prefab-cabin-studio">Modular Timber Prefab Cabin Studio</a></b> — <sub>Nordic charred-cedar prefab cabin studio with real photography, SVG floorplans, and off-grid configurator.</sub></td>
-</tr>
-<tr>
-<td width="50%" valign="top"><a href="https://vibefather.ai/compare/gemini-4-neon-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/modular-timber-prefab-cabin-studio/a1a59d4f-8780-45ed-8297-2dcbe7f6c7d5/shot_desktop.d0625f92d0.webp" width="100%" alt="Modular Timber Prefab Cabin Studio built by Gemini 4 Neon"></a><br><sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · Antigravity</sub></td>
-<td width="50%" valign="top"><a href="https://vibefather.ai/compare/gemini-4-neon-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/modular-timber-prefab-cabin-studio/e2601749-b178-42e1-8b1a-e08cf0b6b631/shot_desktop.82e2fd066d.webp" width="100%" alt="Modular Timber Prefab Cabin Studio built by MiniMax M4"></a><br><sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · MiniMax Code</sub></td>
-</tr>
-<tr>
 <td colspan="2"><b><a href="../templates/luxury-watch-brand-website">Luxury Watch Brand Website</a></b> — <sub>A quiet-luxury watch brand site with a craft scroll story and a dial-and-strap configurator.</sub></td>
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/gemini-4-neon-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/luxury-watch-brand-website/2e35de93-b0cb-4262-b1cf-4d92db6d6898/shot_desktop.d2c8a46d68.webp" width="100%" alt="Luxury Watch Brand Website built by Gemini 4 Neon"></a><br><sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · Antigravity</sub></td>
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/gemini-4-neon-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/luxury-watch-brand-website/c05488a6-e54f-4cc4-9a4c-aab022919585/shot_desktop.4f2d54ed77.webp" width="100%" alt="Luxury Watch Brand Website built by MiniMax M4"></a><br><sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · MiniMax Code</sub></td>
+</tr>
+<tr>
+<td colspan="2"><b><a href="../templates/modular-timber-prefab-cabin-studio">Modular Timber Prefab Cabin Studio</a></b> — <sub>Nordic charred-cedar prefab cabin studio with real photography, SVG floorplans, and off-grid configurator.</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://vibefather.ai/compare/gemini-4-neon-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/modular-timber-prefab-cabin-studio/a1a59d4f-8780-45ed-8297-2dcbe7f6c7d5/shot_desktop.d0625f92d0.webp" width="100%" alt="Modular Timber Prefab Cabin Studio built by Gemini 4 Neon"></a><br><sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · Antigravity</sub></td>
+<td width="50%" valign="top"><a href="https://vibefather.ai/compare/gemini-4-neon-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/modular-timber-prefab-cabin-studio/e2601749-b178-42e1-8b1a-e08cf0b6b631/shot_desktop.82e2fd066d.webp" width="100%" alt="Modular Timber Prefab Cabin Studio built by MiniMax M4"></a><br><sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · MiniMax Code</sub></td>
 </tr>
 <tr>
 <td colspan="2"><b><a href="../templates/indie-game-launch-page">Indie Game Launch Page</a></b> — <sub>A painterly indie game launch page with parallax scenes, a world map teaser and a wishlist close.</sub></td>

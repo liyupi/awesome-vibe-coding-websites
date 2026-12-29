@@ -2,7 +2,7 @@
 
 > 
 
-23 templates, each with a live demo, the exact prompt and a DESIGN.md. [See them live on VibeFather →](https://vibefather.ai/tags/web-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types)
+27 templates, each with a live demo, the exact prompt and a DESIGN.md. [See them live on VibeFather →](https://vibefather.ai/tags/web-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types)
 
 <table>
 <tr>
@@ -166,8 +166,22 @@
 <sub>Zero-bezel offline mobile boarding pass wallet PWA with perforated passes, interactive cabin seat map, and layover timeline.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/offline-flight-boarding-pass-trip-wallet?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/offline-flight-boarding-pass-trip-wallet/prompt.md">Prompt</a></sub>
 </td>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/team-year-end-award-trophy-stage?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/team-year-end-award-trophy-stage/23484e1e-0f48-493d-a663-4589e8a80491/shot_desktop.f6f1099b20.webp" width="100%" alt="Team Year-End Award Trophy Stage website template — live demo built by GPT-6.3 Astra"></a><br>
+<b><a href="../templates/team-year-end-award-trophy-stage">Team Year-End Award Trophy Stage</a></b> <sup>PRO</sup><br>
+<sub>Three.js 3D crystal trophy engraving stage with ceremony reveal, #gift links, and PNG/WebM exports.</sub><br>
+<sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <a href="https://vibefather.ai/templates/team-year-end-award-trophy-stage?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/team-year-end-award-trophy-stage/prompt.md">Prompt</a></sub>
+</td>
 </tr>
 </table>
+
+### More
+
+| Template | What it is | Built with | |
+|---|---|---|---|
+| [3D New Year Vision Board Atelier](../templates/3d-new-year-vision-board-atelier) <sup>PRO</sup> | Sunlit Three.js 3D cork-and-linen vision board atelier with draggable cards, polaroids, progress rings, and 4K wallpaper PNG export. | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture> GPT-6.3 Astra | [Live demo](https://vibefather.ai/templates/3d-new-year-vision-board-atelier?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types) · [Prompt](../templates/3d-new-year-vision-board-atelier/prompt.md) |
+| [3D Annual Gala Lucky Draw Stage](../templates/3d-annual-gala-lucky-draw-stage) <sup>PRO</sup> | Interactive Three.js 3D gilded name nebula raffle stage with CSV rosters, prize tiers, and Web Audio fanfare. | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture> GPT-6.3 Astra | [Live demo](https://vibefather.ai/templates/3d-annual-gala-lucky-draw-stage?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types) · [Prompt](../templates/3d-annual-gala-lucky-draw-stage/prompt.md) |
+| [Interactive Personal Year Wrapped Story](../templates/interactive-personal-year-wrapped-story) <sup>PRO</sup> | Luxury obsidian-and-gold 7-chapter personal Year Wrapped story studio with live editor, share links, and PNG/WebM export. | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture> GPT-6.3 Astra | [Live demo](https://vibefather.ai/templates/interactive-personal-year-wrapped-story?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types) · [Prompt](../templates/interactive-personal-year-wrapped-story/prompt.md) |
 
 ---
 

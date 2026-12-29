@@ -2,7 +2,7 @@
 
 > 
 
-4 templates, each with a live demo, the exact prompt and a DESIGN.md. [See them live on VibeFather →](https://vibefather.ai/tags/neo-chinese?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles)
+6 templates, each with a live demo, the exact prompt and a DESIGN.md. [See them live on VibeFather →](https://vibefather.ai/tags/neo-chinese?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles)
 
 <table>
 <tr>
@@ -25,6 +25,20 @@
 <b><a href="../templates/neo-chinese-contemporary-tea-house-salon">Neo-Chinese Contemporary Tea House Salon</a></b> <sup>PRO</sup><br>
 <sub>Neo-Chinese tea salon and stoneware gallery with gongfu steeping timer, ceramic archive, and courtyard booking.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/neo-chinese-contemporary-tea-house-salon?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/neo-chinese-contemporary-tea-house-salon/prompt.md">Prompt</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/3d-sky-lantern-new-year-wish-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/3d-sky-lantern-new-year-wish-studio/934acedf-25c0-46e1-850b-55d9467643e9/shot_desktop.fbff62194c.webp" width="100%" alt="3D Sky Lantern New Year Wish Studio website template — live demo built by GPT-6.3 Astra"></a><br>
+<b><a href="../templates/3d-sky-lantern-new-year-wish-studio">3D Sky Lantern New Year Wish Studio</a></b> <sup>PRO</sup><br>
+<sub>Poetic Three.js 3D glowing sky-lantern wish studio with mulberry paper sketching, chimes, and video export.</sub><br>
+<sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <a href="https://vibefather.ai/templates/3d-sky-lantern-new-year-wish-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/3d-sky-lantern-new-year-wish-studio/prompt.md">Prompt</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/3d-shanghai-bund-new-year-drone-cinema?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/3d-shanghai-bund-new-year-drone-cinema/caa7069d-d7f9-44cf-8980-a3892f04613f/shot_desktop.f5ead263d2.webp" width="100%" alt="3D Shanghai Bund New Year Drone Cinema website template — live demo built by GPT-6.3 Astra"></a><br>
+<b><a href="../templates/3d-shanghai-bund-new-year-drone-cinema">3D Shanghai Bund New Year Drone Cinema</a></b> <sup>PRO</sup><br>
+<sub>Interactive Three.js 3D riverfront 500-drone New Year light show with custom 3D sky text, live countdown, Web Audio, and WebM/PNG export.</sub><br>
+<sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <a href="https://vibefather.ai/templates/3d-shanghai-bund-new-year-drone-cinema?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/3d-shanghai-bund-new-year-drone-cinema/prompt.md">Prompt</a></sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/museum-audio-guide-map-mini-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/museum-audio-guide-map-mini-app/c900ae16-29e1-48ad-ac18-7cfda0b0d3e4/shot_desktop.194ddb82a3.webp" width="100%" alt="Museum Audio Guide Map Mini-App website template — live demo built by GPT-6.3 Astra"></a><br>

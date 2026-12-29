@@ -2,7 +2,7 @@
 
 > 
 
-31 templates, each with a live demo, the exact prompt and a DESIGN.md. [See them live on VibeFather →](https://vibefather.ai/tags/warm-paper?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles)
+33 templates, each with a live demo, the exact prompt and a DESIGN.md. [See them live on VibeFather →](https://vibefather.ai/tags/warm-paper?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles)
 
 <table>
 <tr>
@@ -73,6 +73,20 @@
 <b><a href="../templates/barber-grooming-chair-booking-mini-app">Barber Grooming Chair Booking Mini App</a></b> <sup>PRO</sup><br>
 <sub>Editorial espresso-and-cognac barbershop booking mini-app with service bundling, live chairs, and loyalty card.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/barber-grooming-chair-booking-mini-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/barber-grooming-chair-booking-mini-app/prompt.md">Prompt</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/3d-sky-lantern-new-year-wish-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/3d-sky-lantern-new-year-wish-studio/934acedf-25c0-46e1-850b-55d9467643e9/shot_desktop.fbff62194c.webp" width="100%" alt="3D Sky Lantern New Year Wish Studio website template — live demo built by GPT-6.3 Astra"></a><br>
+<b><a href="../templates/3d-sky-lantern-new-year-wish-studio">3D Sky Lantern New Year Wish Studio</a></b> <sup>PRO</sup><br>
+<sub>Poetic Three.js 3D glowing sky-lantern wish studio with mulberry paper sketching, chimes, and video export.</sub><br>
+<sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <a href="https://vibefather.ai/templates/3d-sky-lantern-new-year-wish-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/3d-sky-lantern-new-year-wish-studio/prompt.md">Prompt</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/3d-new-year-vision-board-atelier?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/3d-new-year-vision-board-atelier/d4a20fa3-1639-4d6e-8eab-e15a71d57168/shot_desktop.ef3fff81b4.webp" width="100%" alt="3D New Year Vision Board Atelier website template — live demo built by GPT-6.3 Astra"></a><br>
+<b><a href="../templates/3d-new-year-vision-board-atelier">3D New Year Vision Board Atelier</a></b> <sup>PRO</sup><br>
+<sub>Sunlit Three.js 3D cork-and-linen vision board atelier with draggable cards, polaroids, progress rings, and 4K wallpaper PNG export.</sub><br>
+<sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <a href="https://vibefather.ai/templates/3d-new-year-vision-board-atelier?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/3d-new-year-vision-board-atelier/prompt.md">Prompt</a></sub>
 </td>
 </tr>
 <tr>
@@ -159,26 +173,14 @@
 <sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <a href="https://vibefather.ai/templates/3d-custom-standing-desk-ergonomics-store?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/3d-custom-standing-desk-ergonomics-store/prompt.md">Prompt</a></sub>
 </td>
 </tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/net-zero-impact-interactive-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/net-zero-impact-interactive-deck/b5c9abef-fd44-4104-a1ff-55e38001ea39/shot_desktop.0e57ff1596.webp" width="100%" alt="Net-Zero Impact Interactive Deck website template — live demo built by Claude Opus 5.6"></a><br>
-<b><a href="../templates/net-zero-impact-interactive-deck">Net-Zero Impact Interactive Deck</a></b><br>
-<sub>A 12-slide 16:9 editorial climate impact deck with live Scope 1-3 explorer, circularity map, and PDF print mode.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/net-zero-impact-interactive-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/net-zero-impact-interactive-deck/prompt.md">Prompt</a></sub>
-</td>
-<td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/3d-modular-greenhouse-garden-builder?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/3d-modular-greenhouse-garden-builder/dbd7620a-8bf8-48ce-927a-910a072474cb/shot_desktop.1f3ffdc199.webp" width="100%" alt="3D Modular Greenhouse Garden Builder website template — live demo built by Claude Opus 5.6 and GPT-6.3 Astra"></a><br>
-<b><a href="../templates/3d-modular-greenhouse-garden-builder">3D Modular Greenhouse Garden Builder</a></b> <sup>PRO</sup><br>
-<sub>Design a custom glass conservatory and raised-bed garden in real-time 3D with seasonal sun simulation.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <a href="https://vibefather.ai/templates/3d-modular-greenhouse-garden-builder?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/3d-modular-greenhouse-garden-builder/prompt.md">Prompt</a></sub>
-</td>
-</tr>
 </table>
 
 ### More
 
 | Template | What it is | Built with | |
 |---|---|---|---|
+| [Net-Zero Impact Interactive Deck](../templates/net-zero-impact-interactive-deck) | A 12-slide 16:9 editorial climate impact deck with live Scope 1-3 explorer, circularity map, and PDF print mode. | <img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt=""> Claude Opus 5.6 | [Live demo](https://vibefather.ai/templates/net-zero-impact-interactive-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles) · [Prompt](../templates/net-zero-impact-interactive-deck/prompt.md) |
+| [3D Modular Greenhouse Garden Builder](../templates/3d-modular-greenhouse-garden-builder) <sup>PRO</sup> | Design a custom glass conservatory and raised-bed garden in real-time 3D with seasonal sun simulation. | <img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt=""> Claude Opus 5.6, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture> GPT-6.3 Astra | [Live demo](https://vibefather.ai/templates/3d-modular-greenhouse-garden-builder?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles) · [Prompt](../templates/3d-modular-greenhouse-garden-builder/prompt.md) |
 | [Library Seat & Book Borrow Mini-App](../templates/library-seat-book-borrow-mini-app) | City library study-seat map, focus check-in timer, self-checkout book scanner, due countdowns, and digital library barcode. | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture> GPT-6.3 Astra | [Live demo](https://vibefather.ai/templates/library-seat-book-borrow-mini-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles) · [Prompt](../templates/library-seat-book-borrow-mini-app/prompt.md) |
 | [Fresh Flower Bouquet Express Mini-App](../templates/fresh-flower-bouquet-express-mini-app) <sup>PRO</sup> | Sculptural warm-paper editorial mobile mini-app for custom bouquet building, handwritten gift cards, and 2-hour floral express delivery. | <img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt=""> Claude Opus 5.6 | [Live demo](https://vibefather.ai/templates/fresh-flower-bouquet-express-mini-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles) · [Prompt](../templates/fresh-flower-bouquet-express-mini-app/prompt.md) |
 | [Custom Cake Bakery Preorder Mini-App](../templates/custom-cake-bakery-preorder-mini-app) <sup>PRO</sup> | Warm alabaster patisserie mini-app with live SVG cake studio, plaque inscription preview, and store pickup. | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture> GPT-6.3 Astra | [Live demo](https://vibefather.ai/templates/custom-cake-bakery-preorder-mini-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles) · [Prompt](../templates/custom-cake-bakery-preorder-mini-app/prompt.md) |
