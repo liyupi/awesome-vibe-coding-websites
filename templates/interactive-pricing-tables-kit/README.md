@@ -2,7 +2,7 @@
 
 > 8 high-converting SaaS pricing & billing UI patterns: spring annual toggle, seat slider, usage calculator, feature matrix & TSX code copy.
 
-<a href="https://vibefather.ai/templates/interactive-pricing-tables-kit?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/interactive-pricing-tables-kit/78b68a80-0ab0-477b-82fa-6dbebd5d0040/webp.2c370d7872.webp" width="100%" alt="Interactive Pricing Tables Kit — 8 Interactive SaaS Pricing Table Components built by Claude Opus 5.6"></a>
+<a href="https://vibefather.ai/templates/interactive-pricing-tables-kit?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/interactive-pricing-tables-kit/78b68a80-0ab0-477b-82fa-6dbebd5d0040/webp.18b622677f.webp" width="100%" alt="Interactive Pricing Tables Kit — 8 Interactive SaaS Pricing Table Components built by Claude Opus 5.6"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/interactive-pricing-tables-kit?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
@@ -49,27 +49,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- An AI API startup: set [BRAND_NAME] to your product, use the Usage Slider pattern for token or call pricing, and keep the Credit Packs pattern for prepaid top-ups.
-- A developer tool with add-ons: use the Add-On Modular Builder with your real modules, anchor [PRO_PRICE] on the flagship tier, and link the Enterprise Split card to your contact form.
-- An indie SaaS founder: start with the Minimal Indie 2-Plan Strip, set [ANNUAL_DISCOUNT] to your actual saving, and move the Comparison Matrix above the fold for longer feature lists.
-- A B2B platform selling to teams: use the Split Enterprise Quote Card with seat-based pricing, set [PRO_PRICE] for the team tier, and make the Sticky Comparison Matrix the main section.
+- For an AI writing tool: set BRAND_NAME to your product, PRO_PRICE to your monthly plan, and swap the credit packs for your token bundles.
+- For a developer API: use the usage slider pattern with your seat and API-call rates, and keep the sticky comparison matrix for limits.
+- For a bootstrapped indie product: lead with the Minimal Indie 2-Plan Strip, then link the add-on builder to your one-time extras.
+- For an enterprise team: start on the Split Enterprise Quote Card, set ANNUAL_DISCOUNT to your contract savings, and route quote requests to sales.
 
 ## FAQ
 
-### What pricing table patterns are included in the Interactive Pricing Tables Kit?
-The Interactive Pricing Tables Kit ships 8 playable pricing patterns: Classic 3-Tier Cards, an Interactive Seat and Usage Slider Calculator, a Dark Highlight Flagship Tier, a Split Enterprise Quote Card, a Minimal Indie 2-Plan Strip, an Add-On Modular Builder, a Sticky Feature Comparison Matrix, and Pay-As-You-Go Credit Packs. Each pattern is fully interactive and can be switched from the sticky studio header.
+### What pricing page patterns are included in the Interactive Pricing Tables Kit?
+The Interactive Pricing Tables Kit includes eight pricing patterns in one gallery: Classic 3-Tier Cards, an Interactive Seat and Usage Slider Calculator, a Dark Highlight Flagship Tier, a Split Enterprise Quote Card, a Minimal Indie 2-Plan Strip, an Add-On Modular Builder, a Sticky Feature Comparison Matrix, and Pay-As-You-Go Credit Packs. Each pattern is fully interactive, with plan selection state, sliders, add-on checkboxes, and expandable feature rows you can test before copying.
 
-### How do I change the Pro price and annual discount in the pricing table?
-Set [PRO_PRICE] to your monthly anchor price and [ANNUAL_DISCOUNT] to your annual savings badge, then rewrite the headlines and labels that reference them. The default values are $29 and Save 20%. The rolling odometer digits update automatically when visitors toggle Monthly versus Annual or switch between USD, EUR, and GBP.
+### How do I change the price, discount badge and brand name in the pricing kit?
+The Interactive Pricing Tables Kit exposes four variables in its prompt: BRAND_NAME, PRO_PRICE, ANNUAL_DISCOUNT and CREDIT. Set BRAND_NAME to your product, PRO_PRICE to your anchor monthly price, and ANNUAL_DISCOUNT to your savings badge. The default copy is written for TierCraft at $29 with a Save 20% badge, so rewrite every headline, label and paragraph to match your values, keeping the same length and tone.
 
-### Can I copy the React and Tailwind code for a pricing pattern?
-Yes. Every pricing pattern includes an Inspect and Copy TSX drawer with clean React and Tailwind source and an AI prompt. The code uses npm/ESM imports and contains no external CDN URLs. You can copy a single pattern into your own project or use the prompt to regenerate it with your brand values.
+### Can I copy the React and Tailwind code for a single pricing table out of the kit?
+Each of the eight patterns in the Interactive Pricing Tables Kit has an Inspect and Copy TSX drawer that shows the React and Tailwind source for that pattern, plus a copyable AI prompt. The snippets use clean module imports and no external CDN links, so you can paste a pattern into your own React project and adjust the prices and plan labels there.
 
-### Is the Interactive Pricing Tables Kit free to use?
-The Interactive Pricing Tables Kit is free. Its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Commercial and client use requires a VibeFather Pro license. The live demo was built by Claude Opus 5.6 in Cursor from the published prompt.
+### Does the pricing kit support currency switching and annual billing toggles?
+The Interactive Pricing Tables Kit has a sticky control header with a Monthly and Annual toggle, a currency switcher for USD, EUR and GBP, and a Light or Dark surface toggle. Changing the billing cycle or currency animates the price numerals with rolling digits across every pattern, so visitors see the annual savings and converted price update live.
 
-### How do I add a currency switcher and usage calculator to my SaaS pricing page?
-Use the Interactive Pricing Tables Kit as your starting point. It already includes a USD/EUR/GBP currency switcher, a spring-animated Monthly/Annual toggle, and a draggable seat and API-call slider that updates totals in real time. Set [BRAND_NAME] to your product, adjust the slider ranges in the usage pattern, and copy the TSX into your site.
+### Is the Interactive Pricing Tables Kit free and what license does it use?
+The Interactive Pricing Tables Kit is a free template on VibeFather. Its prompt and design notes are free for personal, non-commercial use under CC BY-NC 4.0. Commercial use, including client work, needs a VibeFather Pro license, which also gives access to the demo source code. The prompt, stack and variables are published on the page.
 
 ### How do I build an interactive pricing tables kit website template with AI?
 Copy the prompt from this page or run npx vibefather add interactive-pricing-tables-kit, replace [BRAND_NAME], [PRO_PRICE] and [ANNUAL_DISCOUNT] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.

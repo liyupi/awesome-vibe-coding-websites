@@ -2,7 +2,7 @@
 
 > Zero-backend runnable browser AI coding IDE: multi-file syntax editor, live preview sandbox, streaming AI inline green/red diffs, Cmd+K.
 
-<a href="https://vibefather.ai/templates/browser-ai-code-ide-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/browser-ai-code-ide-studio/2c7af816-7965-402c-9037-38552af7d87a/webp.6a3754e947.webp" width="100%" alt="Browser AI Code IDE Studio — Interactive Browser AI Code IDE, Diff Agent &amp; Live Sandbox built by Claude Opus 5.6"></a>
+<a href="https://vibefather.ai/templates/browser-ai-code-ide-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/browser-ai-code-ide-studio/2c7af816-7965-402c-9037-38552af7d87a/webp.6a3754e947.webp" width="100%" alt="Browser AI Code IDE Studio — Interactive Browser AI Code IDE, Diff Agent &amp; Live Sandbox built by Claude Opus 5.6 and GPT-6.3 Astra"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/browser-ai-code-ide-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
@@ -16,7 +16,7 @@ Experience frontier AI software engineering right inside your browser with zero 
 | Effects | Generative / Canvas, Tactile Sound |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
-| Built with | <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Opus 5.6](../../models/claude-opus-5-6.md) in Cursor |
+| Built with | <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Opus 5.6](../../models/claude-opus-5-6.md) in Cursor, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.3 Astra](../../models/gpt-6-3-astra.md) in Codex |
 | Access | Pro — brief, stack and variables are public; [full prompt with VibeFather Pro](https://vibefather.ai/templates/browser-ai-code-ide-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
 
 ## Live demos
@@ -27,6 +27,11 @@ Experience frontier AI software engineering right inside your browser with zero 
 <a href="https://vibefather.ai/templates/browser-ai-code-ide-studio?case=2c7af816-7965-402c-9037-38552af7d87a&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/browser-ai-code-ide-studio/2c7af816-7965-402c-9037-38552af7d87a/shot_desktop.a3fd452b8e.webp" width="100%" alt="Browser AI Code IDE Studio — Veloce Code — Interactive Particle Nebula Workspace, built by Claude Opus 5.6 in Cursor"></a><br>
 <b>Veloce Code — Interactive Particle Nebula Workspace</b><br>
 <sub>Built by <img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 in Cursor · <a href="https://vibefather.ai/templates/browser-ai-code-ide-studio?case=2c7af816-7965-402c-9037-38552af7d87a&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/browser-ai-code-ide-studio?case=c5d12bbc-1a1f-4f6f-87cf-cf5619b215f4&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/browser-ai-code-ide-studio/c5d12bbc-1a1f-4f6f-87cf-cf5619b215f4/shot_desktop.04e8399e0b.webp" width="100%" alt="Browser AI Code IDE Studio — Veloce Code — Interactive Particle Nebula Workspace, built by GPT-6.3 Astra in Codex"></a><br>
+<b>Veloce Code — Interactive Particle Nebula Workspace</b><br>
+<sub>Built by <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra in Codex · <a href="https://vibefather.ai/templates/browser-ai-code-ide-studio?case=c5d12bbc-1a1f-4f6f-87cf-cf5619b215f4&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
 </td>
 </tr>
 </table>
@@ -49,33 +54,33 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A developer-tool startup: set the IDE name to your product, load your own starter project and rewrite the agent tasks to demo your real features.
-- A coding bootcamp: rename the workspace to a lesson project, replace the four upgrade tasks with exercises students accept hunk by hunk.
-- An AI agent vendor: point the agent name and recipe prompts at your own assistant, keeping the diff engine as the live proof of edits.
-- A conference talk or portfolio piece: use the #gift= snapshot link and 2x PNG export to share a specific workspace state.
+- A developer tool founder: set IDE_NAME to your product and replace the three starter projects with workspaces that show your tool's real output.
+- A coding bootcamp or course creator: rename AGENT_NAME to your tutor and rewrite the agent tasks into guided exercises students accept hunk by hunk.
+- A frontend architect writing a portfolio piece: keep the desktop IDE shell, swap the nebula canvas for your own demo app, and export the 2x showcase PNG for case studies.
+- An AI agent startup: point the terminal commands and agent task labels at your own workflow so the demo reads as a preview of your product.
 
 ## FAQ
 
-### How does the inline green and red diff in the Browser AI Code IDE Studio template work?
-The Browser AI Code IDE Studio template computes a real line-by-line diff between the current file and the edit the AI agent proposes, then renders green additions and red deletions directly inside the editor. Each hunk has its own Accept and Reject buttons plus an Accept All bar. Accepting a hunk rewrites the code and the sandboxed Live Preview refreshes to match.
+### What actually works in the Browser AI Code IDE Studio demo without a backend?
+The Browser AI Code IDE Studio demo runs entirely in the browser with no server, API keys or external services. It includes a multi-file explorer, a syntax-highlighted editor with line numbers and a minimap, a sandboxed live preview that compiles the active HTML, CSS and JS, an AI agent that streams inline green and red diff hunks you can accept or reject, a terminal with commands like help, ls, cat, build and git status, plus console and problems tabs. The editor and preview update from the same files.
 
-### Can I use the Browser AI Code IDE Studio template for a client project or a commercial developer tool demo?
-Yes, with Pro. The Browser AI Code IDE Studio template is a Pro template, so its full prompt and the demo source code come with a Pro membership, and commercial or client use is covered. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use only.
+### Can I use the Browser AI Code IDE Studio template for a client project or a paid launch?
+Commercial and client use of the Browser AI Code IDE Studio template requires a VibeFather Pro membership, which is also how the template is listed. Pro members get the full prompt, the source code of the demos and the DESIGN.md. The demo builds were created by Claude Opus 5.6 in Cursor and GPT-6.3 Astra in Codex, so you can see how two different agents interpreted the same brief before you adapt it.
 
-### What can I rename in the Browser AI Code IDE Studio template for my own IDE brand?
-The Browser AI Code IDE Studio template exposes three variables: the IDE name, the default workspace name and the AI agent name. The prompt asks you to rewrite every headline, label, paragraph and image to match your values, while layout, colors, type and motion stay as described. Starter projects, themes and terminal commands are part of the build.
+### How do I rename the IDE, workspace and AI agent to my own product?
+The Browser AI Code IDE Studio prompt exposes three variables: IDE_NAME, WORKSPACE_NAME and AGENT_NAME. Set IDE_NAME to your product name for the titlebar and window chrome, set WORKSPACE_NAME to your default starter project folder, and set AGENT_NAME for the built-in diff composer panel. The prompt asks you to keep all copy in one content file keyed by section, so renaming the product later means editing text, not components.
 
-### Do I need a backend or an API key to run the Browser AI Code IDE Studio?
-No. The Browser AI Code IDE Studio template runs entirely in the browser with no backend, server code or external APIs. The Live Preview bundles the active HTML, CSS and JavaScript into a sandboxed frame, the AI agent streams scripted upgrade recipes and generated patches, and the terminal is a local command parser. Hosting is a static build.
+### How does the inline green and red diff review work in the AI agent panel?
+The Browser AI Code IDE Studio agent computes a real line-by-line diff against the file you have open, then renders added lines in green and removed lines in red directly inside the editor, with accept and reject buttons on each hunk and an accept-all bar. Accepting a hunk writes the change into the file and the live preview recompiles. You can pick one of the prepared upgrade tasks for a starter project or type a custom prompt for a CSS or JS patch.
 
-### How do I share or export a workspace from the Browser AI Code IDE Studio template?
-The Browser AI Code IDE Studio template encodes the current workspace into a compressed #gift= link you can send to someone, and it exports a 2x showcase PNG of the IDE. It also switches between four themes, toggles Desktop and Mobile preview frames, and plays optional soft keypress and completion sounds.
+### What should I change first when turning the Browser AI Code IDE Studio into my own developer tool site?
+Start with the starter projects. The Browser AI Code IDE Studio ships with three runnable workspaces and opens on the particle nebula canvas, so replace those with examples that show your product's real output. Then rename IDE_NAME and AGENT_NAME, adjust the four themes if your brand palette differs, and rewrite the terminal help text and agent task labels so they describe your own commands and workflows.
 
 ### How do I build a browser AI code IDE studio website template with AI?
-Copy the full prompt (Pro) from this page or run npx vibefather add browser-ai-code-ide-studio, replace [IDE_NAME], [WORKSPACE_NAME] and [AGENT_NAME] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
+Copy the full prompt (Pro) from this page or run npx vibefather add browser-ai-code-ide-studio, replace [IDE_NAME], [WORKSPACE_NAME] and [AGENT_NAME] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
 ### Which AI model built the Browser AI Code IDE Studio website template demo?
-The Veloce Code — Interactive Particle Nebula Workspace case was built by Claude Opus 5.6 in Cursor. Each build used the published prompt with nothing added.
+The Veloce Code — Interactive Particle Nebula Workspace case was built by Claude Opus 5.6 in Cursor; the Veloce Code — Interactive Particle Nebula Workspace case was built by GPT-6.3 Astra in Codex. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Browser AI Code IDE Studio website template use?
 Browser AI Code IDE Studio is a single-page website template tailored for showcasing work and product launches, built with React, Tailwind CSS and Canvas and generative / canvas and tactile sound. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.

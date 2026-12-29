@@ -54,27 +54,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- An API platform team: set BRAND to your gateway product, ENDPOINT to your busiest protected route, and DEFAULT_RPS to your published quota before demoing throttling to customers.
-- A payments infrastructure group: point ENDPOINT at your authorization route, raise Burst Capacity to match peak checkout traffic, and export the Redis Lua snippet for your edge layer.
-- A site reliability engineering team: use the Fixed-Window Boundary Spike scenario in the sandbox during incident reviews to show why a window counter double-admits traffic at the boundary.
-- A developer education creator: rename BRAND to your course or workshop, keep the four algorithms side by side, and walk students through the ledger to explain 200 versus 429 decisions.
+- An API platform team documenting its gateway: set BRAND to your platform, ENDPOINT to your busiest route, and DEFAULT_RPS to your published quota so engineers can test burst behavior before rollout.
+- A payments infrastructure group: point ENDPOINT at your authorization route, tune Burst Capacity and Refill Rate to your real limits, and share the Redis Lua export with the team that owns the gateway.
+- A site reliability engineer preparing a throttling policy review: run the Fixed-Window Boundary Spike scenario, capture the 200 versus 429 ratios, and use the Nginx limit_req export as the starting config.
+- A developer tooling vendor teaching rate limiting: rename BRAND to your product, set DEFAULT_RPS to a small teaching quota, and let readers fire micro-bursts to see each algorithm's reservoir drain and refill.
 
 ## FAQ
 
-### What rate-limiting algorithms can I compare in the Rate Limit Algorithm Sandbox?
-The Rate Limit Algorithm Sandbox runs four algorithms side by side against the same timestamped request stream: Token Bucket, Leaky Bucket, Fixed Window Counter and Sliding Window Log. Each one has its own animated SVG reservoir or window that drains and refills as traffic arrives, so you can watch how burst allowance and boundary behavior differ between them without writing any code.
+### Which rate-limiting algorithms does the Rate Limit Algorithm Sandbox compare side by side?
+The Rate Limit Algorithm Sandbox runs Token Bucket, Leaky Bucket Queue, Fixed Window Counter, and Sliding Window Log against the same timestamped request stream, so every algorithm sees identical traffic. Each one has its own animated SVG reservoir and its own HTTP 200 OK versus HTTP 429 Too Many Requests ratio, which makes burst allowance and the Fixed Window boundary double-spike easy to compare directly.
 
-### How do I simulate a burst of traffic in the Rate Limit Algorithm Sandbox?
-The Rate Limit Algorithm Sandbox gives you manual single requests, a +25 micro-burst button, sustained RPS floods and a Fixed-Window Boundary Spike scenario. Fire any of them at the gateway header showing your ENDPOINT and the four algorithms respond in real time, logging HTTP 200 OK and HTTP 429 Too Many Requests decisions in the scrolling request ledger so you can compare outcomes.
+### What does the Fixed-Window Boundary Spike scenario in the sandbox show?
+The Fixed-Window Boundary Spike scenario fires traffic across the edge of a window reset, where a Fixed Window Counter can admit a full quota at the end of one window and another full quota at the start of the next. Watching the counter alongside Token Bucket and Sliding Window Log under the same burst shows why the boundary spike is a known weakness of fixed windows.
 
-### Can I get production code snippets for Redis, TypeScript or Nginx from the Rate Limit Algorithm Sandbox?
-Yes. The Rate Limit Algorithm Sandbox generates Atomic Redis Lua, TypeScript Edge Middleware and Nginx limit_req snippets that reflect your current Quota Limit, Burst Capacity, Window Duration and Refill Rate slider values. Each export has a one-click copy confirmation, so the config you tuned in the simulator matches what you paste into your gateway or edge worker.
+### Can I get production code for Redis, TypeScript, or Nginx out of the sandbox?
+The Rate Limit Algorithm Sandbox generates exportable snippets for Atomic Redis Lua, TypeScript Edge Middleware, and Nginx limit_req that reflect the Quota Limit, Burst Capacity, Window Duration, and Refill Rate you set with the sliders. Each export has a one-click copy confirmation, so the configuration you tested in the simulation is the one you paste into your gateway.
 
-### What should I change first in the Rate Limit Algorithm Sandbox for my own API?
-Set BRAND to your platform or workbench name, change ENDPOINT to the protected route you want to model, and adjust DEFAULT_RPS to your real baseline quota. Then tune the Quota Limit, Burst Capacity, Window Duration and Refill Rate sliders to match your gateway policy. The default copy is written for ThrottleLab and POST /v1/payments/authorize, so rewrite any headlines and labels that mention them.
+### How do I change the protected endpoint and baseline quota the simulator shows?
+Set ENDPOINT to the route you want to model, such as your own payments or login path, and set DEFAULT_RPS to your baseline quota label. BRAND renames the console header. The prompt asks you to rewrite the headlines and labels that mention the defaults so the copy matches your values, while the layout, colors, and simulation behavior stay as built.
 
-### Can I use the Rate Limit Algorithm Sandbox for client work or a commercial developer tool?
-Commercial and client use of the Rate Limit Algorithm Sandbox requires Pro. Pro membership shows the full prompt, the stack and variables, and includes the demo source code. The prompt and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0, so you can study the approach before deciding whether to build a paid internal console or client-facing tool.
+### What can I change before using the Rate Limit Algorithm Sandbox for client work?
+Commercial and client use of the Rate Limit Algorithm Sandbox needs Pro, which includes the full prompt and the demo source code. Before handing it to a client, set BRAND, ENDPOINT, and DEFAULT_RPS to their values, then adjust the Quota Limit, Burst Capacity, Window Duration, and Refill Rate sliders to match the policy you are recommending and check the exported snippets against your gateway.
 
 ### How do I build a rate limit algorithm sandbox website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add rate-limit-algorithm-sandbox, replace [BRAND], [ENDPOINT] and [DEFAULT_RPS] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

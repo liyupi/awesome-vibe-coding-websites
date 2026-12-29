@@ -50,27 +50,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A design studio sending client gifts: set the workshop to your studio name, swap the Day 12 and Day 24 vouchers for project credits and share the sealed #gift= link.
-- A family making one calendar for grandparents: use the Gift Creator Drawer to write 24 short handwritten notes and keep the spinning star and constellation miniatures as they are.
-- A remote team lead: rename the recipient to the team, turn several drawers into shared winter recipes and export the 2x poster PNG for the company channel.
-- A craft workshop selling the cabinet as a product: switch to Smoked Walnut, replace the keepsake titles with your own miniature designs and record the WebM tour for the launch page.
+- A craft workshop selling the cabinet as a product: set [WORKSHOP_NAME] to your studio, keep the four wood finishes, and turn Days 12 and 24 into voucher drawers for your own gift cards.
+- A remote team sending a December countdown: set [RECIPIENT_NAME] to the team, rewrite the 24 drawer notes as inside jokes and shout-outs, and share the sealed #gift= link on the first of the month.
+- A designer's portfolio piece: set [EDITION_TAG] to your project name, keep the marimba carol, and export the 2x poster PNG as a case-study image for your site.
+- A family keeping a yearly tradition: set [SENDER_NAME] to the parent, replace the recipe and poem drawers with your own, and send the sealed link so each child opens a drawer a day.
 
 ## FAQ
 
-### How do I customize all 24 drawers for a specific person in the Nordic Mechanical Advent Calendar?
-The Nordic Mechanical Advent Calendar template includes a Gift Creator Drawer where you edit the recipient name, sender name and the title, note or voucher for any of the 24 days. Each drawer keeps its miniature motif and marimba note while you rewrite the copy. Set the four variables for workshop, recipient, sender and edition tag, then work through the 24 entries in the content file so every keepsake reads as if it was chosen for that one person.
+### How do I customize all 24 drawers of the Nordic Mechanical Advent Calendar for a specific person?
+The Nordic Mechanical Advent Calendar includes a Gift Creator Drawer where you edit the recipient, sender and the title, note or voucher inside any of the 24 drawers. Each drawer keeps its own miniature and marimba note, so you are only replacing the words. Once the drawers read the way you want, generate the shareable #gift= calendar URL and send it.
 
-### How does the musical marimba carol work when someone opens a drawer?
-Every drawer in the Nordic Mechanical Advent Calendar is tuned to a wooden marimba bar, so opening one rings its note through Web Audio synthesis. A brass Play 24-Day Carol transport bar sweeps golden light across the cabinet in rhythm with three selectable festive compositions, and a free-play mode lets you strike drawers in any order. You can also record a short animated WebM tour that captures the carol sweeping across the opening drawers.
+### Can I send the Advent calendar sealed so the recipient opens every drawer themselves?
+Yes. The Nordic Mechanical Advent Calendar can generate a #gift= URL with the sealed option switched on, and the recipient starts with 0/24 drawers open instead of the three showcase drawers that peek out by default. The workshop name, recipient, sender and edition tag travel inside that link, so nothing needs a backend or an account.
 
-### Can I send the Advent calendar as a link so the recipient starts with every drawer closed?
-Yes. The Nordic Mechanical Advent Calendar generates a shareable #gift= URL with no backend, and you can send it sealed so the recipient unwraps from a count of zero open drawers instead of the three showcase drawers that peep open on the default view. The URL carries the recipient, sender and your customized drawer notes, so the person who opens it sees the calendar you built rather than the sample.
+### What can be inside each drawer of the Nordic Mechanical Advent Calendar?
+Every one of the 24 drawers of the Nordic Mechanical Advent Calendar holds its own miniature keepsake, from a spinning Moravian star and a snow-crystal symmetry viewer to a northern constellation chart, a spiced glögg recipe card, a brass bell you can ring, a knit pattern swatch and a handwritten winter poem. Days 12 and 24 are set up as gift voucher drawers, and Day 24 is a double-wide finale.
 
-### What can I export from the Nordic Mechanical Advent Calendar as a keepsake?
-The Nordic Mechanical Advent Calendar exports a gallery-grade 2x Advent poster PNG showing all 24 days with the dedication, and records a short animated WebM tour of the cabinet with the marimba carol playing as drawers open. Both exports run in the browser from the share and export panel. The poster suits printing as a physical keepsake, and the WebM works as a video you can send alongside the calendar link.
+### How does the wooden marimba carol work in the Nordic Mechanical Advent Calendar?
+Each drawer of the Nordic Mechanical Advent Calendar is tuned to a wooden marimba bar, so opening one rings its note with a woody struck-bar sound and a drawer slide and brass latch click. The brass Play 24-Day Carol transport sweeps golden light across the cabinet in rhythm with three festive compositions, and a free-play mode lets you strike the drawers yourself.
 
-### Which wood finishes can I switch between on the Advent cabinet?
-The Nordic Mechanical Advent Calendar offers four architectural wood finishes: Nordic Birch, Smoked Walnut, Juniper Sage Lacquer and Midnight Pine. Switching a finish recolors the cabinet, drawer faces and brass accents together, so the whole scene stays consistent. The default palette pairs warm birch with brushed brass, matte juniper sage and muted lingonberry wax seal dots. Pick the finish that matches the recipient's room or the mood of your gift before you share the link.
+### Can I export the Advent calendar as a poster or a video to share?
+The Nordic Mechanical Advent Calendar exports a 2x keepsake Advent poster PNG showing all 24 days and the dedication, plus a short animated WebM that sweeps the marimba carol across opening drawers. Both are generated in the browser, so you can save them straight from the page and send them to someone who will not open the link.
 
 ### How do I build a nordic mechanical advent calendar website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add nordic-mechanical-advent-calendar, replace [WORKSHOP_NAME], [RECIPIENT_NAME], [SENDER_NAME] and [EDITION_TAG] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.

@@ -49,27 +49,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- An architecture studio: set the pavilion name and studio to your practice, point the district at your project site, and use the floorplan drawer for your own drawings.
-- A ryokan or tea house: keep the reservation drawer for private tea visits, rename the five views to your rooms and garden, and lead with the shishi-odoshi water chime.
-- A cultural museum exhibition: set the pavilion name to the exhibit title, use the four seasons to frame a garden tradition, and export the orbit film as a looping kiosk piece.
-- A landscape designer's portfolio: replace the cedar pavilion copy with your own garden project, and use the gravel ripple tool and aerial plan view to show the design.
+- A landscape architecture studio: set PAVILION_NAME to your project, replace DISTRICT with the site, and point the tea visit drawer at your consultation bookings.
+- A cultural museum or garden trust: rename the pavilion to your exhibition, keep the four seasons and gravel ripple tool, and rewrite the floorplan drawer as a visitor guide.
+- A boutique hospitality brand: set ARCHITECT_STUDIO to your property, swap the five curated views for your rooms and grounds, and link the reservation drawer to your booking enquiry.
+- A 3D portfolio for an individual designer: use your own name as the studio, keep the cinematic orbit export for case study reels, and trim the copy to one project.
 
 ## FAQ
 
-### What can visitors actually do in the 3D Japanese Moss Garden Pavilion scene?
-Visitors orbit the Kyoto cedar tea pavilion and moss garden, switch between Spring Mist, Summer Dappled Sun, Autumn Crimson Maple and Winter Quiet Snow, and adjust sun azimuth. They can click and drag the karesansui gravel bed to send concentric rake ripples, jump between five curated views such as Engawa Veranda and Koi Stone Basin, toggle a 2D architectural floorplan drawer, open a private tea visit reservation drawer, and export a cinematic orbit film or postcard.
+### What can visitors actually do inside the 3D Japanese Moss Garden Pavilion scene?
+Visitors orbit the cedar pavilion and moss garden, switch between Spring Mist, Summer Sun, Autumn Maple and Winter Snow, and adjust the sun azimuth. They can click or drag on the raked karesansui gravel to draw ripples, jump between five curated views including Engawa Veranda and Roof Joinery Close-up, play the bamboo shishi-odoshi water chime, open the architectural floorplan drawer, and export a cinematic orbit film or a 2x PNG postcard.
 
-### How does the bamboo shishi-odoshi water sound work without audio files?
-The 3D Japanese Moss Garden Pavilion template generates its sound in the browser with the Web Audio API. The animated bamboo shishi-odoshi tips on a pivot at intervals, triggering a hollow bamboo knock plus a quiet water trickle, so there are no audio files to host or license. Browsers usually require a click before audio starts, so the chime begins after the visitor interacts with the page.
+### How do I change the pavilion name, studio and location in the prompt?
+The prompt exposes three variables: PAVILION_NAME (default Koke-An Pavilion), ARCHITECT_STUDIO (default Aoki & Timber) and DISTRICT (default Higashiyama, Kyoto). Replace those values before handing the prompt to your AI agent, then rewrite every headline, paragraph and label that mentions the defaults so the copy matches your pavilion, studio and setting while keeping the layout, colors, type and motion as described.
 
-### Can I use the 3D Japanese Moss Garden Pavilion for an architecture studio or museum site?
-The 3D Japanese Moss Garden Pavilion template suits architecture studios, hospitality brands and cultural museums that want a calm, museum-style presentation of a place. Set the pavilion name, the architect studio and the district to your own project, then rewrite the headlines and labels to match. The full prompt and demo source code come with Pro, and commercial or client work needs Pro.
+### Can I use the 3D Japanese Moss Garden Pavilion for a client or commercial project?
+The 3D Japanese Moss Garden Pavilion is a Pro template. Pro templates show the brief, stack and variables publicly, while the full prompt and the demo source code come with Pro membership, which is what commercial and client use requires. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use only.
 
-### What do I need to change to put my own pavilion or garden into this template?
-The 3D Japanese Moss Garden Pavilion prompt exposes four variables: the pavilion name, the architect studio, the district and the credit line. Replace those with your own project values, then rewrite every headline, paragraph and label to match, keeping the same length, tone and structure. Layout, colours, type and motion stay as described, and all copy sits in one content file so it can be swapped later.
+### Does the moss garden pavilion include real audio or video files I have to host?
+No external audio or video files are needed. The bamboo shishi-odoshi knock and gentle water trickle are generated procedurally with Web Audio, and the cinematic orbit film is recorded in the browser as WebM alongside a 2x PNG postcard. Fonts are self-hosted, and the prompt asks for no external APIs or CDN requests, so the built site is static files you can host anywhere.
 
-### How do I run the 3D Japanese Moss Garden Pavilion locally and host it?
-The 3D Japanese Moss Garden Pavilion template is installed with the VibeFather command line into a Vite, React and TypeScript project, then built into static files with the build script. There is no backend, server code or external API, and fonts are self-hosted, so the output deploys to any static host. The project is configured with a relative base path, so it also works from a subfolder.
+### What should I edit first to turn this pavilion template into my own architecture studio site?
+Start with the three variables and the copy that references them, then review the five curated views and the tea visit reservation drawer so the labels fit your practice. The prompt keeps copy in one content file keyed by section, so swapping headlines, studio name and district text does not touch the scene or the interface. Check the floorplan drawer and mobile layout after your edits.
 
 ### How do I build a 3D japanese moss garden pavilion website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add 3d-japanese-moss-garden-pavilion, replace [PAVILION_NAME], [ARCHITECT_STUDIO] and [DISTRICT] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.

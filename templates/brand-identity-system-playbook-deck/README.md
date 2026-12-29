@@ -51,27 +51,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A brand studio pitching a rebrand: set [BRAND] to your studio and [CLIENT_NAME] to the prospect, then rewrite the voice slider sample copy in their category.
-- A Series A marketing lead presenting an in-house design system: set [SYSTEM_SCOPE] to your token count and mark the rollout phases against your team's launch plan.
-- A design director running a client review: open the WCAG contrast matrix on Slide 05 and test the client's existing brand colors against the proposed tokens live.
-- A freelance identity designer: set [EDITION_TAG] to the client's project revision and use the logo construction grid on Slide 06 to walk through clearspace rules.
+- A brand studio pitching a rebrand: set [BRAND] to your studio, [CLIENT_NAME] to the prospect, and rewrite the voice slider samples in their product language.
+- A Series A or B marketing team: use [SYSTEM_SCOPE] to list your real tokens and type scale, and replace the rollout slide with your internal governance phases.
+- A founding product designer: keep the logo clearspace grid and type specimen, swap the color matrix for your product palette so engineering can check contrast before handoff.
+- A design director running a client review: set [EDITION_TAG] to the playbook revision label and add your own presenter notes for each of the 10 slides.
 
 ## FAQ
 
-### What is the Brand Identity System Playbook Deck template and what does it include?
-The Brand Identity System Playbook Deck template is a 16:9 interactive presentation for pitching a visual identity and design system. Its 10 slides include a Brand Voice Spectrum with Formal to Witty and Technical to Warm sliders that rewrite sample copy live, a color token and WCAG contrast matrix tester, a modular logo construction grid, an editorial type scale specimen, and a phased governance rollout. It is built with React, Tailwind CSS and Vite.
+### How do I change the default studio and client names in the Brand Identity System Playbook Deck?
+The Brand Identity System Playbook Deck uses six variables: [BRAND] for your studio name, [BRAND_SLUG] for the closing contact handle, [CLIENT_NAME] for the company being rebranded, [EDITION_TAG] for the playbook header badge, [SYSTEM_SCOPE] for the cover metadata line, and [CREDIT]. The defaults are Formwerk and Vektor Mobility Systems. When your values differ, rewrite every headline, paragraph and label to match, keeping the same length and tone.
 
-### How does the live Brand Voice Spectrum slider work on Slide 04?
-On Slide 04 of the Brand Identity System Playbook Deck, dragging the Formal to Witty and Technical to Warm sliders rewrites the sample hero copy and button microcopy on stage in real time. You set the two axes during a review meeting and the audience sees the tone shift in the words, which turns a static voice chart into something executives can feel.
+### Can the Brand Identity System Playbook Deck calculate WCAG contrast ratios live during a client meeting?
+Yes. Slide 05 of the Brand Identity System Playbook Deck is a live color token and contrast matrix tester. Clicking any foreground and background token pairing computes the WCAG 2.1 relative luminance contrast ratio and shows an exact badge such as 12.4:1 AAA, 4.8:1 AA or Fail. That lets an executive see which color pairs pass accessibility rules before the brand system is approved.
 
-### Can I use the Brand Identity System Playbook Deck for a real client presentation?
-The Brand Identity System Playbook Deck template is a Pro template, and commercial or client use requires Pro. Pro members see the full prompt and get the source code of the demos, so you can set the brand, client name, edition tag and system scope to your own engagement and present the deck to a client. Free prompts and DESIGN.md files are for personal, non-commercial use only.
+### What does the Brand Voice Spectrum slider do in the Brand Identity System Playbook Deck?
+On Slide 04 of the Brand Identity System Playbook Deck, two sliders run from Formal to Witty and from Technical to Warm. Dragging them rewrites sample hero copy and button microcopy live on stage, so the room can see how a different voice position changes the words. It turns a written tone-of-voice paragraph into something stakeholders can feel and debate.
 
-### How do I change the brand name and client in the playbook deck?
-The Brand Identity System Playbook Deck template uses variables for the studio name, lowercase domain handle, client company, edition tag and system scope. The default copy is written for Formwerk and Vektor Mobility Systems, so when your values differ you rewrite every headline, paragraph and label to match, keeping the same length, tone and structure. The prompt asks you to keep all copy in one content file so it can be swapped later.
+### Can I present the Brand Identity System Playbook Deck full screen and jump between slides?
+The Brand Identity System Playbook Deck locks into a zero-overflow 16:9 stage and supports keyboard control: left and right arrows move between slides, Space advances, Home and End jump to the first and last slide, G opens the slide overview grid, and N shows presenter notes. On narrow screens the same slides stack vertically so you can review them on a phone.
 
-### What keyboard shortcuts and presentation controls does the Brand Identity System Playbook Deck have?
-The Brand Identity System Playbook Deck template supports Left and Right arrows plus Space to move between slides, Home and End to jump to the first or last slide, G for the slide overview grid and N for presenter notes. The 16:9 stage is locked to a desktop viewport with zero overflow, and on a 390 by 844 mobile screen the slides stack vertically.
+### What brand system deliverables does the Brand Identity System Playbook Deck cover?
+The Brand Identity System Playbook Deck is a 10-slide presentation covering a modular logo construction and clearspace grid on Slide 06, a live editorial type scale and hierarchy specimen on Slide 07, the Brand Voice Spectrum on Slide 04, the color token and WCAG contrast matrix on Slide 05, and a phased brand governance rollout blueprint. The default scope line reads Geometric Mark, Type Scale, 42 Design Tokens.
 
 ### How do I build a brand identity system playbook deck template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add brand-identity-system-playbook-deck, replace [BRAND], [BRAND_SLUG], [CLIENT_NAME] and [EDITION_TAG] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.

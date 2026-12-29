@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A streetwear label: set BRAND to your label, COLLECTION_NAME to your next drop, and swap the four garment colorways for your seasonal palette.
-- A conference merch team: point GRAPHIC_HEADLINE at the event wordmark, upload the sponsor SVG, and price the tote and cap batch in the wholesale calculator.
-- A creator merch shop: replace the vector stamps with your own emblems, set CITY to your studio town, and export transparent PNGs for the product listings.
-- A print shop quoting clients: keep the Screen Print, Puff Ink and Embroidery options, rename the collection per client, and save studio-backdrop mockups for approval.
+- A streetwear label launching a drop: set BRAND to your label, COLLECTION_NAME to the capsule title and GRAPHIC_HEADLINE to your chest print, then swap the colorway swatches for your dye palette.
+- A conference merch team: set COLLECTION_NAME to the kit name, CITY to the host city and upload your event mark as the chest artwork on the tote and cap.
+- An indie designer pitching to a boutique: keep the four garments, replace the built-in vector marks with your own emblem and adjust the wholesale calculator tiers to your blank costs.
+- A creator merch store: set BRAND to your handle, GRAPHIC_HEADLINE to your slogan and export transparent PNGs of the hoodie and tee for your product listings.
 
 ## FAQ
 
-### Can I upload my own logo onto the 3D hoodie or tee in the 3D Apparel Mockup Studio?
-Yes. The 3D Apparel Mockup Studio lets you place typography, built-in vector emblems or your own PNG and SVG artwork onto the chest or back of the 3D garment. Uploaded artwork is mapped onto the garment surface in real time, so you can check placement on the Heavyweight Hoodie, Boxy Heavy Tee, Structured Cap or Canvas Tote before exporting a mockup.
+### Can I upload my own logo or artwork onto the 3D garments in the 3D Apparel Mockup Studio?
+Yes. The 3D Apparel Mockup Studio lets you apply live chest and back artwork to the 3D garment mesh, either as custom typography, built-in vector marks, or a local PNG or SVG file you upload. Uploaded artwork is mapped onto the garment's texture in real time, so the hoodie, tee, cap and tote all show your design before you export.
 
-### How do I export a transparent PNG mockup for my product listing?
-The 3D Apparel Mockup Studio exports high-DPI PNG mockups in two modes: Studio Backdrop, which keeps the concrete gallery setting, and Transparent Alpha, which gives you a cutout garment on a transparent background. Exports happen offline in the browser with no backend, so the PNG is ready for a product page, marketplace listing or pitch deck.
+### What print methods can I preview on the 3D Apparel Mockup Studio?
+The 3D Apparel Mockup Studio includes a print-method selector with Screen Print, Puff Ink and Embroidery sheen. Each option changes how the artwork reads on the procedural fabric, and the wholesale unit-price calculator uses the same print-technique pricing tiers, so you can compare a screen-printed tee against an embroidered hoodie before you commit to a batch.
 
-### Can I use the 3D Apparel Mockup Studio template for client merch projects?
-Commercial and client use of the 3D Apparel Mockup Studio requires Pro, which also unlocks the full prompt and the demo source code. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. The Pro page for this template shows the brief, stack and variables publicly.
+### Does the 3D Apparel Mockup Studio export transparent PNG mockups I can use in a store?
+The 3D Apparel Mockup Studio exports high-DPI PNG mockups offline in two modes: Studio Backdrop for a gallery concrete scene and Transparent Alpha for clean product cutouts. Exports are generated on the same origin from the live garment textures, so the PNGs stay untainted and ready for product pages, lookbooks and merch store listings.
 
-### How do I change the brand name, drop title and city in the 3D Apparel Mockup Studio?
-Set BRAND to your label or blank studio name, COLLECTION_NAME to the active drop, GRAPHIC_HEADLINE to the default chest text and CITY to your atelier city. These variables live in one content file, so you can swap the copy without touching the 3D scene, colorway palettes, print-method pricing or lighting presets.
+### How do I change the brand name, collection and chest headline in the 3D Apparel Mockup Studio?
+The 3D Apparel Mockup Studio uses four variables: BRAND sets the apparel blank studio name, COLLECTION_NAME is the header pill for the active drop, GRAPHIC_HEADLINE is the default chest text rendered live on the garment, and CITY is the atelier credit on the neck label and spec sheet. Change those values and rewrite the surrounding headlines to match.
 
-### Does the 3D Apparel Mockup Studio need a server or external API to run?
-No. The 3D Apparel Mockup Studio is a static Vite and React build with Three.js rendering in the browser. There is no backend and no external API, and the fabric textures and artwork are generated in the page so PNG exports stay same-origin and untainted. You can host the built files on any static host.
+### Can I use the 3D Apparel Mockup Studio for client merch work?
+The 3D Apparel Mockup Studio is a Pro template. Its brief, stack and variables are public, and Pro members get the full prompt, the source code of the demos and commercial or client use. Free prompts and every DESIGN.md on VibeFather are for personal, non-commercial use only, so client merch kits need Pro.
 
 ### How do I build a 3D apparel mockup studio website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add 3d-apparel-mockup-studio, replace [BRAND], [COLLECTION_NAME], [GRAPHIC_HEADLINE] and [CITY] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

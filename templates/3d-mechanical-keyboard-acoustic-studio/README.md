@@ -50,27 +50,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A keyboard vendor: set [STUDIO_NAME] to your shop, load [BUILD_TITLE] as your flagship board, and use the BOM drawer as a live configurator quote for customers.
-- A streamer or tech reviewer: keep the auto-type showcase and WebM export, then swap the default build for the board you are reviewing and record the sound test.
-- An industrial design student: use the exploded assembly and switch cutaway to present gasket-mount construction, and replace the build quote with your project notes.
-- A keycap artisan: set the colorway to your palette, feature your resin Esc key, and use the 3D viewport as a product page for commission enquiries.
+- A small-batch keyboard maker: set the studio name to your workshop, load your flagship build title, and use the build spec drawer as a custom quote sheet.
+- A tech reviewer or streamer: record the 16-second sound-test video for each switch and plate combo, and use the FFT readout to back up your acoustic claims.
+- An industrial design portfolio: keep the exploded eight-layer assembly and macro switch cutaway as the centerpiece, and export PNG renders as case study images.
+- A developer community or keyboard meetup: preload a favorite 65% brass and walnut build, then invite visitors to type and compare thock against clack on the spectrogram.
 
 ## FAQ
 
-### How do I change the keyboard layout and case material in the 3D Mechanical Keyboard Acoustic Studio?
-The 3D Mechanical Keyboard Acoustic Studio ships with four form factors (60%, 65% with a knurled brass knob, 75% with an exploded F-row, and TKL 80%) and five chassis finishes including anodized obsidian, bead-blasted silver, British Racing Green, frosted polycarbonate and oiled walnut. You switch layouts and materials in the configuration panel, and the 3D board, acoustic filters, weight and build quote all update together.
+### What can the 3D Mechanical Keyboard Acoustic Studio actually do?
+The 3D Mechanical Keyboard Acoustic Studio is a single-page Three.js studio for sculpting a custom mechanical keyboard and hearing it. You pick one of four form factors (60%, 65% with a knurled brass knob, 75%, TKL), a chassis material such as anodized obsidian, frosted polycarbonate or oiled walnut, a keycap colorway and a mounting plate, then scrub an eight-layer exploded assembly, open a macro switch cutaway, and type on your real keyboard to watch keycaps depress with gasket flex and RGB underglow while a live FFT spectrogram reads the synthesized acoustics.
 
-### Can I type on my own keyboard and hear the switch sounds in the 3D Mechanical Keyboard Acoustic Studio?
-Yes. Pressing any key on your physical keyboard in the 3D Mechanical Keyboard Acoustic Studio depresses the matching 3D keycap by 4.0mm, flexes the gasket assembly, sends RGB underglow ripples across the board and triggers the Web Audio synthesizer. You can also click individual 3D keycaps or run the 16-second Auto-Type Sound Test to watch a scripted showcase with live WPM and accuracy tracking.
+### How does the keyboard sound engine react when I swap the plate or case material?
+The synthesizer models each keystroke as layered transients: a downstroke bottom-out, an upstroke top-out, stabilizer thock on Space, Enter and Shift, and cavity resonance shaped by case material, plate material, foam layers and keycap wall thickness. Swapping a sandblasted brass plate for a polycarbonate plate with foam shifts the peak frequency readout from a crisp clack near 2.4 kHz down toward a deep 580 Hz thock, and the spectrogram updates as you type.
 
-### What does the exploded view and switch cutaway show in the 3D Mechanical Keyboard Acoustic Studio?
-The 3D Mechanical Keyboard Acoustic Studio lets you scrub an eight-layer exploded assembly from 0% to 100%, separating keycaps, switches, mounting plate, Poron plate foam, hot-swap PCB, silicone gasket strips, case foam and bottom chassis. A floating macro switch cutaway inset shows the stem depressing, the coil spring compressing and the leaf actuating in slow motion, so you can inspect the gasket-mount construction layer by layer.
+### Can I export a sound test video or product render from the keyboard studio?
+The 3D Mechanical Keyboard Acoustic Studio exports three things offline, with no backend. It records a 16-second automated typing sound-test video as a playable WebM file with an orbiting camera, animated keystrokes and the synthesized Web Audio acoustics, saves a 2x studio product render as a PNG, and downloads the current build spec as JSON. The studio also tracks live WPM and accuracy during the typing test.
 
-### How does the acoustic synthesizer change the sound when I swap the plate or foam?
-The 3D Mechanical Keyboard Acoustic Studio models downstroke bottom-out and upstroke top-out transients with filtered impulse bursts and resonant cavity bandpass filters tuned by case material, plate material, foam layers, keycap wall thickness and lubed dampening. The live FFT spectrogram and peak frequency readout show the shift, for example from a crisp 2.4 kHz clack on brass to a deep 580 Hz thock with polycarbonate and foam.
+### Who is the 3D mechanical keyboard CAD studio built for?
+The 3D Mechanical Keyboard Acoustic Studio suits mechanical keyboard enthusiasts, industrial hardware designers, streamers, tech reviewers and developer communities. The tone is an obsessive hardware studio: bead-blasted aluminum, brushed brass knurling and acoustic instrumentation. A build spec drawer reports weight, typing angle, front height, switch count, an acoustic profile radar for thock, clack, marbly, flex and quiet, plus an itemized custom build quote.
 
-### What can I export from the 3D Mechanical Keyboard Acoustic Studio?
-The 3D Mechanical Keyboard Acoustic Studio exports a 16-second WebM sound-test video with a 3D camera orbit, animated keystrokes and synthesized switch acoustics, two PNG studio product renders, and a JSON build spec. The build spec drawer also shows weight in grams, 6.5° typing angle, 17.8mm front height, total switch count, an acoustic profile radar and an itemized custom build quote.
+### What should I change first to make the keyboard studio my own brand?
+Start with the studio name, the default build title and the acoustic and layout badges, which default to KlangBoard, Vektor 65, Physical Switch · Plate · Foam Synth and 60% · 65% · 75% · TKL CAD. Rewrite the headlines and labels to match, then adjust the six keycap colorways, five switch profiles and chassis materials. Keep the copy in one content file so the wording can be swapped later without touching components.
 
 ### How do I build a 3D mechanical keyboard acoustic studio website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add 3d-mechanical-keyboard-acoustic-studio, replace [STUDIO_NAME], [BUILD_TITLE], [ACOUSTIC_TAG] and [LAYOUT_MODES] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.

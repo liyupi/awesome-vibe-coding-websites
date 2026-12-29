@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A dev team's holiday gift exchange: set ARCADE_BRAND to your studio name and fill the six capsule vouchers with perks like a coffee run or a Friday off.
-- A gamer friend's birthday: swap the Christmas charm names for birthday-themed charms in the charm data and set RECIPIENT_NAME to the birthday person.
-- A small shop's seasonal promo: set MARQUEE_LINE to your offer and use the six vouchers for discount codes customers unlock by spinning the crank.
-- A creative agency client gift: set SENDER_NAME to the agency, rename ARCADE_BRAND per client and export the holographic ticket PNG for a printed card.
+- A game studio holiday gift: set [ARCADE_BRAND] to your studio name, replace the six charm vouchers with in-game rewards or merch codes, and send the #gift= link to players.
+- A friend-group Secret Santa: set [RECIPIENT_NAME] and [SENDER_NAME] per person, write six small real-world favors as the vouchers, and export the holographic ticket PNG as the card.
+- A creator merch launch: use the six capsule vouchers for discount codes or early-access links, keep the synthwave tracks, and record the capsule reveal WebM for social posts.
+- A developer team's year-end thank-you: set the marquee to an internal message, make the six charms map to team shout-outs, and host the static build on any static file host.
 
 ## FAQ
 
-### How do I customize the six secret capsule gifts in the Neon Tokyo Christmas Arcade Toy?
-Open the Gift Creator Deck inside the Neon Tokyo Christmas Arcade Toy and edit each of the six capsule vouchers one by one, from Midnight Ramen Treat to Grand Winter Surprise. The same drawer holds the recipient name, sender name and marquee line, so you can rename the whole machine for a different friend. When the six vouchers are set, copy the #gift= link so the recipient plays your custom version.
+### How do I customize the six secret capsule gifts for my own recipient?
+Open the Creator Deck in the Neon Tokyo Christmas Arcade Toy and edit all six secret capsule vouchers, plus [RECIPIENT_NAME], [SENDER_NAME], [ARCADE_BRAND] and [MARQUEE_LINE]. The voucher text is what appears when a recipient cracks a capsule open, so write each one as a real gift you intend to deliver. The changes apply immediately and can be shared as a #gift= link.
 
-### Can I send the Neon Tokyo Christmas Arcade Toy as a gift link without hosting my own version?
-Yes. The Neon Tokyo Christmas Arcade Toy encodes the recipient, sender, arcade brand, marquee line and all six capsule vouchers into a #gift= URL. You copy that link from the Creator Deck and send it, and whoever opens it plays your machine with your gifts loaded. The template builds to static files with no backend, so the shared link carries the whole gift.
+### How do I share my custom arcade machine with a friend?
+The Neon Tokyo Christmas Arcade Toy encodes your edited vouchers, recipient, sender, brand and marquee into a #gift= URL. Copy that link from the Creator Deck and send it to your friend; when they open it, the machine loads with your custom values and they can play the same coin-drop, crank and crack loop you set up.
 
-### What can I export from the Neon Tokyo Christmas Arcade Toy, and how does the recording work?
-The Neon Tokyo Christmas Arcade Toy exports a 2x Holographic Gift Ticket PNG and a 12s Capsule Drop and Reveal WebM video with the synthwave audio included. Use the Export modal after cracking a capsule: the PNG makes a printable ticket, and the WebM captures the token drop, crank turn and charm reveal as a clip you can send to someone who missed the live spin.
+### Can I export a gift ticket or a video of the capsule reveal?
+Yes. The Neon Tokyo Christmas Arcade Toy includes an export panel that downloads a 2x Holographic Gift Ticket PNG and records a 12-second Capsule Drop & Reveal WebM video with the synthwave audio included. Both are generated in the browser from the current machine state, so they reflect your edited vouchers and names.
 
-### How do the coin drop, crank and capsule reveal work in the Neon Tokyo Christmas Arcade Toy?
-The Neon Tokyo Christmas Arcade Toy runs a staged loop: click Insert Gold Token to send a spinning token into the slot with a coin clink, then click or drag the Crank Dial so the 18 capsules churn inside the glass dome with ratchet ticks. A capsule tumbles into the prize hatch, and Crack Capsule opens it for a holographic burst revealing one of six charms with a voucher.
+### What makes this arcade toy different from a standard gift website?
+The Neon Tokyo Christmas Arcade Toy is built as an interactive gachapon machine rather than a static page. Visitors insert a token, crank a dial to tumble 18 capsules under physics, and crack one open to reveal a holographic charm with a rarity tier and a personalized voucher. It also includes four procedural synthwave Christmas tracks and arcade sound effects.
 
-### What are the six collectible charms and rarity tiers in the Neon Tokyo Christmas Arcade Toy?
-The Neon Tokyo Christmas Arcade Toy includes six holiday charms: Cyber Reindeer, Neon Snowman, Hologram Pine, Mecha Nutcracker, Starlight Bullet Train and Golden Winter Shiba. Each carries a rarity tier of R, SR or SSR and shows a foil-card tilt with a holo sheen. Unlocked charms dock in the Prize Vault shelf, which fills from 0/6 to 6/6, and you can click any of them to inspect it again.
+### How do I change the colors or theme of the arcade cabinet?
+The Neon Tokyo Christmas Arcade Toy ships with three neon themes: Shibuya Magenta, Akihabara Cyan and Golden Arcade. Switch between them in the arcade interface to change the cabinet palette. For deeper changes, edit the theme data in the template's content and theme files, then rebuild the static site.
 
 ### How do I build a neon tokyo christmas arcade toy website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add neon-tokyo-christmas-arcade-toy, replace [ARCADE_BRAND], [RECIPIENT_NAME], [SENDER_NAME] and [MARQUEE_LINE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

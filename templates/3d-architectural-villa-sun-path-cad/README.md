@@ -50,27 +50,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- An architecture studio: set STUDIO_NAME to your practice, load your own villa preset and use the SVG blueprint export as a client presentation sheet.
-- A real estate developer: set PROJECT_NAME to a scheme, keep the sun-path and lux heatmap to show daylight performance to buyers, and export a WebM film for listings.
-- A sustainability engineer: use the latitude, season and hour controls with the glazing ratio and solar yield panel to compare shading options for a specific site.
-- A spatial design educator: start from one of the five villa presets, drag rooms in the 2D blueprint and let students read the live 3D shadows and lux heatmap.
+- An architecture studio pitching a hillside house: set [STUDIO_NAME] to your practice, [PROJECT_NAME] to the commission, and scrub the heliodon to the client's latitude before exporting the SVG blueprint.
+- A real estate developer selling a villa plot: load the Cliffside Cantilever Horizon preset, change the latitude tag to the site's location, and export the 20s twilight WebM film for the listing page.
+- A sustainability engineer comparing facade options: switch wall openings between solid concrete and cedar louvers, read the glazing ratio and lux heatmap, and save each variant as a JSON project.
+- A university architecture tutor: start from the Nordic Timber Pine Retreat preset, set the latitude tag to the campus, and use the section cutaway camera while students scrub sun hour and season.
 
 ## FAQ
 
-### What can I actually do inside the 3D Architectural Villa Sun-Path CAD studio?
-The 3D Architectural Villa Sun-Path CAD studio is a split-screen workbench where you drag room modules on a dimensioned 2D blueprint and watch the Three.js villa rebuild in 3D instantly. You can switch wall openings between solid concrete, mullion glass, cedar louvers and open terrace, scrub a heliodon sun path across latitude, season and hour to read shadow and lux heatmaps, and export WebM films, SVG blueprints, OBJ meshes, PNG renders and JSON project files.
+### What can I actually edit in the 2D blueprint of the 3D Architectural Villa Sun-Path CAD?
+The 2D blueprint lets you drag and resize room modules such as the Living Pavilion, Cantilevered Master Wing, Courtyard Pool, Sunken Lounge, Kitchen Gallery and Studio Annex across Ground Floor, Upper Floor and Roof Plan tabs. You can also switch wall openings between solid concrete, mullion glass, motorized cedar brise-soleil louvers and open terrace, then adjust roof overhang and parapet height. The Three.js model rebuilds as you drag, and 50-step undo and redo covers your edits.
 
-### How accurate is the solar heliodon and the daylight lux heatmap?
-The solar heliodon in the 3D Architectural Villa Sun-Path CAD template uses spherical-astronomy equations to compute sun azimuth, solar altitude, daylight hours and incident irradiance for latitudes from -55 to +60 degrees, three seasons and solar hours from 05:30 to 20:30. The lux heatmap is a grid-sampled solver that paints daylight lux and shadow fraction across interior floors, so it reflects the room layout and wall openings you set rather than a fixed picture.
+### How does the sun-path heliodon calculate shadows and lux heatmaps?
+The 3D Architectural Villa Sun-Path CAD uses spherical-astronomy equations to compute sun azimuth, solar altitude, daylight hours and incident irradiance in watts per square metre for any latitude from -55° to +60°, three seasons (winter solstice, equinox, summer solstice) and solar hours from 05:30 to 20:30. A toggleable 3D heliodon dome with hourly beads arches over the villa, and a lux heatmap mode paints daylight and solar heat gain across interior floors.
 
-### Can I use the 3D Architectural Villa Sun-Path CAD for real client work?
-Commercial and client use of the 3D Architectural Villa Sun-Path CAD template needs Pro. Pro members see the full prompt publicly, get the source code of the demos and can adapt the studio for studios, developers and visualization clients. Free prompts and every DESIGN.md are licensed for personal, non-commercial use only under CC BY-NC 4.0.
+### Which file formats can I export from the 3D Architectural Villa Sun-Path CAD?
+The 3D Architectural Villa Sun-Path CAD exports offline in several formats: a 20-second daylight-to-twilight sun-arc cinema film as WebM with ambient sound, a dimensioned 2D blueprint as SVG, a genuine 3D Wavefront OBJ mesh, a 2x architectural render as PNG, and a JSON project save and load file. All exports are generated in the browser with no server or external API involved.
 
-### Which villa presets and camera modes does the template include, and how do I make it my own project?
-The 3D Architectural Villa Sun-Path CAD template ships with five complete villa presets: Casa Travertino Courtyard, Cliffside Cantilever Horizon, Nordic Timber Pine Retreat, Desert Rammed-Earth Oasis and Coastal Glass Pavilion, plus six camera modes including Architectural Hero, 2D/3D Split CAD, Section Cutaway and a 20s Daylight-to-Twilight Cinema Orbit. To make it your own, set the STUDIO_NAME, PROJECT_NAME, LATITUDE_TAG and ENGINE_SPEC variables in the prompt and rewrite the page copy for your project.
+### Can I use the 3D Architectural Villa Sun-Path CAD for client work or my studio's website?
+The 3D Architectural Villa Sun-Path CAD is a Pro template, so commercial and client use is covered by Pro. Pro members see the full prompt and get the demo source code, while the brief, stack and variables are public. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0; commercial use of those requires Pro.
 
-### How do I add a wine club signup or booking form to a villa site built from this template?
-The 3D Architectural Villa Sun-Path CAD template is a single-page CAD studio with no backend, so a wine club or booking form is added as a separate page or embedded form that posts to your own mailing list or booking service. Keep the studio as the interactive centerpiece, then link from the export or BOM panel to a contact form, and place the signup in the footer beside the studio credit.
+### What architectural engineering numbers does the 3D Architectural Villa Sun-Path CAD calculate?
+The 3D Architectural Villa Sun-Path CAD includes a live engineering and sustainability panel showing gross floor area in square metres, glazing-to-wall ratio, passive shading efficiency, estimated annual solar roof yield in kWh, a material quantity BOM for concrete, glazing, timber and pool volume, and an estimated construction breakdown. Five complete villa presets are preloaded, from Casa Travertino Courtyard to Coastal Glass Pavilion, and all figures update as you edit rooms and openings.
 
 ### How do I build a 3D architectural villa Sun-Path CAD website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add 3d-architectural-villa-sun-path-cad, replace [STUDIO_NAME], [PROJECT_NAME], [LATITUDE_TAG] and [ENGINE_SPEC] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.

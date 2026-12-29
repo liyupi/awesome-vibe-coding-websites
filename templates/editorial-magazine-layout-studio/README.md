@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- An independent architecture journal: set BRAND to your title, ISSUE_TITLE to the current theme and rewrite the six spreads as project essays with your own plates.
-- A design studio lookbook: keep the full-bleed plate spread, replace the feature essay with a case study and print the colophon as your contact page.
-- A typography lecturer's course reader: use the data and index ledger for a reading list and the pull-quote centerpiece for key definitions.
-- A photographer's self-published monograph: swap the procedural plates for your own halftone images and set the paper edition to Archival Charcoal.
+- An independent architecture quarterly: set the brand, issue title, issue number and city, then rewrite the feature essay and index ledger for your own projects and contributors.
+- A design studio lookbook: replace the long-form essay spread with project case studies and swap the procedural art plates for your own photography or drawings.
+- A museum exhibition catalogue: retitle the colophon and print spec spread with your venue details, and use the terracotta edition for a warmer gallery feel.
+- A personal typography portfolio: keep the Swiss essay layout, set the masthead to your name, and trim the issue to three spreads covering your type specimens and process.
 
 ## FAQ
 
-### Can I use the Editorial Magazine Layout Studio template for a client magazine or a paid print project?
-Commercial and client work with the Editorial Magazine Layout Studio template needs a VibeFather Pro membership. Pro also unlocks the full prompt and the demo source code, so you can run the studio for a client publication. The free DESIGN.md and the prompt for free templates are licensed for personal, non-commercial use only.
+### Can I edit the magazine copy and layout directly in the browser, and does it save?
+Yes. The Editorial Magazine Layout Studio lets you click into headlines, deck copy, captions and pull-quotes on the two-page spread and type over them, then switch the layout composition for each spread between asymmetric split, full-bleed plate, three-column Swiss essay and pull-quote centerpiece. Typography sliders for display scale, body size, leading, tracking and gutter adjust the rhythm, and your edits persist in the browser through localStorage, with undo and redo available.
 
-### How do I change the publication name, issue number and city in the magazine studio?
-The Editorial Magazine Layout Studio template uses four variables: BRAND for the publication title, ISSUE_TITLE for the issue theme, ISSUE_NUM for the issue marker and CITY for the publishing city. Set them in the prompt before generating, or edit the content file afterwards. The default issue is Folio Press, Spatial Craft, NO. 09, published in Zurich.
+### How do I export the magazine spreads as a print-ready PDF or high-resolution images?
+The Editorial Magazine Layout Studio exports three ways. A print stylesheet lays out all six spreads one per landscape page with the interface hidden, so you can save to PDF from your browser's print dialog. A canvas renderer exports the active two-page spread as a 2x high-DPI PNG plate. A JSON export saves the whole issue definition so you can reload it later or hand it to a collaborator.
 
-### What does the two-page magazine spread editor actually let me change?
-The Editorial Magazine Layout Studio template opens on a two-page spread you can click into to edit headlines, deck copy, captions and pull-quotes. Each of the six spreads switches between layout compositions such as asymmetric split, full-bleed plate and three-column Swiss essay. Sliders adjust display scale, body size, leading, column gutter and the drop cap, with undo and redo.
+### What are the paper stocks and ink palettes I can switch between?
+The Editorial Magazine Layout Studio ships four archival paper and ink editions: Swiss Gallery White, Warm Newsprint Cream, Archival Charcoal and Terracotta Monograph. Switching editions recolors the spreads and the procedural art plates, which adapt to the selected paper and ink. You can also toggle the baseline grid, 6, 8 or 12-column guides, trim and bleed crop marks, and the spine shadow to check how the issue reads on the light table.
 
-### How do I export the magazine spreads as a print PDF or high-resolution images?
-The Editorial Magazine Layout Studio template exports in three ways. A dedicated print stylesheet renders all six spreads one per landscape page, so you use the browser's Save to PDF for a printable booklet. A 2x Canvas renderer exports a high-DPI PNG of the active spread. A JSON save and load keeps the issue layout editable.
+### What does the typesetting telemetry show, and why does it matter for print?
+The telemetry panel reports characters per line for a measure check, ink coverage percentage, word count and estimated read time for the active spread. Characters per line is the useful one for print: it flags lines that run too long or too short for comfortable reading, so you can adjust body size, leading or column gutter before exporting. Ink coverage gives a rough sense of how heavy a page will print.
 
-### What are the paper stocks and ink palettes in the Editorial Magazine Layout Studio?
-The Editorial Magazine Layout Studio template ships with four archival paper and ink editions: Swiss Gallery White, Warm Newsprint Cream, Archival Charcoal and Terracotta Monograph. Switching an edition recolors the paper, the carbon ink and the vermilion accents, and the procedural art plates inside the spreads adapt to the selected colorway automatically.
+### Can I use the Editorial Magazine Layout Studio for a client magazine or a printed lookbook?
+The Editorial Magazine Layout Studio is a Pro template, so commercial and client work is covered. Pro members see the full prompt and get the demo source code, and the brief, stack and variables are public. You can rebrand it by setting the publication title, issue theme, issue number and publishing city, then rewriting the six spreads for your own subject before exporting PDF or PNG plates.
 
 ### How do I build an editorial magazine layout studio website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add editorial-magazine-layout-studio, replace [BRAND], [ISSUE_TITLE], [ISSUE_NUM] and [CITY] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

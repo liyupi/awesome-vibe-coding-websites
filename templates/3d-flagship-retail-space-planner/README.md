@@ -50,27 +50,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A luxury DTC brand opening a first flagship: set BRAND to the label, choose the apparel gallery concept, and price the fit-out in your own CURRENCY.
-- A commercial leasing team: set FLOORPLATE to the unit on offer and use the printable lease proposal as the buildout document for prospective tenants.
-- A visual merchandising studio: keep all four concepts and rename the 18 fixtures to match the plinths, rails and vitrines you actually specify.
-- A pop-up store agency: load the espresso and ceramics concept, shorten the traffic paths to a temporary layout, and export the SVG plan for the venue.
+- A luxury DTC founder pitching a first flagship: set BRAND to your label, STORE_CONCEPT to your concept, and export the lease proposal for the landlord.
+- A visual merchandising agency: load the Optical & Fragrance Atelier concept, swap the materiality palette to terrazzo and smoked oak, and save JSON layouts per client.
+- A commercial leasing team: set FLOORPLATE to each vacant unit, toggle foot-traffic paths to show dead corners, and print the rent-to-revenue health view.
+- A pop-up store agency: use the Espresso & Ceramics Bar concept, drop the fitting-room pavilion for a service counter, and export the 2D plan SVG for the build crew.
 
 ## FAQ
 
-### What can I actually do inside the 3D Flagship Retail Space Planner?
-The 3D Flagship Retail Space Planner lets you place and rotate 18 merchandising fixtures on a snap grid inside a Three.js retail cutaway, then read the commercial result. You can switch between four store concepts, toggle translucent track spotlight beams, turn on animated customer foot-traffic paths with dwell-zone overlays, compare morning daylight with evening spotlights, and watch SKU capacity and sales-per-square-meter figures update as you move things. Exports include a 2x render, a dimensioned floorplan SVG and a printable lease proposal.
+### What can I actually change in the 3D Flagship Retail Space Planner before I show it to a landlord?
+The 3D Flagship Retail Space Planner opens on the Milan Apparel Flagship concept and lets you swap between four preloaded store concepts, then place and rotate 18 architectural fixtures such as travertine plinths, brushed-steel garment rails, backlit vitrines and a sculptural checkout monolith. You can switch lighting moods, toggle foot-traffic flow paths and dwell zones, change materiality palettes, and undo or redo up to 50 steps before exporting.
 
-### How do I adapt the space planner to my own store size and currency?
-The 3D Flagship Retail Space Planner reads four variables: BRAND, STORE_CONCEPT, FLOORPLATE and CURRENCY. Set BRAND to your store or studio name, point STORE_CONCEPT at the flagship you want loaded first, put your area and facade note in FLOORPLATE, and change CURRENCY so revenue and fit-out figures match your market. The prompt asks you to rewrite every headline and label that mentions the old values, keeping the same length and tone.
+### How do I add my own brand name, store concept and floorplate size to the planner?
+Set BRAND to your retail tool or studio name, STORE_CONCEPT to the flagship you want loaded first, FLOORPLATE to your size and facade spec, and CURRENCY to your revenue currency. The four variables sit at the top of the prompt; everything else, including the fixtures, lighting moods and economics engine, stays as described. Rewrite the headlines and labels to match your values.
 
-### Can I use the 3D Flagship Retail Space Planner for client retail projects?
-Commercial and client work with the 3D Flagship Retail Space Planner needs Pro. The template is a Pro template, so the brief, stack and variables are public while the full prompt and the demo source code come with Pro membership. Free prompts and every DESIGN.md on VibeFather are licensed for personal, non-commercial use only. Retail architects and pop-up agencies pitching to landlords should work from the Pro version.
+### Does the 3D Flagship Retail Space Planner calculate sales per square meter and rent-to-revenue health?
+The 3D Flagship Retail Space Planner includes a live retail economics engine that tracks SKU facing count, circulation ratio, decompression clearance, estimated daily visitors, average basket size, monthly revenue per square meter and rent-to-revenue health. Figures update as you move fixtures, so a plinth placed in a dead corner visibly changes the numbers alongside the foot-traffic flow paths.
 
-### Which AI coding agents can build this Three.js retail planner from the prompt?
-The published prompt is written for AI coding agents that can run a Vite, React and Three.js project, including Claude Code, Codex, Cursor, GitHub Copilot, Windsurf and Gemini CLI. The live demo on the page was built in Codex with GPT-6.3 Astra, shown as the Atelier Vitrine scent and object boutique. VibeFather has model comparison pages if you want to see how the same prompt came out elsewhere.
+### Can I export floorplans, renders and a lease proposal from the 3D Flagship Retail Space Planner?
+The 3D Flagship Retail Space Planner exports offline: a 2x gallery render PNG, a dimensioned 2D retail plan and traffic SVG, a JSON save and load file, and a printable commercial lease and buildout proposal laid out for print. No backend or external API is involved, so exports run in the browser and the files stay on your machine.
 
-### What should I change first after adding the retail planner to my project?
-Run npx vibefather add 3d-flagship-retail-space-planner, then open the content file and set the four variables before touching layout. Most people start with FLOORPLATE and CURRENCY, because the economics inspector, the rent-to-revenue health figure and the printable lease proposal all read from them. After that, edit the four store concepts and the fixture names so the catalog matches your own merchandising language.
+### Do I need Three.js experience to run the 3D Flagship Retail Space Planner prompt in Claude Code or Cursor?
+No Three.js experience is needed. The 3D Flagship Retail Space Planner prompt specifies the stack, the four concepts, the 18 fixtures, the lighting moods, the economics engine and the exports, so Claude Code, Codex or Cursor can build it from the brief. The demo was built with GPT-6.3 Astra in Codex; comparison pages on VibeFather show other models' builds.
 
 ### How do I build a 3D flagship retail space planner website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add 3d-flagship-retail-space-planner, replace [BRAND], [STORE_CONCEPT], [FLOORPLATE] and [CURRENCY] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.

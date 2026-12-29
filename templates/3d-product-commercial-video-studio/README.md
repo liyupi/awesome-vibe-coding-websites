@@ -50,27 +50,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- An indie app maker: set [SCREEN_SITE_NAME] to your app, upload its screenshot, pick the book-fold phone and export a 12-second WebM for social.
-- A hardware DTC brand: set [PRODUCT_TITLE] to your launch name, switch to the laptop or tablet, and use Golden Hour Walnut for a warm hero shot.
-- A motion designer pitching clients: save reel configs as JSON for each device and lighting mood, then reload them to compare director camera takes.
-- A SaaS founder: set [BRAND] and [CAMPAIGN_TAG], edit the live screen headline and accent color, and record the screen-scroll reveal shot for a launch page.
+- A hardware startup launching a folding device: set the brand and product title to your model, upload your app screenshot, and use the golden-hour walnut mood for the hero shot.
+- A DTC audio brand promoting earbuds: switch to the acoustic earbuds case, rename the reel badge to your campaign, and record the 12-second WebM for paid social.
+- A motion designer pitching a commercial concept: save the JSON reel config per client, swap the screen headline for each pitch, and export 2x PNG keyframes for the deck.
+- An indie app maker with no hardware: keep the laptop or tablet device, upload your app screen, and set the accent color to match your brand palette.
 
 ## FAQ
 
-### Can I put my own app screenshot on the folding phone screen in the 3D commercial?
-Yes. The Device Screen Inspector lets you edit the live screen UI directly — brand name, headline, accent color and card titles — or upload any local PNG or JPG screenshot via file picker. The image renders upright on the 1024×1024 CanvasTexture across the book-fold titanium display, and the screen-scroll animation glides it down during the shot.
+### How do I put my own product screenshot on the 3D phone screen in the 3D Product Commercial Video Studio?
+The 3D Product Commercial Video Studio renders a live screen texture directly onto the 3D display. Open the Device Screen Inspector and either edit the Brand Name, Headline, Accent Color and Card Titles for one of the four built-in mock UIs, or upload any local PNG or JPG screenshot through the file picker. The uploaded image is mapped onto the screen with correct orientation and scrolls with the camera choreography.
 
-### How do I export a real video ad from the 3D Product Commercial Video Studio?
-The Export modal records the full 12-second camera choreography with ambient audio as a 60fps WebM file using the browser's MediaRecorder, entirely offline. It also saves 2x high-DPI commercial keyframe PNGs with an optional clean headline overlay, plus a JSON reel config you can reload later. No backend or external service is involved.
+### Can the 3D Product Commercial Video Studio export a real video file I can post on social media?
+The 3D Product Commercial Video Studio records the full 12-second camera choreography as a 60fps WebM video using the browser's MediaRecorder, including the ambient audio pad and mechanical unfold chime. The Export modal also saves 2x high-DPI PNG keyframes with an optional clean headline overlay, and you can save or load the reel configuration as JSON. Everything runs offline in the browser with no backend or external APIs.
 
-### Which devices and lighting moods can I stage in the 3D hardware reveal?
-The studio stages four procedural devices: a book-fold titanium smartphone, an ultra-thin machined aluminum laptop, an anodized tablet on a cantilever stand, and acoustic earbuds with a charging case. Four lighting moods are available: Morning Window Sun, Golden Hour Walnut, Obsidian Rim Keylight and Nordic Gallery Daylight, all set on a walnut desk with espresso cup and keyboard props.
+### What 3D devices and camera shots are included in the 3D Product Commercial Video Studio?
+The 3D Product Commercial Video Studio stages four procedural devices: a book-fold titanium smartphone that unfolds from 35 to 180 degrees, an ultra-thin aluminum laptop, an anodized tablet on a cantilever stand, and an acoustic earbuds case. The 12-second director timeline runs four shots: macro unfold push-in, low-angle screen scroll reveal, titanium edge and hinge orbit, and sunlit hero pull-back, with a manual orbit option.
 
-### Do I need a Three.js or 3D background to use this product commercial template?
-No 3D experience is needed. You direct an AI coding agent with the published prompt, then work inside the finished studio: pick a device, edit the screen content, choose a lighting mood, scrub the 12-second director timeline and export. The Three.js scene, spline camera choreography and Web Audio ambience are already built into the template.
+### What do I need to change first to make the 3D Product Commercial Video Studio fit my brand?
+Start with the five variables: set the commercial studio name, the default reel title, the website name shown on the 3D screen, and the reel spec badge, then rewrite the headlines and labels to match. After that, replace the screen screenshot with your own product UI, pick one of the four studio lighting moods, and adjust the camera keyframes on the director timeline before exporting.
 
-### Can I use the 3D Product Commercial Video Studio for client work or my own product launch?
-The 3D Product Commercial Video Studio is a Pro template. Pro membership covers commercial and client use and includes the full prompt and the demo source code; the brief, stack and variables are public. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use only.
+### Can I use the 3D Product Commercial Video Studio for client work or a commercial product launch?
+The 3D Product Commercial Video Studio is a Pro template, so commercial and client use is covered. Pro templates show the brief, stack and variables publicly and the full prompt to Pro members, and the demo source code comes with Pro. Every DESIGN.md on VibeFather is free for personal, non-commercial use under CC BY-NC 4.0, and the template is installed with the vibefather add command.
 
 ### How do I build a 3D product commercial video studio website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add 3d-product-commercial-video-studio, replace [BRAND], [PRODUCT_TITLE], [SCREEN_SITE_NAME] and [CAMPAIGN_TAG] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.

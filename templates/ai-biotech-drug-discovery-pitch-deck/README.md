@@ -12,7 +12,7 @@ A 10-slide 16:9 Series A/B investor pitch deck crafted for generative protein-en
 |---|---|
 | Category | [Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) |
 | Site type | [Slide Deck](../../types/slides.md) |
-| Style | [Editorial](../../styles/editorial.md), Clinical, [Clean](../../styles/clean.md) |
+| Style | [Editorial](../../styles/editorial.md), [Clinical](../../styles/clinical.md), [Clean](../../styles/clean.md) |
 | Effects | Interactive Diagram, Data Viz, Keyboard Navigation |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |

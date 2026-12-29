@@ -49,27 +49,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A YouTube explainer channel: set the studio name to your channel, enter your host name and role, and export the Editorial Accent Bar as a transparent WebM for your edits.
-- A podcast producer: use the Podcast Quote Overlay and Dual-Speaker Interview Split, set both speakers' names and roles, and export 2x transparent PNGs for episode thumbnails.
-- A livestreamer: switch to the 9:16 layout, choose the Vertical Creator Tag and Social Handle Callout, and copy the Remotion TSX to reuse the motion in your stream graphics.
-- A documentary editor: pick the Documentary Serif Slate or Warm Film Sub-Plate, set the chapter title as the badge, and export a 60fps WebM to drop over interview footage.
+- A podcast network: set the studio name to your show, make the Podcast Quote Overlay your default, and export transparent PNGs per episode guest.
+- An online course creator: use Live Chapter Index Card and Minimalist Swiss Rule for lesson intros, swapping [SPEAKER_NAME] for each instructor.
+- A livestream news channel: pick Breaking Ticker Strip and Tech Telemetry HUD, set the accent to your brand color and export 60fps WebM overlays.
+- A documentary editor: choose Documentary Serif Slate and Warm Film Sub-Plate, enter each interviewee's name and role, and copy the Remotion code for reuse.
 
 ## FAQ
 
-### Is the Broadcast Lower Thirds Motion Kit free to use?
-The Broadcast Lower Thirds Motion Kit is a free template on VibeFather. Its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Commercial or client work needs a Pro license, which also includes the source code of the live demo. The kit itself is a single-page motion workbench, and the demo was built by Claude Opus 5.6 in Cursor.
+### Can I export a transparent lower third for my video editor?
+The Broadcast Lower Thirds Motion Kit exports a 60fps WebM and a 2x transparent PNG straight from the monitor. Switch the backdrop to Transparent Alpha Grid so you see the checkerboard behind the nameplate, set the speaker name, role and accent color, then export. The PNG is a still overlay you can drop on a timeline; the WebM carries the in-hold-out motion.
 
-### How do I export a transparent lower third for video editing?
-The Broadcast Lower Thirds Motion Kit exports a 60fps WebM and a transparent 2x PNG directly from the monitor stage. Switch the backdrop to Transparent Alpha Grid, set your speaker name, role and badge in the inspector, scrub the 4-second In, Hold and Out timeline to the frame you want, then use Export Transparent 2x PNG for a still or Export 60fps WebM for motion.
+### What are the 14 lower-third styles and can I change the speaker name and color?
+The kit includes 14 nameplates such as Editorial Accent Bar, Glass Floating Pill, Documentary Serif Slate, Tech Telemetry HUD, Minimalist Swiss Rule, Social Handle Callout and Dual-Speaker Interview Split. The right inspector lets you edit the speaker name, role and badge, pick Bottom-Left, Bottom-Center or Bottom-Right placement, and choose the accent color, with the monitor updating live.
 
-### Can I get GSAP or Remotion code for the lower thirds?
-Yes. The Broadcast Lower Thirds Motion Kit includes copy tabs for HTML with GSAP and Remotion TSX. After you customize the speaker name, role, badge, position and accent color, copy the generated snippet and paste it into your own project. The snippets use clean ESM imports rather than external CDN links, so they fit a local build.
+### Is there a free lower thirds template I can build with AI?
+Yes. The Broadcast Lower Thirds Motion Kit is a free template on VibeFather: the prompt, the published brief and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Commercial or client work needs a Pro license. The live demo was built by Claude Opus 5.6 in Cursor from the one published prompt.
 
-### What lower-third styles are included in the kit?
-The Broadcast Lower Thirds Motion Kit includes 14 deterministic lower-thirds: Editorial Accent Bar, Glass Floating Pill, Documentary Serif Slate, Tech Telemetry HUD, Split Two-Tone Ribbon, Minimalist Swiss Rule, Social Handle Callout, Live Chapter Index Card, Podcast Quote Overlay, Breaking Ticker Strip, Kinetic Bracket Frame, Warm Film Sub-Plate, Vertical Creator Tag and Dual-Speaker Interview Split. Each one animates through an In, Hold and Out phase.
+### How do I get GSAP or Remotion code for a lower third animation?
+The Broadcast Lower Thirds Motion Kit includes copy tabs for HTML plus GSAP and for Remotion TSX, generated from the style you have selected. Copy the snippet, paste it into your project and replace the speaker name, role and accent color with your own values. The snippets use clean package imports rather than external links, so they drop into an existing setup.
 
-### How do I change the speaker name and accent color on a lower third?
-Use the right inspector in the Broadcast Lower Thirds Motion Kit. Enter the speaker name, role and badge, pick Bottom-Left, Bottom-Center or Bottom-Right, and choose an accent swatch such as Broadcast Emerald or Cobalt Key. The monitor updates live, and the default playhead starts in the Hold phase so you see a finished nameplate immediately.
+### How do I check that a lower third sits inside title-safe on a vertical video?
+The Broadcast Lower Thirds Motion Kit monitor has a 16:9 and 9:16 toggle plus a Safe-Zone Title Guides switch showing Action and Title Safe. Scrub the four-second In, Hold and Out timeline to confirm the nameplate stays inside the guides at every frame, then re-check in 9:16 before exporting for vertical platforms.
 
 ### How do I build a broadcast lower thirds motion kit website template with AI?
 Copy the prompt from this page or run npx vibefather add broadcast-lower-thirds-motion-kit, replace [STUDIO_NAME], [SPEAKER_NAME] and [SPEAKER_ROLE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.

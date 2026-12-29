@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A holiday party host: set COMMAND_NAME to your gathering's callsign and schedule a Golden Priority Stop for each guest in their home city before the night begins.
-- A remote global team's year-end event: use the twenty-city flight arcs to spotlight colleagues' cities and share one #gift= mission link per teammate.
-- A parent making a keepsake: set RECIPIENT_NAME and GIFT_MANIFEST to your child's real wish, then export the flight certificate PNG to print.
-- A classroom teacher: rename the command to your class mission control, pick a local city for the priority beacon and use the radar scope to explain time zones.
+- A holiday party host: set COMMAND_NAME to your event, add each guest as a priority stop with their own city and wish, and share the #gift= links.
+- A remote team's year-end celebration: rename the command for your company, list colleagues across the 30+ recipient cities and use the certificate PNG as a keepsake.
+- A classroom or library activity: set RECIPIENT_NAME and CUSTOM_CITY per student group, then let them lock their own waypoint and watch the beacon pulse.
+- A creator's holiday stream: point the command at your audience's cities, run Sleigh Chase Cam on screen and export the 20-second intercept video as a clip.
 
 ## FAQ
 
-### How do I add a friend's name and city as a priority stop on the Santa flight radar?
-The Santa Global Flight Radar Command template has a Schedule My City customizer where you enter a recipient name, pick a city or type your own with latitude and longitude, and add a gift manifest and dispatch note. Locking the waypoint reroutes the sleigh, lights a pulsing golden beacon on the 3D globe and copies a shareable #gift= mission link you can send to family.
+### How do I put my child's name and city on the Santa Global Flight Radar Command?
+Set the RECIPIENT_NAME, CUSTOM_CITY and GIFT_MANIFEST variables in the prompt before you run it, and the pulsing Golden Priority Stop beacon is built around those values from the start. You can also use the Schedule My City customizer on the finished site: type any name, pick from the 30+ recipient cities or enter a custom city with coordinates, add a gift manifest and dispatch note, then lock the waypoint to reroute the globe and copy a shareable #gift= link.
 
-### Can I share the Santa tracker with someone so their own city lights up?
-Yes. The Santa Global Flight Radar Command template encodes the recipient name, city and gift manifest into a #gift= tracking URL. Send that link and the page opens with the same golden priority beacon highlighted on the glowing night-earth globe, so a child or friend sees their own city marked as Santa's next stop.
+### Can I share the Santa flight tracker with friends using a link?
+Yes. The Santa Global Flight Radar Command encodes the recipient name, city and gift manifest into a #gift= URL, so anyone who opens the link sees the same Golden Priority Stop beacon lit on the 3D night-Earth globe. The site is a static build with no backend, so the link carries the state itself and nothing needs to be stored on a server. Copy it from the customizer after you lock the waypoint.
 
-### What does the Santa flight radar dashboard show while the sleigh is flying?
-The mission control HUD in the Santa Global Flight Radar Command template shows a rolling gifts delivered counter, sleigh velocity in Mach, altitude in feet, next waypoint ETA and a reindeer carrot reserve. A live CRT radar scope plots airspace blips, and a clickable flight manifest log lists the twenty illuminated cities the sleigh visits.
+### What does the Santa Global Flight Radar Command include besides the 3D globe?
+The Santa Global Flight Radar Command is a single-page North Pole mission control with an illuminated Three.js night-Earth globe, 20 city beacons, glowing great-circle flight arcs and a supersonic sleigh with a sparkling contrail. It adds a live CRT radar scope, rolling gift and Mach telemetry, four camera views including Sleigh Chase Cam, procedural radio-chime and sleigh-bell audio, a flight clearance certificate exported as PNG, and a 20-second intercept video export.
 
-### Can I download a certificate or video from the Santa flight radar?
-The Santa Global Flight Radar Command template exports a flight clearance certificate as a PNG at 2x resolution and a 20-second 60fps sleigh intercept video in WebM. Both come from the export modal, so you can print the certificate or send the short clip to family without recording your screen.
+### Do I need to know Three.js to customize the Santa flight radar?
+No. You direct an AI coding agent with the published prompt, which already describes the globe, sleigh, radar scope and audio in detail. Most changes are copy and data: the command callsign, recipient, city, gift manifest and the city list. The stack is Vite, React, TypeScript, Tailwind CSS and Three.js, so a developer can adjust camera modes or beacon behavior later, but the first version needs no 3D work from you.
 
-### What should I change first in the Santa flight radar template for my own family?
-Start with the four variables: set COMMAND_NAME to your own mission control callsign, RECIPIENT_NAME and CUSTOM_CITY to your child or friend, and GIFT_MANIFEST to the gift you want listed on the flight clearance certificate. Then rewrite the headlines and labels in the content file to match, since the default copy is written for Leo in Toronto.
+### Can I use the Santa Global Flight Radar Command for a client holiday project?
+The Santa Global Flight Radar Command is a Pro template: its brief, stack and variables are public, and Pro members get the full prompt plus the demo source code. Commercial and client use requires Pro, while free templates on VibeFather are licensed for personal, non-commercial use only. A holiday campaign or branded tracker for a client counts as commercial, so plan on Pro before you build.
 
 ### How do I build a santa global flight radar command website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add santa-global-flight-radar-command, replace [COMMAND_NAME], [RECIPIENT_NAME], [CUSTOM_CITY] and [GIFT_MANIFEST] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

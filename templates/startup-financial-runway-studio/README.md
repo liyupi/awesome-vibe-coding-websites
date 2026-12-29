@@ -50,27 +50,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A seed-stage AI tool founder: set the brand to your product, keep the Seed AI DevTool preset, and replace the hiring Gantt roles with your actual engineering and GTM plan.
-- A fractional CFO serving several clients: save each client's scenario as JSON, rename the brand per engagement, and print the quarterly board update for each one.
-- A venture investor screening deals: load the Series A B2B SaaS preset, adjust CAC and churn to the company's reported figures, and compare Base and Downside runway.
-- An indie SaaS operator planning a bridge round: use the Bootstrapped Studio preset, set the raise amount and close month, and watch the dilution and runway extension before deciding.
+- A seed-stage AI devtool founder: set BRAND to your company name, STARTING_CASH to your treasury, and drag the Engineering hiring bars to match your actual offer dates.
+- A fractional CFO serving several clients: keep the Base, Upside and Downside curves, swap the [COMPANY_STAGE] preset for each engagement, and export a printed quarterly board update per client.
+- A bootstrapped studio owner: load the Bootstrapped Studio preset, switch off the fundraising round, and tune ARPU and churn to see when the business turns Default-Alive.
+- A venture investor reviewing a deal: start from the Series A B2B SaaS preset, raise CAC and churn, and read the burn multiple gauge to stress-test the hiring plan.
 
 ## FAQ
 
-### What does the Startup Financial Runway Studio template actually calculate?
-The Startup Financial Runway Studio template runs a month-by-month 36-month operating model with no calendar dates. It computes cash runway or Default Alive status, ending month 36 ARR, current net burn, burn multiple and break-even month, then draws Base, Upside and Downside cash-balance curves, an MRR versus operating expenses chart, and a full 36-month P&L ledger.
+### How does the Startup Financial Runway Studio calculate cash runway and the burn multiple?
+The Startup Financial Runway Studio runs a deterministic month-by-month model across 36 months, M1 to M36, with no calendar dates. Each month it computes new MRR, expansion and churned MRR, gross profit after cloud and AI COGS, payroll with employer burden, marketing spend and net burn. Cash runway comes from the cash balance trajectory, and the burn multiple is net burn divided by net new ARR.
 
-### How do I model a new hire or a slower hiring plan in the Startup Financial Runway Studio?
-The Startup Financial Runway Studio template includes an interactive departmental hiring Gantt grouped into Engineering, Product & Design, Sales & GTM and G&A. You toggle roles on or off, drag or step the hire start month between M1 and M30, edit annual base salary and employer burden percent, or add a role, and cash runway plus payroll share of burn update immediately.
+### Can I change the hiring plan and see how it affects runway?
+Yes. The interactive hiring Gantt groups roles under Engineering, Product & Design, Sales & GTM and G&A. You toggle roles on or off, drag the start month anywhere from M1 to M30, edit annual base salary and employer burden, or add a role. Cash runway, payroll as a share of burn and the Burn Multiple gauge recalculate immediately, and the 50-step undo and redo lets you step back.
 
-### Can the Startup Financial Runway Studio show how a funding round changes dilution and runway?
-The Startup Financial Runway Studio template has a fundraising and dilution simulator where you set the raise amount, close month between M1 and M24, and pre-money valuation. It shows post-money ownership dilution and runway extension in months, and the injected cash appears as a marked point on the cash-balance chart so you can compare scenarios.
+### What does the fundraising and dilution simulator show?
+The fundraising simulator in the Startup Financial Runway Studio lets you toggle an optional round, set the raise amount, choose a close month between M1 and M24 and enter a pre-money valuation. It then shows post-money ownership dilution and how many months the raise extends runway. The injection appears as a shaded marker on the 36-month cash balance chart, and you can save or reload scenarios as JSON.
 
-### Can I export the Startup Financial Runway Studio model to share with my board?
-The Startup Financial Runway Studio template exports offline with no server involved. You can download the 36-month operating model as a CSV, save and reload scenarios as JSON, and use the print layout to produce a quarterly board update PDF. The exports use the current hiring plan, fundraising settings and scenario values on screen.
+### Can I export the operating model to a board pack or CSV?
+The Startup Financial Runway Studio exports offline with no backend. You can download the full 36-month operating model as a CSV, save and load scenarios as JSON, and print a quarterly board update as a print-ready PDF. The full M1 to M36 P&L ledger table, covering new MRR, churn, gross profit, payroll, marketing, net burn and ending cash, is also available on screen.
 
-### Can I start the Startup Financial Runway Studio from my own startup numbers instead of a preset?
-The Startup Financial Runway Studio template loads with four presets: Seed AI DevTool, Series A B2B SaaS, High-Growth PLG App and Bootstrapped Studio. You pick the closest one, then set the brand name, company stage, starting cash and currency, and tune acquisition spend, CAC, ARPU, churn and the hiring plan until the model matches your own numbers.
+### Which startup presets are included in the Startup Financial Runway Studio?
+The Startup Financial Runway Studio ships with four startup archetypes: Seed AI DevTool, Series A B2B SaaS, High-Growth PLG App and Bootstrapped Studio. Each one loads a complete set of drivers, so you can compare Base, Upside and Downside cash trajectories and the Default-Alive crossover month before editing anything. Demo content is labeled RunwayCraft for the Seed AI DevTool plan.
 
 ### How do I build a startup financial runway studio website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add startup-financial-runway-studio, replace [BRAND], [COMPANY_STAGE], [STARTING_CASH] and [CURRENCY] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.

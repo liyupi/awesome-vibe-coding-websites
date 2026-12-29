@@ -2,7 +2,7 @@
 
 > Three.js 3D Song-era blue-green mineral landscape scroll: malachite peaks, mist, waterfalls, pavilions, guzheng audio & 20s WebM.
 
-<a href="https://vibefather.ai/templates/3d-green-landscape-scroll-cinema?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-green-landscape-scroll-cinema/4c7262c6-38e9-4c2c-9b7f-0520b70e7a36/webp.08da85249e.webp" width="100%" alt="3D Green Landscape Scroll Cinema — 3D Blue-Green Mineral Scroll Landscape Film built by Claude Opus 5.6"></a>
+<a href="https://vibefather.ai/templates/3d-green-landscape-scroll-cinema?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-green-landscape-scroll-cinema/4c7262c6-38e9-4c2c-9b7f-0520b70e7a36/webp.08da85249e.webp" width="100%" alt="3D Green Landscape Scroll Cinema — 3D Blue-Green Mineral Scroll Landscape Film built by Claude Opus 5.6 and GPT-6.3 Astra"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-green-landscape-scroll-cinema?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
@@ -16,7 +16,7 @@ Journey through a living Three.js 3D blue-green mineral landscape scroll inspire
 | Effects | 3D / WebGL, Tactile Sound, Generative / Canvas |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + three + lucide-react |
 | Pages | 1 |
-| Built with | <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Opus 5.6](../../models/claude-opus-5-6.md) in Cursor |
+| Built with | <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Opus 5.6](../../models/claude-opus-5-6.md) in Cursor, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.3 Astra](../../models/gpt-6-3-astra.md) in Codex |
 | Access | Pro — brief, stack and variables are public; [full prompt with VibeFather Pro](https://vibefather.ai/templates/3d-green-landscape-scroll-cinema?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
 
 ## Live demos
@@ -27,6 +27,11 @@ Journey through a living Three.js 3D blue-green mineral landscape scroll inspire
 <a href="https://vibefather.ai/templates/3d-green-landscape-scroll-cinema?case=4c7262c6-38e9-4c2c-9b7f-0520b70e7a36&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/3d-green-landscape-scroll-cinema/4c7262c6-38e9-4c2c-9b7f-0520b70e7a36/shot_desktop.06623e1a22.webp" width="100%" alt="3D Green Landscape Scroll Cinema — Azure Peaks Scroll — Morning Mist Panorama, built by Claude Opus 5.6 in Cursor"></a><br>
 <b>Azure Peaks Scroll — Morning Mist Panorama</b><br>
 <sub>Built by <img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 in Cursor · <a href="https://vibefather.ai/templates/3d-green-landscape-scroll-cinema?case=4c7262c6-38e9-4c2c-9b7f-0520b70e7a36&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/3d-green-landscape-scroll-cinema?case=3692cc3b-6803-46b7-b50d-61a631b2b48a&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/3d-green-landscape-scroll-cinema/3692cc3b-6803-46b7-b50d-61a631b2b48a/shot_desktop.e6cc267786.webp" width="100%" alt="3D Green Landscape Scroll Cinema — Azure Peaks Scroll — Morning Mist Panorama, built by GPT-6.3 Astra in Codex"></a><br>
+<b>Azure Peaks Scroll — Morning Mist Panorama</b><br>
+<sub>Built by <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra in Codex · <a href="https://vibefather.ai/templates/3d-green-landscape-scroll-cinema?case=3692cc3b-6803-46b7-b50d-61a631b2b48a&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
 </td>
 </tr>
 </table>
@@ -50,33 +55,33 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A cultural filmmaker or exhibition designer: set the scroll title and seal to your show, keep the five cameras, and export the 20-second WebM as a looping gallery screen.
-- An Eastern art collector or gallery: replace the poem line and collector mark with your own inscription, then use the 2x panoramic postcard PNG as a printed invitation or catalogue cover.
-- A generative artist building a portfolio piece: change the title to your series name, tune mist density and scroll speed, and let visitors unfurl the panorama themselves before exporting a still.
-- A studio selling landscape-inspired products: swap the poem line for a short brand line, keep the Morning Mist atmosphere as the opening frame, and link the cinnabar seal to your shop page.
+- A gallery or museum exhibition page: set the scroll title to the show name, stamp the seal with your initials, and use the poem line as the wall text.
+- A cultural filmmaker's portfolio: keep the 20-second WebM export as a reel, swap the colophon for your studio name and link the film to your contact page.
+- A tea house or craft brand: replace the poem line with a product story, keep the guzheng audio toggle and set the collector mark to your atelier.
+- A music or sound artist's release page: use the bamboo xiao audio as the centrepiece, retitle the five cameras after tracks and set the seal to the album mark.
 
 ## FAQ
 
-### What can I actually do inside the 3D Green Landscape Scroll Cinema besides look at the mountains?
-Inside the 3D Green Landscape Scroll Cinema you can unfurl the panorama from 0% to 100%, jump between five poetic cameras (Grand Panorama, Jade River Skiff, Waterfall Pavilion, Cloud Sea Ridge and Aerial Silk Scroll), and switch four atmospheres from Morning Mist to Firefly Twilight. Toggle the calligraphy annotations, adjust mist density, wind and water, and scroll speed, listen to procedural guzheng and bamboo xiao audio, then export a 20-second WebM film or a 2x panoramic postcard PNG.
+### What can visitors actually do in the 3D Green Landscape Scroll Cinema?
+Visitors unfurl the panorama from 0% to 100% and move between five cameras: Grand Panorama, Jade River Skiff, Waterfall Pavilion, Cloud Sea Ridge and Aerial Silk Scroll. They can switch four lighting atmospheres, from Morning Mist to Firefly Twilight, toggle poetic calligraphy annotations, adjust mist density, wind and water, and scroll speed, and turn on procedural pentatonic guzheng and bamboo xiao audio.
 
-### Can I export a video or still image from the 3D Green Landscape Scroll Cinema?
-Yes. The 3D Green Landscape Scroll Cinema includes a built-in exporter that records a 20-second, 60fps silk-scroll film as a WebM and saves a 2x panoramic postcard PNG of the current view. Both run in the browser with no backend, so you can capture the Grand Panorama, a waterfall shot or any atmosphere you have set before sharing it or using it as a portfolio still.
+### How do I export the scroll as a video or a panoramic image?
+The 3D Green Landscape Scroll Cinema template includes two exporters built into the page: a 20-second, 60fps silk-scroll cinema film saved as a WebM, and a 2x panoramic postcard PNG. Both run in the browser with no backend, so you can record the scroll as it is, or after changing the title, seal, poem line and collector mark.
 
-### What do the variables in the 3D Green Landscape Scroll Cinema prompt change?
-The 3D Green Landscape Scroll Cinema prompt exposes four variables: the scroll title (default Azure Peaks Scroll), the two cinnabar seal characters (default 青绿), the poetic inscription line shown as a calligraphic caption, and the collector mark used as the atelier colophon. Change those four and the headline, caption and seal update; layout, mineral palette, cameras and motion stay as described, and the copy lives in one content file so it can be swapped later.
+### Can I put my own title, seal and poem on the scroll?
+Yes. The prompt defines four variables: the landscape scroll title, the two cinnabar seal characters, the poetic inscription line and the atelier colophon signature. Change the defaults to your own wording, then rewrite the headlines, labels and captions to match, keeping the same length, tone and structure. All copy sits in one content file so it can be swapped later.
 
-### Does the 3D Green Landscape Scroll Cinema still work if a browser can't run WebGL2?
-The 3D Green Landscape Scroll Cinema prompt asks for an illustrated Canvas2D fallback when WebGL2 is unavailable, so visitors on older or restricted browsers still see a painted version of the panorama instead of a blank frame. The full experience — malachite and azurite peaks, mist, waterfalls, pavilions, guzheng audio and the WebM export — needs WebGL2 support in the browser.
+### What happens if a visitor's browser cannot run WebGL?
+The 3D Green Landscape Scroll Cinema prompt asks for an illustrated Canvas2D fallback when WebGL2 is unavailable, so the page still shows a landscape rather than an empty frame. The demo also keeps zero console errors, and the Three.js renderer caps pixel ratio at 1.5 to stay manageable on high-density screens.
 
-### Can I use the 3D Green Landscape Scroll Cinema for a client project or my own studio site?
-The 3D Green Landscape Scroll Cinema is a Pro template, so commercial and client use is covered by Pro membership. The brief, stack and variables are public, while the full prompt and the demo source code come with Pro. Free templates on VibeFather are for personal, non-commercial use only, and every DESIGN.md is free to read under CC BY-NC 4.0.
+### Can I use the 3D Green Landscape Scroll Cinema for a client project?
+The 3D Green Landscape Scroll Cinema is a Pro template: the brief, stack and variables are public and the full prompt and demo source code come with Pro membership. Commercial and client use needs Pro, while free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0.
 
 ### How do I build a 3D green landscape scroll cinema website template with AI?
-Copy the full prompt (Pro) from this page or run npx vibefather add 3d-green-landscape-scroll-cinema, replace [SCROLL_TITLE], [SCROLL_SEAL], [POEM_LINE] and [COLLECTOR_MARK] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
+Copy the full prompt (Pro) from this page or run npx vibefather add 3d-green-landscape-scroll-cinema, replace [SCROLL_TITLE], [SCROLL_SEAL], [POEM_LINE] and [COLLECTOR_MARK] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
 ### Which AI model built the 3D Green Landscape Scroll Cinema website template demo?
-The Azure Peaks Scroll — Morning Mist Panorama case was built by Claude Opus 5.6 in Cursor. Each build used the published prompt with nothing added.
+The Azure Peaks Scroll — Morning Mist Panorama case was built by Claude Opus 5.6 in Cursor; the Azure Peaks Scroll — Morning Mist Panorama case was built by GPT-6.3 Astra in Codex. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the 3D Green Landscape Scroll Cinema website template use?
 3D Green Landscape Scroll Cinema is a single-page website template tailored for showcasing work and art, built with React, Three.js and Tailwind CSS and 3d / webgl, tactile sound and generative / canvas. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.

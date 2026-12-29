@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A neighborhood corner florist: set SHOP and CITY to your shop, CUTOFF to your real same-day hour and BASE_PRICE to your signature bouquet, then rewrite the eight seasonal notes.
-- A wedding or event florist: keep the catalogue as sample arrangements, reword the delivery date picker as your event date, and replace reviews with wedding and venue quotes.
-- A gift and plant shop: swap the bouquet catalogue for plants and hampers, keep the size and vase options as pot sizes, and rewrite the care block for plant care.
-- A studio florist selling subscriptions: rewrite the subscriptions strip as weekly, fortnightly and monthly stems, link it to your mailing list, and keep the cart for one-off bouquets.
+- A neighborhood corner florist: set SHOP and CITY to your shop, CUTOFF to your real same-day hour, and rewrite the eight bouquets with your stems and seasonal notes.
+- A wedding and event florist: keep the catalogue but rename sizes to arrangements, swap the gift message for an enquiry note, and point the subscriptions strip at your consultation list.
+- A plant and gift shop: change BASE_PRICE to your plant price, replace the vase toggle with a pot option, and rewrite the care block for watering and light.
+- A studio florist with a pickup counter: set CITY to your district, rewrite the delivery copy as pickup hours, and edit the seven-day date list to match your open days.
 
 ## FAQ
 
-### What does the Florist Shop Website template include for selling bouquets?
-The Florist Shop Website template is one page with a hero and a live same-day cutoff clock, a catalogue of eight bouquets with seasonal notes, three sizes (posey, bouquet, abundant) priced live, a vase toggle, a seven-day delivery date picker with Sundays closed, a gift message field with a notecard preview, a slide-over cart with per-line size, vase and date, a subscriptions strip, three reviews and a flower care block.
+### Is there a free flower shop website template I can build with an AI coding agent?
+Yes. The Florist Shop Website template on VibeFather is free, and its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. You can hand the prompt to an AI coding agent and get a single-page shop with a bouquet catalogue, delivery date picker, gift message and cart drawer. Commercial or client use needs Pro.
 
-### Is the Florist Shop Website template free to use?
-The Florist Shop Website template is free. Its prompt and the DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Commercial or client work needs Pro, which also gives you the full prompt and the source code of the demos. The live demos are built from the published prompt by GLM-5.3 in ZCode and DeepSeek V4.1 Flash in DeepSeek Harness.
+### Does the Florist Shop Website template take real payments at checkout?
+No. The Florist Shop Website template's checkout is a client-side confirmation that states plainly that nothing is charged. The cart drawer holds size and vase variants, quantities and the chosen delivery date per line, then swaps to a placed card. To take money you would connect your own payment step after that confirmation.
 
-### How do I change the shop name, city, cutoff hour and prices?
-Set SHOP, CITY, CUTOFF and BASE_PRICE in the Florist Shop Website template's content file, then rewrite the copy for your own values. SHOP drives the wordmark, page title, footer, email address and storage keys, CITY appears in the hero, delivery copy, reviews and footer, CUTOFF drives the countdown and the same-day chip, and BASE_PRICE sets the standard bouquet size, with posey at 0.75 and abundant at 1.45 of it.
+### How do I change the same-day cutoff, shop name and starting bouquet price?
+Set the CUTOFF variable to an hour between noon and 4pm, SHOP to your shop name and BASE_PRICE to the bouquet-size price of your signature arrangement. The countdown banner, the date picker's same-day chip and every bouquet's three sizes update from those values. CITY drives the delivery copy, reviews and footer.
 
-### Does the checkout on the Florist Shop Website template take real payments?
-No. The Florist Shop Website template's checkout is an honest client-side confirmation that says nothing is charged, and no data is submitted anywhere. To take money you would connect your own payment provider or replace the confirmation with a link to your ordering system, then reword the cart and checkout copy so customers know how payment works before they fill the cart.
+### What does the bouquet catalogue and cart include?
+The Florist Shop Website template lists eight arrangements with seasonal notes, each offering posey, bouquet and abundant sizes whose prices update live plus a vase toggle. The cart drawer keeps size-and-vase line variants with quantity steppers and the delivery date per line, and the gift message field draws a notecard preview that updates as you type.
 
-### Can I add a wine club style subscription or gift message to a flower shop site built with AI?
-The Florist Shop Website template already covers the gift side: every cart line carries its own message, editable in the drawer, and the notecard preview updates as you type. A subscriptions strip is included as a section, so for recurring flower deliveries you rewrite that strip with your plans and link it to your own signup, since the template submits nothing itself.
+### How do I add a flower subscription or change the delivery days?
+The Florist Shop Website template already has a subscriptions strip between the cart and the reviews; replace its copy and link it to your own signup list. Delivery dates come from the next seven days with Sundays marked closed, so to change the days you open the content file and adjust the date list there.
 
 ### How do I build a florist shop website template with AI?
 Copy the prompt from this page or run npx vibefather add florist-shop-website, replace [SHOP], [CITY], [CUTOFF] and [BASE_PRICE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A photography school: set BRAND to your program, STUDIO_NAME to your teaching stage, and use the five presets as lesson starting points for Rembrandt, Butterfly and Split Noir exercises.
-- A working gaffer or DP: set CITY to your market, DEFAULT_SUBJECT to a product or portrait bust, and export the lighting plot PNG as a pre-production diagram for the crew.
-- A product studio: rename STUDIO_NAME to your bay, set DEFAULT_SUBJECT to a bottle or package form, and tune Kelvin and gels to match your client's brand palette.
-- A 3D lighting artist's portfolio: set BRAND to your name, keep the darkroom cyclorama, and save exported plots as shareable breakdowns of how each setup was built.
+- A film school teaching lighting ratios: keep the five presets, set BRAND to your course name and STUDIO_NAME to the classroom stage, and have students export plot PNGs for assignments.
+- A product photography studio: set DEFAULT_SUBJECT to a product shape, set CITY to your location, and use the Kelvin, gel and beam controls to plan packshot setups before a shoot.
+- A gaffer's portfolio: set BRAND and STUDIO_NAME to your own name and stage, then send clients exported lighting plots showing your Rembrandt, Split Noir and Neon Rim setups.
+- A cinematography workshop series: set CITY to the venue, keep the histogram and top-down plot visible, and walk attendees through moving Key, Fill and Rim lamps live.
 
 ## FAQ
 
-### What can I actually do inside the 3D Studio Lighting Simulator?
-The 3D Studio Lighting Simulator is a real-time Three.js lighting lab. You orbit a darkroom cyclorama stage, choose one of four sculpted subjects, and adjust four lamps (Key, Fill, Rim, Overhead Softbox) by dragging or dialing position, intensity, beam spread, Kelvin from 2700K to 7500K, and cinema gels. You can switch five classic presets, read a live RGB exposure histogram and a synced top-down lighting plot, and export a high-DPI lighting diagram PNG offline.
+### What can I actually do in the 3D Studio Lighting Simulator?
+The 3D Studio Lighting Simulator is a real-time Three.js lighting workbench for photographers, gaffers and 3D artists. You orbit a darkroom cyclorama with four sculpted subjects on a plinth, position four independent lamps (Key, Fill, Rim, Overhead Softbox), dial Kelvin from 2700K to 7500K, apply cinema gels, change intensity and beam angle, switch between five classic setups, and read a live RGB exposure histogram next to a synchronized top-down lighting plot.
 
-### How do I change the studio name, city and default subject in this template?
-The 3D Studio Lighting Simulator template keeps its brand values in one content file. Set STUDIO_NAME to your soundstage badge, CITY to the credit line on the exported lighting plot, BRAND to your studio software name, and DEFAULT_SUBJECT to the sculpted subject loaded on the plinth first. If your values differ from the defaults, rewrite the headlines, labels and paragraphs to match them, keeping the same tone and layout.
+### Can I export a lighting diagram to share with a crew?
+Yes. The 3D Studio Lighting Simulator exports a high-DPI studio lighting plot PNG offline, combining the 3D render frame with an annotated 2D top-down lighting diagram and a spec sheet listing Kelvin, lamp distance and lighting ratios. The city credit on the exported sheet comes from the CITY variable, so set it to your studio's location before you export and hand the plot to a crew.
 
-### Can I use the 3D Studio Lighting Simulator template for client work?
-The 3D Studio Lighting Simulator is a Pro template. Commercial and client use needs Pro, and Pro membership also gives you the full prompt and the source code of the demos. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0, but this template's brief, stack and variables are public while the full prompt is for Pro members.
+### What do I change first to make the lighting simulator my own studio's?
+Set the four variables in the content file: BRAND for the software name, STUDIO_NAME for the soundstage badge in the top telemetry bar, CITY for the credit on exported lighting plots, and DEFAULT_SUBJECT for the sculpted subject loaded on the plinth at first frame. The default values are LumenRig, Stage 04, Los Angeles and Sculpted Bust; rewrite the headlines and labels to match your own studio.
 
-### Does the lighting simulator need a backend or external lighting API?
-No. The 3D Studio Lighting Simulator builds to static files with Vite and runs entirely in the browser using Three.js, React and Tailwind CSS. There is no backend, no server code and no external API. The histogram is computed from the rendered canvas, the audio clicks come from the Web Audio API after your first gesture, and the lighting plot PNG is generated offline, so you can host the built files on any static host.
+### Does the lighting simulator need a backend or an internet connection?
+The 3D Studio Lighting Simulator builds to static files with no backend, no server code and no external APIs. The Three.js scene, the Kelvin and gel controls, the histogram and the PNG export all run in the browser, so the lighting lab works offline once the build is deployed to any static host or subdirectory. If WebGL is unavailable, a clean Canvas2D fallback keeps the page free of console errors.
 
-### How do I add my own studio subject or gel colors to the lighting simulator?
-The 3D Studio Lighting Simulator centralizes subject definitions, gel swatches, lighting presets and camera specs in its content file. Add a new sculpted subject entry there, then point DEFAULT_SUBJECT at it so it loads on the plinth first. Add or edit gel swatches in the same place to change the cinema color options, and adjust the preset list to match the setups you teach or shoot.
+### Are the shutter and dial sounds on by default?
+No. The 3D Studio Lighting Simulator keeps Web Audio shutter and detent clicks off until you switch on the visible Sound toggle in the top bar, and the audio only initializes after your first gesture. That means the lighting lab stays silent when you open it in a classroom or on a shoot, and the tactile clicks are there when you want them while turning Kelvin, gel and beam controls.
 
 ### How do I build a 3D studio lighting simulator website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add 3d-studio-lighting-simulator, replace [BRAND], [STUDIO_NAME], [DEFAULT_SUBJECT] and [CITY] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

@@ -49,27 +49,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A short-form video coach: set the studio name to your brand, load your hook line into the 3-Second Hook Stamp and swap the End-Card Follow Callout handle for your social profile.
-- An indie app launch: use the Countdown Launch Bumper and Price-Drop Slam with your product name, then export 9:16 WebM clips for each launch day.
-- A growth marketer pitching to clients: switch to the Cyber Cobalt theme, replace the hook text with the client's offer and export 2x PNG stills for storyboards.
-- A build-in-public developer: pair the Code-Result Split and Step-by-Step Progress Bar blocks with your own project updates and point the end card at your newsletter.
+- A build-in-public indie hacker: set the studio name to your project, swap the hook for your latest release, and use the Code-Result Split and End-Card Follow Callout blocks for weekly updates.
+- A short-form video creator: keep the default 9:16 stage, set your handle, and use Karaoke Word-Pop Captions plus the Countdown Timer Opener for every new upload.
+- A social growth marketer running launches: switch to the Kinetic Amber theme and lead with the 3-Second Hook Stamp, Price-Drop Slam and Progress Checklist Tick blocks.
+- A product marketing team: change the hook to your feature name and use the Clean Product Callout Pill and Myth vs Reality Flip Split to explain what changed.
 
 ## FAQ
 
-### What do I get with the Social Reels Hooks Motion Kit template, and what are the 14 motion blocks?
-The Social Reels Hooks Motion Kit is a single-page studio that renders 14 deterministic vertical 9:16 motion blocks on a phone-shaped stage, including Word-Pop Karaoke Captions, a Split Before/After Wipe, a 3-Second Hook Stamp, Myth-vs-Reality Flip, Countdown Launch Bumper, Price-Drop Slam, Code-Result Split and an End-Card Follow Callout. The inspector lets you edit hook and caption copy live, switch color themes and export video.
+### What can I actually customize in the Social Reels Hooks Motion Kit?
+The Social Reels Hooks Motion Kit lets you edit the hook line, caption text and creator handle live in the inspector, then pick a color theme preset such as Neon Mint, Kinetic Amber, Editorial Paper or Cyber Cobalt. The prompt also exposes a studio brand name, default hook text and creator handle as variables, so you can set HookReel, your hook and your handle before the site is built and every block reflects them.
 
-### How do I export my reel as a video file or a still image from this motion kit?
-The Social Reels Hooks Motion Kit exports a 9:16 60fps WebM from the vertical stage, plus a 2x PNG still of the current frame. Playback is deterministic, so the same frame always renders the same way, which means you can re-export after changing copy without the animation drifting. Export controls sit in the inspector alongside the code copy buttons.
+### Which vertical video formats and exports does the kit support?
+The Social Reels Hooks Motion Kit renders 14 deterministic motion blocks on a 9:16 vertical stage for YouTube Shorts, Reels and product demos. You can export a 9:16 60fps WebM, export a 2x PNG still, and copy HTML with GSAP, Remotion TSX or an AI prompt from the inspector. A toggleable safe-zone overlay shows where platform buttons sit so captions stay clear of interface controls.
 
-### Can I get the caption animations as code I can run in my own project?
-The Social Reels Hooks Motion Kit inspector offers copyable HTML+GSAP, Remotion TSX and an AI prompt for each block. The snippets use clean ESM imports such as gsap and remotion, with no external CDN URLs, so you can paste them into an existing React project. The underlying renderers are deterministic Canvas functions driven by time.
+### Can I use the Social Reels Hooks Motion Kit for client work or a brand account?
+The Social Reels Hooks Motion Kit is a Pro template, so commercial and client use is covered by Pro access. The brief, stack and variables are public, while the full prompt and the demo source code come with Pro. Free templates on VibeFather are for personal, non-commercial use only, which is why a creator kit aimed at brand accounts sits behind Pro.
 
-### What are the Reels and Shorts safe-zone guides for, and can I turn them off?
-The Social Reels Hooks Motion Kit draws a toggleable safe-zone overlay on the 9:16 stage that marks where platform buttons and captions sit, so headline text never lands under the like, share or comment controls. Turn the overlay off for a clean preview or export; the guides are a reference layer and do not appear in the exported video or PNG.
+### How do I get the kit into my project with the command line?
+Run npx vibefather add social-reels-hooks-motion-kit in your terminal to pull the Social Reels Hooks Motion Kit into your project. The template is built with Vite, React, TypeScript and Tailwind CSS, and the build produces static files with no backend or external APIs. After adding it, replace the studio name, hook text and creator handle variables, then run the build.
 
-### Can I change the hook text, creator handle and color theme, and use this kit for client work?
-The Social Reels Hooks Motion Kit exposes variables for the studio name, default hook line and creator handle, plus four color theme presets: Neon Mint, Kinetic Amber, Editorial Paper and Cyber Cobalt. It is a Pro template, so the full prompt and demo source code come with Pro membership, and commercial or client use requires Pro under the VibeFather licensing terms.
+### Do the 14 hook blocks animate the same way every time?
+Yes. The Social Reels Hooks Motion Kit uses deterministic motion blocks, so each of the 14 hooks such as Karaoke Word-Pop Captions, the Split Before/After Wipe, the 3-Second Hook Stamp and the Countdown Launch Bumper animates identically on every render. That makes the exported WebM and PNG predictable for batch production, and the optional Web Audio pop sound effects can be switched on or off in the inspector.
 
 ### How do I build a social reels hooks motion kit website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add social-reels-hooks-motion-kit, replace [STUDIO_NAME], [HOOK_TEXT] and [CREATOR_HANDLE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.

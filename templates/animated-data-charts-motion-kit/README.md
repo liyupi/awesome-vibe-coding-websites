@@ -49,27 +49,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A data journalist on a finance desk: set the studio name to your publication, swap the default dataset for your quarterly figures and export a 9:16 WebM for social.
-- A startup founder preparing an investor update: point the KPI milestone counter at your headline metric and use the slope comparison block to show growth against a benchmark.
-- A YouTube explainer channel: keep the Editorial Warm Paper backdrop, edit the bar race values per episode and copy the Remotion TSX tab into your render pipeline.
-- An annual wrapped reel for a subscription product: use the donut breakdown and dot waffle grid with transparent alpha so the charts sit over your own footage.
+- A quarterly investor update: set [STUDIO_NAME] to your fund, swap the hero KPI counter for your headline metric, and export the stacked area and waterfall blocks as WebM for the deck.
+- A science explainer channel: change [CHART_HEADLINE] to your episode subject, rebuild the scatter bubble and waffle datasets, and export 9:16 clips for shorts.
+- A finance newsletter: use the editorial donut and diverging benchmark bars on Editorial Cream, then export 2x PNGs to drop between article paragraphs.
+- A pitch video for a startup: set [HERO_STAT] to your traction figure, edit the bar race with real cohort numbers, and copy the Remotion TSX into your render pipeline.
 
 ## FAQ
 
-### What can I actually export from the Animated Data Charts Motion Kit?
-The Animated Data Charts Motion Kit exports a 60fps WebM video of the current chart block and a 2x PNG still from the preview monitor. It also gives you copyable HTML with GSAP or Remotion TSX code tabs, so the same animation can be dropped into a video pipeline or a React project instead of being screen-recorded.
+### How do I export an animated chart as video or image from the Animated Data Charts Motion Kit?
+The Animated Data Charts Motion Kit exports a 60fps WebM video of the current chart block and a 2x PNG still of whatever frame the playhead is parked on. You scrub the 0–4s timeline to the frame you want, pick the 16:9 or 9:16 ratio, then hit export. The WebM drops straight into an explainer edit, and the PNG works as a thumbnail or slide image.
 
-### How do I change the numbers and labels in an animated chart?
-The Animated Data Charts Motion Kit has an inline data editor in the right inspector pane. Edit any label or numeric value and the canvas chart re-renders instantly at the current playhead position, so you can check the growth curves and counters without re-running the animation from the start.
+### Can I change the numbers and labels in the animated charts without touching code?
+Yes. The Animated Data Charts Motion Kit has an inline data editor in the right inspector where you edit labels and numeric values for the selected chart block, and the canvas redraws immediately at the current playhead position. The default dataset covers the headline 'Quarterly Developer Adoption' with the 3.4M+ hero stat, so you can swap in your own figures and see the motion update as you type.
 
-### Which chart types are included in the Animated Data Charts Motion Kit?
-The kit contains 12 animated chart blocks: a bar race, multi-series line draw-in, stacked area growth curve, radial progress rings, donut breakdown with leader callouts, KPI milestone counter with sparkline, waterfall delta, scatter bubble reveal, slope comparison, dot waffle grid, diverging benchmark bars and a timeline milestone sequence.
+### What are the 12 chart types in the Animated Data Charts Motion Kit?
+The Animated Data Charts Motion Kit renders twelve deterministic canvas blocks: an animated bar race, multi-series line draw-in, stacked area growth curve, radial progress rings, editorial donut breakdown, hero KPI milestone counter, before/after waterfall delta, scatter bubble correlation, slope comparison graph, 100-dot waffle grid, horizontal diverging benchmark bars, and a timeline milestone node sequence. Each one is a pure function of time, so scrubbing gives the same frame every time.
 
-### Can I make vertical 9:16 animated charts for social video?
-Yes. The Animated Data Charts Motion Kit includes a 16:9 and 9:16 ratio toggle plus three backdrops: Editorial Warm Paper, Obsidian Broadcast and Transparent Alpha. Switch the ratio and theme, scrub the playhead to a frame you like, then export the WebM or PNG for a vertical reel or a transparent overlay.
+### Is the Animated Data Charts Motion Kit free to use for my YouTube explainer videos?
+The Animated Data Charts Motion Kit prompt and its DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0, which covers a personal channel or a study project. Commercial use, including monetised client work or branded video for a company, needs a VibeFather Pro license. The demo built from the prompt was made with Claude Opus 5.6 in Cursor.
 
-### Is the Animated Data Charts Motion Kit free to use?
-The Animated Data Charts Motion Kit prompt and its design notes are free for personal, non-commercial use under CC BY-NC 4.0. Commercial work, client videos and business use need a VibeFather Pro license, which also covers the demo source code and the full prompt.
+### Can I copy the chart animation code into my own React project or Remotion render?
+The Animated Data Charts Motion Kit includes copy tabs that output clean HTML with GSAP or Remotion TSX for the selected chart block, using ESM imports rather than CDN links. That lets you paste a bar race or slope graph into an existing React project or a Remotion composition and drive it from your own timeline. The full prompt and demo source come with Pro.
 
 ### How do I build an animated data charts motion kit website template with AI?
 Copy the prompt from this page or run npx vibefather add animated-data-charts-motion-kit, replace [STUDIO_NAME], [CHART_HEADLINE] and [HERO_STAT] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.

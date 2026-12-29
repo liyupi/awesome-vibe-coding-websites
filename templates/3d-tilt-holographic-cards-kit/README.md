@@ -2,7 +2,7 @@
 
 > 10 pointer-tracking 3D tilt, iridescent foil & brushed-metal collector cards with live glare/tilt sliders, Web Audio ticks & TSX copy.
 
-<a href="https://vibefather.ai/templates/3d-tilt-holographic-cards-kit?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-tilt-holographic-cards-kit/6d5edd3e-d8d8-4331-8d71-868c00fcf9bd/webp.49c23d2595.webp" width="100%" alt="3D Tilt Holographic Cards Kit — 10 3D Tilt &amp; Holographic Foil Card Components built by Claude Opus 5.6"></a>
+<a href="https://vibefather.ai/templates/3d-tilt-holographic-cards-kit?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-tilt-holographic-cards-kit/6d5edd3e-d8d8-4331-8d71-868c00fcf9bd/webp.cc9eb9c87c.webp" width="100%" alt="3D Tilt Holographic Cards Kit — 10 3D Tilt &amp; Holographic Foil Card Components built by Claude Opus 5.6"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-tilt-holographic-cards-kit?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
@@ -11,7 +11,7 @@ An interactive tactile showcase of 10 pointer-tracking 3D perspective cards engi
 | | |
 |---|---|
 | Category | [Games, 3D & Interactive Toys](../../README.md#games-3d--interactive-toys) |
-| Site type | [UI Kit](../../types/ui-kit.md), [Interactive Toy](../../types/toy.md) |
+| Site type | UI Kit, [Interactive Toy](../../types/toy.md) |
 | Style | [Dark](../../styles/dark.md), [Luxury](../../styles/luxury.md), [Aurora](../../styles/aurora.md) |
 | Effects | Micro-interactions, Cursor Effects, Tactile Sound |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
@@ -24,7 +24,7 @@ An interactive tactile showcase of 10 pointer-tracking 3D perspective cards engi
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/3d-tilt-holographic-cards-kit?case=6d5edd3e-d8d8-4331-8d71-868c00fcf9bd&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/3d-tilt-holographic-cards-kit/6d5edd3e-d8d8-4331-8d71-868c00fcf9bd/shot_desktop.94549b5f41.webp" width="100%" alt="3D Tilt Holographic Cards Kit — FoilLab — 10 Tactile 3D Collector Cards, built by Claude Opus 5.6 in Cursor"></a><br>
+<a href="https://vibefather.ai/templates/3d-tilt-holographic-cards-kit?case=6d5edd3e-d8d8-4331-8d71-868c00fcf9bd&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/3d-tilt-holographic-cards-kit/6d5edd3e-d8d8-4331-8d71-868c00fcf9bd/shot_desktop.ef6f98e62b.webp" width="100%" alt="3D Tilt Holographic Cards Kit — FoilLab — 10 Tactile 3D Collector Cards, built by Claude Opus 5.6 in Cursor"></a><br>
 <b>FoilLab — 10 Tactile 3D Collector Cards</b><br>
 <sub>Built by <img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 in Cursor · <a href="https://vibefather.ai/templates/3d-tilt-holographic-cards-kit?case=6d5edd3e-d8d8-4331-8d71-868c00fcf9bd&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
 </td>
@@ -49,27 +49,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A SaaS team launching a referral program: set STUDIO_NAME to your product, put the member tier in MEMBER_NO and export the Founder Pass card into your signup flow.
-- A record label or vinyl shop: keep the Limited Edition Vinyl Sleeve, swap the sleeve art and track listing, and link the card to your pre-order page.
-- An event or conference producer: turn the Conference VIP Ticket and Boarding Pass into badge designs, set HOLDER_NAME to the attendee and print or email the exported card.
-- A design studio showing client work: use the Acrylic Studio ID and Developer Keycard as portfolio pieces, raise Foil Dispersion Intensity and keep the Web Audio ticks on.
+- A membership program for a design studio: set the studio name and holder name to your brand and lead member, and use the founder pass card as the signup preview.
+- A record label selling limited pressings: keep the vinyl sleeve card with its sliding disc, set the edition number to your pressing count, and point the back face at your store link.
+- A conference team selling VIP tickets: use the collector ticket and boarding pass cards, change the holder name to the attendee, and export the TSX for your ticketing page.
+- A creative developer building a portfolio: isolate the developer keycard and frosted studio ID in the lightbox, copy the TSX, and drop them into your own React site.
 
 ## FAQ
 
-### What can I actually customize on the 3D Tilt Holographic Cards Kit?
-The 3D Tilt Holographic Cards Kit ships with a top control bar for live Max Tilt Angle between 5 and 28 degrees, Foil Dispersion Intensity, Specular Glare Softness, Auto-Float Ambient Sway, the holder name and a toggle for Web Audio metallic micro-clicks. The brief also names STUDIO_NAME, HOLDER_NAME and MEMBER_NO for the studio, cardholder and collector serial, so a team can rebrand the whole bench before exporting.
+### What can I actually customize on the 3D Tilt Holographic Cards Kit, and which settings are live?
+The 3D Tilt Holographic Cards Kit exposes live controls in its top bar: maximum tilt angle from 5 to 28 degrees, foil dispersion intensity, specular glare softness, auto-float ambient sway, the holder name, and a toggle for Web Audio metallic micro-clicks. The prompt also defines three variables to replace: the studio name, the holder name, and the edition number shown on passes and badges.
 
-### Which card designs come built into the 3D Tilt Holographic Cards Kit?
-The 3D Tilt Holographic Cards Kit includes ten distinct cards: an Obsidian and Gold Founder Pass, Iridescent Prism Collector Ticket, Brushed Titanium Vertical Debit Card, Limited Edition Vinyl Sleeve whose disc slides out on hover, Swiss Architectural Museum Member Badge, Holographic Botanical Postage Stamp, Translucent Frosted Acrylic Studio ID, Midnight Sapphire Boarding Pass, Copper-Foil Letterpress Event Invite and Kinetic Cyber-Mesh Developer Keycard. Each has a back face that flips on click.
+### Which cards are included in the 3D Tilt Holographic Cards Kit, and do they flip?
+The 3D Tilt Holographic Cards Kit ships 10 distinct cards: an obsidian and gold founder pass, an iridescent prism collector ticket, a brushed titanium vertical payment card, a limited vinyl sleeve whose disc slides out on hover, a museum member badge, a holographic botanical stamp, a frosted acrylic studio ID, a boarding pass, a copper-foil invite, and a developer keycard. Each card has a back face and flips on click.
 
-### Can I export a single card as React and Tailwind code for my own app?
-Clicking Inspect and Code on the 3D Tilt Holographic Cards Kit opens any card in a centered 3D studio lightbox with a flip toggle and the live physics sliders, then copies clean React and CSS TSX with standard npm imports and an AI prompt. The code contains no external CDN links, so a card can be pasted into a React and Tailwind project and adjusted there.
+### Can I export the card code and use it in my own React and Tailwind CSS project?
+Yes. Clicking Inspect and Code opens any card in a centered 3D lightbox with a flip toggle and the live physics sliders, plus one-click copy of the React and CSS TSX snippet or the AI prompt. The 3D Tilt Holographic Cards Kit is built on React, Typescript and Tailwind CSS with lucide-react and self-hosted fonts, so the snippets drop into a Vite project without external requests.
 
-### Do the holographic cards still look good without a mouse, for example on a phone?
-The 3D Tilt Holographic Cards Kit is built to hold a readable specular sheen at rest, so the first six cards show luminous depth before any pointer movement. On touch devices the tilt falls back to gyroscope response and the Auto-Float Ambient Sway setting, and the layout is checked at a 390 by 844 mobile viewport as well as a 1440 by 900 desktop one.
+### Does the 3D Tilt Holographic Cards Kit make sound, and can I turn it off?
+The 3D Tilt Holographic Cards Kit plays subtle Web Audio metallic micro-ticks on hover and flip, generated in the browser with no audio files. The top control bar includes a toggle for these sounds, so you can switch them off for a silent showcase or keep them for the tactile feel. The prompt also asks for a built-in mobile fallback using device motion and auto-sway.
 
-### Can I use the 3D Tilt Holographic Cards Kit for a client project or a paid membership product?
-The 3D Tilt Holographic Cards Kit is a Pro template on VibeFather. Pro members see the full prompt and get the demo source code, and commercial or client use needs Pro, so building membership cards or a referral card for a paying customer is covered. Free templates on VibeFather are limited to personal, non-commercial use under CC BY-NC 4.0.
+### Where do I change the studio name, holder name and edition number in the 3D Tilt Holographic Cards Kit?
+The 3D Tilt Holographic Cards Kit prompt keeps all copy in one content file keyed by section, so studio name, holder name and edition number are swapped in a single place. Replace the default FoilLab, Elena Vance and #0108 values with your own, then rewrite any headline or label that mentions them so the tone stays consistent across all 10 cards.
 
 ### How do I build a 3D tilt holographic cards kit website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add 3d-tilt-holographic-cards-kit, replace [STUDIO_NAME], [HOLDER_NAME] and [MEMBER_NO] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.

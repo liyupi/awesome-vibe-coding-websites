@@ -50,27 +50,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A contemporary art gallery: set STUDIO_NAME to the gallery, point EXHIBITION_TITLE at the current show, and swap the five paintings for palettes that match the artist on view.
-- A film or motion studio reel page: keep the 18s camera dolly, replace the exhibition label with your reel title, and export WebM clips as teaser loops for clients.
-- A classical pianist or composer: use the procedural piano arpeggios as the mood bed, rename each painting after a movement, and tune the warm felt-piano chords per piece.
-- A museum exhibition team: set CURATOR_TAG to the department, adjust spotlight warmth and particle spill to the room's lighting plan, and export stills for wall labels.
+- A painter's portfolio: set the studio name to your practice, load your own palette into the five painting slots and export gallery stills for each new series.
+- A museum or gallery exhibition: use the exhibition title and curator tag for the show, then export the WebM film as a looping room projection.
+- A music-visual artist: keep the procedural piano arpeggios and tune brushstroke viscosity and particle spill so each painting matches a track's mood.
+- An experiential design studio: rename the studio, swap the exhibition copy for a client pitch and record the eighteen-second dolly as a walkthrough preview.
 
 ## FAQ
 
-### Can I export an actual video from the Living Impasto Gallery Film Studio, or is it only on screen?
-The Living Impasto Gallery Film Studio exports real offline files. It records the canvas at 60fps together with the procedural piano audio into a playable WebM exhibition film, shows a progress ring while it renders, and also saves 2x gallery stills as PNG plus a JSON scene state. Everything runs in the browser with no backend, so the files land straight in your downloads.
-
-### What are the five living paintings included in the Living Impasto Gallery Film Studio?
-The Living Impasto Gallery Film Studio ships with five original artworks: Nocturne Swirl, Crimson Harbor Dusk, Gilded Alpine Storm, Emerald Lily Lagoon and Amber Wheat Horizon. Each has its own shader swirl topology, color palette and particle hue, so switching paintings changes the brushstroke motion, the light in the room and the drifting starlight together.
-
-### Can I use the Living Impasto Gallery Film Studio for a client exhibition or a paid gallery project?
-Commercial and client work with the Living Impasto Gallery Film Studio requires Pro. The template is a Pro template: its brief, stack and variables are public, the full prompt is available to Pro members, and the source code of the demos comes with Pro. Free prompts and every DESIGN.md on VibeFather are licensed for personal, non-commercial use only.
+### Can the Living Impasto Gallery Film Studio export a video or stills of the animated painting?
+Yes. The Living Impasto Gallery Film Studio records the canvas and the procedural piano audio together and saves a playable WebM exhibition film, with a progress ring while it runs. It also exports high-resolution gallery stills as PNG files and a JSON scene state, so you can keep a record of the painting, camera framing and settings you used.
 
 ### How do I change the studio name and exhibition title in the Living Impasto Gallery Film Studio?
-Set STUDIO_NAME, EXHIBITION_TITLE, DURATION_LABEL and CURATOR_TAG in the content file, then rewrite the matching headlines, labels and paragraphs so they fit your values at the same length and tone. The Living Impasto Gallery Film Studio keeps all copy, image paths and links in one place so you can swap the exhibition without touching the scene or the shader.
+The Living Impasto Gallery Film Studio uses four variables: studio name, exhibition title, duration label and curator tag. The defaults are PleinFrame, Nocturne Swirl · Gallery Room IV, 18s Gallery Dolly · 60fps and Living Impasto Cinema. Set your own values, then rewrite the headlines and labels to match, since the default copy is written for the original names.
 
-### Can I run the Living Impasto Gallery Film Studio with Claude Code or Cursor instead of Codex?
-Yes. The Living Impasto Gallery Film Studio is published as a plain prompt you paste into any AI coding agent, including Claude Code, Cursor, Windsurf, GitHub Copilot and Gemini CLI. The live demo was built by GPT-6.3 Astra in Codex, and the model comparison pages on VibeFather show other agents working from the same kind of brief.
+### What can I adjust in the Living Impasto Gallery Film Studio's painting and lighting settings?
+The Living Impasto Gallery Film Studio lets you switch between five original paintings: Nocturne Swirl, Crimson Harbor Dusk, Gilded Alpine Storm, Emerald Lily Lagoon and Amber Wheat Horizon. Each has its own swirl pattern, palette and particle colors. You can also tune brushstroke viscosity, spotlight warmth and particle spill, and mute or adjust the procedural piano volume.
+
+### Can I use the Living Impasto Gallery Film Studio for a client exhibition or commercial project?
+Commercial and client use of the Living Impasto Gallery Film Studio needs Pro. The template is a Pro template: its brief, stack and variables are public, and Pro members get the full prompt plus the source code of the demos, which you can adapt for a gallery, studio or brand. Free prompts and every DESIGN.md are for personal, non-commercial use.
+
+### How does the camera sequence work in the Living Impasto Gallery Film Studio?
+The Living Impasto Gallery Film Studio runs an automated eighteen-second museum camera dolly through four shots: Wide Gallery Approach, Impasto Relief Macro Pan, Starlight Spill Side-Tracking and Grand Contemplative Pullback. You can scrub the timeline to any point, and when the sequence is paused you can orbit the room freely to inspect the painting, the frame and the drifting particles.
 
 ### How do I build a living impasto gallery film studio website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add living-impasto-gallery-film-studio, replace [STUDIO_NAME], [EXHIBITION_TITLE], [DURATION_LABEL] and [CURATOR_TAG] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.

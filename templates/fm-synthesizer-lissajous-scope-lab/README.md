@@ -56,27 +56,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A synth teacher: set BRAND to your studio, DEFAULT_PATCH to the lesson patch, and use Arpeggiator Hold so students hear ratio changes while watching the Lissajous scope.
-- A sound-design course: keep the six FM presets as exercises and rewrite PLAY_HINT to walk learners through sweeping Modulation Index on the carrier scope.
-- A hardware-inspired instrument brand: set BRAND and BRAND_SLUG to your product name, and rewrite SCOPE_BADGE to describe your own two-operator architecture.
-- A Web Audio developer portfolio: keep the dual scopes and ratio dials, set BRAND to your handle, and use the localStorage patch saving as a working demo of browser audio.
+- A university audio DSP course: set BRAND to your lab name and SCOPE_BADGE to the module title, then use the Lissajous scope to demonstrate harmonic ratios in class.
+- An independent synth plugin maker: set BRAND_SLUG to your product handle and DEFAULT_PATCH to your flagship patch, so exported JSON filenames match your release naming.
+- A music school teaching FM synthesis: set PLAY_HINT to your lesson prompt and keep the six presets as starting points for students to compare ratios by ear and eye.
+- A sound-design portfolio piece: set BRAND to your studio name and rewrite the panel copy around your own presets, keeping the brushed charcoal chassis and CRT phosphor palette.
 
 ## FAQ
 
-### How do I play the FM synthesizer without a MIDI keyboard?
-The FM Synthesizer Lissajous Scope Lab plays from three inputs: click or tap the two-octave piano keys from C3 to C5, press the QWERTY keys A, W, S, E, D, F, T, G, Y, H, U, J and K, or switch on Arpeggiator Hold so a pattern runs hands-free while you turn the Carrier and Modulator dials. The PLAY_HINT text under the keys tells visitors which of the three to use.
+### How do I play the FM Synthesizer Lissajous Scope Lab without a MIDI keyboard?
+The FM Synthesizer Lissajous Scope Lab plays from three inputs: clickable two-octave piano keys, your computer's QWERTY keys (A, W, S, E, D, F, T, G, Y, H, U, J, K), and an Arpeggiator Hold button that runs a chord hands-free. The PLAY_HINT variable sets the instruction text under the keyboard, so rewrite it if you change the key layout or default behavior.
 
-### What does the Lissajous oscilloscope actually show when I change the ratio?
-The Lissajous scope plots the carrier against the modulator in X and Y, so the shape reflects the harmonic relationship between the two operators. Sweeping the Modulator Ratio from 0.5x to 12x twists the figure into different geometric knots, and the Modulation Index from 0 to 12 thickens it. A second time-domain scope shows the same voice as a waveform.
+### What does the Lissajous oscilloscope actually show when I sweep the modulator ratio?
+The X-Y Lissajous scope plots the carrier against the modulator in real time, so harmonic ratios form geometric knots that twist as you move the Modulator Ratio dial from 0.5x to 12x. A second Canvas display shows the time-domain waveform. Together they let you see FM timbre change, not just hear it, which is why the template suits sound-design learners.
 
-### Can I save my own FM patches in the browser?
-The FM Synthesizer Lissajous Scope Lab saves custom patches in localStorage, so a sound you dial in stays available in the same browser after a reload. The BRAND_SLUG variable sets the lowercase handle used in the exported patch JSON filename. The six built-in presets, from Glass Electric Tine to Crystalline Pad, stay as starting points you can overwrite with your own settings.
+### Can I save my own FM patches and come back to them later?
+The FM Synthesizer Lissajous Scope Lab saves custom patches in your browser's localStorage, so they persist on the same device and browser. The template ships with six presets, including Glass Electric Tine, Bronze Tubular Bell, Wood Marimba, Warm FM Bass, Analog Brass Swell and Crystalline Pad, and DEFAULT_PATCH controls which one loads first.
 
-### How do I turn this synthesizer template into a branded instrument for my studio?
-Change BRAND to your studio or instrument name, BRAND_SLUG to the matching lowercase handle, DEFAULT_PATCH to the patch that loads first, SCOPE_BADGE to the spec line across the top panel and PLAY_HINT to your own keyboard instruction. The brief asks you to keep all copy in one content file, so a rebrand is a content edit rather than a rebuild of the panel.
+### Can I use the FM Synthesizer Lissajous Scope Lab for a client project or a commercial music tool?
+Commercial and client use of the FM Synthesizer Lissajous Scope Lab requires VibeFather Pro. The template is a Pro template, so its brief, stack and variables are public while the full prompt and the demo source code come with Pro membership. Free prompts and DESIGN.md files are licensed for personal, non-commercial use only.
 
-### Does the FM synthesizer need a backend or external audio service to run?
-No. The FM Synthesizer Lissajous Scope Lab runs entirely on the native Web Audio API and two HTML5 Canvas displays, with no backend, server code or external APIs. The build produces static files, so you can host the instrument on any static host. Sound only starts after a visitor interacts with the page, which is normal browser behavior for Web Audio.
+### How do I rebrand the FM Synthesizer Lissajous Scope Lab for my own synth or audio project?
+Set BRAND to your synth name, BRAND_SLUG to the lowercase handle used in exported patch filenames, DEFAULT_PATCH to your opening preset label, SCOPE_BADGE to your telemetry pill text, and PLAY_HINT to your keyboard instruction. Then rewrite the surrounding headlines and labels to match, keeping the layout, colors, type and motion as described.
 
 ### How do I build a FM synthesizer lissajous scope lab website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add fm-synthesizer-lissajous-scope-lab, replace [BRAND], [BRAND_SLUG], [DEFAULT_PATCH] and [SCOPE_BADGE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

@@ -56,27 +56,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A cryogenic hardware lab: set BRAND to your lab name, HARDWARE_SPEC to your stage temperatures and gate fidelity, and relabel the dilution refrigerator stages to match your own cryostat.
-- A deep-tech venture fund: use ROUND_BADGE for the fund thesis pill, swap TARGET_METRIC for your portfolio milestone, and replace the chemistry ROI model with your own diligence numbers.
-- A materials chemistry R&D team: keep the Surface-Code Canvas, retitle the catalyst compute modeler around your molecule pipeline, and set BRAND_SLUG to your group handle for contact links.
-- A quantum software startup: change HARDWARE_SPEC to your compiler and error budget, keep the threshold simulator as proof of scaling, and rewrite the cover badge for a seed round.
+- For a cryogenic hardware lab: set BRAND to the lab name, HARDWARE_SPEC to your dilution fridge telemetry, and rewrite the ROI modeler around your own measurement services.
+- For a quantum software startup: keep the error-threshold simulator, replace the cryostat schematic with your compiler pipeline, and set TARGET_METRIC to your logical qubit benchmark.
+- For a deep-tech fund partner: set ROUND_BADGE to your fund thesis, swap the ROI modeler for portfolio company metrics, and keep the monograph tone for an LP briefing.
+- For a materials chemistry R&D team: keep the catalyst compute ROI modeler, set HARDWARE_SPEC to your simulation workload, and replace the investor slides with internal project milestones.
 
 ## FAQ
 
-### What is the Surface-Code Canvas error-threshold simulator in the Quantum Error-Correction Pitch Deck?
-Slide 04 of the Quantum Error-Correction Pitch Deck holds an interactive canvas where you drag Physical 2-Qubit Gate Error between 0.05% and 1.2% and set Code Distance from d=3 to d=15. The lattice shows X and Z stabilizer syndromes updating live, and the logical error curve drops below the 10^-6 fault-tolerant threshold as distance rises. It uses real surface-code scaling, not a decorative animation.
+### Can I use the Quantum Error-Correction Pitch Deck template for a client or investor presentation?
+The Quantum Error-Correction Pitch Deck is a Pro template, so commercial and client use is covered. The brief, stack and variables are public, while the full prompt and the demo source code come with Pro membership. You can rebrand the deck for a client engagement, adapt the slides to a new company and present it in a fundraising meeting.
 
-### How do I change the company name, round badge and target metric in this quantum pitch deck?
-The Quantum Error-Correction Pitch Deck is driven by five variables: BRAND, BRAND_SLUG, ROUND_BADGE, HARDWARE_SPEC and TARGET_METRIC. Set BRAND to your processor company, ROUND_BADGE to your investment round pill, HARDWARE_SPEC to your cryostat and fidelity telemetry, and TARGET_METRIC to your logical qubit milestone. Then rewrite every headline, paragraph and label in the content file so the copy matches your values at the same length and tone.
+### How do I change the company name, round and hardware specs in the Quantum Error-Correction Pitch Deck?
+Set BRAND to your company name, BRAND_SLUG to your lowercase domain handle for the investor contact email, ROUND_BADGE to your round header, HARDWARE_SPEC to your cryostat and fidelity telemetry, and TARGET_METRIC to your logical qubit milestone. The template keeps copy in one content file, so you can swap values without touching layout or motion.
 
-### Can I use the Quantum Error-Correction Pitch Deck for a client or an investor meeting?
-Commercial and client use of the Quantum Error-Correction Pitch Deck needs Pro. Pro members see the full prompt and get the source code of the demos, which is what you need to rebrand it for a client or a fundraise. The published brief, stack and variables are visible publicly, and every DESIGN.md is free for personal, non-commercial use under CC BY-NC 4.0.
+### What does the Surface-Code error-threshold simulator in the Quantum Error-Correction Pitch Deck actually show?
+Slide 04 of the Quantum Error-Correction Pitch Deck pairs a live 2D Canvas stabilizer lattice with an error-threshold curve. You drag physical two-qubit gate error between 0.05% and 1.2% and set code distance from 3 to 15, then trigger X/Z stabilizer syndromes or inject a physical error. The logical error rate follows a surface-code scaling law and drops below the 10^-6 fault-tolerant threshold at low gate error and higher distance.
 
-### How does the dilution refrigerator schematic work in this deep-tech deck?
-The Quantum Error-Correction Pitch Deck includes an orthographic five-stage dilution refrigerator schematic drawn as SVG, stepping from 300K to 50K, 4K, 800mK and 15mK. It sits on the dark architectural spreads as a precision diagram rather than a render. To adapt it, update the stage labels and temperatures in the content file so they match your own cryostat hardware and HARDWARE_SPEC telemetry.
+### How do I present the Quantum Error-Correction Pitch Deck in a meeting or on a projector?
+The Quantum Error-Correction Pitch Deck runs as a 16:9 stage with keyboard controls: left and right arrows or the space bar advance slides, Home and End jump to the ends, G opens the slide overview grid, and N shows presenter notes. The dilution refrigerator schematic and the catalyst compute ROI modeler are interactive, so click through them live during the meeting.
 
-### How do I present the deck and move between slides?
-The Quantum Error-Correction Pitch Deck runs full-screen in a 16:9 stage with keyboard controls: left and right arrows or Space move between slides, Home and End jump to the first and last, G opens the slide overview grid and N shows presenter notes. On a 390x844 phone the slides stack vertically instead. Open it in the browser, press the keys, and rehearse the Slide 04 simulator before an investor meeting.
+### Which sections and interactive tools come with the Quantum Error-Correction Pitch Deck template?
+The Quantum Error-Correction Pitch Deck is a 10-slide presentation covering a fault-tolerant quantum processor company. It includes a cover with your round badge and hardware telemetry, the Surface-Code logical qubit error-threshold canvas simulator, an orthographic five-stage dilution refrigerator thermal schematic from 300K to 15mK, and a live molecular chemistry and catalyst compute ROI modeler.
 
 ### How do I build a quantum Error-Correction pitch deck template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add quantum-error-correction-pitch-deck, replace [BRAND], [BRAND_SLUG], [HARDWARE_SPEC] and [ROUND_BADGE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

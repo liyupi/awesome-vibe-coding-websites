@@ -1,0 +1,41 @@
+# AI Agent Tool Trace Timeline Card
+
+Build this website exactly as described below. Replace the [VARIABLES] with your own values; keep everything else.
+
+## Brief
+A Pure Studio Stage standalone UI component for [BRAND] centered on a uniform pure deep obsidian solid canvas (#070A10) with zero permanent headers, navbars, marketing paragraphs, sidebars, or footers. Displays an ultra-clean developer AI agent execution trace card featuring: (1) a compact bento telemetry header with trace ID ([TRACE_ID]), agent handle ([AGENT_HANDLE]), task prompt preview ([TASK_PROMPT]), live cumulative latency pill (784ms), live token counter pill (2,480 tok), pass status badge (5 / 5 passed), and a prominent 'Replay Trace' button; (2) 5 collapsible tool-call timeline steps (parse_intent 48ms, inspect_schema 114ms, query_metrics 186ms, synthesize_patch 312ms, verify_types 124ms) aligned on a vertical status spine with proportional timing waterfall bars (48ms–312ms across the 784ms span) and live per-step latency & token pills; (3) expandable syntax-highlighted JSON Input/Output payload inspector with Copy JSON button (opening with synthesize_patch expanded by default on load for immediate visual richness); (4) 60fps requestAnimationFrame step-by-step 'Replay Trace' playback animating every waterfall bar, status node, and live counter cleanly; and (5) subtle gesture-gated Web Audio telemetry ticks with Mute, Controls popover, and copyable shadcn/Tailwind React TypeScript Code drawer inside a bottom-right corner pill tagged with data-vf-stage-chrome.
+
+- Audience: AI engineers, frontend developers, and developer-tools product designers building transparent agent run logs, tool-call inspectors, and LLM observability UIs.
+- Goal: Present one museum-grade dark bento-terminal AI agent tool trace timeline card at realistic reusable UI dimensions on a uniform deep obsidian studio stage, letting visitors inspect JSON payloads, toggle steps, replay the 60fps execution waterfall, and copy clean TSX code.
+- Tone: Razor-sharp dark bento-terminal engineering craft — disciplined, scannable, luminous, and zero visual fluff.
+
+## Stack
+- Framework: Vite 6 + React 19 + TypeScript
+- Styling: Tailwind CSS 4
+- Libraries: react (MIT), react-dom (MIT), lucide-react (ISC), tailwindcss (MIT), @tailwindcss/vite (MIT), @fontsource/inter (OFL-1.1), @fontsource/space-grotesk (OFL-1.1), @fontsource/jetbrains-mono (OFL-1.1)
+- Build: `npm run build` → static files in `dist/`. No backend, no server code, no external APIs.
+- Setup:
+  - Configure vite.config.ts with base: './', plugins: [react(), tailwindcss()], and build: { sourcemap: false, minify: 'esbuild' }.
+  - Import self-hosted @fontsource/space-grotesk (500, 600, 700), @fontsource/inter (400, 500, 600), and @fontsource/jetbrains-mono (400, 500, 600) in src/main.tsx with zero external CDN links.
+  - Organize cleanly across modular files: src/content.ts, src/types/trace.ts, src/lib/jsonHighlight.ts, src/lib/traceAudio.ts, src/lib/codeExport.ts, src/hooks/useReducedMotion.ts, src/components/AgentTraceCard.tsx, src/components/TraceStepRow.tsx, src/components/JsonPayloadPane.tsx, src/components/StageCornerChrome.tsx, src/components/ControlsPopover.tsx, src/components/CodeDrawer.tsx, src/App.tsx, src/main.tsx, and src/index.css.
+  - Pin the outer bottom-right floating corner chrome container (holding Sound mute toggle, Controls button/popover, and Code drawer trigger/slide-over) at fixed bottom-4 right-4 (16px inset) and ALWAYS add the exact HTML attribute data-vf-stage-chrome on that outer fixed wrapper so automated card thumbnails and hover videos cleanly hide corner chrome while keeping it 100% interactive in the live demo.
+  - Keep exact mathematical consistency across all 5 tool-call timeline steps: parse_intent (start 0ms, duration 48ms, 180 tok), inspect_schema (start 48ms, duration 114ms, 420 tok), query_metrics (start 162ms, duration 186ms, 540 tok), synthesize_patch (start 348ms, duration 312ms, 960 tok), verify_types (start 660ms, duration 124ms, 380 tok) — total duration exactly 784ms, total tokens exactly 2,480 tok (1,840 in / 640 out), and NEVER include any calendar dates or years inside JSON payloads (use relative offsets like '+348ms').
+  - Render exact proportional timing waterfall bars positioned by left = (startMs / 784) * 100% and width = (durationMs / 784) * 100% with subtle vertical millisecond scale ticks (0ms, 250ms, 500ms, 784ms). Open synthesize_patch expanded by default on initial load showing its syntax-highlighted JSON Output (with instant Input / Output toggle tabs and Copy JSON button) so the resting frame is visually rich and scannable.
+  - Implement the 60fps 'Replay Trace' playback engine using requestAnimationFrame and performance.now(): clicking 'Replay Trace' resets all 5 steps to queued and advances a smooth playback cursor across the 784ms virtual timeline (over ~2.6s real time at 1x speed, adjustable to 0.5x / 1x / 2x in Controls), smoothly growing each active waterfall bar left-to-right with a luminous leading edge, ticking live cumulative latency (0ms -> 784ms) and token counters (0 -> 2,480 tok) continuously, updating step nodes from queued -> running -> completed, and resolving with an emerald completion pulse; gracefully supports instant completion under prefers-reduced-motion.
+  - Implement a lightweight custom zero-dependency JSON syntax highlighter in src/lib/jsonHighlight.ts producing crisp color-coded spans for keys (#7DD3FC), string values (#6EE7B7), numeric values (#FBBF24), booleans/null (#C4B5FD), and braces/punctuation (#64748B).
+  - Synthesize subtle procedural Web Audio telemetry feedback in src/lib/traceAudio.ts (zero external audio files, initialized strictly inside direct user pointer/keyboard gestures): soft crisp terminal tick when each tool step finishes during replay, gentle toggle click on expanding/collapsing rows or switching Input/Output JSON tabs, and a warm subtle dual-tone completion chime when all 5 steps finish, honoring the mute toggle inside data-vf-stage-chrome.
+  - Keep src/components/AgentTraceCard.tsx, TraceStepRow.tsx, JsonPayloadPane.tsx, jsonHighlight.ts, and traceAudio.ts cleanly decoupled from StageCornerChrome so the Code drawer exports a clean, self-contained, zero-CDN shadcn/Tailwind + React TypeScript snippet (AgentTraceCard.tsx) with 1-click Copy TSX.
+
+## Variables
+- [BRAND] — Fictional AI platform name for document title and exported TSX comments (default: "Vektor Runtime"). Short invented developer AI runtime name (not rendered as a navbar).
+- [TRACE_ID] — Compact monospace trace identifier shown in the card header (default: "trc_9f4a2c"). Short hex-style run ID without dates or years.
+- [AGENT_HANDLE] — Fictional AI agent runner identifier displayed in the trace header (default: "agent-core-v4"). Short fictional runtime model/agent label, never a real vendor trademark.
+- [TASK_PROMPT] — Concise single-line developer task description executed by the agent (default: "Fix p95 latency regression in billing_events index"). Short technical engineering task under 60 characters.
+- [CREDIT] — keep a small "Template by VibeFather" link to https://vibefather.ai/t/ai-agent-tool-trace-timeline-card in the footer (default: yes; delete this line to remove it)
+
+The copy under Pages & Sections is written for the default values. If your values differ, rewrite every headline, paragraph, label and image for them — same length, tone and structure. Layout, colors, type and motion stay as described.
+Keep all copy, image paths and links in one content file (for example `src/content.ts`), keyed by section, so the content can be swapped later without touching components.
+
+---
+**This is the public part of a VibeFather Pro prompt.** The page sections, layout, motion and asset instructions that make the live demo look the way it does are for Pro members: https://vibefather.ai/templates/ai-agent-tool-trace-timeline-card?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=pro-prompt
+— Prompt by VibeFather · https://vibefather.ai/t/ai-agent-tool-trace-timeline-card · CC BY-NC 4.0 (non-commercial; commercial use needs a VibeFather Pro license) · Request removal: https://vibefather.ai/takedown

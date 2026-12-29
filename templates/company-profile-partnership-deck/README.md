@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A clean-energy engineering firm: set COMPANY_NAME, TAGLINE and HQ_CITIES to your own offices, then rewrite the five map hubs and their MW figures for your real regions.
-- An infrastructure investor deck: keep the cover and mission slides, replace the four KPIs with fund size, portfolio capacity and returns, and repoint the partnership tiers at co-investment tracks.
-- A B2B platform selling to utilities: swap the project spotlights for integration case studies, and rewrite the tier matrix around distributor, reseller and enterprise agreements.
-- A modular construction company: keep the architectural photography and Swiss grid, then rework the capabilities columns and certifications tiles for your own build systems and compliance standards.
+- A modular battery storage firm: set COMPANY_NAME and HEADLINE_METRIC to your deployed capacity, then rewrite the 5 map hubs with your real regions and MW figures.
+- An infrastructure consultancy pitching utilities: replace the three project spotlights with your own case studies and swap the partnership tiers for your engagement models.
+- A timber construction company: change HQ_CITIES to your offices, keep the architectural photography, and rewrite the certifications grid with your own compliance standards.
+- A business development lead preparing a board pitch: edit the executive endorsements and closing contact email, then print the deck to PDF for the meeting.
 
 ## FAQ
 
-### Can I use the Company Profile Partnership Deck template for free?
-Yes. The Company Profile Partnership Deck is a free template: its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Commercial or client work needs Pro, which also unlocks the full prompt and the demo source code. The page shows the brief, stack and variables publicly either way.
+### Is the Company Profile Partnership Deck template free to use?
+The Company Profile Partnership Deck template is free to use for personal, non-commercial purposes. Its prompt and DESIGN.md are released under CC BY-NC 4.0, so you can study, remix and build with them freely. Commercial use, client work and anything you sell requires Pro, which also unlocks the full prompt and the source code of the demos.
 
-### How do I change the company name, tagline and headquarters cities in the deck?
-Four variables drive the Company Profile Partnership Deck: COMPANY_NAME, TAGLINE, HEADLINE_METRIC and HQ_CITIES. Set them to your firm, positioning line, headline credential figure and city line, then rewrite every headline, paragraph, label and image caption under Pages & Sections to match, keeping the same length, tone and structure. All copy sits in one content file, so later swaps stay simple.
+### What slides are included in the Company Profile Partnership Deck, and how many are there?
+The Company Profile Partnership Deck template includes 12 slides: an architectural cover spread, mission and executive metrics, an engineering lab spread, an interactive global footprint map with 5 regional hubs, core capabilities, three photo-backed project spotlights, a partnership tier comparison table, executive endorsements, a certifications and ESG grid, and a charcoal closing contact slide.
 
-### How does the interactive global footprint map work in the Company Profile Partnership Deck?
-Slide 04 draws a bespoke SVG world map with five clickable regional hubs: Nordics, DACH Industrial, Pacific Northwest, Iberia Solar-Storage and East Asia Coastal. Clicking a hub updates the Regional Credential Card beside the map with that region's capacity, flagship client sector and local service SLA, and the hub pulses as telemetry changes. Swap the hub names and figures for your own regions.
+### How do I change the company name, tagline and headline metric in this deck?
+Change COMPANY_NAME, TAGLINE, HEADLINE_METRIC and HQ_CITIES to your own values, then rewrite the headlines, paragraphs and image captions that reference them so the copy stays consistent. All slide content sits in one content file keyed by section, so the deck can be swapped later without touching the components or the layout.
 
-### What is included in the partnership tier comparison slide?
-Slide 09 of the Company Profile Partnership Deck compares three partner tracks: Regional Systems Integrator, Co-Development Joint Venture and Enterprise Microgrid Host. A project scale toggle switches between 50 MW, 150 MW and 500 MW, and the comparison matrix updates deployment timeline, capex share, warranty term and co-engineering SLA as you click. Replace the tiers and figures with your own partnership models.
+### Can I export the Company Profile Partnership Deck as a PDF or present it in fullscreen?
+The Company Profile Partnership Deck template prints to a landscape 16:9 PDF through its print stylesheet, and the closing slide has a Print / Save PDF button. Press F for fullscreen, use the arrow keys or swipe to move between slides, press G for the overview grid, and press N for speaker notes with a pitch timer.
 
-### How do I present the deck live or export it as a PDF?
-The Company Profile Partnership Deck runs as a web page with presenter controls in a compact bottom bar: arrow keys, space or swipe to move between slides, G for the overview grid, N for speaker notes and a pitch timer, and F for fullscreen. F or the Print / Save PDF action uses a landscape 16:9 print stylesheet, so the slides export to PDF at presentation proportions.
+### How does the interactive global footprint map and partnership tier table work?
+The Global Footprint slide plots 5 clickable regional hubs, and selecting one updates the regional credential card with live capacity, flagship client sector and local service SLA. The Partnership Tier slide lets you switch between three partner tracks and a project scale toggle, which updates deployment timeline, capex share, warranty term and co-engineering SLA across the comparison matrix.
 
 ### How do I build a company profile partnership deck template with AI?
 Copy the prompt from this page or run npx vibefather add company-profile-partnership-deck, replace [COMPANY_NAME], [HEADLINE_METRIC], [TAGLINE] and [HQ_CITIES] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

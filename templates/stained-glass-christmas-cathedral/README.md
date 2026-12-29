@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A choir or church community: set SANCTUM_NAME to your parish, rewrite the twelve blessings as congregational wishes, and use the organ chords during an Advent gathering.
-- A design studio's client gift: set RECIPIENT_NAME per client, brand the dedication with your studio name, pick the Jewel Gothic palette, and send the #gift= link instead of a card.
-- A classical music lover: keep the organ and bell chords, set BLESSING_TITLE to a piece or season they love, and export the WebM film as a personal greeting.
-- A family sending one page to relatives: set SENDER_NAME to the household, write a shared blessing note, light all seven votive candles and export the 2x PNG card.
+- A choir or church holiday notice: set SANCTUM_NAME to your parish, swap the blessing petals for your service times and link the dedication to your choir's site.
+- A glass artist's portfolio piece: set BLESSING_TITLE to a recent commission, replace the emblems with your own motifs and share the #gift= link as a project sample.
+- A family Christmas card: set RECIPIENT_NAME to a grandparent, write a personal blessing note and export the 2x illuminated card PNG to print.
+- A classical music society season greeting: set the sanctuary name to the ensemble, retune the organ chords and record the god-ray WebM film as a teaser.
 
 ## FAQ
 
-### Can I make a personal Christmas greeting page for someone with an AI coding agent?
-Yes. The Stained Glass Christmas Cathedral template is built for exactly that: you set SANCTUM_NAME, RECIPIENT_NAME, SENDER_NAME and BLESSING_TITLE, and the page presents a Gothic rose window dedicated to that person with their blessing title on the first petal. The dedication studio also lets you write a personal blessing note and generate a shareable #gift= link with no backend.
+### How do I turn the stained glass cathedral into a Christmas greeting for a specific person?
+Set SENDER_NAME, SANCTUM_NAME, BLESSING_TITLE and RECIPIENT_NAME to your own values, then rewrite the dedication copy and personal blessing note for that person. The Stained Glass Christmas Cathedral template also builds a shareable #gift= link that carries your dedication, so the recipient opens the rose window already addressed to them.
 
-### What can visitors click on the Stained Glass Christmas Cathedral page?
-Visitors can click any of the twelve outer blessing petals to light it and reveal its blessing on a gilded ribbon card, click the seven votive candles along the stone sill to light or extinguish them, scrub a slider from Golden Winter Dawn through High Sunbeams and Amber Vespers to Silver Midnight Moon, and swap the central medallion between Star of Winter, Holly Wreath, Peace Dove and Celestial Harp.
+### Can I send the finished rose window as an image or a short video?
+The Stained Glass Christmas Cathedral template exports a 2x illuminated greeting card PNG and records a WebM film of the sweeping god-rays with the organ and bell chords. Both exports run in the browser with no backend, so you can download the card or film and send it directly to a recipient.
 
-### How do the organ chords and bells work on the Stained Glass Christmas Cathedral template?
-The template generates its sound live in the browser with the Web Audio API, not from audio files. Each of the twelve petals sounds a cathedral organ, bell and choir-pad chord in one of twelve harmonically related voicings, so clicking around the rose builds a chord progression, and an Auto-Play Illuminated Carol mode plays a choreographed sequence of petals and chords.
+### What are the interactive parts of the stained glass cathedral, and how do they sound?
+Clicking any of the 12 stained-glass petals lights it to full glow, shows its blessing on a gilded ribbon card and plays a Web Audio cathedral organ, bell and choir chord. You can also light 7 votive candles along the stone sill, scrub the sun-to-moon elevation slider and run the Auto-Play Illuminated Carol choreography.
 
-### Can I export the rose window as an image or video to send as a Christmas card?
-The Stained Glass Christmas Cathedral template exports a 2x illuminated greeting card PNG for printing or sending, and records a god-ray sanctuary film as a WebM video with the organ and bell chords included. Both exports come from the page itself with no backend, and the shareable #gift= link carries the dedication settings to whoever opens it.
+### Can I change the colors and central emblem of the rose window?
+The Stained Glass Christmas Cathedral template ships with four glass palettes (Jewel Gothic, Nordic Ice & Gold, Golden Solstice, Emerald Abbey) and four central medallions (Star of Winter, Holly Wreath, Peace Dove, Celestial Harp). Swapping a palette or emblem changes the jewel tones and center art of the rose window immediately.
 
-### What should I change first in the Stained Glass Christmas Cathedral template for my own holiday gift?
-Start with the four variables: set SANCTUM_NAME to your atelier or family name, RECIPIENT_NAME to the person being honored, SENDER_NAME to whoever signs the blessing, and BLESSING_TITLE to the heading shown on the highlighted first petal. Then edit the twelve blessings, choose one of the four glass palettes, and pick the central medallion that fits the recipient.
+### Can I use the stained glass cathedral template for a client project?
+The Stained Glass Christmas Cathedral is a Pro template, so commercial and client use is covered. Its brief, stack and variables are public, the full prompt and demo source code come with Pro membership, and you can run it locally with the VibeFather command line tool.
 
 ### How do I build a stained glass christmas cathedral website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add stained-glass-christmas-cathedral, replace [SANCTUM_NAME], [RECIPIENT_NAME], [SENDER_NAME] and [BLESSING_TITLE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

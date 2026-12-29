@@ -50,27 +50,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A hardware startup: set [BRAND] to your company, load your product name into the giant word slam scenes and export the 9:16 cut for launch day.
-- A fintech marketer: swap the preloaded card campaign copy for your own metrics, keep the split counter motif and export a 1:1 feed version.
-- A motion designer pitching a client: duplicate the Aura One reel, replace every scene headline with the client's tagline and save the project JSON for revisions.
-- An indie maker with no footage: use the minimalist device outline and grid strobe motifs instead of product shots, then export a 16:9 keynote teaser.
+- A solo product marketer launching a hardware device: set [BRAND] to your studio name, replace the Aura One scenes with your specs and close on a preorder call to action.
+- An indie app founder shipping a mobile release: switch to 9:16, rewrite the five launch reels around one feature each and export a WebM per scene set.
+- A creative agency pitching a fintech client: change the theme polarity to Vermilion Accent, retitle the fintech card campaign and export 2x keyframe PNGs for the deck.
+- A motion designer building a reel: keep the 12-scene director, swap the headline cascade for your own project names and save the JSON project for each client.
 
 ## FAQ
 
-### Can I export an actual video file from the Kinetic Flash Promo Video Studio template, not just a preview?
-Yes. The Kinetic Flash Promo Video Studio records a genuine 60fps WebM video in the browser using canvas capture and the Web Audio stream, so the exported file includes both the visuals and the synced percussion audio. A progress modal shows encoding as it runs, and the download is a playable commercial trailer. It also exports 2x high-DPI keyframe PNGs, a storyboard contact sheet PNG and a JSON project save.
+### Can the Kinetic Flash Promo Video Studio export a real video file I can upload to social media?
+Yes. The Kinetic Flash Promo Video Studio records a genuine WebM video in the browser, capturing both the 60fps canvas animation and the procedural Web Audio percussion through MediaRecorder, with a live encoding progress modal. You also get 2x high-DPI keyframe PNGs, a storyboard contact sheet PNG and JSON project save and load. Everything runs offline with no backend or external APIs.
 
-### How do I change the product name and scenes in the preloaded launch reels?
-Click any scene block on the multi-track timeline to open the scene inspector, then edit the headline, sub-label, visual motif, theme polarity, beat duration and transition style. You can reorder, duplicate, add or delete scenes with 50-step undo and redo. The five preloaded campaigns, such as the Aura One hardware reel, are starting scripts: replace the copy with your own product launch and the kinetic renderer updates the canvas.
+### How do I change the brand name and default launch reel in the Kinetic Flash Promo Video Studio template?
+The Kinetic Flash Promo Video Studio prompt exposes four variables: [BRAND] for the studio name, [CAMPAIGN_NAME] for the default launch reel, [DEFAULT_BPM] for the tempo badge and [ASPECT_LABEL] for the supported ratios. Set them to your own values and rewrite any copy that references the defaults, keeping the same length, tone and structure. The prompt also asks you to keep all copy in one content file so it can be swapped later.
 
-### Does the Kinetic Flash Promo Video Studio make videos for vertical Reels and square feed posts as well as 16:9?
-The Kinetic Flash Promo Video Studio supports 16:9 keynote, 9:16 Reels and Shorts, and 1:1 feed formats. Switching aspect ratio reflows every kinetic frame without clipping, so the same beat-locked scenes can be exported for a widescreen keynote, a vertical social cut and a square post. The format ratios are set through the aspect label variable and changed live inside the studio.
+### What aspect ratios can I render a product launch video in with this studio?
+The Kinetic Flash Promo Video Studio reflows every kinetic frame across three formats: 16:9 for keynote and YouTube, 9:16 for Reels and Shorts, and 1:1 for feed posts. Switching ratio recomposes the typography, motifs and transitions without clipping, so the same 12-scene launch script can be exported for each placement. The studio ships with five complete launch campaigns covering hardware, AI tools, fintech, design tools and electric mobility.
 
-### How does the beat-synced soundtrack work, and can I mute it?
-The Kinetic Flash Promo Video Studio generates its percussion with procedural Web Audio: tight rim clicks, finger snaps, kicks on downbeats, filtered noise whooshes and rising bass swells, all locked to a tempo between 100 and 156 BPM. Audio starts only after you press Play, so browsers do not block it. A live waveform and Mute toggle sit on the timeline, and the same engine feeds the WebM export.
+### How does the beat-synced editing work in the Kinetic Flash Promo Video Studio?
+Each scene in the Kinetic Flash Promo Video Studio runs for one to four musical beats at a tempo between 100 and 156 BPM, and the procedural Web Audio engine generates kick, rim clicks, snaps, whooshes and risers locked to those cuts. On the timeline you can scrub, click a scene block to edit its headline, sub-label, motif, theme polarity and transition, then reorder, duplicate, add or delete scenes with 50-step undo and redo.
 
-### Can I use the Kinetic Flash Promo Video Studio for client launch videos?
-Commercial and client work with the Kinetic Flash Promo Video Studio requires Pro, which also gives you the full prompt and the demo source code. The published brief, stack and variables are visible publicly. Free prompts and every DESIGN.md are licensed for personal, non-commercial use only. For agency work, check the Pro terms before delivering exported videos to a client.
+### Do I need a paid VibeFather plan to use the Kinetic Flash Promo Video Studio for client work?
+Yes. The Kinetic Flash Promo Video Studio is a Pro template: commercial and client projects require Pro, and Pro members get the full prompt plus the source code of the demos. The brief, stack and variables are shown publicly so you can judge fit first. Free templates on VibeFather, and every DESIGN.md, are for personal, non-commercial use under CC BY-NC 4.0.
 
 ### How do I build a kinetic flash promo video studio website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add kinetic-flash-promo-video-studio, replace [BRAND], [CAMPAIGN_NAME], [DEFAULT_BPM] and [ASPECT_LABEL] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.

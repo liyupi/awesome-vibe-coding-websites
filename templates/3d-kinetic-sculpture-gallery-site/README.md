@@ -49,27 +49,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A contemporary art gallery: set GALLERY_NAME and EXHIBITION_TITLE to your show, replace the four sculptures with works from your roster, and point the inquiry drawer at your curator's inbox.
-- An industrial sculptor's portfolio: use SCULPTOR_NAME as your own name, keep the Cantilever Mobile and Wind Vane Arch, and swap the monograph for your process notes and studio dimensions.
-- A museum or foundation exhibition page: rename the gallery to the institution, rewrite the captions as wall text, and use the sun angle slider to show how daylight moves through the atrium.
-- A luxury interior or lighting studio: keep the physics and chimes, set the gallery name to your practice, and describe the suspended pieces as commissioned installations with a private viewing request.
+- A solo sculptor's portfolio: set [SCULPTOR_NAME] to your own name, swap the four sculptures for your own pieces and replace the monograph text with your process notes and dimensions.
+- A commercial art gallery: set [GALLERY_NAME] to your space, rewrite the exhibition title for your current show and point the acquisition drawer at your sales contact instead of a private viewing form.
+- A museum or foundation exhibition page: use [EXHIBITION_TITLE] for the show, add opening hours and curator credits to the monograph and keep the acquisition drawer for press and loan requests.
+- A design studio landing page: keep the atrium and one sculpture, replace the catalog with case studies and use the sun angle slider as the main interactive moment.
 
 ## FAQ
 
 ### What can visitors actually do on the 3D Kinetic Sculpture Gallery Site?
-Visitors can click or poke any sculpture arm to send a physical impulse through it, drag the Airflow Velocity and Gallery Sun Angle sliders, and trigger Soft Metallic Resonance chimes tuned to how fast the arms are moving. They can switch between the four sculptures, open the Exhibition Monograph and Dimensions Sheet, and send a private acquisition or viewing inquiry from the drawer.
+Visitors step into a full-screen sunlit travertine atrium and can switch between four physics-simulated kinetic sculptures: Cantilever Mobile No. 4, the Harmonic Wave Pendulum, the Orbital Gyroscope Ring and the Aeolian Wind Vane Arch. They click or poke any sculpture arm to send an impulse through the brass rods, drag the Airflow Velocity and Gallery Sun Angle sliders, trigger soft metallic resonance, read the exhibition monograph and open a private acquisition inquiry drawer.
 
-### Which sculptures are included in the exhibition, and can I swap them for my own work?
-The 3D Kinetic Sculpture Gallery Site includes four switchable pieces: Cantilever Mobile No. 4 with tiered brass rods and alabaster discs, a Harmonic Wave Pendulum of fifteen suspended spheres, an Orbital Gyroscope Ring, and an Aeolian Wind Vane Arch. Each is built procedurally in Three.js, so replacing one means describing your own piece and letting your AI agent rebuild that sculpture.
+### How do I change the gallery name, exhibition title and artist name in the prompt?
+The 3D Kinetic Sculpture Gallery Site prompt uses three placeholders: [GALLERY_NAME] for the gallery or foundation, [EXHIBITION_TITLE] for the exhibition heading and [SCULPTOR_NAME] for the artist. Replace them with your own values before generating, then rewrite every headline, caption and label in the same quiet editorial tone so the copy matches your real exhibition. The prompt asks the agent to keep all copy in one content file, so later swaps stay simple.
 
-### How do I put my own gallery name, exhibition title and artist into this template?
-The 3D Kinetic Sculpture Gallery Site prompt uses three variables: GALLERY_NAME for the foundation name, EXHIBITION_TITLE for the show heading, and SCULPTOR_NAME for the artist. The default copy is written for Galerie Pendule, Quiet Counterweights and Clara Lindholm, so when you change the values, ask your AI agent to rewrite every headline, caption and label to match.
+### Does the 3D Kinetic Sculpture Gallery Site include sound, and can visitors mute it?
+The 3D Kinetic Sculpture Gallery Site includes tuned bronze overtone chimes built with the browser's Web Audio API, pitched by how fast a sculpture arm is moving. The prompt describes a Soft Metallic Resonance control in the exhibition interface, so visitors can trigger the chimes rather than having them play unprompted on load. Ask your coding agent to keep that control visible on small screens as well as desktop.
 
-### Can I use the 3D Kinetic Sculpture Gallery Site for a real gallery or client project?
-Commercial and client use of the 3D Kinetic Sculpture Gallery Site needs VibeFather Pro. Pro templates show the brief, stack and variables publicly, and Pro members get the full prompt plus the demo source code. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0.
+### Can I use the 3D Kinetic Sculpture Gallery Site for a client gallery or commercial exhibition?
+Commercial and client use of the 3D Kinetic Sculpture Gallery Site needs VibeFather Pro. The template is a Pro template: its brief, stack and variables are public, the full prompt is available to Pro members, and the demo source code comes with Pro. Free templates on VibeFather are limited to personal, non-commercial use, so a paid gallery commission or a museum site should be built under Pro.
 
-### Does the 3D Kinetic Sculpture Gallery Site need a backend or any external services to run?
-The 3D Kinetic Sculpture Gallery Site builds to static files with no backend, no server code and no external APIs. Fonts are self-hosted, the physics runs in the browser, and the chimes are generated with Web Audio. The acquisition inquiry drawer is a front-end form, so you would connect it to your own mailing list or enquiry address.
+### How do I add the Kinetic Sculpture Gallery Site to my project with the command line?
+Run npx vibefather add 3d-kinetic-sculpture-gallery-site to pull the 3D Kinetic Sculpture Gallery Site into your project. The build is a static Vite, React and TypeScript site styled with Tailwind CSS and Three.js, with no backend and no external APIs, so the output is plain static files you can host anywhere. Fonts are self-hosted, which keeps the page free of external font requests.
 
 ### How do I build a 3D kinetic sculpture gallery site template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add 3d-kinetic-sculpture-gallery-site, replace [GALLERY_NAME], [EXHIBITION_TITLE] and [SCULPTOR_NAME] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.

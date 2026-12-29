@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A boutique florist or holiday decor shop: set ATELIER_NAME to your studio, swap the champagne palette for your brand colors and use the gift boxes for seasonal voucher codes.
-- A remote team's year-end gift: set RECIPIENT_NAME to the team, SENDER_NAME to the manager and write each under-tree gift note as a short thank-you to one teammate.
-- A couple's anniversary or proposal page: keep the tree, change TREE_DEDICATION to your own line and use the golden wish medallions for shared memories instead of holiday words.
-- A designer's seasonal portfolio piece: keep the editorial dark salon styling, replace the gift cards with project notes and share the #gift= link as a sendable case-study greeting.
+- A design studio sending client gifts: set ATELIER_NAME to your studio, RECIPIENT_NAME to the client and rewrite the four gift box notes as project thank-yous.
+- A remote team holiday greeting: set SENDER_NAME to the team name, TREE_DEDICATION to a short message, and use the gift boxes for team milestones.
+- A boutique florist or decor shop: keep the atelier framing, set ATELIER_NAME to the shop and swap the wish medallion text for product names.
+- A couple announcing an engagement: set RECIPIENT_NAME and SENDER_NAME to the pair, write the dedication as a promise and use gift boxes for shared plans.
 
 ## FAQ
 
-### Can I send someone a decorated Christmas tree as a gift link?
-The 3D Holiday Tree & Ornament Studio serializes your exact ornament positions, lighting mood, tree dedication and the four under-tree gift notes into a shareable #gift= link. Whoever opens that link sees the same decorated spruce in the same lighting theme, so you can send a personalized 3D tree instead of a flat greeting card.
+### How do I add a wine club signup to a winery website built with AI?
+The 3D Holiday Tree & Ornament Studio template does not include a wine club signup form, so you would add one yourself. Start from the 3D Holiday Tree & Ornament Studio prompt and ask your AI agent to build a signup section using the same dark evergreen palette and champagne gold type, pointing the form at your mailing list provider. The template's gift card modal and customizer drawer are good places to study how forms are styled.
 
-### How do I personalize the tree with my name and the recipient's name?
-Set four variables before you generate: ATELIER_NAME for your holiday studio, RECIPIENT_NAME for the person the tree is dedicated to, SENDER_NAME for who trimmed it, and TREE_DEDICATION for the short poetic line beneath the recipient's name. The studio's headers, gift cards and dedication copy all read from those values, so rewrite every headline and label to match.
+### What can visitors actually do in the 3D Holiday Tree & Ornament Studio?
+Visitors click anywhere on the 3D spruce to hang one of six ornament types: hand-blown glass baubles, crystal snowflakes, brass bells, candy canes, velvet bows or wish medallions carrying a short custom word. They can switch between five lighting moods and four fairy-light twinkle patterns, adjust snow frost, open the four gift boxes under the tree, then share the decorated tree through a gift link or export a 360-degree turntable video and a high-resolution greeting card.
 
-### What can visitors actually click and do inside the 3D tree studio?
-Visitors click anywhere on the 3D spruce foliage to hang one of six ornament types: hand-blown glass bauble in five lacquer colors, faceted crystal snowflake, burnished brass bell, vintage candy cane, velvet ribbon bow, or a golden wish medallion with a custom word. They can undo, clear extras, apply an auto-trim preset, switch five lighting moods, open the four gifts under the tree and export a turntable video or card image.
+### How do I personalize the tree for a specific recipient and sender?
+The 3D Holiday Tree & Ornament Studio template has four variables: ATELIER_NAME sets the studio name in the header and copy, RECIPIENT_NAME appears on the dedication, SENDER_NAME signs the gift box notes, and TREE_DEDICATION is the short poetic line under the recipient's name. Change those four values in the prompt before generating, and rewrite any headline or paragraph that still mentions the defaults so the whole page reads for your recipient.
 
-### How do I export a 360-degree turntable video or a holiday card image?
-The 3D Holiday Tree & Ornament Studio includes an export modal that renders a 360-degree turntable tree as a WebM video with the procedural harp and celesta soundtrack, plus a 2x high-DPI holiday card PNG. Both exports capture the tree as currently decorated, so hang your ornaments and pick a lighting mood before opening the export modal.
+### Can I send someone the decorated tree I made, and what does the link carry?
+The 3D Holiday Tree & Ornament Studio encodes your exact decorated tree into a shareable link: ornament positions and types, the active lighting mood, the tree dedication and the four gift box notes. Whoever opens the link sees the same tree in the same lighting and can unwrap the gifts. The studio also exports a 360-degree turntable video and a high-resolution greeting card image for people who prefer a file.
 
-### Can I use the 3D tree studio for a client project or commercial holiday campaign?
-The 3D Holiday Tree & Ornament Studio is a Pro template. Commercial and client use needs Pro, which also unlocks the full prompt and the source code of the demos. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0; this one shows its brief, stack and variables publicly and the prompt to Pro members.
+### Does the 3D Holiday Tree & Ornament Studio need a backend or external services?
+The 3D Holiday Tree & Ornament Studio builds to static files with no backend, server code or external APIs. Everything runs in the browser: the Three.js scene, the procedural harp and bell sounds, the gift link encoding and the video and image exports. You can host the built files on any static host. If a browser cannot run WebGL2, the template shows an illustrated fallback instead of a blank page.
 
 ### How do I build a 3D holiday tree & ornament studio website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add 3d-holiday-tree-ornament-studio, replace [ATELIER_NAME], [RECIPIENT_NAME], [SENDER_NAME] and [TREE_DEDICATION] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

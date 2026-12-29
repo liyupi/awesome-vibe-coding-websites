@@ -50,27 +50,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A regional solar installer: set BRAND and CURRENCY to your market, load your own SITE_LABEL address, and use the aerial proposal PNG as the quote attachment.
-- A home battery reseller: keep the roof array fixed and push the 13.5, 27 and 40.5 kWh battery options, with backup hours and self-consumption as the lead message.
-- A clean-tech startup founder: set LATITUDE_ZONE to your first target climate and swap the four roof topologies for the housing styles your customers actually own.
-- A real estate developer: preset the Twin-Wing Courtyard House, show the 25-year cashflow curve, and print the proposal PDF for buyer meetings.
+- A residential solar installer: set BRAND to your company name, CURRENCY to your market and LATITUDE_ZONE to your service area, then hand the exported proposal PDF to homeowners.
+- A clean-tech startup founder: rename SITE_LABEL to your flagship demo home, adjust the battery sizes and tariff defaults, and use the planner as a lead-capture landing page.
+- A home-energy architect or developer: load your own roof geometry presets, tune roof pitch and azimuth, and export the 2D roof array SVG for installation planning.
+- An eco-consultancy or real estate agent: set BRAND and CURRENCY for your region, keep the 25-year savings chart, and attach the aerial PNG render to client proposals.
 
 ## FAQ
 
-### How do I change the roof pitch, orientation and shade trees on the solar roof planner?
-The 3D Residential Solar Roof Planner template exposes roof pitch from 15° to 45°, a compass azimuth from 0° to 360° that rotates the house against a North/East/South/West ring, and obstruction toggles for a chimney, skylights and a shade oak tree. Adjust these in the roof control rail and the sun-path shadows, irradiance heatmap and kWh yield recalculate live, so you can show a homeowner how a different roof angle or a trimmed tree changes output.
+### Can I use the 3D Residential Solar Roof Planner for client proposals and commercial solar sales?
+Commercial and client use of the 3D Residential Solar Roof Planner requires Pro. The template's brief, stack and variables are public, while the full prompt and the source code of the demo come with Pro membership. Free templates on VibeFather are licensed CC BY-NC 4.0 for personal, non-commercial use, and every DESIGN.md is free.
 
-### Can I click individual solar panels on and off, or pack the whole roof automatically?
-Yes. The 3D Residential Solar Roof Planner template lets you click any roof slot to add or remove a single 440W all-black monocrystalline panel, or use Auto-Pack Max Array and Optimize Unshaded Only to fill the roof in one action. A solar irradiance heatmap overlay tints roof planes and panels by cosine incidence and tree shade factor, so customers see which slots are worth keeping before you lock the array.
+### How does the solar planner calculate kWh yield and 25-year payback?
+The 3D Residential Solar Roof Planner runs a solar model that combines your latitude zone, roof pitch, compass azimuth and panel count into monthly kWh generation, then applies a finance engine using your monthly utility bill, electricity tariff, utility inflation and battery size. It shows system size, annual generation, energy offset, payback year and 25-year net savings, including panel degradation over time.
 
-### How does the 25-year ROI and payback calculation work in this solar template?
-The 3D Residential Solar Roof Planner template drives a finance engine from the household monthly utility bill, electricity tariff, utility inflation and battery bank size. It outputs system size in kW, annual generation in kWh, energy offset percent, estimated payback year and 25-year net savings, with 0.5 percent per year panel degradation and a cash versus solar loan toggle. Two SVG charts plot monthly solar yield against household load and the 25-year cumulative cashflow and break-even curve.
+### What do the BRAND, SITE_LABEL, LATITUDE_ZONE and CURRENCY variables change in this template?
+BRAND sets the solar platform name shown throughout the planner, SITE_LABEL names the default residence loaded on screen, LATITUDE_ZONE sets the climate latitude badge that drives the sun-path physics, and CURRENCY sets the currency code for the 25-year financial model. Changing LATITUDE_ZONE also shifts the sun angle used for shadows and yield estimates.
 
-### What do the 12-month sun-path and season controls actually show?
-The 3D Residential Solar Roof Planner template scrubs solar hour from 06:00 to 19:30 and season from Winter Solstice through Equinox to Summer Solstice, or any month from 1 to 12. A glowing 3D sun orb travels a translucent sky-dome arc while real directional shadows from the chimney and shade tree sweep across the array. This lets a homeowner see winter shading losses and summer peaks on the same roof without leaving the page.
+### Can I export a solar proposal as a PNG, SVG or printable PDF from the planner?
+The 3D Residential Solar Roof Planner exports a 2x aerial annotated proposal PNG with a title and savings footer, a 2D roof array layout as SVG, a JSON project file you can save and reload, and a printable homeowner proposal using print styles. All exports run offline in the browser with no backend or external APIs.
 
-### Can I export a solar proposal and share the project with a client?
-The 3D Residential Solar Roof Planner template exports offline, with no server involved. You get a 2x aerial annotated proposal PNG with kW, payback and 25-year savings in the footer, a 2D roof layout SVG, a JSON project save and load file, and a printable homeowner solar and battery proposal through the browser print styles. That covers a sales visit, a follow-up email and an internal handover from one project file.
+### How do the click-to-pack panels, auto-pack and irradiance heatmap work in the 3D roof model?
+You click any roof slot on the 3D model to add or remove individual 440W monocrystalline panels, or use Auto-Pack Max Array and Optimize Unshaded Only to fill the roof automatically. The irradiance heatmap tints roof planes and panels by sun angle and tree shade, and you can scrub solar hour and season to watch shadows move across the array.
 
 ### How do I build a 3D residential solar roof planner website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add 3d-residential-solar-roof-planner, replace [BRAND], [SITE_LABEL], [LATITUDE_ZONE] and [CURRENCY] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.

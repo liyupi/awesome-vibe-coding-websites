@@ -56,27 +56,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- An independent record label: set BRAND to your label, switch to the Record Sleeve 1:1 ratio, and load the release title as DEFAULT_HEADLINE for each sleeve.
-- An exhibition curator: use the A3 Portrait 2:3 ratio, put the show name in DEFAULT_HEADLINE and the dates in DEFAULT_VENUE, then export each poster as SVG.
-- A graphic design studio: set BRAND to the studio name and BRAND_SLUG to its handle, pick a Risograph colorway, and keep the crop marks on for print proofs.
-- A creative technologist building a type toy: keep the Kinetic Motion Engine and Phase Scrubber, set DEFAULT_HEADLINE to a demo phrase, and switch to the Exhibition Banner 16:9 ratio.
+- An independent record label: set BRAND to the label, DEFAULT_HEADLINE to the release title and switch to Record Sleeve 1:1 for sleeve artwork.
+- An exhibition curator: set DEFAULT_VENUE to the gallery and dates, then use Exhibition Banner 16:9 for wall graphics and A3 Portrait for the poster.
+- A graphic design studio: set BRAND_SLUG to the studio name, keep EXPORT_SPEC as the toolbar badge and share exported SVG files with clients.
+- A creative technologist: keep the kinetic motion engine and phase scrubber, then change the 6 Risograph colorways to match a personal palette.
 
 ## FAQ
 
-### What can I actually make with the Swiss Kinetic Typography Poster Studio template?
-The Swiss Kinetic Typography Poster Studio template produces kinetic posters and exhibition graphics in the International Typographic Style. It ships with six Swiss poster archetypes, including Diagonal Constructivist, Asymmetric 12-Column Monograph, Concentric Acoustic Circles, Stacked Kinetic Stripes, Brutalist Split Columns and Optical Dot Matrix. You edit the headline, subtitle, venue and metadata live, pick a Risograph colorway, then export a 2x PNG or a clean SVG file.
+### What does the Swiss Kinetic Typography Poster Studio template include for making posters?
+The Swiss Kinetic Typography Poster Studio template is a single-page poster and exhibition graphic tool with 6 Swiss modernist grid archetypes, including Diagonal Constructivist, Asymmetric 12-Col Monograph, Concentric Acoustic Circles, Stacked Kinetic Stripes, Brutalist Split Columns and Optical Dot Matrix. It includes live headline, subtitle, venue and metadata editors, 6 Risograph colorways, a toggleable kinetic motion engine with a phase scrubber, aspect-ratio switching and PNG plus SVG export.
 
-### How do I export a print-ready PNG or SVG from the poster studio?
-The Swiss Kinetic Typography Poster Studio template exports offline with no server involved. Export 2x PNG rasterizes the poster on an HTML5 Canvas at double resolution, and Export Standalone SVG downloads a clean vector file. Both run identically from the browser because the poster stage is drawn as parameterized SVG. Set the BRAND_SLUG variable to control the downloaded file prefix for both formats.
+### Can I export my Swiss poster as a PNG or SVG file?
+Yes. The Swiss Kinetic Typography Poster Studio template exports a 2x PNG through offline Canvas rasterization and a standalone clean vector SVG file. Both exports work offline and match the live poster stage, including the current grid, colorway, aspect ratio and frozen kinetic phase. Downloaded files use the BRAND_SLUG variable as the filename prefix, so set it to your studio name before publishing.
 
-### Can I freeze the kinetic animation at an exact frame for a still poster?
-Yes. The Swiss Kinetic Typography Poster Studio template includes a Kinetic Motion Engine with Wave, Stagger, Orbit and Breath modes and an interactive Phase Scrubber that runs from 0.00 to 1.00. You can pause at any phase to freeze a single frame, then export that exact frame as a 2x PNG or SVG. A live toggle switches the 60fps animation on and off.
+### How do I customize the poster headline, venue and studio name in this template?
+Edit the variables in the Swiss Kinetic Typography Poster Studio template: BRAND sets the studio tool name, BRAND_SLUG sets the export filename prefix, DEFAULT_HEADLINE sets the preloaded poster title, DEFAULT_VENUE sets the exhibition metadata line and EXPORT_SPEC sets the toolbar capability badge. The poster editors also let visitors change headline, subtitle, venue and metadata live, so update those labels if your studio uses different wording.
 
-### Can I use the Swiss Kinetic Typography Poster Studio template for client poster work?
-Commercial and client use of the Swiss Kinetic Typography Poster Studio template needs Pro. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use under CC BY-NC 4.0, while Pro templates show the brief, stack and variables publicly and the full prompt plus demo source code to Pro members. The template is marked Pro on VibeFather.
+### Can I use the Swiss Kinetic Typography Poster Studio template for client work or a design studio?
+Commercial and client use requires Pro. The Swiss Kinetic Typography Poster Studio template is a Pro template, so its full prompt and demo source code come with Pro membership. Free template prompts and every DESIGN.md are available for personal, non-commercial use under CC BY-NC 4.0. If you plan to publish posters for a client, sell graphics or run the tool as a studio service, use a Pro license.
 
-### What should I change first in the Swiss Kinetic Typography Poster Studio template?
-Start with the five variables: BRAND sets the studio name, BRAND_SLUG sets the export filename prefix, DEFAULT_HEADLINE sets the preloaded poster title, DEFAULT_VENUE sets the exhibition metadata line, and EXPORT_SPEC sets the toolbar capability badge. Then choose among the six Swiss grids and six Risograph colorways, and adjust the paper grain and crop-mark toggles. The copy lives in one content file for easy swapping.
+### Which AI tools can build this kinetic poster studio from the prompt?
+The live demos for the Swiss Kinetic Typography Poster Studio template were built with Gemini 4 Neon in Antigravity and GPT-6.3 Astra in Codex. You can also run the published prompt in Claude Code, Cursor, GitHub Copilot, Windsurf or Gemini CLI. The prompt specifies Vite, React, TypeScript and Tailwind CSS, with Canvas used for PNG export and SVG for the live poster stage.
 
 ### How do I build a swiss kinetic typography poster studio website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add swiss-kinetic-typography-poster-studio, replace [BRAND], [BRAND_SLUG], [DEFAULT_HEADLINE] and [DEFAULT_VENUE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

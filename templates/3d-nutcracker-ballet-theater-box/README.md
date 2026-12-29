@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A holiday gift for a ballet-loving friend: set GUEST_NAME to their name, SENDER_NAME to yours and PLAYBILL_NOTE to a personal dedication, then send the #gift= link.
-- A family theater company's seasonal greeting: set THEATER_NAME to your house, rewrite the Playbill note for your audience and export the 20-second stage film for social.
-- A music school's winter showcase page: keep the three acts, set the stage tempo lower for younger dancers and use the Collector Playbill to credit students and teachers.
-- A boutique hotel's holiday lobby screen: set THEATER_NAME to the hotel, use the Balcony Overhead camera and loop Act II with Snow FX on for a quiet ambient display.
+- A dance school recital page: set THEATER_NAME to your studio, use GUEST_NAME and PLAYBILL_NOTE for each graduating student, and share a #gift= link with families.
+- A holiday e-card for clients: set SENDER_NAME to your company, write a short PLAYBILL_NOTE greeting, and export the 20-second stage film to send by email.
+- A ballet or classical music teacher's classroom page: keep the three acts, lower the stage tempo, and use the Snowflake Waltz to introduce the celesta and pizzicato strings.
+- A theater company's season teaser: rename the theater, replace the dedication with your next production's title and dates-free tagline, and record the act sequence as a short film.
 
 ## FAQ
 
-### How do I personalize the 3D Nutcracker Ballet Theater Box for someone as a gift?
-The 3D Nutcracker Ballet Theater Box template uses four variables: THEATER_NAME, GUEST_NAME, SENDER_NAME and PLAYBILL_NOTE. Set THEATER_NAME to the invented theater house, GUEST_NAME to the person receiving the performance, SENDER_NAME to the host signature and PLAYBILL_NOTE to the dedication printed inside the gilded Collector Playbill. The default values are Royal Winter Opera, Clara, Uncle Arthur and a winter dedication, and the prompt asks you to rewrite every headline and label to match your values.
+### Can I send the 3D Nutcracker Ballet Theater Box to someone as a gift?
+Yes. The 3D Nutcracker Ballet Theater Box template lets you set GUEST_NAME, SENDER_NAME, THEATER_NAME and PLAYBILL_NOTE, then copy a shareable #gift= link. Recipients open the theater with the curtains closed and tap Raise Curtain to begin. The gilded Collector Playbill shows the dedication, and you can export it as a 2x PNG or record a 20-second stage performance as a .webm film to send separately.
 
-### What can I actually do inside the 3D Nutcracker Ballet Theater Box besides watch the ballet?
-The 3D Nutcracker Ballet Theater Box lets you part the pleated crimson velvet curtains, switch among four theatrical cameras (Royal Box Hero, Front Row Stalls, Stage Wings Side and Balcony Overhead), change the follow-spot gel between Warm Limelight, Moonlit Frost and Rose Fairy, set stage tempo from 0.5x to 1.6x, toggle Snow FX and trigger a curtain call bow. You can also open the Collector Playbill, copy a #gift= link and export a 2x Playbill PNG or a 20-second stage performance .webm film.
+### What happens in each of the three ballet acts in the 3D Nutcracker Ballet Theater Box?
+The 3D Nutcracker Ballet Theater Box stages three choreographed tableaux on a revolving wooden stage. Act I, Toy Soldiers March, features a painted Nutcracker Prince and six synchronized wooden soldiers around a lit tree. Act II, Snowflake Waltz, has a pirouetting ballerina with frosted birch wings and drifting snow. Act III, Sugar Plum Palace, adds pastel gilded arches, a spinning candelabrum and a twirling duet.
 
-### How does the #gift= link work when I send the theater to someone?
-The 3D Nutcracker Ballet Theater Box encodes the theater name, guest name, sender name and playbill note into a shareable #gift= URL. When the recipient opens that link, the theater loads with the curtains closed and a Raise Curtain control waiting, so the performance starts on their tap rather than mid-scene. Copy the link from the Collector Playbill and send it as the gift; the page needs no backend, so the state travels entirely in the URL.
+### How do I change the theater name and dedication in the 3D Nutcracker Ballet Theater Box?
+Edit the four variables in the 3D Nutcracker Ballet Theater Box prompt: THEATER_NAME for the opera house title, GUEST_NAME for the honored guest, SENDER_NAME for the host signature and PLAYBILL_NOTE for the dedication line. The defaults are Royal Winter Opera, Clara, Uncle Arthur and a line about winter evenings sparkling with music. Rewrite the surrounding headlines and labels to match your new names.
 
-### Can I use the 3D Nutcracker Ballet Theater Box for a client project or a paid holiday campaign?
-Commercial and client use of the 3D Nutcracker Ballet Theater Box requires Pro. The template is a Pro template, so the brief, stack and variables are public while the full prompt and the source code of the demos come with Pro membership. Free templates on VibeFather, by contrast, allow personal, non-commercial use only. If you are building a paid holiday greeting or a branded launch page for a client, plan on Pro.
+### Does the 3D Nutcracker Ballet Theater Box play music, and can I control the lights and camera?
+The 3D Nutcracker Ballet Theater Box generates its own orchestra in the browser with Web Audio: celesta, pizzicato strings, French horn, glockenspiel and toy snare, each act with its own suite. A lighting board lets you open and close the velvet curtains, pick a follow-spot gel such as Warm Limelight, Moonlit Frost or Rose Fairy, set stage tempo, toggle snow and trigger a curtain call bow. Four cameras include Royal Box Hero and Balcony Overhead.
 
-### What should I change first after adding the 3D Nutcracker Ballet Theater Box to my project?
-Start with the four variables in the content file: THEATER_NAME, GUEST_NAME, SENDER_NAME and PLAYBILL_NOTE, then rewrite the headlines, paragraphs and labels that reference them. Next, check the opening state, which loads in Royal Box Hero on Act II with curtains parted. After that, test the curtain toggle, the three lighting gels, the four cameras and the export modal on a phone, and confirm the #gift= link reopens with closed curtains.
+### What if my browser does not support WebGL2 when I open the 3D Nutcracker Ballet Theater Box?
+The 3D Nutcracker Ballet Theater Box prompt asks for a Canvas2D illustrated opera-stage fallback when WebGL2 is unavailable, so the page still shows a stage instead of a blank area. The Three.js scene, the curtain animation and the four cameras need WebGL2 to run. The orchestra pit audio, the Playbill dedication and the #gift= link are separate from the 3D rendering.
 
 ### How do I build a 3D nutcracker ballet theater box website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add 3d-nutcracker-ballet-theater-box, replace [THEATER_NAME], [GUEST_NAME], [SENDER_NAME] and [PLAYBILL_NOTE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

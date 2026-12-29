@@ -50,27 +50,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A sculpture gallery: set MUSEUM_NAME and EXHIBITION_TITLE to your show, then swap the six procedural canvases for your own artwork images and keep the Travertine Arch on the plinth.
-- An architecture studio portfolio: use GALLERY_WING for your project name and CURATOR_CREDIT for your practice, then export the 20-second WebM tour as a project reel.
-- A museum exhibition microsite: set the wall placard and poster export to your exhibition title, tune spotlights to 2700K for evening events, and link the poster PNG for press.
-- A lighting designer's case study: keep the Sun Angle slider and 2700K–5600K spotlight control as the centerpiece, and rename the hall after the building you lit.
+- An architecture studio: set MUSEUM_NAME to your practice and EXHIBITION_TITLE to a project name, then use the Skylight Nave and Mezzanine cameras to present daylight studies.
+- A lighting designer: keep the Sun Angle slider and Kelvin spotlight range as the centerpiece, and export the 20-second tour as a client-facing lighting demo.
+- A sculpture or ceramics artist: swap the pedestal options for your own pieces and set CURATOR_CREDIT to your name for a single-work exhibition.
+- A university design department: rename GALLERY_WING to your studio space and use the poster export for end-of-term show promotion.
 
 ## FAQ
 
-### What can I actually change inside the 3D Brutalist Art Museum Curator gallery?
-The 3D Brutalist Art Museum Curator template lets you curate the exhibition live. A Sun Angle slider moves the daylight from Morning through Noon and Golden Hour to Blue Dusk, driving directional shadows and volumetric sunbeams through the concrete ceiling slot. You can swap six procedural modernist artworks onto the exhibition walls, choose one of four pedestal sculptures, tune spotlight warmth between 2700K and 5600K, and move between five architectural cameras.
+### What can I actually change inside the 3D Brutalist Art Museum Curator demo?
+The 3D Brutalist Art Museum Curator template lets you sweep the Sun Angle slider from Morning through Blue Dusk, swap six procedural modernist artworks across the exhibition walls, switch the central pedestal sculpture between Travertine Arch, Obsidian Monolith, Brushed Bronze Torus and Refractive Glass Prism, and tune spotlight warmth from 2700K to 5600K. You can also glide between five architectural cameras and export a 20-second gallery tour film or a 2x exhibition poster.
 
-### How do I export a gallery tour film or exhibition poster from this template?
-The 3D Brutalist Art Museum Curator template includes two built-in exports. It records a 20-second, 60fps architectural light-tour as a WebM file, and it renders a 2x resolution exhibition poster as a PNG. Both are generated in the browser from the live 3D scene, so the current sun angle, curate selections and camera framing appear in the output.
+### Can I export a video or poster from the museum without screen recording it myself?
+Yes. The 3D Brutalist Art Museum Curator template includes built-in exporters: one records a 20-second, 60fps architectural light-tour as a WebM file, and another saves a 2x resolution exhibition poster as a PNG. Both run in the browser with no backend, so you can capture a curated look and share it as a file rather than recording your screen.
 
-### Can I rename the museum, exhibition and curator for my own show?
-Yes. The 3D Brutalist Art Museum Curator prompt defines four variables: MUSEUM_NAME for the pavilion name, EXHIBITION_TITLE for the exhibition title shown on the wall placard and poster, CURATOR_CREDIT for the curator line, and GALLERY_WING for the hall label. Change those values and rewrite the surrounding copy to match; layout, colors, type and motion stay the same.
+### How do I put my own museum name, exhibition title and curator credit into this template?
+The 3D Brutalist Art Museum Curator prompt defines four variables: MUSEUM_NAME (default Pavilion K), EXHIBITION_TITLE (default LIGHT & MASS), CURATOR_CREDIT (default Curated by Hana Sato) and GALLERY_WING (default West Skylight Nave). Replace those values before or after generating, then rewrite any headline, placard or poster copy that referenced the defaults so the whole hall reads as your institution.
 
-### What happens if a visitor's browser cannot run WebGL2?
-The 3D Brutalist Art Museum Curator template ships an illustrated Canvas2D fallback for browsers without WebGL2. Visitors on those devices still see a drawn representation of the concrete hall instead of an empty viewport. The template is built to open in the Skylight Nave Hero camera at a Golden Afternoon sun angle with zero console errors.
+### What happens if a visitor's browser can't run WebGL2?
+The 3D Brutalist Art Museum Curator template ships an illustrated Canvas2D fallback for browsers without WebGL2, so visitors still see a rendered gallery scene instead of a blank canvas. The prompt also asks for zero console errors and no external APIs, and the build outputs static files, so the museum can be hosted anywhere that serves a folder.
 
-### Does the 3D Brutalist Art Museum Curator include sound, and can I turn it off?
-The 3D Brutalist Art Museum Curator template uses Web Audio for a subtle resonant room tone and a muted chime when you change the curation. Because browsers require a user gesture before audio can start, the ambience only begins after a visitor interacts with the page, and it can be left silent for anyone who does not.
+### Is the 3D Brutalist Art Museum Curator template good for an architecture studio or gallery portfolio?
+The 3D Brutalist Art Museum Curator template suits architects, gallery curators and spatial designers presenting lighting studies or exhibition staging. The poured-concrete hall, reflecting pool, skylight sunbeams and five cameras give you a walkthrough to show clients, and the poster and WebM exports double as portfolio pieces. Commercial or client use requires Pro, which also includes the full prompt and demo source code.
 
 ### How do I build a 3D brutalist art museum curator website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add 3d-brutalist-art-museum-curator, replace [MUSEUM_NAME], [EXHIBITION_TITLE], [CURATOR_CREDIT] and [GALLERY_WING] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.

@@ -12,7 +12,7 @@ A kinetic creative agency website driven by a full-viewport real-time WebGL Navi
 |---|---|
 | Category | [Portfolios, Studios & Blogs](../../README.md#portfolios-studios--blogs) |
 | Site type | [Agency](../../types/agency.md), [Portfolio](../../types/portfolio.md) |
-| Style | [Dark](../../styles/dark.md), Neon, [Editorial](../../styles/editorial.md) |
+| Style | [Dark](../../styles/dark.md), [Neon](../../styles/neon.md), [Editorial](../../styles/editorial.md) |
 | Effects | Webgl Fluid, Scroll Color Shift, Cursor Reactive |
 | Stack | Vite 6 + React 18 + TypeScript + Tailwind CSS 4 + lucide-react |
 | Pages | 1 |

@@ -50,27 +50,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A YouTube channel owner: set [STUDIO_NAME] to your channel name and [SEQUENCE_NAME] to your next episode, then import your own footage into the bin and cut it on V1.
-- A motion design studio: rename [TRACK_SPEC] to your overlay and title stack, restyle the kinetic titles and swap the film LUTs for a house look before showing a reel.
-- An indie SaaS marketer: set [SEQUENCE_NAME] to a product launch cut, load your screen recordings as V2 overlay clips and export a WebM for the landing page.
-- A film student learning post-production: keep the procedural clips as practice footage, use the RGB Parade and Luma Waveform scopes to study grading, and export an EDL for a class breakdown.
+- A freelance colorist: set the studio name to your grading suite, load your own footage into the media bin and keep the RGB Parade and Luma Waveform beside the monitor as a reel.
+- A motion design studio: rename the sequence to a launch edit, swap the kinetic title styles for your brand lines and use the 9:16 format switch for vertical social cuts.
+- A video editing course: preload a teaching sequence, lock the audio track and walk students through razor splits, trims, transitions and the six film LUTs.
+- A product marketing team: import product footage, set the overlay track to Screen or Multiply, and export a WebM master plus a 2x PNG frame for the launch page.
 
 ## FAQ
 
-### Can I import my own video clips into the browser video editor?
-Yes. The Nonlinear Browser Video Editor NLE Lab media bin accepts drag-and-drop local images and video files in .png, .jpg, .webm and .mp4 format alongside the six procedural cinema clips. Imported media is cached in the browser and can be previewed by clicking or added straight to the timeline, so you can cut an edit around your own footage without a server or upload step.
+### Can I import my own video and image files into the Nonlinear Browser Video Editor NLE Lab?
+Yes. The Nonlinear Browser Video Editor NLE Lab media bin accepts local images and video files in .png, .jpg, .webm and .mp4, dragged in or imported from your machine, alongside six live-rendered procedural source clips. Clicking a bin item previews it or adds it straight to the timeline, and everything stays in the browser with no upload to a server.
 
-### How does the razor split tool work in this NLE timeline?
-The Nonlinear Browser Video Editor NLE Lab uses a Select/Move tool and a Razor Blade Split tool. Press S or click the razor, then click a clip at the playhead or any point to slice it cleanly into two. From there you drag clips to reorder, pull the left and right trim handles, and rely on magnetic snap-to-cut to keep edits frame-aligned across the T1, V2, V1 and A1 tracks.
+### Does the Nonlinear Browser Video Editor NLE Lab export a real video file I can use?
+The Nonlinear Browser Video Editor NLE Lab renders a playable WebM master through the browser's built-in recorder, compositing the video tracks, transitions, titles, color grade and mixed audio stems, with a live progress modal. You can also grab a 2x PNG frame and export the timeline as EDL or JSON, all offline.
 
-### What do the RGB Parade and Luma Waveform scopes show while color grading?
-The Nonlinear Browser Video Editor NLE Lab computes its scopes live from the Program Monitor pixel buffer, so the RGB Parade, Luma Waveform and Histogram react as you move the sliders. Choose one of six film LUTs, then adjust Exposure, Contrast, Saturation, Temperature, Tint, Highlights, Shadows, Vignette and Film Grain and watch the scopes shift in real time beside the preview.
+### How do the RGB Parade and Luma Waveform scopes work in this editor?
+The RGB Parade, Luma Waveform and Histogram in the Nonlinear Browser Video Editor NLE Lab are computed from the actual pixel buffer of the program monitor, so they update as you move Exposure, Contrast, Saturation, Temperature, Tint, Highlights, Shadows or the film LUTs. That makes the grade visible on a broadcast-style scope rather than guessed at by eye.
 
-### Can the browser editor export a real video file, not just a preview?
-Yes. The Nonlinear Browser Video Editor NLE Lab renders a genuine offline WebM master using MediaRecorder, combining the composited multi-track visuals, color grade, transitions, kinetic titles and mixed procedural audio stems. A render progress modal shows the export, and you can also grab 2x frame stills as .png or download the timeline as an EDL or JSON file.
+### What can I change first to make the Nonlinear Browser Video Editor NLE Lab my own studio's editor?
+Start with the studio name, sequence name, track badge and scope tag, which set the brand in the top bar and the preloaded project title. Then replace the preloaded sequence with your own clips and titles, and adjust the cyan, violet, emerald and vermilion clip colors if your studio uses a different palette.
 
-### Can I use the Nonlinear Browser Video Editor NLE Lab template for a client project?
-Commercial and client use of the Nonlinear Browser Video Editor NLE Lab needs Pro. The template's brief, stack and variables are public, and Pro members get the full prompt plus the demo source code. Free prompts and every DESIGN.md on VibeFather are licensed for personal, non-commercial use only, so a paid client build belongs on Pro.
+### Which browser and tools do I need to run a multi-track NLE in the browser?
+The Nonlinear Browser Video Editor NLE Lab is a static site built with React and Tailwind CSS, so it runs in current desktop browsers without a backend. Build it with an AI coding agent such as Claude Code, Codex or Cursor, then serve the built files. WebM export depends on the browser recorder, and audio stems use the Web Audio API.
 
 ### How do I build a nonlinear browser video editor NLE lab website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add nonlinear-browser-video-editor-nle-lab, replace [STUDIO_NAME], [SEQUENCE_NAME], [TRACK_SPEC] and [SCOPE_TAG] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.

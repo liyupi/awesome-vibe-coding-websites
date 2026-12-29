@@ -12,7 +12,7 @@ A complete browser-playable roguelike deckbuilder set on a storm-wrecked chain o
 |---|---|
 | Category | [Games, 3D & Interactive Toys](../../README.md#games-3d--interactive-toys) |
 | Site type | [Browser Game](../../types/game.md), [Web App](../../types/web-app.md) |
-| Style | [Dark](../../styles/dark.md), Nautical, Tactical |
+| Style | [Dark](../../styles/dark.md), [Nautical](../../styles/nautical.md), [Tactical](../../styles/tactical.md) |
 | Effects | Card Animations, Interactive Map, Procedural SVG |
 | Stack | Vite 6 + React 18 + TypeScript + Tailwind CSS 4 + lucide-react |
 | Pages | 1 |

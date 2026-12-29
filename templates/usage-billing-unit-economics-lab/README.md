@@ -50,27 +50,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- An AI inference startup: set the brand and meter unit to your token or GPU hour, then replace the four preloaded architectures with your own rate card and COGS.
-- A SaaS CFO preparing a board memo: load your seat and overage prices, tune the annual commit discount, and export the print-ready pricing memo with the NRR waterfall.
-- A product manager designing credit pricing: use the Buyer Quote Estimator to test three customer workloads against graduated tiers and compare effective unit rates.
-- A venture analyst stress-testing a portfolio company: adjust variable COGS and overage prices in the sensitivity matrix to show where heavy-tail accounts turn unprofitable.
+- An AI infrastructure startup pricing its first enterprise tier: set BRAND to your platform, METER_UNIT to your billable unit and load your own base fee and overage thresholds.
+- A SaaS CFO preparing a board memo: run the flat-rate versus graduated toggle, capture the sensitivity matrix and export the print-ready pricing memo with your own figures.
+- A RevOps lead building a self-serve quote tool: keep the Buyer Quote Estimator and rewrite its labels around seats, monthly volume and annual commit for your sales team.
+- A venture analyst stress-testing a portfolio company: swap the preloaded model for the target's metered architecture and use the decile table to show how top-percentile usage affects blended margin.
 
 ## FAQ
 
-### How does the Usage Billing Unit Economics Lab model heavy-tail customer usage?
-The Usage Billing Unit Economics Lab runs a deterministic seeded log-normal simulation of 1,000 individual customer workloads directly in TypeScript. Every slider change recalculates all 1,000 bills, exact COGS and contribution margins, so the scatter plot and margin-cliff outliers update in real time. You can swap between four preloaded metered architectures: LLM Token API, Agentic Workflow Platform, Serverless Vector Database and GPU Inference Cloud.
+### What does the Usage Billing Unit Economics Lab actually calculate?
+The Usage Billing Unit Economics Lab runs a seeded simulation of 1,000 customers on a heavy-tail usage distribution, then recalculates every bill, variable COGS and contribution margin whenever you move a rate-card slider. It reports monthly ARR, blended gross margin, unprofitable accounts, net revenue retention and LTV:CAC, plus a revenue-versus-margin scatter plot and an MRR and NRR expansion waterfall.
 
-### What can I change in the rate card to test a hybrid seat-and-usage price?
-The Usage Billing Unit Economics Lab rate-card rail lets you set the hybrid base subscription, included usage allowance, three graduated overage tiers with editable thresholds and unit prices, annual commit discount, fixed infrastructure overhead and variable COGS per unit. The five executive KPI cards, the NRR waterfall and the 5x5 sensitivity matrix recalculate as you tune those values, so you can compare flat-rate and graduated hybrid pricing side by side.
+### How do I change the rate card to test my own pricing tiers?
+Open the Rate-Card and Margin Command Deck and edit the hybrid base subscription, included usage allowance, three graduated overage tiers with their thresholds and unit prices, annual commit discount, fixed infrastructure overhead and variable COGS per unit. Every edit recalculates all 1,000 customer bills immediately, and the undo and redo history lets you step back through 50 changes.
 
-### Can I use the Usage Billing Unit Economics Lab to quote a real customer?
-The Usage Billing Unit Economics Lab includes a Buyer Quote Estimator that applies your engineered rate card to a customer's seats, monthly meter volume and annual or monthly term. It shows a tier-by-tier itemized bill and the effective unit rate, which is useful before a sales conversation. You can also export the rate card as JSON, the 1,000-account cohort as CSV and a print-ready CFO pricing memo.
+### Can I use this template to build a pricing page quote calculator for customers?
+The Usage Billing Unit Economics Lab includes a Buyer Quote Estimator that runs on the same rate card you engineered. A buyer enters seats, monthly meter volume and an annual or monthly term, and sees a tier-by-tier itemized bill with the effective unit rate. You can export the rate card as JSON, the simulated cohort as CSV, and a print-ready board pricing memo.
 
-### Who is the Usage Billing Unit Economics Lab template for?
-The Usage Billing Unit Economics Lab is built for AI startup founders, SaaS CFOs, RevOps architects, product managers designing credit or token pricing, and venture analysts. It suits anyone who needs to see how heavy-tail usage affects blended gross margin before committing to a published rate card, and who wants a board-ready pricing memo without building a spreadsheet model from scratch.
+### What are the four preloaded billing models in the Usage Billing Unit Economics Lab?
+The Usage Billing Unit Economics Lab ships with four metered architectures: an Agentic AI Credit Model, an LLM Token Inference API, a Serverless Vector Database and a Cloud GPU Batch Engine. Each is calibrated so margin cliffs appear when you test flat-rate or unlimited plans against graduated overage tiers, which makes the trade-off between simple pricing and protected gross margin easy to show.
 
-### How do I adapt the Usage Billing Unit Economics Lab to my own AI product?
-Set the brand name, default billing model, meter unit and currency in the template content, then replace the four preloaded architectures with your own metered plans. Adjust the included pool, overage tiers and variable COGS to match your real inference or infrastructure costs, and check the sensitivity matrix for margin cliffs before exporting the rate-card JSON for your billing system.
+### Can I use the Usage Billing Unit Economics Lab for client work or a board presentation?
+Commercial and client use of the Usage Billing Unit Economics Lab needs Pro, which also unlocks the full prompt and the demo source code. Pro templates publish their brief, stack and variables publicly so you can evaluate the fit first. The print-ready pricing memo export is designed for board and investor conversations about rate-card changes.
 
 ### How do I build an usage billing unit economics lab website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add usage-billing-unit-economics-lab, replace [BRAND], [MODEL_NAME], [METER_UNIT] and [CURRENCY] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.

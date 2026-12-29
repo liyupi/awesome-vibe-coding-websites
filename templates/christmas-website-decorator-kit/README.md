@@ -50,27 +50,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- An e-commerce team running a winter sale: set the target brand and ribbon copy, pick Playful E-Commerce Promo, and paste the generated script on the shop.
-- A developer tool launching a holiday feature: use the docs preview, Subtle Executive Frost, and the React component export to match the existing codebase.
-- A freelance designer pitching festive work: set the studio name, build a Winter Night Minimal setup and send the shareable configuration link to the client.
-- A creator portfolio owner: preview the portfolio site with Nordic Frost, trim the overlays to snowfall and snow caps, then export the pure CSS sheet.
+- An e-commerce team: set the target brand to your shop, enable the holiday ribbon with your promo copy, and export the zero-dependency snippet for your storefront.
+- A design studio pitching clients: rename the studio, load the Nordic Frost palette, and record the transformation video as a seasonal proposal teaser.
+- A developer writing a holiday announcement: keep only the string-light garland and snow caps, then paste the generated React component into your own app.
+- An indie maker testing a seasonal theme: use the shareable configuration link to compare two palettes across the four preview sites before committing.
 
 ## FAQ
 
-### What does the Christmas Website Decorator Kit actually let me do?
-The Christmas Website Decorator Kit is a live sandbox where you toggle festive overlays onto four mock websites — a SaaS dashboard, developer docs, a shop and a portfolio — and watch the result in a browser stage. You choose snowfall, string-light garlands, snow-capped cards and buttons, cursor stardust, a Santa sleigh flyby, a holiday ribbon, pop-baubles and sleigh-bell audio, then export the configuration as code.
+### What code does the Christmas Website Decorator Kit actually generate?
+The Christmas Website Decorator Kit generates four kinds of drop-in code from the toggles you set: a single self-contained JavaScript snippet you paste before the closing body tag, a pure CSS holiday theme and snow-cap sheet, a typed React component, and an AI coding prompt describing your active configuration. Every tab updates live as you change modules and sliders, so the snippet matches the preview you see.
 
-### Can I put the Christmas decorations on my own live website?
-Yes. The Christmas Website Decorator Kit generates a one-line zero-dependency script you paste into any site, plus a pure CSS theme sheet and a typed React component. The generated code reflects every active toggle and slider, so the snowfall, garlands and snow caps you previewed are the ones your visitors see. Download the snippet from the code studio and add it before your closing body tag.
+### How do I add snowfall and twinkling garlands to my own site with this kit?
+Open the Christmas Website Decorator Kit, switch the live preview to a site closest to yours, then set the brand name and URL. Turn on the physics snowfall, pick three parallax depth layers and a flake shape, add the overhead string-light garland and choose a chase mode, then copy the one-line script from the code panel. The snowfall respects reduced-motion settings.
 
-### How do I change the brand name and promo text in the preview?
-The Christmas Website Decorator Kit uses four variables: the studio name, the preview brand name, the holiday ribbon copy and the preview domain shown in the browser chrome. Set the brand to your own company and rewrite the ribbon text for your offer. The template asks you to keep all copy in one content file, so you can swap names and headlines without touching components.
+### Can I use the Christmas overlay code on a client website?
+Commercial and client use of the Christmas Website Decorator Kit needs Pro, which covers the full prompt and the demo source code. Pro templates show the brief, stack and variables publicly while the complete prompt stays with Pro members. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use only.
 
-### What are the quick vibe presets and the shareable link for?
-The Christmas Website Decorator Kit ships four one-click vibe presets — Subtle Executive Frost, Full Cozy Holiday, Playful E-Commerce Promo and Winter Night Minimal — that set the overlay mix and palette at once. Your configuration is stored in the URL, so you can copy the link and send a colleague the exact festive setup you built. It opens on Full Cozy Holiday with the SaaS preview.
+### How do I change the holiday banner text and brand shown in the preview?
+The Christmas Website Decorator Kit exposes four variables you set before generating: the studio name, the target brand shown inside the four mock sites, the promo copy for the dismissible holiday ribbon, and the domain shown in the browser chrome. Change the promo copy and the ribbon updates in the preview and in every exported snippet.
 
-### Can I export a before-and-after image or video of the transformation?
-The Christmas Website Decorator Kit includes a media exporter that captures a 2x before-and-after showcase PNG and a 15-second site-transformation WebM of the split reveal and sleigh flyby. Use the PNG for a launch post and the video for a social clip. The export runs in the browser, so no external service is involved.
+### Can the kit export a before-and-after image or a short promo video?
+The Christmas Website Decorator Kit includes a media exporter that captures a before-and-after showcase image and a fifteen-second transformation video of the split curtain reveal and the sleigh flyby. The export runs in the browser with no backend, so you can save them straight to your machine for a launch post or a client update.
 
 ### How do I build a christmas website decorator kit website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add christmas-website-decorator-kit, replace [STUDIO_NAME], [TARGET_BRAND], [PROMO_COPY] and [SITE_URL] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.

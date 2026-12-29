@@ -10,8 +10,8 @@ A razor-sharp daylight Swiss FinOps and GPU compute cost-intelligence console fo
 
 | | |
 |---|---|
-| Category | [More Landing Pages](../../README.md#more-landing-pages) |
-| Site type | [WebApp](../../types/webapp.md) |
+| Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
+| Site type | [Web App](../../types/web-app.md) |
 | Style | [Swiss](../../styles/swiss.md), [Minimal](../../styles/minimal.md), [Light](../../styles/light.md) |
 | Effects | Data Viz, Interactive Diagram, Live Preview |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A cloud cost consultancy: set BRAND to your firm, ORG_BADGE to your client's fleet, and replace the sample right-sizing recommendations with the findings from your current audit.
-- An ML platform team lead: set MONTHLY_BURN to your real run-rate, relabel the workload breakdown to your training and serving clusters, and use the simulator in planning meetings.
-- A technical CFO's office: keep the daylight Swiss layout, set BILLING_CYCLE to your fiscal period, and use Copy CFO FinOps Audit Brief as the starting point for a board memo.
-- An AI infrastructure startup founder: set ORG_BADGE to your accelerator count, swap the recommendation ledger for your own idle-node cleanup backlog, and share the page with investors.
+- An ML platform team: set BRAND to your internal tool name, ORG_BADGE to your accelerator count, and MONTHLY_BURN to your real run-rate before sharing the audit brief.
+- A cloud cost consultancy: set BILLING_CYCLE to the client's billing window and MONTHLY_BURN to their baseline, then walk them through the What-If Simulator during a review.
+- A technical CFO's office: keep the heatmap and spend breakdown, set ORG_BADGE per business unit, and lead meetings with the Copy CFO FinOps Audit Brief export.
+- A startup with a single training cluster: set ORG_BADGE to your GPU count, trim the workload split to Training and Inference, and use the recommendations ledger to track right-sizing.
 
 ## FAQ
 
-### What does the Multi-Cloud AI GPU FinOps Spend Console template actually show on screen?
-The Multi-Cloud AI GPU FinOps Spend Console template is a single-page workbench. It shows a GPU Spend and Tensor Utilization KPI ribbon, an interactive Multi-Cluster Utilization Heatmap and Spend Breakdown across Training, Inference, Fine-Tuning and Sandbox workloads, a Commitment and Spot Arbitrage What-If Simulator that computes annual savings and $/1M-token cost impact, and a Right-Sizing Recommendations ledger with Apply and Dismiss actions.
+### What does the Multi-Cloud AI GPU FinOps Spend Console actually show about our GPU spend?
+The Multi-Cloud AI GPU FinOps Spend Console is a single-page workbench for AI infrastructure spend. It opens with a GPU Spend and Tensor Utilization KPI ribbon, then an interactive multi-cluster utilization heatmap and spend breakdown split across Training, Inference, Fine-Tuning and Sandbox workloads. Below that sit a Right-Sizing Recommendations ledger with Apply and Dismiss state, and a one-click Copy CFO FinOps Audit Brief for exporting the findings.
 
-### How does the What-If Simulator calculate savings from reserved and spot commitments?
-The What-If Simulator in the Multi-Cloud AI GPU FinOps Spend Console takes three inputs: Reserved %, Spot % and Auto-Suspend Idle Timeout. From those it recalculates annual savings in millions of dollars and the resulting $/1M-token cost impact against the baseline monthly burn set by MONTHLY_BURN. All calculations run client-side on deterministic state saved in localStorage, so the numbers stay stable across reloads.
+### How does the Commitment and Spot Arbitrage What-If Simulator calculate savings?
+The simulator in the Multi-Cloud AI GPU FinOps Spend Console takes three inputs: Reserved percentage, Spot percentage and an Auto-Suspend Idle Timeout. From those it recomputes annual savings in millions of dollars and the resulting cost per one million tokens, using the template's On-Demand, 1-Yr Reserved and Preemptible Spot pricing tiers. Everything is calculated client-side, so you can move the sliders and watch the dollar impact change immediately.
 
-### Can I use the Multi-Cloud AI GPU FinOps Spend Console for a client or in a commercial product?
-Commercial and client use of the Multi-Cloud AI GPU FinOps Spend Console template needs Pro. Pro templates show the brief, stack and variables publicly and give Pro members the full prompt, and the source code of the demos comes with Pro. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use under CC BY-NC 4.0.
+### Can I use the Multi-Cloud AI GPU FinOps Spend Console for a client or internal reporting?
+Commercial and client use of the Multi-Cloud AI GPU FinOps Spend Console requires a VibeFather Pro membership, which is also how you get the full prompt and the demo source code. Free templates and every DESIGN.md are licensed for personal, non-commercial use. Pro pages show the brief, stack and variables publicly, so you can check the fit before joining.
 
-### What should I change first when adapting the FinOps console to my own GPU fleet?
-Start with the four variables: set BRAND to your console name, ORG_BADGE to your fleet size and organization pill, BILLING_CYCLE to your billing period label, and MONTHLY_BURN to your baseline monthly GPU spend. Then rewrite the headlines, labels and recommendation copy to match your real workloads, since the default copy is written for the TensorLedger example values.
+### Which variables do I change to rebrand the FinOps console for my own fleet?
+Four variables drive the Multi-Cloud AI GPU FinOps Spend Console: BRAND for the console name, ORG_BADGE for the fleet size pill in the top bar, BILLING_CYCLE for the billing period label, and MONTHLY_BURN for the baseline monthly GPU spend readout. The prompt asks you to rewrite every headline, label and paragraph to match your values while keeping layout, colors and type as described.
 
-### How do I add this FinOps console to a project built with Vite and React?
-Run npx vibefather add multi-cloud-ai-gpu-finops-spend-console to pull the Multi-Cloud AI GPU FinOps Spend Console template into your project. The template uses Vite, React, TypeScript and Tailwind CSS with lucide-react icons and Inter and JetBrains Mono fonts. Keep base set to './' in the Vite config so the built dist/index.html loads its assets by relative path and works as static files.
+### Where does the GPU utilization and pricing data come from in the demo?
+The Multi-Cloud AI GPU FinOps Spend Console ships with deterministic client-side data for cluster utilization, pricing tiers and right-sizing actions, persisted in browser localStorage. There is no backend, no server code and no external API calls, so the demo runs as static files. To use it on real numbers, replace the sample cluster figures and pricing tiers with your own exported billing and utilization data.
 
 ### How do I build a Multi-Cloud AI GPU FinOps spend console website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add multi-cloud-ai-gpu-finops-spend-console, replace [BRAND], [ORG_BADGE], [BILLING_CYCLE] and [MONTHLY_BURN] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -94,4 +94,4 @@ Yes. Every Multi-Cloud AI GPU FinOps Spend Console build was tested on a phone-s
 
 ---
 
-[← All templates](../../README.md) · [More More Landing Pages](../../README.md#more-landing-pages) · [Multi-Cloud AI GPU FinOps Spend Console on VibeFather](https://vibefather.ai/templates/multi-cloud-ai-gpu-finops-spend-console?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All templates](../../README.md) · [More SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) · [Multi-Cloud AI GPU FinOps Spend Console on VibeFather](https://vibefather.ai/templates/multi-cloud-ai-gpu-finops-spend-console?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

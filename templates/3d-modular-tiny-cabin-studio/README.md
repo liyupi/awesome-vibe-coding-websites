@@ -50,27 +50,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A glamping operator: set BRAND to your site name, keep the 42m² Nordic A-Frame Loft as CABIN_MODEL and link the commission dossier to your booking enquiry form.
-- A residential architect: use the 68m² Courtyard Twin-Pod as CABIN_MODEL, swap ORIGIN_LINE for your practice's craft line and set CURRENCY to your market.
-- A modular builder selling turnkey units: keep the itemized factory and foundation pricing, rename the four footprints to your product line and add your own cladding options.
-- A landowner commissioning an off-grid retreat: start from the 28m² Monolith Studio, set the solar array and stove options to your site's climate and export the dossier to share with builders.
+- A glamping operator: set BRAND to your retreat, keep the four footprints and biomes, and rename the commission dossier for nightly rental inquiries.
+- A residential architect: set CABIN_MODEL to your first house series and ORIGIN_LINE to your studio's craft, then share the SVG plan exports with clients.
+- A prefab builder selling turnkey cabins: set CURRENCY to your market and rewrite the itemized pricing labels to match your factory and foundation quotes.
+- A land agent or off-grid consultant: keep the solar array and autonomy readouts, and change the copy to frame each cabin as a package for a specific plot.
 
 ## FAQ
 
-### What can buyers actually configure in the 3D Modular Tiny Cabin Studio template?
-The 3D Modular Tiny Cabin Studio template lets visitors choose from four cabin footprints: the 28m² Monolith Studio, 42m² Nordic A-Frame Loft, 56m² Cantilevered Glass Pavilion and 68m² Courtyard Twin-Pod. They then pick cladding such as Shou Sugi Ban charred cedar or Corten steel, roof geometry, glazing ratio, deck style, rooftop solar size and a wood stove. A seasonal biome switch and an interior cutaway view show the cabin in different light and from the inside.
+### What can visitors actually configure in the 3D Modular Tiny Cabin Studio?
+Visitors pick one of four modular footprints, from the 28m² Monolith Studio to the 68m² Courtyard Twin-Pod, then choose a cladding such as Shou Sugi Ban charred cedar or weathered Corten steel, a roof geometry, a glazing ratio, a cantilevered deck with an optional cedar soaking tub, a rooftop bifacial solar array and a wood-burning hearth stove. They can also switch between four seasonal lighting biomes and toggle an interior cutaway.
 
-### How does the template calculate R-values, solar autonomy and turnkey pricing?
-The 3D Modular Tiny Cabin Studio template runs a building-physics engine that works out wall and roof thermal R-values, a Passive-House tightness grade, annual heating demand in kWh, solar off-grid autonomy percentage and crane or transport readiness. It also produces an itemized turnkey factory and foundation price in the currency you set with the CURRENCY variable. The numbers update as visitors change insulation, glazing, solar array size and footprint.
+### How does the configurator calculate R-values, solar autonomy and turnkey pricing?
+The 3D Modular Tiny Cabin Studio computes building physics live from the options selected. It derives wall and roof thermal R-values, a passive-house tightness grade and annual heating load from the insulation tier and glazing percentage, then estimates rooftop solar generation and off-grid autonomy percentage. The same engine itemizes turnkey factory and foundation pricing in the currency you set, so buyers see the cost of each choice as they make it.
 
-### Can I use the 3D Modular Tiny Cabin Studio template for a client's prefab cabin business?
-Commercial and client work with the 3D Modular Tiny Cabin Studio template needs a Pro membership. The template's brief, stack and variables are public, but the full prompt is available to Pro members, and the source code of the live demos comes with Pro. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use only.
+### Can buyers save their cabin configuration or export a floorplan for a builder?
+Yes. The 3D Modular Tiny Cabin Studio exports a 2x architectural monograph PNG with a caption strip showing floor area, R-value and price, a 2D plan and elevation as SVG, and a print-ready commission dossier. Configurations can also be saved and reloaded as JSON. All exports run offline in the browser, so nothing is sent to a server.
 
-### How do I change the brand name, cabin model and currency in this template?
-The 3D Modular Tiny Cabin Studio template exposes four variables: BRAND, CURRENCY, CABIN_MODEL and ORIGIN_LINE. Set BRAND to your cabin studio name, CABIN_MODEL to your default series, ORIGIN_LINE to your craft caption and CURRENCY to your pricing code. The prompt asks you to rewrite every headline, paragraph, label and image for your values while keeping the layout, colors, type and motion as described.
+### Which variables do I change to make this configurator my own cabin brand?
+Set BRAND to your studio name, CABIN_MODEL to the cabin series loaded on first visit, ORIGIN_LINE to your craft caption and CURRENCY to your pricing code. The default copy is written for FjordHus and the Solvik 56 Pavilion, so rewrite the headlines, labels and paragraphs to match your values while keeping the layout, colors and motion.
 
-### What exports does the 3D Modular Tiny Cabin Studio template give buyers?
-The 3D Modular Tiny Cabin Studio template exports a 2x architectural monograph PNG with a caption strip showing floor area, R-value and price, a 2D plan and elevation SVG, and a JSON file that saves and reloads a build. A print stylesheet turns the page into a prefab commission dossier PDF. All exports run offline in the browser with no backend or external APIs.
+### Is the source code included, and can I use the 3D Modular Tiny Cabin Studio for client work?
+The 3D Modular Tiny Cabin Studio is a Pro template, so the full prompt and the demo source code come with Pro membership, and Pro covers commercial and client use. The brief, stack and variables are public. Free templates' prompts and all DESIGN.md files are for personal, non-commercial use under CC BY-NC 4.0.
 
 ### How do I build a 3D modular tiny cabin studio website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add 3d-modular-tiny-cabin-studio, replace [BRAND], [CABIN_MODEL], [ORIGIN_LINE] and [CURRENCY] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.

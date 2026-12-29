@@ -3,9 +3,10 @@
     "slug": "claude-opus-5-6",
     "name": "Claude Opus 5.6",
     "vendor": "Anthropic",
-    "sites": 45,
-    "templates": 45,
+    "sites": 177,
+    "templates": 177,
     "tools": [
+      "Claude Code",
       "Cursor"
     ],
     "url": "https://vibefather.ai/models/claude-opus-5-6"
@@ -14,8 +15,8 @@
     "slug": "gpt-6-3-astra",
     "name": "GPT-6.3 Astra",
     "vendor": "OpenAI",
-    "sites": 151,
-    "templates": 150,
+    "sites": 213,
+    "templates": 212,
     "tools": [
       "Codex"
     ],

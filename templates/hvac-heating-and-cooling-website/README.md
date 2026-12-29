@@ -56,27 +56,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A plumbing company: keep the duotone but relabel the sizing helper as a pipe and water-heater fit table, and swap the service cards for leak, drain and boiler work.
-- An insulation contractor: point the helper's insulation factors at real wall and loft ratings, and turn the rebates explainer into a grants breakdown for your region.
-- A commercial HVAC firm: set BRAND and CITY to the business, replace the residential technician portraits with your crew, and rewrite the maintenance plans around building contracts.
-- An electrician: repurpose the emergency banner for 24/7 fault calls, and change the heating and cooling service grid into panel, EV charger and rewiring jobs.
+- A plumbing company: keep the hot-and-cold duotone, re-point the sizing helper's factors to pipe and water-heater sizing, and rewrite the service cards for drain, leak and boiler work.
+- An electrical contractor: set BRAND and CITY, swap the cooling services for panel upgrades and EV chargers, and keep the emergency banner and booking form with time windows.
+- An insulation contractor: use the insulation quality input as the main pitch, rewrite the maintenance plans around yearly checks, and replace the rebate explainer with your own illustrative amounts.
+- A commercial HVAC firm: follow the Lakeshore Heights demo, widen the service area copy beyond 30 miles, and rewrite the sizing helper explanations for rooftop units and zoned systems.
 
 ## FAQ
 
 ### How does the system sizing helper on the HVAC Heating and Cooling Website template work?
-The HVAC Heating and Cooling Website template's sizing helper takes three inputs: square footage, climate zone and insulation quality. It multiplies footprint by a zone factor of 22, 26 or 30 BTU per square foot and an insulation factor of 0.92, 1.0 or 1.12, then divides by 12,000 to get tons rounded to the nearest half. It shows the BTU figure, tons, system type, the factors used and one plain-language sentence per factor.
+The HVAC Heating and Cooling Website template's sizing helper takes three inputs — square footage, climate zone (mild summers, four full seasons or hot summers) and insulation quality (tight and new, decent, or old and drafty) — and returns a recommended cooling capacity in BTU and tons, a system type (single-stage, two-stage or two zoned systems) and a plain-language explanation of each factor. The math shows on screen, and the heating line suggests a furnace sized around 40 BTU per square foot in that zone.
 
-### Can I use the HVAC Heating and Cooling Website template for a plumbing or electrical business?
-Yes. The HVAC Heating and Cooling Website template suits any home-services company that diagnoses and quotes, and the brief names plumbers, electricians and insulation contractors re-pointing the helper's table. You would rewrite the service cards, the sizing config in the content file and the heating and cooling explanations for your trade, then set BRAND, CITY, PHONE, FOUNDER and EXPERIENCE to your own details.
+### Is there a free HVAC website template I can build with an AI coding agent?
+Yes. The HVAC Heating and Cooling Website is a free VibeFather template: its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0, and you can add it with npx vibefather add hvac-heating-and-cooling-website. Commercial or client use needs Pro, which also unlocks the full prompt and the demo source code. The template is a single page with a booking form, emergency banner and sizing helper.
 
-### What is included in the HVAC Heating and Cooling Website template besides the sizing tool?
-The HVAC Heating and Cooling Website template is a single page with a 24/7 emergency banner carrying a response-time promise, color-coded heating and cooling services, a maintenance-plan comparison with the savings arithmetic shown, a rebates explainer with sample amounts labeled illustrative, technician profiles and a booking form with time windows that completes inline. Every price, rebate and review is invented sample data kept in one content file.
+### What should I change first when adapting the HVAC template to my own heating and cooling company?
+Start with the five variables: set BRAND to your company name, CITY to your service area, FOUNDER and EXPERIENCE to your own details, and PHONE to your emergency line. Then rewrite the sample content — every price, rebate amount, review and capacity figure is invented sample data in one content file, so replace those with your real numbers before you publish.
 
-### Is the HVAC Heating and Cooling Website template free, and what do I get?
-The HVAC Heating and Cooling Website template is free. Its prompt and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Commercial and client use needs Pro, and Pro members also get the full prompt and the source code of the demos. The live demos show the brief, stack and variables publicly.
+### Can the HVAC template be adapted for a plumbing, electrical or insulation company?
+The HVAC Heating and Cooling Website template suits any home-services business that diagnoses and quotes. Plumbers, electricians and insulation contractors can re-point the sizing helper's table — swap the climate zone and insulation factors for your own sizing inputs — and rewrite the hot-and-cold service cards, maintenance plans and rebate explainer. The duotone colours and booking form with time windows stay as they are.
 
-### How do I change the brand, city and phone number on the HVAC Heating and Cooling Website template?
-Set the five variables CITY, BRAND, PHONE, FOUNDER and EXPERIENCE in the prompt before you run it through an AI coding agent. The HVAC Heating and Cooling Website template keeps all copy in one content file, so dependent headlines, the tel: link and the saved sizing and booking keys all follow the new values. Rewrite any default-brand copy that remains.
+### What sample heating and cooling content does the HVAC template include?
+The HVAC Heating and Cooling Website template ships with invented sample data: a 24/7 emergency banner with a four-hour response promise, color-coded heating and cooling service cards, a maintenance-plan comparison with savings arithmetic, a rebates explainer with illustrative amounts, technician profiles with generated portraits, reviews, and a booking form. The live demos cover residential HVAC in Rookfield and commercial HVAC in Lakeshore Heights.
 
 ### How do I build a HVAC heating and cooling website template with AI?
 Copy the prompt from this page or run npx vibefather add hvac-heating-and-cooling-website, replace [BRAND], [CITY], [FOUNDER] and [PHONE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

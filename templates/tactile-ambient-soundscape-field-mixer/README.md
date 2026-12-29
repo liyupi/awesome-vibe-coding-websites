@@ -56,27 +56,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A meditation app studio: set BRAND to your app name, rename the Focus Scene Presets for sleep, reading and breathwork, and point the sleep timer copy at your nightly wind-down routine.
-- A podcast or radio producer: use CHASSIS_SPEC for your show console name, keep the VU meters as a live level reference, and relabel the channels as room tone, rain bed and studio hum.
-- A hardware audio brand: set BRAND and CHASSIS_SPEC to a real or concept recorder, match the Anodized Brushed Silver and Forest Olive palette to your product line, and link the footer to your store.
-- A focus coach or ADHD workspace: set DEFAULT_SCENE to a low-distraction mix, rename the five presets after work sprints, and use AUDIO_BADGE to describe the offline engine in plain words.
+- A sleep and wind-down app: set BRAND to your product name, use DEFAULT_SCENE for a quiet night mix, and rename the five Focus Scene Presets around bedtime routines.
+- A studio or label merch page: set CHASSIS_SPEC to your studio name and AUDIO_BADGE to your session engine, then link each scene preset to a release or playlist.
+- A writing or study tool for students: keep the Library Soft Murmur and 40Hz Binaural Focus Hum channels, rename the presets for exam prep, and let the sleep timer end study sessions.
+- A hardware maker's product demo: use BRAND and CHASSIS_SPEC for your device, match the Anodized Brushed Silver palette to the real chassis, and show the VU meters as a live preview.
 
 ## FAQ
 
-### How does the Tactile Ambient Soundscape Field Mixer make sound without any audio files?
-The Tactile Ambient Soundscape Field Mixer synthesizes all six channels live in the browser with the Web Audio API. Pink, brown and white noise buffers feed resonant bandpass and lowpass filters, slow LFOs move the filters for an organic feel, a crackle generator adds vinyl texture, and stereo sine oscillators create the 40Hz binaural hum. Nothing is downloaded, so the mixer runs fully offline.
+### Does the Tactile Ambient Soundscape Field Mixer need audio files or an internet connection to play sound?
+No. The Tactile Ambient Soundscape Field Mixer synthesizes all six ambient channels live in the browser with the Web Audio API, using noise buffers, resonant filters and slow modulation instead of samples. Rain on Tin Roof, Pine Forest Wind, Vinyl Hearth Crackle, Distant Harbor Waves, Library Soft Murmur and the 40Hz Binaural Focus Hum are generated on the device, so the mixer runs offline with no audio downloads and no external services.
 
-### What are the six sound channels and the Focus Scene Presets in this ambient mixer?
-The Tactile Ambient Soundscape Field Mixer includes Rain on Tin Roof, Pine Forest Wind, Vinyl Hearth Crackle, Distant Harbor Waves, Library Soft Murmur and a 40Hz Binaural Focus Hum. Six machined vertical faders control their levels, with Mute and Solo switches and LED peak ladders. Five one-click Focus Scene Presets set a whole mix at once, and DEFAULT_SCENE picks the one that loads first.
+### What can I change in the Tactile Ambient Soundscape Field Mixer without editing the layout?
+Five variables cover the identity of the console: BRAND names the field mixer, BRAND_SLUG sets the localStorage key that prefixes saved mixes, CHASSIS_SPEC is the engraved top chassis line, AUDIO_BADGE is the engine status pill, and DEFAULT_SCENE picks which of the five Focus Scene Presets is active on load. Change those values and rewrite the matching copy, and the layout, colors and motion stay as built.
 
-### Can I change the brand name and chassis text on the field recorder template?
-Yes. The Tactile Ambient Soundscape Field Mixer template exposes BRAND for the hardware name, CHASSIS_SPEC for the engraved top chassis line, AUDIO_BADGE for the engine status pill, BRAND_SLUG for the localStorage preset key and DEFAULT_SCENE for the opening mix. Set them in the content file, then rewrite the default copy so every headline and label matches your own product.
+### How do the sleep timer and saved mixes work in the Tactile Ambient Soundscape Field Mixer?
+The Sleep/Focus Fade-Out Timer lowers the mix gradually rather than cutting it off, so a focus session or wind-down ends without a sudden stop. Custom mixes are saved to the browser's localStorage under the BRAND_SLUG prefix, which means your fader positions, Mute and Solo switches and Master Warmth setting come back on the same device and browser, and are not synced anywhere else.
 
-### How do the sleep timer and saved custom mixes work in this focus soundscape mixer?
-The Tactile Ambient Soundscape Field Mixer has a gradual Sleep and Focus Fade-Out Timer that lowers the master level over time instead of cutting off abruptly. Custom mixes are saved in the browser with localStorage, prefixed by BRAND_SLUG, so returning listeners get their own fader positions back. No account or backend is involved, and saved mixes stay on that device.
+### Can I use the Tactile Ambient Soundscape Field Mixer for a client project or a commercial product?
+Commercial and client use of the Tactile Ambient Soundscape Field Mixer needs Pro. The template is a Pro template: its brief, stack and variables are public, the full prompt is available to Pro members, and the source code of the demos comes with Pro. Free templates on VibeFather are limited to personal, non-commercial use, and every DESIGN.md is free under CC BY-NC 4.0.
 
-### How do I use the Tactile Ambient Soundscape Field Mixer template for a client project?
-Commercial and client use of the Tactile Ambient Soundscape Field Mixer needs Pro, which also provides the full prompt and the demo source code. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use only. With Pro, set BRAND and CHASSIS_SPEC to the client's product, adjust DEFAULT_SCENE and the Focus Scene Presets, and build the static Vite output to any host.
+### What should I change first to make the Tactile Ambient Soundscape Field Mixer feel like my own brand?
+Start with BRAND and CHASSIS_SPEC so the engraved nameplate and console title read as your product, then set AUDIO_BADGE to describe your engine and DEFAULT_SCENE to the mix you want people to hear first. After that, rewrite the scene preset names and the surrounding copy to match, and check the VU meters and faders on a phone before you publish.
 
 ### How do I build a tactile ambient soundscape field mixer website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add tactile-ambient-soundscape-field-mixer, replace [BRAND], [BRAND_SLUG], [CHASSIS_SPEC] and [DEFAULT_SCENE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

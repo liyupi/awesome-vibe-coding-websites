@@ -50,27 +50,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A photonics startup raising a seed round: set the product and brand variables to your hardware, then rework the pricing and availability slides into traction and the ask.
-- An architecture or design studio pitching a new visualisation service: replace the prism sculpture brief with your own product, and rewrite the use-case slide for studio clients.
-- A hardware founder at a trade show: keep the 3D reveal and exploded optics slides, swap the developer SDK slide for partner integrations, and print the deck as a landscape handout.
-- A product marketer launching a software platform: set the product name and tagline, then replace the thermal and acoustic slides with performance and security comparisons.
+- A photonics startup raising a round: set [COMPANY_NAME] and [PRODUCT_NAME], keep the Photon Core and SDK slides, and rewrite the pricing slide as your round terms.
+- An architecture studio pitching a visualization tool: swap the quartz optics slides for project walkthroughs and reuse the Spatial Canvas Workspace Preview as the centerpiece.
+- A hardware design consultancy presenting a client concept: replace the prism sculpture with the client's device and keep the exploded-view slide for the internal assembly story.
+- A product marketing lead preparing a launch keynote: set [KEYNOTE_TAGLINE] and [PRICE_POINT], then trim the deck to the hero, bottleneck, use case and availability slides for a short stage slot.
 
 ## FAQ
 
-### What is the Spatial OS Flagship Keynote Deck template actually presenting?
-The Spatial OS Flagship Keynote Deck is a 12-slide launch keynote built around one original piece of hardware: a tabletop holographic prism projector, a faceted crystal octahedron seated on a milled titanium plinth with brass-and-glass aperture rings. The slides move from hero reveal through optics, architecture, use cases, developer protocols, pricing tiers and availability, and the live Three.js sculpture orbits and explodes in step with each slide.
+### Can I use the Spatial OS Flagship Keynote Deck for a client launch presentation?
+Commercial and client use of the Spatial OS Flagship Keynote Deck needs VibeFather Pro. The Pro tier shows the brief, stack and variables publicly and gives members the full prompt plus the source code of the demos, so you can rebuild the deck for a client. Free prompts and every DESIGN.md are licensed for personal, non-commercial use only.
 
-### How do I change the product name, brand and starting price in the keynote?
-The Spatial OS Flagship Keynote Deck is driven by four variables: the product name, the maker brand, the hero tagline and the starting price, which defaults to $1,690 and appears on the pricing slide. Swap those in the content file and rewrite the headlines, paragraphs and labels to match, keeping the same length, tone and structure. Layout, colors, type and motion stay as they are.
+### What slides are in the Spatial OS Flagship Keynote Deck and what does each one cover?
+The Spatial OS Flagship Keynote Deck runs 12 slides: Hero Reveal, The Flat-Screen Bottleneck, Monolithic Quartz Optics with an exploded prism view, Photon Core Architecture, Zero-Friction Gestural Field, Acoustic Beamforming Plinth, Spatial Canvas Workspace Preview, Thermal & Silent Acoustics, Studio & Architecture Use Cases, Developer SDK & Open Protocols, Configurations & Pricing, and an Availability slide with a live 3D inspect mode.
 
-### Can I present the deck live and print it as a 16:9 handout?
-Yes. The Spatial OS Flagship Keynote Deck supports arrow and space navigation, a filmstrip overview drawer on the G key, presenter notes with a timer on the N key, a fullscreen toggle and subtle Web Audio slide transitions. A print stylesheet lays the slides out as clean 16:9 landscape sheets, so you can export a PDF handout from the browser without rebuilding anything.
+### How do I present the Spatial OS Flagship Keynote Deck in front of an audience?
+The Spatial OS Flagship Keynote Deck is driven from the keyboard: arrow keys and space move between slides, G opens the filmstrip overview drawer, N toggles the presenter notes and timer panel, and a fullscreen toggle fills the screen. A 16:9 print stylesheet exports the deck as a PDF handout when you need something to leave behind.
 
-### Do I need a backend or external APIs to run this 3D keynote?
-No. The Spatial OS Flagship Keynote Deck builds to static files with Vite and has no backend, server code or external APIs, and its fonts are self-hosted so there are no font or CDN requests. That means you can host the built output on any static host, open it from a local folder, or run it from a laptop at the venue without a network connection.
+### How do I change the product name, company and price in the Spatial OS Flagship Keynote Deck?
+The Spatial OS Flagship Keynote Deck prompt uses four variables: [PRODUCT_NAME], [COMPANY_NAME], [KEYNOTE_TAGLINE] and [PRICE_POINT]. Set them before you run the prompt, then rewrite every headline, paragraph and label to match your hardware, keeping the same length, tone and structure. The default copy describes Solis Prism by Vektor Optics, so the pricing slide and the 3D sculpture narrative both need your values.
 
-### Can I use the Spatial OS Flagship Keynote Deck for a client launch?
-Commercial and client use of the Spatial OS Flagship Keynote Deck requires Pro. Pro templates show the brief, stack and variables publicly and the full prompt to Pro members, and the source code of the live demo built in Cursor with Claude Opus 5.6 comes with Pro. Free prompts and every DESIGN.md are licensed for personal, non-commercial use.
+### What should I watch out for when adapting the 3D prism sculpture to my own product?
+The Spatial OS Flagship Keynote Deck builds its centerpiece procedurally in Three.js as an octahedral crystal on a titanium plinth with floating holographic rings, and each slide moves the camera, ring separation and light color. If your hardware is not a tabletop projector, change the sculpture geometry and the slide camera presets together, otherwise the exploded-view and inspect slides will describe a product you are not selling.
 
 ### How do I build a spatial OS flagship keynote deck template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add spatial-os-flagship-keynote-deck, replace [PRODUCT_NAME], [COMPANY_NAME], [KEYNOTE_TAGLINE] and [PRICE_POINT] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.

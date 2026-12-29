@@ -50,27 +50,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- An event production studio: set STUDIO_NAME and SHOW_TITLE to your next event, then type the client's brand into the sky-text formation for the pitch.
-- A creative coding portfolio: keep the harbor scene, swap the default formations order in the timeline and export a WebM reel of your best choreography.
-- A robotics or swarm research demo: raise Wind Gust Turbulence and watch min separation and safety violations in the telemetry HUD during a live talk.
-- A music festival visual team: set the LED color mode to Beat Pulse Strobe, trim trail length for a cleaner look and export the 24-second WebM as a stage backdrop loop.
+- An event production studio: set the studio name to your brand, the show title to your event and the timeline spec to your cue count, then export the WebM as a client pitch.
+- A product launch team: type your product name into the Sky-Text formation, set the LED mode to Gold Champagne Finale and export the 24-second video for social.
+- A creative coding workshop: use the wind gust slider, trail length and four camera modes to demonstrate Boids separation and velocity clamping live in class.
+- A robotics or swarm research group: export the flight-cue waypoint JSON and CSV to study formation morph trajectories and minimum-separation telemetry.
 
 ## FAQ
 
-### How do I put my own brand name or a client's name into the drone sky-text?
-Type the word into the Custom Live Sky-Text formation input and the 3D Autonomous Drone Swarm Show Sim samples the glyphs from an offscreen Canvas font and maps them to 500 drone positions. Words up to 10 characters work. To change the default studio name and show title for a client, edit the STUDIO_NAME and SHOW_TITLE variables in the content file and rewrite the surrounding copy.
+### What can I actually do in the 3D Autonomous Drone Swarm Show Sim?
+The 3D Autonomous Drone Swarm Show Sim stages 500 illuminated quadcopters above a dark harbor skyline and lets you direct them. You can fly the swarm through six volumetric formations, including a flapping Luminous Phoenix, tilted Saturn rings, a rotating DNA helix, a celestial globe and a starburst portal, then type your own word into the live Sky-Text formation. You can also switch between four broadcast cameras, adjust wind gusts and trail length, scrub the 24-second timeline and export a WebM video.
 
-### Can the drone swarm sim export a video I can send to a client?
-Yes. The 3D Autonomous Drone Swarm Show Sim exports a 24-second WebM video with the visuals and the procedural synth score included, plus a 2x night-sky poster PNG and flight-cue waypoint files in JSON and CSV. The exports run offline in the browser, so you can hand the WebM to a client as a preview of a show concept without recording your screen.
+### How does the live custom text formation turn my word into drones?
+The custom Sky-Text formation takes any word of up to 10 characters, samples the font glyphs from an offscreen canvas and maps them to 500 volumetric 3D coordinates. The swarm then flies into that shape with sparkling wave-color sweeps. Type a brand name, a launch word or a short message into the text field and the 500 drones reform above the harbor water.
 
-### What formations and camera angles does the drone show simulator include?
-The 3D Autonomous Drone Swarm Show Sim flies 500 drones into six formations: a flapping Luminous Phoenix, tilted Saturn with ice rings, a DNA double helix, a celestial globe with satellites, a starburst portal and your own custom sky-text. Four broadcast cameras follow the show, including a harbor reflection wide shot, a low-angle crowd view, an inside-swarm chase drone and an overhead radar view, plus free orbit controls.
+### What do the drone physics and telemetry show?
+The 3D Autonomous Drone Swarm Show Sim computes smooth target assignment plus Boids-style repulsive separation forces that keep a safety bubble around each drone, with realistic climb and descent velocity clamps and adjustable wind gust turbulence. The telemetry HUD reports active drones, minimum separation in metres, peak velocity, fleet battery state of charge and safety violations, so you can watch the swarm hold its spacing as it morphs.
 
-### How do the collision avoidance and wind settings work in the swarm simulation?
-The 3D Autonomous Drone Swarm Show Sim assigns each drone a target point in the current formation and applies Boids-style repulsive forces to keep a safety bubble of at least 1.8 meters between drones, with clamped climb and descent speeds. The Wind Gust Turbulence slider pushes the swarm off course so you can show how the flock recovers, and the telemetry panel reports minimum separation, peak velocity, battery state and safety violations live.
+### Can I export the drone show as a video or waypoint file?
+Yes. The 3D Autonomous Drone Swarm Show Sim exports a 24-second WebM light-show video with the procedural orchestral synth score included, a 2x night-sky poster PNG, and flight-cue waypoint files as JSON or CSV. The exports run offline in the browser, so you can capture the harbor reflection wide shot or the inside-swarm chase drone view without a backend.
 
-### Can I use the drone swarm template for a paid client project or event pitch?
-Commercial and client use of the 3D Autonomous Drone Swarm Show Sim needs Pro. Pro templates show the brief, stack and variables publicly and give Pro members the full prompt and the demo source code. Free template prompts and all DESIGN.md files are licensed for personal, non-commercial use only, so an event producer pitching a real show should work from a Pro copy.
+### What do I change first to make this drone show my own?
+Start with the four content variables: set the studio name to your brand, the show title to your event, the physics badge to your flight-control claim and the timeline spec to your cue count. Then rewrite the headlines and labels to match, and adjust the LED color-wave mode, trail length and glow bloom so the look fits your event. The full prompt and source code come with Pro.
 
 ### How do I build a 3D autonomous drone swarm show sim website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add 3d-autonomous-drone-swarm-show-sim, replace [STUDIO_NAME], [SHOW_TITLE], [ENGINE_TAG] and [TIMELINE_SPEC] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.

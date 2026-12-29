@@ -50,27 +50,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- An independent record store: set SHOP_NAME to your shop, replace the eight sleeves with your staff picks, and point the #gift= link at your mailing list signup.
-- A musician releasing an album: keep one crate slot, rename it to your record, and use the sleeve note for the release dedication instead of a gift.
-- A listening bar or cafe: change SHOP_NAME to the venue, swap the jazz-forward tracklist for your house playlist, and use the exported PNG as a printed table card.
-- A music-loving designer's portfolio: set RECIPIENT_NAME to a client, write the sleeve note as a project summary, and share the spinning vinyl webm as the case study reel.
+- An indie record label launching a pressing: set [SHOP_NAME] to the label, replace the eight catalog entries with your releases and their vinyl colorways, and keep the gift sleeve for pre-order buyers.
+- A listening bar or cafe: rename the shop, swap the liner notes for your drink pairings and opening hours, and use the #gift= sleeve as a reservation confirmation link.
+- A musician promoting a new album: cut the crate down to your own record, write the sleeve note as a personal message to fans, and export the spinning vinyl reel for social posts.
+- A designer's portfolio piece: keep the procedural artwork and turntable as the centerpiece, set [RECIPIENT_NAME] to a client name, and point the export button at your case study.
 
 ## FAQ
 
-### How do I customize the shop name, recipient and handwritten sleeve note on the Vinyl Record Shop & Listening App?
-The Vinyl Record Shop & Listening App template is driven by four variables: SHOP_NAME, RECIPIENT_NAME, SENDER_NAME and SLEEVE_NOTE. Set SHOP_NAME to your store, RECIPIENT_NAME to the person receiving the gift LP, SENDER_NAME to the curator signing the gift card, and SLEEVE_NOTE to the handwritten dedication shown on the sleeve and in the exported PNG. The prompt asks the agent to rewrite every headline, label and paragraph to match your values.
+### How does the Vinyl Record Shop & Listening App actually play music without audio files?
+The Vinyl Record Shop & Listening App generates all eight records procedurally with the Web Audio API, so there are no audio files to host or license. Each album has its own chord progression, timbre, tempo and rhythm pattern, from Midnight Kissa Jazz to Neon Expressway Synth. You also get needle-drop foley, toggleable vinyl crackle, a warmth EQ and 33 or 45 RPM pitch scaling.
 
-### What do the eight albums in the record crate actually play, and can I change the music?
-Each of the eight illustrated sleeves in the Vinyl Record Shop & Listening App has its own procedural Web Audio composition: Midnight Kissa Jazz, Copacabana Rain Bossa, Fireside Holiday Swing, Kyoto Station Lo-Fi, Neon Expressway Synth, Vienna Winter Strings, Fjord Ambient Drift and Velvet Analog Soul. Changing the music means asking your AI agent to rewrite the chord progressions, tempo and timbre in the audio engine, since there are no audio files to swap.
+### Can I send a specific record to someone as a gift with a personal note?
+Yes. The Vinyl Record Shop & Listening App has a gift mixtape sleeve driven by the #gift= URL parameter. Set [RECIPIENT_NAME], [SENDER_NAME] and [SLEEVE_NOTE] in the prompt, then share the link so the recipient sees their name handwritten on the Obi-strip and sleeve. The same dedication appears when you export the collector LP jacket PNG.
 
-### How does the #gift= mixtape link work for sending a specific record to someone?
-The Vinyl Record Shop & Listening App stores a curated record dedication in the URL as a #gift= code. When someone opens a link with that code, the shop loads the chosen album and the dedication details so the recipient lands directly on their gift. You set the recipient, sender and sleeve note through the template variables, then share the resulting link instead of a plain message.
+### What can I export from the Vinyl Record Shop & Listening App?
+The Vinyl Record Shop & Listening App exports two things from its export modal: a 2x collector LP jacket PNG that includes the Obi-strip and your sleeve note, and a 15-second spinning vinyl WebM reel captured from the live turntable canvas. Both come from the running demo, so what you export matches what visitors see on screen.
 
-### Can I export album art or a spinning vinyl video from the Vinyl Record Shop & Listening App?
-The Vinyl Record Shop & Listening App includes two exporters: a 2x collector LP jacket PNG with the Obi-Strip, and a 15-second spinning vinyl .webm reel. Both are triggered from the export modal in the app. The PNG carries the sleeve note and dedication, so it works as a shareable gift card, while the webm is suited to social posts of the record in motion.
+### Can I use the Vinyl Record Shop & Listening App for a client record store or a product launch?
+Commercial and client use of the Vinyl Record Shop & Listening App requires Pro, which unlocks the full prompt and the demo source code. Pro templates show the brief, stack and variables publicly, so you can confirm the fit first. Swap [SHOP_NAME] and the record copy for your client's catalog before you hand it over.
 
-### Can I use the Vinyl Record Shop & Listening App for a client project or a real record store?
-The Vinyl Record Shop & Listening App is a Pro template on VibeFather, so commercial and client use requires Pro membership. Pro also gives you the full prompt and the source code of the demo, which you can adapt into a real storefront or a branded listening page. Free templates and every DESIGN.md are for personal, non-commercial use only.
+### How do I change the eight albums, vinyl colors and shop name in the Vinyl Record Shop & Listening App?
+Start with the variables: set [SHOP_NAME] to your shop, then replace [RECIPIENT_NAME], [SENDER_NAME] and [SLEEVE_NOTE] for the gift sleeve. The eight albums live in the catalog data, each with its own illustrated sleeve, vinyl colorway, BPM, key, tracklist and liner notes. Rewrite every headline and label to match your new values so the copy stays consistent.
 
 ### How do I build a vinyl record shop & listening app template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add vinyl-record-shop-listening-app, replace [SHOP_NAME], [RECIPIENT_NAME], [SENDER_NAME] and [SLEEVE_NOTE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.

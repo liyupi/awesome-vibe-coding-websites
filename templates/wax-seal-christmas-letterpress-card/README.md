@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A boutique hotel group: set ATELIER_NAME to your house, make VOUCHER_TITLE a suite upgrade or spa credit, and use the #gift= link as a booked-guest welcome.
-- A family sending Christmas cards: set RECIPIENT_NAME and SENDER_NAME to your own, choose Warm Parchment Rose paper, and put a shared experience in the voucher.
-- A jewelry brand launch: swap the voucher for a private preview appointment, pick Midnight Indigo Linen and a custom monogram seal, and export the 2x PNG for press.
-- An executive's client gift: set the atelier to your company, use Antique Gold wax and the North Star motif, and record the WebM unsealing for email.
+- A boutique stationery studio: set ATELIER_NAME to your press, swap the seal motifs for your own house stamps and send sample cards to wholesale buyers.
+- A couple announcing a honeymoon fund: set RECIPIENT_NAME and SENDER_NAME to each other and make VOUCHER_TITLE the trip you are gifting.
+- A small business rewarding clients: set ATELIER_NAME to your company and use the hidden voucher for a credit, tasting or consultation.
+- A family matriarch sending annual greetings: set RECIPIENT_NAME to the household, rewrite the four-line letter and hide a shared dinner voucher on the reverse.
 
 ## FAQ
 
-### How do I personalize the recipient name and message on the Wax-Seal Christmas Letterpress Card?
-The Wax-Seal Christmas Letterpress Card template has a stationery customizer where you set RECIPIENT_NAME for the gold calligraphy, SENDER_NAME for the signature under the holiday letter, and ATELIER_NAME for the press name. You also edit the card headline and a personal letter of up to four lines, plus the secret voucher title and details. Change these in the content file, then rebuild.
+### What does the Wax-Seal Christmas Letterpress Card template actually do when someone opens it?
+The Wax-Seal Christmas Letterpress Card template opens on a dimly lit walnut desk with a gilt-edged letterpress card drawn from a lined envelope and an embossed wax seal ready to press. Recipients crack the seal, unfold the flap, slide the card out, then flip it to reveal the hidden gift voucher. A sealed link starts the full unsealing ritual from the closed envelope.
 
-### How do I send the sealed #gift= link so someone opens the card in suspense mode?
-The Wax-Seal Christmas Letterpress Card template generates a sealed #gift= URL with a copy button and a live Test as Recipient button. Send that link to your recipient. When the page loads with the #gift= parameter present, the card starts in Sealed Envelope mode, so the recipient presses the wax seal, unfolds the flap and draws the card out themselves instead of seeing it already open.
+### How do I send the Wax-Seal Christmas Letterpress Card as a link to one specific person?
+The Wax-Seal Christmas Letterpress Card template generates a sealed #gift= link that encodes your recipient name, sender name, dedication and voucher title. Copy the link from the share panel and send it to your recipient. Opening it starts in sealed-envelope mode so they perform the unsealing themselves, and a Test as Recipient button lets you preview that exact view first.
 
-### Can I export the Christmas card as a printable image or a video of the unsealing?
-Yes. The Wax-Seal Christmas Letterpress Card template exports a high-resolution 2x print-ready PNG of the card front and back, and records a 10-second unsealing ritual video as a WebM file using the browser's MediaRecorder with the wax-crack foley and harp audio synced in. Both exports run from the share and export panel in the page, with no backend involved.
+### Can I change the paper stock, wax color and seal stamp on the Wax-Seal Christmas Letterpress Card?
+The Wax-Seal Christmas Letterpress Card template includes a stationery customizer with four cotton paper stocks, five wax seal colors, five engraved brass stamps and four envelope liners. You can also set the recipient and sender names, the card headline, a personal letter of up to four lines, and the secret voucher title and details before generating your link or export.
 
-### What can I customize on the card besides the names, like paper, wax color and seal motif?
-The Wax-Seal Christmas Letterpress Card template offers four cotton paper stocks, five wax seal colors, five engraved brass seal motifs including a custom monogram, and four envelope liners. Each choice changes the rendered card and envelope on the walnut desk stage. You also set the voucher title and details, so the flippable back ticket matches the gift you are actually giving.
+### Does the Wax-Seal Christmas Letterpress Card template make sound, and can it be muted?
+The Wax-Seal Christmas Letterpress Card template synthesizes its own stationery foley in the browser: a brittle wax snap, a textured cotton paper slide, a card flip whoosh and a gold-stamp thud, plus harp miniatures. A mute toggle sits on the page, and the unsealing video export captures the foley and harp audio in sync with the animation.
 
-### Can I use the Wax-Seal Christmas Letterpress Card for client work or a paid project?
-The Wax-Seal Christmas Letterpress Card is a Pro template, so commercial and client use needs Pro. Pro members see the full prompt, the brief, stack and variables, and get the source code of the demos. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0, but this one is not a free template.
+### Can I export the Wax-Seal Christmas Letterpress Card as a printed card or a video?
+The Wax-Seal Christmas Letterpress Card template exports a high-resolution 2x print-ready PNG of the card front and back, and records a short unsealing ritual as a WebM video with the foley and harp audio included. Both exports use the paper stock, wax color, seal motif and names you have set in the customizer.
 
 ### How do I build a Wax-Seal christmas letterpress card website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add wax-seal-christmas-letterpress-card, replace [ATELIER_NAME], [RECIPIENT_NAME], [SENDER_NAME] and [VOUCHER_TITLE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

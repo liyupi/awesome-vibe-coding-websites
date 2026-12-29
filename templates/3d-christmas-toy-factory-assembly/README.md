@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A toy retailer's holiday campaign: set WORKSHOP_TITLE to your store name, swap the five blueprints for your own product shapes, and point the #gift= link at a product page.
-- A family sending a personalized gift: set RECIPIENT_NAME and SENDER_NAME to your own, write a TOY_NOTE, and dispatch the crate to share the #gift= link with relatives.
-- A creative studio pitching a holiday microsite: keep the conveyor and cameras, replace the marimba audio with your client's jingle, and export the 20-second tour as the pitch reel.
-- A classroom or kids' workshop: slow the belt to 0.5x, rename the stations in the copy, and let children pick paint colors and wrap patterns before exporting the dispatch PNG.
+- A toy shop or gift brand: set WORKSHOP_TITLE to your store name, pick a toy blueprint and paint color per product, and share the #gift= link with each customer.
+- A family holiday card: set RECIPIENT_NAME to each child, SENDER_NAME to the household, and export the dispatch manifest PNG as the card image.
+- A creative studio portfolio piece: keep Follow Custom Crate Cam and the 20-second tour export to show the Three.js conveyor and station animation in a reel.
+- A team holiday greeting: set TOY_NOTE to an internal message, raise belt speed to 2x, and send colleagues the link so each crate carries their name.
 
 ## FAQ
 
-### How does the #gift= link work when I send a custom toy crate to someone?
-The 3D Christmas Toy Factory Assembly template encodes your recipient, sender, workshop title and dispatch note into a #gift= link when you click Craft & Dispatch. Anyone who opens that link sees the same Golden-Tag Gift Crate built on the conveyor line, painted, wrapped and stamped in their name. Nothing is stored on a server; the gift details live in the URL itself, so the link is the gift.
+### What can I change on the 3D Christmas Toy Factory Assembly template before sharing it?
+The 3D Christmas Toy Factory Assembly template exposes four variables: WORKSHOP_TITLE sets the name of the toy assembly floor, RECIPIENT_NAME is the person stamped on the golden-tag gift crate, SENDER_NAME signs the dispatch tag, and TOY_NOTE prints the message on the dispatch certificate. Change those values and the headlines, labels and crate copy follow, so the same conveyor line can be sent to a different person.
 
-### Can I change the recipient name and message on the gift crate?
-Yes. The 3D Christmas Toy Factory Assembly template exposes four variables: WORKSHOP_TITLE for the factory name, RECIPIENT_NAME for the name stamped on the crate, SENDER_NAME for who signs the dispatch tag, and TOY_NOTE for the message printed on the certificate. Set them in the content file and rewrite the surrounding headlines to match, so the whole page reads as one workshop rather than a demo.
+### How does the #gift= link let someone watch their own gift get built?
+When you click Craft & Dispatch, the 3D Christmas Toy Factory Assembly template spawns a glowing golden-tag order on the conveyor line and copies a link carrying the gift state after the #gift= marker. Whoever opens that link sees the Follow Custom Crate Cam track their crate through the craft chute, color spray arch, satin ribbon wrapper and golden wax-stamp press before it slides into the sleigh dispatch bin.
 
-### What can I actually customize on the toys and the assembly line?
-The 3D Christmas Toy Factory Assembly template lets you pick one of five toy blueprints (Steam Train, Nutcracker, Rocking Horse, Starlight Robot, Cozy Bear), choose a paint color, select a wrap pattern, and set belt speed between 0.5x and 2x. Four cameras follow the action, including Follow Custom Crate Cam, which tracks your personalized crate through the craft chute, spray arch, ribbon wrapper and wax-stamp press.
+### Can I export a video or an image from the 3D Christmas Toy Factory Assembly?
+The 3D Christmas Toy Factory Assembly template includes an export panel that records a 20-second factory tour as a WebM file and renders a North Pole dispatch manifest as a PNG. The tour follows the conveyor through all four stations, and the manifest carries the recipient name, sender name and dispatch note, so both work as a shareable gift or a launch asset.
 
-### Can I export a video or image of the toy factory to share?
-The 3D Christmas Toy Factory Assembly template includes an export modal that records a 20-second Factory Tour as a WebM file and saves a 2x North Pole dispatch manifest as a PNG. The dispatch PNG carries the golden tag details for your recipient, so you can send it as a keepsake alongside the #gift= link or post the tour clip on its own.
+### What happens if a visitor's browser cannot run WebGL?
+The 3D Christmas Toy Factory Assembly template ships a Canvas2D fallback that draws the workshop, conveyor and stations when WebGL2 is unavailable, so the line still runs instead of showing a blank viewport. On capable devices the Three.js scene renders the five sculpted toys, the spinning brass pulleys and the wax-stamp spark burst, with the belt speed adjustable from 0.5x to 2x.
 
-### Can I use the 3D Christmas Toy Factory Assembly for a client holiday campaign?
-Commercial and client use of the 3D Christmas Toy Factory Assembly requires Pro. Pro templates show the brief, stack and variables publicly, and Pro members get the full prompt plus the source code of the demos. Free prompts and every DESIGN.md are licensed for personal, non-commercial use only, so a paid client campaign needs the Pro license before you customize and deploy it.
+### Which cameras and sound effects are built into the toy factory scene?
+The 3D Christmas Toy Factory Assembly template offers four cameras: Workshop Isometric Hero, Spray & Wrap Station Close-Up, Follow Custom Crate Cam and Overhead Pulley View. Procedural audio adds a workshop marimba motif, conveyor ticks, enamel spray hiss, wrapper whir, a pneumatic wax-stamp thump and a sleigh dispatch bell, so the line reads as a working machine even without narration.
 
 ### How do I build a 3D christmas toy factory assembly website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add 3d-christmas-toy-factory-assembly, replace [WORKSHOP_TITLE], [RECIPIENT_NAME], [SENDER_NAME] and [TOY_NOTE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A niche perfumery house: set BRAND and CITY to your atelier, replace the 12 botanical notes with your own accords and link the formula card export to your order enquiry.
-- A beauty DTC brand launching a signature scent: use EDITION_NAME for the drop title, set BATCH_CODE per batch and tune the concentration and volume options to your actual SKUs.
-- An experiential retail studio: run the pyramid composer on an in-store screen so shoppers build a formula, then hand them the exported PNG card at the counter.
-- An independent perfumer selling bespoke commissions: keep the four Master Perfumer presets as starting points and rewrite the page copy around your consultation process.
+- A bespoke perfumery studio in your city: set BRAND, CITY and BATCH_CODE, then swap the four preset formulas for your house's signature scents.
+- A fragrance subscription brand: keep the pyramid composer and point the gift-box options at your monthly discovery set, with EDITION_NAME as the scent of the month.
+- A candle or home-fragrance maker: rename the Top, Heart and Base notes to your wax blends and keep the 3D flacon as the hero visual.
+- A beauty DTC launch page: set EDITION_NAME to the new release and use the exported formula card as the shareable asset for social posts.
 
 ## FAQ
 
-### How do I personalize the 3D perfume bottle with my own fragrance name and brand?
-The 3D Bespoke Fragrance Scent Studio template prints your label live onto the fluted glass flacon through a CanvasTexture. Set BRAND to your maison name, EDITION_NAME to the scent title, BATCH_CODE to the engraving sub-line and CITY to your atelier city in the content file; the bottle label, formula card and page copy update together. Visitors can then type their own fragrance name and edition number and see it appear on the 3D bottle as they compose.
+### How does the interactive olfactory pyramid composer in the 3D Bespoke Fragrance Scent Studio work?
+Visitors pick Top, Heart and Base botanical notes on a 3-tier Olfactory Pyramid and set intensity weights for each. The template ships with 12 ingredients, four per tier, and the 3D liquid inside the fluted glass flacon shifts hue and shimmer as the formula changes. A live 5-axis SVG scent radar (Woody, Citrus, Floral, Smoky, Fresh) morphs with every adjustment, and four Master Perfumer preset formulas give people a starting point.
 
-### What do visitors actually do on the olfactory pyramid composer?
-Visitors pick Top, Heart and Base botanical notes with intensity weights across 12 ingredients on the interactive 3-tier Olfactory Pyramid Wheel. Each choice shifts the internal perfume liquid hue and refraction glow in real time and moves a 5-axis SVG scent radar covering Woody, Citrus, Floral, Smoky and Fresh. Four Master Perfumer preset formulas give a starting point, and visitors can then rename the scent and export a 2x Bespoke Formula Card PNG.
+### Can I put my own perfume house name and fragrance title on the 3D bottle label?
+Yes. The parchment bottle label is rendered live onto the 3D flacon, so whatever you set as BRAND, EDITION_NAME, BATCH_CODE and CITY appears engraved on the glass as visitors compose. The default values are Maison Vesper, Oud & Bergamot, NO. 07 · EXTRAIT and Grasse. Change those four variables in the content file and the bottle label, headlines and formula card all follow.
 
-### Can I use this luxury perfume template for a client's fragrance brand?
-The 3D Bespoke Fragrance Scent Studio is a Pro template, so commercial and client work is covered. Pro members see the full prompt, the stack and variables publicly listed on the page, and the source code of the demos comes with Pro. Free template prompts and every DESIGN.md are licensed for personal, non-commercial use only, so a paid client build needs Pro access.
+### What does the Bespoke Formula Card PNG export include, and does it need an internet connection?
+The 3D Bespoke Fragrance Scent Studio exports a 2x high-DPI Bespoke Formula & 3D Flacon Card PNG entirely offline. The card combines a captured render of the 3D flacon, the chosen Top, Heart and Base notes with their weights, the 5-axis scent radar chart and a custom batch stamp. There is no backend, no server code and no external API, so the export runs in the browser on the visitor's device.
 
-### How do I change the concentration, bottle size and gift-box pricing?
-Concentration (Eau de Toilette, Eau de Parfum and Extrait), volume (50ml and 100ml) and the gift-box options sit with the brand variables and the 12 botanical ingredients in the template's content file. Edit those entries to match your own product line and prices; the toggles on the page and the exported formula card read from the same values. The template ships with no backend or external APIs, so pricing stays a static list you control.
+### Can I use the 3D Bespoke Fragrance Scent Studio for a client's perfume brand?
+The full prompt and the source code of the 3D Bespoke Fragrance Scent Studio demos are available to Pro members, and commercial or client use requires Pro. Free templates on VibeFather, and every DESIGN.md, are licensed for personal, non-commercial use only. The page shows the brief, stack and variables publicly so you can judge whether the template fits before upgrading.
 
-### Can Claude Code or Codex build this Three.js perfume site from the prompt?
-Both live demos of the 3D Bespoke Fragrance Scent Studio were built from the same published prompt: Maison Vesper — Atelier No. 07 by Claude Fable 5.2 in Claude Code, and Sora Parfums — Kyoto Hinoki Lab by GPT-6.3 Astra in Codex. You can run the prompt in any of the supported AI coding agents, including Cursor, Windsurf and Gemini CLI, then adjust the brand variables and the four preset formulas.
+### Does the 3D Bespoke Fragrance Scent Studio handle concentration, bottle size and gift-box pricing?
+The 3D Bespoke Fragrance Scent Studio lets visitors toggle concentration between Eau de Toilette, Eau de Parfum and Extrait 30%, and choose a 50ml or 100ml bottle, with luxury gift-box options priced live alongside the selection. The chosen concentration is printed on the 3D bottle label and carried into the exported formula card. All pricing lives in the content file, so you can set your own figures.
 
 ### How do I build a 3D bespoke fragrance scent studio website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add 3d-bespoke-fragrance-scent-studio, replace [BRAND], [EDITION_NAME], [BATCH_CODE] and [CITY] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

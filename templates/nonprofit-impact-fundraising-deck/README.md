@@ -12,7 +12,7 @@ An 11-slide warm documentary annual impact and donor fundraising presentation de
 |---|---|
 | Category | [Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) |
 | Site type | [Slide Deck](../../types/slides.md), [Landing Page](../../types/landing-page.md) |
-| Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md), Organic |
+| Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md), [Organic](../../styles/organic.md) |
 | Effects | Micro-interactions, Custom SVG |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |

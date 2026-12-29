@@ -49,27 +49,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A botanical garden or plant shop: set CONSERVATORY_NAME to your glasshouse, swap the five specimen cards for your stock, and point the #gift= herbarium link at a plant care page.
-- A wedding or event venue: set RECIPIENT to the couple, write BOTANICAL_NOTE as your date line, and export the 20-second film as a save-the-date preview.
-- An interior or landscape design studio: rename the cameras to project views, replace the specimen pins with your planting palette, and export specimen plates as portfolio sheets.
-- A fragrance or skincare brand: set the conservatory name to your collection, retitle the climate states after scent moods, and export the 2x specimen plate as a launch visual.
+- A botanical garden or plant nursery: set CONSERVATORY_NAME to your garden, replace the five specimen cards with your own plants and Latin names, and point the #gift= link at your mailing list.
+- An interior or landscape design studio: keep the four cameras as project views, swap the botanical note for a client dedication, and export the 2x specimen plate as a portfolio keepsake.
+- A wedding or anniversary gift: set RECIPIENT to the couple, write a personal BOTANICAL_NOTE, and share the #gift= link so the dedication travels with the scene.
+- A plant-care brand launch: change the climate states to product moods, label the mist and rain sliders after your care range, and export the 20-second film as a launch clip.
 
 ## FAQ
 
 ### What can visitors actually do inside the 3D Victorian Glasshouse Conservatory?
-Visitors step into a full-viewport Three.js Victorian atrium with ribbed white-iron arches, a limestone fountain, and procedural monstera, ferns, and white orchids. They switch between Sunlit Morning, Misty Rain, Golden Dusk, and Moonlit Frost, press Mist Glasshouse! for humidity plumes, move through four cameras, click five specimen pins for herbarium care cards, and export a 2x specimen plate PNG or 20-second film.
+Visitors step into a full-viewport Three.js glasshouse with ribbed white-iron arches, slanting sunbeams, a rippling limestone fountain and procedural monstera, ferns and white orchids. They can switch between Sunlit Morning, Misty Rain, Golden Dusk and Moonlit Frost, press Mist Glasshouse to release drifting humidity plumes, adjust the Glass Rain and Sunbeam Warmth sliders, and glide between four cameras: Atrium Hero, Orchid Bench, Glass Vault and Fountain Macro.
 
-### How do I change the conservatory name and dedication on the glasshouse?
-The 3D Victorian Glasshouse Conservatory template uses three text variables: CONSERVATORY_NAME for the engraved header and specimen plate, RECIPIENT for the brass plaque and herbarium plate, and BOTANICAL_NOTE for the line printed on the exported plate. Set them in your content file, then rewrite every headline and label for the default values so the copy stays consistent.
+### How do the interactive botanical specimen pins work?
+The conservatory includes five clickable botanical specimens. Clicking a pin smoothly moves the camera to that plant and opens an editorial herbarium card with its Latin name, origin, and humidity and light care notes. The same specimen data feeds the exported plate, so the Latin names and care notes you read on screen are the ones printed on the keepsake.
 
-### Can I use the Victorian glasshouse template for a client project or commercial launch?
-Commercial and client use of the 3D Victorian Glasshouse Conservatory requires Pro. Free templates on VibeFather cover personal, non-commercial use under CC BY-NC 4.0, and every DESIGN.md is free to read, but this glasshouse is a Pro template: its brief, stack, and variables are public while the full prompt and demo source code come with Pro membership.
+### Can the glasshouse play sound and export a keepsake image or video?
+Yes. The template synthesises rain on glass, fountain trickle, mist hiss and distant birdsong with Web Audio, so no audio files are needed. It also exports a 2x botanical specimen plate as a PNG and a 20-second film as a .webm, and the #gift= link in the URL encodes the herbarium state so a dedication can be shared as a link.
 
-### What sound and export features does the glasshouse template include?
-The 3D Victorian Glasshouse Conservatory generates procedural Web Audio for rain on glass, fountain trickle, mist hiss, and distant birdsong, so no audio files are needed. It also exports a 2x botanical specimen plate PNG and a 20-second WebM film, and supports a #gift= herbarium link that carries a shared specimen state into the scene.
+### How do I personalise the conservatory name and dedication for a gift?
+The prompt exposes three text variables: CONSERVATORY_NAME, engraved on the header and specimen plate; RECIPIENT, printed on the brass plaque and herbarium plate; and BOTANICAL_NOTE, printed on the exported plate. Set them to your own values, then rewrite the headlines, paragraphs and labels to match, keeping the same length, tone and structure.
 
-### How do I add my own plant specimens to the 3D conservatory?
-The 3D Victorian Glasshouse Conservatory ships with five interactive taxonomy pins, each opening an editorial herbarium card with Latin name, origin, humidity, and light care. To add your own, extend the specimen data in the template's content and specimen modules, then position a matching 3D botanical near its pin so the camera focus and card stay aligned.
+### What is a good use for the 3D Victorian Glasshouse Conservatory beyond a personal gift?
+The conservatory suits designers, landscape studios and plant retailers who want a serene daylight showpiece. Use the specimen cards as a plant catalogue, the climate states to show how a space feels at different times, and the exported specimen plate as a shareable keepsake or product card. The template is a single page with no backend, so it can be hosted as static files.
 
 ### How do I build a 3D victorian glasshouse conservatory website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add 3d-victorian-glasshouse-conservatory, replace [CONSERVATORY_NAME], [RECIPIENT] and [BOTANICAL_NOTE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.

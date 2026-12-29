@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A landscape architecture practice: keep the courtyard canvas, set BRAND and CITY, and swap the concrete commissions for gardens, terraces and public parks with planting palettes in the monograph drawer.
-- A bespoke property developer: use the commission inquiry modal as a project enquiry form and rewrite the six plates as completed residences with floor areas and structural systems.
-- An interior design studio: set TAGLINE to your material-led thesis and replace the material swatches in each drawer with your own stone, timber and bronze samples.
-- A cultural building curator: filter the typology tabs to Cultural and Civic, then rewrite the practice index around exhibition halls, pavilions and museum commissions.
+- A landscape architecture studio: set BRAND to your practice and swap the six building plates for gardens, courtyards and public parks, keeping the sun slider and monograph drawer.
+- A bespoke property developer: keep the courtyard elevation and Daylight / Dusk switch, replace the commissions with completed residences and point the inquiry modal at your sales team.
+- A cultural building curator: use the typology filter for museums and pavilions, and rewrite the studio honors and commission phases to describe your exhibition and commissioning process.
+- A solo architect starting a practice: set CITY and EMAIL to your own, cut the project plates to your first built works and let the commission modal collect inquiries.
 
 ## FAQ
 
-### How does the solar shadow courtyard canvas on the Monolithic Architecture Studio Website work?
-The Monolithic Architecture Studio Website opens with a procedural architectural courtyard elevation drawn in Canvas2D, showing cantilevered board-formed concrete and timber volumes around reflecting water. Visitors drag a sun slider that moves the solar azimuth from dawn to dusk, and the cast shadows redraw in real time across the facades. The canvas respects reduced-motion settings and needs no external APIs or images.
+### What is the interactive courtyard elevation and Daylight/Dusk switch on the Monolithic Architecture Studio Website?
+The Monolithic Architecture Studio Website opens with a procedural courtyard elevation drawn on canvas. Visitors move a sun slider from daylight to dusk and cast shadows sweep across the cantilevered concrete and timber volumes, with warm window glow appearing at dusk. A separate Daylight / Dusk switch changes the mood of every architectural project plate across the site.
 
-### What is the Daylight and Dusk switch on the Monolithic Architecture Studio Website?
-The Monolithic Architecture Studio Website includes a global Daylight / Dusk toggle that changes the mood of every architectural plate on the site, not just the hero. Switching to Dusk warms the palette and adds subtle interior window glow to the project facades. It sits alongside the hero sun slider, so visitors can compare the whole portfolio in two lighting states.
+### Can I use the Monolithic Architecture Studio Website for a client project?
+The Monolithic Architecture Studio Website is a Pro template, so commercial and client use is covered. The brief, stack and variables are shown publicly, while the full prompt and the demo source code come with Pro membership. You can swap the practice name, city, tagline and email for your client's studio.
 
-### What does the Project Monograph Drawer include on the Monolithic Architecture Studio Website?
-Each of the 6 project plates on the Monolithic Architecture Studio Website opens an expandable Project Monograph Drawer. The drawer holds orthographic SVG floorplans and longitudinal cross-sections, structural spans, gross floor area in m², the structural system, and a materials palette with swatches. It reads like a printed architecture monograph rather than a photo gallery, and the commission inquiry modal links from the same project.
+### What can I change first to make the Monolithic Architecture Studio Website my own?
+Start with the four variables: set BRAND to your practice name, CITY to your studio's headquarters, TAGLINE to your architectural thesis and EMAIL to your inquiry address. Then replace the six sample commissions, their floorplans, cross-sections and material palettes with your own built work, and update the studio honors and commission phases.
 
-### Can I use the Monolithic Architecture Studio Website template for a client's architecture practice?
-Commercial and client use of the Monolithic Architecture Studio Website requires Pro, and Pro also includes the full prompt and the source code of the demos. Free prompts and every DESIGN.md on VibeFather are licensed for personal, non-commercial use only. For a client studio site, set the BRAND, CITY, TAGLINE and EMAIL variables and rewrite the six fictional commissions to match the practice's real work.
+### How does the project monograph drawer work on the Monolithic Architecture Studio Website?
+Each of the six project plates on the Monolithic Architecture Studio Website opens an expandable monograph drawer. The drawer shows an orthographic floorplan, a longitudinal cross-section, structural spans and material swatches, so a visitor can study the building the way they would in a printed book. Projects can also be filtered by typology: cultural, residential, civic or pavilion.
 
-### How do I change the studio name, city and commissions in the Monolithic Architecture Studio Website?
-The Monolithic Architecture Studio Website keeps its content in one content file, with brand variables for BRAND, CITY, TAGLINE and EMAIL plus the six fictional architectural commissions, studio honors and commission phases. Set BRAND to your practice name, CITY to the studio headquarters, TAGLINE to your architectural thesis and EMAIL to the inquiry address, then replace each commission's coordinates, floor area, structural system, materials and floorplan drawings with your own projects.
+### How do I host the Monolithic Architecture Studio Website after building it?
+The Monolithic Architecture Studio Website builds to static files with no backend and no external APIs, so it can be hosted on any static host. The build uses relative asset paths, which means it resolves cleanly from a subfolder as well as a root domain. Fonts are bundled with the build rather than loaded from a third-party service.
 
 ### How do I build a monolithic architecture studio website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add monolithic-architecture-studio-website, replace [BRAND], [CITY], [TAGLINE] and [EMAIL] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

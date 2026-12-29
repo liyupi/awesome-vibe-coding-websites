@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A boutique florist taking holiday orders: set ATELIER_NAME to the shop, use the four florist presets as bundle options, and share each finished #gift= link with the customer.
-- An interior designer sending client gifts: set HOUSE_NUMBER to the client's address, embroider RIBBON_MOTTO with their family name, and export the 2x portrait PNG as a printed card.
-- A wedding or events studio: switch to Parisian Cream and Morning Frost for a lighter look, place velvet bows and cotton bolls symmetrically, and use the .webm reel in a proposal.
-- A heritage hotel or members club: set the brass plaque to the building number, choose Hunter Pine and Candlelit Eve, and link the doorway from the seasonal greetings page.
+- A boutique florist: set ATELIER_NAME to your shop, RIBBON_MOTTO to your seasonal offer and HOUSE_NUMBER to your street address, then share the #gift= link as a holiday card.
+- A wedding or event planner: use the ribbon motto for the couple's names, SENDER_NAME for the signature and export the 2x doorway portrait PNG as a save-the-date.
+- A heritage homeware or candle brand: switch the door finish and lighting mood to match your palette, then export the .webm showcase reel for a product launch page.
+- A personal gift sender: set RIBBON_MOTTO and SENDER_NAME for one recipient, arrange the eight botanicals with Symmetry Mirror Mode and send the #gift= link instead of a paper card.
 
 ## FAQ
 
-### How do I customize the 3D Botanical Christmas Wreath Atelier for my own flower studio?
-The 3D Botanical Christmas Wreath Atelier uses four variables: set ATELIER_NAME to your studio name, HOUSE_NUMBER to the brass plaque above the wreath, RIBBON_MOTTO to the gold calligraphy on the velvet ribbon tails, and SENDER_NAME to the signature on the door-knock greeting card. Change all four in the content file, then rewrite every headline and paragraph that mentions the defaults so the copy matches your studio.
+### How do I add a custom greeting and sender name to the wreath ribbon in the 3D Botanical Christmas Wreath Atelier?
+The 3D Botanical Christmas Wreath Atelier takes the greeting from the RIBBON_MOTTO variable, which is embroidered in gold calligraphy along the flowing velvet ribbon tails, and the greeting card revealed by the brass door-knocker is signed with SENDER_NAME. Set both in the content file, alongside ATELIER_NAME and HOUSE_NUMBER for the studio title and brass plaque, so every headline and card matches your own gift.
 
-### What can I actually place on the wreath in this template?
-The 3D Botanical Christmas Wreath Atelier starts with a thick procedural noble-fir ring of instanced needles, frosted eucalyptus and warm micro-LED wire. You click around the ring to add, remove or reposition eight botanicals: dried blood orange, cinnamon bundle, gilded pinecone, holly berry sprig, velvet bow, antique brass bell, star anise and frosted cotton boll. Undo and Symmetry Mirror Mode help you balance the arrangement, and four Master Florist presets give you a starting point.
+### Can I share the wreath I decorated with someone else as a link?
+Yes. The 3D Botanical Christmas Wreath Atelier encodes every placed botanical, the chosen door finish, the lighting mood and the ribbon motto into a #gift= URL. Send that link to a friend and they open your exact doorway, can tap the 3D brass door-knocker to hear the oak knock and read your holiday card, and can export their own portrait PNG or animated .webm reel of the wreath.
 
-### Can I send someone a link to the wreath I designed?
-Yes. The 3D Botanical Christmas Wreath Atelier encodes every placed botanical, the door finish, the lighting mood and the ribbon motto into a shareable #gift= URL. Whoever opens that link sees your exact doorway and wreath, can tap the 3D brass door-knocker to reveal the greeting card signed with SENDER_NAME, and can download a 2x editorial doorway portrait PNG or a showcase .webm reel.
+### What can I actually place on the wreath, and how do I control it?
+The 3D Botanical Christmas Wreath Atelier lets you click directly on the wreath ring to add, remove or reposition eight botanicals: dried blood orange, cinnamon bundle, gilded pinecone, holly berry sprig, velvet bow, antique brass bell, star anise and frosted cotton boll. Undo and Symmetry Mirror Mode help you balance the arrangement, and four florist presets (English Heritage, Nordic Frosted, Spiced Citrus, Velvet Candlelight) give you a starting point.
 
-### How do the door finishes and lighting moods change the scene?
-The 3D Botanical Christmas Wreath Atelier lets you switch the heritage door between Georgian Navy, Parisian Cream, Hunter Pine and Alpine Cedar, and toggle three lighting moods: Morning Frost for bright editorial daylight, Golden Afternoon, and Candlelit Eve, which ignites the lantern sconces and wreath micro-LEDs. The scene opens on Golden Afternoon with the Georgian Navy door and the English Heritage wreath already arranged.
+### Can I use the 3D Botanical Christmas Wreath Atelier for a client project or a shop?
+The 3D Botanical Christmas Wreath Atelier is a Pro template, so commercial and client use is covered. Pro members see the full prompt and get the demo source code, which makes it practical to rebrand for a florist, gift shop or interior studio. Free templates on VibeFather are for personal, non-commercial use only; check the licence before publishing a client site.
 
-### What do I need to change before using this wreath template for a client gift campaign?
-Start with the four variables so the atelier name, house number, ribbon motto and sender signature belong to your client, then rework the default Kensington Florist copy in the content file. Pick a default door finish and lighting mood that match the brand, and test the #gift= link and PNG and .webm exports before sending. Commercial and client use of the 3D Botanical Christmas Wreath Atelier requires Pro.
+### What should I change first to make the wreath atelier look like my own studio?
+Start with the four variables: ATELIER_NAME for the studio title, HOUSE_NUMBER for the engraved brass plaque, RIBBON_MOTTO for the embroidered ribbon text and SENDER_NAME for the greeting card signature. Then pick the door finish (Georgian Navy, Parisian Cream, Hunter Pine or Alpine Cedar) and the lighting mood, Morning Frost, Golden Afternoon or Candlelit Eve, that suits your brand before touching anything else.
 
 ### How do I build a 3D botanical christmas wreath atelier website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add 3d-botanical-christmas-wreath-atelier, replace [ATELIER_NAME], [RIBBON_MOTTO], [SENDER_NAME] and [HOUSE_NUMBER] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

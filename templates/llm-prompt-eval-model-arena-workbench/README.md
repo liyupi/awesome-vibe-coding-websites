@@ -11,7 +11,7 @@ A crisp Swiss-editorial light-mode AI engineering evaluation workbench dressed i
 | | |
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
-| Site type | [Dashboard](../../types/dashboard.md), [WebApp](../../types/webapp.md) |
+| Site type | [Dashboard](../../types/dashboard.md), [Web App](../../types/web-app.md) |
 | Style | [Minimal](../../styles/minimal.md), [Editorial](../../styles/editorial.md), [Swiss](../../styles/swiss.md) |
 | Effects | Data Viz, Interactive Table, Drawer |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
@@ -51,27 +51,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- An AI platform team: set [BRAND] to your internal eval console name and [EXPERIMENT_ID] to the router prompt run you are shipping, then swap the sample suites for your own rubrics.
-- A prompt research group: replace the four synthetic models with the ones you test, and point the Pareto plot at your real latency and cost-per-1M-token numbers.
-- A B2B SaaS engineering lead: use [PASS_DELTA] to show the regression or lift from the last prompt release, and keep the JSON diff drawer for audit reviews.
-- An AI product manager: rename the suites to the flows you care about, such as support triage or invoice extraction, and export CSV reports for release sign-off.
+- An internal ML platform team: set the workbench name to your platform, the run ID to your current prompt release, and the suite pill to your graded case count.
+- A prompt engineering consultancy: rename the export prefix to the client, replace the benchmark model names with the ones you evaluate, and keep the CSV report as the deliverable.
+- An AI product team reviewing a routing change: set the pass delta callout to your own lift figure and rewrite the suite filters to match your evaluation categories.
+- A developer tools startup shipping an eval dashboard: swap the rubric matrix copy for your own scoring criteria and adjust the Pareto plot labels to your latency and cost units.
 
 ## FAQ
 
-### What can I actually do in the LLM Prompt Eval Model Arena Workbench?
-The LLM Prompt Eval Model Arena Workbench is a single-page evaluation console. You filter evaluation suites such as Tool Calling, SQL Accuracy, Safety Refusal and Structured JSON, read a per-case rubric matrix of Pass, Warn and Fail cells, click any cell to open a JSON Schema and Token Diff drawer, and use the SVG Latency vs Cost-per-1M-Tokens Pareto scatter plot with a quality-threshold slider. A simulated re-run sweep animates a progress bar, and reports export as CSV or JSON.
+### What does the LLM Prompt Eval Model Arena Workbench actually show?
+The LLM Prompt Eval Model Arena Workbench is a single-page evaluation console that scores prompt versions side by side across benchmark models. It includes a per-case rubric matrix with Pass, Warn and Fail cells, a JSON and token diff drawer for any cell you click, a latency versus cost-per-1M-tokens scatter plot with a quality-threshold slider, a simulated re-run sweep, and CSV or JSON export of the report.
 
-### How do I set up the workbench for my own prompt experiment?
-Fill in the five variables in the prompt before you hand it to your coding agent. Set [BRAND] to your eval product name, [BRAND_SLUG] to the lowercase prefix used in exported filenames, [EXPERIMENT_ID] to your run identifier, [SUITE_COUNT] to your coverage badge text and [PASS_DELTA] to the headline lift. The default copy uses BenchGrid, benchgrid, exp_router_v32, 96 Graded Cases · 4 Models and +5.8% Rubric Pass vs v3.1, so rewrite every headline and label to match your values.
+### Can I export the evaluation results to CSV or JSON for a report?
+Yes. The LLM Prompt Eval Model Arena Workbench downloads a real CSV or JSON evaluation report from the browser, named from the export prefix and the active run ID, so the default build produces files starting with benchgrid and exp_router_v32. No backend is involved, so the export works from the static build and can be attached to a review or audit record.
 
-### Does the workbench connect to a real evaluation backend or API?
-No. The LLM Prompt Eval Model Arena Workbench is a static front end built with Vite, React, TypeScript and Tailwind CSS, with no backend, server code or external APIs. The four benchmark models (Helios-70B, Stratos-Mini, Kestrel-Code, Boreal-Pro) and the re-run sweep are simulated in the browser. To show your own results, replace the sample evaluation data in the content file with your real run output, keeping the same shape.
+### Which variables do I change to make this eval console my own?
+The LLM Prompt Eval Model Arena Workbench exposes a short set of variables: the workbench name, a lowercase export filename prefix, the active run ID shown in monospace, the suite size pill, and the headline pass delta callout. Changing those five and rewriting the surrounding copy is enough to present your own experiment without touching the layout, colors or type.
 
-### Can I use the LLM Prompt Eval Model Arena Workbench for client or commercial work?
-Commercial and client use of the LLM Prompt Eval Model Arena Workbench needs Pro. The template is a Pro template: its brief, stack and variables are public, the full prompt is available to Pro members, and the source code of the demo comes with Pro. Free templates' prompts and every DESIGN.md are licensed CC BY-NC 4.0 for personal, non-commercial use only.
+### Does the workbench connect to a real model evaluation API?
+No. The LLM Prompt Eval Model Arena Workbench is a front-end console built on React with Tailwind CSS and no server code or external APIs. The benchmark models, rubric scores and re-run sweep are sample data, so the site is meant to be pointed at your own results by editing the content rather than by wiring up live inference calls.
 
-### How do I export the evaluation results as CSV or JSON?
-The LLM Prompt Eval Model Arena Workbench performs genuine client-side CSV and JSON downloads, named with your [BRAND_SLUG] prefix and [EXPERIMENT_ID], for example benchgrid-exp_router_v32.csv. The export uses whatever is in the current evaluation data, so update your content file first if you want your own cases and scores in the report. No server or account is involved in the download.
+### What do I need to run the LLM Prompt Eval Model Arena Workbench for a client project?
+Commercial and client use of the LLM Prompt Eval Model Arena Workbench requires Pro, which gives you the full prompt and the source code of the demo. The template is a Pro template, so its brief, stack and variables are visible publicly, but you need Pro membership before you build and hand an evaluation console to a client.
 
 ### How do I build a LLM prompt eval model arena workbench website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add llm-prompt-eval-model-arena-workbench, replace [BRAND], [BRAND_SLUG], [EXPERIMENT_ID] and [SUITE_COUNT] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.

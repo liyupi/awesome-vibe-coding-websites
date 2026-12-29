@@ -50,27 +50,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A hardware release lead: set [PROGRAM_NAME] to your EVT-to-MP program, replace the sample workstreams with your build phases and keep the capacity heatmap for factory and test engineers.
-- An agency producer: use [BRAND] for your studio name, load client campaign workstreams, and export the CSV schedule to share milestones with stakeholders.
-- A startup founder: set [TEAM_LABEL] to your engineering group, trim the pre-loaded tasks to your launch scope and switch to the Milestone Tracker view for board updates.
-- A technical program manager: keep the Baseline Variance ghosts on, set [HORIZON] to your quarter and use Auto-Level Conflicts to rebalance over-allocated engineers.
+- A software release lead: set the planner name and program to your launch, replace the pre-loaded tasks with your workstreams, and set the horizon to your sprint count.
+- A hardware program manager: use the EVT-to-MP roadmap as the starting point, rename workstreams to your build phases, and keep the baseline ghosts to track schedule slip.
+- An agency producer planning several client projects: set the team label to your studio, load your own tasks, and export the CSV for weekly status reports.
+- A startup founder running one product roadmap: rename the program to your release, trim the task list to your team, and use the heatmap to catch over-allocation before it happens.
 
 ## FAQ
 
-### How does the drag-and-drop Gantt chart in the Interactive Gantt Resource Planner template work?
-The Interactive Gantt Resource Planner template lets managers drag task bars horizontally to reschedule them and drag either edge to change a task's duration, snapping to whole days on a Day, Week, Sprint or Quarter timeline. Dependency connectors update live as bars move, and downstream tasks cascade automatically. Clicking a bar opens an inspector drawer for progress, assignee, effort hours per day, status and predecessor dependencies.
+### How does the critical path get recalculated when I drag a task bar?
+The Interactive Gantt Resource Planner runs a real Critical Path Method pass with forward and backward scheduling over the dependency graph. Drag a bar or resize its edges, snap to whole days, and the planner recomputes early and late start and finish, total float, and which tasks sit on the crimson critical path, then cascades downstream finish-to-start tasks instantly. Editing a dependency that would create a loop is flagged rather than applied.
 
-### How does the Critical Path calculation work in this Gantt planner template?
-The Interactive Gantt Resource Planner template runs a real Critical Path Method engine: a forward and backward topological pass computes early start and finish, late start and finish, total float and the critical task set. Critical tasks are highlighted in vermilion on the Gantt. Editing a dependency triggers cycle detection, and the critical path recalculates instantly whenever you move or resize a bar.
+### How do I spot an over-allocated team member in the capacity heatmap?
+The Interactive Gantt Resource Planner computes weekly utilization per person against a 40-hour week and shows it in the Team Workload and Capacity Heatmap below the Gantt. Anyone loaded above 100% is flagged in amber or crimson for that week, so you can see the conflict while you reschedule. The Auto-Level Conflicts action proposes a rebalanced arrangement, and the Full Workload Matrix view shows every person across the horizon.
 
-### Can the Interactive Gantt Resource Planner template flag team members who are over-allocated?
-Yes. The Interactive Gantt Resource Planner template includes a Team Workload and Capacity Heatmap synchronized with the Gantt, using a 40-hour weekly capacity per person. Anyone loaded above 100 percent is flagged in amber or crimson, and you can switch to a full Workload Matrix view to see weekly utilization per person across the program, then use Auto-Level Conflicts to redistribute work.
+### Can I export the schedule as a PDF, SVG or CSV for a stakeholder review?
+The Interactive Gantt Resource Planner exports offline with no backend: a standalone Gantt SVG, a high-DPI PNG, a CSV of tasks and resource assignments, and a JSON project save you can reload later. A landscape print stylesheet produces an executive schedule PDF straight from the browser print dialog. Use the CSV when someone needs to filter the task table, and the SVG or PNG when the schedule goes into a deck.
 
-### What can I export from the Interactive Gantt Resource Planner template?
-The Interactive Gantt Resource Planner template exports a standalone SVG Gantt, a high-DPI PNG rendered on canvas, a CSV task and resource schedule, and a JSON project file you can reload later. A landscape print stylesheet produces an executive schedule PDF from the browser. Exports are generated offline, so the SVG and PNG keep their bars, connectors and labels without needing a server.
+### What can I change in the Interactive Gantt Resource Planner prompt for my own program?
+The prompt exposes five variables: the planner name, the default program name, the team label in the header, the schedule horizon label, and whether the footer credit appears. The three pre-loaded roadmaps (Platform v2.0 Launch, Mobile Architecture Rewrite, and the Hardware EVT-to-MP Program) are sample content you replace with your own workstreams. All copy lives in one content file, so swapping programs does not touch layout, colors or motion.
 
-### Can I use the Interactive Gantt Resource Planner template for client project schedules?
-Commercial and client use of the Interactive Gantt Resource Planner template needs Pro, since free prompts and DESIGN.md files are licensed for personal, non-commercial use only. Pro members get the full prompt and the demo source code, so an agency producer can rebrand the planner for client roadmaps. The template ships with three pre-loaded programs you can replace with your own workstreams and tasks.
+### Does the planner use real calendar dates, and can I use it for client projects?
+The Interactive Gantt Resource Planner schedules in relative coordinates only: Day D01 to D100, Week W01 to W20, and Sprint S01 to S10, with no calendar dates anywhere. That suits programs described by sprint or phase rather than fixed dates. Commercial and client use requires VibeFather Pro, which includes the full prompt and the demo source code; the brief, stack and variables are public on the template page.
 
 ### How do I build an interactive gantt resource planner website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add interactive-gantt-resource-planner, replace [BRAND], [PROGRAM_NAME], [TEAM_LABEL] and [HORIZON] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.

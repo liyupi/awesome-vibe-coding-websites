@@ -50,27 +50,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A short film studio: set the district title and cinema credit to your label, pick a camera and grade, then export the 20-second WebM as a title sequence.
-- A music producer releasing a night-themed track: retitle the hero neon sign with the track name and export a 2x poster PNG for cover art.
-- A game environment artist: use the five cinema cameras and three color grades as mood boards for a rain-soaked city level before modelling.
-- An exhibition or gallery: set the district title to the show name and loop the diorama plinth view on a screen beside the printed posters.
+- A film studio or director: set the district title and film credit to your studio name, then export the 20-second WebM as a title card or reel opener.
+- A boutique tea or noodle brand: put your shop name on the hero neon sign, set the tram marquee to your street, and use the poster export for social posts.
+- A music producer or lo-fi artist: keep the rain and tram-bell ambience, set the district title to your release name, and record the film as a visual backdrop.
+- A game or environment artist: use the five cinema cameras and three color grades as reference shots, then export poster PNGs for a mood board.
 
 ## FAQ
 
-### Can I change the glowing neon sign and the tram text on the 3D Neon Kowloon Diorama Cinema?
-Yes. The 3D Neon Kowloon Diorama Cinema prompt defines a hero neon sign, a tram destination marquee, a district title and a cinema credit as its variables, defaulting to "金龍夜茶 · JADE TEA", "04 · HARBOR LOOP", "Jade Alley 19" and "Atelier Neon". The hero sign is also editable in real time from the neon sign drawer, so you can type new wording and watch the tube flicker update in the scene.
+### Can I put my own shop name on the glowing neon sign and on the tram?
+Yes. The 3D Neon Kowloon Diorama Cinema template has an Edit Neon Sign control that changes the centerpiece sign text live, so you can type your own lettering and watch the tube flicker update in the scene. The tram marquee and the district title are separate settings, so you can set the tram destination and the district name to your own wording before you export.
 
-### How do I export a short film or a poster from the 3D Neon Kowloon Diorama Cinema?
-The 3D Neon Kowloon Diorama Cinema includes built-in exporters: one renders a 20-second, 60 frames per second WebM clip of the current scene, and the other saves a 2x cinema poster PNG with your cinema credit printed on it. Both run in the browser with no backend, so you pick a camera angle and color grade, then export.
+### How do I export a short film or a poster from the neon cityscape?
+The 3D Neon Kowloon Diorama Cinema template includes a director reel that records a 20-second 60fps WebM film from the current camera angle and color grade, plus a 2x cinema poster PNG. Choose one of the five cameras such as Neon Alley Canyon or Tram Upper Deck POV, pick a grade, then export. The film credit you set is printed on the poster.
 
-### What camera angles and color grades does the neon cityscape diorama offer?
-The 3D Neon Kowloon Diorama Cinema ships with five cinema cameras: Neon Alley Canyon, Tram Upper Deck POV, Wet Asphalt Low, Diorama Plinth View and Rooftop Rain Drone. Three color grades sit alongside them: Midnight Jade & Crimson, Amber Typhoon and Electric Cyan. The scene opens in Neon Alley Canyon under Midnight Jade & Crimson, and you can switch either at any time.
+### What happens if my browser or device does not support WebGL2?
+When WebGL2 is unavailable, the 3D Neon Kowloon Diorama Cinema template shows an illustrated Canvas2D fallback instead of the full 3D scene, so the page still renders something rather than a blank screen. The fallback keeps the neon mood but does not include the interactive camera sweeps, rain controls or film export.
 
-### Does the neon diorama have rain sound, and can I adjust the rain and fog?
-The 3D Neon Kowloon Diorama Cinema generates its ambience in the browser with Web Audio: filtered pink-noise steady rain, a distant metallic tram bell and nocturnal synth chords. Live controls for Rain, Fog and Neon Flicker let you tune the atmosphere, and the rain is drawn as more than a thousand instanced slanted streaks with puddle ripples on the wet street.
+### How do I change the color palette, rain and fog in the neon diorama?
+The 3D Neon Kowloon Diorama Cinema template ships three color grades: Midnight Jade & Crimson, Amber Typhoon and Electric Cyan. Director controls let you adjust rain, fog and neon flicker intensity, and the rain and tram-bell audio can be tuned. The scene opens in Neon Alley Canyon under Midnight Jade & Crimson, so switching grades is the fastest way to restyle it.
 
-### What happens if my browser does not support WebGL2 for the 3D neon city?
-The 3D Neon Kowloon Diorama Cinema prompt asks for an illustrated Canvas2D fallback when WebGL2 is unavailable, so visitors on that setup still see a neon cityscape rather than an empty frame. The full Three.js scene, the five cinema cameras and the WebM and poster exporters need WebGL2, so check the fallback on a device you expect to support.
+### Can I use the 3D Neon Kowloon Diorama Cinema template for client work or a commercial project?
+The 3D Neon Kowloon Diorama Cinema template is a Pro template, so commercial and client use is covered by Pro membership. Pro members see the full prompt, stack and variables, and the demo source code comes with Pro. Free prompts and DESIGN.md files on VibeFather are licensed for personal, non-commercial use only.
 
 ### How do I build a 3D neon kowloon diorama cinema website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add 3d-neon-kowloon-diorama-cinema, replace [DISTRICT_NAME], [HERO_NEON_SIGN], [TRAM_ROUTE] and [CINEMA_CREDIT] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.

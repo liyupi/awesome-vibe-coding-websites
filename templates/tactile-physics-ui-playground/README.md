@@ -2,7 +2,7 @@
 
 > 16 playable spring-physics UI widgets with live stiffness/damping solver, impulse curve graph, mechanical audio & code copy.
 
-<a href="https://vibefather.ai/templates/tactile-physics-ui-playground?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/tactile-physics-ui-playground/84e2ea3b-13f9-4ff2-839d-bfa7bde97c79/webp.44c81e5929.webp" width="100%" alt="Tactile Physics UI Playground — 16 Spring Physics &amp; Haptic UI Widgets built by Claude Opus 5.6"></a>
+<a href="https://vibefather.ai/templates/tactile-physics-ui-playground?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/tactile-physics-ui-playground/84e2ea3b-13f9-4ff2-839d-bfa7bde97c79/webp.87349589a9.webp" width="100%" alt="Tactile Physics UI Playground — 16 Spring Physics &amp; Haptic UI Widgets built by Claude Opus 5.6"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/tactile-physics-ui-playground?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
@@ -11,7 +11,7 @@ Play with 16 tactile micro-interaction widgets powered by a real-time spring-mas
 | | |
 |---|---|
 | Category | [Games, 3D & Interactive Toys](../../README.md#games-3d--interactive-toys) |
-| Site type | [Interactive Toy](../../types/toy.md), [UI Kit](../../types/ui-kit.md) |
+| Site type | [Interactive Toy](../../types/toy.md), UI Kit |
 | Style | [Minimal](../../styles/minimal.md), [Editorial](../../styles/editorial.md) |
 | Effects | Micro-interactions, Tactile Sound, 3D / WebGL |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
@@ -50,27 +50,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- An interaction design studio: set the brand to your studio name, etch your own name and role on the 3D metal badge, and use the playground as a portfolio case study of motion work.
-- A design systems team: keep the magnetic button label as your product call to action, tune the presets to your motion guidelines and share the copied spring parameters with engineers.
-- A creative technology educator: rename the brand to a course title, set the badge to a class or lab name, and walk students through the sliders and impulse curve as a live lesson on spring physics.
-- A hardware or audio brand: swap the badge owner and role for a product launch, relabel the magnetic button to a pre-order prompt, and use the mechanical audio widgets to echo the feel of the physical device.
+- An interaction design studio portfolio: set LAB_NAME to your studio, swap the 3D badge for your own name and role, and lead with the spring card deck as the opening piece.
+- A front-end course on motion and feel: keep the stiffness, damping and mass sliders, then replace the widget grid with the specific micro-interactions each lesson covers.
+- A product launch page for a hardware brand: set MAGNET_CTA to your call to action, change the palette to your anodized tones, and keep the breaker switch and ratchet wheel as the signature moments.
+- A creative technologist's demo reel: use the holographic foil ticket and pendulum pull-cord switch as headline pieces and link each tile's copied spring parameters back to your write-ups.
 
 ## FAQ
 
-### What are the 16 physics widgets in the Tactile Physics UI Playground?
-The Tactile Physics UI Playground ships 16 playable widgets: a magnetic attract button, throwable spring card deck, inertia ratchet wheel picker, weighted mechanical toggle breaker, gravity fluid progress bar, brushed-metal 3D tilt badge, elastic rubber-band slider, magnetic orbital dock, acoustic waveform scrubber, rotary safe combination dial, spring-loaded accordion, mechanical keycap pin-pad, elastic bubble-pop matrix, holographic foil ticket, pendulum pull-cord switch and momentum snap carousel.
+### What are the 16 physics widgets in the Tactile Physics UI Playground, and can I copy their spring settings?
+The Tactile Physics UI Playground ships 16 playable widgets: a magnetic attract button, throwable spring card deck, inertia ratchet wheel picker, weighted toggle breaker, gravity fluid progress bar, brushed-metal 3D tilt badge, elastic rubber-band slider, magnetic orbital dock, acoustic waveform scrubber, rotary safe dial, spring-loaded accordion, mechanical keycap pin-pad, bubble-pop matrix, holographic foil ticket, pendulum pull-cord switch and momentum snap carousel. Each tile has a Code icon that copies its tuned stiffness, damping and mass values plus a React hook snippet and an AI build prompt.
 
-### How do I tune stiffness, damping and mass in the physics playground?
-The Tactile Physics UI Playground puts a sticky bench bar at the top with four one-tap feel presets (Snappy, Bouncy, Weighted and Silky) plus live Stiffness, Damping and Mass sliders. Every widget on the page responds to those values at the same time, and a small SVG impulse response curve shows the overshoot as you drag, so you can see the effect of each change before you copy the numbers.
+### How do I tune stiffness, damping and mass in the playground and see the effect live?
+The Tactile Physics UI Playground keeps a sticky tuning bar at the top with Stiffness, Damping and Mass sliders that feed a shared spring-mass-damper solver, so every widget responds to your values at once. Four one-tap presets (Snappy, Bouncy, Weighted, Silky) reset the feel quickly, and a small SVG impulse response curve redraws the overshoot as you drag, showing how much bounce or settling you have dialled in before you copy the numbers.
 
-### Can I copy the spring parameters or code from the widgets?
-Yes. Each tile in the Tactile Physics UI Playground has a Code icon that opens an inspector modal with the widget's tuned stiffness, damping and mass values, a React hook snippet and an AI build prompt you can paste into an agent. That makes the playground useful as a reference library: tune a feel you like, copy the numbers and rebuild the same motion in your own project.
+### Can I use the Tactile Physics UI Playground template for client work or a commercial product?
+The Tactile Physics UI Playground is a Pro template on VibeFather. Pro membership covers commercial and client use, unlocks the full prompt, and includes the source code of the demo built from it. The brief, stack and variable list are shown publicly so you can judge the scope first. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use only.
 
-### Does the playground make sound, and can I turn the mechanical audio off?
-The Tactile Physics UI Playground synthesizes its own mechanical audio in the browser, covering switch snaps, ratchet ticks, keycap thock and liquid pops, with no audio files or external services involved. A Mechanical Audio toggle sits in the top bench bar, so you can silence every widget with one click while keeping the motion and the impulse curve running.
+### What do I change first to rebrand the Tactile Physics UI Playground for my own studio?
+Start with the four variables: set LAB_NAME to your studio name instead of Kinesis Studio, BADGE_OWNER and BADGE_ROLE for the etched 3D metal pass, and MAGNET_CTA for the magnetic button label. Then rewrite the headlines and labels that mention the defaults so the copy matches your brand, keeping the same length and tone. The layout, palette, typography and motion behaviour stay as described in the prompt.
 
-### How do I turn the playground into a portfolio piece or client prototype?
-Replace the playground brand name with your studio, set the 3D metal badge to your own name and role, and change the magnetic button label to your call to action. The Tactile Physics UI Playground keeps its copy in one content file, so headlines and labels swap without touching the physics widgets, and the build outputs static files you can host anywhere.
+### Does the Tactile Physics UI Playground need a backend or external APIs to run?
+The Tactile Physics UI Playground builds to static files with Vite, React, TypeScript and Tailwind CSS, with no backend, no server code and no external APIs. Fonts are bundled locally, and the mechanical switch, ratchet tick, keycap thock and liquid pop sounds are synthesized in the browser with the Web Audio API, so the whole playground runs from a static host. Mechanical audio is a toggle you can switch off.
 
 ### How do I build a tactile physics UI playground website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add tactile-physics-ui-playground, replace [LAB_NAME], [BADGE_OWNER], [BADGE_ROLE] and [MAGNET_CTA] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.

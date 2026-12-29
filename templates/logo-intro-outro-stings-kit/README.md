@@ -49,27 +49,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A boutique video agency: set the brand name and tagline to a client's wordmark, pick a matching emblem mark, and export Transparent Alpha WebM stings for their show open.
-- A solo creator launching a channel: type your monogram letter, use the 9:16 aspect for vertical clips, and export a 60fps WebM intro for every upload.
-- A startup founder preparing a product launch: set the outro web address to your landing page, use the clean outro CTA sting, and export 2x PNG frames for slide decks.
-- A podcast or audio brand: keep the Web Audio sonic logo as your audio sting, set the tagline to your show name, and export the orbital particle convergence sting for episode intros.
+- A boutique motion studio: set the brand name to your house name, pick the Monolith Arch emblem and export the outro end-card with your reel address.
+- A SaaS launch team: use the Swiss Grid Shutter Split sting in 16:9 for a product reveal, then reuse the same emblem for the 9:16 social cut.
+- A solo creator's channel: choose the Kinetic Letter Tracking Lockup, set the tagline to your handle and switch the backdrop to Transparent Alpha for overlays.
+- An agency pitching new business: duplicate the kit per client, swap the emblem mark and sonic chime, and keep the Remotion export for the pitch video.
 
 ## FAQ
 
-### What do I get with the Logo Intro & Outro Stings Kit template?
-The Logo Intro & Outro Stings Kit template is a single-page brand motion studio that generates 12 deterministic 3–5 second logo intro and outro stings. You pick one of 8 procedural geometric emblem marks or type your own brand name and monogram letter, audition a synthesized Web Audio sonic sting, scrub the timeline frame by frame, and export 60fps WebM or 2x PNG frames. You can also copy the HTML+GSAP or Remotion TSX code for each sting.
+### What do I actually get in the Logo Intro & Outro Stings Kit, and can I use it for client videos?
+The Logo Intro & Outro Stings Kit is a Pro template: the brief, stack and variables are public, and Pro members get the full prompt plus the demo source code. It generates 12 deterministic 3–5 second intro and outro stings with an 8-mark geometric emblem picker, a synthesized sonic logo, frame scrubbing, WebM and 2x PNG export, and copyable HTML+GSAP or Remotion code. Commercial and client work needs Pro; the free prompts and every DESIGN.md are for personal, non-commercial use.
 
-### Can I export a transparent logo sting for use in video editing software?
-The Logo Intro & Outro Stings Kit template has a backdrop switcher with Obsidian, Porcelain and Transparent Alpha modes. Transparent Alpha renders the sting with no background so the emblem, wordmark and hairline rules sit cleanly over footage in a video editor. You can export 60fps WebM or crisp 2x PNG frames, and the frame scrubber lets you check the alpha edges before exporting.
+### How do I put my own brand name, tagline and website address into the stings?
+Set three variables in the prompt before you build: brand name (default Monolith), tagline (default ARCHITECTURAL SOFTWARE) and outro URL (default monolith.design). The brand name animates in all 12 stings, the tagline sits under the wordmark, and the URL appears on the outro end-card. If your values differ from the defaults, rewrite the headlines and labels to match so the copy stays consistent with the motion.
 
-### How do I add a sonic logo or audio sting to my brand intro?
-The Logo Intro & Outro Stings Kit template includes a synchronized Web Audio sonic logo made from synthesized harmonic chimes, with warm marimba, pad and sub-thump layers. Audio is optional and plays alongside the animation when you audition or scrub a sting. Because the sound is generated in the browser rather than loaded from a file, there are no external assets to manage and the chime stays in sync with the visual timing.
+### Can I export the logo animation as a video file or as PNG frames?
+The Logo Intro & Outro Stings Kit exports 60fps WebM video and 2x PNG frames. Switch the aspect between 16:9, 9:16 and 1:1, choose an Obsidian, Porcelain or Transparent Alpha backdrop, scrub to the frame you want, then export. Transparent Alpha is the setting to pick when you plan to composite the sting over footage or place it on a slide.
 
-### Can I use the Logo Intro & Outro Stings Kit for client brand work?
-The Logo Intro & Outro Stings Kit template is a Pro template. Pro membership shows the full prompt and includes the source code of the demos, and commercial or client use needs Pro. Free templates on VibeFather are licensed for personal, non-commercial use only. The stings you export with your own brand name, monogram letter and domain are yours to use in your own video idents.
+### How does the Web Audio sonic logo work, and is it optional?
+The sonic logo is synthesized in the browser with the Web Audio API: a warm marimba, pad and sub-thump harmonic chime timed to the sting. It is optional, so you can mute it and keep a silent ident. Because it is generated in code rather than loaded from an audio file, the template needs no external assets, and the chime stays in sync with the animation as you scrub.
 
-### What should I change first to make the stings match my own brand?
-Start with the three variables the Logo Intro & Outro Stings Kit template exposes: set the brand name, the short uppercase tagline, and the outro web address shown on the CTA end-card. Then choose one of the 8 geometric emblem marks or type your monogram letter, pick a backdrop, and test the sting in 16:9, 9:16 and 1:1 before exporting. Keep the brand name short so the letter-tracking lockup stays balanced.
+### Can I take the animation code out of the kit and use it in my own project?
+Yes. The Logo Intro & Outro Stings Kit includes a copy action that produces deterministic HTML+GSAP or Remotion TSX for the selected sting, written with clean package imports rather than CDN links. That makes it practical to drop a finished ident into an existing site or a Remotion video project. The kit ships as one page with no backend, so the export and copy steps run entirely in the browser.
 
 ### How do I build a logo intro & outro stings kit website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add logo-intro-outro-stings-kit, replace [BRAND_NAME], [TAGLINE] and [DOMAIN_URL] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.

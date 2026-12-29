@@ -70,27 +70,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A winter gift shop: set BRAND to the shop, COLLECTION_NAME to a seasonal keepsake line, and BASE_MESSAGE to a short greeting customers can edit before sharing.
-- A storybook illustrator: use SCENE_SET to name three illustrated worlds, set HEADLINE to the book title, and point BASE_MESSAGE at a dedication line for young readers.
-- A design studio's seasonal card: set BRAND and COLLECTION_NAME to the studio, write the helper copy for clients, and keep the cabin, lighthouse and city scenes as the three card variants.
-- A classroom activity: set AUDIENCE to students, keep the plain-language help text, and use the scene selector and message field to show how a small 3D scene is assembled.
+- A winter gift shop: set BRAND and COLLECTION_NAME to your store, name the three scenes after your gift sets, and let shoppers type a recipient's name on the brass plaque.
+- A storybook publisher: pitch AUDIENCE at young readers, rename SCENE_SET after chapters, and use BASE_MESSAGE for the book's dedication line.
+- A design studio holiday card: set HEADLINE to your greeting, keep the cabin scene as the default, and share the static build as a link instead of a printed card.
+- A classroom demo for teachers: lower the tone to plain help text for AUDIENCE, keep the Shake globe button prominent, and let students compare the three scenes side by side.
 
 ## FAQ
 
-### Is there a free 3D snow globe website template I can build with AI?
-Yes. The Snow Globe Toy template on VibeFather is free, and its prompt is free for personal, non-commercial use under CC BY-NC 4.0. It builds a single-page Three.js snow globe with a cabin, a lighthouse and a city scene. Commercial or client work needs Pro, and the source code of the demos comes with Pro.
+### How do I change the message on the brass plaque of the Snow Globe Toy?
+Visitors type into the short text field and the plaque on the front of the base redraws as they type, up to 28 characters. To set what people see first, change BASE_MESSAGE in the centralized variables; the alternate demo swaps this text and the scene names without touching the renderer. The plaque uses a brushed brass look with dark walnut lettering drawn in Fraunces.
 
-### How does the snow globe shake work without a motion sensor?
-The Snow Globe Toy stirs the snow three ways: dragging the globe in quick arcs, pressing Shake globe, and enabling phone tilt. Drag and the Shake globe button use pointer and touch input, so no sensor is needed. Tilt is offered only when DeviceOrientationEvent is available, and the sensor permission is requested only from the Enable tilt button, never automatically.
+### Can I swap the three miniature scenes inside the snow globe for my own?
+The Snow Globe Toy template maps three names from SCENE_SET, split on commas, to a cabin, a rocky lighthouse and an original city, in that order. Renaming them changes only the labels; replacing the models themselves means editing the procedural geometry, since all three worlds are built from simple shapes with snow-capped roofs, warm windows and small trees rather than downloaded files.
 
-### Can I put my own message on the snow globe base?
-Yes. A short text field on the Snow Globe Toy page redraws the brass plaque on the front of the walnut base as you type, limited to 28 characters. The starting message comes from the BASE_MESSAGE variable, so you can ship a default greeting and still let each visitor leave their own.
+### Does the snow globe need a phone's motion sensor to work?
+No. The Snow Globe Toy template shakes by dragging the globe in quick arcs, by pressing Shake globe, or by keyboard (S to shake, R to settle) when the canvas has focus. Enable tilt appears only on touch devices where motion sensors exist, and permission is requested only after a visitor presses that button. If sensors are denied or missing, dragging and the button still work.
 
-### What are the three snow globe scenes and can I rename them?
-The Snow Globe Toy contains three procedural miniature worlds: a timber cabin with fir trees and a fence, a lighthouse on angular rocks, and an original city of narrow towers. Their display names come in order from the SCENE_SET variable, which is split into three comma-separated names and mapped to cabin, lighthouse and city.
+### Is the Snow Globe Toy template free to use?
+The Snow Globe Toy prompt and its DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Commercial or client work needs VibeFather Pro, which also unlocks the full prompt for Pro templates and the source code of the demos. The page shows the brief, stack and variables publicly, and you can add the template to a project with npx vibefather add snow-globe-toy.
 
-### How do I turn the Snow Globe Toy into a gift for a specific person or brand?
-Set BRAND, AUDIENCE, HEADLINE, COLLECTION_NAME and BASE_MESSAGE in the content file, then rewrite the welcome and helper copy for that audience. The alternate case in the live demos shows the same renderer with different content. The scene selector, shake controls, plaque editing and the drawn WebGL fallback stay as they are.
+### What happens on the Snow Globe Toy page if a browser cannot run WebGL or prefers reduced motion?
+If WebGL fails to start, the Snow Globe Toy shows an original inline SVG snow globe fallback that keeps scene selection, message editing and a flake burst usable. For visitors who prefer reduced motion, the snow begins settled, idle drift and the lighthouse beam are removed, and the Shake globe button produces one restrained flurry before the flakes rest. Every editing and selection control remains available.
 
 ### How do I build a snow globe toy website template with AI?
 Copy the prompt from this page or run npx vibefather add snow-globe-toy, replace [BRAND], [COLLECTION_NAME], [HEADLINE] and [BASE_MESSAGE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

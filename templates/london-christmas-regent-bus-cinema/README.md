@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A travel brand's holiday campaign: set ROUTE_TITLE to your route name, BUS_DESTINATION to the campaign line, and hand out the #gift= link as a seasonal greeting.
-- A luxury retailer's winter launch: swap the department-store vitrines for your own window displays and change the mood to Golden Boxing Dusk for a warmer premiere.
-- A personal gift page: put the recipient's name in BUS_DESTINATION, sign SENDER_NAME, write TICKET_NOTE, then export the 20-second film and the vintage ticket PNG to send.
-- A hotel or experience brand: rename the route for your address, use the Red Phone-Box Street View and aerial crane cameras in the director reel to show the neighbourhood.
+- A luxury department store: set ROUTE_TITLE to your holiday line, BUS_DESTINATION to your store greeting and export the 20-second WebM film for seasonal social posts.
+- A travel brand or London tour operator: rename ROUTE_TITLE to a real sightseeing route and use the Upper-Deck Front-Row POV camera as the hero shot.
+- A holiday gift sender: set SENDER_NAME and TICKET_NOTE to a personal message, then share the #gift= link and attach the vintage red bus ticket PNG.
+- A creative studio portfolio: swap BUS_DESTINATION for your studio name, choose Frosty Midnight, and use the West-End Aerial Crane camera as the opening frame.
 
 ## FAQ
 
-### What is the Upper-Deck Front-Row POV camera in the London Christmas Regent Bus Cinema, and how do I switch to it?
-The Upper-Deck Front-Row POV is one of five film-grade camera rigs in the London Christmas Regent Bus Cinema template, placing the view at the top front glass window as the red double-decker glides under the golden angel-wing canopies. Switch cameras from the route director dock; the site opens on Angel Canopy Hero Orbit under Twilight Rain-Snow, and the other rigs are Sidewalk Bus Tracking, Red Phone-Box Street View and West-End Aerial Crane.
+### How do I personalize the London Christmas Regent Bus Cinema and share it as a gift link?
+The London Christmas Regent Bus Cinema template takes four variables: ROUTE_TITLE for the holiday line name, BUS_DESTINATION for the glowing LED headboard on the red double-decker, SENDER_NAME for the ticket signature, and TICKET_NOTE for the keepsake message. Set them in the DestinationGiftDrawer, and the template encodes your values into a #gift= share link you can send to anyone.
 
-### How do I put someone's name on the bus and share the London Christmas scene as a gift?
-Set the BUS_DESTINATION variable to the name you want on the illuminated LED headboard, then fill SENDER_NAME and TICKET_NOTE for the keepsake red bus ticket. The London Christmas Regent Bus Cinema template encodes those values into a shareable #gift= link, so the recipient opens the same snowy avenue with their own name glowing on the double-decker. The Destination Gift Drawer handles the customisation live.
+### Can I export a video or a printable ticket from the London Christmas Regent Bus Cinema?
+Yes. The London Christmas Regent Bus Cinema template includes an export modal that records a 20-second 60fps Cinema WebM film of the snowy avenue, the red double-decker and the golden angel-wing light canopies. It also exports a 2x resolution PNG of a vintage red London bus ticket carrying the route title, sender name and ticket note.
 
-### Can I export a video or a ticket image from this London Christmas 3D template?
-Yes. The London Christmas Regent Bus Cinema template exports a 20-second 60fps Cinema WebM film through its export modal, capturing the automated multi-shot director reel across the five cameras. The same export produces a 2x Vintage London Bus Ticket PNG carrying your ROUTE_TITLE, SENDER_NAME and TICKET_NOTE. Both are generated in the browser from the live Three.js scene, with no backend involved.
+### What cameras and lighting moods does the London Christmas Regent Bus Cinema include?
+The London Christmas Regent Bus Cinema template offers five cameras: Angel Canopy Hero Orbit, Upper-Deck Front-Row POV, Sidewalk Bus Tracking, Red Phone-Box Street View and West-End Aerial Crane. Three lighting moods are available: Twilight Rain-Snow, Frosty Midnight and Golden Boxing Dusk. You can also adjust bus speed, snowfall and canopy shimmer, and ring the conductor bell.
 
-### What are the three London winter moods and the atmosphere controls in this template?
-The London Christmas Regent Bus Cinema template ships three lighting moods: Twilight Rain-Snow, Frosty Midnight and Golden Boxing Dusk. The conductor controls also adjust Bus Speed, Snowfall and Canopy Shimmer, and a Ring Bus Bell button plays an authentic double-ding. Procedural Westminster Big Ben chimes and London winter jazz run through Web Audio, and the scene includes over 900 falling 3D snowflakes.
+### Does the London Christmas Regent Bus Cinema have sound and a fallback if WebGL is unavailable?
+The London Christmas Regent Bus Cinema template generates procedural Big Ben chimes, London winter jazz and a double-ding conductor bell with Web Audio, all off by default until you start them. If WebGL2 is unavailable, the template shows an illustrated Canvas2D fallback scene so the page still displays the snowy avenue and bus.
 
-### Can I use the London Christmas Regent Bus Cinema for a client project or a brand campaign?
-The London Christmas Regent Bus Cinema is a Pro template, so commercial and client use is covered by Pro membership, which also gives you the full prompt and the demo source code. The brief, stack and variables are public. Pro templates are aimed at designers and creators building holiday showpieces, product launches and gift pages for travel brands or luxury clients.
+### How do I use the London Christmas Regent Bus Cinema for a client holiday campaign?
+Commercial and client use of the London Christmas Regent Bus Cinema template needs Pro, which includes the full prompt and the demo source code. For a client campaign, set ROUTE_TITLE to the campaign line, BUS_DESTINATION to the client's holiday message, and SENDER_NAME and TICKET_NOTE to the brand greeting, then export the 20-second WebM film for social.
 
 ### How do I build a london christmas regent bus cinema website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add london-christmas-regent-bus-cinema, replace [ROUTE_TITLE], [BUS_DESTINATION], [SENDER_NAME] and [TICKET_NOTE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

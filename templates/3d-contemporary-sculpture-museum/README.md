@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A sculpture gallery opening a new show: set [BRAND] and [EXHIBITION_TITLE], then rewrite the five placard essays for the works actually on display.
-- An architecture studio presenting a pavilion: keep the travertine atrium, rename the installations as spatial studies and credit the project team as [CURATOR_NAME].
-- A digital artist publishing a solo exhibition: replace the five procedural works with your own titles and dimensions, and set [CITY] to your studio location.
-- A cultural foundation running a touring show: use the printed catalog as the takeaway and set [CURATOR_NAME] and [CITY] per venue.
+- A sculpture studio or independent artist: set BRAND to your name, replace the five installations with your own works and rewrite each placard essay to describe materials and process.
+- A cultural foundation running a touring show: set EXHIBITION_TITLE and CURATOR_NAME per venue, change CITY, and print the Exhibition Catalog as the takeaway leaflet.
+- An architecture studio presenting a pavilion proposal: keep the travertine atrium, swap the sculptures for your own models, and use the lighting moods to show the space at different times of day.
+- A design school teaching spatial exhibition: set BRAND to the course, rename the curator to the tutor, and let students replace one installation and its placard as an assignment.
 
 ## FAQ
 
-### What can visitors actually do inside the 3D Contemporary Sculpture Museum?
-Visitors orbit and pan a sunlit brutalist travertine atrium holding five procedural Three.js sculptures, including the Brushed Brass Mobius Ribbon and the Kinetic Brass Pendulum Array. Clicking a work or pressing keys 1 to 5 glides the camera into close-up framing with a curatorial placard drawer, and a 2D pavilion floorplan handles navigation. Three lighting moods, Morning Skylight, Noon Zen and Evening Gallery Spotlights, change the atmosphere.
+### What does the 3D Contemporary Sculpture Museum template include, and how do I change the museum name and exhibition details?
+The 3D Contemporary Sculpture Museum template is a single-page Three.js gallery pavilion with five procedural installations, curated close-up framing, a slide-out Curatorial Placard drawer, three lighting moods, an interactive pavilion floorplan, opt-in gallery harmonics and a printable Exhibition Catalog. Four variables set the content: BRAND for the museum name, EXHIBITION_TITLE for the show, CURATOR_NAME for the placard credit and CITY for the header and catalog. Rewrite the surrounding copy to match your values.
 
-### How do I change the museum name, exhibition title and curator on this template?
-The 3D Contemporary Sculpture Museum template centralizes its content in one file, so you set the brand, exhibition title, curator and city in a single place rather than editing components. Replace the defaults, Fondazione Sol, Gravity & Sunlit Form, Elena Marchetti and Milan, then rewrite every headline, label and placard that mentions them so the copy stays consistent. The Five installations and lighting moods are edited in the same content file.
+### How do visitors move around the 3D sculpture pavilion and switch between the lighting moods?
+Visitors orbit and pan the travertine atrium freely, click any sculpture or press keys 1 to 5 to glide into curated close-up framing with its exhibition placard, and use the Prev and Next tour arrows for a guided sequence. A lighting control shifts the architecture between Morning Skylight, Noon Zen and Evening Gallery Spotlights, and the interactive 2D Pavilion Minimap handles navigation. Escape closes the placard drawer.
 
-### Can I swap the five sculpture installations for my own artworks?
-Yes. The 3D Contemporary Sculpture Museum template keeps all five installations, the Brushed Brass Mobius Ribbon, Iridescent Glass Prism Totem, Kinetic Brass Pendulum Array, Carved Travertine Monolith and Floating Acoustic Light Halo, in its content file with titles, dimensions, materials, curatorial essays and camera focus coordinates. You can retitle and rewrite the essays for your own works, and adjust the focus coordinates so the guided tour frames each piece correctly.
+### Can I print or download a catalog of the exhibition from the sculpture museum site?
+The 3D Contemporary Sculpture Museum template includes a printable Exhibition Catalog view. Opening the catalog shows the exhibition title, curator credit, city and the works, and the print styling is handled so the page prints cleanly rather than printing the 3D scene. Update the catalog copy alongside the BRAND, EXHIBITION_TITLE, CURATOR_NAME and CITY variables so the printed version matches the pavilion.
 
-### Does the museum template include sound and a printable exhibition catalog?
-The 3D Contemporary Sculpture Museum template includes opt-in Web Audio resonant bronze-bell and room harmonic tones, initialized on a user gesture and muted by default behind a calm Sound toggle. It also has a print-ready Exhibition Catalog modal with clean print styles, so visitors can print the show's works and curator credits. Both features work without a backend or external API.
+### Does the sculpture museum template play sound, and can the gallery harmonics be turned off?
+Sound is off by default. The 3D Contemporary Sculpture Museum template synthesizes subtle bronze-bell and ambient room harmonics in the browser with Web Audio, started only after a visitor gesture and controlled by a calm Sound toggle. Nothing plays until someone opts in, so the pavilion stays silent on load and the toggle stays available in the interface.
 
-### Who is the 3D Contemporary Sculpture Museum template suited for?
-The 3D Contemporary Sculpture Museum template suits museums, contemporary art galleries, architectural studios, cultural foundations and digital artists who want a spatial exhibition rather than a scrolling portfolio. Its brutalist travertine setting and restrained museum typography fit luxury, minimal and creative briefs. It is a Pro template, so commercial and client work is covered, and the demo was built with Claude Code using Claude Fable 5.2.
+### Can I use the 3D Contemporary Sculpture Museum template for a client gallery or an art foundation website?
+Commercial and client use of the 3D Contemporary Sculpture Museum template requires Pro. The brief, stack and variables are public, the full prompt and demo source code come with Pro membership, and free templates' prompts and DESIGN.md files are licensed for personal, non-commercial use only. A gallery, foundation or studio site built for a paying client therefore needs Pro. Install with npx vibefather add 3d-contemporary-sculpture-museum.
 
 ### How do I build a 3D contemporary sculpture museum website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add 3d-contemporary-sculpture-museum, replace [BRAND], [EXHIBITION_TITLE], [CURATOR_NAME] and [CITY] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

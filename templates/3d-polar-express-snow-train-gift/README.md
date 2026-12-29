@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A hotel or ski lodge: set RAIL_NAME to your property, TICKET_GIFT to a stay package, and send the #gift= link to past guests as a winter booking invitation.
-- A family sending a real present: put the recipient's name in RECIPIENT_NAME, the gift in TICKET_GIFT, and export the Golden Ticket PNG to print and tuck inside the box.
-- A toy or model railway brand: rename the line, swap the gift car present for your product, and record the 20-second WebM film for a holiday launch post.
-- A school or charity raffle: use SENDER_NAME for the organization, TICKET_GIFT for the prize, and share the #gift= URL so each winner opens their own ticket.
+- A family gift sender: set RAIL_NAME to your invented line, RECIPIENT_NAME to the person opening it, and TICKET_GIFT to the trip or experience you are giving.
+- A holiday card for a team: point the brass plaque at a department name, sign the dispatch as the manager, and use the Golden Ticket letter for the year's thank-you.
+- A winter event invitation: name the line after the venue, put the date and dress code in TICKET_GIFT, and share the #gift= link with guests.
+- A creator's seasonal post: record the 20-second WebM film in Cab POV, then export the Golden Ticket PNG as the thumbnail.
 
 ## FAQ
 
-### How do I personalize the Golden Ticket and gift car for a specific person?
-Set the four variables in the prompt before you build: RAIL_NAME for the invented holiday line, RECIPIENT_NAME for the ticket holder printed on the Golden Ticket and the brass plinth, SENDER_NAME for who signs the dispatch, and TICKET_GIFT for the experience revealed inside the gift car. The default copy is written for Northstar Rail, Noah, Emma & Dad and a Golden Ticket · Cozy Mountain Getaway, so rewrite every headline, label and letter to match your values.
+### How do I personalize the train, the brass plaque and the Golden Ticket for a specific person?
+The 3D Polar Express Snow Train Gift template takes four variables: RAIL_NAME sets the express line on the brass plaque and in the cab console, RECIPIENT_NAME prints the ticket holder's name, SENDER_NAME signs the holiday dispatch, and TICKET_GIFT is the gift revealed when the present car is unwrapped. Change the four values in the prompt, rebuild, then rewrite the headline and letter copy to match. The #gift= share link encodes your choices so a recipient opens the ticket already filled in.
 
-### What can visitors actually do on the 3D Polar Express Snow Train Gift page?
-Visitors watch a crimson-and-brass steam locomotive circle a snow-covered alpine diorama, then switch between Diorama Hero, Locomotive Cab POV, Low Trackside Chase and Overhead Starlight cameras. They can pull the brass steam whistle, ring the bell, move the throttle from 0 to 100 percent, change snowstorm intensity and pick Aurora Midnight, Silver Moon or Golden Eve Dusk skies. Clicking the gift car opens the Golden Ticket letter, and a share link plus a 20-second WebM film export are included.
+### Can I send the finished train to someone as a link instead of hosting it myself?
+The 3D Polar Express Snow Train Gift template encodes the gift details into a #gift= URL, so a recipient who opens that link sees the Golden Ticket addressed to them. The build is static files with no backend, so you upload the output to any static host and share the link with the fragment attached. Recording the 20-second WebM film gives you a second way to send the experience as a video attachment.
 
-### Can I send this snow train page as a holiday gift link instead of a card?
-Yes. The 3D Polar Express Snow Train Gift template has a #gift= share URL encoder, so you can customize the recipient, sender and gift, then send the link as a digital holiday card. The recipient opens the page, clicks the ribbon-tied present on the flatbed car, and the train slows at the station while the bow pops and an embossed Golden Ticket letter unfurls with their name and your personal wish.
+### What does the interactive gift unboxing actually do on the 3D Polar Express Snow Train Gift?
+Clicking the ribbon-tied present on the flatbed car, or the Open Gift Car button, slows the 3D Polar Express Snow Train Gift at the station, unties the satin bow and pops the lid in a golden star burst. An embossed Golden Boarding Ticket and holiday letter then unfurls with the gift, recipient, sender and personal wish. The ticket has a hole-punch click, and you can save it as a 2x Golden Ticket PNG.
 
-### How do the whistle, chug and sleigh-bell sounds work, and can I turn them off?
-The template generates all audio procedurally with Web Audio rather than loading sound files: a speed-synced steam chug, a dual-tone brass whistle, a bell ring and a gentle festive glockenspiel backing. The brass console controls the whistle and bell, and the audio only starts after a visitor interacts with the page, which browsers require. If you need a silent version, ask your coding agent to mute the audio module by default.
+### Which camera views and controls can visitors play with on the snow train diorama?
+The 3D Polar Express Snow Train Gift switches between four camera rigs: Diorama Hero, Locomotive Cab POV behind the headlamp, Low Trackside Chase and Overhead Starlight. A brass console gives you a Throttle from 0 to 100 percent, a pullable steam whistle with a visible jet, a brass bell ring, snowstorm intensity and three sky moods: Aurora Midnight, Silver Moon and Golden Eve Dusk. Steam chug, whistle chord and sleigh-bell audio are generated live and follow the throttle.
 
-### Can I use the 3D Polar Express Snow Train Gift template for a client holiday campaign?
-Commercial and client use requires Pro, and the 3D Polar Express Snow Train Gift template is a Pro template. Pro members see the full prompt and get the source code of the demos, so you can rebrand the rail line, recipient and gift for a client campaign and export the Golden Ticket PNG or the 20-second WebM film. Free prompts and DESIGN.md files cover personal, non-commercial use only.
+### Will the Three.js snow train run on a device without WebGL, and can the animation be turned off?
+The 3D Polar Express Snow Train Gift includes a Canvas2D illustrated fallback, so a browser without WebGL2 still shows a static scene instead of a blank panel. The prompt asks for verification with reduced motion enabled, and the 20-second WebM film exporter records a multi-camera sequence so you can share the motion as a file rather than relying on live rendering. Check both paths on a phone before you send the link to a recipient.
 
 ### How do I build a 3D polar express snow train gift website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add 3d-polar-express-snow-train-gift, replace [RAIL_NAME], [RECIPIENT_NAME], [SENDER_NAME] and [TICKET_GIFT] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

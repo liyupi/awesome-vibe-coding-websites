@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- An independent optician: set BRAND to your practice, replace the collector editions with your stocked frames and link the prescription sheet export to your in-store fitting service.
-- A titanium eyewear maker: set FRAME_EDITION to your wire navigator, lead with the Featherweight Titanium finish and keep the weight estimate visible for lightweight positioning.
-- A luxury retail concept store: set ATELIER_ORIGIN to your city, switch the backdrop to Gallery Charcoal and use the four-angle lookbook PNG as your product photography.
-- A product design studio pitching eyewear clients: use the JSON configuration export to hand precise frame specs to manufacturers and show the exploded assembly view in client reviews.
+- A bespoke eyewear atelier: set BRAND and ATELIER_ORIGIN to your workshop, then use the inner-temple engraving field for each client's name and edition number.
+- An independent optician's practice: keep the optical blueprint and face-fit indicator, and print the commission card as the order sheet a patient signs at the counter.
+- A luxury eyewear retailer: set FRAME_EDITION to your best-selling silhouette and use the four lighting backdrops to match your product photography.
+- An industrial design studio: export the JSON configuration and blueprint SVG as spec documents when pitching a new frame collection to a manufacturer.
 
 ## FAQ
 
-### How do I make a 3D eyewear configurator website with AI?
-The 3D Bespoke Eyewear Frame Studio template gives an AI coding agent a complete brief: a Three.js studio plinth, five parametric frame silhouettes, seven procedural PBR finishes, seven transmissive lenses, millimeter sizing and a synchronized optical blueprint. Paste the prompt into Claude Code or Codex, replace the BRAND, FRAME_EDITION, ATELIER_ORIGIN and CURRENCY variables, and the agent builds the single-page configurator with offline PNG, SVG, PDF and JSON exports.
+### What can customers actually customize on the 3D Bespoke Eyewear Frame Studio?
+Shoppers and designers customize five parametric frame silhouettes, from the Crown Panto to the Octagonal Rim, then pick from seven procedural finishes such as Havana tortoiseshell, translucent crystal acetate with an internal titanium wire core, and brushed rose gold. They also choose one of seven transmissive lenses, set lens width, bridge and temple length in millimeters, add inner-temple engraving, and switch between four studio lighting backdrops.
 
-### What can shoppers actually customize in the bespoke eyewear configurator?
-Shoppers on the 3D Bespoke Eyewear Frame Studio template switch between five frame silhouettes, pick from seven procedural finishes such as Amber Havana Tortoiseshell and Translucent Champagne Crystal, and choose seven lenses including Forest G-15 Polarized and Photochromic Transition. They set lens width from 44 to 56mm, bridge from 16 to 24mm and temple from 135 to 150mm, add inner-temple engraving, toggle animated folding temples and the exploded assembly view, and export a four-angle lookbook PNG or printable optician sheet.
+### How do I set up the optical fit measurements and pricing for my own eyewear brand?
+Replace the four variables in the prompt: set BRAND to your atelier name, FRAME_EDITION to the model the configurator loads first, ATELIER_ORIGIN to your craft caption, and CURRENCY to the currency your commission summary shows. The millimeter sliders, the 2D optical blueprint with the face-width fit indicator, and the live artisan pricing all read from those values and the frame geometry.
 
-### Can I use this eyewear template for my own optical shop or eyewear brand?
-The 3D Bespoke Eyewear Frame Studio template is a Pro template, so commercial and client use needs Pro. Set BRAND to your atelier name, FRAME_EDITION to your featured model, ATELIER_ORIGIN to your craft origin and CURRENCY to your commission currency, then rewrite the default copy in the content file for your own frames and finishes. Source code of the demos comes with Pro.
+### Can an independent optician use this template to take bespoke frame commissions?
+The 3D Bespoke Eyewear Frame Studio template suits independent opticians and bespoke eyewear makers taking commissions. Visitors configure a frame, read the optical fit telemetry and estimated weight, then export a printable optician specification sheet or a four-angle studio lookbook image. Commercial and client use of the prompt and demo source code requires Pro membership on VibeFather.
 
-### What do the optical fit HUD and blueprint show?
-The Optical Fit HUD on the 3D Bespoke Eyewear Frame Studio template draws a synchronized 2D millimeter blueprint in the format 48 square 21 dash 145, plus a face-width silhouette that labels the fit as Narrow, Medium or Wide. It shows total frame width in millimeters and an estimated weight in grams computed from acetate and titanium volume, so shoppers can judge whether a frame suits their face before ordering.
+### What do the exported lookbook PNGs and specification cards contain?
+The 3D Bespoke Eyewear Frame Studio template exports four files offline: a 2x four-angle studio lookbook PNG composited onto an editorial gallery sheet with frame telemetry, a dimensioned optical blueprint SVG, a printable optician commission card for PDF printing, and a JSON configuration you can save and reload. Nothing is sent to a server, so exports work without a backend or external API.
 
-### Which AI tools can build the 3D Bespoke Eyewear Frame Studio?
-The two live demos of the 3D Bespoke Eyewear Frame Studio were built by Claude Fable 5.2 in Claude Code and GPT-6.3 Astra in Codex. The prompt is written for any AI coding agent that can work in a Vite, React, TypeScript and Tailwind CSS project, including Cursor, Windsurf, GitHub Copilot and Gemini CLI. VibeFather has model comparison pages if you want to see how other templates turned out.
+### How do I add the 3D Bespoke Eyewear Frame Studio to an existing React project?
+Run npx vibefather add 3d-bespoke-eyewear-frame-studio, or paste the full prompt into Claude Code, Codex, Cursor or another coding agent. The template builds as a Vite project with React, TypeScript, Tailwind CSS and Three.js, and outputs static files you can host anywhere. Keep your brand copy in one content file so headlines and labels can be swapped later without touching the 3D scene.
 
 ### How do I build a 3D bespoke eyewear frame studio website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add 3d-bespoke-eyewear-frame-studio, replace [BRAND], [FRAME_EDITION], [ATELIER_ORIGIN] and [CURRENCY] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

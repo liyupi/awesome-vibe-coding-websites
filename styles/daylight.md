@@ -2,7 +2,7 @@
 
 > 
 
-4 templates, each with a live demo, the exact prompt and a DESIGN.md. [See them live on VibeFather →](https://vibefather.ai/tags/daylight?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles)
+6 templates, each with a live demo, the exact prompt and a DESIGN.md. [See them live on VibeFather →](https://vibefather.ai/tags/daylight?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles)
 
 <table>
 <tr>
@@ -31,6 +31,20 @@
 <b><a href="../templates/gongfu-tea-brewing-timer-app">Gongfu Tea Brewing Timer App</a></b> <sup>PRO</sup><br>
 <sub>Zero-bezel ceramic and washi mobile PWA for gongfu tea steeping with leaf-ratio calculator, multi-infusion timer, and bowl chime.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/gongfu-tea-brewing-timer-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/gongfu-tea-brewing-timer-app/prompt.md">Prompt</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/3d-architectural-pergola-patio-builder?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/3d-architectural-pergola-patio-builder/d6057767-e6ab-4448-85a7-eda9f4ea6d67/shot_desktop.7e6270579a.webp" width="100%" alt="3D Architectural Pergola Patio Builder website template — live demo built by Claude Opus 5.6"></a><br>
+<b><a href="../templates/3d-architectural-pergola-patio-builder">3D Architectural Pergola Patio Builder</a></b> <sup>PRO</sup><br>
+<sub>3D motorized louvered pergola &amp; patio configurator with live sun-angle shadows and instant quotes.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/3d-architectural-pergola-patio-builder?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/3d-architectural-pergola-patio-builder/prompt.md">Prompt</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/kayak-paddleboard-rental-mini-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/kayak-paddleboard-rental-mini-app/964dd713-580d-4240-9555-3c1f7205ac0f/shot_desktop.18bef224bf.webp" width="100%" alt="Kayak Paddleboard Rental Mini-App website template — live demo built by Claude Opus 5.6"></a><br>
+<b><a href="../templates/kayak-paddleboard-rental-mini-app">Kayak Paddleboard Rental Mini-App</a></b> <sup>PRO</sup><br>
+<sub>Nautical frosted-daylight kayak and SUP rental mini-app with harbor launch map, wind/water safety badge, gear picker, waiver, and timer.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/kayak-paddleboard-rental-mini-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/kayak-paddleboard-rental-mini-app/prompt.md">Prompt</a></sub>
 </td>
 </tr>
 </table>

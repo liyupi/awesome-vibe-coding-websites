@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A Murano glassblower's gift shop: set FORNACE_NAME to the furnace name, keep the six alloys as your real colorways, and link the Gift Engraver drawer to your order form.
-- A luxury corporate gifting agency: set RECIPIENT_NAME to the client company, swap BAUBLE_MOTTO for a branded holiday line, and use the 2x certificate PNG as the insert card.
-- A design portfolio piece: set SENDER_NAME to your own name, keep the Glowing Venetian Kiln environment as the default, and export the 360-degree turntable WebM as a case study clip.
-- A holiday card page for a family: set RECIPIENT_NAME to the family name, write a short BAUBLE_MOTTO, and share the #gift= URL instead of a paper card.
+- A Murano glassblower's studio: set FORNACE_NAME to your furnace name, keep RECIPIENT_NAME for client commissions and link the #gift= URL from your order emails.
+- A luxury gift retailer: set BAUBLE_MOTTO to a seasonal card line, export the 2x certificate PNG as a printable insert and use the turntable clip on product pages.
+- A jewellery or ornament designer: switch alloys and silhouettes to preview new pieces, then export the 360-degree turntable film as a portfolio reel.
+- A holiday greeting campaign: set SENDER_NAME and RECIPIENT_NAME per recipient, share the #gift= link in place of a card and let guests tap the bauble to hear its chime.
 
 ## FAQ
 
-### How do I personalize the 3D Murano Glass Christmas Bauble Lab for a specific gift recipient?
-The 3D Murano Glass Christmas Bauble Lab uses four variables: FORNACE_NAME sets the glasshouse name, RECIPIENT_NAME is engraved on the fluted antique brass hanger crown and certificate, SENDER_NAME signs the Certificate of Craft, and BAUBLE_MOTTO prints inside the exported collector box card. Change those values in the content file, then rewrite every headline and label that references the default names so the page reads for your recipient.
+### How do I engrave a name on the brass crown cap and share the bauble as a link?
+The 3D Murano Glass Christmas Bauble Lab takes its engraving from the RECIPIENT_NAME variable, which is stamped onto the fluted antique brass hanger crown and repeated on the Certificate of Craft. The gift recipe, including silhouette, glass alloy, swirl and fluting settings, is written into a shareable #gift= URL, so anyone you send the link to sees the same bauble. Set FORNACE_NAME, SENDER_NAME and BAUBLE_MOTTO in the content file to finish the gift.
 
-### What can visitors actually sculpt and change on the 3D bauble?
-Visitors to the 3D Murano Glass Christmas Bauble Lab morph the ornament across five silhouettes: Classic Sphere, Ribbed Venetian Onion, Teardrop Finial, Faceted Star and Spiral Lantern. They adjust Twist Swirl, Rib Fluting and Elongation sliders, switch between six Murano glass alloys including Venetian Ruby Gold and Lagoon Cobalt, and toggle the Velvet Collector Box or Glowing Venetian Kiln studio environment. Tapping the bauble swings it and plays a size-and-shape-reactive glass chime.
+### Can I export the bauble as an image or a 360-degree video for a gift card?
+The 3D Murano Glass Christmas Bauble Lab exports two formats from its export modal: a 2x collector-box authenticity certificate PNG showing the engraved crown, and a 360-degree turntable film saved as a .webm file. Both are rendered in the browser with no backend, so you can drop the PNG into a printed card or email and post the turntable clip on social. The certificate prints BAUBLE_MOTTO and the SENDER_NAME signature.
 
-### Can I share a custom bauble design with someone using a link?
-Yes. The 3D Murano Glass Christmas Bauble Lab encodes the full recipe in a #gift= URL, so a silhouette, alloy, twist, fluting, elongation and engraving combination can be sent as a link. The recipient opens the page and sees the same bauble. The template also exports a 2x Velvet Collector Box certificate PNG and a 360-degree turntable WebM film for sharing outside the browser.
+### How does the tap-to-ring glass sound work when you click the ornament?
+Clicking the 3D Murano Glass Christmas Bauble Lab bauble swings it on its crimson silk ribbon and plays a procedural blown-crystal chime generated with Web Audio. The pitch scales with the ornament's silhouette and inflation, so a teardrop finial rings differently from a classic sphere and twisting the swirl changes the tone. A toggleable Venetian harp and kiln hearth soundscape sits alongside it, and all audio stays inside the browser.
 
-### How do I add a holiday gift shop or order form to the Murano bauble page?
-The 3D Murano Glass Christmas Bauble Lab is a single-page 3D studio with no checkout or backend, so you add commerce yourself. Keep the sculptor and export modal, then place an order button beside the Gift Engraver drawer that sends the current #gift= recipe and RECIPIENT_NAME to your own form or store link. Write the new copy in the content file so headlines and labels stay consistent with FORNACE_NAME and BAUBLE_MOTTO.
+### What is the difference between the Velvet Collector Box and the Glowing Venetian Kiln view?
+The 3D Murano Glass Christmas Bauble Lab opens in the Velvet Collector Box, an obsidian velvet plinth with studio softbox reflections, golden holiday bokeh and drifting sparkles. Toggling to the Glowing Venetian Kiln swaps the scene for a molten furnace archway that throws amber rim light and rising ember motes around the blowpipe as you sculpt. Both views render the same ornament, so you can switch mid-session without losing your settings.
 
-### What do I need to change first to turn this into a real glass studio's holiday page?
-Start with the four variables: set FORNACE_NAME to the studio name, RECIPIENT_NAME to a sample customer or remove the gift framing, SENDER_NAME to the studio signature, and BAUBLE_MOTTO to the studio's own card note. Then review the six glass alloy names and the five silhouette labels against what the studio actually sells, and adjust the certificate wording in the export so it matches the studio's authenticity card.
+### What can I change first if I want to customise the Murano bauble for my own studio?
+Start with the four variables in the content file: FORNACE_NAME sets the glasshouse name in the header, RECIPIENT_NAME engraves the brass crown cap, SENDER_NAME signs the certificate and BAUBLE_MOTTO prints the gift-box note. Then adjust the sculptor rail: pick one of six Murano glass alloys such as Venetian Ruby Gold or Lagoon Cobalt, choose a silhouette, and move the Twist Swirl, Rib Fluting and Elongation sliders to match your own designs.
 
 ### How do I build a 3D murano glass christmas bauble lab website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add 3d-murano-glass-christmas-bauble-lab, replace [FORNACE_NAME], [RECIPIENT_NAME], [SENDER_NAME] and [BAUBLE_MOTTO] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

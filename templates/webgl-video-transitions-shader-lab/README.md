@@ -50,27 +50,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A motion design studio: set the lab name to your studio, subtitle to your transition range, and pick the two motion feeds that match your reel.
-- A video editor's portfolio: use the six-cut showreel as a landing demo, then export a WebM reel with whoosh audio for your contact page.
-- A creative developer's tool page: keep the Bezier editor and uniform inspector, download the GLSL shader code and ship it in your own WebGL projects.
-- An interactive agency pitch: rebrand the badges to your renderer and export spec, and pre-scrub the viewport to the transition that best fits the client's brand.
+- A motion design studio: set the studio name and subtitle to your practice, then export GLSL shaders and WebM reels as portfolio pieces for client pitches.
+- A video editing course: rename the lab for your class and use the six procedural feeds to demonstrate easing curves and transition timing to students.
+- A creative agency pitching brand films: rebrand the badges to your agency, chain a six-cut showreel from your chosen transitions and send the WebM export to clients.
+- A shader developer portfolio: keep the Swiss console styling, replace the studio name with your handle and embed the exported GLSL fragment shaders in your own demos.
 
 ## FAQ
 
-### What are the 16 WebGL2 video transitions included in the Shader Lab?
-The WebGL Video Transitions Shader Lab template groups sixteen GLSL transitions into four sets: Optical & Camera (Anamorphic Whip Pan, Hyper Zoom Tunnel, Circular Iris Aperture, 3D Perspective Cube), Distortion & Fluid (Liquid Displacement Wave, Frosted Glass Refraction, Ink Bleed Mask, Page Curl Fold), Analog & Film (Analog Film Burn, Horizontal Slit-Scan, VHS Signal Glitch, Halftone Dot Morph) and Geometric & Split (Chromatic RGB Split, Venetian Shutter Blinds, Radial Clock Sweep, Pixel Mosaic Dissolve). Each runs live between two animated feeds.
+### What can I actually export from the WebGL Video Transitions Shader Lab?
+The WebGL Video Transitions Shader Lab exports three things: a playable WebM showreel recorded in the browser with the synthesized whoosh audio included, a 2x mid-transition still image, and the GLSL fragment shader and CSS easing code for whichever transition and Bezier curve you have active. The code export reflects your exact easing handles, duration and intensity values, so you can paste it into your own project.
 
-### Can I export a video or the shader code from the transition lab?
-The WebGL Video Transitions Shader Lab template exports in three ways. MediaRecorder captures a playable WebM showreel with the procedural whoosh audio included, a 2x mid-transition still saves as PNG, and a code modal lets you copy or download the active GLSL fragment shader plus the CSS easing curve that matches your dragged Bezier handles.
+### How do I change the easing curve and timing of a transition?
+Drag the two control handles on the Cubic-Bezier graph in the WebGL Video Transitions Shader Lab, or pick a preset such as Expo Snap, Elastic Overshoot, Cinematic Quint or Linear. You can also scrub progress from 0.00 to 1.00 and tune duration between 0.3s and 2.0s, plus intensity, angle and chromatic aberration. Every change updates the live WebGL2 render and the exported GLSL code.
 
-### How do I customize the easing curve and transition timing?
-The WebGL Video Transitions Shader Lab template shows a draggable cubic-bezier graph where you move the P1 and P2 handles or pick Expo Snap, Elastic Overshoot, Cinematic Quint or Linear. In the uniform inspector you scrub Progress from 0.00 to 1.00 and set Duration between 0.3s and 2.0s, plus Intensity, Angle and Chromatic Aberration for the active shader.
+### Can I use the WebGL Video Transitions Shader Lab for client work?
+Commercial and client use of the WebGL Video Transitions Shader Lab requires Pro, which is how the template is published. Pro members see the full prompt and get the demo source code, so you can rebrand the lab for a studio and ship the exported GLSL shaders inside a client project. Free templates on VibeFather are limited to personal, non-commercial use.
 
-### Can I use the Shader Lab for client work or a commercial studio site?
-Commercial and client use of the WebGL Video Transitions Shader Lab template requires Pro, since free use of prompts and DESIGN.md files covers personal, non-commercial projects only. Pro members see the full prompt and get the demo source code, which they can rebrand to a studio name, subtitle, shader engine badge and export spec.
+### Which transitions are included, and do they need WebGL2?
+The WebGL Video Transitions Shader Lab ships sixteen GLSL transitions across four groups: optical and camera moves like Anamorphic Whip Pan and 3D Perspective Cube, distortion effects like Liquid Displacement Wave and Ink Bleed Mask, analog looks like Analog Film Burn and VHS Signal Glitch, and geometric splits like Chromatic RGB Split and Pixel Mosaic Dissolve. Rendering uses WebGL2, with a Canvas2D fallback if WebGL is unavailable.
 
-### What do I need to change first to make the Shader Lab my own studio's?
-Start with the four variables in the WebGL Video Transitions Shader Lab template: set the studio name from WipeForge to your lab, rewrite the subtitle, shader engine badge and export spec, then rewrite the headlines and labels in the content file to match. The two live feeds can also be switched between the six procedural motion worlds so the first transition shown fits your brand.
+### How do I rebrand the shader lab for my own studio?
+Set the studio name, lab subtitle, renderer badge and export badge in the content file, then rewrite the headlines and labels to match. The WebGL Video Transitions Shader Lab prompt keeps all copy in one content file keyed by section, so you can swap names without touching the shader or audio code. The six procedural motion worlds and sixteen transitions stay as they are unless you edit the shaders.
 
 ### How do I build a WebGL video transitions shader lab website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add webgl-video-transitions-shader-lab, replace [STUDIO_NAME], [LAB_SUBTITLE], [SHADER_ENGINE] and [EXPORT_SPEC] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.

@@ -11,7 +11,7 @@ A daylight Swiss precision developer console for backend engineers and DBAs to d
 | | |
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
-| Site type | [WebApp](../../types/webapp.md) |
+| Site type | [Web App](../../types/web-app.md) |
 | Style | [Swiss](../../styles/swiss.md), [Minimal](../../styles/minimal.md), [Light](../../styles/light.md) |
 | Effects | Interactive Diagram, Data Viz, Code Editor |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
@@ -50,27 +50,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A database consultancy: set [BRAND] to your firm, [WORKSPACE] to the client cluster badge, and load their slow query as [DEFAULT_QUERY] before the audit call.
-- A SaaS platform team: set [SCHEMA_TAG] to your workload label, keep the five slow-query scenarios as internal training material, and export the Markdown audit into incident reviews.
-- A PostgreSQL course instructor: rename [BRAND] to your course, use the What-If Index Simulator in lessons, and swap [DEFAULT_QUERY] for the exercise query students must diagnose.
-- A solo backend engineer: set [WORKSPACE] to your own cluster and engine version, paste your slowest production plan, and keep the DDL export for your migration notes.
+- A platform team's internal DBA tool: set the brand to your team name, the cluster badge to your primary PostgreSQL cluster, and the default query to your slowest recurring report.
+- A SaaS founder's query triage page: point the workspace badge at your production replica and label the workload tag after your busiest customer-facing flow.
+- A database consultancy's demo workbench: rename the brand to your practice, set the schema tag to the client's workload type, and load their slow query as the first scenario.
+- A bootcamp or study-group teaching aid: keep the 5 slow-query scenarios, relabel the schema tag as the lesson topic, and have students explain each bottleneck before toggling indexes.
 
 ## FAQ
 
-### How do I use the What-If Index Simulator to test a composite index?
-The What-If Index Simulator in the SQL Query Plan Index Optimizer Studio lets you toggle candidate composite, partial and GIN indexes on and off and watch query latency in milliseconds, cost reduction percentage and storage overhead recompute live. Pick one of the built-in slow-query scenarios or paste your own plan, then toggle indexes to compare outcomes before you commit any DDL to a real cluster.
+### Can I paste my own PostgreSQL EXPLAIN ANALYZE output into the SQL Query Plan Index Optimizer Studio?
+Yes. The SQL Query Plan Index Optimizer Studio parses both EXPLAIN (ANALYZE, BUFFERS, FORMAT JSON) and plain text plans, alongside its 5 built-in slow-query scenarios. The inspector turns the plan into a visual execution tree, flags sequential scans, sort spills and row-estimate miscalculations, and recomputes the What-If Index Simulator metrics for your pasted query. Parsing happens client-side, so your plan text stays in the browser.
 
-### Can I paste my own EXPLAIN ANALYZE output into the SQL inspector?
-Yes. The SQL Query Plan Index Optimizer Studio includes a live SQL and EXPLAIN ANALYZE Text/JSON Inspector that accepts custom pasted plans alongside five built-in slow-query production scenarios. The parser is deterministic and runs entirely client-side, so pasted plan text or JSON is turned into the same interactive SVG Execution Plan Tree and flamegraph view without sending anything to a server.
+### How does the What-If Index Simulator in the SQL Query Plan Index Optimizer Studio work?
+The What-If Index Simulator lets you toggle candidate composite, partial and GIN indexes on and off, then recomputes query latency in milliseconds, cost reduction percentage and storage overhead for each combination. It is a deterministic client-side model built for comparing options quickly, not a live connection to your database, so confirm the final numbers with EXPLAIN ANALYZE on a staging copy before shipping.
 
-### What does the Copy Safe CREATE INDEX CONCURRENTLY export actually produce?
-The SQL Query Plan Index Optimizer Studio generates one-click Copy Safe CREATE INDEX CONCURRENTLY DDL for the indexes you selected in the simulator, so the statement can be applied to a live PostgreSQL database without blocking writes. The same panel exports a Markdown Performance Audit summarising the plan bottlenecks and the recommended indexes for review or a pull request description.
+### Does the SQL Query Plan Index Optimizer Studio export ready-to-run CREATE INDEX CONCURRENTLY statements?
+Yes. The SQL Query Plan Index Optimizer Studio has a one-click Copy Safe CREATE INDEX CONCURRENTLY DDL export for the index combination you have toggled in the simulator, plus a Markdown performance audit you can paste into a pull request or incident doc. Review the generated statements and run them in a maintenance window on a replica first, since concurrent index builds still consume I/O on production.
 
-### Which slow PostgreSQL problems does the Execution Plan Tree highlight?
-The SQL Query Plan Index Optimizer Studio visualises PostgreSQL EXPLAIN ANALYZE plan trees and marks sequential scans, sort spills and row-estimate miscalculations with Amber and Crimson bottleneck heat bars. Backend engineers, database reliability engineers and SaaS founders can read the dense plan as an interactive diagram instead of a text dump, then move straight to the index simulator for a fix.
+### What can I change in the SQL Query Plan Index Optimizer Studio to make it my team's own tool?
+The prompt exposes four variables: the brand name, the database cluster badge in the top bar, the workload label, and the slow-query scenario loaded first. For a team tool, set the cluster badge to your real engine and cluster name, the workload tag to your traffic profile, and the default query to the scenario your on-call engineers see most often.
 
-### Can I use the SQL Query Plan Index Optimizer Studio for client database work?
-The SQL Query Plan Index Optimizer Studio is a Pro template, and Pro covers commercial and client use of the prompt and the source code of the demos. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use only. If you plan to hand a tuned workbench to a client, build from the Pro prompt and rebrand it with your own values.
+### Is the SQL Query Plan Index Optimizer Studio source code included, and can I use it for client work?
+The SQL Query Plan Index Optimizer Studio is a Pro template: the brief, stack and variables are public, and Pro members get the full prompt plus the demo source code. Commercial and client use is covered by Pro, while free templates and every DESIGN.md are licensed for personal, non-commercial use. The demo was built by Gemini 4 Neon in Antigravity.
 
 ### How do I build a SQL query plan index optimizer studio website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add sql-query-plan-index-optimizer-studio, replace [BRAND], [WORKSPACE], [SCHEMA_TAG] and [DEFAULT_QUERY] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.

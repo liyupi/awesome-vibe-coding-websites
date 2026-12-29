@@ -50,27 +50,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A lo-fi YouTube channel: set STUDIO_NAME to your channel, pick Starlit Night Local as the default scene, and add a title card for each music-video intro.
-- An independent animator's portfolio: use the 9:16 vertical mode for short reels, cue the train and meteor for a highlight sequence, and export a WebM showreel.
-- A coastal tourism or rail museum page: set SCENE_NAME to your route, rename the five presets for local seasons, and export a 2x wallpaper for print.
-- A generative art demo for a creative coding talk: keep the Sky Hour slider and storyboard timeline as the live demo, and use the preset switcher to show five moods.
+- A lo-fi music channel: set the studio name to your handle, use the 9:16 vertical frame with a title card, and record a WebM loop to drop under a track.
+- An independent animator's portfolio: rename the studio, set the opening scene title to your film, and export 2x wallpapers of your favorite sky hour as stills.
+- A YouTube channel intro: pick the Summer Cumulus Sky preset, cue a train pass and a shooting star on the timeline, then record a short vertical clip.
+- A creative-coding study: keep the studio name, set the cinema badge to your own framing, and change the sky hour and presets to show the range of the canvas.
 
 ## FAQ
 
-### What can I actually do inside the Twilight Coastal Train Anime Studio template?
-The Twilight Coastal Train Anime Studio template is an interactive canvas studio, not a static landing page. You scrub a twenty-second storyboard timeline with markers for the gate chime, train pass, shooting star and sky dusk fade, move the Sky Hour slider from golden afternoon to starlit blue hour, cue the train or a meteor on demand, switch between 16:9 cinema and 9:16 vertical, and add a title or subtitle card for an anime music-video intro.
+### What can I actually change in the Twilight Coastal Train Anime Studio, and what stays fixed?
+The Twilight Coastal Train Anime Studio exposes four variables: the studio name, the opening scene title, the cinema duration badge and the soundtrack label. Everything else — the five sky presets, the sky hour slider, the train and meteor cues, the storyboard timeline, the title-card overlay and the WebM and wallpaper exports — stays as built. Rewrite every headline, paragraph and label to match your new values, keeping the same length and tone.
 
-### How do I export a video or wallpaper from the Twilight Coastal Train Anime Studio?
-The Twilight Coastal Train Anime Studio exports through its Export modal. Record the canvas offline with MediaRecorder to get a playable WebM reel that includes the procedural piano and surf audio, or save a 2x PNG wallpaper of the current frame. Set the sky hour, train timing and any title card before you export so the clip matches what you see on the stage.
+### Can I export a video or a wallpaper from the Twilight Coastal Train Anime Studio?
+Yes. The Twilight Coastal Train Anime Studio records the canvas offline into a playable WebM clip with the procedural piano, ocean surf and crossing chimes mixed in, and it saves a 2x PNG wallpaper at your current sky hour and framing. The storyboard timeline lets you cue train passages and shooting stars before recording, and you can switch between 16:9 cinema and 9:16 vertical framing first.
 
-### What are the five anime cinema presets in the Twilight Coastal Train Anime Studio?
-The Twilight Coastal Train Anime Studio ships five scene presets: Seawall Crossing Dusk, Blue-Hour Ocean Express, Summer Cumulus Sky, Blossom Breeze Overpass and Starlit Night Local. Each preset sets the sky palette, cloud lighting and mood in one click, and you can then adjust the Sky Hour slider and cue the train or meteor on top of whichever preset you pick.
+### How does the twenty-second storyboard timeline work in the Twilight Coastal Train Anime Studio?
+The timeline scrubs the whole sequence by hand and carries timed markers for the gate chime, the train pass, the shooting star and the sky dusk fade. You can drag to any moment, trigger a train or meteor on demand, and let the crossing bell sound automatically when the gate closes. The demo opens pre-scrubbed to a mid-crossing hero frame so the first impression is the finished composition.
 
-### Can I use the Twilight Coastal Train Anime Studio for client work or a YouTube intro?
-The Twilight Coastal Train Anime Studio is a Pro template. Commercial and client use needs Pro, and Pro members get the full prompt plus the demo source code. Free template prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. The exported WebM reels and 2x wallpapers are made for lo-fi music videos, anime intros and visual storytelling.
+### Does the Twilight Coastal Train Anime Studio make sound, and can I mute it?
+The Twilight Coastal Train Anime Studio generates its soundtrack in the browser: a warm pentatonic piano melody, filtered ocean surf, a soft train rhythm and a two-tone crossing bell that fires when the gate closes. Nothing is loaded from a server, so the audio is available offline. Browsers block audio until you interact with the page, so the first click or scrub starts playback.
 
-### How do I make the Twilight Coastal Train Anime Studio my own studio brand?
-Set the four variables in the prompt before you run it: STUDIO_NAME for your studio brand (default SoraReel), SCENE_NAME for the opening scene title, CINEMA_SPEC for the duration badge and SOUND_LABEL for the soundtrack label. Then rewrite the headlines, labels and paragraphs for your values in the single content file so the copy matches your studio, and keep the layout, colors, type and motion as described.
+### Where do I put my own studio name and subtitle card in the Twilight Coastal Train Anime Studio?
+Set the studio name and opening scene title in the variables, then rewrite the surrounding headlines, paragraphs and labels to match them. The optional subtitle or title card overlay is editable directly in the studio, which suits an anime music-video intro. Keep all copy, links and labels in one content file keyed by section so you can swap wording later without touching the canvas work.
 
 ### How do I build a twilight coastal train anime studio website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add twilight-coastal-train-anime-studio, replace [STUDIO_NAME], [SCENE_NAME], [CINEMA_SPEC] and [SOUND_LABEL] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.

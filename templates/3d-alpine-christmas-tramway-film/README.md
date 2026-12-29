@@ -50,27 +50,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A travel agency selling winter city breaks: set the line name to your route, the tram sign to the destination and the ticket wish to a booking prompt.
-- A couple sending a digital holiday card: put both names in the sender field, write a short wish and share the #gift= link instead of a paper card.
-- A boutique hotel or cafe: rename the line after your street, use the Lantern Cafe Window camera and set the sign to your winter menu or opening hours.
-- A filmmaker building a seasonal showreel: run the auto-director, export the 20-second film and pair it with the ticket PNG as a title card.
+- A boutique hotel's winter newsletter: set [LINE_NAME] to your property, [TRAM_SIGN] to your guests' names and send each one a #gift link.
+- A travel creator's holiday reel: record the 20-second film in Tram Driver Cab POV and add your own [SENDER_NAME] and ticket wish.
+- A pastry shop's seasonal greeting: swap the ticket wish for your shop's hours and use the Lantern Cafe Window camera as the hero view.
+- A family's Christmas card: put the family name on the headboard, pick Golden Candlelight, and export the ticket PNG to print.
 
 ## FAQ
 
-### What cameras and controls does the 3D Alpine Christmas Tramway Film template include?
-The 3D Alpine Christmas Tramway Film template includes five cinema cameras: Bridge Sidewalk Hero, Tram Driver Cab POV, Lantern Cafe Window, Snowfall Overhead Crane and Clock-Tower Panorama, plus an auto-director mode. A conductor dock controls tram speed, the brass bell, pantograph sparks, snowfall intensity and three evening atmospheres: Twilight Cobbles, Midnight Frost and Golden Candlelight. The scene opens on Bridge Sidewalk Hero under Twilight Cobbles.
+### How do I put someone's name on the tram signboard and send them a shareable #gift link?
+The 3D Alpine Christmas Tramway Film template has a signboard drawer where you set [TRAM_SIGN], [SENDER_NAME] and [TICKET_WISH] live, and the page encodes those values into a #gift= link you can send as a gift. The recipient opens the link and sees their name glowing on the tram headboard and printed on the vintage ticket, with no account or backend involved.
 
-### How do I personalize the tram destination sign and gift note with a share link?
-The 3D Alpine Christmas Tramway Film template personalizes three values: the tram sign, the sender name and the ticket wish. You edit them in the signboard gift drawer, and the page encodes them into a #gift= link you can send. Opening that link restores the same glowing headboard text and vintage ticket wording, so a recipient sees the tram arriving with their own name on it.
+### Can I export a short holiday film and a printable ticket image from the tramway scene?
+The 3D Alpine Christmas Tramway Film template includes an export modal that records a 20-second, 60fps multi-shot .webm film of the scene, plus a 2x perforated vintage holiday tram ticket PNG carrying your sender name and wish. Both exports run in the browser from the live simulation, so you can post the film or print the ticket without any external tools.
 
-### Can I export a video and a printable ticket from this Christmas tramway template?
-The 3D Alpine Christmas Tramway Film template exports a 20-second 60fps .webm film using its multi-shot cinema director, and a 2x perforated vintage holiday tram ticket PNG. The film captures the tram, snowfall and camera transitions, while the ticket PNG carries the sender name and wish. Both are generated in the browser with no backend, so you can download them and send them as a holiday greeting.
+### What cameras and controls does the alpine tramway simulation give you?
+The 3D Alpine Christmas Tramway Film template offers five cameras: Bridge Sidewalk Hero, Tram Driver Cab POV, Lantern Cafe Window, Snowfall Overhead Crane and Clock-Tower Panorama, plus an auto-director mode. The conductor console controls tram speed, snowfall intensity, three evening atmospheres, a ring of the brass bell and a pantograph spark trigger, with procedural rail clatter, bell, spark crackle and winter accordion audio.
 
-### What do I need to change first to turn this into a holiday card for my own family or brand?
-Start with the line name, tram sign, sender name and ticket wish, which the template treats as its main variables. Then pick an evening atmosphere and camera that suit the message, and set the snowfall and speed to taste. All display copy lives in one content file, so headlines and labels can be rewritten to match your family name or brand without touching the 3D scene.
+### Is the 3D Alpine Christmas Tramway Film template a Pro template, and what do I get?
+The 3D Alpine Christmas Tramway Film template is a Pro template. Its brief, stack and variables are public, while the full prompt is available to Pro members, and Pro also includes the source code of the demo. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use, but commercial and client use of any template needs Pro.
 
-### What happens if my browser cannot run WebGL, and does the scene respect reduced motion?
-The 3D Alpine Christmas Tramway Film template ships an illustrated Canvas2D fallback for browsers without WebGL2, so visitors still see a winter tramway scene instead of a blank page. The prompt also asks for verification under prefers-reduced-motion across all five cameras, the bell and spark triggers, lighting moods, signboard customization and the export modal, so motion-sensitive visitors get a calmer version.
+### Can I use the tramway scene for a client holiday campaign or a commercial greeting?
+Using the 3D Alpine Christmas Tramway Film template for a client holiday campaign or a commercial greeting requires Pro, which covers commercial and client use and includes the full prompt and demo source code. The template has no backend and builds to static files, so you can host the finished site wherever you publish your campaigns.
 
 ### How do I build a 3D alpine christmas tramway film website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add 3d-alpine-christmas-tramway-film, replace [LINE_NAME], [TRAM_SIGN], [SENDER_NAME] and [TICKET_WISH] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.

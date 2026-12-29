@@ -49,27 +49,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A video editor or motion designer: set the studio name in the sidebar, save your own headline and kicker, then record WebM openers for client reels.
-- A SaaS marketer: use the 16:9 stage for launch films, set the accent colour to your brand, and copy the GSAP tab into your landing page hero.
-- A YouTube creator: switch to 9:16 or 1:1 for vertical openers, set the kicker to your series label, and export PNG frames as channel thumbnails.
-- An AI video builder: keep the Remotion TSX tab open, tune speed and easing until the reveal matches your edit, then paste the code into your render pipeline.
+- A launch film studio: set STUDIO_NAME to your label, change HEADLINE_TEXT to the product name, and export 60fps WebM openers for each release.
+- A YouTube channel: pick the 9:16 or 16:9 preset, set the kicker to your episode number, and export a PNG frame for the thumbnail.
+- A SaaS marketing team: use the Swiss Grids and Tech Decodes blocks for feature announcements, then copy the Remotion TSX into your own site.
+- A freelance motion designer: keep the studio as a client-facing preview, swap the accent color per brand, and copy the GSAP code to hand off.
 
 ## FAQ
 
-### What do I get in the Kinetic Typography Titles Kit prompt, and is it free?
-The Kinetic Typography Titles Kit is a free VibeFather template: one page holding 16 kinetic title animations, a scrubbable 60fps canvas stage, a live inspector and a code exporter. The prompt and its DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Commercial or client work needs a VibeFather Pro license, which also includes the demo source code.
+### What do I get in the Kinetic Typography Titles Kit if it's free?
+The Kinetic Typography Titles Kit is a free template, and its published prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. The prompt builds a single-page motion studio with 16 kinetic title animations, a scrubbable timeline, a 16:9, 9:16 and transparent alpha switcher, 60fps WebM and 2x PNG export, and a three-tab code exporter for HTML with GSAP, Remotion TSX and an AI motion prompt. Commercial or client use needs a VibeFather Pro license.
 
-### How do I export a title animation as a 60fps video or a still frame?
-The Kinetic Typography Titles Kit inspector has two export buttons: Export 60fps WebM Video, which records the canvas through the browser's MediaRecorder, and Export 2x PNG Frame, which saves the frame at the current playhead position. Scrub the timeline to the frame you want first, set the aspect ratio and backdrop, then record or snapshot.
+### How do I export a kinetic title as a video or a transparent PNG frame?
+The Kinetic Typography Titles Kit records the canvas through the browser's MediaRecorder to produce a 60fps WebM video, and it also saves a crisp 2x PNG frame at the current playhead position. Switch the backdrop to the transparent alpha checkerboard first if you need a background-free asset to drop over footage in an editor. Output is written from the canvas in the browser, so no server or external service is involved.
 
-### Can I copy the animation code into GSAP, HyperFrames or Remotion?
-The Kinetic Typography Titles Kit code panel has three tabs: HTML + GSAP (HyperFrames-compatible), Remotion TSX, and an AI Motion Prompt. Each tab generates code that reflects your current headline, kicker and accent colour, using clean ES module imports rather than CDN script tags. Copy the tab that matches your pipeline and paste it into your project.
+### Can I change the headline, kicker and accent color without editing code?
+Yes. The right-hand inspector in the Kinetic Typography Titles Kit has live headline and kicker fields, accent color presets, and speed and easing controls, so every one of the 16 title blocks updates on the canvas as you type. The defaults come from the STUDIO_NAME, HEADLINE_TEXT and KICKER_TEXT variables, which you set once in the prompt and then rewrite in the content file if your wording differs.
 
-### What are the 16 title animations grouped into, and can I filter them?
-The Kinetic Typography Titles Kit sidebar lists all 16 animations with animated thumbnails and category pills. They are grouped into Mask Reveals, Swiss Grids, Editorial Serifs and Tech Decodes, covering blocks such as Split-Line Curtain Rise, Swiss Crosshair Wipe, Monospace Glyph Scramble Decode, Film-Frame Counter Opener and Chromatic Offset Flash. Use the pills to narrow the rail.
+### Is the exported GSAP or Remotion code safe to paste into my own project?
+The code exporter in the Kinetic Typography Titles Kit writes clean ES module imports such as importing GSAP from its package or pulling useCurrentFrame and interpolate from Remotion, with no CDN script tags and no external font URLs. Each block renders from a pure time-driven function, so the same timing plays back consistently in your own React project. Fonts are self-hosted, so bring the same typefaces with you.
 
-### How do I change the headline, kicker, accent colour and aspect ratio?
-The Kinetic Typography Titles Kit inspector panel on the right edits the headline and kicker live, applies accent colour presets, and tunes speed and easing. Above the stage, the aspect switcher toggles 16:9, 9:16 and 1:1, while the backdrop switcher toggles dark, light and a transparent alpha checkerboard. Changes appear on the canvas immediately.
+### How do I install the Kinetic Typography Titles Kit into my project?
+Run npx vibefather add kinetic-typography-titles-kit to pull the Kinetic Typography Titles Kit into your workspace, or hand the published prompt to an AI coding agent such as Cursor, Claude Code or Codex and let it scaffold the studio. The build produces static files with no backend and no external APIs, and the demo was built with Claude Opus 5.6 in Cursor.
 
 ### How do I build a kinetic typography titles kit website template with AI?
 Copy the prompt from this page or run npx vibefather add kinetic-typography-titles-kit, replace [STUDIO_NAME], [HEADLINE_TEXT] and [KICKER_TEXT] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.

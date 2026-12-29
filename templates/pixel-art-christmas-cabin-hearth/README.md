@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- An indie game studio's holiday card: set [CABIN_TITLE] to your game world, [RECIPIENT_NAME] to your players, and write the three gift-box notes as wishlist or demo codes.
-- A family gift from grandparents: use [STOCKING_INITIALS] for each grandchild's initial, sign the presents with [SENDER_NAME], and record a short message in each gift note.
-- A pixel-art portfolio piece: keep the cabin as a showcase, set [RECIPIENT_NAME] to your handle, and use the postcard PNG export as a shareable sample of your work.
-- A small studio's client thank-you: name the cabin after the project, put the client in [RECIPIENT_NAME], and turn the three presents into milestone vouchers or credits.
+- An indie game studio's holiday greeting: set CABIN_TITLE to your studio name, write the three gift notes as discount codes and link the #gift= URL in your newsletter.
+- A friend group's secret Santa: set RECIPIENT_NAME per person, stitch their initials into STOCKING_INITIALS and swap the gift notes for inside jokes before sharing the link.
+- A pixel-art creator's portfolio piece: keep the cabin as the hero, export the postcard PNG as a sample and point the plaque at your handle.
+- A team's year-end thank you: set SENDER_NAME to the team, use the three presents for shout-outs and export the looping WebM for the company chat.
 
 ## FAQ
 
-### What can visitors actually click on in the Pixel Art Christmas Cabin Hearth?
-The Pixel Art Christmas Cabin Hearth is a playable 320×180 pixel cabin with nine clickable interactions. Visitors stoke the fireplace with a fresh yule log, hang ornaments or cycle fairy-light chase patterns on the tree, pet the ginger cat for a purr and floating hearts, cycle four window weather scenes, refresh the cocoa steam, chime the wall clock, and pop open three wrapped pixel presents holding gift notes from the sender.
+### Can I send someone a personalized pixel art Christmas cabin as an interactive digital gift?
+Yes. The Pixel Art Christmas Cabin Hearth template is built for exactly that: set CABIN_TITLE, RECIPIENT_NAME, SENDER_NAME and STOCKING_INITIALS, then write the three gift-box notes beneath the tree. The full cabin state, including ornament placements, weather, tree lights and notes, encodes into a #gift= share link you can send. The recipient opens it and gets a playable cabin addressed to them, with wrapped presents signed by you.
 
-### How do I personalize the Pixel Art Christmas Cabin Hearth for a friend or family member?
-The Pixel Art Christmas Cabin Hearth exposes four variables: CABIN_TITLE for the name carved on the wooden plaque, RECIPIENT_NAME for the cabin greeting, SENDER_NAME for the signature on the wrapped presents, and STOCKING_INITIALS for the three letters stitched onto the fireplace stockings. The gift personalizer also lets the sender edit the titles and notes inside the three secret gift boxes before sharing the cabin.
+### What can visitors click on in the pixel art Christmas cabin?
+Visitors can stoke the cobblestone fireplace with a fresh yule log, hang ornaments from a six-ornament palette or cycle fairy-light chase patterns on the tree, wake and pet the sleeping ginger cat, cycle the window through four outdoor scenes, click the cocoa mug for steam, chime the wall clock, and open three wrapped presents. Each interaction has its own animation and sound effect on the pixel canvas.
 
-### Can I send the Christmas cabin as a digital holiday gift link?
-Yes. The Pixel Art Christmas Cabin Hearth encodes the full cabin state into a #gift= share URL, including ornament placements, the chosen weather scene, tree light pattern and your three gift-box notes. Opening that link shows the recipient the same decorated cabin. The template also exports a crisp 4x pixel postcard PNG and a looping 12-second WebM video with chiptune and fireplace audio for people who prefer a file.
+### Does the pixel art Christmas cabin have music and sound effects?
+The Pixel Art Christmas Cabin Hearth template includes a four-channel chiptune mixer built on procedural Web Audio. It plays four original holiday tracks, Hearthside Waltz, Starlight Bells, Snowy Pines 8-Bit and Midnight Cocoa Lullaby, with independent volume faders for music, fireplace crackle, winter wind and cat purr, plus chime and gift-unwrap effects.
 
-### Does the Pixel Art Christmas Cabin Hearth have music and sound effects?
-The Pixel Art Christmas Cabin Hearth runs a procedural Web Audio chiptune engine with four original holiday tracks, Hearthside Waltz, Starlight Bells, Snowy Pines 8-Bit and Midnight Cocoa Lullaby. An audio mixer drawer gives independent volume faders for Music, Fireplace Crackle, Winter Wind and Cat Purr. Clicking the hearth, cat, clock and presents triggers their own foley sounds, so the cabin feels alive rather than silent.
+### Can I export the pixel art cabin as a postcard image or video?
+Yes. The Pixel Art Christmas Cabin Hearth template exports a crisp 4x pixel holiday postcard PNG with a warm stitched border and dedication plaque, and a looping 12-second WebM video that includes the chiptune music and fireplace audio. Both are generated in the browser, so you can save them and send them outside the share link.
 
-### Can I use the Pixel Art Christmas Cabin Hearth for a client project?
-The Pixel Art Christmas Cabin Hearth is a Pro template. Commercial and client use needs Pro, which also unlocks the full prompt and the source code of the demos. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. The Pro page shows the brief, stack and variables publicly so you can check the fit before building.
+### What do I need to change first to make the pixel art Christmas cabin my own?
+Start with the four variables: CABIN_TITLE for the name carved on the wooden plaque, RECIPIENT_NAME and SENDER_NAME for the greeting and present signatures, and STOCKING_INITIALS for the three letters stitched onto the mantelpiece stockings. Then rewrite the three gift-box titles and notes under the tree, since those are the personal surprises the recipient opens.
 
 ### How do I build a pixel art christmas cabin hearth website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add pixel-art-christmas-cabin-hearth, replace [CABIN_TITLE], [RECIPIENT_NAME], [SENDER_NAME] and [STOCKING_INITIALS] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

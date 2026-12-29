@@ -50,27 +50,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- An independent type foundry launching a variable release: set BRAND and TYPEFACE_NAME to your family, then rewrite the five poster presets around your own specimen phrases and axis instances.
-- A design school typography course: keep the Bezier anatomy lab and waterfall tester as teaching tools, and change the colophon copy to name your programme and the exercise.
-- A brand studio pitching an identity: set SPECIMEN_WORD to the client wordmark, tune the kerning pairs for their name, and export the 2x PNG poster for the deck.
-- A frontend team documenting a custom variable font: use the CSS font-variation-settings export and kerning JSON as the handoff, with BRAND set to the product and the waterfall showing real UI sizes.
+- A type design studio launching a release: set the brand to your foundry, the typeface name to the new family and the edition tag to your specimen number.
+- A design educator teaching letterform anatomy: keep the Bezier glyph lab, pick a specimen word students can scrub and use the waterfall tester for legibility exercises.
+- A brand agency pitching a custom wordmark: load your client's name as the specimen phrase and export the 2x PNG poster and blueprint SVG for the deck.
+- An independent type designer selling a variable family: tune the kerning pairs for your own letter combinations and export the CSS font-variation code as a starter snippet.
 
 ## FAQ
 
-### What can I actually do in the Variable Font Foundry Type Lab template?
-The Variable Font Foundry Type Lab template combines four tools on one page: a Bezier glyph anatomy lab that morphs 16 master glyphs across Weight, Width, Optical Size, Slant and Stroke Contrast; an editorial specimen poster composer with five Swiss layouts; an optical waterfall tester from 96pt down to 10pt; and a kerning workbench for 12 classic pairs. You can export 2x PNG specimens, glyph blueprint SVGs, CSS font-variation code and a printable A4 specimen sheet.
+### What does the Variable Font Foundry Type Lab template actually do?
+The Variable Font Foundry Type Lab template is a single-page Swiss typography workbench with four tools. A Bezier glyph anatomy lab morphs vector outlines across Weight, Width, Optical Size, Slant and Stroke Contrast with visible anchors, tangent handles and stem calipers. An editorial poster composer, an optical waterfall tester and a kerning workbench sit alongside it, and the page exports 2x PNG specimens, blueprint SVGs, CSS font-variation code and a printable A4 specimen sheet.
 
-### How do I turn the Variable Font Foundry Type Lab into a page for my own typeface?
-Set the four prompt variables to your own details: BRAND becomes your foundry name, TYPEFACE_NAME your variable typeface, SPECIMEN_WORD the phrase shown on the poster, and EDITION_TAG the archival line in the header. Then rewrite the headlines, labels and colophon copy in the same content file so the Swiss monograph tone stays consistent. The glyph outlines, axes and export tools stay as built.
+### How do I change the foundry name, typeface title and specimen word to my own?
+The Variable Font Foundry Type Lab template exposes four variables: the foundry name, the featured typeface title, the default specimen phrase and the archival edition tag. Set them to your studio, your typeface and your own phrase, then rewrite the headlines and labels that quote the defaults so the whole page reads for your release. The prompt keeps all copy in one content file so the swap does not touch the layout.
 
-### Can I use the Variable Font Foundry Type Lab for client work or a commercial foundry site?
-Commercial and client use of the Variable Font Foundry Type Lab template needs Pro. Pro templates show the brief, stack and variables publicly, while the full prompt and the source code of the demos come with Pro membership. The free prompt and DESIGN.md files on VibeFather are licensed for personal, non-commercial use only.
+### Can I export my glyph outlines and poster as SVG or PNG files?
+Yes. The Variable Font Foundry Type Lab template exports four things offline: a high-DPI 2x PNG of the specimen poster or glyph anatomy view, a standalone vector glyph blueprint SVG, CSS font-variation-settings code with a kerning pairs JSON, and a clean A4 foundry specimen sheet through the print stylesheet. No backend or external service is involved, so the files are generated in the browser.
 
-### How do I install the Variable Font Foundry Type Lab with the VibeFather command line?
-Run npx vibefather add variable-font-foundry-type-lab in your terminal. The command pulls the Variable Font Foundry Type Lab template into your project, where it runs on Vite, React, TypeScript and Tailwind CSS with lucide-react icons and locally bundled fonts. From there you can edit the content file, change the color tokens and run the static build to deploy the single page anywhere that serves files.
+### Is the Variable Font Foundry Type Lab template usable for client work?
+The Variable Font Foundry Type Lab template is a Pro template, so commercial and client use is covered. The brief, stack and variables are shown publicly, while the full prompt and the demo source code come with Pro membership. Free templates on VibeFather use a non-commercial license, so a paid client typeface launch belongs on a Pro template like this one.
 
-### What should I change first after opening the Variable Font Foundry Type Lab?
-Start with the brand line and specimen word, since they set the tone on frame one: replace the foundry name, typeface title, specimen phrase and edition tag. Next adjust the archival cotton paper and carbon ink colors plus the vermilion accent if your identity differs. After that, edit the five poster presets and the six named axis instances so the default views match your typeface rather than the sample.
+### Which AI coding tools can I use to build this type foundry page?
+The Variable Font Foundry Type Lab demo was built with MiniMax M4 in MiniMax Code, and the prompt is written to be handed to any coding agent, including Claude Code, Codex, Cursor, GitHub Copilot, Windsurf and Gemini CLI. The build targets Vite, React, TypeScript and Tailwind CSS with bundled fonts, so the agent only needs a local Node setup and no backend.
 
 ### How do I build a variable font foundry type lab website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add variable-font-foundry-type-lab, replace [BRAND], [TYPEFACE_NAME], [SPECIMEN_WORD] and [EDITION_TAG] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.

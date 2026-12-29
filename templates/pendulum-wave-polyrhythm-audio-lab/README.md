@@ -63,27 +63,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A music teacher: set BRAND to your studio name, keep the five scales, and point DEFAULT_SCALE at Japanese Hirajoshi for a lesson on pentatonic and overtone tuning.
-- A generative art exhibition: set PHYSICS_BADGE to your show title, raise pendulums toward 20 for denser braids, and let visitors save compositions on the gallery kiosk.
-- A meditation or sound bath studio: set CYCLE_SPEC to a slow unison cycle, default to Glass Celesta, and increase reverb shimmer for long ambient sessions.
-- A creative coding portfolio piece: set BRAND and BRAND_SLUG to your own handle, then rewrite the brief copy to explain the linear-harmonic phase math behind the wave.
+- A science museum exhibit: set BRAND to the installation name and PHYSICS_BADGE to a plain-language label, then leave the cycle scrubber open for visitors to drag.
+- A music teacher's demo page: set DEFAULT_SCALE to the scale you are teaching and CYCLE_SPEC to the cycle length, then mute pendulums to isolate intervals.
+- A generative-art portfolio piece: rename BRAND and BRAND_SLUG to your studio, raise trail persistence for longer cyan trails, and save your favourite compositions as presets.
+- A meditation or sound-bath landing page: set DEFAULT_SCALE to Harmonic Overtone with Glass Celesta, lengthen the cycle, and raise reverb shimmer for a slower, softer texture.
 
 ## FAQ
 
-### Can I use the Pendulum Wave Polyrhythm Audio Lab for client work or a commercial release?
-Commercial and client use of the Pendulum Wave Polyrhythm Audio Lab needs a Pro membership. The template is a Pro template: its brief, stack and variables are public, and the full prompt and demo source code come with Pro. The prompts of free templates and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0.
+### What does the Pendulum Wave Polyrhythm Audio Lab actually do when I press Play?
+Pressing Play starts a pendulum-wave simulation on an HTML5 Canvas, where 8 to 20 uncoupled pendulums swing at linearly increasing frequencies. Each time a brass bob crosses the glowing center meridian, it triggers a velocity-sensitive Web Audio note — marimba, thumb kalimba or glass celesta — tuned to the selected scale. Travelling sine waves, counter-rotating double helices and unison alignments emerge from the math rather than being animated by hand.
 
-### How do I change the pendulum count, musical scales or sound of this generative music instrument?
-The Pendulum Wave Polyrhythm Audio Lab simulates 8 to 20 mathematically tuned pendulums, and visitors switch between 5 musical scales (Major Pentatonic, Lydian Dream, Japanese Hirajoshi, Minor 9th, Harmonic Overtone) and 3 acoustic timbres (Wood Marimba, Thumb Kalimba, Glass Celesta). To set what loads first, edit DEFAULT_SCALE and CYCLE_SPEC, then rewrite the matching headlines and labels in your content file.
+### How do I use the cycle phase scrubber to jump to a double helix or triple braid?
+The Cycle Phase Scrubber runs from 0% to 100% and lets you drag straight to any point in the harmonic cycle without waiting. Quick-jump chips take you to 0% Unison, 25% Quad Wave, 33% Triple Braid and 50% Double Helix. Each jump repositions every pendulum to its exact phase angle, so the pattern and the notes that fire are the same ones the full cycle would produce.
 
-### What can visitors do with the Cycle Phase Scrubber and saved compositions?
-The Cycle Phase Scrubber moves the Pendulum Wave Polyrhythm Audio Lab anywhere from 0% to 100% of the harmonic cycle, with quick-jump chips for 0% Unison, 25% Quad Wave, 33% Triple Braid and 50% Double Helix. Visitors can also click individual pendulums to mute them, adjust trail persistence and reverb shimmer, and save favorite compositions in the browser with localStorage under the BRAND_SLUG prefix.
+### Can I change the musical scale, the timbre and the number of pendulums?
+The Pendulum Wave Polyrhythm Audio Lab ships with five scales — Major Pentatonic, Lydian Dream, Japanese Hirajoshi, Minor 9th and Harmonic Overtone — and three acoustic timbres: Wood Marimba, Thumb Kalimba and Glass Celesta. The default tuning is set by the DEFAULT_SCALE variable and the cycle summary by CYCLE_SPEC, so you can change what loads first. Individual pendulums can be clicked to mute them and thin out the rhythm.
 
-### Is the Pendulum Wave Polyrhythm Audio Lab usable for teaching physics or music theory in a classroom?
-The Pendulum Wave Polyrhythm Audio Lab suits physics educators and music learners because each pendulum follows exact linear-harmonic phase math, so travelling sine waves, double helices and unison alignments emerge from real pendulum behaviour rather than animation. Teachers can scrub to the 25%, 33% and 50% alignment chips to show phase relationships, then switch scales and timbres to hear the resulting polyrhythms. It runs in the browser with no backend or external APIs.
+### Where are my saved compositions stored, and does the instrument send anything to a server?
+Saved compositions live in your browser's localStorage under a prefix built from the BRAND_SLUG variable, so they stay on your own device and reload with the page. The Pendulum Wave Polyrhythm Audio Lab is a static Vite build with no backend, no server code and no external APIs; the sound is synthesized in the browser with the native Web Audio API, and a master compressor keeps the output from clipping.
 
-### How do I install the Pendulum Wave Polyrhythm Audio Lab into my own project?
-Run npx vibefather add pendulum-wave-polyrhythm-audio-lab in your project folder to pull the Pendulum Wave Polyrhythm Audio Lab in. It is a single-page Vite, React, TypeScript and Tailwind CSS site that builds to static files, so you can host it anywhere that serves static files. Set BRAND, BRAND_SLUG, DEFAULT_SCALE, CYCLE_SPEC and PHYSICS_BADGE to your own values before building.
+### How do I rebrand the Pendulum Wave Polyrhythm Audio Lab for a gallery installation or a music lesson?
+Set BRAND to your instrument name and BRAND_SLUG to a lowercase handle, which also names the localStorage preset prefix. Rewrite DEFAULT_SCALE and CYCLE_SPEC so the opening tuning and cycle summary match your programme, and change PHYSICS_BADGE to the label you want in the top bar. Keep the copy in one content file so headlines and labels can be swapped without touching the simulation.
 
 ### How do I build a pendulum wave polyrhythm audio lab website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add pendulum-wave-polyrhythm-audio-lab, replace [BRAND], [BRAND_SLUG], [DEFAULT_SCALE] and [CYCLE_SPEC] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

@@ -50,27 +50,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A cargo bike maker: set BIKE_MODEL to your load carrier, keep the Compact Utility Cargo frame and lead with rear pannier rack and all-terrain tires in the configurator rail.
-- A bike shop selling bespoke builds: set BRAND and CURRENCY, then use the JSON save and printable build sheet as the order record for each customer commission.
-- An urban mobility startup: keep the Urban Step-Through frame, default to 480Wh and Eco assist, and write copy around short city commutes and flat terrain.
-- A touring and gravel brand: default to the All-Road Gravel frame, 720Wh battery and range extender, and point the terrain control at Rolling Hills in your launch copy.
+- A cargo bike maker: set BRAND and BIKE_MODEL to your utility line, default to the Compact Utility Cargo frame and keep the rack and fender toggles front and centre.
+- A bespoke bicycle studio: use the JSON build save and the printed build sheet as your commission intake, with CURRENCY set to your local market.
+- An urban mobility startup launching a commuter model: lead with the Urban Step-Through frame, the 480Wh battery and Eco assist to show city range.
+- A gravel and touring brand: default to the All-Road Gravel Diamond frame with Gravel Tanwall tires and show range on Rolling Hills terrain.
 
 ## FAQ
 
-### How does the 3D Electric Bike Frame Configurator calculate range and hill-climb ability?
-The 3D Electric Bike Frame Configurator runs rolling-resistance, aerodynamic-drag and gravitational-grade power physics. You set rider height and weight, assist mode (Eco, Tour, Boost) and terrain (Flat City, Rolling Hills, Steep Alpine), and the panel updates assisted range in km or mi, max climbable gradient, total bike weight, motor torque and sprint time. A Range vs Terrain Grade curve shows how range falls as the grade rises.
+### Can I use the 3D Electric Bike Frame Configurator for a client's e-bike brand?
+Commercial and client use of the 3D Electric Bike Frame Configurator needs a VibeFather Pro membership. The Pro template shows the brief, stack and variables publicly and gives Pro members the full prompt plus the demo source code. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use only. The site itself is static, so you can host the built files on any static host once you have the prompt.
 
-### Can I change the bike brand, model name and currency in this e-bike configurator template?
-Yes. The 3D Electric Bike Frame Configurator template uses four variables: BRAND for your e-bike company name, BIKE_MODEL for the featured series, SPEC_TAG for the drivetrain subtitle and CURRENCY for commission pricing. Set them before you build, then rewrite the headlines, labels and paragraphs to match, because the default copy is written for the placeholder VeloNord brand.
+### What can shoppers actually change on the 3D Electric Bike Frame Configurator?
+Shoppers pick one of three frame architectures: Urban Step-Through, All-Road Gravel Diamond or Compact Utility Cargo, then set frame size S to XL. They choose a frame finish such as Raw Brushed Alloy or Obsidian Carbon, a saddle and grip material, a Carbon Belt mid-drive or hub-drive motor, a 480Wh or 720Wh battery with an optional range extender bottle, tires, and toggles for racks, fenders and halo LED lighting. A live commission price updates with each change.
 
-### What can shoppers customize on the electric bike in this template?
-Shoppers pick one of three frame architectures (Urban Step-Through, All-Road Gravel and Compact Utility Cargo) and a size from S to XL. They then choose a frame finish, saddle and grips, a carbon belt with mid-drive motor or a hub-drive, a 480Wh or 720Wh battery with an optional range extender, tires, and toggles for front and rear racks, fenders and halo LED lighting. Studio Day and Urban Dusk lighting plus component callouts sit alongside.
+### How does the range and hill-climb simulator work on this e-bike configurator?
+The 3D Electric Bike Frame Configurator calculates assisted range, maximum climbable gradient, total bike weight, motor torque and sprint time from rolling resistance, aerodynamic drag and gravity on the chosen grade. You enter rider height and weight, pick Eco, Tour or Boost assist and choose Flat City, Rolling Hills or Steep Alpine terrain. A range-versus-grade curve updates as you change settings, and the numbers feed the exported spec sheet.
 
-### What files can a customer export from the 3D bike configurator?
-The 3D Electric Bike Frame Configurator exports a 2x studio spec poster as PNG, a dimensioned frame geometry drawing as SVG, a JSON file that saves and reloads a build, and a printable custom build sheet through the browser print dialog. Everything runs offline in the browser with no backend, so a buyer can keep the specification of their commission.
+### Can I export the bike build as an image or a printable spec sheet?
+The 3D Electric Bike Frame Configurator exports a 2x studio spec poster as a PNG that combines the 3D render with the model name, weight, range, torque and price. It also produces a dimensioned frame geometry SVG, saves and loads builds as JSON, and prints a custom build sheet as a PDF. All exports run offline in the browser, so there is no server or account involved.
 
-### Can I use this Three.js bike configurator for a client's e-bike shop?
-Commercial and client work needs a Pro membership on VibeFather. Pro unlocks the full prompt for this template plus the source code of the live demos, while the brief, stack and variables are public. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use only, so a shop selling bikes should build from the Pro version.
+### What do I need to change first to make this configurator my own brand?
+Set BRAND, BIKE_MODEL, SPEC_TAG and CURRENCY to your own values, then rewrite the headlines, labels and paragraphs in the content file so they match your model. The 3D frame architectures, finishes, physics simulator and exports stay as they are. The demo shows the template running as Kinetix Cycles, built with Codex by GPT-6.3 Astra, which gives you a reference for how the copy reads with real values.
 
 ### How do I build a 3D electric bike frame configurator website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add 3d-electric-bike-frame-configurator, replace [BRAND], [BIKE_MODEL], [SPEC_TAG] and [CURRENCY] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.

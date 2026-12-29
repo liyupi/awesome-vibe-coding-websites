@@ -50,27 +50,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A boutique alpine chalet: set HOTEL_NAME to your property, GUEST_NAME to the arriving guest and SUITE_NUMBER to their room, then rewrite the welcome note with your own arrival greeting.
-- A city design hotel: swap the snowy window for a skyline and relabel the concierge services from thermal spa and gondola pass to late checkout and restaurant booking.
-- A hotel group pitching an app concept: keep the brass keycard and handset, change HOTEL_NAME and the suite controls, and export the demo reel for the pitch deck.
-- A travel creator showing hotel tech: personalize the #gift= pass for a featured stay and export the 2x brass keycard folio PNG as a shareable image.
+- A boutique ski lodge: set the hotel name to your chalet, change the suite number and welcome note, and rewrite the Concierge tab for your own spa, lift passes and transfers.
+- A mobile-app designer's portfolio: swap the guest name for your studio, keep the brass keycard and curtains, and export the app demo recording as a case-study clip.
+- A hospitality brand concept pitch: rename the hotel, replace the dining tab with your restaurant menu, and share the VIP pass link so clients open a pass with their own name.
+- A travel creator's launch page: set the guest name to your audience, adjust the welcome note, and post the 2x brass keycard PNG as the announcement image.
 
 ## FAQ
 
 ### What can a guest actually do inside the Luxury Hotel Concierge Keycard App?
-The Luxury Hotel Concierge Keycard App gives the guest four tabs: Keycard, Suite, Concierge and Dining. On the Keycard tab they hold or tap Unlock Suite Door to trigger golden NFC ripples and a brass deadbolt chime. The Suite tab parts the linen curtains, shifts the room warmth from 2200K to 4200K and toggles the fireplace. Concierge books a private thermal spa, gondola ski pass or airport transfer, and Dining rounds out the handset.
+The Luxury Hotel Concierge Keycard App gives a guest four tabs: Keycard, Suite, Concierge and Dining. On the Keycard tab they tilt and tap the brushed-brass NFC card to unlock the suite. The Suite tab parts the linen curtains over a snowy alpine window, shifts the room from candlelight to alpine morning, and lights the fireplace. The Concierge tab books a private thermal spa, a gondola ski pass and an airport transfer, and the Dining tab holds the hotel's restaurant offerings.
 
-### How do I put my own hotel name, guest and suite number on the brass keycard?
-The Luxury Hotel Concierge Keycard App is driven by four variables: HOTEL_NAME, GUEST_NAME, SUITE_NUMBER and WELCOME_NOTE. Set HOTEL_NAME to your property, GUEST_NAME to the arriving guest and SUITE_NUMBER to their room, and the engraved brass keycard, the suite controls and the VIP welcome pass all update together. Keep all copy in one content file so you can swap values without touching the components.
+### How do I put my own hotel name, guest name and suite number on the brass keycard?
+Four values in the Luxury Hotel Concierge Keycard App prompt control the whole site: the hotel name, the guest name engraved on the card, the suite number, and the concierge welcome note. The defaults are Chalet Belvedere, Elena, Suite 408 and a note about fresh powder on the summit. Change those values and rewrite the headlines, labels and dining copy to match, keeping the same length and tone.
 
-### Can I send someone a personalized welcome pass with the Luxury Hotel Concierge Keycard App?
-Yes. The Luxury Hotel Concierge Keycard App includes a shareable #gift= link that carries the guest name, suite and concierge note into a personalized VIP welcome pass. You can also export a 2x brass keycard folio PNG and an interactive app demo reel as WebM from the export modal. Both are static files, so there is no backend to run and nothing to host beyond the built site.
+### Can I send someone a personalized VIP welcome pass link with their name on it?
+Yes. The Luxury Hotel Concierge Keycard App encodes the guest's name, hotel, suite and welcome note into a shareable link, so whoever opens it sees a personalized VIP welcome pass rather than the default guest. You can also export a 2x brass keycard folio PNG and a short app demo recording from the same page, which suits pre-arrival emails or a launch post.
 
-### What do I need to change first to use this app for a real boutique hotel?
-Start with the four variables in the content file: HOTEL_NAME, GUEST_NAME, SUITE_NUMBER and WELCOME_NOTE. Then review the concierge offerings in the spa, ski and dining data so the bookable services match your property, and check the alpine weather telemetry shown in the suite window. The travertine, brass and walnut palette and the layout stay as described; only copy and values change.
+### Does the keycard unlock chime and fireplace crackle work without any audio files or backend?
+The Luxury Hotel Concierge Keycard App generates all of its sound in the browser: the NFC unlock chime, the brass deadbolt click, the fireplace crackle and a soft alpine harp are synthesized with the Web Audio API, so there are no audio files to host and no backend or external APIs. Browsers only allow audio after a tap or click, which is why the unlock sound plays when a guest presses Unlock Suite Door.
 
-### Can I use the Luxury Hotel Concierge Keycard App for a client project?
-The Luxury Hotel Concierge Keycard App is a Pro template. Its brief, stack and variables are public, and Pro members get the full prompt and the source code of the demos, which is what commercial and client work requires. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use only, so a paid hotel or agency build needs Pro.
+### Is the Luxury Hotel Concierge Keycard App useful for a real hotel, or is it a design showcase?
+The Luxury Hotel Concierge Keycard App is a front-end showcase: the unlock, curtains, fireplace and bookings are simulated in the browser with no server or reservation system behind them. It works as a portfolio piece for mobile-app designers, a concept pitch for a hospitality brand, or a base to rebuild with your own booking flow. Commercial and client use needs Pro, which includes the full prompt and demo source code.
 
 ### How do I build a luxury hotel concierge keycard app template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add luxury-hotel-concierge-keycard-app, replace [HOTEL_NAME], [GUEST_NAME], [SUITE_NUMBER] and [WELCOME_NOTE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.

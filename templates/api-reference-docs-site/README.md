@@ -61,27 +61,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- For a payments startup: set BRAND to your API, swap the expenses endpoints for charges, refunds and webhooks, and rewrite the parameter tables to match your schema.
-- For an internal platform team: use PRODUCT to name the service, keep the search and on-this-page rail, and document only the endpoints your other teams call.
-- For a founder launching a developer tool: point VERSION at your first public release and rewrite the getting-started block around the install command and key header.
-- For a data or analytics API: replace the code samples with your query endpoints and use the response examples to show real JSON shapes with status chips.
+- A payments startup documenting its charges API: set BRAND and VERSION, rewrite the eight endpoint blocks for charges and refunds, and keep the tabbed samples in sync with your schema.
+- A developer tool team shipping a webhooks reference: replace the expenses endpoints with event types, use the parameter tables for payload fields, and put signing examples in the code tabs.
+- An internal platform team documenting a private JSON API: set PRODUCT to your domain, swap the key header wording for your auth scheme, and keep search as the entry point for on-call engineers.
+- A founder preparing a launch: point the getting-started block at your real install command and base URL, and use the response examples to show the first successful call.
 
 ## FAQ
 
-### How do I change the brand name, base URL and API key header in the API Reference Docs Site?
-Set the BRAND, PRODUCT and VERSION variables in the content file. The template builds the base URL as api.<brand>.dev/<version>, the npm package as @<brand>/client and the key header as a Bearer token from the brand slug, so every install command, sample request and response URL rewrites itself. Nothing hard-codes the brand name, so you never edit samples by hand.
+### What does the API Reference Docs Site template include for documenting endpoints?
+The API Reference Docs Site template is a one-page, three-column reference with a sticky left navigation of endpoint groups and instant search, a center column holding a getting-started block and eight endpoint blocks, and a right-hand on-this-page rail. Each endpoint block carries method chips, paths, parameter tables with name, type, required, default and description, curl, JavaScript and Python code tabs with working copy buttons, and response examples with status chips and collapsible JSON.
 
-### Can I use the API Reference Docs Site template for my own REST API instead of the expenses example?
-Yes. The default documents an invented expenses API, but the structure fits any REST API: eight endpoint blocks with method chips, paths, parameter tables (name, type, required, default, description), curl, JavaScript and Python tabs, and response examples with status chips. Replace the endpoint entries in the content file with your own routes and the page follows. The three-column layout stays the same.
+### How do I change the base URL, package name and API key header to match my own API?
+Set BRAND, PRODUCT and VERSION on the API Reference Docs Site template and every command, URL and sample rewrites itself from the brand slug. The base URL becomes api followed by your brand and the version path, the install line uses your brand's client package, and the key header is built from the brand name in capitals. PRODUCT rewrites the getting-started copy, group descriptions and endpoint one-liners, so keep it a concrete lowercase phrase.
 
-### How does the instant search work in the API Reference Docs Site template?
-Search runs entirely in the browser against endpoint titles, paths, groups, parameter names and descriptions. Typing filters the left navigation live, dims non-matching items and fades non-matching endpoint blocks in the reading column, with a sticky results bar above it. Enter jumps to the first match, Escape clears the query. No network calls, no search service and no index to rebuild.
+### Can I use the API Reference Docs Site template for a client's product documentation?
+Commercial and client use of the API Reference Docs Site template needs Pro. The template shows its brief, stack and variables publicly, and the full prompt plus the demo source code come with Pro membership. Free templates on VibeFather, and every DESIGN.md, are licensed for personal, non-commercial use only, so a paid documentation project falls under the Pro terms.
 
-### Can I use the API Reference Docs Site for client work?
-Commercial and client use of the API Reference Docs Site needs Pro. The template is a Pro template, so the brief, stack and variables are public while the full prompt and the demo source code come with Pro membership. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use only, so agency or client projects fall under the Pro terms.
+### Does the instant search and code copy work without a backend or external service?
+Search, code tabs, copy buttons and collapsible responses in the API Reference Docs Site template all run in the browser with no backend and no network calls. Typing filters the endpoint navigation live, Enter jumps to the first match's block and Escape clears the query, while non-matching endpoint blocks fade back. Copy buttons read the active tab's stored sample text, and syntax highlighting is rendered by a small built-in tokenizer rather than a library.
 
-### What should I update first after generating the API Reference Docs Site?
-Start with BRAND, PRODUCT and VERSION, then replace the eight endpoint entries with your real routes, parameters and response bodies. Check that the copy buttons return the active tab's text and that the response status chips match your actual codes. Search ranks against titles, paths and parameter names, so give each endpoint a clear title and group before you test it.
+### Which sections should I edit first to turn the expenses API reference into my own docs?
+Start with the brand, product and version values, then replace the eight endpoint blocks: each needs a method, path, title, description, parameter rows and matching curl, JavaScript and Python samples. Update the response examples and their status chips so they match your real schema, rewrite the getting-started steps for your first call, and adjust the errors block. Because all content sits in one typed file, the layout stays fixed while your copy changes.
 
 ### How do I build an API reference docs site template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add api-reference-docs-site, replace [BRAND], [PRODUCT] and [VERSION] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

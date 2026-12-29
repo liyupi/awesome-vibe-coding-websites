@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A university mechatronics lab: set BRAND to your department, ROBOT_MODEL to your teaching arm, and use the FK joint jog and DH matrix view to explain forward kinematics in class.
-- An industrial automation team: set WORKCELL_NAME to your real cell, load the PCB pick and place preset, and tune payload and cycle speed to match your production line.
-- A hardware startup: set ROBOT_MODEL to your prototype arm, use the IK target dragging and reach shell to demonstrate workspace limits in investor and customer demos.
-- A robotics educator building a course: keep the five presets, rename them to your lessons, and export G-code and telemetry CSV so students can compare planned and simulated motion.
+- A robotics hardware startup: set BRAND to your platform and ROBOT_MODEL to your arm, then rename the PCB pick and place preset to your flagship demo cell.
+- A mechatronics lecturer: keep the five presets and rewrite the waypoint programs as graded exercises, with the DH matrix view open during lectures.
+- An automation integrator pitching a client: set WORKCELL_NAME to the customer's cell and export the G-code and PNG render as a proposal attachment.
+- A welding equipment maker: load the arc weld seam preset, set PAYLOAD_UNIT to your torch payload label, and reorder waypoints to match a sample seam.
 
 ## FAQ
 
-### How does the inverse kinematics work in the 3D Robotic Arm Kinematics Workbench?
-The 3D Robotic Arm Kinematics Workbench runs a real Denavit-Hartenberg forward kinematics model with a damped least-squares Jacobian inverse kinematics solver. You can drag the Cartesian target in the 3D workcell or adjust X, Y, Z, roll, pitch and yaw sliders, and the solver computes J1–J6 joint angles while respecting hard joint limits and reporting a manipulability index so you can see when the arm approaches a singularity.
+### What does the 3D Robotic Arm Kinematics Workbench actually compute, and is the kinematics real?
+The 3D Robotic Arm Kinematics Workbench runs a real 6-DOF Denavit-Hartenberg forward kinematics solver and a damped least-squares inverse kinematics solver with joint limits, so every joint angle you see in the 3D workcell comes from actual 4x4 homogeneous matrix math. You can jog J1 to J6 directly in FK mode or drag the Cartesian X, Y, Z, roll, pitch and yaw target in IK mode, and the live transform matrix and Jacobian manipulability index update as you move.
 
-### Can I edit the robot arm's waypoint program and export the trajectory?
-Yes. The 3D Robotic Arm Kinematics Workbench includes a waypoint sequencer where you add, edit and reorder multi-step programs, choose joint or linear interpolation, control the gripper, and adjust payload and cycle speed across five industrial presets such as PCB pick and place or arc welding. From there you can export the trajectory as RobotScript, G-code, a JSON program, telemetry CSV and a 2x studio PNG render, all offline in the browser.
+### Can I export the robot program as G-code or a motion script from the workbench?
+The 3D Robotic Arm Kinematics Workbench exports your waypoint program offline as a structured RobotScript motion file, CNC-style G-code, a JSON workcell program you can reload, and a telemetry CSV. It also produces a 2x studio PNG render of the 3D viewport. Exports are generated in the browser with no backend, so you can hand the files to a colleague or drop them into your own tooling.
 
-### What do the telemetry charts and DH matrix view show in the robotics workbench?
-The telemetry deck in the 3D Robotic Arm Kinematics Workbench plots live J1–J6 joint angles in degrees, joint torque utilization as a percentage of rated Nm, TCP linear speed in mm/s, and the Jacobian manipulability index with red singularity warning bands. The matrix view shows the live 4x4 homogeneous TCP transform, an interactive Denavit-Hartenberg parameter table, and the generated motion script, so you can inspect the math behind every move.
+### How do I change the robot brand, model and workcell name for my own lab or product?
+Four variables drive the copy: BRAND, ROBOT_MODEL, WORKCELL_NAME and PAYLOAD_UNIT. Set BRAND to your robotics platform, ROBOT_MODEL to your arm's model code, WORKCELL_NAME to the task you want loaded by default, and PAYLOAD_UNIT to the force and mass label your telemetry should show. Because the copy lives in one content file, swapping these values rewrites the headlines, labels and telemetry units without touching the 3D scene.
 
-### How do I customize the brand, robot model and workcell name in this template?
-The 3D Robotic Arm Kinematics Workbench uses four variables: BRAND, ROBOT_MODEL, WORKCELL_NAME and PAYLOAD_UNIT. Set BRAND to your robotics platform name, ROBOT_MODEL to your arm's model code, WORKCELL_NAME to the default industrial task title, and PAYLOAD_UNIT to your force and mass unit label. All copy sits in one content file, so you can swap the values without touching the layout, colors or motion.
+### Which industrial workcell presets come with the template, and can I add my own?
+The 3D Robotic Arm Kinematics Workbench ships with five presets: PCB pick and place, curved arc welding, 3x3 palletizing, optical orbit inspection and bin sorting. Each preset loads a multi-step waypoint program you can edit, reorder, and switch between joint or linear interpolation, with gripper open and close and payload up to 12 kg. To add your own, duplicate a preset and rewrite its waypoints for your task.
 
-### Can I use the 3D Robotic Arm Kinematics Workbench for teaching or client projects?
-The 3D Robotic Arm Kinematics Workbench is a Pro template, so commercial and client use requires Pro. Educators and robotics engineers can use the workbench to demonstrate forward and inverse kinematics, joint limits and singularity warnings in a browser, and Pro members also receive the full prompt and the source code of the demos, which is useful when adapting the workcell for a lab, classroom or automation team.
+### Can I use the 3D Robotic Arm Kinematics Workbench to teach inverse kinematics in a university course?
+The 3D Robotic Arm Kinematics Workbench suits mechatronics labs and engineering educators because it shows the math and the motion at the same time. Students can toggle between FK joint jogging and IK Cartesian dragging, watch the 4x4 transform matrix and Denavit-Hartenberg table update live, and read joint angle, velocity, torque and singularity telemetry on the oscilloscope. The workspace reach shell makes the arm's envelope visible, and reduced-motion preferences are respected.
 
 ### How do I build a 3D robotic arm kinematics workbench website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add 3d-robotic-arm-kinematics-workbench, replace [BRAND], [ROBOT_MODEL], [WORKCELL_NAME] and [PAYLOAD_UNIT] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

@@ -11,7 +11,7 @@ A zero-bezel mobile-first aviation boarding pass and offline trip wallet PWA dre
 | | |
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
-| Site type | [Mobile App](../../types/mobile-app.md), [WebApp](../../types/webapp.md) |
+| Site type | [Mobile App](../../types/mobile-app.md), [Web App](../../types/web-app.md) |
 | Style | [Minimal](../../styles/minimal.md), [Editorial](../../styles/editorial.md), [Modern](../../styles/modern.md) |
 | Effects | Interactive Controls, Local Storage, PWA |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
@@ -51,27 +51,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- For a frequent-flyer travel blogger: set [BRAND] to your newsletter name, [TRIP_NAME] to your current trip, and swap the quick-phrase flashcards for your destination guides.
-- For an indie developer building a travel companion app: keep the perforated pass stack and seat map, change [PRIMARY_ROUTE] to a demo itinerary, and connect the add-flight drawer to your own route data.
-- For a corporate travel manager: rename [BRAND] to your company, set [TRAVELER_NAME] to an employee, and use the baggage checklist as a packing policy reminder.
-- For a digital nomad community: brand the wallet for your group, preload a shared [TRIP_NAME], and repurpose the layover timeline as a meetup schedule between flights.
+- An airline loyalty program: set the brand to your carrier, swap the preloaded route for a member's upcoming trip and restyle the seat map colors to your livery.
+- A corporate travel team: replace the traveler name with an employee's booking, load several legs into the pass stack and use the baggage checklist for policy reminders.
+- A digital nomad building a personal travel companion: change the storage key prefix, add your own multi-leg trips and keep the offline phrase flashcards for each destination.
+- A travel agency client portal: set the brand to the agency, preload a client's itinerary and point the add-flight drawer at the routes you want them to check in for.
 
 ## FAQ
 
-### What does the Offline Flight Boarding Pass Trip Wallet template include?
-The Offline Flight Boarding Pass Trip Wallet template is a single-page mobile-first travel wallet PWA. It includes a stack of perforated multi-leg boarding passes with SVG barcodes, a flight and layover gate countdown timeline with walking time and a dual-timezone clock, an interactive cabin seat map, a baggage weight checklist, destination quick-phrase flashcards, and an add-new-flight drawer that saves to localStorage.
+### Does the Offline Flight Boarding Pass Trip Wallet work with no internet connection?
+The Offline Flight Boarding Pass Trip Wallet is built as an offline-first PWA with no backend, server code or external APIs. Boarding passes, the layover timeline, seat map, baggage checklist and destination phrase flashcards all render from bundled data, and flights you add are saved in localStorage under a key prefixed with your brand slug. Install it to a home screen and the wallet loads in airplane mode.
 
-### Can I use the Offline Flight Boarding Pass Trip Wallet template for a travel app client project?
-Commercial and client work with the Offline Flight Boarding Pass Trip Wallet template requires a Pro membership, which also gives you the full prompt and the source code of the demos. Free prompts and every DESIGN.md are licensed for personal, non-commercial use only under CC BY-NC 4.0.
+### How do I add my own flights and multiple legs to the boarding pass wallet?
+The Offline Flight Boarding Pass Trip Wallet includes an Add-New-Flight drawer that saves each pass to localStorage, so you can stack multiple legs beyond the preloaded route. Passes appear in the scalloped perforated stack with deterministic SVG barcodes, and the layover timeline picks up terminal transfer walking times. A reset-demo option clears everything back to the default trip.
 
-### How do I change the sample passenger, route and trip name in the Offline Flight Boarding Pass Trip Wallet template?
-Set the [TRAVELER_NAME], [PRIMARY_ROUTE] and [TRIP_NAME] variables in the prompt before building, or edit the content file afterward. The default copy uses SORA TAKAHASHI on KIX to CPH, Flight AX 408, inside the Kyoto to Copenhagen Autumn Run trip. The [BRAND] variable sets the wallet name and [BRAND_SLUG] sets the localStorage key prefix.
+### Can I use the Offline Flight Boarding Pass Trip Wallet template for a client project?
+Commercial and client use of the Offline Flight Boarding Pass Trip Wallet requires a VibeFather Pro membership. Pro templates show the brief, stack and variables publicly while the full prompt and demo source code come with Pro. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use only, so a client build needs Pro.
 
-### Does the Offline Flight Boarding Pass Trip Wallet template work without an internet connection?
-The Offline Flight Boarding Pass Trip Wallet template is built as a PWA with no backend and no external APIs, and user-added flights, baggage checklist state and seat selection persist in localStorage. That makes the wallet usable in airplane mode once the page is loaded, with the boarding passes, timeline, seat map and phrase flashcards rendered from local data.
+### What do I need to change first to turn the boarding pass wallet into my own travel app?
+Start with the five variables: set the brand name and storage key prefix, then replace the trip title, the lead route header and the passenger name with your own itinerary. The default demo uses a Kyoto to Copenhagen route for a fictional traveler, so rewrite every headline and label to match your values while keeping the layout, colors and motion as described.
 
-### How do I add a new flight to the Offline Flight Boarding Pass Trip Wallet template?
-The Offline Flight Boarding Pass Trip Wallet template ships with an Add-New-Flight drawer. Open it to enter the route, flight number and passenger details, and the new pass joins the perforated stack and the layover timeline. Entries are saved in localStorage under the [BRAND_SLUG]_wallet_v1 key, and a reset-demo option clears them.
+### Is there a seat map and baggage checklist inside the boarding pass wallet?
+Yes. The Offline Flight Boarding Pass Trip Wallet includes an interactive 2D cabin seat map that highlights your assigned seat with window, aisle and exit-row indicators, plus a carry-on and baggage weight checklist that remembers what you have packed. It also has offline destination quick-phrase flashcards and a gate countdown timeline with a dual-timezone clock.
 
 ### How do I build an offline flight boarding pass trip wallet website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add offline-flight-boarding-pass-trip-wallet, replace [BRAND], [BRAND_SLUG], [TRIP_NAME] and [PRIMARY_ROUTE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.

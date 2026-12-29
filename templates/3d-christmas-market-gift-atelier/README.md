@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A boutique chocolatier or candle maker: set PLAZA_NAME to your shop, put a real product in GIFT_INSIDE and use the #gift= link as a seasonal customer gift.
-- A family sending a holiday surprise: set RECIPIENT_NAME and SENDER_NAME on the tag, choose a round hatbox with tartan paper, then send the link instead of a card.
-- A design studio pitching holiday campaigns: keep the plaza stalls but rewrite each vignette card for your client's product line and export the WebM reveal film.
-- A wedding or event planner: rename the plaza after the venue, swap the Christmas gift for an invitation reveal and use the printable tag PNG as a keepsake.
+- A boutique chocolate brand: set PLAZA_NAME to your shop, GIFT_INSIDE to a tasting box, and swap the stall vignettes for your product stories.
+- A wedding or anniversary surprise: set SENDER_NAME and RECIPIENT_NAME to the couple, and GIFT_INSIDE to the honeymoon or dinner plan you are revealing.
+- A family holiday card: use the printable gift tag PNG as the card, with GIFT_INSIDE holding a family message and the #gift= link sent to relatives.
+- A creative studio portfolio: set PLAZA_NAME to your studio, GIFT_INSIDE to a project reveal, and record the 15-second WebM film as a launch teaser.
 
 ## FAQ
 
-### What can I actually do inside the 3D Christmas Market Gift Atelier site?
-The 3D Christmas Market Gift Atelier template has two stages. Mode 1 is an isometric Three.js plaza with six lit timber stalls, a spinning carousel, an ice rink with gliding villagers, a central spruce, festoon lights and falling snow; clicking a stall shows a market vignette card and plays a sound. Mode 2 is a close-up wrapping bench where you choose a box shape, paper, ribbon and topper, then untie the bow and pop the lid.
+### How do I send someone a wrapped 3D gift box using this template?
+The 3D Christmas Market Gift Atelier template encodes your chosen box silhouette, wrapping paper, ribbon colour, topper and gift letter into a #gift= link. Copy that link and send it to your recipient: when they open it, the site skips the market plaza and lands straight on the wrapped 3D box in Gift Atelier mode, ready for them to pull the silk ribbon and pop the lid.
 
-### How does the #gift= share link work when I send someone a wrapped present?
-The #gift= link encodes the chosen box silhouette, wrapping paper, ribbon color, topper and gift letter, so the recipient opens straight into Gift Atelier mode with the wrapped 3D box ready to untie. They pull the silk ribbon, the lid lifts, confetti bursts out and the gift card reveals the message. You can also export a 3D reveal WebM film or a printable gift tag PNG instead of sending a link.
+### What can I change about the gift box and wrapping paper?
+The 3D Christmas Market Gift Atelier template lets you pick from 3 box silhouettes (Classic Keepsake, Round Hatbox, Long Ribbon Case), 5 procedural wrapping papers including Heritage Tartan and Botanical Pine Toile, 5 satin silk ribbon colours with a sculpted double-loop bow, and 4 toppers such as a pine and holly sprig or crimson wax seal. The handwritten paper gift tag shows the recipient and sender names.
 
-### Can I change the gift inside, the recipient name and the plaza name?
-The 3D Christmas Market Gift Atelier template exposes four variables: PLAZA_NAME for the market square, RECIPIENT_NAME and SENDER_NAME for the handwritten 3D gift tag, and GIFT_INSIDE for the surprise revealed when the box opens. Change them in the content file, then rewrite the surrounding headlines and labels so the copy matches your names. The defaults are MarktLicht, Elena, Lukas & Mia and Winter Concert Tickets for Two.
+### Can I export the gift as a video or printable tag instead of sending a link?
+The 3D Christmas Market Gift Atelier template includes an export panel that records a 15-second Market-to-Unboxing 3D film as a WebM with the market carols synced, and a 2x high-DPI printable gift tag and wrapping preview PNG. Both are generated in the browser, so no server or external service is involved.
 
-### Can I use the 3D Christmas Market Gift Atelier for a boutique brand or client gift campaign?
-Commercial and client work needs Pro, since free prompts and DESIGN.md files are licensed for personal, non-commercial use only. The 3D Christmas Market Gift Atelier is a Pro template, so Pro members see the full prompt and get the demo source code. Brands and studios can set PLAZA_NAME to a shop or campaign name, put a real product in GIFT_INSIDE and share the #gift= link with customers.
+### Does the 3D Christmas Market Gift Atelier template have music and sound effects?
+The 3D Christmas Market Gift Atelier template generates its audio in the browser with the Web Audio API: three selectable glockenspiel and accordion market carols, a crackling brazier, silk ribbon rustle and an unwrap fanfare. No audio files are downloaded, and the sound starts after you interact with the page.
 
-### Which AI coding tools can build the 3D Christmas Market Gift Atelier from its prompt?
-The published prompt is written for AI coding agents such as Claude Code, Codex, Cursor, Windsurf, Gemini CLI and GitHub Copilot, and you can also install it with the VibeFather CLI command npx vibefather add 3d-christmas-market-gift-atelier. The live demos on this page were built by GPT-6.3 Astra in Codex and GLM-5.4 in ZCode; comparison pages cover the models in more detail.
+### What do I need to change first to make this template my own gift site?
+Start with the four variables in the 3D Christmas Market Gift Atelier prompt: set PLAZA_NAME to your market square name, RECIPIENT_NAME and SENDER_NAME for the handwritten gift tag, and GIFT_INSIDE for the surprise revealed when the lid opens. Then rewrite the headlines and stall vignette copy to match your plaza and gift.
 
 ### How do I build a 3D christmas market gift atelier website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add 3d-christmas-market-gift-atelier, replace [PLAZA_NAME], [RECIPIENT_NAME], [SENDER_NAME] and [GIFT_INSIDE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

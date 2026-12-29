@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A camera rental house: set BRAND to your shop, list your primes in the six presets and use the Copy Field Optics Card as a depth-of-field cheat sheet for clients.
-- A film school or photography course: keep the default optics, set ENGRAVING to the lesson name and walk students through how sensor format and aperture move the near and far limits.
-- A cinematographer's portfolio: set BRAND to your reel name, DEFAULT_FOCAL and DEFAULT_APERTURE to your kit, and use the bokeh preview to show your look.
-- A lens repair or calibration shop: set BRAND to the workshop, use the iris blades and engraved scale to explain aperture mechanics, and link the field card to your service notes.
+- A camera rental house: set BRAND to your shop name, ENGRAVING to your rental desk line, and use the Copy Field Optics Card output as a quick reference for customers booking a lens.
+- A cinematography course: set DEFAULT_FOCAL and DEFAULT_APERTURE to the lens your students shoot on, then have them compare Super35 and Full Frame depth-of-field zones on the same framing.
+- A lens maker or repair shop: put your brand and the engraved spec line of a real barrel in ENGRAVING, and point customers at the iris and bokeh previews to explain blade count choices.
+- A photography educator: start at f/1.2 and a close focus distance so students watch the near and far limits collapse, then raise the f-stop and read the hyperfocal distance aloud.
 
 ## FAQ
 
 ### What does the Camera Lens Optical Depth-of-Field Lab actually calculate?
-The Camera Lens Optical Depth-of-Field Lab computes real thin-lens optics in the browser: hyperfocal distance, near limit, far limit and total depth of field, plus background blur circle of confusion and 35mm-equivalent field of view across four sensor formats. The diagram redraws as you turn the aperture ring or change focal length and focus distance, so the numbers and the barrel scale always match.
+The Camera Lens Optical Depth-of-Field Lab runs thin-lens optical equations in the browser: hyperfocal distance, near limit, far limit, total depth of field, and the background circle of confusion. You pick a sensor format (Medium Format 44×33, Full Frame 36×24, Super35 or M43), a focal length from 24mm to 135mm, a focus distance from 0.4m to 20m, and an f-stop from f/1.2 to f/16 in 1/3-stop steps.
 
-### How do I change the aperture blade count and f-stop range in the lens lab?
-The Camera Lens Optical Depth-of-Field Lab has an interactive SVG aperture iris you can set to 5, 7, 9 or 11 blades, and an aperture ring stepping in exact 1/3 stops from f/1.2 to f/16. Changing the ring pivots the blades and updates the bokeh preview, so polygonal highlights show the blade shape you picked. Set the starting values with DEFAULT_FOCAL and DEFAULT_APERTURE.
+### How do the aperture iris and bokeh preview respond to the f-stop ring?
+Turning the f-stop ring on the Camera Lens Optical Depth-of-Field Lab pivots the SVG aperture iris blades in real time, and you can set the blade count to 5, 7, 9 or 11 to change the opening's shape. The Canvas preview renders polygonal specular bokeh and circle-of-confusion size from the same numbers, so the iris geometry, the depth-of-field zone diagram and the bokeh discs stay in agreement as you adjust.
 
-### Can I put my own brand name on this optical lens simulator?
-Yes. The Camera Lens Optical Depth-of-Field Lab is built around four variables: BRAND for the instrument name, ENGRAVING for the technical subtitle engraved on the faceplate, DEFAULT_FOCAL for the starting focal length between 24mm and 135mm, and DEFAULT_APERTURE for the starting f-stop. The prompt asks the agent to rewrite every headline, label and paragraph to match your values.
+### Can I use the Camera Lens Optical Depth-of-Field Lab for client or commercial work?
+Commercial and client use of the Camera Lens Optical Depth-of-Field Lab needs VibeFather Pro. The published brief, stack and variables are visible to everyone, and Pro members get the full prompt plus the source code of the demos. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use under CC BY-NC 4.0.
 
-### What are the six lens presets and the Copy Field Optics Card for?
-The Camera Lens Optical Depth-of-Field Lab ships with six classic prime and cinema lens presets that load a starting focal length, aperture and sensor format in one click. The Copy Field Optics Card button copies the current field setup, so a focus puller or photographer can paste the near limit, far limit, hyperfocal distance and total depth of field into notes or a shot list.
+### How do I rebrand the optical lab for my own lens brand or rental house?
+Set BRAND to your instrument name, ENGRAVING to the spec line cut into the faceplate, and DEFAULT_FOCAL and DEFAULT_APERTURE to the lens you want the lab to open on. The Camera Lens Optical Depth-of-Field Lab prompt asks the agent to rewrite every headline, label and paragraph for your values while keeping the layout, colors, type and motion as described.
 
-### Which sensor formats can I compare in the depth-of-field diagram?
-The Camera Lens Optical Depth-of-Field Lab traces the optical cross-section for Medium Format 44x33, Full Frame 36x24, Super35 and M43. Switching format changes the circle-of-confusion used in the equations, so near and far limits shift for the same focal length, aperture and focus distance. Focal lengths run from 24mm to 135mm and focus distance from 0.4m to 20m.
+### Which tools and models can build a lens simulator like this?
+Two live demos of the Camera Lens Optical Depth-of-Field Lab were built from the one published prompt: OptikLab M-50 with Gemini 4 Neon in Antigravity, and FokalWerk C-85 with GPT-6.3 Astra in Codex. The prompt is written for any AI coding agent, and you can add the template to a project with the VibeFather CLI command, then run the build to get static files.
 
 ### How do I build a camera lens optical Depth-of-Field lab website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add camera-lens-optical-depth-of-field-lab, replace [BRAND], [ENGRAVING], [DEFAULT_FOCAL] and [DEFAULT_APERTURE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

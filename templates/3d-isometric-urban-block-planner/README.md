@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- An architecture school studio: set BRAND to your faculty, DISTRICT_NAME to the site students are studying, and use the 2D zoning SVG as a crit handout.
-- A real estate masterplanner: set SITE_AREA to your actual parcel, swap the four district presets for your phasing options, and export the presentation plate for investor decks.
-- A civic planning team: keep the land-use zoning mode and KPI inspector on, set UNIT_SYSTEM to your local metric, and print the masterplan brief for public consultation.
-- A landscape architect: lean on the pocket park, orchard plaza and reflecting basin typologies, then track permeable green cover and heat island delta in the KPI panel.
+- A city planning department: set BRAND to the municipality, DISTRICT_NAME to a real quarter, and use the land-use zoning colors and FAR readouts in public consultation sessions.
+- An architecture school studio: keep the parcel grid, set SITE_AREA to the assignment site, and have students compare winter and summer shadows before presenting a printed brief.
+- A real estate masterplanner: load your own district layout, set UNIT_SYSTEM to the metrics your investors expect, and export the presentation plate for pitch decks.
+- A landscape and urbanism practice: set BRAND to the studio, lean on the pocket park, orchard plaza and canal basin typologies, and track permeable green cover in the KPI panel.
 
 ## FAQ
 
-### How do I run a solar shadow study on an urban block in the 3D Isometric Urban Block Planner?
-The 3D Isometric Urban Block Planner includes a live solar hour slider from 06:00 to 20:00 and a season switch for Summer, Equinox and Winter. Drag the hour or change the season and real architectural shadows sweep across the street canyons of the 10×10 parcel grid, so you can see how a courtyard block or a CLT mid-rise shades its neighbours before you commit to a massing.
+### What can I actually do inside the 3D Isometric Urban Block Planner?
+The 3D Isometric Urban Block Planner is a Three.js urban design studio where you paint a 10×10 parcel grid with 14 building and civic typologies, from cross-laminated timber mid-rises and courtyard blocks to pocket parks and reflecting basins. You set floor counts, rotate buildings, switch between four district presets, scrub solar hour and season for shadow studies, slice the district with a cross-section plane, and watch FAR, gross floor area, green cover and walkability update live.
 
-### What urbanism KPIs does the 3D Isometric Urban Block Planner calculate?
-The 3D Isometric Urban Block Planner runs a live KPI engine that reports FAR, total Gross Floor Area in square metres, housing unit count, permeable green cover percentage, daylight street access, a walkability index and an urban heat island delta in degrees Celsius. Every parcel you paint, stack or rotate updates these figures immediately, so density and green-cover trade-offs are visible while you design rather than after.
+### How do the solar shadow study and the section cut work together?
+The solar study lets you scrub the hour from early morning to evening and switch between summer, equinox and winter, so shadows fall across streets and courtyards based on a real sun position. The section cut is a clipping plane you drag across the block, and it slices buildings live so you can read floor plates and massing. Both run on the same model, so any parcel you edit changes the shadows and the section immediately.
 
-### Can I export a zoning plan or presentation plate from the 3D Isometric Urban Block Planner?
-The 3D Isometric Urban Block Planner exports a 2x Architectural Presentation Plate PNG with a title block, north arrow and FAR and green-cover telemetry bar, a standalone 2D zoning plan SVG, a JSON district file for save and load, and a printable masterplan brief. All exports work offline, so you can drop the PNG straight into a competition board or hand the SVG to a planner.
+### Can I export the plan as an image, an SVG or a printable brief?
+The 3D Isometric Urban Block Planner exports a 2x architectural presentation plate as a PNG with a title block, north arrow and a FAR and green cover telemetry bar. It also writes a standalone 2D zoning masterplan as an SVG, saves and loads a district as JSON, and prints an urban design competition brief through the browser's print styles. All of these exports run offline in the browser with no server.
 
-### How do I use the section cut slider in the 3D Isometric Urban Block Planner?
-The 3D Isometric Urban Block Planner has an interactive cross-section clipping plane slider that slices live across the whole district. Drag it through the 3D block and buildings are cut cleanly to reveal their section geometry, which is useful for explaining floor stacking, courtyard depth or a cantilevered pavilion to a client or a studio class without leaving the browser.
+### Which variables do I change to make this template my own studio's tool?
+Set BRAND to your studio or practice name, DISTRICT_NAME to the district loaded on first open, SITE_AREA to your parcel dimensions, and UNIT_SYSTEM to the planning metrics label you report in. The default copy is written for a 1.44 hectare block measured in square metres and FAR, so rewrite the headlines, badges and brief text to match your values while keeping the layout and tone.
 
-### Can I use the 3D Isometric Urban Block Planner for client work or a design studio?
-Commercial and client use of the 3D Isometric Urban Block Planner needs Pro, which also gives you the full prompt and the source code of the demos. Free prompts and every DESIGN.md are licensed for personal, non-commercial use only. Set BRAND to your studio name, DISTRICT_NAME to your site and SITE_AREA to your parcel dimensions before you present anything.
+### Can an architecture firm or developer use this planner for client presentations?
+Commercial and client use of the 3D Isometric Urban Block Planner needs a VibeFather Pro membership, which also gives you the full prompt and the demo source code. Firms and developers can then rebrand it with their own name and site area, load a real district layout, and use the presentation plate, zoning SVG and printed brief in competition or planning submissions.
 
 ### How do I build a 3D isometric urban block planner website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add 3d-isometric-urban-block-planner, replace [BRAND], [DISTRICT_NAME], [SITE_AREA] and [UNIT_SYSTEM] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

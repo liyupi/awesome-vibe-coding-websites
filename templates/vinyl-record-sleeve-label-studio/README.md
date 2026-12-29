@@ -56,27 +56,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- An independent jazz label: set BRAND to the label name, CATALOG_NO to your pressing code, and preload DEFAULT_ALBUM and DEFAULT_ARTIST with the next release so the studio opens on it.
-- A DJ or electronic producer: keep the Risograph Duotone and Ambient Gradient Mesh archetypes, replace the preloaded tracklist with your EP's running order, and export the center label for a 12-inch single.
-- A graphic designer pitching sleeve artwork: rename BRAND to your studio, raise the ring wear and grain sliders for a tactile proof, and send the 2x PNG exports of front, back and label in one set.
-- A playlist curator turning a mix into a physical object: set DEFAULT_ALBUM to the mix title, use the Japanese Obi Monograph archetype for the obi strip, and list the tracklist on the back sleeve view.
+- An indie record label: set BRAND to your pressing house, CATALOG_NO to your release code, and preload DEFAULT_ALBUM and DEFAULT_ARTIST with your next LP.
+- A DJ or electronic producer: keep the Risograph Duotone and Ambient Gradient Mesh archetypes, load your own tracklist, and export the center label for test pressings.
+- A graphic designer pitching sleeve artwork: set BRAND_SLUG to the client name and show the front sleeve, back tracklist and obi strip as three separate 2x PNGs.
+- A playlist curator or mixtape maker: set DEFAULT_ARTIST to your handle, replace the tracklist with your selections, and export a square sleeve for cover art.
 
 ## FAQ
 
-### How do I design a vinyl record sleeve and center label with an AI coding agent?
-The Vinyl Record Sleeve Label Studio template gives an AI coding agent a full brief: a 12-inch sleeve, a Japanese obi strip and a 33 RPM center label, with six procedural cover archetypes and a three-view stage switcher. You set BRAND, DEFAULT_ARTIST, DEFAULT_ALBUM and CATALOG_NO, then edit the artist, album, catalog and tracklist fields in the studio itself.
+### What can I actually design with the Vinyl Record Sleeve Label Studio?
+The Vinyl Record Sleeve Label Studio designs three pieces of 12-inch vinyl artwork: a front sleeve with an optional peeking spinning colored disc, a back sleeve with tracklist and liner credits, and a circular 33 RPM center label. You pick one of six procedural cover archetypes, toggle a vertical Japanese and English obi strip, and edit the artist, album, catalog number and tracklist before exporting.
 
-### What are the six vinyl cover archetypes in the Vinyl Record Sleeve Label Studio template?
-The Vinyl Record Sleeve Label Studio template includes Mid-Century Jazz Offset, Japanese Obi Monograph, Swiss Geometric Minimal, Risograph Duotone, Ambient Gradient Mesh and Brutalist Press Catalog. Each archetype restyles the front sleeve, back tracklist and center disc label in the studio's archival cream, deep vinyl ink, jazz cobalt, obi vermilion and ochre gold palette, so you can move between a jazz pressing look and a Swiss or brutalist one without rebuilding the layout.
+### How do I export a vinyl cover as a high-resolution PNG?
+The Vinyl Record Sleeve Label Studio renders whichever view is active on an offscreen HTML5 Canvas and downloads a 2000×2000 pixel square PNG, so the front sleeve, back sleeve and center label each export at 2x. Export runs entirely in the browser with no server, and the filename is prefixed with the BRAND_SLUG value you set, such as groovepress.
 
-### Can I export a print-ready PNG of my record cover from this studio?
-The Vinyl Record Sleeve Label Studio template exports a 2000 by 2000 pixel square PNG at 2x resolution using an offline HTML5 Canvas engine. The export matches whichever view is active, so you can download the front 12-inch sleeve with its optional obi strip and ring wear, the back tracklist sleeve, or the circular center label. Files are named with the BRAND_SLUG prefix you set.
+### Can I use the Vinyl Record Sleeve Label Studio for a client's record release?
+Commercial and client work needs VibeFather Pro. The Vinyl Record Sleeve Label Studio is a Pro template: its brief, stack and variables are public, the full prompt is available to Pro members, and the demo source code comes with Pro. Free templates on VibeFather are licensed for personal, non-commercial use only.
 
-### How do I add a Japanese obi strip and vintage ring wear to the record sleeve?
-The Vinyl Record Sleeve Label Studio template has a toggleable vertical Japanese and English obi strip plus sliders for cardboard ring wear and grain. Turn the obi on to get the vertical strip along the sleeve edge, then raise the ring wear and grain sliders to add the archival cardboard texture. Both effects are rendered into the exported PNG, so the print file keeps the same worn look.
+### Which variables should I change first to make the studio my own?
+Start with BRAND for the studio name, BRAND_SLUG for the export filename prefix, and DEFAULT_ARTIST, DEFAULT_ALBUM and CATALOG_NO so the studio opens on your own release instead of the preloaded jazz LP. Then rewrite the headlines and labels that mention the default values, keeping the same length and tone.
 
-### Can I use the Vinyl Record Sleeve Label Studio template for a client's album artwork?
-Commercial and client work with the Vinyl Record Sleeve Label Studio template needs Pro, because the template is a Pro one: its brief, stack and variables are public and the full prompt plus demo source code come to Pro members. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. For a client release, set BRAND and CATALOG_NO to their label details before exporting.
+### How do I add the vinyl sleeve studio to an existing project with the CLI?
+Run npx vibefather add vinyl-record-sleeve-label-studio to pull the Vinyl Record Sleeve Label Studio into your project. The template builds with Vite and React into static files, so it can sit alongside other pages or run as a standalone tool, and the export engine needs no backend or external API.
 
 ### How do I build a vinyl record sleeve label studio website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add vinyl-record-sleeve-label-studio, replace [BRAND], [BRAND_SLUG], [DEFAULT_ARTIST] and [DEFAULT_ALBUM] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

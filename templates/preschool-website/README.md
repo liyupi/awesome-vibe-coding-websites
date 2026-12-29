@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A bilingual preschool: set FOCUS to your language approach, rewrite the three program cards in both languages, and keep the day timeline showing how a bilingual room runs.
-- A home-based daycare: set SCHOOL to your daycare name, RATIO_NOTE to your small-group ratio, and replace the three programs with infant, toddler and mixed-age care.
-- A forest or outdoor nursery: set FOCUS to outdoor learning, swap the classroom photo for a woodland shot, and rewrite the timeline around outdoor play and muddy clothes.
-- A Montessori or Reggio-inspired school: set FOCUS to your pedagogy, rewrite the parent FAQ answers to explain it plainly, and keep the tuition table by days per week.
+- A bilingual preschool: set SCHOOL and FOCUS to your language program, rewrite program cards and the FAQ for dual-language days, and swap in photos of your own classrooms.
+- A home daycare: use SCHOOL for your provider name, shorten the day timeline to your hours, and replace the tuition table with your weekly rates by days attended.
+- A Montessori or forest school: change FOCUS to your pedagogy, adjust the day timeline for outdoor blocks, and update RATIO_NOTE to your actual staff-to-child ratios.
+- A parent-run co-op: keep the tour form, add co-op duties to the FAQ, and set RATIO_NOTE to explain how participating families share classroom time.
 
 ## FAQ
 
 ### Is there a free preschool website template I can build with AI?
-Yes. The Preschool Website template on VibeFather is free, and its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. You get a single page with programs by age, a day-in-the-life timeline, teacher portraits, a tuition table, a parent FAQ and a tour-booking form. Commercial or client use needs Pro.
+The Preschool Website template on VibeFather is free to use. Its prompt and DESIGN.md are published under a non-commercial license, so you can build a personal or school demo without paying. Commercial or client work needs Pro, which also unlocks the full prompt and the demo source code. The page is a single-page React site with programs, a day timeline, teachers, tuition and a tour form.
 
-### What does the Preschool Website template include for parents comparing schools?
-The Preschool Website template includes a hero with the school's promise and a tour CTA, three programs by age with daily rhythms and ratios, a horizontal day timeline from arrival to pickup, three teacher profiles, a tuition table by days per week, a parent FAQ covering potty training, naps, food, separation and screen time, and a tour-booking form that confirms client-side.
+### What sections does the Preschool Website template include?
+The Preschool Website template is one page with a hero over a classroom photo, three programs by age with daily rhythms and ratios, a horizontal day-in-the-life timeline from arrival to pickup, three teacher profiles, a tuition table by days per week, a parent FAQ, and a tour-booking form with day chips and a child-age select. The form confirms in the browser and stores the booking locally.
 
-### How do I change the school name, city and teaching focus in this template?
-Set four variables: SCHOOL for the school name, CITY for the city, FOCUS for the pedagogy phrase such as play-based learning with real mud, and RATIO_NOTE for the staff-to-child ratio line. The school name also drives the email address and saved tour details. Then rewrite the copy in the single content file, matching the original tone and length.
+### How do I adapt the Preschool Website template for my own daycare or nursery school?
+Set the SCHOOL, CITY, FOCUS and RATIO_NOTE variables in the content file, then rewrite the headlines, program copy, timeline stops, teacher bios, tuition rows and FAQ answers for your school. Replace the AI-generated teacher portraits with your own staff photos and swap the empty-classroom photography for images of your rooms. The layout, colors, type and motion stay as designed, so only the words and images change.
 
-### How do I add a daycare or nursery school version of this preschool site?
-Use the Preschool Website template as the structure and rewrite the content for your age group. Change FOCUS to your care approach, adjust the three programs and their daily rhythms, update RATIO_NOTE for your rooms, and replace the tuition rows with your days-per-week rates. The parent FAQ and tour form stay useful for daycare and nursery school enquiries.
+### Does the tour-booking form on the Preschool Website template actually send bookings?
+The tour-booking form on the Preschool Website template confirms client-side only. Selecting a day and child age, entering a name and phone, and submitting swaps the panel to a booked state with a sticker and an echo of the chosen day and age. Nothing is sent to a server or external service, and the booking is saved in the browser. To receive real requests, connect the form to your own email or booking service.
 
-### What should I replace first in the Preschool Website template?
-Replace the three AI-generated teacher portraits with photos of your own staff, since the defaults are fictional people. Then set SCHOOL, CITY, FOCUS and RATIO_NOTE, and update the tuition table with your real days-per-week rates. Keep the tour form wired to your own follow-up, because the template confirms in the browser and submits nothing anywhere.
+### What should I watch out for when using a preschool website template with AI-generated teacher photos?
+The teacher portraits in the Preschool Website template are AI-generated fictional people, so swap them for real staff photos before publishing. The photography shows empty classrooms rather than children's faces, which is the safer choice for a school site. Review the parent FAQ answers, tuition figures and ratio note against your own policies, since the default content describes an invented neighborhood preschool.
 
 ### How do I build a preschool website template with AI?
 Copy the prompt from this page or run npx vibefather add preschool-website, replace [SCHOOL], [CITY], [FOCUS] and [RATIO_NOTE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

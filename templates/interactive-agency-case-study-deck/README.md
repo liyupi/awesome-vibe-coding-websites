@@ -50,27 +50,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A freelance product designer: set AGENCY_NAME to your name, CLIENT_NAME to your flagship client, and swap the slider screens for your redesign before and after.
-- A branding studio pitching enterprise: keep the Swiss layout, set IMPACT_METRIC to your campaign result, and replace the funnel chart with your launch metrics.
-- A creative technologist: use the motion curve playground to explain your interaction work, and set PITCH_CONTACT to your studio inbox for inbound briefs.
-- A design agency new business lead: load the #gift= link with a prospect's name in CLIENT_NAME and send it ahead of the pitch meeting.
+- A freelance product designer pitching a redesign: set the agency and client names, replace the checkout Before/After slider with your own screens and update the impact metric.
+- A brand studio selling a website rebuild: switch to the Klein Blue Grid theme, rewrite the audit slide around the client's current site and put your pitch contact on Slide 10.
+- A creative technologist applying for enterprise work: keep the motion curve playground and redline inspector, and swap the sprint timeline for your own delivery phases and client quote.
+- A design agency sending a follow-up after a pitch: fill in the client name and headline result, copy the #gift= link and add the 20-second highlight reel to your proposal email.
 
 ## FAQ
 
-### How do I change the agency and client names in the Interactive Agency Case Study Deck?
-The Interactive Agency Case Study Deck reads its content from variables: set AGENCY_NAME to your studio, CLIENT_NAME to the featured client, IMPACT_METRIC to your headline result and PITCH_CONTACT to your email. Edit them in the content file, then rewrite every headline, label and paragraph that mentions the old values so the ten slides stay consistent.
+### What does the Interactive Agency Case Study Deck include besides the slides?
+The Interactive Agency Case Study Deck is a single-page presentation with a studio header, a 10-slide filmstrip, an edit drawer for agency and client details, and a fullscreen Present Mode with a laser-pointer trail and elapsed pitch timer. It also exports the current slide as a 2x PNG and renders a 20-second highlight reel as a .webm file, all in the browser.
 
-### What interactive parts can a prospective client actually touch in this case study deck?
-The Interactive Agency Case Study Deck includes a draggable Before/After UI curtain slider, a toggleable Figma-style spacing redline inspector, a typography scale and WCAG contrast tester, and a spring motion playground with adjustable stiffness and damping. Clients can also explore an information architecture flow graph and animated conversion funnel charts, which makes the pitch feel like a working product rather than a static PDF.
+### How do I send a prospective client a live link to my case study deck?
+The Interactive Agency Case Study Deck encodes your edits into a shareable pitch link using a #gift= fragment in the URL. Fill in your agency name, client name, headline metric and contact in the edit drawer, then copy the link and send it. The recipient opens the deck in any browser and can drag the Before/After slider and toggle redlines themselves.
 
-### Can I send a live pitch link to a client without hosting a backend?
-Yes. The Interactive Agency Case Study Deck encodes the case study into a shareable #gift= URL, so the whole pitch travels in the link itself. The build is static Vite output with no backend, server code or external APIs, so you can host the dist folder anywhere that serves static files and send clients a single link they open in the browser.
+### Can I change the agency name, client and headline result in the case study deck?
+Yes. The Interactive Agency Case Study Deck uses four variables: agency name, client name, headline impact metric and pitch contact. The defaults are Kova Studio, Meridian Pay, +58% Conversion Lift and studio@kova.example. Change them in the edit drawer, then rewrite the slide headlines and paragraphs to match your own project, since the default copy is written around the sample case study.
 
-### How do I present the deck fullscreen and export slides for a client?
-Present Mode in the Interactive Agency Case Study Deck runs fullscreen with a glowing laser pointer trail, an elapsed pitch timer and keyboard navigation using the arrow keys or space bar. From the export modal you can save the current slide as a 2x PNG or record a 20-second deck highlight reel as a WebM file, which is useful for follow-up emails after the meeting.
+### What interactive slides can a client play with in the case study deck?
+Clients can drag a Before/After UI redesign curtain slider, toggle a Figma-style spacing redline inspector over a component card, test color and type contrast, and adjust stiffness and damping on a live spring motion playground. The deck also includes a friction heatmap, an information architecture flow graph, animated impact and funnel charts, a sprint timeline and a closing contact slide.
 
-### What should I change first to make this deck my own studio's case study?
-Start with the four variables and the default case study content, then replace the Meridian Pay checkout example in the Before/After slider with your own legacy and redesigned screens. Pick one of the four studio themes, Swiss Warm Stone, Obsidian Studio, Klein Blue Grid or Forest Ink, and check the redline and motion slides still read well with your client's product.
+### Can I use the Interactive Agency Case Study Deck for client work?
+The Interactive Agency Case Study Deck is a Pro template, so commercial and client use is covered. Pro members see the full prompt, the brief, stack and variables, and get the source code of the demos. Free templates on VibeFather are for personal, non-commercial use only; every DESIGN.md is free to read under CC BY-NC 4.0.
 
 ### How do I build an interactive agency case study deck template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add interactive-agency-case-study-deck, replace [AGENCY_NAME], [CLIENT_NAME], [IMPACT_METRIC] and [PITCH_CONTACT] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.

@@ -56,27 +56,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A coastal island commuter airline: set BRAND to your carrier, point the route explorer at your real archipelago corridors and adjust DOCK_METRIC to your harbor turnaround times.
-- A port infrastructure fund: replace RAISE_BADGE with your fund round and rewrite the cost modeler slides around dock electrification and liquid hydrogen storage rather than aircraft range.
-- A climate aviation startup founder: set AIRCRAFT_SPEC to your prototype's seating, range and emissions line, then swap the propulsion blueprint notes for your own powertrain layout.
-- A regional tourism operator: reframe the ferry time-saved slide around guest transfers between islands and set BRAND_SLUG so the partner email matches your booking domain.
+- For a coastal island ferry operator: set BRAND to your line, keep the archipelago route map and rewrite the cost modeler around your ferry timetable and fare.
+- For a port infrastructure fund: set RAISE_BADGE to your fund name and swap the aircraft spec for dock and charging infrastructure figures.
+- For a regional commuter airline: replace the seaplane blueprint with your own fleet spec and change DOCK_METRIC to your turnaround time.
+- For a climate aviation accelerator: keep the route map and cost modeler, and rewrite the slides as a portfolio brief for the founders you back.
 
 ## FAQ
 
-### What slides and interactive parts are in the Hydrogen Electric Seaplane Deck template?
-The Hydrogen Electric Seaplane Deck template is a 10-slide 16:9 presentation. It includes an Archipelago Island-Hopping Route and Dock Turnaround Map SVG on Slide 04, where you switch corridors such as Nordic Fjord Network, Aegean Island Arc and Pacific Northwest Sound, plus an orthographic Twin-Float Wing-Strut Propulsion Blueprint SVG and a live Per-Seat-Mile Operating Cost vs Jet-A Turboprop Modeler. Keyboard controls cover arrows, Space, G for the grid and N for presenter notes.
+### What is included in the Hydrogen Electric Seaplane Deck, and what do I need to change to make it mine?
+The Hydrogen Electric Seaplane Deck is a single-page, 16:9 presentation with ten slides, an interactive island-hopping route map, a twin-float propulsion blueprint and a per-seat-mile cost modeler. To make it yours, set the five variables: BRAND, BRAND_SLUG, AIRCRAFT_SPEC, RAISE_BADGE and DOCK_METRIC. The prompt asks you to rewrite every headline, paragraph and label to match your own values, keeping the same length, tone and structure.
 
-### How does the per-seat-mile operating cost modeler work in this pitch deck?
-The Per-Seat-Mile Operating Cost vs Jet-A Turboprop Modeler in the Hydrogen Electric Seaplane Deck compares your hydrogen-electric aircraft against an aging Jet-A turboprop. In the route explorer you adjust Passenger Load from 6 to 19 pax and switch coastal corridors, and the deck live-plots cruising range in km, the 12-Minute Liquid-H2 Dock Turnaround and Time Saved vs Ferry. The cost comparison uses the figures written in your content file, so replace the sample numbers with your own.
+### How does the interactive archipelago route map and per-seat-mile cost modeler work?
+On slide four, the Archipelago Island-Hopping Route & Dock Turnaround Map lets you switch between the Nordic Fjord Network, the Aegean Island Arc and the Pacific Northwest Sound, then adjust passenger load from 6 to 19. The map live-plots cruising range in kilometres, the twelve-minute liquid-hydrogen dock turnaround and time saved versus ferry. A separate per-seat-mile operating cost modeler compares your operating cost against a Jet-A turboprop.
 
-### How do I change the brand name, aircraft spec and raise badge in the seaplane deck?
-The Hydrogen Electric Seaplane Deck template is driven by five variables: BRAND, BRAND_SLUG, DOCK_METRIC, RAISE_BADGE and AIRCRAFT_SPEC. Set BRAND to your seaplane company, BRAND_SLUG to your domain handle for the aviation partner email, AIRCRAFT_SPEC to your seating, range and emissions line, RAISE_BADGE to your round, and DOCK_METRIC to your harbor turnaround and noise figure. Keep all copy in one content file so every headline and label swaps at once.
+### Who is the Hydrogen Electric Seaplane Deck written for, and can I use it for a client pitch?
+The Hydrogen Electric Seaplane Deck is written for climate aviation investors, regional island commuter airlines, coastal hospitality fleets and port infrastructure funds. Commercial and client use requires Pro, which is how this template is published: you see the brief, stack and variables publicly, and Pro membership gives you the full prompt and the demo source code.
 
-### Can I use the Hydrogen Electric Seaplane Deck for a client pitch or an investor raise?
-The Hydrogen Electric Seaplane Deck template is a Pro template. Commercial and client use needs Pro, and Pro members get the full prompt plus the source code of the demos. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Pro templates show the brief, stack and variables publicly, so you can read the structure before you commit to adapting it for a client.
+### Can I present the Hydrogen Electric Seaplane Deck live from my keyboard, and how do I run it?
+The Hydrogen Electric Seaplane Deck supports keyboard presentation: left and right arrows, Space, Home and End move through the slides, G opens the slide overview grid and N shows presenter notes. You can install it with the command npx vibefather add hydrogen-electric-seaplane-deck, or run the prompt in an AI coding agent such as Claude Code, Codex or Cursor and open the built files in a browser.
 
-### How do I present the seaplane deck full screen and move between slides?
-The Hydrogen Electric Seaplane Deck template locks into a strict 16:9 stage with no overflow at desktop size. Use Left and Right arrows or Space to move between slides, Home and End to jump to the first or last slide, G to open the Slide Overview Grid, and N to show presenter notes. On a phone the slides stack vertically, so the deck reads as a scrolling page rather than a full-screen presentation.
+### What should I check before sending the Hydrogen Electric Seaplane Deck to investors?
+Before sending the Hydrogen Electric Seaplane Deck, replace the default figures behind the range map and cost modeler so the cruising range, dock turnaround and per-seat-mile comparison match your own aircraft and route assumptions. Check that BRAND_SLUG is used in the partner email, confirm the RAISE_BADGE carries no dates, and read the presenter notes on each slide so the spoken version agrees with the numbers on screen.
 
 ### How do I build a hydrogen electric seaplane deck template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add hydrogen-electric-seaplane-deck, replace [BRAND], [BRAND_SLUG], [AIRCRAFT_SPEC] and [RAISE_BADGE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

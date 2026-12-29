@@ -50,27 +50,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A Series B CFO preparing a board deck: set the company name and ARR figure, then rewrite the capital allocation and runway slide with your own spend plan.
-- An investor-relations lead at a public company: swap the three customer case studies for shareholder proof points and keep the cohort heatmap for retention questions.
-- A design studio delivering an annual review for a client: replace the report title and milestones, then switch to the boardroom dark theme for the live presentation.
-- A founder writing a year-in-review letter: use the executive letter slide as the opening, set the growth badge, and print the deck as a landscape PDF to attach.
+- For a Series A or B board deck: set the company name and report title to your business, then replace the snapshot metrics, quarterly ARR chart and cohort heatmap with your own figures.
+- For a nonprofit annual impact report: swap the ARR trajectory for program spending, the cohort heatmap for retention by donor group, and the case studies for three beneficiary stories.
+- For a design studio delivering client decks: keep the editorial paper palette, change the cover and closing colophon to the client's brand, and adjust the unit economics sliders to their pricing model.
+- For a CFO's year-in-review presentation: set the headline ARR and growth rate, rewrite the capital allocation slide for your runway, and update the four-quarter roadmap without calendar years.
 
 ## FAQ
 
-### What slides does the Founder Annual Report Editorial Deck include?
-The Founder Annual Report Editorial Deck is a 12-slide web presentation: a cover monograph, an executive letter with three defining milestones, a headline financial snapshot, an interactive quarterly ARR trajectory chart, product velocity, a customer cohort retention heatmap, a unit economics simulator, global footprint and enterprise mix, three customer case studies, a four-quarter strategic roadmap, capital allocation and runway, and a closing thesis with contact colophon. You replace the company name, report title, ARR figure and growth rate to make it yours.
+### What slides are included in the Founder Annual Report Editorial Deck?
+The Founder Annual Report Editorial Deck contains 12 slides: a cover monograph, an executive letter with three defining milestones, a headline financial snapshot, an interactive quarterly ARR trajectory chart, product velocity, a cohort retention heatmap, a unit economics simulator, global footprint and enterprise mix, three customer case studies, a four-quarter strategic roadmap, capital allocation, and a closing thesis with contact colophon.
 
-### How do I present the deck full screen and move between slides?
-The Founder Annual Report Editorial Deck navigates with the arrow keys, the space bar, or clicks on the slide controls. Press G to open the slide overview grid and jump straight to any of the 12 slides, and press N to open the presenter notes drawer with a speaking timer. Each slide is framed at 16:9, so it reads like a keynote on a projector or a shared screen.
+### Can I export the Founder Annual Report Editorial Deck to a landscape PDF for a board meeting?
+Yes. The Founder Annual Report Editorial Deck includes landscape print styles built so each of the 12 slides renders one per page. Pressing print in the browser produces a board-ready 16:9 PDF deck. The same styling keeps the slide order intact, so the exported file follows the cover, financial snapshot, charts, case studies, roadmap and closing thesis in sequence.
 
-### Can I export the deck as a PDF for a board meeting?
-Yes. The Founder Annual Report Editorial Deck includes landscape print styling, so choosing Print in the browser lays out all 12 slides one per page at 16:9. The result is a board-ready PDF you can email or attach to a shareholder letter. Interactive charts print in their default state, so set the segment toggle and simulator sliders to the numbers you want shown before printing.
+### How do I change the company name, report title and ARR figure in the Founder Annual Report Editorial Deck?
+Set the company name, report title, headline ARR figure and growth rate to your own values, then rewrite every headline, paragraph and label that references them. The default copy is written for Meridian Cloud and a $14.2M ARR with +128% YoY growth, so update the snapshot, trajectory chart and closing thesis together. Keep the layout, colors, type and motion unchanged.
 
-### Can I change the ARR numbers and unit economics live during Q&A?
-The Founder Annual Report Editorial Deck includes an interactive unit economics and payback simulator where you adjust customer acquisition cost and expansion sliders on screen, and a quarterly ARR trajectory chart with hover tooltips and a toggleable segment breakdown. Those controls let you answer investor questions with the deck itself instead of a spreadsheet. The headline ARR figure and growth badge are variables you set in the brief.
+### Does the Founder Annual Report Editorial Deck have presenter notes and keyboard navigation for a live keynote?
+The Founder Annual Report Editorial Deck includes presenter notes with a speaking timer panel, toggled with the N key, and keyboard navigation with arrow keys, space, G for the slide overview grid and N for notes. It also offers a theme switch between Cotton Paper and Boardroom Dark, plus interactive charts you can hover and sliders you can adjust during Q&A.
 
-### How do I adapt the annual report deck for my own company?
-Replace the company name, report title, ARR figure and growth rate in the brief, then rewrite every headline, paragraph and label so the copy matches your numbers and story. The deck ships with a cotton paper and boardroom dark theme switch, so you can pick the tone that suits your audience. Keep the emerald and brass palette and the tabular financial typography, and swap the three case studies for your own customers.
+### Can I use the Founder Annual Report Editorial Deck for a client's investor deck?
+Commercial and client use of the Founder Annual Report Editorial Deck requires a Pro membership. Pro templates show the brief, stack and variables publicly and the full prompt to Pro members, and the demo source code comes with Pro. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0.
 
 ### How do I build a founder annual report editorial deck template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add founder-annual-report-editorial-deck, replace [COMPANY_NAME], [REPORT_TITLE], [ARR_FIGURE] and [GROWTH_RATE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.

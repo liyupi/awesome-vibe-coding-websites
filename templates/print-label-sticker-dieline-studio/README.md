@@ -50,27 +50,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A specialty coffee roaster: set BRAND to your roastery, PRODUCT_NAME to your single origin, and swap the tasting notes and net weight for each roast.
-- A botanical skincare maker: start from the Botanical Serum Wrap preset, then edit the ingredient notes, batch code and spot-UV plate for your serum line.
-- An indie sticker seller: use the kiss-cut vinyl sheet preset, replace the six sticker artworks and set the quote currency for your retail runs.
-- A packaging design studio: keep the five presets as a client proofing set and relabel the gang-run sheet sizes and volume tiers to match your press.
+- A craft coffee roaster: set the brand to your roastery, the product to your current single-origin lot, and keep the rounded die with your net weight and batch code.
+- An indie sticker maker: start from the six-sticker kiss-cut sheet, replace the artwork with your own illustrations, and price short runs in the quote calculator.
+- A skincare brand: use the botanical serum wrap and apothecary tamper seal, swap in your ingredient notes and seal wording, and check the spot-UV plate before sending files.
+- A commercial print studio: rename the studio, preload your house press sheets and currency, and use the imposition view and layered SVG export for client proofs.
 
 ## FAQ
 
-### What does the Print Label Sticker Dieline Studio template actually include?
-The Print Label Sticker Dieline Studio template is a single-page prepress workbench with three connected views: a vector label and sticker composer with millimeter rulers, bleed and safe-zone guides and live Code128 barcode and QR generation; a separation and foil proof inspector with CMYK, die-cut, hot-foil and spot-UV plates plus preflight checks; and a gang-run press sheet imposer with a volume print quote calculator. It ships with five label presets and exports layered SVG, 2x PNG, imposition SVG, JSON project files and a printable proof sheet.
+### What does the Print Label Sticker Dieline Studio template actually do for prepress?
+The Print Label Sticker Dieline Studio template is a prepress workbench for labels and die-cut sticker sheets. It shows three connected views: a millimeter-calibrated vector composer with bleed, safe zone, die-cut contour and crop marks; a separation inspector that toggles CMYK ink, magenta die-cut, gold hot-foil and spot-UV plates with preflight checks; and a gang-run press sheet nester with a volume quote calculator. It exports layered SVG, PNG proofs and printable spec sheets offline.
 
-### Can I use the label and sticker designs for real client print jobs?
-Commercial and client use of the Print Label Sticker Dieline Studio template needs a Pro membership, which also gives you the full prompt and the source code of the demos. The free prompts and every DESIGN.md are licensed for personal, non-commercial use only. Once you have Pro, you can adapt the five presets and the export pipeline for packaging work you deliver to clients.
+### Can I generate a real barcode and QR code on a label in this template?
+Yes. The Print Label Sticker Dieline Studio template includes a live Code128 barcode and matrix QR code generator bound to editable SKU and URL strings, so the codes redraw as you type. Preflight checks verify the barcode quiet zone alongside bleed and minimum type size, and the codes are included in the exported press-ready SVG and PNG proof.
 
-### How do I change the brand name, product and label size in the studio?
-The Print Label Sticker Dieline Studio template is driven by four variables: BRAND sets the print studio name, PRODUCT_NAME sets the headline printed on the default label, FORMAT_LABEL sets the size and die badge, and CURRENCY sets the quote currency. Replace them in the prompt before generating, then rewrite every headline and paragraph that mentions the defaults. The five presets, substrate textures and separation plates stay as described.
+### Which label formats come preloaded in the Print Label Sticker Dieline Studio template?
+The Print Label Sticker Dieline Studio template ships with five commercial print formats: an Artisan Coffee Roaster Label, a Botanical Serum Wrap, a Die-Cut Vinyl Sticker Sheet, an Olive Oil Estate Label and an Apothecary Tamper Seal. Each has a distinct silhouette, from a rounded coffee bag die to a six-sticker kiss-cut sheet and a scalloped estate label, and you edit the typography, seals, net weights and batch codes on top.
 
-### How do the barcode, QR code and preflight checks work in this template?
-The Print Label Sticker Dieline Studio template generates a real Code128 barcode and a matrix QR code from editable SKU and URL strings, drawn directly on the artboard. The preflight panel then checks the 3mm bleed, the barcode quiet zone and minimum type size, and reports ink coverage against the active plates. Editing the SKU or URL updates the codes and the checks live, so you can correct a failing label before exporting.
+### How does the gang-run press sheet nesting and print quote work?
+The Print Label Sticker Dieline Studio template nests your exact label dimensions onto a selectable press sheet, such as SRA3, a 12 by 18 inch digital sheet or a 330mm flexo roll, with gap and rotation optimization. It reports labels per sheet, material yield and waste, then prices a run from 250 to 50,000 labels across substrate, hot-foil and spot-UV options in your chosen currency.
 
-### How do I export a press-ready file from the label studio?
-The Print Label Sticker Dieline Studio template exports a structured SVG with separate bleed, artwork, foil mask and magenta dieline layers, plus a 2x studio PNG proof, an imposition sheet SVG, a JSON project file and a printable prepress spec sheet through the browser print dialog. All exports run offline in the browser, so you can hand the layered SVG to a print studio without any server or account.
+### Can a packaging designer or print studio use this template for client label work?
+Commercial and client use of the Print Label Sticker Dieline Studio template requires Pro, which also unlocks the full prompt and the demo source code. The template is built for packaging designers, CPG founders and print studios: set the brand name, default product, format badge and quote currency in the prompt, then swap in your own client label artwork and substrate choices.
 
 ### How do I build a print label sticker dieline studio website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add print-label-sticker-dieline-studio, replace [BRAND], [PRODUCT_NAME], [FORMAT_LABEL] and [CURRENCY] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.

@@ -50,27 +50,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A custom AV integrator: set BRAND to your firm, ROOM_NAME to your showroom suite and CURRENCY to your billing code, then keep the BOM export as your client proposal.
-- A residential architect: use the 3D cutaway and finish schemes to present screening room options, and swap the four presets for your own floor plans.
-- An acoustic consultant: tune absorption panels, bass traps and ceiling clouds against the RT60 chart, then export the 2D plan SVG for your report.
-- An interior designer: rename the finish schemes to your material palette and use the lighting moods to show pre-show warmth versus reference dark.
+- A residential AV integrator: set BRAND to your firm, ROOM_NAME to the client's room, and export the BOM and integrator proposal as the quote.
+- An acoustic consultancy: keep the RT60 curve and bass trap controls, swap the presets for the rooms you assess most, and lead with the 2D plan SVG.
+- A luxury home builder: set CURRENCY to your market, adjust the finish schemes to your material palette and show the 3D render alongside the sightline elevation.
+- An audiophile planning a private screening room: set ROOM_NAME to your room, tune wall absorption and corner bass traps until the RT60 curve sits in the target corridor.
 
 ## FAQ
 
 ### How does the 3D Home Cinema Acoustics Planner calculate RT60 reverb time?
-The 3D Home Cinema Acoustics Planner uses Sabine and Eyring equations across six octave bands — 125Hz, 250Hz, 500Hz, 1kHz, 2kHz and 4kHz — with real absorption coefficients for walnut diffusers, fiberglass absorbers, velvet, carpet and drywall. As you adjust wall absorption panels, corner bass traps, ceiling cloud diffusers and acoustic carpet, the RT60 curve updates live against a shaded 0.25–0.40s cinema target corridor.
+The 3D Home Cinema Acoustics Planner uses Sabine and Eyring equations with real absorption coefficients for walnut diffusers, fiberglass absorbers, velvet, carpet and drywall. It plots a 6-band RT60 curve across 125Hz, 250Hz, 500Hz, 1kHz, 2kHz and 4kHz against a shaded target cinema corridor, so changing wall absorption panel percentage, corner bass traps, ceiling cloud diffusers or acoustic carpet visibly moves the curve.
 
-### Can I switch between 5.1.2, 7.1.4 and 9.2.6 speaker arrays in the planner?
-Yes. The 3D Home Cinema Acoustics Planner lets you switch between 5.1.2, 7.1.4 and 9.2.6 speaker layouts, each showing tower LCR speakers, subwoofers, surround and rear dipole monitors, and ceiling height channels in the 3D room. You can also toggle translucent speaker coverage cones, first-reflection wall bounce rays and SMPTE viewing sightlines to see how the array covers the seating area.
+### Can I use the 3D Home Cinema Acoustics Planner to produce an AV integrator spec sheet?
+Yes. The 3D Home Cinema Acoustics Planner exports an itemized AV and acoustic millwork bill of materials in your chosen currency, a 2D acoustic plan and sightline elevation as SVG, a 2x studio render PNG, a JSON project save, and a print-ready integrator proposal. Everything exports offline, so you can hand a client a spec sheet without a server or account.
 
-### What exports does the 3D Home Cinema Acoustics Planner produce for AV integrators?
-The 3D Home Cinema Acoustics Planner exports a 2x Studio Render PNG, a 2D Acoustic Plan and Sightline Elevation SVG, a JSON project file for save and load, and a print-ready AV and Acoustic Integrator Proposal using print styles. The BOM spec view itemizes AV equipment and acoustic millwork with the CURRENCY variable, so an integrator can hand the sheet to a client or supplier without rebuilding the layout.
+### What speaker arrays and viewing geometry does the 3D Home Cinema Acoustics Planner model?
+The 3D Home Cinema Acoustics Planner switches between 5.1.2, 7.1.4 and 9.2.6 arrays, with tower LCR speakers, dual or quad subwoofers, surround and rear dipole monitors and ceiling height channels. It draws translucent 3D speaker dispersion cones, first-reflection wall bounce rays and SMPTE 36 to 45 degree horizontal and vertical sightlines from the reference sweet-spot seat.
 
-### How do I adapt the 3D Home Cinema Acoustics Planner for my own cinema design brand?
-Set BRAND to your studio name, ROOM_NAME to your default screening suite, ARRAY_SPEC to your active speaker layout badge and CURRENCY to your billing currency. The 3D Home Cinema Acoustics Planner preloads four room presets — Reference Walnut 7.1.4, Compact Apartment 5.1.2, Estate 9.2.6 Dual-Row Screening Room and Mastering Audio Suite — which you can rename and retune for your own projects.
+### How do I adapt the 3D Home Cinema Acoustics Planner to my own cinema design studio?
+Set the BRAND variable to your studio name, ROOM_NAME to your default screening suite, ARRAY_SPEC to your usual channel layout and CURRENCY to your billing currency. Then rewrite the headlines and labels in the content file to match, and replace the four room presets with the configurations you most often quote, such as a compact apartment room or a dual-row estate screening room.
 
-### What should I change first after adding the 3D Home Cinema Acoustics Planner template?
-Start with the four variables in the content file: BRAND, ROOM_NAME, ARRAY_SPEC and CURRENCY. Then open the room presets and adjust room length, width, ceiling height, screen diagonal and aspect ratio, and seating rows to match a real project. Check the RT60 chart and room-mode plot after each change, and confirm the 3D cutaway, lighting moods and finish schemes still read well on a phone.
+### Can I use the 3D Home Cinema Acoustics Planner for client projects?
+The 3D Home Cinema Acoustics Planner is a Pro template. Its brief, stack and variables are public, the full prompt and demo source code come with Pro membership, and commercial or client use requires Pro. Free templates on VibeFather are licensed for personal, non-commercial use only, so a paid integrator project needs the Pro license.
 
 ### How do I build a 3D home cinema acoustics planner website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add 3d-home-cinema-acoustics-planner, replace [BRAND], [ROOM_NAME], [ARRAY_SPEC] and [CURRENCY] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.

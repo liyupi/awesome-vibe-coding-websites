@@ -50,27 +50,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A church music director: set the choir name to your handbell ensemble, name the honoree as a departing member, and use the program note for the service dedication.
-- A holiday gift sender: fill in recipient and sender names, write a short program note, then share the #gift= link so the recital opens personalized.
-- A music teacher: rewrite the program note as a class dedication, then have students build carols in the 16-step piano-roll composer and export recital videos.
-- A choir fundraiser: set the choir name to your group, add the program note as a thank-you, and share the embossed program PNG with donors.
+- A church or school handbell group: set [CHOIR_NAME] to your ensemble, write a real spring or winter program note, and share the #gift= link with families.
+- A holiday gift for one person: put their name in [RECIPIENT_NAME], sign it with [SENDER_NAME], and export the embossed program PNG to print or send.
+- A music teacher's lesson page: use the Piano-Roll Composer to set a simple C4–C6 melody and let students ring each note on the keyboard.
+- A choir director's season announcement: name the ensemble, describe the upcoming program in [PROGRAM_NOTE], and export the 20-second recital video as a teaser.
 
 ## FAQ
 
-### How do I make a playable Christmas handbell choir website with AI?
-Start from the 3D Christmas Handbell Choir Studio prompt on VibeFather and give it to an AI coding agent such as Codex, Claude Code or Cursor. The prompt asks the agent to build fifteen lathe-turned cast-brass bells on a candlelit crimson velvet table, with keyboard bindings, golden acoustic ripple effects, five performed carols and a piano-roll sequencer. Replace the choir name, honoree, sender and program note variables with your own, then run the build.
+### How do I play the 15 handbells on the 3D Christmas Handbell Choir Studio?
+Click any bell on the crimson velvet table or press the mapped keys A–L and W–P. Each strike lifts the bell, snaps a wrist-flick arc and sends out golden acoustic rings tuned to its pitch. Hold Space to damp the ringing bells back onto the velvet. The bells span two octaves, C4 through C6, and pan left to right to match their position.
 
-### What can visitors actually do on the 3D Christmas Handbell Choir Studio?
-Visitors click any of the fifteen 3D cast-brass handbells or press the mapped A–L and W–P keys to lift, flick and ring each bell, with golden acoustic ring waves and spark motes tuned to pitch. They can press Perform Carol to watch all fifteen bells rise and play five holiday carol arrangements, open the 16-step piano-roll composer to write and loop their own carol, and adjust BPM, hall reverb and lighting mood between Candlelight, Cathedral Blue and Golden Eve.
+### Can I write my own handbell carol in the studio instead of playing the five built-in ones?
+Yes. The 3D Christmas Handbell Choir Studio includes a 16-step Piano-Roll Composer you can open from the dock. Enter your own notes, set the tempo and hall reverb, and choose a lighting mood: Candlelight, Cathedral Blue or Golden Eve. Your pattern loops while the 3D bells perform it, and five arranged carols are also available to watch performed.
 
-### How does the handbell studio make each bell sound like real cast brass?
-The 3D Christmas Handbell Choir Studio synthesizes each bell in the browser with a physical-modeling modal engine that layers true bronze partial ratios, including the hum, fundamental, minor-third tierce, nominal and shimmer, plus a strike transient. It adds stereo panning that matches each bell's position on the 3D table and a warm cathedral reverb. Pressing Space performs a hand damp, cutting the ringing bells back onto the velvet.
+### How do I send the handbell recital as a gift with a dedication link or video?
+The studio builds a shareable dedication link that carries your choir name, recipient, sender and program note, so whoever opens it sees the same candlelit recital. It also exports an embossed Recital Program PNG and a 20-second recital video with synced audio as a .webm file, both generated in the browser with no server involved.
 
-### Can I send the handbell recital as a gift or share my own carol?
-The 3D Christmas Handbell Choir Studio includes a shareable #gift= dedication link that carries the honoree, sender and program note, so a recipient opens the recital already personalized. It also exports a 2x embossed Recital Program PNG and a 20-second synced-audio recital video as a .webm file. The piano-roll composer lets you write a short original carol before sharing or exporting.
+### What is the sound made of, and does it need any audio files or external services?
+The 3D Christmas Handbell Choir Studio synthesizes every bell in the browser with a modal brass engine that models hum, fundamental, tierce, nominal and shimmer partials, plus a strike transient, stereo panning across the table and a warm hall reverb. There are no audio files, no backend and no external APIs, so the whole recital runs from static files.
 
-### Can I use the 3D Christmas Handbell Choir Studio for a client project?
-The 3D Christmas Handbell Choir Studio is a Pro template on VibeFather. The brief, stack and variables are public, the full prompt is available to Pro members, and Pro also covers source code of the demos along with commercial and client use. Free template prompts and every DESIGN.md are licensed for personal, non-commercial use only.
+### What do I change first to make the handbell choir my own holiday greeting?
+Start with the four variables: [CHOIR_NAME] for the ensemble title, [RECIPIENT_NAME] for the honoree printed on the embossed program, [SENDER_NAME] for the signature and [PROGRAM_NOTE] for the dedication message. Rewrite the headlines and labels to match those values, then check that the bells still ring on a phone with touch.
 
 ### How do I build a 3D christmas handbell choir studio website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add 3d-christmas-handbell-choir-studio, replace [CHOIR_NAME], [RECIPIENT_NAME], [SENDER_NAME] and [PROGRAM_NOTE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.

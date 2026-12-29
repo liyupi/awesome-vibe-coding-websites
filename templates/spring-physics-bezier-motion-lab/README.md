@@ -56,27 +56,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A design-system team: set BRAND to your library name and DEFAULT_PRESET to your standard easing, then export tokens for every component.
-- A product design studio: rename the four testbeds to your own drawer, modal, list and toggle patterns so clients feel real transitions.
-- A frontend educator: use the slow-mo and space-replay controls to walk students through damping ratio and settling time live.
-- A mobile app team: set EXPORT_TARGET to SwiftUI and tune springs that match your native navigation and sheet animations.
+- A design-system team: set BRAND to your library name, DEFAULT_PRESET to your house spring, and EXPORT_TARGET to the format your engineers ship.
+- A mobile product studio: point EXPORT_TARGET at SwiftUI, rename the badge, and use the four testbeds to agree on drawer and modal timing.
+- A motion design freelancer: rebrand to your studio, keep the easing library, and share the Ghost Curve Comparator view when pitching transition options.
+- An internal engineering handbook: set BRAND_SLUG to your token prefix so exported CSS comments match your design tokens.
 
 ## FAQ
 
-### What can I actually do with the Spring Physics & Bezier Motion Lab template?
-The Spring Physics & Bezier Motion Lab template is an interactive motion engineering workbench. You drag dual-handle SVG cubic-bezier curves, tune stiffness, damping, mass and initial velocity on a real RK4 damped spring solver, and watch a live 60fps Canvas velocity and acceleration graph. Four UI testbeds (drawer slide, modal scale-pop, staggered list cascade, magnetic pill toggle) let you feel each setting, and you export CSS linear(), cubic-bezier(), Motion spring config or SwiftUI .spring() code in one click.
+### What can I actually do inside the Spring Physics & Bezier Motion Lab workbench?
+The Spring Physics & Bezier Motion Lab gives you a draggable dual-handle cubic-bezier curve editor and a damped spring solver with Stiffness, Damping, Mass and Initial Velocity inputs. It reports Damping Ratio, Settling Time in milliseconds and Peak Overshoot, plots velocity and acceleration on a live Canvas, and runs four testbeds: Drawer Slide, Modal Scale-Pop, Staggered List Cascade and Magnetic Pill Toggle.
 
-### How do I export my easing curve as production CSS or SwiftUI code?
-The Spring Physics & Bezier Motion Lab template includes one-click production code export. Once a curve or spring feels right in the editor and testbeds, use the export panel to copy CSS linear() with generated multi-stop stops, a cubic-bezier() value, a Motion spring configuration, or a SwiftUI .spring() call. The exported CSS token comment uses your BRAND_SLUG, so paste it straight into your design system.
+### Which code formats can I export from the motion lab?
+The Spring Physics & Bezier Motion Lab exports one-click production code for CSS linear(), cubic-bezier(), Motion Spring config and SwiftUI .spring(). Set the EXPORT_TARGET variable to the format your team ships most often, and the header badge and export panel copy follow it. The BRAND_SLUG value appears in the CSS token comment so exported snippets stay tied to your design system.
 
-### Can I save my own easing presets and compare them side by side?
-Yes. The Spring Physics & Bezier Motion Lab template ships with a localStorage Custom Easing Library, so curves you save stay in the browser between visits. A Ghost Curve Comparator overlays a second curve against the active one, letting you compare two spring or bezier behaviors on the same UI testbeds before choosing which to export.
+### How do I save and compare my own easing curves in the lab?
+The Spring Physics & Bezier Motion Lab stores custom curves in a localStorage easing library, so your tuned presets survive a page reload in the same browser. The Ghost Curve Comparator overlays a second curve beside the active one so you can see how two springs differ. Set DEFAULT_PRESET to the spring you want loaded on startup, such as the default Tactile Pop values.
 
-### What do the damping ratio, settling time and peak overshoot readouts mean?
-The Spring Physics & Bezier Motion Lab template reports exact telemetry from its RK4 damped spring solver: damping ratio (zeta) tells you whether motion is underdamped, critically damped or overdamped; settling time in milliseconds estimates when the motion comes to rest; and peak overshoot percent shows how far past the target it travels. Use these numbers to tune stiffness, damping, mass and initial velocity instead of guessing.
+### Can I use the Spring Physics & Bezier Motion Lab for a client design system?
+Commercial and client use of the Spring Physics & Bezier Motion Lab needs Pro. Pro shows the brief, stack and variables publicly and gives members the full prompt plus the demo source code. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0, so personal study is fine without Pro.
 
-### How do I rebrand the motion lab for my own design system or product?
-Set BRAND, BRAND_SLUG, ENGINE_BADGE, EXPORT_TARGET and DEFAULT_PRESET in the template's variables, then rewrite the headlines and labels to match. The Spring Physics & Bezier Motion Lab template keeps copy in a single content file, so you can swap the workbench name and default spring preset without touching the layout, colors or motion code. The exported CSS comment picks up BRAND_SLUG automatically.
+### How do I slow down or replay a motion preview to inspect it closely?
+The Spring Physics & Bezier Motion Lab runs its four testbeds and the Canvas velocity readout from the same live solver, with 0.25x, 0.5x and 1x slow-motion speeds for close inspection. Press Space to replay a transition. Slow motion is the quickest way to see whether a spring overshoots too far or settles late before you copy the exported easing into your app.
 
 ### How do I build a spring physics & bezier motion lab website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add spring-physics-bezier-motion-lab, replace [BRAND], [BRAND_SLUG], [DEFAULT_PRESET] and [ENGINE_BADGE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

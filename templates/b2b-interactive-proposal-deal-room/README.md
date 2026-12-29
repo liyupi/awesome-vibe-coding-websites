@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A management consultancy: set SENDER_BRAND to your practice, load a diagnostic engagement in the pricing builder and rewrite the Mutual Action Plan owners for your partner and the client sponsor.
-- A fractional CTO selling retainers: keep one tier as the retainer, use the ROI simulator for hours saved per week and link the e-signature modal to your standard acceptance terms.
-- A B2B SaaS account executive: replace the four preset engagements with your rollout packages, set CURRENCY to the buyer's region and edit the stakeholder Q&A prompts for procurement questions.
-- A brand or web studio: use the Brand & Web Replatform preset, swap the deliverables for your discovery, design and build phases, and export the signed PDF as the contract exhibit.
+- A fractional CMO: set SENDER_BRAND to your practice, replace the enterprise tiers with retainer levels, and rewrite the ROI sliders around marketing spend and pipeline.
+- A custom software studio: swap the four sample engagements for your build packages, keep the Mutual Action Plan, and set CURRENCY to your local currency.
+- A management consultancy: rename PROPOSAL_TITLE to the engagement, rewrite the scope deliverables around advisory phases, and adjust the milestone payment split to match your billing.
+- A high-ticket freelance designer: reduce the tiers to two, trim optional deliverables to brand and web add-ons, and use the e-signature acceptance for smaller project sign-offs.
 
 ## FAQ
 
-### How do I change the client name and currency in a B2B proposal built with AI?
-Set CLIENT_NAME to the buyer's organization and CURRENCY to your contract currency, then rewrite the cover, scope and payment copy for those values. SENDER_BRAND holds your agency or SaaS name and PROPOSAL_TITLE the engagement headline. The B2B Interactive Proposal Deal Room template opens on the client deal room, and the Author Edit toggle in the top bar slides open the proposal builder where you change brand accent, scope line items, pricing tiers and add-ons in real time.
+### What can a client actually do inside the B2B Interactive Proposal Deal Room?
+Clients open the deal room view and can toggle between three engagement tiers and six optional deliverables to see the contract total, payment milestones and delivery weeks recalculate live. They can move sliders for team size, hours saved, hourly cost and adoption rate to see an ROI payback curve, check off tasks on the Mutual Action Plan, leave comments on specific sections, and accept the proposal with a drawn or typed e-signature.
 
-### Can buyers see how the price changes when they add scope options?
-Yes. The Interactive Scope & Pricing Builder in the B2B Interactive Proposal Deal Room template lets a buyer pick one of three engagement tiers and toggle six optional deliverables with quantity and sprint multipliers. The sticky investment rail and the payment milestone split, such as 40% kickoff, 35% milestone and 25% launch, recalculate as they change the selection, so the contract total and delivery weeks stay visible while they decide.
+### How do I change the client name, currency and proposal title to my own deal?
+The B2B Interactive Proposal Deal Room template uses four variables: SENDER_BRAND, CLIENT_NAME, PROPOSAL_TITLE and CURRENCY. Set SENDER_BRAND to your agency or SaaS name and CLIENT_NAME to the buyer's company, then switch on the Author Edit panel in the top bar to rewrite the scope line items, pricing tiers, ROI assumptions and action-plan milestones in real time before you send the proposal.
 
-### What does the ROI and payback simulator in this template actually calculate?
-The Live Executive ROI & Payback Simulator in the B2B Interactive Proposal Deal Room template takes four inputs: team size, hours saved per week, hourly cost and adoption rate. From those it renders an animated SVG curve of cumulative net value against investment across 18 months and marks the break-even month. Buyers adjust sliders themselves, so the payback argument comes from their own numbers rather than a claim on a slide.
+### Does the B2B Interactive Proposal Deal Room export a PDF or save the signed proposal?
+The B2B Interactive Proposal Deal Room template exports a printable Executive Proposal PDF through the browser print stylesheet, which includes the cover, selected scope, payment schedule, ROI summary, action plan and signature certificate. It also exports a CSV scope and payment schedule and a JSON deal-room file you can save and reload later. There is no backend, so files stay on the device.
 
-### How does the e-signature and acceptance flow work on this deal room?
-The Interactive E-Signature Acceptance Modal in the B2B Interactive Proposal Deal Room template offers an HTML5 canvas pad for drawing a signature with clear and undo, or a typed calligraphic signature, plus signer name, title and a legal acceptance checkbox. On acceptance it generates a deterministic approval certificate ID and locks the proposal into an Accepted & Countersigned state, and the rendered signature appears on the summary and the printable Executive PDF.
+### Can I use the B2B Interactive Proposal Deal Room template for client work or commercial deals?
+Commercial and client use of the B2B Interactive Proposal Deal Room template requires a VibeFather Pro membership. Pro shows the brief, stack and variables publicly and the full prompt to Pro members, and includes the source code of the demos. Free prompts and every DESIGN.md are licensed for personal, non-commercial use only.
 
-### Can I export a proposal as a PDF or save the deal room state?
-The B2B Interactive Proposal Deal Room template includes offline exports with no backend. A print stylesheet produces a clean Executive Proposal PDF covering the cover, selected scope, payment schedule, ROI summary, action plan and signature certificate while hiding the interactive controls. You can also save and reload the deal room as JSON, and export the scope and payment schedule as CSV for finance or procurement.
+### What should I change first in the B2B Interactive Proposal Deal Room to match my own offer?
+Start with the four variables, then open Author Edit and replace the four preloaded engagements with your own: rewrite the scope tiers and optional deliverables, adjust the payment milestone split, set ROI assumptions that reflect your buyer's team, and rename the action-plan phases and owners. The color accent, brand name and currency should be updated before anything else so the dossier reads as yours.
 
 ### How do I build a B2B interactive proposal deal room website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add b2b-interactive-proposal-deal-room, replace [SENDER_BRAND], [CLIENT_NAME], [PROPOSAL_TITLE] and [CURRENCY] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

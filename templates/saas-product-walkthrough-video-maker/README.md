@@ -50,27 +50,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A developer tools startup: set PRODUCT_NAME to your CLI or dashboard, swap the four presets for your onboarding flow and export a 16:9 WebM for the docs homepage.
-- A product marketing team: use the 9:16 aspect ratio and animated caption pills to cut a vertical feature teaser for social, with your own screenshots uploaded.
-- A solo indie hacker: keep the GlideCut studio name, replace the AI Command Flow preset with your pricing page and export a 2x PNG still for the launch post.
-- A launch agency: save each client's walkthrough as a JSON project, set BRAND per client and reuse the spring cursor and click foley presets across campaigns.
+- An indie hacker launching a new tool: set the studio name to your product, upload your dashboard screenshot, and drop zoom targets on the three features you want to show.
+- A developer tools team: use the deploy pipeline scenario, rename the product label, and keep the address bar chrome so the walkthrough reads as a real terminal-to-cloud flow.
+- A product marketer cutting a vertical clip: switch the aspect ratio to 9:16, tighten the caption pills to one line each, and export a 60fps WebM for social feeds.
+- A launch agency producing client demos: save each client's project as JSON, swap the studio backdrops per brand, and reuse the spring cursor presets across accounts.
 
 ## FAQ
 
-### Can I upload my own product screenshots instead of using the built-in SaaS demos?
-The SaaS Product Walkthrough Video Maker includes an Upload Your Own Product Screenshot button that accepts a local PNG or JPG. After uploading, you click directly on the canvas stage to place custom cursor and zoom-pan focus points, so the smart 2.2x camera follows your real product interface. The four built-in animated demos remain available for quick drafts, but uploaded screenshots replace them as the stage content for your walkthrough.
+### Can I use my own product screenshots instead of the built-in demo scenes?
+Yes. The SaaS Product Walkthrough Video Maker includes an Upload Your Own Product Screenshot button that accepts a local PNG or JPG. Once the image is on the stage, you click directly on it to drop cursor waypoints and zoom-pan focus points, so the spring cursor, click ripples and smart camera zoom follow your real interface instead of one of the four preloaded demo stories.
 
-### What kind of video file does the SaaS Product Walkthrough Video Maker export?
-The SaaS Product Walkthrough Video Maker exports genuine 60fps WebM video through the browser's MediaRecorder, with a live encoding progress modal while it captures the canvas and the Web Audio click and whoosh foley. It also exports 2x high-DPI PNG promo stills and saves or loads your project as JSON. All exports run offline in the browser, with no backend or upload step.
+### What video formats can I export from this walkthrough studio?
+The SaaS Product Walkthrough Video Maker exports a 60fps WebM video captured straight from the canvas, with a live encoding progress modal while it renders. You can also save a 2x high-DPI promotional still as a PNG, and save or load the whole project as JSON so you can return to the timeline later. Everything runs offline in the browser with no backend.
 
-### How do I add a zoom or click point to the walkthrough timeline?
-The SaaS Product Walkthrough Video Maker lets you click directly on the stage to drop a cursor and zoom target keyframe, or drag Zoom Blocks, Cursor Click Keyframes and Feature Caption Clips across the 00:00 to 00:16 multi-track timeline. Zoom blocks range from 1.0x to 2.5x, and 50-step undo and redo cover every edit. Aspect ratio switches between 16:9, 9:16 and 1:1 for launch clips and vertical social cuts.
+### How do the zoom keyframes and cursor waypoints work on the timeline?
+The timeline runs from the start to the end of the walkthrough and holds three kinds of clips: zoom blocks that scale the camera between 1.0x and 2.5x, cursor click keyframes, and feature caption clips. You drag them to reposition, switch between 16:9, 9:16 and 1:1 aspect ratios, and step back through up to 50 undo states. Clicking the stage adds a new cursor and zoom target directly.
 
-### Can I change the brand name, product name and export badge in the walkthrough studio?
-The SaaS Product Walkthrough Video Maker uses four variables: BRAND for the studio name, DEMO_TITLE for the loaded preset, PRODUCT_NAME for the app shown inside the animated mockup, and EXPORT_SPEC for the output badge. The defaults are GlideCut, AI Command Flow, PulseFlow Workspace and 60fps Smart Zoom WebM. When you change them, rewrite the headlines, labels and captions that reference the defaults so the copy matches your product.
+### Does the exported WebM include the click sounds and whoosh audio?
+Yes. The SaaS Product Walkthrough Video Maker synthesizes its foley with Web Audio: a mechanical click tick on every waypoint click, a soft air whoosh on zoom transitions, and an optional minimal chord bed. The audio is captured into the exported WebM alongside the canvas, so the launch clip sounds the same as it does in the preview. A mute toggle lets you drop the sound entirely.
 
-### Is the SaaS Product Walkthrough Video Maker good for indie hackers launching a product?
-The SaaS Product Walkthrough Video Maker is built for indie hackers, SaaS founders, product marketers, developer advocates and launch agencies who need a launch clip without a video editor. It ships with four complete 16-second walkthrough presets, eight procedural studio backdrops and three browser chrome styles, so a founder can drop in screenshots, set zoom keyframes and export a WebM launch video from the browser.
+### What should I change first to make this studio match my own SaaS launch?
+Start with the four variables in the prompt: set the studio name to your own brand, the default walkthrough title to your demo, the product name shown inside the animated interface, and the export badge to your output spec. Then swap the preloaded demo story for your own screenshots or one of the four built-in scenarios, and restyle the lower-third caption pills to your feature copy.
 
 ### How do I build a SaaS product walkthrough video maker website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add saas-product-walkthrough-video-maker, replace [BRAND], [DEMO_TITLE], [PRODUCT_NAME] and [EXPORT_SPEC] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.

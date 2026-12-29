@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A holiday gift sender: set RIDER_NAME and SENDER_NAME per recipient, write a personal TICKET_WISH, then share the #gift= link instead of a card.
-- A boutique toy or gift shop: rename FAIR_NAME to your store, use the Golden Ride Ticket as a promo code carrier and export the 20-second film for social posts.
-- A family event or school fair: name the fair after the event, dedicate tickets to volunteers, and run the Operator Dock on a lobby screen in Steady Warm light.
-- A greeting card designer: use the 2x ticket PNG as a printable insert and pair each card with a matching #gift= link for the digital version.
+- A holiday gift campaign: set FAIR_NAME to your brand's winter fair, personalise RIDER_NAME and TICKET_WISH per recipient, and share the #gift= link by email.
+- A family greeting card: keep the Reindeer Rider POV, sign the Golden Ride Ticket with SENDER_NAME, and export the 2x ticket PNG to print or attach.
+- A toy or collectible launch: rename the fair after the product, use the 20-second fairground film export as a teaser, and tune spin speed and light chase for a calmer reveal.
+- A winter event promo: set FAIR_NAME to the event, switch to Starlight Overhead and Canopy Marquee Close-Up for venue shots, and change the melody to match the evening.
 
 ## FAQ
 
-### How do I send someone a 3D Christmas carousel as a gift?
-The 3D Christmas Carousel Winter Fair template prints a perforated Golden Ride Ticket with the rider's name, the sender's signature and a personal wish, then encodes it into a shareable #gift= link. Set RIDER_NAME, SENDER_NAME and TICKET_WISH in the content file, open the ticket panel and copy the link. Whoever opens it sees the carousel dedicate the ride to that person by name.
+### What can visitors actually do on the 3D Christmas Carousel Winter Fair page?
+Visitors watch a Victorian carousel spin in falling snow, then switch between four cameras: Fairground Hero Orbit, Reindeer Rider POV, Canopy Marquee Close-Up and Starlight Overhead. An operator dock adjusts spin speed, light chase pattern, snowfall and melody, and the page plays procedural calliope organ music. Visitors can also dedicate a perforated Golden Ride Ticket, share it through a #gift= link, and export a 20-second fairground film.
 
-### What does the Reindeer Rider POV camera actually show?
-Reindeer Rider POV mounts the camera right behind a bobbing gilded reindeer on the spinning carousel, looking out over the snowy fairground and falling snow. It is one of four cameras in the 3D Christmas Carousel Winter Fair template, alongside Fairground Hero Orbit, Canopy Marquee Close-Up and Starlight Overhead. A Hop On button switches to it, and the camera keeps moving with the ride.
+### Which parts of the carousel can I customise without touching the 3D scene?
+The 3D Christmas Carousel Winter Fair template exposes four variables: FAIR_NAME sets the fairground title, RIDER_NAME is printed on the Golden Ride Ticket, SENDER_NAME signs it, and TICKET_WISH carries the message. The prompt asks you to keep copy in one content file, so you can swap the fair name and ticket wording without editing the carousel scene, the light chase patterns or the calliope audio.
 
-### Can I change the carousel lights, spin speed and music?
-The Operator Dock in the 3D Christmas Carousel Winter Fair template controls Spin Speed from 0 to 2x, the light chase across the 160+ Edison bulbs, snowfall, and the melody. Four light modes are built in: Marquee Chase, Twinkle, Golden Wave and Steady Warm. Three procedural calliope melodies play through Web Audio, with steam-organ pipes, glockenspiel and sleigh bells, so no audio files are needed.
+### Can I send someone a personalised Golden Ride Ticket from this template?
+Yes. The 3D Christmas Carousel Winter Fair template lets you dedicate a perforated Golden Ride Ticket to a rider, signed by a sender with a wish, then share it as a #gift= link that opens the page with that ticket filled in. The ticket can also be exported as a 2x PNG, which makes it usable as a holiday card or gift note.
 
-### Can I export the carousel as a video or a printable ticket?
-The 3D Christmas Carousel Winter Fair template exports a 20-second fairground film as a .webm file and a 2x Perforated Golden Ride Ticket as a PNG. The film runs an automated director reel across the cameras, and the ticket PNG carries the rider name, sender and wish. Both exports work from the browser with no backend, so you can attach the ticket to a message or post the film.
+### How do I change the carousel music, light chase and spin speed?
+The operator dock on the 3D Christmas Carousel Winter Fair template controls spin speed from 0 to 2x, four light chase modes (Marquee Chase, Twinkle, Golden Wave and Steady Warm), snowfall, and three synthesized melodies: Winter Waltz, Reindeer Polka and Starlight Lullaby. The audio is generated in the browser with Web Audio calliope pipes, glockenspiel and sleigh bells, so no music files are needed.
 
-### What do I need to change first to make the winter fair my own?
-Start with the four variables in the content file: FAIR_NAME sets the fairground title, RIDER_NAME the guest on the Golden Ride Ticket, SENDER_NAME the signature and TICKET_WISH the printed message. Then rewrite the headlines and labels to match your fair name. The 3D Christmas Carousel Winter Fair template keeps layout, palette and motion as built, so the carousel, snow and audio stay intact.
+### What do I get with the 3D Christmas Carousel Winter Fair template and what does Pro unlock?
+The 3D Christmas Carousel Winter Fair page shows the brief, stack and variables publicly, while the full prompt and the demo source code come with Pro membership. Commercial and client use also requires Pro. The template builds to static files with Vite and React, so you can host the exported site anywhere that serves static pages, with no backend or external APIs.
 
 ### How do I build a 3D christmas carousel winter fair website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add 3d-christmas-carousel-winter-fair, replace [FAIR_NAME], [RIDER_NAME], [SENDER_NAME] and [TICKET_WISH] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

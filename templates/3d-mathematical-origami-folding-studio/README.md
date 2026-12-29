@@ -50,27 +50,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- An origami artist's portfolio: set STUDIO_NAME to your practice, open on your signature sculpture as MODEL_TITLE and keep the crease SVG export as a downloadable teaching sheet.
-- A computational geometry course: use the Miura-Ori and Waterbomb models to show rigid-fold math, with the Maekawa and dihedral readouts as live lecture prompts.
-- A paper or textile brand: replace the eight washi textures with your own paper swatches and use the 2x PNG stills as product imagery.
-- An engineering or robotics studio: open on the Pleated Vault or Sailboat, label MATH_TAG for deployable structures and export OBJ meshes for design reviews.
+- A university computational geometry course: set STUDIO_NAME to your department, load the Miura-Ori tessellation first and use the printable crease SVG as a handout for fold-by-hand exercises.
+- An origami artist's portfolio: rename the studio to your practice, keep the Crane and Lotus as showcase pieces and export WebM fold films as looping reels for social posts.
+- An aerospace or robotics lab explaining deployable structures: start on the Waterbomb or Pleated Vault, use the dihedral angle and deployment area ratio readouts in a design review.
+- A paper-craft workshop studio: set the brand to your shop, default to the Sailboat, and print the Mountain/Valley crease SVGs as kits that match the washi finish shown on screen.
 
 ## FAQ
 
-### What can I actually do in the 3D Mathematical Origami Folding Studio template?
-The 3D Mathematical Origami Folding Studio template is a single-page Three.js studio where you drag Fold Progress from 0% to 100% and watch six rigid-fold sculptures hinge along real crease axes: a Miura-Ori tessellation, a Crane, a Lotus, a Waterbomb dome, a Pleated Vault and a Sailboat. A docked 2D Mountain/Valley crease diagram highlights the active folds in real time, and you can step through numbered fold instructions, switch among eight washi and foil papers, and export films, crease SVGs or OBJ meshes.
+### What can I export from the 3D Mathematical Origami Folding Studio?
+The 3D Mathematical Origami Folding Studio exports four formats. You can record an 18-second fold film as a WebM with the paper foley included, download a printable 2D Mountain/Valley crease pattern as an SVG that folds by hand, save the folded sculpture as a 3D OBJ mesh, and grab a 2x studio still as a PNG. Each export lives in the Export modal beside the viewport.
 
-### How do I change the studio name, default sculpture and badges to my own brand?
-The 3D Mathematical Origami Folding Studio template exposes four variables: STUDIO_NAME (default Orikami), MODEL_TITLE (default Miura-Ori Tessellation · 48 Facets), MATH_TAG (default Rigid-Fold Kinematics · 2D↔3D Creases) and EXPORT_SPEC (default Printable Crease SVG · OBJ · WebM). Set them to your studio, your opening sculpture and your own mathematical and export labels, then rewrite every headline, paragraph and label in the same content file so the copy matches your values instead of the defaults.
+### How does the 2D crease pattern stay in sync with the 3D sculpture?
+The 2D Mountain/Valley crease diagram is drawn from the same crease graph that drives the 3D mesh, so red dashed mountain folds and blue dash-dot valley folds highlight the active hinges as you drag Fold Progress from 0% to 100% or step through numbered folds. The panel also reports flat-foldability checks, facet count, deployment area ratio and dihedral angle.
 
-### Can I print the crease pattern and fold the sculpture by hand?
-Yes. The 3D Mathematical Origami Folding Studio template exports a printable 2D Mountain/Valley crease pattern as an SVG, with red dashed mountain folds and blue dash-dot valley folds, so you can print it and fold the same model on paper. The on-screen diagram uses the same notation and highlights the creases currently active as you scrub or step, so the screen and the printed sheet stay in step.
+### Which origami models and paper finishes are included?
+The 3D Mathematical Origami Folding Studio ships with six rigid-fold sculptures: a Miura-Ori tessellation, a Classic Crane with flapping wings, a blooming Lotus, a Waterbomb dome, a pleated Pavilion Vault and a Sailboat. Eight procedural washi and foil finishes include Vermilion & Gold Foil, Indigo Yuzen Washi, Unbleached Kozo Fiber, Swiss Cobalt & Ivory, Matcha Botanical Specks, Brushed Copper Foil, Drafting Blueprint Grid and Iridescent Pearl.
 
-### What exports does the origami studio produce besides the crease SVG?
-The 3D Mathematical Origami Folding Studio template exports three more formats from the same Export modal: an 18-second WebM fold film with the procedural paper foley included, a 3D OBJ mesh of the folded sculpture, and a 2x studio still PNG. All four are generated in the browser with no backend, so you can hand a crease pattern to a workshop, a film to a social channel and a mesh to a 3D tool from one session.
+### Can I use the origami studio in a classroom or for teaching folding?
+The 3D Mathematical Origami Folding Studio suits origami artists, educators and computational designers. Step mode walks through numbered folds with short geometric instructions, and the printable SVG crease pattern lets students fold the same model by hand. The tactile paper rustle and bone-folder foley can be muted for quiet rooms, and the fold timeline lets you pause at any percentage.
 
-### How does the paper rustle sound work, and can I turn it off?
-The 3D Mathematical Origami Folding Studio template generates paper-craft foley in the browser with the Web Audio API: filtered noise shaped into a crisp crease rustle and a bone-folder slide whisper, both modulated by how fast you scrub Fold Progress. There is a Mute toggle, and the same audio is captured into the exported WebM fold film, so the tactile sound carries into the video.
+### How do I rename the studio and swap the default sculpture for my own brand?
+Set the studio name, default sculpture title, kinematics badge and export label in the template's content file, then rewrite the headlines and labels to match. The demo opens on the Miura-Ori Tessellation folded at 68%, so choose which of the six models loads first and pick a starting paper finish that suits your studio's palette.
 
 ### How do I build a 3D mathematical origami folding studio website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add 3d-mathematical-origami-folding-studio, replace [STUDIO_NAME], [MODEL_TITLE], [MATH_TAG] and [EXPORT_SPEC] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.

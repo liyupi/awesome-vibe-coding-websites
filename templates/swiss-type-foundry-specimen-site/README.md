@@ -49,27 +49,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- An independent type foundry: set the foundry name to your studio, the flagship family to your lead release, and the city to your colophon location.
-- A brand studio selling custom lettering: swap the four bundled families for your own faces and rewrite the type tester presets for client samples.
-- A design school or workshop: keep the glyph anatomy inspector and poster playground as teaching tools, and replace the licensing calculator with course signup.
-- An editorial designer's portfolio: use the editable hero specimen to show your headline work and point the poster export at your own case studies.
+- An independent type foundry: set the foundry name, flagship family and city, then replace the four bundled families with your own releases and licence tiers.
+- A brand studio selling a custom typeface: point the hero specimen at your client face and use the poster playground to show it in editorial layouts.
+- A freelance type designer: rename the flagship family to your debut release and simplify the licensing calculator to single desktop and web tiers.
+- A design school or workshop: keep the glyph anatomy inspector and tester as a teaching tool, and print the A4 specimen sheet for classroom handouts.
 
 ## FAQ
 
-### What interactive type tools does the Swiss Type Foundry Specimen Site include for visitors?
-The Swiss Type Foundry Specimen Site gives visitors a monumental hero headline they can click and type into, with live weight, tracking, leading and alignment switches. It adds a four-family type tester with pangram presets and OpenType toggles, a clickable glyph inspector showing cap height, x-height, baseline and descender, a poster playground that exports a PNG, and a licensing calculator with a cart drawer.
+### What can visitors actually do on the Swiss Type Foundry Specimen Site?
+Visitors can type directly into the monumental hero specimen and switch weight, tracking, leading and alignment live, compare four bundled type families in an interactive tester with editable sample copy and pangram presets, click any glyph in the anatomical inspector to see cap height, x-height, baseline, sidebearings and Unicode code, compose a Swiss poster with a vermilion, ink and paper colorway, and price a licence with the seat and web-traffic calculator.
 
-### How do I turn the poster playground into a downloadable specimen for my own typeface?
-The poster playground in the Swiss Type Foundry Specimen Site lets visitors edit the headline, grid columns and vermilion, ink and paper colorway, then export a crisp 2x PNG. To use it for your own typeface, replace the bundled font families with your own and rewrite the poster copy so the headline defaults match your flagship family.
+### Can I use the Swiss Type Foundry Specimen Site for a real type foundry and sell licences from it?
+The Swiss Type Foundry Specimen Site template is a Pro template, so commercial and client use is covered once you have Pro access to the full prompt and demo source. The licensing calculator, trial pack cart drawer and poster generator are built in, but they run without a backend, so connect them to your own checkout or licence system before taking orders.
 
-### Can I use the Swiss Type Foundry Specimen Site as a client site for a design studio?
-The Swiss Type Foundry Specimen Site is a Pro template, so commercial and client use is covered when you have Pro access. The brief, stack and variables are public, and the full prompt and demo source code come with Pro. You can rebrand the foundry name, flagship family and city, then hand the built site to a client.
+### How do I print an A4 specimen sheet from the Swiss Type Foundry Specimen Site?
+The Swiss Type Foundry Specimen Site template includes print styles for an A4 specimen sheet, so you print straight from the browser. Choose your specimen copy and typeface settings first, then print to A4 in monochrome with the vermilion accent. The poster playground exports a crisp 2x PNG instead when you need a digital file rather than a printed sheet.
 
-### How does the licensing calculator in the Swiss Type Foundry Specimen Site work?
-The licensing calculator in the Swiss Type Foundry Specimen Site uses Desktop, Web and App checkboxes plus a company size slider to update the price live, and an interactive Trial Pack cart drawer collects selections. The pricing logic sits in its own data file, so you can adjust the seat and traffic rules to match your own foundry's licence terms.
+### Which typefaces are bundled in the Swiss Type Foundry Specimen Site tester, and can I swap in my own?
+The interactive tester compares four bundled open-source families: Space Grotesk, Syne, Instrument Serif and JetBrains Mono. They are self-hosted, so the site makes no external font requests. To show your own families, replace the family metadata and glyph set in the template's data file and point the specimen, tester and inspector at your own font files.
 
-### How do I print a clean A4 specimen sheet from the Swiss Type Foundry Specimen Site?
-The Swiss Type Foundry Specimen Site ships with print styles for an A4 specimen sheet in monochrome and vermilion. Open the site in a browser, use the print command, and choose A4 paper. The print rules strip the interactive controls and lay out the specimen chart, so check the preview before saving to PDF.
+### What should I change first when turning the Swiss Type Foundry Specimen Site into my own foundry site?
+Start with the four variables: set the foundry name, the flagship typeface shown in the hero specimen, and the city in the colophon, then rewrite the headlines and labels to match. After that, adjust the licensing matrix to your seat and web-traffic tiers and connect the trial pack cart to your own ordering flow.
 
 ### How do I build a swiss type foundry specimen site template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add swiss-type-foundry-specimen-site, replace [FOUNDRY_NAME], [FLAGSHIP_FAMILY] and [CITY_NAME] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.

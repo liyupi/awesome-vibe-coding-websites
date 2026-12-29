@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A trail-running club: set ROUTE_NAME to your weekly ridge loop, keep the Trail Run pace preset, and publish the GPX so members load the route onto their watches.
-- An alpine hiking guide service: use REGION_TITLE for your massif, set BASE_ELEVATION_M to the trailhead, and switch the slope heatmap on to flag steep sections.
-- A bikepacking route publisher: rename BRAND to your route collective, reorder waypoints along the pass, and export the PNG poster as the route card.
-- An outdoor gear brand: rebrand the workspace to your label, feature one flagship route, and use the Golden Hour sun preset for product-page imagery.
+- A trail-running club: set BRAND to the club name, ROUTE_NAME to your championship course and BASE_ELEVATION_M to the start altitude, then keep the Alpine Trek pace preset for estimates.
+- An alpine guiding company: use REGION_TITLE for the range you guide, pre-load a multi-waypoint itinerary and export the PNG route poster as a client handout.
+- A bikepacking gear brand: point BRAND at the label, name a test loop as ROUTE_NAME and switch on the slope heatmap to show where the route turns steep.
+- An outdoor mapping startup: keep the four massifs as demo regions, rename the pace presets to your own activity types and link the GPX export to your download flow.
 
 ## FAQ
 
-### How do I change the mountain, route and starting elevation in the 3D Topographic Route Planner?
-Set BRAND, ROUTE_NAME, REGION_TITLE and BASE_ELEVATION_M in the content file, then rewrite the headlines, labels and route copy to match. The template ships with CairnTopo, the Valora Alpine Traverse and a Valora Massif at 1,180m. The terrain itself comes from four procedural massifs — Alpine Twin Peaks, Volcanic Caldera Ridge, Coastal Fjord Pass and High Desert Mesa — so you swap between those rather than importing your own elevation data.
+### How do I draw a route on the 3D terrain and get the distance, ascent and descent numbers?
+You click directly on the 3D massif to append waypoints, which drape onto the ridgelines, and undo the last one if you misfire. The route reorders from the waypoint list, while live telemetry updates distance, ascent, descent, steepest grade and estimated time using the Trail Run, Fast Hike or Alpine Trek pace presets. A synchronized SVG elevation profile along the bottom scrubs a glowing 3D beacon so you can inspect any section of the trail.
 
-### Can the 3D Topographic Route Planner export a real GPX file I can load onto a watch?
-Yes. The 3D Topographic Route Planner exports a valid downloadable GPX XML file of your waypoints, built offline with no backend or external API. You can also export a high-DPI PNG route poster that combines the 3D terrain snapshot, the elevation profile and the route metrics header. Both exports run in the browser, so nothing is sent to a server.
+### Can I export my planned route as a GPX file or a printable topographic poster?
+The 3D Topographic Route Planner exports both offline, with no backend or external service involved. GPX export writes a valid XML route file you can load into a device or mapping app, and PNG export renders a high-DPI route poster that combines the 3D terrain snapshot, the elevation profile and a metrics header. Both exports work from the browser, so the site keeps working without a connection.
 
-### How does the elevation profile and 3D trail beacon work together?
-The 3D Topographic Route Planner draws an SVG elevation profile under the terrain. Scrubbing along that profile glides a glowing 3D beacon along the trail on the mesh, so you can see exactly where a climb or descent sits on the mountain. Distance, ascent, descent, steepest grade and estimated time update as you move, using the Trail Run, Fast Hike and Alpine Trek pace presets.
+### Which mountain regions does the terrain include, and can I use my own real location?
+The template ships with four procedural high-resolution massifs: Alpine Twin Peaks, Volcanic Caldera Ridge, Coastal Fjord Pass and High Desert Mesa. Elevation is generated from deterministic fractal heightfields rather than real survey data, so the terrain is illustrative. To name your own area, set REGION_TITLE and BASE_ELEVATION_M in the content file; swapping in real elevation data would mean replacing the generated heightfields.
 
-### Can I use the 3D Topographic Route Planner for a client project or an outdoor gear brand site?
-Commercial and client use of the 3D Topographic Route Planner needs Pro, and the template is a Pro template: the brief, stack and variables are public, while the full prompt and the demo source code come with Pro membership. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. An outdoor gear brand or mapping startup can rebrand it and keep the terrain, contour and route tooling.
+### What do the solar time-of-day presets and the slope heatmap change on the map?
+The solar presets slide directional sun-angle shadows across the terrain from Dawn through Alpine Noon and Golden Hour to Night Contour, which changes how contour bands and ridgelines read. The optional slope-steepness overlay tints the mesh as a grade heatmap instead of the standard elevation tint, so steep pitches stand out at a glance. Both settings only affect rendering; distance, ascent and grade figures come from the waypoints.
 
-### What should I change first after adding the 3D Topographic Route Planner?
-Start with the four variables: BRAND, ROUTE_NAME, REGION_TITLE and BASE_ELEVATION_M. Then rewrite the copy keyed by section so the headlines, telemetry labels and solar presets read for your region and audience. Check the sun presets from Dawn through Alpine Noon, Golden Hour and Night Contour, confirm the contour bands and optional slope heatmap stay legible, and test the PNG and GPX exports on a phone before publishing.
+### Can I use the 3D Topographic Route Planner for a client project or an outdoor brand site?
+Commercial and client use needs VibeFather Pro, which also unlocks the full prompt and the demo source code. Pro templates show the brief, stack and variables publicly, so you can review the structure before subscribing. For a brand, set BRAND, ROUTE_NAME, REGION_TITLE and BASE_ELEVATION_M in the single content file and rewrite the surrounding headings and labels to match your expedition or product line.
 
 ### How do I build a 3D topographic route planner website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add 3d-topographic-route-planner, replace [BRAND], [ROUTE_NAME], [REGION_TITLE] and [BASE_ELEVATION_M] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

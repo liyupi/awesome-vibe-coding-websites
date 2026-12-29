@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A neighborhood flower shop: set BRAND to your shop, swap the six plants for seasonal bouquets and keep the pet-safe filter for households with cats.
-- A bonsai grower: replace the plant entries with your trees, use the care card lines for pruning and watering schedules, and point pot pairing at your own pots.
-- A herb seller at a farmers market: set CITY and DELIVERY_RADIUS to your route, and rewrite the care guides around kitchen windowsills and small apartments.
-- A first-time plant parent building a personal wishlist site: keep the finder quiz, set SIGNER to your own name, and use the browser wishlist as a shopping shortlist.
+- A bonsai grower: set [BRAND] to your studio, swap the six houseplants for your trees, and rewrite the care cards around pruning and repotting schedules.
+- A herb seller at a farmers market: change the grid to culinary herbs, keep the pet-safe filter for cat owners, and use [DELIVERY_RADIUS] for pickup windows.
+- A garden studio running workshops: repurpose the finder quiz to match visitors to a class level, and sign the delivery note as the workshop lead.
+- A candle studio shop, as the second live demo shows: keep the warm cream and clay palette, replace plant care lines with burn times, and pair candles with holders instead of pots.
 
 ## FAQ
 
-### Is there a free plant nursery website template I can build with AI?
-The Plant Shop Website template on VibeFather is free to use. Its published prompt and the DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. You can run the prompt in Claude Code, Codex, Cursor, Windsurf, Gemini CLI or another coding agent and get a working plant shop site. Commercial or client work needs Pro, which also includes the demo source code.
+### Is there a free plant ecommerce website template I can build with AI?
+The Plant Shop Website template on VibeFather is free to use. Its published prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0, so you can build and preview the sunlit shop at no cost. Commercial or client work needs Pro, which also includes the demo source code. You can add it to a project with npx vibefather add plant-shop-website.
 
-### How does the pet-safe filter work on the plant shop website?
-The plant grid filters by three things: light need, care level and pet safety. The pet-safe filter is a paw badge in the terracotta accent, and each plant in the content file carries a petSafe true or false value. When a visitor narrows the filters, the grid re-flows with a gentle Motion layout animation so the remaining plants glide into place instead of jumping.
+### How do the light, care level and pet-safe filters work on the plant grid?
+The plant grid on the Plant Shop Website template filters visibly by light need (bright, medium or low), care level (easy or moderate) and pet safety. Choosing a filter re-flows the six plants with a gentle Motion layout animation so cards glide instead of jumping. Each plant also carries a pet-safe paw badge in the terracotta accent, which is the detail cat and dog owners look for first.
 
-### How do I change the shop name, city and delivery radius in the Plant Shop Website template?
-Four variables rewrite all copy from one content file: BRAND, CITY, DELIVERY_RADIUS and SIGNER. Set BRAND to your shop name, CITY to where you trade, DELIVERY_RADIUS to how far you hand-deliver, and SIGNER to the owner who signs the delivery note. The defaults are Fern & Forth, Savannah, Georgia, 15 miles and Maya Okonkwo. Every headline, address and note updates from those values.
+### How do I add a wine club signup to a winery website built with AI?
+The Plant Shop Website template is not a winery template, but its structure adapts to a wine club. The finder quiz (light, pets, attention) can become a three-question wine matcher, the wishlist saved to the browser can hold bottles, and the delivery note within [DELIVERY_RADIUS] can carry a club signup link. Rename [BRAND], [CITY] and [SIGNER] and rewrite the content file.
 
-### What does the find-your-plant quiz recommend and how does it link to the product page?
-The find-your-plant quiz asks three questions: how is the light, do pets share the room, and how much attention you can give. It ends with one recommended plant and a short why line. That result links straight to the plant's product page, which is query-routed and opens on the first plant when no query is given. The product page shows a care card, pot pairings with prices and a wishlist saved in the browser.
+### What do I change first to make this plant shop template my own?
+Start with the four variables in the content file: [BRAND] for the shop name, [CITY] for the hero eyebrow and footer address, [DELIVERY_RADIUS] for the hand-delivery note, and [SIGNER] for the owner who signs it. Then replace the six bundled photographs with your own plants in the same window light, and edit the plant names, prices, care lines and pot pairings.
 
-### Can I use the Plant Shop Website template for a flower shop or garden studio instead?
-Yes. The Plant Shop Website template suits plant shops, garden studios, bonsai growers, herb sellers and flower shops, because the grid, quiz and care cards work for any living product. Set BRAND and CITY, then rewrite the plant entries in the content file with your own names, light needs, care levels, pet safety, prices and photographs. The layout, colors and gentle motion stay as designed.
+### How does the find-your-plant quiz recommend a plant and where does the wishlist save?
+The find-your-plant quiz asks three questions — how is the light, do pets share the room, and how much attention can you give — then ends in one recommended plant with a short why line that links straight to its product page. The wishlist is saved in the browser under a key built from your brand name, with an honest note that it stays on the device. No account or backend is involved.
 
 ### How do I build a plant shop website template with AI?
 Copy the prompt from this page or run npx vibefather add plant-shop-website, replace [BRAND], [CITY], [DELIVERY_RADIUS] and [SIGNER] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

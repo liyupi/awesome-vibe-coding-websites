@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A synth brand launching a hardware groovebox: set BRAND to your product name, MODEL_CODE to the engine badge, and DEFAULT_BPM to the tempo in your demo video.
-- A music production school: rename the studio tag to your course line and use the six Euclidean tracks to teach polymeter and probability hands-on.
-- A live-coding performer: keep the default chassis, raise DEFAULT_BPM for a set, and export patterns as JSON to reload between performances.
-- A sound design portfolio: set BRAND and STUDIO_TAG to your studio, then use the oscilloscope and polygon rings as the interactive centerpiece.
+- A synth manufacturer: set BRAND to your product line and MODEL_CODE to the hardware badge, then link the MIDI export to a download of your preset pack.
+- A music school or production course: set STUDIO_TAG to the lesson name and DEFAULT_BPM to a slow practice tempo so students can hear each Euclidean ring clearly.
+- A live-coding or generative-art performer: set BRAND to your artist name and keep the oscilloscope and polygon rings on screen as the visual centerpiece of a set.
+- A sound-design portfolio: set BRAND and MODEL_CODE to your studio, then replace the six rhythmic presets with signature grooves that show off your drum and acid bass work.
 
 ## FAQ
 
-### How does the Euclidean rhythm sequencer actually generate patterns?
-The Euclidean Polymeter Groove Sequencer runs Bjorklund's algorithm on each of its six tracks, distributing K hits across N steps with a rotation offset R. Each ring is a concentric SVG polygon, so you see the pattern as a shape. Change Steps, Hits or Rotation and the polygon redraws while the Web Audio engine keeps playing, and each track has its own Probability and Mute/Solo controls.
+### What exactly does the Euclidean Polymeter Groove Sequencer do as a browser instrument?
+The Euclidean Polymeter Groove Sequencer is a single-page, hardware-styled groovebox that runs entirely in the browser on the Web Audio API. It drives six analog-modeled voices — drum and acid bass — from six concentric SVG Euclidean polygons, each with its own Steps, Hits, Rotation, Probability and Mute/Solo controls. A live stereo oscilloscope, tape delay and drive saturation sit on the master, and you can export the pattern as a Standard MIDI file or JSON.
 
-### Can I export the patterns I make to a DAW as MIDI?
-Yes. The Euclidean Polymeter Groove Sequencer exports one-click offline Standard MIDI files in pure TypeScript, plus a JSON pattern file. The .mid file opens in any DAW, so you can sketch a polymetric groove in the browser and keep working on it in your session. The JSON export saves the full pattern settings, which is useful for keeping a library of rhythms.
+### Can I export my patterns to a DAW as MIDI files?
+Yes. The Euclidean Polymeter Groove Sequencer encodes a real binary Standard MIDI file in the browser, so one click gives you a .mid you can drop into any DAW. The same panel also exports the pattern as JSON, which is useful for keeping a backup of a rhythm before you change the Steps, Hits or Rotation values. There is no server involved; the file is generated locally.
 
-### What sounds does the 6-voice drum and acid bass engine make, and do I need samples?
-The Euclidean Polymeter Groove Sequencer synthesizes all six voices live with the Web Audio API and loads no external WAV or MP3 files. The engine is analog-modeled and covers drums plus an acid bass voice, running through master tape delay and drive saturation. Everything runs locally in the browser, so the instrument works as a single static build with no backend.
+### How do the Euclidean Steps, Hits and Rotation controls change the rhythm?
+Each track in the Euclidean Polymeter Groove Sequencer spreads its Hits as evenly as possible across its Steps using Bjorklund's algorithm, and Rotation shifts where that pattern starts in the cycle. Because every track has its own Steps and Hits, the rings fall out of phase and create polymeter. Probability adds variation per hit, and Mute and Solo let you audition one ring at a time.
 
-### How do I rebrand the groovebox for my own studio or label?
-Change the four variables in the template: BRAND sets the hardware name, MODEL_CODE is the engraved faceplate badge, STUDIO_TAG is the silk-screen spec line, and DEFAULT_BPM sets the starting tempo between 70 and 175 BPM. The prompt asks you to rewrite every headline, label and paragraph for your values in one content file, so the chassis copy stays consistent.
+### Can I use the Euclidean Polymeter Groove Sequencer for a commercial release or client project?
+Commercial and client use of the Euclidean Polymeter Groove Sequencer needs VibeFather Pro. Pro templates publish the brief, stack and variables publicly and give Pro members the full prompt plus the demo source code. The free prompt and every DESIGN.md on VibeFather are for personal, non-commercial use under CC BY-NC 4.0.
 
-### Can I use the Euclidean Polymeter Groove Sequencer for a client project or a commercial release?
-Commercial and client use needs Pro, because the template is a Pro template and its full prompt and demo source code come with Pro membership. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. The brief, stack and variables of the Euclidean Polymeter Groove Sequencer are public, so you can check them before deciding.
+### How do I rebrand the groovebox with my own studio name and tempo?
+Set BRAND to your studio or synth name, MODEL_CODE to the faceplate badge, STUDIO_TAG to the chassis spec line and DEFAULT_BPM to your starting tempo between 70 and 175 BPM. The prompt keeps all copy in one content file, so you can swap the brand text, the six rhythmic presets and the preset labels without touching the audio engine or the sequencer layout.
 
 ### How do I build an euclidean polymeter groove sequencer website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add euclidean-polymeter-groove-sequencer, replace [BRAND], [MODEL_CODE], [DEFAULT_BPM] and [STUDIO_TAG] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

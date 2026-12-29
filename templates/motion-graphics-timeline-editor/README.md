@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A SaaS launch team: set BRAND to your product, keep the SaaS Launch Teaser template and rewrite the kinetic headline and metric card for your release.
-- A social content creator: switch ASPECT to 9:16, load the Bold Kinetic Quote Reel and trim clip bars so the headline lands in the first second.
-- A developer-relations team: use the Feature Changelog Spotlight, edit the floating feature pills and export a WebM clip for each shipped update.
-- A design studio pitching clients: set CLIP_TITLE per proposal, swap the color theme in the inspector and export a 2x PNG poster as the cover frame.
+- A product marketing team: set BRAND to your product name, load the SaaS Launch Teaser, and rewrite the headline, subcopy and metric value for your next release.
+- A solo founder posting vertical clips: switch ASPECT to 9:16, keep the Metric Milestone Reveal, and set the metric card to your growth number.
+- A developer-relations team: use the Feature Changelog Spotlight, trim the accent pulse track, and swap the headline for the feature shipping this week.
+- A motion designer pitching clients: rename CLIP_TITLE per project, save each timeline as JSON, and export 2x PNG posters as pitch stills.
 
 ## FAQ
 
-### How do I export a video from the Motion Graphics Timeline Editor?
-The Motion Graphics Timeline Editor exports a real .webm clip by recording the canvas with the browser MediaRecorder at 60fps, with a live progress overlay while it renders. You can also capture a 2x high-DPI .png poster of any frame straight from the offscreen compositor canvas, and save or load the whole timeline as JSON. If your browser lacks the codec, the editor falls back to a PNG still.
+### Can I export an actual video clip from the Motion Graphics Timeline Editor, or only still frames?
+The Motion Graphics Timeline Editor exports both. The Export WebM Clip button records the canvas through the browser's MediaRecorder at 60 FPS and saves a .webm file, with a progress overlay while it renders. Export 2x PNG Frame captures a high-DPI still of the current playhead position. If a browser lacks the WebM codec, the editor falls back to a PNG still notice instead of failing.
 
-### What motion templates and aspect ratios come with the Motion Graphics Timeline Editor?
-The Motion Graphics Timeline Editor ships with 4 editable six-second motion templates: SaaS Launch Teaser, Metric Milestone Reveal, Feature Changelog Spotlight and Bold Kinetic Quote Reel. You can switch the frame between 16:9, 9:16 and 1:1, so the same composition works as a launch teaser, a vertical social reel or a square post. Each template has its own color theme and layer set.
+### What do the four starter motion templates in the Motion Graphics Timeline Editor look like?
+The Motion Graphics Timeline Editor ships with four complete 6-second compositions: SaaS Launch Teaser in obsidian with cobalt and mint, Metric Milestone Reveal in warm cream and vermilion, Feature Changelog Spotlight in deep forest with amber, and Bold Kinetic Quote Reel in charcoal and gold. Switch between them from the top composition bar, then edit the text, metric value, colors and motion style in the layer inspector.
 
-### How do I change the brand name and clip title in the Motion Graphics Timeline Editor?
-Set BRAND to your studio or product name and CLIP_TITLE to your default composition name, then update FPS_BADGE and ASPECT to match your engine label and frame ratio. The copy is written for the defaults Kinetix, SaaS Launch Teaser, 60 FPS · CANVAS 2D and 16:9 Launch, so rewrite any headline, label or paragraph that references them in the content file.
+### How do I change the aspect ratio to make a vertical version of my teaser?
+Use the aspect ratio switcher in the top composition bar of the Motion Graphics Timeline Editor to move between 16:9, 9:16 and 1:1. The canvas stage and safe-area guides resize to match, so you can check that headlines and metric cards stay inside the frame. The 9:16 Metric Milestone Reel demo shows how a vertical composition is laid out.
 
-### Can I edit keyframes and motion curves in the Motion Graphics Timeline Editor?
-Yes. The Motion Graphics Timeline Editor has a full-width multi-track timeline with a scrubable SMPTE timecode ruler, a draggable coral playhead, edge-trimmable colored layer bars and clickable keyframe diamonds. The right-hand inspector changes selected clip text, subcopy, metric value, position, scale, rotation, opacity, color theme, entry and exit motion style, and the Spring, Ease-Out or Linear easing curve.
+### How do I edit keyframes and clip timing on the timeline?
+Drag the coral playhead along the timecode ruler to scrub, then click a keyframe diamond to select it. Clip bars can be dragged to reposition them and edge-trimmed to shorten or lengthen them, across the backdrop, kinetic headline, metric card, feature pill and accent pulse tracks. Each clip has an entry and exit motion style plus a Spring, Ease-Out or Linear curve selector.
 
-### What is the Motion Graphics Timeline Editor template good for?
-The Motion Graphics Timeline Editor suits indie founders, product marketers, motion designers and developer-relations teams who need crisp product-launch teasers, metric milestone clips or kinetic typography reels without a desktop motion suite. It runs entirely in the browser on HTML5 Canvas at 60fps, opens paused on a fully formed hero frame, and needs no backend, server code or external API.
+### Can I use the Motion Graphics Timeline Editor for client work or commercial videos?
+Commercial and client use of the Motion Graphics Timeline Editor requires VibeFather Pro. The template's brief, stack and variables are public, and the full prompt plus the demo source code come with Pro membership. Free templates on VibeFather are licensed for personal, non-commercial use only, so check your intended use before publishing a clip.
 
 ### How do I build a motion graphics timeline editor website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add motion-graphics-timeline-editor, replace [BRAND], [CLIP_TITLE], [FPS_BADGE] and [ASPECT] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

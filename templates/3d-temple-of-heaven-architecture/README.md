@@ -49,27 +49,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A heritage museum: set MONUMENT_TITLE to your exhibition name, rewrite the INSCRIPTION as a wall-label note, and use the #gift= dedication as a member keepsake.
-- An architecture studio: keep the cutaway slider but relabel the annotation pins for your own timber or steel frame study, and export the 2x plate for a portfolio page.
-- A cultural tourism board: use the five cinema cameras and Lantern Twilight atmosphere to present a landmark at night, and export the 20-second film for social channels.
-- A design educator: set the DEDICATION to a class name, walk students through the four seasonal, twelve month and twelve hour pillars, and share the link as a study aid.
+- A heritage or museum studio: set [MONUMENT_TITLE] to the site you study, rewrite [INSCRIPTION] as your research note, and keep the cutaway slider as the centrepiece.
+- An architecture portfolio: replace the monument with your own building study, reuse the five cinema cameras as project views and export 2x plates for case study pages.
+- A cultural gift or greeting page: set [DEDICATION] to a personal message, share the #gift= link, and let the recipient open on the Winter Snowfall atmosphere.
+- A classroom or lecture aid: use the annotation pins and cutaway slider to walk through the four season, twelve month and twelve hour pillars, then export a short film as a recap.
 
 ## FAQ
 
-### How does the timber cutaway X-ray slider work on the Temple of Heaven template?
-The 3D Temple of Heaven Architecture template includes a Cutaway X-Ray slider that runs from 0% to 100%. Dragging it smoothly clips the front sector of the triple cobalt-blue roofs and outer screen doors, revealing the nail-free mortise-and-tenon frame inside: 4 central Dragon-Well pillars for the seasons, 12 middle pillars for the months and 12 outer eave pillars for the hours, plus golden Dougong brackets and the recessed caisson ceiling. Clickable annotation pins label the structure as you inspect it.
+### What does the Timber Cutaway X-Ray slider in the 3D Temple of Heaven template actually reveal?
+The Cutaway X-Ray slider runs from 0% to 100% and smoothly clips away the front sector of the triple cobalt-blue roofs and the outer screen doors. What appears underneath is the nail-free timber frame: 4 central Dragon-Well pillars for the four seasons, 12 middle Golden Pillars for the months, 12 outer Eave Pillars for the hours, circular lintel beams, radiating rafters and a gilded caisson ceiling, with clickable annotation pins on the structural members.
 
-### Can I turn the Temple of Heaven 3D scene into a shareable gift link or a video?
-The 3D Temple of Heaven Architecture template supports a #gift= dedication link, so you can personalise the keepsake message and share the scene as a monograph-style gift. It also exports a 2x resolution architectural plate as a PNG and a 20-second 60fps film as a .webm file, both generated in the browser from the live Three.js scene with no backend involved.
+### Can I export a still image or a short video from the 3D Temple of Heaven Architecture page?
+The 3D Temple of Heaven Architecture template exports a 2x architectural plate as a PNG, stamped with your monument title and inscription, and a 20-second film as a WebM. Both are rendered in the browser from the live scene, so you can pose the camera on any of the five cinema views, pick an atmosphere and capture it without any server or external service.
 
-### What can I change in the 3D Temple of Heaven Architecture template before publishing?
-The 3D Temple of Heaven Architecture template exposes four variables: MONUMENT_TITLE for the header and exported plate, INSCRIPTION for the architectural subtitle, DEDICATION for the #gift= share link, and a footer credit line. You can also rewrite every headline, paragraph and label in the single content file so the copy matches a different monument, dynasty or exhibition, while the cobalt-and-vermilion palette, typography and motion stay as described.
+### How does the #gift= dedication link work on this Temple of Heaven reconstruction?
+The dedication you type is encoded into a #gift= fragment in the page URL, so opening that link restores the same dedication on the header and the exported plate. It is a keepsake share link rather than an account or database, which fits the template's static build with no backend. The default dedication reads "For Yupi · Celestial Architecture" and you can change it in the content file.
 
-### Does the Temple of Heaven 3D scene have sound and different lighting moods?
-The 3D Temple of Heaven Architecture template ships with four atmospheres: Winter Snowfall with 900 falling snowflakes, Golden Sunset, Imperial Azure and Lantern Twilight with glowing paper lanterns along the vermilion colonnade. Audio is generated procedurally with Web Audio: guqin pentatonic phrases, a resonant bronze bianzhong chime and wind and snow ambience, so no audio files are needed and nothing is fetched from an external API.
+### What are the four atmospheres and five cinema cameras in the Temple of Heaven template?
+The template ships four atmospheres: Winter Snowfall, Golden Sunset, Imperial Azure and Lantern Twilight, the last lighting the vermilion colonnade with warm paper lanterns. Five damped cinema cameras frame the scene — Imperial Axis, Triple Eaves, Marble Danbi, Timber Cutaway and Aerial Mandala — alongside free orbit controls and an Auto-Director tour. Winter Snowfall is the default, with snow on the marble balustrades and roof eaves.
 
-### Can I use the Temple of Heaven architecture template for a client project or a museum site?
-The 3D Temple of Heaven Architecture template is a Pro template, so commercial and client use requires Pro membership, which also includes the full prompt and the demo source code. Free templates on VibeFather are limited to personal, non-commercial use. A museum, cultural heritage studio or architecture practice can build the scene into an exhibition microsite, as long as the project runs under Pro terms.
+### Does the Temple of Heaven 3D page make sound, and where does the audio come from?
+The Temple of Heaven page generates its audio in the browser with the Web Audio API, so no sound files are downloaded. It plays procedural guqin pentatonic phrases, a resonant bronze bianzhong chime and wind-and-snow ambience, which suits the quiet museum-monograph tone. The same audio stream feeds the 20-second WebM film export, so the recorded clip carries the sound.
 
 ### How do I build a 3D temple of heaven architecture website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add 3d-temple-of-heaven-architecture, replace [MONUMENT_TITLE], [INSCRIPTION] and [DEDICATION] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.

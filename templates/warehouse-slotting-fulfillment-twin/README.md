@@ -50,27 +50,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A 3PL operator pitching a client: set [BRAND] to your company, [FACILITY_NAME] to the client site and load the cross-dock apparel preset to mirror their flow.
-- A warehouse engineering consultant: keep the optimizer scorecard and swap the four presets for your client's real rack counts and pack station positions.
-- An industrial robotics startup: set [FLEET_LABEL] to your AMR fleet size, [CURRENCY] to your market and use the live pick simulation as a sales demo.
-- A supply chain course or internal training team: use the 2D and 2.5D views plus the heatmap layers to explain ABC slotting and congestion to new planners.
+- A 3PL operator pitching a new contract: set the brand to your company, load the high-velocity e-commerce hub, run the optimizer and print the report as a leave-behind.
+- An industrial robotics startup: set the fleet label to your AMR count, lower the fleet slider, and show picker routes and battery state during a live demo.
+- A cold-chain grocery distributor: start from the cold-chain micro-fulfillment preset, set the currency, and use the cold-zone heatmap to explain slotting decisions.
+- A warehouse engineering consultant: edit racks, pack stations and inbound docks to match a client's floor, save the twin as JSON and export the SVG map.
 
 ## FAQ
 
-### How does the A* robot pathfinding work in the Warehouse Slotting Fulfillment Twin?
-The Warehouse Slotting Fulfillment Twin runs real A* grid pathfinding across a 36×22 meter calibrated warehouse floor. A fleet of 4 to 24 autonomous mobile robots spawns at charging bays, routes around racks to multi-SKU pick bins, then carries totes to outbound pack stations. Each robot shows a glowing planned route trace, a battery state-of-charge bar and click-to-inspect telemetry, and reroutes instantly when you move racks or reassign a bin.
+### How does the slotting optimizer in the Warehouse Slotting Fulfillment Twin actually work?
+The one-click Algorithmic ABC Slotting Optimizer computes real A* travel distance from every rack slot to the pack stations, then reassigns Class-A fast movers to the lowest-cost golden-zone bays. After re-slotting, the twin shows a Before vs After scorecard with average pick distance, picks per hour, fleet utilization, cost per order and annualized savings, so you can see the travel reduction before you commit to a layout.
 
-### What does the one-click ABC slotting optimizer actually change?
-The Algorithmic ABC Slotting Optimizer computes exact A* travel distance from every rack slot to the pack stations, then reassigns Class-A fast movers to the lowest-cost golden-zone bays nearest outbound. A before-and-after scorecard shows average pick distance in meters, picks per hour, fleet utilization, cost per order and annualized savings in your chosen currency. The four facility presets start deliberately suboptimal so the gain is visible.
+### What can I change on the warehouse floor map in this template?
+The Warehouse Slotting Fulfillment Twin lets you paint or toggle pallet racks, pack stations, inbound docks and charging bays directly on the calibrated grid, and reassign any bin's SKU velocity class between A, B, C and Cold. Every edit triggers instant A* rerouting for the AMR fleet, with 50-step undo and redo, plus a toggle between 2D top-down and 2.5D isometric projection.
 
-### Can I edit the warehouse layout and SKU velocity classes myself?
-Yes. The interactive floor and rack editor lets you paint or toggle pallet racks, pack stations, inbound docks and charging bays directly on the map, and reassign any bin's velocity class as A, B, C or Cold. Every edit triggers instant A* rerouting, and 50 steps of undo and redo protect your work. A projection toggle switches between 2D top-down and 2.5D isometric views of the same floor.
+### Can I export the slotting plan and facility map for offline use?
+The Warehouse Slotting Fulfillment Twin exports a CSV slotting manifest and KPI summary, a standalone vector SVG facility map, a JSON twin save file you can reload later, and a printable executive operations report through the browser's print dialog. All exports run offline with no backend or external API, so you can hand a slotting plan to a warehouse team without a live connection.
 
-### What can I export from the Warehouse Slotting Fulfillment Twin?
-The Warehouse Slotting Fulfillment Twin exports offline with no backend: a CSV slotting manifest and KPI summary, a standalone SVG vector facility map, a JSON twin save and load file, and a printable executive operations report through print styles. You can hand the CSV to a WMS team, drop the SVG into a deck, and keep the JSON as a reusable snapshot of a facility configuration.
+### Which fulfillment facility layouts are preloaded, and can I start from my own warehouse?
+The Warehouse Slotting Fulfillment Twin ships with four facility topologies: a high-velocity e-commerce hub, a cold-chain grocery micro-fulfillment center, a cross-dock apparel center and a narrow-aisle parts depot. Each begins with deliberately suboptimal slotting so the optimizer shows visible gains. To model your own site, edit the racks, pack stations and velocity classes on the map, then save the layout as JSON.
 
-### Which heatmaps and facility presets does the template include?
-The template includes four operational heatmap layers: none, ABC SKU velocity, aisle travel congestion and pick distance cost. It also ships four complete facility topologies: a high-velocity e-commerce hub, a cold-chain grocery micro-fulfillment center, a cross-dock apparel center and a narrow-aisle parts depot. Each preset loads a distinct floorplan with its own rack layout, fleet and order wave stream, so you can compare fulfillment models side by side.
+### How do I adapt the Warehouse Slotting Fulfillment Twin for a 3PL or robotics startup pitch?
+Set the brand to your logistics platform name, the facility name to the client site you are discussing, the fleet label to your robot count and the currency to match the deal. Then load the closest facility preset, run the slotting optimizer and print the executive operations report as a leave-behind. The heatmaps and before-and-after scorecard give a 3PL or robotics buyer a concrete travel and throughput story.
 
 ### How do I build a warehouse slotting fulfillment twin website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add warehouse-slotting-fulfillment-twin, replace [BRAND], [FACILITY_NAME], [FLEET_LABEL] and [CURRENCY] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.

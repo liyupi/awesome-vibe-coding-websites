@@ -50,27 +50,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A regional orchestra announcing a season: set [HALL_NAME], [ORCHESTRA_NAME], and [PROGRAM_WORK] to your concert, then export the program poster for print.
-- An acoustics educator: keep the three seat cameras and acoustic rays toggle, and set the conductor credit to your lecturer so students compare reverb by seat.
-- A music school open day: rename the hall and orchestra for your conservatory, then solo each instrument section to show visitors how a symphony is built.
-- An audio engineer's portfolio piece: replace the program title with your own recording credit and record the 15-second WebM film as a demo reel.
+- A regional symphony launching a season: set HALL_NAME and ORCHESTRA_NAME, rename the three movements to your program, and export the 2x poster PNG for print.
+- A music school or conservatory: swap the conductor credit for a faculty name, keep the four stem mixer, and use the seat cameras to teach how reverb changes with distance.
+- An acoustic design studio: keep the birch canopy, pipe organ facade and acoustic ray toggle, then retitle the hall and program to present a concept to a venue client.
+- A composer or sound artist: replace PROGRAM_WORK with your own piece, adjust the tempo between 70 and 140 BPM, and record a 15s WebM film for a release page.
 
 ## FAQ
 
-### How does the seat-perspective acoustics filter in the 3D Symphony Concert Hall work?
-The 3D Symphony Concert Hall Acoustics template runs a synthetic hall impulse reverb in the browser and scales its wet-dry mix and EQ to the seat you pick. Switching from Conductor Podium to Front Stalls to Royal Balcony shifts how much direct sound and hall reverb you hear, so the same orchestra stems sound close and dry up front and fuller from the balcony.
+### What does the 3D Symphony Concert Hall Acoustics template actually show and let me do?
+The 3D Symphony Concert Hall Acoustics template builds a single-page Three.js concert hall with terraced birch acoustic clouds, crimson velvet balconies, a golden pipe organ facade and glowing orchestra stands for four sections. You can play three original movements, solo or mute Strings, Woodwinds, Brass and Percussion stems, switch between Conductor Podium, Front Stalls and Royal Balcony for different reverb, and toggle the 3D acoustic wave rings.
 
-### Can I mute or solo individual instrument sections in the 3D symphony orchestra?
-Yes. The 3D Symphony Concert Hall Acoustics template has a four-section stem mixer for Strings, Woodwinds, Brass, and Timpani/Harp. Click a section in the bottom mixer or directly on the glowing orchestra section in the 3D hall to solo or mute it, and its stage lights brighten while translucent acoustic wave rings expand toward the birch ceiling.
+### How do I change the hall name, orchestra, conductor and featured work in this template?
+The 3D Symphony Concert Hall Acoustics template ships with four variables: HALL_NAME, ORCHESTRA_NAME, PROGRAM_WORK and CONDUCTOR_NAME, defaulting to Aurelia Hall, Aurelia Philharmonic, Nocturne & Adagio in D Minor and Maestro Clara Moreau. Set your own values, then rewrite every headline, paragraph and label that mentions them, keeping the same length and tone. The prompt asks for all copy in one content file so it can be swapped without touching components.
 
-### Which symphony movements can I play and can I change the tempo?
-The 3D Symphony Concert Hall Acoustics template ships three original classical movements: Adagio in D Minor, Allegro Vivace, and Nocturne Pastoral. Each is synthesized live with harmonic voices for strings, woodwinds, brass, and pitched timpani. A tempo control spans 70 to 140 BPM, so you can slow a movement down or push it forward while the 3D soundwave visualizer responds.
+### Can I export a video or poster from the 3D Symphony Concert Hall Acoustics template?
+The 3D Symphony Concert Hall Acoustics template includes two exporters built into the prompt: a 15-second concert hall film saved as a WebM and a 2x program poster PNG. Both are generated in the browser, so you can record the hall with the orchestra playing and download a printable program image without any backend, external API or server code.
 
-### Can I export a video or poster from the 3D concert hall?
-The 3D Symphony Concert Hall Acoustics template includes two exports. You can record a 15-second concert hall film as a WebM file and save a 2x program poster as a PNG. Both are generated in the browser from the live 3D scene, with no backend or external service involved, which makes them easy to share as previews of the hall.
+### Is the orchestra sound in this template a real recording or synthesized in the browser?
+The 3D Symphony Concert Hall Acoustics template synthesizes its orchestra live with Web Audio, not from audio files. Each movement uses real harmonic voices: detuned filtered strings, hollow woodwinds, brass swells and pitched timpani, sent through a synthetic hall impulse reverb. Moving from Conductor Podium to Front Stalls to Royal Balcony changes the wet-dry mix and EQ so the hall sounds different from each seat.
 
-### What happens if my browser doesn't support WebGL2?
-The 3D Symphony Concert Hall Acoustics template includes an illustrated Canvas2D fallback for browsers where WebGL2 is unavailable, so the page still renders a concert hall scene instead of a blank viewport. The live Web Audio symphony and stem mixer continue to run, and the template is built to produce no console errors.
+### What should I change first if I want to use this 3D concert hall for my own orchestra or venue?
+Start with the four variables in the 3D Symphony Concert Hall Acoustics template so the hall name, orchestra, conductor and program read as yours. Then rewrite the movement titles and program copy for your season, and adjust the tempo range and stem balance if your ensemble differs. The palette, section clusters and seat cameras can stay as they are, since they describe any grand timber hall.
 
 ### How do I build a 3D symphony concert hall acoustics website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add 3d-symphony-concert-hall-acoustics, replace [HALL_NAME], [ORCHESTRA_NAME], [PROGRAM_WORK] and [CONDUCTOR_NAME] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.

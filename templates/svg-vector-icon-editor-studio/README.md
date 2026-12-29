@@ -62,27 +62,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A design-system team: set BRAND to your library name, load your own icon set as starter documents and export .tsx components straight into your component folder.
-- An indie SaaS founder: use DOC_NAME for your logo mark, tune ACCENT_NAME to your palette and export 1x and 2x PNGs for the site favicon and app icon.
-- A freelance brand designer: rename the six starter documents to your client's marks and share the optical preview at 16px and 24px before delivering SVG files.
-- An icon designer building a paid pack: adjust GRID_SIZE to your keyline grid, draw each glyph on the artboard and export minified SVGs for the pack.
+- A design-system team: set BRAND to your library name and pre-load your component icons so engineers can copy TSX components directly from the code inspector.
+- A freelance brand designer: set DOC_NAME to a client mark and use the optical size matrix to show legibility at small sizes before exporting PNG assets.
+- An indie SaaS founder: set ACCENT_NAME to your product's selection colour and use the six starter documents as a base for your app's navigation glyphs.
+- A frontend engineering team: keep the default grid and use the Layers tree to organise multi-layer geometric marks, then export minified SVG files for your production bundle.
 
 ## FAQ
 
-### What can I actually do inside the SVG Vector Icon Editor Studio?
-The SVG Vector Icon Editor Studio is a working browser vector editor, not a mockup. You pan and zoom a pixel-grid artboard, draw rectangles, ellipses, polygons, stars and lines, drag Bézier anchor points and control handles with the pen and node tools, reorder, lock and hide layers, set solid and gradient fills, stroke caps and opacity, align and distribute shapes, undo and redo through 50 steps, and check the mark at 16px, 24px, 48px and 128px on light and dark chips before exporting.
+### Can I use the SVG Vector Icon Editor Studio for paid client work or a commercial product?
+Commercial and client use of the SVG Vector Icon Editor Studio requires a Pro membership. Pro templates show the brief, stack and variables publicly, while the full prompt and the source code of the demos come with Pro. The free prompts and every DESIGN.md on VibeFather are licensed for personal, non-commercial use.
 
-### How do I export an icon from the SVG editor as SVG, React code or PNG?
-The SVG Vector Icon Editor Studio exports in three ways from the same document. One click downloads a clean minified .svg file and shows the live code in a drawer you can copy, a second action copies the artwork as a React .tsx icon component, and a third rasterizes crisp 1x, 2x and 4x transparent .png files through an offscreen canvas. All of it runs offline in the browser, with no server round trip.
+### What vector editing features does the SVG Vector Icon Editor Studio include?
+The SVG Vector Icon Editor Studio includes a zoomable pixel-grid artboard, Select and Transform bounding boxes, live Bézier anchor and control-handle editing, parametric Rectangle, Ellipse, Polygon, Star and Line primitives, alignment and distribution controls, a reorderable Layers tree with lock, hide and duplicate actions, a fill and stroke inspector, and 50-step Undo and Redo history.
 
-### What are the BRAND, DOC_NAME, GRID_SIZE and ACCENT_NAME variables for?
-The four variables set the studio's identity before you hand the prompt to an agent. BRAND is the vector editor brand name, shown as Vectra by default. DOC_NAME is the artwork title that opens on load, GRID_SIZE is the artboard grid caption such as 64×64 Vector Grid, and ACCENT_NAME labels the vector handle color, Electric Cyan by default. Change them and rewrite every headline and label that mentions them.
+### What file formats can I export from the SVG Vector Icon Editor Studio?
+The SVG Vector Icon Editor Studio exports clean minified SVG files, copyable React TSX icon components, and transparent PNG assets at 1x, 2x and 4x resolutions. It also supports JSON project persistence. All exports run offline in the browser with no server or external API involved.
 
-### Can I use the SVG Vector Icon Editor Studio template for client work?
-Commercial and client use of the SVG Vector Icon Editor Studio needs Pro. The template is a Pro template, so its brief, stack and variables are public while the full prompt is available to Pro members, and the source code of the demos comes with Pro. Free templates on VibeFather work differently: their prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0.
+### How do I customise the SVG Vector Icon Editor Studio for my own brand?
+Set the BRAND variable to your studio name, DOC_NAME to your default artwork title, GRID_SIZE to your artboard grid label, and ACCENT_NAME to your selection handle colour description. The template ships with six editable starter documents, but you can replace those with your own geometric marks and icons.
 
-### Which AI coding tools and models can build this vector editor from the prompt?
-The live demos of the SVG Vector Icon Editor Studio were built from the same published prompt by Claude Fable 5.2 in Claude Code, GLM-5.4 in ZCode, and GPT-6.3 Astra in Codex. The prompt is written for an AI coding agent that works from a Vite, React, TypeScript and Tailwind CSS project, so tools such as Cursor, Windsurf, GitHub Copilot and Gemini CLI can run it too. Comparison pages on VibeFather cover the models.
+### Does the SVG Vector Icon Editor Studio include an optical size preview for icon legibility?
+The SVG Vector Icon Editor Studio includes a live optical legibility matrix showing your artwork at 16px, 24px, 48px and 128px across both Light and Dark surfaces. This lets you check whether a geometric icon stays readable at small sizes before you export it as SVG, TSX or PNG.
 
 ### How do I build a SVG vector icon editor studio website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add svg-vector-icon-editor-studio, replace [BRAND], [DOC_NAME], [GRID_SIZE] and [ACCENT_NAME] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

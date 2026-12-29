@@ -50,27 +50,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A SaaS growth team: load the Engineering Velocity Edition kit, set the studio name to your product, and rewrite the hero metric and top-five cascade with your own shipped-feature numbers.
-- A running club: start from Endurance Runner Milestones, swap the peak streak card for your longest unbroken training run, and export the 9:16 reel for social sharing.
-- A design studio: pick the Swiss Monochrome Pop or Electric Bauhaus palette pack, rename the archetype card to your team's signature title, and export the contact sheet for a client review.
-- A community manager: use the Creator Season Recap kit, replace the global reach orbit nodes with your member locations, and export the summary poster as a 2x PNG for your newsletter.
+- A SaaS growth team: set the studio name to your product, load the engineering velocity kit and rewrite the hero metric as your own usage total before exporting a widescreen recap.
+- A running club or coach: use the endurance runner milestones kit, swap the streak card for your members' longest run and export the summary poster as a shareable PNG.
+- A design studio: start from the design studio highlights kit, pick the Velvet Cyber or Swiss Monochrome Pop palette and replace the archetype reveal with your team's signature title.
+- A community manager: keep the creator season recap kit, edit the global reach orbit nodes to your chapter cities and export the vertical story reel for social channels.
 
 ## FAQ
 
-### How do I make a year-in-review video like a Wrapped recap with AI?
-The Annual Wrapped Milestone Reel Studio template builds one directly: seven kinetic story cards run as a 21-second reel, each card on screen for 3 seconds. You edit the metrics, copy and kit title inline, pick a chromatic art direction pack, choose 9:16 story or 16:9 widescreen, then export a playable WebM video with the procedural synth track baked in. It also exports a 2x summary PNG and a full contact sheet PNG from the browser.
+### What does the Annual Wrapped Milestone Reel Studio actually generate?
+The Annual Wrapped Milestone Reel Studio produces a seven-card kinetic recap reel that plays as a 21-second story, with each card lasting 3 seconds. The cards cover a scrolling typography opener, a giant animated hero metric, a top-five ranked cascade, a streak rhythm visualizer, an archetype reveal, a global reach orbit and a shareable summary poster. You edit the numbers inline, switch between 9:16 vertical and 16:9 widescreen, and export the result.
 
-### What are the seven story cards in the milestone reel, and what does each one show?
-The Annual Wrapped Milestone Reel Studio template ships seven distinct cards: a kinetic opener poster with tilted typography marquees and liquid mesh blobs, a giant animated hero metric with concentric radial pulses, a top-five ranked cascade with progress meters, a peak streak and rhythm visualizer, a creative archetype reveal with editorial trait chips, a global reach orbit with floating milestone nodes, and a shareable summary poster with geometric ribbon confetti.
+### Can I export the recap as a real video file, or only screenshots?
+The Annual Wrapped Milestone Reel Studio exports a genuine WebM video recorded in the browser, including the visuals and the procedural synth track, plus a 2x PNG of the summary poster and a full seven-card contact sheet PNG. Export happens offline with no server or external API involved, so you can hand the files straight to a social team or drop the video into a post.
 
-### Can I export the recap as a real video file, not just a screenshot?
-Yes. The Annual Wrapped Milestone Reel Studio template records genuine WebM video in the browser with MediaRecorder, capturing both the animated visuals and the procedural synth-pop beat. Alongside the video, it exports a 2x shareable summary PNG and a full seven-card contact sheet PNG. Everything runs offline in the browser with no backend, no server code and no external APIs.
+### How do I change the stats and copy inside each story card?
+Click any card in the Annual Wrapped Milestone Reel Studio to open its inline editor and rewrite the metric, label and supporting copy. Four complete recap kits ship with the template, covering a creator season recap, an engineering velocity edition, a design studio highlights set and an endurance runner milestone set. You can also pick from five chromatic art direction packs, which restyle the mesh art and grain without touching your text.
 
-### How do I change the stats and branding to my own numbers and studio name?
-The Annual Wrapped Milestone Reel Studio template opens with editable recap kits such as Creator Season Recap, Engineering Velocity Edition, Design Studio Highlights and Endurance Runner Milestones. Click any card to edit its metric and copy inline, then set the studio name, recap title, card count badge and palette tag in the content file. The kits deliberately use no calendar years and no real brands, so you can swap in your own.
+### Does the reel have music, and can I turn it off?
+The Annual Wrapped Milestone Reel Studio plays an upbeat procedural synth-pop beat generated in the browser with Web Audio: a 124 BPM bass synth, bright plucked arpeggio chords, snap percussion and card-flip transition sweeps timed to the 3-second card rhythm. A mute toggle silences it, and the exported WebM captures the audio along with the visuals when sound is on.
 
-### What does the synth beat sound like, and can I turn it off?
-The Annual Wrapped Milestone Reel Studio template generates an upbeat procedural Web Audio synth-pop track: a 124 BPM bass synth, bright plucky arpeggio chords, snap percussion and card-flip transition sweeps locked to the 3-second story card rhythm. A mute toggle silences it, and the beat is included in exported WebM video when it is on. No audio files are loaded; the track is generated live.
+### Can I use the Annual Wrapped Milestone Reel Studio for client work?
+The Annual Wrapped Milestone Reel Studio is a Pro template, so commercial and client use is covered under Pro. Pro templates show the brief, stack and variables publicly and the full prompt to Pro members, and the source code of the demo comes with Pro. You can install it with the VibeFather CLI command listed on the page and then adapt the recap kits to your client's own metrics.
 
 ### How do I build an annual wrapped milestone reel studio website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add annual-wrapped-milestone-reel-studio, replace [STUDIO_NAME], [RECAP_TITLE], [CARD_COUNT] and [PALETTE_TAG] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.

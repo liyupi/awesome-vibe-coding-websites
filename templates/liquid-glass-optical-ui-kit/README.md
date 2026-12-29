@@ -11,7 +11,7 @@ An original workbench of 12 practical optical liquid-glass UI components built w
 | | |
 |---|---|
 | Category | [Games, 3D & Interactive Toys](../../README.md#games-3d--interactive-toys) |
-| Site type | [UI Kit](../../types/ui-kit.md), [Interactive Toy](../../types/toy.md) |
+| Site type | UI Kit, [Interactive Toy](../../types/toy.md) |
 | Style | [Glass](../../styles/glass.md), [Minimal](../../styles/minimal.md), [Dark](../../styles/dark.md) |
 | Effects | Micro-interactions, SVG Animation, Tactile Sound |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
@@ -50,27 +50,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A SaaS design team: set KIT_NAME and HERO_TITLE to your system, then swap the Specular Billing Plan Switcher tiers for your own plans and keep the glass controls as your shared reference.
-- A product studio pitching a launch: rename TRACK_TITLE to your demo reel and use the Glass Audio Transport Bar and 4-Band Equalizer as the interactive centrepiece of a launch page.
-- A smart-home or lighting brand: set ROOM_LABEL to your fixture name, keep the Kelvin lamp dimmer and presence card, and drop the audio widgets you do not need.
-- A freelance UI designer building a portfolio: keep the Obsidian Grid backdrop, replace the component grid labels with case-study notes and link Inspect & Code to your own component docs.
+- A SaaS product team: set [KIT_NAME] to your product and [HERO_TITLE] to your release name, then swap the pricing tiers and search entries for your own plans and docs.
+- A design systems team: keep the workbench layout, replace the 12 widgets with your own components and point [ROOM_LABEL] at your actual device names.
+- A music or audio app: set [TRACK_TITLE] to a real demo track, wire the transport bar and 4-Band Equalizer to your player, and keep the glass styling.
+- An agency pitching glass interfaces: rebrand [KIT_NAME], set [HERO_TITLE] to the client project, and use the backdrop switcher to show components over the client's palette.
 
 ## FAQ
 
-### What can I actually do with the Liquid Glass Optical UI Kit's live demos before I copy any code?
-The Liquid Glass Optical UI Kit runs a single workbench page with 12 playable glass components, including a Glass Audio Transport Bar, a Refractive Notification Toast Stack, a Specular Billing Plan Switcher, a Kelvin Color-Temperature Lamp Dimmer and a 4-Band Audio Equalizer. You switch between four backdrops (Botanical Dawn, Deep Ocean, Gallery Porcelain, Obsidian Grid), tune the Glass Blur, Refraction IOR and Specular Rim sliders, and filter by Media, Controls, Overlays or Forms. Clicking Inspect & Code on a tile opens a sandbox with live React and Tailwind source plus an AI build prompt you can copy.
+### What are the 12 optical glass components in the Liquid Glass Optical UI Kit?
+The Liquid Glass Optical UI Kit ships 12 original glass components: a Glass Audio Transport Bar, Refractive Notification Toast Stack, Frosted 4-Step Onboarding Stepper, Specular Billing Plan Switcher, Translucent Workspace Search Modal, Prismatic File Upload Dropzone, Kelvin Color-Temperature Lamp Dimmer, Frosted Date Range Picker, Floating Radial 5-Spoke Action Wheel, Layered Glass Presence & Team Card, Refractive Accordion FAQ Panel, and 4-Band Translucent Audio Equalizer.
 
-### Can I use the Liquid Glass Optical UI Kit components in a client project or a commercial SaaS product?
-Commercial and client use of the Liquid Glass Optical UI Kit requires VibeFather Pro. The template is a Pro template: its brief, stack and variables are visible publicly, while the full prompt and the demo source code come with Pro membership. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use only, so a paid client build or a monetised product needs Pro before you ship anything.
+### Can I copy the React and Tailwind source for a single glass component?
+Yes. Clicking Inspect & Code on any tile in the Liquid Glass Optical UI Kit opens a centered single-component sandbox modal with live JSX and Tailwind source you can copy, plus an AI build prompt for that widget. Snippets use clean npm/ESM imports with no external CDN URLs, so you can paste them straight into a React and Tailwind CSS project.
 
-### How do I rebrand the Liquid Glass Optical UI Kit for my own design system?
-The Liquid Glass Optical UI Kit prompt exposes four variables: KIT_NAME for the UI system brand name (default PrismCraft), HERO_TITLE for the workbench headline, TRACK_TITLE for the demo track shown in the glass audio transport widget, and ROOM_LABEL for the label inside the Kelvin lamp dimmer. Change those four values and rewrite the headlines and labels to match, keeping the same length and tone. The layout, colors, type and motion stay as described.
+### How do I tune the glass blur, refraction and specular rim in the Liquid Glass Optical UI Kit?
+The studio top bar of the Liquid Glass Optical UI Kit has global Glass Blur, Refraction IOR and Specular Rim sliders that update every tile at once, plus a mute toggle and category filters for All, Media, Controls, Overlays and Forms. Use the backdrop switcher to test the same components over Botanical Dawn, Deep Ocean, Gallery Porcelain and Obsidian Grid before copying code.
 
-### How do the refraction and sound effects in the Liquid Glass Optical UI Kit work — do they need external libraries or a backend?
-The Liquid Glass Optical UI Kit builds its glass with procedural SVG refraction and Fresnel edge highlights, damped spring physics for the motion, and Web Audio for the crystalline click and slider detents plus the ambient chord player. Everything runs in the browser: the stack is Vite, React, Typescript and Tailwind CSS with lucide-react icons and self-hosted fonts, with no backend, no server code and no external APIs or CDN requests.
+### Does the Liquid Glass Optical UI Kit include sound and working interactions?
+The Liquid Glass Optical UI Kit is playable, not static. The Glass Audio Transport Bar synthesizes ambient chords with live canvas EQ bars and a scrubbable timeline, the Notification Stack and Accordion use spring physics, the Lamp Dimmer shifts ambient glow from warm amber to crisp daylight, and the 4-Band Equalizer faders are wired to Web Audio. A mute toggle silences the feedback.
 
-### Which AI coding agents can build a liquid glass component kit like this one, and how do I install the template?
-The Liquid Glass Optical UI Kit live demo was built by Claude Opus 5.6 in Cursor from the published prompt, and the prompt is written to be handed to any AI coding agent you already use, such as Claude Code, Codex, GitHub Copilot, Windsurf or Gemini CLI. To pull the template into a project, run npx vibefather add liquid-glass-optical-ui-kit. Full prompt and demo source are available to Pro members.
+### How do I install the Liquid Glass Optical UI Kit, and can I use it for client work?
+Run npx vibefather add liquid-glass-optical-ui-kit to add the Liquid Glass Optical UI Kit to your project. The template shows the brief, stack and variables publicly, while the full prompt and demo source code come with Pro, which is also what commercial and client use requires. The demo was built by Claude Opus 5.6 in Cursor from the published prompt.
 
 ### How do I build a liquid glass optical UI kit website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add liquid-glass-optical-ui-kit, replace [KIT_NAME], [HERO_TITLE], [TRACK_TITLE] and [ROOM_LABEL] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.

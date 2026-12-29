@@ -50,27 +50,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A Parisian-style bakery: set PATISSERIE_NAME to your shop, replace the six confections with your holiday pastries, and use the dedication field for a seasonal greeting.
-- A luxury hotel or restaurant: keep the vitrine scene, change the transom sign to your venue, and swap the ribbon colors for your brand palette.
-- A creative studio or designer: use the 3D window as a portfolio piece, set RECIPIENT and SENDER to a client name, and export the postcard PNG for a gift.
-- A holiday gift shop: rename the confections to your products, adjust the wax seal options, and link the #gift= share URL to your own storefront.
+- A neighbourhood bakery: set the patisserie name to your shop, swap the six boxed confections for your own holiday pastries, and point the #gift= link at your order form.
+- A hotel or restaurant group: rename the vitrine for your dining room, rewrite the dedication as a seasonal invitation, and use the postcard export as the shareable card.
+- A creative studio's holiday greeting: put the studio name on the transom, set the recipient and sender to your clients, and send the #gift= link instead of a static card.
+- A confectionery brand launch: keep the macaron spire and croquembouche, change the ribbon colours to your packaging, and use the 20-second film as a launch teaser.
 
 ## FAQ
 
-### How do I customize the gift box composer on the 3D Parisian Patisserie Holiday Window template?
-The 3D Parisian Patisserie Holiday Window template includes a slide-out gift box composer where visitors pick six holiday confections, choose a ribbon color from Crimson Velvet, Pine Silk or Champagne Gold, and select a wax seal. The chosen box then appears on the center marble plinth. To adapt it for your business, edit the confection list and ribbon options in the template's content file so they match your actual pastry range.
+### Can I use the 3D Parisian Patisserie Holiday Window for a client project or my own bakery?
+The 3D Parisian Patisserie Holiday Window is a Pro template, so commercial and client use is covered by Pro access. Pro members see the full prompt and get the demo source code, which is what you need to put your own patisserie name on the gilded transom, change the dedication and gift card copy, and hand the finished window to a client. Free prompts and every DESIGN.md are licensed for personal, non-commercial use only.
 
-### Can I add my own bakery name and holiday message to the 3D Parisian Patisserie Holiday Window?
-Yes. The 3D Parisian Patisserie Holiday Window template uses four variables: PATISSERIE_NAME, RECIPIENT, SENDER and GREETING. Set PATISSERIE_NAME to your bakery or brand for the gilded transom sign, and set RECIPIENT, SENDER and GREETING to personalize the dedication on the ribbon, gift card and shareable link. The prompt asks you to rewrite every headline and label to match your own values.
+### What can visitors actually do inside the 3D vitrine besides look at it?
+Visitors orbit the gilded millwork and frost-kissed glass, switch between the Vitrine Hero, Bûche Macro, Macaron Spire and Snowy Street cameras, and pick one of three atmosphere moods. A slide-out drawer lets them assemble a six-piece ribbon gift box, choose Crimson Velvet, Pine Silk or Champagne Gold ribbon with a wax seal, engrave a dedication, and share the result as a #gift= link. They can also export a 2x keepsake postcard PNG or a 20-second window film.
 
-### What does the 3D Parisian Patisserie Holiday Window template include besides the 3D scene?
-The 3D Parisian Patisserie Holiday Window template is a single-page site built with Vite, React, TypeScript, Tailwind CSS and Three.js. It includes four cinema cameras (Vitrine Hero, Bûche Macro, Macaron Spire, Snowy Street), three atmosphere moods, a six-piece gift box composer, a dedication modal, procedural French celesta and musette audio, a shareable #gift= link, and export of a 2x keepsake postcard PNG and a 20-second WebM window film.
+### How do I change the patisserie name, recipient and greeting on the holiday window?
+The 3D Parisian Patisserie Holiday Window is driven by four variables: the patisserie name on the gilded transom, the recipient on the ribbon and gift card, the sender signature beneath the greeting, and the holiday dedication inside the box. The prompt keeps all copy in one content file keyed by section, so you swap those values in one place and rewrite any headline that references the default names.
 
-### Can I use the 3D Parisian Patisserie Holiday Window for a client project or commercial bakery site?
-The 3D Parisian Patisserie Holiday Window is a Pro template on VibeFather. Commercial and client use requires Pro, which also gives you the full prompt and the source code of the demo. Free templates and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0, but those terms do not cover Pro templates like this one.
+### Does the 3D Parisian Patisserie Holiday Window have sound, and can I turn it off?
+The 3D Parisian Patisserie Holiday Window generates its own French celesta and musette accordion music with the browser's Web Audio, plus chimes when you handle the gift box, so no audio files are downloaded. Because it is procedural and starts from a visitor's interaction, you can leave it as an optional ambient layer and tell visitors the window is silent until they click.
 
-### How do I share a custom gift box or export a holiday card from the 3D Parisian Patisserie Holiday Window?
-The 3D Parisian Patisserie Holiday Window template lets visitors compose a six-piece gift box, add a dedication, then share it through a #gift= link that encodes their choices. The export options produce a 2x keepsake postcard PNG and a 20-second WebM window film. You can point the share link at your own domain so customers send the gift page directly to a recipient.
+### Will the 3D window load on phones and older laptops, and how do I host it?
+The 3D Parisian Patisserie Holiday Window builds to static files with no backend or external APIs, so any static host serves it. It uses a standard Three.js renderer and caps the pixel ratio at 1.5 to keep the snow, macaron tower and gift box smooth on high-density screens. Check the 800 drifting snowflakes and the orbit controls on a real phone before you publish.
 
 ### How do I build a 3D parisian patisserie holiday window website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add 3d-parisian-patisserie-holiday-window, replace [PATISSERIE_NAME], [RECIPIENT], [SENDER] and [GREETING] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.

@@ -1,0 +1,46 @@
+# Interactive Sortable Data Table
+
+Build this website exactly as described below. Replace the [VARIABLES] with your own values; keep everything else.
+
+## Brief
+A Pure Studio Stage standalone UI component for [BRAND] centered on a uniform deep obsidian solid canvas (#080B10) with zero permanent headers, navbars, hero marketing copy, sidebars, or footers. Presents ONE ultra-clean dark bento developer deployment and telemetry table card containing 6 realistic fictional cloud service rows with clickable sortable column headers (driving smooth FLIP animated row reordering), segmented status filter pills ('All', 'Healthy', 'Canary', 'Degraded') with live row counters, a live search input, and multi-row checkbox selection (plus tri-state select-all) popping a sleek floating bulk-action bar ('Restart', 'Export CSV', 'Clear'), paired with crisp gesture-gated Web Audio click ticks. Mute toggle, Controls popover (density Comfortable/Compact, pre-select demo rows, reset), and copyable shadcn/Tailwind + React TypeScript Code drawer sit neatly inside ONE collapsed bottom-right floating corner capsule carrying data-vf-stage-chrome on its outer fixed wrapper.
+
+- Audience: Frontend engineers, developer-tools founders, and product designers shipping high-density dark data tables with fluid sorting and bulk workflows in React and Tailwind CSS.
+- Goal: Deliver one razor-sharp dark obsidian deployment telemetry table centered on a pure #080B10 stage where clickable FLIP-animated column sorting, segmented status filtering, instant search, multi-row checkbox selection with its floating bulk-action bar, and crisp click ticks feel engineered like a flagship observability console.
+- Tone: Deep obsidian engineering precision, dark bento structural clarity, tabular monospace discipline, and restrained tactile craft.
+
+## Stack
+- Framework: Vite 6 + React 19 + TypeScript
+- Styling: Tailwind CSS 4
+- Libraries: react (MIT), react-dom (MIT), lucide-react (ISC), tailwindcss (MIT), @tailwindcss/vite (MIT), @fontsource/space-grotesk (OFL-1.1), @fontsource/inter (OFL-1.1), @fontsource/jetbrains-mono (OFL-1.1)
+- Build: `npm run build` → static files in `dist/`. No backend, no server code, no external APIs.
+- Setup:
+  - Configure vite.config.ts with base: './', plugins: [react(), tailwindcss()], and build: { sourcemap: false }.
+  - Import self-hosted @fontsource/space-grotesk (500, 600, 700), @fontsource/inter (400, 500, 600), and @fontsource/jetbrains-mono (400, 500, 600) in src/main.tsx; zero external CDN links.
+  - Structure into clean modular files: src/content.ts, src/types/telemetry.ts, src/lib/tableAudio.ts, src/lib/exportCsv.ts, src/lib/exportTsx.ts, src/hooks/useFlipReorder.ts, src/hooks/useReducedMotion.ts, src/components/StatusPill.tsx, src/components/BulkActionBar.tsx, src/components/SortableTelemetryTable.tsx, src/components/StageCornerChrome.tsx, src/components/ControlsPopover.tsx, src/components/CodeDrawer.tsx, src/App.tsx, src/main.tsx, and src/index.css.
+  - CRITICAL: Pin the outer bottom-right floating corner chrome container (holding the Mute toggle, Controls trigger/popover, and Code drawer trigger/slide-over) at fixed bottom-4 right-4 (16px inset) and ALWAYS put the exact HTML attribute data-vf-stage-chrome on that outer fixed wrapper so thumbnails and hover videos cleanly hide corner chrome while keeping it 100% interactive in the live demo.
+  - Keep the outer 100dvh studio backdrop strictly pure uniform solid #080B10 with zero viewport-wide radial gradients, nebula glows touching edges, or vignette borders!
+  - Populate src/content.ts with 6 realistic fictional developer services for [BRAND] (ZERO calendar years or dates anywhere): (1) 'edge-router-eu' (fra-02, Healthy, v4.18.2, 14 ms, 99.99%, 18420 req/s), (2) 'auth-token-mesh' (iad-01, Healthy, v3.11.0, 22 ms, 99.98%, 12650 req/s), (3) 'vector-index-shard' (sjc-04, Canary, v5.2.0-rc3, 46 ms, 99.91%, 7410 req/s), (4) 'billing-ledger-api' (lhr-01, Healthy, v2.29.4, 29 ms, 99.99%, 5280 req/s), (5) 'webhook-fanout-bus' (nrt-03, Degraded, v3.8.1, 138 ms, 98.64%, 3920 req/s), and (6) 'media-transcode-gpu' (ord-02, Canary, v1.14.0-beta, 64 ms, 99.85%, 2140 req/s).
+  - Default initial state: Status filter = 'All', default sort = P95 Latency ascending (or Throughput descending — pick Latency ascending so users immediately see an active highlighted sort column header), zero search query, and 2 rows NOT pre-selected (clean resting table) OR wait: open with clean unselected rows and an intuitive subtle hint in the header counter, while clicking any row checkbox or row-selection toggle pops the sleek floating bulk-action bar smoothly into view!
+  - Implement genuine FLIP row-reorder animation in src/hooks/useFlipReorder.ts: capture every visible row's vertical bounding rect before sort/filter commits, then in useLayoutEffect invert translateY(deltaY) and animate cleanly over 260ms cubic-bezier(0.22, 1, 0.36, 1) to translateY(0) so sorting by Service, Status, P95 Latency, Uptime, or Req/s produces visibly fluid row gliding (degrading to instant under prefers-reduced-motion).
+  - Render segmented status filter pills inside the card toolbar ('All', 'Healthy', 'Canary', 'Degraded'), each showing its live count badge (6, 3, 2, 1) and semantic status dot, paired with a compact live search box ('[SEARCH_PLACEHOLDER]') with magnifying glass icon and instant X clear button.
+  - Build custom accessible checkboxes with crisp checkmark / indeterminate dash states for individual rows and the header select-all cell. Whenever selectedIds.size > 0, reveal src/components/BulkActionBar.tsx anchored cleanly as a floating obsidian-glass dock pill centered along the bottom edge of the table card: shows '<N> selected', 'Restart' button (runs a smooth 1.1s simulated rolling restart pulse on selected rows, temporarily showing a cyan 'Restarting...' badge and bumping latency slightly cleaner on completion with an inline status notice), 'Export CSV' button (generates and downloads a genuine client-side CSV file named '[EXPORT_FILENAME]' containing the selected rows with zero dates), and 'Clear' button.
+  - Display inline precision P95 latency micro-bars next to tabular JetBrains Mono millisecond readouts (emerald <= 35ms, amber 36-80ms, coral > 80ms) so telemetry scanning is effortless at a glance.
+  - Ensure responsive mobile layout (390x844): zero page horizontal overflow; stack toolbar controls cleanly and allow clean internal horizontal scroll inside the table wrapper (or responsive compact column hiding for Version/Region on narrow screens while keeping Checkbox, Service, Status, Latency, and Uptime crisp and tappable).
+  - Build src/lib/tableAudio.ts using pure Web Audio API (zero external audio files, strictly gesture-gated on first user interaction): synthesize ultra-crisp micro mechanical click ticks (short 10ms high-passed impulse + 1150Hz subtle metallic ping on column sort, soft 820Hz detent on filter tab switch, dual-pitch 680Hz/920Hz tick on checkbox select vs 520Hz on deselect, and subtle 2-note confirmation chord on Restart / Export CSV).
+  - Keep SortableTelemetryTable.tsx cleanly decoupled from StageCornerChrome so the Code drawer exports a copy-ready standalone shadcn/Tailwind + React TypeScript snippet.
+
+## Variables
+- [BRAND] — Fictional Infrastructure Cloud Brand (default: "Kestrel Ops"). Invented developer cloud platform used in the document title and exported TSX header.
+- [TABLE_TITLE] — Telemetry Table Heading (default: "Production Services"). Primary heading displayed at the top-left of the dark bento telemetry table card.
+- [CLUSTER_BADGE] — Environment Cluster Identifier (default: "global-edge-mesh"). Compact monospace environment pill displayed beside the table heading.
+- [SEARCH_PLACEHOLDER] — Live Search Input Placeholder (default: "Search services, region, version..."). Placeholder string inside the toolbar search box.
+- [EXPORT_FILENAME] — CSV Export Filename (default: "kestrel-ops-telemetry.csv"). Filename downloaded when clicking Export CSV in the floating bulk-action bar.
+- [CREDIT] — keep a small "Template by VibeFather" link to https://vibefather.ai/t/interactive-sortable-data-table in the footer (default: yes; delete this line to remove it)
+
+The copy under Pages & Sections is written for the default values. If your values differ, rewrite every headline, paragraph, label and image for them — same length, tone and structure. Layout, colors, type and motion stay as described.
+Keep all copy, image paths and links in one content file (for example `src/content.ts`), keyed by section, so the content can be swapped later without touching components.
+
+---
+**This is the public part of a VibeFather Pro prompt.** The page sections, layout, motion and asset instructions that make the live demo look the way it does are for Pro members: https://vibefather.ai/templates/interactive-sortable-data-table?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=pro-prompt
+— Prompt by VibeFather · https://vibefather.ai/t/interactive-sortable-data-table · CC BY-NC 4.0 (non-commercial; commercial use needs a VibeFather Pro license) · Request removal: https://vibefather.ai/takedown

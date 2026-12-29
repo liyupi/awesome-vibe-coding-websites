@@ -50,27 +50,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A Kyoto confectionery brand: set ATELIER_NAME to your shop, keep the six seasonal wagashi and swap the blessings for your winter gift card copy.
-- A luxury tea house: rename the catalog to tea sweets, set RECIPIENT and SENDER defaults to your gift service and link the folio PNG export to your order confirmation.
-- A mobile UI designer's portfolio: keep the 390px handset and Curate, Wrap and Gift Card tabs, then replace the atelier name and blessing with your own case study.
-- A corporate gift service: set BLESSING to your seasonal message, use the #gift= link for each client order and export the wrapping reel for social posts.
+- A Kyoto confectionery brand: set the atelier name to your house, rewrite the blessing for the current season, and point the gift card link at your own shop.
+- A corporate gifting studio: use the recipient and sender fields for client names, and export the folio PNG as a branded proof before the box ships.
+- A luxury packaging designer: keep the six sculpted confections as a portfolio, and swap the silk furoshiki patterns to match a client's packaging range.
+- A wedding or ceremony planner: set the blessing to a message for the couple, and share the #gift= link so guests see their names on the washi card.
 
 ## FAQ
 
-### How do I personalize the gift card that comes with the wagashi box?
-The Artisan Kyoto Wagashi Gift Box App prints a vertical washi dedication card from four variables: ATELIER_NAME for the atelier crest, RECIPIENT for the name inscribed on the noshi card, SENDER for the signature beneath the blessing, and BLESSING for the note itself. Change them in the content file, and the card, the headlines and the demo copy update together. The #gift= link carries the card so a recipient can open the same box.
+### What can I actually change in the Artisan Kyoto Wagashi Gift Box App, and how do I rebrand it for my own atelier?
+The Artisan Kyoto Wagashi Gift Box App is driven by four named values: the atelier name (default Kaho Kyoto), the recipient (Mei), the sender (Kenji) and the seasonal blessing printed on the vertical washi gift card. Change those and the headlines, labels and card copy follow. The six sculpted confections, the four silk furoshiki patterns and the mizuhiki cord colors are fixed by the prompt, so a rebrand keeps the same box and swaps the words.
 
-### Can I change the six wagashi confections in the lacquer box?
-The Artisan Kyoto Wagashi Gift Box App fills six lined compartments from a curated catalog: Snow Rabbit Usagi, Crimson Camellia Nerikiri, Uji Matcha Kinton, Yuzu Blossom Mochi, Plum Amber Yokan and Gold-Leaf Chestnut Kuri. Each piece has its own procedural Three.js geometry, so swapping in a new confection means editing the catalog entry and its sculpted shape rather than uploading a photo. The spring pop-in animation and koto pluck stay.
+### Can I share a specific wrapped gift box with someone using a link?
+Yes. The Artisan Kyoto Wagashi Gift Box App encodes the gift card details in a #gift= link, so a recipient who opens that URL sees the vertical washi dedication card already inscribed with their name, the sender and the blessing. The link carries the card text only, not a saved arrangement of confections, so the box itself still starts from the curated winter selection.
 
-### How does the furoshiki wrapping and mizuhiki cord work?
-Inside the Wrap tab of the Artisan Kyoto Wagashi Gift Box App, you pick one of four woven silk patterns (Indigo Hemp Asanoha, Camellia Crimson, Matcha Moss or Warm Persimmon) and a gold or crimson Mizuhiki cord, then tap Wrap Gift Box. The 3D silk cloth folds its corners over the box and ties the ceremonial bow, or unwraps again so you can admire the confections. Both states are part of the same interactive scene.
+### Does the Artisan Kyoto Wagashi Gift Box App include sound, and can I turn it off?
+The Artisan Kyoto Wagashi Gift Box App plays subtle koto plucks when a confection settles into a compartment, plus a wooden box tap and a washi paper rustle when cloth folds. The sound is generated in the browser with Web Audio, so no audio files are hosted. Because it is triggered by your own taps, it stays quiet until someone interacts with the box.
 
-### Can I export the finished gift box as an image or a video?
-The Artisan Kyoto Wagashi Gift Box App exports a 2x keepsake folio PNG of the wrapped box and a wrapping reel as a .webm video, both generated in the browser. The export modal handles the download, so nothing is sent to a server. This suits gift senders who want to share the box before the physical one arrives, or designers showing the wrapping animation in a portfolio.
+### Can I export an image or video of the finished gift box to post or send?
+The Artisan Kyoto Wagashi Gift Box App exports a 2x keepsake folio PNG of the finished box and a wrapping reel as a .webm video, both rendered in the browser from the live 3D scene. That makes it usable for launch posts, client previews or a gift announcement. Nothing is uploaded anywhere, so the files land straight in the visitor's downloads.
 
-### Can I use the Artisan Kyoto Wagashi Gift Box App for a client project?
-The Artisan Kyoto Wagashi Gift Box App is a Pro template. Its brief, stack and variables are public, the full prompt is visible to Pro members, and the source code of the demo comes with Pro. Free prompts and every DESIGN.md on VibeFather are licensed for personal, non-commercial use only, so commercial and client work needs Pro. The demo was built by Claude Fable 5.2 in Claude Code.
+### Is the Artisan Kyoto Wagashi Gift Box App a real ordering system, or a showcase I can hand to a client?
+The Artisan Kyoto Wagashi Gift Box App is a front-end showcase: one page, no backend and no payment or order processing. The mobile handset presents a native-feel Curate, Wrap and Gift Card flow, which makes it a strong pitch piece for a confectionery or luxury retail brand. Taking real orders means connecting the curated selection to your own checkout or storefront separately.
 
 ### How do I build an artisan kyoto wagashi gift box app template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add artisan-kyoto-wagashi-gift-box-app, replace [ATELIER_NAME], [RECIPIENT], [SENDER] and [BLESSING] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.

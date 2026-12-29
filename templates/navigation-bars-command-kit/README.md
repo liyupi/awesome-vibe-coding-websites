@@ -2,7 +2,7 @@
 
 > 10 flagship web navigation & command-bar components: magnetic pill nav, mega-menu, ⌘K palette, collapsible sidebar rail & TSX copy.
 
-<a href="https://vibefather.ai/templates/navigation-bars-command-kit?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/navigation-bars-command-kit/cfca6c73-632f-4655-b092-e1da3fa74c8b/webp.5df2a8d38f.webp" width="100%" alt="Navigation Bars &amp; Command Kit — 10 Interactive Navigation Bar &amp; Command Palette Components built by Claude Opus 5.6"></a>
+<a href="https://vibefather.ai/templates/navigation-bars-command-kit?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/navigation-bars-command-kit/cfca6c73-632f-4655-b092-e1da3fa74c8b/webp.3c38f48c91.webp" width="100%" alt="Navigation Bars &amp; Command Kit — 10 Interactive Navigation Bar &amp; Command Palette Components built by Claude Opus 5.6"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/navigation-bars-command-kit?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
@@ -11,7 +11,7 @@ An interactive specimen book of 10 modern navigation components engineered for S
 | | |
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
-| Site type | [UI Kit](../../types/ui-kit.md), [SaaS](../../types/saas.md) |
+| Site type | UI Kit, [SaaS](../../types/saas.md) |
 | Style | [Minimal](../../styles/minimal.md), [Clean](../../styles/clean.md), [Swiss](../../styles/swiss.md) |
 | Effects | Micro-interactions, Cursor Effects |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
@@ -49,27 +49,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A developer-docs team: set APP_NAME to your product, point CMD_HINT at your search index, and use the Docs Scroll-Spy TOC Rail as the sidebar.
-- A SaaS product launch: set NAV_CTA to your signup action and swap the Mega-Menu's featured card for your pricing and changelog links.
-- A design-system maintainer: keep the studio toolbar and category filters, then replace the 10 stages with your own component library's navigation patterns.
-- An editorial site: use the Minimal Editorial Split Header and the Breadcrumb Path Switcher, set APP_NAME to your publication, and drop the command palette if it's not needed.
+- A developer docs site: set APP_NAME to your product, keep the ⌘K command palette and scroll-spy table of contents, and swap the sample headings for your real guide sections.
+- A SaaS marketing header: point NAV_CTA at your signup page, trim the mega-menu columns to your actual feature groups, and replace the featured card with your latest release.
+- A design system showcase: use the studio toolbar and resizable stages as-is, rename the categories to your component groups, and paste your own navigation patterns into the grid.
+- An internal tool for a small team: keep the collapsible sidebar rail and workspace switcher, set CMD_HINT to your internal search wording, and remove the stages your product does not need.
 
 ## FAQ
 
-### Which navigation components are included in the Navigation Bars & Command Kit?
-The Navigation Bars & Command Kit ships 10 live, interactive navigation components: a Magnetic Sliding-Pill Top Nav, a Multi-Column Product Mega-Menu, a keyboard-first ⌘K Command Palette, a Collapsible Workspace Sidebar Rail, an Interactive Breadcrumb & Path Switcher, a Floating Glass Mobile Bottom Tab Bar, a Contextual Multi-Select Floating Action Bar, Dual-Row SaaS Sub-Nav Tabs, a Docs Scroll-Spy TOC Rail, and a Minimal Editorial Split Header. Each stage lets you resize the viewport, switch Light and Dark, and copy the React and Tailwind code.
+### What navigation components are included in the Navigation Bars & Command Kit?
+The Navigation Bars & Command Kit includes 10 live components: a magnetic sliding-pill top nav, a multi-column product mega-menu, a keyboard-first command palette, a collapsible sidebar rail, a breadcrumb path switcher, a floating mobile tab bar, a multi-select floating action bar, dual-row sub-nav tabs, a docs scroll-spy table of contents and a minimal editorial split header. Each one runs inside its own resizable preview stage.
 
-### Is the Navigation Bars & Command Kit free to use?
-The Navigation Bars & Command Kit is a free template. Its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Commercial or client work needs a VibeFather Pro license, which also unlocks the source code of the demos. You can add the kit to a project with the command npx vibefather add navigation-bars-command-kit.
+### Is the Navigation Bars & Command Kit free to download and use?
+The Navigation Bars & Command Kit prompt and its DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Commercial or client work needs a VibeFather Pro license, which also unlocks the source code of the demo. You can add the template to a project with npx vibefather add navigation-bars-command-kit.
 
-### How do I change the brand name and call-to-action in the navigation previews?
-The Navigation Bars & Command Kit exposes three variables you set before building: APP_NAME (default NavCraft) becomes the logo inside the previews, NAV_CTA (default Get Started) is the primary button in the top bars, and CMD_HINT (default Type a command or search docs...) is the placeholder in the ⌘K palette. Replace each variable with your own values and keep the layout, colors, and motion as described.
+### How do I copy a navigation component into my own React project?
+Every preview stage in the Navigation Bars & Command Kit has a Copy TSX button that puts clean React and Tailwind CSS source on your clipboard, plus a Copy AI Prompt button for pasting into an agent. The snippets use standard npm imports and no external CDN links, so they drop straight into a Vite and TypeScript project that already has Tailwind CSS installed.
 
-### Can I copy the React and Tailwind code for a single navigation component?
-Yes. Every stage in the Navigation Bars & Command Kit has a Copy TSX button that opens a slide-over drawer with syntax-highlighted React and Tailwind source, plus a Copy AI Prompt button if you want to regenerate the component. The snippets use clean module imports and contain no external CDN links, so you can paste them straight into a React and Tailwind project.
+### Can I change the brand name and call-to-action text in the navigation previews?
+Yes. The Navigation Bars & Command Kit prompt uses three variables: APP_NAME sets the demo brand name shown as the logo inside the navigation previews, NAV_CTA sets the primary button label in the top bars, and CMD_HINT sets the placeholder inside the command palette. Replace them when you run the prompt, or edit the copied snippet text directly.
 
-### How do I make the ⌘K command palette and navigation keyboard-accessible?
-The ⌘K Command Palette in the Navigation Bars & Command Kit includes real fuzzy filtering, arrow-key navigation, recent history, and nested sub-actions, so it works without a mouse. The Magnetic Sliding-Pill Top Nav and the Collapsible Sidebar Rail also respond to keyboard focus. Check focus rings in both Light and Dark previews, then keep the same focus-visible styling when you copy the TSX into your app.
+### How do I test the navigation components at mobile and tablet widths?
+The Navigation Bars & Command Kit toolbar includes a width simulator with Desktop 100%, Tablet 768px and Mobile 390px settings, plus a Light and Dark theme switch and category filters for top bars, command and search, and sidebars and mobile. Resize a stage to check that the floating tab bar and collapsible sidebar rail hold their alignment before you copy the code.
 
 ### How do I build a navigation bars & command kit website template with AI?
 Copy the prompt from this page or run npx vibefather add navigation-bars-command-kit, replace [APP_NAME], [NAV_CTA] and [CMD_HINT] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.

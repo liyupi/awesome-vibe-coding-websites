@@ -2,7 +2,7 @@
 
 > Three.js high-roof camper van cutaway configurator with snap-grid modules, axle weight CoG, solar Wh autonomy and build-sheet export.
 
-<a href="https://vibefather.ai/templates/3d-camper-van-conversion-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-camper-van-conversion-studio/59f25193-4eae-448b-a9ff-f2fbea4653d2/webp.80242b05e5.webp" width="100%" alt="3D Camper Van Conversion Studio — 3D Overland Van Cutaway &amp; Off-Grid Planner built by GPT-6.3 Astra and Claude Fable 5.2"></a>
+<a href="https://vibefather.ai/templates/3d-camper-van-conversion-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-camper-van-conversion-studio/1e60f37f-7327-4f70-9e85-1dbd6ab17d17/webp.252b3a70a9.webp" width="100%" alt="3D Camper Van Conversion Studio — 3D Overland Van Cutaway &amp; Off-Grid Planner built by Claude Opus 5.6, GPT-6.3 Astra and Claude Fable 5.2"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-camper-van-conversion-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
@@ -16,7 +16,7 @@ An industrial-craft 3D camper van conversion and off-grid upfitter workbench com
 | Effects | 3D / WebGL, Drag & Physics, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + three + lucide-react |
 | Pages | 1 |
-| Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.3 Astra](../../models/gpt-6-3-astra.md) in Codex, <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Fable 5.2](../../models/claude-fable-5-2.md) in Claude Code |
+| Built with | <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Opus 5.6](../../models/claude-opus-5-6.md) in Claude Code, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.3 Astra](../../models/gpt-6-3-astra.md) in Codex, <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Fable 5.2](../../models/claude-fable-5-2.md) in Claude Code |
 | Access | Pro — brief, stack and variables are public; [full prompt with VibeFather Pro](https://vibefather.ai/templates/3d-camper-van-conversion-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
 
 ## Live demos
@@ -24,10 +24,17 @@ An industrial-craft 3D camper van conversion and off-grid upfitter workbench com
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/3d-camper-van-conversion-studio?case=1e60f37f-7327-4f70-9e85-1dbd6ab17d17&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/3d-camper-van-conversion-studio/1e60f37f-7327-4f70-9e85-1dbd6ab17d17/shot_desktop.7e3c83ec7c.webp" width="100%" alt="3D Camper Van Conversion Studio — Vandra Upfitters — 170WB Nordic Expedition, built by Claude Opus 5.6 in Claude Code"></a><br>
+<b>Vandra Upfitters — 170WB Nordic Expedition</b><br>
+<sub>Built by <img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 in Claude Code · <a href="https://vibefather.ai/templates/3d-camper-van-conversion-studio?case=1e60f37f-7327-4f70-9e85-1dbd6ab17d17&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
+<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/3d-camper-van-conversion-studio?case=59f25193-4eae-448b-a9ff-f2fbea4653d2&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/3d-camper-van-conversion-studio/59f25193-4eae-448b-a9ff-f2fbea4653d2/shot_desktop.56ef28e245.webp" width="100%" alt="3D Camper Van Conversion Studio — Kestrel Overland — 144WB Alpine Basecamp, built by GPT-6.3 Astra in Codex"></a><br>
 <b>Kestrel Overland — 144WB Alpine Basecamp</b><br>
 <sub>Built by <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra in Codex · <a href="https://vibefather.ai/templates/3d-camper-van-conversion-studio?case=59f25193-4eae-448b-a9ff-f2fbea4653d2&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/3d-camper-van-conversion-studio?case=105fd9ed-6a70-48cc-b053-b21e041a1502&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/3d-camper-van-conversion-studio/105fd9ed-6a70-48cc-b053-b21e041a1502/shot_desktop.72a35cb879.webp" width="100%" alt="3D Camper Van Conversion Studio — Vandra Upfitters — 170WB Nordic Expedition, built by Claude Fable 5.2 in Claude Code"></a><br>
 <b>Vandra Upfitters — 170WB Nordic Expedition</b><br>
@@ -55,33 +62,33 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A custom upfitter workshop: set BRAND to your studio, BUILD_TITLE to your flagship conversion and swap the four layout presets for the floorplans you sell most.
-- A DIY overland builder sharing a plan: keep the snap-grid modules and weight overlay, then export the dimensioned SVG floorplan and JSON build to document your own van.
-- An outdoor gear brand: rename the appliance sliders to your products and use the autonomy lab to show how your power kit performs on a winter trip.
-- An adventure vehicle dealer: load each van on the lot as a preset, set CURRENCY to your market and print the build sheet as a spec handout for buyers.
+- A custom upfitter: set BRAND to your studio, load your own BUILD_TITLE and adjust module masses so the axle weight and centre-of-gravity readings match your real builds.
+- An outdoor gear brand: use the studio as a configurator for a flagship overland build, swap the four material palettes for your own timber and fabric finishes.
+- A DIY overland builder: keep one wheelbase class, trim the module catalog to the units you plan to fit and use the JSON build export to track your layout.
+- An adventure vehicle dealer: preload three layout presets as showroom builds and hand buyers the printable Upfitter Build Sheet and BOM with the axle weight summary.
 
 ## FAQ
 
-### What can I actually do inside the 3D camper van conversion studio?
-The 3D Camper Van Conversion Studio template opens on a furnished high-roof van you can explore in four synchronized modes. You toggle roof and wall cutaways, open the rear expedition doors, snap 20 modular furniture, plumbing and electrical units along the wheelbase, watch axle weight and the center-of-gravity crosshair shift, run winter and summer solar autonomy days, and switch four timber and aluminum material palettes.
+### How does the camper van configurator calculate axle weight and centre of gravity?
+The 3D Camper Van Conversion Studio template models each of its 20 snap-grid modules with a mass in kilograms and a three-axis centroid, then recalculates front, rear, left and right axle loads against the GVWR limit every time you place, rotate or swap a unit. A live 2D crosshair on the blueprint overlay shows the centre of gravity shifting as you drag the galley, battery bank or water tank along the wheelbase.
 
-### How does the axle weight and center-of-gravity calculation work in this template?
-Every module in the 3D Camper Van Conversion Studio template carries a mass in kilograms and a position along the van. As you place, swap or rotate modules, the physics layer recalculates front, rear, left and right axle loads against the GVWR limit and moves a center-of-gravity crosshair on the 2D floorplan, so you can see a heavy battery bank or water tank unbalance the build before it is committed.
+### Can I use this template for my own camper van upfitter business and quote builds to clients?
+Yes, with Pro. The 3D Camper Van Conversion Studio is a Pro template, so its full prompt and the demo source code come with Pro membership, and commercial or client work requires Pro. Set BRAND to your upfitter studio name, BUILD_TITLE to a signature layout and CURRENCY to your billing code, then export the printable Upfitter Build Sheet and BOM to send to customers.
 
-### Can this camper van template estimate solar and battery autonomy for off-grid trips?
-Yes. The Electrical and Water Autonomy Lab in the 3D Camper Van Conversion Studio template models a 24-hour state-of-charge curve from a 400Ah to 800Ah LiFePO4 bank and a 400W to 800W roof solar array. You adjust appliance sliders for induction, fridge, satellite dish, heater, laptop and roof fan, then compare sun, cloudy and winter profiles to read days of autonomy and freshwater days.
+### What does the off-grid electrical and water lab actually simulate?
+The Off-Grid Electrical & Water Autonomy Lab in the 3D Camper Van Conversion Studio template plots a 24-hour battery state-of-charge curve and a solar, alternator and appliance watt-hour breakdown. You adjust usage sliders for induction cooking, fridge, satellite dish, diesel heater, laptop and roof fan, switch between sun, cloudy and winter profiles, and read the resulting days of autonomy alongside freshwater days from the 120L tank.
 
-### What files can I export from the camper van configurator?
-The 3D Camper Van Conversion Studio template exports offline from the browser: 2x studio PNG renders, dimensioned 2D SVG floorplans with the center-of-gravity marker, JSON build files you can save and reload, and a print-ready Upfitter Build Sheet with the bill of materials in your chosen currency.
+### Which files can I export from the camper van studio?
+The 3D Camper Van Conversion Studio template exports four things offline: a 2x studio PNG render of the cutaway van, a dimensioned 2D floorplan SVG with the centre-of-gravity marker, a JSON build file you can reload later, and a print-ready Upfitter Build Sheet and bill of materials. All exports run in the browser with no backend or external APIs.
 
-### How do I rebrand this van studio for my own upfitter business?
-Set BRAND to your upfitter name, BUILD_TITLE to your lead build, WHEELBASE_CLASS to the chassis class you convert and CURRENCY to your billing code. The 3D Camper Van Conversion Studio template keeps all copy in one content file, so headlines, labels and the four layout presets can be rewritten for your workshop without touching the 3D scene, weight model or export logic.
+### What should I change first to turn this into my own van conversion studio site?
+Start with the four variables: set BRAND to your studio name, BUILD_TITLE to the layout that opens on load, WHEELBASE_CLASS to the chassis you actually build on and CURRENCY to your billing code. Then rewrite the headlines and section copy for your brand, and adjust the module masses and dimensions so the axle weight and centre-of-gravity readings match your real builds.
 
 ### How do I build a 3D camper van conversion studio website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add 3d-camper-van-conversion-studio, replace [BRAND], [BUILD_TITLE], [WHEELBASE_CLASS] and [CURRENCY] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
 ### Which AI model built the 3D Camper Van Conversion Studio website template demo?
-The Kestrel Overland — 144WB Alpine Basecamp case was built by GPT-6.3 Astra in Codex; the Vandra Upfitters — 170WB Nordic Expedition case was built by Claude Fable 5.2 in Claude Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
+The Vandra Upfitters — 170WB Nordic Expedition case was built by Claude Opus 5.6 in Claude Code; the Kestrel Overland — 144WB Alpine Basecamp case was built by GPT-6.3 Astra in Codex; the Vandra Upfitters — 170WB Nordic Expedition case was built by Claude Fable 5.2 in Claude Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the 3D Camper Van Conversion Studio website template use?
 3D Camper Van Conversion Studio is a single-page website template tailored for selling online and showcasing work, built with React, Tailwind CSS and Three.js and 3d / webgl, drag & physics and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.

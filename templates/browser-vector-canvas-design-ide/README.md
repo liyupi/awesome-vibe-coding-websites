@@ -50,27 +50,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A design system team: set the project file to your component library name and bind Primary Accent and Card Radius to your brand tokens so every artboard re-themes together.
-- A product studio pitching a dark-mode SaaS dashboard: replace the hero artboard headline with the client's value line and export the selected frame as Tailwind React JSX for the handoff.
-- A frontend engineer prototyping a landing page: rename the app, drop the mobile companion frame to a phone width and use the Prototype Play preview to check the screen transition before coding.
-- A design educator teaching vector tools: preload a file with a few labeled artboards and a swatch strip so students can practise the pen, shape and text tools against a real layout.
+- A design-system team: set the app name to your library, replace the pre-loaded artboards with your component sheets and bind the tokens to your published palette.
+- A frontend consultancy: rename the file to a client project, load their brand colours as tokens and export Tailwind React JSX straight into the build.
+- A SaaS product team: change the artboard headline to your onboarding screens and use the prototype mode to walk stakeholders through the flow.
+- A design educator: set the file name to a lesson, pre-load a starter artboard and let students edit tokens to see how a system re-themes.
 
 ## FAQ
 
-### How do the live design tokens work in the Browser Vector Canvas Design IDE?
-The left rail has a Tokens tab where you edit Primary Accent, Surface, Card Radius and Spacing, and every artboard element bound to those tokens updates across the canvas as you type. Change the primary accent from the default blue and the hero card, swatch strip and mobile companion frame re-theme together, so you can test a palette without touching individual layers.
+### What can I actually do inside the Browser Vector Canvas Design IDE template's canvas?
+The Browser Vector Canvas Design IDE template opens straight onto an editable multi-artboard file with pan and zoom, Select, Frame, Rectangle, Ellipse, Pen Bezier, Text and Hand tools, eight-handle resize, snap-to-grid with redline alignment guides, undo and redo, duplicate and delete. A Layers tree handles rename, visibility, lock and reorder, while the Tokens panel re-themes every bound element as you edit values.
 
-### What does the Dev Code tab export from the Browser Vector Canvas Design IDE?
-The right inspector's Dev Code tab generates SVG, Tailwind React JSX and CSS for whichever layer is selected, or for the whole artboard. You get a one-click copy for each format and an .svg file download. Export runs in the browser from the current state of the canvas, so there is no backend, no account and no build step between editing a layout and pasting it into a project.
+### How does the live design tokens panel change the artboards?
+The Browser Vector Canvas Design IDE template binds artboard elements to named tokens such as Primary Accent, Surface, Card Radius and Spacing. Edit a token in the left rail and every element bound to it updates across the canvas at once, so you can test a brand colour or a corner radius across the desktop and mobile artboards without touching each layer by hand.
 
-### Can I use the Browser Vector Canvas Design IDE for client work?
-Commercial and client use of the Browser Vector Canvas Design IDE prompt and source code needs a VibeFather Pro membership. Pro templates show the brief, stack and variables publicly and the full prompt to Pro members, and the demo source code comes with Pro. The live demo is there to try the tool before you decide whether the canvas fits a project.
+### Can the Browser Vector Canvas Design IDE template export code from my designs?
+Yes. The right inspector has a Dev Code tab that generates clean SVG, Tailwind React JSX and CSS for the selected layer or the whole artboard, with one-click copy and a direct .svg file download. The same inspector's Design tab exposes position, size, rotation, fill, stroke, radius, opacity, shadow, typography and Auto-Layout controls.
 
-### Does the Browser Vector Canvas Design IDE run without a backend or cloud account?
-The Browser Vector Canvas Design IDE is a zero-backend build: Vite with React and TypeScript, Tailwind CSS for styling, and lucide-react for icons, output as static files. Pan, zoom, drawing, the layer tree, undo and redo, token binding and code export all happen in the browser, so you can host the built output as static files and there are no external APIs to connect.
+### Do I need a backend or database to run this design tool?
+The Browser Vector Canvas Design IDE template is a zero-backend front end: it builds to static files with Vite, React, TypeScript and Tailwind CSS, with no server code and no external APIs. Designs live in the browser session, so hosting is a static deploy and there is nothing to provision before you start customising the interface.
 
-### How do I install the Browser Vector Canvas Design IDE template into my project?
-Run npx vibefather add browser-vector-canvas-design-ide to pull the template, then set the app name, project file name, hero artboard headline and primary accent token to your own values before building. The prompt also asks the agent to keep all copy in one content file keyed by section, so you can swap wording later without editing the canvas or inspector components.
+### How do I rebrand the design IDE for my own product?
+Set the app name, active file name, artboard headline and primary token to your own values, then rewrite the surrounding labels and copy so they match. The Browser Vector Canvas Design IDE template keeps its content in one file keyed by section, so swapping text and colours later does not mean touching the canvas, inspector or export logic.
 
 ### How do I build a browser vector canvas design IDE website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add browser-vector-canvas-design-ide, replace [APP_NAME], [PROJECT_FILE], [ARTBOARD_HERO] and [PRIMARY_TOKEN] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.

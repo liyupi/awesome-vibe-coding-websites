@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A printmaking studio: set PRESS_NAME to your workshop, title the cartouche with a current edition, and export the 2x framed PNG as a gallery preview.
-- A wedding or anniversary gift: dedicate the print with RECIPIENT_NAME and SENDER_NAME, write a three-line blessing, and pick the Crane hanko.
-- A design portfolio piece: keep the proof layer toggle on show and link the #gift= scroll to demonstrate interactive canvas and audio work.
-- A cultural event or exhibition invite: use POEM_TITLE for the show name, add a custom two-letter monogram seal, and send the WebM snowfall clip.
+- A printmaking studio sending seasonal cards: set PRESS_NAME to your studio, POEM_TITLE to the edition name and export the 2x PNG for a small run of framed prints.
+- A designer making a personal holiday gift: set RECIPIENT_NAME and SENDER_NAME, choose a custom two-letter hanko monogram and send the gift link instead of a card.
+- A gallery or museum shop promoting a winter show: use the four color editions as product variants and link the gift link from your event page.
+- A meditation or sound app launching a calm feature: keep the snowfall and koto soundscape, swap the cartouche copy for the product name and use the WebM export as a teaser.
 
 ## FAQ
 
-### How do I personalize the Ukiyo-e Winter Snowfall Greeting for a specific person?
-The Ukiyo-e Winter Snowfall Greeting template uses four variables: PRESS_NAME for your studio name, RECIPIENT_NAME for who the print is for, SENDER_NAME for who signs the colophon, and POEM_TITLE for the line on the vertical washi cartouche. Set them in the content file, then rewrite the greeting copy, the three-line blessing and the hanko seal choice to match. The defaults are KiriHanga, Hana, Kenji & Claire and Lanterns Under First Snow.
+### How do I add a wine club signup to a winery website built with AI?
+The Ukiyo-e Winter Snowfall Greeting template does not include a wine club signup form, so this page is not the right starting point for that feature. If you want a winery site with a signup section, browse the other templates on VibeFather and look for one with a form section, then point the form at your mailing list.
 
-### What can visitors actually do on this interactive winter greeting?
-Visitors sweep the cursor to push wind through the falling snow, tap the river to release glowing wish lanterns with pentatonic koto plucks, and click the bridge lantern or shrine bell for a visual chime ripple. They can switch between four woodblock color editions, inspect the proof layers, and the sender can copy a #gift= scroll link or export a 2x framed print PNG and a snowfall WebM with audio.
+### Can I change the greeting text, sender and recipient without editing the code?
+The Ukiyo-e Winter Snowfall Greeting template exposes four variables: POEM_TITLE for the vertical cartouche title, PRESS_NAME for the studio name, SENDER_NAME for the colophon signature and RECIPIENT_NAME for the person the print is inscribed for. Change those in one content file and the cartouche, colophon and share link update together; the customizer drawer also lets visitors edit the blessing and hanko emblem.
 
-### Can I use this woodblock greeting as a holiday card for my design clients?
-Commercial and client work needs a Pro membership, since free prompts and DESIGN.md files cover personal, non-commercial use only. With Pro you get the full prompt and the demo source code, so you can set PRESS_NAME to your studio, dedicate the print to each client with RECIPIENT_NAME, and send the #gift= link or the exported PNG as a signed card.
+### What does the Ukiyo-e Winter Snowfall Greeting include in the full prompt?
+The full prompt for the Ukiyo-e Winter Snowfall Greeting describes a single-page interactive woodblock print built on Vite, React, TypeScript and Tailwind CSS. It specifies the layered Canvas scene with washi paper texture, the wind-field snow that reacts to cursor sweeps, clickable floating wish lanterns with koto chimes, four color editions, a proof-layer inspection toggle, the greeting cartouche with a carved vermilion hanko seal, a shareable gift link and PNG and WebM export.
 
-### How do the four color editions and the proof layer view work?
-The Ukiyo-e Winter Snowfall Greeting template re-inks the whole print instantly across Prussian Midnight Snow, Dawn Plum Blossom, Crimson Solstice Dusk and Moonlit Silver Mist. The Woodblock Proof Layers toggle isolates the Sumi Keyblock, Indigo Bokashi and Vermilion Seal before showing the full print, so visitors see how the carved layers register on top of each other like a real printmaking proof.
+### Can I use this template for a client holiday card or a paid gift project?
+Commercial and client use of the Ukiyo-e Winter Snowfall Greeting template requires Pro. Pro members see the full prompt and get the demo source code, so you can rebrand the press name, recipient, sender and poem title for a client and deliver the exported print or video. Personal, non-commercial use of the prompt and the DESIGN.md is free under CC BY-NC 4.0.
 
-### What do I need to change first in the Ukiyo-e Winter Snowfall Greeting template?
-Start with the four variables, then the greeting copy and the hanko seal. PRESS_NAME, RECIPIENT_NAME, SENDER_NAME and POEM_TITLE sit on the cartouche and colophon, so they set the tone for everything else. After that, choose your hanko emblem (Crane, Pine, Snowflake, Moon or a two-letter monogram), write the three-line blessing, and check the reduced-motion view.
+### How do visitors share the greeting or export it as a print or video?
+Visitors to the Ukiyo-e Winter Snowfall Greeting can copy a gift link that encodes the current cartouche, blessing and hanko seal, so the recipient opens the same personalized print. From the export panel they can save a 2x museum-framed woodblock print PNG or record a short tranquil snowfall and lantern video with the koto audio included.
 
 ### How do I build an ukiyo-e winter snowfall greeting website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add ukiyo-e-winter-snowfall-greeting, replace [PRESS_NAME], [RECIPIENT_NAME], [SENDER_NAME] and [POEM_TITLE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

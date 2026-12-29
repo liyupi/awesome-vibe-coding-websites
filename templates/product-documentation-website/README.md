@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- For a payments API team: set BRAND and API_BASE to your platform, rewrite the parameter tables for your charge and refund endpoints, and keep the v2 notice for your legacy version.
-- For a startup shipping its first SDK: use PKG_NAME as your npm package, trim the sidebar to install, authenticate and publish guides, and point the edit link at your repository.
-- For a technical writer maintaining release notes: keep the changelog page and helpfulness votes, and rewrite the Markdown guide groups around your own product areas and error codes.
-- For an internal platform team: set the Try it panel to your staging API, swap the architecture diagram labels for your services, and use the Cmd+K search across your private guides.
+- A startup shipping its first public SDK: set BRAND and PKG_NAME, replace the RelayMesh guides with your install, auth and first-request pages, and point API_BASE at your real endpoint.
+- A developer-experience team documenting a webhook product: keep the Core Concepts group, rewrite Event Routing and Signed Webhooks around your payloads, and use the Try it panel for sample deliveries.
+- A technical writer launching an API reference: trim the sidebar to API Reference and Operations, then fill the parameter tables and error code callouts with your own endpoints and status codes.
+- An open-source maintainer moving off a wiki: write each guide as Markdown in the existing groups, keep the changelog timeline for releases, and link the edit-this-page button to your repository.
 
 ## FAQ
 
-### How do I write and add my own documentation pages to this template?
-Product Documentation Website stores its content in local Markdown files that are bundled into the static build, so you add a page by writing a Markdown file with front matter and dropping it into the docs content folder. The template parses headings, callouts, numbered steps, parameter tables and synced code-tab groups, so you do not edit React components to publish a new guide. The left sidebar groups are defined in the same content layer, so new pages appear once you add them to a group.
+### Is there a free technical documentation website template I can build with AI?
+Yes. The Product Documentation Website template on VibeFather is free: its prompt and DESIGN.md are published for personal, non-commercial use under CC BY-NC 4.0, and you can build the site with any AI coding agent. Commercial and client work needs Pro, which also unlocks the full prompt and the demo source code. You can add it with npx vibefather add product-documentation-website.
 
-### How does the v2 and v3 version switcher actually change the documentation?
-The version switcher in the top bar swaps the prose, code examples, endpoint paths and parameter tables between v3 and v2. Selecting v2 changes endpoints such as the publish route to the legacy dispatch path and shows an amber deprecation notice banner, while the reader's choice is saved in the browser. The template ships with both versions written, so you replace the sample content with your own current and legacy API details.
+### How do I add my own API guides and pages to the Product Documentation Website template?
+The Product Documentation Website template stores its content in 18+ local Markdown files grouped into Getting Started, Core Concepts, SDK Guides, API Reference and Operations. Add or edit a Markdown file, give it front matter, and the sidebar, the Cmd+K heading search and the prev/next links pick it up. Callouts, numbered steps, parameter tables and synced code tabs are written in the Markdown, so you rarely touch components.
 
-### Can I make the Try it request panel call my real API instead of returning a mocked response?
-The Try it panel in Product Documentation Website returns realistic mocked JSON payloads with a 202 status badge and a simulated latency readout, with no backend and no external calls. To connect a real endpoint you would replace the mock handler with a fetch request to your API, set the API_BASE variable to your base URL, and keep the editable payload fields for topic, region and idempotency key. The rest of the request and response layout stays as built.
+### What do I change first to make the Product Documentation Website fit my SDK?
+Set the four variables first: BRAND for the product name, PKG_NAME for the lowercase package and CLI slug, API_BASE for the endpoint shown in cURL and the Try it panel, and TAGLINE for the one-line summary in the hero strip. Then rewrite the seeded guide copy, which is written for the default RelayMesh SDK, so every headline, example payload and endpoint path matches your own API.
 
-### What should I change first to turn this into documentation for my own SDK?
-Start with the four variables: set BRAND to your product name, PKG_NAME to your package slug, API_BASE to your endpoint URL and TAGLINE to your one-line technical summary. Then rewrite the Quickstart steps, install commands and code samples in the Markdown files for your language tabs, and replace the seeded sidebar groups with your own guide structure. The colors, three-column layout and motion stay as described.
+### Can the Product Documentation Website template show two API versions and switch between them?
+Yes. The Product Documentation Website template has a version switcher in the top bar with v3 (Latest) and v2 (Legacy). Switching genuinely changes page prose, code examples, endpoint paths and parameter tables, and shows an amber notice on v2 pages. The chosen version is remembered between visits, so a reader returning to the docs lands on the version they last used.
 
-### Is there a technical documentation website example I can look at before building?
-Product Documentation Website has two live demos built from the same prompt: an event routing SDK and a background job queue SDK. One was built with Gemini 4 Neon in Antigravity and the other with GPT-6.2 Sol in Codex. Both show the three-column shell, synced JavaScript, Python and cURL tabs, version switcher, Cmd+K search and the interactive Try it panel, so you can compare how the same brief reads for two different SDK products.
+### Are the code examples and Try it request panel in the Product Documentation Website template real?
+The code examples are real readable snippets in JavaScript, Python and cURL, and clicking a language tab switches every multi-language block on the page at once, with one-click copy buttons. The Try it panel is a front-end mock: you edit fields like topic, region and idempotencyKey, send a request, and get a realistic mocked JSON response with an HTTP 202 badge and a simulated latency readout. No backend is involved.
 
 ### How do I build a product documentation website template with AI?
 Copy the prompt from this page or run npx vibefather add product-documentation-website, replace [BRAND], [PKG_NAME], [API_BASE] and [TAGLINE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

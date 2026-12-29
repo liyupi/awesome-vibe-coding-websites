@@ -49,27 +49,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A DevRel team launching a CLI: set the command, package name and latency to your tool, then export the install and JSON cascade blocks as 9:16 clips.
-- A coding educator explaining a refactor: swap the diff block's old and new lines for the code you teach and keep the focus-line spotlight for the key function.
-- An API platform showing response speed: replace the JSON payload and architecture nodes with your endpoints and services, and use the benchmark bar race for cold-start numbers.
-- A changelog or release page: point the version release card at your release notes and use the one-line install end card as the closing frame.
+- A DevRel engineer announcing a new CLI: set [CLI_COMMAND] and [PKG_NAME] to your tool, then export the install block and one-line end-card as 16:9 WebM.
+- A startup founder posting a vertical launch clip: switch to 9:16, use the API JSON cascade with your real [LATENCY_MS], and export a 2x PNG cover frame.
+- A coding educator explaining an API call: pair the focus-line spotlight zoom with the split terminal and live output preview so students see the code and response together.
+- A platform team writing a changelog: use the release card and architecture data-flow diagram, rename the Client, Edge, Cache and DB nodes to match your own infrastructure.
 
 ## FAQ
 
-### What does the Code & Terminal Demo Motion Kit include for dev-tool launches?
-The Code & Terminal Demo Motion Kit is a single-page motion studio with 10 deterministic 60fps Canvas demo blocks: CLI install with progress bar, red/green code diff morph, focus-line spotlight zoom, streaming JSON cascade, architecture data-flow diagram, split terminal and output preview, benchmark bar race, multi-tab SDK switcher, changelog card and a one-line install end card. A live editor changes the command, snippet and payload text, and the studio exports 60fps WebM or 2x PNG frames.
+### What kinds of demo video blocks can I make with the Code & Terminal Demo Motion Kit?
+The Code & Terminal Demo Motion Kit includes 10 deterministic 60fps Canvas blocks: a character-by-character CLI install with progress bar and spinner, a red/green code diff morph, a focus-line spotlight zoom, an API request with streaming JSON cascade, an architecture data-flow diagram, a split terminal with live output preview, a benchmark speed bar race, a multi-tab SDK language switcher, a changelog release card, and a one-line install end-card.
 
-### How do I change the CLI command, package name and latency shown in the demo blocks?
-The Code & Terminal Demo Motion Kit reads three variables: the CLI command (default npx kestrel deploy --prod), the package name (default @kestrel/edge) and the edge latency (default 14ms). Set your own values in the content file the prompt asks you to keep, then update the live command and snippet editor so the typed terminal, import lines, diff blocks and JSON badge all show your product's real command, package and number.
+### How do I export a 60fps WebM or PNG frame from the Code & Terminal Demo Motion Kit?
+The Code & Terminal Demo Motion Kit exports 60fps WebM video and crisp 2x PNG frames directly from the browser. Scrub the playhead to any point in a block, pick the 16:9 or 9:16 ratio, then export. You can also copy clean HTML+GSAP or Remotion TSX code for the same animation and render it in your own pipeline.
 
-### Can I export a vertical 9:16 clip for social posts instead of 16:9?
-Yes. The Code & Terminal Demo Motion Kit has a 16:9 / 9:16 switch that reflows the terminal stage and Canvas blocks for vertical video. You can also pick a window chrome style (Classic Dots, Minimal Hairline or Borderless), a syntax theme (Obsidian Mint, Nord Slate, Tokyo Midnight or Daylight Paper) and optional mechanical keystroke sounds before exporting 60fps WebM or 2x PNG frames.
+### Can I change the CLI command, package name and latency shown in the Code & Terminal Demo Motion Kit?
+Yes. The Code & Terminal Demo Motion Kit uses three variables: [CLI_COMMAND] for the typed command (default npx kestrel deploy --prod), [PKG_NAME] for the SDK package shown in import and diff blocks (default @kestrel/edge), and [LATENCY_MS] for the latency badge in the API response cascade (default 14ms). Edit them live in the command and snippet editor, then rewrite the surrounding copy to match.
 
-### Can I copy the animation code into my own project instead of screen-recording it?
-The Code & Terminal Demo Motion Kit offers an HTML+GSAP copy and a Remotion TSX copy alongside an AI prompt, so you can paste the animation into an existing site or a Remotion video project. The generated snippets use clean ESM imports such as gsap and remotion rather than CDN links, so they work inside a bundler without extra setup.
+### Which window styles and aspect ratios does the Code & Terminal Demo Motion Kit support?
+The Code & Terminal Demo Motion Kit toggles between Classic Dots, Minimal Hairline and Borderless window chrome, and switches between 16:9 for launch videos and 9:16 for vertical social clips. It also offers four syntax theme presets: Obsidian Mint, Nord Slate, Tokyo Midnight and Daylight Paper, plus optional mechanical keyboard clicks.
 
-### Who is the Code & Terminal Demo Motion Kit template meant for?
-The Code & Terminal Demo Motion Kit suits developer-tool founders, DevRel engineers, coding educators and technical content creators who need launch clips, explainers or changelog animations. It replaces blurry screen recordings with frame-accurate Canvas blocks driven by your own command, package and latency values, and the playhead starts at a point where code, diffs and checkmarks are already legible.
+### Is the Code & Terminal Demo Motion Kit useful for a dev-tool launch video or changelog post?
+The Code & Terminal Demo Motion Kit is built for developer-tool founders, DevRel engineers and technical educators who need sharp terminal and code clips without screen-recording blur. The changelog release card covers version announcements, the benchmark speed bar race covers cold-start comparisons, and the SDK language switcher covers TypeScript, Python, Go and cURL.
 
 ### How do I build a code & terminal demo motion kit website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add code-terminal-demo-motion-kit, replace [CLI_COMMAND], [PKG_NAME] and [LATENCY_MS] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.

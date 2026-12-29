@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A commercial production company: set BRAND to your studio name, PROJECT_TITLE to your current spot, and replace the preloaded shots with your own boards before export.
-- A cinematographer pitching a look: set ASPECT_FORMAT to your delivery format, then adjust lens and lighting rigs on the floorplan to show how each setup is lit.
-- An architecture or design agency: load the Brutalist treatment, swap the frame sketches for your building shots and print the call-sheet for the shoot day.
-- An indie director planning a short: set DIRECTOR_UNIT to your unit label, trim the shotlist to your scene count and save the production as JSON to keep revising.
+- A commercial production company: set BRAND to your studio, replace the four preloaded treatments with your current pitches, and print the call-sheet for each client review.
+- A cinematographer pitching a look: set ASPECT_FORMAT to your delivery format, then drag the camera and lights on the floorplan to show lens and lighting choices before the scout.
+- An architecture or property film studio: keep the brutalist trailer structure, swap in your own building shots and dialogue cues, and export the blocking SVG for the location recce.
+- A music video director: set DIRECTOR_UNIT to your crew label, redraw the frames in 9:16, and play the animatic against the track to check shot pacing.
 
 ## FAQ
 
-### What parts of pre-production does the Film Storyboard Shotlist Studio cover?
-The Film Storyboard Shotlist Studio combines four tools in one screen: a storyboard frame editor with freehand sketching and framing overlays, a top-down camera and lighting blocking floorplan with draggable talent marks, an animatic player that runs shots at their real durations, and a master shotlist table with a print-ready call-sheet. Directors move between sketching, blocking and timing without leaving the page.
+### What can I actually make with the Film Storyboard Shotlist Studio template before a shoot?
+The Film Storyboard Shotlist Studio template is a pre-production workbench for commercial filmmakers. It combines a storyboard composer with freehand annotation and camera-move arrow stamps, a top-down camera and lighting blocking floorplan with a live lens field-of-view cone, an animatic player that runs each shot at its stated duration with dialogue and SFX cues, and a master shotlist table. From there you export a 2x contact-sheet PNG, a blocking diagram SVG, a production JSON file and a print-ready call-sheet PDF.
 
-### How do the camera lens settings change the blocking floorplan?
-On the Film Storyboard Shotlist Studio floorplan, the camera icon casts an optical field-of-view cone calculated from the sensor width and focal length. Switching between 24mm, 35mm, 50mm, 85mm and 135mm widens or narrows that cone live, so you can see exactly what a long lens or a wide lens will capture before you commit to a setup.
+### How does the lens choice change the blocking floorplan in this storyboard studio?
+In the Film Storyboard Shotlist Studio template, dragging the camera icon on the top-down floorplan casts a field-of-view cone whose angle is calculated from the sensor width and focal length, so switching between 24mm, 35mm, 50mm, 85mm and 135mm visibly widens or narrows the cone. You can also drag key, fill, rim and practical lights, talent marks A and B, and dolly track endpoints, then export the diagram as SVG.
 
-### What film treatments come preloaded in the Film Storyboard Shotlist Studio?
-The Film Storyboard Shotlist Studio opens with four multi-shot commercial treatments: Night Grand-Tourer Spot, Brutalist Architecture Trailer, Watchmaker Macro Film and Coastal Documentary Teaser. Each arrives with sequenced shots, blocking coordinates, lighting setups and dialogue or sound cues already in place, so you can study a finished board or replace the shots with your own project.
+### Can I use the Film Storyboard Shotlist Studio template for client work at my production company?
+Commercial and client use of the Film Storyboard Shotlist Studio template requires VibeFather Pro. The template is a Pro listing, so its brief, stack and variables are public while the full prompt and the demo source code come with Pro membership. Free templates on VibeFather are limited to personal, non-commercial use, and every DESIGN.md is free under CC BY-NC 4.0.
 
-### Can I export storyboards and call-sheets from the Film Storyboard Shotlist Studio?
-The Film Storyboard Shotlist Studio exports offline with no backend. You can save a 2x storyboard contact-sheet PNG in a grid with shot numbers, lens specs, durations and action notes, download the top-down blocking diagram as SVG, print a director's storyboard and shotlist call-sheet, and save or reload the whole production as a JSON file.
+### What do I change first to turn this storyboard template into my own studio's board?
+Start with the four variables: set BRAND to your studio name, PROJECT_TITLE to your film, ASPECT_FORMAT to your delivery format and frame rate, and DIRECTOR_UNIT to your production unit label. The Film Storyboard Shotlist Studio template ships with four preloaded treatments, including a night grand-tourer spot and a brutalist architecture trailer, so replace those shot lists, action notes and dialogue cues with your own scenes.
 
-### How do I sketch on a storyboard frame in the Film Storyboard Shotlist Studio?
-Select a shot, then draw directly on the active frame in graphite, amber or cyan, or stamp pan, dolly and actor arrows onto the canvas. Framing overlays such as 2.39:1 anamorphic, 16:9, 9:16, rule of thirds, golden spiral and action safe can be toggled while you sketch, and the shot inspector beside the frame holds the shot type, lens, movement, duration and dialogue cue.
+### Does the animatic playback and the exported call-sheet work without an internet connection?
+The Film Storyboard Shotlist Studio template runs entirely in the browser with no backend, server code or external APIs, so animatic playback, sketching, blocking and exports all work offline. The animatic plays through the sequenced shots at their real durations with a lens and movement readout and a subtitle banner, and the call-sheet exports through the browser's print dialog as a PDF.
 
 ### How do I build a film storyboard shotlist studio website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add film-storyboard-shotlist-studio, replace [BRAND], [PROJECT_TITLE], [ASPECT_FORMAT] and [DIRECTOR_UNIT] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

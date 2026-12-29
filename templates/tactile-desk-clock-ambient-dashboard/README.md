@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A freelance designer's focus station: set BRAND to your studio name and swap the three focus tasks for the day's client deliverables.
-- A writer's desk companion: keep the Analog Dial as DEFAULT_FACE and set DEFAULT_CITY_GROUP to your publisher's cities for deadline awareness.
-- A remote team's shared ambient screen: label MODEL_MARK with your team name and set the four world zones to where teammates work.
-- A hardware or product studio's lobby display: use the Signal Yellow chassis and put the current build or launch name in the focus queue.
+- A freelance designer's studio screen: set BRAND to your name, MODEL_MARK to a short badge, and use the Focus Queue for the three tasks you want visible all day.
+- A podcast or writing room's ambient timer: keep the Analog Dial face, set DEFAULT_CITY_GROUP to your collaborators' cities, and use the 50m Deep Work preset for recording sessions.
+- A design studio's shared wall tablet: choose Signal Yellow, switch DEFAULT_FACE to Mechanical Split-Flap, and rename the Pomodoro presets to match your team's sprint lengths.
+- A personal portfolio's side project: keep the flip clock as the hero, set BRAND to your handle, and link the footer credit to your own site.
 
 ## FAQ
 
-### How do I change the brand name, clock face and world cities in the Tactile Desk Clock Ambient Dashboard?
-The Tactile Desk Clock Ambient Dashboard is driven by four variables. Set BRAND to your instrument name, MODEL_MARK to the short silkscreen badge on the bezel, DEFAULT_FACE to either Mechanical Split-Flap or the Analog Dial, and DEFAULT_CITY_GROUP to the four world zones you want in the lower rail. Replace the default copy in the content file so headlines and labels match your values.
+### Is the Tactile Desk Clock Ambient Dashboard template free to use?
+The Tactile Desk Clock Ambient Dashboard is a free template: its prompt and the DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Commercial or client work needs a VibeFather Pro license, which also gives you the source code of the live demos. The page is a single screen, so there is no multi-page structure to license separately.
 
-### Does the Tactile Desk Clock Ambient Dashboard play sound automatically, and can I turn the tick and chime off?
-The Tactile Desk Clock Ambient Dashboard does not autoplay audio. Its mechanical escapement tick and brass bell chime are synthesized in the browser with the Web Audio API and start only after you click, so nothing fires on page load. A Mute toggle stays visible at all times, and you can silence the tick and chime while keeping the Pomodoro timer running.
+### Does the clock need an internet connection or any audio files to run?
+The Tactile Desk Clock Ambient Dashboard runs offline with no backend and no external APIs. Fonts are self-hosted, the analog dial is drawn as SVG, and the tick and brass bell chime are synthesized in the browser with the Web Audio API, so no .mp3 or .wav files are loaded. Audio only starts after you click, and a Mute toggle stays visible.
 
-### Can I use the Tactile Desk Clock Ambient Dashboard offline on a tablet or second monitor?
-Yes. The Tactile Desk Clock Ambient Dashboard is a static Vite and React build with no backend, no external APIs and self-hosted fonts, so it runs entirely in the browser. Build it once, open the page on a tablet or secondary monitor, and the split-flap or analog face, Pomodoro timer, world city strip and focus queue keep working without a network connection.
+### How do I change the clock's startup face, brand name and world cities?
+The prompt exposes four variables: set BRAND to your instrument name, MODEL_MARK to the short silkscreen badge on the bezel, DEFAULT_FACE to either Mechanical Split-Flap or Analog Dial, and DEFAULT_CITY_GROUP to the four world zones shown in the lower rail. The default values are Chrono 04, CH-04 AMBIENT TIMEPIECE, Mechanical Split-Flap and San Francisco, London, Zurich and Tokyo.
 
-### How does the Pomodoro timer and Today's Focus Queue work in the Tactile Desk Clock Ambient Dashboard?
-The Pomodoro bay in the Tactile Desk Clock Ambient Dashboard offers three presets: 25m Focus, 50m Deep Work and 15m Rest, with Start, Pause and Reset buttons and a circular progress arc. The Today's Focus Queue holds three tasks beside the clock; you add, check off and clear completed items, and they persist in localStorage so they stay visible across reloads.
+### What does the Pomodoro timer and focus queue keep between visits?
+The Pomodoro module offers 25m Focus, 50m Deep Work and 15m Rest presets with Start, Pause and Reset buttons and a circular progress arc. The three-item Today's Focus Queue, where you add tasks, check them off and clear completed ones, is persisted in localStorage, so your list is still there when you reopen the page. The clock itself always reads live time.
 
-### Is the Tactile Desk Clock Ambient Dashboard template free, and which AI tools can build it?
-The Tactile Desk Clock Ambient Dashboard is a free template. Its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0, while commercial or client work needs a VibeFather Pro license. The published demos were built by Gemini 4 Neon in Antigravity and GPT-6.3 Astra in Codex, and you can also paste the prompt into Claude Code, Cursor, Windsurf or GitHub Copilot.
+### Can I use the Tactile Desk Clock as a calm secondary-monitor or tablet display?
+The Tactile Desk Clock Ambient Dashboard is built for exactly that: a hardware-like face above the fold on a secondary monitor or tablet, with Zen Fullscreen mode fading out the controls for a quiet display. Hover or Esc brings the controls back. Three chassis finishes, Warm Ivory, Matte Obsidian and Signal Yellow, change the mood of the whole workspace.
 
 ### How do I build a tactile desk clock ambient dashboard template with AI?
 Copy the prompt from this page or run npx vibefather add tactile-desk-clock-ambient-dashboard, replace [BRAND], [MODEL_MARK], [DEFAULT_FACE] and [DEFAULT_CITY_GROUP] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

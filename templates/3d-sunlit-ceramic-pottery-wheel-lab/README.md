@@ -62,27 +62,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A working potter's studio: set STUDIO_NAME to your atelier, MAKER_MARK to your real stamp and link the #gift= share to your commission enquiries.
-- A wedding or anniversary gift maker: put the couple's names in RECIPIENT_NAME and a personal line in VESSEL_NOTE, then export the 2x portrait PNG as the card.
-- A ceramics class or workshop: use the five master silhouettes and Smooth Rib controls as a teaching demo, and set MAKER_MARK to the class studio stamp.
-- A gallery or craft shop launch: keep the Fire & Glaze Showcase mode as the product view, name each of the six glazes for your range and share turntable films.
+- A working ceramicist: set STUDIO_NAME to your atelier and MAKER_MARK to your stamp, then share #gift= links as bespoke commission previews for clients.
+- A gift shop or gallery: set RECIPIENT_NAME and VESSEL_NOTE per customer and export the 2x studio portrait PNG as a printable card with each order.
+- A pottery class or workshop: use the five master silhouettes as teaching references and let students export a turntable film of their first fired piece.
+- A brand launch: swap the studio copy for a new stoneware range, label each glaze as a product colourway and link the turntable export from the product page.
 
 ## FAQ
 
-### How do I make a pottery studio website with an interactive 3D clay wheel?
-Start from the 3D Sunlit Ceramic Pottery Wheel Lab prompt on VibeFather and give it to an AI coding agent such as Claude Code, Codex or Cursor. The prompt builds a sunlit Three.js studio with a spinning clay vessel you sculpt by dragging, a kiln firing transition, six reactive glazes and a shareable #gift= link. Replace the STUDIO_NAME, RECIPIENT_NAME, MAKER_MARK and VESSEL_NOTE variables with your own studio and gift details.
+### How do I shape the clay on the 3D Sunlit Ceramic Pottery Wheel Lab?
+Drag directly across the spinning vessel to sculpt it: push inward to narrow the neck or waist, pull outward to widen the belly or flare the lip, and drag vertically to pull the clay taller. Gaussian-smoothed weights keep every gesture graceful. Brush Width, Smooth Rib, Undo and Wheel Speed sit alongside the five instant silhouettes — Tea Bowl, Amphora Vase, Bottle Carafe, Fluted Planter and Wide Platter — so you can start from a classic shape and refine it.
 
-### Can visitors actually sculpt the clay vessel with their cursor or finger?
-Yes. The 3D Sunlit Ceramic Pottery Wheel Lab lets a visitor drag directly across the spinning clay to push inward for a narrow neck, pull outward to widen the belly or flare the rim, or drag vertically to pull the vessel taller. Gaussian-smoothed spline weights keep the shape graceful, and Brush Width, Smooth Rib, Undo and Wheel Speed controls sit alongside five starting silhouettes: Tea Bowl, Amphora Vase, Bottle Carafe, Fluted Planter and Wide Platter.
+### Can I fire the pot and try different glazes on the same vessel?
+Yes. Switch from Throw Wet Clay to Fire & Glaze Showcase and the raw clay transforms under an animated kiln glow into glossy vitrified stoneware. Six reactive glazes are available: Celadon Crackle, Tenmoku Iron, Speckled Oat, Cobalt Ash, Copper Oxblood and Matte Terracotta, each with its own rim drip and sheen. Your sculpted profile stays intact, so you can compare glazes on the same vessel.
 
-### What glazes and firing effects does the pottery wheel template include?
-The 3D Sunlit Ceramic Pottery Wheel Lab switches between a Throw Wet Clay mode and a Fire & Glaze Showcase mode with an animated amber kiln glow. The fired stoneware can take six procedural reactive glazes: Celadon Crackle, Tenmoku Iron, Speckled Oat, Cobalt Ash, Copper Oxblood and Matte Terracotta, each with drips at the rim and a clearcoat sheen. The foot ring carries the MAKER_MARK stamp and the recipient's name.
+### How do I add a maker's mark and send someone a link to my finished pot?
+Set MAKER_MARK to the stamp you want embossed on the foot ring and RECIPIENT_NAME to the person it is for; both appear on the base stamp and the studio gift card. The shareable #gift= link encodes your exact sculpted profile and glaze, so whoever opens it sees the same vessel. You can also export a 2x studio portrait PNG or a 360-degree turntable film.
 
-### Can I send someone a link to the exact vessel I sculpted?
-The 3D Sunlit Ceramic Pottery Wheel Lab saves your sculpted profile and chosen glaze into a shareable #gift= URL, so whoever opens the link sees the same vessel. From there you can also export a 2x studio portrait PNG or a 360-degree turntable .webm film, and the fired vessel plays a volume-reactive stoneware ring when tapped. Set RECIPIENT_NAME and VESSEL_NOTE to make the gift card read for the person receiving it.
+### Does the pottery wheel lab make sound, and can I hear the fired pot ring?
+The 3D Sunlit Ceramic Pottery Wheel Lab uses Web Audio for a low wheel motor hum and a clay-slip hiss while you throw, and tapping the fired vessel produces a stoneware ring that changes with the vessel's volume. The kiln firing adds a warm whoosh. Sound is part of the tactile feel, so check it on the device you plan to show the site on.
 
-### What should I change first to use this template for my own ceramic studio?
-Set STUDIO_NAME to your atelier name, MAKER_MARK to your potter's stamp, RECIPIENT_NAME to the gift recipient and VESSEL_NOTE to your collector card line, then rewrite the headlines and labels to match. The 3D Sunlit Ceramic Pottery Wheel Lab keeps all copy in one content file, so the swap does not touch the Three.js studio, the six glazes or the kiln firing animation. The demo builds were made with Claude Fable 5.2, GPT-6.3 Astra and Claude Opus 5.6.
+### What do I need to change first to make the pottery lab my own studio?
+Start with the four variables: STUDIO_NAME for the atelier title, MAKER_MARK for the foot-ring stamp, RECIPIENT_NAME for the gift card, and VESSEL_NOTE for the collector card line. The prompt keeps all copy in one content file keyed by section, so headlines and labels can be rewritten to match your studio without touching the sculpting, kiln or glaze behaviour.
 
 ### How do I build a 3D sunlit ceramic pottery wheel lab website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add 3d-sunlit-ceramic-pottery-wheel-lab, replace [STUDIO_NAME], [RECIPIENT_NAME], [MAKER_MARK] and [VESSEL_NOTE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

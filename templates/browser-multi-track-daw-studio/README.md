@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A beatmaking educator: set BRAND to your teaching studio, load a simple session, and use the piano roll and velocity lane to demonstrate note timing and dynamics in class.
-- An indie game audio designer: keep the Texture FX and Pluck Arp tracks, rename SESSION_NAME to your game scene, and export short WAV loops for your project.
-- A lo-fi producer's portfolio: set DEFAULT_BPM to a slow tempo, choose a minor KEY_SIGNATURE, and preload a Tokyo-style session so visitors hear your sound on arrival.
-- A Web Audio workshop host: use the mixer and synth rack to show cutoff, resonance and reverb sends, then have students save sessions as JSON and compare patches.
+- An indie game audio designer: set BRAND to your studio, load a short loop in SESSION_NAME, and bounce WAV stems for menu and level music.
+- A beatmaker teaching production: keep the six tracks, set DEFAULT_BPM low, and use the piano roll scale lock to demonstrate chords and velocity shaping in class.
+- A synth hardware brand: set BRAND to your product name and use the mixer and synth patch knobs as an interactive sound demo on your site.
+- A creative coding workshop: point SESSION_NAME at one of the five preloaded sessions and have students rebuild a track's notes and mixer sends from scratch.
 
 ## FAQ
 
-### What can I actually do in the Browser Multi-Track DAW Studio besides look at it?
-The Browser Multi-Track DAW Studio plays real synthesized music. You draw, drag and resize MIDI notes in the piano roll, arrange clips on a six-track timeline, switch patterns A to D, and shape each instrument on the mixer with 3-band EQ, pan, reverb and stereo delay sends. Five complete sessions load by default, and you can bounce a mastered stereo WAV file offline without any external audio samples.
+### Can a browser DAW built with AI actually export a real WAV file?
+Yes. The Browser Multi-Track DAW Studio template renders a mastered stereo WAV file completely offline in the browser, with no server involved. It uses the Web Audio offline rendering context to bounce the current arrangement through the same mixer, EQ, reverb and delay sends you hear during playback, then encodes the result as a 16-bit PCM WAV. The session also saves and loads as JSON, and note events can be dumped as text.
 
-### How does the offline WAV export work if there are no audio files in the template?
-The Browser Multi-Track DAW Studio renders the full four-bar loop through an OfflineAudioContext, then encodes the result as 16-bit stereo PCM in a WAV file. Every instrument is synthesized procedurally, so the export contains the same parts you hear in the browser, including the mixer EQ, reverb and delay settings, with no samples or server involved.
+### Does the Browser Multi-Track DAW Studio need audio samples or any external files?
+No. Every sound in the Browser Multi-Track DAW Studio is synthesized procedurally with Web Audio, so there are no sample packs, no audio downloads and no external APIs. The six tracks are an 8-voice drum kit, analog saw and sub bass, a detuned poly pad, a two-operator FM bell lead, a pluck arpeggiator and a filtered chord and noise atmosphere, all generated live in the browser.
 
-### Can I save my session and load it again later in the Browser Multi-Track DAW Studio?
-Yes. The Browser Multi-Track DAW Studio saves the current session as JSON, including notes, track settings and synth patch values, and loads it back into the same project. It also writes a MIDI-event CSV or text notation dump for each session. The template keeps fifty steps of undo and redo and stores your work in the browser between visits.
+### How do I edit MIDI notes and velocities in the piano roll?
+The Browser Multi-Track DAW Studio piano roll lets you click to add a note, click or right-click to delete one, drag a note to move it, and drag its right edge to change its length. A keyboard rail auditions notes as you click, scale lock highlights the notes in your key, and the velocity lane below the grid lets you drag bars to set each note's gain. Snap runs from quarter to sixteenth notes.
 
-### How do I change the tempo, key and session name in the Browser Multi-Track DAW Studio template?
-Set DEFAULT_BPM, KEY_SIGNATURE and SESSION_NAME in the template variables, then update the matching headlines and labels in the content file. The Browser Multi-Track DAW Studio starts on the session and tempo you choose, and the piano roll highlights the scale rows for the key you set. BRAND controls the studio name shown across the transport bar and footer.
+### What can I change to make the DAW my own studio brand?
+The Browser Multi-Track DAW Studio template exposes four variables: BRAND sets the studio name, SESSION_NAME sets the project that loads first, DEFAULT_BPM sets the starting tempo, and KEY_SIGNATURE sets the scale highlighted in the piano roll. The prompt asks for all copy, labels and links to live in one content file, so renaming the studio does not mean editing components.
 
-### Can I use the Browser Multi-Track DAW Studio for a client project or a commercial music tool?
-Commercial and client use of the Browser Multi-Track DAW Studio needs a Pro membership. The template is a Pro template, so the brief, stack and variables are public while the full prompt and the demo source code come with Pro. Free template prompts and every DESIGN.md are licensed for personal, non-commercial use under CC BY-NC 4.0.
+### Can I use the Browser Multi-Track DAW Studio for a client project or a commercial release?
+Commercial and client use of the Browser Multi-Track DAW Studio requires Pro. The template's brief, stack and variables are public, while the full prompt and the demo source code come with Pro membership. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use only, so check which applies before shipping a paid product built from it.
 
 ### How do I build a browser Multi-Track DAW studio website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add browser-multi-track-daw-studio, replace [BRAND], [SESSION_NAME], [DEFAULT_BPM] and [KEY_SIGNATURE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

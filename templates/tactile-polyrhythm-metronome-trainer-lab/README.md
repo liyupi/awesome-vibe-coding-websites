@@ -56,27 +56,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A drum teacher: set BRAND to your studio name, DEFAULT_RATIO to the 3:2 hemiola, and use the speed ramp for weekly timing drills.
-- A piano accompanist: rename CHASSIS_CODE to your ensemble, keep 4:3 and 5:4 presets, and mute Layer B for single-line practice.
-- A music producer: set BRAND to your production alias, use the swing fader for groove feel, and save presets under your BRAND_SLUG.
-- A rhythm student: keep the default aluminum look, set TIMBRE_NOTE to your practice goal, and start with 5:3 at a slow dial setting.
+- A drum teacher's practice tool: set BRAND to your studio name, CHASSIS_CODE to your class line, and DEFAULT_RATIO to the first ratio you assign students.
+- A percussion shop or repair bench: rename BRAND to the workshop, set TIMBRE_NOTE to your bench label, and keep the step pads for testing feel.
+- A music school rhythm lab: set BRAND and BRAND_SLUG to the department, engrave CHASSIS_CODE with the room, and open on a simple 3:2 groove.
+- A composer's writing desk: name BRAND after your project, set DEFAULT_RATIO to the hemiola you are drafting, and use the swing fader for groove studies.
 
 ## FAQ
 
-### How do I change the polyrhythm ratio in the Tactile Polyrhythm Metronome Trainer Lab?
-The Tactile Polyrhythm Metronome Trainer Lab ships with presets for 3:2, 4:3, 5:4, 7:4, 5:3 and 6:5, and you can set any custom ratio from 2 to 12 beats against 2 to 12 beats for Layer A and Layer B. The starting groove is controlled by the DEFAULT_RATIO variable, which defaults to 3:2 Hemiola at 112 BPM, so set it to your own label before you publish.
+### How does the Tactile Polyrhythm Metronome Trainer Lab generate its sounds without audio files?
+The Tactile Polyrhythm Metronome Trainer Lab synthesizes all five percussion voices in code with the Web Audio API: woodblock, rimshot, brass bell, marimba and soft click. A lookahead scheduler books each hit slightly ahead of the audio clock while the concentric rings animate between hits, so the timing holds steady and no external audio files are loaded.
 
-### Does the metronome need audio files or a backend to make sound?
-No. The Tactile Polyrhythm Metronome Trainer Lab synthesizes every sound in code with the Web Audio API, including woodblock, rimshot, brass bell, marimba and soft click timbres, so there are no external MP3s and no server. A lookahead scheduler schedules notes 100ms ahead on a 25ms interval while the rings animate, which keeps the pulse steady even when the browser is busy.
+### Which polyrhythm ratios can I practice with, and can I set my own?
+The Tactile Polyrhythm Metronome Trainer Lab ships with presets for 3:2, 4:3, 5:4, 7:4, 5:3 and 6:5, and also accepts any custom ratio where Layer A and Layer B each run from 2 to 12 beats. The initial groove comes from the DEFAULT_RATIO variable, so you can set the ratio the instrument opens on.
 
-### Can I use the Tactile Polyrhythm Metronome Trainer Lab for my own students or a music school?
-The Tactile Polyrhythm Metronome Trainer Lab is a Pro template, so commercial and client use needs Pro access, while free templates and every DESIGN.md are licensed for personal, non-commercial use. For a music school or teaching studio you can set BRAND and CHASSIS_CODE to your name, write a TIMBRE_NOTE badge that matches your method, and share the single-page trainer with students.
+### Can I change the tempo, accent pattern and swing while the metronome is running?
+Yes. The Tactile Polyrhythm Metronome Trainer Lab has a rotary brushed-aluminum BPM dial covering 40 to 240 BPM, a Tap Tempo pad for setting tempo by hand, clickable step pads that cycle each beat of Layer A and Layer B between accent, normal and mute, and a groove swing fader. The Practice Speed-Ramp Trainer raises the tempo automatically over a session.
 
-### How do Tap Tempo, the BPM dial and the speed ramp work together?
-The rotary brushed-aluminum dial sets tempo from 40 to 240 BPM, and the Tap Tempo pad lets you tap a tempo instead of turning the dial. The Practice Speed-Ramp Trainer raises the tempo automatically over a practice session, and the swing fader shifts the groove feel. Per-beat step pads for Layer A and Layer B let you mark each beat as accent, normal or mute.
+### Is the Tactile Polyrhythm Metronome Trainer Lab suitable for drummers and rhythm students?
+The Tactile Polyrhythm Metronome Trainer Lab is built for drummers, pianists, composers, producers and rhythm students who want to work on independence between two pulse layers. The dual concentric rings show where the two beat counts line up, the step pads let you shape accents per layer, and the speed ramp pushes tempo gradually during a practice session.
 
-### What should I change first in the Tactile Polyrhythm Metronome Trainer Lab template?
-Start with the variables: set BRAND to your instrument name, BRAND_SLUG to a lowercase preset key used for saved presets in the browser, CHASSIS_CODE to the engraved faceplate line, DEFAULT_RATIO to the groove you want open on load, and TIMBRE_NOTE to your engine status badge. Then rewrite the headlines and labels in the content file so the copy matches your brand rather than the default ChronoPulse unit.
+### What do I need to change to rebrand the metronome for my own music studio or teaching practice?
+Set BRAND to your instrument or studio name, BRAND_SLUG to a lowercase key used for stored presets, CHASSIS_CODE to the engraved faceplate line, TIMBRE_NOTE to the engine status badge and DEFAULT_RATIO to the groove the dial opens on. The copy is written for the default ChronoPulse M4 values, so rewrite headlines and labels to match your naming.
 
 ### How do I build a tactile polyrhythm metronome trainer lab website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add tactile-polyrhythm-metronome-trainer-lab, replace [BRAND], [BRAND_SLUG], [CHASSIS_CODE] and [DEFAULT_RATIO] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

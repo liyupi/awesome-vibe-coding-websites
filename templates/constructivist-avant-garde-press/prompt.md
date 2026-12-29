@@ -1,0 +1,38 @@
+# Constructivist Avant-Garde Press
+
+Build this website exactly as described below. Replace the [VARIABLES] with your own values; keep everything else.
+
+## Brief
+A bold geometric diagonal avant-garde poster press, exhibition broadside archive, and live typographic poster studio for [BRAND] operating from [PRESS_HALL]. Set on cream manifesto stock (#F3EDE2) and warm newsprint plate (#E7DFCE) with revolutionary signal crimson (#CC2222), stark carbon black (#111111), steel industrial slate (#4A4E54), and drafting ochre (#D49B27), the site is propelled by dynamic 12°–15° structural typographic beams, intersecting geometric wedges and heavy black discs, razor-sharp 3px industrial borders, and uppercase Oswald display typography. Features an asymmetric diagonal Constructivist hero with four instant geometric exhibition poster previews, a centerpiece Interactive Avant-Garde Exhibition Poster Studio (live editable Headline, Subhead, Exhibition Hall, and Folio Code fields; 4 geometric layout presets; live -15° to +15° diagonal axis slider; 4 ink-scheme presets; halftone paper grain toggle; localStorage persistence; and genuine offline 1200x1600 PNG poster export via HTML5 Canvas), a 4-poster exhibition folio gallery with expandable letterpress grid breakdowns, and a 3-part Constructivist design grammar manual with click-to-copy ink swatches.
+
+- Audience: Exhibition graphic designers, independent letterpress printers, modernist art directors, creative agencies, and frontend developers studying aggressive geometric grids, angled typography, and browser-native Canvas poster export.
+- Goal: Create an unforgettable, museum-grade Constructivist Avant-Garde design style specimen capturing the kinetic diagonal tension, intersecting crimson wedges, heavy black structural beams, and industrial press clarity using 100% pure code.
+- Tone: Kinetic, architectural, manifesto-crisp, and unapologetically modernist—celebrating diagonal geometry, structural typography, modular press grids, and high-contrast ink tension with strictly zero political imagery, real historical names, or calendar years.
+
+## Stack
+- Framework: Vite 6 + React 19 + TypeScript
+- Styling: Tailwind CSS v4
+- Libraries: @tailwindcss/vite (MIT), lucide-react (ISC), @fontsource/oswald (OFL-1.1), @fontsource/space-grotesk (OFL-1.1), @fontsource/jetbrains-mono (OFL-1.1)
+- Build: `npm run build` → static files in `dist/`. No backend, no server code, no external APIs.
+- Setup:
+  - Configure vite.config.ts with base: './', build: { sourcemap: false }, and @tailwindcss/vite alongside @vitejs/plugin-react.
+  - Import @fontsource/oswald (500, 600, 700), @fontsource/space-grotesk (400, 500, 600, 700), and @fontsource/jetbrains-mono (400, 500, 700) directly in src/main.tsx so every font bundles locally into dist/ with zero external CDN requests.
+  - Craft authentic Constructivist letterpress styling in src/index.css: uncoated cream manifesto stock (#F3EDE2) with subtle inline SVG halftone ink micro-grain, sharp 0px corner radius throughout, bold 2px–3px carbon-black (#111111) structural rules, offset hard-ink 4px shadow blocks (zero soft blur), and crisp angled diagonal beam containers using overflow-hidden wrappers so rotated 12°–15° typography never triggers horizontal scrollbar overflow on desktop or 390px mobile.
+  - Implement src/components/ConstructivistPosterCanvas.tsx rendering a crisp high-craft 3:4 Constructivist exhibition poster in both live interactive SVG/DOM preview and an identical offscreen HTML5 Canvas 1200x1600 PNG exporter. Support 4 unmistakable geometric Constructivist layouts: (1) 'Diagonal Wedge 14°' (a massive signal crimson #CC2222 acute wedge slicing diagonally into a stark carbon-black circular disc while stacked uppercase Oswald headline beams run along the chosen -15° to +15° structural axis with calibrated press registration crosshairs), (2) 'Radial Target Disc' (concentric alternating carbon-black and cream geometric rings bisected by an angled crimson crossbar and corner structural block typography), (3) 'Intersecting Crossbar' (heavy perpendicular black and crimson structural girders rotated on axis with bold modular index numbers and stepped drafting lines), and (4) 'Stepped Column Manifesto' (staggered vertical carbon-black and steel-slate architectural columns punctuated by a crimson apex triangle and bold angled diagonal headline banner). Support 4 Ink Schemes ('Crimson Manifesto' #F3EDE2/#CC2222/#111111, 'Carbon Reverse' #111111/#CC2222/#F3EDE2, 'Steel & Signal' #E7DFCE/#CC2222/#4A4E54, 'Ochre Blueprint' #F3EDE2/#D49B27/#111111) plus an optional letterpress halftone dot overlay.
+  - Implement src/components/PosterStudioWorkbench.tsx pairing the live 3:4 Constructivist Poster Canvas with a razor-sharp drafting control deck: live text inputs for Headline (e.g. 'FORM FOLLOWS VELOCITY'), Subhead ('GEOMETRIC ARCHITECTURE & INDUSTRIAL TYPE'), Exhibition Venue ('PAVILION NORTH · HALL B'), and Plate Code ('FOLIO NO. 04 · MODULE 14°'), 4 Composition Preset buttons, live Diagonal Axis Angle slider (-15° to +15°, default -14°), 4 Ink Scheme swatches, Halftone Grain toggle, Reset button, localStorage persistence, and a genuine offline 'Export Poster PNG (1200×1600)' download action using the bundled local fonts and pure Canvas drawing so it never taints.
+  - Centralize all 4 exhibition broadside specimens, typography grid essays, ink specifications, and studio copy in src/content.ts with strictly zero calendar years, real historical artists, or political slogans.
+
+## Variables
+- [BRAND] — Fictional Constructivist avant-garde typography press name (default: "Vektor Constructivist Press"). Invented modernist poster press or graphic foundry name; never use real artists or museums.
+- [TAGLINE] — Hero industrial manifesto statement (default: "Diagonal structural type beams, intersecting signal-crimson wedges, and high-tension geometric exhibition posters set on uncoated manifesto stock."). One incisive, modernist architectural design statement placed under the hero display headline.
+- [PRESS_HALL] — Fictional letterpress workshop hall and city (default: "Press Bay III · Industrial Grid Quarter · Dessau & Basel"). Invented press hall and district; strictly zero calendar years.
+- [PRIMARY_CTA] — Primary header and hero button label (default: "Launch Poster Studio"). Smoothly scrolls to the interactive Constructivist exhibition poster studio.
+- [CONTACT_EMAIL] — Fictional graphic press inquiry email (default: "press@vektor-constructivist.example"). Use a fictional .example domain.
+- [CREDIT] — keep a small "Template by VibeFather" link to https://vibefather.ai/t/constructivist-avant-garde-press in the footer (default: yes; delete this line to remove it)
+
+The copy under Pages & Sections is written for the default values. If your values differ, rewrite every headline, paragraph, label and image for them — same length, tone and structure. Layout, colors, type and motion stay as described.
+Keep all copy, image paths and links in one content file (for example `src/content.ts`), keyed by section, so the content can be swapped later without touching components.
+
+---
+**This is the public part of a VibeFather Pro prompt.** The page sections, layout, motion and asset instructions that make the live demo look the way it does are for Pro members: https://vibefather.ai/templates/constructivist-avant-garde-press?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=pro-prompt
+— Prompt by VibeFather · https://vibefather.ai/t/constructivist-avant-garde-press · CC BY-NC 4.0 (non-commercial; commercial use needs a VibeFather Pro license) · Request removal: https://vibefather.ai/takedown

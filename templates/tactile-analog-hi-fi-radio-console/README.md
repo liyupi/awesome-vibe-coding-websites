@@ -54,27 +54,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A boutique synth maker: set BRAND to your workshop, MODEL_CODE to your product line, and rename the five ambient stations after your own sound presets.
-- A podcast studio: swap the station program notes for episode moods and use the Sleep Timer button as a listening-session control for visitors.
-- A design portfolio: set EDITION_LINE to your discipline and treat the radio console as the centerpiece landing object above your project links.
-- A focus-app landing page: rename the ambient channels after work modes and point the Power cue at your app signup instead of a tuning prompt.
+- An independent audio studio: set [BRAND] and [MODEL_CODE] to your label, and rename the five stations after your own releases or mixes.
+- A design portfolio for a creative developer: keep the radio console as the centerpiece and rewrite the station program notes to describe selected projects.
+- A focus or ambient listening app landing page: set [EDITION_LINE] to your product name and point the Power cue at your signup or download.
+- An industrial design showcase: set [BRAND] to your practice and change the chassis colors to match your own hardware palette.
 
 ## FAQ
 
-### How does the Tactile Analog Hi-Fi Radio Console make sound without any audio files?
-The Tactile Analog Hi-Fi Radio Console synthesizes every station live in the browser with the Web Audio API. Five ambient channels sit along the 88.0–108.0 MHz dial, from Lo-Fi Warm Chords to Shortwave Observatory, and each is generated from oscillators, filters and noise rather than loaded from an MP3. Tuning between stations blends in band-pass radio static, and the AnalyserNode drives the VU needles and oscilloscope.
+### How do I change the brand name and model code on the Tactile Analog Hi-Fi Radio Console?
+The Tactile Analog Hi-Fi Radio Console template takes three variables: [BRAND] for the audio atelier name, [MODEL_CODE] for the engraved chassis stamp and [EDITION_LINE] for the small face-plate caption. The defaults are Klangwerk, T-64 and HIGH FIDELITY RECEIVER. Set your own values in the content file, then rewrite the headlines, station labels and program notes to match, keeping the same length and tone.
 
-### What can I change with the BRAND, MODEL_CODE and EDITION_LINE variables?
-The Tactile Analog Hi-Fi Radio Console uses three variables. BRAND sets the industrial audio atelier name engraved on the chassis, MODEL_CODE is the hardware receiver model stamp such as T-64, and EDITION_LINE is the small face-plate caption like HIGH FIDELITY RECEIVER. Change all three in the content file and rewrite the headlines, labels and program notes so the copy matches your brand.
+### Does the radio console need audio files or an API to play the ambient stations?
+The Tactile Analog Hi-Fi Radio Console template plays all five ambient channels purely in code with the Web Audio API, with zero external audio files and no backend or external APIs. The stations sit along the 88.0 to 108.0 MHz dial, and the static between them is synthesized too. Sound starts only after a visitor presses the tactile Power button or picks a station preset.
 
-### Can I use the Tactile Analog Hi-Fi Radio Console for a client project or commercial site?
-Commercial and client use of the Tactile Analog Hi-Fi Radio Console needs a Pro membership, because the template is a Pro template. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use under CC BY-NC 4.0. Pro members see the full prompt and get the demo source code, which is the practical route for adapting the radio console for a paying client.
+### What does the dial actually do when I drag the FM tuning wheel?
+Dragging the rotary FM tuning wheel on the Tactile Analog Hi-Fi Radio Console sweeps a weighted-inertia dial across the 88.0 to 108.0 MHz scale, passing through five synthesized ambient stations and realistic inter-station static between them. The twin amber VU needles and the live oscilloscope respond to the signal, and the three-band rotary EQ knobs plus Master Volume shape the output.
 
-### What are the spring-loaded buttons and rotary knobs on the radio console for?
-The Tactile Analog Hi-Fi Radio Console includes spring-detent mechanical push buttons for Power, Vinyl Crackle, Tape Warmth, Stereo Wide and Sleep Timer, plus draggable machined knobs for Bass, Mid, Treble and Master Volume. The buttons toggle the analog character and the power state, while the knobs feed a real three-band BiquadFilter EQ and the master gain. A weighted rotary wheel sweeps the FM dial.
+### Can I use the Tactile Analog Hi-Fi Radio Console template for a client project?
+The Tactile Analog Hi-Fi Radio Console template is a Pro template. Its brief, stack and variables are public, while the full prompt and the demo source code come with Pro membership. Commercial and client use needs Pro, since free prompts and DESIGN.md files are licensed for personal, non-commercial use. The site is built as static files, so you can host it anywhere.
 
-### What should I change first after adding the Tactile Analog Hi-Fi Radio Console to my site?
-Start with the three variables in the content file: set BRAND to your atelier or studio name, MODEL_CODE to your model stamp and EDITION_LINE to your face-plate caption. Then rewrite the station names and program notes for the five ambient channels so they match your tone. Check the standby cue and the amber backlight still read well, and confirm the console fits at 390x844 mobile width.
+### What should I change first to make the radio console fit a portfolio or studio site?
+Start with the three variables on the Tactile Analog Hi-Fi Radio Console template: set [BRAND] to your studio, [MODEL_CODE] to your own model designation and [EDITION_LINE] to a short descriptor. Then rewrite the station names and program notes so the five channels describe your work, and adjust the chassis colors if warm ceramic off-white does not match your palette.
 
 ### How do I build a tactile analog Hi-Fi radio console website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add tactile-analog-hi-fi-radio-console, replace [BRAND], [MODEL_CODE] and [EDITION_LINE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

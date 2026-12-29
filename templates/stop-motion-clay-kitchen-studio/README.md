@@ -50,27 +50,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- An independent animation studio: set [STUDIO_NAME] to your label, [SHORT_TITLE] to your current short, and [AUDIO_LABEL] to your own foley credits.
-- A food brand launching a ramen or dumpling range: swap the clay chef's pot for your hero dish and rename the three palettes after your packaging colors.
-- A motion design portfolio: keep the 12fps Claymation badge as the default and export a WebM short as the reel piece on your contact page.
-- A creative coding teacher: use the 12fps, 24fps and 60fps toggle to demonstrate frame cadence, and the director timeline to explain camera shots.
+- A stop-motion animation studio: set [STUDIO_NAME] to your label, [SHORT_TITLE] to your latest short, and swap the marimba label for your film's sound credit.
+- A ramen shop or izakaya: use the Matcha Tea House or Midnight Lantern Izakaya palette, retitle the set after your signature bowl, and point the export at your menu.
+- A food photographer or prop stylist: keep the 2x PNG still export as your hero image and replace the studio name with your portfolio name.
+- An indie game artist: use the 12fps cadence toggle as a look-dev demo, retitle the diorama for your game world, and link the WebM short from your press kit.
 
 ## FAQ
 
-### What can visitors actually do on the Stop-Motion Clay Kitchen Studio page?
-Visitors explore a Three.js miniature ramen kitchen sculpted from matte clay, toggle between 12fps Claymation, 24fps Cinema and 60fps Silky Smooth, switch three set palettes, scrub an eighteen-second director timeline across four camera shots, orbit the set when paused, and export a WebM short or a 2x PNG still. The clay chef stirs and chops while clay-puff steam rises from the pot.
+### How do I add my own studio name and film title to the Stop-Motion Clay Kitchen Studio?
+The Stop-Motion Clay Kitchen Studio prompt opens with four variables you set before generating: [STUDIO_NAME] for your clay studio name (default ClayFrame), [SHORT_TITLE] for the miniature set title, [CADENCE_LABEL] for the frame-rate badge, and [AUDIO_LABEL] for the soundscape label. Change those four values and the prompt tells the agent to rewrite every headline, paragraph and label to match, keeping the layout, colors and motion the same.
 
-### How does the 12fps stop-motion toggle change the animation?
-The 12fps Claymation mode quantizes the animation clock and adds micro-jitter to the clay steam and the chef's pose, so the scene plays like true frame-by-frame stop-motion. Switching to 24fps Cinema or 60fps Silky Smooth restores smooth motion on the same diorama. The cadence badge in the interface shows which mode is active.
+### Can I export a short film or a still image from the Stop-Motion Clay Kitchen Studio?
+Yes. The Stop-Motion Clay Kitchen Studio exports a playable WebM short that captures both the clay animation and the procedural marimba and kitchen foley audio, plus a 2x PNG still of the miniature set. The export runs in the browser with no backend, so visitors can download a clip of the clay chef tending the ramen pot without any server or external API.
 
-### Can I export a short film or a still from the clay diorama?
-The Stop-Motion Clay Kitchen Studio template includes an export modal that records the animated scene plus the procedural marimba and kitchen foley into a playable WebM file using the browser's MediaRecorder, and it also saves a 2x resolution PNG of the miniature set. Both exports run offline in the browser with no backend.
+### What does the 12fps claymation toggle actually change in the clay kitchen diorama?
+The cadence switch on the Stop-Motion Clay Kitchen Studio quantizes the animation clock so motion steps at 12 frames per second, and it also adds slight hand-moved pose imperfections and micro-jitter to the rising clay-puff steam. Switching to 24fps or 60fps plays the same cooking sequence smoothly, which makes the difference between frame-by-frame stop-motion and smooth cinema immediately visible.
 
-### What are the three set palettes and what changes between them?
-The three culinary palettes are Warm Terracotta Bistro, Matcha Tea House and Midnight Lantern Izakaya. Each one shifts the lantern glow, clay glazes, tiled backdrop and studio key lighting across the whole diorama. The Steam and Lantern sliders in the Set Inspector stay available in every palette so you can tune the atmosphere.
+### Can I use the Stop-Motion Clay Kitchen Studio for a client project or commercial portfolio?
+The Stop-Motion Clay Kitchen Studio is a Pro template. Its brief, stack and variables are public, the full prompt and the demo source code come with Pro membership, and Pro covers commercial and client use. Free templates on VibeFather are limited to personal, non-commercial use, so a studio site built from this template for paying clients needs Pro.
 
-### Can I use the Stop-Motion Clay Kitchen Studio for a client project?
-Commercial and client use of the Stop-Motion Clay Kitchen Studio template requires Pro. Pro members see the full prompt and get the demo source code, while the brief, stack and variables are public. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use only.
+### How do I turn the clay kitchen diorama into a site for my own animation studio?
+Set [STUDIO_NAME] to your studio and [SHORT_TITLE] to your current film, then rewrite the copy in the content file for your own reel and services. The Stop-Motion Clay Kitchen Studio keeps the Three.js clay set, the three lighting palettes, the eighteen-second director timeline and the WebM export, so you can present a new miniature set each time by changing the title, labels and palette.
 
 ### How do I build a Stop-Motion clay kitchen studio website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add stop-motion-clay-kitchen-studio, replace [STUDIO_NAME], [SHORT_TITLE], [CADENCE_LABEL] and [AUDIO_LABEL] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.

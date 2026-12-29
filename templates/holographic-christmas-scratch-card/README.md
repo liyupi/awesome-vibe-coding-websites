@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A boutique jewellery brand: set MINT_NAME to your studio and swap the three prizes for a pendant, a private fitting and a bespoke commission, then seal the link for a top client.
-- A couple planning a date-night reveal: use RECIPIENT_NAME and SENDER_NAME for each other, and write three promise prizes under the foil instead of physical gifts.
-- A hotel or spa running a holiday giveaway: set GRAND_PRIZE to a weekend stay and use the 24K Gold Bullion edition to match a warm, premium brand palette.
-- A family sending cards to relatives: keep the Prismatic Aurora Holo edition, name each recipient, and put small shared experiences under the three medallions.
+- A couple's anniversary: set RECIPIENT_NAME and SENDER_NAME to your names, swap the three medallions for date-night promises and a trip under GRAND_PRIZE, and send the sealed link.
+- A boutique brand's holiday campaign: set MINT_NAME to your label, put discount codes or product prizes behind the medallions, and export the 2x PNG for social posts.
+- A family gift exchange: rename the medallions to chores, treats and a shared outing, pick the Ruby Velvet Foil edition, and export the reveal video to share in a group chat.
+- A creator's subscriber perk: set GRAND_PRIZE to a private download or session, seal the un-scratched link, and post the Arctic Platinum card as the announcement image.
 
 ## FAQ
 
-### How do I change the three hidden gifts on the Holographic Christmas Scratch Card?
-The Holographic Christmas Scratch Card template uses four variables: MINT_NAME, RECIPIENT_NAME, SENDER_NAME and GRAND_PRIZE. GRAND_PRIZE sets the third medallion, the Grand Surprise. The first two prizes, Cozy Treat and Shared Adventure, are written in the content file, so edit those entries there and keep the same tone and length. The Gift Creator Mode inside the site also lets you author all three prizes, their subtitles and a personal closing note before sealing.
+### How do I send someone a scratch-off Christmas card with a link instead of a file?
+The Holographic Christmas Scratch Card template includes a Gift Creator mode where you enter all three hidden prizes, the recipient name, the sender name and a closing note, then click Seal & Copy Un-Scratched Link. The link carries your card settings in a #gift= fragment, so your recipient opens a pristine sealed card and scratches it themselves. Shared links always load un-scratched.
 
-### Can I share a sealed scratch card so the recipient scratches it themselves?
-Yes. The Holographic Christmas Scratch Card template includes a Seal & Copy Un-Scratched Link button that encodes the card into a #gift= link. Anyone who opens that link sees a pristine sealed card with all three medallions intact, ready to scratch with the brass coin. The card store defaults shared links to the un-scratched state, so your recipient gets the full reveal moment rather than a card you already uncovered.
+### Can I export the scratch card as an image or a video to post?
+The Holographic Christmas Scratch Card template exports a 2x collector card PNG in either the sealed or fully revealed state, plus an animated scratch-reveal .webm video. The export modal sits alongside the card, so you can capture the foil edition and prizes you have set before sending or posting the card.
 
-### What are the five foil editions and how do I switch between them?
-The Holographic Christmas Scratch Card template ships with Prismatic Aurora Holo, 24K Gold Bullion, Ruby Velvet Foil, Arctic Platinum and Emerald Starburst. The edition switcher changes the card foil shader, the medallion alloy texture and the velvet tray lighting together, so each edition reads as a different physical card. The site opens on Prismatic Aurora Holo. Pick the edition you want before sealing the link, since the shared card keeps your choice.
+### How many foil editions can I switch between, and what changes with each one?
+The Holographic Christmas Scratch Card template ships five foil editions: Prismatic Aurora Holo, 24K Gold Bullion, Ruby Velvet Foil, Arctic Platinum and Emerald Starburst. Switching an edition changes the card's foil sheen, the medallion alloy texture and the velvet tray lighting together, so the whole presentation shifts rather than just the card colour.
 
-### How does the brass coin scratch effect and the sound work?
-Dragging the milled brass coin across a medallion erodes a brushed-foil canvas texture and tracks the uncovered percentage for each of the three gifts. A gift reveals itself at 62 percent uncovered, with a starburst and a golden check badge. Web Audio plays velocity-sensitive scratch grit, a coin clink and a harp fanfare on each reveal, plus a finale chord when all three are open. A Reveal Remaining button covers keyboard and accessibility needs.
+### What happens when someone scratches a medallion, and is there a way to reveal it without dragging?
+Dragging the brass coin erodes the Canvas foil and tracks uncovered percentage per medallion. At 62% uncovered the medallion pops open with a starburst confetti shower, a golden check badge and a harp fanfare, and a grand finale chord plays once all three are open. A Reveal Remaining button uncovers any medallion without scratching.
 
-### Can I export the scratch card as an image or video?
-The Holographic Christmas Scratch Card template exports a 2x high-DPI Collector Card PNG in both sealed and revealed states, plus an animated Scratch-Reveal WebM video. That suits sending a card by message, posting the reveal, or keeping a record of the gifts. Open the export modal, choose the state you want, and the file downloads from the browser. Everything runs client-side in the static build, with no backend or external API involved.
+### Can I change the three hidden gifts and the names on the card?
+The Holographic Christmas Scratch Card template exposes four variables: MINT_NAME for the card house title, RECIPIENT_NAME embossed across the card, SENDER_NAME for the signature and GRAND_PRIZE for the third medallion. The first two medallions, subtitles and closing note are edited in Gift Creator mode, and all copy lives in one content file for swapping.
 
 ### How do I build a holographic christmas scratch card website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add holographic-christmas-scratch-card, replace [MINT_NAME], [RECIPIENT_NAME], [SENDER_NAME] and [GRAND_PRIZE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

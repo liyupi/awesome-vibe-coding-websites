@@ -63,27 +63,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- An independent architecture press: set BRAND to your imprint, SEASON_LIST to your next catalog and PRINT_CRAFT to your actual binding and paper before sending it to museum bookshop buyers.
-- A photography or art-book imprint: keep the binding visualizer, swap the monograph spotlight cards for your own titles and rewrite DIST_BADGE for your distributor reach.
-- A museum bookstore buyer pitching a co-edition: replace the pre-order modeler inputs with your co-publishing print run and use the presenter notes to walk through spine and weight specs.
-- A design studio commissioning a monograph: set BRAND to your studio, keep the print-run modeler to show unit costs and use the grid view to move between spreads during the meeting.
+- An independent art-book press: set BRAND to your imprint, rewrite SEASON_LIST for your list, and swap the monograph spotlight cards for your own titles.
+- A museum bookstore partnership pitch: keep the binding visualizer, set DIST_BADGE to your bookshop reach, and replace the print-run modeler with your wholesale terms.
+- An architectural studio commissioning a monograph: set BRAND to the studio, PRINT_CRAFT to your chosen binding and paper, and edit the economics slide for your edition size.
+- A collector edition pre-order campaign: set SEASON_LIST to the edition name, adjust the page count and gsm ranges in the modeler, and link the pre-order action to your list.
 
 ## FAQ
 
-### What can I change on the Architecture Book Publisher Deck without touching the layout?
-The Architecture Book Publisher Deck is driven by five variables: BRAND, BRAND_SLUG, DIST_BADGE, PRINT_CRAFT and SEASON_LIST. Set BRAND to your press name and BRAND_SLUG to the handle used in the trade catalog contact email, then rewrite PRINT_CRAFT for your own binding and paper, DIST_BADGE for your bookshop reach, and SEASON_LIST for your catalog title. Keep the copy in one content file so it swaps without editing components.
+### How does the Architecture Book Publisher Deck calculate spine width and book weight?
+The Architecture Book Publisher Deck includes an interactive binding and paper spec visualizer on slide four. You choose a binding style (exposed Smyth-sewn, quarter-cloth hardcover or Japanese stab binding), then set page count between 160 and 480 pp and paper stock between 115 and 170 gsm. The visualizer updates spine width in millimeters, book weight in grams and lay-flat angle for the current combination.
 
-### How does the binding and paper GSM visualizer calculate spine width and book weight?
-The visualizer on slide four of the Architecture Book Publisher Deck lets you toggle Exposed Smyth-Sewn, Quarter-Cloth Hardcover or Japanese Stab Binding, then slide Page Count between 160 and 480 pp and Paper Stock between 115 and 170 gsm. It draws the binding in SVG and reports Spine Width in millimetres, Book Weight in grams and a Lay-Flat Angle, so buyers can see the physical difference between two specifications before you quote them.
+### Can I use the Architecture Book Publisher Deck for a client's book catalog or pitch?
+The Architecture Book Publisher Deck is a Pro template, so using it for client work or any commercial project requires Pro membership. Pro members get the full prompt and the demo source code. Free prompts and DESIGN.md files on VibeFather are licensed for personal, non-commercial use only, so a paid catalog project needs Pro.
 
-### Can I use the print-run modeler to price collector pre-orders for my own press?
-Yes. The Print-Run Economics and Collector Edition Pre-Order Modeler on the Architecture Book Publisher Deck is live in the browser, so you can enter your own print run and edition figures and read the margin it returns. It is a static site with no backend, so treat the output as a planning estimate rather than a live quote, and check your press's actual unit costs before publishing a price.
+### What can I change in the Architecture Book Publisher Deck without rewriting the layout?
+The Architecture Book Publisher Deck exposes five variables: BRAND for the press name, BRAND_SLUG for the contact email handle, SEASON_LIST for the catalog edition title, PRINT_CRAFT for the cover craft subtitle, and DIST_BADGE for the distribution credential pill. Setting those values in the content file updates the slides while layout, colors, type and motion stay as designed.
 
-### How do I present the Architecture Book Publisher Deck in a meeting or on a screen?
-The Architecture Book Publisher Deck runs as a 16:9 stage with keyboard navigation: arrow keys and Space move between slides, G opens the slide overview grid and N shows presenter notes. Open it in a browser, press G to jump to the slide a buyer asks about, and use the notes view while you talk. The deck holds ten slides and stacks vertically on a narrow phone screen.
+### How do I present the Architecture Book Publisher Deck on a projector or in a meeting?
+The Architecture Book Publisher Deck is a single 16:9 page built to hold a 1440x900 desktop viewport without overflow. Left and right arrows plus Space move between slides, Home and End jump to the first and last slide, G opens the slide overview grid and N shows presenter notes. On a 390x844 phone layout the slides stack vertically instead.
 
-### Who is the Architecture Book Publisher Deck built for, and can I use it with clients?
-The Architecture Book Publisher Deck suits independent architecture book publishers, art-press imprints and museum bookstore partnerships presenting a seasonal catalog to buyers and studios commissioning monographs. The template is a Pro template: the brief, stack and variables are public, while the full prompt and demo source code come with Pro membership, which is what commercial and client work requires.
+### How do I add a pre-order form or studio contact to the Architecture Book Publisher Deck?
+The Architecture Book Publisher Deck ships with a print-run economics and collector edition pre-order modeler, plus a trade catalog contact email built from BRAND_SLUG. To collect real orders, point the pre-order action at your own form or mailing list endpoint and set BRAND_SLUG to your domain handle so the contact email reads correctly. There is no backend, so the form target is yours to supply.
 
 ### How do I build an architecture book publisher deck template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add architecture-book-publisher-deck, replace [BRAND], [BRAND_SLUG], [SEASON_LIST] and [PRINT_CRAFT] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

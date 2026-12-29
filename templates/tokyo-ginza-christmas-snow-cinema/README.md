@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A design studio's holiday card: set AVENUE_NAME to your street, put your studio name in BILLBOARD_GREETING and send the #gift= link to clients.
-- A couple's winter proposal: use SENDER_NAME and POSTCARD_NOTE for the message, switch to Sakura Winter Rose and export the postcard PNG.
-- A boutique hotel's seasonal promo: rename the avenue, set the billboard to your winter offer and export the 20-second WebM for social.
-- A creative director's portfolio piece: keep the default Champagne Gold look, try the Crosswalk Low Reflection camera and export a film still.
+- A boutique hotel's winter campaign: set AVENUE_NAME to your street, BILLBOARD_GREETING to your seasonal offer and share the #gift= link in your newsletter.
+- A personal holiday card for a friend: set SENDER_NAME and POSTCARD_NOTE, pick the Umbrella Stroll POV camera and export the postcard PNG to send.
+- A creative studio's year-end reel: keep the Champagne Gold palette, switch to the Ginza Aerial Crane camera and export the 20-second film for social.
+- A luxury retailer's launch teaser: rename the avenue after your flagship, put the product name on the billboard and use the Flagship Glass Dolly camera.
 
 ## FAQ
 
-### How do I personalize the glowing billboard and postcard in the Tokyo Ginza Christmas Snow Cinema template?
-The Tokyo Ginza Christmas Snow Cinema template exposes four variables: AVENUE_NAME sets the boulevard title, BILLBOARD_GREETING is the text rendered on the glowing architectural billboard, SENDER_NAME signs the postcard, and POSTCARD_NOTE is the keepsake message. You can also edit the billboard greeting, sender and note live in the controls and share the result through a #gift= link.
+### Can I put my own name and message on the glowing billboard and send it as a gift?
+Yes. The Tokyo Ginza Christmas Snow Cinema template has four variables: AVENUE_NAME for the boulevard title, BILLBOARD_GREETING for the glowing sign, SENDER_NAME for the postcard signature and POSTCARD_NOTE for the keepsake message. Change them in the drawer and the scene updates live, then copy the #gift= share link so the recipient opens the same boulevard with your greeting.
 
-### Can I send the Tokyo Ginza Christmas Snow Cinema as a personalized gift link?
-Yes. The Tokyo Ginza Christmas Snow Cinema template encodes your billboard greeting, sender name and postcard note into a shareable #gift= link, so whoever opens it sees the same glowing Ginza boulevard with your message on the billboard. Set your values in the gift drawer, copy the link and send it as a digital holiday card.
+### What can I export from the Tokyo Ginza Christmas Snow Cinema?
+The Tokyo Ginza Christmas Snow Cinema template exports two things from its export modal: a 20-second, 60fps cinema film as a .webm file rendered from the live Three.js scene, and a 2x editorial Tokyo postcard as a PNG carrying your SENDER_NAME and POSTCARD_NOTE. The film runs an automated director reel across the scene, so you get a finished clip without recording your screen.
 
-### What can I export from the Tokyo Ginza Christmas Snow Cinema template?
-The Tokyo Ginza Christmas Snow Cinema template exports a 20-second 60fps cinema film as a WebM file and a 2x editorial Tokyo postcard PNG. Both come from the live Three.js scene, so the camera angle, illumination palette and billboard text you have on screen are what land in the file.
+### Which camera angles and light palettes does the Tokyo Ginza Christmas Snow Cinema include?
+The Tokyo Ginza Christmas Snow Cinema template offers five cameras: Boulevard Champagne Hero, Umbrella Stroll POV, Crosswalk Low Reflection, Flagship Glass Dolly and Ginza Aerial Crane. Three illumination palettes switch the LED trees between Champagne Gold, Sakura Winter Rose and Sapphire Crystal, and you can adjust Snowfall, Bokeh Glow and Street Tempo from the dock.
 
-### What are the five camera angles in the Tokyo Ginza Christmas Snow Cinema template?
-The Tokyo Ginza Christmas Snow Cinema template ships five cinema cameras: Boulevard Champagne Hero looks down the symmetrical tunnel of lit trees, Umbrella Stroll POV walks the avenue, Crosswalk Low Reflection sits low on the glossy crossing, Flagship Glass Dolly tracks the boutique windows, and Ginza Aerial Crane rises above the street. An automated 20-second director reel moves through them.
+### Does the Tokyo Ginza Christmas Snow Cinema have sound, and what happens if WebGL is unavailable?
+The Tokyo Ginza Christmas Snow Cinema template generates procedural Japanese winter Rhodes piano chords, crystal bell chimes and a soft snow hush with the Web Audio API, so there are no audio files to host. When WebGL2 is not available the scene falls back to an illustrated Canvas2D Tokyo illumination, so the page still shows a boulevard instead of an empty frame.
 
-### How do I change the illumination color and snowfall in the Tokyo Ginza Christmas Snow Cinema template?
-The Tokyo Ginza Christmas Snow Cinema template switches the 1,800+ instanced tree LEDs across three palettes: Champagne Gold, Sakura Winter Rose and Sapphire Crystal. The same dock adjusts Snowfall, Bokeh Glow and Street Tempo, so you can thin the falling snow, soften the floating bokeh or slow the traffic and pedestrians before exporting.
+### How do I install the Tokyo Ginza Christmas Snow Cinema into my own project?
+Run npx vibefather add tokyo-ginza-christmas-snow-cinema to pull the template into your project, then edit the four variables in the content file so AVENUE_NAME, BILLBOARD_GREETING, SENDER_NAME and POSTCARD_NOTE read as your own. The build outputs static files with no backend or external APIs, so you can host the result on any static host. The full prompt and source code come with Pro.
 
 ### How do I build a tokyo ginza christmas snow cinema website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add tokyo-ginza-christmas-snow-cinema, replace [AVENUE_NAME], [BILLBOARD_GREETING], [SENDER_NAME] and [POSTCARD_NOTE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

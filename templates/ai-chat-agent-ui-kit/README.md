@@ -2,7 +2,7 @@
 
 > 10 production AI chat & agent UI components: streaming markdown, tool-call traces, reasoning stepper, diff approval card & TSX copy.
 
-<a href="https://vibefather.ai/templates/ai-chat-agent-ui-kit?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/ai-chat-agent-ui-kit/05cf6ca4-dfaa-4bc5-8a6e-df7136aa38ef/webp.7708300868.webp" width="100%" alt="AI Chat &amp; Agent UI Kit — 10 Interactive AI Chat &amp; Agent Interface Components built by Claude Opus 5.6"></a>
+<a href="https://vibefather.ai/templates/ai-chat-agent-ui-kit?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/ai-chat-agent-ui-kit/05cf6ca4-dfaa-4bc5-8a6e-df7136aa38ef/webp.fb14292ef7.webp" width="100%" alt="AI Chat &amp; Agent UI Kit — 10 Interactive AI Chat &amp; Agent Interface Components built by Claude Opus 5.6"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/ai-chat-agent-ui-kit?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
@@ -11,7 +11,7 @@ A complete showcase of 10 modern AI-native UI components engineered for LLM chat
 | | |
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
-| Site type | [UI Kit](../../types/ui-kit.md), [SaaS](../../types/saas.md) |
+| Site type | UI Kit, [SaaS](../../types/saas.md) |
 | Style | [Minimal](../../styles/minimal.md), [Dark](../../styles/dark.md), [Clean](../../styles/clean.md) |
 | Effects | Micro-interactions, Text Animation |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
@@ -49,27 +49,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A coding-agent startup: set the kit name to your product, swap the sample prompt for a real refactor request and keep the diff approval card as your hero.
-- An LLM observability team: rename the assistant, point the tool-call trace at your own pipeline steps and feature the token budget gauge as the main demo.
-- A research copilot: change the sample prompt to a literature question and lean on the citation hover cards and reasoning stepper to show sourcing.
-- A design-systems team: keep the studio layout, replace the 10 primitives with your own component set and publish the TSX copy drawer as your docs.
+- A coding agent product: set the agent name to your assistant, replace the sample prompt with a real refactor request and keep the tool-call trace and diff approval card as your core demo.
+- A research copilot: keep the citation hover cards and reasoning accordion, swap the inline chart for a source list and rename the composer to your search box.
+- An AI product launch page: use the studio bar and the streaming message bubble as hero proof, then link each card to a waitlist form for your own tool.
+- A design system team: set the kit name to your internal library, trim the category filter to the components you ship and reuse the copy TSX modal for your docs.
 
 ## FAQ
 
-### What components come with the AI Chat & Agent UI Kit template?
-The AI Chat & Agent UI Kit template ships with 10 interactive AI-native components: a token-streaming markdown message bubble, collapsible tool-call execution trace, chain-of-thought reasoning stepper, multi-modal prompt composer, inline citation hover cards, red and green code diff approval card, generative chart widget, branching conversation switcher, context-window token budget gauge and a voice-mode waveform trigger. Each card opens a modal with Copy TSX and Copy AI Prompt actions.
+### What are the 10 AI chat and agent UI components in the AI Chat & Agent UI Kit?
+The AI Chat & Agent UI Kit shows 10 interactive primitives: a token-streaming markdown message bubble, a collapsible tool-call execution trace, a chain-of-thought reasoning accordion, a multi-modal prompt composer with attachment pills, inline citation hover cards, a red and green code diff approval card, a generative inline chart card, a conversation branch switcher, a context-window token meter and a live voice input pill. Each card opens a copy modal for its TSX.
 
-### How do I copy the component code into my own React project?
-Every component card in the AI Chat & Agent UI Kit template has a Copy TSX button that puts clean React and Tailwind CSS code on your clipboard, with standard ESM imports and no external CDN links. Paste it into your own project, wire the streaming timer and state transitions to your backend, and restyle the hairline frames and status dots to match your product.
+### Can I copy the React and Tailwind code from the AI Chat & Agent UI Kit into my own app?
+Each of the 10 cards in the AI Chat & Agent UI Kit has a Copy TSX button that exports the component with clean imports, and a Copy AI Prompt button for pasting the component brief into a coding agent. The demo runs on Vite, React, TypeScript and Tailwind CSS, so the snippets drop into any React project using Tailwind.
 
-### Can I change the demo assistant name and sample prompt in the AI Chat & Agent UI Kit?
-Yes. The AI Chat & Agent UI Kit template is driven by four variables: the kit name (default AgentUI), the demo assistant name (default Lumen Agent), the sample user message (default "Refactor our caching middleware for edge nodes") and an optional footer credit. Change those values and rewrite the matching headlines and labels so the whole showcase reads as your own library.
+### How do I change the demo assistant name and sample prompt in the AI Chat & Agent UI Kit?
+The AI Chat & Agent UI Kit prompt exposes three variables: KIT_NAME, which defaults to AgentUI and sets the studio name; AGENT_NAME, which defaults to Lumen Agent and labels the chat bubbles; and SAMPLE_PROMPT, which defaults to a caching middleware refactor and fills the demo conversation. Give your agent a real name and a task your users would actually type, then have the agent rewrite every headline and label to match.
 
-### Does the AI Chat & Agent UI Kit need a backend or API keys to run?
-No. The AI Chat & Agent UI Kit template is a static build with no backend, no server code and no external API calls. Token streaming, tool-call traces, reasoning steps and voice transcription are simulated in the browser so you can inspect every state immediately. When you integrate it into a real product, replace the mock timers with your own model responses.
+### Is the AI Chat & Agent UI Kit a full chat app or a component showcase?
+The AI Chat & Agent UI Kit is a single-page studio that demonstrates 10 interface components, not a working chat backend. It has no server code and no external API calls; the streaming, tool traces and reasoning steps are simulated in the browser with a Replay All Streams button and a 1x, 2x or Instant speed selector. Use it to pick and adapt components, then wire your own model behind them.
 
-### Who is the AI Chat & Agent UI Kit template for, and can I use it for client work?
-The AI Chat & Agent UI Kit template is aimed at AI product founders, LLM app engineers and design engineers building copilots and coding agents. It is a Pro template: the brief, stack and variables are public, the full prompt and demo source code come with Pro membership, and Pro covers commercial and client projects.
+### Can I use the AI Chat & Agent UI Kit for a client project or commercial product?
+The AI Chat & Agent UI Kit is a Pro template, so commercial and client use is covered by Pro access. Pro members see the full prompt, the stack and the variables publicly, and the source code of the demo comes with Pro. Free templates on VibeFather are limited to personal, non-commercial use under CC BY-NC 4.0.
 
 ### How do I build an AI chat & agent UI kit website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add ai-chat-agent-ui-kit, replace [KIT_NAME], [AGENT_NAME] and [SAMPLE_PROMPT] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.

@@ -56,27 +56,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A neighborhood bakery counter: set BRAND and CITY, replace the drink list with breads and pastries, and keep the dietary filter chips for gluten-free and dairy-free items.
-- A mobile espresso cart: use STREET for the pitch location, trim the visit page hours to your trading days and point the order-ahead builder at a short pickup window.
-- A small-batch roastery: set BEAN_ORIGIN to your current lot, rewrite the bean story numbers and turn the retail beans section into your bag lineup.
-- A remote-worker cafe: keep the hours table and open-now indicator, and rewrite the getting-here notes to highlight outlets, seating and transit stops nearby.
+- An espresso bar in a walkable downtown: set BRAND, STREET and CITY, replace the signature drink cards with your espresso and pour-over lineup, and keep the order-ahead builder for morning commuters.
+- A neighborhood bakery counter: keep the menu page and dietary filters, swap the retail beans for bread and pastry boxes, and rewrite the bean story as your baking schedule.
+- A small roastery with a tasting room: set BEAN_ORIGIN and FOUNDED to your current lot and opening year, and use the retail section to list whole-bean bags with your roast days.
+- A remote-worker cafe: adjust the hours table to your weekday schedule and rewrite the FAQ to cover outlets, wifi and long-stay seating so regulars know what to expect.
 
 ## FAQ
 
 ### Is there a free coffee shop website template I can build with AI?
-Yes. The Coffee Shop Website template on VibeFather is free, with three pages: a home page, a filterable menu and a visit page with order-ahead pickup. Its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Commercial or client work needs Pro, which also unlocks the full prompt and the demo source code.
+Yes. The Coffee Shop Website template on VibeFather is free, and its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. It builds a three-page cafe site with a filterable menu, an illustrated block map and an order-ahead pickup builder. Commercial or client work needs Pro, which also includes the source code of the demos.
 
-### What does the order-ahead pickup form actually do, and does it send orders anywhere?
-The order-ahead pickup builder on the Coffee Shop Website template walks through drink, size, milk, extras, time slot and name, then shows a printed-ticket-style confirmation. Nothing is submitted: the draft and the ticket are stored in the browser with localStorage, so the site runs as static files. To take real orders you would connect the form to your own ordering or email service.
+### How do I add an order-ahead pickup form to a coffee shop site built with AI?
+The Coffee Shop Website template already ships one. The visit page has a three-step pickup builder where a customer picks a drink, size, milk, extras and a time slot, then gets a printed-ticket-style confirmation stored in the browser. Nothing is sent anywhere, so the site runs as static files; to receive real orders you would connect the confirmation to your own ordering or email service.
 
-### How do I change the menu prices, dietary filters and cup sizes in the coffee shop template?
-Every drink, pastry, retail bag, price and dietary badge lives in one content file, and the menu page reads from it. Each drink row shows 8, 12 and 16 oz prices with filter chips for dairy-free, gluten-free and decaf. Edit the content file to match your actual menu, and the filter chips and price columns update without touching the layout.
+### Can I change the cafe name, street and bean origin in the Coffee Shop Website template?
+Yes. The Coffee Shop Website template reads from five variables: CITY, BRAND, STREET, FOUNDED and BEAN_ORIGIN. Changing them updates the wordmark, page titles, address, the SVG block map labels, the house blend name and the roasting story. The default content follows an invented corner cafe in Portland, and the menu, map and pickup builder all read from the same content file.
 
-### Can I turn this coffee shop website template into a bakery or an espresso bar?
-Yes. The Coffee Shop Website template is built around small food counters, so a bakery, espresso bar or cafe works with the same structure. Set BRAND, CITY, STREET, FOUNDED and BEAN_ORIGIN, then rewrite the copy in one content file. The menu, illustrated block map labels and order builder all read from that file, so the sections stay consistent.
+### What does the Coffee Shop Website menu page include?
+The menu page lists every drink with 8, 12 and 16 oz prices, dietary badges and filter chips for dairy-free, gluten-free and decaf, plus a pastries section and retail bean bags. Category tabs separate the drinks, and each row has an order option that preselects that drink in the pickup builder on the visit page.
 
-### How do I add a coffee shop website example to my portfolio or show a client before building?
-Two live demos are published on the page: a corner cafe in Portland built with GLM-5.3 in ZCode, and an espresso bar in Austin built with DeepSeek V4.1 Flash in DeepSeek Harness. Both are full three-page builds from the same prompt. Use them to show a client the home page, menu and visit flow before you adapt the variables to their shop.
+### Does the Coffee Shop Website show whether the cafe is open right now?
+Yes. The visit page has an hours table with a live open-now indicator that reads your hours and the visitor's clock in the browser. The same page adds transit, bike and parking notes, a hand-drawn map of the block, the pickup builder and a plain-spoken FAQ. Update the hours in the content file and the indicator follows.
 
 ### How do I build a coffee shop website template with AI?
 Copy the prompt from this page or run npx vibefather add coffee-shop-website, replace [BRAND], [CITY], [STREET] and [BEAN_ORIGIN] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

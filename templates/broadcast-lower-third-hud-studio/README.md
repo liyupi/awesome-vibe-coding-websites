@@ -50,27 +50,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A YouTube channel: set the studio name to your channel, load your speaker name and title, and record the lower-third and end card as WebM clips for your editing timeline.
-- A live-stream producer: export the standalone HTML overlay, add it as a browser source, and use the ticker ribbon for chat highlights and the corner pill for your social handle.
-- A corporate webinar team: choose the Minimalist Documentary package, edit the chapter slate for agenda sections, and use the metric comparison card for key figures.
-- An esports caster: switch to the Esports Cyber HUD package, put player handles in the lower-third and team scores in the split metric card, then record over Chroma-Key Green.
+- A podcast video producer: set the studio name and package, then swap the speaker lower-third and ticker text for each guest and episode before recording a WebM clip.
+- A live-streaming channel: change the corner social handle and topic pill to your channel, pick the Esports Cyber HUD package and export the standalone HTML overlay as a browser source.
+- A corporate webinar team: use the Minimalist Documentary package, edit the chapter slate headings to your agenda sections and fire lower-thirds for each presenter live.
+- A financial news creator: choose the Financial Market Desk package and fill the split metric comparison card with the two figures your segment is covering.
 
 ## FAQ
 
-### How do I export a lower-third as a video clip or overlay file from an AI-built broadcast studio?
-The Broadcast Lower-Third HUD Studio records real WebM clips with the MediaRecorder API, switching the backdrop to Chroma-Key Green automatically when that mode is selected, so the file drops into Premiere, Resolve or Final Cut. It also saves a 2x transparent PNG snapshot and exports a standalone self-contained HTML overlay file you can add as a browser source in your streaming software. Everything runs offline in the browser.
+### What overlays can I fire in the Broadcast Lower-Third HUD Studio, and how do I trigger them?
+The Broadcast Lower-Third HUD Studio fires six animated overlays: Speaker Lower-Thirds, a Scrolling Ticker Ribbon, a Chapter Slate, a Split Metric Comparison Card, a Corner Social Handle and Topic Pill, and an End-Screen Next Episode and Subscribe Card. Click any switcher pad or press hotkeys 1–6 to bring one on air or retract it, or press Play Cue Show to run the automated cue sequence that demonstrates every overlay.
 
-### What overlays and graphics packages does the Broadcast Lower-Third HUD Studio include?
-The Broadcast Lower-Third HUD Studio includes six independently triggerable overlays: a speaker lower-third, a scrolling ticker ribbon, a chapter slate, a split metric comparison card, a corner social handle and topic pill, and an end-screen next episode card. All six restyle together across four packages: Swiss Editorial News, Minimalist Documentary, Esports Cyber HUD and Financial Market Desk, changing typography, accent bars, corner bevels and animation timing.
+### Can I export a chroma-key video or a browser overlay from the Broadcast Lower-Third HUD Studio?
+The Broadcast Lower-Third HUD Studio exports three formats. It records a WebM clip that switches to Chroma-Key Green automatically so you can key it in an editor, saves a 2x transparent PNG snapshot of the current overlay, and generates a single self-contained HTML file you can drop into a streaming browser source. All exports run offline in the browser with no upload and no account.
 
-### Can I preview a lower-third over green screen before exporting it?
-Yes. The Broadcast Lower-Third HUD Studio has four compositing preview modes: a simulated studio feed with architectural bokeh, Chroma-Key Green, Chroma-Key Blue and an Alpha Checkerboard for checking transparency. The green and blue modes show exactly what a keyer will see, and the checkerboard confirms the overlay has no unwanted background. You can also toggle Title Safe and Action Safe guides while you position text.
+### How do I change the speaker name, ticker text and brand color in the Broadcast Lower-Third HUD Studio?
+Use the Live Copy and Accent Customization panel in the Broadcast Lower-Third HUD Studio to edit the speaker name, speaker title, ticker text, chapter heading, social handle, brand color, overlay scale and safe-zone margins. Every overlay redraws from those values, so you can set your own names and colors before exporting the WebM clip or the standalone HTML overlay.
 
-### How do I change the speaker name, ticker text and brand color in the overlay studio?
-The Broadcast Lower-Third HUD Studio has a live copy and accent panel where you edit the speaker name, title, ticker text, chapter heading, social handle, brand color, scale and safe-zone margin guides. Changes apply to the overlays immediately, so you can check the result over the studio feed before recording. The template ships with four variables for the studio name, default package label, overlay count badge and export spec badge.
+### What are the four broadcast graphics packages, and does switching one restyle every overlay?
+The Broadcast Lower-Third HUD Studio ships four cohesive packages: Swiss Editorial News, Minimalist Documentary, Esports Cyber HUD and Financial Market Desk. Choosing a package changes typography layout, accent bars, corner bevels and animation timing across all six overlays at once, so the lower-thirds, ticker, chapter slate, metric card, social bug and end card stay visually consistent.
 
-### Can I use the Broadcast Lower-Third HUD Studio for client video work?
-Commercial and client use of the Broadcast Lower-Third HUD Studio needs Pro. The template is a Pro template, which shows its brief, stack and variables publicly and gives Pro members the full prompt plus the source code of the demos. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0, but client broadcast graphics fall under Pro.
+### Which preview backdrops can I check my lower-thirds against before exporting?
+The Broadcast Lower-Third HUD Studio previews overlays over four backdrops: a simulated studio feed with soft architectural bokeh, Chroma-Key Green, Chroma-Key Blue and an Alpha Checkerboard. Use the studio feed to judge how a lower-third reads on camera, the green or blue key for compositing, and the checkerboard to confirm transparency. A Title Safe and Action Safe guide toggle shows the margins broadcasters keep clear.
 
 ### How do I build a broadcast Lower-Third HUD studio website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add broadcast-lower-third-hud-studio, replace [STUDIO_NAME], [PACKAGE_NAME], [OVERLAY_COUNT] and [EXPORT_SPEC] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.

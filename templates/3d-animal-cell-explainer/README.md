@@ -12,7 +12,7 @@ A tactile, classroom-inspired biology explainer featuring a complete cutaway 3D 
 |---|---|
 | Category | [Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) |
 | Site type | [Interactive Explainer](../../types/explainer.md), Interactive Guide |
-| Style | Risograph, [Editorial](../../styles/editorial.md), Pastel |
+| Style | Risograph, [Editorial](../../styles/editorial.md), [Pastel](../../styles/pastel.md) |
 | Effects | 3D Model, Scroll Camera, Interactive Diagram |
 | Stack | Vite 6 + React 18 + TypeScript + Tailwind CSS 4 + three + lucide-react |
 | Pages | 1 |

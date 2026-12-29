@@ -54,27 +54,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A skyrunning race organizer: set BRAND to the event name, swap DEFAULT_COURSE for your race route and add aid station pins at each real checkpoint.
-- An ultra-running coach: use the flat threshold pace and fatigue drift inputs to build pacing plans for each athlete, then share the GAP split table before race day.
-- A mountain running club: replace the five fictional courses with your local trails and set DEFAULT_STATS to the club's signature loop distance and gain.
-- A trail gear brand: set BRAND to your label and use the fueling timer and offline log as a companion tool runners open before and during long mountain days.
+- For a mountain race organizer: set BRAND to your event, replace the fictional courses with your race's route, aid stations, and cutoff times, and publish the planner for entrants.
+- For a run club or coach: set DEFAULT_COURSE to a local training loop and DEFAULT_STATS to its distance and gain, then share GAP splits for group sessions.
+- For an ultra runner planning a personal race: load your own course profile and cutoff times, set your flat threshold pace, and use the fueling timer to rehearse intake.
+- For a trail gear or nutrition brand: set BRAND to your label and pair the fueling timer with product notes so runners can plan intake around your gels and drinks.
 
 ## FAQ
 
-### How does the Trail Running Elevation Pace App calculate Grade-Adjusted Pace splits?
-The Trail Running Elevation Pace App uses Minetti-style grade-adjusted pace equations to turn your flat threshold pace into realistic segment times. You enter your flat threshold pace in min/km or min/mi plus a late-race fatigue drift percentage, and the app computes GAP splits, arrival times and cutoff margins for each course. The elevation profile shades climb steepness: under 5% runnable, 5–12% climb, and above 12% power-hike.
+### How does the Trail Running Elevation Pace App calculate grade-adjusted pace?
+The Trail Running Elevation Pace App uses Minetti-style Grade-Adjusted Pace equations. You enter a flat threshold pace in min/km or min/mi plus a late-race fatigue drift percentage, and the app recalculates segment pace, cumulative elapsed time, vertical gain and loss, and cutoff margins for every course segment. The elevation profile shades each climb by steepness, so you can see where pace slows before you run.
 
-### What trail courses come preloaded in the Trail Running Elevation Pace App template?
-The Trail Running Elevation Pace App template ships with five fictional alpine courses: Granite Ridge 50K, Pine Valley Skyrace 28K, Glacier Pass Vertical K, Red Mesa Loop 35K and Coastal Bluff 21K. Granite Ridge 50K is the default course at 50.2 km with 2,480 m of gain. You can set DEFAULT_COURSE and DEFAULT_STATS to your own race so the app opens on your event.
+### Can I use the Trail Running Elevation Pace App offline on a mountain with no signal?
+Yes. The Trail Running Elevation Pace App is built as an offline PWA with no backend or external APIs, and completed runs are saved in localStorage. Once loaded, the elevation profile, GAP splits, aid-station cutoffs, and fueling timer keep working without a connection. Only the initial load needs a browser connection, so open it before you head to the trailhead.
 
-### Can I use the Trail Running Elevation Pace App template for a real race or running club?
-Commercial and client use of the Trail Running Elevation Pace App template requires Pro, which includes the full prompt and the demo source code. Free template prompts and every DESIGN.md are licensed for personal, non-commercial use only. A running club or race organizer with Pro can set BRAND to the event name, replace the fictional courses with real ones and adjust the fueling timer defaults.
+### Which trail courses come preloaded in the Trail Running Elevation Pace App?
+The Trail Running Elevation Pace App ships with five fictional alpine courses: Granite Ridge 50K, Pine Valley Skyrace 28K, Glacier Pass Vertical K, Red Mesa Loop 35K, and Coastal Bluff 21K. Granite Ridge 50K is the default course, showing 50.2 km and +2,480 m of gain. Each course has its own elevation profile, aid-station pins, and cutoff times you can scrub through.
 
-### How does the fueling timer and offline trail log work in the Trail Running Elevation Pace App?
-The Trail Running Elevation Pace App includes a carb and hydration fueling timer set to 60g/hr that counts down during your run. Completed mountain runs are saved offline in localStorage, so the journal stays on your phone without an account or server. The app is a static PWA built with Vite, React and Tailwind CSS, so it loads from any static host and keeps working without a backend.
+### How do I add my own race course to the Trail Running Elevation Pace App?
+The Trail Running Elevation Pace App uses three variables: BRAND, DEFAULT_COURSE, and DEFAULT_STATS. To plan a real race, ask your AI coding agent to replace the five fictional courses with your own route's distance, elevation gain, aid-station locations, and cutoff times, then update DEFAULT_COURSE and DEFAULT_STATS to match. The GAP engine and elevation profile then work from your route data.
 
-### What should I change first in the Trail Running Elevation Pace App template?
-Start with the three variables: set BRAND to your app or race name, DEFAULT_COURSE to the course you want loaded on the first screen, and DEFAULT_STATS to that course's distance and elevation gain. Then edit the elevation profile and aid station pins to match your route. The template keeps copy in one content file so headlines and labels can be swapped without touching components.
+### What does the carb and hydration fueling timer in the Trail Running Elevation Pace App do?
+The Trail Running Elevation Pace App includes a built-in carb and hydration fueling timer set to 60g per hour. It runs a countdown so you can time gels, chews, and drink intake during a climb or long descent instead of guessing. Pair it with the GAP splits and aid-station cutoffs to plan when to eat before fatigue drift starts affecting your pace.
 
 ### How do I build a trail running elevation pace app template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add trail-running-elevation-pace-app, replace [BRAND], [DEFAULT_COURSE] and [DEFAULT_STATS] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

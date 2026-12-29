@@ -50,27 +50,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- An indie fintech founder: set the studio name to your brand, keep the Solis Pay kit and rewrite its headlines around your card and treasury features.
-- A fitness app marketer: swap the default kit for the Tempo Flow training screens and point the notification burst at your workout reminders.
-- A travel startup: use the Atlas Trip boarding pass and map screens, then change the closer headline to your app store download call.
-- A creative agency pitching app launches: set the hardware finish and backdrop per client, then export 9:16 and 16:9 cuts from one project.
+- An indie developer launching a paid app: set the studio name to your label, point the app name and tagline at your product and export a 9:16 WebM for social ads.
+- A growth team running paid social: keep the Solis Pay kit, rewrite the six scene headlines around one campaign offer and export both 9:16 and 16:9 cuts.
+- A design agency pitching a mobile client: swap the hardware finish to Alpine Copper, set the studio name to the agency and export 2x PNG feature frames for the pitch deck.
+- A product marketer for a fitness app: use the Tempo Flow kit, change the accent hue to your brand color and reorder scenes so the feature zoom leads the trailer.
 
 ## FAQ
 
-### How do I export a vertical promo trailer as a WebM video from this template?
-The Mobile App Vertical Promo Studio template includes a real offline export in its Export modal. It uses MediaRecorder to record the animated stage, with the Web Audio sound design synced into the file, and saves a playable .webm trailer. The same modal exports a 2x high-DPI PNG of the app feature frame and a JSON project file, so you can keep the scene setup and reopen it later.
+### What can I actually export from the Mobile App Vertical Promo Studio?
+The Mobile App Vertical Promo Studio exports three things offline: a playable WebM promo trailer recorded with synced sound, a 2x high-DPI PNG feature frame sized for app store listings, and a JSON project file you can reload later. All rendering happens in the browser with no backend, so the exports come straight from the studio canvas rather than a separate render service.
 
-### Can I switch the promo between 9:16 vertical reels and 16:9 widescreen?
-Yes. The Mobile App Vertical Promo Studio template reflows instantly between 9:16 vertical reels and 16:9 widescreen showcase layouts. The phone scale, multi-phone spread and kinetic typography re-choreograph for each format, so the same six scenes work for a vertical social ad and a landscape launch page. Export the WebM or PNG again after switching if you need both versions.
+### How do I make a 9:16 vertical mobile app ad with AI?
+Open the Mobile App Vertical Promo Studio, switch the canvas to 9:16 Vertical Reels, pick one of the six choreographed scenes, and edit the headline and subtitle inline. The studio reflows phone scale, multi-phone spread and kinetic type for vertical framing, then records the result as a WebM trailer. The same flow works for 16:9 widescreen showcases.
 
-### What are the six choreographed scenes and can I reorder them?
-The Mobile App Vertical Promo Studio template ships with six scenes: a Hero 3D Tilt Reveal, a Three-Phone Fan-Out Stack, a Floating Live Notification Burst, a 1.8x Feature Spotlight Zoom, a Diagonal Light-to-Dark Theme Sweep, and a Brand Mark and Download CTA Closer. The real-time scene editor lets you reorder and toggle scenes, and edit the headline and subtitle for each one before exporting.
+### Can I use the Mobile App Vertical Promo Studio for client work and paid ads?
+Commercial and client use of the Mobile App Vertical Promo Studio needs a VibeFather Pro membership, which includes the full prompt and the demo source code. The brief, stack and variables are shown publicly, and free templates and DESIGN.md files are licensed for personal, non-commercial use only.
 
-### Which app screens are included and can I use my own app instead?
-The Mobile App Vertical Promo Studio template includes five complete procedural app kits rendered live at 2x DPI: Solis Pay, Tempo Flow, Atlas Trip, Echo Note and Botanica Home. Each is drawn in code inside a titanium phone frame, so there are no external images to replace. To promote your own app, edit the app name, tagline, accent hue and screen content in the inspector, or swap the kit for one built from your product.
+### Which app kits and scenes are included, and can I swap in my own app?
+The Mobile App Vertical Promo Studio ships with five procedural app kits — Solis Pay, Tempo Flow, Atlas Trip, Echo Note and Botanica Home — each rendered live at 2x inside titanium phone frames. Six scenes cover tilt reveals, fan-out stacks, notification bursts, feature zooms, dark-mode sweeps and a download closer. To promote your own app, edit the app name, tagline, accent hue and headlines, or replace a kit's screen content.
 
-### Can I use this promo studio for client work or a commercial app launch?
-Commercial and client use of the Mobile App Vertical Promo Studio template needs Pro, because the template itself is a Pro template. Pro members see the full prompt and get the source code of the demo. Free prompts and every DESIGN.md are licensed for personal, non-commercial use only. Once you have Pro access, you can adapt the studio and its exports for client campaigns and paid launches.
+### Does the studio add sound to the promo trailer, and can I mute it?
+The Mobile App Vertical Promo Studio synthesizes its own sound design with Web Audio: transition swooshes, glass notification pops, a subtle sub-bass pulse and a closing chord. The recorded WebM keeps the audio in sync with the animation, and a Mute toggle lets you preview scenes silently while editing headlines or reordering scenes.
 
 ### How do I build a mobile app vertical promo studio website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add mobile-app-vertical-promo-studio, replace [STUDIO_NAME], [APP_NAME], [APP_TAGLINE] and [FORMAT_SPEC] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.

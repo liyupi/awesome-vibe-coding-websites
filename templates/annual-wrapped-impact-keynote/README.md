@@ -56,27 +56,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A startup founder preparing a board update: set BRAND to your company, HEADLINE_METRIC to your flagship number and rewrite the Q1-Q4 explorer with your own quarterly milestones.
-- A marketing team sharing an annual campaign recap: use EDITION_LABEL for the campaign name, swap customer stories for campaign highlights and adjust the global map to your markets.
-- An agency pitching a client year-in-review: replace the ARR planner with your client's growth scenarios and set HQ_CITY and TAGLINE to match their brand voice.
-- A nonprofit reporting annual impact: keep the momentum explorer and map, change HEADLINE_METRIC to a people-served figure and rewrite the closing colophon with your mission line.
+- A nonprofit annual report: set BRAND to your organization, swap HEADLINE_METRIC for people served, and rewrite the Q1 to Q4 explorer around program milestones and donor stories.
+- A product team's year in review: point the ARR planner at your own growth assumptions and replace the global dot-matrix map with the regions where you shipped.
+- An agency pitching a client: change EDITION_LABEL to the campaign name, rewrite the shipping highlights as case studies, and keep the print stylesheet for a leave-behind PDF.
+- A conference or community recap: use HQ_CITY for the host city, replace customer stories with member quotes, and turn the momentum explorer into attendance by quarter.
 
 ## FAQ
 
-### How do I turn this keynote template into my own company's year-in-review presentation?
-The Annual Wrapped Impact Keynote template keeps all copy, quarterly momentum curves, regional telemetry and speaker notes in one content file. Replace the five variables — BRAND, HQ_CITY, TAGLINE, EDITION_LABEL and HEADLINE_METRIC — then rewrite each slide's headline and paragraph to match your own numbers, milestones and customer stories. The layout, colors, type and motion stay as designed, so you only edit words and data, not the build.
+### How do I turn the Annual Wrapped Impact Keynote into my own year-in-review deck?
+Set the five variables in the Annual Wrapped Impact Keynote: BRAND, EDITION_LABEL, HEADLINE_METRIC, TAGLINE and HQ_CITY. The default copy is written for Kestrel Studio, so rewrite every headline, paragraph and label to match your company at the same length and tone. Then replace the quarterly momentum curves, regional telemetry, shipping highlights and customer stories with your own numbers and speaker notes.
 
-### Can I export the annual impact keynote to PDF or present it fullscreen?
-The Annual Wrapped Impact Keynote template includes a dedicated print stylesheet set to 16:9 landscape, so all 12 slides print cleanly one slide per page with colors preserved. In the browser, press F for fullscreen and move through slides with the keyboard, swipe gestures or the thumbnail overview grid opened with G. Speaker notes and a live timer open with N, and the top bar has a sound toggle for the opt-in Web Audio chimes.
+### Can I present the Annual Wrapped Impact Keynote live and export it to PDF?
+The Annual Wrapped Impact Keynote is built for presenting in the browser and for print. Use the keyboard or swipe to move through the 12 slides, press G for the thumbnail overview grid, N for speaker notes with a live timer, and F for fullscreen. A print stylesheet outputs one 16:9 slide per landscape page, with stage controls and notes hidden.
 
-### What interactive sections does the Annual Wrapped Impact Keynote template include?
-The Annual Wrapped Impact Keynote template opens with a generative chromatic prism Canvas cover, then runs through an interactive Q1-Q4 quarterly momentum explorer, a clickable global dot-matrix footprint map and a live next-cycle ARR growth scenario planner. It also carries shipping highlights and customer stories across its 12 slides, with speaker notes, a thumbnail grid, fullscreen mode and optional chimes. The whole deck is built in a bright Swiss editorial style on warm gallery ivory with cobalt, marigold and coral color blocks.
+### What interactive parts does the Annual Wrapped Impact Keynote include?
+The Annual Wrapped Impact Keynote opens with a generative chromatic prism cover, then runs through an interactive Q1 to Q4 quarterly momentum explorer, a clickable global dot-matrix footprint map, and a live next-cycle ARR growth scenario planner. Optional Web Audio chimes play on slide changes once you turn sound on in the top bar, and the whole deck stays static with no backend.
 
-### Do I need Pro to use this annual impact keynote for a client presentation?
-Yes. The Annual Wrapped Impact Keynote template is a Pro template: commercial and client use requires Pro. Pro members see the full prompt and get the source code of the demos, while the brief, stack and variables are public on the page. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0, so a paid client deck falls outside that license.
+### Can I use the Annual Wrapped Impact Keynote for a client presentation?
+Commercial and client use of the Annual Wrapped Impact Keynote needs a VibeFather Pro membership. Pro templates show the brief, stack and variables publicly, while the full prompt and the demo source code come with Pro. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use only.
 
-### How do I add the template to my project and which AI coding tools can build it?
-Run npx vibefather add annual-wrapped-impact-keynote to pull the template into your project, then set your variables and content. The live demos were built from the same published prompt by Claude Fable 5.2 in Claude Code and GPT-6.3 Astra in Codex, and the prompt is written to work with any AI coding agent in the allowed tools list. The stack is Vite, React, TypeScript and Tailwind CSS, building to static files with no backend.
+### How do I add the Annual Wrapped Impact Keynote to a new project?
+Run npx vibefather add annual-wrapped-impact-keynote to pull the Annual Wrapped Impact Keynote into your project. The template builds with Vite, React, TypeScript and Tailwind CSS into static files, so you can host the output on any static host. All slide copy, quarterly curves, regional telemetry and speaker notes live in one content file so you can swap them without touching components.
 
 ### How do I build an annual wrapped impact keynote website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add annual-wrapped-impact-keynote, replace [BRAND], [EDITION_LABEL], [HEADLINE_METRIC] and [TAGLINE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

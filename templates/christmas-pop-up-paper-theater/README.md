@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A stationery atelier: set STUDIO_NAME to your studio, make GIFT_HEADLINE your seasonal collection title, and choose the Heirloom Ivory and Crimson paper edition for the default gift.
-- A couple sending a first Christmas card: set RECIPIENT_NAME and SENDER_NAME to your names, write the three-line dedication letter, then copy the #gift= link and send it instead of a flat e-card.
-- A design studio client gift: use Prussian Midnight and Gold, put the client name in RECIPIENT_NAME, and export the 60fps WebM greeting to attach to the project handover email.
-- A family keepsake for grandparents: set the recipient to a grandparent, raise backlight warmth and snowfall density, and export the 2x printable card PNG for framing.
+- A stationery atelier: set STUDIO_NAME to your paper studio, use the Customize Gift drawer to match your house colors, and send clients a #gift= link.
+- A couple sending a shared keepsake: set RECIPIENT_NAME and SENDER_NAME to both partners, write the three-line dedication letter, and export the 2x printable card PNG.
+- A design studio's seasonal client greeting: change GIFT_HEADLINE to your studio message, pick Champagne Frost or Prussian Midnight & Gold, and record the WebM greeting.
+- A family sending to relatives: set RECIPIENT_NAME to a grandparent, raise backlight warmth and snowfall density, and share the #gift= link instead of a flat e-card.
 
 ## FAQ
 
-### How do I personalize the Christmas Pop-Up Paper Theater for a specific recipient?
-The Christmas Pop-Up Paper Theater template ships with a Customize Gift drawer where you set the recipient name, sender name, gift headline and a three-line dedication letter, plus backlight warmth, snowfall density and one of four paper editions. The same values live in the SENDER_NAME, RECIPIENT_NAME, STUDIO_NAME and GIFT_HEADLINE variables, so you can set defaults in the content file and still let each visitor adjust the gift in the browser.
+### How do I personalize the Christmas Pop-Up Paper Theater with my own recipient and message?
+Open the Customize Gift drawer and edit RECIPIENT_NAME, SENDER_NAME, GIFT_HEADLINE and STUDIO_NAME, then write a three-line dedication letter. The same drawer holds backlight warmth, snowfall density and four paper editions, including Heirloom Ivory & Crimson and Prussian Midnight & Gold. The whole customized theater is encoded into a shareable #gift= link, so the recipient opens it directly in Unwrap Mode with the ribbon-lift intro.
 
-### How does the shareable gift link work without a backend?
-The Christmas Pop-Up Paper Theater encodes the full customized theater into a zero-backend #gift= URL using base64url, so the recipient name, sender, headline, letter, backlight warmth, snowfall density and paper edition all travel inside the link. Anyone who opens that link lands directly in Recipient Unwrap Mode with an animated ribbon-lift intro, and no server, database or account is involved.
+### Can I send the Christmas Pop-Up Paper Theater as a real holiday greeting without hosting a server?
+The Christmas Pop-Up Paper Theater is designed to be sent as a link. After you personalize it, copy the #gift= URL, which carries the recipient, sender, headline, letter, paper edition and lighting settings inside the address itself, so nothing needs a backend. You can also export a 2x printable greeting card PNG, a 60fps animated WebM greeting with synced celesta audio, or a JSON gift backup.
 
-### Can I export the paper theater as a video or a printable card?
-The Christmas Pop-Up Paper Theater template includes genuine offline keepsake exports: a MediaRecorder 60fps animated pop-up greeting as a WebM file with synced celesta audio, a 2x high-DPI printable greeting card PNG with a gold-foil frame and dedication, and a JSON gift backup. All three are generated in the browser, so you can send the video or print the card without any extra tooling.
+### What do the five chapters of the Christmas Pop-Up Paper Theater actually show?
+The Christmas Pop-Up Paper Theater turns through five kirigami chapters: a snow-arched pine forest, a lantern alpine hamlet, a hearthside toymaker mantel, a midnight sleigh flight under constellations, and an engraved gold-foil dedication page. Each chapter is built from seven depth-layered paper silhouettes on folding hinges, with backlit window cutouts, drifting snow and three clickable story charms per chapter.
 
-### What are the five chapters and seven depth layers in the paper theater?
-The Christmas Pop-Up Paper Theater turns through five kirigami chapters: Snow-Arched Pine Forest, Lantern Alpine Hamlet, Hearthside Toymaker Mantel, Midnight Sleigh and Constellation Sky, and an Engraved Gold-Foil Dedication. Each chapter is built from seven precision depth-layered paper silhouettes mounted on animated V-hinges that rise from a flat fold to 180 degrees, with directional cast paper shadows, warm backlit window apertures and drifting snow between layers.
+### Does the Christmas Pop-Up Paper Theater play music and paper-fold sounds?
+The Christmas Pop-Up Paper Theater generates its audio in the browser with the Web Audio API rather than loading sound files. Turning a chapter plays crisp paper-crease foley, and the stage carries celesta music-box arpeggios across four original winter melodies plus a hearth and wind ambience slider. Audio waits for a click or tap before starting, so muted browsers stay quiet until the visitor interacts.
 
-### What should I change first when adapting the paper theater for my studio or brand?
-Start with the four variables: set STUDIO_NAME to your atelier or brand, GIFT_HEADLINE to the title stamped on the proscenium, and SENDER_NAME and RECIPIENT_NAME to the default gift pair. Then pick a paper edition that matches your palette and adjust the dedication letter copy in the content file. The five chapters, seven-layer parallax and procedural celesta audio stay as they are, so the buildup is quick.
+### What should I change first to make the Christmas Pop-Up Paper Theater feel like my own studio's gift?
+Start with the four variables: set STUDIO_NAME to your atelier, RECIPIENT_NAME and SENDER_NAME to the people involved, and GIFT_HEADLINE to your own title, which appears in gold foil on the proscenium banner. Then choose a paper edition and rewrite the dedication letter. The chapter scenes, fold choreography, charms and audio melodies can stay as described.
 
 ### How do I build a christmas Pop-Up paper theater website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add christmas-pop-up-paper-theater, replace [STUDIO_NAME], [RECIPIENT_NAME], [SENDER_NAME] and [GIFT_HEADLINE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

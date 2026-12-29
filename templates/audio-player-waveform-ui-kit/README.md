@@ -2,7 +2,7 @@
 
 > 8 Web Audio interactive player & waveform UI widgets: scrubbable canvas waveform, chapter podcast bar, ambient mixer, spectrogram & TSX cop.
 
-<a href="https://vibefather.ai/templates/audio-player-waveform-ui-kit?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/audio-player-waveform-ui-kit/a93707e8-5149-4568-a0b9-5b83a7ed40a0/webp.3a2cb74732.webp" width="100%" alt="Audio Player &amp; Waveform UI Kit — 8 Interactive Audio Player &amp; Waveform UI Components built by Claude Opus 5.6"></a>
+<a href="https://vibefather.ai/templates/audio-player-waveform-ui-kit?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/audio-player-waveform-ui-kit/a93707e8-5149-4568-a0b9-5b83a7ed40a0/webp.c82ddc4b88.webp" width="100%" alt="Audio Player &amp; Waveform UI Kit — 8 Interactive Audio Player &amp; Waveform UI Components built by Claude Opus 5.6"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/audio-player-waveform-ui-kit?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
@@ -11,7 +11,7 @@ A tactile showcase of 8 real Web Audio interactive media components with zero ex
 | | |
 |---|---|
 | Category | [Games, 3D & Interactive Toys](../../README.md#games-3d--interactive-toys) |
-| Site type | [UI Kit](../../types/ui-kit.md), [Interactive Toy](../../types/toy.md) |
+| Site type | UI Kit, [Interactive Toy](../../types/toy.md) |
 | Style | [Dark](../../styles/dark.md), [Tactile](../../styles/tactile.md), [Industrial](../../styles/industrial.md) |
 | Effects | Tactile Sound, Generative / Canvas, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
@@ -49,27 +49,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- For a podcast studio: set the studio name and host name, then use the chapter marker bar and synced transcript card to preview each episode's player.
-- For a music-tech startup: keep the waveform player and spectrogram on the landing page and swap the ambient mixer for your product's own audio channels.
-- For an AI audio app: lead with the voice note capture widget and transcript card, and rename the episode title to match your demo recording.
-- For a creative developer's portfolio: pick one or two widgets, such as the vinyl speed deck and mini transport pill, and drop them into a project case study.
+- A podcast producer: set the studio name to your show, the episode title to a real episode and the host name to your presenter, then add your chapter markers to the podcast player.
+- A music-tech startup: keep the waveform player and spectrogram, rename the studio bar to your product and recolor the accent LED to match your brand.
+- A focus or meditation app: lead with the five-channel ambient mixer, rename Rain, Warm Tape and Soft Pad to your soundscapes and drop the podcast widgets.
+- A voice-recording tool: feature the voice note capture widget and synced transcript card, and set the host name to the demo speaker you want to show.
 
 ## FAQ
 
-### Do I need to supply my own audio files to make the audio player widgets work?
-No. The Audio Player & Waveform UI Kit synthesizes all of its sound procedurally with the Web Audio API, so the waveform player, podcast bar, ambient mixer, spectrogram and the rest run with zero external audio file dependencies. You can point the components at real tracks later, but the demo is fully playable out of the box.
+### Do the audio widgets need MP3 files or an audio host to work?
+No. The Audio Player & Waveform UI Kit synthesizes every sound in the browser with the Web Audio API, so there are no audio files to download, host or license. The eight widgets run on a shared procedural synth that produces ambient pads, grooves and podcast-style audio, with smooth fade-in and fade-out on play and pause. You can swap in your own audio later if you want real recordings.
 
-### What are the 8 audio widgets included in the Audio Player & Waveform UI Kit?
-The kit ships 8 interactive audio widgets: a scrubbable multi-bar waveform player, a floating mini transport pill, a podcast chapter and speed player, a 5-channel ambient focus mixer, a real-time frequency spectrogram, a voice note capture widget, a tactile tape speed and pitch scrub wheel, and a synced lyric and transcript card. Each one has an Inspect & Copy TSX option.
+### What are the eight audio player and waveform widgets included?
+The Audio Player & Waveform UI Kit includes a scrubbable multi-bar waveform player, a floating mini transport pill, a podcast chapter and speed player, a five-channel ambient focus mixer, a live 64-band FFT frequency spectrogram, a voice note capture widget, a tactile tape speed and pitch scrub wheel, and a synced lyric and transcript card. Each one renders on HTML5 Canvas and includes a copyable React and Tailwind snippet.
 
-### Can I copy a single audio player component into my own React project?
-Yes. Every widget in the Audio Player & Waveform UI Kit has an Inspect & Copy TSX button that shows clean React and Tailwind CSS source with standard npm imports and no CDN links. The full source code of the demos comes with Pro, so you can lift one widget or the whole set into your own app.
+### Can I copy the React and Tailwind code for a single widget into my own project?
+Yes. Every widget in the Audio Player & Waveform UI Kit has an Inspect & Copy TSX control that opens clean React and Tailwind source with standard imports and an AI prompt, so you can drop one player into an existing app instead of taking the whole kit. The snippets avoid external CDN URLs. The full source code of the demo comes with Pro.
 
-### How do I rebrand the audio UI kit for my own podcast or studio?
-The Audio Player & Waveform UI Kit exposes four variables: the studio name, the episode title, the host name and a footer credit line. Set them to your own values, then rewrite the headlines and labels to match. The top bar also lets you switch between the light and dark themes and pick an accent LED color.
+### How do I rebrand the audio kit for my own podcast or audio product?
+Change the studio name, episode title and host name in the content file, then rewrite the headlines and labels around them. The Audio Player & Waveform UI Kit ships with WaveKit, the episode Craft of Tactile Soundscapes and host Clara Chen as defaults. The top studio bar also lets you switch between the warm light and dark OLED themes and pick an amber, emerald, cyan or vermilion accent.
 
-### Is the Audio Player & Waveform UI Kit a full website or a component library?
-The Audio Player & Waveform UI Kit is a single-page component showcase rather than a multi-page site. It presents all 8 audio widgets on one screen with a studio header, theme switcher, accent LED color, master volume and global play and stop controls, which makes it a starting point for an audio product page or a demo reel.
+### Can I use the audio player widgets in a client project or a commercial app?
+Commercial and client use of the Audio Player & Waveform UI Kit requires Pro. Pro templates show the brief, stack and variables publicly and the full prompt to Pro members, and the demo source code comes with Pro. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0.
 
 ### How do I build an audio player & waveform UI kit website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add audio-player-waveform-ui-kit, replace [STUDIO_NAME], [EPISODE_TITLE] and [HOST_NAME] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.

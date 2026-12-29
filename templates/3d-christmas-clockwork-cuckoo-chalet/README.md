@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A horology workshop: set WORKSHOP_NAME to your atelier, engrave a client's RECIPIENT_NAME on the pendulum and use the #gift= link as a commission reveal.
-- A family holiday card: put grandparents in RECIPIENT_NAME, your names in SENDER_NAME and a short PLAQUE_INSCRIPTION, then export the gift certificate PNG.
-- A watch brand launch: keep the X-Ray Skeleton gearworks as the hero, swap the carolers for product details and link the export film to your campaign page.
-- A museum toy exhibit: use the four cameras as guided stops, set the lighting to Candlelit Midnight and let visitors wind the pinecones before striking the hour.
+- A clockmaker or watch workshop: set WORKSHOP_NAME to your atelier, keep the X-Ray gearworks view and link the plaque share link from your contact page.
+- A holiday gift for a named friend or family member: set RECIPIENT_NAME, SENDER_NAME and PLAQUE_INSCRIPTION, then send the #gift= link or the exported certificate.
+- A design studio showing interactive 3D work: swap the plaque text for a project title and use the four horological cameras for portfolio screenshots.
+- A craft toy or automata maker launching a product: rename the workshop, change the carol and use the 20-second video export as a launch clip.
 
 ## FAQ
 
-### What can you actually do on the 3D Christmas Clockwork Cuckoo Chalet page?
-The 3D Christmas Clockwork Cuckoo Chalet page is an interactive Three.js scene of a carved Black-Forest cuckoo clock. You click the cast-iron pinecone weights or press Wind Weights to lift them on their brass chains, press Strike Christmas Hour to open the dormer shutters for a wing-flapping cuckoo and a rotating caroler carousel, toggle X-Ray Skeleton to see the brass escapement gears, switch four horological cameras and three lighting moods, and export a gift certificate or a short automata video.
+### What does the 3D Christmas Clockwork Cuckoo Chalet actually do when you open it?
+The 3D Christmas Clockwork Cuckoo Chalet opens on a carved walnut chalet with a snowy shingle roof, a lit Roman numeral dial and a swinging brass oak-leaf pendulum. Pressing Strike Christmas Hour springs the dormer shutters open so the winter cuckoo bird bows, flaps and calls while a carousel of four carved carolers and a snowman turns on the balcony. Clicking a cast-iron pinecone weight winds the clock back up.
 
-### How do I put a recipient's name and a message on the clock?
-The 3D Christmas Clockwork Cuckoo Chalet template engraves four variables: WORKSHOP_NAME for the clockmaker workshop, RECIPIENT_NAME on the brass oak-leaf pendulum, SENDER_NAME on the gift certificate and PLAQUE_INSCRIPTION as the pendulum motto. Change them in the content file, then use the plaque engraver to share a #gift= link that carries the engraved name and inscription to whoever opens it.
+### How do I put my own name and message on the pendulum plaque?
+The 3D Christmas Clockwork Cuckoo Chalet engraves four variables: WORKSHOP_NAME, RECIPIENT_NAME, SENDER_NAME and PLAQUE_INSCRIPTION. The plaque engraver drawer rewrites the brass pendulum plaque live and encodes your values into a shareable #gift= link, so the same gift opens with your recipient's name already engraved. The same text appears on the exported gift certificate.
 
-### Can I use the 3D Christmas Clockwork Cuckoo Chalet for a client gift campaign?
-Commercial and client use of the 3D Christmas Clockwork Cuckoo Chalet requires Pro. Pro shows the full prompt and includes the demo source code, so an agency can rebrand the workshop name, engrave a client's recipient name and motto, and send the #gift= link or exported gift certificate as a holiday piece. Free prompts and DESIGN.md files are licensed for personal, non-commercial use only.
+### Can I export a video or image of the cuckoo clock as a gift?
+Yes. The 3D Christmas Clockwork Cuckoo Chalet export modal produces a 20-second full hour-strike automata video as a WebM file and a high-resolution Horological Gift Certificate PNG. Start the strike performance, then export while the cuckoo is singing and the carolers are turning. The plaque inscription and recipient name are carried into the certificate.
 
-### Does the cuckoo clock make sound, and can I turn it down?
-The 3D Christmas Clockwork Cuckoo Chalet generates its audio in the browser with Web Audio: a pendulum-locked tick and tock, ratchet clicks when you wind the pinecone weights, a dual-pipe wooden bellows Coo-Coo call, a spiral chime gong on the hour and an Alpine music-box carol for the carousel. The scene respects prefers-reduced-motion, and the horology dock controls let visitors start the sound rather than have it play unprompted.
+### What is X-Ray Skeleton mode and how many gears does the clock have inside?
+X-Ray Skeleton mode makes the carved walnut case translucent so you can watch the mechanism run. Inside the 3D Christmas Clockwork Cuckoo Chalet are fourteen brass spur gears turning at fixed tooth ratios, plus an anchor pallet fork, a balance wheel and a pinned chime drum. It is a viewing mode for the same clock, so winding, the pendulum and the hour strike keep working while it is on.
 
-### How do I change the cameras, lighting and hour on the clock?
-The 3D Christmas Clockwork Cuckoo Chalet opens in Chalet Hero Orbit under Fireside Warmth. The horology dock switches to Cuckoo Dormer Macro, Internal Gearworks View and Pendulum & Pinecone Low Angle, swaps lighting to Winter Morning or Candlelit Midnight, and the Set Hour Hand scrubber moves the ornate brass hands around the Roman numeral dial so you can stage the exact hour before striking.
+### Does the cuckoo clock make sound, and can I turn it off?
+The 3D Christmas Clockwork Cuckoo Chalet synthesises all of its audio in the browser: pendulum-locked tick and tock, brass ratchet clicks when you wind a pinecone weight, a dual-pipe wooden bellows cuckoo call, a spiral chime gong and an Alpine music-box carol. Nothing is downloaded from a server. Browsers require a click before audio can start, so the sound begins after your first interaction with the clock.
 
 ### How do I build a 3D christmas clockwork cuckoo chalet website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add 3d-christmas-clockwork-cuckoo-chalet, replace [WORKSHOP_NAME], [RECIPIENT_NAME], [SENDER_NAME] and [PLAQUE_INSCRIPTION] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

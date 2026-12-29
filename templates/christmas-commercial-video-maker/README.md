@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- An e-commerce store owner: set BRAND_NAME to your shop, HERO_HOOK to your holiday sale line, OFFER_CODE to your discount code and render a 9:16 cut for social.
-- A boutique agency: keep the six scenes, swap the three feature cards for client services, and export a 16:9 brand greeting film for each client with their own palette.
-- A SaaS marketer: change the offer cards to plan highlights, set CLOSING_WISH to your team greeting, and use the timeline to freeze a frame for a launch email header.
-- A content creator: use the Nordic Ice palette, rewrite HERO_HOOK as a personal year-in-review line, and share the #gift= link so collaborators see the exact cut.
+- An e-commerce store running a holiday sale: set BRAND_NAME to your shop, HERO_HOOK to your discount line, and OFFER_CODE to the checkout voucher, then render the 9:16 version for social.
+- A boutique agency pitching seasonal work: swap CLOSING_WISH for your studio greeting and the three feature cards for your services, then export the 16:9 film as a portfolio piece.
+- A SaaS company with a year-end promotion: use HERO_HOOK for the offer, keep the gold-foil voucher scene for a trial code, and pick Champagne Obsidian for a darker brand match.
+- A creator or newsletter running a gift guide: set the three cards to your top picks, use Emerald Gold, and share the #gift= project link so collaborators open the same edit.
 
 ## FAQ
 
-### How do I make a 20-second Christmas commercial video with AI for my brand?
-The Christmas Commercial Video Maker template renders a 20-second, six-scene holiday commercial live on a canvas in your browser. Set BRAND_NAME, HERO_HOOK, OFFER_CODE and CLOSING_WISH in the left inspector, pick one of the four luxury palettes, choose 16:9 or 9:16, then use the one-click render to export a synced-audio 60fps WebM file you can post or send to clients.
+### How do I export the Christmas Commercial Video Maker animation as a real video file?
+The Christmas Commercial Video Maker renders a synced-audio 60fps WebM file in one click from the render export modal, capturing the live canvas and the procedural soundtrack together. The same modal produces a 2x high-DPI cover thumbnail PNG. Rendering runs in real time across the full 20-second timeline, so keep the tab in the foreground until it finishes.
 
-### Can I export a vertical 9:16 version of the Christmas video for social media?
-The Christmas Commercial Video Maker template switches between 16:9 Cinema at 1920x1080 and 9:16 Social Vertical at 1080x1920 with one control. The same six scenes, kinetic word-stomp headlines, floating gift cards and gold-foil voucher reveal are re-composed for the vertical frame, so you can render a widescreen cut and a social cut from the same script without rebuilding anything.
+### What can I change on the Christmas Commercial Video Maker without touching the animation code?
+The inspector rail on the Christmas Commercial Video Maker edits BRAND_NAME, HERO_HOOK, OFFER_CODE and CLOSING_WISH, the three feature and gift cards, the snow and sparkle density, and the aspect ratio. You also pick among four palettes: Velvet Crimson, Champagne Obsidian, Nordic Ice and Emerald Gold. Every change repaints the canvas immediately, with no rebuild.
 
-### What can I change in the Christmas Commercial Video Maker template?
-The inspector edits the brand name, the kinetic headline hook, the three feature or gift cards, the voucher code and the closing wish. You can also switch among Velvet Crimson, Champagne Obsidian, Nordic Ice and Emerald Gold palettes, adjust snow and sparkle density, and change the aspect ratio. Every edit updates the canvas immediately, and the project can be shared through a #gift= link.
+### Can I use the Christmas Commercial Video Maker for a client holiday campaign?
+The Christmas Commercial Video Maker is a Pro template, so commercial and client use is covered by Pro membership. Pro shows the brief, stack and variables publicly and the full prompt to members, and the demo source code comes with Pro. Free templates on VibeFather are limited to personal, non-commercial use under CC BY-NC 4.0.
 
-### Does the Christmas Commercial Video Maker include music I can use with the video?
-The Christmas Commercial Video Maker template generates a procedural holiday electro-orchestral soundtrack in the browser with Web Audio: sleigh-bell pulse, celesta arpeggio, brass pad, beat drops and transition whooshes, all synced to the 20-second timeline. The one-click WebM export captures that audio together with the 60fps canvas, so the rendered file plays with sound.
+### How do I switch the Christmas Commercial Video Maker between widescreen and vertical social video?
+The Christmas Commercial Video Maker has an aspect ratio switch that toggles between 16:9 Cinema at 1920x1080 and 9:16 Social Vertical at 1080x1920. All six scenes re-lay out for the new frame, so the kinetic word-stomp headline and the gold-foil voucher card stay readable in both formats. The timeline playhead position is kept when you switch.
 
-### Can I use the Christmas Commercial Video Maker template for client work or a paid campaign?
-The Christmas Commercial Video Maker template is a Pro template. Commercial and client use requires Pro, and Pro members also get the full prompt and the source code of the demos. The public page shows the brief, stack and variables so you can judge the fit before subscribing. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use only.
+### How does the timeline and soundtrack stay in sync in the Christmas Commercial Video Maker?
+The Christmas Commercial Video Maker renders every scene from the playhead time, so scrubbing backward or forward replays the same snow, bokeh and kinetic type. The procedural soundtrack — sleigh-bell pulse, celesta arpeggio, brass pad and scene whooshes — follows the same playhead. The timeline shows six color-coded scene blocks with beat ticks, play, pause, loop, step frame and one-click scene jumps.
 
 ### How do I build a christmas commercial video maker website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add christmas-commercial-video-maker, replace [BRAND_NAME], [HERO_HOOK], [OFFER_CODE] and [CLOSING_WISH] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

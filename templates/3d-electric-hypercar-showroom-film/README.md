@@ -50,27 +50,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A design studio pitching a concept car: set MARQUE_NAME and MODEL_CODE to the project name, swap the six paints for the client's palette and use the spec poster as a leave-behind.
-- An EV startup preparing a launch: set HERO_STAT to your headline acceleration figure, put the commission plaque on the spec sheet and share the #gift= link in the press kit.
-- A 3D product designer building a portfolio piece: keep the default Aurelia GT-01, change the lighting rig to Cyber Sunset and export the 20-second WebM as a reel clip.
-- A creative agency demoing interactive work: replace the owner plaque with your agency line, set the marque to a fictional brand and use the five film cameras to show range in a pitch.
+- An electric vehicle startup: set MARQUE_NAME and MODEL_CODE to your launch car, replace HERO_STAT with your range figure and use the WebM export as a pre-order teaser.
+- A design studio pitching automotive work: swap OWNER_PLAQUE for the client name, pick the Ice Architectural rig and export the spec poster as a proposal cover.
+- A scale-model or concept-car maker: retitle the six paints to your available finishes and use the #gift= link to send buyers their exact build.
+- A motorsport or tuning brand: keep the forged rim and caliper options, change the lighting to Cyber Sunset and export the 20-second film for social channels.
 
 ## FAQ
 
-### What can I actually do in the 3D Electric Hypercar Showroom Film template?
-The 3D Electric Hypercar Showroom Film template is an interactive Three.js showroom where a sculpted electric hypercar rotates on a slate turntable. You open the dihedral scissor doors, deploy the active rear wing, sweep the front DRL and crimson tailbar, switch between three lighting rigs, pick from six metallic paints, three forged rim styles and four caliper accents, and watch five commercial film cameras.
+### Can I use the 3D Electric Hypercar Showroom Film template for a client launch or commercial campaign?
+Commercial and client use of the 3D Electric Hypercar Showroom Film template requires Pro. Pro members see the full prompt and get the demo source code, while the brief, stack and variables stay public. The exported 20-second 60fps WebM commercial and the 2x collector spec poster PNG are made from your own build, so you can hand them to a client.
 
-### How do I customize the hypercar's paint, wheels and calipers?
-Use the spec configurator rail in the 3D Electric Hypercar Showroom Film template. It offers six metallic clearcoat paints including Liquid Silver, Obsidian Carbon, Crimson Corsa, Glacier White, British Emerald and Solar Copper, plus three forged rim styles and four caliper accents. Toggles for scissor doors, active wing, LED welcome sweep and turntable spin sit alongside the paint and wheel choices.
+### What can I customize on the hypercar in the showroom configurator?
+The configurator in the 3D Electric Hypercar Showroom Film template lets you pick from six metallic clearcoat paints, three forged rim styles and four caliper accents. You can also toggle the opening dihedral scissor doors, the deploying active rear wing, the LED welcome sweep and the turntable spin, then switch between the Tungsten Drama, Ice Architectural and Cyber Sunset lighting rigs.
 
-### Can the 3D Electric Hypercar Showroom Film export a video commercial?
-Yes. The 3D Electric Hypercar Showroom Film template includes an automated 20-second 60fps launch commercial export as a WebM file, built from a six-cut director reel across the Turntable Hero, Low Splitter Sweep, Cockpit HUD POV, Tailbar Macro and Overhead Silhouette cameras. It also exports a 2x collector spec poster PNG with your marque, model code, hero stat and commission plaque.
+### How do I share a specific hypercar build with someone using a link?
+The 3D Electric Hypercar Showroom Film template encodes your current paint, wheels, calipers and toggles into a #gift= link. Copy that link and whoever opens it loads the same configuration in the showroom. It is useful for sending a spec to a client or a colleague before they view the 20-second commercial export.
 
-### How do I share a custom hypercar build from this template?
-The 3D Electric Hypercar Showroom Film template encodes your paint, wheels, calipers, door and wing state into a shareable #gift= link. Send that link and the recipient opens the same bespoke build in the showroom. The exported spec poster PNG carries the marque name, model code, hero stat and owner plaque for a physical or digital handoff.
+### How does the 20-second launch commercial export work?
+The 3D Electric Hypercar Showroom Film template includes an automated six-cut launch director that moves through five commercial film cameras: Turntable Hero, Low Splitter Sweep, Cockpit HUD POV, Tailbar Macro and Overhead Silhouette. It renders a 20-second 60fps WebM with procedural EV torque-sweep and sub-bass audio, plus a 2x spec poster PNG with your marque, model code and owner plaque.
 
-### What sound does the 3D Electric Hypercar Showroom Film template make?
-The 3D Electric Hypercar Showroom Film template uses Web Audio to generate a futuristic electric torque sweep, hydraulic scissor-door actuator sounds, an LED welcome chime and a deep commercial sub-bass pad. The audio is procedural, so it needs no external sound files, and it is routed through a MediaStreamDestination so the 20-second commercial export can capture the same sound design.
+### What do I need to change first to make the showroom my own brand?
+Start with the variables in the 3D Electric Hypercar Showroom Film template: set MARQUE_NAME and MODEL_CODE to your brand and model, then HERO_STAT to your headline performance figure and OWNER_PLAQUE to your commission line. Those four values appear in the showroom header, the HUD overlay and the exported spec poster, so changing them first makes the whole build read as yours.
 
 ### How do I build a 3D electric hypercar showroom film website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add 3d-electric-hypercar-showroom-film, replace [MARQUE_NAME], [MODEL_CODE], [HERO_STAT] and [OWNER_PLAQUE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.

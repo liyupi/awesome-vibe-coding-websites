@@ -50,27 +50,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A grandparent's gift: set the press name to your family name, the recipient to a grandchild and the dedication line to a personal winter message, then share the #gift= link.
-- A boutique greeting-card studio: keep the twelve plates and export each day as a 2x PNG for a printed card set, with the press name as your studio imprint.
-- A school or choir fundraiser: dedicate the book to the class, swap the dedication for a thank-you note and use the Storybook Tour .webm as a promo clip.
-- A book-art illustrator's portfolio: set the press name to your own imprint, use the Ex Libris page as an about plate and let visitors click through the twelve tableaux.
+- A grandparent's gift: set [RECIPIENT_NAME] and [SENDER_NAME] to your family, write [DEDICATION_LINE] as a personal note, and send the #gift= link.
+- A small press or illustrator portfolio: set [PRESS_NAME] to your imprint, swap the twelve plates for your own illustrated series and keep the 2x PNG export as a print sample.
+- A school or library holiday event: keep the cumulative Sing This Day carol for group reading and project the Auto-Play 12-Day Tour on a screen.
+- A client holiday card: set [PRESS_NAME] to the company name, dedicate the frontispiece to customers, and export the cover plate as a printable card.
 
 ## FAQ
 
-### How do I personalize the 12 Days of Christmas Interactive Book for a specific person?
-The 12 Days of Christmas Interactive Book template takes four variables: the press name, the recipient name, the sender name and a dedication line. Set them in the content file and every mention updates, from the Ex Libris frontispiece to the inscription. Visitors can also build their own shareable #gift= link that fills in the dedication, so one book can be sent to many people.
+### How do I personalize the Ex Libris dedication with my own name and message?
+The 12 Days of Christmas Interactive Book template personalizes through four variables: [PRESS_NAME] for the publisher imprint, [RECIPIENT_NAME] for the person the book is dedicated to, [SENDER_NAME] for the signature, and [DEDICATION_LINE] for the inscription. Set them in the prompt before handing it to your AI coding agent, and the Ex Libris frontispiece plate rewrites its dedication copy and seal to match. The finished book also encodes the dedication into a shareable #gift= link.
 
-### What happens when you click the illustrations in the 12 Days of Christmas Interactive Book?
-Clicking figures on any of the twelve illustrated plates in the 12 Days of Christmas Interactive Book triggers gold-leaf sparkle bursts, extra motion in the Canvas tableaux and instrument chimes from the procedural Web Audio carol. The Five Golden Rings spin with a glint, the swans ripple across moonlit water and the twelve drummers strike in rhythm. Each of the twelve days is drawn as its own animated scene rather than a shared illustration.
+### Can I send someone a link to a version of the book dedicated to them?
+Yes. The 12 Days of Christmas Interactive Book template encodes the dedication into a #gift= link, so a recipient who opens that URL sees the Ex Libris frontispiece inscribed with their name and your message rather than the defaults. Use the dedication drawer in the book to enter the recipient, sender and inscription, then copy the generated link and send it as the gift.
 
-### Can I export a page from the 12 Days of Christmas Interactive Book as an image?
-The 12 Days of Christmas Interactive Book template exports the current spread as a 2x printable illuminated plate PNG, so a single day can become a keepsake card or framed print. The export modal also records a Storybook Tour as a .webm video. Both exports run in the browser with no backend, and the PNG keeps the parchment, gold-leaf and botanical detail of the live page.
+### What happens when I click the illustrations on each day's page?
+Clicking figures inside any of the twelve animated plates on the 12 Days of Christmas Interactive Book triggers motion in that scene, releases a gold-leaf sparkle burst, and plays the matching instrument chime. Each day is its own living tableau drawn on Canvas, so the Partridge in the Pear Tree, the Five Golden Rings and the Drummers each respond to clicks in their own way.
 
-### How does the music work in the 12 Days of Christmas Interactive Book?
-The 12 Days of Christmas Interactive Book generates its carol live in the browser with the Web Audio API, using synthesized harpsichord, flute, celesta, harp and drum parts. Sing This Day plays the cumulative countdown for the spread you are on, and Auto-Play 12-Day Tour turns the pages in time with the music. No audio files are downloaded and no external service is called.
+### Can I export a day as a printable keepsake or save the whole storybook as a video?
+The 12 Days of Christmas Interactive Book template exports the active spread as a 2x printable illuminated plate PNG, so any single day can be printed as a keepsake. It also records a storybook tour as a WebM file, capturing the page turns and the carol symphony together. Both exports are available from the export modal inside the book.
 
-### Can I use the 12 Days of Christmas Interactive Book for a client project or a paid gift?
-Commercial and client use of the 12 Days of Christmas Interactive Book needs a Pro plan, because free template prompts are licensed for personal, non-commercial use only. Pro members get the full prompt and the source code of the demos, so a studio can rebrand the press name, change the dedication and deliver a finished interactive book to a paying client.
+### How does the music work, and can it play the carol for a specific day?
+The 12 Days of Christmas Interactive Book synthesizes its carol in the browser with Web Audio, using harpsichord, wooden flute, celesta bells, plucked harp and snare and timpani, with no audio files or external services. The Sing This Day button plays the cumulative countdown for the spread you are reading, and Auto-Play 12-Day Tour turns the pages in sync with the music.
 
 ### How do I build a 12 days of christmas interactive book website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add 12-days-of-christmas-interactive-book, replace [PRESS_NAME], [RECIPIENT_NAME], [SENDER_NAME] and [DEDICATION_LINE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.

@@ -50,27 +50,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A church music director: set STUDIO_NAME to your parish, ORGAN_TITLE to your installed instrument, and keep the four concert preludes as a Sunday recital showcase.
-- A sound design portfolio: use the eight draw-knob stops and harmonic spectrum visualizer to demonstrate additive synthesis, and export a 20-second recital film as a work sample.
-- An organ builder or restorer: set ACOUSTIC_TAG to your real rank count and reverb spec, then use the pipe towers macro camera to present a new instrument facade.
-- A classical concert series: set RECITAL_SPEC to your programme, swap the four preludes for your season's pieces, and use the golden afternoon lighting mood on the landing view.
+- A pipe organ builder or restorer: set the studio name to your workshop, title the organ after your current instrument and use the 2x still export as a portfolio image.
+- A cathedral or concert hall music series: rename the organ title to the venue's instrument and swap the four concert preludes for your own programme's pieces.
+- A sound design teacher: keep all eight draw-knob stops, hide the preludes and use the harmonic spectrum view to show how each rank adds overtones.
+- A church organist's personal site: set the studio name to your name, feature the 20 second recital video as your intro and list your upcoming performances in the copy.
 
 ## FAQ
 
-### What can I actually do on the 3D Grand Pipe Organ Acoustic Cathedral page?
-The 3D Grand Pipe Organ Acoustic Cathedral is a playable Three.js cathedral organ. You pull eight draw-knob stops across the Principal, Bourdon, Trumpet, Celeste and Sub-Bass ranks, play polyphonically on your computer keyboard or by clicking the 3D manuals and pedalboard, and trigger four Baroque and Romantic concert preludes. The 48 brass pipes glow and release shimmer particles as each pitch sounds, with hall reverb filling the vaulted nave.
+### Can I actually play the pipe organ in the browser with my computer keyboard?
+Yes. The 3D Grand Pipe Organ Acoustic Cathedral is playable live: use the A to L and W to P keys for polyphonic play across both manuals, or click the 3D and on-screen manual keys directly. Each sounding note depresses its 3D key, lights the matching brass pipe and adds hall reverb, so you can register stops and play without any MIDI hardware.
 
-### How do the draw-knob stops and reverb controls change the sound?
-Each of the eight draw-knob stops on the 3D Grand Pipe Organ Acoustic Cathedral adds a rank: Principal 8', Bourdon 16', Octave 4', Flute 4', Trumpet 8' Reed, Voix Celeste Detuned, Mixture IV Shimmer and Sub-Bass 32' Pedal. The Swell Box Expression Shutter dials low-pass brilliance from 0% to 100%, the Tremulant adds vibrato, and Cathedral Hall Reverb Decay runs from a 1.2s chamber to a 6.5s grand nave through a procedural stereo impulse response.
+### What do the eight draw-knob organ stops and the reverb controls change in the sound?
+The 3D Grand Pipe Organ Acoustic Cathedral ships with eight draw-knob stops, including Principal 8', Bourdon 16', Octave 4', Trumpet 8' Reed, Voix Celeste Detuned and Sub-Bass 32' Pedal. Each stop adds a different harmonic rank to the additive Web Audio synth. A swell expression shutter shapes brilliance, a tremulant adds vibrato, and the cathedral reverb decay runs from a 1.2 second chamber to a 6.5 second grand nave.
 
-### Can I record or export a performance from the cathedral organ?
-Yes. The 3D Grand Pipe Organ Acoustic Cathedral exports a 20-second Cathedral Organ Recital as a .webm video, capturing a camera sweep, the animated pipes and keys, and the full cathedral audio. It also exports two architectural stills as .png. Both exports run offline in the browser, so you can save a recital film or a still of the pipe facade without any backend or external service.
+### Can I record a video or still image of the cathedral organ and share it?
+The 3D Grand Pipe Organ Acoustic Cathedral exports real files from the browser. The export option records a 20 second cathedral recital as a WebM video, capturing a camera sweep with animated pipes and keys plus the live organ audio, and it saves 2x architectural stills as PNG. Both are generated offline in the page, so you can post a clip or still without screen recording software.
 
-### What do I need to change to make the organ page my own studio or project?
-The 3D Grand Pipe Organ Acoustic Cathedral is driven by four variables: STUDIO_NAME for your organ studio brand, ORGAN_TITLE for the instrument name, ACOUSTIC_TAG for the sound engine badge and RECITAL_SPEC for the recital capability badge. Set them in the content file, then rewrite the headlines, labels and paragraphs to match, since the default copy is written for VoxMagna and Opus IX.
+### How do I change the organ studio name, instrument title and badges to my own brand?
+The 3D Grand Pipe Organ Acoustic Cathedral prompt exposes four variables: studio name, organ title, acoustic spec badge and recital spec badge. The demo uses VoxMagna, Opus IX and the eight-rank, 4.8 second reverb badge. Set your own values in the prompt before generating, then rewrite the headlines and labels that mention them so the page reads consistently for your studio or instrument.
 
-### Can I use the 3D Grand Pipe Organ Acoustic Cathedral for a client project?
-The 3D Grand Pipe Organ Acoustic Cathedral is a Pro template. Commercial and client use needs Pro, which also gives you the full prompt and the source code of the demo. The published brief, stack and variables are visible to everyone, but building and shipping the site for a client requires the Pro license rather than the free personal, non-commercial terms.
+### Can I use the 3D Grand Pipe Organ Acoustic Cathedral for a client project or commercial release?
+The 3D Grand Pipe Organ Acoustic Cathedral is a Pro template. Pro members see the full prompt and get the demo source code, and commercial or client use requires Pro. Free templates on VibeFather are licensed CC BY-NC 4.0 for personal, non-commercial use, and every DESIGN.md is free under the same terms.
 
 ### How do I build a 3D grand pipe organ acoustic cathedral website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add 3d-grand-pipe-organ-acoustic-cathedral, replace [STUDIO_NAME], [ORGAN_TITLE], [ACOUSTIC_TAG] and [RECITAL_SPEC] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.

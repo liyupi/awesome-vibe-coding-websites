@@ -50,27 +50,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A hotel or venue hosting a midnight party: set HARBOR_NAME to the property, point the wish lantern at the guest of honor and screen the 20-second film at the bar.
-- A brand running a launch tied to midnight: use RECIPIENT_NAME for the audience, swap NEW_YEAR_WISH for the campaign line and share the #gift= link in the announcement.
-- A couple sending a greeting: sign SENDER_NAME with both names, write a personal NEW_YEAR_WISH and export the keepsake PNG as the message card.
-- An event producer building a big-screen moment: keep the default harbor, pick the city matching the venue's timezone and run the 10-second countdown live on the projector.
+- An event host staging a rooftop party: set the harbor title to the venue, the recipient to the guest of honor, and project the 10-second countdown on a big screen.
+- A brand running a midnight product launch: replace the wish with your launch line, pick the city matching your market, and export the 20-second film for social.
+- A couple sending a personal greeting: name the recipient and sign with both names, then send the #gift= link and attach the keepsake card.
+- A creative studio showing client work: set the harbor name to the project, switch to the Bridge Aerial Sweeper camera, and export a keepsake PNG as a title card.
 
 ## FAQ
 
-### How do I customize the New Year Eve Global Countdown Cinema for a specific person?
-The New Year Eve Global Countdown Cinema template takes four text variables: HARBOR_NAME for the celebration venue title, RECIPIENT_NAME for the person named on the wish lantern and keepsake card, SENDER_NAME for the signature, and NEW_YEAR_WISH for the evergreen message. Set them in the content file, then rewrite every headline, label and export caption to match. The layout, colors and motion stay as described.
+### What does the New Year Eve Global Countdown Cinema template actually show on screen?
+The New Year Eve Global Countdown Cinema template renders a Three.js midnight harbor: a golden suspension bridge, stepped waterfront towers with lit windows, sailing yachts on rippling bay water, sweeping searchlights and a central spire topped by a rotating faceted crystal ball. Pressing Launch 10s Countdown! drops the ball to a 00:00:10 to 00:00:00 display, then releases sky beams, stardust and rising wish lanterns.
 
-### What does the 10-second countdown actually do in the New Year Eve Global Countdown Cinema?
-Pressing Launch 10s Countdown! in the New Year Eve Global Countdown Cinema drops the faceted crystal ball down the central spire while a 00:00:10 to 00:00:00 display counts down in sync with procedural orchestral chimes. At zero the harbor erupts with golden sky beams, champagne stardust and floating wish lanterns carrying the recipient's name. The full sequence is also captured by four film cameras for the automated 20-second finale reel.
+### How do I personalize the New Year wish and share it with someone as a link?
+Set the harbor title, recipient name, sender name and wish in the template's variables, then use the shareable #gift= link, which encodes those values into the URL. Anyone who opens the link sees the same personalized lantern and greeting without a backend. The wish copy is written to avoid calendar years, so the same link keeps working for later celebrations.
 
-### Can I export the countdown as a video or a card to share?
-The New Year Eve Global Countdown Cinema exports a 20-second 60fps countdown film as a .webm file and a 2x resolution New Year Keepsake PNG card. Both are generated in the browser from the current scene and your personalized wish, so no backend is involved. You can also share a #gift= link that encodes the recipient, sender and wish so the same harbor opens for whoever receives it.
+### Can I export a countdown video and a keepsake card from this template?
+The New Year Eve Global Countdown Cinema template exports a 20-second countdown film as a .webm file recorded at 60fps, plus a 2x resolution keepsake card as a PNG. Both are generated in the browser from the live harbor scene, so you can post the film or send the card without screen recording or editing software.
 
-### Which cities can I switch between in the New Year Eve Global Countdown Cinema?
-The New Year Eve Global Countdown Cinema includes 16 global celebration cities, among them Sydney, Tokyo, Seoul, Singapore, Dubai, Paris, London, New York and Rio. Each city mode changes the harbor light palette and shows its own local midnight toast greeting, such as Bonne Annee! for Paris or Akemashite Omedetou! for Tokyo. Switching cities is a control in the countdown console, not a separate page.
+### Which cities and local midnight greetings are included in the countdown?
+The New Year Eve Global Countdown Cinema template includes sixteen global celebration cities, among them Sydney, Tokyo, Seoul, Singapore, Dubai, Paris, London, New York and Rio. Switching city changes the harbor light palette and shows that city's local midnight toast, such as Happy New Year!, Bonne Annee! or Akemashite Omedetou!, so you can stage the drop for any timezone.
 
-### Does the New Year Eve Global Countdown Cinema mention a specific calendar year?
-No. The New Year Eve Global Countdown Cinema is built as an evergreen piece with zero four-digit calendar years in the interface, tower text or exports. It uses the timeless line HAPPY NEW YEAR · A BRIGHT NEW CHAPTER instead, so the same harbor, wish lantern and keepsake card can be reused for any midnight celebration without editing the date.
+### What are the camera views and sound options in the New Year Eve Global Countdown Cinema?
+The New Year Eve Global Countdown Cinema template offers four film cameras: Harbor Skyline Hero, Crystal Ball Close-Up, Waterfront Yacht POV and Bridge Aerial Sweeper. Its Web Audio score adds a rhythmic countdown pulse, twelve cathedral midnight chimes, a brass and string fanfare and soft bay waves, and an automated 20-second finale reel runs the cameras for you.
 
 ### How do I build a new year eve global countdown cinema website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add new-year-eve-global-countdown-cinema, replace [HARBOR_NAME], [RECIPIENT_NAME], [SENDER_NAME] and [NEW_YEAR_WISH] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.

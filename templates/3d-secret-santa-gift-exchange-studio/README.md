@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- An office team lead: set [PARTY_NAME] to your department, replace the eight-person cast with your team roster, and mark manager-report pairs as exclusions so nobody draws their own lead.
-- A family holiday host: use [HOST_NAME] for yourself, swap wishlist hints for each relative's real gift ideas, and set [EXCHANGE_NOTE] to a family in-joke rule.
-- A community or club organizer: raise the roster toward 24 participants, set [BUDGET_LIMIT] to your group's cap, and share each #gift= link in a private message.
-- A friend-group party planner: keep the velvet parlor look, change [PARTY_NAME] to your annual gathering, and export the certificate PNG as a keepsake for the group.
+- An office team holiday party: set PARTY_NAME to your department, HOST_NAME to the organizer, and BUDGET_LIMIT to your gift cap before adding colleagues to the roster.
+- A large family exchange: enter every relative in the 3-24 participant roster, add exclusion pairs for partners and siblings, and put your house rule in EXCHANGE_NOTE.
+- A community or club gathering: rename PARTY_NAME for the group, raise BUDGET_LIMIT to match your swap, and share each guest's secret link in your group chat.
+- A friend-group gift swap with a theme: use EXCHANGE_NOTE for the theme or riddle instruction, keep the wishlist hints, and export the certificate PNG as a keepsake.
 
 ## FAQ
 
-### How do I run a Secret Santa draw where couples can't draw each other?
-The 3D Secret Santa Gift Exchange Studio template includes a matching engine with exclusion pairs. You add participants to the roster, mark a couple as an exclusion pair, and the solver finds a valid assignment where nobody draws themselves and nobody draws their excluded partner. The template ships with an example couple exclusion among its eight-person cast, and you can add or remove pairs before pulling the golden lever to draw.
+### How do I stop couples from drawing each other in a Secret Santa built with AI?
+The 3D Secret Santa Gift Exchange Studio template includes a matching engine with exclusion pairs, so you can mark which participants must never draw each other. It never matches someone to themselves and always respects your exclusions, using a backtracking solver that finds a valid arrangement when one mathematically exists. Add your couple or family pairings in the roster drawer before you pull the brass lever.
 
-### How does the zero-spoiler #gift= reveal link work for each guest?
-Each participant gets their own #gift= link from the Reveal & Links panel. Opening that link puts the studio in Recipient Reveal Mode, showing a greeting like 'Hello Maya! Tap Your Sealed Ornament' and cracking open a 3D bauble to show only that person's match, wishlist hint, budget and host note. Pairings stay hidden by default in the panel, so hosts can share links without revealing anyone else's draw.
+### Can each guest see their Secret Santa match without spoiling it for everyone else?
+Yes. The 3D Secret Santa Gift Exchange Studio keeps all pairings hidden by default and gives you a Copy Secret Link button for every participant. Each guest opens their own link in Recipient Reveal Mode, taps their sealed 3D bauble, and sees only their match, that person's wishlist hint, the budget limit and the host's house rule. Preview Reveal lets you check any link before sharing.
 
-### Can I add my own guests and wishlist hints to the Secret Santa studio?
-Yes. The Party Roster & Rules drawer lets hosts add, edit and remove between 3 and 24 participants. Each person can carry a wishlist hint, and you set the party title with [PARTY_NAME], the host with [HOST_NAME], the budget with [BUDGET_LIMIT] and the house rule with [EXCHANGE_NOTE]. The template opens with a fun eight-person cast with cozy wishlist hints you can replace with your own group.
+### How many people can join a gift exchange in the 3D Secret Santa Gift Exchange Studio?
+The 3D Secret Santa Gift Exchange Studio supports 3 to 24 participants. It loads with an 8-person cast that includes wishlist hints and one example exclusion pair, and hosts can add, edit or remove guests in the roster drawer. Each participant gets a color-coded glass bauble in the brass drum, textured with their initials.
 
-### How do I export the draw certificate and the 3D spin video?
-The 3D Secret Santa Gift Exchange Studio template includes an export modal for two outputs: a party roster certificate PNG and a 3D drum spin highlight .webm video. The certificate credits the host and party name, and the video captures the drum spin. Both are generated in the browser from the current roster and draw, so you can share them with your group after the exchange.
+### Does the 3D Secret Santa Gift Exchange Studio need a server or account to run a draw?
+The 3D Secret Santa Gift Exchange Studio runs entirely in the browser with no backend, no server code and no external APIs. Matching, the 3D drum, sound and exports all happen on the visitor's device, and each guest's reveal link carries its own encoded result, so you can host a party draw without creating accounts.
 
-### Can I use the Secret Santa studio for a paid client holiday party?
-Commercial and client use requires Pro, and the 3D Secret Santa Gift Exchange Studio is a Pro template. Pro members see the full prompt and get the source code of the demos. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. For a paid client holiday event, the Pro license covers building and hosting the studio for that client.
+### Can I export a certificate or video of the Secret Santa draw to share with the group?
+The 3D Secret Santa Gift Exchange Studio can export a party draw certificate as a PNG, crediting the host and showing the roster, and a 3D drum spin highlight as a WebM video. Both are produced in the browser from the Export panel, so you can post the clip in a team chat after the draw.
 
 ### How do I build a 3D secret santa gift exchange studio website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add 3d-secret-santa-gift-exchange-studio, replace [PARTY_NAME], [BUDGET_LIMIT], [HOST_NAME] and [EXCHANGE_NOTE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- An AI infrastructure startup: set BRAND to your platform, swap the four hero workflows for your own jobs and point CLI_CMD at your install command.
-- A developer-tool team launching a CLI: keep the DAG hero, replace the bento tiles with your command reference and link the early-access drawer to your waitlist form.
-- An engineering VP pitching internally: set PRODUCT_TAGLINE to the rollout promise, adjust the seat calculator to your internal tiers and keep the benchmark visualizer for the throughput story.
-- A technical product marketer: rewrite the founder manifesto for your company, set STARTING_PRICE to your real seat price and keep the security compliance grid as your trust section.
+- An AI infrastructure startup: set BRAND and CLI_CMD to your platform, then rewrite the four hero workflows to match your real engineering tasks.
+- A developer-tool team launching a paid tier: change STARTING_PRICE and the pricing tiers, and point the early-access drawer at your waitlist form.
+- An engineering VP pitching internally: keep the benchmark visualizer and security grid, and replace the founder manifesto with your own rollout plan.
+- A technical marketer testing messaging: swap PRODUCT_TAGLINE between variants and compare which headline pairs best with the live workspace demo.
 
 ## FAQ
 
-### What does the interactive multi-agent hero actually let a visitor do?
-The hero on the Agentic AI Workspace Launch Page runs four simulated engineering workflows: Migrate Auth to Passkeys, Fix P99 Query Lock, Generate E2E Matrix and Audit Stripe Webhook. A visitor picks one and watches a parallel DAG execution graph stream, agent logs fill in, a millisecond latency ticker move and a syntax-colored code diff land. Nothing is a static screenshot, so the page proves the product on the first frame.
+### What can visitors actually do in the interactive multi-agent workspace in the hero?
+Visitors pick one of four simulated engineering workflows, such as migrating auth to passkeys or fixing a P99 query lock, and watch a parallel execution graph run. Each run streams agent logs, a millisecond latency ticker and a syntax-colored code diff above the fold. The Agentic AI Workspace Launch Page template runs these simulations entirely in the browser with no backend or external API calls.
 
-### How do I set up the seat and compute-tier pricing calculator for my own product?
-The Agentic AI Workspace Launch Page pricing calculator is driven by the pricing tiers stored in the template's content file. Open that file, replace the tier names, seat counts and compute allowances with your own, and set STARTING_PRICE to your monthly starting seat price. The calculator recalculates as visitors move the seat slider, so you only edit the data, not the logic.
+### How do I change the brand name, CLI command and starting price in this launch page?
+The Agentic AI Workspace Launch Page template keeps its copy in one content file keyed by section, so you edit BRAND, PRODUCT_TAGLINE, CLI_CMD and STARTING_PRICE there. The defaults are Helios Grid, a parallel-agent tagline, an npx init command and a monthly per-seat price. Rewrite the headlines and paragraphs at the same length and tone so the layout stays intact.
 
-### Can I use the Agentic AI Workspace Launch Page for a client project?
-The Agentic AI Workspace Launch Page is a Pro template. Commercial and client work needs Pro, which also gives you the full prompt and the source code of the demos. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0, but this launch page sits outside that.
+### Can I use the Agentic AI Workspace Launch Page for a client's product launch?
+Commercial and client use of the Agentic AI Workspace Launch Page template needs VibeFather Pro. Pro members see the full prompt and get the demo source code, while the brief, stack and variables are public on the template page. Free prompts and every DESIGN.md are licensed for personal, non-commercial use only.
 
-### What should I change first to make this launch page my own AI product?
-Start with the four variables: set BRAND to your product name, PRODUCT_TAGLINE to your hero promise, CLI_CMD to your real quick-start command and STARTING_PRICE to your starting seat price. Then rewrite the four hero workflows in the content file so the DAG steps and code diffs describe your own engineering tasks, and update the six bento tiles to match your capabilities.
+### What sections are included besides the hero, and can I host the built site anywhere?
+Below the hero, the Agentic AI Workspace Launch Page template has six interactive bento capability tiles, a workload latency and throughput benchmark visualizer, a team-seat and compute-tier pricing calculator, a security compliance grid, a founder manifesto and a CLI early-access drawer. It builds to static files with Vite, so any static host can serve the single page.
 
-### Which AI coding agents can build this launch page from the prompt?
-The two live demos of the Agentic AI Workspace Launch Page were built by Claude Fable 5.2 in Claude Code and GPT-6.3 Astra in Codex. The prompt is written for any AI coding agent that can run a Vite, React and Tailwind CSS project, so you can paste it into Cursor, Windsurf, Gemini CLI or GitHub Copilot as well and compare the results.
+### Which AI coding tools can build this launch page, and what should I check after generating it?
+The live demos on the Agentic AI Workspace Launch Page were built with Claude Code running Claude Fable 5.2 and Codex running GPT-6.3 Astra. Other coding agents such as Cursor, Windsurf or Gemini CLI can run the same prompt. After generating, check that the four workflows animate, the seat calculator updates, and the hero reads cleanly at phone width.
 
 ### How do I build an agentic AI workspace launch page website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add agentic-ai-workspace-launch-page, replace [BRAND], [PRODUCT_TAGLINE], [CLI_CMD] and [STARTING_PRICE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

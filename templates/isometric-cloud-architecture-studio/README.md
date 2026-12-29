@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A cloud consultancy: set BRAND to your firm, load your own BLUEPRINT_NAME and export the SVG into client proposals and architecture review decks.
-- A DevTools marketing team: use the QPS slider and monthly BOM cost readout to show how your product behaves at scale in launch posts.
-- A staff engineer preparing a design review: rebuild your real topology from the 18 blocks and click nodes in Chaos Mode to show failover paths.
-- A technical trainer: start from the five preloaded blueprints, set TRAFFIC_TARGET and CURRENCY to local values, and have students break and repair each diagram.
+- A solution architect at a consultancy: set BRAND to your firm, replace the five blueprints with architectures from your own client work, and hand over SVG and Terraform exports as deliverables.
+- A startup CTO preparing an investor deck: set BLUEPRINT_NAME to your production architecture, tune TRAFFIC_TARGET to your current load, and export a 2x PNG with the cost legend for the slide.
+- A developer relations team: set BRAND to your product name, swap the blueprints for reference designs for your API, and use Chaos Mode in live demos to show failover behavior.
+- A technical writer or trainer: keep the Multi-Region AI Inference blueprint as a teaching example, adjust the cost assumptions to your cloud, and print the RFC sheet for classroom handouts.
 
 ## FAQ
 
-### How do I turn an architecture diagram into an isometric cloud diagram with AI?
-The Isometric Cloud Architecture Studio template does this for you: an AI coding agent builds a 2.5D isometric canvas with a 30° snap grid, 18 extruded infrastructure blocks and orthogonal connector pipes. You place blocks from the catalog, drag them into position, wire edges between them and edit labels, replicas and specs. Five reference blueprints are preloaded, so you can start from a finished production architecture and rearrange it rather than drawing from an empty grid.
+### What does the Isometric Cloud Architecture Studio template actually include?
+The Isometric Cloud Architecture Studio template is a single-page studio with 18 vendor-neutral extruded infrastructure blocks, including an API Gateway, Kubernetes Cluster, AI GPU Inference Pool, In-Memory Cache, Event Stream Bus and Vector Database. It ships with five production blueprints: Multi-Region AI Inference, Global Fintech Payments Core, Real-Time Video Pipeline, Multi-Tenant SaaS and Zero-Trust Event Mesh. You can export an isometric SVG, a 2x PNG, a Terraform HCL scaffold and a JSON diagram file.
 
-### How does the chaos failover simulation show which services go down?
-In Chaos Mode, clicking any node marks it FAILED, and a graph dependency analyzer walks the connections downstream to highlight affected services in crimson for degraded or outage and in emerald when a redundant replica or region reroutes traffic. The panel reports live availability, surviving QPS and the affected blast radius. It is a way to explain single points of failure in a review or a pitch, not a monitoring tool connected to a real cloud account.
+### How do I use the chaos failover simulation to explain resilience to a client?
+Turn on Chaos Mode in the Isometric Cloud Architecture Studio and click any node to mark it failed. The dependency analyzer immediately colors affected downstream services crimson for degraded or outage, or emerald for failover rerouted when a redundant replica or region exists. It reports live availability, surviving QPS and the affected blast radius, which makes a single point of failure visible without running anything in a real cloud account.
 
-### What do I get with the Pro version of the Isometric Cloud Architecture Studio?
-The Isometric Cloud Architecture Studio is a Pro template. Pro members see the full published prompt, the stack and variables, and get the source code of the demos, which is what you need for commercial or client work. The stack and variables are public either way. Free prompts and every DESIGN.md are licensed for personal, non-commercial use only, so a paid client architecture diagram needs Pro.
+### Can I export the diagram as an SVG or PNG for a slide deck or RFC?
+The Isometric Cloud Architecture Studio exports a standalone isometric SVG, a 2x high-DPI presentation PNG with title and cost legend, and a starter Terraform HCL file, all generated offline in the browser. You can also save and reload a diagram as JSON and print the page as an architecture RFC sheet. The exports are useful for pitch slides, architecture docs and design reviews.
 
-### Can I export the isometric diagram as SVG, PNG or Terraform?
-The Isometric Cloud Architecture Studio exports a standalone isometric SVG, a 2x high-DPI presentation PNG with a title and cost legend, starter vendor-neutral Terraform HCL, and JSON for saving and reloading a diagram. All exports run offline in the browser with no backend. The Terraform file is a scaffold to adapt, not a deployable plan, and the print stylesheet turns the canvas into an architecture RFC sheet.
+### How does the live monthly cloud cost estimate work when I change traffic?
+The Isometric Cloud Architecture Studio sums vendor-neutral compute, GPU, database, cache and egress costs per node, then updates the monthly BOM total as you scale replicas or move the Peak QPS traffic slider between 1K and 100K requests per second. Costs display in the currency you set, and the total appears in the exported PNG legend, so you can show how architecture choices affect spend.
 
-### How do I change the brand name, blueprint and currency in the studio?
-Set BRAND to your studio name, BLUEPRINT_NAME to the default architecture you want loaded, TRAFFIC_TARGET to the peak throughput label and CURRENCY to your billing currency. The template ships with IsoCloud, Multi-Region AI Inference, 12,500 req/s and USD as defaults. Every headline, label and cost readout is written for those values, so rewrite the copy to match your own before you publish.
+### What should I change first to make this architecture studio my own?
+Start with the four variables: set BRAND to your studio name, BLUEPRINT_NAME to your default reference architecture, TRAFFIC_TARGET to your headline throughput and CURRENCY to your billing currency. Then replace the five blueprints with your own production topologies, adjust the per-node cost assumptions to match your cloud provider, and rewrite the copy for your audience. The rest of the layout, colors and motion stay as described.
 
 ### How do I build an isometric cloud architecture studio website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add isometric-cloud-architecture-studio, replace [BRAND], [BLUEPRINT_NAME], [TRAFFIC_TARGET] and [CURRENCY] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

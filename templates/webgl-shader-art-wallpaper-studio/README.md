@@ -54,27 +54,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A design studio portfolio: set BRAND to your studio name and STUDIO_HANDLE to your handle, then use the 16:9 4K export as case-study hero backgrounds.
-- An independent musician: keep the 1:1 Album Cover frame, pick the Velvet Amber palette, and export loop-ready art for singles and EP covers.
-- A creative-coding teacher: leave the GLSL drawer open during lessons, set EDITION_TAG to your course name, and walk through Turbulence and Dispersion live.
-- A brand team's internal tool: set BRAND to the brand, lock the 4:5 Editorial Poster frame, and use the hex stop pickers to match campaign colors exactly.
+- A brand design studio: set BRAND to the agency name, swap the six palettes for the client's color stops, and use the 4:5 poster frame for campaign artwork.
+- An indie musician: set STUDIO_HANDLE to your artist handle, tune the 1:1 Album Cover frame, and export shader art for single releases and social posts.
+- A creative-coding educator: rewrite EDITION_TAG as a lesson label, then have students inspect the GLSL drawer and copy a shader into their own Three.js scene.
+- A motion designer: keep the 16:9 4K Desktop frame, slow Motion Speed and raise Film Grain to produce hero backgrounds for a portfolio reel.
 
 ## FAQ
 
-### How do I export a 4K wallpaper from the WebGL Shader Art Wallpaper Studio?
-The WebGL Shader Art Wallpaper Studio renders the active shader onto a resized offscreen WebGL target at the aspect ratio you pick, up to 3840x2160 for 16:9 4K Desktop, then triggers an instant PNG download. Choose the frame first (16:9 4K Desktop, 4:5 Editorial Poster, 1:1 Album Cover or 9:16 Mobile), tune the palette and parameters, then export. The render happens offline in the browser, so no server or account is involved.
+### What can I actually make with the WebGL Shader Art Wallpaper Studio template?
+The WebGL Shader Art Wallpaper Studio template generates live procedural artwork in the browser: six GLSL fragment shader engines including Liquid Chrome Ripples, Chromatic Aurora Silk, Glass Caustics, Kinetic Halftone Matrix, Iridescent Soap Film and Voronoi Crystal Prism. You can export 4K PNG files in 16:9, 4:5, 1:1 and 9:16 frames, which suits desktop wallpapers, editorial posters, album covers and phone backgrounds.
 
-### What are the six shader engines in this template and can I change the colors?
-The WebGL Shader Art Wallpaper Studio includes six hand-authored GPU fragment shaders: Liquid Chrome Ripples, Chromatic Aurora Silk, Glass Caustics, Kinetic Halftone Matrix, Iridescent Soap Film and Voronoi Crystal Prism. Each one reads six curated 4-stop palettes (Obsidian Prism, Solar Vermilion, Glacial Mint, Cobalt Ultraviolet, Velvet Amber, Iridescent Pearl), and you can also set the individual hex stops yourself. Turbulence, Chromatic Dispersion, Film Grain, Motion Speed and Scale sit alongside the colors.
+### How do I export a 4K wallpaper or poster from the shader studio?
+The WebGL Shader Art Wallpaper Studio template renders the active shader onto an offscreen WebGL target at the chosen aspect ratio and downloads a crisp PNG, up to 3840x2160 or 2x canvas resolution. Pick the 16:9 4K Desktop, 4:5 Editorial Poster, 1:1 Album Cover or 9:16 Mobile frame, tune the parameters, then export.
 
-### Can I inspect and reuse the GLSL shader code the studio runs?
-Yes. The WebGL Shader Art Wallpaper Studio has a slide-out code drawer that shows the live GLSL fragment shader for whichever engine is active, and you can copy that snippet out. The shaders accept uTime, uResolution, uMouse, uTurbulence, uDispersion, uGrain, uScale and four color uniforms, so a copied shader can be dropped into another Three.js scene with the same uniforms wired up.
+### Can I copy the GLSL shader code out of the studio and use it in my own Three.js project?
+The WebGL Shader Art Wallpaper Studio template includes a slide-out GLSL inspector that shows the live fragment shader for the active engine, with a copy button. The shaders accept uniforms for time, resolution, pointer position, turbulence, chromatic dispersion, film grain, scale and four color stops, so the snippet drops into a Three.js scene with matching uniform values.
 
-### Who is the WebGL Shader Art Wallpaper Studio template designed for?
-The WebGL Shader Art Wallpaper Studio suits brand designers, indie makers, creative coders, musicians and web developers who need bespoke hero backgrounds, posters, album art or high-resolution wallpapers. The dark matte obsidian framing keeps the procedural artwork as the focus, and the pointer ripples make the piece feel interactive when it is shown to a client or embedded as a landing page background.
+### Does the shader studio still work if a browser does not support WebGL?
+The WebGL Shader Art Wallpaper Studio template configures the renderer with antialiasing and a preserved drawing buffer, and falls back to a Canvas2D procedural gradient when WebGL is unavailable. The controls and color palettes still render, but the six fragment shader engines and the 4K PNG export depend on GPU rendering, so check the output in a WebGL-capable browser.
 
-### How do I put my own studio name and handle on the shader artwork?
-Set BRAND, EDITION_TAG and STUDIO_HANDLE in the template's content file. BRAND replaces the default ChromaGL wordmark, EDITION_TAG is the compact mono badge beside it, and STUDIO_HANDLE is the subtle watermark and metadata handle used on exported art. Because all copy sits in one content file, you can rewrite the headlines and labels for your studio without touching the shader or export logic.
+### Can I use the WebGL Shader Art Wallpaper Studio template for client work or a brand's artwork?
+Client and commercial use of the WebGL Shader Art Wallpaper Studio template needs VibeFather Pro, which includes the full prompt and the demo source code. Free prompts and DESIGN.md files are licensed for personal, non-commercial use only. With Pro, set BRAND, EDITION_TAG and STUDIO_HANDLE to the client's names before exporting artwork for them.
 
 ### How do I build a WebGL shader art wallpaper studio website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add webgl-shader-art-wallpaper-studio, replace [BRAND], [EDITION_TAG] and [STUDIO_HANDLE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

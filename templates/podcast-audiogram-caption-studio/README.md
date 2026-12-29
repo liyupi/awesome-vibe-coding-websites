@@ -50,27 +50,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A solo podcast host: set the studio name to your show, replace the episode label and speaker line, and import your own MP3 teaser with your transcript phrases.
-- A social media manager producing client clips: keep the 9:16 layout, use the Crimson Studio theme, and export a WebM teaser plus the 2x episode card PNG per episode.
-- A newsletter writer turning interviews into audio posts: pair the Warm Archival Paper theme with the Editorial Bold Underline captions and export an SRT file for accessibility.
-- An audio producer showcasing a sound design reel: switch to the Dual Oscilloscope visualizer, use the Swiss Soundwave cover motif, and export a 16:9 widescreen clip.
+- A solo newsletter writer: set the studio name to your publication, paste your voice note as the transcript, and export 1:1 square clips for the feed.
+- A B2B marketing team: rename the episode label to a product launch, swap the speaker line for the founder, and record 16:9 clips for YouTube.
+- A voice-over artist: replace the sample clips with your own reel audio, edit the timed captions to your script, and export 9:16 vertical teasers.
+- A music podcast: use the analog VU and oscilloscope visualizers with the crimson theme, and set the cover motif to the vinyl concentric artwork.
 
 ## FAQ
 
-### Can I use my own podcast audio in the Podcast Audiogram Caption Studio template instead of the built-in clips?
-Yes. The Podcast Audiogram Caption Studio template opens with four synthesized 16-second studio interview clips, and you can drag and drop your own MP3, WAV or OGG file to replace them. The audio is decoded in the browser and you get visual start and end trim handles, so you can pull a tight 16-second teaser out of a longer episode without uploading anything to a server.
+### What can the Podcast Audiogram Caption Studio actually do with my own audio?
+The Podcast Audiogram Caption Studio accepts your own MP3, WAV or OGG file through drag-and-drop or a file picker, decoded in the browser with no upload. You get trim handles for start and end, six real-time FFT waveform visualizers driven by your audio, word-by-word karaoke captions across four entrance styles, and export of a WebM video with synced audio, a 2x cover PNG and an SRT subtitle file.
 
-### How do the karaoke captions stay in sync with the spoken words?
-The Podcast Audiogram Caption Studio template times each caption phrase to the clip and highlights the active word as playback moves through it. You edit or retime every phrase in the transcript panel, and the highlighted word updates live on the canvas. Four caption styles are included: Spring Scale Pop, Marker Highlighter Sweep, Luminous Glow Focus and Editorial Bold Underline, with controls for font, size, color and vertical placement.
+### How do I export a vertical audiogram video for Reels or TikTok from this studio?
+Set the stage to the 9:16 vertical layout, pick one of the five broadcast themes, and choose a waveform visualizer and caption style. Edit the timed transcript so the highlighted words land where you want them, then use Export WebM in the export modal. The studio records the canvas and the audio together at 60 frames per second into a playable WebM file, with live progress shown while it records.
 
-### What video file does the Podcast Audiogram Caption Studio export, and does it include sound?
-The Podcast Audiogram Caption Studio template records a real WebM video with synced audio using the browser canvas capture and Web Audio output, with a live progress indicator while it records. It also exports a 2x episode card PNG and an SRT subtitle file. Everything runs offline in the browser, so no clip or audio is sent to an external service.
+### Can I run the audiogram maker without an internet connection or a subscription?
+The Podcast Audiogram Caption Studio runs entirely in the browser with no backend, no external APIs and no accounts. It ships with four synthesized 16-second studio interview clips so you can preview waveforms and captions on load, and your own audio is decoded locally. Recording to WebM, the cover PNG and the SRT export all happen on your machine, so nothing is uploaded and no subscription is involved.
 
-### Which aspect ratios and themes can I switch between for a social clip?
-The Podcast Audiogram Caption Studio template reflows across 9:16 vertical for Reels and TikTok, 1:1 square for feed posts and 16:9 widescreen for YouTube. Five broadcast themes change the whole stage: Obsidian Broadcast, Warm Archival Paper, Cobalt Midnight, Matcha Editorial and Crimson Studio. You can also pick from four procedural cover artwork motifs, including Vinyl Concentric and Swiss Soundwave, and edit the show title, episode number and speaker name inline.
+### How do I change the caption wording and timing to match my own episode script?
+Open the transcript panel in the Podcast Audiogram Caption Studio, where every caption phrase is listed with its timing. You can edit the text, add new phrases, and retime each one against the 16-second clip. The same panel holds the show title, episode label, speaker line and the geometric cover artwork motif, so the on-screen metadata matches your episode before you record.
 
-### Do I need to edit code to rebrand the Podcast Audiogram Caption Studio for my own show?
-No code editing is required for the visible branding. The published prompt uses variables for the studio name, episode label, guest speaker and visualizer badge, and keeps the copy in one content file so headlines, labels and links can be swapped without touching components. Full prompt access and the demo source code come with Pro membership; the brief, stack and variables are public.
+### Is the Podcast Audiogram Caption Studio usable for client work or a commercial podcast?
+The Podcast Audiogram Caption Studio is a Pro template. Pro templates show the brief, stack and variables publicly and the full prompt to Pro members, and the source code of the demos comes with Pro. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0; commercial and client use needs Pro.
 
 ### How do I build a podcast audiogram caption studio website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add podcast-audiogram-caption-studio, replace [STUDIO_NAME], [EPISODE_LABEL], [SPEAKER_NAME] and [WAVE_MODES] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.

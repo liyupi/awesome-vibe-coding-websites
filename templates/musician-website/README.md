@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A touring folk trio: set ARTIST and HOMETOWN to the band, replace the five tour rows with your dates and swap the release track list for your latest EP.
-- A bedroom electronic producer: change GENRE and RELEASE, replace the generated loop with your own track and keep the merch grid for cassette and shirt sales.
-- A session drummer building a press kit: point the press section links to your real photos, bio and one-sheet, and trim the tour rows to upcoming clinic dates.
-- A local jazz singer: set HOMETOWN to your city, rewrite the tour rows as weekly residency listings and link the mailing list form to your email provider.
+- A folk band: set ARTIST to the band name, GENRE to your sound, swap the invented tour rows for real venues and link the mailing list form to your list.
+- A solo producer selling beats: keep the player and release block, replace the four merch items with your beat packs and point each price at your own checkout.
+- A booking agent's roster page: set HOMETOWN and RELEASE per act, rewrite the press kit lines for each artist and list showcase dates in the tour section.
+- A debut EP launch: set RELEASE to the EP title, make one tour row an album night, and use the mailing list as the pre-save signup.
 
 ## FAQ
 
 ### Is there a free music website template I can build with AI?
-The Musician Website template on VibeFather is free to use. Its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0, so you can build a site for yourself at no cost. Commercial and client work needs Pro, which also unlocks the full prompt and the demo source code. The template is a single page covering music, tour, merch, press and a mailing list.
+Yes. The Musician Website template on VibeFather is free, and its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. It builds a single page with a custom audio player, a release track list, five tour dates, a four-item merch grid with a bag counter, a press kit and a mailing list. Commercial and client use needs Pro.
+
+### Can I get the music website template as plain HTML or from GitHub?
+The Musician Website template is published as a prompt, not as a plain HTML file or a GitHub repository. You add it with npx vibefather add musician-website, then an AI coding agent builds the single page from the brief. The output is static HTML, CSS, JavaScript, fonts and images in a dist folder you can host anywhere, and the demo source code comes with Pro.
 
 ### How does the audio player work if no copyrighted music is bundled?
-The Musician Website template generates its own audio. A build-time script synthesizes a 12-second loop of Am pentatonic plucks, a soft kick and low vinyl-style noise, saved as a WAV file. The custom player uses the Web Audio API for play/pause, seeking, volume and a small bar visualizer, and it plays only that generated file. To use your own track, replace the sample file and keep the player logic.
+The Musician Website template plays one short sample loop that a build-time script synthesizes from scratch: an arpeggio of soft notes, a muffled kick and low filtered noise. The player itself runs in the browser on the Web Audio API, with play and pause, a seek bar, volume and a small bar visualizer. To use your own track, replace that audio file and the track list in the content file.
 
-### How do I add a mailing list signup to a musician website built with AI?
-The Musician Website template already includes a mailing list section with an email input and inline confirmation. The address is saved in the browser's local storage, not sent to a server, so it is a demo rather than a working list. To collect real signups, connect the form to your email provider or a form service. The join section sits at the end of the single page.
+### What do I change first to turn this into my own artist site?
+Start with the four variables: ARTIST sets the wordmark, page title and email address, GENRE drives the hero line and one press quote, HOMETOWN appears in the title and press kit bio, and RELEASE names the release block. Then rewrite the tour rows, merch items and press lines in the single content file so every section reads true for you.
 
-### What should I change first to make the Musician Website my own?
-Start with the four variables: ARTIST, GENRE, HOMETOWN and RELEASE. They drive the wordmark, page title, hero line, release block and press bio. Then rewrite the copy in the single content file, including tour dates with your real venues and statuses, merch names and prices, and press kit links. The invented ambient-soul producer content is a placeholder, so every line needs to match your act.
-
-### Can the Musician Website template be used for a band instead of a solo artist?
-Yes. The Musician Website template is built for a solo artist but its structure suits any band. Set ARTIST to the band name, adjust GENRE and HOMETOWN, and the hero, title and footer follow. The tour rows, release track list, merch grid and press kit work the same for a group. A folk band site was among the live demos built from this prompt.
+### Does the merch bag or mailing list actually take orders and emails?
+No. The Musician Website template runs entirely in the browser: the merch bag counts items and shows a total with a note that checkout is not part of the demo, and the mailing list confirmation is saved locally in the browser. Nothing is submitted anywhere. To take real orders or collect emails, connect the bag and the mailing list form to your own checkout and mailing service.
 
 ### How do I build a musician website template with AI?
 Copy the prompt from this page or run npx vibefather add musician-website, replace [ARTIST], [GENRE], [HOMETOWN] and [RELEASE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

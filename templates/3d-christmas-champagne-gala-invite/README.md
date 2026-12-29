@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A luxury hotel throwing a New Year's Eve party: set GALA_NAME to the ballroom event, HOST_NAME to the hotel, and export the 2x VIP invitation PNG for printed cards.
-- A couple hosting an anniversary dinner: use GUEST_NAME for each invitee, swap the champagne tower for a toast moment, and share the #gift= link by message.
-- A beauty or jewelry brand launching a holiday collection: set DRESS_CODE to the launch theme and record the 20-second Cork-Pop Toast video as a social teaser.
-- A party planner selling black-tie holiday packages: keep the Art Deco ballroom, rewrite HOST_NAME to the planner's studio and send the #gift= link as a client preview.
+- A luxury hotel or restaurant: set GALA_NAME to your New Year's Eve dinner, HOST_NAME to the venue, and keep the coupe tower for the toast.
+- A private client gift: put the recipient in GUEST_NAME, set DRESS_CODE to your party theme, and send the #gift= link instead of a paper card.
+- A brand holiday campaign: rename GALA_NAME to your product launch, adjust the three ballroom moods to your palette, and export the 20-second toast video for social.
+- A wedding or anniversary celebration: swap the Christmas Eve framing for your evening, set HOST_NAME to the couple, and use the 2x invitation PNG as a printed keepsake.
 
 ## FAQ
 
-### How do I customize the gala name, guest name and dress code on the 3D Christmas Champagne Gala Invite?
-The 3D Christmas Champagne Gala Invite template uses four variables: GALA_NAME, HOST_NAME, DRESS_CODE and GUEST_NAME. Set GALA_NAME to your event title, HOST_NAME to the people signing the invitation, DRESS_CODE to your evening attire line and GUEST_NAME to the honored guest, then rewrite the headlines and invitation copy to match. The gold-foil VIP invitation, ballroom header and shareable #gift= link all pull from these values.
+### Where do I change the gala name, guest name, hosts and dress code on the 3D Christmas Champagne Gala Invite?
+The 3D Christmas Champagne Gala Invite is driven by four variables: GALA_NAME, GUEST_NAME, HOST_NAME and DRESS_CODE. Changing them rewrites the ballroom headline, the embossed gold-foil VIP invitation and the #gift= share link. The defaults are Maison Etoile Gala, Olivia, Julian & Celine and Black Tie & Champagne Gold. The prompt keeps all copy in one content file, so you can swap values without touching the 3D scene.
 
-### What can guests actually do inside the 3D champagne ballroom?
-Guests can click the gilded champagne bottle or press Pop & Pour Toast! to launch a cork on a physics arc, then watch a liquid-gold pour fill the four-tier pyramid of 20 crystal coupes while golden bubbles rise and gold-foil confetti falls. They can also trigger Clink Glasses, switch between four cameras and three ballroom moods, adjust the snowfall slider, and open the VIP invitation to press the wax-gold Accept with Delight RSVP stamp.
+### What happens when you click the champagne bottle or press Pop & Pour Toast?
+Clicking the gilded bottle or pressing Pop & Pour Toast fires the cork upward on a physics arc with a burst of golden foam mist, then tilts the bottle into a pour that fills the four-tier pyramid of 20 crystal coupes one tier at a time. Golden bubbles rise, gold-foil confetti falls, and the Clink Glasses interaction adds a crystal glass sound. The same sequence can be recorded as a 20-second toast video.
 
-### Can I export the invitation as an image or a video to send to guests?
-The 3D Christmas Champagne Gala Invite template exports a print-ready 2x Gold-Foil VIP Invitation PNG and records a 20-second Cork-Pop Toast celebration video as a .webm file. Both exports sit in the export modal alongside the shareable #gift= link, which encodes the current guest name and gala settings so a recipient opening it sees the same personalized invitation.
+### How does the #gift= link work for sending the invitation to a guest?
+The 3D Christmas Champagne Gala Invite encodes the gala name, guest name, hosts and dress code into a #gift= link you can copy and send. Whoever opens that link sees the ballroom and VIP invitation already personalised for them, with the Accept with Delight wax-gold RSVP stamp ready to press. You can also export a print-ready 2x gold-foil invitation PNG for guests who prefer a card.
 
-### What music and sound effects does the champagne gala template play?
-The 3D Christmas Champagne Gala Invite template generates all audio in the browser with the Web Audio API, so there are no audio files to host. It plays procedural 1920s holiday swing with piano comping, walking upright bass and brushed ride and snare, plus a cork pop, a fizzy pour hiss and a crystal glass clink. The spinning brass phonograph in the ballroom is the visual anchor for that sound.
+### Can I use this Christmas gala template for a client event or a paid holiday campaign?
+Commercial and client use of the 3D Christmas Champagne Gala Invite requires Pro. Pro templates show the brief, stack and variables publicly and the full prompt to Pro members, and the source code of the demos comes with Pro. The DESIGN.md files and free template prompts are licensed for personal, non-commercial use only. The demos on this page were built by GPT-6.3 Astra in Codex and MiniMax M4 in MiniMax Code.
 
-### Can I use the 3D Christmas Champagne Gala Invite for a client event or commercial party?
-Commercial and client use of the 3D Christmas Champagne Gala Invite template needs Pro. The template is a Pro template, so its brief, stack and variables are public while the full prompt and the demo source code come with Pro membership. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use only.
+### What does the 3D Christmas Champagne Gala Invite include besides the invitation card?
+Beyond the gold-foil VIP invitation, the 3D Christmas Champagne Gala Invite includes an Art Deco penthouse ballroom with a rotating crystal holiday chandelier, arched windows with midnight snowfall, four camera views, three ballroom moods, a snowfall slider, a spinning brass phonograph playing procedural 1920s holiday swing, an interactive coupe tower, and exports for a 2x invitation PNG and a 20-second toast video.
 
 ### How do I build a 3D christmas champagne gala invite website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add 3d-christmas-champagne-gala-invite, replace [GALA_NAME], [GUEST_NAME], [HOST_NAME] and [DRESS_CODE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

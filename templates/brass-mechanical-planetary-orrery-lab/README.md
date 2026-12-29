@@ -61,27 +61,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A planetarium gift shop: set BRAND to your observatory name, default the pair to Earth–Mars and export PNG plates for printed postcards.
-- A physics teacher: set DEFAULT_PAIR to Jupiter–Saturn, slow the time-rate lever to 1d/s and use the longitude readout for orbital-period exercises.
-- A horology workshop: keep the escapement ticks on by default and add your atelier name to BRAND for a showroom display screen.
-- A science museum kiosk: set DEFAULT_MODE to the epicycle rose view and let visitors scrub the bezel unattended on a tablet.
+- A planetarium exhibit screen: set BRAND to the gallery name, DEFAULT_PAIR to Jupiter–Saturn, and rewrite the labels for visitors who stop for a minute.
+- A horology workshop portfolio: keep the brass gear canvas, set BRAND to your atelier, and replace the telemetry copy with notes on your escapement work.
+- A classroom astronomy demo: set DEFAULT_MODE to the heliocentric view, DEFAULT_PAIR to Earth–Mars, and use the time-rate lever to show relative orbital speeds.
+- A science museum gift-shop page: point BRAND at the shop, describe the printed celestial plates, and link the PNG dial export to your ordering details.
 
 ## FAQ
 
-### Can I use the Brass Mechanical Planetary Orrery Lab for a client project or a museum exhibit?
-Commercial and client use of the Brass Mechanical Planetary Orrery Lab needs a VibeFather Pro membership. Pro templates show the brief, stack and variables publicly, and the full prompt plus the demo source code come with Pro. Free templates on VibeFather, and every DESIGN.md, are licensed for personal, non-commercial use only.
+### What does the Brass Mechanical Planetary Orrery Lab actually show on screen?
+The Brass Mechanical Planetary Orrery Lab renders a milled gilt-brass and obsidian dial on a HiDPI canvas: meshing toothed drive gears, an engraved 360-degree degree bezel, Keplerian orbits for Mercury through Saturn plus the Moon, cantilevered arms carrying enameled planet spheres, and Saturn's ring. You can toggle Epicycle Rose Mode, detect conjunctions with golden sightlines, click a planet for longitude and AU telemetry, and export the dial as a PNG plate.
 
-### What does the orrery actually simulate, and which planets are included?
-The Brass Mechanical Planetary Orrery Lab runs real Keplerian orbital periods for Mercury through Saturn, plus Earth's Moon, on a HiDPI canvas. A time-rate lever offers Pause, 1d/s, 15d/s, 90d/s and Reverse, and you can scrub the engraved degree bezel by hand. Epicycle Rose Mode traces the Earth–Venus pentagram, and the alignment detector draws golden sightlines at conjunctions.
+### How do I change the planet pair used for the epicycle rose?
+Set the DEFAULT_PAIR variable in the Brass Mechanical Planetary Orrery Lab to the pairing you want drawn first. The published default is the Earth–Venus pentagram rose, and the prompt also names Earth–Mars and Jupiter–Saturn pairings. DEFAULT_MODE controls the opening visualization mode and BRAND sets the instrument name shown on the dial, so rewrite the headline and labels to match your values.
 
-### How do I change the brand name and the featured planet pair before publishing?
-Three variables control the Brass Mechanical Planetary Orrery Lab: BRAND sets the instrument name, DEFAULT_MODE sets the opening orbital view, and DEFAULT_PAIR sets the featured resonance pair, which defaults to the Earth–Venus pentagram rose. Replace them in the prompt before generating, then rewrite any headline or label that still references the old name.
+### Can I use the orrery as a teaching tool for orbital periods and conjunctions?
+The Brass Mechanical Planetary Orrery Lab is built for astronomy lovers, horology enthusiasts and educators. It drives each planet from real Keplerian orbital periods, offers a time-rate lever with Pause, 1d/s, 15d/s, 90d/s and Reverse, scrubs from the engraved degree bezel, and detects planetary conjunctions with alignment sightlines. Clicking a planet shows live heliocentric longitude and AU distance, which makes it useful for demonstrating relative orbital speed.
 
-### Can the orrery play clockwork sounds, and can I export an image of the dial?
-The Brass Mechanical Planetary Orrery Lab synthesizes mechanical escapement ticks through Web Audio, and the sound unlocks only after a visitor toggles it on. The same canvas can export a crisp PNG of the celestial plate, which suits lecture slides, print handouts or social posts. Clicking any planet also shows its heliocentric longitude and distance in AU.
+### Does the orrery make sound, and how do I turn the clockwork ticks on?
+The Brass Mechanical Planetary Orrery Lab synthesizes mechanical escapement ticks with the Web Audio API. Sound stays silent until you switch it on, because browsers require a user action to start audio, so the toggle unlocks it cleanly. There is no backend or external API involved; the ticks are generated in the browser, and the PNG plate export works whether or not sound is enabled.
 
-### What should I change first to turn the orrery into a teaching tool for a classroom?
-Start with DEFAULT_PAIR and DEFAULT_MODE so the Brass Mechanical Planetary Orrery Lab opens on the pairing your lesson covers, such as Earth–Mars or Jupiter–Saturn. Rewrite the brief's audience line for students, then check the degree bezel and planet labels stay legible on a projector before sharing the static build.
+### Can I use the Brass Mechanical Planetary Orrery Lab for a client project or a museum kiosk?
+The Brass Mechanical Planetary Orrery Lab is a Pro template, so commercial and client use is covered. The brief, stack and variables are public, and Pro members get the full prompt plus the demo source code. Because the build produces static files with no backend or external APIs, it can be hosted as a standalone exhibit screen; you would set BRAND, DEFAULT_MODE and DEFAULT_PAIR and rewrite the copy for the venue.
 
 ### How do I build a brass mechanical planetary orrery lab website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add brass-mechanical-planetary-orrery-lab, replace [BRAND], [DEFAULT_MODE] and [DEFAULT_PAIR] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

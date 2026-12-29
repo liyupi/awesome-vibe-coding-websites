@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- An ergonomic furniture brand: set BRAND and CURRENCY to your studio, replace the finishes with your real desktop options and link the BOM export to your order process.
-- A remote team planning page: use SETUP_NAME for a standard issue desk, share the JSON build export so colleagues can compare posture settings and accessory lists.
-- An audio producer: start from the Audio Producer Studio preset, keep the nearfield monitors and keyboard, and trim the monitor layouts to what your room allows.
-- A design studio portfolio piece: set TAGLINE to your thesis, use the daylight and dusk lighting scenes for client presentations and export the PNG as a case study image.
+- For an ergonomic furniture retailer: set BRAND and CURRENCY to your store, rename the four finishes to your real veneers, and price each accessory in the BOM from your own catalogue.
+- For a remote team outfitting home offices: set SETUP_NAME to your standard kit, keep the posture calculator, and export the build sheet as the equipment list you send new hires.
+- For an interior design studio: change TAGLINE to your practice line, swap the lighting scenes for your own room moods, and use the PNG export as a client-facing concept image.
+- For an audio or video creator brand: lead with the Audio Producer Studio preset, rename the monitor layouts to your studio setups, and set the desk shelf and speakers as defaults.
 
 ## FAQ
 
-### How does the ergonomic posture calculator work in the 3D Desk Setup Workspace Planner?
-The 3D Desk Setup Workspace Planner asks for your height between 150 cm and 205 cm, then computes your ideal sitting and standing desk heights, monitor top-edge eye alignment, optimal viewing distance in centimeters and an elbow bend score. An Ergonomic Side-Profile Elevation overlay or camera preset shows the angles on screen, so you can check the animated desk between its sit and stand positions against your own body.
+### Can I use the 3D Desk Setup Workspace Planner for my own furniture brand and sell desks from it?
+The 3D Desk Setup Workspace Planner is a Pro template, so commercial and client use is covered. Set BRAND to your studio name, TAGLINE to your design thesis, SETUP_NAME to your lead configuration and CURRENCY to your billing code, then rewrite the finish names, gear specs and the four curated builds to match your own catalogue. The itemized BOM and PNG export then read as your product.
 
-### Can I export a build sheet or image of my desk configuration?
-The 3D Desk Setup Workspace Planner exports a studio 3D PNG render and a printable Build and Ergonomic Spec sheet, plus a JSON file of your configuration. The PNG and spec sheet work offline, so you can send a client a picture of the desk and a hardware list with prices in your chosen currency without needing a backend or account.
+### How does the ergonomic posture calculator work when a visitor enters their height?
+The 3D Desk Setup Workspace Planner asks for a height between 150 and 205 cm and computes ideal sitting and standing desk heights, monitor top-edge alignment with eye level, optimal viewing distance in centimetres and an elbow bend score. The live numbers update as the visitor moves the desk between its sitting and standing positions, so the ergonomic readout always matches the configuration on screen.
 
-### How do I change the desktop finish, monitor layout and accessories?
-The 3D Desk Setup Workspace Planner lets you swap desktop finishes such as American Walnut, Smoked Oak, Matte Charcoal Linoleum and Birch Ply, change width and depth, and pick monitor layouts including a single 38-inch ultrawide, dual 27-inch landscape or a 32-inch plus vertical 27-inch code stack. You also toggle the walnut riser, studio monitors, mechanical keyboard, lightbar, pegboard, cable tray and mesh chair, with the BOM total updating live.
+### What can visitors export from the desk configurator, and does it need an internet connection?
+Visitors can export a PNG render of the 3D studio scene, a JSON file of the current build and a printable build and ergonomic spec sheet. All three run offline with no backend or external APIs, so the exports work on a plain static build. The printable sheet uses print styles rather than a generated PDF library.
 
-### Who is the 3D Desk Setup Workspace Planner template designed for?
-The 3D Desk Setup Workspace Planner suits software engineers, UI and UX designers, audio and video creators, ergonomic office furniture brands and remote teams. It combines a procedural Three.js workstation with posture math and itemized BOM pricing, so a furniture studio can present configurable desks while an individual can plan a personal setup and save it in the browser with localStorage.
+### How do I change the desk finishes, monitor layouts and accessories in the planner?
+Finishes, gear specs and presets live in the template's content file, so you edit American Walnut, Smoked Oak, Matte Charcoal Linoleum and Birch Ply there, along with the three monitor layouts (a single 38-inch ultrawide, dual 27-inch landscape, or a 32-inch plus vertical 27-inch code stack) and the accessory toggles. The 3D scene, BOM and curated builds all read from those same entries.
 
-### What do I need to change first to make this template my own brand?
-Start in the content file and set BRAND, TAGLINE, SETUP_NAME and CURRENCY to your studio name, tagline, default build title and pricing currency. Then rewrite the headlines and labels for your own desk range, adjust the finishes and gear specs, and check the four curated builds still read correctly. The layout, colors, type and motion stay as they are.
+### Does the 3D desk configurator make sound, and can I turn the servo hum off?
+The 3D Desk Setup Workspace Planner includes optional Web Audio servo hum and detent clicks, and they stay muted until a visitor enables the Sound toggle in the header. The template also respects reduced-motion preferences, so the desk elevation animation is toned down for visitors who ask for less motion. Nothing plays automatically on load.
 
 ### How do I build a 3D desk setup workspace planner website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add 3d-desk-setup-workspace-planner, replace [BRAND], [SETUP_NAME], [TAGLINE] and [CURRENCY] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

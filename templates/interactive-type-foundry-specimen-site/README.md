@@ -56,27 +56,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- An independent type foundry: set BRAND and FOUNDRY_CITY to your studio, rename FAMILY_ONE and FAMILY_TWO to your releases, and point the license tiers at your own terms.
-- A brand design studio: use the specimen as a capabilities page, set BRAND to the studio name and load your own headline in the tester to show typographic range.
-- A design school or type course: set FOUNDRY_EMAIL to the course contact and use the glyph inspector in class to walk through cap-height, x-height and baseline anatomy.
-- A freelance type designer: keep the four families, set FAMILY_ONE to your serif release, and use the Specimen Bag as a lightweight enquiry list for trial downloads.
+- An independent type foundry: set BRAND and FOUNDRY_CITY to your studio, rename FAMILY_ONE and FAMILY_TWO to your releases, and point FOUNDRY_EMAIL at your licensing desk.
+- A design studio selling custom lettering: keep the Type Tester and Glyph Map, swap the four families for your own faces, and relabel the calculator tiers for your licensing terms.
+- An editorial art director's portfolio: use the Type Tester presets to show headline and ledger settings, and replace the licence bag with a project enquiry link.
+- A design-systems team: repurpose the Glyph Anatomy Inspector to document your brand typefaces, and set the licence calculator to internal usage tiers.
 
 ## FAQ
 
-### Can Claude Code or Codex build a type foundry specimen site with a live type tester?
-Yes. The Interactive Type Foundry Specimen Site prompt is written so an AI coding agent such as Claude Code, Codex, Cursor or Gemini CLI can build the whole page from one brief. It asks for a live Type Tester with font size, weight, tracking and leading sliders, a glyph anatomy inspector and a license calculator, all in Vite, React and Tailwind CSS. The demos on this page were built by Gemini 4 Neon in Antigravity and GPT-6.3 Astra in Codex.
+### What does the Interactive Type Foundry Specimen Site include beyond the live type tester?
+The Interactive Type Foundry Specimen Site includes four self-hosted font families, a live Type Tester with size, weight, tracking, leading, alignment, case and OpenType switches, a four-family catalogue with pairing notes, a Glyph Map and Optical Anatomy Inspector, a Commercial License Calculator with a specimen bag saved in the browser, and a printable A4 specimen poster layout.
 
-### How do I change the foundry name and font families in this specimen template?
-The Interactive Type Foundry Specimen Site template keeps all copy in one content file, so you set BRAND to your foundry name, FOUNDRY_CITY to your city, FOUNDRY_EMAIL to your licensing address, and FAMILY_ONE and FAMILY_TWO to your two flagship release names. The other two families stay as Syne Display and JetBrains Mono unless you swap the bundled fonts. Rewrite the headlines and catalogue paragraphs to match your new names.
+### How do I add a wine club signup or email capture to a type foundry specimen page?
+The Interactive Type Foundry Specimen Site has no signup form in the prompt, so you add one yourself. Place an email field beside the Trial Download summary in the licensing section, then connect it to your mailing list. Keep the foundry email in the footer as the direct contact for licensing questions.
 
-### What does the live type tester and glyph inspector actually let a visitor do?
-On the Interactive Type Foundry Specimen Site, visitors type or click into a full-width canvas and switch between the four bundled families, then scrub font size, weight, letter-spacing and line-height, change alignment and case, and toggle tabular numerals and ligatures. The glyph map lets them click any letter, number or punctuation mark to see it at large size inside a drafting cage with ascender, cap-height, x-height, baseline and descender lines.
+### Which variables do I change to make this specimen site my own foundry?
+Set BRAND to your foundry name, FOUNDRY_CITY to your location, FAMILY_ONE and FAMILY_TWO to your flagship serif and sans release names, and FOUNDRY_EMAIL to your licensing desk address. The prompt keeps Syne Display and JetBrains Mono as the third and fourth releases, so rewrite the catalogue copy if your families differ.
 
-### How does the license calculator and specimen bag work on a foundry site?
-The Interactive Type Foundry Specimen Site includes a Commercial License Tier Calculator where a visitor picks usage (Desktop, Web or App) and a company tier (Indie, Studio or Enterprise) to see a one-time perpetual price. They add releases to a Specimen Bag drawer, which is saved in localStorage so the selection survives a page reload. You replace the tier tables in the content file with your own licensing terms and contact FOUNDRY_EMAIL for custom quotes.
+### Can I use the Interactive Type Foundry Specimen Site for a commercial foundry or client project?
+The Interactive Type Foundry Specimen Site is a Pro template, so commercial and client use is covered. Pro members see the full prompt, and the demo source code comes with Pro. The four bundled font families are open-licensed and self-hosted, so check each license before selling them as your own releases.
 
-### Can I print or save the type specimen as a poster?
-Yes. The Interactive Type Foundry Specimen Site ships a print stylesheet that formats the active typeface showcase onto an A4 page, triggered by the Print Specimen button in the header. A visitor can print the current tester settings or save them as a PDF from the browser print dialog. The layout drops the interactive controls on paper and keeps the specimen text, family name and foundry details.
+### How does the license calculator and specimen bag work on the type foundry site?
+The Commercial License Calculator on the Interactive Type Foundry Specimen Site lets visitors pick a usage tier (Desktop, Web or App) and a company size (Indie, Studio or Enterprise), then shows a one-time perpetual price with an add-to-bag action and trial download summary. The bag is stored in the browser with localStorage, so it survives a page reload.
 
 ### How do I build an interactive type foundry specimen site template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add interactive-type-foundry-specimen-site, replace [BRAND], [FOUNDRY_CITY], [FAMILY_ONE] and [FAMILY_TWO] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

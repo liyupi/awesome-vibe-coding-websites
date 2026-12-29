@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A CNC job shop: set BRAND to your shop name, replace the gear housing with a customer bracket drawing, and keep the Laser/CNC Cut layer for quoting cut paths.
-- A mechanical engineering student: load the flange cross-section as DRAWING_NAME, hide the dimension layer, and practice redrawing the bolt circle with OSNAP and typed coordinates.
-- An architectural studio: swap the spiral staircase plan in as the default drawing, set UNITS_LABEL to your drafting standard, and print the title block as a client submittal.
-- A laser-cutting maker: use the JSON save and DXF export to hand parts to your cutter, and rename DRAWING_NO to match your own revision numbering.
+- A CNC job shop: set BRAND to your shop name, DRAWING_NAME to a typical bracket, and keep the laser-cut layer for your cutting paths.
+- A mechanical engineering course: swap the five blueprints for your own exercises and use the command line to teach typed coordinates and OSNAP.
+- A laser-cutting maker: set UNITS_LABEL to your sheet standard, draw parts on the red cut layer and export DXF straight to your cutter.
+- An architectural studio: replace the staircase plan with your own floor plans and set DRAWING_NO to your project numbering scheme.
 
 ## FAQ
 
-### What does the Parametric 2D Technical CAD Studio template actually let me draw?
-The Parametric 2D Technical CAD Studio template is a browser drafting workbench with a real geometric engine. It drafts Lines, Polylines, Circles, Arcs, Rectangles, Polygons, Offsets, Mirrors, Rotations, Circular Arrays and Linear or Radial Dimensions, with draggable vertex grips on selected entities. Magnetic OSNAP detects Endpoint, Midpoint, Center, Quadrant and Grid snaps, and the command line accepts typed coordinates like 100,50 or @40,0.
+### What file formats can the Parametric 2D Technical CAD Studio export?
+The Parametric 2D Technical CAD Studio exports genuine ASCII DXF R12 files that keep layers, lines, circles, arcs and polylines, plus standalone dimensioned SVGs, JSON drawing files you can save and reload, and a print-ready PDF with the ISO title block. All exports run offline in the browser, so nothing is uploaded to a server.
 
-### Can the Parametric 2D Technical CAD Studio export files I can open in other CAD software?
-The Parametric 2D Technical CAD Studio template exports genuine ASCII DXF R12 files that preserve layers, lines, circles, arcs and polylines, so the drawing opens in other CAD programs. It also exports a standalone dimensioned SVG, a JSON drawing save file you can reload later, and an A3 or A4 title-block blueprint through the browser print dialog. All exports run offline with no server.
+### How do the magnetic object snaps and the typed command line work in this CAD template?
+The Parametric 2D Technical CAD Studio snaps the crosshair to Endpoint, Midpoint, Center, Quadrant and grid intersections with colour-coded markers and a live coordinate readout, and Ortho or polar angle lock keeps lines straight. The command prompt at the bottom accepts commands such as LINE, CIRCLE, RECT, OFFSET, ZOOM and GRID, plus typed coordinates like 100,50 or @40,0, with a history log.
 
-### How do I change the brand name and drawing number on the blueprint title block?
-The Parametric 2D Technical CAD Studio template uses four variables: BRAND for the CAD platform name, DRAWING_NAME for the loaded blueprint title, DRAWING_NO for the title-block identifier, and UNITS_LABEL for the drafting standard badge. Replace them in your content file and rewrite the headlines, paragraphs and labels to match. The five preloaded engineering drawings and the ISO title block stay in place.
+### Can I draw my own parts in the CAD studio, or is it only the preloaded blueprints?
+You can draft from scratch. The Parametric 2D Technical CAD Studio opens with five switchable engineering blueprints, including a planetary gear housing and a spiral staircase plan, but it also ships a full drafting and modify toolset: Line, Polyline, Circle, Arc, Rectangle, Polygon, Offset, Mirror, Rotate, circular array, trim and linear or radial dimensions, with draggable vertex grips and a 50-step undo history.
 
-### What are the five engineering blueprints that come preloaded in the template?
-The Parametric 2D Technical CAD Studio template opens loaded with a fully dimensioned Planetary Gear Housing drawing and includes four more authored blueprints: a CNC Servo Mounting Bracket, a High-Pressure Flange Cross-Section, an Architectural Spiral Staircase Plan and a Precision Optical Lens Mount. Each carries real centerlines, bolt circles, fillets, cyan dimension chains and an ISO title block with scale, material and tolerance.
+### How do I rebrand the CAD studio for my own workshop or product line?
+Set the BRAND variable to your workshop or software name, DRAWING_NAME and DRAWING_NO to your first blueprint and its drawing code, and UNITS_LABEL to your standard, such as mm · ISO 128. The title block, header and the default loaded drawing all read from those variables, so the workbench opens looking like your own drafting tool.
 
-### How does the layer manager handle ISO lineweights and hidden lines?
-The Parametric 2D Technical CAD Studio template includes a multi-layer ISO 128 drafting manager with Structural Solid at 0.35mm, Hidden Dashed at 0.18mm, Centerline Dash-Dot at 0.15mm, plus Dimensions, Cross-Hatching and Laser/CNC Cut layers. Each layer has visibility, lock, color and active-layer toggles, so you can hide construction geometry or isolate the cut path before exporting a DXF or SVG.
+### What should I check before handing the CAD studio to a client or using it for paid work?
+Commercial and client use needs a VibeFather Pro plan, which also provides the full prompt and the demo source code. Before delivery, open the exported DXF in your CAM or laser-cutting software to confirm layers and lineweights, test the SVG and print PDF, and check the layer manager toggles for visibility, lock and colour behave as your client expects.
 
 ### How do I build a parametric 2D technical CAD studio website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add parametric-2d-technical-cad-studio, replace [BRAND], [DRAWING_NAME], [DRAWING_NO] and [UNITS_LABEL] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

@@ -50,27 +50,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A smart thermostat startup: set the brand to your product, swap the default residence and temperature for a demo apartment, and link the Energy tab to your hardware story.
-- A property developer selling lofts: rename the residence to a real unit, relabel the five rooms to match the floorplan, and use the scene presets as a tour of the home.
-- A mobile UI designer's portfolio: keep the Swiss palette, replace the resident name with your own, and add a case study panel beside the phone showcase.
-- An IoT founder pitching investors: set the brand and residence, then show the 3D floorplan and solar flow as the live product walkthrough during the demo.
+- For a smart thermostat hardware startup: set APP_BRAND to your device name and rewrite the Climate tab copy around your own setpoint range and airflow modes.
+- For an interior design studio pitching connected homes: set HOME_NAME to the project address and swap the five room names for the rooms in that residence.
+- For an IoT founder raising a seed round: keep the Energy tab's solar-to-battery-to-home flow and edit the hourly bars to match your pilot installation's numbers.
+- For a product designer building a portfolio piece: set RESIDENT_NAME to yourself and change the safety-orange dial accent to your own brand color.
 
 ## FAQ
 
-### Can I use the Minimalist Spatial Smart Home App template for a client's smart-home hardware launch?
-Yes, but commercial and client work needs Pro. The Minimalist Spatial Smart Home App is a Pro template, so the full prompt and the demo source code come with Pro membership, and you can adapt the app for a client's product launch. Free templates on VibeFather are limited to personal, non-commercial use, and every DESIGN.md is free to read.
+### How does the 3D apartment floorplan work in the Minimalist Spatial Smart Home App?
+The Spaces tab embeds a rotatable Three.js model of a five-room apartment: Living Loft, Work Studio, Bedroom, Kitchen and Terrace. Tapping a room picks it in 3D, toggles its warm point light and brightness slider, and a Thermal View mode recolors each room by temperature. A Canvas2D fallback covers devices without WebGL, so the floorplan still responds to taps.
 
-### What can I change in the Minimalist Spatial Smart Home App template without touching the layout?
-The Minimalist Spatial Smart Home App exposes four variables: the app brand, the residence name, the resident greeting name and the initial target temperature in Celsius. Set them to your company, the apartment you are showcasing and your default setpoint. The prompt asks you to rewrite the headlines and labels to match, keeping the same length and tone.
+### What does the rotary thermostat dial and Kelvin wheel actually control?
+The Climate tab centers on a damped rotary thermostat dial you spin by dragging the pointer, with a live Celsius readout, humidity and air quality. Beside it, a circadian Kelvin wheel runs from 2200K to 6500K. Both write to the same room state the 3D floorplan reads, so a dial change shows up as warmer or cooler light in the apartment.
 
-### How does the rotatable 3D apartment floorplan work in the Minimalist Spatial Smart Home App?
-The Spaces tab embeds a rotatable Three.js model of a five-room apartment: Living Loft, Work Studio, Bedroom, Kitchen and Terrace. Tap a room to toggle its warm point light and brightness, or switch on Thermal View to color rooms by temperature. A Canvas2D fallback is included, and the demo was built by Claude Opus 5.6 in Cursor.
+### Can I use the Minimalist Spatial Smart Home App template for a client smart-home product?
+Commercial and client work needs VibeFather Pro. The Minimalist Spatial Smart Home App is a Pro template: the brief, stack and variables are public, the full prompt is available to Pro members, and demo source code comes with Pro. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use only.
 
-### What are the rotary thermostat dial and Kelvin wheel in the Minimalist Spatial Smart Home App?
-The Climate tab has a damped rotary thermostat dial you drag with the pointer, showing a live Celsius readout plus humidity and air quality. Next to it, the circadian Kelvin wheel runs from 2200K to 6500K. Web Audio supplies the rotary detent ticks and relay clicks, so the controls feel mechanical rather than flat.
+### How do I rebrand the smart home app for my own product and residence?
+Four variables drive the copy: APP_BRAND sets the app name, HOME_NAME the residence shown in the header, RESIDENT_NAME the greeting, and TARGET_TEMP the starting setpoint on the rotary dial. The prompt asks you to rewrite every headline, label and paragraph for your values and keep all copy in one content file so it can be swapped later.
 
-### What do the scene presets change in the Minimalist Spatial Smart Home App?
-The Scenes tab has four one-tap automations: Morning Crisp, Focus Studio, Warm Cinema and Away Eco. Each one at once updates the 3D floorplan lights, the target temperature and the Kelvin setting, so you can show a whole residence shifting in a single tap. The Energy tab adds a live solar, battery and home flow schematic with hourly consumption bars.
+### What are the scene presets and the Web Audio clicks in this template?
+The Scenes tab holds four one-tap whole-home automations: Morning Crisp, Focus Studio, Warm Cinema and Away Eco. Each preset changes the 3D floorplan lights, the temperature setpoint and the Kelvin warmth at once. Web Audio supplies rotary detent ticks as you turn the thermostat dial and mechanical relay clicks when you toggle a room light.
 
 ### How do I build a minimalist spatial smart home app template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add minimalist-spatial-smart-home-app, replace [APP_BRAND], [HOME_NAME], [RESIDENT_NAME] and [TARGET_TEMP] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.

@@ -49,27 +49,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A wedding or anniversary gift: set RECIPIENT to the couple, write a personal DEDICATION, and share the #gift= link so the engraved program opens with their names.
-- A music school open day: set SALON_NAME to the department, keep the Perform Recital pieces as a demo, and use the Compose Roll to show students how a 16-step melody is built.
-- A luxury brand holiday campaign: rename the salon for the campaign, change the dedication copy to the seasonal message, and export the 2x program PNG as a shareable card.
-- A harpist or composer portfolio: set SALON_NAME to the performer, rewrite the program card for a real recital, and export the 20-second WebM as a looping preview clip.
+- A classical musician's recital page: set [SALON_NAME] to your concert series, [RECIPIENT] to the featured soloist, and [DEDICATION] to the program note for the evening.
+- A luxury holiday gift for a music-loving friend: keep the candlelit salon, set [RECIPIENT] to their name, and send the #gift= link with a short dedication.
+- A music school or conservatory showcase: rename the salon after the department, use the Compose Roll to demonstrate 16-step melodies, and export the performance as a WebM.
+- A product launch teaser for an audio brand: set the salon name to the product, swap the dedication for the launch line, and use the recital program PNG as a shareable card.
 
 ## FAQ
 
-### How do I personalize the 3D Concert Harp & Celesta Salon for a specific recipient?
-The 3D Concert Harp & Celesta Salon template uses four content variables: SALON_NAME sets the chamber salon name shown in the header and on the engraved recital program, RECIPIENT names the honoree on the dedication, DEDICATION holds the program inscription, and CREDIT keeps the small VibeFather footer link. Change those values in the content file, then rewrite every headline, label and paragraph to match your new names, keeping the same length and tone.
+### How do I change the harp's name, honoree and dedication text on this salon page?
+The 3D Concert Harp & Celesta Salon template exposes four variables in the prompt: [SALON_NAME] sets the chamber name shown in the header and engraved on the recital program, [RECIPIENT] names the honoree, [DEDICATION] is the program inscription, and [CREDIT] keeps the small VibeFather footer link. The default values are Salle Dorée, Clara and a winter harmony line. Replace them in one content file and rewrite any copy that references the defaults.
 
-### What can visitors actually play or hear in the 3D Concert Harp & Celesta Salon?
-Visitors can click or tap any of the 22 strings on the 3D gilded concert harp, or drag straight across the harp frame to pluck every crossed string as a glissando. Each pluck triggers visible string vibration, floating golden harmonic motes and Karplus-Strong harp plus glass celesta Web Audio. They can switch between the Intimate, Hall and Cathedral salon reverbs and the C Major, Pentatonic Dream, D Minor Winter and Lydian Glow pedal scales.
+### Can I send someone a link that opens the harp salon with their name already engraved on the program?
+Yes. The 3D Concert Harp & Celesta Salon template builds shareable #gift= links that carry the engraved recital dedication, so a recipient opening the URL sees the program personalized to them. You can also export a 2x recital program PNG or a 20-second performance WebM from the same page, which is useful when you want to send the moment as a file rather than a link.
 
-### Can the 3D Concert Harp & Celesta Salon auto-perform a recital or let someone compose a melody?
-The 3D Concert Harp & Celesta Salon template includes four auto-performed chamber pieces: press Perform Recital and the strings shimmer and sound through each curated composition. For custom music, open the Compose Roll drawer and sketch a 16-step arpeggio melody. Visitors can also export a 2x recital program PNG or a 20-second performance WebM video from the same page.
+### Does the harp actually make sound, and what happens when I drag across the strings?
+The 3D Concert Harp & Celesta Salon plays real audio through Web Audio. Clicking a single string plucks it, and dragging straight across the harp frame sweeps every crossed string in a glissando. Each of the 22 strings vibrates visibly and triggers a Karplus-Strong plucked-harp tone with a celesta overtone layer, shaped by a selectable reverb of Intimate, Hall or Cathedral and a pedal scale of C Major, Pentatonic Dream, D Minor Winter or Lydian Glow.
 
-### How do the #gift= engraved dedications work in the 3D Concert Harp & Celesta Salon?
-The 3D Concert Harp & Celesta Salon template stores a personalized dedication in the URL as a #gift= code. When someone opens a shared link with that code, the salon shows the engraved recital program for the named recipient. The Dedication modal lets you set the honoree and inscription, and the Export modal produces the 2x recital program PNG so the dedication can be sent as a gift.
+### Can I write my own melody in the harp salon instead of listening to the built-in recitals?
+The 3D Concert Harp & Celesta Salon includes a Compose Roll drawer where you sketch a custom 16-step melody on the strings, alongside four auto-performed chamber recitals triggered by the Perform Recital control. The composer and the recitals both drive the same 22-string instrument, so your sketch uses the same string colors, vibration and reverb settings as the curated pieces.
 
-### What should I change first in the 3D Concert Harp & Celesta Salon template?
-Start with the content file: set SALON_NAME, RECIPIENT and DEDICATION to your own salon and honoree, then rewrite the header, program card and modal copy so they read for that person or event. After that, adjust the four salon lighting moods and the default pedal scale and reverb to suit the mood you want. Check the harp and strings on a phone before sharing, since the glissando depends on pointer and touch input.
+### What do I need to change first to turn this harp salon into a gift or launch page for my own project?
+Start with the four variables: set [SALON_NAME] to your project or event name, [RECIPIENT] to the person you are honoring, and [DEDICATION] to a line that fits the occasion, then rewrite the surrounding copy to match. After that, adjust the four salon lighting moods and the reverb and pedal scale defaults so the first impression matches the tone you want, then test the #gift= link and the program export.
 
 ### How do I build a 3D concert harp & celesta salon website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add 3d-concert-harp-celesta-salon, replace [SALON_NAME], [RECIPIENT] and [DEDICATION] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.

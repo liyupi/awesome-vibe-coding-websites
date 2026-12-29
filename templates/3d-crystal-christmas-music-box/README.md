@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A jewelry or watch atelier: set ATELIER_NAME to your house, change the crystal editions to your metal and stone pairings, and use the engraving plaque for a real product dedication.
-- A wedding or anniversary gift: set RECIPIENT_NAME and SENDER_NAME to the couple, write your ENGRAVING_LINE as a vow or date-free message, and compose their first-dance tune in the pin editor.
-- A holiday campaign for a design studio: swap the five melodies for your own pin-roll scores, rename the atelier, and export the WebM orbit as a social teaser with synced chimes.
-- A musician's portfolio piece: use the pin-roll composer to showcase a short original melody, set the engraving to the track title, and share the #gift= link as a playable calling card.
+- A jewellery atelier: set ATELIER_NAME to your house, swap the crystal editions for your metal and stone palette, and use ENGRAVING_LINE for a collection name.
+- A boutique gift shop: point the #gift= share link at your own landing page and set RECIPIENT_NAME and SENDER_NAME from a short order form.
+- A musician or composer: replace the five holiday melodies with your own pin rolls and share the link as a playable preview of a new piece.
+- A wedding or anniversary planner: set ENGRAVING_LINE to the couple's date line and record the WebM film as a digital favour for guests.
 
 ## FAQ
 
-### How do I personalize the engraved brass plaque for a specific recipient?
-The 3D Crystal Christmas Music Box template has four variables: ATELIER_NAME for the music box house, RECIPIENT_NAME for the name etched on the inner brass plaque, SENDER_NAME for the signature beneath it, and ENGRAVING_LINE for the short holiday wish. Set them in the content file the prompt asks you to keep, and the plaque, headlines and share link update together.
+### Can I write my own melody on the 3D Crystal Christmas Music Box and send it to someone?
+Yes. The 3D Crystal Christmas Music Box includes a 16-step pin-roll composer where you place brass pins on the drum and hear your tune plucked straight away, alongside five built-in holiday melodies. When the tune is finished, the page builds a share link that carries your melody and plaque text, so the recipient opens the same music box with your notes already on the drum.
 
-### Can I write my own melody instead of using the five built-in holiday tunes?
-Yes. The 3D Crystal Christmas Music Box template includes a pin-roll composer with a 16-step by 12-note grid. You click to place or remove brass pins on the drum, hear the melody plucked on the steel comb straight away, and the custom tune is saved in the #gift= share link so the person opening it hears your melody.
+### What do the SENDER_NAME, RECIPIENT_NAME and ENGRAVING_LINE variables change on this template?
+The four variables personalise the gift. ATELIER_NAME sets the music box house name, RECIPIENT_NAME is etched onto the inner brass plaque, SENDER_NAME signs beneath it, and ENGRAVING_LINE holds the short holiday wish. The defaults read Maison Carillon, Elise, Clara and Winter Light & Endless Music, and the prompt asks you to rewrite headlines and labels to match your own values.
 
-### What does the lid open and close control actually change?
-The hinged crystal lid has Open, Half-Open and Closed positions. In the 3D Crystal Christmas Music Box template the lid angle changes the acoustic resonance of the Web Audio chime, so a closed lid muffles the metallic tine attack and the mahogany box body, while an open lid lets the chime ring brighter. It is a listening control, not just a visual one.
+### How does the winding key and the music box sound actually work in the browser?
+Clicking or dragging the brass winding key builds spring tension with ratchet clicks, and the pinned drum then turns and plucks steel comb tines. Each pluck fires a metallic chime synthesised in the browser and a golden spark on the tooth. Opening or closing the hinged crystal lid changes the resonance, so a closed lid sounds muffled compared with an open one.
 
-### Can I send the music box as a gift link rather than sending the whole site?
-The 3D Crystal Christmas Music Box template copies a #gift= URL that encodes your custom pin-roll melody and the engraved plaque text. Whoever opens that link sees the same recipient name, sender name, engraving line and tune you composed, so the page works as a sendable heirloom rather than a generic demo.
+### Can I export a video or image of the 3D Crystal Christmas Music Box to send as a keepsake?
+The 3D Crystal Christmas Music Box template includes an export panel that records a short cinematic orbit as a WebM film with the chimes captured in sync, plus a high-resolution keepsake card image. Both are generated in the browser with no backend, so you can produce the file and send it directly to the person you are gifting the music box to.
 
-### How do I export a video or image of the music box to share?
-The 3D Crystal Christmas Music Box template records a 15-second cinematic orbit WebM at 60fps with the Web Audio chimes captured in sync, plus a 2x high-DPI keepsake PNG card. Both run in the browser with no backend, so you can save the film or the card and send it alongside the gift link.
+### Can I use the 3D Crystal Christmas Music Box for a client gift campaign or a shop page?
+Commercial and client use of the 3D Crystal Christmas Music Box needs Pro. The template page shows the brief, stack and variables publicly, while Pro members get the full prompt and the demo source code. Free prompts and DESIGN.md files are licensed for personal, non-commercial use only, so a paid client campaign requires the Pro tier.
 
 ### How do I build a 3D crystal christmas music box website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add 3d-crystal-christmas-music-box, replace [ATELIER_NAME], [RECIPIENT_NAME], [SENDER_NAME] and [ENGRAVING_LINE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

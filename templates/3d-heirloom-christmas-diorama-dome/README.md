@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A glassware or home-goods studio: set ATELIER_NAME to your workshop, keep the four miniature worlds as seasonal vignettes and use the engraved plaque to show custom engraving as a product.
-- A holiday gift service: set RECIPIENT_NAME and SENDER_NAME per order, share the #gift= link as the digital card and export the collector card PNG as the printed insert.
-- An interior-design studio: set PLAQUE_MOTTO to a project line, switch the pedestal finish to match the room palette and present the dome as a commissioned miniature.
-- A wedding or anniversary keepsake: set the plaque to the couple's names and motto, use the Reindeer Aurora Clearing world for the reveal and export the shake video as the announcement.
+- A boutique glassware or gift studio: set ATELIER_NAME to your shop, engrave RECIPIENT_NAME and PLAQUE_MOTTO on the plaque, and send the #gift= link as a digital card.
+- A holiday campaign for a hotel or restaurant: swap the atelier name for your venue, change the motto to your seasonal line, and export the 20-second shake reveal for social posts.
+- A personal gift page for a partner or friend: keep the Alpine Starlight Chapel world, set the recipient and sender names, and share the link with the collector card PNG attached.
+- A portfolio piece for a 3D designer: rename the atelier to your studio, choose the Burgundy Lacquer pedestal, and feature the lighthouse beam and toy shoppe worlds as showcases.
 
 ## FAQ
 
-### What can visitors actually do inside the 3D Heirloom Christmas Diorama Dome?
-Visitors can switch between four sculpted miniature worlds: Alpine Starlight Chapel, Winter Harbor Lighthouse, Midnight Toy Shoppe and Reindeer Aurora Clearing. They shake the glass cloche with a mouse flick or the Shake Dome button to swirl 1,500 snowflakes and gold-leaf glitter, orbit and zoom the dome, change the pedestal finish, and listen to music-box celesta chimes. The dome opens on the Alpine chapel with fresh snow already drifting.
+### What can I change on the 3D Heirloom Christmas Diorama Dome before I send it?
+The 3D Heirloom Christmas Diorama Dome template exposes four variables: ATELIER_NAME for the curio house, RECIPIENT_NAME engraved on the curved brass plaque, SENDER_NAME signed on the collector gift card, and PLAQUE_MOTTO for the short motto on the front of the pedestal. Changing them rewrites the plaque, the gift card and the headline copy, and the same values feed the shareable #gift= link.
 
-### How do I engrave a recipient's name and motto on the brass plaque?
-The 3D Heirloom Christmas Diorama Dome template engraves the front brass plaque from four variables: ATELIER_NAME for the curio house, RECIPIENT_NAME for who the gift is for, SENDER_NAME for the gift card signature and PLAQUE_MOTTO for the short motto. Set them in the content file, then rewrite the headlines and paragraphs that mention the default names so the whole page reads for your recipient.
+### How does the shake effect work on the glass cloche?
+Dragging or flicking the pointer across the dome, or pressing Shake Dome!, tilts the whole glass cloche on damped spring physics and imparts a rotational vortex to 1,500 snowflakes and gold-leaf glitter motes. The flakes stay bounded inside the glass cylinder and hemisphere, then drift down and settle. A soft glass swirl shimmer and three music-box celesta melodies play through the Web Audio layer.
 
-### How does the shareable #gift= link work for sending a custom dome?
-The template encodes the atelier name, recipient, sender and plaque motto into a #gift= URL, so a link opens the same engraved dome for whoever receives it. You send that link instead of a screenshot, and the recipient sees the brass plaque reading their name. Because the site is static and has no backend, the customization lives entirely in the URL and needs no account or server.
+### Which miniature winter worlds can I switch between inside the dome?
+The 3D Heirloom Christmas Diorama Dome template includes four sculpted worlds: Alpine Starlight Chapel with a snowy spire and glowing rose window, Winter Harbor Lighthouse with a rotating golden beam, Midnight Toy Shoppe with a lit Victorian bow window, and Reindeer Aurora Clearing with a stag, fawn and frozen pond. Four pills switch between them, and the pedestal offers Dark Walnut, Ebonized Oak, Nordic Birch and Burgundy Lacquer finishes.
 
-### Can I export a video or card image of the dome to send as a gift?
-Yes. The 3D Heirloom Christmas Diorama Dome template exports a 20-second shake-reveal video as a WebM file and a 2x collector card PNG. The video captures the dome being shaken with snow and glitter swirling, and the card holds the engraved plaque details. Both are generated in the browser, so you can share them without a backend or design tool.
+### Can I send someone a link to a dome engraved with their name?
+Yes. The 3D Heirloom Christmas Diorama Dome template encodes the atelier name, recipient, sender and plaque motto into a shareable #gift= URL, so whoever opens the link sees the same engraved brass plaque and dedication. The same page also exports a 2x collector box card PNG and a 20-second shake-reveal video you can attach to a message.
 
-### What should I change first to turn this dome into a gift for my own shop or family?
-Start with the four variables: set ATELIER_NAME to your studio or family name, RECIPIENT_NAME to the person receiving the dome, SENDER_NAME for the signature and PLAQUE_MOTTO for the engraved line. Then rewrite the page copy around those names and pick the pedestal finish that suits the gift. The four miniature worlds and the shake physics stay as they are.
+### What happens if a visitor's browser cannot run WebGL?
+The 3D Heirloom Christmas Diorama Dome template ships a Canvas2D illustrated cloche fallback for browsers without WebGL2, so the dome, plaque and miniature world still render as a drawn scene instead of an empty frame. The prompt also asks for zero console errors and no calendar years in the copy, which makes the page safe to hand to a client.
 
 ### How do I build a 3D heirloom christmas diorama dome website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add 3d-heirloom-christmas-diorama-dome, replace [ATELIER_NAME], [RECIPIENT_NAME], [SENDER_NAME] and [PLAQUE_MOTTO] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

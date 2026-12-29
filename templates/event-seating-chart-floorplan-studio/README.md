@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A wedding coordinator: set BRAND to your planning studio, then load the Conservatory Gala preset and swap the sample guests for the couple's real RSVP list and dietary notes.
-- A boutique hotel banqueting team: use VENUE_NAME for your ballroom, keep the Executive Summit preset and adjust the round table sizes to match your room's fixed capacity.
-- A conference organizer: relabel the group tags for your tracks and sponsors, then use the Keep Apart notes for competing exhibitors and the Kitchen Tally for speaker dietary needs.
-- A freelance event designer: keep the Courtyard Reception preset as a portfolio piece, replace EVENT_NAME and CAPACITY_NOTE with a past client event and export the map for your case study.
+- A wedding coordinator: set [EVENT_NAME] and [VENUE_NAME] to the couple and the hall, then replace the 96-guest roster and keep-together couples with your own list before running Smart Auto-Seat.
+- A boutique hotel banquet team: point [BRAND] at the hotel, load the Executive Summit Dinner preset, and keep the Kitchen Dietary Manifest as the standard sheet for the kitchen.
+- A conference organiser: use the group tags for sponsors, press and speakers, set keep-apart rules between competitors, and export the Escort Card List for the registration desk.
+- A freelance event planner pitching clients: duplicate the studio for each enquiry, swap [CAPACITY_NOTE] for the proposed guest and table count, and send the Table Map PNG with the quote.
 
 ## FAQ
 
-### How does the Smart Auto-Seat solver handle guests who must sit together or stay apart?
-The Event Seating Chart Floorplan Studio reads the Keep Together and Keep Apart notes in the guest roster, then places unseated guests at open chairs while honoring those pairs. A split couple or a VIP pair that cannot be grouped is flagged in terracotta so you can move a chair or swap a guest. You can still drag or click any guest to a seat yourself after the solver runs.
+### How does the Event Seating Chart Floorplan Studio handle dietary requirements and allergy counts?
+The Event Seating Chart Floorplan Studio tags every guest with a dietary flag (Standard, Vegetarian, Vegan, Gluten-Free or Nut Allergy) and keeps a live Kitchen Meal & Dietary Tally that breaks the counts down table by table. The same totals feed the printable Table-by-Table Kitchen Dietary Manifest, so caterers get a per-table sheet without anyone re-counting a spreadsheet.
 
-### Can I print a kitchen dietary manifest and escort cards from the seating chart?
-Yes. The Event Seating Chart Floorplan Studio includes a print stylesheet that outputs the venue map, an alphabetical guest escort list and a table-by-table kitchen dietary manifest, with the editing controls hidden. You can also export the table map as a high-DPI PNG or SVG, and download the guest and table roster as CSV, all without a network connection.
+### Can the seating chart warn me when two guests who should sit apart end up at the same table?
+Yes. The Event Seating Chart Floorplan Studio stores keep-together and keep-apart notes per guest, flags any keep-apart pair placed at the same table in terracotta, and alerts when a keep-together couple or VIP group is split. The Smart Auto-Seat solver respects the keep-together rules while filling remaining chairs, and you can still drag or click any guest into place yourself.
 
-### What do I change first to make this seating studio my own event brand?
-Set BRAND to your studio or venue name, EVENT_NAME to the gala or dinner title, VENUE_NAME to the room label on the floorplan, and CAPACITY_NOTE to your guest and table count. Those four variables sit in the content file, so the headlines, floorplan label and capacity badge update together. After that, replace the sample guest roster and the three venue presets with your own tables and guests.
+### What can I export from the seating chart for my caterer and my guests?
+The Event Seating Chart Floorplan Studio exports a high-DPI Table Map as SVG or PNG, a Guest & Table CSV, and print-ready pages for an alphabetical Escort Card List plus the Table-by-Table Kitchen Dietary Manifest. The print stylesheet hides the editor controls, so the venue map and lists come out clean. All exports run offline in the browser with no server involved.
 
-### Which venue layouts come with the Event Seating Chart Floorplan Studio template?
-The Event Seating Chart Floorplan Studio ships with three complete presets: Conservatory Gala, Executive Summit Dinner and Courtyard Reception. Each preset includes a full room layout with round banquet tables, a head table, stage, dance floor, bar and greenery, plus a populated guest roster. You can switch between presets to see how the same seating rules behave in a different room shape.
+### How do I rebrand the seating studio for my own event or venue?
+Set [BRAND] to your studio or venue name, [EVENT_NAME] to the event, [VENUE_NAME] to the hall, and [CAPACITY_NOTE] to a short capacity badge such as the guest and table count. All copy lives in one content file, so headlines, labels and the three venue presets can be rewritten without touching layout or colours.
 
-### Can I use the Event Seating Chart Floorplan Studio for client weddings and galas?
-Commercial and client use of the Event Seating Chart Floorplan Studio needs a Pro membership, which also gives you the full prompt and the demo source code. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use only. With Pro, a planner can rebrand the studio for each client event and export the maps, escort lists and kitchen manifests to hand over.
+### Which AI coding agents can build the Event Seating Chart Floorplan Studio from the prompt?
+The Event Seating Chart Floorplan Studio prompt is plain text, so it works in Claude Code, Codex, Cursor, GitHub Copilot, Windsurf, Gemini CLI or ZCode. The live demos on the page were built with GLM-5.4 in ZCode and GPT-6.3 Astra in Codex. You can also install the template with the command npx vibefather add event-seating-chart-floorplan-studio.
 
 ### How do I build an event seating chart floorplan studio website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add event-seating-chart-floorplan-studio, replace [BRAND], [EVENT_NAME], [VENUE_NAME] and [CAPACITY_NOTE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

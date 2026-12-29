@@ -56,27 +56,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A surgical robotics startup: set BRAND to your company, swap HARDWARE_SPEC for your instrument DOF and sensor resolution, and replace the heatmap grip modes with your own force profiles.
-- An industrial gripper maker pitching assembly line VPs: rewrite PAYBACK_METRIC around your cycle time and change the payback modeler inputs to match your shift structure.
-- A university embodied-AI lab: keep the tactile heatmap and actuator cutaway, set RAISE_BADGE to your program name, and replace the payback slides with experiment results.
-- A logistics automation founder: retarget the deck copy from factory shifts to warehouse picking, and set the heatmap modes to parcel weights and grasp types you handle.
+- A surgical robotics startup: set BRAND and HARDWARE_SPEC to your instrument degrees of freedom, and swap the heatmap force scenarios for tissue-contact pressures.
+- A warehouse automation vendor: replace the screwdriver and harness scenarios with parcel-sorting grasps, and point PAYBACK_METRIC at your own shift payback figure.
+- An embodied-AI research lab: keep the actuator cutaway, rewrite the raise badge as a grant or program name, and use the modeler to show lab throughput per shift.
+- A hardware investor memo: set RAISE_BADGE to your fund brief, and trim the heatmap to the two grasp modes your diligence cares about.
 
 ## FAQ
 
-### What is included in the Dexterous Tactile Robot Hand Deck template?
-The Dexterous Tactile Robot Hand Deck template is a 10-slide 16:9 interactive presentation for robotics and embodied-AI pitches. It includes keyboard and grid navigation, a 20-DOF Tendon Grip and Fingertip Tactile Pressure Heatmap SVG with four grip modes, an orthographic forearm tendon actuator cutaway, and a live Factory Shift Payback, MTBF Uptime and CapEx ROI Modeler. The brief, stack and variables are public; the full prompt and demo source come with Pro.
+### What slides and interactive pieces are in the Dexterous Tactile Robot Hand Deck?
+The Dexterous Tactile Robot Hand Deck is a 10-slide 16:9 pitch deck for a 20-DOF tactile robot hand startup. It includes a fingertip pressure taxel heatmap that switches between eggshell pinch, wire-harness routing, screwdriver rotation and a 25 kg power grasp, a forearm tendon actuator cutaway drawing, and a live factory shift payback modeler for uptime and ROI.
 
-### How do I change the robot hand specs and funding badge in this deck?
-Edit the five variables in the content file: BRAND for your company name, BRAND_SLUG for the investor contact email, HARDWARE_SPEC for the DOF and sensor telemetry on the cover, RAISE_BADGE for the header pill, and PAYBACK_METRIC for the unit-economics readout. The prompt asks you to rewrite every headline, paragraph and label to match your new values while keeping layout, colors, type and motion unchanged.
+### How do I change the brand name, raise badge and hardware numbers in the deck?
+Set BRAND and BRAND_SLUG for your robotics company name and domain handle, HARDWARE_SPEC for the degree-of-freedom and sensor telemetry on the cover, RAISE_BADGE for the capital raise pill in the header, and PAYBACK_METRIC for the two-shift payback and hand mass readout. The prompt asks the agent to keep all copy in one content file, so you can swap values without touching layout.
 
-### Can I use the Dexterous Tactile Robot Hand Deck for a client pitch?
-Commercial and client use of the Dexterous Tactile Robot Hand Deck template requires Pro. The free prompt and every DESIGN.md are licensed for personal, non-commercial use under CC BY-NC 4.0. Pro templates show the brief, stack and variables publicly and the full prompt to Pro members, and source code of the demos comes with Pro.
+### Can I present the Dexterous Tactile Robot Hand Deck live in front of investors?
+Yes. The Dexterous Tactile Robot Hand Deck is built as a keyboard-driven presentation: arrow keys and Space move between the 10 slides, G opens the slide overview grid, and N shows presenter notes, with Home and End jumping to the first and last slide. On a phone the slides stack vertically instead of running as a 16:9 stage.
 
-### Which AI coding agents built the Dexterous Tactile Robot Hand Deck demos?
-Two live demos were built from the same prompt: KinetiGrip — 20-DOF Dexterous Tactile Hand by Gemini 4 Neon in Antigravity, and Palmaris Robotics — Tendon-Driven Tactile Hands by GPT-6.3 Astra in Codex. You can open both on the page to compare how each agent handled the tactile heatmap, the actuator cutaway and the payback modeler before choosing which to start from.
+### How do I run the Dexterous Tactile Robot Hand Deck on my machine?
+The Dexterous Tactile Robot Hand Deck is a Vite, React and Tailwind CSS project with no backend and no external APIs. Add it with the VibeFather CLI command npx vibefather add dexterous-tactile-robot-hand-deck, then run the build to produce static files you can open locally or host on any static host.
 
-### How do I present this deck live and navigate between slides?
-The Dexterous Tactile Robot Hand Deck runs as a static site with no backend. Use the left and right arrow keys, Space, Home and End to move between slides, G to open the Slide Overview Grid, and N to show Presenter Notes. On a 390x844 mobile screen the slides stack vertically. Build with npm run build and deploy the dist folder to any static host.
+### What should I change first to pitch a different robotics product with this deck?
+Start with the HARDWARE_SPEC and PAYBACK_METRIC values, because the cover telemetry and the commercial readout anchor the whole narrative. Then rewrite the heatmap force scenarios to match your gripper's real tasks and adjust the payback modeler inputs so the shift math reflects your customer's factory. Keep the slide count and Swiss layout as they are.
 
 ### How do I build a dexterous tactile robot hand deck template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add dexterous-tactile-robot-hand-deck, replace [BRAND], [BRAND_SLUG], [HARDWARE_SPEC] and [RAISE_BADGE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

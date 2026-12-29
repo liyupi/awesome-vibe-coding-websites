@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A winter wedding proposal: set RECIPIENT_NAME to your partner, write WISH_TEXT as the question, and share the #gift= link so the wish lantern becomes a named star.
-- A boutique Lapland travel brand: rename SANCTUARY_NAME to your lodge, rewrite the hero copy around your glass-igloo stays, and export the 20-second Aurora Film for social.
-- A holiday campaign for a design studio: set SENDER_NAME to the studio, use WISH_TEXT as the seasonal message, and send the #gift= link to clients instead of a card.
-- A wellness retreat gift: set the sanctuary and recipient names, write a calming WISH_TEXT, and hand over the postcard PNG as a printable keepsake.
+- A winter wellness retreat: set SANCTUARY_NAME to your lodge, rewrite WISH_TEXT as a seasonal invitation and use the postcard PNG export as a shareable guest keepsake.
+- A wedding or engagement announcement: put the couple in RECIPIENT_NAME and SENDER_NAME, swap the wish for a short message and send the #gift= link as the save-the-date.
+- A hotel or cabin rental: name the property in SANCTUARY_NAME, describe the glass-dome stay in the wish copy and point the constellation ritual at a booking enquiry.
+- A design studio portfolio piece: keep the aurora spectra and camera moves, replace the wish text with a project note and use the 20-second film export as a case-study clip.
 
 ## FAQ
 
-### How do I personalize the 3D Aurora Igloo Christmas Sanctuary for a specific person?
-The 3D Aurora Igloo Christmas Sanctuary template has four variables to set before you build: SANCTUARY_NAME names the glass-dome retreat, RECIPIENT_NAME names the star the wish becomes, SENDER_NAME signs the Arctic keepsake postcard, and WISH_TEXT is the message carried by the hero wish lantern. Rewrite the page headlines, labels and paragraphs for those values too, so the copy matches the names rather than the defaults.
+### How do I send someone a personalised Northern Lights Christmas wish with this template?
+The 3D Aurora Igloo Christmas Sanctuary template carries four variables: SANCTUARY_NAME, RECIPIENT_NAME, SENDER_NAME and WISH_TEXT. Set them to your retreat name, the person you are sending to, your own name and the wish itself, then rebuild the site. Visitors type a wish and click Release Wish Lantern to launch it into the aurora, where it becomes a clickable named star, and the launched wishes plus the dedication are saved in a shareable #gift= link.
 
-### How does the wish lantern and #gift= share link work in the Arctic igloo site?
-Visitors type a wish and recipient name, then release a glowing paper lantern that rises through the falling snow and blossoms into a clickable named star in the aurora sky. Every launched wish and the recipient dedication are encoded into a #gift= link, so sending that URL to someone opens the same sanctuary with those wishes and stars already in place.
+### Can visitors look at the aurora from inside the igloo, and what else can they change?
+The 3D Aurora Igloo Christmas Sanctuary template has four cameras, including Inside Glass-Dome Stargazing POV, which places the viewer inside the timber cabin looking up through the geodesic glass struts at the Northern Lights. A control dock switches between three aurora spectra (Emerald Lapland, Violet Solstice, Rose and Gold Polar) and a Solar Activity slider, and a Step Inside Igloo button jumps straight from the exterior snow-village orbit to the interior view.
 
-### Can I send the aurora igloo as a Christmas gift someone can open online?
-Yes. The 3D Aurora Igloo Christmas Sanctuary is built around gifting: set RECIPIENT_NAME and SENDER_NAME, write the WISH_TEXT, then share the #gift= URL so the recipient opens the igloo with their dedication and wish stars intact. You can also export a 2x Arctic keepsake postcard PNG or a 20-second Aurora Film to send as a file.
+### Is there a 3D Northern Lights website template I can build with AI?
+Yes. The 3D Aurora Igloo Christmas Sanctuary template on VibeFather is a Three.js scene with custom GLSL aurora curtains, a geodesic glass igloo, Lapland pines, neighbour igloos and drifting snow, built from one published prompt by Codex and MiniMax Code. The prompt, stack and variables are shown on the page, and the full prompt and demo source code come with Pro. The prompt and the DESIGN.md are free for personal, non-commercial use.
 
-### What can visitors do inside the igloo besides look at the Northern Lights?
-Visitors glide between four cameras: Sanctuary Hero Orbit outside the glowing dome, Inside Glass-Dome Stargazing POV looking up through the geodesic struts, Fireside Hearth Close-Up, and Aurora Zenith Pan. They can switch between the Emerald Lapland, Violet Solstice and Rose & Gold Polar aurora spectra, move the Solar Activity slider, release wish lanterns, and export a postcard PNG or 20-second Aurora Film.
+### Can the Aurora Igloo template export a video or a picture to send as a gift?
+The 3D Aurora Igloo Christmas Sanctuary template includes an export modal that renders a 20-second 60fps Aurora Film as a WebM file and a 2x Arctic Keepsake Postcard PNG signed with the SENDER_NAME value. Audio is generated in the browser with Web Audio glass-harp arpeggios, Arctic wind, stove crackle and a wish-launch chime, so no server or external service is involved.
 
-### Do I need to know Three.js or GLSL to use this template?
-No. The 3D Aurora Igloo Christmas Sanctuary ships as a complete Vite, React, TypeScript and Three.js project with the GLSL aurora shader, geodesic igloo, wish lantern system and audio already written. You direct an AI coding agent to change the variables and copy; the prompt tells the agent to keep the shaders, layout, colors and motion as described. Pro members get the source code.
+### What happens if a visitor's browser can't run 3D graphics?
+The 3D Aurora Igloo Christmas Sanctuary template falls back to an illustrated Canvas2D Northern Lights and glass-igloo scene when WebGL2 is unavailable, so the page still loads and reads as intended. The prompt also asks for a reduced-motion check, zero console errors and no calendar years in the copy, which makes it a sensible base for a public holiday page you share with people on varied devices.
 
 ### How do I build a 3D aurora igloo christmas sanctuary website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add 3d-aurora-igloo-christmas-sanctuary, replace [SANCTUARY_NAME], [RECIPIENT_NAME], [SENDER_NAME] and [WISH_TEXT] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

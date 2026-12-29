@@ -56,27 +56,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A municipal climate office: set BRAND to your city department, DISTRICT_SPEC to your pilot block and CLIMATE_GOAL to your own cooling and stormwater targets.
-- A landscape architecture studio: keep the canopy and paving sliders, then rewrite the street section labels for your planting palette and paving specification.
-- A green bond underwriter pitch: leave the CAPEX payback modeler in place and change the retail footfall assumptions to your district's ground-floor vacancy data.
-- A pedestrian-district development trust: use the 3x3 superblock plan to show the traffic-calming phasing and set PLAN_EDITION to your consultation round.
+- A municipal climate office: set BRAND to your city programme, DISTRICT_SPEC to the pilot block, and rewrite the CAPEX modeler with your own paving and canopy budgets.
+- An urban design studio bidding on a pedestrianisation tender: set BRAND and PLAN_EDITION to the bid, and retune the heat-island slider ranges to the street widths you are proposing.
+- A mixed-use developer pitching retail investors: keep the retail footfall lift chart, swap the stormwater metrics for rentable ground-floor area and lease-up assumptions.
+- A landscape architecture practice: set CLIMATE_GOAL to your canopy and permeable paving targets, and replace the 3×3 traffic-calming plan with your own planting and drainage layout.
 
 ## FAQ
 
-### What can I change in the interactive heat-island simulator on the Urban Cooling Superblock Pitch Deck?
-The Street-Section Cross-Cut & Urban Heat-Island Simulator on slide 04 lets you drag three controls: Tree Canopy Coverage from 10% to 65%, Permeable Stone Paving from 15% to 85%, and Car-Lane Reallocation. Each drag redraws the street section and recalculates Summer Surface °C Drop, Stormwater Retention and Ambient Street Noise in dBA, so a committee can see the effect of a design choice as they change it.
+### How do I change the district name and cooling target in the Urban Cooling Superblock Pitch Deck?
+The Urban Cooling Superblock Pitch Deck is driven by five variables: BRAND, BRAND_SLUG, DISTRICT_SPEC, CLIMATE_GOAL and PLAN_EDITION. Set BRAND to your studio name, DISTRICT_SPEC to your footprint summary (the default reads as a 3×3 civic superblock in hectares and residents), and CLIMATE_GOAL to your headline cooling and stormwater numbers. The prompt asks you to rewrite every headline, paragraph and label to match, so the cover telemetry and hero impact line stay consistent across all 10 slides.
 
-### How does the CAPEX and payback modeler work in the Urban Cooling Superblock Pitch Deck?
-The Municipal Superblock CAPEX, Retail Footfall Lift & 10-Year Payback Modeler is a live interactive chart inside the deck. You adjust the inputs and it recalculates the capital cost, the expected lift in ground-floor retail footfall and the payback across a 10-year horizon. It runs entirely in the browser with no backend, so the numbers update as you present and nothing needs a server.
+### What does the heat-island simulator slide actually calculate?
+Slide 04 of the Urban Cooling Superblock Pitch Deck is a street-section cross-cut SVG that responds to three controls: Tree Canopy Coverage from 10% to 65%, Permeable Stone Paving from 15% to 85%, and Car-Lane Reallocation. Dragging them redraws the street section live and computes Summer Surface °C Drop, Stormwater Retention (%) and Ambient Street Noise (dBA). The numbers are computed from the slider positions inside the deck, so they move with your assumptions rather than sitting as fixed text.
 
-### How do I present the Urban Cooling Superblock Pitch Deck in a meeting without a mouse?
-The deck locks into a strict 16:9 stage with keyboard navigation: Left and Right arrows move between slides, Space advances, Home and End jump to the first and last slide, G opens the slide overview grid and N shows presenter notes. On a 390x844 phone the slides stack vertically instead, so the same deck reads cleanly when someone opens it on mobile.
+### How do I present the deck with keyboard shortcuts and presenter notes?
+The Urban Cooling Superblock Pitch Deck runs as a 16:9 web stage controlled from the keyboard. Left and Right arrows move between slides, Space advances, Home and End jump to the first and last slide, G opens the slide overview grid, and N toggles presenter notes. The default copy is written for the sample values, so replace the notes with your own talking points for mayors, urban design committees and green bond underwriters before you present.
 
-### Can I rebrand the Urban Cooling Superblock Pitch Deck for my own studio and district?
-Yes. Five variables carry the identity: BRAND for the studio name, BRAND_SLUG for the lowercase domain handle used in the civic inquiry email, DISTRICT_SPEC for the district footprint on the cover, CLIMATE_GOAL for the headline cooling target and PLAN_EDITION for the masterplan header pill. The prompt keeps all copy in one content file, so you swap those values and rewrite the headlines and labels to match.
+### Can I use the Urban Cooling Superblock Pitch Deck for a client proposal or municipal bid?
+Commercial and client use of the Urban Cooling Superblock Pitch Deck requires VibeFather Pro. The page shows the brief, stack and variables publicly, and the full prompt plus the demo source code come with Pro membership. Free templates on VibeFather are licensed CC BY-NC 4.0 for personal, non-commercial use, and every DESIGN.md is free under the same terms, so check your use case before pitching paid work.
 
-### Who is the Urban Cooling Superblock Pitch Deck template written for?
-The Urban Cooling Superblock Pitch Deck is built for urban design studios, municipal climate teams and pedestrian-district development trusts presenting to mayors, design committees and green bond underwriters. It argues the case for converting interior car lanes into shaded permeable pedestrian plazas, pairing a 3x3 superblock traffic-calming plan with cooling, stormwater and retail metrics in a sunlit Nordic visual style.
+### How do I adjust the CAPEX and payback modeler for my own project costs?
+The Municipal Superblock CAPEX, Retail Footfall Lift and 10-Year Payback Modeler is a live interactive chart in the Urban Cooling Superblock Pitch Deck. After you install the template with the VibeFather CLI, open the content file the prompt describes and replace the sample cost, footfall and payback figures with your own project numbers. Keep the structure and layout as they are, then rebuild so the static files in dist carry your values.
 
 ### How do I build an urban cooling superblock pitch deck template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add urban-cooling-superblock-pitch-deck, replace [BRAND], [BRAND_SLUG], [DISTRICT_SPEC] and [CLIMATE_GOAL] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

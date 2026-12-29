@@ -50,27 +50,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- An independent musician: set STUDIO_NAME to your artist name, load your own verse into the script editor, mark the hook in asterisks and export a 9:16 WebM for release clips.
-- A newsletter writer: replace Minimalist Craft Manifesto with a favourite passage, choose Warm Archival Film Paper and export a 1:1 typographic poster for each issue.
-- A design studio: use Swiss Brutalist Ink with Rhythmic Scale Punch to turn a founder manifesto into a widescreen 16:9 reel for a pitch or launch page.
-- A spoken-word poet: load your piece into the timed editor, set the BPM groove to Minimal Metronome Click and export a vertical reel that keeps your line breaks intact.
+- An independent musician promoting a single: set [STUDIO_NAME] to your artist name, load your chorus into the script editor, mark the hook words with asterisks and pick Rhythmic Scale Punch at your track's BPM.
+- A newsletter writer turning an essay into a vertical quote reel: paste the strongest line as phrases, choose Warm Archival Film Paper and Split-Mask Curtain, and export a 9:16 WebM for social.
+- A design studio posting a founder manifesto: set [SCRIPT_TITLE] to the manifesto, use Swiss Brutalist Ink with Cinematic Blur-Focus, and export a 2x poster PNG alongside the widescreen reel.
+- A spoken-word poet sharing a live piece: load your lines, set the tempo to a slow metronome click, use Velvet Indigo Grain and Orbital Arc Drift for a 1:1 cut.
 
 ## FAQ
 
-### How do I turn my own song lyrics or a spoken quote into a kinetic typography reel?
-The Kinetic Lyric Quote Reel Studio template loads five built-in scripts, including Minimalist Craft Manifesto and Midnight Synthesizer Verse. Open the timed script editor, replace the lines with your own words, wrap any word in asterisks to make it an italic accent-color emphasis word, and set each phrase's beat length. Pick a choreography and aesthetic, then export a WebM reel with the backing groove included.
+### Can I export the Kinetic Lyric Quote Reel Studio as a real video file with the music in it?
+Yes. The Kinetic Lyric Quote Reel Studio exports a playable WebM video through MediaRecorder, and the render captures both the animated typography on the canvas and the procedural backing groove from the Web Audio synth, so the audio is baked into the file. It also exports a 2x typographic poster as PNG and the timed script as JSON. Everything runs offline in the browser with no backend or external API.
 
-### What word animations and visual styles does the Kinetic Lyric Quote Reel Studio include?
-The Kinetic Lyric Quote Reel Studio template ships six word-by-word motion engines: 3D Perspective Flip-In, Elastic Spring Stack, Split-Mask Curtain, Cinematic Blur-Focus, Orbital Arc Drift and Rhythmic Scale Punch. It pairs them with six editorial aesthetics such as Warm Archival Film Paper, Swiss Brutalist Ink, Liquid Chrome Dark and Acid Poster Lime, each with procedural film grain, framing lines and a serif-plus-grotesk font pairing.
+### How do I make one word in my lyric line pop out in the Kinetic Lyric Quote Reel Studio?
+Wrap the word in asterisks inside the timed script editor. In the Kinetic Lyric Quote Reel Studio, any word written as *silence* becomes a stylized italic accent-color hero word, and the emphasis flag is what drives choreographies like Rhythmic Scale Punch, which explodes emphasis words to 2.2x italic display contrast on musical downbeats. You can toggle emphasis on existing lines or add and delete phrases while the reel scrubs.
 
-### Can I export the reel as a real video file, and does the audio come with it?
-Yes. The Kinetic Lyric Quote Reel Studio template exports a genuine WebM video through MediaRecorder, and the export captures both the canvas visuals and the procedural Web Audio backing groove. The same export modal also saves a 2x typographic poster as a PNG and the script as JSON. Everything runs in the browser offline, with no backend or external API involved.
+### What aspect ratios and choreographies does the Kinetic Lyric Quote Reel Studio support for vertical reels?
+The Kinetic Lyric Quote Reel Studio reflows instantly between 9:16, 1:1 and 16:9, so the same timed script works for vertical reels, square posts and widescreen. It ships six word-entrance engines: 3D Perspective Flip-In, Elastic Spring Stack, Split-Mask Curtain, Cinematic Blur-Focus, Orbital Arc Drift and Rhythmic Scale Punch. Each renders word by word on a 60fps canvas stage with subtle camera breathing.
 
-### How do I change the aspect ratio between vertical, square and widescreen?
-The Kinetic Lyric Quote Reel Studio template reflows the stage between 9:16, 1:1 and 16:9 instantly, so you can preview the same timed script as a vertical reel, a square post or a widescreen clip. Switch the ratio before you export, since the WebM and the 2x poster are captured at the format you have selected on the canvas.
+### Do I need my own music or audio files to run the beat-synced typography?
+No audio files are needed. The Kinetic Lyric Quote Reel Studio generates its backing groove procedurally with Web Audio, offering three vibes: Lo-Fi Rhodes Chords, Midnight Synthwave Pulse and Minimal Metronome Click. You set the tempo between 84 and 136 BPM, and the visual beat markers on the timeline stay synced to that BPM so phrase lengths and emphasis hits land on the beat.
 
-### What should I change first to make the Kinetic Lyric Quote Reel Studio my own studio brand?
-Start with the four variables: set STUDIO_NAME to your studio or artist name, SCRIPT_TITLE to your opening reel, CHOREO_LABEL to describe your motion range and FORMAT_BADGE to list your export formats. Then rewrite the headlines and labels for your brand, swap the default script for your own lines, and choose the choreography and aesthetic that suit the piece.
+### Can I use the Kinetic Lyric Quote Reel Studio for client work or my own song lyrics?
+Commercial and client use of the Kinetic Lyric Quote Reel Studio needs a VibeFather Pro membership, which is also what unlocks the full prompt and the demo source code; the page shows the brief, stack and variables publicly. The five built-in scripts are original copy written for the template, so you can replace them with your own lyrics or spoken quotes and export reels without copyright concerns.
 
 ### How do I build a kinetic lyric quote reel studio website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add kinetic-lyric-quote-reel-studio, replace [STUDIO_NAME], [SCRIPT_TITLE], [CHOREO_LABEL] and [FORMAT_BADGE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.

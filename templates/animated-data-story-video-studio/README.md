@@ -50,27 +50,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A SaaS marketing team: set the studio name to your product, load ARR by product line into the table and use the stacked area flow for a launch video.
-- A financial analyst: keep the Financial Terminal Dark theme, set the unit suffix to $M ARR and use racing bars to show quarterly ranking changes.
-- A LinkedIn creator: switch framing to 1:1, pick Editorial Salmon Paper and publish the 2x PNG snapshot as a carousel cover.
-- A data journalist: replace the preloaded story with your own CSV, write two mid-story callouts around the key overtake and export WebM for YouTube.
+- For a market research analyst: set the studio name to your firm, replace the preloaded race with a category share table, and keep the closing slate as your report link.
+- For a startup founder preparing a board deck: load your ARR by product line as a stacked area, switch to the Keynote Midnight theme and 16:9 framing.
+- For a LinkedIn creator covering energy or finance: paste quarterly figures into the table, pick the 1:1 format and the Editorial Salmon Paper theme for a square post.
+- For a data journalist: use the self-drawing line story with milestone pins for an adoption curve, add a source line to the closing slate and export a 2x PNG for the article.
 
 ## FAQ
 
-### What can I actually make with the Animated Data Story Video Studio?
-The Animated Data Story Video Studio turns multi-period tables into four kinds of animated chart videos: racing horizontal bars, self-drawing multi-series lines, bubble trajectories and stacked share area flows. It ships with five preloaded stories, including a compute efficiency race and an EV adoption curve, each with a title slate, two timed callouts and a closing source slate. You export genuine 60fps WebM video, 2x PNG snapshots or CSV tables, all offline.
+### What can I actually export from the Animated Data Story Video Studio?
+The Animated Data Story Video Studio exports real offline video files. Its MediaRecorder export produces a WebM video that includes the on-canvas animation and the Web Audio ticks and overtake chimes, so the sound travels with the picture. You can also export a 2x high-DPI PNG snapshot of the current frame, plus the underlying data as CSV or JSON so the story can be reopened and edited later. Nothing is uploaded to a server.
 
-### How do I edit the data and story text in the Animated Data Story Video Studio?
-The Animated Data Story Video Studio has a live inline editor for the story title, subtitle, unit suffix, series names and colours, and every numeric table cell. Changes preview immediately on the canvas. You can paste or import CSV to replace a dataset, and export CSV or JSON to keep a project. Start by setting the unit suffix to match your metric, such as TFLOPS, $M ARR, GW or %, then rename the series to your own categories.
+### Which chart animations and formats does the Animated Data Story Video Studio support?
+The Animated Data Story Video Studio includes four animated chart engines: racing horizontal bars with spring-based rank overtaking, a self-drawing multi-series line story with milestone pins, animated bubble trajectories with motion tails, and a stacked share area flow. Each story renders in 16:9, 9:16 or 1:1 framing, so you can preview the same data as a YouTube video, a vertical Reels clip or a square LinkedIn post without rebuilding the chart.
 
-### Which formats and themes does the Animated Data Story Video Studio export in?
-The Animated Data Story Video Studio exports WebM video, 2x high-DPI PNG snapshots and CSV or JSON project files. Video framing switches between 16:9 for YouTube, 9:16 for Reels and 1:1 for LinkedIn. Four editorial themes are included: Swiss Ivory Print, Financial Terminal Dark, Editorial Salmon Paper and Keynote Midnight. The WebM export captures both the animation and the Web Audio ticks, so the video plays with sound.
+### Can I use my own numbers instead of the preloaded data stories?
+Yes. The Animated Data Story Video Studio ships with five preloaded stories, including a compute efficiency race and a clean grid generation mix, but every one is editable. Open the data table drawer and change the title, subtitle, unit suffix, series names, colors and individual cells; the chart recomputes immediately. You can also paste or import a CSV table, and the project exports back to CSV or JSON when you want to keep the data.
 
-### Can I use the Animated Data Story Video Studio for client work or a paid channel?
-The Animated Data Story Video Studio is a Pro template. Commercial and client use needs Pro, which also gives you the full prompt and the source code of the demo. Free prompts and every DESIGN.md are for personal, non-commercial use under CC BY-NC 4.0. Pro templates show the brief, stack and variables publicly, so you can check the chart engines and themes before deciding.
+### How do the chapter callouts and audio cues work in the Animated Data Story Video Studio?
+Each story in the Animated Data Story Video Studio runs as a directed sequence: an opening title slate, timed mid-story callout annotations, and a closing source or call-to-action slate. A scrubbable timeline lets you jump to any stage. Web Audio adds a soft woodblock or marimba tick as stages advance and a resonant bell chime when a series takes the lead, with a mute toggle if you want a silent video.
 
-### How do I turn the Animated Data Story Video Studio into my own branded studio?
-The Animated Data Story Video Studio is built around four variables: the studio name, the default story title, the chart mode summary and the format badge. Set the studio name to your brand, then replace the preloaded stories with your own tables through the inline editor or CSV import. Choose a theme that matches your channel, set the framing, and export. The demo was built by GPT-6.3 Astra in Codex.
+### Can I use the Animated Data Story Video Studio for client work?
+The Animated Data Story Video Studio is a Pro template. Its brief, stack and variables are public, and Pro members get the full prompt plus the demo source code. Commercial and client use of any template on VibeFather needs Pro; free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use. Once you have Pro access, the exported WebM, PNG and CSV files are yours to publish or hand to a client.
 
 ### How do I build an animated data story video studio website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add animated-data-story-video-studio, replace [STUDIO_NAME], [STORY_TITLE], [CHART_MODES] and [FORMAT_LABEL] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.

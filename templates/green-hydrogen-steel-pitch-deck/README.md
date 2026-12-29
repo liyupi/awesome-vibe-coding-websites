@@ -56,27 +56,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A green steel startup raising a Series C: set BRAND to your mill, RAISE_BADGE to your round, and rewrite the waterfall labels for your ore and power source.
-- A project finance advisor pitching to sovereign green banks: keep the tariff modeler and replace OFFTAKE_METRIC with your contracted demand evidence.
-- A hydrogen electrolyzer supplier: swap MILL_SPEC for your stack capacity and retitle the slides around electrolysis economics rather than steel output.
-- An automotive OEM steel buyer: reframe the deck around green-premium supply agreements and set OFFTAKE_METRIC to your multi-year contract share.
+- A green ammonia or hydrogen electrolyzer developer: keep the waterfall structure, set BRAND and MILL_SPEC to your plant and replace the steelmaking stages with electrolysis and ammonia synthesis steps.
+- A sovereign green bank or infrastructure fund: set RAISE_BADGE to your facility size, keep the tariff modeler, and rewrite the offtake slide around your own portfolio pipeline.
+- A wind-turbine tower or rail manufacturer buying low-carbon steel: set BRAND to your company, use OFFTAKE_METRIC for your contracted tonnage, and lead with the green premium slide.
+- A university metallurgy group or industry consortium: set MILL_SPEC to a pilot-scale capacity, swap the raise badge for a programme label, and point the modeler at research tonnage scenarios.
 
 ## FAQ
 
-### What does the Green Hydrogen Steel Pitch Deck template include beyond the slides?
-The Green Hydrogen Steel Pitch Deck template is a 10-slide 16:9 web presentation with keyboard and grid navigation, a presenter notes view, and a slide overview grid. Its two working pieces are an interactive CO₂-per-ton waterfall with a shaft furnace cutaway comparing blast furnace and hydrogen direct reduction, and a live modeler for mill tonnage, carbon-border tariff and automotive green-premium IRR.
+### Can I use the Green Hydrogen Steel Pitch Deck in a paid client project or a real funding round?
+Commercial and client use of the Green Hydrogen Steel Pitch Deck requires a VibeFather Pro membership, which also gives you the full prompt and the demo source code. Pro templates show the brief, stack and variables publicly; the complete prompt stays behind the membership. Free templates and every DESIGN.md are licensed for personal, non-commercial use only.
 
-### How do I change the raise amount and mill capacity in the Green Hydrogen Steel Pitch Deck template?
-Set RAISE_BADGE to your financing brief pill and MILL_SPEC to your annual capacity and carbon intensity, both of which sit on the cover as engineering telemetry. OFFTAKE_METRIC carries your contracted demand proof, BRAND is the mill name and BRAND_SLUG feeds the project finance email. Rewrite the slide copy to match your own numbers so headlines and labels stay consistent.
+### Which variables do I need to change to put my own steel project into this deck?
+Five variables drive the Green Hydrogen Steel Pitch Deck: BRAND for the mill name, BRAND_SLUG for the lowercase handle used in the project finance email, MILL_SPEC for the annual capacity and carbon intensity line on the cover, RAISE_BADGE for the financing pill, and OFFTAKE_METRIC for the contracted demand proof. When your values differ from the defaults, rewrite the headlines and paragraphs to match them.
 
-### Can I use the Green Hydrogen Steel Pitch Deck with Claude Code or Cursor?
-Yes. The Green Hydrogen Steel Pitch Deck template ships as a published prompt you paste into any AI coding agent, including Claude Code, Cursor, Codex, Windsurf and Gemini CLI. The two live demos were built by Gemini 4 Neon in Antigravity and GPT-6.3 Astra in Codex. You can also add the template to a project with npx vibefather add green-hydrogen-steel-pitch-deck.
+### How does the CO₂ waterfall chart on slide 04 actually work?
+Slide 04 of the Green Hydrogen Steel Pitch Deck carries an interactive waterfall SVG that steps through the emissions of a coal-fired blast furnace route against renewable hydrogen shaft reduction, with ore pelletizing, electrolysis and electric-arc melting shown as separate stages. The comparison uses 1.94 tCO₂ per ton for the blast furnace and 0.08 tCO₂ per ton for the hydrogen route, alongside an orthographic shaft-furnace cutaway.
 
-### How do the CO₂ waterfall and tariff modeler work in the Green Hydrogen Steel Pitch Deck template?
-The waterfall slide compares coal-fired blast furnace steel at 1.94 tCO₂ per ton against renewable hydrogen shaft reduction at 0.08 tCO₂ per ton, broken across ore pelletizing, electrolysis and electric-arc melting, with an orthographic cutaway of the shaft furnace. The modeler lets you adjust annual mill tonnage, carbon-border tariff in euros per ton of CO₂ and the automotive green premium to see the effect on IRR.
+### What does the carbon border tariff and IRR modeler calculate for investors?
+The modeler on the Green Hydrogen Steel Pitch Deck is live and takes three inputs: annual mill tonnage, a carbon border tariff in euros per ton of CO₂, and an automotive green premium. It returns the resulting margin and IRR picture so a fund or automotive steel buyer can see how a tariff-advantaged position changes the economics. It runs entirely in the browser with no backend or external API.
 
-### What should I change first to adapt the Green Hydrogen Steel Pitch Deck to my project?
-Start with the five variables: BRAND, BRAND_SLUG, MILL_SPEC, RAISE_BADGE and OFFTAKE_METRIC. Then rewrite the slide headlines, paragraphs and labels for your own project so the copy matches your capacity, financing stage and offtake position. Keep the layout, colors, typography and navigation as they are, and store all copy in one content file so it can be swapped later.
+### How do I move through the slides and present this deck in a meeting?
+The Green Hydrogen Steel Pitch Deck locks into a 16:9 stage and responds to the left and right arrow keys, the space bar, Home and End for first and last slide, G for the slide overview grid, and N for presenter notes. On a narrow screen the same slides stack vertically, so you can hand the deck to someone to scroll on a phone.
 
 ### How do I build a green hydrogen steel pitch deck template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add green-hydrogen-steel-pitch-deck, replace [BRAND], [BRAND_SLUG], [MILL_SPEC] and [RAISE_BADGE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

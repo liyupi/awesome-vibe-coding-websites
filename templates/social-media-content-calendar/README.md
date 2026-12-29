@@ -59,27 +59,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A ceramics studio: set BRAND to your kiln name, swap the stationery shoot for glaze and wheel photos, and rename the three campaigns for a collection drop, studio notes and daily rituals.
-- A wholesale stationery supplier: write AUDIENCE for shop buyers, keep the wholesale preview demo as a starting point, and use the CSV export to hand the schedule to a sales team.
-- A freelance photographer: set CYCLE_NAME to a portfolio cycle, replace the captions with shoot stories, and use the format check to preview square crops and tall video covers before posting.
-- A small coffee roaster: point CAMPAIGNS at a single-origin launch, packing stories and brewing notes, and swap the five product photos for bag shots and roastery scenes.
+- A ceramics studio: set BRAND to your kiln name, name CYCLE_NAME after the glaze release, and swap the five photographs for shots of each piece on the wheel.
+- A wholesale stationery seller: use AUDIENCE for shop buyers, rename the three campaigns to your preview, order and reorder lines, and export the CSV for your reps.
+- A wedding photographer: replace the stationery shoot with your latest wedding, write captions for couples booking, and use the media contact sheet to see which images already ran.
+- A small coffee roaster: set the cycle to your next roast, make the three campaigns pink for new beans, blue for brewing notes and yellow for events, and keep recurring hashtags in saved sets.
 
 ## FAQ
 
-### Can I use the Social Media Content Calendar for client work?
-Commercial and client use of the Social Media Content Calendar requires VibeFather Pro. The Pro tier also gives you the full published prompt and the demo source code, so you can rebrand the planner for a client's shop. The public page shows the brief, stack and variables; free prompts elsewhere are licensed for personal, non-commercial use only.
+### How do I change the Social Media Content Calendar from a stationery shop to my own brand?
+Set BRAND to your shop name and CYCLE_NAME to the name of your four-week collection, then write AUDIENCE as the readers your captions are for. Give three campaign names in pink, blue and yellow order in CAMPAIGNS, and replace the five stationery photographs with your own product shoot. The calendar, filters, cards and CSV export all pick up the new names.
 
-### How do I save my edited captions and schedule?
-The Social Media Content Calendar saves your edits in the browser with versioned local storage, so your captions, moves and saved hashtag sets are still there when you reopen the page. A CSV export downloads your edited captions and schedule as a UTF-8 file for a handoff. There is no backend, so the plan lives in that browser rather than on a server.
+### Can I use the Social Media Content Calendar for client work or my own shop?
+The Social Media Content Calendar is a Pro template, so commercial and client use is covered. Its brief, stack and variables are visible on the page, and Pro members get the full prompt plus the source code of the demos. Free templates' prompts and every DESIGN.md are for personal, non-commercial use.
 
-### What do I change first to make the calendar fit my own shop?
-Start with the four variables: set BRAND to your studio name, name the four-week cycle in CYCLE_NAME, describe your readers in AUDIENCE, and give three short campaign names in pink, blue and yellow order for CAMPAIGNS. Then replace the five stationery photographs with your own product shoot and rewrite the captions for your readers.
+### Does the Social Media Content Calendar save my captions and schedule when I close the browser?
+The Social Media Content Calendar keeps your edits in browser storage, so a caption you rewrote and a post you moved to another day are still there when you reopen it. The cycle is set up the first time you open the planner. If a save fails, the calendar shows a message rather than silently dropping the change.
 
-### How does the calendar handle different post formats and image crops?
-Open a ticket in the Social Media Content Calendar and the caption sits beside its preview. You can check how the same image crops to a square or a tall video cover, break an explanation into a text thread, or write a longer professional post, with a character count following your edits. Saved hashtag sets keep recurring tags together for reuse.
+### How do I export a social media content calendar to a spreadsheet?
+The Social Media Content Calendar downloads a CSV of your edited captions and their schedule, built in the browser with no server involved. Use it to hand the plan to someone else or to open the same four weeks in a spreadsheet. The export carries your three campaign names, so the rows stay grouped the way the board is.
 
-### Can I move a post to another day when a shoot slips?
-Yes. In the Social Media Content Calendar, choose a new week and daypart in the editor and the ticket moves to that slot, keeping the same post ID so the board picks up the change. The Monday to Sunday grid shows each post within its day, and the media contact sheet shows which posts use each photograph.
+### What happens if a product shoot slips and a post can't go out on its day?
+Open the ticket in the Social Media Content Calendar and choose a new week and daypart, or drag it to another day on the board. The post keeps its identity across the move, so its caption, format and hashtag set travel with it. The weekly view then shows the post in its new place within the day.
 
 ### How do I build a social media content calendar website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add social-media-content-calendar, replace [BRAND], [CYCLE_NAME], [AUDIENCE] and [CAMPAIGNS] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

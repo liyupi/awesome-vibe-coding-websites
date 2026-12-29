@@ -2,7 +2,7 @@
 
 > Three.js high-bypass turbofan cutaway & Brayton thermodynamics lab with dual-spool spinning rotors, GLSL plasma combustor, airflow.
 
-<a href="https://vibefather.ai/templates/3d-jet-engine-cutaway-turbine-physics?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-jet-engine-cutaway-turbine-physics/ec0b1c55-a038-4cdc-a494-77102064f91e/webp.3ecaf1c75c.webp" width="100%" alt="3D Jet Engine Cutaway Turbine Physics — 3D Turbofan Jet Engine Cutaway &amp; Physics built by GPT-6.3 Astra"></a>
+<a href="https://vibefather.ai/templates/3d-jet-engine-cutaway-turbine-physics?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-jet-engine-cutaway-turbine-physics/63c5f8ac-0d60-4a70-806d-7d36c38174a2/webp.f74b060e48.webp" width="100%" alt="3D Jet Engine Cutaway Turbine Physics — 3D Turbofan Jet Engine Cutaway &amp; Physics built by Claude Opus 5.6 and GPT-6.3 Astra"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-jet-engine-cutaway-turbine-physics?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
@@ -16,13 +16,18 @@ An aerospace-grade Three.js high-bypass turbofan cutaway and Brayton-cycle propu
 | Effects | 3D / WebGL, Tactile Sound, Generative / Canvas |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + three + lucide-react |
 | Pages | 1 |
-| Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.3 Astra](../../models/gpt-6-3-astra.md) in Codex |
+| Built with | <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Opus 5.6](../../models/claude-opus-5-6.md) in Claude Code, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.3 Astra](../../models/gpt-6-3-astra.md) in Codex |
 | Access | Pro — brief, stack and variables are public; [full prompt with VibeFather Pro](https://vibefather.ai/templates/3d-jet-engine-cutaway-turbine-physics?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
 
 ## Live demos
 
 <table>
 <tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/3d-jet-engine-cutaway-turbine-physics?case=63c5f8ac-0d60-4a70-806d-7d36c38174a2&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/3d-jet-engine-cutaway-turbine-physics/63c5f8ac-0d60-4a70-806d-7d36c38174a2/shot_desktop.8791dbc429.webp" width="100%" alt="3D Jet Engine Cutaway Turbine Physics — Vektor Aero — VX-900 Turbofan Lab, built by Claude Opus 5.6 in Claude Code"></a><br>
+<b>Vektor Aero — VX-900 Turbofan Lab</b><br>
+<sub>Built by <img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 in Claude Code · <a href="https://vibefather.ai/templates/3d-jet-engine-cutaway-turbine-physics?case=63c5f8ac-0d60-4a70-806d-7d36c38174a2&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/3d-jet-engine-cutaway-turbine-physics?case=ec0b1c55-a038-4cdc-a494-77102064f91e&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/3d-jet-engine-cutaway-turbine-physics/ec0b1c55-a038-4cdc-a494-77102064f91e/shot_desktop.3267123056.webp" width="100%" alt="3D Jet Engine Cutaway Turbine Physics — Vektor Aero — VX-900 Turbofan Lab, built by GPT-6.3 Astra in Codex"></a><br>
 <b>Vektor Aero — VX-900 Turbofan Lab</b><br>
@@ -50,33 +55,33 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A university propulsion course: set LAB_NAME to your department, ENGINE_MODEL to a study engine, and use the station graph and stage callouts to explain the Brayton cycle in class.
-- A 3D technical illustrator's portfolio: keep the cutaway hero and combustor macro views, and swap the lab name and engine badge for your own studio identity.
-- An aviation museum exhibit: set LAB_NAME to the museum, use the axial exploded blueprint view and stage metallurgy notes as a self-guided kiosk for visitors.
-- An engineering student's thesis project: set ENGINE_MODEL and THERMO_SPEC to your chosen turbofan architecture and export the station telemetry JSON as supporting data.
+- A STEM educator: set LAB_NAME to your course or department, rename ENGINE_MODEL to the turbofan you teach, and use the station graph and axial exploded view in lectures.
+- A propulsion startup: set LAB_NAME to your company and THRUST_BADGE to your engine's rating, then export the .obj mesh and .json telemetry for investor decks and technical reviews.
+- An aviation museum or exhibit: set LAB_NAME to the exhibit name, swap the engine designation for the artifact on display, and loop the 20-second test-cell film on a kiosk screen.
+- A 3D technical illustrator: keep the default engine, use the five camera views and 2x poster export as reference renders, and adjust the cutaway angle to match your illustration.
 
 ## FAQ
 
-### What does the 3D Jet Engine Cutaway Turbine Physics template include?
-The 3D Jet Engine Cutaway Turbine Physics template includes a Three.js high-bypass turbofan cutaway with dual-spool spinning rotors, a GLSL plasma combustor, heat-glowing turbine stages and an articulated exhaust nozzle. It also has a Brayton-cycle solver with throttle, altitude and Mach sliders, a station pressure and temperature graph, five camera views, procedural turbine audio and exports for film, poster, mesh and telemetry.
+### Can I use the 3D Jet Engine Cutaway Turbine Physics template for a client project or a university course?
+Commercial and client use of the 3D Jet Engine Cutaway Turbine Physics template requires Pro. Pro members get the full prompt, the source code of the demos and the ability to deploy the site for a client or an institution. The published brief, stack and variables stay visible to everyone, and the two live demos built with Codex and Claude Code are free to view.
 
-### Can I use the 3D Jet Engine Cutaway template for a client project or commercial aerospace site?
-The 3D Jet Engine Cutaway Turbine Physics template is a Pro template. Commercial and client use requires Pro, which also gives you the full prompt and the source code of the demos. Free templates on VibeFather are for personal, non-commercial use only. Every DESIGN.md on the site is free to read under CC BY-NC 4.0.
+### What does the 3D Jet Engine Cutaway Turbine Physics template actually include?
+The 3D Jet Engine Cutaway Turbine Physics template is a single-page propulsion lab: a Three.js high-bypass turbofan with a 120-degree nacelle cutaway, dual-spool spinning rotors, a GLSL plasma combustor, glowing turbine stages and an articulated exhaust nozzle. It adds throttle, altitude and Mach controls, live N1/N2, EGT and thrust readouts, a station pressure and temperature graph, five camera views, procedural turbine audio and exports for film, poster, mesh and telemetry.
 
-### How do I change the lab name, engine model and thrust badge in the jet engine template?
-The 3D Jet Engine Cutaway Turbine Physics template uses four variables: LAB_NAME, ENGINE_MODEL, THERMO_SPEC and THRUST_BADGE. Set LAB_NAME to your lab, ENGINE_MODEL to your engine designation, THERMO_SPEC to your architecture tag and THRUST_BADGE to your performance figure. The prompt asks you to rewrite every headline, paragraph and label to match, keeping the same tone and layout.
+### How do I rebrand the jet engine lab for my own aerospace company or classroom?
+Set the four variables in the prompt: LAB_NAME for the lab or company name, ENGINE_MODEL for the engine designation, THERMO_SPEC for the architecture tag and THRUST_BADGE for the performance badge. The default values are Vektor Aero, VX-900, Dual-Spool N1/N2 Brayton Cycle and 385 kN Max with a 9.6:1 bypass. Rewrite the headlines and labels to match your values, then regenerate with your AI coding agent.
 
-### Which AI coding tools can build the 3D Jet Engine Cutaway Turbine Physics template?
-The live Vektor Aero VX-900 Turbofan Lab demo of the 3D Jet Engine Cutaway Turbine Physics template was built with GPT-6.3 Astra in Codex. The prompt is written for AI coding agents such as Claude Code, Cursor, GitHub Copilot, Windsurf and Gemini CLI, and you can compare how models handled other templates on the VibeFather comparison pages.
+### Can I export the engine model, a poster or a video from the 3D Jet Engine Cutaway Turbine Physics template?
+The 3D Jet Engine Cutaway Turbine Physics template exports four things offline: a 20-second propulsion test-cell film as a .webm with an automated throttle spool-up and camera orbit, a 2x engineering poster as a .png, the 3D engine mesh as an .obj, and the station telemetry as a .json file. Everything runs in the browser with no backend or external API.
 
-### What should I check first after generating the 3D jet engine cutaway?
-Check that the throttle moves from Idle through Cruise to TOGA Afterburner and that thrust, N1 and N2 RPM, EGT and the station graph respond. Then test the 0 to 100 percent axial explosion, the airflow streamlines toggle, all five camera views, stage click-to-inspect, and the OBJ, PNG, WebM and JSON exports. The prompt asks for Playwright checks at desktop and mobile sizes with no console or WebGL errors.
+### Is the turbine physics in the 3D Jet Engine Cutaway Turbine Physics template real, or just animation?
+The 3D Jet Engine Cutaway Turbine Physics template runs a Brayton-cycle solver with atmospheric density, computing thrust in kN, N1 and N2 spool speeds, EGT in degrees Celsius, overall pressure ratio, fuel burn and specific fuel consumption. Moving the throttle from Idle through Cruise to TOGA Afterburner changes the station 1 to 9 temperature and pressure curves, the airflow streamlines, the turbine glow and the shock-diamond exhaust plume.
 
 ### How do I build a 3D jet engine cutaway turbine physics website template with AI?
-Copy the full prompt (Pro) from this page or run npx vibefather add 3d-jet-engine-cutaway-turbine-physics, replace [LAB_NAME], [ENGINE_MODEL], [THERMO_SPEC] and [THRUST_BADGE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
+Copy the full prompt (Pro) from this page or run npx vibefather add 3d-jet-engine-cutaway-turbine-physics, replace [LAB_NAME], [ENGINE_MODEL], [THERMO_SPEC] and [THRUST_BADGE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
 ### Which AI model built the 3D Jet Engine Cutaway Turbine Physics website template demo?
-The Vektor Aero — VX-900 Turbofan Lab case was built by GPT-6.3 Astra in Codex. Each build used the published prompt with nothing added.
+The Vektor Aero — VX-900 Turbofan Lab case was built by Claude Opus 5.6 in Claude Code; the Vektor Aero — VX-900 Turbofan Lab case was built by GPT-6.3 Astra in Codex. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the 3D Jet Engine Cutaway Turbine Physics website template use?
 3D Jet Engine Cutaway Turbine Physics is a single-page website template tailored for teaching & explaining and showcasing work, built with React, Three.js and Tailwind CSS and 3d / webgl, tactile sound and generative / canvas. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.

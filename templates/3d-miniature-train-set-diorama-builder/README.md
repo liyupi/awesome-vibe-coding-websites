@@ -50,27 +50,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A model railway club: set BRAND_NAME to your club and SET_TITLE to your exhibition layout, then swap the scenery palette for the buildings your members actually model.
-- A toy or hobby shop: use the 3D Miniature Train Set Diorama Builder as a product showcase, with SET_TITLE naming your flagship set and LOCO_SPEC listing the locomotive and coaches included.
-- An ambient video channel: keep the four lighting moods and 20-second WebM export, and set VIEW_TAG to highlight the cinema film mode your viewers come for.
-- A museum or heritage railway: set BRAND_NAME to the collection and replace the alpine chalets with your own station and signal box scenery pieces.
+- A model railway club: set [BRAND_NAME] to your club name and [SET_TITLE] to your exhibition layout, then place chalets and trestles to match the real tabletop set you show.
+- A cozy game studio: keep the brass speed dial and Cab POV, swap the alpine chalets for your own scenery pieces, and export the 20-second WebM film as a teaser clip.
+- An ambient video maker: use the Starlit Snowy Winter Night mood with falling snow and glowing windows, ride the 20s Cinema Miniature Film camera and export films for a calm channel.
+- A creative technologist building a portfolio piece: rename [LOCO_SPEC] and [VIEW_TAG] to describe your demo, then link the layout JSON save and load as a shareable diorama.
 
 ## FAQ
 
-### How do I change the brand name and set title on the 3D Miniature Train Set Diorama Builder?
-The 3D Miniature Train Set Diorama Builder template uses four variables: BRAND_NAME, SET_TITLE, LOCO_SPEC and VIEW_TAG. Set BRAND_NAME to your model railway name and SET_TITLE to the diorama that loads first. LOCO_SPEC fills the locomotive badge and VIEW_TAG the feature badge. The prompt asks you to rewrite every headline, paragraph and label for your values, keeping the layout, colors and motion as described.
+### What can I actually do in the 3D Miniature Train Set Diorama Builder?
+The 3D Miniature Train Set Diorama Builder is a Three.js tabletop sandbox: switch between three alpine track loops, click modular tiles to place chalets, pine groves, windmills, a lakeside station and a river trestle, then drive a 2-6-0 steam locomotive with spinning drive rods, a glowing headlamp and puffing smoke. You can jump into Locomotive Cab POV, change lighting and weather moods, pull the brass whistle and export a 20-second WebM film, a 2x PNG or a layout JSON file.
 
-### What can visitors actually do in the 3D miniature railway diorama?
-Visitors to the 3D Miniature Train Set Diorama Builder can switch between three closed-spline alpine track layouts, click open terrain slots to place, rotate or swap scenery such as an Alpine Half-Timber Chalet, Rotating Wooden Windmill or Dense Pine Forest Cluster, with 50-step undo and redo. They can also change between four lighting and weather moods, pull the brass whistle, toggle the crossing gate and export a 20-second WebM film.
+### Can I export a video of the train diorama to share or post?
+Yes. The 3D Miniature Train Set Diorama Builder exports a 20-second miniature railway cinema film as a WebM, built from a four-shot sequence that covers an orbit, a bridge pass, a tunnel emerge and the full steam and whistle audio. It also saves a 2x tabletop collector PNG and a diorama layout JSON you can load back in later. Everything renders offline in the browser with no backend or external APIs.
 
-### Can I save my diorama layout and export video from the 3D Miniature Train Set Diorama Builder?
-The 3D Miniature Train Set Diorama Builder template includes real offline exports. Visitors can save the current diorama layout as a JSON file and load it again later, capture a 2x tabletop collector PNG, and render a 20-second miniature railway cinema WebM film with a four-shot orbit, bridge pass and tunnel emerge plus steam and whistle audio. Everything runs in the browser with no backend or external APIs.
+### How do I change the brand name and set title in the train set template?
+The 3D Miniature Train Set Diorama Builder prompt uses four variables: [BRAND_NAME] for the model railway brand, [SET_TITLE] for the default diorama set, [LOCO_SPEC] for the locomotive badge and [VIEW_TAG] for the feature highlight badge. Set them to your own values, then rewrite the headlines, paragraphs and labels that mention the defaults so the copy matches, keeping the same length, tone and structure. The prompt asks you to keep all copy in one content file.
 
-### How do the sound effects and locomotive animation work in this train set template?
-The 3D Miniature Train Set Diorama Builder uses Web Audio to synthesize its railway foley. The steam chug-chug cadence is synced to wheel velocity, and there is rail-joint clickety-clack, a multi-pipe brass steam whistle, a trackside crossing bell and a soft music-box bed with a mute toggle. The locomotive itself has rotating spoked drive wheels, reciprocating brass connecting rods, a glowing headlamp beam and chimney steam clouds that puff in time with the wheels.
+### What happens if I place the wrong scenery piece on the tabletop?
+The 3D Miniature Train Set Diorama Builder keeps a 50-step undo and redo history for the diorama tile grid. Click any open terrain slot to place, rotate or swap a piece from the scenery palette, and the change animates in with a spring drop-in bounce. If the village layout does not work, step back through the history instead of rebuilding, then save the layout as JSON when you are happy with it.
 
-### What should I change first to make the 3D train diorama fit my own project?
-Start with the content file the prompt asks you to keep, where every headline, paragraph and label lives, and rewrite it for your brand using the four variables. Then review the three track layouts and eight scenery pieces to decide whether your set needs different buildings or terrain. The lighting moods, four camera views and brass speed regulator can stay as they are, since they define the tabletop collector experience.
+### Does the train diorama have sound, and can I turn it off?
+The 3D Miniature Train Set Diorama Builder generates its railway foley in the browser with Web Audio: velocity-synced steam chugging, rail clickety-clack, a multi-pipe brass steam whistle, a trackside crossing bell and a soft music-box and alpine breeze bed. There is a mute toggle for the whole soundscape, and the brass whistle stays available as a pull-cord button whenever you want a single toot.
 
 ### How do I build a 3D miniature train set diorama builder website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add 3d-miniature-train-set-diorama-builder, replace [BRAND_NAME], [SET_TITLE], [LOCO_SPEC] and [VIEW_TAG] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.

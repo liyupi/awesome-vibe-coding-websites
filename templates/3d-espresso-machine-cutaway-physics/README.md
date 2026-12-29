@@ -50,27 +50,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- An espresso machine maker: set BRAND_NAME to your atelier and MACHINE_MODEL to your dual-boiler model, then use the cutaway slider as a product explainer for dealers.
-- A barista trainer: keep the four pressure profiles and dial-in ranges, and use the recipe card export as a printable lesson handout for grind and dose exercises.
-- An industrial design studio: swap the chassis finishes for your own material studies and use the 2x studio render export as a portfolio visual for a hardware case study.
-- A specialty coffee educator: pair the extraction telemetry and flavor verdict with your own tasting notes, and use the WebM film as a short classroom clip on channeling and choking.
+- A specialty coffee roaster's product page: set the brand and machine model to your own hardware, then use the dial-in recipe card export as a downloadable brew guide for each coffee you sell.
+- A barista training course: keep the four pressure profiles and the flavor verdict, and rewrite the inspector labels so students read choking and channeling warnings as lessons rather than faults.
+- An industrial design portfolio piece: change the atelier name to your studio, keep the copper cutaway and studio render exports, and swap the machine model for the product you are presenting.
+- A coffee hardware launch: replace the brand badge with your machine's name, use the twenty-second WebM film as a looping hero clip, and set the physics badge to your own specification wording.
 
 ## FAQ
 
-### What does the 3D Espresso Machine Cutaway Physics template actually simulate?
-The 3D Espresso Machine Cutaway Physics template simulates a Darcy-law espresso extraction on a dual-boiler Italian machine. You set grind fineness, dose, brew temperature and one of four pressure profiles, then pull a shot to watch a honey-gold stream pour from the bottomless portafilter while the cutaway slider fades the chassis into glass and exposes copper boilers, heating coils and temperature-coded water particles. Live telemetry reports extraction yield, TDS, brew ratio and a flavor verdict.
+### What can I change on the 3D Espresso Machine Cutaway Physics template to make it my own?
+The 3D Espresso Machine Cutaway Physics template is driven by a small set of variables: an atelier name, a default machine model, a physics engine badge and an audio badge. The demo ships with Officina Crema and Modello IX as defaults. Swap those four values and rewrite the headlines and labels to match, then keep the layout, colors, type and motion as they are.
 
-### How do I make the espresso machine show its copper boilers and internal pipes?
-Drag the Cutaway X-Ray slider on the 3D Espresso Machine Cutaway Physics template from 0% to 100%. The outer panels fade into ghosted architectural glass and reveal the twin copper brew and steam boilers, glowing PID heating elements, the rotary vane pump, thermosiphon routing pipes and a cross-section of the coffee puck inside the portafilter. The scene opens pre-composed at a 65% cutaway so the internals are visible on first load.
+### Does the 3D Espresso Machine Cutaway Physics template include real extraction physics?
+Yes. The 3D Espresso Machine Cutaway Physics template runs a Darcy-flow puck model: you set grind fineness, coffee dose and brew temperature, pick one of four pressure profiles, and the interface computes flow rate, yield, extraction yield percentage and total dissolved solids, with a flavor verdict such as sweet and syrupy, under-extracted sour or over-extracted bitter. It also warns when the shot chokes or channels.
 
-### Can I download a video or recipe card from the espresso physics studio?
-Yes. The 3D Espresso Machine Cutaway Physics template exports a 20-second Cutaway Shot-Extraction Cinema film as a WebM, a 2x studio render as a PNG, and a printable dial-in recipe card as PNG or JSON. The film follows a camera orbit from exterior to copper cutaway to bottomless pour macro with the barista foley included, and everything runs offline in the browser with no backend.
+### Can I export video and images from the 3D Espresso Machine Cutaway Physics template?
+The 3D Espresso Machine Cutaway Physics template exports a twenty-second cutaway shot-extraction film as a WebM file, with the camera orbiting from the exterior to the copper boilers and the bottomless pour, plus a two-times studio render as PNG. It also produces a printable dial-in recipe card as PNG or JSON, so you can hand a barista the settings that produced a given shot.
 
-### How do I rebrand the espresso machine template for my own coffee brand?
-Replace the four variables in the prompt before you build: BRAND_NAME, MACHINE_MODEL, PHYSICS_BADGE and FOLEY_TAG. The default demo uses Officina Crema and Modello IX, and the copy is written for those values, so rewrite every headline, label and paragraph to match your machine. Choose from the four chassis finishes (Brushed Stainless & Walnut, Matte Obsidian & Brass, Tuscan Sage & Oak, Heritage Cream & Copper) to set the look.
+### What does the cutaway slider show inside the espresso machine?
+Scrubbing the cutaway slider fades the outer panels into ghosted glass and reveals twin copper brew and steam boilers with glowing heating elements, an insulated water reservoir, a rotary vane pump, copper thermosiphon pipes carrying temperature-coded water particles, and a cross-section of the coffee puck inside the portafilter. Four machine finishes are selectable, from brushed stainless and walnut to heritage cream and copper.
 
-### What pressure profiles and dial-in settings does the extraction physics model include?
-The 3D Espresso Machine Cutaway Physics template offers four pressure profiles: Classic 9-Bar Flat, Spring-Lever Declining 9 to 4 Bar, Low-Pressure Blooming and Turbo 6-Bar High Flow. You can adjust grind fineness between 180 and 420 µm, dose between 16.0 and 22.0g, and brew temperature between 88.0 and 96.0°C. The model warns when the grind chokes above 11 Bar or channels with a pale fast gush.
+### Is the 3D Espresso Machine Cutaway Physics template usable for client or commercial work?
+Commercial and client use of the 3D Espresso Machine Cutaway Physics template requires VibeFather Pro. Pro members see the full prompt, and the demo source code comes with Pro. The template's brief, stack and variables are shown publicly, and its live demo was built by GPT-6.3 Astra in Codex. Free prompts and every DESIGN.md are licensed for personal, non-commercial use.
 
 ### How do I build a 3D espresso machine cutaway physics website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add 3d-espresso-machine-cutaway-physics, replace [BRAND_NAME], [MACHINE_MODEL], [PHYSICS_BADGE] and [FOLEY_TAG] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.

@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A machine shop showing off five-axis work: set BRAND to your shop name, PART_NAME to a customer part, and MACHINE_MODE to the actual machine and material you run.
-- A mechanical engineering course: load a simple facing program, then have students scrub each Z-pass and read cycle time and rapid ratio before comparing edits.
-- A 3D-printing maker page: switch MACHINE_MODE to your printer, load the Spiral Vase program and use the additive extruder nozzle as the demo part.
-- A hardware startup pitch: set PART_NAME to your enclosure or bracket, keep the stock billet visible and export the studio PNG as a still for the deck.
+- A machine shop's internal verification tool: set BRAND to your shop name, PART_NAME to a recurring job and MACHINE_MODE to your mill and stock, then replace the preloaded programs with your own posted G-code.
+- A mechanical engineering course demo: keep the Billet Impeller Pocket and Topographic Relief parts, slow the transport to 0.5x and use the feedrate heatmap to teach rapid versus cutting motion.
+- A hardware startup's CAM showcase: set BRAND to the product name, load your own part program and use the 2x PNG export for documentation of the toolpath and cycle time.
+- A 3D-printing maker's layer viewer: set MACHINE_MODE to an additive profile, load the Spiral Vase program and scrub the Z-passes to explain layer-by-layer extrusion.
 
 ## FAQ
 
-### Can I paste my own G-code into the 3D CNC G-Code Toolpath Simulator and watch it run?
-Yes. The 3D CNC G-Code Toolpath Simulator has an editable, syntax-highlighted console where you replace the loaded program with your own lines. It parses G00, G01, G02 and G03 moves, including arcs written with I/J center offsets or an R radius, plus G90/G91, F feedrate, S spindle speed and comments. Each edit re-renders the toolpath and cycle time, and the console flags syntax problems as you type.
+### What can I actually do with the 3D CNC G-Code Toolpath Simulator before I run a program on a real machine?
+The 3D CNC G-Code Toolpath Simulator parses real RS-274 G-code and draws the toolpath in a Three.js viewport, so you can check motion before cutting metal. It handles G00, G01, G02 and G03, including I/J centre-offset and R-radius arcs, plus G90/G91, feedrate and spindle speed. You can scrub individual Z-passes, hide rapid moves, toggle the stock billet box and read cycle time, cut distance and material removal rate as you go.
 
-### What do the rapid, cut, arc and plunge colors mean in the 3D viewport?
-The 3D CNC G-Code Toolpath Simulator colors every move by type: amber for rapid travel, cyan for cutting feed, emerald for finishing arcs and coral for plunge moves. A second color mode switches to a feedrate heatmap so you can see where the program runs fast or slow. You can also hide rapid travel and toggle the translucent stock billet and table grid.
+### Which G-code commands and arc formats does the simulator understand?
+The simulator's parser reads G00 rapids, G01 linear cuts, G02 and G03 arcs in both I/J centre-offset and R radius form, G90 and G91 positioning modes, F feedrate, S spindle RPM, T tool calls and comment lines. Arcs are subdivided into smooth 3D curves rather than drawn as straight chords. Anything outside that set is flagged with syntax diagnostics in the code console, so a typo shows up before you export the program.
 
-### How does the Z-pass scrubber and playback speed work?
-The 3D CNC G-Code Toolpath Simulator indexes the program by Z-layer, so you can scrub to a single pass and inspect only that slice of the toolpath. A segment timeline adds play, pause, step and speed controls from 0.5x to 20x. Clicking any console line jumps the animated spindle to that exact XYZ position, and the active line highlights during playback.
+### Can I edit the G-code live and see the toolpath and cycle time update?
+Yes. The code console is editable and syntax-highlighted, and each keystroke recomputes the 3D toolpath, the Z-pass list and the estimated cycle time. Clicking any line jumps the animated spindle to that exact XYZ coordinate, and during playback the currently executing line is highlighted. That makes it practical to test a feedrate change or an extra finishing pass without leaving the page or re-uploading a file.
 
-### What do the cycle time, rapid ratio and material removal readouts tell me?
-The machinist telemetry panel in the 3D CNC G-Code Toolpath Simulator estimates cycle time in minutes and seconds, splits cutting distance from rapid distance in millimeters, and shows rapid ratio, maximum depth, stock bounding envelope, live XYZ readout, active feed and speed states, and material removal rate. These are estimates from the parsed program, useful for comparing passes before you cut metal.
+### What parts and machine setups come preloaded in the template?
+The template loads five complete multi-pass programs: a Billet Impeller Pocket, a Precision Servo Flange with bolt circle and counterbores, a 3D sine-wave relief surface, an involute gear blank, and an additive spiral vase built up in Z-layers. The BRAND, PART_NAME, MACHINE_MODE and UNITS_LABEL variables set the default profile, so you can point it at your own machine and stock material.
 
-### Can I export the toolpath, the G-code file and a setup sheet?
-Yes. The 3D CNC G-Code Toolpath Simulator exports the verified program as a .gcode file, a 2x high-DPI PNG render of the toolpath, a CSV log of move telemetry, and a printable machinist setup and tooling sheet. All exports run in the browser with no backend, so the workbench keeps working offline once the page is loaded.
+### Can I export the verified program, a render and a setup sheet from the simulator?
+The simulator exports offline with no backend: a verified .gcode file download, a 2x high-DPI PNG of the toolpath viewport, a CSV of move telemetry, and a machinist setup and tooling sheet that prints through the browser's print dialog. The setup sheet uses print styles, so the dark interface is dropped and the tooling and stock details come out on a clean page.
 
 ### How do I build a 3D CNC G-Code toolpath simulator website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add 3d-cnc-g-code-toolpath-simulator, replace [BRAND], [PART_NAME], [MACHINE_MODE] and [UNITS_LABEL] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

@@ -50,27 +50,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- An analytics consultancy: set the brand to your firm, load a client's stack as the pipeline, and use the blast-radius simulator in pre-sales workshops to show migration risk.
-- A data platform team: replace the preset models with your own staging and mart layers, then export the DAG SVG and Mermaid diagram for architecture review documents.
-- A BI lead: keep the executive dashboard tier and swap the marts for your reporting tables, so column tracing shows which dashboards depend on each source field.
-- A fintech data engineer: start from the Fintech Fraud and Ledger Pipeline preset, rename the models to your ledger schema, and set the currency variable to match your reporting.
+- A data platform team documenting its own warehouse: set the brand to your company, replace the preloaded stack with your models, and export the Mermaid diagram for architecture reviews.
+- An analytics consultancy pitching lineage work to clients: load a prospect's stack, run the breaking-change simulator live, and print the architecture RFC as a takeaway.
+- A data engineering course or bootcamp: use the four preloaded stacks to teach column-level tracing, then have students add a model and edit its lineage edges.
+- A startup founder preparing a data due diligence pack: set the currency and scale badge, trace the revenue mart columns, and save the JSON lineage graph as a versioned artifact.
 
 ## FAQ
 
-### What does the Data Warehouse DAG Lineage Studio template actually let me do?
-The Data Warehouse DAG Lineage Studio template is an interactive data engineering console. It shows a five-tier warehouse DAG across Raw Sources, Staging, Intermediate, Analytics Marts and BI Dashboards, and lets you click any column to trace exact upstream and downstream dependencies, simulate breaking schema changes to see the blast radius, read syntax-highlighted SQL CTE definitions, check freshness and cost, and export SQL, Mermaid diagrams and DAG SVGs offline.
+### What does the Data Warehouse DAG Lineage Studio template actually show on screen?
+The Data Warehouse DAG Lineage Studio template opens on a five-tier warehouse canvas covering raw sources, staging, intermediate, analytics marts and BI dashboards, with one column already traced so glowing lineage paths cross the graph on load. Each model card carries a materialization badge, freshness SLA dot, monthly query spend, test pass pill and an expandable column schema list, and a docked inspector holds SQL definitions, a column lineage table, data quality tests and sample rows.
 
-### How does column-level lineage tracing work in this template?
-Clicking a column such as a mart revenue metric in the Data Warehouse DAG Lineage Studio template traverses the column dependency graph and dims unrelated nodes. Upstream source columns and downstream dashboard metrics light up along glowing Bezier paths with transformation badges like SUM, COALESCE and JOIN. The docked inspector then shows the exact upstream to transform to downstream mapping in its Column Lineage Table tab.
+### How does the column-level lineage tracing and schema blast-radius simulator work?
+Clicking any column in the Data Warehouse DAG Lineage Studio template traverses the stored column-dependency graph, dimming unrelated nodes and lighting the exact upstream source columns and downstream dashboard metrics with directed paths and transformation badges such as SUM, COALESCE and JOIN. Turning on the breaking-change simulator for a dropped column or a type change computes affected models, broken BI dashboards, impacted teams and a prioritized migration checklist before you merge.
 
-### Can I test what a schema change would break before merging?
-Yes. The Data Warehouse DAG Lineage Studio template includes a schema-change blast-radius simulator. Toggle the breaking change mode on any column and choose Drop Column or Change Type from numeric to text, and the studio computes affected models, broken executive BI dashboards, impacted teams and a prioritized migration checklist. It is a browser-side preview of downstream impact, not a connection to your real warehouse.
+### Which warehouse stacks are preloaded in the Data Warehouse DAG Lineage Studio template?
+The Data Warehouse DAG Lineage Studio template ships with four complete production stacks: a SaaS Revenue and Churn Lakehouse, an E-Commerce Attribution and Inventory Mart, a Fintech Ledger and Fraud Pipeline, and an AI Telemetry and Eval Warehouse. Each stack contains a full set of models across the five architectural tiers with authored multi-CTE SQL, column-to-column edge mappings, tests, compute costs and freshness data, so you can switch stacks to see how the tracer behaves.
 
-### What data stacks come preloaded, and can I swap in my own warehouse?
-The Data Warehouse DAG Lineage Studio template ships with four complete analytics stacks: SaaS Revenue Lakehouse, E-Commerce Attribution Mart, Fintech Fraud and Ledger Pipeline, and AI Eval Telemetry Warehouse. Each has its own models, SQL, tests and costs. To use your own, set the brand, pipeline name, warehouse stats and currency variables, then rewrite the preset models and column edges in the content and preset files so the DAG matches your architecture.
+### Can I export diagrams and SQL from the Data Warehouse DAG Lineage Studio template?
+The Data Warehouse DAG Lineage Studio template exports offline: a vector DAG SVG, bundled SQL model files, a Mermaid flowchart, and a JSON lineage graph you can save and reload. A print stylesheet produces a data architecture RFC from the current view. Nothing leaves the browser, so the exports work without a backend or external APIs.
 
-### Can I use the Data Warehouse DAG Lineage Studio template for client data platform work?
-Commercial and client use of the Data Warehouse DAG Lineage Studio template needs Pro. Pro members see the full prompt and get the demo source code, which is what you would adapt for a client data platform. The published brief, stack and variables are visible publicly. Free prompts and DESIGN.md files are licensed for personal, non-commercial use only under CC BY-NC 4.0.
+### How do I adapt the Data Warehouse DAG Lineage Studio template to my own warehouse?
+Set the brand, default pipeline name, scale badge and currency, then replace the preloaded stack with your own models, columns and column-to-column mappings. The SQL definitions, tests, freshness values and cost figures all live in one content file, so you can swap the SaaS Revenue Lakehouse for your pipeline without touching the canvas, tracer, blast-radius simulator or exporters.
 
 ### How do I build a data warehouse DAG lineage studio website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add data-warehouse-dag-lineage-studio, replace [BRAND], [PIPELINE_NAME], [WAREHOUSE_STATS] and [CURRENCY] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.

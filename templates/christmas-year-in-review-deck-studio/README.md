@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A design agency: set ORG_NAME to your studio, use HERO_METRIC for projects shipped, and rewrite the gift wall notes for clients and collaborators.
-- A SaaS team: replace the product bento with your top three releases and turn the radial chart into regional customer reach.
-- A newsletter creator: use DECK_SUBTITLE for your annual letter, swap the quote carousel for reader messages, and sign the toast with CLOSING_SENDER.
-- An investor update: keep the KPI showcase and season arc, edit the vision pillars for next year, and send the #gift= link instead of a static deck.
+- A SaaS team's end-of-year customer update: set ORG_NAME to your product, point HERO_METRIC at your headline number, and rewrite the season arc milestones for your own quarters.
+- A design agency's client thank-you deck: replace the top releases bento with your flagship projects and rewrite each gift box note as a note to the client who worked with you.
+- An investor holiday letter: keep the KPI grid and radial impact chart, set CLOSING_SENDER to a founder's name, and trim the gift wall notes to your board and advisors.
+- A newsletter or creator roundup: use the community voices carousel for reader quotes and the horizon pillars for what you plan to publish next, then share the #gift= link.
 
 ## FAQ
 
-### What is included in the Christmas Year-in-Review Deck Studio template?
-The Christmas Year-in-Review Deck Studio template is a single-page interactive presentation with 10 hand-crafted slides: a hero cover, an animated four-metric KPI showcase, a clickable four-season journey arc, a radial impact chart, a top-three releases bento, a clickable Team Gratitude Gift Wall, a quote carousel, a craft breakdown, next-season vision pillars, and a holiday toast signature card. It also includes a slide filmstrip, a live Edit Deck Content drawer, Presenter Mode with a laser pointer trail, toggleable snowfall, four themes, and PNG and WebM export.
+### How do I turn this Christmas deck into our team's own year-in-review presentation?
+Open the Christmas Year-in-Review Deck Studio and use the live Edit Deck Content drawer to set ORG_NAME, DECK_SUBTITLE, HERO_METRIC and CLOSING_SENDER, then rewrite the gift notes and closing toast in the same drawer. The default demo runs as Cedar & Co. with a 240,000+ hero metric, so swap those values for your own figures and wording before you present or share the link.
 
-### How do I change the company name and headline metric on the Christmas deck?
-Open the Edit Deck Content drawer inside the Christmas Year-in-Review Deck Studio and edit the live fields for organization name, deck subtitle, headline metric, gift notes and closing toast. To make the change permanent in the prompt, set ORG_NAME, DECK_SUBTITLE, HERO_METRIC and CLOSING_SENDER before you generate the deck, then rewrite every headline and label that mentions the old values.
+### What can visitors actually do on the interactive slides?
+The Christmas Year-in-Review Deck Studio spreads milestones across 10 slides: clickable Spring, Summer, Autumn and Winter nodes on the season arc, a radial impact chart with hover tooltips, six wrapped gift boxes on the Team Gratitude Gift Wall that unwrap with confetti to reveal thank-you notes, and a snow-burst signature card on the finale. A glowing laser pointer trail is available in Presenter Mode.
 
-### Can I send the Christmas gratitude deck as a link or export it as slides?
-The Christmas Year-in-Review Deck Studio supports a live #gift= deck link that opens the interactive presentation, plus an export modal that renders 2x high-DPI slide PNGs and a 20-second automated keynote highlight .webm reel. The deck runs as static files with no backend, so you can host the built output wherever you serve static sites and share the link or exported files.
+### How do I share the deck with someone or export it as images and video?
+The Christmas Year-in-Review Deck Studio stores deck state in a #gift= link, so a recipient who opens that URL sees the deck with your edits already applied. The export modal also renders each slide as a 2x high-DPI PNG and produces an animated highlight reel as a .webm file, which is useful when you need slides for a newsletter or a video post.
 
-### What can I edit in the Team Gratitude Gift Wall on slide six?
-The Team Gratitude Gift Wall on slide six holds six wrapped holiday boxes. Clicking a box unwraps the ribbon with micro-confetti and reveals a personal thank-you note for a teammate or customer. In the Edit Deck Content drawer you can rewrite the gift notes along with the organization name, subtitle, headline metric and closing toast, so the wall reflects your own team and customers.
+### Are there different holiday themes I can switch between?
+The Christmas Year-in-Review Deck Studio ships with four complete editorial palettes. It opens on Nordic Pine & Cream, with a warm cream canvas, deep evergreen hero slides, cranberry accents and antique gold data highlights, and switches instantly to Midnight Champagne, Velvet Cranberry or Frost Minimal. Theme changes apply across all 10 slides, including the charts and the gift wall.
 
-### How do I present the Christmas deck fullscreen with the laser pointer?
-The Christmas Year-in-Review Deck Studio includes Presenter Mode, which hides the studio chrome and leaves the slides fullscreen with an interactive glowing golden laser pointer trail. Use the left and right arrow keys or Space to move between slides, and use the filmstrip to jump to any of the 10 slides. A snowfall overlay can be toggled on or off during the presentation.
+### Can I use this deck for a client's holiday presentation if I have Pro?
+Yes. Commercial and client work needs Pro, and the Christmas Year-in-Review Deck Studio is a Pro template, so Pro members get the full prompt and the demo source code. The brief, stack and variables are visible publicly. Free prompts and every DESIGN.md are licensed for personal, non-commercial use only, so a client deck belongs under Pro.
 
 ### How do I build a christmas Year-in-Review deck studio website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add christmas-year-in-review-deck-studio, replace [ORG_NAME], [DECK_SUBTITLE], [HERO_METRIC] and [CLOSING_SENDER] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

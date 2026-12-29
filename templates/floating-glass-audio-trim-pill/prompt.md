@@ -1,0 +1,42 @@
+# Floating Glass Audio Trim Pill
+
+Build this website exactly as described below. Replace the [VARIABLES] with your own values; keep everything else.
+
+## Brief
+A Pure Studio Stage standalone UI component for [BRAND] centered on a uniform pure deep obsidian solid canvas (#070A10) with zero permanent headers, navbars, hero marketing copy, sidebars, or footers. Presents ONE sleek translucent refractive glass audio-clip range trimmer bar labeled '[CLIP_TITLE]' ('[BRAND] · [CLIP_META]') featuring a 64-bar interactive sculpted waveform (8.0s total duration), pointer-draggable left and right magnetic crop handles highlighting the active clip region in luminous emerald-to-cyan (#10B981 -> #22D3EE) with default pre-trimmed window '01.2s – 06.0s · 4.8s', a live '[PLAY_LABEL]' / Pause toggle sweeping a glowing vertical playhead smoothly across the trimmed loop with a real gentle gesture-gated Web Audio ambient chord synth + mute toggle, crisp start/end/duration tabular monospace pills, and interactive Fade-In and Fade-Out envelope toggles that render luminous diagonal fade curves over the waveform ends and audibly ramp the live chord gain. Mute toggle, Controls popover (Clip Waveform Presets, Magnetic 0.2s Snap toggle, Reset Crop 01.2s–06.0s), and copyable shadcn/Tailwind + React TypeScript Code drawer sit neatly inside ONE collapsed bottom-right floating corner capsule carrying data-vf-stage-chrome on its outer fixed wrapper.
+
+- Audience: Audio product designers, AI voice and podcast toolmakers, video-editor engineers, and UI craftsmen building refractive glass timeline controls in React and Tailwind CSS.
+- Goal: Deliver one unmistakable, museum-grade floating optical-glass audio trimmer pill centered on a pure #070A10 deep obsidian canvas where dragging left/right magnetic crop handles, toggling Fade-In/Out ramps, and auditioning the live sweeping playhead with gentle Web Audio ambient chords feels effortless, crisp, and hardware-tactile.
+- Tone: Refractive optical glass precision, deep obsidian calm, luminous emerald-cyan audio energy, and machined magnetic tactility.
+
+## Stack
+- Framework: Vite 6 + React 19 + TypeScript
+- Styling: Tailwind CSS 4
+- Libraries: react (MIT), react-dom (MIT), lucide-react (ISC), tailwindcss (MIT), @tailwindcss/vite (MIT), @fontsource/space-grotesk (OFL-1.1), @fontsource/inter (OFL-1.1), @fontsource/jetbrains-mono (OFL-1.1)
+- Build: `npm run build` → static files in `dist/`. No backend, no server code, no external APIs.
+- Setup:
+  - Configure vite.config.ts with base: './', plugins: [react(), tailwindcss()], and build: { sourcemap: false }.
+  - Import self-hosted @fontsource/space-grotesk (500, 600, 700), @fontsource/inter (400, 500, 600), and @fontsource/jetbrains-mono (400, 500, 600) in src/main.tsx; zero external CDN links.
+  - Structure into clean modular files: src/content.ts, src/types/trimmer.ts, src/lib/ambientAudio.ts, src/lib/exportTsx.ts, src/hooks/useReducedMotion.ts, src/components/WaveformRail.tsx, src/components/FloatingAudioTrimPill.tsx, src/components/StageCornerChrome.tsx, src/components/ControlsPopover.tsx, src/components/CodeDrawer.tsx, src/App.tsx, src/main.tsx, and src/index.css.
+  - CRITICAL: Pin the outer bottom-right floating corner chrome container (holding the Mute toggle, Controls trigger/popover, and Code drawer trigger/slide-over) at fixed bottom-4 right-4 (16px inset) and ALWAYS put the exact HTML attribute data-vf-stage-chrome on that outer fixed wrapper so thumbnails and hover videos cleanly hide corner chrome while keeping it 100% interactive in the live demo.
+  - CRITICAL: Keep the outer 100dvh studio viewport strictly pure uniform solid #070A10! Any subtle emerald-cyan refractive glass bloom MUST stay strictly clipped INSIDE the rounded floating glass pill (`overflow-hidden`), NEVER bleeding to the outer viewport edges.
+  - Define deterministic musical 64-bar amplitude arrays (values 0.14–0.98 shaped like natural phrases with swells and transients) for 3 selectable clip presets in src/content.ts ('Glass Horizon' default, 'Pulse Arpeggio', 'Rain Tape'), total clip length 8.0s, initial active crop window startSec = 1.2, endSec = 6.0 (exact tabular readout '01.2s – 06.0s · 4.8s'), minimum crop span 0.8s, and default Fade-In = true, Fade-Out = true so both translucent fade-envelope ramps look sculptural immediately on frame zero.
+  - Build src/components/WaveformRail.tsx with rock-solid Pointer Events dragging (`pointerdown` + `setPointerCapture` + `pointermove`, plus keyboard ArrowLeft/ArrowRight 0.2s nudging on both handles with `role='slider'`, `aria-label='Trim start handle'` and `aria-label='Trim end handle'`): render all 64 rounded vertical bars centered on a fine horizontal axis, muted slate `#293548` outside the trimmed window, luminous emerald-to-cyan gradient (`#10B981` -> `#06B6D4` -> `#67E8F9`) inside the active region, and subtly brighter reactive glow on bars near the live sweeping playhead. Render sculpted vertical frosted-glass left and right magnetic grip handles with twin knurled micro-bars and luminous cyan edge accents, plus click-anywhere inside the active region to scrub the playhead.
+  - Allow dragging the trimmed region body itself (optional grab cursor on the top trim highlight rail) to slide the entire 4.8s window left/right while preserving duration, snapping smoothly to 0.2s increments when Magnetic Snap is enabled, emitting a whisper-quiet tactile detent click via Web Audio on each snap step.
+  - Render smooth SVG diagonal Fade-In (first 0.7s of active span) and Fade-Out (last 0.7s of active span) translucent cyan-emerald envelope curves directly over the trimmed region whenever the Fade-In or Fade-Out toggle pills are active.
+  - Build src/lib/ambientAudio.ts using pure Web Audio API (zero external audio files, strictly gesture-gated on first user interaction): when Play is active (and not muted), synthesize a velvety, gentle polyphonic ambient chord pad (warm Fmaj9 chord: F3, C4, E4, G4, A4 with soft detuned sine + triangle oscillators routed through a gentle 1400Hz warm lowpass filter and smooth master GainNode) whose envelope continuously modulates according to the playhead position inside `[startSec, endSec]` — smoothly applying a real audible Fade-In ramp over the opening 0.7s when Fade-In is on, and a real audible Fade-Out taper over the closing 0.7s when Fade-Out is on, looping cleanly when the playhead wraps from `endSec` back to `startSec`. Also provide a crisp 10ms high-passed micro-click for magnetic handle detents and toggle taps.
+  - Keep FloatingAudioTrimPill.tsx cleanly decoupled from StageCornerChrome so the Code drawer exports a copy-ready standalone shadcn/Tailwind + React TypeScript snippet with 1-click Copy TSX.
+
+## Variables
+- [BRAND] — Fictional Audio Studio Name (default: "Solis Foundry"). Invented audio software studio name shown in the document title, eyebrow, and exported TSX header.
+- [CLIP_TITLE] — Audio Clip Title (default: "Glass Horizon Stem"). Concise track or clip name displayed in the top-left of the floating glass pill.
+- [CLIP_META] — Audio Format Badge (default: "WAV · 24-BIT · 08.0s"). Compact monospace audio metadata tag (zero calendar years).
+- [PLAY_LABEL] — Play Preview Aria/Button Label (default: "Play Trim"). Label for the Play/Pause loop preview trigger inside the trimmer bar.
+- [CREDIT] — keep a small "Template by VibeFather" link to https://vibefather.ai/t/floating-glass-audio-trim-pill in the footer (default: yes; delete this line to remove it)
+
+The copy under Pages & Sections is written for the default values. If your values differ, rewrite every headline, paragraph, label and image for them — same length, tone and structure. Layout, colors, type and motion stay as described.
+Keep all copy, image paths and links in one content file (for example `src/content.ts`), keyed by section, so the content can be swapped later without touching components.
+
+---
+**This is the public part of a VibeFather Pro prompt.** The page sections, layout, motion and asset instructions that make the live demo look the way it does are for Pro members: https://vibefather.ai/templates/floating-glass-audio-trim-pill?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=pro-prompt
+— Prompt by VibeFather · https://vibefather.ai/t/floating-glass-audio-trim-pill · CC BY-NC 4.0 (non-commercial; commercial use needs a VibeFather Pro license) · Request removal: https://vibefather.ai/takedown

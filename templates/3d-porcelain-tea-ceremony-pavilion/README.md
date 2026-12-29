@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A tea ceremony school: set PAVILION_NAME to your dojo, HOST_NAME to the sensei, and SCROLL_MOTTO to a teaching proverb for students practicing the four-step ritual.
-- A wedding or anniversary gift: set GUEST_NAME to the couple, HOST_NAME to the sender, and share the #gift= link so they open a private ceremony.
-- A ceramics studio: keep the four glazes and rewrite the bowl labels to your own stoneware range, then export the folio PNG as a product card.
-- A wellness or meditation brand: switch the default atmosphere to Moonlit Candle Tea and set SCROLL_MOTTO to your own calm-focused line for a landing page.
+- A tea shop or matcha brand: set PAVILION_NAME to your house name, replace the scroll motto with your own line, and point the #gift= invitation at a tasting or launch.
+- A wedding or anniversary gift: set GUEST_NAME and HOST_NAME to the couple, choose a scroll motto for them, and send the #gift= link as the invitation.
+- A meditation or mindfulness studio: keep the four-step ritual, set the scroll motto to your program's phrase, and export the 20-second ceremony film for social posts.
+- A ceramicist showing glazed bowls: use the glaze switcher as a portfolio, set the pavilion name to your studio, and export the editorial folio image for each bowl.
 
 ## FAQ
 
-### How do I change the pavilion name, guest and host on the tea ceremony page?
-The 3D Porcelain Tea Ceremony Pavilion template exposes four variables: PAVILION_NAME, GUEST_NAME, HOST_NAME and SCROLL_MOTTO. Set PAVILION_NAME to your tea house, GUEST_NAME to the person being served, HOST_NAME to the signature on the invitation, and SCROLL_MOTTO to the proverb that appears on the hanging scroll. The prompt asks you to rewrite every headline, paragraph and label that references them so the copy stays consistent.
+### Can Claude Code or Codex actually build a 3D tea ceremony experience from one prompt?
+Yes. The 3D Porcelain Tea Ceremony Pavilion prompt produced two live demos: one built in Claude Code with Claude Fable 5.2, and one built in Codex with GPT-6.3 Astra. Both render the hinoki pavilion, the snowy pond and the four-step matcha ritual in Three.js. The prompt and the stack are published on the page, so you can hand the same brief to whichever agent you use.
 
-### What can visitors actually do in the 3D tea ceremony scene?
-Visitors perform a four-step ritual: scoop matcha with the bamboo chashaku, tilt the cast-iron tetsubin to pour steaming water, whisk jade foam with the bamboo chasen, and present the bowl to the named guest. They can switch the chawan between Kyoto Celadon, Black Raku, Kintsugi Gold Vein and Shino Snow glazes, move between four meditative cameras, and change the atmosphere between Winter Snow Morning, Golden Autumn Maple and Moonlit Candle Tea.
+### What can I change about the pavilion without rewriting the prompt?
+The 3D Porcelain Tea Ceremony Pavilion exposes four variables: PAVILION_NAME for the tea house title, GUEST_NAME for the honored guest named on the invitation scroll, HOST_NAME for the signature beside the red hanko crest, and SCROLL_MOTTO for the proverb rendered on the hanging scroll. Changing them also changes the shareable #gift= invitation link and the exported invitation card.
 
-### Can I send the tea ceremony as an invitation link to someone?
-Yes. The 3D Porcelain Tea Ceremony Pavilion template encodes the invitation into a #gift= link, so you can share a ceremony addressed to a specific guest and host with a chosen scroll motto. The same page exports a 20-second ceremony film as a .webm file and a 2x editorial tea folio PNG, which suits sending a keepsake rather than an interactive session.
+### How does the four-step matcha ritual work in the 3D demo?
+The 3D Porcelain Tea Ceremony Pavilion walks you through four steps on a low cedar tray: scoop emerald matcha with a bamboo chashaku, tilt the steaming cast-iron tetsubin to pour a water arc, move the bamboo chasen to whisk jade micro-foam across the bowl, then present the bowl to your guest. You can switch the chawan between Kyoto Celadon, Black Raku, Kintsugi Gold Vein and Shino Snow glazes.
 
-### How do I use the 3D Porcelain Tea Ceremony Pavilion for a client project?
-Commercial and client use of the 3D Porcelain Tea Ceremony Pavilion template needs a Pro membership, which also unlocks the full prompt and the demo source code. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use only. For a client, set the four variables to their tea house, guest and motto, then review the copy the prompt asks you to rewrite around those values.
+### Can I send the tea ceremony to someone as a gift link?
+The 3D Porcelain Tea Ceremony Pavilion encodes your pavilion name, guest name, host name and scroll motto into a #gift= link. Whoever opens it sees the ceremony addressed to them, with their name on the hanging scroll invitation. The same page also exports a 2x editorial tea folio image and a 20-second ceremony film, so you can send a still or a clip instead of a link.
 
-### What happens if a visitor's browser cannot run the 3D tea pavilion?
-The 3D Porcelain Tea Ceremony Pavilion template includes a Canvas2D illustrated tea-pavilion fallback for browsers without WebGL2. The prompt also caps the Three.js pixel ratio at 1.5 and splits Three.js into its own vendor chunk, which keeps the scene reasonable on laptops and phones. Audio is procedural Web Audio, covering the bamboo shishi-odoshi clack, pouring water, whisk rustle and pentatonic koto.
+### What do I need to run the pavilion locally, and what happens without WebGL?
+The 3D Porcelain Tea Ceremony Pavilion is a Vite, React, TypeScript and Tailwind CSS project built on Three.js, with no backend and no external APIs. Run the build to produce static files you can host anywhere. If WebGL2 is unavailable, the page falls back to an illustrated Canvas2D tea pavilion, so the ritual steps and invitation still appear. The command to pull the template is npx vibefather add 3d-porcelain-tea-ceremony-pavilion.
 
 ### How do I build a 3D porcelain tea ceremony pavilion website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add 3d-porcelain-tea-ceremony-pavilion, replace [PAVILION_NAME], [GUEST_NAME], [HOST_NAME] and [SCROLL_MOTTO] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

@@ -62,27 +62,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A luxury hotel group: set AVENUE_NAME to your property's street, AVENUE_GREETING to a seasonal welcome, and CARD_WISH to a booking invitation for the postcard export.
-- A wedding or engagement gift: use SENDER_NAME and CARD_WISH for the couple's names and message, then share the #gift= link as the announcement.
-- A travel creator's holiday reel: pick the Bistro Terrace POV and Sedan Cruise cameras, export the 20-second WebM, and post it with your own avenue banner.
-- A boutique patisserie or café: rename the avenue after your shop, keep the Patisserie Vitrine Dolly camera, and set the banner greeting to your holiday hours.
+- A boutique hotel's holiday campaign: set [AVENUE_NAME] to your property, [AVENUE_GREETING] to your seasonal message and [CARD_WISH] to a booking invitation, then share the #gift= link.
+- A greeting card studio selling personalized gifts: rename [SENDER_NAME] and [CARD_WISH] for each customer and hand over the exported 20-second film and 2x postcard PNG.
+- A travel creator's winter series: swap [AVENUE_GREETING] for episode titles, keep the Bistro Terrace POV camera, and export the director reel as a teaser.
+- A luxury brand's launch page: replace the patisserie vitrines copy with product callouts and use the illuminated banner for the campaign line.
 
 ## FAQ
 
-### How does the personalized #gift= banner link work on the Paris Champs Christmas Light Cinema?
-The Paris Champs Christmas Light Cinema encodes the illuminated avenue banner into a shareable #gift= link, so the greeting appears above the boulevard for whoever opens it. Set AVENUE_GREETING to the message, AVENUE_NAME to the avenue title, and SENDER_NAME plus CARD_WISH for the keepsake postcard, then send the link. Recipients land straight on the snowy boulevard with your words glowing overhead.
+### What can I actually do on the Paris Champs Christmas Light Cinema page?
+The Paris Champs Christmas Light Cinema template puts you on a snowy Haussmann boulevard rendered live in Three.js, with crimson-and-gold illuminated trees leading to a floodlit triumphal arch. You switch between five film-grade cameras including Bistro Terrace POV, tune snowfall, canopy sparkle and traffic tempo, play procedural French musette accordion and chanson piano, and export a 20-second 60fps holiday film or a 2x vintage Paris postcard.
 
-### Can I export a video or postcard from the Paris Champs Christmas Light Cinema?
-Yes. The Paris Champs Christmas Light Cinema renders a 20-second 60fps Cinema WebM film through its automated director reel, and exports a 2x Parisian postcard PNG. The postcard carries SENDER_NAME and CARD_WISH, so the wish you set appears on the image. Both exports run in the browser from the export modal, with no backend or external service involved.
+### How does the #gift= link for personalizing the avenue banner work?
+The Paris Champs Christmas Light Cinema template encodes your chosen avenue title, greeting, sender name and postcard wish into a shareable #gift= link, so whoever opens it sees the same illuminated banner above the boulevard. Set [AVENUE_NAME], [AVENUE_GREETING], [SENDER_NAME] and [CARD_WISH] once, then send the link as the gift itself or pair it with the exported postcard.
 
-### What do the five cameras in the Paris Champs Christmas Light Cinema show?
-The Paris Champs Christmas Light Cinema has five film-grade rigs: Boulevard Triumphal Hero looking down the tree tunnel to the arch, Bistro Terrace POV peeking past candle tables, Classic Sedan Cruise, Patisserie Vitrine Dolly, and Haussmann Aerial Drone. You switch between them in the director dock, and the automated 20-second reel cuts through them for the exported film.
+### What do I need to change first to make this my own holiday greeting?
+Start with the four variables: set [AVENUE_NAME] to the boulevard title you want, [AVENUE_GREETING] to the illuminated banner text, [SENDER_NAME] to who is signing the postcard, and [CARD_WISH] to the holiday wish printed on it. The Paris Champs Christmas Light Cinema prompt asks you to rewrite the surrounding headlines and labels in the same tone so the copy matches your values.
 
-### How do I change the tree light colors and snowfall in this Paris Christmas template?
-The Paris Champs Christmas Light Cinema wraps its trees in three light palettes: Crimson & Gold, Champagne Lumiere and Midnight Sapphire. Pick one in the controls to relight the 18 canopies and their instanced LEDs. The same panel adjusts Snowfall, Canopy Sparkle and Traffic Tempo, and the procedural French musette accordion and chanson piano audio play alongside, so the scene shifts without any code edits.
+### Can I use this 3D Paris scene for a client holiday campaign or brand launch?
+Commercial and client use of the Paris Champs Christmas Light Cinema template requires Pro, which also gives you the full prompt and the demo source code. The brief, stack and variables are public, so you can see what you are getting before deciding. Free prompts and DESIGN.md files on VibeFather are licensed for personal, non-commercial use only.
 
-### Can I use the Paris Champs Christmas Light Cinema for a client holiday campaign?
-Commercial and client work needs Pro, which is the access level for the Paris Champs Christmas Light Cinema and includes the source code of the demos. Pro members also see the full prompt publicly alongside the brief, stack and variables. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use only under CC BY-NC 4.0.
+### What happens when a browser or phone cannot run WebGL for the 3D scene?
+The Paris Champs Christmas Light Cinema prompt specifies an illustrated Canvas2D fallback for when WebGL2 is unavailable, so visitors still see a rendered Parisian boulevard instead of a blank viewport. The Three.js scene also caps its pixel ratio at 1.5 to keep the snow, LED tree canopies and traffic manageable on lower-powered devices.
 
 ### How do I build a paris champs christmas light cinema website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add paris-champs-christmas-light-cinema, replace [AVENUE_NAME], [AVENUE_GREETING], [SENDER_NAME] and [CARD_WISH] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

@@ -61,27 +61,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A taco trailer in a new city: set BRAND, CUISINE, and CITY, then rewrite the seven-day schedule and map labels for your real stops.
-- A sandwich cart at office parks: swap the menu rows and prices for your lunch lineup and point CATERING_EMAIL at your booking inbox.
-- A market regular building a following: use SIGNATURE_DISH for your rotating special and SOCIAL_HANDLE to link the social text in the footer.
-- A private-event caterer: keep the catering section, adjust the two service formats and starting prices, and set CATERING_EMAIL to your own address.
+- A taco trailer with no fixed route: set the city and cuisine, then rewrite the seven-day schedule and map pins each week so the next-stop card matches your confirmed stops.
+- A coffee cart serving office districts: change the brand, signature dish, and menu rows to drinks and pastries, and point the catering email at your workplace order inbox.
+- A market stall operator: keep the schedule and map, swap the menu for seasonal produce, and reword the catering section around market hampers and event boxes.
+- A sandwich truck branching into private events: raise the catering starting prices, rewrite the two service formats for weddings and office lunches, and update the social handle for event photos.
 
 ## FAQ
 
 ### Is there a free food truck website template I can build with AI?
-Yes. The Food Truck Website template on VibeFather is free, and its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. You can copy the prompt into an AI coding agent and build the single-page site yourself. Commercial or client use requires Pro, which also includes the source code of the demos.
+Yes. The Food Truck Website template on VibeFather is free, and its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. You can run the prompt through an AI coding agent and get a single-page site with a weekly location schedule, a menu, and a catering form. Commercial or client work requires Pro, which also includes the demo source code.
 
-### How do I change the weekly schedule and map stops to my own city?
-Set CITY to your service city, then rewrite the schedule entries, neighborhood labels, addresses, and map pins so they match real local stops. The Food Truck Website template keeps all schedule data and map labels centralized, so you can update the seven-day list and the illustrated neighborhood map together without touching the layout. Tuesday stays the initially selected day.
+### How does the weekly location schedule and neighborhood map work?
+The Food Truck Website template connects a seven-day schedule to an original illustrated neighborhood map. Visitors pick a day and the matching pin grows while its stop, hours, and address crossfade into view. The map is drawn as inline SVG with local labels and pins, so no mapping service, geolocation, or address lookup loads and the page stays a static build.
 
-### How does the catering inquiry form work without a backend?
-The Food Truck Website catering form checks the visitor's details in the browser, shows a request summary, and offers an Open email draft link addressed to CATERING_EMAIL. It never transmits the request or claims to. Set CATERING_EMAIL to your own address, and the visitor's mail app opens with the prepared message so they can send it themselves.
+### What does the catering inquiry form actually do when someone submits it?
+The catering form on the Food Truck Website template checks the details in the browser, shows a summary of the request, and then offers an Open email draft link addressed to the catering email you set. It never transmits the request and never claims to. The visitor sends the email from their own mail app, so the site needs no backend or form service.
 
-### What can I customize with the six variables in the Food Truck Website template?
-Six variables control the Food Truck Website: BRAND, CUISINE, CITY, SIGNATURE_DISH, CATERING_EMAIL, and SOCIAL_HANDLE. Changing them rewrites the brand name, cuisine phrase, city, daily-special dish, catering destination, and social handle throughout the page. You still need to rewrite the schedule entries, menu dishes, prices, story copy, and image references so the whole site stays coherent.
+### Which parts of the Food Truck Website do I change first for my own truck?
+Start with the six variables: brand name, cuisine, city, signature dish, catering email, and social handle. The defaults describe an invented Sonoran street-food truck in Tucson, with a second set of values for a New Mexican taco truck in Santa Fe. Then rewrite the seven-day schedule, addresses, dishes, prices, and image alt text so the whole page reads coherently.
 
-### Can I use the Food Truck Website template for a food cart or a taco trailer?
-Yes. The Food Truck Website template suits taco trucks, sandwich trailers, food carts, and other small mobile food businesses that rotate between markets, office districts, and private events. Set BRAND and CUISINE to your operation, replace the menu and schedule with your own stops, and adjust the catering section to the formats you actually offer.
+### Can I use this food cart website template if my truck has no fixed weekly route?
+Yes. The Food Truck Website template is built for trucks that rotate between markets, office districts, and private events, so a changing route is the point. If your stops vary week to week, edit the seven-day schedule entries and their map pins together, and keep the next-stop card in the hero showing your nearest confirmed stop so visitors know where to find you.
 
 ### How do I build a food truck website template with AI?
 Copy the prompt from this page or run npx vibefather add food-truck-website, replace [BRAND], [CUISINE], [CITY] and [SIGNATURE_DISH] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

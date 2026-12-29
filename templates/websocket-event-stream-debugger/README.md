@@ -11,7 +11,7 @@ A daylight Swiss precision developer workbench for inspecting, filtering, and st
 | | |
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
-| Site type | [WebApp](../../types/webapp.md) |
+| Site type | [Web App](../../types/web-app.md) |
 | Style | [Swiss](../../styles/swiss.md), [Minimal](../../styles/minimal.md), [Light](../../styles/light.md) |
 | Effects | Live Preview, Data Viz, Code Editor |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
@@ -50,27 +50,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- An AI streaming team: set [BRAND] to your inference platform, [ENDPOINT] to your token stream, and keep the LLM token SSE scenario as the default feed.
-- A fintech market-data group: rename [PROTOCOL_TAG] to your feed protocol and default [DEFAULT_SCENARIO] to order-book L2 ticks for latency review.
-- An IoT platform vendor: swap the telemetry heartbeat payload for your device schema and relabel the jitter chart around sensor message intervals.
-- A multiplayer game studio: default to the CRDT state patch scenario and rewrite the outbound composer placeholders for your sync messages.
+- An AI streaming team: set the brand and endpoint to your gateway, make the LLM Token SSE Stream the default scenario and keep the jitter chart for token pacing.
+- A fintech market-data group: point the protocol badge at your feed, default to Order-Book L2 Market Ticks and use the payload diff to spot changed price levels.
+- An IoT platform vendor: rename the tool, default to IoT Telemetry Heartbeats and filter frames by device topic before exporting NDJSON captures for support tickets.
+- A multiplayer game studio: default to Multiplayer CRDT State Patches, use Inject Burst and Disconnect-Reconnect to reproduce reconnect gaps, and share the copied replay script.
 
 ## FAQ
 
-### What can I actually inspect in the WebSocket Event Stream Debugger template?
-The WebSocket Event Stream Debugger template shows a virtualized Frame Ledger with direction and topic filters plus JSONPath search, a structured JSON tree with a consecutive-frame diff inspector, an outbound message composer, and a live SVG spark-chart of throughput in messages per second alongside p50 and p99 inter-frame jitter. Four simulated scenarios ship with it: LLM token SSE stream, order-book L2 market ticks, IoT telemetry heartbeats, and multiplayer CRDT state patches.
+### Does the WebSocket Event Stream Debugger connect to my real WebSocket or SSE endpoint?
+No. The WebSocket Event Stream Debugger runs a deterministic Real-Time Protocol Stream Simulator in the browser instead of opening a socket, so nothing leaves your machine and no backend is required. The endpoint shown in the connection bar is fictional. You can still exercise every inspection path with four built-in scenarios, including the LLM Token SSE Stream, order-book ticks, IoT telemetry and multiplayer state patches.
 
-### How do I point the debugger at my own WebSocket or SSE endpoint instead of the simulated stream?
-Set [ENDPOINT] to your WebSocket or SSE URL and [PROTOCOL_TAG] to the protocols you speak, then rewrite the connection bar copy in the content file. The Real-Time Protocol Stream Simulator is deterministic and runs locally, so replacing it means wiring the frame ledger to your live socket and keeping the same frame shape the filters, JSON tree and jitter chart expect.
+### What can I actually do with the frame ledger and JSON diff inspector?
+The WebSocket Event Stream Debugger shows a virtualized frame ledger you can filter by direction and topic and search with JSONPath. Selecting a frame opens a structured JSON tree, and consecutive frames are diffed so only changed fields stand out. An outbound message composer sends custom JSON and receives deterministic ACK replies, and you can play, pause, inject a burst of frames, or disconnect and reconnect to study gaps.
 
-### Can I export a captured stream or replay it later?
-The WebSocket Event Stream Debugger template includes one-click Download NDJSON and Copy Replay Script. NDJSON gives you one JSON frame per line for the current capture, which you can load into other tooling or diff again later. The replay script copies the captured frames as a script you can paste back into the bench to reproduce the session without reconnecting to a live source.
+### How do I export a capture or replay the stream later?
+The WebSocket Event Stream Debugger offers one-click Download NDJSON to save the frames currently in the ledger, plus Copy Replay Script to put a reproducible sequence on your clipboard. Both are generated locally in the browser, so you can paste the script into a ticket or a test and keep the NDJSON as a fixture. The jitter and throughput spark-chart reads the same simulated stream.
 
-### What do the four stream scenarios simulate, and can I add my own?
-The WebSocket Event Stream Debugger template ships with an LLM token SSE stream, an order-book L2 market tick feed, IoT telemetry heartbeats, and multiplayer CRDT state patches, each with Play, Pause, Inject Burst and Disconnect-Reconnect controls. You can add a scenario by defining its frame generator and payload shape in the content file, then listing it alongside the existing presets.
+### Can I use the WebSocket Event Stream Debugger for client work or a commercial product?
+Commercial and client use of the WebSocket Event Stream Debugger template requires Pro, which also unlocks the full prompt and the demo source code. The prompt, DESIGN.md and live preview are public, and the free prompts and DESIGN.md files across VibeFather are licensed for personal, non-commercial use. The demo was built by Gemini 4 Neon in Antigravity.
 
-### Does the WebSocket Event Stream Debugger template need a backend or send my frames anywhere?
-No. The WebSocket Event Stream Debugger template builds to static files and runs entirely in the browser, with no backend, no server code and no external APIs. The stream simulator is deterministic and local, so frames, diffs, jitter figures and NDJSON exports stay on your machine. That also means the shipped demo cannot connect to a real remote socket until you add that connection yourself.
+### What should I change first to make this debugger my own tool?
+Start with the brand name, the endpoint URL, the protocol badge and the default scenario, which the prompt exposes as variables and defaults to SocketLens, a fictional edge endpoint, a WebSocket, SSE and JSON-RPC pill, and the LLM Token SSE Stream. Then rewrite the headlines and labels to match your protocol. The layout, Swiss color accents and timing display stay as described.
 
 ### How do I build a WebSocket event stream debugger website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add websocket-event-stream-debugger, replace [BRAND], [ENDPOINT], [PROTOCOL_TAG] and [DEFAULT_SCENARIO] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.

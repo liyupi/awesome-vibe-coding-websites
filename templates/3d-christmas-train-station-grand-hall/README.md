@@ -50,27 +50,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A holiday gift page for a partner: set [BOARD_GREETING] to their name, [SENDER_NAME] to yours, and share the #gift= link so the board flips on arrival.
-- A boutique hotel or venue: rename [STATION_NAME] to the property, set [DEST_LABEL] to your address, and export the boarding pass as a welcome card.
-- A design studio portfolio piece: keep the Beaux-Arts hall, change [BOARD_GREETING] to a project title, and export the 20-second film as a case-study clip.
-- A travel or rail brand campaign: set [DEST_LABEL] to a real route name and use the split-flap board to announce seasonal departures.
+- A holiday gift for a friend or partner: set the greeting to their name, the route subtitle to your own track number, and send the #gift= link instead of a card.
+- A railway museum or heritage station: rename the terminal to your real building, set the greeting to an exhibition title and export the 20-second film for social posts.
+- A boutique travel brand: change the sender name to your studio, swap the express route for your destination and use the boarding pass PNG as a seasonal campaign asset.
+- A choir or concert promoter: set the greeting to the event name, keep the concourse piano audio and share the #gift= link as the invitation.
 
 ## FAQ
 
-### How do I change the name on the split-flap departure board?
-The 3D Christmas Train Station Grand Hall template flips its board from two prompt variables: [BOARD_GREETING] sets the uppercase hero line, defaulting to MERRY CHRISTMAS MAYA, and [DEST_LABEL] sets the express route subtitle, defaulting to NORTHSTAR EXPRESS · TRACK 25. You can also edit the greeting live in the Board Customizer drawer and watch row one flip character by character with the clack sound.
+### Can I send someone a personalised greeting on the split-flap departure board?
+Yes. The 3D Christmas Train Station Grand Hall template lets you type any message into the split-flap board and it flips character by character, clack by clack, into place. You can share the result as a #gift= link that replays the flip when your friend opens it, and the same greeting appears on the boarding pass you export.
 
-### What is the #gift= link and how does it work?
-The 3D Christmas Train Station Grand Hall template encodes your greeting and destination into a shareable #gift= link. When a friend opens that link, the concourse loads and the split-flap board automatically flips to the message you set, so the reveal happens on arrival without them clicking anything. Send the link alongside the exported boarding pass or film for a complete holiday gift.
+### What can I download or export from the Christmas station scene?
+The 3D Christmas Train Station Grand Hall template exports two keepsakes: a 20-second concourse film saved as a WebM video, and a 2x resolution vintage gold-foil boarding pass PNG signed with your sender name. Both are generated in the browser from the live scene, with no backend or account needed.
 
-### What can I export from the 3D Christmas Train Station Grand Hall template?
-The 3D Christmas Train Station Grand Hall template exports two keepsakes: a 20-second concourse film as a WebM file, captured by an automated camera director reel, and a 2x vintage gold-foil boarding pass as a PNG signed with [SENDER_NAME]. The film and pass both carry your [STATION_NAME] and [DEST_LABEL], so they read as a personalized ticket rather than a generic screenshot.
+### Does the Christmas train station scene have sound?
+Yes. The 3D Christmas Train Station Grand Hall template uses Web Audio to play the mechanical clack of each split-flap tile as it flips, an echoing brass station chime, a soft reverberant concourse grand piano and subtle hall ambience. All audio is generated procedurally, so there are no audio files to host.
 
 ### Can I use the 3D Christmas Train Station Grand Hall template for a client project?
-Commercial and client use of the 3D Christmas Train Station Grand Hall template needs Pro, since it is a Pro template. Pro members see the full prompt, the stack and variables, and get the source code of the demos. Free prompts and DESIGN.md files are licensed for personal, non-commercial use only, so a paid client build requires Pro access.
+The 3D Christmas Train Station Grand Hall is a Pro template, so commercial and client use is covered. The brief, stack and variables are visible to everyone, while the full prompt and the demo source code come with Pro membership. Free templates on VibeFather are limited to personal, non-commercial use.
 
-### What are the camera and lighting options in the concourse scene?
-The 3D Christmas Train Station Grand Hall template ships four architectural cameras: Grand Concourse Hero, Split-Flap Board Macro, 4-Faced Brass Clock Orbit and Balcony Sunbeam Vista. Three light moods change the hall: Golden Morning with sunlit dust shafts, Blue Hour Dusk, and Midnight Starlight. The scene opens on Grand Concourse Hero under Golden Morning, framing the vaulted ceiling, brass clock, spruce and board.
+### How do I change the station name, greeting and sender on the Christmas station?
+Edit four values in the template prompt before you build: the station name, the split-flap greeting, the express route subtitle and the sender name on the boarding pass. The 3D Christmas Train Station Grand Hall template ships with defaults for all four, and you should rewrite the surrounding headlines and labels to match your own values.
 
 ### How do I build a 3D christmas train station grand hall website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add 3d-christmas-train-station-grand-hall, replace [STATION_NAME], [BOARD_GREETING], [SENDER_NAME] and [DEST_LABEL] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.

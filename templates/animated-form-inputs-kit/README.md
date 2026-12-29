@@ -2,7 +2,7 @@
 
 > 12 tactile animated form & input primitives: OTP slots, tag combobox, live card flip, password meter, date picker & TSX copy.
 
-<a href="https://vibefather.ai/templates/animated-form-inputs-kit?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/animated-form-inputs-kit/7eb37d0b-3045-4883-ac5f-7c9f465bb403/webp.e9d6b3a30c.webp" width="100%" alt="Animated Form Inputs Kit — 12 Animated Form &amp; Input UI Primitives built by Claude Opus 5.6"></a>
+<a href="https://vibefather.ai/templates/animated-form-inputs-kit?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/animated-form-inputs-kit/7eb37d0b-3045-4883-ac5f-7c9f465bb403/webp.28626a42ac.webp" width="100%" alt="Animated Form Inputs Kit — 12 Animated Form &amp; Input UI Primitives built by Claude Opus 5.6"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/animated-form-inputs-kit?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
@@ -11,7 +11,7 @@ A craft-obsessed interactive library of 12 micro-animated form controls engineer
 | | |
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
-| Site type | [UI Kit](../../types/ui-kit.md), [SaaS](../../types/saas.md) |
+| Site type | UI Kit, [SaaS](../../types/saas.md) |
 | Style | [Minimal](../../styles/minimal.md), [Clean](../../styles/clean.md), [Tactile](../../styles/tactile.md) |
 | Effects | Micro-interactions, Tactile Sound |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
@@ -49,27 +49,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A fintech onboarding flow: set [KIT_NAME] to your product, keep the OTP, payment card, and phone controls, and wire the submit button to your signup endpoint.
-- A SaaS waitlist page: use the floating-label email input and multi-tag combobox to collect interests, and replace the price slider with your plan tiers.
-- A design system reference for an in-house team: rename [KIT_NAME] to your library, set [DEMO_EMAIL] and [DEMO_OTP] to internal examples, and keep the category filter for docs.
-- A booking or appointment product: keep the date and slot picker, inline editable title, and toggle matrix, and swap the payment card for your service selection step.
+- A SaaS onboarding flow: set KIT_NAME to your product, keep the OTP and email fields, and wire the morphing submit button to your signup endpoint.
+- A checkout page for a subscription service: use the live-flip payment card, price range slider and country phone selector as the core fields.
+- A waitlist landing page: set DEMO_EMAIL to your sample address and use the floating-label input plus submit button as the single signup form.
+- A developer tools dashboard: keep the inline editable title, segmented switch group and date picker as settings controls, and set DEMO_OTP to your test code.
 
 ## FAQ
 
-### What is included in the Animated Form Inputs Kit?
-The Animated Form Inputs Kit is a single-page studio of 12 interactive form controls: a spring 6-digit OTP input, a password strength meter, a multi-tag combobox, a live-flipping payment card field, a floating-label email input, a dual-handle price slider, a file dropzone, a country phone selector, an inline editable title, a date and time picker, a toggle switch group, and a morphing submit button. A state simulator, category filter, and copyable TSX and Tailwind snippets sit alongside them.
+### What form controls are included in the Animated Form Inputs Kit?
+The Animated Form Inputs Kit includes 12 interactive primitives: a 6-digit OTP input, password entropy meter, multi-select tag combobox, live-flip payment card field, floating-label email input, dual-handle price slider, drag-and-drop file uploader, country dial-code phone field, inline editable title, date and time slot picker, segmented radio and switch group, and a morphing submit button. Each card opens an Inspect & Code panel with copyable React and Tailwind CSS code.
 
-### Can I copy the code for one input into my own React project?
-Yes. Each of the 12 cards in the Animated Form Inputs Kit has an Inspect and Code action that opens a playground modal with clean React and Tailwind TSX plus a copyable AI prompt. The snippets use standard npm imports rather than CDN links, so you can paste a single control into an existing React app. Full source code for the demo comes with Pro.
+### Can I use the Animated Form Inputs Kit in a client project?
+Commercial and client use of the Animated Form Inputs Kit requires VibeFather Pro. The full prompt, the live demo source code and the DESIGN.md are available to Pro members, so you can adapt the 12 form primitives for paid client work. Free templates on VibeFather are limited to personal, non-commercial use under CC BY-NC 4.0.
 
-### How do I change the demo email and OTP code in the kit?
-The Animated Form Inputs Kit prompt exposes two variables: [DEMO_EMAIL], set to alex@studio.design by default, and [DEMO_OTP], set to 739204. Change both to your own values and the validation fields, the auto-fill OTP button, and the celebratory check state follow. The kit name is set with [KIT_NAME], which defaults to FieldCraft and drives the studio header and copy.
+### How do I install the Animated Form Inputs Kit into my own React project?
+Run npx vibefather add animated-form-inputs-kit from the VibeFather CLI to add the kit to your project. The Animated Form Inputs Kit is built on Vite, React, TypeScript and Tailwind CSS, with lucide-react for icons, so your project should already use that stack. You can also open any card's Inspect & Code panel and copy the TSX snippet directly.
 
-### Does the Animated Form Inputs Kit include error and success states I can preview?
-Yes. The studio bar in the Animated Form Inputs Kit has a State Simulator with Default, Valid, Error Shake, and Disabled options, so every one of the 12 controls can be stress-tested without typing. The OTP slots shake on a wrong code and show a check on the correct one, and the submit button moves through idle, spinner, checkmark, and reset. A mechanical key-click sound toggle is also available.
+### How do I change the demo email and OTP code in the Animated Form Inputs Kit?
+The Animated Form Inputs Kit exposes KIT_NAME, DEMO_EMAIL and DEMO_OTP as variables in its prompt. Set KIT_NAME to your product name, DEMO_EMAIL to the sample address used in validation fields, and DEMO_OTP to the 6-digit code that triggers the success checkmark. Rewrite the headlines and labels to match your values, keeping the layout, colors and motion unchanged.
 
-### Can I use the Animated Form Inputs Kit for a client's onboarding or checkout flow?
-Commercial and client work with the Animated Form Inputs Kit requires Pro, which also unlocks the full prompt and the demo source code. The kit is built for onboarding, checkout, and dashboard forms, so the OTP, payment card, phone, and submit controls map directly onto those flows. Free templates on VibeFather are licensed for personal, non-commercial use only.
+### Does the Animated Form Inputs Kit include error states, accessibility and sound effects?
+The Animated Form Inputs Kit includes a State Simulator for Default, Valid, Error Shake and Disabled states, plus a toggle for subtle mechanical key-click sound. The form primitives are built with real keyboard handling and ARIA attributes, and the prompt requires clean focus rings and error shake animations triggered from both typing and the simulator. A Light and Dark mode switch is also included.
 
 ### How do I build an animated form inputs kit website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add animated-form-inputs-kit, replace [KIT_NAME], [DEMO_EMAIL] and [DEMO_OTP] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.

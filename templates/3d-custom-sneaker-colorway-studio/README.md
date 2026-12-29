@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A running shoe DTC brand: set BRAND to your label, SHOE_MODEL to your flagship runner, and PRICE_USD to your custom pair price on the order bar.
-- A streetwear drop studio: keep the 7 zones but load your own 5 signature colorway presets and a short monogram tag for each capsule release.
-- A footwear design portfolio: use the Exploded Sole Stack slider as the centerpiece and set MONOGRAM to your initials so every export is signed.
-- A sports retail configurator: pair the zone palettes with your sizing grid and point the order bar at your checkout for custom pairs.
+- A running shoe brand launching a new model: set BRAND and SHOE_MODEL, price the custom pair in PRICE_USD, and keep the exploded sole slider as the engineering story.
+- A streetwear label doing a limited drop: change MONOGRAM to your three-letter tag and rewrite the colorway presets for your seasonal palette.
+- A footwear design student building a portfolio piece: keep the 7 zones and export 2x PNG colorway renders for each concept instead of rendering in another tool.
+- An e-commerce team testing a configurator: point the order bar at your checkout and use the gram weight and heel drop readouts to show specs per colorway.
 
 ## FAQ
 
-### How do I add a custom heel monogram to a sneaker configurator built with AI?
-The 3D Custom Sneaker Colorway Studio template renders the heel monogram live on the 3D mesh as a CanvasTexture, so the letters you type appear on the shoe as you type them. Set MONOGRAM to your default tag of up to four characters, then let visitors edit it in the customizer. The monogram is embroidered onto the aerodynamic heel counter and carries into the 2x PNG export.
+### Can I let customers design their own sneaker colorway on a website built with AI?
+Yes. The 3D Custom Sneaker Colorway Studio template puts a live Three.js sneaker on the page and lets visitors click any of 7 zones — the knit upper, suede mudguard, heel counter, side cage, foam midsole, outsole tread, and laces — to apply curated palettes and procedural textures such as knit, suede, and ripstop. They can also pick from the colorway presets and export a 2x PNG render of their design.
 
-### What can visitors actually customize in the 3D sneaker configurator?
-Visitors orbit a procedural 3D performance runner and click any of 7 independent zones: Engineered Knit Upper, Suede Mudguard, Heel Counter, Side Structural Cage, Nitrogen Foam Midsole, Rubber Outsole Tread, and Laces & Tongue Tag. Each zone takes curated color palettes and procedural PBR textures (Knit, Suede, Ripstop). Visitors also pick from 5 signature colorway presets, scrub the Exploded Sole Stack slider, and export a 2x studio PNG.
+### How does the exploded sole view on the sneaker customizer work?
+A 0–100% Exploded Sole Stack slider separates the sneaker into its upper, woven carbon propulsion plate, nitrogen foam midsole, and rubber traction outsole. Scrubbing the slider pulls the layers apart so visitors can see the carbon plate and the dual-density foam, and the same panel shows live gram weight and heel drop figures for the current colorway.
 
-### Can I use the 3D sneaker template for a client's footwear brand?
-Yes, with Pro. The 3D Custom Sneaker Colorway Studio is a Pro template: Pro members see the full prompt, receive the demo source code, and can use it for commercial and client work. Free templates' prompts and every DESIGN.md are licensed CC BY-NC 4.0 for personal, non-commercial use only. Set BRAND, SHOE_MODEL, MONOGRAM and PRICE_USD to the client's details before you hand it over.
+### What do I change to make the sneaker studio my own brand?
+Set BRAND to your label, SHOE_MODEL to the shoe name, MONOGRAM to a short heel-tab tag of one to four characters, and PRICE_USD to your custom pair price. The monogram is embroidered live on the 3D heel counter, and the price appears on the order bar. All four live in one content file, so you can swap them without touching the 3D scene.
 
-### What does the exploded sole slider show on the sneaker page?
-The 0-100% Exploded Sole Stack slider separates the shoe into its layers: the upper, the sculpted woven carbon propulsion plate, the nitrogen foam midsole, and the traction outsole. Visitors scrub it to inspect the sole engineering, and the page tracks gram weight plus stack and heel drop telemetry. It is a storytelling device for performance footwear, not a physical product view.
+### Does the 3D sneaker customizer export images customers can share or save?
+The 3D Custom Sneaker Colorway Studio template includes a Studio PNG export that renders the current colorway at 2x resolution offline, with no server or external API involved. Visitors can save the image after choosing zone colors, textures, and their monogram, which makes it useful for sharing a design or attaching it to an order enquiry.
 
-### How do I export a colorway render from the 3D studio?
-The 3D Custom Sneaker Colorway Studio exports crisp 2x studio PNG colorway cards offline, with no backend or external API involved. The renderer is configured with preserveDrawingBuffer so the capture works after the scene draws. Visitors build a colorway, set the monogram, and export the image to save or share. Swap the BRAND and SHOE_MODEL values so the exported card carries your label.
+### Can I use the sneaker colorway studio for a client's footwear brand?
+Client and commercial work needs a VibeFather Pro membership. The 3D Custom Sneaker Colorway Studio is a Pro template, so the brief, stack, and variables are public while the full prompt and the demo source code come with Pro. Free templates on VibeFather are licensed for personal, non-commercial use only.
 
 ### How do I build a 3D custom sneaker colorway studio website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add 3d-custom-sneaker-colorway-studio, replace [BRAND], [SHOE_MODEL], [MONOGRAM] and [PRICE_USD] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

@@ -56,27 +56,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A seed-stage founder: set COMPANY_SAMPLE to your startup, replace the sample co-founder rows with your real split and enter each signed SAFE with its cap and discount.
-- An angel syndicate lead: use the scenario snapshots to save one cap table per portfolio company and export the CSV summary for your investment memo.
-- A startup CFO or finance lead: set ROUND_NAME to your live Series A terms and POOL_RULE to the pool policy in the term sheet, then compare pre- and post-money pool modes.
-- A seed VC analyst: keep the Exit Proceeds Simulator at the range you need and copy the Markdown summary into your deal review notes alongside the dilution waterfall.
+- A seed VC analyst: set COMPANY_SAMPLE to each portfolio company, keep ROUND_NAME as the live round, and save a snapshot per SAFE stack for the investment memo.
+- A startup CFO or fractional finance lead: rename BRAND to your advisory practice, set POOL_RULE to your standard pool target, and export CSV cap tables for board packs.
+- An accelerator or studio: preload COMPANY_SAMPLE with a cohort company, use scenario snapshots to show founders how each SAFE cap shifts their Series A ownership.
+- An angel syndicate: set ROUND_NAME to your syndicate's round, model stacked post-money SAFEs, and share the printable term-sheet summary with members.
 
 ## FAQ
 
-### How does the Startup Cap Table & SAFE Modeler calculate post-money SAFE dilution when founders stack several SAFEs?
-The Startup Cap Table & SAFE Modeler treats each post-money SAFE as an ownership percentage equal to the SAFE amount divided by its effective cap, which is the lower of the valuation cap and the Series A discounted price. Stacking SAFEs adds those percentages together before the priced round. The model then shows the resulting founder, investor and option pool ownership at the Series A share price, so you can see which cap is driving the dilution.
+### What exactly does the Startup Cap Table & SAFE Modeler calculate?
+The Startup Cap Table & SAFE Modeler calculates post-money SAFE ownership as the SAFE amount divided by the effective cap, taking the lower of the valuation cap and the discounted Series A price, so stacked SAFEs each dilute the founders rather than each other. It also solves the option pool expansion algebraically for a target post-Series A percentage, derives the Series A share price and new preferred issuance, and runs an exit waterfall from $10M to $500M with a 1x non-participating liquidation preference compared against pro-rata conversion.
 
-### What does the option pool shuffle toggle actually change in the model?
-The Startup Cap Table & SAFE Modeler lets you choose whether the option pool expands before or after the priced round. In pre-money mode, the pool is sized so the final unallocated pool equals the target post-Series A percentage, which shifts dilution onto existing holders. In post-money mode, the pool is added after the round. The POOL_RULE variable sets the default badge, such as 10% Post-Money ESOP Refresh, and you can switch modes to compare outcomes.
+### Can I save different funding scenarios and compare them side by side?
+The Startup Cap Table & SAFE Modeler saves scenario snapshots in your browser's localStorage, so you can keep one version for a $40M pre-money Series A and another for a higher or lower price and switch between them without retyping founder splits, SAFE caps or pool targets. Snapshots stay on the device you created them on, and you can export any scenario as a CSV cap table or a printable term-sheet summary.
 
-### Can I model an exit and see what founders and SAFE holders actually receive?
-The Startup Cap Table & SAFE Modeler includes an Exit Proceeds Simulator covering $10M to $500M with a 1x non-participating liquidation preference. For each exit value it compares the preference payout against pro-rata conversion and pays each holder the higher amount. The interactive Dilution Waterfall SVG chart shows how proceeds split across founders, SAFE holders, Series A preferred and the option pool, so you can see where the preference stops mattering.
+### How does the option pool shuffle change founder ownership?
+The Startup Cap Table & SAFE Modeler sizes the option pool expansion so the unallocated pool equals your target percentage after the Series A closes, which means the founders absorb the dilution rather than the new investors. The POOL_RULE variable sets the default badge, such as a 10% post-money refresh, and you can toggle between pre-money and post-money pool treatment to see how each one moves the founder and investor percentages.
 
-### How do I save different funding scenarios and export a summary for a term sheet?
-The Startup Cap Table & SAFE Modeler saves scenario snapshots in your browser's localStorage, so you can keep several cap structures side by side without a backend. From the console you can download the cap table as a CSV file named with the BRAND_SLUG prefix, or copy a Markdown term-sheet summary. Both exports use the current share-level numbers, which makes them easy to paste into an email or a board document.
+### Who is the Startup Cap Table & SAFE Modeler built for?
+The Startup Cap Table & SAFE Modeler is built for venture-backed founders negotiating seed SAFEs or a Series A term sheet, plus angel syndicates, seed investors and startup finance leads who want to see share-level math before signing. It is a single-page modeling console with no backend and no accounts, so it suits anyone who wants transparent dilution numbers they can export and discuss with a lawyer or lead investor.
 
-### What should I change first to use the Startup Cap Table & SAFE Modeler for my own startup?
-Set COMPANY_SAMPLE to your legal company name, ROUND_NAME to your active round label and POOL_RULE to the pool policy you are negotiating. Then replace BRAND and BRAND_SLUG with your console name and domain handle, which also renames the CSV export. After that, edit the co-founder rows and SAFE entries directly in the interface. The sample is Helios Robotics Inc. with a Series A at a $40.0M pre-money valuation, so clear those entries before sharing.
+### Can I rebrand the cap table tool for my own fund or advisory practice?
+Yes. The Startup Cap Table & SAFE Modeler exposes BRAND, BRAND_SLUG, COMPANY_SAMPLE, ROUND_NAME and POOL_RULE as variables, so you can rename the console, preload your own sample company and round label, and set the default pool rule. BRAND_SLUG prefixes exported CSV filenames. The full prompt is available to Pro members, and commercial or client use of the template needs Pro.
 
 ### How do I build a startup cap table & SAFE modeler website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add startup-cap-table-safe-modeler, replace [BRAND], [BRAND_SLUG], [COMPANY_SAMPLE] and [ROUND_NAME] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

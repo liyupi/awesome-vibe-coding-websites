@@ -50,27 +50,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A bespoke leather goods atelier: set [BRAND] to your workshop, [CASE_EDITION] to your signature holdall and swap the shell finishes for your leather and canvas options.
-- A frequent-traveler gifting shop: keep the Cabin Sizer, set [CURRENCY] to your market and rename the Packing Kit presets after weekend, business and camera trips.
-- An industrial design portfolio: replace the four silhouettes with your own product range and use the 4-angle lookbook PNG export as the project gallery image.
-- A hotel or airline amenity brand: set [ATELIER_STAMP] to your material story and use the monogram tag to preview branded luggage for loyalty programs.
+- A bespoke leather goods maker: set BRAND to your workshop, replace the four silhouettes with your bag sizes and swap the monogram hot-stamp for your own initials and foil options.
+- An industrial design studio showing a case study: change ATELIER_STAMP to the project subtitle, keep the cabin checker and export the four-angle lookbook PNG for your portfolio.
+- A travel retailer running a made-to-order trunk line: set CURRENCY to your market, load your flagship as CASE_EDITION and let customers save a JSON configuration to send with their commission.
+- A frequent-traveler gifting service: keep the carry-on silhouettes, add your gift message to the commission certificate and use the cabin checker to reassure buyers about airline fit.
 
 ## FAQ
 
-### How does the 3D luggage configurator let customers customize a suitcase?
-The 3D Luxury Luggage Atelier Studio template puts a procedural Three.js suitcase on a stone plinth and lets shoppers change six shell finishes, five bridle leather trim and corner-cap colors, four hardware metals for latches and wheels, and four interior linings. They also pick one of four silhouettes, from the International Carry-On 36L to the Expedition Trunk 96L, with real dimensions, volume and tare weight updating as they switch.
+### What can shoppers actually customize in the 3D luggage configurator?
+Shoppers pick one of four travel silhouettes, from the 36L International Carry-On to the 96L Expedition Trunk, then choose a shell finish such as brushed silver, smoked titanium or saddle leather, a leather trim and corner-guard color, a hardware metal and an interior lining. They can open the clamshell 180 degrees, extend the telescoping handle, add a packing kit, hot-stamp up to three initials onto the leather tag and check carry-on fit against six cabin standards.
 
-### Can shoppers see the suitcase open and pack it with inserts before ordering?
-Yes. The 3D Luxury Luggage Atelier Studio template has an Open Clamshell 180° control that tilts the case flat and swings the lid on its left spine seam to show the lining, tie-down straps and mesh divider. An Extend Handle control slides the dual-bar telescoping handle up, and the Packing Kit toggle swaps between Minimal, Business Garment and Photographer Padded Insert layouts so buyers can judge the interior before commissioning.
+### How does the airline cabin-size checker work on the luggage configurator?
+The cabin checker compares the selected silhouette's exterior dimensions in centimeters and inches against six generic international cabin standards: EU Compact, Transatlantic Standard, US Domestic, Regional Commuter, Checked Standard and Oversize Check. Each standard shows a green Fit or amber Check-In badge, so a shopper can see at a glance whether the 36L International Carry-On or the 96L Expedition Trunk suits the flight they have booked.
 
-### How does the live monogram hot-stamping work on the leather tag?
-Shoppers type up to three initials, such as A.L.V, choose Gold Foil, Silver Foil or Blind Deboss, and the 3D Luxury Luggage Atelier Studio template renders the stamp live onto the hanging leather luggage tag in the scene. The Monogram Tag camera pill zooms to the tag so the foil and lettering can be inspected up close before the configuration is saved or exported.
+### Can I export lookbook images and a commission certificate from the configurator?
+The 3D Luxury Luggage Atelier Studio template exports everything offline in the browser. It saves a 2x four-angle studio lookbook PNG covering the closed three-quarter view, the open interior, the monogram close-up and the side profile, plus a dimensioned fit SVG, a JSON file of the configuration you can reload later, and a printable commission certificate for bespoke orders.
 
-### What does the airline cabin-size compliance checker show?
-The 3D Luxury Luggage Atelier Studio template includes an SVG orthographic gauge that compares the selected case's exterior centimeters and inches against six generic cabin standards: EU Compact, Transatlantic Standard, US Domestic, Regional Commuter, Checked Standard and Oversize Check. Each comparison returns a green Fit or amber Check-In badge, so a buyer can see whether a silhouette travels in the overhead bin or has to be checked.
+### Which brand settings do I change first to make the luggage configurator my own?
+Set BRAND to your atelier name, CASE_EDITION to the trunk loaded by default, ATELIER_STAMP to your craft subtitle and CURRENCY to the code used for bespoke order pricing. The template ships with Valise Atelier, Cabin 36L · Champagne Alloy, Anodized Alloy & Bridle Leather and USD. Rewrite the headlines, paragraphs and labels to match your values, keeping the same length and tone.
 
-### What can I export from the configurator, and does it need a connection?
-The 3D Luxury Luggage Atelier Studio template exports a 2x 4-angle studio lookbook PNG covering Closed 3/4, Open Interior, Monogram Close-Up and Side Profile, plus a dimensioned spec SVG, a JSON save and load file, and a printable commission certificate. All of these run in the browser with no backend or external API, so they work offline once the page has loaded.
+### Who is the 3D Luxury Luggage Atelier Studio template built for?
+The 3D Luxury Luggage Atelier Studio template suits luxury luggage founders selling direct, bespoke leather artisans and product designers who want a tactile configurator rather than a flat product grid. It is a single-page Three.js experience with a stone plinth, animated clamshell interior and live monogram stamping. Commercial and client use needs Pro, which includes the full prompt and the demo source code.
 
 ### How do I build a 3D luxury luggage atelier studio website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add 3d-luxury-luggage-atelier-studio, replace [BRAND], [CASE_EDITION], [ATELIER_STAMP] and [CURRENCY] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.

@@ -12,7 +12,7 @@ This template is a single-page launch site for a limited clothing release, and i
 |---|---|
 | Category | [E-commerce & Product Pages](../../README.md#e-commerce--product-pages) |
 | Site type | [E-commerce](../../types/ecommerce.md), [Landing Page](../../types/landing-page.md) |
-| Style | Y2k, [Dark](../../styles/dark.md), [Retro](../../styles/retro.md) |
+| Style | [Y2k](../../styles/y2k.md), [Dark](../../styles/dark.md), [Retro](../../styles/retro.md) |
 | Effects | 3D / WebGL, Drag & Physics, Marquee |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + react@18 + three@0.169.0 + @react-three/fiber@8.17.10 |
 | Pages | 1 |

@@ -50,27 +50,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- An AI infrastructure startup: set the studio name and release name to your runtime, put your real install command in Scene 2 and swap the benchmark values for your own latency numbers.
-- A developer-tool marketing lead: keep the 9:16 reflow and export a Reels cut of each changelog, changing only the version pill and the three metric counters per release.
-- An indie hacker shipping a paid API: use the Prism Token Compiler kit as a base, rename the scenes to your endpoints and set the closing card to your copyable install command.
-- A developer advocate recording release notes: choose the Terminal Matrix theme, load the Orbit Realtime Video API kit and edit the CLI output lines to match your real deployment log.
+- An AI startup launching a new model: set the release name and version tag, paste the API install command, and rewrite the benchmark labels for your own latency numbers.
+- A developer-tool founder shipping a minor update: keep the CLI typing and metric burst scenes, shorten the teaser headline, and export a 1:1 feed banner for the changelog post.
+- An indie hacker announcing a side project: switch to the Clean Swiss Light canvas theme, drop the benchmark race scene, and close on your own install command.
+- A developer advocate recording a release recap: use the 9:16 reflow, edit the three metric values to match your own telemetry, and export the WebM with the mechanical sound design on.
 
 ## FAQ
 
-### How do I turn my own release notes into a launch video with this template?
-Open the Feature Release Changelog Video Lab template, pick one of the four release kits and replace its copy with your release: the version tag in Scene 1, the install command and output lines in Scene 2, the two benchmark labels and millisecond values in Scene 3, and the three metrics in Scene 5. Click any scene on the timeline to edit it, then export the WebM trailer.
+### What can I export from the Feature Release Changelog Video Lab, and does it work offline?
+The Feature Release Changelog Video Lab exports three things: a playable WebM launch video recorded with the animated scenes and the mechanical sound design, a 2x-resolution PNG changelog social banner, and a JSON file describing the release-video script. All three are generated in the browser, so the lab runs offline with no backend and no external APIs once the page is loaded.
 
-### What does the Feature Release Changelog Video Lab template include?
-The Feature Release Changelog Video Lab template is a single-page launch trailer studio with six choreographed scenes: a kinetic release teaser, live CLI terminal typing, a head-to-head benchmark race, a 3D-tilted product UI spotlight, a metric counter burst and a closing install command card. It ships four editable release kits, three canvas themes, 16:9, 9:16 and 1:1 formats, mechanical keystroke sound design and offline WebM, PNG and JSON export.
+### How do I turn my own release notes into a launch trailer with the Feature Release Changelog Video Lab?
+Open the Feature Release Changelog Video Lab and edit the release kit in the scene inspector: set the product name and version tag, paste your install command and the CLI output lines you want typed, then update the benchmark labels and millisecond values and the three headline metrics. Pick an accent color and canvas theme, reorder or toggle scenes, and export the WebM.
 
-### Can I export the trailer as a video file and post it on social?
-The Feature Release Changelog Video Lab template exports a real WebM launch video through MediaRecorder, with the animated scenes and the mechanical sound design included. It also exports a 2x changelog social banner as PNG and a JSON release-video script. Switch the stage to 9:16 for Reels or 1:1 for feed posts before exporting, and the scenes reflow to that ratio.
+### Which video formats does the Feature Release Changelog Video Lab support for Reels and LinkedIn?
+The Feature Release Changelog Video Lab reflows the same six launch scenes into three aspect ratios: 16:9 for a launch video, 9:16 for vertical Reels-style posts, and 1:1 for feed posts. The scene copy, benchmark numbers and metrics carry over, so you set the release once and export each format from the same timeline.
 
-### Which AI coding agents can build this launch video studio from the prompt?
-The published prompt for the Feature Release Changelog Video Lab template is written for any AI coding agent that can scaffold a Vite, React and Tailwind project, including Claude Code, Codex, Cursor, Windsurf, Gemini CLI and GitHub Copilot. The live demo on this page was built by GPT-6.3 Astra in Codex. Model comparison pages on VibeFather show other demos built from the same kind of prompt.
+### How does the animated CLI typing and mechanical keyboard sound work in the Feature Release Changelog Video Lab?
+The Feature Release Changelog Video Lab types your install command character by character in a dark terminal scene, and the Web Audio layer fires a mechanical keystroke click for each typed character. A subtle synth hum rises during the benchmark race, a success chime plays on finish, and transition whooshes mark scene changes, all with a mute toggle.
 
-### Can I use this template for a client launch video or a paid product?
-Commercial and client use of the Feature Release Changelog Video Lab template needs Pro. Pro members see the full prompt, the brief, stack and variables, and get the source code of the demos. The prompt and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0, so you can try the studio before using it for client work.
+### Can I use the Feature Release Changelog Video Lab for client launch videos?
+Commercial and client use of the Feature Release Changelog Video Lab requires Pro, which is the access level this template is published at. Pro shows the full prompt to Pro members and includes the demo source code, so an agency can rebrand the studio for a client and export launch videos from it.
 
 ### How do I build a feature release changelog video lab website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add feature-release-changelog-video-lab, replace [STUDIO_NAME], [RELEASE_NAME], [INSTALL_CMD] and [SCENE_STACK] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.

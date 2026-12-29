@@ -49,27 +49,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- An indie founder preparing a Product Hunt launch: set the product name, headline and metric badge, queue the browser dolly-in, metric slam and end card, then export a 9:16 WebM.
-- A SaaS marketing team building a feature spotlight: use the magnetic cursor click and feature callout zoom scene with your own accent color and metric, then copy the Remotion TSX into your render pipeline.
-- A mobile app studio announcing a new release: pick the three-phone fan-out scene, set the headline to your release claim, and export a 2x PNG for press and store listings.
-- A motion designer pitching a launch trailer concept: chain the bento feature grid cascade, the testimonial pull-quote card and the logo end card into a short reel with your client's name and accent.
+- An indie founder launching on Product Hunt: set the product name, hero claim and metric badge, then queue the browser dolly-in, feature spotlight and end-card into one teaser.
+- A SaaS marketing team: switch the 16:9 scenes to 9:16, swap the metric proof slam for your own number and export vertical WebM clips for social.
+- A motion engineer: copy the Remotion TSX for the phone fan-out or bento grid cascade and rebuild it in your own Remotion project with your brand colors.
+- An app studio pitching a new release: use the command palette typing demo and pricing reveal card sweep with your app name and accent color for a client walkthrough.
 
 ## FAQ
 
-### What does the Product Launch Reveal Motion Kit actually produce?
-The Product Launch Reveal Motion Kit renders 12 deterministic 60fps launch scenes on canvas, including a 3D browser dolly-in, a three-phone fan-out, a bento feature grid cascade, a metric proof slam, an integration orbit ring and a logo and URL end card. You can export a 60fps WebM clip or a 2x PNG from the director monitor, or copy individual scene code as HTML with GSAP or as Remotion TSX.
+### What can I actually export from the Product Launch Reveal Motion Kit?
+The Product Launch Reveal Motion Kit exports a 60fps WebM launch clip from the 3D browser dolly-in, phone fan-out and other canvas scenes, plus a 2x PNG still of the frame you are viewing. You can also copy the HTML and GSAP code for one scene, the Remotion TSX version, or an AI prompt describing that scene.
 
-### Can I chain several scenes into one launch reel?
-Yes. The Multi-Scene Reel Sequencer at the bottom of the Product Launch Reveal Motion Kit lets you queue up to four scenes and crossfade between them into a short launch teaser. The demo opens with a three-scene sequence queued and the playhead parked mid-reveal on the first scene, so you can start from a working sequence and swap scenes in or out.
+### How do I chain several launch scenes into one short trailer?
+Use the Multi-Scene Reel Sequencer at the bottom of the Product Launch Reveal Motion Kit. Queue three or four scenes such as the browser dolly-in, the feature spotlight zoom and the end-card lockup, and the sequencer plays them back to back as a short launch teaser with crossfade transitions between scenes.
 
-### How do I change the product name, headline and accent color in the scenes?
-The Brand Inspector panel in the Product Launch Reveal Motion Kit controls the product name, the main launch headline, the headline proof metric and the UI accent color. Every one of the 12 scenes redraws with your values as you type. The default values are Veloce Cloud, a headline about shipping edge apps in seconds, and a 10x Faster Builds metric badge.
+### Can I use the Product Launch Reveal Motion Kit to make a vertical 9:16 launch video for social?
+Yes. The Product Launch Reveal Motion Kit has a 16:9 and 9:16 switch in the director workstation. Flipping it re-renders all 12 scenes at the vertical aspect ratio, so the phone fan-out, metric proof slam and end-card lockup fit a vertical feed before you export the WebM clip.
 
-### Can I export a vertical 9:16 clip for social and stories?
-The Product Launch Reveal Motion Kit includes a 16:9 and 9:16 switch that re-renders all 12 scenes in the chosen aspect ratio. Pick 9:16 for vertical social posts and stories, then export the 60fps WebM or a 2x PNG from the director monitor. The layout of each scene adjusts to the frame rather than being cropped.
+### What do I change first to put my own product into the launch scenes?
+Set the product name, hero claim and metric badge in the Brand Inspector. The Product Launch Reveal Motion Kit uses those three values across the browser dolly-in, the big metric proof slam and the logo and URL end-card, so changing them updates every scene before you pick an accent color.
 
-### Can I pull the scenes into Remotion or another video pipeline?
-Each scene in the Product Launch Reveal Motion Kit can be copied as deterministic HTML with GSAP, or as Remotion TSX that uses the Remotion frame and interpolate helpers. The code snippets use clean package imports rather than CDN links, so you can drop a scene into your own project and render it from your existing pipeline.
+### Do I need to record audio or edit video after exporting from the Product Launch Reveal Motion Kit?
+No editing is required for a basic teaser. The Product Launch Reveal Motion Kit includes optional synthesized Web Audio whoosh, riser and boom stingers that play alongside the scenes. Export the 60fps WebM clip and it is ready to post, or pull the Remotion TSX scene code into a larger project if you want a longer cut.
 
 ### How do I build a product launch reveal motion kit website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add product-launch-reveal-motion-kit, replace [PRODUCT_NAME], [HERO_CLAIM] and [METRIC_BADGE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.

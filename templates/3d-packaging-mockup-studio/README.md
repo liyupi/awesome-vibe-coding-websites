@@ -68,27 +68,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A D2C skincare founder: set BRAND to your line, SAMPLE_PRODUCT to your serum, and use the frosted dropper bottle and carton to mock up launch packaging before ordering print.
-- A packaging agency pitching clients: rename the studio, load the client's logo and accent colour, then save each SKU to the Production Spec sheet for a tiered 250 to 10,000 unit quote.
-- A specialty coffee roaster: switch to the corrugated e-commerce mailer, set SAMPLE_VOLUME to your bag weight, and export a PNG mockup for the product page.
-- A print shop or dieline engineer: keep the tuck-end carton, set exact width, depth and height, and download the SVG dieline to compare against your own cut-and-crease setup.
+- A skincare brand: set [SAMPLE_BRAND] and [SAMPLE_PRODUCT] to your serum, choose the frosted dropper bottle and carton, and upload your logo.
+- A specialty coffee roaster: switch to the corrugated mailer or tuck-end carton, pick natural kraft board, and set the net volume line to your bag weight.
+- A print shop or packaging agency: set [BRAND] to your studio name and [STUDIO_EMAIL] to your desk, then save client specs to the Production Spec Sheet.
+- A gift box maker: use the rigid magnetic gift box with a rose copper or brass foil mask and a blind deboss mark for the lid.
 
 ## FAQ
 
-### What can I actually do inside the 3D Packaging Mockup Studio template?
-The 3D Packaging Mockup Studio template opens into a WebGL workstation where you pick one of four packaging structures, adjust width, depth and height in millimetres, scrub the hinged fold from flat to closed, paint live brand artwork and a logo onto the 3D faces, switch between four lighting rigs, and export a high-resolution PNG mockup or a scaled SVG print dieline. A saved Production Spec sheet keeps your SKUs and tiered unit quotes.
+### What 3D packaging structures and materials can I customize in the 3D Packaging Mockup Studio?
+The 3D Packaging Mockup Studio models four parametric structures: a Tuck-End Retail Carton with a 0%–100% hinged fold scrubber, a Rigid Magnetic Gift Box with a flip lid, a Corrugated E-Commerce Mailer, and a Frosted Glass Dropper Bottle with companion carton. You set width, depth and height in millimetres, then choose from five paperboard substrates (Soft-Touch Charcoal, Cotton Rag Ivory, Natural Kraft, Mineral Sage, Cobalt Board) and metallic foil masks including Brushed Brass, Rose Copper, Silver Chrome and Blind Deboss.
 
-### Can the template generate a real print-ready dieline file for a packaging supplier?
-Yes. Switching to the 2D Dieline or Split View in the 3D Packaging Mockup Studio template shows a parametric SVG blueprint with solid cyan cut lines, dashed vermilion crease lines, a 3mm bleed frame and millimetre dimension callouts. The Export Print Dieline SVG button downloads the same vector file, so you can send it to a print shop as the starting point for their own preflight checks.
+### Can I download a print-ready dieline and high-resolution PNG mockups from the studio?
+Yes. The 3D Packaging Mockup Studio exports a high-resolution PNG of the current 3D view and a scaled vector .svg dieline. The 2D Dieline and Split View modes show the same parametric blueprint used for the download, with solid cyan cut lines, dashed vermilion crease lines, a 3mm bleed frame, glue-flap hatching, millimetre dimension callouts and flat blank area in cm². Send the SVG to a print shop or use the PNG for launch pages and pitch decks.
 
-### How do I put my own brand name, product and logo onto the 3D box?
-In the Parametric Inspector Rail of the 3D Packaging Mockup Studio template, edit the Brand Title, Product Subtitle and Net Volume fields, choose one of four Swiss label layouts and an accent colour, then upload a logo file. The template repaints the 1024x1024 face textures live on the 3D packaging and the bottle label. To change the defaults permanently, set SAMPLE_BRAND, SAMPLE_PRODUCT and SAMPLE_VOLUME in the content file.
+### How do I put my own logo and product text onto the 3D packaging faces?
+The Live Brand Artwork Painter in the right-hand inspector rail repaints the 3D faces in real time. Edit the brand title, product subtitle and net volume, pick one of four Swiss or editorial label layouts, and set an accent color. A local logo upload repaints the 1024x1024 face textures live, so your own artwork appears on the carton and bottle without any external service. Set the brand, sample brand, product, volume and studio email variables first to change the defaults.
 
-### Can I use the 3D Packaging Mockup Studio template for client packaging work?
-The 3D Packaging Mockup Studio template is a Pro template. Commercial and client use needs Pro, which also unlocks the full prompt and the demo source code. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. For agency work, the brief, stack and variables are shown publicly so you can judge fit before upgrading.
+### Does the 3D Packaging Mockup Studio give me print run quotes and a production spec sheet?
+The studio includes a live tiered print run quote estimator for 250, 1,000, 5,000 and 10,000 units that updates as you change structure, dimensions, substrate and foil. You can save each configuration to a Production Spec Sheet, which persists in your browser's localStorage and shows a saved SKU count in the top bar. It is a client-side reference sheet for comparing options, not a live quote from a printer.
 
-### How do I adapt the studio for a coffee roaster or skincare brand instead of a generic packaging tool?
-Set BRAND to your studio or brand name, change SAMPLE_BRAND and SAMPLE_PRODUCT to your own line, and rewrite the copy in the content file for your category. The 3D Packaging Mockup Studio template already includes a corrugated e-commerce mailer and a tuck-end retail carton, so a coffee roaster can use the mailer and a skincare brand the frosted dropper bottle with companion carton.
+### Can I use the 3D Packaging Mockup Studio for a client packaging project?
+The 3D Packaging Mockup Studio is a Pro template: its brief, stack and variables are public and the full prompt and demo source code come with Pro membership. Commercial and client work needs Pro, while free templates' prompts and every DESIGN.md are for personal, non-commercial use. The demos were built by Claude Fable 5.2 in Claude Code, GPT-6.2 Sol and GPT-6.3 Astra in Codex, and Gemini 4 Neon in Antigravity.
 
 ### How do I build a 3D packaging mockup studio website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add 3d-packaging-mockup-studio, replace [BRAND], [SAMPLE_BRAND], [SAMPLE_PRODUCT] and [SAMPLE_VOLUME] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

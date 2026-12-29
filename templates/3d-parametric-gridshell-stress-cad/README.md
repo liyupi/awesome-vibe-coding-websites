@@ -50,27 +50,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A computational design studio: set the studio name to your practice, load your pavilion name and use the stress heatmap and OBJ export as a portfolio piece for competition boards.
-- A structural engineering course: keep the four topologies and materials, set the pavilion to a teaching example, and use the load sliders to show students how wind and snow change member forces.
-- A timber facade contractor: switch the material to glulam, adjust tube diameter and cladding opacity, and export the SVG blueprint and CSV member forces for early-stage coordination.
-- An architecture firm pitching a canopy: start from the cantilevered canopy shell, set span and apex height to the site, and export the 18-second WebM film and PNG render for the client presentation.
+- A structural engineering studio: set STUDIO_NAME to your practice, load your pavilion name, and use the OBJ and CSV exports as client deliverables.
+- A parametric design course: keep the four topologies and materials, then set PAVILION_NAME to a teaching case for students to stress-test.
+- An architectural visualization portfolio: swap the default vault for a canopy project, run the 18-second showcase film and embed the WebM as a case study.
+- A carbon-conscious consultancy: use the embodied-carbon BOM and L/xxx check to compare steel, glulam, aluminum and CFRP options on one screen.
 
 ## FAQ
 
-### Does the 3D Parametric Gridshell Stress CAD template actually calculate structural forces, or is the heatmap just decoration?
-The 3D Parametric Gridshell Stress CAD template runs a real 3D direct-stiffness finite-element truss solver in the browser. It builds the nodal graph from the selected topology, applies gravity, lateral wind, snow and a concentrated apex point load, then solves nodal displacements and axial strut forces. The stress heatmap, deflection values, utilization percentages and L/xxx code checks all come from that solve, not from a fixed visual.
+### What can the 3D Parametric Gridshell Stress CAD actually calculate?
+The 3D Parametric Gridshell Stress CAD runs a real-time 3D finite-element truss solver in the browser. It builds the nodal graph for the chosen topology, then computes axial forces and nodal displacements under gravity self-weight, lateral wind load, uniform snow load and a concentrated apex point load. Results show as stress heatmaps, tension and compression maps, utilization alarms, amplified deflection and a live L/xxx code check.
 
-### Can I change the gridshell shape and loads to match my own pavilion project?
-Yes. The 3D Parametric Gridshell Stress CAD template exposes parametric sliders for span, apex height, mesh subdivision, curvature and twist, oculus opening, tube diameter and cladding opacity. You can switch between the diagrid vault, hyperbolic paraboloid saddle, geodesic dome and cantilevered canopy, then adjust wind, snow and point load values and watch the stress and deflection results update live.
+### Which structural topologies and materials can I model with this template?
+The 3D Parametric Gridshell Stress CAD includes four topologies: a diagrid freeform vault, a hyperbolic paraboloid saddle, a geodesic triangulated dome and a cantilevered canopy shell. Each is driven by sliders for span, apex height, subdivision, curvature, oculus opening, tube diameter and cladding opacity. Four materials are modelled — structural steel S355, glulam timber GL28, aluminum 6061-T6 and carbon composite CFRP — each recalculating stiffness, yield strength and embodied carbon.
 
-### What file formats can I export from the 3D Parametric Gridshell Stress CAD template?
-The 3D Parametric Gridshell Stress CAD template exports a 3D OBJ structural frame mesh, a dimensioned plan and elevation blueprint in SVG, a finite-element member force CSV, a 2x render PNG and an 18-second WebM stress-test video. These are generated in the browser from the current model and load case, so you can take the geometry and results into other engineering or presentation tools.
+### Can I export meshes, blueprints and load data from the CAD template?
+The 3D Parametric Gridshell Stress CAD exports five formats: a 3D OBJ structural frame mesh, a dimensioned plan and elevation blueprint as SVG, an FEA member force CSV, a 2x PNG render and an 18-second WebM stress-test film. The automated showcase director scrubs through form, wind gust sweep, deflection macro and cladding reveal, so you can record a walkthrough without editing the scene by hand.
 
-### Can I use the 3D Parametric Gridshell Stress CAD template for client work or a structural engineering firm?
-The 3D Parametric Gridshell Stress CAD template is a Pro template. Commercial and client use requires Pro, while free templates' prompts and every DESIGN.md are free for personal, non-commercial use. Pro members see the full prompt and get the source code of the demos, which you can rebrand with your own studio name, pavilion name, solver tag and export spec.
+### How do I rebrand the gridshell CAD for my own studio or pavilion project?
+The 3D Parametric Gridshell Stress CAD is driven by four variables: STUDIO_NAME for the CAD brand, PAVILION_NAME for the default model, SOLVER_TAG for the solver badge and EXPORT_SPEC for the export badge. Set them to your studio and project names, then rewrite the headlines and labels to match. The brief, colors and motion stay as described, and the copy lives in one content file so it swaps without touching components.
 
-### How do I adapt the 3D Parametric Gridshell Stress CAD template for a different material or building type?
-The 3D Parametric Gridshell Stress CAD template includes four structural materials: structural steel S355, glulam timber GL28, aluminum 6061-T6 and carbon composite CFRP. Switching material recalculates elastic modulus, yield strength, self-weight, max deflection, utilization, cost and embodied carbon. To change building type, start from the closest of the four topologies and adjust span, height and subdivision before tuning loads.
+### Do I need an engineering background to use this CAD template?
+The 3D Parametric Gridshell Stress CAD is aimed at computational architects, structural and civil engineers, parametric design students and architectural engineering firms, but the interface works without a solver background. Pick a topology, drag the span and load sliders, and the stress heatmap, deflection amplification and pass or warn badge update live. Clicking any strut shows its length, axial force, stress, slenderness and utilization.
 
 ### How do I build a 3D parametric gridshell stress CAD website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add 3d-parametric-gridshell-stress-cad, replace [STUDIO_NAME], [PAVILION_NAME], [SOLVER_TAG] and [EXPORT_SPEC] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.

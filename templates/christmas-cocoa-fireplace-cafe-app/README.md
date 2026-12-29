@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A boutique coffee roaster: set CAFE_NAME to your shop, swap the four seasonal drinks for your winter menu and point the receipt note at a redeemable in-store drink.
-- A lifestyle brand running a holiday giveaway: keep the marshmallow and candy-cane toppings, brand the receipt card with your campaign and share the #gift= link in your newsletter.
-- A design studio showing mobile app craft: use the 390px barista app card and the Canvas mug animation as a portfolio piece, and change SENDER_NAME to your studio.
-- A team sending coworker treats: set RECIPIENT_NAME per colleague, use CUP_NOTE for a short thank-you and export the 2x gift card PNG to drop into a chat thread.
+- A neighborhood coffee shop: set CAFE_NAME to your roastery, rename the four brews to your seasonal menu and use CUP_NOTE for a redeemable in-store offer.
+- A corporate holiday gifting campaign: set SENDER_NAME to the company, RECIPIENT_NAME to each employee and CUP_NOTE to a thank-you line, then share the #gift= links.
+- A lifestyle or beverage brand launch: keep the mug stage, swap the glaze names for your product colors and export 2x gift card PNGs for social posts.
+- A bakery or pastry counter: pair the cocoa recipes with your own pairing pastries in the menu data and print receipts that double as in-store vouchers.
 
 ## FAQ
 
-### Can I use the Christmas Cocoa & Fireplace Cafe App template for a client project or a brand holiday campaign?
-Commercial and client use of the Christmas Cocoa & Fireplace Cafe App template needs a VibeFather Pro membership, which also gives you the full prompt and the demo source code. The template is a single-page Vite and React app with no backend, so you can rebrand it as a holiday gift experience for a café, lifestyle brand or agency client. Free prompts and DESIGN.md files are for personal, non-commercial use only.
-
-### How do I personalize the cocoa gift with a recipient name and a note?
-Edit four variables in the Christmas Cocoa & Fireplace Cafe App template: CAFE_NAME sets the boutique café name, RECIPIENT_NAME prints on the thermal gift receipt and mug sleeve, SENDER_NAME appears as the person treating the drink, and CUP_NOTE becomes the warm personal message on the receipt. The default brief brews a Velvet Hot Cocoa for Hannah from Liam at Hearth & Bean Cafe, so rewrite every headline and label for your own values.
-
 ### What can visitors actually do in the Christmas Cocoa & Fireplace Cafe App?
-Visitors pick one of four seasonal drinks (Velvet Hot Cocoa, Peppermint Mocha, Spiced Gingerbread Chai or Chestnut Matcha) and one of four ceramic glazes, hold the Pour Steamed Milk button to fill the cup with rising foam, then tap toppings like mini marshmallows, whipped cream, candy cane, cinnamon stick, cocoa dust and gold star sprinkles. Pressing Brew & Print Gift Receipt rolls out an animated thermal receipt with a shareable #gift= link.
+Visitors choose one of four seasonal drinks (Velvet Hot Cocoa, Peppermint Mocha, Spiced Gingerbread Chai or Chestnut Matcha) and one of four ceramic glazes, then press and hold Pour Steamed Milk to fill the mug. They tap toppings like bouncy mini marshmallows, whipped cream swirl, candy cane, cinnamon stick, cocoa dust and gold star sprinkles, then print an animated Holiday Gift Drink Receipt with a shareable #gift= link.
 
-### How does the #gift= share link work when a friend opens it?
-The Christmas Cocoa & Fireplace Cafe App template encodes the full recipe and recipient receipt into a #gift= URL. When a friend opens that link, they see a Brew My Gift Cup button that replays the milk pour and toppings live, so they watch their custom mug being brewed. The link is generated on the page with no server involved, which keeps the whole experience a static build.
+### How does the shareable #gift= link work when I send a cup to a friend?
+Printing the receipt in the Christmas Cocoa & Fireplace Cafe App generates a #gift= URL that encodes the full recipe, mug glaze, recipient name and cup note. When your friend opens that link, they see a Brew My Gift Cup! button that replays the milk pour and topping drops live, so they watch their custom mug being brewed instead of just reading a note.
 
-### Can I export the finished cocoa cup as an image or video?
-Yes. The Christmas Cocoa & Fireplace Cafe App template includes an export modal that produces a 2x Gift Cup and Thermal Receipt Card PNG plus a 15-second Barista Pour WebM video. Both are generated in the browser, so you can send the gift card image to a friend or post the pour clip without any external service. The receipt uses a timeless ORDER #025 · WINTER EDITION label rather than a dated voucher.
+### Can I export a gift card image or a video of the pour from the cafe app?
+Yes. The Christmas Cocoa & Fireplace Cafe App includes an export modal that produces a 2x Gift Cup and Thermal Receipt Card PNG plus a Barista Pour .webm video. Both come from the live steaming mug stage, so the exported card shows your chosen drink, glaze and toppings alongside the receipt details for the recipient and sender.
+
+### What do I need to change first to brand the cocoa cafe app for my own coffeehouse?
+Start with the four variables: set CAFE_NAME to your shop, RECIPIENT_NAME and SENDER_NAME to the people involved, and CUP_NOTE to your personal message. Those values flow into the receipt header, the mug sleeve and the #gift= link. After that, adjust the drink names and glaze labels if you want a menu that matches your own seasonal offerings.
+
+### Does the Christmas Cocoa & Fireplace Cafe App have sound, and can I turn it off?
+The Christmas Cocoa & Fireplace Cafe App uses Web Audio for procedural café sounds: liquid pour, frothy milk steam hiss, marshmallow plops, receipt printer zip, hearth crackle and soft acoustic guitar. Audio is generated in the browser with no external files, and the template is built to respect reduced-motion preferences, so check the sound toggle in the header if you want a silent experience.
 
 ### How do I build a christmas cocoa & fireplace cafe app template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add christmas-cocoa-fireplace-cafe-app, replace [CAFE_NAME], [RECIPIENT_NAME], [SENDER_NAME] and [CUP_NOTE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

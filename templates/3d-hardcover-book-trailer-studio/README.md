@@ -50,27 +50,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- An independent publisher launching a monograph: set the studio name, book title, author credit and edition spec, then pick the linen color and foil finish that match the printed run.
-- A design studio pitching a book cover: load the Grid & Rhythm edition, swap in your client's title and author line, and export a 2x transparent mockup PNG for the deck.
-- A self-publishing author: choose Quiet Horizons, set the spine thickness to your page count, and record the eighteen-second WebM trailer for the book's landing page.
-- A culinary brand producing a recipe collection: start from Salt & Hearth, edit the Terracotta Cloth and Cream Foil, and replace the interior spreads with your own recipe and chapter pages.
+- An independent publisher launching a debut novel: set the studio name and book title, pick the midnight navy and silver foil edition, and export the WebM trailer for the announcement post.
+- A design studio pitching a monograph: swap the title, author credit and edition spec to your project, choose Obsidian Luxury lighting, and save transparent-background 2x mockups for the proposal.
+- A self-published cookbook author: use the terracotta cloth and cream foil preset, edit the subtitle and author line, then record the trailer with your own spine thickness.
+- A literary agent or book marketer: load a client's title and foil finish, switch to Golden Window Beam lighting, and export a short WebM preview to send before a pitch meeting.
 
 ## FAQ
 
-### What can I actually customize on the 3D hardcover book in this trailer studio?
-The 3D Hardcover Book Trailer Studio lets you edit the book title, subtitle and author credit, the cloth binding color, the foil finish (Gold Foil, Brushed Silver, Warm Copper or Blind Deboss Ink), the studio lighting mood (Gallery Daylight, Golden Window Beam or Obsidian Luxury) and the spine thickness between 240 and 480 pages. Every change updates the photorealistic Three.js hardcover, its spine stamping and the interior spreads in real time.
+### What does the 3D Hardcover Book Trailer Studio actually produce?
+The 3D Hardcover Book Trailer Studio produces a playable WebM book trailer and a 2x studio mockup PNG. You customize an embossed cloth-bound hardcover on a travertine plinth, then direct an eighteen-second trailer in which the cover lifts open and curved 3D pages turn across four typeset editorial spreads. The export includes the page-rustle foley and warm piano audio, and you can also save a transparent-background mockup.
 
-### Can I export the book trailer as a video file I can post?
-Yes. The 3D Hardcover Book Trailer Studio records the eighteen-second trailer with its visuals and audio into a playable WebM file using the browser's MediaRecorder, so you get a real video of the cover opening and the curved pages turning. It also exports 2x studio mockup PNGs of the book, including a clean transparent-background version for placing the cover on other layouts.
+### Can I use my own book title, author name and cover colours in the 3D Hardcover Book Trailer Studio?
+Yes. The live customizer lets you edit the book title, subtitle and author name, choose the cloth binding colour, pick a foil finish from gold, brushed silver, warm copper or blind deboss ink, and set spine thickness between 240 and 480 pages. You also choose the studio lighting mood: Gallery Daylight, Golden Window Beam or Obsidian Luxury. The cover and foil map regenerate as you type.
 
-### What are the five book edition presets included in the studio?
-The 3D Hardcover Book Trailer Studio ships with five complete hardcover editions: Monolith & Light, a Forest Linen architecture monograph with Gold Foil; Salt & Hearth, a Terracotta Cloth culinary title with Cream Foil; Grid & Rhythm, a Swiss Ivory design manual with Vermilion Ink; Orbital Meridian, a Midnight Navy literary sci-fi book with Silver Foil; and Quiet Horizons, a Warm Sand coastal photography annual with Copper Foil.
+### What are the five book edition presets included in the 3D Hardcover Book Trailer Studio?
+The 3D Hardcover Book Trailer Studio ships with five complete hardcover editions: Monolith & Light with forest linen and gold foil for architecture, Salt & Hearth with terracotta cloth and cream foil for culinary essays, Grid & Rhythm with Swiss ivory and vermilion ink for design, Orbital Meridian with midnight navy and silver foil for literary sci-fi, and Quiet Horizons with warm sand and copper foil for coastal photography. All names and authors are invented.
 
-### How do the 3D page turns and the paper sound work in the trailer?
-When you press Play or scrub the Open and Page Turn timeline, the hinged front hardcover lifts and four subdivided 3D paper leaves bend through curved arcs, revealing four typeset editorial spreads: a title and epigraph spread, an architectural grid essay, a full-bleed color plate and an index and colophon. Each curved flip triggers a filtered-noise paper rustle in the Web Audio layer over warm piano chords.
+### How do I export a book trailer video from the 3D Hardcover Book Trailer Studio?
+Open the export modal in the 3D Hardcover Book Trailer Studio and record the eighteen-second trailer, which uses the browser's MediaRecorder to capture the 3D animation together with the paper-rustle foley and piano audio as a WebM file. The same modal saves a 2x studio mockup PNG, including an option for a clean transparent-background mockup. Everything runs offline in the browser, with no server or external API.
 
-### Can I use this book trailer template for a client's book launch?
-The 3D Hardcover Book Trailer Studio is a Pro template, and commercial or client work needs Pro. Pro members see the full prompt and get the source code of the demos, so a designer or independent publisher can adapt the studio for a client's monograph, cookbook or photography annual. Free template prompts and every DESIGN.md are licensed for personal, non-commercial use only.
+### Can I orbit the 3D book myself instead of watching the automatic trailer?
+Yes. The 3D Hardcover Book Trailer Studio includes full orbit controls for the book and studio, plus a manual Book Open percentage slider when the trailer is paused. The automatic director timeline runs an eighteen-second sequence from pedestal hero glint through cover foil macro, cover open, curved spread page turns and a closing hover lock-up, and you can scrub that timeline to any point.
 
 ### How do I build a 3D hardcover book trailer studio website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add 3d-hardcover-book-trailer-studio, replace [STUDIO_NAME], [BOOK_TITLE], [BOOK_AUTHOR] and [EDITION_SPEC] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.

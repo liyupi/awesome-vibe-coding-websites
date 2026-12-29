@@ -50,27 +50,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A meditation app studio: set [STUDIO_NAME] to your brand, open on a Black Pine in a Charcoal Slate pot, and use the 20-second timelapse as a calm onboarding loop.
-- A digital artist selling botanical prints: keep the Crimson Maple, raise Growth Age to 120 years, and export the 2x courtyard .png as the gallery image.
-- A wellness retreat: rename [GARDEN_TITLE] to your courtyard, default the season to Summer Lush Rain, and let guests rake the gravel between sessions.
-- An ambient video channel: set [CYCLE_LABEL] to your loop length, record the Four-Seasons timelapse with zen audio, and publish the .webm as an episode.
+- A wellness or meditation studio: set STUDIO_NAME to your practice and GARDEN_TITLE to a calming specimen name, then keep the four-season scrub and soundscape as a landing-page centerpiece.
+- An ambient video channel: use the 20-second Four-Seasons Director to record WebM clips for each species and pot, and swap the garden title to match the episode.
+- A ceramicist or potter: change the default pot to the glaze you sell and rewrite the pot labels so visitors can see your stoneware in a sunlit veranda setting.
+- A creative coder's portfolio: keep the prune, wire and rake tools as an interactive showpiece and use the Botanical Genome JSON export as a shareable link to your own specimen.
 
 ## FAQ
 
-### How does the pruning and zen sand raking actually work in the 3D Bonsai Zen Garden Sim?
-The 3D Procedural Bonsai Zen Garden Sim gives you four tools. Orbit & Admire lets you walk around the veranda. Prune Shears highlights individual 3D branches on hover, snips them on click with fluttering detached leaves, and updates canopy balance stats with 50-step Undo and Redo. Wire Bend sculpts trunk sweep, lean and wind-swept asymmetry. Zen Sand Rake lets you drag directly across the gravel to carve normal-mapped karesansui grooves around the boulders.
+### What can I actually do in the 3D Procedural Bonsai Zen Garden Sim once it loads?
+The 3D Procedural Bonsai Zen Garden Sim opens on a sculptural bonsai in a ceramic pot on a cedar veranda. Four tools sit in the rail: Orbit and Admire, Prune Shears for snipping individual branches with a 50-step undo history, Wire Bend for sculpting trunk sweep and lean, and Zen Sand Rake for dragging three-tine, five-tine or wave-comb rakes across the gravel. A season timeline scrubs spring petals, summer rain, autumn leaves and winter snow.
 
-### Can I change the bonsai species, pot and age without rebuilding the site?
-Yes. The 3D Procedural Bonsai Zen Garden Sim ships with four species — Autumn Crimson Maple, Ancient Black Pine, Spring Blossom Cherry and Wind-Swept Cliff Juniper — planted in five stoneware pots including Indigo Oribe, Celadon Crackle and Ivory Shino. A Growth Age control scrubs from 5 years to 120 years, smoothly unfurling branches and thickening the trunk, so you can set any starting specimen you like.
+### How do the four bonsai species and five ceramic pots differ in this template?
+The 3D Procedural Bonsai Zen Garden Sim grows four species: Autumn Crimson Maple, Ancient Black Pine, Spring Blossom Cherry and Wind-Swept Cliff Juniper. Each has its own L-system branching habit and foliage clusters, so maple leaves, pine needle fans and cherry blossoms look different on the branch. The specimen sits in one of five stoneware pots: Indigo Oribe, Unglazed Terracotta, Celadon Crackle, Charcoal Slate or Ivory Shino.
 
-### What do the four seasons and weather modes include in the Bonsai Zen Garden Sim?
-The 3D Procedural Bonsai Zen Garden Sim scrubs continuously through Spring Blossoms with drifting pink petals, Summer Lush Rain with glossy wet moss and mist, Autumn Crimson Dusk with vermilion and gold foliage and falling maple leaves, and Winter Quiet Snow with snow-dusted boughs and glowing shoji lantern interiors. Each season also changes the courtyard light and the ambient audio mix.
+### Can the bonsai studio record a timelapse video or export the garden as an image?
+The 3D Procedural Bonsai Zen Garden Sim includes a 20-second Four-Seasons Director that plays an automated cinema orbit while the tree matures through all four seasons, recorded as a real WebM file with the ambient zen audio. The export panel also captures a 2x fine-art courtyard PNG and a Botanical Genome JSON file describing the specimen, so you can share the tree without sharing the video.
 
-### Can the Bonsai Zen Garden Sim export video and images for ambient channels?
-The 3D Procedural Bonsai Zen Garden Sim includes a 20-second Four-Seasons growth timelapse director that records a real .webm video with the ambient zen audio baked in, a 2x fine-art courtyard .png export, and a shareable Botanical Genome .json export. The WebM timelapse is the one built for ambient video channels and meditation loops.
+### How do I rebrand the bonsai zen garden studio for my own name and default specimen?
+The 3D Procedural Bonsai Zen Garden Sim prompt exposes four variables: STUDIO_NAME sets the brand (the default is Kareniwa), GARDEN_TITLE sets the study name shown on load, BOTANY_SPEC is the tools badge and CYCLE_LABEL is the seasonal cycle badge. Change those values and rewrite the headlines and labels to match, then keep the layout, cedar palette and motion as described.
 
-### Can I use the Bonsai Zen Garden Sim prompt or demo for a client project or commercial ambient channel?
-The 3D Procedural Bonsai Zen Garden Sim is a Pro template. Its brief, stack and variables are public, and Pro members get the full prompt and the demo source code, which covers commercial and client use. The free prompts and every DESIGN.md on VibeFather are licensed for personal, non-commercial use under CC BY-NC 4.0.
+### Does the bonsai garden sim need a backend or external services to run?
+The 3D Procedural Bonsai Zen Garden Sim builds to static files with Vite and runs entirely in the browser. The L-system growth engine, the sand rake heightfield, the bamboo shishi-odoshi fountain, the seasonal particles and the Web Audio soundscape are all generated locally in Three.js and Web Audio, with no backend, no server code and no external APIs. The exported WebM, PNG and JSON files are produced on the device.
 
 ### How do I build a 3D procedural bonsai zen garden sim website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add 3d-procedural-bonsai-zen-garden-sim, replace [STUDIO_NAME], [GARDEN_TITLE], [BOTANY_SPEC] and [CYCLE_LABEL] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.

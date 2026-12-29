@@ -12,7 +12,7 @@ A 10-slide 16:9 warm architectural real-estate and climate-tech development deck
 |---|---|
 | Category | [Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) |
 | Site type | [Slide Deck](../../types/slides.md), [Real Estate](../../types/real-estate.md) |
-| Style | [Editorial](../../styles/editorial.md), Architectural, [Warm](../../styles/warm.md) |
+| Style | [Editorial](../../styles/editorial.md), [Architectural](../../styles/architectural.md), [Warm](../../styles/warm.md) |
 | Effects | Interactive Diagram, Data Viz, Keyboard Navigation |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |

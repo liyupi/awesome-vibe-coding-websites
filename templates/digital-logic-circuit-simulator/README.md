@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A university computer architecture course: set BRAND to your department, load the 4-Bit ALU Slice preset and rewrite the inspector labels to match your lecture notation.
-- A hardware hobbyist's personal lab: set CIRCUIT_NAME to your own project, keep the 2.0 Hz clock and export the Netlist JSON to archive each experiment.
-- A developer-tool maker demoing a logic library: set VOLTAGE to your target logic family and replace the traffic light preset with a circuit that exercises your own gates.
-- An educator building a traffic-light lesson: open the 3-Phase Traffic Light State Machine preset, lower CLOCK_HZ for a slower walkthrough and probe each state output on the analyzer.
+- A university digital logic course: set BRAND to your department, CIRCUIT_NAME to the week's lab and CLOCK_HZ to a slow rate students can follow step by step.
+- A hardware hobbyist's gate lab: rename BRAND to your project and load the 4-Bit ALU Slice preset to experiment with adder and multiplexer wiring.
+- A developer-tool maker: set VOLTAGE to your logic family and use the Netlist JSON export to hand circuits to a colleague for review.
+- A coding bootcamp: set CIRCUIT_NAME to the Traffic Light FSM and use the truth table drawer to explain state machines before students write code.
 
 ## FAQ
 
-### What can I actually build and run inside the Digital Logic Circuit Simulator template?
-The Digital Logic Circuit Simulator template runs a real discrete-event simulation in the browser. You place input toggles, an adjustable clock, seven standard gates, a D-Flip-Flop, SR-Latch, 2:1 MUX, 4-Bit Adder, LEDs, a 7-Segment Hex Display and a Signal Probe, then click pins to wire them. Six pre-built circuits load with one click, including a Full Adder, 4-Bit Ripple Counter, 7-Segment BCD Decoder, memory cell, ALU slice and traffic light state machine.
+### What can I actually build and simulate in the Digital Logic Circuit Simulator?
+The Digital Logic Circuit Simulator lets you place and wire a full set of components: input toggles, an adjustable clock oscillator, AND, OR, NOT, NAND, NOR, XOR and XNOR gates, a D-Flip-Flop, SR-Latch, 2:1 MUX, 4-Bit Adder, LED Indicator, 7-Segment Hex Display and Signal Probe. Wires glow emerald when HIGH and stay slate when LOW, and the logic analyzer plots live square-wave timing traces. Six pre-built circuits are included, from a Full Adder to a Traffic Light state machine.
 
-### How does the logic analyzer and truth table help someone learning digital logic?
-The Digital Logic Circuit Simulator template docks a multi-channel logic analyzer beneath the schematic that plots live HIGH and LOW square waves for the signals you probe, with rising-edge markers and pause and zoom controls. The Inspector draws an automatic truth table for combinational circuits with up to five inputs and highlights the row matching the current switch state, so you can connect a Boolean expression to the waveform and the physical circuit at the same time.
+### Can the simulator generate a truth table automatically for a circuit I draw?
+The Digital Logic Circuit Simulator includes an automatic Truth Table Generator that enumerates every input combination for combinational circuits with up to five inputs. It shows the live Boolean expression and highlights the row matching your current input state, so you can flip a switch and watch the active row move in real time. The truth table sits in the right-hand inspector drawer alongside propagation delay ticks.
 
-### Can I export a circuit I build to use in a report or another tool?
-The Digital Logic Circuit Simulator template exports offline in three formats. You can download the schematic as a crisp SVG, render a high-DPI PNG for slides or documentation, and save or load the circuit as a Netlist JSON file. The JSON export also lets you keep a copy of your work outside the browser, since the template otherwise stores circuits in localStorage.
+### Can I export a schematic or netlist from the simulator?
+The Digital Logic Circuit Simulator supports offline exports: a crisp Schematic SVG, a high-DPI PNG render, and a Netlist JSON file that you can save and reload later. Your work also persists in localStorage, and the editor keeps a 50-step Undo/Redo history. Exports run entirely in the browser with no backend or external API calls.
 
-### How do I change the brand, clock speed and default circuit in this template?
-The Digital Logic Circuit Simulator template exposes four variables: BRAND sets the lab name, CIRCUIT_NAME sets the circuit that opens on load, CLOCK_HZ sets the oscillator label, and VOLTAGE sets the logic family badge in the header. Edit them in the content file, then rewrite any headline or paragraph that mentions the defaults so the copy matches your own lab or course.
+### How do I customize the simulator for my own logic lab or course?
+The Digital Logic Circuit Simulator exposes four variables: BRAND for the lab name, CIRCUIT_NAME for the circuit that opens on load, CLOCK_HZ for the default clock rate label, and VOLTAGE for the logic family badge in the header. Changing them rewrites the titles, badges and opening circuit. The default values are GateLab, 4-Bit Counter & Hex Display, 2.0 Hz and 3.3V CMOS.
 
-### Is the Digital Logic Circuit Simulator template suitable for teaching a class or using with clients?
-The Digital Logic Circuit Simulator template is a Pro template, so commercial and client use is covered by Pro, and the source code of the demos comes with Pro as well. The published brief, stack and variables are public, while the full prompt is available to Pro members. For a classroom, the six pre-built circuits and the 50-step Undo and Redo make it practical to demonstrate a concept step by step.
+### Is the Digital Logic Circuit Simulator good for teaching digital logic to students?
+The Digital Logic Circuit Simulator is built for computer science students, electrical engineering learners and educators. It opens live on an animated 4-Bit Binary Counter feeding a 7-Segment Hex Display, and the six pre-built circuits cover a Full Adder, 4-Bit Ripple Counter, 7-Segment BCD Decoder, SR/D-Latch Memory Cell, 4-Bit ALU Slice and Traffic Light FSM. Students can toggle switches, step the clock and watch signals propagate.
 
 ### How do I build a digital logic circuit simulator website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add digital-logic-circuit-simulator, replace [BRAND], [CIRCUIT_NAME], [CLOCK_HZ] and [VOLTAGE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

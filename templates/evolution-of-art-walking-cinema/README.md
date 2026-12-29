@@ -2,7 +2,7 @@
 
 > Continuous walking animation morphing seamlessly through 8 eras of civilization & art styles—from cave ochre and ink wash to impasto &.
 
-<a href="https://vibefather.ai/templates/evolution-of-art-walking-cinema?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/evolution-of-art-walking-cinema/6e81fd55-361a-4628-93c3-b316f0801b35/webp.1a58208976.webp" width="100%" alt="Evolution of Art Walking Cinema — Interactive Art Style Evolution Walking Animation Cinema built by Claude Opus 5.6"></a>
+<a href="https://vibefather.ai/templates/evolution-of-art-walking-cinema?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/evolution-of-art-walking-cinema/6e81fd55-361a-4628-93c3-b316f0801b35/webp.1a58208976.webp" width="100%" alt="Evolution of Art Walking Cinema — Interactive Art Style Evolution Walking Animation Cinema built by Claude Opus 5.6 and GPT-6.3 Astra"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/evolution-of-art-walking-cinema?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
@@ -16,7 +16,7 @@ Watch human civilization and art history unfold in a single unbroken stride. A p
 | Effects | Generative / Canvas, Tactile Sound, 3D / WebGL |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
-| Built with | <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Opus 5.6](../../models/claude-opus-5-6.md) in Cursor |
+| Built with | <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Opus 5.6](../../models/claude-opus-5-6.md) in Cursor, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.3 Astra](../../models/gpt-6-3-astra.md) in Codex |
 | Access | Pro — brief, stack and variables are public; [full prompt with VibeFather Pro](https://vibefather.ai/templates/evolution-of-art-walking-cinema?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
 
 ## Live demos
@@ -27,6 +27,11 @@ Watch human civilization and art history unfold in a single unbroken stride. A p
 <a href="https://vibefather.ai/templates/evolution-of-art-walking-cinema?case=6e81fd55-361a-4628-93c3-b316f0801b35&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/evolution-of-art-walking-cinema/6e81fd55-361a-4628-93c3-b316f0801b35/shot_desktop.ed2d54bad1.webp" width="100%" alt="Evolution of Art Walking Cinema — The Endless Walk — Eight Eras of Human Art, built by Claude Opus 5.6 in Cursor"></a><br>
 <b>The Endless Walk — Eight Eras of Human Art</b><br>
 <sub>Built by <img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 in Cursor · <a href="https://vibefather.ai/templates/evolution-of-art-walking-cinema?case=6e81fd55-361a-4628-93c3-b316f0801b35&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/evolution-of-art-walking-cinema?case=502ac945-935b-486f-beac-6d08a992eae7&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/evolution-of-art-walking-cinema/502ac945-935b-486f-beac-6d08a992eae7/shot_desktop.f94c479a4a.webp" width="100%" alt="Evolution of Art Walking Cinema — The Endless Walk — Eight Eras of Human Art, built by GPT-6.3 Astra in Codex"></a><br>
+<b>The Endless Walk — Eight Eras of Human Art</b><br>
+<sub>Built by <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra in Codex · <a href="https://vibefather.ai/templates/evolution-of-art-walking-cinema?case=502ac945-935b-486f-beac-6d08a992eae7&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
 </td>
 </tr>
 </table>
@@ -49,33 +54,33 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A museum exhibition page: set FILM_TITLE to the show name, SUBTITLE to the dates-free curatorial line, and embed the cinema as the landing visual above the visit details.
-- A motion design studio portfolio: keep the eight-era scrubber, set DIRECTOR to the studio, and export the 20-second WebM as the reel opener.
-- A book or art-history publisher: use the era rail as a chapter teaser, rename each epoch to match your contents, and link the #gift= URL in launch emails.
-- A creative coding conference: set FILM_TITLE to the event, subtitle to the theme, and run the auto-loop cinema on the big screen between talks.
+- A motion studio reel: set the film title to your studio name, the director credit to your founder, and export the 20-second WebM as an opening clip.
+- A museum exhibition loop: rename the subtitle to the show, tune brush and grain texture, and let auto-loop run on a wall screen.
+- A social media creator's series: title each episode, scrub to one era, and export the 2x poster PNG as the episode cover.
+- A design course assignment: replace the director credit with the class name and have students record their own 8-era WebM walkthrough.
 
 ## FAQ
 
-### How do I change the film title and director credit on the Evolution of Art Walking Cinema?
-The Evolution of Art Walking Cinema template uses three text variables: FILM_TITLE (default "The Endless Walk"), SUBTITLE (default "Eight eras of human civilization in one unbroken stride.") and DIRECTOR (default "Atelier Chronos"). Set them in the content file the prompt asks you to keep, and they appear on the cinema frame, the title card, the exported poster and the #gift= dedication. Rewrite any surrounding copy to match your new values.
+### What does the Evolution of Art Walking Cinema template actually show?
+The Evolution of Art Walking Cinema template shows one figure walking continuously while the figure and a multi-layer parallax landscape morph through eight art styles, from cave charcoal and Egyptian sandstone relief to ink wash, Renaissance chiaroscuro, woodblock waves, impasto, Art Deco geometry and a luminous future horizon. You scrub the eight-era timeline, adjust walk speed, brush and grain texture, and parallax depth, or let it auto-loop.
 
-### Can I export a video or poster image from the walking cinema?
-Yes. The Evolution of Art Walking Cinema template exports a 2x gallery frame PNG from the current view and records a 20-second 60fps WebM film of the eight-era journey, both generated in the browser with no backend. Use the export modal to trigger either, then download the file and share it as a launch teaser, portfolio clip or social post.
+### Can I put my own film title and director credit on the walking cinema?
+Yes. The Evolution of Art Walking Cinema template exposes three text variables: the film title, a curatorial subtitle and a director credit. They appear on the cinema frame, the title card and the exported poster and film plate. A #gift= link also carries a dedication, so you can send someone a titled version of the piece instead of a generic demo.
 
-### What does the #gift= link do in this walking cinema template?
-The #gift= codec in the Evolution of Art Walking Cinema template encodes your film title, subtitle and director credit into the URL so a shared link opens with that dedication already set. It is a way to send a personalized version of the cinema to a client, collaborator or friend without editing the site, and the dedication also appears on exported films and posters.
+### How do I export a still frame or a short film from this walking cinema template?
+The Evolution of Art Walking Cinema template exports a 2x gallery poster PNG of the current frame and records a 20-second, 60fps WebM film that walks through the eras. Both run in the browser with no backend. Use the poster as a social still and the WebM as a reel clip, and set the title and director variables first so the plate is already correct.
 
-### How does the scrolling timeline work across the eight art eras?
-The Evolution of Art Walking Cinema template has an 8-era chapter rail at the bottom of the frame. You can scrub freely across it to move the walking figure and the parallax landscape through cave ochre, Egyptian sandstone, ink wash, Renaissance, Edo woodblock, impasto, Art Deco and luminous future, with the procedural soundtrack morphing alongside. Play, pause, auto-loop and walk speed controls sit beside the rail.
+### Does the walking cinema have sound, and how does the soundtrack change across the eras?
+The Evolution of Art Walking Cinema template generates its soundtrack live with Web Audio, with no audio files to host. The music morphs alongside the visuals, moving from bone flute and harp through guqin, harpsichord and strings to synth, with a footstep texture under the walk. Scrubbing the timeline changes the era and the sound together.
 
-### Can I use the Evolution of Art Walking Cinema for a client project or commercial launch?
-The Evolution of Art Walking Cinema is a Pro template. Commercial and client use, including launch films, gallery pieces and branded social clips, requires Pro membership, which also gives you the full prompt and the source code of the demos. Free prompts and DESIGN.md files on VibeFather are licensed for personal, non-commercial use only.
+### Can I use the Evolution of Art Walking Cinema for a client launch or a gallery screening?
+Commercial and client use of the Evolution of Art Walking Cinema template requires Pro, which also gives you the full prompt and the demo source code. Pro members can retitle the film, swap the director credit and rebuild it for a launch, an exhibition loop or a studio reel. Free prompts and every DESIGN.md are for personal, non-commercial use.
 
 ### How do I build an evolution of art walking cinema website template with AI?
-Copy the full prompt (Pro) from this page or run npx vibefather add evolution-of-art-walking-cinema, replace [FILM_TITLE], [SUBTITLE] and [DIRECTOR] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
+Copy the full prompt (Pro) from this page or run npx vibefather add evolution-of-art-walking-cinema, replace [FILM_TITLE], [SUBTITLE] and [DIRECTOR] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
 ### Which AI model built the Evolution of Art Walking Cinema website template demo?
-The The Endless Walk — Eight Eras of Human Art case was built by Claude Opus 5.6 in Cursor. Each build used the published prompt with nothing added.
+The The Endless Walk — Eight Eras of Human Art case was built by Claude Opus 5.6 in Cursor; the The Endless Walk — Eight Eras of Human Art case was built by GPT-6.3 Astra in Codex. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Evolution of Art Walking Cinema website template use?
 Evolution of Art Walking Cinema is a single-page website template tailored for showcasing work and product launches, built with React, Canvas and Tailwind CSS and generative / canvas, tactile sound and 3d / webgl. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.

@@ -63,27 +63,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A physics teacher: set BRAND to your course, DEFAULT_MODE to the mode you cover first, and use Saved Resonances for students to compare nodal figures.
-- A sound artist: rename the brand to your practice, raise the sand grain count, and set EXPORT_HINT to describe the PNG mandala prints you offer.
-- A science museum kiosk: set ENGINE_BADGE to your exhibit name, pick a low drive amplitude, and keep Auto-Harmonic Sweep running unattended.
-- A generative design studio: set BRAND_SLUG to your handle so exported mandalas carry your filename, and rewrite the intro copy around your print work.
+- A physics teacher: set BRAND to your course name and DEFAULT_MODE to the figure you want students to explain, then have them match each nodal pattern to its (n, m) indices.
+- A sound artist: keep the plate dark, set EXPORT_HINT to your print label, and export 2x PNG mandalas from saved resonances for album art and posters.
+- A STEM museum exhibit: raise Sand Grain Count toward the top of the range for a large screen, and let visitors trigger Scatter / Shake Plate to restart the pattern.
+- A generative design studio: set BRAND_SLUG to your handle so exported mandala filenames carry your name, and save a library of favourite modes in localStorage.
 
 ## FAQ
 
-### What does the Chladni Acoustic Plate Cymatics Lab actually simulate?
-The Chladni Acoustic Plate Cymatics Lab simulates a vibrating square metal plate covered in fine golden quartz sand. Each animation frame it evaluates the 2D square-plate standing-wave eigenfunction, so up to 6,000 grains bounce away from vibrating antinodes and settle into crisp Chladni nodal figures within a couple of seconds of changing the mode. A faint cyan nodal contour overlay can be toggled on to show the zero-amplitude lines.
+### What can I actually control in the Chladni Acoustic Plate Cymatics Lab?
+The Chladni Acoustic Plate Cymatics Lab lets you set the Mode Indices (n, m) from 1 to 12, switch the Symmetry Mix between Symmetric + and Antisymmetric -, adjust the Drive Amplitude, and change the Sand Grain Count from 1,500 to 6,000. You can also trigger Scatter / Shake Plate, run Auto-Harmonic Sweep Mode, toggle a faint cyan Nodal Contour Heatmap, and save resonances to localStorage.
 
-### How do I change the sand pattern and the tone it makes?
-Set the mode indices (n, m) between 1 and 12, choose Symmetric or Antisymmetric symmetry mix, and adjust drive amplitude and sand grain count from 1,500 to 6,000. The Web Audio tone generator follows the plate frequency, mapped from n² + m² into the 160–1,400 Hz range, and stays off until you switch audio on. Auto-Harmonic Sweep steps through modes for you, and the Scatter trigger shakes the plate clean.
+### How does the sand know where to settle on the vibrating plate?
+The Chladni Acoustic Plate Cymatics Lab evaluates the square-plate standing-wave eigenfunction z(x, y) = a·cos(nπx)·cos(mπy) + b·cos(mπx)·cos(nπy) every animation frame. Each quartz grain is pushed by stochastic agitation proportional to the wave value times the drive amplitude, plus a small drift toward zero, so grains bounce off antinodes and collect into thin golden filaments along the nodal lines within a couple of seconds.
 
-### Can I export the Chladni sand pattern as an image?
-Yes. The Chladni Acoustic Plate Cymatics Lab downloads a high-resolution PNG mandala snapshot straight from the canvas with one click, and the filename uses the brand slug variable. The export button label comes from the EXPORT_HINT variable, so you can reword the call to action for your own studio or classroom. Saved resonances in localStorage let you return to patterns you liked without re-entering the settings.
+### Does the Chladni lab make sound, and do I need to enable it?
+The Chladni Acoustic Plate Cymatics Lab synthesizes a resonant plate tone with the native Web Audio API, using a fundamental sine plus a subtle second harmonic mapped to n² + m² across 160 to 1,400 Hz. Audio is off by default until you click Audio On, so nothing plays on load. The tone follows the mode you select, and Auto-Harmonic Sweep Mode steps through modes for you.
 
-### Can I use this cymatics lab for a classroom or client project?
-The Chladni Acoustic Plate Cymatics Lab is a Pro template, so commercial, client and teaching use are covered by Pro membership, which also provides the full prompt and the demo source code. It runs as a single static page with no backend, so you can host it on any static host, and the brand name, slug, default mode, engine badge and export hint are all plain variables you replace before publishing.
+### Can I download the sand pattern as an image?
+Yes. The Chladni Acoustic Plate Cymatics Lab exports a high-resolution PNG mandala snapshot directly from the canvas with one click. The button label comes from the EXPORT_HINT variable, and the downloaded filename uses your BRAND_SLUG handle. Save the resonances you like to localStorage first, then export each one as a print-ready figure for a lesson, a poster or a portfolio piece.
 
-### What do I need to change first to make this cymatics page my own?
-Start with the five variables: set BRAND and BRAND_SLUG to your studio or course name, pick a DEFAULT_MODE such as a specific mode and frequency, rewrite ENGINE_BADGE and EXPORT_HINT to match your audience, then update the headlines and paragraphs that describe the default values. All copy lives in one content file, so swapping the text does not touch the physics, audio or canvas export.
+### How do I rebrand the Chladni lab for my own classroom or studio?
+Set BRAND to your lab or studio name, BRAND_SLUG to a lowercase handle used in exported filenames, DEFAULT_MODE to the figure that loads first, ENGINE_BADGE to the telemetry pill in the header, and EXPORT_HINT to your snapshot button label. The prompt keeps all copy in one content file, so you can rewrite headlines and labels without touching the physics or audio.
 
 ### How do I build a chladni acoustic plate cymatics lab website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add chladni-acoustic-plate-cymatics-lab, replace [BRAND], [BRAND_SLUG], [DEFAULT_MODE] and [ENGINE_BADGE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

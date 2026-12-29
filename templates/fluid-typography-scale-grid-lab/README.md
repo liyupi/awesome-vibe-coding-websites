@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A design-system team at a product company: set BRAND to your system name, DEFAULT_RATIO to your house ratio and SPECIMEN_TITLE to a real UI heading, then export the Tailwind fontSize tokens into your config.
-- A freelance editorial designer: use the lab as a client-facing type specimen, swapping SPECIMEN_TITLE for the publication name and toggling the 12-column grid during reviews.
-- A frontend consultancy: rebrand SYSTEM_TAG to your accessibility audit label and use the WCAG contrast checker to document AA and AAA pairings for a client's palette.
-- A type foundry or font studio: replace the self-hosted font pairing with your own families, set DEFAULT_RATIO to your recommended scale, and share the JSON tokens with licensees.
+- A design-system consultancy: set BRAND to your studio, DEFAULT_RATIO to the ratio your clients use, and SPECIMEN_TITLE to a real client headline so the contrast and measure grades read as a live audit.
+- A type foundry: set SPECIMEN_TITLE to a specimen line for your release and use the Font Pairing Switcher to show your families alongside the system fonts.
+- A frontend course or workshop: set SYSTEM_TAG to the lesson name and DEFAULT_RATIO to the ratio you teach, then have students scrub the viewport and copy the exported CSS as the exercise.
+- An editorial publication's design team: set BRAND to the masthead and SPECIMEN_TITLE to a real article headline, then use the 12-column grid and measure grades to settle the body text width.
 
 ## FAQ
 
-### What does the Fluid Typography Scale & Grid Lab actually calculate for me?
-The Fluid Typography Scale & Grid Lab computes a modular type scale using CSS clamp() interpolation between a minimum and a maximum viewport width. You pick a ratio from 1.125 Minor Second to 1.618 Golden Ratio, set the viewport range, and the lab generates fluid font sizes with exact minimum, intercept and slope values. It also grades line length against a 45–75ch character measure, checks WCAG 2.1 AA and AAA contrast, and exports the result as production CSS, Tailwind fontSize tokens or W3C Design Tokens JSON.
+### What does the Fluid Typography Scale & Grid Lab template actually calculate?
+The Fluid Typography Scale & Grid Lab template computes a modular type scale from a min and max viewport and a ratio between 1.125 Minor Second and 1.618 Golden Ratio, then generates CSS clamp() tokens from the linear interpolation between them. It also grades line measure against a 45–75ch readability range, checks text and background pairs for WCAG 2.1 AA and AAA contrast, and exports the result as CSS :root variables, Tailwind fontSize values or W3C Design Tokens JSON.
 
-### How do I copy the fluid type scale into my own CSS or Tailwind project?
-The Fluid Typography Scale & Grid Lab has one-click exporters for three formats. The Copy Production CSS option writes a ready :root block of custom properties holding each clamp() size. The Tailwind fontSize option returns a fontSize object you can paste into your Tailwind CSS config. The W3C Design Tokens JSON option gives you a structured token file for design-system tooling. All three reflect the ratio, viewport range and font pairing currently set on the specimen stage.
+### How do I preview my type scale at different screen widths?
+The Fluid Typography Scale & Grid Lab template includes a Viewport Scrubbing Specimen Stage that runs from 360px to 1440px. Drag the width control and the specimen headline scales live, so you can watch where the clamp() values hit their minimum and maximum. Toggle the 4px or 8px baseline grid and the 12-column Swiss grid over the specimen to check that line heights and column spans still land on the grid as the text grows.
 
-### Can I preview how the type scale looks at different screen widths before I commit?
-Yes. The Viewport Scrubbing Specimen Stage in the Fluid Typography Scale & Grid Lab lets you drag between 360px and 1440px and watch the specimen headline and body text reflow live. You can toggle a 4px or 8px baseline grid and a 12-column Swiss grid over the specimen, so you can judge whether the line heights sit on the baseline and whether the measure stays inside the 45–75ch readability band at every width.
+### Can I export the fluid type scale straight into my own project?
+Yes. The Fluid Typography Scale & Grid Lab template offers one-click copy for three formats: production CSS :root custom properties, a Tailwind fontSize object, and W3C Design Tokens JSON. The generated clamp() values use the exact linear-interpolation formula, so what you copy is the same scale you were scrubbing in the specimen stage. Paste it into your stylesheet or config and the type scale carries over without retyping numbers.
 
-### How do I change the brand name, default ratio and specimen headline in the template?
-The Fluid Typography Scale & Grid Lab exposes four variables: BRAND, SYSTEM_TAG, DEFAULT_RATIO and SPECIMEN_TITLE. Set BRAND to your lab or studio name, SYSTEM_TAG to the technical badge in the top bar, DEFAULT_RATIO to the modular ratio the lab opens with, and SPECIMEN_TITLE to the headline shown in the live specimen stage. The prompt keeps all copy in one content file, so you can swap the remaining labels and paragraphs without touching layout or components.
+### Which fonts does the template use, and can I switch the pairing?
+The Fluid Typography Scale & Grid Lab template self-hosts Instrument Serif, Space Grotesk, Inter and JetBrains Mono, so no font requests leave the page. A Font Pairing Switcher lets you swap between these families in the specimen stage and see how the same scale reads in a serif headline versus a grotesque or a mono label. The chosen pairing is what the contrast checker grades against, so check the ratios again after switching.
 
-### Can I use the Fluid Typography Scale & Grid Lab for client design-system work?
-Commercial and client use of the Fluid Typography Scale & Grid Lab requires Pro. The template is a Pro template, which means its brief, stack and variables are public while the full prompt and the demo source code come with Pro membership. Free prompts and every DESIGN.md on VibeFather are licensed for personal, non-commercial use only. Once you have Pro, you can adapt the lab for a client's type system and hand over the exported CSS or Tailwind tokens.
+### How do I make this typography lab my own brand?
+Set BRAND to your lab or studio name, SYSTEM_TAG to the monospace badge in the top bar, DEFAULT_RATIO to the modular ratio the tool opens on, and SPECIMEN_TITLE to the headline shown in the specimen stage. Those four variables cover the header, the starting scale and the default preview text. Rewrite the surrounding copy to match your brand, and the layout, colors and grid behavior stay as built.
 
 ### How do I build a fluid typography scale & grid lab website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add fluid-typography-scale-grid-lab, replace [BRAND], [SYSTEM_TAG], [DEFAULT_RATIO] and [SPECIMEN_TITLE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

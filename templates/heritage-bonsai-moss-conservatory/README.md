@@ -68,27 +68,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A Japanese garden atelier: set BRAND and CONSERVATORY_REGION to your studio, and swap the three heritage specimen plates for your own commissioned garden and moss work.
-- A botanical conservatory shop: use SPECIMEN_BASE for your smallest tree price and reword the winter boarding band as a plant-sitting service for local collectors.
-- A ceramicist selling Tokoname-style trays: keep the planner but relabel the substrate options as your glazes and tray sizes, and link specimen plates to product pages.
-- A landscape designer pitching slow planting: replace the species list with your project plants and turn the Specimen Dossier Drawer into a saved planting brief for client meetings.
+- A ceramicist selling hand-thrown Tokoname trays: set BRAND to your studio, rewrite the three specimen plates as tray and glaze studies, and point the inquiry band at your commission email.
+- A Japanese garden atelier offering seasonal maintenance: change SPECIMEN_BASE to your monthly stewardship fee and retitle the winter boarding band as a seasonal care contract.
+- A botanical garden running public workshops: set CONSERVATORY_REGION to your city and rewrite the tools and moss courtyard protocol as a class schedule with booking details.
+- A living-sculpture collector building a private catalogue: keep the care planner for each tree and swap the specimen plates for your own acquisitions with canopy and tray notes.
 
 ## FAQ
 
-### How does the Seasonal Microclimate & Care Planner work on the bonsai template?
-The Heritage Bonsai & Moss Conservatory planner lets a visitor pick a tree species (Japanese Black Pine, Hinoki Cypress, Japanese Mountain Maple or Shimpaku Juniper), a placement climate and a volcanic substrate. It then draws a live SVG four-season chart of vitality, watering and pruning cadence, plus a daily sun-hour target and repotting interval. Each saved plan lands in the Specimen Dossier Drawer and persists in the browser.
+### How does the Seasonal Microclimate & Care Planner work on the Heritage Bonsai & Moss Conservatory template?
+The planner asks you to pick a tree species (Japanese Black Pine, Hinoki Cypress, Japanese Mountain Maple or Shimpaku Juniper), a placement climate (Temperate Outdoor Courtyard, Bright Alpine Terrace or Sheltered Winter Cold-Frame) and a volcanic substrate (Pure Fired Akadama, Akadama + Pumice Drain Mix or Acidic Kanuma Blend). It then draws a live SVG chart of watering, sunlight and pruning cadence across all four seasons, with a daily sun-hour target and repotting interval, and saves the result to a slide-over Specimen Dossier Drawer kept in localStorage.
 
-### What do I need to change to make the bonsai template my own nursery?
-Set BRAND to your conservatory name, CONSERVATORY_REGION to your locations, HERO_HEADLINE to a short line about your specimens, SPECIMEN_BASE to your starting acquisition price and CONSERVATORY_EMAIL to your appointment inbox. Then replace the six botanical photographs in the images folder with your own bench, moss courtyard and specimen shots. The four species, three placements and three substrates live in one content file you can edit without touching components.
+### Can I use the Heritage Bonsai & Moss Conservatory template for a real bonsai nursery or client site?
+Yes, with a Pro licence. The Heritage Bonsai & Moss Conservatory template is a Pro template, so commercial and client use is covered, and Pro members get the full prompt plus the demo source code. Set BRAND to your nursery name, CONSERVATORY_REGION to your location, HERO_HEADLINE to your own line, SPECIMEN_BASE to your starting specimen price and CONSERVATORY_EMAIL to the address that should receive viewing and winter boarding inquiries.
 
-### Can I use the Heritage Bonsai & Moss Conservatory template for a client's nursery website?
-Commercial and client work needs a Pro membership on VibeFather. The Heritage Bonsai & Moss Conservatory template is a Pro template: its brief, stack and variables are public, the full prompt is visible to Pro members, and the demo source code comes with Pro. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use only.
+### Which parts of the Heritage Bonsai & Moss Conservatory template do I change first for my own conservatory?
+Change the five variables first: BRAND, CONSERVATORY_REGION, HERO_HEADLINE, SPECIMEN_BASE and CONSERVATORY_EMAIL. Then rewrite the copy in the heritage specimen plates, the tools and moss courtyard protocol, and the private viewing and winter boarding inquiry band so they describe your own trees and trays. The care planner data, the four species, three placements and three substrates, sits in one content file, so you can adjust those arrays without touching the layout.
 
-### What sections and images does the bonsai conservatory landing page include?
-The Heritage Bonsai & Moss Conservatory is a single landing page. It opens with a mist-lit hero around an ancient black pine in a Tokoname tray, then runs the Seasonal Microclimate & Care Planner, a three-plate heritage specimens gallery, a cultivation tools and moss courtyard protocol with shears and alcove photographs, and a private viewing and winter boarding inquiry band. Six zero-text botanical plates carry the imagery.
+### What botanical and specimen sections does the Heritage Bonsai & Moss Conservatory template include?
+The Heritage Bonsai & Moss Conservatory template is a single landing page with a mist-lit hero anchored by an ancient black pine in a Tokoname tray, the Seasonal Microclimate & Care Planner, a three-plate heritage specimens gallery covering a cedar bench evergreen row, a translucent autumn mountain maple and an aged pine nebari and moss macro, a cultivation tools and moss courtyard protocol section, and a private conservatory viewing and winter boarding inquiry band. Six zero-text botanical plates carry the imagery.
 
-### How do I add a private viewing or winter boarding inquiry to the bonsai template?
-The Heritage Bonsai & Moss Conservatory already ends with a Private Conservatory Viewing & Winter Boarding Inquiry band. Point its form or mail link at CONSERVATORY_EMAIL, and rewrite the copy so it names your appointment hours and boarding season. The planner's saved plans sit in the Specimen Dossier Drawer in the visitor's browser, so copy the details into your own booking email rather than expecting the site to send them.
+### Do I need a backend to store specimen dossiers in the Heritage Bonsai & Moss Conservatory template?
+No. The Specimen Dossier Drawer in the Heritage Bonsai & Moss Conservatory template saves each planner result in the visitor's browser with localStorage, so there is no server, database or external API to set up. The build produces static files that can be hosted anywhere. Because the dossiers stay on one device, route real appointment requests through the CONSERVATORY_EMAIL address in the inquiry band.
 
 ### How do I build a heritage bonsai & moss conservatory website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add heritage-bonsai-moss-conservatory, replace [BRAND], [CONSERVATORY_REGION], [HERO_HEADLINE] and [SPECIMEN_BASE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

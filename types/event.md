@@ -2,7 +2,7 @@
 
 > Conference, launch and meetup pages: schedule, speakers, venue and a countdown to the date.
 
-12 templates, each with a live demo, the exact prompt and a DESIGN.md. [See them live on VibeFather →](https://vibefather.ai/tags/event?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types)
+18 templates, each with a live demo, the exact prompt and a DESIGN.md. [See them live on VibeFather →](https://vibefather.ai/tags/event?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types)
 
 <table>
 <tr>
@@ -87,6 +87,48 @@
 <b><a href="../templates/church-community-website">Church Community Website</a></b><br>
 <sub>Single-page church site with service times, events, a filterable sermon archive, groups, giving and plan-your-visit.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/deepseek.svg" width="12" height="12" alt="">&nbsp;DeepSeek V4.1 Flash · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.3 · <a href="https://vibefather.ai/templates/church-community-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/church-community-website/prompt.md">Prompt</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/swiss-kinetic-poster-foundry?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/swiss-kinetic-poster-foundry/3be49a9a-5094-4ce7-bad6-7be7a0b1e158/shot_desktop.15e6b7f964.webp" width="100%" alt="Swiss Kinetic Poster Foundry website template — live demo built by Claude Opus 5.6"></a><br>
+<b><a href="../templates/swiss-kinetic-poster-foundry">Swiss Kinetic Poster Foundry</a></b> <sup>PRO</sup><br>
+<sub>Zurich cultural exhibition hall on gallery white, Klein cobalt, and vermilion with a pointer-driven kinetic modular poster grid.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/swiss-kinetic-poster-foundry?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/swiss-kinetic-poster-foundry/prompt.md">Prompt</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/live-concert-seat-ticket-mini-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/live-concert-seat-ticket-mini-app/b8ad86f8-a191-48fc-aede-c4d36fdafbcf/shot_desktop.4afcbb323d.webp" width="100%" alt="Live Concert Seat Ticket Mini-App website template — live demo built by Claude Opus 5.6 and GPT-6.3 Astra"></a><br>
+<b><a href="../templates/live-concert-seat-ticket-mini-app">Live Concert Seat Ticket Mini-App</a></b> <sup>PRO</sup><br>
+<sub>Mobile-first arena seat picker with stage sightline previews, seat lock timer, and holographic QR pass.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <a href="https://vibefather.ai/templates/live-concert-seat-ticket-mini-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/live-concert-seat-ticket-mini-app/prompt.md">Prompt</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/indie-film-festival-seat-booking-site?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/indie-film-festival-seat-booking-site/e48efa6f-f30b-4b84-b1c3-7de11e08cc27/shot_desktop.72d6482ebe.webp" width="100%" alt="Indie Film Festival Seat Booking Site website template — live demo built by Claude Opus 5.6"></a><br>
+<b><a href="../templates/indie-film-festival-seat-booking-site">Indie Film Festival Seat Booking Site</a></b> <sup>PRO</sup><br>
+<sub>Runway-lookbook cinema festival site with 4-venue timetable, interactive theater seat map, and collectible pass.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/indie-film-festival-seat-booking-site?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/indie-film-festival-seat-booking-site/prompt.md">Prompt</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/event-speaker-spotlight-card-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/event-speaker-spotlight-card-studio/c4a33bb9-6d99-4ed4-8980-85773e12cf57/shot_desktop.7415931780.webp" width="100%" alt="Event Speaker Spotlight Card Studio website template — live demo built by Claude Opus 5.6"></a><br>
+<b><a href="../templates/event-speaker-spotlight-card-studio">Event Speaker Spotlight Card Studio</a></b> <sup>PRO</sup><br>
+<sub>Swiss editorial speaker card studio with 6 layouts, geometric portraits, and offline PNG &amp; SVG export.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/event-speaker-spotlight-card-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/event-speaker-spotlight-card-studio/prompt.md">Prompt</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/art-deco-gilded-concert-hall?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/art-deco-gilded-concert-hall/b2605c9b-0271-4d4d-af8b-4f7c1f7832cd/shot_desktop.ed4aeae77b.webp" width="100%" alt="Art Deco Gilded Concert Hall website template — live demo built by Claude Opus 5.6"></a><br>
+<b><a href="../templates/art-deco-gilded-concert-hall">Art Deco Gilded Concert Hall</a></b> <sup>PRO</sup><br>
+<sub>Obsidian-emerald Art Deco symphony palace with gilded geometric ornaments, tiered acoustics explorer, and repertoire cards.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/art-deco-gilded-concert-hall?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/art-deco-gilded-concert-hall/prompt.md">Prompt</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/art-deco-vip-membership-pass?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/art-deco-vip-membership-pass/0e299aa1-e8c3-4894-976c-5f87d6c6699b/shot_desktop.8d0d12e3ab.webp" width="100%" alt="Art Deco VIP Membership Pass website template — live demo built by Claude Opus 5.6"></a><br>
+<b><a href="../templates/art-deco-vip-membership-pass">Art Deco VIP Membership Pass</a></b> <sup>PRO</sup><br>
+<sub>Gilded Art Deco 3D-flip VIP pass with stepped champagne-gold borders, sunburst crest, anisotropic brass sheen, and vector QR.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/art-deco-vip-membership-pass?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/art-deco-vip-membership-pass/prompt.md">Prompt</a></sub>
 </td>
 </tr>
 </table>

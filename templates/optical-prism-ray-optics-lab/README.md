@@ -61,27 +61,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A university physics course: set BRAND to your department, DEFAULT_PRESET to Total Internal Reflection Prism, and rewrite labels for your lab manual.
-- A science museum exhibit kiosk: set BRAND to the gallery name and DEFAULT_GLASS to Fused Silica, then loop the Newton Rainbow Dispersion scene.
-- A high school optics teacher: set DEFAULT_PRESET to Convex Focal Telescope and relabel the spectrometer readouts for your lesson on focal length.
-- A creative technologist portfolio: set BRAND to your studio name and DEFAULT_PRESET to Beam-Splitter Interferometer to showcase the ray-tracing engine.
+- A university optics lecturer: set BRAND to your course name, DEFAULT_PRESET to Convex Focal Telescope, and export PNG plates for lecture slides.
+- A science museum exhibit: rename BRAND to the gallery, default to Newton Rainbow Dispersion, and let visitors drag prisms on a kiosk screen.
+- A physics teacher's homework page: set DEFAULT_GLASS to BK7 Crown, start on Total Internal Reflection Prism, and ask students to record the critical angle.
+- A creative studio portfolio: adopt the darkroom bench as BRAND, default to Beam-Splitter Interferometer, and export plates as project stills.
 
 ## FAQ
 
-### Can I use the Optical Prism Ray Optics Lab template for a client project?
-Commercial and client use needs Pro. The Optical Prism Ray Optics Lab template is a Pro template on VibeFather, so its full prompt, the brief, stack and variables are shown publicly and the prompt plus the demo source code come with Pro membership. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use only.
+### What can I actually do on the Optical Prism Ray Optics Lab bench?
+The Optical Prism Ray Optics Lab puts draggable equilateral prisms, biconvex lenses, plane mirrors and beam splitters on an optical breadboard. You rotate them with ring handles and watch rays refract, reflect internally and split into seven wavelengths from 400 nm to 700 nm in real time. A spectrometer rail reports live incidence and critical angles plus the exit dispersion spread, and you can export any scene as a PNG lab plate.
 
-### What physics does the Optical Prism Ray Optics Lab actually simulate?
-The Optical Prism Ray Optics Lab template computes real multi-bounce ray intersections against prism polygons, lens arcs and mirrors on an HTML5 Canvas. It applies Snell's Law refraction with Cauchy dispersion across wavelengths from 400 nm violet to 700 nm crimson, plus Total Internal Reflection and Fresnel reflected secondary rays, and reports live incidence and critical angles in a spectrometer rail.
+### Which optical setups come preloaded, and how do I switch the default one?
+The Optical Prism Ray Optics Lab ships with five preset scenes: Newton Rainbow Dispersion, Total Internal Reflection Prism, Dual-Prism Achromat Recombiner, Convex Focal Telescope and Beam-Splitter Interferometer. The scene loaded on first paint is set by the DEFAULT_PRESET variable, so a teacher can open straight into the interferometer or the telescope. You can also switch between presets from the bench itself.
 
-### Which glass materials and optical setups are included in the Optical Prism Ray Optics Lab?
-The Optical Prism Ray Optics Lab template ships with four glass substrates: BK7 Crown, SF11 Dense Flint, Fused Silica and Optical Diamond. It also loads five optical setups on demand, including Newton Rainbow Dispersion, Total Internal Reflection Prism, Dual-Prism Achromat Recombiner, Convex Focal Telescope and Beam-Splitter Interferometer, with a monochromatic laser or full-spectrum white beam toggle.
+### How do I change the glass material or the lab's name for my own course?
+Three variables control the Optical Prism Ray Optics Lab: BRAND sets the workbench name shown throughout, DEFAULT_GLASS picks the starting substrate from BK7 Crown, SF11 Dense Flint, Fused Silica or Optical Diamond, and DEFAULT_PRESET chooses the opening experiment. The prompt asks the agent to rewrite every headline and label to match your values, and to keep all copy in one content file so you can swap it later.
 
-### How do I rebrand the Optical Prism Ray Optics Lab for my own teaching site?
-Set BRAND to your lab or course name, choose DEFAULT_GLASS for the initial prism substrate and DEFAULT_PRESET for the scene that loads on first paint. The prompt asks for all copy and labels to sit in one content file, so you can rewrite headlines and labels for your syllabus without touching the ray-tracing logic or the canvas rendering.
+### Is the refraction physics real, or just an animation?
+The Optical Prism Ray Optics Lab computes real geometric optics on an HTML5 Canvas. It solves ray-segment and ray-arc intersections, applies Snell's law with a Cauchy dispersion curve across seven wavelengths, and handles total internal reflection and Fresnel secondary rays. That means the angle telemetry and the dispersion spread in the spectrometer rail follow from the geometry you drag, not from a scripted effect.
 
-### Can the Optical Prism Ray Optics Lab export images for a worksheet or slide deck?
-The Optical Prism Ray Optics Lab template includes a Save PNG capture that exports the current optical bench as a crisp image plate. You can drag and rotate prisms, lenses, mirrors and beam splitters into position, then save the plate for a lab handout, lecture slide or student assignment. The exported image is a static snapshot with no live interaction.
+### Can I use the Optical Prism Ray Optics Lab for client work or teaching?
+The Optical Prism Ray Optics Lab is a Pro template, so commercial and client use is covered. Pro members see the full prompt, and the demo source code comes with Pro. Non-members can still read the brief, stack and variables on the page and run the live demos built with Gemini 4 Neon, GPT-6.3 Astra and Claude Opus 5.6 to judge the result before deciding.
 
 ### How do I build an optical prism ray optics lab website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add optical-prism-ray-optics-lab, replace [BRAND], [DEFAULT_GLASS] and [DEFAULT_PRESET] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

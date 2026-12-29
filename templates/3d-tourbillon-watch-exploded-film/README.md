@@ -50,27 +50,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A boutique watch brand launching a new caliber: set [BRAND] and [CALIBER_NAME] to your movement, then export the 18-second film for your product page.
-- A horology educator explaining the escapement: solo the tourbillon cage and escapement layers, slow to 0.25x and talk over the beat rate switching.
-- A 3D creative director pitching a luxury commercial: switch to the Platinum & Ice Sapphire finish, scrub to a hero frame and export a 2x poster.
-- An industrial design studio showing mechanism craft: rename layers in the copy to your own assembly, keep the explode slider as a client walkthrough.
+- A watch brand launching a new movement: set [BRAND] and [CALIBER_NAME], write your own [BEAT_RATE] and [JEWEL_SPEC], and export the 18-second film for a product page.
+- A horology educator explaining escapements: solo the tourbillon cage layer, slow the film to 0.1x, and switch beat rates while students watch the balance wheel oscillate.
+- An industrial designer pitching a mechanism: swap the four metallic finishes to match the client's material palette and export a 2x annotated poster for the deck.
+- A creative studio building a portfolio piece: keep the default caliber, change the brand line in the footer content, and record the full exploded disassembly as a showreel clip.
 
 ## FAQ
 
-### What can I actually change in the 3D Tourbillon Watch Exploded Film template?
-The 3D Tourbillon Watch Exploded Film template exposes four text variables: [BRAND] for the maison name, [CALIBER_NAME] for the movement title, [BEAT_RATE] for the escapement frequency badge and [JEWEL_SPEC] for the jewel and power reserve line. You also pick one of four metallic finishes and a default beat rate. Layout, procedural geometry, the 18-second film and the export tools stay as built, so changing the variables rewrites the headlines, captions and labels rather than the mechanism.
+### What does the 3D Tourbillon Watch Exploded Film template actually include?
+The 3D Tourbillon Watch Exploded Film template is a single-page Three.js macro film and exploded-assembly studio. It builds eight labeled caliber layers from procedural involute gears, Côtes de Genève bridges, flame-blued screws and ruby jewel bearings, then adds an 18-second automated film, a 0%–100% explode slider, slow-motion modes, four metallic finishes, and an escapement tick engine with selectable beat rates.
 
-### How does the 18-second exploded disassembly film work?
-The 3D Tourbillon Watch Exploded Film template runs a director timeline in four acts: a macro cage close-up, an orbiting vertical exploded disassembly from 0% to 100%, a low-angle layer inspection pass, then a silky reassembly and hero reveal. You can play, pause and scrub the transport, drag the Explode slider by hand, drop into slow motion at 0.1x or 0.25x, and switch between the director camera and manual orbit.
+### Can I export the watch film as a video or still image?
+Yes. The 3D Tourbillon Watch Exploded Film template records an 18-second 60fps WebM macro film with the synthesized escapement ticks synced to the picture, and exports a 2x high-DPI annotated horology poster as a PNG. Both exports run offline in the browser, and there is a JSON configuration export alongside them.
 
-### Can I export the tourbillon film and a poster image from the browser?
-Yes. The 3D Tourbillon Watch Exploded Film template records a real 18-second 60fps .webm macro film with the synced escapement tick audio using the browser's MediaRecorder, and exports a 2x high-DPI annotated horology poster as .png plus a JSON configuration file. Everything is generated offline in the browser, so there is no render farm or upload step, and the exports come from the same scene you are directing on screen.
+### How do I change the brand name and caliber shown in the film?
+The 3D Tourbillon Watch Exploded Film template takes four variables: [BRAND] for the horology maison name, [CALIBER_NAME] for the featured caliber, [BEAT_RATE] for the frequency badge, and [JEWEL_SPEC] for the jewel and power reserve line. Replace them with your own values, then rewrite any headline or caption that referenced the defaults so the copy matches.
 
-### What are the eight caliber layers I can inspect in the 3D model?
-The 3D Tourbillon Watch Exploded Film template stacks eight labeled mechanical layers: sapphire crystal and bezel, hands and chapter ring, upper Côtes de Genève bridges, the flying tourbillon cage and balance, escapement and gear train, mainspring barrel, mainplate and ruby bearings, and the exhibition caseback. Click or solo any layer to highlight it in 3D and read its tooth count, gear ratio, material alloy and function, which makes the piece useful for teaching as well as showing.
+### Is the 3D Tourbillon Watch Exploded Film prompt free to use for client work?
+The 3D Tourbillon Watch Exploded Film prompt is free for personal, non-commercial use under CC BY-NC 4.0, as is every DESIGN.md on VibeFather. Commercial and client use needs Pro. This is a Pro template, so the brief, stack and variables are public while the full prompt and the demo source code come with Pro membership.
 
-### How do the escapement ticks and beat rate settings sound?
-The 3D Tourbillon Watch Exploded Film template synthesizes Swiss-lever double-impulse ticks with Web Audio, shaped as filtered metallic transients for unlock, impulse and drop. You can switch between 18,000, 21,600, 28,800 and 36,000 vph, watch the acoustic pulse oscilloscope react, and mute the sound. The gear train rotations stay coupled to the selected beat rate, so the visual speed and the tick tempo move together.
+### Where does the sound of the watch ticking come from?
+The ticking in the 3D Tourbillon Watch Exploded Film template is synthesized in the browser with Web Audio rather than loaded from an audio file. It builds a double-impulse Swiss-lever escapement tick locked to the beat rate you pick, from 18,000 to 36,000 vph, and there is a mute toggle plus an acoustic pulse display.
 
 ### How do I build a 3D tourbillon watch exploded film website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add 3d-tourbillon-watch-exploded-film, replace [BRAND], [CALIBER_NAME], [BEAT_RATE] and [JEWEL_SPEC] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.

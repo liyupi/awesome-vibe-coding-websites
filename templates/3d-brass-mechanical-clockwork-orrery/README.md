@@ -50,27 +50,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A planetarium or science museum: set STUDIO_NAME to your institution, retitle the instrument as your exhibit and use the ecliptic dial to teach longitude to school groups.
-- A watchmaking or horology studio: keep the brass finishes, change ORRERY_TITLE to a model name and use the gear-train macro camera to show off your mechanism work.
-- A 3D artist or motion designer: export the OBJ orrery mesh and the 20-second WebM film as portfolio pieces, with GEAR_SPEC rewritten to describe your own build.
-- An astronomy teacher: run the true Keplerian ratios during lessons, snap the grand conjunction to demonstrate alignment, and hand students the crank scrubber to explore.
+- A planetarium or science museum: set [STUDIO_NAME] to your institution, rename the orrery title after your exhibit, and keep the Keplerian ratios for teaching orbits.
+- A watchmaker or brass instrument studio: use [ORRERY_TITLE] for a signature piece, set [GEAR_SPEC] to your movement spec, and point the poster export at your portfolio.
+- An astronomy teacher or science communicator: keep the conjunction finder and ecliptic longitude readout, and swap the exhibition cadence for a slower classroom pace.
+- A 3D artist or steampunk designer: keep the exploded gear-train slider and OBJ export, and restyle [DIAL_TAG] around your own mechanical showcase.
 
 ## FAQ
 
-### What can visitors actually do on the 3D Brass Mechanical Clockwork Orrery page?
-Visitors turn a brass hand crank, switch between true Keplerian orbital ratios and a balanced exhibition cadence, and scrub revolutions forward or backward. They can explode the gear train from 0 to 100 percent, snap a grand conjunction or an Earth-Moon syzygy, click any planet to read its gear tooth ratio and live ecliptic longitude, switch between three metal finishes and five horology cameras, and export a WebM film, an OBJ mesh or a poster PNG.
+### What can visitors actually do on the 3D Brass Mechanical Clockwork Orrery demo?
+Visitors can turn the side ivory-handled brass crank, switch between true Keplerian orbital ratios and a balanced exhibition cadence, drag the revolutions scrubber forwards or backwards, and snap a grand conjunction that lines all six planets up at 0° longitude. They can also explode the gear train from 0 to 100 percent, click any planet to read its gear tooth ratio and live ecliptic longitude, and pick one of five horology cameras.
 
-### How do I change the studio name and instrument title in this orrery template?
-The template uses four variables: STUDIO_NAME for your horology brand, ORRERY_TITLE for the inscription on the instrument, GEAR_SPEC for the gear-train badge and DIAL_TAG for the ecliptic dial badge. Replace them in the content file, then rewrite every headline, paragraph and label that mentions the defaults so the copy matches your values at the same length and tone.
+### Can I export the orrery as a video or a 3D model?
+Yes. The 3D Brass Mechanical Clockwork Orrery template includes real offline exports: a 20-second horological cinema film as a WebM, a 3D OBJ mesh of the brass orrery, and a 2x museum poster PNG. The WebM film runs a macro gear mesh, an exploded separation and a conjunction sweep with the clockwork chimes, all rendered in the browser with no server involved.
 
-### Can I use the 3D Brass Mechanical Clockwork Orrery template for a client project?
-Commercial and client work needs a Pro membership, and this is a Pro template. Pro members see the full prompt and get the source code of the demos, while the brief, stack and variables are public. The free prompts and DESIGN.md files on VibeFather are licensed for personal, non-commercial use only.
+### How do I change the studio name and orrery title on this template?
+The 3D Brass Mechanical Clockwork Orrery prompt takes four variables: [STUDIO_NAME] for the horology house, [ORRERY_TITLE] for the instrument inscription, [GEAR_SPEC] for the gear-train badge and [DIAL_TAG] for the ecliptic dial badge. The defaults read Astronoma, Grand Brass Orrery · Model VII, 24 Meshing Brass Gears · Keplerian and Ecliptic 0°–360° · Exploded Train. Rewrite the headlines and labels to match your values and keep the copy in one content file.
 
-### What sounds does the clockwork orrery make, and can I mute them?
-The page generates its audio in the browser with the Web Audio API: a soft rhythmic brass escapement tick, a bronze gear-train resonance that rises with crank speed, and high-register music-box chimes when planets cross conjunction lines. A mute toggle turns the clockwork and celestial sound off, and the audio also feeds the exported cinema film.
+### Does the orrery make sound, and can I mute it?
+The 3D Brass Mechanical Clockwork Orrery template plays procedural clockwork audio through the browser: a soft escapement tick, a bronze gear-train resonance that rises with crank speed, and high-register music-box chimes whenever planets cross conjunction lines. A mute toggle silences everything, and the audio is generated in code rather than loaded from sound files, so there is nothing extra to host.
 
-### How do I add the orrery to my own project after downloading it?
-Run the add command to pull the template into your project, then install dependencies and build with the Vite setup it ships with. The build produces static files in the dist folder with no backend, server code or external APIs, so you can host the output anywhere that serves static files and point your own domain at it.
+### Can I use the 3D Brass Mechanical Clockwork Orrery for a client project?
+Commercial and client use of the 3D Brass Mechanical Clockwork Orrery requires VibeFather Pro. The template is a Pro template, so the brief, stack and variables are public while the full prompt and the demo source code come with Pro membership. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0.
 
 ### How do I build a 3D brass mechanical clockwork orrery website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add 3d-brass-mechanical-clockwork-orrery, replace [STUDIO_NAME], [ORRERY_TITLE], [GEAR_SPEC] and [DIAL_TAG] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.

@@ -56,27 +56,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- For an audio startup raising a seed round: set BRAND and MODEL_NAME, then replace the margin calculator defaults with your own retail price and cost per unit.
-- For a hardware design studio briefing retail buyers: keep the exploded driver inspector and rewrite each of the five layer labels for the parts you actually machined.
-- For a press launch in a new city: set HQ_CITY and TAGLINE on the cover and closing slides, then adjust the speaker notes to your briefing script.
-- For a product designer presenting an ANC study: relabel the ANC mode profiles and frequency curves to match your measured lab results.
+- A studio launching a wireless speaker: set BRAND and MODEL_NAME, swap the driver cutaway layers for your cabinet and tweeter stack, and update PRICE_USD on the finale slide.
+- A hardware founder raising a seed round: keep the margin calculator, change HQ_CITY to your engineering base, and rewrite the ANC lab slide as your cost and unit-volume model.
+- A retail buyer briefing: keep the exploded inspector and frequency-response lab, replace the tagline with your distribution pitch, and print the deck as a landscape PDF leave-behind.
+- A design team presenting a prototype: set MODEL_NAME to the working title, use the speaker notes and timer for a rehearsal run, and swap the pricing slide for your production timeline.
 
 ## FAQ
 
-### What slides and interactive sections are included in the Wireless Headphones Launch Keynote template?
-The Wireless Headphones Launch Keynote template is a 12-slide 16:9 deck. It opens with a live Three.js procedural studio headphone and soundwave hero, then moves through an interactive 0-100% exploded five-layer driver inspector, a real-time ANC and frequency-response curve lab with ambient noise control, and a retail and margin unit-economics calculator. Speaker notes, a thumbnail grid, fullscreen and a printable landscape PDF are built in.
+### What slides and interactive sections does the Wireless Headphones Launch Keynote template include?
+The Wireless Headphones Launch Keynote template is a 12-slide 16:9 deck that opens with a live Three.js studio headphone and soundwave hero, then moves through an exploded 5-layer driver inspector you can scrub from 0 to 100%, an ANC and frequency-response curve lab with ambient noise control, and a unit-economics calculator for retail price and margin. Speaker notes, a thumbnail grid, fullscreen and a landscape PDF print view are built in.
 
-### How do I turn this keynote into a launch deck for my own audio brand?
-Set BRAND, MODEL_NAME, TAGLINE, PRICE_USD and HQ_CITY in the content file, then rewrite every headline, label and paragraph for your product, keeping the same length and tone. The exploded driver layers, ANC mode profiles, frequency curves, unit-economics defaults and speaker notes are all stored in that one content module, so you can swap them without touching the layout or motion.
+### How do I change the brand name, model, price and city in the keynote?
+Set BRAND, MODEL_NAME, TAGLINE, PRICE_USD and HQ_CITY in the content file before you build. The Wireless Headphones Launch Keynote template ships with Solis Audio, Reference One, "Silence, machined to the micron.", $549 and Copenhagen as defaults, and those values appear on the cover, pricing and closing slides. If your values differ, rewrite the matching headlines and labels to the same length and tone.
 
-### Can I use the Wireless Headphones Launch Keynote for a client pitch or investor presentation?
-Commercial and client use of the Wireless Headphones Launch Keynote needs Pro. Pro templates show the brief, stack and variables publicly and give Pro members the full prompt plus the source code of the demos. Free template prompts and every DESIGN.md are licensed for personal, non-commercial use only.
+### Can I print the keynote or export it as a PDF for a press briefing?
+The Wireless Headphones Launch Keynote template includes a print stylesheet that renders each of the 12 slides as exactly one 16:9 landscape page, with interactive controls and speaker notes hidden and colors kept exact. Use your browser's print or save-as-PDF option to produce a leave-behind for press, retail buyers or investors from the same deck you present on screen.
 
-### How do the keyboard, thumbnail and speaker-note controls work during a live keynote?
-The Wireless Headphones Launch Keynote template advances slides with the keyboard or a swipe, and G opens a thumbnail grid for jumping between slides. N shows speaker notes with a live timer, F goes fullscreen, and a top-right toggle turns the optional Web Audio slide ticks on or off. Printing outputs one 16:9 landscape page per slide.
+### How do I present the deck with keyboard shortcuts, speaker notes and a timer?
+The Wireless Headphones Launch Keynote template runs on keyboard and touch navigation: arrow keys or swipes move between slides, G opens the thumbnail grid, N shows speaker notes with a live timer, and F toggles fullscreen. Optional Web Audio slide ticks stay muted until you press the sound toggle in the top right, after the first user gesture, so the room hears nothing until you want it.
 
-### Which parts of the keynote should I change first for a new headphone model?
-Start with the cover and finale, since BRAND, MODEL_NAME, TAGLINE, PRICE_USD and HQ_CITY appear there. Then update the five driver layers in the exploded inspector and the ANC mode profiles in the curve lab so the measurements match your hardware, and finish with the unit-economics defaults so the margin slide reflects your retail price and costs.
+### Can I use the Wireless Headphones Launch Keynote template for a client pitch or a paid launch event?
+Commercial and client use of the Wireless Headphones Launch Keynote template needs Pro. Pro templates show the brief, stack and variables publicly and the full prompt to Pro members, and the demo source code comes with Pro. The DESIGN.md and free templates' prompts are free for personal, non-commercial use under CC BY-NC 4.0, which covers trying the deck out but not client work.
 
 ### How do I build a wireless headphones launch keynote website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add wireless-headphones-launch-keynote, replace [BRAND], [MODEL_NAME], [TAGLINE] and [PRICE_USD] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

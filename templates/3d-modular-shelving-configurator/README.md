@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A custom cabinetry workshop: set [BRAND] and [SYSTEM_NAME] to your joinery line, keep the millimeter spec sheet export and replace the finishes with your own veneer and paint names.
-- An interior design studio: use the Low Credenza rhythm preset as the default layout and add your studio city to [CITY] so quotes and spec sheets carry your atelier credit.
-- A vinyl and record furniture maker: lead with the Vinyl Archive rhythm preset, set [LEAD_TIME] to your build queue, and keep the load rating visible for buyers storing heavy records.
-- A DTC furniture brand selling online: set [BRAND] and [SYSTEM_NAME] for your collection, tune the itemized pricing formula to your unit costs, and use the PNG snapshot in product pages.
+- A custom cabinetry maker: set BRAND and SYSTEM_NAME to your joinery line, then rewrite the rhythm presets to match the bay layouts you actually build.
+- An interior design studio: keep the millimeter dimension overlays and spec sheet export, and change CITY and LEAD_TIME to your studio and delivery terms.
+- A vinyl record shop: start from the Vinyl Archive rhythm preset, swap the decor props for your own record storage and set the finishes to your shelf materials.
+- A direct-to-consumer furniture brand: replace the itemized pricing formula with your real material and hardware costs, then link the quote to your order form.
 
 ## FAQ
 
-### How do the width, height and depth sliders change the shelving in real time?
-The 3D Modular Shelving Configurator template rebuilds the shelving in Three.js as you drag each slider: width runs from 120 to 360 cm, height from 90 to 240 cm, depth from 30 to 48 cm, with a column count from 3 to 6. Shelf rhythm presets such as Architectural Grid, Vinyl Archive, Asymmetric Gallery and Low Credenza reset the bay layout, and every change updates the live quote and load rating.
+### Can I use the 3D Modular Shelving Configurator template for a client's furniture brand?
+Client work needs VibeFather Pro. The 3D Modular Shelving Configurator is a Pro template: its brief, stack and variables are public, and Pro members get the full prompt and the demo source code. The published prompt and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0, so you can study the approach first and license it when a paying client is involved.
 
-### Can buyers click individual shelves to switch between open bays, cabinet doors and drawers?
-Yes. In the 3D Modular Shelving Configurator template, clicking any shelf bay in the 3D scene cycles it from open bay to cabinet door to twin drawers, and an Animate Doors/Drawers toggle plays the opening motion. Each bay is configured separately, so a single wall can mix open shelving, sliding doors and drawer stacks, which is what custom cabinetry buyers usually want to specify.
+### What can shoppers actually configure in the 3D shelving configurator?
+Shoppers drag sliders for width from 120 to 360 cm, height from 90 to 240 cm, depth from 30 to 48 cm, and column count from 3 to 6, then pick a shelf rhythm preset such as Architectural Grid, Vinyl Archive, Asymmetric Gallery or Low Credenza. Clicking any bay in 3D cycles it between open shelving, a cabinet door and twin drawers, with an animate toggle for a preview.
 
-### What do the PNG snapshot and the printable fabrication spec sheet include?
-The 3D Modular Shelving Configurator template exports a high-DPI 3D PNG snapshot of the current configuration and a printable 2D millimeter fabrication spec sheet, both generated offline in the browser. The spec sheet carries the millimeter dimensions, your [BRAND], [SYSTEM_NAME], [CITY] and [LEAD_TIME], so a workshop can read it without the configurator open. The PNG suits quotes and social posts.
+### How do the finishes and live pricing work in the shelving template?
+The 3D Modular Shelving Configurator ships with five procedural finishes: Nordic Birch Plywood with visible ply-edge laminations, Smoked Walnut, Matte Terracotta Clay, Forest Sage Powder-Coat and Brushed Warm Aluminum. Each choice rebuilds the 3D model and updates the itemized quote and structural load rating instantly, so the buyer sees the price change as they configure rather than after a request.
 
-### How do I adapt the shelving configurator for my own furniture brand or joinery studio?
-Set [BRAND], [SYSTEM_NAME], [CITY] and [LEAD_TIME] in the content file, then rewrite the headlines and labels to match. The 3D Modular Shelving Configurator template keeps finishes, rhythm presets, unit pricing and load rules in the same content file, so you can replace the five procedural PBR wood and powder-coat finishes with your own material names, and adjust the pricing formula to your rates.
+### Can the configurator export a spec sheet or snapshot for a customer?
+Yes. The 3D Modular Shelving Configurator exports a high-DPI PNG snapshot of the configured piece and a printable 2D millimeter fabrication spec sheet, both generated offline in the browser with no backend. The spec sheet carries the studio city, the system name and the lead-time note, which makes it useful for interior studios sending a quote to a client or a joiner.
 
-### Can I use the 3D Modular Shelving Configurator template for a client project?
-The 3D Modular Shelving Configurator template is a Pro template: its brief, stack and variables are public, the full prompt and the demo source code come with Pro membership, and Pro covers commercial and client work. Free template prompts and every DESIGN.md are licensed for personal, non-commercial use only. Check the licensing page before you ship a configurator for a paying furniture client.
+### What should I change first to make the shelving configurator my own?
+Start with the four variables: set BRAND to your furniture studio, SYSTEM_NAME to your collection title, CITY to your atelier location and LEAD_TIME to your production note. Those values appear in the top bar, the quote area and the fabrication spec sheet. Then adjust the finish definitions and unit pricing so the itemized quote matches your real materials and margins.
 
 ### How do I build a 3D modular shelving configurator website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add 3d-modular-shelving-configurator, replace [BRAND], [SYSTEM_NAME], [LEAD_TIME] and [CITY] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

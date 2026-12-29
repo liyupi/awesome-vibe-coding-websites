@@ -56,27 +56,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A platform team at a payments company: set DB_TARGET to your ledger primary and GUARD_POLICY to your lock_timeout rule, then preload the migration that once caused an incident.
-- A database consultancy: set BRAND to your practice name and BRAND_SLUG for exported files, and use the saved audit history to walk clients through each risky statement.
-- An internal DBA guild: set DEFAULT_MIGRATION to your team's standard FK-and-index template so every engineer starts from a known example.
-- A SaaS startup without a DBA: keep the safe expand-and-contract plan output and set GUARD_POLICY to a strict zero-downtime rule your founders can quote in review.
+- A platform team's internal DBA tool: set BRAND to your team name and DB_TARGET to your busiest cluster, then set DEFAULT_MIGRATION to a migration your engineers run often.
+- A migration review service for SaaS clients: rename BRAND to your consultancy, set GUARD_POLICY to your own lock_timeout rule, and export safe SQL plans under your BRAND_SLUG.
+- A database course exercise: set DB_TARGET to a teaching cluster and DEFAULT_MIGRATION to a deliberately unsafe migration so students compare the flagged hazards with the safe rewrite.
+- A developer-tools marketing page: point BRAND at your product, set DB_TARGET to a demo cluster profile, and use the contention timeline as a live calculator visitors can try.
 
 ## FAQ
 
-### What kinds of Postgres DDL hazards does the Postgres Migration Lock Analyzer detect?
-The Postgres Migration Lock Analyzer parses pasted or preset SQL statement by statement and flags at least eight real hazards: CREATE INDEX without CONCURRENTLY, ALTER COLUMN TYPE that rewrites the table, ADD COLUMN NOT NULL with a volatile or missing default, ADD FOREIGN KEY and ADD CHECK missing NOT VALID, SET NOT NULL without a prior check constraint, a missing SET lock_timeout, and multi-DDL inside an explicit BEGIN/COMMIT that holds locks across statements. Each statement gets its exact lock mode.
+### What Postgres DDL lock hazards does the Postgres Migration Lock Analyzer detect?
+The Postgres Migration Lock Analyzer parses a pasted or preset SQL migration statement by statement and flags at least eight real hazards: CREATE INDEX without CONCURRENTLY, ALTER COLUMN TYPE full table rewrites, ADD COLUMN NOT NULL with a volatile or missing default, ADD FOREIGN KEY and ADD CHECK without NOT VALID, SET NOT NULL without a prior check constraint, a missing SET lock_timeout, and multiple DDL statements inside one explicit BEGIN/COMMIT transaction. Each statement is classified with its exact lock mode, including ACCESS EXCLUSIVE, SHARE and SHARE UPDATE EXCLUSIVE.
 
-### How does the lock-queue contention timeline work in the Postgres Migration Lock Analyzer?
-The Postgres Migration Lock Analyzer renders an interactive SVG timeline driven by three inputs: Table Rows (1M to 250M), Production QPS, and Longest Active Analytical Query in seconds. It shows how an ACCESS EXCLUSIVE lock waits behind running queries and how every later request queues behind that wait, so you can see the pileup before it reaches production. Change the inputs and the timeline redraws.
+### How does the lock-queue contention timeline work?
+The Lock-Queue Contention Timeline is an interactive SVG chart driven by three inputs you set: Table Rows (from 1M to 250M), Production QPS, and Longest Active Analytical Query in seconds. It shows how a blocking ACCESS EXCLUSIVE lock piles up waiting queries behind it, so you can see the queue forming before you run the migration. Change any input and the timeline redraws immediately, which makes it easy to compare a risky migration against a concurrent rewrite.
 
-### Does the Postgres Migration Lock Analyzer write safe zero-downtime SQL for me?
-Yes. The Postgres Migration Lock Analyzer synthesizes a multi-step expand-and-contract SQL plan for each risky statement, with SET lock_timeout and SET statement_timeout guards in place. You get one-click copy of the safe SQL and a download of a .sql migration file named from your BRAND_SLUG, so the rewrite can go straight into your migration folder after review.
+### Can it rewrite a risky migration into a zero-downtime SQL plan I can copy?
+Yes. After analysis, the Postgres Migration Lock Analyzer synthesizes a multi-step expand-and-contract SQL plan that splits the risky statement into safe phases, adds SET lock_timeout and SET statement_timeout guards, and lets you copy the result in one click or download it as a .sql file named from your BRAND_SLUG. Saved audit runs are kept in localStorage so you can return to a previous migration and compare plans.
 
-### Can I use the Postgres Migration Lock Analyzer for client work or inside my company?
-The Postgres Migration Lock Analyzer is a Pro template. Pro unlocks the full prompt and the source code of the demos for commercial and client use, while free prompts and every DESIGN.md stay under CC BY-NC 4.0 for personal, non-commercial use. The brief, stack and variables are public on the page, so you can check the fit before upgrading.
+### Which variables do I change to brand the analyzer for my own team or product?
+Five variables cover the branding: BRAND sets the app name, BRAND_SLUG sets the lowercase handle used in exported SQL filenames, DB_TARGET is the cluster profile label in the header (by default a PostgreSQL 16 orders primary with 64M rows), DEFAULT_MIGRATION is the preloaded migration filename in the SQL editor tab, and GUARD_POLICY is the safety policy badge in the top bar. Rewrite the headlines and labels to match your values.
 
-### How do I rebrand the Postgres Migration Lock Analyzer for my own database team?
-Set BRAND and BRAND_SLUG to your tool name and domain handle, DB_TARGET to your cluster profile such as your primary and row count, GUARD_POLICY to your lock_timeout rule, and DEFAULT_MIGRATION to the migration file you want preloaded in the editor. Then rewrite the headlines and labels in the content file to match, keeping the layout and Swiss styling as described.
+### Does the analyzer send my SQL migrations to a server?
+No. The Postgres Migration Lock Analyzer runs entirely client-side: the DDL analysis, the lock-mode classification, the contention timeline and the safe SQL rewrite all happen in the browser, with no backend, no server code and no external APIs. Audit history is stored in localStorage on your own machine. That makes it usable for internal schema work, though you should still treat saved history as local to that browser profile.
 
 ### How do I build a postgres migration lock analyzer website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add postgres-migration-lock-analyzer, replace [BRAND], [BRAND_SLUG], [DB_TARGET] and [DEFAULT_MIGRATION] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
