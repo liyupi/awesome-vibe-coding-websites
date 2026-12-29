@@ -10,7 +10,7 @@ A single-page waitlist for a product about to launch: an oversized headline over
 
 | | |
 |---|---|
-| Category | [Landing Pages & Product Launches](../../README.md#landing-pages--product-launches) |
+| Category | [Landing Pages & Product Launches](../../categories/launch.md) |
 | Site type | [Landing Page](../../types/landing-page.md) |
 | Style | [Dark](../../styles/dark.md), [Brutalist](../../styles/brutalist.md), [Minimal](../../styles/minimal.md) |
 | Effects | Generative / Canvas, Micro-interactions |
@@ -94,4 +94,4 @@ Yes. Every Startup Waitlist Landing Page build was tested on a phone-sized scree
 
 ---
 
-[← All templates](../../README.md) · [More Landing Pages & Product Launches](../../README.md#landing-pages--product-launches) · [Startup Waitlist Landing Page on VibeFather](https://vibefather.ai/templates/startup-waitlist-landing-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More Landing Pages & Product Launches](../../categories/launch.md) · [Startup Waitlist Landing Page on VibeFather](https://vibefather.ai/templates/startup-waitlist-landing-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

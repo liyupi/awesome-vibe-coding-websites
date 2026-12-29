@@ -10,7 +10,7 @@ An executive 11-slide 16:9 brand growth & omnichannel strategy deck for a fictio
 
 | | |
 |---|---|
-| Category | [Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) |
+| Category | [Interactive Explainers & Slides](../../categories/explainers-slides.md) |
 | Site type | [Slide Deck](../../types/slides.md), [Presentation](../../types/presentation.md), [E-commerce](../../types/ecommerce.md) |
 | Style | [Editorial](../../styles/editorial.md), [Luxury](../../styles/luxury.md), [Minimal](../../styles/minimal.md) |
 | Effects | Micro-interactions, Custom SVG, Print PDF |
@@ -94,4 +94,4 @@ Yes. Every Ecommerce Brand Strategy Deck build was tested on a phone-sized scree
 
 ---
 
-[← All templates](../../README.md) · [More Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) · [Ecommerce Brand Strategy Deck on VibeFather](https://vibefather.ai/templates/ecommerce-brand-strategy-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More Interactive Explainers & Slides](../../categories/explainers-slides.md) · [Ecommerce Brand Strategy Deck on VibeFather](https://vibefather.ai/templates/ecommerce-brand-strategy-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

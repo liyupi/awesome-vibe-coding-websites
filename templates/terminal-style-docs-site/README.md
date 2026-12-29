@@ -14,7 +14,7 @@ To adapt it, change five values: the tool's name, its binary, a one-line purpose
 
 | | |
 |---|---|
-| Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
+| Category | [SaaS, AI & App Sites](../../categories/saas-ai-apps.md) |
 | Site type | [Docs](../../types/docs.md) |
 | Style | [Terminal](../../styles/terminal.md), [Dark](../../styles/dark.md), [Minimal](../../styles/minimal.md) |
 | Effects | Text Animation, Micro-interactions |
@@ -99,4 +99,4 @@ Yes. Every Terminal-Style Docs Site build was tested on a phone-sized screen as 
 
 ---
 
-[← All templates](../../README.md) · [More SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) · [Terminal-Style Docs Site on VibeFather](https://vibefather.ai/templates/terminal-style-docs-site?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More SaaS, AI & App Sites](../../categories/saas-ai-apps.md) · [Terminal-Style Docs Site on VibeFather](https://vibefather.ai/templates/terminal-style-docs-site?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

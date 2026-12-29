@@ -10,14 +10,14 @@ A mobile-first indoor electric go-kart track heat booking and live telemetry lap
 
 | | |
 |---|---|
-| Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
+| Category | [SaaS, AI & App Sites](../../categories/saas-ai-apps.md) |
 | Site type | [Mobile App](../../types/mobile-app.md), [Dashboard](../../types/dashboard.md) |
 | Style | [Tactical Esports & Gaming](../../styles/tactical-esports.md), [Electric Volt Dark Fintech](../../styles/volt-fintech.md), [Dark](../../styles/dark.md) |
 | Effects | Micro-interactions, Page Transitions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
 | Built with | <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Opus 5.6](../../models/claude-opus-5-6.md) in Claude Code |
-| Access | Pro — brief, stack and variables are public; [full prompt with VibeFather Pro](https://vibefather.ai/templates/go-kart-racing-track-pass-mini-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
+| Access | Pro — brief, stack and variables are public; [full prompt & source with VibeFather Pro](https://vibefather.ai/templates/go-kart-racing-track-pass-mini-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
 
 ## Live demos
 
@@ -90,4 +90,4 @@ Yes. Every Go-Kart Racing Track Pass Mini-App build was tested on a phone-sized 
 
 ---
 
-[← All templates](../../README.md) · [More SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) · [Go-Kart Racing Track Pass Mini-App on VibeFather](https://vibefather.ai/templates/go-kart-racing-track-pass-mini-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More SaaS, AI & App Sites](../../categories/saas-ai-apps.md) · [Go-Kart Racing Track Pass Mini-App on VibeFather](https://vibefather.ai/templates/go-kart-racing-track-pass-mini-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

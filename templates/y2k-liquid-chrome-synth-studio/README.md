@@ -10,7 +10,7 @@ Y2K Liquid Chrome Synth Studio is a high-gloss turn-of-the-millennium design spe
 
 | | |
 |---|---|
-| Category | [Games, 3D & Interactive Toys](../../README.md#games-3d--interactive-toys) |
+| Category | [Games, 3D & Interactive Toys](../../categories/games-3d-toys.md) |
 | Site type | [Interactive Toy](../../types/toy.md), [Landing Page](../../types/landing-page.md) |
 | Style | [Y2k](../../styles/y2k.md), [Futuristic](../../styles/futuristic.md), [Playful](../../styles/playful.md) |
 | Effects | Generative / Canvas, Tactile Sound, Micro-interactions |
@@ -90,4 +90,4 @@ Yes. Every Y2K Liquid Chrome Synth Studio build was tested on a phone-sized scre
 
 ---
 
-[← All templates](../../README.md) · [More Games, 3D & Interactive Toys](../../README.md#games-3d--interactive-toys) · [Y2K Liquid Chrome Synth Studio on VibeFather](https://vibefather.ai/templates/y2k-liquid-chrome-synth-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More Games, 3D & Interactive Toys](../../categories/games-3d-toys.md) · [Y2K Liquid Chrome Synth Studio on VibeFather](https://vibefather.ai/templates/y2k-liquid-chrome-synth-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

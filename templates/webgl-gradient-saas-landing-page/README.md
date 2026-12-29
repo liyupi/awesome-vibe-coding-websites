@@ -16,7 +16,7 @@ To adapt it, change the brand, slug, product and audience. The builder rewrites 
 
 | | |
 |---|---|
-| Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
+| Category | [SaaS, AI & App Sites](../../categories/saas-ai-apps.md) |
 | Site type | [Landing Page](../../types/landing-page.md), [SaaS](../../types/saas.md) |
 | Style | [Aurora](../../styles/aurora.md), [Glass](../../styles/glass.md), [Minimal](../../styles/minimal.md) |
 | Effects | Generative / Canvas, Cursor Effects, Scroll Animation |
@@ -107,4 +107,4 @@ Yes. Every WebGL Gradient SaaS Landing Page build was tested on a phone-sized sc
 
 ---
 
-[← All templates](../../README.md) · [More SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) · [WebGL Gradient SaaS Landing Page on VibeFather](https://vibefather.ai/templates/webgl-gradient-saas-landing-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More SaaS, AI & App Sites](../../categories/saas-ai-apps.md) · [WebGL Gradient SaaS Landing Page on VibeFather](https://vibefather.ai/templates/webgl-gradient-saas-landing-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

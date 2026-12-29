@@ -16,7 +16,7 @@ Swap the chef, city, cuisine, and promise to tune the voice; menus, tiers, steps
 
 | | |
 |---|---|
-| Category | [Restaurants, Hotels & Travel](../../README.md#restaurants-hotels--travel) |
+| Category | [Restaurants, Hotels & Travel](../../categories/food-travel.md) |
 | Site type | [Restaurant](../../types/restaurant.md), [Landing Page](../../types/landing-page.md) |
 | Style | [Luxury](../../styles/luxury.md), [Dark](../../styles/dark.md), [Editorial](../../styles/editorial.md) |
 | Effects | Micro-interactions, Scroll Animation |
@@ -100,4 +100,4 @@ Yes. Every Personal Chef Service Website build was tested on a phone-sized scree
 
 ---
 
-[← All templates](../../README.md) · [More Restaurants, Hotels & Travel](../../README.md#restaurants-hotels--travel) · [Personal Chef Service Website on VibeFather](https://vibefather.ai/templates/personal-chef-service-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More Restaurants, Hotels & Travel](../../categories/food-travel.md) · [Personal Chef Service Website on VibeFather](https://vibefather.ai/templates/personal-chef-service-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

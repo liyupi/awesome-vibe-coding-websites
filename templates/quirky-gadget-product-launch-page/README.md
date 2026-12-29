@@ -14,14 +14,14 @@ Change the maker name, product name, headline, audience, ritual, and concept pri
 
 | | |
 |---|---|
-| Category | [Landing Pages & Product Launches](../../README.md#landing-pages--product-launches) |
+| Category | [Landing Pages & Product Launches](../../categories/launch.md) |
 | Site type | [Landing Page](../../types/landing-page.md) |
 | Style | [Playful](../../styles/playful.md), Memphis |
 | Effects | 3D / WebGL, Drag & Physics, Scroll Animation |
 | Stack | Vite 6 + React 19 + TypeScript 5 + Vanilla CSS + three@0.170.0 |
 | Pages | 1 |
 | Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="13" height="13" alt=""></picture> [Kimi K3.1 Pro](../../models/kimi-k3-1-pro.md) in Kimi Code, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.1 Sol](../../models/gpt-6-1-sol.md) in Codex, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="13" height="13" alt=""></picture> [GLM-5.3](../../models/glm-5-3.md) in ZCode |
-| Access | Pro — brief, stack and variables are public; [full prompt with VibeFather Pro](https://vibefather.ai/templates/quirky-gadget-product-launch-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
+| Access | Pro — brief, stack and variables are public; [full prompt & source with VibeFather Pro](https://vibefather.ai/templates/quirky-gadget-product-launch-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
 
 ## Live demos
 
@@ -112,4 +112,4 @@ Yes. Every Quirky Gadget Product Launch Page build was tested on a phone-sized s
 
 ---
 
-[← All templates](../../README.md) · [More Landing Pages & Product Launches](../../README.md#landing-pages--product-launches) · [Quirky Gadget Product Launch Page on VibeFather](https://vibefather.ai/templates/quirky-gadget-product-launch-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More Landing Pages & Product Launches](../../categories/launch.md) · [Quirky Gadget Product Launch Page on VibeFather](https://vibefather.ai/templates/quirky-gadget-product-launch-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

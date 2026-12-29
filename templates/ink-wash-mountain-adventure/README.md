@@ -16,14 +16,14 @@ This template suits indie hackers, developers, and designers who need an adaptab
 
 | | |
 |---|---|
-| Category | [Games, 3D & Interactive Toys](../../README.md#games-3d--interactive-toys) |
+| Category | [Games, 3D & Interactive Toys](../../categories/games-3d-toys.md) |
 | Site type | [Browser Game](../../types/game.md) |
 | Style | [Hand-drawn](../../styles/hand-drawn.md), [Dark](../../styles/dark.md), [Minimal](../../styles/minimal.md) |
 | Effects | 3D / WebGL, Micro-interactions, Generative / Canvas |
 | Stack | Vite 6 + TypeScript 5 + Vanilla CSS + three + lucide |
 | Pages | 1 |
 | Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="13" height="13" alt=""></picture> [Kimi K3.1 Pro](../../models/kimi-k3-1-pro.md) in Kimi Code, <img src="https://vibefather.ai/icons/tools/deepseek.svg" width="13" height="13" alt=""> [DeepSeek V4.1 Flash](../../models/deepseek-v4-1-flash.md) in DeepSeek Harness |
-| Access | Pro — brief, stack and variables are public; [full prompt with VibeFather Pro](https://vibefather.ai/templates/ink-wash-mountain-adventure?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
+| Access | Pro — brief, stack and variables are public; [full prompt & source with VibeFather Pro](https://vibefather.ai/templates/ink-wash-mountain-adventure?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
 
 ## Live demos
 
@@ -106,4 +106,4 @@ Yes. Every Ink Wash Mountain Adventure build was tested on a phone-sized screen 
 
 ---
 
-[← All templates](../../README.md) · [More Games, 3D & Interactive Toys](../../README.md#games-3d--interactive-toys) · [Ink Wash Mountain Adventure on VibeFather](https://vibefather.ai/templates/ink-wash-mountain-adventure?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More Games, 3D & Interactive Toys](../../categories/games-3d-toys.md) · [Ink Wash Mountain Adventure on VibeFather](https://vibefather.ai/templates/ink-wash-mountain-adventure?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

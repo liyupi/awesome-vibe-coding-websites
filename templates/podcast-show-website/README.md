@@ -16,7 +16,7 @@ It suits independent hosts, interview shows, educational podcasts, and small med
 
 | | |
 |---|---|
-| Category | [Portfolios, Studios & Blogs](../../README.md#portfolios-studios--blogs) |
+| Category | [Portfolios, Studios & Blogs](../../categories/portfolios-blogs.md) |
 | Site type | [Blog](../../types/blog.md) |
 | Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md) |
 | Effects | Micro-interactions, Scroll Animation |
@@ -101,4 +101,4 @@ Yes. Every Podcast Show Website build was tested on a phone-sized screen as well
 
 ---
 
-[← All templates](../../README.md) · [More Portfolios, Studios & Blogs](../../README.md#portfolios-studios--blogs) · [Podcast Show Website on VibeFather](https://vibefather.ai/templates/podcast-show-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More Portfolios, Studios & Blogs](../../categories/portfolios-blogs.md) · [Podcast Show Website on VibeFather](https://vibefather.ai/templates/podcast-show-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

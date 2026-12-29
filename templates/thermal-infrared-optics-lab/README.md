@@ -10,14 +10,14 @@ Thermal Infrared Optics Lab is a flagship scientific thermography design style s
 
 | | |
 |---|---|
-| Category | [Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) |
+| Category | [Interactive Explainers & Slides](../../categories/explainers-slides.md) |
 | Site type | [Landing Page](../../types/landing-page.md), [Interactive Explainer](../../types/explainer.md) |
 | Style | Thermal, [Dark](../../styles/dark.md), [Futuristic](../../styles/futuristic.md) |
 | Effects | Generative / Canvas, Cursor Effects, Tactile Sound |
 | Stack | Vite 6 + React 19 + TypeScript + Tailwind CSS v4 + @tailwindcss/vite + lucide-react |
 | Pages | 1 |
 | Built with | <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Opus 5.6](../../models/claude-opus-5-6.md) in Claude Code |
-| Access | Pro — brief, stack and variables are public; [full prompt with VibeFather Pro](https://vibefather.ai/templates/thermal-infrared-optics-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
+| Access | Pro — brief, stack and variables are public; [full prompt & source with VibeFather Pro](https://vibefather.ai/templates/thermal-infrared-optics-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
 
 ## Live demos
 
@@ -90,4 +90,4 @@ Yes. Every Thermal Infrared Optics Lab build was tested on a phone-sized screen 
 
 ---
 
-[← All templates](../../README.md) · [More Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) · [Thermal Infrared Optics Lab on VibeFather](https://vibefather.ai/templates/thermal-infrared-optics-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More Interactive Explainers & Slides](../../categories/explainers-slides.md) · [Thermal Infrared Optics Lab on VibeFather](https://vibefather.ai/templates/thermal-infrared-optics-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

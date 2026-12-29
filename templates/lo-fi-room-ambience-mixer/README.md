@@ -16,7 +16,7 @@ Change the brand, room name, setting, invitation line, or default focus length i
 
 | | |
 |---|---|
-| Category | [Games, 3D & Interactive Toys](../../README.md#games-3d--interactive-toys) |
+| Category | [Games, 3D & Interactive Toys](../../categories/games-3d-toys.md) |
 | Site type | [Interactive Toy](../../types/toy.md) |
 | Style | [Hand-drawn](../../styles/hand-drawn.md), [Retro](../../styles/retro.md), [Playful](../../styles/playful.md) |
 | Effects | Micro-interactions |
@@ -101,4 +101,4 @@ Yes. Every Lo-fi Room Ambience Mixer build was tested on a phone-sized screen as
 
 ---
 
-[← All templates](../../README.md) · [More Games, 3D & Interactive Toys](../../README.md#games-3d--interactive-toys) · [Lo-fi Room Ambience Mixer on VibeFather](https://vibefather.ai/templates/lo-fi-room-ambience-mixer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More Games, 3D & Interactive Toys](../../categories/games-3d-toys.md) · [Lo-fi Room Ambience Mixer on VibeFather](https://vibefather.ai/templates/lo-fi-room-ambience-mixer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

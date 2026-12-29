@@ -10,14 +10,14 @@ A tactile, game-dev-grade browser pixel art and sprite animation studio crafted 
 
 | | |
 |---|---|
-| Category | [Games, 3D & Interactive Toys](../../README.md#games-3d--interactive-toys) |
+| Category | [Games, 3D & Interactive Toys](../../categories/games-3d-toys.md) |
 | Site type | [Visual Generator](../../types/visual-asset.md), [Browser Game](../../types/game.md) |
 | Style | [Pixel Art](../../styles/pixel.md), [Dark](../../styles/dark.md), [Retro](../../styles/retro.md) |
 | Effects | Generative / Canvas, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
 | Built with | <img src="https://vibefather.ai/icons/tools/minimax.svg" width="13" height="13" alt=""> [MiniMax M4](../../models/minimax-m4.md) in MiniMax Code |
-| Access | Pro — brief, stack and variables are public; [full prompt with VibeFather Pro](https://vibefather.ai/templates/pixel-art-sprite-animation-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
+| Access | Pro — brief, stack and variables are public; [full prompt & source with VibeFather Pro](https://vibefather.ai/templates/pixel-art-sprite-animation-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
 
 ## Live demos
 
@@ -89,4 +89,4 @@ Yes. Every Pixel Art Sprite Animation Studio build was tested on a phone-sized s
 
 ---
 
-[← All templates](../../README.md) · [More Games, 3D & Interactive Toys](../../README.md#games-3d--interactive-toys) · [Pixel Art Sprite Animation Studio on VibeFather](https://vibefather.ai/templates/pixel-art-sprite-animation-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More Games, 3D & Interactive Toys](../../categories/games-3d-toys.md) · [Pixel Art Sprite Animation Studio on VibeFather](https://vibefather.ai/templates/pixel-art-sprite-animation-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

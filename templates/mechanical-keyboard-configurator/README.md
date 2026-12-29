@@ -14,14 +14,14 @@ A build can be saved on the device or shared in a link that reconstructs the sam
 
 | | |
 |---|---|
-| Category | [E-commerce & Product Pages](../../README.md#e-commerce--product-pages) |
+| Category | [E-commerce & Product Pages](../../categories/ecommerce.md) |
 | Site type | [E-commerce](../../types/ecommerce.md) |
 | Style | [Dark](../../styles/dark.md), [Minimal](../../styles/minimal.md) |
 | Effects | 3D / WebGL, Micro-interactions, Drag & Physics |
 | Stack | React 19 + Vite + Vanilla CSS + Three.js |
 | Pages | 1 |
 | Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.2 Astra](../../models/gpt-6-2-astra.md) in Codex, <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity |
-| Access | Pro — brief, stack and variables are public; [full prompt with VibeFather Pro](https://vibefather.ai/templates/mechanical-keyboard-configurator?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
+| Access | Pro — brief, stack and variables are public; [full prompt & source with VibeFather Pro](https://vibefather.ai/templates/mechanical-keyboard-configurator?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
 
 ## Live demos
 
@@ -97,4 +97,4 @@ Yes. Every Mechanical Keyboard Configurator build was tested on a phone-sized sc
 
 ---
 
-[← All templates](../../README.md) · [More E-commerce & Product Pages](../../README.md#e-commerce--product-pages) · [Mechanical Keyboard Configurator on VibeFather](https://vibefather.ai/templates/mechanical-keyboard-configurator?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More E-commerce & Product Pages](../../categories/ecommerce.md) · [Mechanical Keyboard Configurator on VibeFather](https://vibefather.ai/templates/mechanical-keyboard-configurator?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

@@ -10,14 +10,14 @@ Find quiet winter stillness inside a handcrafted Japanese hinoki timber tea pavi
 
 | | |
 |---|---|
-| Category | [Games, 3D & Interactive Toys](../../README.md#games-3d--interactive-toys) |
+| Category | [Games, 3D & Interactive Toys](../../categories/games-3d-toys.md) |
 | Site type | [Interactive Toy](../../types/toy.md), [Visual Generator](../../types/visual-asset.md) |
 | Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md), [Retro](../../styles/retro.md) |
 | Effects | 3D / WebGL, Tactile Sound, Generative / Canvas |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + three + lucide-react |
 | Pages | 1 |
 | Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.3 Astra](../../models/gpt-6-3-astra.md) in Codex, <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Fable 5.2](../../models/claude-fable-5-2.md) in Claude Code |
-| Access | Pro — brief, stack and variables are public; [full prompt with VibeFather Pro](https://vibefather.ai/templates/3d-porcelain-tea-ceremony-pavilion?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
+| Access | Pro — brief, stack and variables are public; [full prompt & source with VibeFather Pro](https://vibefather.ai/templates/3d-porcelain-tea-ceremony-pavilion?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
 
 ## Live demos
 
@@ -94,4 +94,4 @@ Yes. Every 3D Porcelain Tea Ceremony Pavilion build was tested on a phone-sized 
 
 ---
 
-[← All templates](../../README.md) · [More Games, 3D & Interactive Toys](../../README.md#games-3d--interactive-toys) · [3D Porcelain Tea Ceremony Pavilion on VibeFather](https://vibefather.ai/templates/3d-porcelain-tea-ceremony-pavilion?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More Games, 3D & Interactive Toys](../../categories/games-3d-toys.md) · [3D Porcelain Tea Ceremony Pavilion on VibeFather](https://vibefather.ai/templates/3d-porcelain-tea-ceremony-pavilion?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

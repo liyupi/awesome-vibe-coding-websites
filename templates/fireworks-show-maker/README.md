@@ -16,7 +16,7 @@ The default content follows a fictional harbor celebration. Variables can change
 
 | | |
 |---|---|
-| Category | [Games, 3D & Interactive Toys](../../README.md#games-3d--interactive-toys) |
+| Category | [Games, 3D & Interactive Toys](../../categories/games-3d-toys.md) |
 | Site type | [Interactive Toy](../../types/toy.md) |
 | Style | [Dark](../../styles/dark.md), [Playful](../../styles/playful.md) |
 | Effects | Generative / Canvas, Drag & Physics, Micro-interactions |
@@ -101,4 +101,4 @@ Yes. Every Fireworks Show Maker build was tested on a phone-sized screen as well
 
 ---
 
-[← All templates](../../README.md) · [More Games, 3D & Interactive Toys](../../README.md#games-3d--interactive-toys) · [Fireworks Show Maker on VibeFather](https://vibefather.ai/templates/fireworks-show-maker?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More Games, 3D & Interactive Toys](../../categories/games-3d-toys.md) · [Fireworks Show Maker on VibeFather](https://vibefather.ai/templates/fireworks-show-maker?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

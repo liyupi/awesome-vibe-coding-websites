@@ -10,7 +10,7 @@ This template is a single-page music lesson that teaches intervals and chords by
 
 | | |
 |---|---|
-| Category | [Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) |
+| Category | [Interactive Explainers & Slides](../../categories/explainers-slides.md) |
 | Site type | [Interactive Explainer](../../types/explainer.md) |
 | Style | [Dark](../../styles/dark.md), [Playful](../../styles/playful.md) |
 | Effects | Drag & Physics, Micro-interactions, Scroll Animation |
@@ -95,4 +95,4 @@ Yes. Every Music Theory Interactive Lesson build was tested on a phone-sized scr
 
 ---
 
-[← All templates](../../README.md) · [More Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) · [Music Theory Interactive Lesson on VibeFather](https://vibefather.ai/templates/music-theory-interactive-lesson?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More Interactive Explainers & Slides](../../categories/explainers-slides.md) · [Music Theory Interactive Lesson on VibeFather](https://vibefather.ai/templates/music-theory-interactive-lesson?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

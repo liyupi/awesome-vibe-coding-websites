@@ -14,7 +14,7 @@ Career coaches can replace the sample with a recent graduate’s coursework and 
 
 | | |
 |---|---|
-| Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
+| Category | [SaaS, AI & App Sites](../../categories/saas-ai-apps.md) |
 | Site type | [Web App](../../types/web-app.md), [Resume & CV](../../types/resume.md) |
 | Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md) |
 | Effects | Drag & Physics, Micro-interactions |
@@ -98,4 +98,4 @@ Yes. Every Resume Builder Web App build was tested on a phone-sized screen as we
 
 ---
 
-[← All templates](../../README.md) · [More SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) · [Resume Builder Web App on VibeFather](https://vibefather.ai/templates/resume-builder-web-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More SaaS, AI & App Sites](../../categories/saas-ai-apps.md) · [Resume Builder Web App on VibeFather](https://vibefather.ai/templates/resume-builder-web-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

@@ -16,7 +16,7 @@ To adapt it, change the show name, title, subject, hosts and runtime, then rewri
 
 | | |
 |---|---|
-| Category | [Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) |
+| Category | [Interactive Explainers & Slides](../../categories/explainers-slides.md) |
 | Site type | [Interactive Explainer](../../types/explainer.md), [Blog](../../types/blog.md) |
 | Style | [Editorial](../../styles/editorial.md), [Hand-drawn](../../styles/hand-drawn.md) |
 | Effects | Scroll Animation, Micro-interactions |
@@ -106,4 +106,4 @@ Yes. Every Podcast Episode Companion Page build was tested on a phone-sized scre
 
 ---
 
-[← All templates](../../README.md) · [More Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) · [Podcast Episode Companion Page on VibeFather](https://vibefather.ai/templates/podcast-episode-companion-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More Interactive Explainers & Slides](../../categories/explainers-slides.md) · [Podcast Episode Companion Page on VibeFather](https://vibefather.ai/templates/podcast-episode-companion-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

@@ -10,14 +10,14 @@ A museum-grade Three.js exhibition showcasing 4 interactive physics-driven kinet
 
 | | |
 |---|---|
-| Category | [Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) |
+| Category | [Interactive Explainers & Slides](../../categories/explainers-slides.md) |
 | Site type | [Portfolio](../../types/portfolio.md), [Interactive Explainer](../../types/explainer.md) |
 | Style | [Minimal](../../styles/minimal.md), [Luxury](../../styles/luxury.md), [Editorial](../../styles/editorial.md) |
 | Effects | 3D / WebGL, Drag & Physics, Tactile Sound |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + three + lucide-react |
 | Pages | 1 |
 | Built with | <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Opus 5.6](../../models/claude-opus-5-6.md) in Cursor |
-| Access | Pro — brief, stack and variables are public; [full prompt with VibeFather Pro](https://vibefather.ai/templates/3d-kinetic-sculpture-gallery-site?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
+| Access | Pro — brief, stack and variables are public; [full prompt & source with VibeFather Pro](https://vibefather.ai/templates/3d-kinetic-sculpture-gallery-site?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
 
 ## Live demos
 
@@ -88,4 +88,4 @@ Yes. Every 3D Kinetic Sculpture Gallery Site build was tested on a phone-sized s
 
 ---
 
-[← All templates](../../README.md) · [More Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) · [3D Kinetic Sculpture Gallery Site on VibeFather](https://vibefather.ai/templates/3d-kinetic-sculpture-gallery-site?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More Interactive Explainers & Slides](../../categories/explainers-slides.md) · [3D Kinetic Sculpture Gallery Site on VibeFather](https://vibefather.ai/templates/3d-kinetic-sculpture-gallery-site?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

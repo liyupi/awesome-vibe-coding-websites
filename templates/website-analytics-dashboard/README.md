@@ -14,7 +14,7 @@ Editors can define a goal around an article or action, assemble the steps that l
 
 | | |
 |---|---|
-| Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
+| Category | [SaaS, AI & App Sites](../../categories/saas-ai-apps.md) |
 | Site type | [Dashboard](../../types/dashboard.md) |
 | Style | [Minimal](../../styles/minimal.md), [Editorial](../../styles/editorial.md) |
 | Effects | Micro-interactions |
@@ -97,4 +97,4 @@ Yes. Every Website Analytics Dashboard build was tested on a phone-sized screen 
 
 ---
 
-[← All templates](../../README.md) · [More SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) · [Website Analytics Dashboard on VibeFather](https://vibefather.ai/templates/website-analytics-dashboard?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More SaaS, AI & App Sites](../../categories/saas-ai-apps.md) · [Website Analytics Dashboard on VibeFather](https://vibefather.ai/templates/website-analytics-dashboard?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

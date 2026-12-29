@@ -14,14 +14,14 @@ It suits promoters, venues, city weekends and community music events that want a
 
 | | |
 |---|---|
-| Category | [Events & Communities](../../README.md#events--communities) |
+| Category | [Events & Communities](../../categories/events.md) |
 | Site type | [Event](../../types/event.md) |
 | Style | [Dark](../../styles/dark.md), [Playful](../../styles/playful.md) |
 | Effects | Generative / Canvas, Marquee, Scroll Animation |
 | Stack | Vite 5 multi-page + vanilla TypeScript + Tailwind CSS 3.4 + tailwindcss@3.4 + gsap@3 + lucide |
 | Pages | 3 |
 | Built with | <img src="https://vibefather.ai/icons/tools/minimax.svg" width="13" height="13" alt=""> [MiniMax M4](../../models/minimax-m4.md) in MiniMax Code, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="13" height="13" alt=""></picture> [GLM-5.4](../../models/glm-5-4.md) in ZCode, <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Carbon](../../models/gemini-4-carbon.md) in Cursor, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="13" height="13" alt=""></picture> [Kimi K3.1 Pro](../../models/kimi-k3-1-pro.md) in Kimi Code, <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Opus 5.5](../../models/claude-opus-5-5.md) in Claude Code, <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Sonnet 5.5](../../models/claude-sonnet-5-5.md) in Claude Code |
-| Access | Pro — brief, stack and variables are public; [full prompt with VibeFather Pro](https://vibefather.ai/templates/music-festival-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
+| Access | Pro — brief, stack and variables are public; [full prompt & source with VibeFather Pro](https://vibefather.ai/templates/music-festival-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
 
 ## Live demos
 
@@ -123,4 +123,4 @@ Yes. Every Music Festival Website build was tested on a phone-sized screen as we
 
 ---
 
-[← All templates](../../README.md) · [More Events & Communities](../../README.md#events--communities) · [Music Festival Website on VibeFather](https://vibefather.ai/templates/music-festival-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More Events & Communities](../../categories/events.md) · [Music Festival Website on VibeFather](https://vibefather.ai/templates/music-festival-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

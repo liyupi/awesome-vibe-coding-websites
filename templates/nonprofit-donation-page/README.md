@@ -10,7 +10,7 @@ Driftline is a single-page fundraising site for a small community campaign, buil
 
 | | |
 |---|---|
-| Category | [Landing Pages & Product Launches](../../README.md#landing-pages--product-launches) |
+| Category | [Landing Pages & Product Launches](../../categories/launch.md) |
 | Site type | [Landing Page](../../types/landing-page.md) |
 | Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md) |
 | Effects | Scroll Animation, Micro-interactions |
@@ -95,4 +95,4 @@ Yes. Every Nonprofit Donation Page build was tested on a phone-sized screen as w
 
 ---
 
-[← All templates](../../README.md) · [More Landing Pages & Product Launches](../../README.md#landing-pages--product-launches) · [Nonprofit Donation Page on VibeFather](https://vibefather.ai/templates/nonprofit-donation-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More Landing Pages & Product Launches](../../categories/launch.md) · [Nonprofit Donation Page on VibeFather](https://vibefather.ai/templates/nonprofit-donation-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

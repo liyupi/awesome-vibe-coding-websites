@@ -14,7 +14,7 @@ This template suits designers, creators, educators, and developers who want a sm
 
 | | |
 |---|---|
-| Category | [Games, 3D & Interactive Toys](../../README.md#games-3d--interactive-toys) |
+| Category | [Games, 3D & Interactive Toys](../../categories/games-3d-toys.md) |
 | Site type | [Interactive Toy](../../types/toy.md) |
 | Style | [Playful](../../styles/playful.md) |
 | Effects | 3D / WebGL, Micro-interactions, Generative / Canvas |
@@ -110,4 +110,4 @@ Yes. Every 3D Flower Garden Toy build was tested on a phone-sized screen as well
 
 ---
 
-[← All templates](../../README.md) · [More Games, 3D & Interactive Toys](../../README.md#games-3d--interactive-toys) · [3D Flower Garden Toy on VibeFather](https://vibefather.ai/templates/3d-flower-garden-toy?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More Games, 3D & Interactive Toys](../../categories/games-3d-toys.md) · [3D Flower Garden Toy on VibeFather](https://vibefather.ai/templates/3d-flower-garden-toy?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

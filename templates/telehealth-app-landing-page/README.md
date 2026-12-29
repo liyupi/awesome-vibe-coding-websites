@@ -14,7 +14,7 @@ The template is designed for adaptation through four variables: brand, audience,
 
 | | |
 |---|---|
-| Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
+| Category | [SaaS, AI & App Sites](../../categories/saas-ai-apps.md) |
 | Site type | [App Landing](../../types/app-landing.md), [Landing Page](../../types/landing-page.md) |
 | Style | [Minimal](../../styles/minimal.md), [Editorial](../../styles/editorial.md) |
 | Effects | Micro-interactions, Scroll Animation |
@@ -98,4 +98,4 @@ Yes. Every Telehealth App Landing Page build was tested on a phone-sized screen 
 
 ---
 
-[← All templates](../../README.md) · [More SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) · [Telehealth App Landing Page on VibeFather](https://vibefather.ai/templates/telehealth-app-landing-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More SaaS, AI & App Sites](../../categories/saas-ai-apps.md) · [Telehealth App Landing Page on VibeFather](https://vibefather.ai/templates/telehealth-app-landing-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

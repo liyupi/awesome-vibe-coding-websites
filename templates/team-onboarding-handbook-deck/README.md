@@ -10,7 +10,7 @@ Team Onboarding Handbook Deck is a warm, welcoming 11-slide 16:9 browser present
 
 | | |
 |---|---|
-| Category | [Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) |
+| Category | [Interactive Explainers & Slides](../../categories/explainers-slides.md) |
 | Site type | [Slide Deck](../../types/slides.md) |
 | Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md) |
 | Effects | Micro-interactions, Page Transitions |
@@ -95,4 +95,4 @@ Yes. Every Team Onboarding Handbook Deck build was tested on a phone-sized scree
 
 ---
 
-[← All templates](../../README.md) · [More Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) · [Team Onboarding Handbook Deck on VibeFather](https://vibefather.ai/templates/team-onboarding-handbook-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More Interactive Explainers & Slides](../../categories/explainers-slides.md) · [Team Onboarding Handbook Deck on VibeFather](https://vibefather.ai/templates/team-onboarding-handbook-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

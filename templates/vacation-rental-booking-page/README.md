@@ -10,7 +10,7 @@ A single-page website for one vacation rental: a dusk hero of the cabin with the
 
 | | |
 |---|---|
-| Category | [Restaurants, Hotels & Travel](../../README.md#restaurants-hotels--travel) |
+| Category | [Restaurants, Hotels & Travel](../../categories/food-travel.md) |
 | Site type | [Landing Page](../../types/landing-page.md) |
 | Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md) |
 | Effects | Scroll Animation, Micro-interactions |
@@ -94,4 +94,4 @@ Yes. Every Vacation Rental Booking Page build was tested on a phone-sized screen
 
 ---
 
-[← All templates](../../README.md) · [More Restaurants, Hotels & Travel](../../README.md#restaurants-hotels--travel) · [Vacation Rental Booking Page on VibeFather](https://vibefather.ai/templates/vacation-rental-booking-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More Restaurants, Hotels & Travel](../../categories/food-travel.md) · [Vacation Rental Booking Page on VibeFather](https://vibefather.ai/templates/vacation-rental-booking-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

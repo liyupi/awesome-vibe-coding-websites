@@ -10,7 +10,7 @@ Academic Research Paper Studio is a serene, publication-grade Tufte and TeX-insp
 
 | | |
 |---|---|
-| Category | [Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) |
+| Category | [Interactive Explainers & Slides](../../categories/explainers-slides.md) |
 | Site type | [Interactive Explainer](../../types/explainer.md), [Docs](../../types/docs.md) |
 | Style | Academic, [Minimal](../../styles/minimal.md), [Editorial](../../styles/editorial.md) |
 | Effects | Generative / Canvas, Micro-interactions |
@@ -90,4 +90,4 @@ Yes. Every Academic Research Paper Studio build was tested on a phone-sized scre
 
 ---
 
-[← All templates](../../README.md) · [More Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) · [Academic Research Paper Studio on VibeFather](https://vibefather.ai/templates/academic-research-paper-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More Interactive Explainers & Slides](../../categories/explainers-slides.md) · [Academic Research Paper Studio on VibeFather](https://vibefather.ai/templates/academic-research-paper-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

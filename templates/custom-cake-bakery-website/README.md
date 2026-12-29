@@ -16,7 +16,7 @@ Adapt the brand, city, specialty, lead time, pickup address, and order email thr
 
 | | |
 |---|---|
-| Category | [E-commerce & Product Pages](../../README.md#e-commerce--product-pages) |
+| Category | [E-commerce & Product Pages](../../categories/ecommerce.md) |
 | Site type | [Restaurant](../../types/restaurant.md), [E-commerce](../../types/ecommerce.md) |
 | Style | [Editorial](../../styles/editorial.md), [Playful](../../styles/playful.md) |
 | Effects | Micro-interactions, Scroll Animation |
@@ -102,4 +102,4 @@ Yes. Every Custom Cake Bakery Website build was tested on a phone-sized screen a
 
 ---
 
-[← All templates](../../README.md) · [More E-commerce & Product Pages](../../README.md#e-commerce--product-pages) · [Custom Cake Bakery Website on VibeFather](https://vibefather.ai/templates/custom-cake-bakery-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More E-commerce & Product Pages](../../categories/ecommerce.md) · [Custom Cake Bakery Website on VibeFather](https://vibefather.ai/templates/custom-cake-bakery-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

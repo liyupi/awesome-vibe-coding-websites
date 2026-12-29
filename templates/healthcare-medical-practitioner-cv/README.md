@@ -10,7 +10,7 @@ Healthcare Medical Practitioner CV is a dual-mode academic and clinical curricul
 
 | | |
 |---|---|
-| Category | [Portfolios, Studios & Blogs](../../README.md#portfolios-studios--blogs) |
+| Category | [Portfolios, Studios & Blogs](../../categories/portfolios-blogs.md) |
 | Site type | [Resume & CV](../../types/resume.md), [Portfolio](../../types/portfolio.md) |
 | Style | [Swiss](../../styles/swiss.md), [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md) |
 | Effects | Micro-interactions, Tactile Sound |
@@ -91,4 +91,4 @@ Yes. Every Healthcare Medical Practitioner CV build was tested on a phone-sized 
 
 ---
 
-[← All templates](../../README.md) · [More Portfolios, Studios & Blogs](../../README.md#portfolios-studios--blogs) · [Healthcare Medical Practitioner CV on VibeFather](https://vibefather.ai/templates/healthcare-medical-practitioner-cv?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More Portfolios, Studios & Blogs](../../categories/portfolios-blogs.md) · [Healthcare Medical Practitioner CV on VibeFather](https://vibefather.ai/templates/healthcare-medical-practitioner-cv?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

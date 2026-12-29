@@ -16,7 +16,7 @@ Everything ships as static files: Vite, React, Tailwind and Motion, self-hosted 
 
 | | |
 |---|---|
-| Category | [Events & Communities](../../README.md#events--communities) |
+| Category | [Events & Communities](../../categories/events.md) |
 | Site type | [Event](../../types/event.md) |
 | Style | [Swiss](../../styles/swiss.md), [Editorial](../../styles/editorial.md) |
 | Effects | Text Animation, Cursor Effects, Marquee |
@@ -101,4 +101,4 @@ Yes. Every Design Conference Website build was tested on a phone-sized screen as
 
 ---
 
-[← All templates](../../README.md) · [More Events & Communities](../../README.md#events--communities) · [Design Conference Website on VibeFather](https://vibefather.ai/templates/design-conference-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More Events & Communities](../../categories/events.md) · [Design Conference Website on VibeFather](https://vibefather.ai/templates/design-conference-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

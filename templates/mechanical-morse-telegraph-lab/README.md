@@ -10,14 +10,14 @@ A tactile, museum-grade brass and Bakelite mechanical telegraph instrument workb
 
 | | |
 |---|---|
-| Category | [More Landing Pages](../../README.md#more-landing-pages) |
+| Category | [More Landing Pages](../../categories/landing.md) |
 | Site type | [Tactile UI](../../types/tactile-ui.md) |
 | Style | Skeuomorphic, [Warm](../../styles/warm.md), [Retro](../../styles/retro.md) |
 | Effects | Tactile Sound, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
 | Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.3 Astra](../../models/gpt-6-3-astra.md) in Codex, <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Opus 5.5](../../models/claude-opus-5-5.md) in Claude Code |
-| Access | Pro — brief, stack and variables are public; [full prompt with VibeFather Pro](https://vibefather.ai/templates/mechanical-morse-telegraph-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
+| Access | Pro — brief, stack and variables are public; [full prompt & source with VibeFather Pro](https://vibefather.ai/templates/mechanical-morse-telegraph-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
 
 ## Live demos
 
@@ -94,4 +94,4 @@ Yes. Every Mechanical Morse Telegraph Lab build was tested on a phone-sized scre
 
 ---
 
-[← All templates](../../README.md) · [More More Landing Pages](../../README.md#more-landing-pages) · [Mechanical Morse Telegraph Lab on VibeFather](https://vibefather.ai/templates/mechanical-morse-telegraph-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More More Landing Pages](../../categories/landing.md) · [Mechanical Morse Telegraph Lab on VibeFather](https://vibefather.ai/templates/mechanical-morse-telegraph-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

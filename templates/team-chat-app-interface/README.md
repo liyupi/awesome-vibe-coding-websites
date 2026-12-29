@@ -16,7 +16,7 @@ The default content follows an independent design studio coordinating a notebook
 
 | | |
 |---|---|
-| Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
+| Category | [SaaS, AI & App Sites](../../categories/saas-ai-apps.md) |
 | Site type | [App](../../types/app.md), [SaaS](../../types/saas.md) |
 | Style | [Minimal](../../styles/minimal.md), [Dark](../../styles/dark.md) |
 | Effects | Micro-interactions |
@@ -100,4 +100,4 @@ Yes. Every Team Chat App Interface build was tested on a phone-sized screen as w
 
 ---
 
-[← All templates](../../README.md) · [More SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) · [Team Chat App Interface on VibeFather](https://vibefather.ai/templates/team-chat-app-interface?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More SaaS, AI & App Sites](../../categories/saas-ai-apps.md) · [Team Chat App Interface on VibeFather](https://vibefather.ai/templates/team-chat-app-interface?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

@@ -10,7 +10,7 @@ A 12-slide 16:9 interactive startup Seed and Series-A fundraising pitch deck des
 
 | | |
 |---|---|
-| Category | [Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) |
+| Category | [Interactive Explainers & Slides](../../categories/explainers-slides.md) |
 | Site type | [Presentation](../../types/presentation.md), [Slide Deck](../../types/slides.md) |
 | Style | [Swiss](../../styles/swiss.md), [Frosted Daylight Product](../../styles/frosted-daylight.md), [Minimal](../../styles/minimal.md) |
 | Effects | Micro-interactions, Page Transitions |
@@ -90,4 +90,4 @@ Yes. Every Interactive 16x9 Seed Pitch Deck build was tested on a phone-sized sc
 
 ---
 
-[← All templates](../../README.md) · [More Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) · [Interactive 16x9 Seed Pitch Deck on VibeFather](https://vibefather.ai/templates/interactive-16x9-seed-pitch-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More Interactive Explainers & Slides](../../categories/explainers-slides.md) · [Interactive 16x9 Seed Pitch Deck on VibeFather](https://vibefather.ai/templates/interactive-16x9-seed-pitch-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

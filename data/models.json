@@ -3,8 +3,8 @@
     "slug": "claude-opus-5-6",
     "name": "Claude Opus 5.6",
     "vendor": "Anthropic",
-    "sites": 183,
-    "templates": 183,
+    "sites": 184,
+    "templates": 184,
     "tools": [
       "Claude Code",
       "Cursor"
@@ -15,8 +15,8 @@
     "slug": "gpt-6-3-astra",
     "name": "GPT-6.3 Astra",
     "vendor": "OpenAI",
-    "sites": 213,
-    "templates": 212,
+    "sites": 214,
+    "templates": 213,
     "tools": [
       "Codex"
     ],

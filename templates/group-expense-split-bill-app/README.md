@@ -10,7 +10,7 @@ Group Expense Split Bill App is a tactile, zero-bezel mobile-first group expense
 
 | | |
 |---|---|
-| Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
+| Category | [SaaS, AI & App Sites](../../categories/saas-ai-apps.md) |
 | Site type | [Mobile App](../../types/mobile-app.md), [SaaS](../../types/saas.md) |
 | Style | [Minimal](../../styles/minimal.md), [Bento Grid](../../styles/bento.md), [Swiss](../../styles/swiss.md) |
 | Effects | Micro-interactions |
@@ -89,4 +89,4 @@ Yes. Every Group Expense Split Bill App build was tested on a phone-sized screen
 
 ---
 
-[← All templates](../../README.md) · [More SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) · [Group Expense Split Bill App on VibeFather](https://vibefather.ai/templates/group-expense-split-bill-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More SaaS, AI & App Sites](../../categories/saas-ai-apps.md) · [Group Expense Split Bill App on VibeFather](https://vibefather.ai/templates/group-expense-split-bill-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

@@ -16,7 +16,7 @@ This template suits educators, creators, designers, and developers building a pl
 
 | | |
 |---|---|
-| Category | [Games, 3D & Interactive Toys](../../README.md#games-3d--interactive-toys) |
+| Category | [Games, 3D & Interactive Toys](../../categories/games-3d-toys.md) |
 | Site type | [Interactive Toy](../../types/toy.md), [Interactive Explainer](../../types/explainer.md) |
 | Style | [Dark](../../styles/dark.md), [Editorial](../../styles/editorial.md), [Playful](../../styles/playful.md) |
 | Effects | Drag & Physics, Micro-interactions, Generative / Canvas |
@@ -102,4 +102,4 @@ Yes. Every Constellation Story Map build was tested on a phone-sized screen as w
 
 ---
 
-[← All templates](../../README.md) · [More Games, 3D & Interactive Toys](../../README.md#games-3d--interactive-toys) · [Constellation Story Map on VibeFather](https://vibefather.ai/templates/constellation-story-map?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More Games, 3D & Interactive Toys](../../categories/games-3d-toys.md) · [Constellation Story Map on VibeFather](https://vibefather.ai/templates/constellation-story-map?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

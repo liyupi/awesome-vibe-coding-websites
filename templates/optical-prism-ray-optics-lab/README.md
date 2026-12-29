@@ -10,14 +10,14 @@ A breathtaking interactive geometric optics laboratory rendered on a precision m
 
 | | |
 |---|---|
-| Category | [More Landing Pages](../../README.md#more-landing-pages) |
+| Category | [More Landing Pages](../../categories/landing.md) |
 | Site type | [Tactile UI](../../types/tactile-ui.md) |
 | Style | [Dark](../../styles/dark.md), [Technical](../../styles/technical.md), [Tactile](../../styles/tactile.md) |
 | Effects | Canvas Physics |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
 | Built with | <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Opus 5.6](../../models/claude-opus-5-6.md) in Cursor, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.3 Astra](../../models/gpt-6-3-astra.md) in Codex, <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity |
-| Access | Pro — brief, stack and variables are public; [full prompt with VibeFather Pro](https://vibefather.ai/templates/optical-prism-ray-optics-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
+| Access | Pro — brief, stack and variables are public; [full prompt & source with VibeFather Pro](https://vibefather.ai/templates/optical-prism-ray-optics-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
 
 ## Live demos
 
@@ -100,4 +100,4 @@ Yes. Every Optical Prism Ray Optics Lab build was tested on a phone-sized screen
 
 ---
 
-[← All templates](../../README.md) · [More More Landing Pages](../../README.md#more-landing-pages) · [Optical Prism Ray Optics Lab on VibeFather](https://vibefather.ai/templates/optical-prism-ray-optics-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More More Landing Pages](../../categories/landing.md) · [Optical Prism Ray Optics Lab on VibeFather](https://vibefather.ai/templates/optical-prism-ray-optics-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

@@ -10,7 +10,7 @@ A warm, responsive mobile-first pet health record and daily care companion PWA (
 
 | | |
 |---|---|
-| Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
+| Category | [SaaS, AI & App Sites](../../categories/saas-ai-apps.md) |
 | Site type | [Mobile App](../../types/mobile-app.md), [Dashboard](../../types/dashboard.md) |
 | Style | [Minimal](../../styles/minimal.md), [Clean](../../styles/clean.md), [Warm](../../styles/warm.md) |
 | Effects | Micro-interactions, Custom SVG, Mobile PWA |
@@ -95,4 +95,4 @@ Yes. Every Pet Care Vaccine Tracker Mobile App build was tested on a phone-sized
 
 ---
 
-[← All templates](../../README.md) · [More SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) · [Pet Care Vaccine Tracker Mobile App on VibeFather](https://vibefather.ai/templates/pet-care-vaccine-tracker-mobile-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More SaaS, AI & App Sites](../../categories/saas-ai-apps.md) · [Pet Care Vaccine Tracker Mobile App on VibeFather](https://vibefather.ai/templates/pet-care-vaccine-tracker-mobile-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

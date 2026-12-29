@@ -16,7 +16,7 @@ Change the event name, honoree, party date, venue, theme, and gift note through 
 
 | | |
 |---|---|
-| Category | [Events & Communities](../../README.md#events--communities) |
+| Category | [Events & Communities](../../categories/events.md) |
 | Site type | [Event](../../types/event.md) |
 | Style | [Playful](../../styles/playful.md), [Editorial](../../styles/editorial.md) |
 | Effects | Generative / Canvas, Micro-interactions, Scroll Animation |
@@ -102,4 +102,4 @@ Yes. Every Birthday Party Invitation Page build was tested on a phone-sized scre
 
 ---
 
-[← All templates](../../README.md) · [More Events & Communities](../../README.md#events--communities) · [Birthday Party Invitation Page on VibeFather](https://vibefather.ai/templates/birthday-party-invitation-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More Events & Communities](../../categories/events.md) · [Birthday Party Invitation Page on VibeFather](https://vibefather.ai/templates/birthday-party-invitation-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

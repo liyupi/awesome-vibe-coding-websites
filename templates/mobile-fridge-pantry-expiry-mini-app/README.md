@@ -10,7 +10,7 @@ A mobile-first zero-waste smart fridge, freezer, and pantry freshness countdown 
 
 | | |
 |---|---|
-| Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
+| Category | [SaaS, AI & App Sites](../../categories/saas-ai-apps.md) |
 | Site type | [Mobile App](../../types/mobile-app.md), [Dashboard](../../types/dashboard.md) |
 | Style | [Warm Paper](../../styles/warm-paper.md), [Biophilic](../../styles/biophilic.md), [Calm Modular Workspace](../../styles/calm-workspace.md) |
 | Effects | Micro-interactions, Page Transitions |
@@ -90,4 +90,4 @@ Yes. Every Mobile Fridge Pantry Expiry Mini-App build was tested on a phone-size
 
 ---
 
-[← All templates](../../README.md) · [More SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) · [Mobile Fridge Pantry Expiry Mini-App on VibeFather](https://vibefather.ai/templates/mobile-fridge-pantry-expiry-mini-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More SaaS, AI & App Sites](../../categories/saas-ai-apps.md) · [Mobile Fridge Pantry Expiry Mini-App on VibeFather](https://vibefather.ai/templates/mobile-fridge-pantry-expiry-mini-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

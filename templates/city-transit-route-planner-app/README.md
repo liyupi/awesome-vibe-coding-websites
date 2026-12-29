@@ -10,7 +10,7 @@ City Transit & Route Planner App is a crisp Swiss-style urban mobility PWA built
 
 | | |
 |---|---|
-| Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
+| Category | [SaaS, AI & App Sites](../../categories/saas-ai-apps.md) |
 | Site type | [Mobile App](../../types/mobile-app.md) |
 | Style | [Swiss](../../styles/swiss.md), [Minimal](../../styles/minimal.md) |
 | Effects | Micro-interactions, Page Transitions |
@@ -95,4 +95,4 @@ Yes. Every City Transit & Route Planner App build was tested on a phone-sized sc
 
 ---
 
-[← All templates](../../README.md) · [More SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) · [City Transit & Route Planner App on VibeFather](https://vibefather.ai/templates/city-transit-route-planner-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More SaaS, AI & App Sites](../../categories/saas-ai-apps.md) · [City Transit & Route Planner App on VibeFather](https://vibefather.ai/templates/city-transit-route-planner-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

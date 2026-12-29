@@ -10,14 +10,14 @@ A daylight Swiss browser-local data analytics workbench crafted for product mana
 
 | | |
 |---|---|
-| Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
+| Category | [SaaS, AI & App Sites](../../categories/saas-ai-apps.md) |
 | Site type | [SaaS](../../types/saas.md), [WebApp SaaS](../../types/webapp-saas.md) |
 | Style | [Swiss](../../styles/swiss.md), [Light](../../styles/light.md), [Minimal](../../styles/minimal.md) |
 | Effects | Interactive Chart, Live Calculator |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
 | Built with | <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity |
-| Access | Pro — brief, stack and variables are public; [full prompt with VibeFather Pro](https://vibefather.ai/templates/browser-csv-pivot-analytics-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
+| Access | Pro — brief, stack and variables are public; [full prompt & source with VibeFather Pro](https://vibefather.ai/templates/browser-csv-pivot-analytics-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
 
 ## Live demos
 
@@ -90,4 +90,4 @@ Yes. Every Browser CSV Pivot Analytics Studio build was tested on a phone-sized 
 
 ---
 
-[← All templates](../../README.md) · [More SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) · [Browser CSV Pivot Analytics Studio on VibeFather](https://vibefather.ai/templates/browser-csv-pivot-analytics-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More SaaS, AI & App Sites](../../categories/saas-ai-apps.md) · [Browser CSV Pivot Analytics Studio on VibeFather](https://vibefather.ai/templates/browser-csv-pivot-analytics-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

@@ -10,14 +10,14 @@ This is a three-page website for a small estate agency that sells homes in one s
 
 | | |
 |---|---|
-| Category | [Local Business & Services](../../README.md#local-business--services) |
+| Category | [Local Business & Services](../../categories/local-business.md) |
 | Site type | [Real Estate](../../types/real-estate.md) |
 | Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md) |
 | Effects | Scroll Animation, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 3 |
 | Built with | <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity, <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Opus 5.5](../../models/claude-opus-5-5.md) in Cursor, <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Sonnet 5.5](../../models/claude-sonnet-5-5.md) in Cursor |
-| Access | Pro — brief, stack and variables are public; [full prompt with VibeFather Pro](https://vibefather.ai/templates/coastal-real-estate-agency-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
+| Access | Pro — brief, stack and variables are public; [full prompt & source with VibeFather Pro](https://vibefather.ai/templates/coastal-real-estate-agency-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
 
 ## Live demos
 
@@ -101,4 +101,4 @@ Yes. Every Coastal Real Estate Agency Website build was tested on a phone-sized 
 
 ---
 
-[← All templates](../../README.md) · [More Local Business & Services](../../README.md#local-business--services) · [Coastal Real Estate Agency Website on VibeFather](https://vibefather.ai/templates/coastal-real-estate-agency-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More Local Business & Services](../../categories/local-business.md) · [Coastal Real Estate Agency Website on VibeFather](https://vibefather.ai/templates/coastal-real-estate-agency-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

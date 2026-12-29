@@ -10,7 +10,7 @@ Feature Release Announcement Card Studio is an offline visual-asset workstation 
 
 | | |
 |---|---|
-| Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
+| Category | [SaaS, AI & App Sites](../../categories/saas-ai-apps.md) |
 | Site type | [Visual Generator](../../types/visual-asset.md), [SaaS](../../types/saas.md) |
 | Style | [Bold](../../styles/bold.md), [Minimal](../../styles/minimal.md), [Dark](../../styles/dark.md) |
 | Effects | Micro-interactions, Generative / Canvas |
@@ -94,4 +94,4 @@ Yes. Every Feature Release Announcement Card Studio build was tested on a phone-
 
 ---
 
-[← All templates](../../README.md) · [More SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) · [Feature Release Announcement Card Studio on VibeFather](https://vibefather.ai/templates/feature-release-announcement-card-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More SaaS, AI & App Sites](../../categories/saas-ai-apps.md) · [Feature Release Announcement Card Studio on VibeFather](https://vibefather.ai/templates/feature-release-announcement-card-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

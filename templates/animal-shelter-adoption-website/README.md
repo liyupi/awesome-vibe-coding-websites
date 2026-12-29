@@ -10,7 +10,7 @@ A two-page website for an animal shelter: a home page with the mission over a su
 
 | | |
 |---|---|
-| Category | [Landing Pages & Product Launches](../../README.md#landing-pages--product-launches) |
+| Category | [Landing Pages & Product Launches](../../categories/launch.md) |
 | Site type | [Landing Page](../../types/landing-page.md) |
 | Style | [Playful](../../styles/playful.md), [Editorial](../../styles/editorial.md) |
 | Effects | Scroll Animation, Micro-interactions |
@@ -94,4 +94,4 @@ Yes. Every Animal Shelter Adoption Website build was tested on a phone-sized scr
 
 ---
 
-[← All templates](../../README.md) · [More Landing Pages & Product Launches](../../README.md#landing-pages--product-launches) · [Animal Shelter Adoption Website on VibeFather](https://vibefather.ai/templates/animal-shelter-adoption-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More Landing Pages & Product Launches](../../categories/launch.md) · [Animal Shelter Adoption Website on VibeFather](https://vibefather.ai/templates/animal-shelter-adoption-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

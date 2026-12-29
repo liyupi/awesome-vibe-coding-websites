@@ -10,14 +10,14 @@ An authoritative, zero-fluff Swiss typographic dual-mode web resume and 1-page A
 
 | | |
 |---|---|
-| Category | [Portfolios, Studios & Blogs](../../README.md#portfolios-studios--blogs) |
+| Category | [Portfolios, Studios & Blogs](../../categories/portfolios-blogs.md) |
 | Site type | [Resume & CV](../../types/resume.md), [Portfolio](../../types/portfolio.md), [Personal Site](../../types/personal.md) |
 | Style | [Swiss](../../styles/swiss.md), [Minimal](../../styles/minimal.md), [Light](../../styles/light.md) |
 | Effects | Print PDF, Interactive Diagram, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
 | Built with | <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity |
-| Access | Pro — brief, stack and variables are public; [full prompt with VibeFather Pro](https://vibefather.ai/templates/staff-ai-systems-engineer-resume?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
+| Access | Pro — brief, stack and variables are public; [full prompt & source with VibeFather Pro](https://vibefather.ai/templates/staff-ai-systems-engineer-resume?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
 
 ## Live demos
 
@@ -90,4 +90,4 @@ Yes. Every Staff AI Systems Engineer Resume build was tested on a phone-sized sc
 
 ---
 
-[← All templates](../../README.md) · [More Portfolios, Studios & Blogs](../../README.md#portfolios-studios--blogs) · [Staff AI Systems Engineer Resume on VibeFather](https://vibefather.ai/templates/staff-ai-systems-engineer-resume?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More Portfolios, Studios & Blogs](../../categories/portfolios-blogs.md) · [Staff AI Systems Engineer Resume on VibeFather](https://vibefather.ai/templates/staff-ai-systems-engineer-resume?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

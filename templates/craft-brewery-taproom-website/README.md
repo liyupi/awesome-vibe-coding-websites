@@ -10,7 +10,7 @@ Craft Brewery Taproom Website is a single-page site for a small brewery and tapr
 
 | | |
 |---|---|
-| Category | [Restaurants, Hotels & Travel](../../README.md#restaurants-hotels--travel) |
+| Category | [Restaurants, Hotels & Travel](../../categories/food-travel.md) |
 | Site type | [Landing Page](../../types/landing-page.md) |
 | Style | [Retro](../../styles/retro.md), [Hand-drawn](../../styles/hand-drawn.md) |
 | Effects | Micro-interactions, Scroll Animation |
@@ -95,4 +95,4 @@ Yes. Every Craft Brewery Taproom Website build was tested on a phone-sized scree
 
 ---
 
-[← All templates](../../README.md) · [More Restaurants, Hotels & Travel](../../README.md#restaurants-hotels--travel) · [Craft Brewery Taproom Website on VibeFather](https://vibefather.ai/templates/craft-brewery-taproom-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More Restaurants, Hotels & Travel](../../categories/food-travel.md) · [Craft Brewery Taproom Website on VibeFather](https://vibefather.ai/templates/craft-brewery-taproom-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

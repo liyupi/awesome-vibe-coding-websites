@@ -10,7 +10,7 @@ A single-page site for a climbing gym, drawn in chalk and neon. Light concrete g
 
 | | |
 |---|---|
-| Category | [Local Business & Services](../../README.md#local-business--services) |
+| Category | [Local Business & Services](../../categories/local-business.md) |
 | Site type | [Landing Page](../../types/landing-page.md) |
 | Style | [Brutalist](../../styles/brutalist.md), [Playful](../../styles/playful.md) |
 | Effects | Micro-interactions, Scroll Animation |
@@ -94,4 +94,4 @@ Yes. Every Climbing Gym Website build was tested on a phone-sized screen as well
 
 ---
 
-[← All templates](../../README.md) · [More Local Business & Services](../../README.md#local-business--services) · [Climbing Gym Website on VibeFather](https://vibefather.ai/templates/climbing-gym-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More Local Business & Services](../../categories/local-business.md) · [Climbing Gym Website on VibeFather](https://vibefather.ai/templates/climbing-gym-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

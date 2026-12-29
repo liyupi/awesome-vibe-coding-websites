@@ -10,7 +10,7 @@ Flashcard Language Learning App is a warm, tactile spaced-repetition study PWA d
 
 | | |
 |---|---|
-| Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
+| Category | [SaaS, AI & App Sites](../../categories/saas-ai-apps.md) |
 | Site type | [Mobile App](../../types/mobile-app.md) |
 | Style | [Minimal](../../styles/minimal.md), [Playful](../../styles/playful.md), [Editorial](../../styles/editorial.md) |
 | Effects | 3D / WebGL, Micro-interactions, Page Transitions |
@@ -95,4 +95,4 @@ Yes. Every Flashcard Language Learning App build was tested on a phone-sized scr
 
 ---
 
-[← All templates](../../README.md) · [More SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) · [Flashcard Language Learning App on VibeFather](https://vibefather.ai/templates/flashcard-language-learning-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More SaaS, AI & App Sites](../../categories/saas-ai-apps.md) · [Flashcard Language Learning App on VibeFather](https://vibefather.ai/templates/flashcard-language-learning-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

@@ -18,7 +18,7 @@ To adapt it, change the studio name, city, dance styles, audience and recital da
 
 | | |
 |---|---|
-| Category | [Local Business & Services](../../README.md#local-business--services) |
+| Category | [Local Business & Services](../../categories/local-business.md) |
 | Site type | [Landing Page](../../types/landing-page.md) |
 | Style | [Dark](../../styles/dark.md), [Editorial](../../styles/editorial.md), [Playful](../../styles/playful.md) |
 | Effects | Text Animation, Marquee, Micro-interactions |
@@ -103,4 +103,4 @@ Yes. Every Dance Studio Website build was tested on a phone-sized screen as well
 
 ---
 
-[← All templates](../../README.md) · [More Local Business & Services](../../README.md#local-business--services) · [Dance Studio Website on VibeFather](https://vibefather.ai/templates/dance-studio-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More Local Business & Services](../../categories/local-business.md) · [Dance Studio Website on VibeFather](https://vibefather.ai/templates/dance-studio-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

@@ -10,7 +10,7 @@ A single-page resume site: a masthead with the name, title, contact links and a 
 
 | | |
 |---|---|
-| Category | [Portfolios, Studios & Blogs](../../README.md#portfolios-studios--blogs) |
+| Category | [Portfolios, Studios & Blogs](../../categories/portfolios-blogs.md) |
 | Site type | [Personal Site](../../types/personal.md), [Resume & CV](../../types/resume.md) |
 | Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md) |
 | Effects | Scroll Animation, Micro-interactions |
@@ -94,4 +94,4 @@ Yes. Every Personal Resume Website build was tested on a phone-sized screen as w
 
 ---
 
-[← All templates](../../README.md) · [More Portfolios, Studios & Blogs](../../README.md#portfolios-studios--blogs) · [Personal Resume Website on VibeFather](https://vibefather.ai/templates/personal-resume-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More Portfolios, Studios & Blogs](../../categories/portfolios-blogs.md) · [Personal Resume Website on VibeFather](https://vibefather.ai/templates/personal-resume-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

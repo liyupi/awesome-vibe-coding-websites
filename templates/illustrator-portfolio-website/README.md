@@ -10,7 +10,7 @@ A portfolio for an illustrator whose work has to be seen rather than described. 
 
 | | |
 |---|---|
-| Category | [E-commerce & Product Pages](../../README.md#e-commerce--product-pages) |
+| Category | [E-commerce & Product Pages](../../categories/ecommerce.md) |
 | Site type | [Portfolio](../../types/portfolio.md), [E-commerce](../../types/ecommerce.md) |
 | Style | [Hand-drawn](../../styles/hand-drawn.md), [Playful](../../styles/playful.md), [Editorial](../../styles/editorial.md) |
 | Effects | Scroll Animation, Micro-interactions |
@@ -94,4 +94,4 @@ Yes. Every Illustrator Portfolio Website build was tested on a phone-sized scree
 
 ---
 
-[← All templates](../../README.md) · [More E-commerce & Product Pages](../../README.md#e-commerce--product-pages) · [Illustrator Portfolio Website on VibeFather](https://vibefather.ai/templates/illustrator-portfolio-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More E-commerce & Product Pages](../../categories/ecommerce.md) · [Illustrator Portfolio Website on VibeFather](https://vibefather.ai/templates/illustrator-portfolio-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

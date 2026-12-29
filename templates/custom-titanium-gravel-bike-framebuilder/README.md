@@ -10,14 +10,14 @@ A luxury industrial craft showcase for a bespoke argon-purged TIG-welded Grade-9
 
 | | |
 |---|---|
-| Category | [E-commerce & Product Pages](../../README.md#e-commerce--product-pages) |
+| Category | [E-commerce & Product Pages](../../categories/ecommerce.md) |
 | Site type | [Industry](../../types/industry.md), [E-commerce](../../types/ecommerce.md) |
 | Style | [Industrial](../../styles/industrial.md), [Minimal](../../styles/minimal.md), [Editorial](../../styles/editorial.md) |
 | Effects | Interactive Configurator, Interactive Diagram, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
 | Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.2 Sol](../../models/gpt-6-2-sol.md) in Codex, <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity |
-| Access | Pro — brief, stack and variables are public; [full prompt with VibeFather Pro](https://vibefather.ai/templates/custom-titanium-gravel-bike-framebuilder?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
+| Access | Pro — brief, stack and variables are public; [full prompt & source with VibeFather Pro](https://vibefather.ai/templates/custom-titanium-gravel-bike-framebuilder?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
 
 ## Live demos
 
@@ -95,4 +95,4 @@ Yes. Every Custom Titanium Gravel Bike Framebuilder build was tested on a phone-
 
 ---
 
-[← All templates](../../README.md) · [More E-commerce & Product Pages](../../README.md#e-commerce--product-pages) · [Custom Titanium Gravel Bike Framebuilder on VibeFather](https://vibefather.ai/templates/custom-titanium-gravel-bike-framebuilder?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More E-commerce & Product Pages](../../categories/ecommerce.md) · [Custom Titanium Gravel Bike Framebuilder on VibeFather](https://vibefather.ai/templates/custom-titanium-gravel-bike-framebuilder?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

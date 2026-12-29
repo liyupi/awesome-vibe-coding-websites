@@ -16,7 +16,7 @@ To adapt it, change the brand, community topic, audience, featured trend, and co
 
 | | |
 |---|---|
-| Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
+| Category | [SaaS, AI & App Sites](../../categories/saas-ai-apps.md) |
 | Site type | [Dashboard](../../types/dashboard.md), [Blog](../../types/blog.md) |
 | Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md), [Bento Grid](../../styles/bento.md) |
 | Effects | Micro-interactions, Page Transitions |
@@ -101,4 +101,4 @@ Yes. Every Trending Topics Microblog build was tested on a phone-sized screen as
 
 ---
 
-[← All templates](../../README.md) · [More SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) · [Trending Topics Microblog on VibeFather](https://vibefather.ai/templates/trending-topics-microblog?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More SaaS, AI & App Sites](../../categories/saas-ai-apps.md) · [Trending Topics Microblog on VibeFather](https://vibefather.ai/templates/trending-topics-microblog?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

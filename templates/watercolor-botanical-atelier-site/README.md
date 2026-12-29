@@ -10,7 +10,7 @@ Watercolor Botanical Atelier Site is a luminous, museum-grade fine-art watercolo
 
 | | |
 |---|---|
-| Category | [More Landing Pages](../../README.md#more-landing-pages) |
+| Category | [More Landing Pages](../../categories/landing.md) |
 | Site type | [Landing Page](../../types/landing-page.md), [Visual Generator](../../types/visual-asset.md) |
 | Style | Watercolor, [Organic](../../styles/organic.md), [Warm](../../styles/warm.md) |
 | Effects | Generative / Canvas, Tactile Sound, Micro-interactions |
@@ -90,4 +90,4 @@ Yes. Every Watercolor Botanical Atelier Site build was tested on a phone-sized s
 
 ---
 
-[← All templates](../../README.md) · [More More Landing Pages](../../README.md#more-landing-pages) · [Watercolor Botanical Atelier Site on VibeFather](https://vibefather.ai/templates/watercolor-botanical-atelier-site?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More More Landing Pages](../../categories/landing.md) · [Watercolor Botanical Atelier Site on VibeFather](https://vibefather.ai/templates/watercolor-botanical-atelier-site?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

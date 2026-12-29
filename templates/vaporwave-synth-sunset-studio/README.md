@@ -10,7 +10,7 @@ Vaporwave Synth Sunset Studio is an iconic retro-futurist audio and visual speci
 
 | | |
 |---|---|
-| Category | [Games, 3D & Interactive Toys](../../README.md#games-3d--interactive-toys) |
+| Category | [Games, 3D & Interactive Toys](../../categories/games-3d-toys.md) |
 | Site type | [Interactive Toy](../../types/toy.md), [Landing Page](../../types/landing-page.md) |
 | Style | Vaporwave, [Retro](../../styles/retro.md), [Neon](../../styles/neon.md) |
 | Effects | Generative / Canvas, Tactile Sound, Micro-interactions |
@@ -90,4 +90,4 @@ Yes. Every Vaporwave Synth Sunset Studio build was tested on a phone-sized scree
 
 ---
 
-[← All templates](../../README.md) · [More Games, 3D & Interactive Toys](../../README.md#games-3d--interactive-toys) · [Vaporwave Synth Sunset Studio on VibeFather](https://vibefather.ai/templates/vaporwave-synth-sunset-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More Games, 3D & Interactive Toys](../../categories/games-3d-toys.md) · [Vaporwave Synth Sunset Studio on VibeFather](https://vibefather.ai/templates/vaporwave-synth-sunset-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

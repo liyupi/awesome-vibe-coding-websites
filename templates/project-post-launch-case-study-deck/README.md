@@ -10,7 +10,7 @@ An 11-slide Swiss-grid project wrap-up, impact review, and promotion case-study 
 
 | | |
 |---|---|
-| Category | [Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) |
+| Category | [Interactive Explainers & Slides](../../categories/explainers-slides.md) |
 | Site type | [Slide Deck](../../types/slides.md), [Portfolio](../../types/portfolio.md), [SaaS](../../types/saas.md) |
 | Style | [Swiss](../../styles/swiss.md), [Minimal](../../styles/minimal.md), [Technical](../../styles/technical.md) |
 | Effects | Micro-interactions, Custom SVG |
@@ -90,4 +90,4 @@ Yes. Every Project Post Launch Case Study Deck build was tested on a phone-sized
 
 ---
 
-[← All templates](../../README.md) · [More Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) · [Project Post Launch Case Study Deck on VibeFather](https://vibefather.ai/templates/project-post-launch-case-study-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More Interactive Explainers & Slides](../../categories/explainers-slides.md) · [Project Post Launch Case Study Deck on VibeFather](https://vibefather.ai/templates/project-post-launch-case-study-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

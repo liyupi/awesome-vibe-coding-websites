@@ -16,7 +16,7 @@ Consistent photographic-style images show the original products, a pack layout, 
 
 | | |
 |---|---|
-| Category | [E-commerce & Product Pages](../../README.md#e-commerce--product-pages) |
+| Category | [E-commerce & Product Pages](../../categories/ecommerce.md) |
 | Site type | [E-commerce](../../types/ecommerce.md) |
 | Style | [Playful](../../styles/playful.md), [Brutalist](../../styles/brutalist.md) |
 | Effects | Micro-interactions, Drag & Physics |
@@ -100,4 +100,4 @@ Yes. Every Sticker Shop Website build was tested on a phone-sized screen as well
 
 ---
 
-[← All templates](../../README.md) · [More E-commerce & Product Pages](../../README.md#e-commerce--product-pages) · [Sticker Shop Website on VibeFather](https://vibefather.ai/templates/sticker-shop-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More E-commerce & Product Pages](../../categories/ecommerce.md) · [Sticker Shop Website on VibeFather](https://vibefather.ai/templates/sticker-shop-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

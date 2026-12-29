@@ -18,7 +18,7 @@ To adapt the page, change the brand, product name, list of pieces, price and stu
 
 | | |
 |---|---|
-| Category | [E-commerce & Product Pages](../../README.md#e-commerce--product-pages) |
+| Category | [E-commerce & Product Pages](../../categories/ecommerce.md) |
 | Site type | [E-commerce](../../types/ecommerce.md), [Landing Page](../../types/landing-page.md) |
 | Style | [Minimal](../../styles/minimal.md), [Editorial](../../styles/editorial.md) |
 | Effects | Micro-interactions, Scroll Animation |
@@ -111,4 +111,4 @@ Yes. Every Ceramics Shop Product Page build was tested on a phone-sized screen a
 
 ---
 
-[← All templates](../../README.md) · [More E-commerce & Product Pages](../../README.md#e-commerce--product-pages) · [Ceramics Shop Product Page on VibeFather](https://vibefather.ai/templates/ceramics-shop-product-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More E-commerce & Product Pages](../../categories/ecommerce.md) · [Ceramics Shop Product Page on VibeFather](https://vibefather.ai/templates/ceramics-shop-product-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

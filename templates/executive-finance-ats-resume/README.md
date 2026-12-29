@@ -10,7 +10,7 @@ A commanding dual-mode online resume and executive brief for a VP of Finance & C
 
 | | |
 |---|---|
-| Category | [Portfolios, Studios & Blogs](../../README.md#portfolios-studios--blogs) |
+| Category | [Portfolios, Studios & Blogs](../../categories/portfolios-blogs.md) |
 | Site type | [Resume & CV](../../types/resume.md), [Portfolio](../../types/portfolio.md) |
 | Style | [Swiss](../../styles/swiss.md), [Minimal](../../styles/minimal.md), [Editorial](../../styles/editorial.md) |
 | Effects | Micro-interactions, Print PDF |
@@ -95,4 +95,4 @@ Yes. Every Executive Finance ATS Resume build was tested on a phone-sized screen
 
 ---
 
-[← All templates](../../README.md) · [More Portfolios, Studios & Blogs](../../README.md#portfolios-studios--blogs) · [Executive Finance ATS Resume on VibeFather](https://vibefather.ai/templates/executive-finance-ats-resume?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More Portfolios, Studios & Blogs](../../categories/portfolios-blogs.md) · [Executive Finance ATS Resume on VibeFather](https://vibefather.ai/templates/executive-finance-ats-resume?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

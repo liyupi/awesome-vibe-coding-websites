@@ -10,14 +10,14 @@ A museum-grade real-photo bespoke classical guitar luthier craft atelier dressed
 
 | | |
 |---|---|
-| Category | [More Landing Pages](../../README.md#more-landing-pages) |
+| Category | [More Landing Pages](../../categories/landing.md) |
 | Site type | [Industry](../../types/industry.md) |
 | Style | [Luxury](../../styles/luxury.md), [Editorial](../../styles/editorial.md), [Warm](../../styles/warm.md) |
 | Effects | Tactile Sound, Interactive Configurator, Local Storage |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
 | Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="13" height="13" alt=""></picture> [GLM-5.4](../../models/glm-5-4.md) in ZCode, <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity |
-| Access | Pro — brief, stack and variables are public; [full prompt with VibeFather Pro](https://vibefather.ai/templates/handcrafted-classical-guitar-luthier?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
+| Access | Pro — brief, stack and variables are public; [full prompt & source with VibeFather Pro](https://vibefather.ai/templates/handcrafted-classical-guitar-luthier?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
 
 ## Live demos
 
@@ -95,4 +95,4 @@ Yes. Every Handcrafted Classical Guitar Luthier build was tested on a phone-size
 
 ---
 
-[← All templates](../../README.md) · [More More Landing Pages](../../README.md#more-landing-pages) · [Handcrafted Classical Guitar Luthier on VibeFather](https://vibefather.ai/templates/handcrafted-classical-guitar-luthier?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More More Landing Pages](../../categories/landing.md) · [Handcrafted Classical Guitar Luthier on VibeFather](https://vibefather.ai/templates/handcrafted-classical-guitar-luthier?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

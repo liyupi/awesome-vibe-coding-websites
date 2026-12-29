@@ -10,7 +10,7 @@ A single-page, mobile-first link hub for a creator: a ringed avatar and one-line
 
 | | |
 |---|---|
-| Category | [Portfolios, Studios & Blogs](../../README.md#portfolios-studios--blogs) |
+| Category | [Portfolios, Studios & Blogs](../../categories/portfolios-blogs.md) |
 | Site type | [Personal Site](../../types/personal.md) |
 | Style | [Playful](../../styles/playful.md), [Minimal](../../styles/minimal.md) |
 | Effects | Micro-interactions |
@@ -94,4 +94,4 @@ Yes. Every Link in Bio Page build was tested on a phone-sized screen as well as 
 
 ---
 
-[← All templates](../../README.md) · [More Portfolios, Studios & Blogs](../../README.md#portfolios-studios--blogs) · [Link in Bio Page on VibeFather](https://vibefather.ai/templates/link-in-bio-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More Portfolios, Studios & Blogs](../../categories/portfolios-blogs.md) · [Link in Bio Page on VibeFather](https://vibefather.ai/templates/link-in-bio-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

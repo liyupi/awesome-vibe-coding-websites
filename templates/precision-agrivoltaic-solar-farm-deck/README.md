@@ -10,14 +10,14 @@ A sunlit, botanical-engineering 16:9 interactive investor pitch deck crafted for
 
 | | |
 |---|---|
-| Category | [Local Business & Services](../../README.md#local-business--services) |
+| Category | [Local Business & Services](../../categories/local-business.md) |
 | Site type | [PPT](../../types/ppt.md) |
 | Style | [Editorial](../../styles/editorial.md), [Warm](../../styles/warm.md), [Minimal](../../styles/minimal.md) |
 | Effects | Interactive Slides, SVG Data Viz |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
 | Built with | <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity |
-| Access | Pro — brief, stack and variables are public; [full prompt with VibeFather Pro](https://vibefather.ai/templates/precision-agrivoltaic-solar-farm-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
+| Access | Pro — brief, stack and variables are public; [full prompt & source with VibeFather Pro](https://vibefather.ai/templates/precision-agrivoltaic-solar-farm-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
 
 ## Live demos
 
@@ -90,4 +90,4 @@ Yes. Every Precision Agrivoltaic Solar Farm Deck build was tested on a phone-siz
 
 ---
 
-[← All templates](../../README.md) · [More Local Business & Services](../../README.md#local-business--services) · [Precision Agrivoltaic Solar Farm Deck on VibeFather](https://vibefather.ai/templates/precision-agrivoltaic-solar-farm-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More Local Business & Services](../../categories/local-business.md) · [Precision Agrivoltaic Solar Farm Deck on VibeFather](https://vibefather.ai/templates/precision-agrivoltaic-solar-farm-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

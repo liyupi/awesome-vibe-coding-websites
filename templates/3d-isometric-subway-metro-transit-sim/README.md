@@ -10,14 +10,14 @@ An irresistibly tactile Three.js 3D isometric city transit network designer and 
 
 | | |
 |---|---|
-| Category | [Games, 3D & Interactive Toys](../../README.md#games-3d--interactive-toys) |
+| Category | [Games, 3D & Interactive Toys](../../categories/games-3d-toys.md) |
 | Site type | [Browser Game](../../types/game.md), [Dashboard](../../types/dashboard.md) |
 | Style | [Swiss](../../styles/swiss.md), [Minimal](../../styles/minimal.md), [Playful](../../styles/playful.md) |
 | Effects | 3D / WebGL, Tactile Sound, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + three + lucide-react |
 | Pages | 1 |
 | Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.3 Astra](../../models/gpt-6-3-astra.md) in Codex |
-| Access | Pro — brief, stack and variables are public; [full prompt with VibeFather Pro](https://vibefather.ai/templates/3d-isometric-subway-metro-transit-sim?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
+| Access | Pro — brief, stack and variables are public; [full prompt & source with VibeFather Pro](https://vibefather.ai/templates/3d-isometric-subway-metro-transit-sim?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
 
 ## Live demos
 
@@ -89,4 +89,4 @@ Yes. Every 3D Isometric Subway Metro Transit Sim build was tested on a phone-siz
 
 ---
 
-[← All templates](../../README.md) · [More Games, 3D & Interactive Toys](../../README.md#games-3d--interactive-toys) · [3D Isometric Subway Metro Transit Sim on VibeFather](https://vibefather.ai/templates/3d-isometric-subway-metro-transit-sim?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More Games, 3D & Interactive Toys](../../categories/games-3d-toys.md) · [3D Isometric Subway Metro Transit Sim on VibeFather](https://vibefather.ai/templates/3d-isometric-subway-metro-transit-sim?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

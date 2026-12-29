@@ -10,14 +10,14 @@ Holographic Iridescent Foil Studio is a high-contrast optical print and diffract
 
 | | |
 |---|---|
-| Category | [More Landing Pages](../../README.md#more-landing-pages) |
+| Category | [More Landing Pages](../../categories/landing.md) |
 | Site type | [Visual Generator](../../types/visual-asset.md), [Landing Page](../../types/landing-page.md) |
 | Style | Holographic, [Glass](../../styles/glass.md), [Futuristic](../../styles/futuristic.md) |
 | Effects | Cursor Effects, Generative / Canvas, Micro-interactions |
 | Stack | Vite 6 + React 19 + TypeScript + Tailwind CSS v4 + @tailwindcss/vite + lucide-react |
 | Pages | 1 |
 | Built with | <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Opus 5.6](../../models/claude-opus-5-6.md) in Claude Code |
-| Access | Pro — brief, stack and variables are public; [full prompt with VibeFather Pro](https://vibefather.ai/templates/holographic-iridescent-foil-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
+| Access | Pro — brief, stack and variables are public; [full prompt & source with VibeFather Pro](https://vibefather.ai/templates/holographic-iridescent-foil-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
 
 ## Live demos
 
@@ -90,4 +90,4 @@ Yes. Every Holographic Iridescent Foil Studio build was tested on a phone-sized 
 
 ---
 
-[← All templates](../../README.md) · [More More Landing Pages](../../README.md#more-landing-pages) · [Holographic Iridescent Foil Studio on VibeFather](https://vibefather.ai/templates/holographic-iridescent-foil-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More More Landing Pages](../../categories/landing.md) · [Holographic Iridescent Foil Studio on VibeFather](https://vibefather.ai/templates/holographic-iridescent-foil-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

@@ -10,7 +10,7 @@ An interactive astrophysics explainer opening immediately on a real-time GLSL ra
 
 | | |
 |---|---|
-| Category | [Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) |
+| Category | [Interactive Explainers & Slides](../../categories/explainers-slides.md) |
 | Site type | [Interactive Explainer](../../types/explainer.md), [Landing Page](../../types/landing-page.md) |
 | Style | [Dark](../../styles/dark.md), [Editorial](../../styles/editorial.md) |
 | Effects | 3D / WebGL, Scroll Animation |
@@ -94,4 +94,4 @@ Yes. Every Black Hole Interactive Explainer build was tested on a phone-sized sc
 
 ---
 
-[← All templates](../../README.md) · [More Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) · [Black Hole Interactive Explainer on VibeFather](https://vibefather.ai/templates/black-hole-interactive-explainer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More Interactive Explainers & Slides](../../categories/explainers-slides.md) · [Black Hole Interactive Explainer on VibeFather](https://vibefather.ai/templates/black-hole-interactive-explainer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

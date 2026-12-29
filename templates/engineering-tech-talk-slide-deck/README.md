@@ -10,7 +10,7 @@ Crafted for staff engineers, systems architects, and developer advocates deliver
 
 | | |
 |---|---|
-| Category | [Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) |
+| Category | [Interactive Explainers & Slides](../../categories/explainers-slides.md) |
 | Site type | [Slide Deck](../../types/slides.md), [Docs](../../types/docs.md) |
 | Style | [Dark](../../styles/dark.md), [Terminal](../../styles/terminal.md) |
 | Effects | Page Transitions, Micro-interactions |
@@ -95,4 +95,4 @@ Yes. Every Engineering Tech Talk Slide Deck build was tested on a phone-sized sc
 
 ---
 
-[← All templates](../../README.md) · [More Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) · [Engineering Tech Talk Slide Deck on VibeFather](https://vibefather.ai/templates/engineering-tech-talk-slide-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More Interactive Explainers & Slides](../../categories/explainers-slides.md) · [Engineering Tech Talk Slide Deck on VibeFather](https://vibefather.ai/templates/engineering-tech-talk-slide-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

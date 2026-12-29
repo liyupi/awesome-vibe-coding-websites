@@ -14,7 +14,7 @@ To adapt it, change the brand, the product description, the audience and the nam
 
 | | |
 |---|---|
-| Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
+| Category | [SaaS, AI & App Sites](../../categories/saas-ai-apps.md) |
 | Site type | [Landing Page](../../types/landing-page.md), [SaaS](../../types/saas.md) |
 | Style | [Dark](../../styles/dark.md), [Glass](../../styles/glass.md), [Bento Grid](../../styles/bento.md) |
 | Effects | Text Animation, Drag & Physics, Micro-interactions |
@@ -105,4 +105,4 @@ Yes. Every AI Image Generator Landing Page build was tested on a phone-sized scr
 
 ---
 
-[← All templates](../../README.md) · [More SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) · [AI Image Generator Landing Page on VibeFather](https://vibefather.ai/templates/ai-image-generator-landing-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More SaaS, AI & App Sites](../../categories/saas-ai-apps.md) · [AI Image Generator Landing Page on VibeFather](https://vibefather.ai/templates/ai-image-generator-landing-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

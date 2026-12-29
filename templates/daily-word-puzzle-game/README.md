@@ -10,7 +10,7 @@ A single-page word puzzle: guess a five-letter word in six tries on a chunky cre
 
 | | |
 |---|---|
-| Category | [Games, 3D & Interactive Toys](../../README.md#games-3d--interactive-toys) |
+| Category | [Games, 3D & Interactive Toys](../../categories/games-3d-toys.md) |
 | Site type | [Browser Game](../../types/game.md) |
 | Style | [Playful](../../styles/playful.md), [Minimal](../../styles/minimal.md) |
 | Effects | Micro-interactions, Keyboard |
@@ -92,4 +92,4 @@ Yes. Every Daily Word Puzzle Game build was tested on a phone-sized screen as we
 
 ---
 
-[← All templates](../../README.md) · [More Games, 3D & Interactive Toys](../../README.md#games-3d--interactive-toys) · [Daily Word Puzzle Game on VibeFather](https://vibefather.ai/templates/daily-word-puzzle-game?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More Games, 3D & Interactive Toys](../../categories/games-3d-toys.md) · [Daily Word Puzzle Game on VibeFather](https://vibefather.ai/templates/daily-word-puzzle-game?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

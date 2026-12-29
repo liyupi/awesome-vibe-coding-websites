@@ -10,7 +10,7 @@ Nordic Cedar Thermal Sanctuary is a serene Scandinavian coastal sauna and geothe
 
 | | |
 |---|---|
-| Category | [Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) |
+| Category | [Interactive Explainers & Slides](../../categories/explainers-slides.md) |
 | Site type | [Landing Page](../../types/landing-page.md), [Interactive Explainer](../../types/explainer.md) |
 | Style | [Nordic Spa](../../styles/nordic-spa.md), [Scandinavian](../../styles/scandinavian.md), [Warm](../../styles/warm.md) |
 | Effects | Generative / Canvas, Micro-interactions, Tactile Sound |
@@ -90,4 +90,4 @@ Yes. Every Nordic Cedar Thermal Sanctuary build was tested on a phone-sized scre
 
 ---
 
-[← All templates](../../README.md) · [More Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) · [Nordic Cedar Thermal Sanctuary on VibeFather](https://vibefather.ai/templates/nordic-cedar-thermal-sanctuary?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More Interactive Explainers & Slides](../../categories/explainers-slides.md) · [Nordic Cedar Thermal Sanctuary on VibeFather](https://vibefather.ai/templates/nordic-cedar-thermal-sanctuary?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

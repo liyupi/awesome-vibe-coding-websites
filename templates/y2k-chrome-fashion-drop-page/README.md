@@ -10,7 +10,7 @@ This template is a single-page launch site for a limited clothing release, and i
 
 | | |
 |---|---|
-| Category | [E-commerce & Product Pages](../../README.md#e-commerce--product-pages) |
+| Category | [E-commerce & Product Pages](../../categories/ecommerce.md) |
 | Site type | [E-commerce](../../types/ecommerce.md), [Landing Page](../../types/landing-page.md) |
 | Style | [Y2k](../../styles/y2k.md), [Dark](../../styles/dark.md), [Retro](../../styles/retro.md) |
 | Effects | 3D / WebGL, Drag & Physics, Marquee |
@@ -102,4 +102,4 @@ Yes. Every Y2K Chrome Fashion Drop Page build was tested on a phone-sized screen
 
 ---
 
-[← All templates](../../README.md) · [More E-commerce & Product Pages](../../README.md#e-commerce--product-pages) · [Y2K Chrome Fashion Drop Page on VibeFather](https://vibefather.ai/templates/y2k-chrome-fashion-drop-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More E-commerce & Product Pages](../../categories/ecommerce.md) · [Y2K Chrome Fashion Drop Page on VibeFather](https://vibefather.ai/templates/y2k-chrome-fashion-drop-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

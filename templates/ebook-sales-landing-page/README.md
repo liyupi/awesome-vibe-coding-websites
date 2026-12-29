@@ -10,7 +10,7 @@ A single-page site that sells one ebook: a hero anchored by a 3D-tilted cover mo
 
 | | |
 |---|---|
-| Category | [Local Business & Services](../../README.md#local-business--services) |
+| Category | [Local Business & Services](../../categories/local-business.md) |
 | Site type | [Landing Page](../../types/landing-page.md) |
 | Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md) |
 | Effects | Micro-interactions, Scroll Animation |
@@ -94,4 +94,4 @@ Yes. Every Ebook Sales Landing Page build was tested on a phone-sized screen as 
 
 ---
 
-[← All templates](../../README.md) · [More Local Business & Services](../../README.md#local-business--services) · [Ebook Sales Landing Page on VibeFather](https://vibefather.ai/templates/ebook-sales-landing-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More Local Business & Services](../../categories/local-business.md) · [Ebook Sales Landing Page on VibeFather](https://vibefather.ai/templates/ebook-sales-landing-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

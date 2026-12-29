@@ -10,7 +10,7 @@ Thesis Defense Academic Slide Deck is a high-clarity interactive presentation te
 
 | | |
 |---|---|
-| Category | [Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) |
+| Category | [Interactive Explainers & Slides](../../categories/explainers-slides.md) |
 | Site type | [Slide Deck](../../types/slides.md), [Landing Page](../../types/landing-page.md) |
 | Style | [Editorial](../../styles/editorial.md), [Swiss](../../styles/swiss.md) |
 | Effects | Page Transitions, Micro-interactions |
@@ -95,4 +95,4 @@ Yes. Every Thesis Defense Academic Slide Deck build was tested on a phone-sized 
 
 ---
 
-[← All templates](../../README.md) · [More Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) · [Thesis Defense Academic Slide Deck on VibeFather](https://vibefather.ai/templates/thesis-defense-academic-slide-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More Interactive Explainers & Slides](../../categories/explainers-slides.md) · [Thesis Defense Academic Slide Deck on VibeFather](https://vibefather.ai/templates/thesis-defense-academic-slide-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

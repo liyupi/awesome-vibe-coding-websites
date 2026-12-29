@@ -10,7 +10,7 @@ A three-page website for a small family winery that sells its wines online and p
 
 | | |
 |---|---|
-| Category | [E-commerce & Product Pages](../../README.md#e-commerce--product-pages) |
+| Category | [E-commerce & Product Pages](../../categories/ecommerce.md) |
 | Site type | [E-commerce](../../types/ecommerce.md) |
 | Style | [Editorial](../../styles/editorial.md), [Luxury](../../styles/luxury.md) |
 | Effects | Scroll Animation, Parallax, Micro-interactions |
@@ -95,4 +95,4 @@ Yes. Every Family Winery and Vineyard Website build was tested on a phone-sized 
 
 ---
 
-[← All templates](../../README.md) · [More E-commerce & Product Pages](../../README.md#e-commerce--product-pages) · [Family Winery and Vineyard Website on VibeFather](https://vibefather.ai/templates/family-winery-and-vineyard-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More E-commerce & Product Pages](../../categories/ecommerce.md) · [Family Winery and Vineyard Website on VibeFather](https://vibefather.ai/templates/family-winery-and-vineyard-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

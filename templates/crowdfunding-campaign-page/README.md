@@ -10,7 +10,7 @@ A crowdfunding campaign page for a board game, built like a warm game-night tabl
 
 | | |
 |---|---|
-| Category | [Landing Pages & Product Launches](../../README.md#landing-pages--product-launches) |
+| Category | [Landing Pages & Product Launches](../../categories/launch.md) |
 | Site type | [Landing Page](../../types/landing-page.md) |
 | Style | [Retro](../../styles/retro.md), [Playful](../../styles/playful.md) |
 | Effects | Scroll Animation, Micro-interactions, Text Animation |
@@ -94,4 +94,4 @@ Yes. Every Crowdfunding Campaign Page build was tested on a phone-sized screen a
 
 ---
 
-[← All templates](../../README.md) · [More Landing Pages & Product Launches](../../README.md#landing-pages--product-launches) · [Crowdfunding Campaign Page on VibeFather](https://vibefather.ai/templates/crowdfunding-campaign-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More Landing Pages & Product Launches](../../categories/launch.md) · [Crowdfunding Campaign Page on VibeFather](https://vibefather.ai/templates/crowdfunding-campaign-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

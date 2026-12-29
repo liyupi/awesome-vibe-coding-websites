@@ -10,7 +10,7 @@ Event Ticket Digital Invite Studio is a tactile browser-based generator for craf
 
 | | |
 |---|---|
-| Category | [More Landing Pages](../../README.md#more-landing-pages) |
+| Category | [More Landing Pages](../../categories/landing.md) |
 | Site type | [Generator](../../types/generator.md), [Landing Page](../../types/landing-page.md) |
 | Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md) |
 | Effects | Micro-interactions |
@@ -95,4 +95,4 @@ Yes. Every Event Ticket Digital Invite Studio build was tested on a phone-sized 
 
 ---
 
-[← All templates](../../README.md) · [More More Landing Pages](../../README.md#more-landing-pages) · [Event Ticket Digital Invite Studio on VibeFather](https://vibefather.ai/templates/event-ticket-digital-invite-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More More Landing Pages](../../categories/landing.md) · [Event Ticket Digital Invite Studio on VibeFather](https://vibefather.ai/templates/event-ticket-digital-invite-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

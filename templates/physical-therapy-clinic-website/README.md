@@ -10,7 +10,7 @@ A two-page website for a physical therapy clinic: a home page with the move-bett
 
 | | |
 |---|---|
-| Category | [Local Business & Services](../../README.md#local-business--services) |
+| Category | [Local Business & Services](../../categories/local-business.md) |
 | Site type | [Landing Page](../../types/landing-page.md) |
 | Style | [Minimal](../../styles/minimal.md), [Editorial](../../styles/editorial.md) |
 | Effects | Scroll Animation, Micro-interactions |
@@ -94,4 +94,4 @@ Yes. Every Physical Therapy Clinic Website build was tested on a phone-sized scr
 
 ---
 
-[← All templates](../../README.md) · [More Local Business & Services](../../README.md#local-business--services) · [Physical Therapy Clinic Website on VibeFather](https://vibefather.ai/templates/physical-therapy-clinic-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More Local Business & Services](../../categories/local-business.md) · [Physical Therapy Clinic Website on VibeFather](https://vibefather.ai/templates/physical-therapy-clinic-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

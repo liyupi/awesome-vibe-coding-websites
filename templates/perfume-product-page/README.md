@@ -10,7 +10,7 @@ A single-page site for one perfume, built around softness. The first screen is a
 
 | | |
 |---|---|
-| Category | [Landing Pages & Product Launches](../../README.md#landing-pages--product-launches) |
+| Category | [Landing Pages & Product Launches](../../categories/launch.md) |
 | Site type | [Landing Page](../../types/landing-page.md) |
 | Style | [Luxury](../../styles/luxury.md), [Aurora](../../styles/aurora.md), [Minimal](../../styles/minimal.md) |
 | Effects | Scroll Animation, Micro-interactions, Parallax |
@@ -94,4 +94,4 @@ Yes. Every Perfume Product Page build was tested on a phone-sized screen as well
 
 ---
 
-[← All templates](../../README.md) · [More Landing Pages & Product Launches](../../README.md#landing-pages--product-launches) · [Perfume Product Page on VibeFather](https://vibefather.ai/templates/perfume-product-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More Landing Pages & Product Launches](../../categories/launch.md) · [Perfume Product Page on VibeFather](https://vibefather.ai/templates/perfume-product-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

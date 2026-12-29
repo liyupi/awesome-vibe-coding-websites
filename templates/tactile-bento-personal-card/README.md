@@ -10,7 +10,7 @@ Tactile Bento Personal Card is a joyful, high-craft modular Bento-grid personal 
 
 | | |
 |---|---|
-| Category | [Portfolios, Studios & Blogs](../../README.md#portfolios-studios--blogs) |
+| Category | [Portfolios, Studios & Blogs](../../categories/portfolios-blogs.md) |
 | Site type | [Resume & CV](../../types/resume.md), [Portfolio](../../types/portfolio.md) |
 | Style | [Minimal](../../styles/minimal.md), [Playful](../../styles/playful.md) |
 | Effects | Micro-interactions |
@@ -99,4 +99,4 @@ Yes. Every Tactile Bento Personal Card build was tested on a phone-sized screen 
 
 ---
 
-[← All templates](../../README.md) · [More Portfolios, Studios & Blogs](../../README.md#portfolios-studios--blogs) · [Tactile Bento Personal Card on VibeFather](https://vibefather.ai/templates/tactile-bento-personal-card?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More Portfolios, Studios & Blogs](../../categories/portfolios-blogs.md) · [Tactile Bento Personal Card on VibeFather](https://vibefather.ai/templates/tactile-bento-personal-card?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

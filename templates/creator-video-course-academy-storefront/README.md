@@ -10,7 +10,7 @@ A high-conversion digital academy and cohort course storefront built for indepen
 
 | | |
 |---|---|
-| Category | [E-commerce & Product Pages](../../README.md#e-commerce--product-pages) |
+| Category | [E-commerce & Product Pages](../../categories/ecommerce.md) |
 | Site type | [Landing Page](../../types/landing-page.md), [E-commerce](../../types/ecommerce.md) |
 | Style | [Warm Humanist SaaS](../../styles/warm-humanist-saas.md), [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md) |
 | Effects | Micro-interactions, Scroll Animation, Tactile Sound |
@@ -90,4 +90,4 @@ Yes. Every Creator Video Course Academy Storefront build was tested on a phone-s
 
 ---
 
-[← All templates](../../README.md) · [More E-commerce & Product Pages](../../README.md#e-commerce--product-pages) · [Creator Video Course Academy Storefront on VibeFather](https://vibefather.ai/templates/creator-video-course-academy-storefront?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More E-commerce & Product Pages](../../categories/ecommerce.md) · [Creator Video Course Academy Storefront on VibeFather](https://vibefather.ai/templates/creator-video-course-academy-storefront?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

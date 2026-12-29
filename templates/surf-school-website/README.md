@@ -10,7 +10,7 @@ A single-page site for a surf school with a sun-bleached, film-grain identity. T
 
 | | |
 |---|---|
-| Category | [Local Business & Services](../../README.md#local-business--services) |
+| Category | [Local Business & Services](../../categories/local-business.md) |
 | Site type | [Landing Page](../../types/landing-page.md) |
 | Style | [Retro](../../styles/retro.md), [Editorial](../../styles/editorial.md) |
 | Effects | Scroll Animation, Parallax, Micro-interactions |
@@ -94,4 +94,4 @@ Yes. Every Surf School Website build was tested on a phone-sized screen as well 
 
 ---
 
-[← All templates](../../README.md) · [More Local Business & Services](../../README.md#local-business--services) · [Surf School Website on VibeFather](https://vibefather.ai/templates/surf-school-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More Local Business & Services](../../categories/local-business.md) · [Surf School Website on VibeFather](https://vibefather.ai/templates/surf-school-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

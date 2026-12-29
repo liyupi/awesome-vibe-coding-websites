@@ -10,7 +10,7 @@ A single-page homepage for an open-source library: the name and one-line pitch o
 
 | | |
 |---|---|
-| Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
+| Category | [SaaS, AI & App Sites](../../categories/saas-ai-apps.md) |
 | Site type | [Docs](../../types/docs.md) |
 | Style | [Terminal](../../styles/terminal.md), [Minimal](../../styles/minimal.md) |
 | Effects | Micro-interactions |
@@ -94,4 +94,4 @@ Yes. Every Open Source Project Homepage build was tested on a phone-sized screen
 
 ---
 
-[← All templates](../../README.md) · [More SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) · [Open Source Project Homepage on VibeFather](https://vibefather.ai/templates/open-source-project-homepage?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More SaaS, AI & App Sites](../../categories/saas-ai-apps.md) · [Open Source Project Homepage on VibeFather](https://vibefather.ai/templates/open-source-project-homepage?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

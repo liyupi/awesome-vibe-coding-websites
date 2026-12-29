@@ -10,14 +10,14 @@ Bauhaus Geometric Design Studio is a functionalist design studio website and int
 
 | | |
 |---|---|
-| Category | [Portfolios, Studios & Blogs](../../README.md#portfolios-studios--blogs) |
+| Category | [Portfolios, Studios & Blogs](../../categories/portfolios-blogs.md) |
 | Site type | [Agency](../../types/agency.md), [Visual Generator](../../types/visual-asset.md) |
 | Style | Bauhaus, [Swiss](../../styles/swiss.md), [Minimal](../../styles/minimal.md) |
 | Effects | Generative / Canvas, Micro-interactions, Tactile Sound |
 | Stack | Vite 6 + React 19 + TypeScript + Tailwind CSS v4 + @tailwindcss/vite + lucide-react |
 | Pages | 1 |
 | Built with | <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Opus 5.6](../../models/claude-opus-5-6.md) in Claude Code |
-| Access | Pro — brief, stack and variables are public; [full prompt with VibeFather Pro](https://vibefather.ai/templates/bauhaus-geometric-design-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
+| Access | Pro — brief, stack and variables are public; [full prompt & source with VibeFather Pro](https://vibefather.ai/templates/bauhaus-geometric-design-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
 
 ## Live demos
 
@@ -90,4 +90,4 @@ Yes. Every Bauhaus Geometric Design Studio build was tested on a phone-sized scr
 
 ---
 
-[← All templates](../../README.md) · [More Portfolios, Studios & Blogs](../../README.md#portfolios-studios--blogs) · [Bauhaus Geometric Design Studio on VibeFather](https://vibefather.ai/templates/bauhaus-geometric-design-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More Portfolios, Studios & Blogs](../../categories/portfolios-blogs.md) · [Bauhaus Geometric Design Studio on VibeFather](https://vibefather.ai/templates/bauhaus-geometric-design-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

@@ -10,7 +10,7 @@ This mobile-first intermittent hydration tracker wraps tactile fluid animation i
 
 | | |
 |---|---|
-| Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
+| Category | [SaaS, AI & App Sites](../../categories/saas-ai-apps.md) |
 | Site type | [Mobile App](../../types/mobile-app.md) |
 | Style | [Frosted Daylight Product](../../styles/frosted-daylight.md), [Dynamic Tonal Pill UI](../../styles/tonal-expressive.md), [Glass](../../styles/glass.md) |
 | Effects | Micro-interactions, Generative / Canvas, Tactile Sound |
@@ -90,4 +90,4 @@ Yes. Every Mobile Intermittent Water Hydration App build was tested on a phone-s
 
 ---
 
-[← All templates](../../README.md) · [More SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) · [Mobile Intermittent Water Hydration App on VibeFather](https://vibefather.ai/templates/mobile-intermittent-water-hydration-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More SaaS, AI & App Sites](../../categories/saas-ai-apps.md) · [Mobile Intermittent Water Hydration App on VibeFather](https://vibefather.ai/templates/mobile-intermittent-water-hydration-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

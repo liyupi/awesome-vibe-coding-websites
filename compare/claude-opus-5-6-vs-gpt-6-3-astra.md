@@ -1,6 +1,6 @@
 # Claude Opus 5.6 vs GPT-6.3 Astra: same prompt, two websites
 
-> 39 templates built by both Claude Opus 5.6 (Anthropic) and GPT-6.3 Astra (OpenAI) from the identical published prompt. Left: Claude Opus 5.6. Right: GPT-6.3 Astra.
+> 40 templates built by both Claude Opus 5.6 (Anthropic) and GPT-6.3 Astra (OpenAI) from the identical published prompt. Left: Claude Opus 5.6. Right: GPT-6.3 Astra.
 
 [Compare them live on VibeFather →](https://vibefather.ai/compare/claude-opus-5-6-vs-gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare)
 
@@ -123,6 +123,13 @@
 <tr>
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/claude-opus-5-6-vs-gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/3d-limited-sneaker-customizer-drop-store/10d7abb6-8f24-429e-87da-661ad4c33836/shot_desktop.62bf1b7584.webp" width="100%" alt="3D Limited Sneaker Customizer Drop Store built by Claude Opus 5.6"></a><br><sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · Claude Code</sub></td>
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/claude-opus-5-6-vs-gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/3d-limited-sneaker-customizer-drop-store/8a0972be-dbde-4f4b-a738-b430b5d2567c/shot_desktop.6925b0e037.webp" width="100%" alt="3D Limited Sneaker Customizer Drop Store built by GPT-6.3 Astra"></a><br><sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · Codex</sub></td>
+</tr>
+<tr>
+<td colspan="2"><b><a href="../templates/3d-custom-standing-desk-ergonomics-store">3D Custom Standing Desk Ergonomics Store</a></b> — <sub>Interactive Three.js 3D motorized standing desk configurator, posture calculator &amp; instant checkout storefront.</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://vibefather.ai/compare/claude-opus-5-6-vs-gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/3d-custom-standing-desk-ergonomics-store/2da23298-bab7-467d-ac0a-24cf6b102ee9/shot_desktop.a7ba042bca.webp" width="100%" alt="3D Custom Standing Desk Ergonomics Store built by Claude Opus 5.6"></a><br><sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · Claude Code</sub></td>
+<td width="50%" valign="top"><a href="https://vibefather.ai/compare/claude-opus-5-6-vs-gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/3d-custom-standing-desk-ergonomics-store/f3a45c5e-6c8d-451a-b12a-f661c4e27657/shot_desktop.e19e9fca88.webp" width="100%" alt="3D Custom Standing Desk Ergonomics Store built by GPT-6.3 Astra"></a><br><sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · Codex</sub></td>
 </tr>
 <tr>
 <td colspan="2"><b><a href="../templates/clear-aligner-dental-clinic-site">Clear Aligner Dental Clinic Site</a></b> — <sub>Boutique clear aligner clinic site with a 24-week alignment simulator, 0% APR financing calculator, and 3D scan booking.</sub></td>

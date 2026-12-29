@@ -10,14 +10,14 @@ A crystal-clear daylight Swiss engineering simulator where developers execute re
 
 | | |
 |---|---|
-| Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
+| Category | [SaaS, AI & App Sites](../../categories/saas-ai-apps.md) |
 | Site type | [WebApp SaaS](../../types/webapp-saas.md) |
 | Style | [Minimal](../../styles/minimal.md), [Technical](../../styles/technical.md), [Clean](../../styles/clean.md) |
 | Effects | Live Simulation, SVG Data Viz |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
 | Built with | <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity |
-| Access | Pro — brief, stack and variables are public; [full prompt with VibeFather Pro](https://vibefather.ai/templates/git-rebase-merge-graph-visualizer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
+| Access | Pro — brief, stack and variables are public; [full prompt & source with VibeFather Pro](https://vibefather.ai/templates/git-rebase-merge-graph-visualizer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
 
 ## Live demos
 
@@ -88,4 +88,4 @@ Yes. Every Git Rebase Merge Graph Visualizer build was tested on a phone-sized s
 
 ---
 
-[← All templates](../../README.md) · [More SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) · [Git Rebase Merge Graph Visualizer on VibeFather](https://vibefather.ai/templates/git-rebase-merge-graph-visualizer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More SaaS, AI & App Sites](../../categories/saas-ai-apps.md) · [Git Rebase Merge Graph Visualizer on VibeFather](https://vibefather.ai/templates/git-rebase-merge-graph-visualizer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

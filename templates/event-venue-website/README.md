@@ -10,7 +10,7 @@ A single-page website for an event venue: the main hall set for dinner as the he
 
 | | |
 |---|---|
-| Category | [Local Business & Services](../../README.md#local-business--services) |
+| Category | [Local Business & Services](../../categories/local-business.md) |
 | Site type | [Landing Page](../../types/landing-page.md) |
 | Style | [Editorial](../../styles/editorial.md), [Luxury](../../styles/luxury.md) |
 | Effects | Micro-interactions, Scroll Animation |
@@ -94,4 +94,4 @@ Yes. Every Event Venue Website build was tested on a phone-sized screen as well 
 
 ---
 
-[← All templates](../../README.md) · [More Local Business & Services](../../README.md#local-business--services) · [Event Venue Website on VibeFather](https://vibefather.ai/templates/event-venue-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More Local Business & Services](../../categories/local-business.md) · [Event Venue Website on VibeFather](https://vibefather.ai/templates/event-venue-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

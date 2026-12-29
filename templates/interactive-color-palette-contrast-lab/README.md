@@ -10,7 +10,7 @@ Interactive Color Palette Contrast Lab is a precision Swiss-style color engineer
 
 | | |
 |---|---|
-| Category | [Games, 3D & Interactive Toys](../../README.md#games-3d--interactive-toys) |
+| Category | [Games, 3D & Interactive Toys](../../categories/games-3d-toys.md) |
 | Site type | [Interactive Toy](../../types/toy.md), [SaaS](../../types/saas.md) |
 | Style | [Swiss](../../styles/swiss.md), [Minimal](../../styles/minimal.md), [Bento Grid](../../styles/bento.md) |
 | Effects | Micro-interactions, Generative / Canvas |
@@ -89,4 +89,4 @@ Yes. Every Interactive Color Palette Contrast Lab build was tested on a phone-si
 
 ---
 
-[← All templates](../../README.md) · [More Games, 3D & Interactive Toys](../../README.md#games-3d--interactive-toys) · [Interactive Color Palette Contrast Lab on VibeFather](https://vibefather.ai/templates/interactive-color-palette-contrast-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More Games, 3D & Interactive Toys](../../categories/games-3d-toys.md) · [Interactive Color Palette Contrast Lab on VibeFather](https://vibefather.ai/templates/interactive-color-palette-contrast-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

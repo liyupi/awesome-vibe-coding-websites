@@ -16,7 +16,7 @@ To adapt it, change the brand, town, practice type, new-patient offer and phone 
 
 | | |
 |---|---|
-| Category | [Local Business & Services](../../README.md#local-business--services) |
+| Category | [Local Business & Services](../../categories/local-business.md) |
 | Site type | [Landing Page](../../types/landing-page.md) |
 | Style | [Minimal](../../styles/minimal.md), [Editorial](../../styles/editorial.md) |
 | Effects | Micro-interactions, Scroll Animation |
@@ -101,4 +101,4 @@ Yes. Every Dental Clinic Website build was tested on a phone-sized screen as wel
 
 ---
 
-[← All templates](../../README.md) · [More Local Business & Services](../../README.md#local-business--services) · [Dental Clinic Website on VibeFather](https://vibefather.ai/templates/dental-clinic-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More Local Business & Services](../../categories/local-business.md) · [Dental Clinic Website on VibeFather](https://vibefather.ai/templates/dental-clinic-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

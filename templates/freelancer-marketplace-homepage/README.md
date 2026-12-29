@@ -16,7 +16,7 @@ Adapt the brand, market focus, audience, headline, and location through five var
 
 | | |
 |---|---|
-| Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
+| Category | [SaaS, AI & App Sites](../../categories/saas-ai-apps.md) |
 | Site type | [Directory](../../types/directory.md), [Landing Page](../../types/landing-page.md) |
 | Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md) |
 | Effects | Micro-interactions, Scroll Animation |
@@ -101,4 +101,4 @@ Yes. Every Freelancer Marketplace Homepage build was tested on a phone-sized scr
 
 ---
 
-[← All templates](../../README.md) · [More SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) · [Freelancer Marketplace Homepage on VibeFather](https://vibefather.ai/templates/freelancer-marketplace-homepage?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More SaaS, AI & App Sites](../../categories/saas-ai-apps.md) · [Freelancer Marketplace Homepage on VibeFather](https://vibefather.ai/templates/freelancer-marketplace-homepage?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

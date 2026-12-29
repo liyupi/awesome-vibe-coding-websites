@@ -10,7 +10,7 @@ A careers site for one employer, a fictional company that makes home heat pumps.
 
 | | |
 |---|---|
-| Category | [Local Business & Services](../../README.md#local-business--services) |
+| Category | [Local Business & Services](../../categories/local-business.md) |
 | Site type | [Landing Page](../../types/landing-page.md) |
 | Style | [Playful](../../styles/playful.md), [Editorial](../../styles/editorial.md) |
 | Effects | Scroll Animation |
@@ -93,4 +93,4 @@ Yes. Every Company Careers Page build was tested on a phone-sized screen as well
 
 ---
 
-[← All templates](../../README.md) · [More Local Business & Services](../../README.md#local-business--services) · [Company Careers Page on VibeFather](https://vibefather.ai/templates/company-careers-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More Local Business & Services](../../categories/local-business.md) · [Company Careers Page on VibeFather](https://vibefather.ai/templates/company-careers-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

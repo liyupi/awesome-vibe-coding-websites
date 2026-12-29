@@ -10,7 +10,7 @@ Net-Zero Impact Interactive Deck is a 12-slide 16:9 presentation system built fo
 
 | | |
 |---|---|
-| Category | [Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) |
+| Category | [Interactive Explainers & Slides](../../categories/explainers-slides.md) |
 | Site type | [Slide Deck](../../types/slides.md), [Interactive Explainer](../../types/explainer.md) |
 | Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md), [Frosted Daylight Product](../../styles/frosted-daylight.md), [Warm Paper](../../styles/warm-paper.md) |
 | Effects | Page Transitions, Micro-interactions |
@@ -90,4 +90,4 @@ Yes. Every Net-Zero Impact Interactive Deck build was tested on a phone-sized sc
 
 ---
 
-[← All templates](../../README.md) · [More Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) · [Net-Zero Impact Interactive Deck on VibeFather](https://vibefather.ai/templates/net-zero-impact-interactive-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More Interactive Explainers & Slides](../../categories/explainers-slides.md) · [Net-Zero Impact Interactive Deck on VibeFather](https://vibefather.ai/templates/net-zero-impact-interactive-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

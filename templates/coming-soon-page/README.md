@@ -10,7 +10,7 @@ A single 100vh coming-soon page: the brand mark and a one-line promise over a sl
 
 | | |
 |---|---|
-| Category | [Landing Pages & Product Launches](../../README.md#landing-pages--product-launches) |
+| Category | [Landing Pages & Product Launches](../../categories/launch.md) |
 | Site type | [Landing Page](../../types/landing-page.md) |
 | Style | [Dark](../../styles/dark.md), [Aurora](../../styles/aurora.md) |
 | Effects | Countdown, Micro-interactions |
@@ -93,4 +93,4 @@ Yes. Every Coming Soon Page build was tested on a phone-sized screen as well as 
 
 ---
 
-[← All templates](../../README.md) · [More Landing Pages & Product Launches](../../README.md#landing-pages--product-launches) · [Coming Soon Page on VibeFather](https://vibefather.ai/templates/coming-soon-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More Landing Pages & Product Launches](../../categories/launch.md) · [Coming Soon Page on VibeFather](https://vibefather.ai/templates/coming-soon-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

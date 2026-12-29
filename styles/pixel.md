@@ -2,7 +2,7 @@
 
 > Low-resolution pixel graphics and bitmap fonts, often with game-like interactions.
 
-8 templates, each with a live demo, the exact prompt and a DESIGN.md. [See them live on VibeFather →](https://vibefather.ai/tags/pixel?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles)
+5 templates, each with a live demo, the exact prompt and a DESIGN.md. [See them live on VibeFather →](https://vibefather.ai/tags/pixel?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles)
 
 <table>
 <tr>
@@ -39,26 +39,6 @@
 <b><a href="../templates/pixel-art-sprite-animation-studio">Pixel Art Sprite Animation Studio</a></b> <sup>PRO</sup><br>
 <sub>Dark tactile multi-layer pixel art and onion-skin sprite studio with mirror symmetry, retro palettes and sprite-sheet PNG/CSS export.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · <a href="https://vibefather.ai/templates/pixel-art-sprite-animation-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/pixel-art-sprite-animation-studio/prompt.md">Prompt</a></sub>
-</td>
-<td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/pixel-16bit-rpg-inventory-hud?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/pixel-16bit-rpg-inventory-hud/7603ded0-5343-4f2d-8077-3b1bfa16ccb3/shot_desktop.1dcb02122e.webp" width="100%" alt="Pixel 16-Bit RPG Inventory HUD website template — live demo built by Claude Opus 5.6"></a><br>
-<b><a href="../templates/pixel-16bit-rpg-inventory-hud">Pixel 16-Bit RPG Inventory HUD</a></b><br>
-<sub>Interactive 16-bit pixel RPG hero status and 12-slot inventory panel with custom SVG loot and chiptune SFX.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/pixel-16bit-rpg-inventory-hud?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/pixel-16bit-rpg-inventory-hud/prompt.md">Prompt</a></sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/pixel-16bit-arcade-intro-banner-motion?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/pixel-16bit-arcade-intro-banner-motion/5f8545d0-669a-4bc3-b85c-bd66efa4cd64/shot_desktop.e193a5daec.webp" width="100%" alt="Pixel 16-Bit Arcade Intro Banner Motion website template — live demo built by Claude Opus 5.6"></a><br>
-<b><a href="../templates/pixel-16bit-arcade-intro-banner-motion">Pixel 16-Bit Arcade Intro Banner Motion</a></b><br>
-<sub>Joyful 60fps 16-bit pixel arcade intro sting with stepped diagonal ribbon, starfield, mascot, chiptune SFX, WebM, and code.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/pixel-16bit-arcade-intro-banner-motion?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/pixel-16bit-arcade-intro-banner-motion/prompt.md">Prompt</a></sub>
-</td>
-<td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/retro-arcade-scoreboard-counter?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/retro-arcade-scoreboard-counter/3a8f717c-55b5-43a6-9e04-697e4154df92/shot_desktop.a888321f26.webp" width="100%" alt="Retro Arcade Scoreboard Counter website template — live demo built by Claude Opus 5.6"></a><br>
-<b><a href="../templates/retro-arcade-scoreboard-counter">Retro Arcade Scoreboard Counter</a></b><br>
-<sub>Stepped-pixel retro arcade high-score &amp; combo counter with glowing amber/cyan digits, spark bursts, initials selector, and 8-bit audio.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/retro-arcade-scoreboard-counter?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/retro-arcade-scoreboard-counter/prompt.md">Prompt</a></sub>
 </td>
 </tr>
 </table>

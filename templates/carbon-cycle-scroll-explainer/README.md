@@ -10,7 +10,7 @@ Carbon Cycle Scroll Explainer is a single-page science story built around one il
 
 | | |
 |---|---|
-| Category | [Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) |
+| Category | [Interactive Explainers & Slides](../../categories/explainers-slides.md) |
 | Site type | [Interactive Explainer](../../types/explainer.md) |
 | Style | [Dark](../../styles/dark.md), Illustrated, [Playful](../../styles/playful.md) |
 | Effects | Scroll Animation, Micro-interactions, Generative / Canvas |
@@ -96,4 +96,4 @@ Yes. Every Carbon Cycle Scroll Explainer build was tested on a phone-sized scree
 
 ---
 
-[← All templates](../../README.md) · [More Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) · [Carbon Cycle Scroll Explainer on VibeFather](https://vibefather.ai/templates/carbon-cycle-scroll-explainer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More Interactive Explainers & Slides](../../categories/explainers-slides.md) · [Carbon Cycle Scroll Explainer on VibeFather](https://vibefather.ai/templates/carbon-cycle-scroll-explainer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

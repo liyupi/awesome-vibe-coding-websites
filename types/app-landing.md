@@ -2,7 +2,7 @@
 
 > Landing pages for mobile and desktop apps: device mockups, feature walkthroughs and store-badge calls to action.
 
-18 templates, each with a live demo, the exact prompt and a DESIGN.md. [See them live on VibeFather →](https://vibefather.ai/tags/app-landing?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types)
+12 templates, each with a live demo, the exact prompt and a DESIGN.md. [See them live on VibeFather →](https://vibefather.ai/tags/app-landing?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types)
 
 <table>
 <tr>
@@ -83,52 +83,10 @@
 <sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Fable 5.2 · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.5 · <a href="https://vibefather.ai/templates/motion-graphics-explainer-landing-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/motion-graphics-explainer-landing-page/prompt.md">Prompt</a></sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/spring-fluid-onboarding-stepper?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/spring-fluid-onboarding-stepper/62037a1a-f3b1-4e0e-9521-188b87caf9c1/shot_desktop.36344d5d11.webp" width="100%" alt="Spring Fluid Onboarding Stepper website template — live demo built by Claude Opus 5.6"></a><br>
-<b><a href="../templates/spring-fluid-onboarding-stepper">Spring Fluid Onboarding Stepper</a></b><br>
-<sub>Playful white bento 4-step onboarding card with elastic progress bar, directional springs, confetti, and pop audio.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/spring-fluid-onboarding-stepper?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/spring-fluid-onboarding-stepper/prompt.md">Prompt</a></sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/liquid-gooey-morphing-fab-menu?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/liquid-gooey-morphing-fab-menu/6e4d6e02-cd35-4695-994b-9f73942bf8aa/shot_desktop.27b8aa56b7.webp" width="100%" alt="Liquid Gooey Morphing FAB Menu website template — live demo built by Claude Opus 5.6"></a><br>
-<b><a href="../templates/liquid-gooey-morphing-fab-menu">Liquid Gooey Morphing FAB Menu</a></b> <sup>PRO</sup><br>
-<sub>Zero-chrome SVG metaball liquid floating action menu with viscous gooey bridges, spring physics, and radial-to-linear morphing.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/liquid-gooey-morphing-fab-menu?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/liquid-gooey-morphing-fab-menu/prompt.md">Prompt</a></sub>
-</td>
-<td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/glass-floating-spatial-media-player?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/glass-floating-spatial-media-player/f353c13e-d260-460c-8ee2-067fb9dfbc28/shot_desktop.b16d9b6e1a.webp" width="100%" alt="Glass Floating Spatial Media Player website template — live demo built by Claude Opus 5.6"></a><br>
-<b><a href="../templates/glass-floating-spatial-media-player">Glass Floating Spatial Media Player</a></b> <sup>PRO</sup><br>
-<sub>Refractive liquid-glass spatial audio player with procedural cover art, real Web Audio chords, and queue drawer.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/glass-floating-spatial-media-player?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/glass-floating-spatial-media-player/prompt.md">Prompt</a></sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/claymorphism-3d-wellness-app-specimen?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/claymorphism-3d-wellness-app-specimen/36e48022-33df-4120-8e38-c2a4a1257bbc/shot_desktop.330e6ce631.webp" width="100%" alt="Claymorphism 3D Wellness App Specimen website template — live demo built by Claude Opus 5.6"></a><br>
 <b><a href="../templates/claymorphism-3d-wellness-app-specimen">Claymorphism 3D Wellness App Specimen</a></b> <sup>PRO</sup><br>
 <sub>Tactile 3D claymorphism wellness studio with press-and-hold breathing orb, squishy habit tiles, live clay tokens, and marimba audio.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/claymorphism-3d-wellness-app-specimen?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/claymorphism-3d-wellness-app-specimen/prompt.md">Prompt</a></sub>
-</td>
-<td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/spatial-glass-calendar-booking-widget?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/spatial-glass-calendar-booking-widget/2773e6fa-2fa2-4ee4-96f4-4b8b76929921/shot_desktop.89992662ac.webp" width="100%" alt="Spatial Glass Calendar Booking Widget website template — live demo built by Claude Opus 5.6"></a><br>
-<b><a href="../templates/spatial-glass-calendar-booking-widget">Spatial Glass Calendar Booking Widget</a></b> <sup>PRO</sup><br>
-<sub>Refractive frosted-daylight scheduling card with tactile month picker, live timezone converter, spring time slots, and confirmation slip.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/spatial-glass-calendar-booking-widget?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/spatial-glass-calendar-booking-widget/prompt.md">Prompt</a></sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/mobile-voice-chat-input-waveform-bar?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/mobile-voice-chat-input-waveform-bar/c0cbfa42-c9cc-4fc4-9d8c-d0fd7b64bb58/shot_desktop.c87e9cce24.webp" width="100%" alt="Mobile Voice Chat Input Waveform Bar website template — live demo built by GPT-6.3 Astra"></a><br>
-<b><a href="../templates/mobile-voice-chat-input-waveform-bar">Mobile Voice Chat Input Waveform Bar</a></b> <sup>PRO</sup><br>
-<sub>Zero-chrome mobile messaging composer morphing between text, attachment tray, live hold-to-talk waveform, and playable voice bubbles.</sub><br>
-<sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <a href="https://vibefather.ai/templates/mobile-voice-chat-input-waveform-bar?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/mobile-voice-chat-input-waveform-bar/prompt.md">Prompt</a></sub>
-</td>
-<td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/mobile-swipe-actions-list-row?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/mobile-swipe-actions-list-row/d7bbb606-8bb4-4ee4-9663-331e8be1f7cb/shot_desktop.1a75cf5af8.webp" width="100%" alt="Mobile Swipe Actions List Row website template — live demo built by GPT-6.3 Astra"></a><br>
-<b><a href="../templates/mobile-swipe-actions-list-row">Mobile Swipe Actions List Row</a></b><br>
-<sub>Zero-chrome mobile swipe-to-act list component with spring-expanding action trays, elastic full-swipe thresholds, and undo.</sub><br>
-<sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <a href="https://vibefather.ai/templates/mobile-swipe-actions-list-row?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/mobile-swipe-actions-list-row/prompt.md">Prompt</a></sub>
 </td>
 </tr>
 </table>

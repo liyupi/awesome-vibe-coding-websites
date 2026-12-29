@@ -10,7 +10,7 @@ A tranquil mobile-first city library mini-app built for study-seat reservation, 
 
 | | |
 |---|---|
-| Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
+| Category | [SaaS, AI & App Sites](../../categories/saas-ai-apps.md) |
 | Site type | [Mobile App](../../types/mobile-app.md), [Dashboard](../../types/dashboard.md) |
 | Style | [Warm Paper](../../styles/warm-paper.md), [Calm Modular Workspace](../../styles/calm-workspace.md), [Minimal](../../styles/minimal.md) |
 | Effects | Micro-interactions, Page Transitions |
@@ -90,4 +90,4 @@ Yes. Every Library Seat & Book Borrow Mini-App build was tested on a phone-sized
 
 ---
 
-[← All templates](../../README.md) · [More SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) · [Library Seat & Book Borrow Mini-App on VibeFather](https://vibefather.ai/templates/library-seat-book-borrow-mini-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More SaaS, AI & App Sites](../../categories/saas-ai-apps.md) · [Library Seat & Book Borrow Mini-App on VibeFather](https://vibefather.ai/templates/library-seat-book-borrow-mini-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

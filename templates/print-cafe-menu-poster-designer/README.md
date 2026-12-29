@@ -10,7 +10,7 @@ A practical browser print-layout studio built for cafes, craft bakeries, tea hou
 
 | | |
 |---|---|
-| Category | [E-commerce & Product Pages](../../README.md#e-commerce--product-pages) |
+| Category | [E-commerce & Product Pages](../../categories/ecommerce.md) |
 | Site type | [Visual Generator](../../types/visual-asset.md), [E-commerce](../../types/ecommerce.md) |
 | Style | [Editorial](../../styles/editorial.md), [Retro](../../styles/retro.md) |
 | Effects | Micro-interactions |
@@ -89,4 +89,4 @@ Yes. Every Print Cafe Menu Poster Designer build was tested on a phone-sized scr
 
 ---
 
-[← All templates](../../README.md) · [More E-commerce & Product Pages](../../README.md#e-commerce--product-pages) · [Print Cafe Menu Poster Designer on VibeFather](https://vibefather.ai/templates/print-cafe-menu-poster-designer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More E-commerce & Product Pages](../../categories/ecommerce.md) · [Print Cafe Menu Poster Designer on VibeFather](https://vibefather.ai/templates/print-cafe-menu-poster-designer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

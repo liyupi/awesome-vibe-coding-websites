@@ -10,7 +10,7 @@ A vivid atmospheric weather forecast web app powered by a real-time HTML5 Canvas
 
 | | |
 |---|---|
-| Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
+| Category | [SaaS, AI & App Sites](../../categories/saas-ai-apps.md) |
 | Site type | [Web App](../../types/web-app.md), [Dashboard](../../types/dashboard.md) |
 | Style | [Minimal](../../styles/minimal.md), [Glassmorphism](../../styles/glassmorphism.md) |
 | Effects | Micro-interactions |
@@ -94,4 +94,4 @@ Yes. Every Weather Forecast App build was tested on a phone-sized screen as well
 
 ---
 
-[← All templates](../../README.md) · [More SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) · [Weather Forecast App on VibeFather](https://vibefather.ai/templates/weather-forecast-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More SaaS, AI & App Sites](../../categories/saas-ai-apps.md) · [Weather Forecast App on VibeFather](https://vibefather.ai/templates/weather-forecast-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

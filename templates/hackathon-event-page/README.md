@@ -10,7 +10,7 @@ A single-page site for one hackathon: a hero with the event name, a live countdo
 
 | | |
 |---|---|
-| Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
+| Category | [SaaS, AI & App Sites](../../categories/saas-ai-apps.md) |
 | Site type | [Event](../../types/event.md), [Landing Page](../../types/landing-page.md) |
 | Style | [Dark](../../styles/dark.md), [Terminal](../../styles/terminal.md) |
 | Effects | Countdown, Micro-interactions |
@@ -93,4 +93,4 @@ Yes. Every Hackathon Event Page build was tested on a phone-sized screen as well
 
 ---
 
-[← All templates](../../README.md) · [More SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) · [Hackathon Event Page on VibeFather](https://vibefather.ai/templates/hackathon-event-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More SaaS, AI & App Sites](../../categories/saas-ai-apps.md) · [Hackathon Event Page on VibeFather](https://vibefather.ai/templates/hackathon-event-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

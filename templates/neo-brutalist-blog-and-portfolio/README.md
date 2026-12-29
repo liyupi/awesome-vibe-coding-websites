@@ -16,7 +16,7 @@ The blog index filters posts by tag and by title on the client, and the post pag
 
 | | |
 |---|---|
-| Category | [Portfolios, Studios & Blogs](../../README.md#portfolios-studios--blogs) |
+| Category | [Portfolios, Studios & Blogs](../../categories/portfolios-blogs.md) |
 | Site type | [Personal Site](../../types/personal.md), [Blog](../../types/blog.md) |
 | Style | [Brutalist](../../styles/brutalist.md), [Playful](../../styles/playful.md) |
 | Effects | Marquee, Micro-interactions, Scroll Animation |
@@ -108,4 +108,4 @@ Yes. Every Neo-Brutalist Blog and Portfolio build was tested on a phone-sized sc
 
 ---
 
-[← All templates](../../README.md) · [More Portfolios, Studios & Blogs](../../README.md#portfolios-studios--blogs) · [Neo-Brutalist Blog and Portfolio on VibeFather](https://vibefather.ai/templates/neo-brutalist-blog-and-portfolio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More Portfolios, Studios & Blogs](../../categories/portfolios-blogs.md) · [Neo-Brutalist Blog and Portfolio on VibeFather](https://vibefather.ai/templates/neo-brutalist-blog-and-portfolio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

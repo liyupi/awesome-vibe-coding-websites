@@ -10,7 +10,7 @@ Self Storage Facility Website is a single-page site for a storage facility, in b
 
 | | |
 |---|---|
-| Category | [Local Business & Services](../../README.md#local-business--services) |
+| Category | [Local Business & Services](../../categories/local-business.md) |
 | Site type | [Landing Page](../../types/landing-page.md) |
 | Style | [Playful](../../styles/playful.md), [Bold](../../styles/bold.md) |
 | Effects | Micro-interactions, Scroll Animation |
@@ -95,4 +95,4 @@ Yes. Every Self Storage Facility Website build was tested on a phone-sized scree
 
 ---
 
-[← All templates](../../README.md) · [More Local Business & Services](../../README.md#local-business--services) · [Self Storage Facility Website on VibeFather](https://vibefather.ai/templates/self-storage-facility-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More Local Business & Services](../../categories/local-business.md) · [Self Storage Facility Website on VibeFather](https://vibefather.ai/templates/self-storage-facility-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

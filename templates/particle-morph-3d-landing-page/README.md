@@ -10,7 +10,7 @@ A flagship 3D product landing page for an original spatial-audio headset powered
 
 | | |
 |---|---|
-| Category | [Landing Pages & Product Launches](../../README.md#landing-pages--product-launches) |
+| Category | [Landing Pages & Product Launches](../../categories/launch.md) |
 | Site type | [Landing Page](../../types/landing-page.md), [Product](../../types/product.md) |
 | Style | [Dark](../../styles/dark.md), [Futuristic](../../styles/futuristic.md) |
 | Effects | 3D / WebGL, Particle Morph, Scroll 3D, Webgl Shaders |
@@ -99,4 +99,4 @@ Yes. Every Particle Morph 3D Landing Page build was tested on a phone-sized scre
 
 ---
 
-[← All templates](../../README.md) · [More Landing Pages & Product Launches](../../README.md#landing-pages--product-launches) · [Particle Morph 3D Landing Page on VibeFather](https://vibefather.ai/templates/particle-morph-3d-landing-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More Landing Pages & Product Launches](../../categories/launch.md) · [Particle Morph 3D Landing Page on VibeFather](https://vibefather.ai/templates/particle-morph-3d-landing-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

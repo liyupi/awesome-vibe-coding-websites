@@ -10,14 +10,14 @@ Velvet Luxury Private Club Site is a sumptuous, museum-grade nocturnal luxury de
 
 | | |
 |---|---|
-| Category | [Restaurants, Hotels & Travel](../../README.md#restaurants-hotels--travel) |
+| Category | [Restaurants, Hotels & Travel](../../categories/food-travel.md) |
 | Site type | [Landing Page](../../types/landing-page.md), [Restaurant](../../types/restaurant.md) |
 | Style | [Velvet](../../styles/velvet.md), [Luxury](../../styles/luxury.md), [Dark](../../styles/dark.md) |
 | Effects | Cursor Effects, Tactile Sound, Micro-interactions |
 | Stack | Vite 6 + React 19 + TypeScript + Tailwind CSS v4 + @tailwindcss/vite + lucide-react |
 | Pages | 1 |
 | Built with | <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Opus 5.6](../../models/claude-opus-5-6.md) in Claude Code |
-| Access | Pro — brief, stack and variables are public; [full prompt with VibeFather Pro](https://vibefather.ai/templates/velvet-luxury-private-club-site?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
+| Access | Pro — brief, stack and variables are public; [full prompt & source with VibeFather Pro](https://vibefather.ai/templates/velvet-luxury-private-club-site?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
 
 ## Live demos
 
@@ -90,4 +90,4 @@ Yes. Every Velvet Luxury Private Club Site build was tested on a phone-sized scr
 
 ---
 
-[← All templates](../../README.md) · [More Restaurants, Hotels & Travel](../../README.md#restaurants-hotels--travel) · [Velvet Luxury Private Club Site on VibeFather](https://vibefather.ai/templates/velvet-luxury-private-club-site?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More Restaurants, Hotels & Travel](../../categories/food-travel.md) · [Velvet Luxury Private Club Site on VibeFather](https://vibefather.ai/templates/velvet-luxury-private-club-site?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

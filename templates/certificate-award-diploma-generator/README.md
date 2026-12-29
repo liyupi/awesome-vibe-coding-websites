@@ -10,7 +10,7 @@ Certificate Award Diploma Generator is a publication-grade offline visual-asset 
 
 | | |
 |---|---|
-| Category | [Portfolios, Studios & Blogs](../../README.md#portfolios-studios--blogs) |
+| Category | [Portfolios, Studios & Blogs](../../categories/portfolios-blogs.md) |
 | Site type | [Visual Generator](../../types/visual-asset.md), [Personal Site](../../types/personal.md) |
 | Style | [Editorial](../../styles/editorial.md), [Luxury](../../styles/luxury.md), [Swiss](../../styles/swiss.md) |
 | Effects | Micro-interactions, Generative / Canvas |
@@ -90,4 +90,4 @@ Yes. Every Certificate Award Diploma Generator build was tested on a phone-sized
 
 ---
 
-[← All templates](../../README.md) · [More Portfolios, Studios & Blogs](../../README.md#portfolios-studios--blogs) · [Certificate Award Diploma Generator on VibeFather](https://vibefather.ai/templates/certificate-award-diploma-generator?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More Portfolios, Studios & Blogs](../../categories/portfolios-blogs.md) · [Certificate Award Diploma Generator on VibeFather](https://vibefather.ai/templates/certificate-award-diploma-generator?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

@@ -10,14 +10,14 @@ Swiss Kinetic Poster Foundry is a contemporary Zurich cultural exhibition hall a
 
 | | |
 |---|---|
-| Category | [Events & Communities](../../README.md#events--communities) |
+| Category | [Events & Communities](../../categories/events.md) |
 | Site type | [Event](../../types/event.md), [Visual Generator](../../types/visual-asset.md) |
 | Style | Kinetic Poster, [Swiss](../../styles/swiss.md), [Bold](../../styles/bold.md) |
 | Effects | Text Animation, Cursor Effects, Scroll Animation |
 | Stack | Vite 6 + React 19 + TypeScript + Tailwind CSS v4 + @tailwindcss/vite + lucide-react |
 | Pages | 1 |
 | Built with | <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Opus 5.6](../../models/claude-opus-5-6.md) in Claude Code |
-| Access | Pro — brief, stack and variables are public; [full prompt with VibeFather Pro](https://vibefather.ai/templates/swiss-kinetic-poster-foundry?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
+| Access | Pro — brief, stack and variables are public; [full prompt & source with VibeFather Pro](https://vibefather.ai/templates/swiss-kinetic-poster-foundry?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
 
 ## Live demos
 
@@ -90,4 +90,4 @@ Yes. Every Swiss Kinetic Poster Foundry build was tested on a phone-sized screen
 
 ---
 
-[← All templates](../../README.md) · [More Events & Communities](../../README.md#events--communities) · [Swiss Kinetic Poster Foundry on VibeFather](https://vibefather.ai/templates/swiss-kinetic-poster-foundry?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More Events & Communities](../../categories/events.md) · [Swiss Kinetic Poster Foundry on VibeFather](https://vibefather.ai/templates/swiss-kinetic-poster-foundry?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

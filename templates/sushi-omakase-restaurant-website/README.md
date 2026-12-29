@@ -10,7 +10,7 @@ A single-page site for a high-end sushi counter, built around one idea: luxury t
 
 | | |
 |---|---|
-| Category | [Restaurants, Hotels & Travel](../../README.md#restaurants-hotels--travel) |
+| Category | [Restaurants, Hotels & Travel](../../categories/food-travel.md) |
 | Site type | [Restaurant](../../types/restaurant.md) |
 | Style | [Dark](../../styles/dark.md), [Luxury](../../styles/luxury.md), [Editorial](../../styles/editorial.md) |
 | Effects | Scroll Animation, Parallax, Micro-interactions |
@@ -95,4 +95,4 @@ Yes. Every Sushi Omakase Restaurant Website build was tested on a phone-sized sc
 
 ---
 
-[← All templates](../../README.md) · [More Restaurants, Hotels & Travel](../../README.md#restaurants-hotels--travel) · [Sushi Omakase Restaurant Website on VibeFather](https://vibefather.ai/templates/sushi-omakase-restaurant-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More Restaurants, Hotels & Travel](../../categories/food-travel.md) · [Sushi Omakase Restaurant Website on VibeFather](https://vibefather.ai/templates/sushi-omakase-restaurant-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

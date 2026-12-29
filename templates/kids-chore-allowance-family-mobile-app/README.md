@@ -10,7 +10,7 @@ Kids Chore Allowance Family Mobile App is a joyful, mobile-first family chore ch
 
 | | |
 |---|---|
-| Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
+| Category | [SaaS, AI & App Sites](../../categories/saas-ai-apps.md) |
 | Site type | [Mobile App](../../types/mobile-app.md) |
 | Style | [Dynamic Tonal Pill UI](../../styles/tonal-expressive.md), [Warm Humanist SaaS](../../styles/warm-humanist-saas.md), [Minimal](../../styles/minimal.md) |
 | Effects | Micro-interactions, Page Transitions, Tactile Sound |
@@ -90,4 +90,4 @@ Yes. Every Kids Chore Allowance Family Mobile App build was tested on a phone-si
 
 ---
 
-[← All templates](../../README.md) · [More SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) · [Kids Chore Allowance Family Mobile App on VibeFather](https://vibefather.ai/templates/kids-chore-allowance-family-mobile-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More SaaS, AI & App Sites](../../categories/saas-ai-apps.md) · [Kids Chore Allowance Family Mobile App on VibeFather](https://vibefather.ai/templates/kids-chore-allowance-family-mobile-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

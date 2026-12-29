@@ -16,7 +16,7 @@ Developers and indie hackers can ship it as static files and rename it from one 
 
 | | |
 |---|---|
-| Category | [Games, 3D & Interactive Toys](../../README.md#games-3d--interactive-toys) |
+| Category | [Games, 3D & Interactive Toys](../../categories/games-3d-toys.md) |
 | Site type | [Browser Game](../../types/game.md) |
 | Style | [Dark](../../styles/dark.md), [Glass](../../styles/glass.md) |
 | Effects | 3D / WebGL, Micro-interactions |
@@ -107,4 +107,4 @@ Yes. Every Neon Snake 3D Game build was tested on a phone-sized screen as well a
 
 ---
 
-[← All templates](../../README.md) · [More Games, 3D & Interactive Toys](../../README.md#games-3d--interactive-toys) · [Neon Snake 3D Game on VibeFather](https://vibefather.ai/templates/neon-snake-3d-game?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More Games, 3D & Interactive Toys](../../categories/games-3d-toys.md) · [Neon Snake 3D Game on VibeFather](https://vibefather.ai/templates/neon-snake-3d-game?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

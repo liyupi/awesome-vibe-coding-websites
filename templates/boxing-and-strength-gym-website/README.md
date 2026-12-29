@@ -16,7 +16,7 @@ To adapt it, change the gym name, discipline, city and audience. The prompt keep
 
 | | |
 |---|---|
-| Category | [Local Business & Services](../../README.md#local-business--services) |
+| Category | [Local Business & Services](../../categories/local-business.md) |
 | Site type | [Landing Page](../../types/landing-page.md) |
 | Style | [Dark](../../styles/dark.md), [Brutalist](../../styles/brutalist.md) |
 | Effects | Marquee, Text Animation, Micro-interactions |
@@ -100,4 +100,4 @@ Yes. Every Boxing and Strength Gym Website build was tested on a phone-sized scr
 
 ---
 
-[← All templates](../../README.md) · [More Local Business & Services](../../README.md#local-business--services) · [Boxing and Strength Gym Website on VibeFather](https://vibefather.ai/templates/boxing-and-strength-gym-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More Local Business & Services](../../categories/local-business.md) · [Boxing and Strength Gym Website on VibeFather](https://vibefather.ai/templates/boxing-and-strength-gym-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

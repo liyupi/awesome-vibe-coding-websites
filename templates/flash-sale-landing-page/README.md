@@ -10,7 +10,7 @@ A sale page for a fictional homeware brand, made to be reused for every seasonal
 
 | | |
 |---|---|
-| Category | [E-commerce & Product Pages](../../README.md#e-commerce--product-pages) |
+| Category | [E-commerce & Product Pages](../../categories/ecommerce.md) |
 | Site type | [Landing Page](../../types/landing-page.md), [E-commerce](../../types/ecommerce.md) |
 | Style | [Dark](../../styles/dark.md), [Brutalist](../../styles/brutalist.md) |
 | Effects | Text Animation, Micro-interactions |
@@ -92,4 +92,4 @@ Yes. Every Flash Sale Landing Page build was tested on a phone-sized screen as w
 
 ---
 
-[← All templates](../../README.md) · [More E-commerce & Product Pages](../../README.md#e-commerce--product-pages) · [Flash Sale Landing Page on VibeFather](https://vibefather.ai/templates/flash-sale-landing-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More E-commerce & Product Pages](../../categories/ecommerce.md) · [Flash Sale Landing Page on VibeFather](https://vibefather.ai/templates/flash-sale-landing-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

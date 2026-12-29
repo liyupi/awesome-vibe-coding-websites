@@ -10,7 +10,7 @@ Smart Cold Plunge Sauna Recovery Club is a tranquil, architecture-forward websit
 
 | | |
 |---|---|
-| Category | [Local Business & Services](../../README.md#local-business--services) |
+| Category | [Local Business & Services](../../categories/local-business.md) |
 | Site type | [Landing Page](../../types/landing-page.md), [Industry](../../types/industry.md) |
 | Style | [Nordic Spa](../../styles/nordic-spa.md), [Minimal](../../styles/minimal.md), [Editorial](../../styles/editorial.md) |
 | Effects | Micro-interactions, Tactile Sound, Generative / Canvas |
@@ -90,4 +90,4 @@ Yes. Every Smart Cold Plunge Sauna Recovery Club build was tested on a phone-siz
 
 ---
 
-[← All templates](../../README.md) · [More Local Business & Services](../../README.md#local-business--services) · [Smart Cold Plunge Sauna Recovery Club on VibeFather](https://vibefather.ai/templates/smart-cold-plunge-sauna-recovery-club?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More Local Business & Services](../../categories/local-business.md) · [Smart Cold Plunge Sauna Recovery Club on VibeFather](https://vibefather.ai/templates/smart-cold-plunge-sauna-recovery-club?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

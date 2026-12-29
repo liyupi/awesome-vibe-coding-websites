@@ -10,7 +10,7 @@ Created for growth marketers, product marketing managers, and consumer hardware 
 
 | | |
 |---|---|
-| Category | [Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) |
+| Category | [Interactive Explainers & Slides](../../categories/explainers-slides.md) |
 | Site type | [Slide Deck](../../types/slides.md) |
 | Style | [Editorial](../../styles/editorial.md), [Playful](../../styles/playful.md) |
 | Effects | Page Transitions, Micro-interactions |
@@ -95,4 +95,4 @@ Yes. Every Marketing Campaign Strategy Deck build was tested on a phone-sized sc
 
 ---
 
-[← All templates](../../README.md) · [More Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) · [Marketing Campaign Strategy Deck on VibeFather](https://vibefather.ai/templates/marketing-campaign-strategy-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More Interactive Explainers & Slides](../../categories/explainers-slides.md) · [Marketing Campaign Strategy Deck on VibeFather](https://vibefather.ai/templates/marketing-campaign-strategy-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

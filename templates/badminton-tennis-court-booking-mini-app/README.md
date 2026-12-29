@@ -10,7 +10,7 @@ Badminton Tennis Court Booking Mini-App is a high-contrast, mobile-first racquet
 
 | | |
 |---|---|
-| Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
+| Category | [SaaS, AI & App Sites](../../categories/saas-ai-apps.md) |
 | Site type | [Mobile App](../../types/mobile-app.md) |
 | Style | [Electric Volt Dark Fintech](../../styles/volt-fintech.md), [Stark Monolith Grid](../../styles/stark-grid.md), [Minimal](../../styles/minimal.md) |
 | Effects | Micro-interactions, Page Transitions |
@@ -90,4 +90,4 @@ Yes. Every Badminton Tennis Court Booking Mini-App build was tested on a phone-s
 
 ---
 
-[← All templates](../../README.md) · [More SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) · [Badminton Tennis Court Booking Mini-App on VibeFather](https://vibefather.ai/templates/badminton-tennis-court-booking-mini-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More SaaS, AI & App Sites](../../categories/saas-ai-apps.md) · [Badminton Tennis Court Booking Mini-App on VibeFather](https://vibefather.ai/templates/badminton-tennis-court-booking-mini-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

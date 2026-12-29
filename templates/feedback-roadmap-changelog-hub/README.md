@@ -10,7 +10,7 @@ Feedback Roadmap Changelog Hub is a clean, high-trust public product portal temp
 
 | | |
 |---|---|
-| Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
+| Category | [SaaS, AI & App Sites](../../categories/saas-ai-apps.md) |
 | Site type | [SaaS](../../types/saas.md), [Dashboard](../../types/dashboard.md), [Community](../../types/community.md) |
 | Style | [Minimal](../../styles/minimal.md), [Clean](../../styles/clean.md) |
 | Effects | Micro-interactions |
@@ -93,4 +93,4 @@ Yes. Every Feedback Roadmap Changelog Hub build was tested on a phone-sized scre
 
 ---
 
-[← All templates](../../README.md) · [More SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) · [Feedback Roadmap Changelog Hub on VibeFather](https://vibefather.ai/templates/feedback-roadmap-changelog-hub?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More SaaS, AI & App Sites](../../categories/saas-ai-apps.md) · [Feedback Roadmap Changelog Hub on VibeFather](https://vibefather.ai/templates/feedback-roadmap-changelog-hub?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

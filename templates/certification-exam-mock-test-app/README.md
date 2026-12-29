@@ -10,7 +10,7 @@ Certification Exam Mock Test App is a focused, distraction-free zero-bezel mobil
 
 | | |
 |---|---|
-| Category | [Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) |
+| Category | [Interactive Explainers & Slides](../../categories/explainers-slides.md) |
 | Site type | [Mobile App](../../types/mobile-app.md), [Interactive Explainer](../../types/explainer.md) |
 | Style | [Swiss](../../styles/swiss.md), [Minimal](../../styles/minimal.md) |
 | Effects | Micro-interactions |
@@ -94,4 +94,4 @@ Yes. Every Certification Exam Mock Test App build was tested on a phone-sized sc
 
 ---
 
-[← All templates](../../README.md) · [More Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) · [Certification Exam Mock Test App on VibeFather](https://vibefather.ai/templates/certification-exam-mock-test-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More Interactive Explainers & Slides](../../categories/explainers-slides.md) · [Certification Exam Mock Test App on VibeFather](https://vibefather.ai/templates/certification-exam-mock-test-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

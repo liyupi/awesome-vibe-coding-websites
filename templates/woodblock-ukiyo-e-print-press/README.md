@@ -10,7 +10,7 @@ Woodblock Ukiyo-e Print Press is a museum-grade Japanese woodblock printmaking w
 
 | | |
 |---|---|
-| Category | [Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) |
+| Category | [Interactive Explainers & Slides](../../categories/explainers-slides.md) |
 | Site type | [Interactive Explainer](../../types/explainer.md), [Portfolio](../../types/portfolio.md) |
 | Style | Ukiyo E, [Japanese](../../styles/japanese.md), [Editorial](../../styles/editorial.md) |
 | Effects | Micro-interactions, Generative / Canvas, Tactile Sound |
@@ -90,4 +90,4 @@ Yes. Every Woodblock Ukiyo-e Print Press build was tested on a phone-sized scree
 
 ---
 
-[← All templates](../../README.md) · [More Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) · [Woodblock Ukiyo-e Print Press on VibeFather](https://vibefather.ai/templates/woodblock-ukiyo-e-print-press?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More Interactive Explainers & Slides](../../categories/explainers-slides.md) · [Woodblock Ukiyo-e Print Press on VibeFather](https://vibefather.ai/templates/woodblock-ukiyo-e-print-press?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

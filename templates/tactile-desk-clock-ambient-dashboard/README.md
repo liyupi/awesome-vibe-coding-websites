@@ -10,7 +10,7 @@ Tactile Desk Clock Ambient Dashboard is an industrial German-Swiss desktop timep
 
 | | |
 |---|---|
-| Category | [Games, 3D & Interactive Toys](../../README.md#games-3d--interactive-toys) |
+| Category | [Games, 3D & Interactive Toys](../../categories/games-3d-toys.md) |
 | Site type | [Interactive Toy](../../types/toy.md), [Personal Site](../../types/personal.md) |
 | Style | [Swiss](../../styles/swiss.md), [Minimal](../../styles/minimal.md), [Retro](../../styles/retro.md) |
 | Effects | Micro-interactions, Tactile Sound |
@@ -94,4 +94,4 @@ Yes. Every Tactile Desk Clock Ambient Dashboard build was tested on a phone-size
 
 ---
 
-[← All templates](../../README.md) · [More Games, 3D & Interactive Toys](../../README.md#games-3d--interactive-toys) · [Tactile Desk Clock Ambient Dashboard on VibeFather](https://vibefather.ai/templates/tactile-desk-clock-ambient-dashboard?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More Games, 3D & Interactive Toys](../../categories/games-3d-toys.md) · [Tactile Desk Clock Ambient Dashboard on VibeFather](https://vibefather.ai/templates/tactile-desk-clock-ambient-dashboard?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

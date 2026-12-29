@@ -10,7 +10,7 @@ A vibrant, zero-bezel mobile-first progressive web app built for multi-day live 
 
 | | |
 |---|---|
-| Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
+| Category | [SaaS, AI & App Sites](../../categories/saas-ai-apps.md) |
 | Site type | [Mobile App](../../types/mobile-app.md) |
 | Style | [Neon Dark](../../styles/neon-dark.md), [Bold](../../styles/bold.md), [Vibrant](../../styles/vibrant.md) |
 | Effects | Interactive Map, Local Storage, Responsive PWA |
@@ -95,4 +95,4 @@ Yes. Every Music Festival Companion Mobile App build was tested on a phone-sized
 
 ---
 
-[← All templates](../../README.md) · [More SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) · [Music Festival Companion Mobile App on VibeFather](https://vibefather.ai/templates/music-festival-companion-mobile-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More SaaS, AI & App Sites](../../categories/saas-ai-apps.md) · [Music Festival Companion Mobile App on VibeFather](https://vibefather.ai/templates/music-festival-companion-mobile-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

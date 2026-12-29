@@ -10,7 +10,7 @@ A warm, inviting research-lab synthesis 11-slide user research and usability tes
 
 | | |
 |---|---|
-| Category | [Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) |
+| Category | [Interactive Explainers & Slides](../../categories/explainers-slides.md) |
 | Site type | [Slide Deck](../../types/slides.md) |
 | Style | [Bento Grid](../../styles/bento.md), [Minimal](../../styles/minimal.md) |
 | Effects | Micro-interactions, Page Transitions |
@@ -90,4 +90,4 @@ Yes. Every UX Research Findings Insights Deck build was tested on a phone-sized 
 
 ---
 
-[← All templates](../../README.md) · [More Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) · [UX Research Findings Insights Deck on VibeFather](https://vibefather.ai/templates/ux-research-findings-insights-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More Interactive Explainers & Slides](../../categories/explainers-slides.md) · [UX Research Findings Insights Deck on VibeFather](https://vibefather.ai/templates/ux-research-findings-insights-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

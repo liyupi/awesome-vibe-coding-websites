@@ -10,7 +10,7 @@ A mobile-first digital menu for the QR code on the table, built like a warm bist
 
 | | |
 |---|---|
-| Category | [Restaurants, Hotels & Travel](../../README.md#restaurants-hotels--travel) |
+| Category | [Restaurants, Hotels & Travel](../../categories/food-travel.md) |
 | Site type | [Restaurant](../../types/restaurant.md) |
 | Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md) |
 | Effects | Micro-interactions, Scroll Animation |
@@ -93,4 +93,4 @@ Yes. Every Restaurant QR Menu Page build was tested on a phone-sized screen as w
 
 ---
 
-[← All templates](../../README.md) · [More Restaurants, Hotels & Travel](../../README.md#restaurants-hotels--travel) · [Restaurant QR Menu Page on VibeFather](https://vibefather.ai/templates/restaurant-qr-menu-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More Restaurants, Hotels & Travel](../../categories/food-travel.md) · [Restaurant QR Menu Page on VibeFather](https://vibefather.ai/templates/restaurant-qr-menu-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

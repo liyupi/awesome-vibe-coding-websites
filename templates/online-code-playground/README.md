@@ -10,7 +10,7 @@ An in-browser front-end code playground for HTML, CSS, and JavaScript featuring 
 
 | | |
 |---|---|
-| Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
+| Category | [SaaS, AI & App Sites](../../categories/saas-ai-apps.md) |
 | Site type | [Web App](../../types/web-app.md), [Tool](../../types/tool.md) |
 | Style | [Dark](../../styles/dark.md), [Technical](../../styles/technical.md) |
 | Effects | 3D / WebGL, Micro-interactions |
@@ -94,4 +94,4 @@ Yes. Every Online Code Playground build was tested on a phone-sized screen as we
 
 ---
 
-[← All templates](../../README.md) · [More SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) · [Online Code Playground on VibeFather](https://vibefather.ai/templates/online-code-playground?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More SaaS, AI & App Sites](../../categories/saas-ai-apps.md) · [Online Code Playground on VibeFather](https://vibefather.ai/templates/online-code-playground?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

@@ -10,7 +10,7 @@ A fast, offline-first developer utilities web app featuring 15 genuinely functio
 
 | | |
 |---|---|
-| Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
+| Category | [SaaS, AI & App Sites](../../categories/saas-ai-apps.md) |
 | Site type | [Web App](../../types/web-app.md), [Tool](../../types/tool.md) |
 | Style | [Minimal](../../styles/minimal.md), [Technical](../../styles/technical.md) |
 | Effects | Micro-interactions, Dark Mode |
@@ -94,4 +94,4 @@ Yes. Every Developer Utilities Toolbox build was tested on a phone-sized screen 
 
 ---
 
-[← All templates](../../README.md) · [More SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) · [Developer Utilities Toolbox on VibeFather](https://vibefather.ai/templates/developer-utilities-toolbox?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More SaaS, AI & App Sites](../../categories/saas-ai-apps.md) · [Developer Utilities Toolbox on VibeFather](https://vibefather.ai/templates/developer-utilities-toolbox?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

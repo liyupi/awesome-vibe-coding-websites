@@ -10,7 +10,7 @@ A single-page landing site for a meal kit subscription: the brand's promise over
 
 | | |
 |---|---|
-| Category | [Landing Pages & Product Launches](../../README.md#landing-pages--product-launches) |
+| Category | [Landing Pages & Product Launches](../../categories/launch.md) |
 | Site type | [Landing Page](../../types/landing-page.md) |
 | Style | [Editorial](../../styles/editorial.md), [Playful](../../styles/playful.md) |
 | Effects | Micro-interactions, Scroll Animation |
@@ -89,4 +89,4 @@ Yes. Every Meal Kit Subscription Landing Page build was tested on a phone-sized 
 
 ---
 
-[← All templates](../../README.md) · [More Landing Pages & Product Launches](../../README.md#landing-pages--product-launches) · [Meal Kit Subscription Landing Page on VibeFather](https://vibefather.ai/templates/meal-kit-subscription-landing-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More Landing Pages & Product Launches](../../categories/launch.md) · [Meal Kit Subscription Landing Page on VibeFather](https://vibefather.ai/templates/meal-kit-subscription-landing-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

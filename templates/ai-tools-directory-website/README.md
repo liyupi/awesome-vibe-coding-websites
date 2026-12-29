@@ -16,7 +16,7 @@ The template suits indie makers, small editorial teams and founders planning a f
 
 | | |
 |---|---|
-| Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
+| Category | [SaaS, AI & App Sites](../../categories/saas-ai-apps.md) |
 | Site type | [Directory](../../types/directory.md), [Web App](../../types/web-app.md) |
 | Style | [Dark](../../styles/dark.md), [Editorial](../../styles/editorial.md), [Bento Grid](../../styles/bento.md) |
 | Effects | Micro-interactions |
@@ -101,4 +101,4 @@ Yes. Every AI Tools Directory Website build was tested on a phone-sized screen a
 
 ---
 
-[← All templates](../../README.md) · [More SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) · [AI Tools Directory Website on VibeFather](https://vibefather.ai/templates/ai-tools-directory-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More SaaS, AI & App Sites](../../categories/saas-ai-apps.md) · [AI Tools Directory Website on VibeFather](https://vibefather.ai/templates/ai-tools-directory-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

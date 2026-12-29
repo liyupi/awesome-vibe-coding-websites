@@ -10,7 +10,7 @@ A single-page lead-generation site for a plumbing and heating company: a sticky 
 
 | | |
 |---|---|
-| Category | [Local Business & Services](../../README.md#local-business--services) |
+| Category | [Local Business & Services](../../categories/local-business.md) |
 | Site type | [Landing Page](../../types/landing-page.md) |
 | Style | [Swiss](../../styles/swiss.md) |
 | Effects | Scroll Animation, Micro-interactions |
@@ -89,4 +89,4 @@ Yes. Every Home Services Quote Landing Page build was tested on a phone-sized sc
 
 ---
 
-[← All templates](../../README.md) · [More Local Business & Services](../../README.md#local-business--services) · [Home Services Quote Landing Page on VibeFather](https://vibefather.ai/templates/home-services-quote-landing-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More Local Business & Services](../../categories/local-business.md) · [Home Services Quote Landing Page on VibeFather](https://vibefather.ai/templates/home-services-quote-landing-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

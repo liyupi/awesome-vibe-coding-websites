@@ -16,7 +16,7 @@ Adapt the four variables to rename the game, replace its world, change the audie
 
 | | |
 |---|---|
-| Category | [Games, 3D & Interactive Toys](../../README.md#games-3d--interactive-toys) |
+| Category | [Games, 3D & Interactive Toys](../../categories/games-3d-toys.md) |
 | Site type | [Browser Game](../../types/game.md) |
 | Style | [Dark](../../styles/dark.md), [Aurora](../../styles/aurora.md), [Glass](../../styles/glass.md) |
 | Effects | 3D / WebGL, Micro-interactions, Generative / Canvas |
@@ -105,4 +105,4 @@ Yes. Every Light Beam Lens Puzzle Game build was tested on a phone-sized screen 
 
 ---
 
-[← All templates](../../README.md) · [More Games, 3D & Interactive Toys](../../README.md#games-3d--interactive-toys) · [Light Beam Lens Puzzle Game on VibeFather](https://vibefather.ai/templates/light-beam-lens-puzzle-game?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More Games, 3D & Interactive Toys](../../categories/games-3d-toys.md) · [Light Beam Lens Puzzle Game on VibeFather](https://vibefather.ai/templates/light-beam-lens-puzzle-game?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

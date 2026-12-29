@@ -10,7 +10,7 @@ Browser Flight Simulator Game is a full-viewport low-poly Three.js flying experi
 
 | | |
 |---|---|
-| Category | [Games, 3D & Interactive Toys](../../README.md#games-3d--interactive-toys) |
+| Category | [Games, 3D & Interactive Toys](../../categories/games-3d-toys.md) |
 | Site type | [Browser Game](../../types/game.md), [Interactive Toy](../../types/toy.md) |
 | Style | [Playful](../../styles/playful.md), [Minimal](../../styles/minimal.md) |
 | Effects | 3D / WebGL, Generative / Canvas, Micro-interactions |
@@ -101,4 +101,4 @@ Yes. Every Browser Flight Simulator Game build was tested on a phone-sized scree
 
 ---
 
-[← All templates](../../README.md) · [More Games, 3D & Interactive Toys](../../README.md#games-3d--interactive-toys) · [Browser Flight Simulator Game on VibeFather](https://vibefather.ai/templates/browser-flight-simulator-game?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More Games, 3D & Interactive Toys](../../categories/games-3d-toys.md) · [Browser Flight Simulator Game on VibeFather](https://vibefather.ai/templates/browser-flight-simulator-game?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

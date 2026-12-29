@@ -16,7 +16,7 @@ Brand, park type, location, hero line, audience, and contact email are variables
 
 | | |
 |---|---|
-| Category | [Restaurants, Hotels & Travel](../../README.md#restaurants-hotels--travel) |
+| Category | [Restaurants, Hotels & Travel](../../categories/food-travel.md) |
 | Site type | [Hotel](../../types/hotel.md), [Landing Page](../../types/landing-page.md) |
 | Style | [Editorial](../../styles/editorial.md), [Warm](../../styles/warm.md) |
 | Effects | Micro-interactions, Scroll Animation |
@@ -102,4 +102,4 @@ Yes. Every Campground and RV Park Website build was tested on a phone-sized scre
 
 ---
 
-[← All templates](../../README.md) · [More Restaurants, Hotels & Travel](../../README.md#restaurants-hotels--travel) · [Campground and RV Park Website on VibeFather](https://vibefather.ai/templates/campground-and-rv-park-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More Restaurants, Hotels & Travel](../../categories/food-travel.md) · [Campground and RV Park Website on VibeFather](https://vibefather.ai/templates/campground-and-rv-park-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

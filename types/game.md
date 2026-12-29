@@ -2,7 +2,7 @@
 
 > Small games that run in the browser with no server: canvas or DOM rendering, keyboard and touch controls, local high scores.
 
-31 templates, each with a live demo, the exact prompt and a DESIGN.md. [See them live on VibeFather →](https://vibefather.ai/tags/game?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types)
+29 templates, each with a live demo, the exact prompt and a DESIGN.md. [See them live on VibeFather →](https://vibefather.ai/tags/game?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types)
 
 <table>
 <tr>
@@ -161,16 +161,16 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/pixel-16bit-rpg-inventory-hud?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/pixel-16bit-rpg-inventory-hud/7603ded0-5343-4f2d-8077-3b1bfa16ccb3/shot_desktop.1dcb02122e.webp" width="100%" alt="Pixel 16-Bit RPG Inventory HUD website template — live demo built by Claude Opus 5.6"></a><br>
-<b><a href="../templates/pixel-16bit-rpg-inventory-hud">Pixel 16-Bit RPG Inventory HUD</a></b><br>
-<sub>Interactive 16-bit pixel RPG hero status and 12-slot inventory panel with custom SVG loot and chiptune SFX.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/pixel-16bit-rpg-inventory-hud?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/pixel-16bit-rpg-inventory-hud/prompt.md">Prompt</a></sub>
-</td>
-<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/sci-fi-arena-wave-survival-game?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/sci-fi-arena-wave-survival-game/03c4ac56-fdda-4ae0-9105-2d2ba4e5e717/shot_desktop.864294ab4c.webp" width="100%" alt="Sci-Fi Arena Wave Survival Game website template — live demo built by Grok 4.7"></a><br>
 <b><a href="../templates/sci-fi-arena-wave-survival-game">Sci-Fi Arena Wave Survival Game</a></b><br>
 <sub>A first-person yard shooter with one carbine, pickup cells, and waves of drones.</sub><br>
 <sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/grok.svg"><img src="https://vibefather.ai/icons/tools/grok.svg" width="12" height="12" alt=""></picture>&nbsp;Grok 4.7 · <a href="https://vibefather.ai/templates/sci-fi-arena-wave-survival-game?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/sci-fi-arena-wave-survival-game/prompt.md">Prompt</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/neon-hovercar-city-runner?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/neon-hovercar-city-runner/be2d0b0f-b80b-42f4-afa0-e023ce17c1d9/shot_desktop.a1b173c973.webp" width="100%" alt="Neon Hovercar City Runner website template — live demo built by MiniMax M4 and Grok 4.7"></a><br>
+<b><a href="../templates/neon-hovercar-city-runner">Neon Hovercar City Runner</a></b> <sup>PRO</sup><br>
+<sub>Pilot a hovercar up a wet neon canyon, thread surge arches, and reach the berth.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/grok.svg"><img src="https://vibefather.ai/icons/tools/grok.svg" width="12" height="12" alt=""></picture>&nbsp;Grok 4.7 · <a href="https://vibefather.ai/templates/neon-hovercar-city-runner?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/neon-hovercar-city-runner/prompt.md">Prompt</a></sub>
 </td>
 </tr>
 </table>
@@ -179,13 +179,11 @@
 
 | Template | What it is | Built with | |
 |---|---|---|---|
-| [Neon Hovercar City Runner](../templates/neon-hovercar-city-runner) <sup>PRO</sup> | Pilot a hovercar up a wet neon canyon, thread surge arches, and reach the berth. | <img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt=""> MiniMax M4, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/grok.svg"><img src="https://vibefather.ai/icons/tools/grok.svg" width="12" height="12" alt=""></picture> Grok 4.7 | [Live demo](https://vibefather.ai/templates/neon-hovercar-city-runner?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types) · [Prompt](../templates/neon-hovercar-city-runner/prompt.md) |
 | [Mars Colony Builder Game](../templates/mars-colony-builder-game) | Place four structures, ride the dust storms, and house 50 colonists. | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/grok.svg"><img src="https://vibefather.ai/icons/tools/grok.svg" width="12" height="12" alt=""></picture> Grok 4.7 | [Live demo](https://vibefather.ai/templates/mars-colony-builder-game?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types) · [Prompt](../templates/mars-colony-builder-game/prompt.md) |
 | [Sci-Fi Tactical 3D Arena HUD Sim](../templates/sci-fi-tactical-3d-arena-hud-sim) <sup>PRO</sup> | Pure-code Three.js sci-fi neon tactical arena & 20s gameplay trailer director with interactive reticle, destructible drones, diegetic HUD. | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture> GPT-6.3 Astra | [Live demo](https://vibefather.ai/templates/sci-fi-tactical-3d-arena-hud-sim?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types) · [Prompt](../templates/sci-fi-tactical-3d-arena-hud-sim/prompt.md) |
 | [Space Dogfight Arcade Game](../templates/space-dogfight-arcade-game) | Steer a low-poly fighter, lock drones, and last as long as the shield holds. | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/grok.svg"><img src="https://vibefather.ai/icons/tools/grok.svg" width="12" height="12" alt=""></picture> Grok 4.7 | [Live demo](https://vibefather.ai/templates/space-dogfight-arcade-game?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types) · [Prompt](../templates/space-dogfight-arcade-game/prompt.md) |
 | [3D Isometric Subway Metro Transit Sim](../templates/3d-isometric-subway-metro-transit-sim) <sup>PRO</sup> | Three.js 3D isometric city metro builder & live commuter simulator with interactive line routing, articulated trains, rush-hour heatmaps. | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture> GPT-6.3 Astra | [Live demo](https://vibefather.ai/templates/3d-isometric-subway-metro-transit-sim?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types) · [Prompt](../templates/3d-isometric-subway-metro-transit-sim/prompt.md) |
 | [3D Miniature Train Set Diorama Builder](../templates/3d-miniature-train-set-diorama-builder) <sup>PRO</sup> | Three.js HO-scale alpine tabletop railway diorama builder with clickable scenery tiles, puffing steam locomotive, cab POV, whistle foley. | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture> GPT-6.3 Astra | [Live demo](https://vibefather.ai/templates/3d-miniature-train-set-diorama-builder?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types) · [Prompt](../templates/3d-miniature-train-set-diorama-builder/prompt.md) |
-| [Retro Arcade Scoreboard Counter](../templates/retro-arcade-scoreboard-counter) | Stepped-pixel retro arcade high-score & combo counter with glowing amber/cyan digits, spark bursts, initials selector, and 8-bit audio. | <img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt=""> Claude Opus 5.6 | [Live demo](https://vibefather.ai/templates/retro-arcade-scoreboard-counter?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types) · [Prompt](../templates/retro-arcade-scoreboard-counter/prompt.md) |
 
 ---
 

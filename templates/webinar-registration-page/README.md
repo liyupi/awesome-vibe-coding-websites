@@ -10,7 +10,7 @@ A single-page site that fills one webinar: a hero with a live number-flip countd
 
 | | |
 |---|---|
-| Category | [Landing Pages & Product Launches](../../README.md#landing-pages--product-launches) |
+| Category | [Landing Pages & Product Launches](../../categories/launch.md) |
 | Site type | [Landing Page](../../types/landing-page.md) |
 | Style | [Dark](../../styles/dark.md), [Minimal](../../styles/minimal.md) |
 | Effects | Countdown, Micro-interactions |
@@ -94,4 +94,4 @@ Yes. Every Webinar Registration Page build was tested on a phone-sized screen as
 
 ---
 
-[← All templates](../../README.md) · [More Landing Pages & Product Launches](../../README.md#landing-pages--product-launches) · [Webinar Registration Page on VibeFather](https://vibefather.ai/templates/webinar-registration-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More Landing Pages & Product Launches](../../categories/launch.md) · [Webinar Registration Page on VibeFather](https://vibefather.ai/templates/webinar-registration-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

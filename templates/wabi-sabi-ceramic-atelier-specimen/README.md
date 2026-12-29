@@ -10,7 +10,7 @@ Wabi-Sabi Ceramic Atelier Specimen is a calm, tactile stoneware and tea-vessel s
 
 | | |
 |---|---|
-| Category | [E-commerce & Product Pages](../../README.md#e-commerce--product-pages) |
+| Category | [E-commerce & Product Pages](../../categories/ecommerce.md) |
 | Site type | [E-commerce](../../types/ecommerce.md), [Portfolio](../../types/portfolio.md) |
 | Style | [Wabi Sabi](../../styles/wabi-sabi.md), [Japanese](../../styles/japanese.md), [Warm](../../styles/warm.md), [Minimal](../../styles/minimal.md) |
 | Effects | Generative / Canvas, Micro-interactions, Tactile Sound |
@@ -90,4 +90,4 @@ Yes. Every Wabi-Sabi Ceramic Atelier Specimen build was tested on a phone-sized 
 
 ---
 
-[← All templates](../../README.md) · [More E-commerce & Product Pages](../../README.md#e-commerce--product-pages) · [Wabi-Sabi Ceramic Atelier Specimen on VibeFather](https://vibefather.ai/templates/wabi-sabi-ceramic-atelier-specimen?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More E-commerce & Product Pages](../../categories/ecommerce.md) · [Wabi-Sabi Ceramic Atelier Specimen on VibeFather](https://vibefather.ai/templates/wabi-sabi-ceramic-atelier-specimen?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

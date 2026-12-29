@@ -10,7 +10,7 @@ Logistics and Freight Website is a bold B2B site for an invented carrier. The fi
 
 | | |
 |---|---|
-| Category | [Local Business & Services](../../README.md#local-business--services) |
+| Category | [Local Business & Services](../../categories/local-business.md) |
 | Site type | [Landing Page](../../types/landing-page.md) |
 | Style | [Brutalist](../../styles/brutalist.md), [Dark](../../styles/dark.md) |
 | Effects | Marquee, Scroll Animation, Micro-interactions |
@@ -94,4 +94,4 @@ Yes. Every Logistics and Freight Website build was tested on a phone-sized scree
 
 ---
 
-[← All templates](../../README.md) · [More Local Business & Services](../../README.md#local-business--services) · [Logistics and Freight Website on VibeFather](https://vibefather.ai/templates/logistics-and-freight-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More Local Business & Services](../../categories/local-business.md) · [Logistics and Freight Website on VibeFather](https://vibefather.ai/templates/logistics-and-freight-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

@@ -10,7 +10,7 @@ Herbarium Botanical Field Atlas is a museum-grade natural-history specimen showc
 
 | | |
 |---|---|
-| Category | [Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) |
+| Category | [Interactive Explainers & Slides](../../categories/explainers-slides.md) |
 | Site type | [Interactive Explainer](../../types/explainer.md), [Portfolio](../../types/portfolio.md) |
 | Style | Herbarium, [Editorial](../../styles/editorial.md), [Warm](../../styles/warm.md) |
 | Effects | Cursor Effects, Micro-interactions, Tactile Sound |
@@ -90,4 +90,4 @@ Yes. Every Herbarium Botanical Field Atlas build was tested on a phone-sized scr
 
 ---
 
-[← All templates](../../README.md) · [More Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) · [Herbarium Botanical Field Atlas on VibeFather](https://vibefather.ai/templates/herbarium-botanical-field-atlas?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More Interactive Explainers & Slides](../../categories/explainers-slides.md) · [Herbarium Botanical Field Atlas on VibeFather](https://vibefather.ai/templates/herbarium-botanical-field-atlas?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

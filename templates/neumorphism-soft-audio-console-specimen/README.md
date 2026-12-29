@@ -10,14 +10,14 @@ Neumorphism Soft Audio Console Specimen is an ultra-refined soft-UI design syste
 
 | | |
 |---|---|
-| Category | [Games, 3D & Interactive Toys](../../README.md#games-3d--interactive-toys) |
+| Category | [Games, 3D & Interactive Toys](../../categories/games-3d-toys.md) |
 | Site type | [Landing Page](../../types/landing-page.md), [Interactive Toy](../../types/toy.md) |
 | Style | Neumorphism, [Minimal](../../styles/minimal.md), [Tactile](../../styles/tactile.md) |
 | Effects | Micro-interactions, Tactile Sound, Generative / Canvas |
 | Stack | Vite 6 + React 19 + TypeScript + Tailwind CSS v4 + @tailwindcss/vite + lucide-react |
 | Pages | 1 |
 | Built with | <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Opus 5.6](../../models/claude-opus-5-6.md) in Claude Code |
-| Access | Pro — brief, stack and variables are public; [full prompt with VibeFather Pro](https://vibefather.ai/templates/neumorphism-soft-audio-console-specimen?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
+| Access | Pro — brief, stack and variables are public; [full prompt & source with VibeFather Pro](https://vibefather.ai/templates/neumorphism-soft-audio-console-specimen?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
 
 ## Live demos
 
@@ -90,4 +90,4 @@ Yes. Every Neumorphism Soft Audio Console Specimen build was tested on a phone-s
 
 ---
 
-[← All templates](../../README.md) · [More Games, 3D & Interactive Toys](../../README.md#games-3d--interactive-toys) · [Neumorphism Soft Audio Console Specimen on VibeFather](https://vibefather.ai/templates/neumorphism-soft-audio-console-specimen?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More Games, 3D & Interactive Toys](../../categories/games-3d-toys.md) · [Neumorphism Soft Audio Console Specimen on VibeFather](https://vibefather.ai/templates/neumorphism-soft-audio-console-specimen?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

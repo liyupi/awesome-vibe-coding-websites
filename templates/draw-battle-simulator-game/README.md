@@ -10,7 +10,7 @@ A playful cartoon battle sandbox set on a bright meadow. Pick from 10 original u
 
 | | |
 |---|---|
-| Category | [Games, 3D & Interactive Toys](../../README.md#games-3d--interactive-toys) |
+| Category | [Games, 3D & Interactive Toys](../../categories/games-3d-toys.md) |
 | Site type | [Browser Game](../../types/game.md), [Interactive Toy](../../types/toy.md) |
 | Style | Cartoon, [Colorful](../../styles/colorful.md), [Playful](../../styles/playful.md) |
 | Effects | Canvas Simulation, Flocking, Confetti |
@@ -99,4 +99,4 @@ Yes. Every Draw Battle Simulator Game build was tested on a phone-sized screen a
 
 ---
 
-[← All templates](../../README.md) · [More Games, 3D & Interactive Toys](../../README.md#games-3d--interactive-toys) · [Draw Battle Simulator Game on VibeFather](https://vibefather.ai/templates/draw-battle-simulator-game?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More Games, 3D & Interactive Toys](../../categories/games-3d-toys.md) · [Draw Battle Simulator Game on VibeFather](https://vibefather.ai/templates/draw-battle-simulator-game?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

@@ -10,7 +10,7 @@ A warm evening literary audiobook library and chapter listening PWA (viewport IS
 
 | | |
 |---|---|
-| Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
+| Category | [SaaS, AI & App Sites](../../categories/saas-ai-apps.md) |
 | Site type | [Mobile App](../../types/mobile-app.md), Media Player |
 | Style | [Dark](../../styles/dark.md), [Editorial](../../styles/editorial.md), [Warm](../../styles/warm.md) |
 | Effects | Tactile Sound, Micro-interactions, Mobile PWA |
@@ -95,4 +95,4 @@ Yes. Every Audiobook Chapter Player Mobile App build was tested on a phone-sized
 
 ---
 
-[← All templates](../../README.md) · [More SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) · [Audiobook Chapter Player Mobile App on VibeFather](https://vibefather.ai/templates/audiobook-chapter-player-mobile-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More SaaS, AI & App Sites](../../categories/saas-ai-apps.md) · [Audiobook Chapter Player Mobile App on VibeFather](https://vibefather.ai/templates/audiobook-chapter-player-mobile-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

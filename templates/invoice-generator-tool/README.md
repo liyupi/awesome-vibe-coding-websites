@@ -16,7 +16,7 @@ Adapt the generator’s brand, sample issuer, client, location, service type, an
 
 | | |
 |---|---|
-| Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
+| Category | [SaaS, AI & App Sites](../../categories/saas-ai-apps.md) |
 | Site type | [App](../../types/app.md) |
 | Style | [Minimal](../../styles/minimal.md), [Editorial](../../styles/editorial.md), [Swiss](../../styles/swiss.md) |
 | Effects | Micro-interactions |
@@ -102,4 +102,4 @@ Yes. Every Invoice Generator Tool build was tested on a phone-sized screen as we
 
 ---
 
-[← All templates](../../README.md) · [More SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) · [Invoice Generator Tool on VibeFather](https://vibefather.ai/templates/invoice-generator-tool?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More SaaS, AI & App Sites](../../categories/saas-ai-apps.md) · [Invoice Generator Tool on VibeFather](https://vibefather.ai/templates/invoice-generator-tool?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

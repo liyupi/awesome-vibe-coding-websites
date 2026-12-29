@@ -16,7 +16,7 @@ Everything visual — sleeves, vinyl, stamps, grain, the misregistered type — 
 
 | | |
 |---|---|
-| Category | [E-commerce & Product Pages](../../README.md#e-commerce--product-pages) |
+| Category | [E-commerce & Product Pages](../../categories/ecommerce.md) |
 | Site type | [Landing Page](../../types/landing-page.md), [E-commerce](../../types/ecommerce.md) |
 | Style | [Retro](../../styles/retro.md), [Brutalist](../../styles/brutalist.md) |
 | Effects | Generative / Canvas, Micro-interactions, Marquee |
@@ -100,4 +100,4 @@ Yes. Every Indie Record Label Website build was tested on a phone-sized screen a
 
 ---
 
-[← All templates](../../README.md) · [More E-commerce & Product Pages](../../README.md#e-commerce--product-pages) · [Indie Record Label Website on VibeFather](https://vibefather.ai/templates/indie-record-label-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More E-commerce & Product Pages](../../categories/ecommerce.md) · [Indie Record Label Website on VibeFather](https://vibefather.ai/templates/indie-record-label-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

@@ -10,7 +10,7 @@ A mobile-first personal car fuel efficiency, fill-up receipt, and maintenance in
 
 | | |
 |---|---|
-| Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
+| Category | [SaaS, AI & App Sites](../../categories/saas-ai-apps.md) |
 | Site type | [Mobile App](../../types/mobile-app.md), [Dashboard](../../types/dashboard.md) |
 | Style | [Industrial](../../styles/industrial.md), [Precision Dark SaaS](../../styles/precision-dark-saas.md), [Dark](../../styles/dark.md) |
 | Effects | Micro-interactions, Page Transitions |
@@ -90,4 +90,4 @@ Yes. Every Mobile Fuel Mileage Car Log App build was tested on a phone-sized scr
 
 ---
 
-[← All templates](../../README.md) · [More SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) · [Mobile Fuel Mileage Car Log App on VibeFather](https://vibefather.ai/templates/mobile-fuel-mileage-car-log-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More SaaS, AI & App Sites](../../categories/saas-ai-apps.md) · [Mobile Fuel Mileage Car Log App on VibeFather](https://vibefather.ai/templates/mobile-fuel-mileage-car-log-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

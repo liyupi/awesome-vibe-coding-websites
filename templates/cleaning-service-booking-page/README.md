@@ -10,7 +10,7 @@ A single-page booking site for a home cleaning service: the calculator is the ce
 
 | | |
 |---|---|
-| Category | [Local Business & Services](../../README.md#local-business--services) |
+| Category | [Local Business & Services](../../categories/local-business.md) |
 | Site type | [Landing Page](../../types/landing-page.md) |
 | Style | [Minimal](../../styles/minimal.md), [Playful](../../styles/playful.md) |
 | Effects | Micro-interactions, Scroll Animation |
@@ -94,4 +94,4 @@ Yes. Every Cleaning Service Booking Page build was tested on a phone-sized scree
 
 ---
 
-[← All templates](../../README.md) · [More Local Business & Services](../../README.md#local-business--services) · [Cleaning Service Booking Page on VibeFather](https://vibefather.ai/templates/cleaning-service-booking-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More Local Business & Services](../../categories/local-business.md) · [Cleaning Service Booking Page on VibeFather](https://vibefather.ai/templates/cleaning-service-booking-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

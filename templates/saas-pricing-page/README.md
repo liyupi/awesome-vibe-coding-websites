@@ -10,7 +10,7 @@ A single-page SaaS pricing page: three tier cards under a monthly/annual toggle 
 
 | | |
 |---|---|
-| Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
+| Category | [SaaS, AI & App Sites](../../categories/saas-ai-apps.md) |
 | Site type | [Pricing Page](../../types/pricing.md) |
 | Style | [Minimal](../../styles/minimal.md), [Swiss](../../styles/swiss.md) |
 | Effects | Micro-interactions |
@@ -94,4 +94,4 @@ Yes. Every SaaS Pricing Page build was tested on a phone-sized screen as well as
 
 ---
 
-[← All templates](../../README.md) · [More SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) · [SaaS Pricing Page on VibeFather](https://vibefather.ai/templates/saas-pricing-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More SaaS, AI & App Sites](../../categories/saas-ai-apps.md) · [SaaS Pricing Page on VibeFather](https://vibefather.ai/templates/saas-pricing-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

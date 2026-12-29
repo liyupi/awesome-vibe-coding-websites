@@ -10,7 +10,7 @@ Company Profile Partnership Deck is an authoritative 12-slide corporate credenti
 
 | | |
 |---|---|
-| Category | [Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) |
+| Category | [Interactive Explainers & Slides](../../categories/explainers-slides.md) |
 | Site type | [Slide Deck](../../types/slides.md), [Landing Page](../../types/landing-page.md) |
 | Style | [Editorial](../../styles/editorial.md), [Swiss](../../styles/swiss.md) |
 | Effects | Page Transitions, Micro-interactions |
@@ -94,4 +94,4 @@ Yes. Every Company Profile Partnership Deck build was tested on a phone-sized sc
 
 ---
 
-[← All templates](../../README.md) · [More Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) · [Company Profile Partnership Deck on VibeFather](https://vibefather.ai/templates/company-profile-partnership-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More Interactive Explainers & Slides](../../categories/explainers-slides.md) · [Company Profile Partnership Deck on VibeFather](https://vibefather.ai/templates/company-profile-partnership-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

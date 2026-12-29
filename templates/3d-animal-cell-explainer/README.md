@@ -10,7 +10,7 @@ A tactile, classroom-inspired biology explainer featuring a complete cutaway 3D 
 
 | | |
 |---|---|
-| Category | [Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) |
+| Category | [Interactive Explainers & Slides](../../categories/explainers-slides.md) |
 | Site type | [Interactive Explainer](../../types/explainer.md), Interactive Guide |
 | Style | Risograph, [Editorial](../../styles/editorial.md), [Pastel](../../styles/pastel.md) |
 | Effects | 3D Model, Scroll Camera, Interactive Diagram |
@@ -99,4 +99,4 @@ Yes. Every 3D Animal Cell Explainer build was tested on a phone-sized screen as 
 
 ---
 
-[← All templates](../../README.md) · [More Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) · [3D Animal Cell Explainer on VibeFather](https://vibefather.ai/templates/3d-animal-cell-explainer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More Interactive Explainers & Slides](../../categories/explainers-slides.md) · [3D Animal Cell Explainer on VibeFather](https://vibefather.ai/templates/3d-animal-cell-explainer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

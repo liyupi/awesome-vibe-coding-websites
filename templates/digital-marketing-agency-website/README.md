@@ -10,7 +10,7 @@ A single-page website for a digital marketing agency: a declaration-sized hero w
 
 | | |
 |---|---|
-| Category | [Portfolios, Studios & Blogs](../../README.md#portfolios-studios--blogs) |
+| Category | [Portfolios, Studios & Blogs](../../categories/portfolios-blogs.md) |
 | Site type | [Agency](../../types/agency.md) |
 | Style | [Brutalist](../../styles/brutalist.md), [Dark](../../styles/dark.md) |
 | Effects | Marquee, Micro-interactions, Scroll Animation |
@@ -94,4 +94,4 @@ Yes. Every Digital Marketing Agency Website build was tested on a phone-sized sc
 
 ---
 
-[← All templates](../../README.md) · [More Portfolios, Studios & Blogs](../../README.md#portfolios-studios--blogs) · [Digital Marketing Agency Website on VibeFather](https://vibefather.ai/templates/digital-marketing-agency-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More Portfolios, Studios & Blogs](../../categories/portfolios-blogs.md) · [Digital Marketing Agency Website on VibeFather](https://vibefather.ai/templates/digital-marketing-agency-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

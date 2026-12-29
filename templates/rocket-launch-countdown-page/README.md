@@ -16,14 +16,14 @@ It suits a studio, a club, or a product team planning a premiere. Change the com
 
 | | |
 |---|---|
-| Category | [Events & Communities](../../README.md#events--communities) |
+| Category | [Events & Communities](../../categories/events.md) |
 | Site type | [Event](../../types/event.md) |
 | Style | [Dark](../../styles/dark.md) |
 | Effects | 3D / WebGL, Drag & Physics |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + react@18.3.1 + three@0.169.0 + @react-three/fiber@8.17.14 |
 | Pages | 1 |
 | Built with | <img src="https://vibefather.ai/icons/tools/minimax.svg" width="13" height="13" alt=""> [MiniMax M4](../../models/minimax-m4.md) in MiniMax Code, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/grok.svg"><img src="https://vibefather.ai/icons/tools/grok.svg" width="13" height="13" alt=""></picture> [Grok 4.7](../../models/grok-4-7.md) in Grok Build |
-| Access | Pro — brief, stack and variables are public; [full prompt with VibeFather Pro](https://vibefather.ai/templates/rocket-launch-countdown-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
+| Access | Pro — brief, stack and variables are public; [full prompt & source with VibeFather Pro](https://vibefather.ai/templates/rocket-launch-countdown-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
 
 ## Live demos
 
@@ -109,4 +109,4 @@ Yes. Every Rocket Launch Countdown Page build was tested on a phone-sized screen
 
 ---
 
-[← All templates](../../README.md) · [More Events & Communities](../../README.md#events--communities) · [Rocket Launch Countdown Page on VibeFather](https://vibefather.ai/templates/rocket-launch-countdown-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More Events & Communities](../../categories/events.md) · [Rocket Launch Countdown Page on VibeFather](https://vibefather.ai/templates/rocket-launch-countdown-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

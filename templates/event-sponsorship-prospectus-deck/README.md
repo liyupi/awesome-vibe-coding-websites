@@ -10,7 +10,7 @@ A kinetic high-contrast stage-brutalist 11-slide conference sponsorship and exhi
 
 | | |
 |---|---|
-| Category | [Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) |
+| Category | [Interactive Explainers & Slides](../../categories/explainers-slides.md) |
 | Site type | [Slide Deck](../../types/slides.md) |
 | Style | [Brutalist](../../styles/brutalist.md), [Dark](../../styles/dark.md) |
 | Effects | Micro-interactions, Page Transitions |
@@ -90,4 +90,4 @@ Yes. Every Event Sponsorship Prospectus Deck build was tested on a phone-sized s
 
 ---
 
-[← All templates](../../README.md) · [More Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) · [Event Sponsorship Prospectus Deck on VibeFather](https://vibefather.ai/templates/event-sponsorship-prospectus-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More Interactive Explainers & Slides](../../categories/explainers-slides.md) · [Event Sponsorship Prospectus Deck on VibeFather](https://vibefather.ai/templates/event-sponsorship-prospectus-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

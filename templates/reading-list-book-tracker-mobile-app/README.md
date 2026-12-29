@@ -10,7 +10,7 @@ A warm, tactile zero-bezel progressive web app built for avid readers tracking t
 
 | | |
 |---|---|
-| Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
+| Category | [SaaS, AI & App Sites](../../categories/saas-ai-apps.md) |
 | Site type | [Mobile App](../../types/mobile-app.md) |
 | Style | [Editorial](../../styles/editorial.md), [Warm](../../styles/warm.md), [Tactile](../../styles/tactile.md) |
 | Effects | Local Storage, Responsive PWA, Data Viz |
@@ -95,4 +95,4 @@ Yes. Every Reading List Book Tracker Mobile App build was tested on a phone-size
 
 ---
 
-[← All templates](../../README.md) · [More SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) · [Reading List Book Tracker Mobile App on VibeFather](https://vibefather.ai/templates/reading-list-book-tracker-mobile-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More SaaS, AI & App Sites](../../categories/saas-ai-apps.md) · [Reading List Book Tracker Mobile App on VibeFather](https://vibefather.ai/templates/reading-list-book-tracker-mobile-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

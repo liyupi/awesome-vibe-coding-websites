@@ -16,7 +16,7 @@ Adapt the shop by changing four variables for the brand, product focus, audience
 
 | | |
 |---|---|
-| Category | [E-commerce & Product Pages](../../README.md#e-commerce--product-pages) |
+| Category | [E-commerce & Product Pages](../../categories/ecommerce.md) |
 | Site type | [E-commerce](../../types/ecommerce.md) |
 | Style | [Editorial](../../styles/editorial.md), [Playful](../../styles/playful.md) |
 | Effects | Micro-interactions, Page Transitions, Scroll Animation |
@@ -100,4 +100,4 @@ Yes. Every Digital Download Shop build was tested on a phone-sized screen as wel
 
 ---
 
-[← All templates](../../README.md) · [More E-commerce & Product Pages](../../README.md#e-commerce--product-pages) · [Digital Download Shop on VibeFather](https://vibefather.ai/templates/digital-download-shop?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More E-commerce & Product Pages](../../categories/ecommerce.md) · [Digital Download Shop on VibeFather](https://vibefather.ai/templates/digital-download-shop?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

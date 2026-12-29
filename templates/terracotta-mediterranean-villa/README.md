@@ -10,7 +10,7 @@ Terracotta Mediterranean Villa is a sun-drenched, museum-grade coastal architect
 
 | | |
 |---|---|
-| Category | [Portfolios, Studios & Blogs](../../README.md#portfolios-studios--blogs) |
+| Category | [Portfolios, Studios & Blogs](../../categories/portfolios-blogs.md) |
 | Site type | [Landing Page](../../types/landing-page.md), [Agency](../../types/agency.md) |
 | Style | Mediterranean, [Warm](../../styles/warm.md), [Editorial](../../styles/editorial.md) |
 | Effects | Generative / Canvas, Tactile Sound, Micro-interactions |
@@ -90,4 +90,4 @@ Yes. Every Terracotta Mediterranean Villa build was tested on a phone-sized scre
 
 ---
 
-[← All templates](../../README.md) · [More Portfolios, Studios & Blogs](../../README.md#portfolios-studios--blogs) · [Terracotta Mediterranean Villa on VibeFather](https://vibefather.ai/templates/terracotta-mediterranean-villa?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More Portfolios, Studios & Blogs](../../categories/portfolios-blogs.md) · [Terracotta Mediterranean Villa on VibeFather](https://vibefather.ai/templates/terracotta-mediterranean-villa?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

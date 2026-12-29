@@ -10,7 +10,7 @@ Solarpunk Botanical Microgrid Specimen is a luminous eco-futurist design-style f
 
 | | |
 |---|---|
-| Category | [Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) |
+| Category | [Interactive Explainers & Slides](../../categories/explainers-slides.md) |
 | Site type | [Interactive Explainer](../../types/explainer.md), [Landing Page](../../types/landing-page.md) |
 | Style | Solarpunk, [Organic](../../styles/organic.md), [Warm](../../styles/warm.md) |
 | Effects | Generative / Canvas, Micro-interactions, Tactile Sound |
@@ -90,4 +90,4 @@ Yes. Every Solarpunk Botanical Microgrid Specimen build was tested on a phone-si
 
 ---
 
-[← All templates](../../README.md) · [More Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) · [Solarpunk Botanical Microgrid Specimen on VibeFather](https://vibefather.ai/templates/solarpunk-botanical-microgrid-specimen?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More Interactive Explainers & Slides](../../categories/explainers-slides.md) · [Solarpunk Botanical Microgrid Specimen on VibeFather](https://vibefather.ai/templates/solarpunk-botanical-microgrid-specimen?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

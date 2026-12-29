@@ -10,7 +10,7 @@ Legal Counsel Attorney Resume is a dual-mode executive dossier and curriculum vi
 
 | | |
 |---|---|
-| Category | [Portfolios, Studios & Blogs](../../README.md#portfolios-studios--blogs) |
+| Category | [Portfolios, Studios & Blogs](../../categories/portfolios-blogs.md) |
 | Site type | [Resume & CV](../../types/resume.md), [Portfolio](../../types/portfolio.md) |
 | Style | [Luxury](../../styles/luxury.md), [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md) |
 | Effects | Micro-interactions, Tactile Sound |
@@ -91,4 +91,4 @@ Yes. Every Legal Counsel Attorney Resume build was tested on a phone-sized scree
 
 ---
 
-[← All templates](../../README.md) · [More Portfolios, Studios & Blogs](../../README.md#portfolios-studios--blogs) · [Legal Counsel Attorney Resume on VibeFather](https://vibefather.ai/templates/legal-counsel-attorney-resume?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More Portfolios, Studios & Blogs](../../categories/portfolios-blogs.md) · [Legal Counsel Attorney Resume on VibeFather](https://vibefather.ai/templates/legal-counsel-attorney-resume?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

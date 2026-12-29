@@ -1,0 +1,85 @@
+# Kinetic Poster Manifesto Scroll <sup>PRO</sup>
+
+> Swiss alabaster 60fps kinetic grotesque manifesto bands gliding in opposing velocities with vermilion index grid, audio, and code.
+
+<a href="https://vibefather.ai/motion/kinetic-poster-manifesto-scroll?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/kinetic-poster-manifesto-scroll/da44cc3f-68e5-4927-96d2-92b65b950019/webp.f2200c3340.webp" width="100%" alt="Kinetic Poster Manifesto Scroll — Swiss Brutalist 60fps Kinetic Poster Motion built by Claude Opus 5.6"></a>
+
+**[▶ Live demo on VibeFather](https://vibefather.ai/motion/kinetic-poster-manifesto-scroll?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
+
+Kinetic Poster Manifesto Scroll is a pure-stage, zero-chrome 60fps deterministic Swiss brutalist typography motion block built for design studios, creative agencies, launch trailers, and architectural brand reels. Set on crisp matte alabaster paper (#F5F4F0) framed by razor-sharp 1px pitch-black grid rules (#111111), numbered Swiss index rails ('01', '02', '03'), and a bold inverted signal vermilion centerpiece band (#E03C28), the poster opens immediately at t = 0.00s in peak editorial tension with monumental stacked grotesque bands ('CLARITY OVER NOISE' / 'BUILT FOR SPEED' / 'ZERO BOILERPLATE')—never on a blank sheet. Driven deterministically by elapsed seconds t and exposing window.__vfSeek(t) directly on window, the three typographic bands glide in crisp opposing horizontal velocities with subtle periodic cadence surges, alternating solid-and-outlined ink rhythm, and synchronized Swiss velocity index ticks over a seamless 8.0-second loop. Optional gesture-gated Web Audio synthesizes tactile mechanical Swiss detent clicks synced to rhythmic phase beats with a one-click mute toggle and zero external audio files. Only one compact bottom-right floating action capsule tagged with data-vf-stage-chrome appears on load; expanding Controls, Export, or Code unlocks live custom inputs for all three manifesto slogans, 3 editorial presets, 3 Swiss palettes, velocity and cadence controls, timeline scrubbing, real offline 60fps WebM and 2x PNG export, and synchronized React/Motion, GSAP, and Plain HTML code tabs.
+
+| | |
+|---|---|
+| Asset kind | [60fps Motion & Video Effect](../README.md) |
+| Style | Swiss, Brutalist, Minimal |
+| Effects | Text Animation, Marquee, Tactile Sound |
+| Stack | Vite 6 + React 19 + TypeScript + Tailwind CSS 4 + lucide-react + @tailwindcss/vite |
+| Built with | <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Opus 5.6](../../models/claude-opus-5-6.md) in Claude Code |
+| Access | Pro — brief, stack and variables are public; [full prompt & source with VibeFather Pro](https://vibefather.ai/motion/kinetic-poster-manifesto-scroll?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
+
+## Live demos
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/motion/kinetic-poster-manifesto-scroll?case=da44cc3f-68e5-4927-96d2-92b65b950019&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/kinetic-poster-manifesto-scroll/da44cc3f-68e5-4927-96d2-92b65b950019/shot_desktop.2c6c879296.webp" width="100%" alt="Kinetic Poster Manifesto Scroll — Swiss vermilion manifesto bands, built by Claude Opus 5.6 in Claude Code"></a><br>
+<b>Swiss vermilion manifesto bands</b><br>
+<sub>Built by <img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 in Claude Code · <a href="https://vibefather.ai/motion/kinetic-poster-manifesto-scroll?case=da44cc3f-68e5-4927-96d2-92b65b950019&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
+</tr>
+</table>
+
+## Variables
+
+Replace these in the prompt with your own values; everything else stays as written.
+
+| Variable | What it is | In the demo |
+|---|---|---|
+| `[BRAND]` | Fictional Swiss print press or studio imprint in the top folio rail | Norma Press |
+| `[BAND_ONE]` | Top monumental kinetic grotesque manifesto slogan | CLARITY OVER NOISE |
+| `[BAND_TWO]` | Center inverted signal-vermilion opposing-velocity manifesto slogan | BUILT FOR SPEED |
+| `[BAND_THREE]` | Bottom kinetic grotesque manifesto slogan with solid/outline cadence | ZERO BOILERPLATE |
+| `[FOLIO_TAG]` | Swiss poster specimen code displayed on the top-right rail | MANIFESTO SPECIMEN · NO. 04 |
+
+## How to use it
+
+1. Open the [live 60fps stage](https://vibefather.ai/motion/kinetic-poster-manifesto-scroll?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-howto) to edit text, colors and speed, then export watermark-free 60fps WebM video or 2x PNG frames locally.
+2. Get the full prompt, runnable source and HyperFrames / Remotion / Web snippets on the [motion page](https://vibefather.ai/motion/kinetic-poster-manifesto-scroll?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-howto) (VibeFather Pro).
+3. Swap the `[VARIABLES]` and drop it into your product video or website.
+
+## Make it yours
+
+- A typography studio: set the brand to your imprint, replace the three bands with your own manifesto lines, and export the WebM for your reel.
+- A product launch page: swap the slogans for your launch message, pick the Cobalt Print palette, and record a 9:16 clip for vertical feeds.
+- A conference or event opener: use the folio tag for the session code, choose the Obsidian palette, and scrub the timeline to time the reveal.
+- A creative developer's portfolio banner: keep the alabaster default, change the band phrases to your services, and embed the plain HTML version.
+
+## FAQ
+
+### How do I change the three manifesto slogans on the Kinetic Poster Manifesto Scroll?
+Open the Controls panel from the bottom-right capsule and type into the inputs for the three bands: the top slogan defaults to CLARITY OVER NOISE, the vermilion centerpiece to BUILT FOR SPEED and the bottom band to ZERO BOILERPLATE. Each takes two to four bold uppercase words, and the bands re-measure their widths so the loop timing stays exact. The brand name and folio tag sit on the top rail as separate fields.
+
+### Can I export a video or a still image of the kinetic poster for a launch trailer?
+The Export panel records the Kinetic Poster Manifesto Scroll stage as an offline 60fps WebM clip and saves a 2x PNG still. You choose an aspect ratio first: 16:9 at 1920x1080, 9:16 at 1080x1920, 1:1 at 1080x1080, or an alpha version for compositing. The exported filename uses the brand name from the folio rail as its prefix, so set that before you export.
+
+### What does the kinetic poster look like when the page first loads?
+The Kinetic Poster Manifesto Scroll opens already composed at the start of its loop, with all three grotesque bands, the inverted vermilion middle ribbon, the folio rail and the velocity index readouts painted across the alabaster stage. There is no blank frame or loading state. Only one compact capsule sits in the bottom-right corner, and the Controls, Export and Code panels stay closed until you open them.
+
+### How do I get the React, GSAP or plain HTML code for this poster animation?
+The Code drawer in the Kinetic Poster Manifesto Scroll capsule shows three synchronized tabs: React with Motion, GSAP, and a plain HTML version. Each tab carries the same band phrases, palettes, velocity settings and loop length you have set in the Controls panel, so the snippet you copy matches what is playing on the stage. The drawer opens on demand and stays out of the way of the poster.
+
+### Does the kinetic poster make sound, and can I turn it off?
+The Kinetic Poster Manifesto Scroll can play short mechanical detent clicks through Web Audio, timed to the rhythmic cadence beats of the bands. The audio stays silent until you trigger it with a gesture, and a one-click mute toggle in the capsule switches it off. No audio files are downloaded, because the clicks are synthesized in the browser, so the poster runs without external requests.
+
+### How do I export 60fps video or code from Kinetic Poster Manifesto Scroll?
+Customize the text, palette, and timing directly in the live Kinetic Poster Manifesto Scroll stage above to export watermark-free 60fps WebM video or crisp PNG frames locally. Developers can also copy the HyperFrames (HTML+GSAP), Remotion TSX, or Web snippets right below.
+
+### Can my AI coding agent assemble Kinetic Poster Manifesto Scroll into a full video automatically?
+Yes. Connect VibeFather's remote MCP server or Agent Skill in Claude Code or Cursor, then ask your agent to pull kinetic-poster-manifesto-scroll and compose it with your other scenes in HyperFrames, Remotion, or a React web app.
+
+### What is included with VibeFather Pro for Kinetic Poster Manifesto Scroll?
+The interactive preview and DESIGN.md palette are free to inspect. VibeFather Pro unlocks the full generation prompt, complete runnable source code, private shadcn Registry access, and commercial video/web distribution rights.
+
+---
+
+[← All assets](../../README.md) · [All motion effects](../README.md) · [Kinetic Poster Manifesto Scroll on VibeFather](https://vibefather.ai/motion/kinetic-poster-manifesto-scroll?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

@@ -10,7 +10,7 @@ Fiber Internet Provider Website is a conversion-focused marketing and interactiv
 
 | | |
 |---|---|
-| Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
+| Category | [SaaS, AI & App Sites](../../categories/saas-ai-apps.md) |
 | Site type | [Landing Page](../../types/landing-page.md), [Pricing Page](../../types/pricing.md) |
 | Style | [Glass](../../styles/glass.md), [Swiss](../../styles/swiss.md), [Bento Grid](../../styles/bento.md) |
 | Effects | Micro-interactions, Scroll Animation, Generative / Canvas |
@@ -90,4 +90,4 @@ Yes. Every Fiber Internet Provider Website build was tested on a phone-sized scr
 
 ---
 
-[← All templates](../../README.md) · [More SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) · [Fiber Internet Provider Website on VibeFather](https://vibefather.ai/templates/fiber-internet-provider-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More SaaS, AI & App Sites](../../categories/saas-ai-apps.md) · [Fiber Internet Provider Website on VibeFather](https://vibefather.ai/templates/fiber-internet-provider-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

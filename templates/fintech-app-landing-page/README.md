@@ -10,7 +10,7 @@ A single-page site that launches one mobile banking app: a hero anchored by a 3D
 
 | | |
 |---|---|
-| Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
+| Category | [SaaS, AI & App Sites](../../categories/saas-ai-apps.md) |
 | Site type | [Landing Page](../../types/landing-page.md), App Showcase |
 | Style | [Dark](../../styles/dark.md), [Glass](../../styles/glass.md), [Minimal](../../styles/minimal.md) |
 | Effects | Scroll Animation, Micro-interactions |
@@ -93,4 +93,4 @@ Yes. Every Fintech App Landing Page build was tested on a phone-sized screen as 
 
 ---
 
-[← All templates](../../README.md) · [More SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) · [Fintech App Landing Page on VibeFather](https://vibefather.ai/templates/fintech-app-landing-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More SaaS, AI & App Sites](../../categories/saas-ai-apps.md) · [Fintech App Landing Page on VibeFather](https://vibefather.ai/templates/fintech-app-landing-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

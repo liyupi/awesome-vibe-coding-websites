@@ -10,7 +10,7 @@ Vintage Aviation Flight Manual is a precision-engineered golden-age transoceanic
 
 | | |
 |---|---|
-| Category | [Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) |
+| Category | [Interactive Explainers & Slides](../../categories/explainers-slides.md) |
 | Site type | [Interactive Explainer](../../types/explainer.md), [Landing Page](../../types/landing-page.md) |
 | Style | Aviation, [Retro](../../styles/retro.md), [Technical](../../styles/technical.md) |
 | Effects | Generative / Canvas, Tactile Sound, Micro-interactions |
@@ -90,4 +90,4 @@ Yes. Every Vintage Aviation Flight Manual build was tested on a phone-sized scre
 
 ---
 
-[← All templates](../../README.md) · [More Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) · [Vintage Aviation Flight Manual on VibeFather](https://vibefather.ai/templates/vintage-aviation-flight-manual?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More Interactive Explainers & Slides](../../categories/explainers-slides.md) · [Vintage Aviation Flight Manual on VibeFather](https://vibefather.ai/templates/vintage-aviation-flight-manual?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

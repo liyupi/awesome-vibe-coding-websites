@@ -10,7 +10,7 @@ Digital Business Card Vcard Designer is an offline visual-asset workstation buil
 
 | | |
 |---|---|
-| Category | [Portfolios, Studios & Blogs](../../README.md#portfolios-studios--blogs) |
+| Category | [Portfolios, Studios & Blogs](../../categories/portfolios-blogs.md) |
 | Site type | [Visual Generator](../../types/visual-asset.md), [Personal Site](../../types/personal.md) |
 | Style | [Minimal](../../styles/minimal.md), [Luxury](../../styles/luxury.md), [Swiss](../../styles/swiss.md) |
 | Effects | Micro-interactions, 3D / WebGL |
@@ -90,4 +90,4 @@ Yes. Every Digital Business Card Vcard Designer build was tested on a phone-size
 
 ---
 
-[← All templates](../../README.md) · [More Portfolios, Studios & Blogs](../../README.md#portfolios-studios--blogs) · [Digital Business Card Vcard Designer on VibeFather](https://vibefather.ai/templates/digital-business-card-vcard-designer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More Portfolios, Studios & Blogs](../../categories/portfolios-blogs.md) · [Digital Business Card Vcard Designer on VibeFather](https://vibefather.ai/templates/digital-business-card-vcard-designer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

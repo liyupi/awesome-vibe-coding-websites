@@ -16,7 +16,7 @@ Five variables change the service name, listening mood, audience, tagline, and f
 
 | | |
 |---|---|
-| Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
+| Category | [SaaS, AI & App Sites](../../categories/saas-ai-apps.md) |
 | Site type | [App](../../types/app.md) |
 | Style | [Dark](../../styles/dark.md), [Editorial](../../styles/editorial.md) |
 | Effects | Micro-interactions, Page Transitions, Text Animation |
@@ -101,4 +101,4 @@ Yes. Every Music Streaming App with Lyrics build was tested on a phone-sized scr
 
 ---
 
-[← All templates](../../README.md) · [More SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) · [Music Streaming App with Lyrics on VibeFather](https://vibefather.ai/templates/music-streaming-app-with-lyrics?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More SaaS, AI & App Sites](../../categories/saas-ai-apps.md) · [Music Streaming App with Lyrics on VibeFather](https://vibefather.ai/templates/music-streaming-app-with-lyrics?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

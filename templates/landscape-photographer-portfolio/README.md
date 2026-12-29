@@ -10,7 +10,7 @@ A portfolio for a landscape and editorial photographer who does not shoot weddin
 
 | | |
 |---|---|
-| Category | [E-commerce & Product Pages](../../README.md#e-commerce--product-pages) |
+| Category | [E-commerce & Product Pages](../../categories/ecommerce.md) |
 | Site type | [Portfolio](../../types/portfolio.md), [E-commerce](../../types/ecommerce.md) |
 | Style | [Dark](../../styles/dark.md), [Luxury](../../styles/luxury.md), [Minimal](../../styles/minimal.md) |
 | Effects | Micro-interactions, Page Transitions |
@@ -93,4 +93,4 @@ Yes. Every Landscape Photographer Portfolio build was tested on a phone-sized sc
 
 ---
 
-[← All templates](../../README.md) · [More E-commerce & Product Pages](../../README.md#e-commerce--product-pages) · [Landscape Photographer Portfolio on VibeFather](https://vibefather.ai/templates/landscape-photographer-portfolio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More E-commerce & Product Pages](../../categories/ecommerce.md) · [Landscape Photographer Portfolio on VibeFather](https://vibefather.ai/templates/landscape-photographer-portfolio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

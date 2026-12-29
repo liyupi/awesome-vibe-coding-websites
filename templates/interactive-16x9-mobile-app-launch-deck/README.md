@@ -10,7 +10,7 @@ Created for consumer mobile founders, growth product managers, and launch teams 
 
 | | |
 |---|---|
-| Category | [Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) |
+| Category | [Interactive Explainers & Slides](../../categories/explainers-slides.md) |
 | Site type | [Slide Deck](../../types/slides.md), [Interactive Explainer](../../types/explainer.md) |
 | Style | [Dynamic Tonal Pill UI](../../styles/tonal-expressive.md), [Frosted Daylight Product](../../styles/frosted-daylight.md), [Minimal](../../styles/minimal.md) |
 | Effects | Micro-interactions, Page Transitions |
@@ -67,4 +67,4 @@ Yes. Every Interactive 16x9 Mobile App Launch Deck build was tested on a phone-s
 
 ---
 
-[← All templates](../../README.md) · [More Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) · [Interactive 16x9 Mobile App Launch Deck on VibeFather](https://vibefather.ai/templates/interactive-16x9-mobile-app-launch-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More Interactive Explainers & Slides](../../categories/explainers-slides.md) · [Interactive 16x9 Mobile App Launch Deck on VibeFather](https://vibefather.ai/templates/interactive-16x9-mobile-app-launch-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

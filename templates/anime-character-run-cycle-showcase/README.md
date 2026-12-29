@@ -16,7 +16,7 @@ It suits a class handout, a small studio's public viewer, or a portfolio piece a
 
 | | |
 |---|---|
-| Category | [Games, 3D & Interactive Toys](../../README.md#games-3d--interactive-toys) |
+| Category | [Games, 3D & Interactive Toys](../../categories/games-3d-toys.md) |
 | Site type | [Interactive Explainer](../../types/explainer.md), [Interactive Toy](../../types/toy.md) |
 | Style | [Swiss](../../styles/swiss.md) |
 | Effects | 3D / WebGL, Drag & Physics, Micro-interactions |
@@ -107,4 +107,4 @@ Yes. Every Anime Character Run Cycle Showcase build was tested on a phone-sized 
 
 ---
 
-[← All templates](../../README.md) · [More Games, 3D & Interactive Toys](../../README.md#games-3d--interactive-toys) · [Anime Character Run Cycle Showcase on VibeFather](https://vibefather.ai/templates/anime-character-run-cycle-showcase?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More Games, 3D & Interactive Toys](../../categories/games-3d-toys.md) · [Anime Character Run Cycle Showcase on VibeFather](https://vibefather.ai/templates/anime-character-run-cycle-showcase?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

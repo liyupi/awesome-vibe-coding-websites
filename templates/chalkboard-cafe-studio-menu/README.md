@@ -10,7 +10,7 @@ Chalkboard Cafe & Studio Menu is a warm, hand-crafted matte slate design specime
 
 | | |
 |---|---|
-| Category | [Restaurants, Hotels & Travel](../../README.md#restaurants-hotels--travel) |
+| Category | [Restaurants, Hotels & Travel](../../categories/food-travel.md) |
 | Site type | [Restaurant](../../types/restaurant.md), [Landing Page](../../types/landing-page.md) |
 | Style | Chalkboard, [Hand-drawn](../../styles/hand-drawn.md), [Dark](../../styles/dark.md) |
 | Effects | Generative / Canvas, Micro-interactions |
@@ -90,4 +90,4 @@ Yes. Every Chalkboard Cafe & Studio Menu build was tested on a phone-sized scree
 
 ---
 
-[← All templates](../../README.md) · [More Restaurants, Hotels & Travel](../../README.md#restaurants-hotels--travel) · [Chalkboard Cafe & Studio Menu on VibeFather](https://vibefather.ai/templates/chalkboard-cafe-studio-menu?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More Restaurants, Hotels & Travel](../../categories/food-travel.md) · [Chalkboard Cafe & Studio Menu on VibeFather](https://vibefather.ai/templates/chalkboard-cafe-studio-menu?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

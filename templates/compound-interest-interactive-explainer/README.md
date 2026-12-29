@@ -16,7 +16,7 @@ It suits personal finance writers, teachers and newsletter authors. To adapt it,
 
 | | |
 |---|---|
-| Category | [Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) |
+| Category | [Interactive Explainers & Slides](../../categories/explainers-slides.md) |
 | Site type | [Interactive Explainer](../../types/explainer.md) |
 | Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md) |
 | Effects | Scroll Animation, Micro-interactions, Text Animation |
@@ -111,4 +111,4 @@ Yes. Every Compound Interest Interactive Explainer build was tested on a phone-s
 
 ---
 
-[← All templates](../../README.md) · [More Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) · [Compound Interest Interactive Explainer on VibeFather](https://vibefather.ai/templates/compound-interest-interactive-explainer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More Interactive Explainers & Slides](../../categories/explainers-slides.md) · [Compound Interest Interactive Explainer on VibeFather](https://vibefather.ai/templates/compound-interest-interactive-explainer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

@@ -2,7 +2,7 @@
 
 > Conference, launch and meetup pages: schedule, speakers, venue and a countdown to the date.
 
-18 templates, each with a live demo, the exact prompt and a DESIGN.md. [See them live on VibeFather →](https://vibefather.ai/tags/event?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types)
+17 templates, each with a live demo, the exact prompt and a DESIGN.md. [See them live on VibeFather →](https://vibefather.ai/tags/event?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types)
 
 <table>
 <tr>
@@ -123,12 +123,6 @@
 <b><a href="../templates/art-deco-gilded-concert-hall">Art Deco Gilded Concert Hall</a></b> <sup>PRO</sup><br>
 <sub>Obsidian-emerald Art Deco symphony palace with gilded geometric ornaments, tiered acoustics explorer, and repertoire cards.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/art-deco-gilded-concert-hall?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/art-deco-gilded-concert-hall/prompt.md">Prompt</a></sub>
-</td>
-<td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/art-deco-vip-membership-pass?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/art-deco-vip-membership-pass/0e299aa1-e8c3-4894-976c-5f87d6c6699b/shot_desktop.8d0d12e3ab.webp" width="100%" alt="Art Deco VIP Membership Pass website template — live demo built by Claude Opus 5.6"></a><br>
-<b><a href="../templates/art-deco-vip-membership-pass">Art Deco VIP Membership Pass</a></b> <sup>PRO</sup><br>
-<sub>Gilded Art Deco 3D-flip VIP pass with stepped champagne-gold borders, sunburst crest, anisotropic brass sheen, and vector QR.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/art-deco-vip-membership-pass?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/art-deco-vip-membership-pass/prompt.md">Prompt</a></sub>
 </td>
 </tr>
 </table>

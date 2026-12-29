@@ -10,7 +10,7 @@ Landscaping and Lawn Care Website is a single-page site for a design-and-maintai
 
 | | |
 |---|---|
-| Category | [Local Business & Services](../../README.md#local-business--services) |
+| Category | [Local Business & Services](../../categories/local-business.md) |
 | Site type | [Landing Page](../../types/landing-page.md) |
 | Style | [Earthy](../../styles/earthy.md) |
 | Effects | Micro-interactions, Scroll Animation |
@@ -95,4 +95,4 @@ Yes. Every Landscaping and Lawn Care Website build was tested on a phone-sized s
 
 ---
 
-[← All templates](../../README.md) · [More Local Business & Services](../../README.md#local-business--services) · [Landscaping and Lawn Care Website on VibeFather](https://vibefather.ai/templates/landscaping-and-lawn-care-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More Local Business & Services](../../categories/local-business.md) · [Landscaping and Lawn Care Website on VibeFather](https://vibefather.ai/templates/landscaping-and-lawn-care-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

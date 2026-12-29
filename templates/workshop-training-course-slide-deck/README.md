@@ -10,7 +10,7 @@ A crisp, hands-on 12-slide 16:9 technical workshop and corporate training presen
 
 | | |
 |---|---|
-| Category | [Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) |
+| Category | [Interactive Explainers & Slides](../../categories/explainers-slides.md) |
 | Site type | [Slide Deck](../../types/slides.md) |
 | Style | [Swiss](../../styles/swiss.md), [Minimal](../../styles/minimal.md) |
 | Effects | Micro-interactions |
@@ -94,4 +94,4 @@ Yes. Every Workshop Training Course Slide Deck build was tested on a phone-sized
 
 ---
 
-[← All templates](../../README.md) · [More Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) · [Workshop Training Course Slide Deck on VibeFather](https://vibefather.ai/templates/workshop-training-course-slide-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More Interactive Explainers & Slides](../../categories/explainers-slides.md) · [Workshop Training Course Slide Deck on VibeFather](https://vibefather.ai/templates/workshop-training-course-slide-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

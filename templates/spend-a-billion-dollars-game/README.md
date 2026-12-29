@@ -10,7 +10,7 @@ Make unfathomable wealth tangible in a playful browser game. Inherit $100,000,00
 
 | | |
 |---|---|
-| Category | [Games, 3D & Interactive Toys](../../README.md#games-3d--interactive-toys) |
+| Category | [Games, 3D & Interactive Toys](../../categories/games-3d-toys.md) |
 | Site type | [Browser Game](../../types/game.md), [Interactive Toy](../../types/toy.md) |
 | Style | [Playful](../../styles/playful.md), [Colorful](../../styles/colorful.md), [Editorial](../../styles/editorial.md) |
 | Effects | Number Counter, Canvas Export, Interactive Scale |
@@ -93,4 +93,4 @@ Yes. Every Spend a Billion Dollars Game build was tested on a phone-sized screen
 
 ---
 
-[← All templates](../../README.md) · [More Games, 3D & Interactive Toys](../../README.md#games-3d--interactive-toys) · [Spend a Billion Dollars Game on VibeFather](https://vibefather.ai/templates/spend-a-billion-dollars-game?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More Games, 3D & Interactive Toys](../../categories/games-3d-toys.md) · [Spend a Billion Dollars Game on VibeFather](https://vibefather.ai/templates/spend-a-billion-dollars-game?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

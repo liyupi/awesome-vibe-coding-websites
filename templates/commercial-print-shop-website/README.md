@@ -10,7 +10,7 @@ Commercial Print Shop Website is a single-page site for a local print shop, dres
 
 | | |
 |---|---|
-| Category | [Local Business & Services](../../README.md#local-business--services) |
+| Category | [Local Business & Services](../../categories/local-business.md) |
 | Site type | [Landing Page](../../types/landing-page.md) |
 | Style | [Bold](../../styles/bold.md), [Retro](../../styles/retro.md) |
 | Effects | Micro-interactions, Scroll Animation |
@@ -95,4 +95,4 @@ Yes. Every Commercial Print Shop Website build was tested on a phone-sized scree
 
 ---
 
-[← All templates](../../README.md) · [More Local Business & Services](../../README.md#local-business--services) · [Commercial Print Shop Website on VibeFather](https://vibefather.ai/templates/commercial-print-shop-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More Local Business & Services](../../categories/local-business.md) · [Commercial Print Shop Website on VibeFather](https://vibefather.ai/templates/commercial-print-shop-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

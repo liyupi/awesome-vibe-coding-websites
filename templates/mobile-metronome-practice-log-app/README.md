@@ -10,7 +10,7 @@ A mobile-first musician precision metronome, polyrhythm subdivision trainer, BPM
 
 | | |
 |---|---|
-| Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
+| Category | [SaaS, AI & App Sites](../../categories/saas-ai-apps.md) |
 | Site type | [Mobile App](../../types/mobile-app.md) |
 | Style | [Industrial](../../styles/industrial.md), [Dark](../../styles/dark.md), [Tactile](../../styles/tactile.md) |
 | Effects | Micro-interactions, Tactile Sound, Page Transitions |
@@ -68,4 +68,4 @@ Yes. Every Mobile Metronome & Practice Log App build was tested on a phone-sized
 
 ---
 
-[← All templates](../../README.md) · [More SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) · [Mobile Metronome & Practice Log App on VibeFather](https://vibefather.ai/templates/mobile-metronome-practice-log-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More SaaS, AI & App Sites](../../categories/saas-ai-apps.md) · [Mobile Metronome & Practice Log App on VibeFather](https://vibefather.ai/templates/mobile-metronome-practice-log-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

@@ -10,7 +10,7 @@ Tactile Beat Pad Drum Sequencer is an industrial hardware-inspired browser groov
 
 | | |
 |---|---|
-| Category | [Games, 3D & Interactive Toys](../../README.md#games-3d--interactive-toys) |
+| Category | [Games, 3D & Interactive Toys](../../categories/games-3d-toys.md) |
 | Site type | [Interactive Toy](../../types/toy.md), [Personal Site](../../types/personal.md) |
 | Style | [Retro](../../styles/retro.md), [Minimal](../../styles/minimal.md), [Swiss](../../styles/swiss.md) |
 | Effects | Tactile Sound, Micro-interactions |
@@ -94,4 +94,4 @@ Yes. Every Tactile Beat Pad Drum Sequencer build was tested on a phone-sized scr
 
 ---
 
-[← All templates](../../README.md) · [More Games, 3D & Interactive Toys](../../README.md#games-3d--interactive-toys) · [Tactile Beat Pad Drum Sequencer on VibeFather](https://vibefather.ai/templates/tactile-beat-pad-drum-sequencer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More Games, 3D & Interactive Toys](../../categories/games-3d-toys.md) · [Tactile Beat Pad Drum Sequencer on VibeFather](https://vibefather.ai/templates/tactile-beat-pad-drum-sequencer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

@@ -10,7 +10,7 @@ Data Scientist ML Engineer Resume is a Swiss-typographic dual-mode curriculum vi
 
 | | |
 |---|---|
-| Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
+| Category | [SaaS, AI & App Sites](../../categories/saas-ai-apps.md) |
 | Site type | [Resume & CV](../../types/resume.md), [Portfolio](../../types/portfolio.md) |
 | Style | [Swiss](../../styles/swiss.md), [Minimal](../../styles/minimal.md), [Editorial](../../styles/editorial.md) |
 | Effects | Micro-interactions |
@@ -90,4 +90,4 @@ Yes. Every Data Scientist ML Engineer Resume build was tested on a phone-sized s
 
 ---
 
-[← All templates](../../README.md) · [More SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) · [Data Scientist ML Engineer Resume on VibeFather](https://vibefather.ai/templates/data-scientist-ml-engineer-resume?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More SaaS, AI & App Sites](../../categories/saas-ai-apps.md) · [Data Scientist ML Engineer Resume on VibeFather](https://vibefather.ai/templates/data-scientist-ml-engineer-resume?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

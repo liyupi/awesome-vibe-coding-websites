@@ -10,7 +10,7 @@ Baby Growth Parenting Log App is a responsive mobile-first web application desig
 
 | | |
 |---|---|
-| Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
+| Category | [SaaS, AI & App Sites](../../categories/saas-ai-apps.md) |
 | Site type | [Mobile App](../../types/mobile-app.md), [Dashboard](../../types/dashboard.md) |
 | Style | [Minimal](../../styles/minimal.md), [Bento Grid](../../styles/bento.md), [Playful](../../styles/playful.md) |
 | Effects | Micro-interactions, Tactile Sound, Page Transitions |
@@ -90,4 +90,4 @@ Yes. Every Baby Growth Parenting Log App build was tested on a phone-sized scree
 
 ---
 
-[← All templates](../../README.md) · [More SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) · [Baby Growth Parenting Log App on VibeFather](https://vibefather.ai/templates/baby-growth-parenting-log-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More SaaS, AI & App Sites](../../categories/saas-ai-apps.md) · [Baby Growth Parenting Log App on VibeFather](https://vibefather.ai/templates/baby-growth-parenting-log-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

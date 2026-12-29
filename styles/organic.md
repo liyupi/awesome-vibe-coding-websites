@@ -2,7 +2,7 @@
 
 > 
 
-7 templates, each with a live demo, the exact prompt and a DESIGN.md. [See them live on VibeFather →](https://vibefather.ai/tags/organic?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles)
+5 templates, each with a live demo, the exact prompt and a DESIGN.md. [See them live on VibeFather →](https://vibefather.ai/tags/organic?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles)
 
 <table>
 <tr>
@@ -39,20 +39,6 @@
 <b><a href="../templates/fresh-seafood-butcher-box-mini-app">Fresh Seafood Butcher Box Mini-App</a></b> <sup>PRO</sup><br>
 <sub>Warm-paper editorial morning-catch seafood &amp; craft butcher mini-app with stock counters, cut prep &amp; chef recipes.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/fresh-seafood-butcher-box-mini-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/fresh-seafood-butcher-box-mini-app/prompt.md">Prompt</a></sub>
-</td>
-<td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/solarpunk-live-energy-widget?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/solarpunk-live-energy-widget/0fd37fe2-3213-47af-9137-273661e3b6c6/shot_desktop.0325b7864d.webp" width="100%" alt="Solarpunk Live Energy Widget website template — live demo built by Claude Opus 5.6"></a><br>
-<b><a href="../templates/solarpunk-live-energy-widget">Solarpunk Live Energy Widget</a></b><br>
-<sub>Sunlit ecological home clean-energy telemetry widget with emerald and brass SVG power-flow arcs, weather presets, and carbon-saved pill.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/solarpunk-live-energy-widget?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/solarpunk-live-energy-widget/prompt.md">Prompt</a></sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/solarpunk-canopy-sunrise-loop?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/solarpunk-canopy-sunrise-loop/4409fb36-5e66-482a-9d99-044c510aea5f/shot_desktop.11ab7f45de.webp" width="100%" alt="Solarpunk Canopy Sunrise Loop website template — live demo built by Claude Opus 5.6"></a><br>
-<b><a href="../templates/solarpunk-canopy-sunrise-loop">Solarpunk Canopy Sunrise Loop</a></b><br>
-<sub>Sunlit-parchment 60fps solar-brass botanical arch with canopy foliage, energy arcs, wind-chime audio, and code.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/solarpunk-canopy-sunrise-loop?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/solarpunk-canopy-sunrise-loop/prompt.md">Prompt</a></sub>
 </td>
 </tr>
 </table>

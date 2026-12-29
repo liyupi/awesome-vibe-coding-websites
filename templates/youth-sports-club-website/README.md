@@ -14,7 +14,7 @@ The defaults describe Riverglade Youth Soccer, an invented club for ages 6–13.
 
 | | |
 |---|---|
-| Category | [Events & Communities](../../README.md#events--communities) |
+| Category | [Events & Communities](../../categories/events.md) |
 | Site type | Sports Club |
 | Style | [Editorial](../../styles/editorial.md), [Playful](../../styles/playful.md) |
 | Effects | Micro-interactions, Scroll Animation |
@@ -98,4 +98,4 @@ Yes. Every Youth Sports Club Website build was tested on a phone-sized screen as
 
 ---
 
-[← All templates](../../README.md) · [More Events & Communities](../../README.md#events--communities) · [Youth Sports Club Website on VibeFather](https://vibefather.ai/templates/youth-sports-club-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More Events & Communities](../../categories/events.md) · [Youth Sports Club Website on VibeFather](https://vibefather.ai/templates/youth-sports-club-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

@@ -16,7 +16,7 @@ Use it for an early learning product, a family activity subscription, or a langu
 
 | | |
 |---|---|
-| Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
+| Category | [SaaS, AI & App Sites](../../categories/saas-ai-apps.md) |
 | Site type | [App Landing](../../types/app-landing.md), [Landing Page](../../types/landing-page.md) |
 | Style | [Playful](../../styles/playful.md) |
 | Effects | Micro-interactions, Scroll Animation |
@@ -102,4 +102,4 @@ Yes. Every Kids Learning App Landing Page build was tested on a phone-sized scre
 
 ---
 
-[← All templates](../../README.md) · [More SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) · [Kids Learning App Landing Page on VibeFather](https://vibefather.ai/templates/kids-learning-app-landing-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More SaaS, AI & App Sites](../../categories/saas-ai-apps.md) · [Kids Learning App Landing Page on VibeFather](https://vibefather.ai/templates/kids-learning-app-landing-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

@@ -2,7 +2,7 @@
 
 > Studio and agency sites: bold intros, service lists, selected work and contact sections.
 
-27 templates, each with a live demo, the exact prompt and a DESIGN.md. [See them live on VibeFather →](https://vibefather.ai/tags/agency?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types)
+26 templates, each with a live demo, the exact prompt and a DESIGN.md. [See them live on VibeFather →](https://vibefather.ai/tags/agency?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types)
 
 <table>
 <tr>
@@ -147,30 +147,30 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/magnetic-cursor-hover-image-list?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/magnetic-cursor-hover-image-list/b40d0395-c870-4628-9d88-15a5e815ca49/shot_desktop.e746fd679c.webp" width="100%" alt="Magnetic Cursor Hover Image List website template — live demo built by Claude Opus 5.6"></a><br>
-<b><a href="../templates/magnetic-cursor-hover-image-list">Magnetic Cursor Hover Image List</a></b> <sup>PRO</sup><br>
-<sub>Zero-chrome bone-white editorial index list with spring-tracked magnetic poster previews and velocity-driven tilt.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/magnetic-cursor-hover-image-list?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/magnetic-cursor-hover-image-list/prompt.md">Prompt</a></sub>
-</td>
-<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/bespoke-tailored-menswear-atelier-site?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/bespoke-tailored-menswear-atelier-site/799735e8-1b80-4942-a55a-4a8805ad99da/shot_desktop.d4204a25b5.webp" width="100%" alt="Bespoke Tailored Menswear Atelier Site website template — live demo built by Claude Opus 5.6"></a><br>
 <b><a href="../templates/bespoke-tailored-menswear-atelier-site">Bespoke Tailored Menswear Atelier Site</a></b> <sup>PRO</sup><br>
 <sub>Runway lookbook menswear atelier with fabric swatch loupe, lapel &amp; monogram builder, and fitting booking.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/bespoke-tailored-menswear-atelier-site?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/bespoke-tailored-menswear-atelier-site/prompt.md">Prompt</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/commercial-3d-film-production-house?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/commercial-3d-film-production-house/9fdacacf-b42e-427f-a6b0-e3956ee0aff4/shot_desktop.04790a6f69.webp" width="100%" alt="Commercial 3D Film Production House website template — live demo built by Claude Opus 5.6"></a><br>
 <b><a href="../templates/commercial-3d-film-production-house">Commercial 3D Film Production House</a></b> <sup>PRO</sup><br>
 <sub>Dark tactical 3D studio showcase with live Three.js reel stage, frame-scrubbing case studies, and budget estimator.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/commercial-3d-film-production-house?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/commercial-3d-film-production-house/prompt.md">Prompt</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/origami-fold-architectural-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/origami-fold-architectural-studio/7ca1fbe3-6b43-437f-b2ec-457654ab5dda/shot_desktop.cb1e935b6d.webp" width="100%" alt="Origami Fold Architectural Studio website template — live demo built by Claude Opus 5.6"></a><br>
 <b><a href="../templates/origami-fold-architectural-studio">Origami Fold Architectural Studio</a></b> <sup>PRO</sup><br>
 <sub>Geometric folded-surface architecture and acoustic origami-panel studio with a live Miura-ori crease-fold daylight simulator.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/origami-fold-architectural-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/origami-fold-architectural-studio/prompt.md">Prompt</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/bauhaus-geometric-design-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/bauhaus-geometric-design-studio/4b25f428-7856-4aa4-b1d8-ce375b96dd53/shot_desktop.b4b46be96e.webp" width="100%" alt="Bauhaus Geometric Design Studio website template — live demo built by Claude Opus 5.6"></a><br>
+<b><a href="../templates/bauhaus-geometric-design-studio">Bauhaus Geometric Design Studio</a></b> <sup>PRO</sup><br>
+<sub>Primary-triad geometric studio specimen with live 2x PNG poster composer, kinetic type lab, and Web Audio clicks.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/bauhaus-geometric-design-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/bauhaus-geometric-design-studio/prompt.md">Prompt</a></sub>
 </td>
 </tr>
 </table>
@@ -179,7 +179,6 @@
 
 | Template | What it is | Built with | |
 |---|---|---|---|
-| [Bauhaus Geometric Design Studio](../templates/bauhaus-geometric-design-studio) <sup>PRO</sup> | Primary-triad geometric studio specimen with live 2x PNG poster composer, kinetic type lab, and Web Audio clicks. | <img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt=""> Claude Opus 5.6 | [Live demo](https://vibefather.ai/templates/bauhaus-geometric-design-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types) · [Prompt](../templates/bauhaus-geometric-design-studio/prompt.md) |
 | [Biophilic Conservatory Eco Studio](../templates/biophilic-conservatory-eco-studio) | Sunlit living-architecture studio with dappled leaf-shadow light, organic arches, live biome planner, and raindrop audio. | <img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt=""> Claude Opus 5.6 | [Live demo](https://vibefather.ai/templates/biophilic-conservatory-eco-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types) · [Prompt](../templates/biophilic-conservatory-eco-studio/prompt.md) |
 | [Interactive 16x9 Agency Proposal Deck](../templates/interactive-16x9-agency-proposal-deck) <sup>PRO</sup> | Editorial 16:9 12-slide agency proposal deck with live scope pricing configurator, sprint timeline, and sign-off. | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture> GPT-6.3 Astra | [Live demo](https://vibefather.ai/templates/interactive-16x9-agency-proposal-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types) · [Prompt](../templates/interactive-16x9-agency-proposal-deck/prompt.md) |
 

@@ -10,7 +10,7 @@ A true responsive botanical home-care PWA in deep greenhouse pine, warm terracot
 
 | | |
 |---|---|
-| Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
+| Category | [SaaS, AI & App Sites](../../categories/saas-ai-apps.md) |
 | Site type | [Mobile App](../../types/mobile-app.md), [Web App](../../types/web-app.md) |
 | Style | [Earthy](../../styles/earthy.md), [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md) |
 | Effects | Micro-interactions, Tabs, Local Storage |
@@ -94,4 +94,4 @@ Yes. Every Houseplant Care Watering App build was tested on a phone-sized screen
 
 ---
 
-[← All templates](../../README.md) · [More SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) · [Houseplant Care Watering App on VibeFather](https://vibefather.ai/templates/houseplant-care-watering-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More SaaS, AI & App Sites](../../categories/saas-ai-apps.md) · [Houseplant Care Watering App on VibeFather](https://vibefather.ai/templates/houseplant-care-watering-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

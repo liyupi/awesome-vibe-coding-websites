@@ -10,7 +10,7 @@ Company All-Hands Presentation Deck is an energetic 11-slide 16:9 widescreen web
 
 | | |
 |---|---|
-| Category | [Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) |
+| Category | [Interactive Explainers & Slides](../../categories/explainers-slides.md) |
 | Site type | [Slide Deck](../../types/slides.md) |
 | Style | [Minimal](../../styles/minimal.md), [Editorial](../../styles/editorial.md), [Bento Grid](../../styles/bento.md) |
 | Effects | Micro-interactions, Page Transitions |
@@ -95,4 +95,4 @@ Yes. Every Company All-Hands Presentation Deck build was tested on a phone-sized
 
 ---
 
-[← All templates](../../README.md) · [More Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) · [Company All-Hands Presentation Deck on VibeFather](https://vibefather.ai/templates/company-all-hands-presentation-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More Interactive Explainers & Slides](../../categories/explainers-slides.md) · [Company All-Hands Presentation Deck on VibeFather](https://vibefather.ai/templates/company-all-hands-presentation-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

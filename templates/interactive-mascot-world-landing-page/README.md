@@ -10,7 +10,7 @@ Interactive Mascot World Landing Page turns a product site into a small island y
 
 | | |
 |---|---|
-| Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
+| Category | [SaaS, AI & App Sites](../../categories/saas-ai-apps.md) |
 | Site type | [Landing Page](../../types/landing-page.md), [App Landing](../../types/app-landing.md) |
 | Style | [Playful](../../styles/playful.md) |
 | Effects | Micro-interactions, Generative / Canvas |
@@ -101,4 +101,4 @@ Yes. Every Interactive Mascot World Landing Page build was tested on a phone-siz
 
 ---
 
-[← All templates](../../README.md) · [More SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) · [Interactive Mascot World Landing Page on VibeFather](https://vibefather.ai/templates/interactive-mascot-world-landing-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More SaaS, AI & App Sites](../../categories/saas-ai-apps.md) · [Interactive Mascot World Landing Page on VibeFather](https://vibefather.ai/templates/interactive-mascot-world-landing-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

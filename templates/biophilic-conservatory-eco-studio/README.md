@@ -10,7 +10,7 @@ Biophilic Conservatory Eco Studio is a museum-grade biophilic design style speci
 
 | | |
 |---|---|
-| Category | [Portfolios, Studios & Blogs](../../README.md#portfolios-studios--blogs) |
+| Category | [Portfolios, Studios & Blogs](../../categories/portfolios-blogs.md) |
 | Site type | [Landing Page](../../types/landing-page.md), [Agency](../../types/agency.md) |
 | Style | [Biophilic](../../styles/biophilic.md), [Organic](../../styles/organic.md), [Warm](../../styles/warm.md) |
 | Effects | Generative / Canvas, Tactile Sound, Micro-interactions |
@@ -90,4 +90,4 @@ Yes. Every Biophilic Conservatory Eco Studio build was tested on a phone-sized s
 
 ---
 
-[← All templates](../../README.md) · [More Portfolios, Studios & Blogs](../../README.md#portfolios-studios--blogs) · [Biophilic Conservatory Eco Studio on VibeFather](https://vibefather.ai/templates/biophilic-conservatory-eco-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More Portfolios, Studios & Blogs](../../categories/portfolios-blogs.md) · [Biophilic Conservatory Eco Studio on VibeFather](https://vibefather.ai/templates/biophilic-conservatory-eco-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

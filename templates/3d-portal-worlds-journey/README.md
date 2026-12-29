@@ -16,7 +16,7 @@ To adapt it, change the brand, intro line, city and audience variables and the d
 
 | | |
 |---|---|
-| Category | [Portfolios, Studios & Blogs](../../README.md#portfolios-studios--blogs) |
+| Category | [Portfolios, Studios & Blogs](../../categories/portfolios-blogs.md) |
 | Site type | [Agency](../../types/agency.md), [Portfolio](../../types/portfolio.md) |
 | Style | [Cinematic](../../styles/cinematic.md), [Aurora](../../styles/aurora.md) |
 | Effects | 3D / WebGL, Generative / Canvas, Page Transitions |
@@ -106,4 +106,4 @@ Yes. Every 3D Portal Worlds Journey build was tested on a phone-sized screen as 
 
 ---
 
-[← All templates](../../README.md) · [More Portfolios, Studios & Blogs](../../README.md#portfolios-studios--blogs) · [3D Portal Worlds Journey on VibeFather](https://vibefather.ai/templates/3d-portal-worlds-journey?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More Portfolios, Studios & Blogs](../../categories/portfolios-blogs.md) · [3D Portal Worlds Journey on VibeFather](https://vibefather.ai/templates/3d-portal-worlds-journey?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

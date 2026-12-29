@@ -10,7 +10,7 @@ The official promotional website for a fictional near-future mystery feature fil
 
 | | |
 |---|---|
-| Category | [More Landing Pages](../../README.md#more-landing-pages) |
+| Category | [More Landing Pages](../../categories/landing.md) |
 | Site type | [Landing Page](../../types/landing-page.md) |
 | Style | [Dark](../../styles/dark.md), [Cinematic](../../styles/cinematic.md), [Editorial](../../styles/editorial.md) |
 | Effects | Parallax, Audio, Micro-interactions |
@@ -94,4 +94,4 @@ Yes. Every Movie Promo Website build was tested on a phone-sized screen as well 
 
 ---
 
-[← All templates](../../README.md) · [More More Landing Pages](../../README.md#more-landing-pages) · [Movie Promo Website on VibeFather](https://vibefather.ai/templates/movie-promo-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More More Landing Pages](../../categories/landing.md) · [Movie Promo Website on VibeFather](https://vibefather.ai/templates/movie-promo-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

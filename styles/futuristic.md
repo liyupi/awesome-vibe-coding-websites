@@ -2,7 +2,7 @@
 
 > 
 
-8 templates, each with a live demo, the exact prompt and a DESIGN.md. [See them live on VibeFather →](https://vibefather.ai/tags/futuristic?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles)
+6 templates, each with a live demo, the exact prompt and a DESIGN.md. [See them live on VibeFather →](https://vibefather.ai/tags/futuristic?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles)
 
 <table>
 <tr>
@@ -41,24 +41,10 @@
 <sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/holographic-iridescent-foil-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/holographic-iridescent-foil-studio/prompt.md">Prompt</a></sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/neural-network-pulse-shader-loop?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/neural-network-pulse-shader-loop/74b6b53b-a304-419f-960f-70ef73bbe936/shot_desktop.628ae6980d.webp" width="100%" alt="Neural Network Pulse Shader Loop website template — live demo built by Claude Opus 5.6"></a><br>
-<b><a href="../templates/neural-network-pulse-shader-loop">Neural Network Pulse Shader Loop</a></b> <sup>PRO</sup><br>
-<sub>Deep midnight 60fps procedural neural graph motion with volumetric aurora haloes, Bezier synaptic packets, telemetry, and code.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/neural-network-pulse-shader-loop?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/neural-network-pulse-shader-loop/prompt.md">Prompt</a></sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/thermal-infrared-optics-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/thermal-infrared-optics-lab/9736736d-82fb-47c1-ac38-f521c7f54217/shot_desktop.6403622a6f.webp" width="100%" alt="Thermal Infrared Optics Lab website template — live demo built by Claude Opus 5.6"></a><br>
 <b><a href="../templates/thermal-infrared-optics-lab">Thermal Infrared Optics Lab</a></b> <sup>PRO</sup><br>
 <sub>Infrared thermography optics lab with real-time Canvas heat plumes, calibrated Kelvin scale, switchable palettes, and sonar audio.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/thermal-infrared-optics-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/thermal-infrared-optics-lab/prompt.md">Prompt</a></sub>
-</td>
-<td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/thermal-heatwave-reveal-transition?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/thermal-heatwave-reveal-transition/9b313397-c52b-4e8e-b0c4-9aa5ea81fddb/shot_desktop.a7dca1d291.webp" width="100%" alt="Thermal Heatwave Reveal Transition website template — live demo built by Claude Opus 5.6"></a><br>
-<b><a href="../templates/thermal-heatwave-reveal-transition">Thermal Heatwave Reveal Transition</a></b> <sup>PRO</sup><br>
-<sub>Ultraviolet 60fps FLIR Ironbow infrared thermal bloom with contour ripples, Kelvin scale bar, sonar SFX, and code.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/thermal-heatwave-reveal-transition?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/thermal-heatwave-reveal-transition/prompt.md">Prompt</a></sub>
 </td>
 </tr>
 </table>

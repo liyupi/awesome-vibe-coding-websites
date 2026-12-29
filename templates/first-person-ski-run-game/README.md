@@ -10,7 +10,7 @@ Drop into a sunlit procedural 3D alpine mountain built entirely in Three.js with
 
 | | |
 |---|---|
-| Category | [Games, 3D & Interactive Toys](../../README.md#games-3d--interactive-toys) |
+| Category | [Games, 3D & Interactive Toys](../../categories/games-3d-toys.md) |
 | Site type | [Browser Game](../../types/game.md), [3D Experience](../../types/3d-experience.md) |
 | Style | [Minimal](../../styles/minimal.md), [Daylight](../../styles/daylight.md) |
 | Effects | 3D / WebGL, Tactile Sound |
@@ -94,4 +94,4 @@ Yes. Every First-Person Ski Run Game build was tested on a phone-sized screen as
 
 ---
 
-[← All templates](../../README.md) · [More Games, 3D & Interactive Toys](../../README.md#games-3d--interactive-toys) · [First-Person Ski Run Game on VibeFather](https://vibefather.ai/templates/first-person-ski-run-game?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More Games, 3D & Interactive Toys](../../categories/games-3d-toys.md) · [First-Person Ski Run Game on VibeFather](https://vibefather.ai/templates/first-person-ski-run-game?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

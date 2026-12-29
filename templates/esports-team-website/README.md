@@ -16,7 +16,7 @@ Change the team name, code, discipline, home city, and season through the variab
 
 | | |
 |---|---|
-| Category | [E-commerce & Product Pages](../../README.md#e-commerce--product-pages) |
+| Category | [E-commerce & Product Pages](../../categories/ecommerce.md) |
 | Site type | Esports, [E-commerce](../../types/ecommerce.md) |
 | Style | [Dark](../../styles/dark.md), [Editorial](../../styles/editorial.md), [Brutalist](../../styles/brutalist.md) |
 | Effects | Scroll Animation, Marquee, Micro-interactions |
@@ -101,4 +101,4 @@ Yes. Every Esports Team Website build was tested on a phone-sized screen as well
 
 ---
 
-[← All templates](../../README.md) · [More E-commerce & Product Pages](../../README.md#e-commerce--product-pages) · [Esports Team Website on VibeFather](https://vibefather.ai/templates/esports-team-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More E-commerce & Product Pages](../../categories/ecommerce.md) · [Esports Team Website on VibeFather](https://vibefather.ai/templates/esports-team-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

@@ -10,7 +10,7 @@ Funeral Home Website is a single-page site for a family funeral home, in soft sa
 
 | | |
 |---|---|
-| Category | [Local Business & Services](../../README.md#local-business--services) |
+| Category | [Local Business & Services](../../categories/local-business.md) |
 | Site type | [Landing Page](../../types/landing-page.md) |
 | Style | [Minimal](../../styles/minimal.md), [Editorial](../../styles/editorial.md) |
 | Effects | Micro-interactions |
@@ -95,4 +95,4 @@ Yes. Every Funeral Home Website build was tested on a phone-sized screen as well
 
 ---
 
-[← All templates](../../README.md) · [More Local Business & Services](../../README.md#local-business--services) · [Funeral Home Website on VibeFather](https://vibefather.ai/templates/funeral-home-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More Local Business & Services](../../categories/local-business.md) · [Funeral Home Website on VibeFather](https://vibefather.ai/templates/funeral-home-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

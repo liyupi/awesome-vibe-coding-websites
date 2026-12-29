@@ -10,7 +10,7 @@ A single-page portfolio for a developer: an intro with name, role, a two-sentenc
 
 | | |
 |---|---|
-| Category | [Portfolios, Studios & Blogs](../../README.md#portfolios-studios--blogs) |
+| Category | [Portfolios, Studios & Blogs](../../categories/portfolios-blogs.md) |
 | Site type | [Portfolio](../../types/portfolio.md) |
 | Style | [Minimal](../../styles/minimal.md), [Terminal](../../styles/terminal.md) |
 | Effects | Micro-interactions |
@@ -94,4 +94,4 @@ Yes. Every Minimal Developer Portfolio build was tested on a phone-sized screen 
 
 ---
 
-[← All templates](../../README.md) · [More Portfolios, Studios & Blogs](../../README.md#portfolios-studios--blogs) · [Minimal Developer Portfolio on VibeFather](https://vibefather.ai/templates/minimal-developer-portfolio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More Portfolios, Studios & Blogs](../../categories/portfolios-blogs.md) · [Minimal Developer Portfolio on VibeFather](https://vibefather.ai/templates/minimal-developer-portfolio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

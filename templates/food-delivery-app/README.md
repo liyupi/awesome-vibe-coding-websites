@@ -16,7 +16,7 @@ Adapt the service brand, occasion, audience, delivery district, accent color, an
 
 | | |
 |---|---|
-| Category | [E-commerce & Product Pages](../../README.md#e-commerce--product-pages) |
+| Category | [E-commerce & Product Pages](../../categories/ecommerce.md) |
 | Site type | [E-commerce](../../types/ecommerce.md) |
 | Style | [Playful](../../styles/playful.md), [Minimal](../../styles/minimal.md) |
 | Effects | Micro-interactions, Page Transitions, Scroll Animation |
@@ -102,4 +102,4 @@ Yes. Every Food Delivery App build was tested on a phone-sized screen as well as
 
 ---
 
-[← All templates](../../README.md) · [More E-commerce & Product Pages](../../README.md#e-commerce--product-pages) · [Food Delivery App on VibeFather](https://vibefather.ai/templates/food-delivery-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More E-commerce & Product Pages](../../categories/ecommerce.md) · [Food Delivery App on VibeFather](https://vibefather.ai/templates/food-delivery-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

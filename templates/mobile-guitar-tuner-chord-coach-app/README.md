@@ -10,7 +10,7 @@ Mobile Guitar Tuner Chord Coach App is a mobile-first tactile hardware instrumen
 
 | | |
 |---|---|
-| Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
+| Category | [SaaS, AI & App Sites](../../categories/saas-ai-apps.md) |
 | Site type | [Mobile App](../../types/mobile-app.md), [Tool](../../types/tool.md) |
 | Style | [Industrial](../../styles/industrial.md), [Dark](../../styles/dark.md), [Tactile](../../styles/tactile.md) |
 | Effects | Micro-interactions, Tactile Sound |
@@ -90,4 +90,4 @@ Yes. Every Mobile Guitar Tuner Chord Coach App build was tested on a phone-sized
 
 ---
 
-[← All templates](../../README.md) · [More SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) · [Mobile Guitar Tuner Chord Coach App on VibeFather](https://vibefather.ai/templates/mobile-guitar-tuner-chord-coach-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More SaaS, AI & App Sites](../../categories/saas-ai-apps.md) · [Mobile Guitar Tuner Chord Coach App on VibeFather](https://vibefather.ai/templates/mobile-guitar-tuner-chord-coach-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

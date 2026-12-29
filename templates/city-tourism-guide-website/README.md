@@ -10,7 +10,7 @@ City Tourism Guide Website is a magazine-bright destination guide for a fictiona
 
 | | |
 |---|---|
-| Category | [More Landing Pages](../../README.md#more-landing-pages) |
+| Category | [More Landing Pages](../../categories/landing.md) |
 | Site type | [Landing Page](../../types/landing-page.md) |
 | Style | [Editorial](../../styles/editorial.md), [Playful](../../styles/playful.md) |
 | Effects | Scroll Animation, Marquee, Micro-interactions |
@@ -94,4 +94,4 @@ Yes. Every City Tourism Guide Website build was tested on a phone-sized screen a
 
 ---
 
-[← All templates](../../README.md) · [More More Landing Pages](../../README.md#more-landing-pages) · [City Tourism Guide Website on VibeFather](https://vibefather.ai/templates/city-tourism-guide-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More More Landing Pages](../../categories/landing.md) · [City Tourism Guide Website on VibeFather](https://vibefather.ai/templates/city-tourism-guide-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

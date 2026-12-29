@@ -14,7 +14,7 @@ A plain HTML navigation mirrors the four objects for keyboard and screen-reader 
 
 | | |
 |---|---|
-| Category | [Portfolios, Studios & Blogs](../../README.md#portfolios-studios--blogs) |
+| Category | [Portfolios, Studios & Blogs](../../categories/portfolios-blogs.md) |
 | Site type | [Portfolio](../../types/portfolio.md), [Personal Site](../../types/personal.md) |
 | Style | [Playful](../../styles/playful.md), Isometric |
 | Effects | 3D / WebGL, Micro-interactions |
@@ -106,4 +106,4 @@ Yes. Every Isometric 3D Room Portfolio build was tested on a phone-sized screen 
 
 ---
 
-[← All templates](../../README.md) · [More Portfolios, Studios & Blogs](../../README.md#portfolios-studios--blogs) · [Isometric 3D Room Portfolio on VibeFather](https://vibefather.ai/templates/isometric-3d-room-portfolio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More Portfolios, Studios & Blogs](../../categories/portfolios-blogs.md) · [Isometric 3D Room Portfolio on VibeFather](https://vibefather.ai/templates/isometric-3d-room-portfolio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

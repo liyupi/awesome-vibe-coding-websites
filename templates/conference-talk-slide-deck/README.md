@@ -10,7 +10,7 @@ A single-page slide deck that runs a conference talk in the browser: seven slide
 
 | | |
 |---|---|
-| Category | [Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) |
+| Category | [Interactive Explainers & Slides](../../categories/explainers-slides.md) |
 | Site type | [App](../../types/app.md), [Slide Deck](../../types/slides.md) |
 | Style | [Dark](../../styles/dark.md), Typography |
 | Effects | Keyboard, Micro-interactions |
@@ -92,4 +92,4 @@ Yes. Every Conference Talk Slide Deck build was tested on a phone-sized screen a
 
 ---
 
-[← All templates](../../README.md) · [More Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) · [Conference Talk Slide Deck on VibeFather](https://vibefather.ai/templates/conference-talk-slide-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More Interactive Explainers & Slides](../../categories/explainers-slides.md) · [Conference Talk Slide Deck on VibeFather](https://vibefather.ai/templates/conference-talk-slide-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

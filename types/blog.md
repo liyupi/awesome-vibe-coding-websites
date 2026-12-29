@@ -2,7 +2,7 @@
 
 > Blogs and publications: article lists, readable long-form typography, tags and author pages.
 
-20 templates, each with a live demo, the exact prompt and a DESIGN.md. [See them live on VibeFather →](https://vibefather.ai/tags/blog?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types)
+17 templates, each with a live demo, the exact prompt and a DESIGN.md. [See them live on VibeFather →](https://vibefather.ai/tags/blog?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types)
 
 <table>
 <tr>
@@ -111,38 +111,18 @@
 <sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/mobile-comic-webtoon-reader-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/mobile-comic-webtoon-reader-app/prompt.md">Prompt</a></sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/editorial-pull-quote-share-card?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/editorial-pull-quote-share-card/183ed93f-bda1-4ad0-aff4-7befa1420fe3/shot_desktop.18afc7a915.webp" width="100%" alt="Editorial Pull-Quote Share Card website template — live demo built by Claude Opus 5.6"></a><br>
-<b><a href="../templates/editorial-pull-quote-share-card">Editorial Pull-Quote Share Card</a></b><br>
-<sub>Broadsheet pull-quote highlighter and share-card builder with four ink tints, serif/sans toggle, Markdown copy, and 2x PNG export.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/editorial-pull-quote-share-card?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/editorial-pull-quote-share-card/prompt.md">Prompt</a></sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/scrollytelling-climate-dossier?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/scrollytelling-climate-dossier/d8c0605d-f745-4cbe-b48f-0595a7ee286b/shot_desktop.d11be52159.webp" width="100%" alt="Scrollytelling Climate Dossier website template — live demo built by Claude Opus 5.6"></a><br>
 <b><a href="../templates/scrollytelling-climate-dossier">Scrollytelling Climate Dossier</a></b> <sup>PRO</sup><br>
 <sub>Longform data journalism dossier with a 6-chapter sticky map, glacier slider, and regional grid explorer.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/scrollytelling-climate-dossier?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/scrollytelling-climate-dossier/prompt.md">Prompt</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/editorial-documentary-podcast-network?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/editorial-documentary-podcast-network/51b167ff-fac5-4e86-98b1-60076aad4fa6/shot_desktop.2c6f0b21ad.webp" width="100%" alt="Editorial Documentary Podcast Network website template — live demo built by Claude Opus 5.6"></a><br>
 <b><a href="../templates/editorial-documentary-podcast-network">Editorial Documentary Podcast Network</a></b> <sup>PRO</sup><br>
 <sub>Warm archival podcast network with live Web Audio player, synced transcript, show catalog, and editions.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/editorial-documentary-podcast-network?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/editorial-documentary-podcast-network/prompt.md">Prompt</a></sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/warm-paper-newsletter-card?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/warm-paper-newsletter-card/8a56f9ed-a5bb-46b6-8b1d-632b63bf3c3b/shot_desktop.f27a2d693e.webp" width="100%" alt="Warm Paper Newsletter Card website template — live demo built by Claude Opus 5.6"></a><br>
-<b><a href="../templates/warm-paper-newsletter-card">Warm Paper Newsletter Card</a></b><br>
-<sub>Editorial warm linen newsletter card with terracotta wax-seal emblem, selectable topic chips, live validation, and stamp confirmation.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/warm-paper-newsletter-card?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/warm-paper-newsletter-card/prompt.md">Prompt</a></sub>
-</td>
-<td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/hand-drawn-sketch-poll-vote-card?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/hand-drawn-sketch-poll-vote-card/87280bd9-d0bd-4dde-ab46-3c53ad4bb95d/shot_desktop.448c8cbf93.webp" width="100%" alt="Hand-Drawn Sketch Poll Vote Card website template — live demo built by Claude Opus 5.6"></a><br>
-<b><a href="../templates/hand-drawn-sketch-poll-vote-card">Hand-Drawn Sketch Poll Vote Card</a></b><br>
-<sub>Organic SVG ink-border poll widget with animated diagonal marker crosshatch bars, checkmark doodles, and pen SFX.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/hand-drawn-sketch-poll-vote-card?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/hand-drawn-sketch-poll-vote-card/prompt.md">Prompt</a></sub>
 </td>
 </tr>
 </table>

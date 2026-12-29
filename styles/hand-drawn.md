@@ -2,7 +2,7 @@
 
 > Sketchy lines, doodles and handwritten type that make a page feel made by a person.
 
-17 templates, each with a live demo, the exact prompt and a DESIGN.md. [See them live on VibeFather →](https://vibefather.ai/tags/hand-drawn?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles)
+14 templates, each with a live demo, the exact prompt and a DESIGN.md. [See them live on VibeFather →](https://vibefather.ai/tags/hand-drawn?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles)
 
 <table>
 <tr>
@@ -101,28 +101,6 @@
 <b><a href="../templates/food-truck-website">Food Truck Website</a></b><br>
 <sub>A sunlit food truck site with a weekly location map, today's menu, and a simple catering request.</sub><br>
 <sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="12" height="12" alt=""></picture>&nbsp;Kimi K3.1 Pro · <img src="https://vibefather.ai/icons/tools/deepseek.svg" width="12" height="12" alt="">&nbsp;DeepSeek V4.1 Flash · <a href="https://vibefather.ai/templates/food-truck-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/food-truck-website/prompt.md">Prompt</a></sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/chalkboard-recipe-step-intro?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/chalkboard-recipe-step-intro/692efdcf-07b3-46a8-a443-f36408e63822/shot_desktop.7c8b3f65db.webp" width="100%" alt="Chalkboard Recipe Step Intro website template — live demo built by Claude Opus 5.6"></a><br>
-<b><a href="../templates/chalkboard-recipe-step-intro">Chalkboard Recipe Step Intro</a></b><br>
-<sub>Slate blackboard 60fps cafe recipe opener with chalk wreath, 3 step cards, steam wisps, animated checkmarks, tap SFX, and code.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/chalkboard-recipe-step-intro?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/chalkboard-recipe-step-intro/prompt.md">Prompt</a></sub>
-</td>
-<td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/hand-drawn-whiteboard-sketch-motion?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/hand-drawn-whiteboard-sketch-motion/68d3c761-0a46-41ed-b65f-75c4adc6c43c/shot_desktop.f4b48fe241.webp" width="100%" alt="Hand-Drawn Whiteboard Sketch Motion website template — live demo built by Claude Opus 5.6"></a><br>
-<b><a href="../templates/hand-drawn-whiteboard-sketch-motion">Hand-Drawn Whiteboard Sketch Motion</a></b><br>
-<sub>Warm cream 60fps hand-drawn whiteboard workflow sketch with ink strokes, highlighters, WebM, PNG, and code.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/hand-drawn-whiteboard-sketch-motion?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/hand-drawn-whiteboard-sketch-motion/prompt.md">Prompt</a></sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/hand-drawn-sketch-poll-vote-card?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/hand-drawn-sketch-poll-vote-card/87280bd9-d0bd-4dde-ab46-3c53ad4bb95d/shot_desktop.448c8cbf93.webp" width="100%" alt="Hand-Drawn Sketch Poll Vote Card website template — live demo built by Claude Opus 5.6"></a><br>
-<b><a href="../templates/hand-drawn-sketch-poll-vote-card">Hand-Drawn Sketch Poll Vote Card</a></b><br>
-<sub>Organic SVG ink-border poll widget with animated diagonal marker crosshatch bars, checkmark doodles, and pen SFX.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/hand-drawn-sketch-poll-vote-card?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/hand-drawn-sketch-poll-vote-card/prompt.md">Prompt</a></sub>
 </td>
 </tr>
 </table>

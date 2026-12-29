@@ -10,7 +10,7 @@ Newspaper Broadsheet Editorial Site is an authoritative printed-press design spe
 
 | | |
 |---|---|
-| Category | [Portfolios, Studios & Blogs](../../README.md#portfolios-studios--blogs) |
+| Category | [Portfolios, Studios & Blogs](../../categories/portfolios-blogs.md) |
 | Site type | [Blog](../../types/blog.md), [Landing Page](../../types/landing-page.md) |
 | Style | Broadsheet, [Editorial](../../styles/editorial.md), [Warm](../../styles/warm.md) |
 | Effects | Micro-interactions, Generative / Canvas |
@@ -95,4 +95,4 @@ Yes. Every Newspaper Broadsheet Editorial Site build was tested on a phone-sized
 
 ---
 
-[← All templates](../../README.md) · [More Portfolios, Studios & Blogs](../../README.md#portfolios-studios--blogs) · [Newspaper Broadsheet Editorial Site on VibeFather](https://vibefather.ai/templates/newspaper-broadsheet-editorial-site?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More Portfolios, Studios & Blogs](../../categories/portfolios-blogs.md) · [Newspaper Broadsheet Editorial Site on VibeFather](https://vibefather.ai/templates/newspaper-broadsheet-editorial-site?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

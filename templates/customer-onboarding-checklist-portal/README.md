@@ -10,7 +10,7 @@ Customer Onboarding Checklist Portal is a calm, executive-ready B2B mutual actio
 
 | | |
 |---|---|
-| Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
+| Category | [SaaS, AI & App Sites](../../categories/saas-ai-apps.md) |
 | Site type | [SaaS](../../types/saas.md), [Dashboard](../../types/dashboard.md) |
 | Style | [Minimal](../../styles/minimal.md), [Swiss](../../styles/swiss.md), [Bento Grid](../../styles/bento.md) |
 | Effects | Micro-interactions |
@@ -89,4 +89,4 @@ Yes. Every Customer Onboarding Checklist Portal build was tested on a phone-size
 
 ---
 
-[← All templates](../../README.md) · [More SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) · [Customer Onboarding Checklist Portal on VibeFather](https://vibefather.ai/templates/customer-onboarding-checklist-portal?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More SaaS, AI & App Sites](../../categories/saas-ai-apps.md) · [Customer Onboarding Checklist Portal on VibeFather](https://vibefather.ai/templates/customer-onboarding-checklist-portal?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

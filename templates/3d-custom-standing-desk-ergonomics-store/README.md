@@ -2,7 +2,7 @@
 
 > Interactive Three.js 3D motorized standing desk configurator, posture calculator & instant checkout storefront.
 
-<a href="https://vibefather.ai/templates/3d-custom-standing-desk-ergonomics-store?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-custom-standing-desk-ergonomics-store/f3a45c5e-6c8d-451a-b12a-f661c4e27657/webp.4118e0b134.webp" width="100%" alt="3D Custom Standing Desk Ergonomics Store — 3D Motorized Standing Desk Storefront built by GPT-6.3 Astra"></a>
+<a href="https://vibefather.ai/templates/3d-custom-standing-desk-ergonomics-store?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-custom-standing-desk-ergonomics-store/2da23298-bab7-467d-ac0a-24cf6b102ee9/webp.6cbb2c559b.webp" width="100%" alt="3D Custom Standing Desk Ergonomics Store — 3D Motorized Standing Desk Storefront built by Claude Opus 5.6 and GPT-6.3 Astra"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-custom-standing-desk-ergonomics-store?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
@@ -10,19 +10,24 @@
 
 | | |
 |---|---|
-| Category | [E-commerce & Product Pages](../../README.md#e-commerce--product-pages) |
+| Category | [E-commerce & Product Pages](../../categories/ecommerce.md) |
 | Site type | [E-commerce](../../types/ecommerce.md) |
 | Style | [Warm Paper](../../styles/warm-paper.md), [Industrial](../../styles/industrial.md), [Minimal](../../styles/minimal.md) |
 | Effects | 3D / WebGL, Micro-interactions, Tactile Sound |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + three + lucide-react |
 | Pages | 1 |
-| Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.3 Astra](../../models/gpt-6-3-astra.md) in Codex |
-| Access | Pro — brief, stack and variables are public; [full prompt with VibeFather Pro](https://vibefather.ai/templates/3d-custom-standing-desk-ergonomics-store?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
+| Built with | <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Opus 5.6](../../models/claude-opus-5-6.md) in Claude Code, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.3 Astra](../../models/gpt-6-3-astra.md) in Codex |
+| Access | Pro — brief, stack and variables are public; [full prompt & source with VibeFather Pro](https://vibefather.ai/templates/3d-custom-standing-desk-ergonomics-store?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
 
 ## Live demos
 
 <table>
 <tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/3d-custom-standing-desk-ergonomics-store?case=2da23298-bab7-467d-ac0a-24cf6b102ee9&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/3d-custom-standing-desk-ergonomics-store/2da23298-bab7-467d-ac0a-24cf6b102ee9/shot_desktop.a7ba042bca.webp" width="100%" alt="3D Custom Standing Desk Ergonomics Store — Nordic drafting workstation studio, built by Claude Opus 5.6 in Claude Code"></a><br>
+<b>Nordic drafting workstation studio</b><br>
+<sub>Built by <img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 in Claude Code · <a href="https://vibefather.ai/templates/3d-custom-standing-desk-ergonomics-store?case=2da23298-bab7-467d-ac0a-24cf6b102ee9&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/3d-custom-standing-desk-ergonomics-store?case=f3a45c5e-6c8d-451a-b12a-f661c4e27657&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/3d-custom-standing-desk-ergonomics-store/f3a45c5e-6c8d-451a-b12a-f661c4e27657/shot_desktop.e19e9fca88.webp" width="100%" alt="3D Custom Standing Desk Ergonomics Store — Architectural oak standing desk store, built by GPT-6.3 Astra in Codex"></a><br>
 <b>Architectural oak standing desk store</b><br>
@@ -52,33 +57,33 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A direct-to-consumer furniture brand: set the brand and model name, swap the four tabletops for your own finishes and point the checkout drawer at your order system.
-- A workspace studio selling office fit-outs: replace the showroom address with your studio, keep the posture calculator and add your own project stories in the studio section.
-- An industrial product maker launching a configurable hardware line: reuse the 3D viewport and accessory toggles for your own parts, and rewrite the engineering specs and FAQ.
-- An interior designer pitching ergonomic setups to offices: keep the Posture Lab, add client-ready package notes in the stories section and set the accent color to your palette.
+- A direct-to-consumer furniture brand: set BRAND and MODEL_NAME to your flagship desk, swap the tabletop and frame finishes for your catalog, and point the checkout drawer at your order flow.
+- A workspace design studio: change SHOWROOM_ADDRESS to your studio, replace the studio stories with real project notes, and keep the Posture Lab as a consultation tool for clients.
+- A commercial office outfitter: set WARRANTY_TERM to your service promise, rename the accessory toggles for bulk cable management and monitor arms, and adjust widths to your contract sizes.
+- A product launch page for one configurable desk: set TAGLINE to the launch line, reduce the tabletop options to the launch finishes, and let the 3D viewport carry the announcement.
 
 ## FAQ
 
-### How does the 3D standing desk configurator change when I pick a different tabletop or frame finish?
-The 3D Custom Standing Desk Ergonomics Store configurator updates the desk in real time. Choosing solid white oak, oiled American walnut, forest architectural linoleum or charcoal matte linoleum swaps the procedural wood and linoleum surface, and switching the powder-coated frame finish repaints the legs. Widths of 140, 160 or 180 cm, plus the cable tray, monitor arm, under-desk drawer and anti-fatigue mat, all toggle on the same 3D workstation.
+### What can shoppers customize in the 3D standing desk configurator?
+Shoppers slide the desk height continuously from 68 cm sitting to 122 cm standing and watch the 3-stage telescopic steel columns extend in 3D, with Sit, Perch and Stand memory presets and studio camera views. They also switch between solid white oak, oiled American walnut, forest linoleum and charcoal matte linoleum tabletops, pick 140, 160 or 180 cm widths, change powder-coated frame finishes, and toggle a cable tray, monitor arm, under-desk drawer and anti-fatigue mat.
 
-### What does the Posture Lab actually calculate for a shopper?
-The Posture Lab in the 3D Custom Standing Desk Ergonomics Store takes the visitor's stature and computes personalized sitting height, standing height and a monitor eye-line target. Each result comes with a one-click button that drives the 3D desk straight to that elevation, so shoppers can see the recommended position instead of guessing. The desk itself slides continuously from 68 cm sitting to 122 cm standing.
+### How does the Posture Lab calculate my sitting and standing desk heights?
+The Posture Lab in the 3D Custom Standing Desk Ergonomics Store template takes the visitor's stature and computes a personalized sitting height, standing height and monitor eye-line target. One-click buttons then drive the 3D desk straight to those positions, so the shopper sees the ergonomic setup before ordering. The formulas live with the rest of the storefront copy in one content file, so a furniture brand can adjust them to its own frame range.
 
-### Can I sell this desk storefront to clients or use it commercially?
-The 3D Custom Standing Desk Ergonomics Store is a Pro template. Its brief, stack and variables are public, while the full prompt and the demo source code come with Pro membership. Free templates on VibeFather are licensed for personal, non-commercial use, so commercial work and client projects need Pro.
+### Can I sell standing desks with this template without a backend?
+Yes. The 3D Custom Standing Desk Ergonomics Store template is a static storefront: the slide-over Cart and Instant Checkout drawer keep selections in the browser's localStorage, and the build produces static files with no server code or external APIs. The demo shows the full buying flow, so you would connect the checkout step to your own order handling before taking live payments.
 
-### Where do the cart and checkout send orders without a backend?
-The 3D Custom Standing Desk Ergonomics Store ships a slide-over cart and instant checkout drawer backed by browser localStorage, with no server, no external APIs and no external assets. Orders stay in the visitor's browser until you connect the drawer to your own payment or order system, which is the first thing to change before taking real payments.
+### What should I change first to make this desk storefront my own brand?
+Start with the variables: set BRAND to your furniture studio name, MODEL_NAME to your flagship desk, TAGLINE to your own one-sentence subheadline, ACCENT_COLOR to your signal color, WARRANTY_TERM to your mechanical warranty promise and SHOWROOM_ADDRESS to your studio address. Then rewrite the headlines, studio stories and FAQ in the content file so the copy matches your products and finishes rather than the defaults.
 
-### How do I rebrand the desk store with my own studio name and warranty?
-The 3D Custom Standing Desk Ergonomics Store keeps its copy, pricing, catalog definitions, posture formulas, specs and FAQ in one content file. Set the brand name, flagship model name, hero tagline, showroom address, warranty term and accent color there, then rewrite the headlines and paragraphs to match. The layout, typography and motion stay as they are.
+### Does the desk configurator make sound, and can visitors turn it off?
+The 3D Custom Standing Desk Ergonomics Store template synthesizes an optional whisper-quiet actuator hum while the height changes and crisp tactile switch clicks, generated in the browser with the Web Audio API and unlocked only after the visitor interacts with the page. A visible mute and unmute toggle sits in the top header, so shoppers can silence the foley at any time.
 
 ### How do I build a 3D custom standing desk ergonomics store template with AI?
-Copy the full prompt (Pro) from this page or run npx vibefather add 3d-custom-standing-desk-ergonomics-store, replace [BRAND], [MODEL_NAME], [TAGLINE] and [SHOWROOM_ADDRESS] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
+Copy the full prompt (Pro) from this page or run npx vibefather add 3d-custom-standing-desk-ergonomics-store, replace [BRAND], [MODEL_NAME], [TAGLINE] and [SHOWROOM_ADDRESS] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
 ### Which AI model built the 3D Custom Standing Desk Ergonomics Store template demo?
-The Architectural oak standing desk store case was built by GPT-6.3 Astra in Codex. Each build used the published prompt with nothing added.
+The Nordic drafting workstation studio case was built by Claude Opus 5.6 in Claude Code; the Architectural oak standing desk store case was built by GPT-6.3 Astra in Codex. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the 3D Custom Standing Desk Ergonomics Store template use?
 3D Custom Standing Desk Ergonomics Store is a single-page website template tailored for selling online and product launches, built with React, Tailwind CSS and Three.js and 3d / webgl, micro-interactions and tactile sound. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
@@ -91,4 +96,4 @@ Yes. Every 3D Custom Standing Desk Ergonomics Store build was tested on a phone-
 
 ---
 
-[← All templates](../../README.md) · [More E-commerce & Product Pages](../../README.md#e-commerce--product-pages) · [3D Custom Standing Desk Ergonomics Store on VibeFather](https://vibefather.ai/templates/3d-custom-standing-desk-ergonomics-store?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All assets](../../README.md) · [More E-commerce & Product Pages](../../categories/ecommerce.md) · [3D Custom Standing Desk Ergonomics Store on VibeFather](https://vibefather.ai/templates/3d-custom-standing-desk-ergonomics-store?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
