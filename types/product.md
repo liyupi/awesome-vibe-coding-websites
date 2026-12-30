@@ -119,24 +119,24 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/wood-fired-stoneware-kiln-atelier?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/wood-fired-stoneware-kiln-atelier/3a5b2e3d-955b-4fe1-a46b-65078cfa585b/shot_desktop.0756d92d89.webp" width="100%" alt="Wood-Fired Stoneware Kiln Atelier website template — live demo built by GLM-5.4 and Gemini 4 Neon"></a><br>
+<b><a href="../templates/wood-fired-stoneware-kiln-atelier">Wood-Fired Stoneware Kiln Atelier</a></b> <sup>PRO</sup><br>
+<sub>Rural anagama wood-fired stoneware and pine-ash glaze pottery atelier with live SVG kiln thermal firing studio.</sub><br>
+<sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.4 · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/wood-fired-stoneware-kiln-atelier?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/wood-fired-stoneware-kiln-atelier/prompt.md">Prompt</a></sub>
+</td>
+<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/bespoke-analog-turntable-atelier?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/bespoke-analog-turntable-atelier/7c0babd9-55c0-47f3-8df5-32d8eea2560f/shot_desktop.5c401565e5.webp" width="100%" alt="Bespoke Analog Turntable Atelier website template — live demo built by GLM-5.4 and Gemini 4 Neon"></a><br>
 <b><a href="../templates/bespoke-analog-turntable-atelier">Bespoke Analog Turntable Atelier</a></b> <sup>PRO</sup><br>
 <sub>Precision solid-slate and phosphor-bronze analog turntable workshop with live SVG tonearm tracking geometry studio.</sub><br>
 <sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.4 · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/bespoke-analog-turntable-atelier?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/bespoke-analog-turntable-atelier/prompt.md">Prompt</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/architectural-stained-glass-atelier?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/architectural-stained-glass-atelier/05482163-ff34-4dbc-934b-a2003697cfb0/shot_desktop.3b51657f00.webp" width="100%" alt="Architectural Stained Glass Atelier website template — live demo built by GLM-5.4 and Gemini 4 Neon"></a><br>
 <b><a href="../templates/architectural-stained-glass-atelier">Architectural Stained Glass Atelier</a></b> <sup>PRO</sup><br>
 <sub>Modernist mouth-blown antique glass and lead-came light-wall studio with live SVG solar azimuth facade studio.</sub><br>
 <sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.4 · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/architectural-stained-glass-atelier?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/architectural-stained-glass-atelier/prompt.md">Prompt</a></sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/wood-fired-stoneware-kiln-atelier?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/wood-fired-stoneware-kiln-atelier/3a5b2e3d-955b-4fe1-a46b-65078cfa585b/shot_desktop.0756d92d89.webp" width="100%" alt="Wood-Fired Stoneware Kiln Atelier website template — live demo built by GLM-5.4 and Gemini 4 Neon"></a><br>
-<b><a href="../templates/wood-fired-stoneware-kiln-atelier">Wood-Fired Stoneware Kiln Atelier</a></b> <sup>PRO</sup><br>
-<sub>Rural anagama wood-fired stoneware and pine-ash glaze pottery atelier with live SVG kiln thermal firing studio.</sub><br>
-<sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.4 · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/wood-fired-stoneware-kiln-atelier?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/wood-fired-stoneware-kiln-atelier/prompt.md">Prompt</a></sub>
 </td>
 </tr>
 </table>

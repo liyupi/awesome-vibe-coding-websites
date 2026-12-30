@@ -91,24 +91,24 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/pendulum-wave-polyrhythm-audio-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/pendulum-wave-polyrhythm-audio-lab/70313e79-3bd3-4095-bd9f-d333b8e89dcc/shot_desktop.1d4654fd33.webp" width="100%" alt="Pendulum Wave Polyrhythm Audio Lab website template — live demo built by Claude Opus 5.6, GPT-6.3 Astra and Gemini 4 Neon"></a><br>
+<b><a href="../templates/pendulum-wave-polyrhythm-audio-lab">Pendulum Wave Polyrhythm Audio Lab</a></b> <sup>PRO</sup><br>
+<sub>Hypnotic 60fps Canvas 15-pendulum physics wave instrument triggering live Web Audio marimba and kalimba plucks across 5 musical scales.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/pendulum-wave-polyrhythm-audio-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/pendulum-wave-polyrhythm-audio-lab/prompt.md">Prompt</a></sub>
+</td>
+<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/mechanical-split-flap-departure-board?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/mechanical-split-flap-departure-board/926e5427-822d-45cd-ac95-dcb00e7a2426/shot_desktop.b7dded9f62.webp" width="100%" alt="Mechanical Split Flap Departure Board website template — live demo built by Gemini 4 Neon"></a><br>
 <b><a href="../templates/mechanical-split-flap-departure-board">Mechanical Split Flap Departure Board</a></b> <sup>PRO</sup><br>
 <sub>Tactile vintage 3D split-flap departure board with cascading hinged letter flips, procedural Web Audio clatter, and custom board composer.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/mechanical-split-flap-departure-board?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/mechanical-split-flap-departure-board/prompt.md">Prompt</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/chladni-acoustic-plate-cymatics-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/chladni-acoustic-plate-cymatics-lab/a5caad64-6c60-4253-9556-a4a0c3b0061f/shot_desktop.188f18d8ac.webp" width="100%" alt="Chladni Acoustic Plate Cymatics Lab website template — live demo built by Claude Opus 5.6, GPT-6.3 Astra and Gemini 4 Neon"></a><br>
 <b><a href="../templates/chladni-acoustic-plate-cymatics-lab">Chladni Acoustic Plate Cymatics Lab</a></b> <sup>PRO</sup><br>
 <sub>Hypnotic 60fps Canvas physics and Web Audio cymatics lab settling 4,500 quartz sand grains into mathematical Chladni nodal figures.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/chladni-acoustic-plate-cymatics-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/chladni-acoustic-plate-cymatics-lab/prompt.md">Prompt</a></sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/pendulum-wave-polyrhythm-audio-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/pendulum-wave-polyrhythm-audio-lab/70313e79-3bd3-4095-bd9f-d333b8e89dcc/shot_desktop.1d4654fd33.webp" width="100%" alt="Pendulum Wave Polyrhythm Audio Lab website template — live demo built by Claude Opus 5.6, GPT-6.3 Astra and Gemini 4 Neon"></a><br>
-<b><a href="../templates/pendulum-wave-polyrhythm-audio-lab">Pendulum Wave Polyrhythm Audio Lab</a></b> <sup>PRO</sup><br>
-<sub>Hypnotic 60fps Canvas 15-pendulum physics wave instrument triggering live Web Audio marimba and kalimba plucks across 5 musical scales.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/pendulum-wave-polyrhythm-audio-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/pendulum-wave-polyrhythm-audio-lab/prompt.md">Prompt</a></sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/parametric-audio-eq-fft-spectrum?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/parametric-audio-eq-fft-spectrum/3729c900-d906-4964-be73-3db46b77700b/shot_desktop.906ab7645c.webp" width="100%" alt="Parametric Audio EQ &amp; FFT Spectrum website template — live demo built by Gemini 4 Neon"></a><br>
@@ -125,18 +125,18 @@
 <sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/guitar-chord-voicing-caged-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/guitar-chord-voicing-caged-lab/prompt.md">Prompt</a></sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/mechanical-pinwheel-calculator-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/mechanical-pinwheel-calculator-lab/eb6ba10b-59a4-4a2c-964e-b1999126aa0f/shot_desktop.8814816447.webp" width="100%" alt="Mechanical Pinwheel Calculator Lab website template — live demo built by Gemini 4 Neon"></a><br>
-<b><a href="../templates/mechanical-pinwheel-calculator-lab">Mechanical Pinwheel Calculator Lab</a></b> <sup>PRO</sup><br>
-<sub>Tactile vintage brass and matte-enamel pinwheel desk calculator with setting levers, rotary hand crank, shifting carriage, and bell chime.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/mechanical-pinwheel-calculator-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/mechanical-pinwheel-calculator-lab/prompt.md">Prompt</a></sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/fm-synthesizer-lissajous-scope-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/fm-synthesizer-lissajous-scope-lab/18daeb87-aaed-4931-98c2-d8caf23a9e37/shot_desktop.b1e0cc9fa4.webp" width="100%" alt="FM Synthesizer Lissajous Scope Lab website template — live demo built by GPT-6.3 Astra and Gemini 4 Neon"></a><br>
 <b><a href="../templates/fm-synthesizer-lissajous-scope-lab">FM Synthesizer Lissajous Scope Lab</a></b> <sup>PRO</sup><br>
 <sub>Tactile polyphonic Web Audio 2-operator FM synthesizer with Carrier/Modulator ratio dials, playable keyboard, and live X-Y Lissajous CRT.</sub><br>
 <sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/fm-synthesizer-lissajous-scope-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/fm-synthesizer-lissajous-scope-lab/prompt.md">Prompt</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/mechanical-pinwheel-calculator-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/mechanical-pinwheel-calculator-lab/eb6ba10b-59a4-4a2c-964e-b1999126aa0f/shot_desktop.8814816447.webp" width="100%" alt="Mechanical Pinwheel Calculator Lab website template — live demo built by Gemini 4 Neon"></a><br>
+<b><a href="../templates/mechanical-pinwheel-calculator-lab">Mechanical Pinwheel Calculator Lab</a></b> <sup>PRO</sup><br>
+<sub>Tactile vintage brass and matte-enamel pinwheel desk calculator with setting levers, rotary hand crank, shifting carriage, and bell chime.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/mechanical-pinwheel-calculator-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/mechanical-pinwheel-calculator-lab/prompt.md">Prompt</a></sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/mechanical-morse-telegraph-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/mechanical-morse-telegraph-lab/7be1b90f-cec5-4de9-baf3-b7c2b4f933a9/shot_desktop.3bb7e9f05f.webp" width="100%" alt="Mechanical Morse Telegraph Lab website template — live demo built by GPT-6.3 Astra and Claude Opus 5.5"></a><br>

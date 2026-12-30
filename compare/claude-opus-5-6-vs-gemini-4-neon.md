@@ -48,18 +48,18 @@
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/claude-opus-5-6-vs-gemini-4-neon?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/architecture-book-publisher-deck/b08fc295-053b-4aa7-9f55-105514817656/shot_desktop.5a6ee6cf61.webp" width="100%" alt="Architecture Book Publisher Deck built by Gemini 4 Neon"></a><br><sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · Antigravity</sub></td>
 </tr>
 <tr>
-<td colspan="2"><b><a href="../templates/chladni-acoustic-plate-cymatics-lab">Chladni Acoustic Plate Cymatics Lab</a></b> — <sub>Hypnotic 60fps Canvas physics and Web Audio cymatics lab settling 4,500 quartz sand grains into mathematical Chladni nodal figures.</sub></td>
-</tr>
-<tr>
-<td width="50%" valign="top"><a href="https://vibefather.ai/compare/claude-opus-5-6-vs-gemini-4-neon?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/chladni-acoustic-plate-cymatics-lab/a5caad64-6c60-4253-9556-a4a0c3b0061f/shot_desktop.188f18d8ac.webp" width="100%" alt="Chladni Acoustic Plate Cymatics Lab built by Claude Opus 5.6"></a><br><sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · Cursor</sub></td>
-<td width="50%" valign="top"><a href="https://vibefather.ai/compare/claude-opus-5-6-vs-gemini-4-neon?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/chladni-acoustic-plate-cymatics-lab/f8295469-fd37-497b-88c2-39ea0d682c45/shot_desktop.993643b698.webp" width="100%" alt="Chladni Acoustic Plate Cymatics Lab built by Gemini 4 Neon"></a><br><sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · Antigravity</sub></td>
-</tr>
-<tr>
 <td colspan="2"><b><a href="../templates/pendulum-wave-polyrhythm-audio-lab">Pendulum Wave Polyrhythm Audio Lab</a></b> — <sub>Hypnotic 60fps Canvas 15-pendulum physics wave instrument triggering live Web Audio marimba and kalimba plucks across 5 musical scales.</sub></td>
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/claude-opus-5-6-vs-gemini-4-neon?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/pendulum-wave-polyrhythm-audio-lab/70313e79-3bd3-4095-bd9f-d333b8e89dcc/shot_desktop.1d4654fd33.webp" width="100%" alt="Pendulum Wave Polyrhythm Audio Lab built by Claude Opus 5.6"></a><br><sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · Cursor</sub></td>
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/claude-opus-5-6-vs-gemini-4-neon?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/pendulum-wave-polyrhythm-audio-lab/b4a3d28f-511c-4ee1-a220-dcbdba3a2380/shot_desktop.d5baf78952.webp" width="100%" alt="Pendulum Wave Polyrhythm Audio Lab built by Gemini 4 Neon"></a><br><sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · Antigravity</sub></td>
+</tr>
+<tr>
+<td colspan="2"><b><a href="../templates/chladni-acoustic-plate-cymatics-lab">Chladni Acoustic Plate Cymatics Lab</a></b> — <sub>Hypnotic 60fps Canvas physics and Web Audio cymatics lab settling 4,500 quartz sand grains into mathematical Chladni nodal figures.</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://vibefather.ai/compare/claude-opus-5-6-vs-gemini-4-neon?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/chladni-acoustic-plate-cymatics-lab/a5caad64-6c60-4253-9556-a4a0c3b0061f/shot_desktop.188f18d8ac.webp" width="100%" alt="Chladni Acoustic Plate Cymatics Lab built by Claude Opus 5.6"></a><br><sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · Cursor</sub></td>
+<td width="50%" valign="top"><a href="https://vibefather.ai/compare/claude-opus-5-6-vs-gemini-4-neon?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/chladni-acoustic-plate-cymatics-lab/f8295469-fd37-497b-88c2-39ea0d682c45/shot_desktop.993643b698.webp" width="100%" alt="Chladni Acoustic Plate Cymatics Lab built by Gemini 4 Neon"></a><br><sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · Antigravity</sub></td>
 </tr>
 <tr>
 <td colspan="2"><b><a href="../templates/analog-film-exposure-meter-app">Analog Film Exposure Meter App</a></b> — <sub>Zero-bezel mechanical film light meter PWA with coupled ISO, aperture, and shutter dials, reciprocity timer, and 36-frame roll log.</sub></td>

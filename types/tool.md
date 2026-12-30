@@ -63,16 +63,16 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/tactile-polyrhythm-metronome-trainer-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/tactile-polyrhythm-metronome-trainer-lab/943de723-7d15-4a14-888e-f2bbf55fc5d3/shot_desktop.ed99964fb3.webp" width="100%" alt="Tactile Polyrhythm Metronome Trainer Lab website template — live demo built by GPT-6.3 Astra and Gemini 4 Neon"></a><br>
-<b><a href="../templates/tactile-polyrhythm-metronome-trainer-lab">Tactile Polyrhythm Metronome Trainer Lab</a></b> <sup>PRO</sup><br>
-<sub>Horological Web Audio API polyrhythm trainer with rotating beat rings, rotary aluminum BPM dial, Tap Tempo, and speed ramp.</sub><br>
-<sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/tactile-polyrhythm-metronome-trainer-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/tactile-polyrhythm-metronome-trainer-lab/prompt.md">Prompt</a></sub>
-</td>
-<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/bento-milestone-metric-card-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/bento-milestone-metric-card-studio/3a712062-404a-45b8-8bc2-0c2c8bb2e299/shot_desktop.501a941aa0.webp" width="100%" alt="Bento Milestone Metric Card Studio website template — live demo built by Gemini 4 Neon"></a><br>
 <b><a href="../templates/bento-milestone-metric-card-studio">Bento Milestone Metric Card Studio</a></b> <sup>PRO</sup><br>
 <sub>Modular founder milestone &amp; MRR bento card designer with 6 editorial themes, aspect ratios, and offline 2x PNG Canvas export.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/bento-milestone-metric-card-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/bento-milestone-metric-card-studio/prompt.md">Prompt</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/tactile-polyrhythm-metronome-trainer-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/tactile-polyrhythm-metronome-trainer-lab/943de723-7d15-4a14-888e-f2bbf55fc5d3/shot_desktop.ed99964fb3.webp" width="100%" alt="Tactile Polyrhythm Metronome Trainer Lab website template — live demo built by GPT-6.3 Astra and Gemini 4 Neon"></a><br>
+<b><a href="../templates/tactile-polyrhythm-metronome-trainer-lab">Tactile Polyrhythm Metronome Trainer Lab</a></b> <sup>PRO</sup><br>
+<sub>Horological Web Audio API polyrhythm trainer with rotating beat rings, rotary aluminum BPM dial, Tap Tempo, and speed ramp.</sub><br>
+<sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/tactile-polyrhythm-metronome-trainer-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/tactile-polyrhythm-metronome-trainer-lab/prompt.md">Prompt</a></sub>
 </td>
 </tr>
 <tr>

@@ -21,16 +21,16 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/pilates-yoga-studio-booking-mini-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/pilates-yoga-studio-booking-mini-app/0b0e1b2f-26e4-4aab-9597-6bcc89cd7b64/shot_desktop.c3bf56ad4b.webp" width="100%" alt="Pilates Yoga Studio Booking Mini-App website template — live demo built by Claude Opus 5.6"></a><br>
-<b><a href="../templates/pilates-yoga-studio-booking-mini-app">Pilates Yoga Studio Booking Mini-App</a></b> <sup>PRO</sup><br>
-<sub>Boutique pilates and yoga booking mini-app with reformer bed picker, credit wallet, waitlist, and check-in QR.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/pilates-yoga-studio-booking-mini-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/pilates-yoga-studio-booking-mini-app/prompt.md">Prompt</a></sub>
-</td>
-<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/home-plant-balcony-sunlight-mini-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/home-plant-balcony-sunlight-mini-app/5fb8997f-9d42-44ca-9657-469bb6e007de/shot_desktop.327765cc39.webp" width="100%" alt="Home Plant Balcony Sunlight Mini-App website template — live demo built by Claude Opus 5.6"></a><br>
 <b><a href="../templates/home-plant-balcony-sunlight-mini-app">Home Plant Balcony Sunlight Mini-App</a></b> <sup>PRO</sup><br>
 <sub>Warm-paper balcony garden &amp; indoor plant mini-app with sunlight arc simulator, daily care pills, leaf diagnosis, and shelf gallery.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/home-plant-balcony-sunlight-mini-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/home-plant-balcony-sunlight-mini-app/prompt.md">Prompt</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/pilates-yoga-studio-booking-mini-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/pilates-yoga-studio-booking-mini-app/0b0e1b2f-26e4-4aab-9597-6bcc89cd7b64/shot_desktop.c3bf56ad4b.webp" width="100%" alt="Pilates Yoga Studio Booking Mini-App website template — live demo built by Claude Opus 5.6"></a><br>
+<b><a href="../templates/pilates-yoga-studio-booking-mini-app">Pilates Yoga Studio Booking Mini-App</a></b> <sup>PRO</sup><br>
+<sub>Boutique pilates and yoga booking mini-app with reformer bed picker, credit wallet, waitlist, and check-in QR.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/pilates-yoga-studio-booking-mini-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/pilates-yoga-studio-booking-mini-app/prompt.md">Prompt</a></sub>
 </td>
 </tr>
 <tr>

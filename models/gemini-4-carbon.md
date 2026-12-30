@@ -14,16 +14,16 @@
 <sub>Glass room speaker · Cursor · <a href="https://vibefather.ai/templates/liquid-glass-product-page?case=89dc8bdc-f96b-411d-a68c-a0e7a4d82a34&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/home-energy-dashboard?case=8582df9a-5a8e-42b4-adad-913ec0b7c6a0&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/home-energy-dashboard/8582df9a-5a8e-42b4-adad-913ec0b7c6a0/shot_desktop.c7f4210221.webp" width="100%" alt="Home Energy Dashboard built by Gemini 4 Carbon in Cursor"></a><br>
-<b><a href="../templates/home-energy-dashboard">Home Energy Dashboard</a></b><br>
-<sub>Household energy monitor · Cursor · <a href="https://vibefather.ai/templates/home-energy-dashboard?case=8582df9a-5a8e-42b4-adad-913ec0b7c6a0&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
+<a href="https://vibefather.ai/templates/y2k-chrome-fashion-drop-page?case=c2380ec9-9c0a-4c6f-80da-eb30533bc8fd&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/y2k-chrome-fashion-drop-page/c2380ec9-9c0a-4c6f-80da-eb30533bc8fd/shot_desktop.560e910a95.webp" width="100%" alt="Y2K Chrome Fashion Drop Page built by Gemini 4 Carbon in Cursor"></a><br>
+<b><a href="../templates/y2k-chrome-fashion-drop-page">Y2K Chrome Fashion Drop Page</a></b><br>
+<sub>Streetwear label capsule · Cursor · <a href="https://vibefather.ai/templates/y2k-chrome-fashion-drop-page?case=c2380ec9-9c0a-4c6f-80da-eb30533bc8fd&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/y2k-chrome-fashion-drop-page?case=c2380ec9-9c0a-4c6f-80da-eb30533bc8fd&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/y2k-chrome-fashion-drop-page/c2380ec9-9c0a-4c6f-80da-eb30533bc8fd/shot_desktop.560e910a95.webp" width="100%" alt="Y2K Chrome Fashion Drop Page built by Gemini 4 Carbon in Cursor"></a><br>
-<b><a href="../templates/y2k-chrome-fashion-drop-page">Y2K Chrome Fashion Drop Page</a></b><br>
-<sub>Streetwear label capsule · Cursor · <a href="https://vibefather.ai/templates/y2k-chrome-fashion-drop-page?case=c2380ec9-9c0a-4c6f-80da-eb30533bc8fd&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
+<a href="https://vibefather.ai/templates/home-energy-dashboard?case=8582df9a-5a8e-42b4-adad-913ec0b7c6a0&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/home-energy-dashboard/8582df9a-5a8e-42b4-adad-913ec0b7c6a0/shot_desktop.c7f4210221.webp" width="100%" alt="Home Energy Dashboard built by Gemini 4 Carbon in Cursor"></a><br>
+<b><a href="../templates/home-energy-dashboard">Home Energy Dashboard</a></b><br>
+<sub>Household energy monitor · Cursor · <a href="https://vibefather.ai/templates/home-energy-dashboard?case=8582df9a-5a8e-42b4-adad-913ec0b7c6a0&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/bento-grid-saas-landing-page?case=83055d14-8919-423e-a3c8-8dbca3b1f008&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/bento-grid-saas-landing-page/83055d14-8919-423e-a3c8-8dbca3b1f008/shot_desktop.7cdfe15e49.webp" width="100%" alt="Bento Grid SaaS Landing Page built by Gemini 4 Carbon in Cursor"></a><br>

@@ -91,30 +91,30 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/luxury-new-year-gala-rsvp-invitation?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=cat-events"><img src="https://media.vibefather.ai/t/luxury-new-year-gala-rsvp-invitation/e9ed5890-e040-43b9-b1ed-7be6aeadb81f/shot_desktop.ae27866e32.webp" width="100%" alt="Luxury New Year Gala RSVP Invitation website template — live demo built by Claude Opus 5.6"></a><br>
+<b><a href="../templates/luxury-new-year-gala-rsvp-invitation">Luxury New Year Gala RSVP Invitation</a></b> <sup>PRO</sup><br>
+<sub>Gilded black-tie New Year gala electronic invitation with envelope reveal, lookbook, venue map, and scannable QR guest pass.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/luxury-new-year-gala-rsvp-invitation?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=cat-events">Live demo</a> · <a href="../templates/luxury-new-year-gala-rsvp-invitation/prompt.md">Prompt</a></sub>
+</td>
+<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/event-speaker-spotlight-card-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=cat-events"><img src="https://media.vibefather.ai/t/event-speaker-spotlight-card-studio/c4a33bb9-6d99-4ed4-8980-85773e12cf57/shot_desktop.7415931780.webp" width="100%" alt="Event Speaker Spotlight Card Studio website template — live demo built by Claude Opus 5.6"></a><br>
 <b><a href="../templates/event-speaker-spotlight-card-studio">Event Speaker Spotlight Card Studio</a></b> <sup>PRO</sup><br>
 <sub>Swiss editorial speaker card studio with 6 layouts, geometric portraits, and offline PNG &amp; SVG export.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/event-speaker-spotlight-card-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=cat-events">Live demo</a> · <a href="../templates/event-speaker-spotlight-card-studio/prompt.md">Prompt</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/art-deco-gilded-concert-hall?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=cat-events"><img src="https://media.vibefather.ai/t/art-deco-gilded-concert-hall/b2605c9b-0271-4d4d-af8b-4f7c1f7832cd/shot_desktop.ed4aeae77b.webp" width="100%" alt="Art Deco Gilded Concert Hall website template — live demo built by Claude Opus 5.6"></a><br>
 <b><a href="../templates/art-deco-gilded-concert-hall">Art Deco Gilded Concert Hall</a></b> <sup>PRO</sup><br>
 <sub>Obsidian-emerald Art Deco symphony palace with gilded geometric ornaments, tiered acoustics explorer, and repertoire cards.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/art-deco-gilded-concert-hall?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=cat-events">Live demo</a> · <a href="../templates/art-deco-gilded-concert-hall/prompt.md">Prompt</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/client-new-year-thank-you-microsite?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=cat-events"><img src="https://media.vibefather.ai/t/client-new-year-thank-you-microsite/9d5b78a8-7084-426a-b317-1dff8c19d20e/shot_desktop.b74837bd17.webp" width="100%" alt="Client New Year Thank You Microsite website template — live demo built by Claude Opus 5.6"></a><br>
 <b><a href="../templates/client-new-year-thank-you-microsite">Client New Year Thank You Microsite</a></b> <sup>PRO</sup><br>
 <sub>Warm cotton-paper studio client thank-you site with #client personalization, Q1–Q4 milestones, and 2x PNG voucher.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/client-new-year-thank-you-microsite?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=cat-events">Live demo</a> · <a href="../templates/client-new-year-thank-you-microsite/prompt.md">Prompt</a></sub>
-</td>
-<td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/luxury-new-year-gala-rsvp-invitation?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=cat-events"><img src="https://media.vibefather.ai/t/luxury-new-year-gala-rsvp-invitation/e9ed5890-e040-43b9-b1ed-7be6aeadb81f/shot_desktop.ae27866e32.webp" width="100%" alt="Luxury New Year Gala RSVP Invitation website template — live demo built by Claude Opus 5.6"></a><br>
-<b><a href="../templates/luxury-new-year-gala-rsvp-invitation">Luxury New Year Gala RSVP Invitation</a></b> <sup>PRO</sup><br>
-<sub>Gilded black-tie New Year gala electronic invitation with envelope reveal, lookbook, venue map, and scannable QR guest pass.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/luxury-new-year-gala-rsvp-invitation?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=cat-events">Live demo</a> · <a href="../templates/luxury-new-year-gala-rsvp-invitation/prompt.md">Prompt</a></sub>
 </td>
 </tr>
 </table>

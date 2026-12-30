@@ -35,16 +35,16 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/artisanal-sourdough-bakery-mill-house?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/artisanal-sourdough-bakery-mill-house/9659af5d-7892-4ce7-89d1-80b1db2a786d/shot_desktop.06974bf10f.webp" width="100%" alt="Artisanal Sourdough Bakery Mill House website template — live demo built by GPT-6.2 Sol and Gemini 4 Neon"></a><br>
-<b><a href="../templates/artisanal-sourdough-bakery-mill-house">Artisanal Sourdough Bakery Mill House</a></b> <sup>PRO</sup><br>
-<sub>Daylight editorial website for a stone-milled grain sourdough bakery with 4 real photos, live oven schedule, and loaf pre-order.</sub><br>
-<sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.2 Sol · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/artisanal-sourdough-bakery-mill-house?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/artisanal-sourdough-bakery-mill-house/prompt.md">Prompt</a></sub>
-</td>
-<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/hand-stitched-bridle-leather-atelier?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/hand-stitched-bridle-leather-atelier/bdf8753c-5641-4f46-98c1-8d102a647cbf/shot_desktop.a7e6b5d93e.webp" width="100%" alt="Hand-Stitched Bridle Leather Atelier website template — live demo built by GPT-6.2 Sol and Gemini 4 Neon"></a><br>
 <b><a href="../templates/hand-stitched-bridle-leather-atelier">Hand-Stitched Bridle Leather Atelier</a></b> <sup>PRO</sup><br>
 <sub>Real-photo bespoke bridle leather saddlery studio with interactive hide configurator, brass hardware lab, and patina age simulator.</sub><br>
 <sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.2 Sol · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/hand-stitched-bridle-leather-atelier?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/hand-stitched-bridle-leather-atelier/prompt.md">Prompt</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/artisanal-sourdough-bakery-mill-house?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/artisanal-sourdough-bakery-mill-house/9659af5d-7892-4ce7-89d1-80b1db2a786d/shot_desktop.06974bf10f.webp" width="100%" alt="Artisanal Sourdough Bakery Mill House website template — live demo built by GPT-6.2 Sol and Gemini 4 Neon"></a><br>
+<b><a href="../templates/artisanal-sourdough-bakery-mill-house">Artisanal Sourdough Bakery Mill House</a></b> <sup>PRO</sup><br>
+<sub>Daylight editorial website for a stone-milled grain sourdough bakery with 4 real photos, live oven schedule, and loaf pre-order.</sub><br>
+<sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.2 Sol · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/artisanal-sourdough-bakery-mill-house?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/artisanal-sourdough-bakery-mill-house/prompt.md">Prompt</a></sub>
 </td>
 </tr>
 <tr>

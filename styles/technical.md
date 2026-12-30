@@ -49,38 +49,38 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/trail-running-elevation-pace-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/trail-running-elevation-pace-app/14d428d0-5e6f-4266-a57b-b62ff68d2c0c/shot_desktop.54f264af1a.webp" width="100%" alt="Trail Running Elevation Pace App website template — live demo built by GPT-6.3 Astra and Gemini 4 Neon"></a><br>
+<b><a href="../templates/trail-running-elevation-pace-app">Trail Running Elevation Pace App</a></b> <sup>PRO</sup><br>
+<sub>Zero-bezel alpine topographic trail-running PWA with scrubbable ridge elevation profile, Grade-Adjusted Pace splits, and fueling timer.</sub><br>
+<sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/trail-running-elevation-pace-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/trail-running-elevation-pace-app/prompt.md">Prompt</a></sub>
+</td>
+<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/project-post-launch-case-study-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/project-post-launch-case-study-deck/5cc34da3-8642-424f-a8b5-0dbc8c82dda2/shot_desktop.a4435b91c0.webp" width="100%" alt="Project Post Launch Case Study Deck website template — live demo built by MiniMax M4"></a><br>
 <b><a href="../templates/project-post-launch-case-study-deck">Project Post Launch Case Study Deck</a></b><br>
 <sub>11-slide interactive project post-launch &amp; promotion review deck with KPI scoreboard, milestone timeline, and print PDF.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · <a href="https://vibefather.ai/templates/project-post-launch-case-study-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/project-post-launch-case-study-deck/prompt.md">Prompt</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/optical-prism-ray-optics-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/optical-prism-ray-optics-lab/7dd74650-34a6-4d1a-9ad7-407973989ce8/shot_desktop.33a606554e.webp" width="100%" alt="Optical Prism Ray Optics Lab website template — live demo built by Claude Opus 5.6, GPT-6.3 Astra and Gemini 4 Neon"></a><br>
 <b><a href="../templates/optical-prism-ray-optics-lab">Optical Prism Ray Optics Lab</a></b> <sup>PRO</sup><br>
 <sub>Interactive darkroom optical bench with real Snell law refraction, Cauchy rainbow dispersion, draggable prisms, and spectrometer.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/optical-prism-ray-optics-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/optical-prism-ray-optics-lab/prompt.md">Prompt</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/cyberpunk-neon-hud-telemetry-site?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/cyberpunk-neon-hud-telemetry-site/0703371e-ea12-426e-b951-3be32fee3411/shot_desktop.1b766855e0.webp" width="100%" alt="Cyberpunk Neon HUD Telemetry Site website template — live demo built by Claude Opus 5.6"></a><br>
 <b><a href="../templates/cyberpunk-neon-hud-telemetry-site">Cyberpunk Neon HUD Telemetry Site</a></b> <sup>PRO</sup><br>
 <sub>Nocturnal orbital HUD site with 45-degree chamfered borders, Canvas radar scan, clearance terminal, and Web Audio tones.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/cyberpunk-neon-hud-telemetry-site?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/cyberpunk-neon-hud-telemetry-site/prompt.md">Prompt</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/api-response-showcase-card-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/api-response-showcase-card-studio/bd4449c1-2c97-4c0f-be68-d734c8d0da07/shot_desktop.15a229f665.webp" width="100%" alt="API Response Showcase Card Studio website template — live demo built by Gemini 4 Neon"></a><br>
 <b><a href="../templates/api-response-showcase-card-studio">API Response Showcase Card Studio</a></b> <sup>PRO</sup><br>
 <sub>Offline 2x PNG and vector SVG studio crafting clean HTTP request and syntax-highlighted JSON response cards for docs and launch posts.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/api-response-showcase-card-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/api-response-showcase-card-studio/prompt.md">Prompt</a></sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/trail-running-elevation-pace-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/trail-running-elevation-pace-app/14d428d0-5e6f-4266-a57b-b62ff68d2c0c/shot_desktop.54f264af1a.webp" width="100%" alt="Trail Running Elevation Pace App website template — live demo built by GPT-6.3 Astra and Gemini 4 Neon"></a><br>
-<b><a href="../templates/trail-running-elevation-pace-app">Trail Running Elevation Pace App</a></b> <sup>PRO</sup><br>
-<sub>Zero-bezel alpine topographic trail-running PWA with scrubbable ridge elevation profile, Grade-Adjusted Pace splits, and fueling timer.</sub><br>
-<sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/trail-running-elevation-pace-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/trail-running-elevation-pace-app/prompt.md">Prompt</a></sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/kubernetes-pod-scheduling-simulator?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/kubernetes-pod-scheduling-simulator/189a3528-94bb-4dee-b2c1-b33cd22c2b1f/shot_desktop.0bf7aba2ee.webp" width="100%" alt="Kubernetes Pod Scheduling Simulator website template — live demo built by Gemini 4 Neon"></a><br>
@@ -139,20 +139,6 @@
 <sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/silicon-photonics-optical-pitch-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/silicon-photonics-optical-pitch-deck/prompt.md">Prompt</a></sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/autonomous-cargo-airship-pitch-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/autonomous-cargo-airship-pitch-deck/9928f2a5-7afc-48eb-881e-a0264508eeb9/shot_desktop.b1913d85f8.webp" width="100%" alt="Autonomous Cargo Airship Pitch Deck website template — live demo built by GPT-6.3 Astra and Gemini 4 Neon"></a><br>
-<b><a href="../templates/autonomous-cargo-airship-pitch-deck">Autonomous Cargo Airship Pitch Deck</a></b> <sup>PRO</sup><br>
-<sub>Interactive 16:9 zero-emission heavy-lift cargo airship pitch deck with SVG hull cutaway, payload-range calculator, and speaker notes.</sub><br>
-<sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/autonomous-cargo-airship-pitch-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/autonomous-cargo-airship-pitch-deck/prompt.md">Prompt</a></sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/aerospace-propulsion-engineer-resume?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/aerospace-propulsion-engineer-resume/2a4af5d3-11e0-4cd7-bc8a-ac1220cbbeee/shot_desktop.5fe608b40b.webp" width="100%" alt="Aerospace Propulsion Engineer Resume website template — live demo built by Gemini 4 Neon"></a><br>
-<b><a href="../templates/aerospace-propulsion-engineer-resume">Aerospace Propulsion Engineer Resume</a></b> <sup>PRO</sup><br>
-<sub>Dual-mode interactive rocket propulsion engineer dossier with hot-fire campaign matrix, chamber curve, and print-clean ATS resume.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/aerospace-propulsion-engineer-resume?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/aerospace-propulsion-engineer-resume/prompt.md">Prompt</a></sub>
-</td>
-<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/git-rebase-merge-graph-visualizer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/git-rebase-merge-graph-visualizer/6c41cf01-7e80-43be-9c8f-50fe978f741d/shot_desktop.40556be001.webp" width="100%" alt="Git Rebase Merge Graph Visualizer website template — live demo built by Gemini 4 Neon"></a><br>
 <b><a href="../templates/git-rebase-merge-graph-visualizer">Git Rebase Merge Graph Visualizer</a></b> <sup>PRO</sup><br>
 <sub>Daylight Swiss interactive commit DAG playground animating branch, merge, rebase, cherry-pick, squash, reset, and reflog undo live.</sub><br>
@@ -161,16 +147,30 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/autonomous-cargo-airship-pitch-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/autonomous-cargo-airship-pitch-deck/9928f2a5-7afc-48eb-881e-a0264508eeb9/shot_desktop.b1913d85f8.webp" width="100%" alt="Autonomous Cargo Airship Pitch Deck website template — live demo built by GPT-6.3 Astra and Gemini 4 Neon"></a><br>
+<b><a href="../templates/autonomous-cargo-airship-pitch-deck">Autonomous Cargo Airship Pitch Deck</a></b> <sup>PRO</sup><br>
+<sub>Interactive 16:9 zero-emission heavy-lift cargo airship pitch deck with SVG hull cutaway, payload-range calculator, and speaker notes.</sub><br>
+<sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/autonomous-cargo-airship-pitch-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/autonomous-cargo-airship-pitch-deck/prompt.md">Prompt</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/aerospace-propulsion-engineer-resume?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/aerospace-propulsion-engineer-resume/2a4af5d3-11e0-4cd7-bc8a-ac1220cbbeee/shot_desktop.5fe608b40b.webp" width="100%" alt="Aerospace Propulsion Engineer Resume website template — live demo built by Gemini 4 Neon"></a><br>
+<b><a href="../templates/aerospace-propulsion-engineer-resume">Aerospace Propulsion Engineer Resume</a></b> <sup>PRO</sup><br>
+<sub>Dual-mode interactive rocket propulsion engineer dossier with hot-fire campaign matrix, chamber curve, and print-clean ATS resume.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/aerospace-propulsion-engineer-resume?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/aerospace-propulsion-engineer-resume/prompt.md">Prompt</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/code-diff-comparison-card-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/code-diff-comparison-card-studio/ebbb236d-1334-4dd8-985d-fa338964ad3e/shot_desktop.764fb40d61.webp" width="100%" alt="Code Diff Comparison Card Studio website template — live demo built by Gemini 4 Neon"></a><br>
+<b><a href="../templates/code-diff-comparison-card-studio">Code Diff Comparison Card Studio</a></b> <sup>PRO</sup><br>
+<sub>Offline 2x PNG and vector SVG studio crafting syntax-highlighted before-and-after code diff cards for threads, docs, and slides.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/code-diff-comparison-card-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/code-diff-comparison-card-studio/prompt.md">Prompt</a></sub>
+</td>
+<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/tls-handshake-certificate-inspector?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/tls-handshake-certificate-inspector/42a6c960-74fd-4ef9-8dc0-4de500662f7f/shot_desktop.04f1e6d7e4.webp" width="100%" alt="TLS Handshake Certificate Inspector website template — live demo built by Gemini 4 Neon"></a><br>
 <b><a href="../templates/tls-handshake-certificate-inspector">TLS Handshake Certificate Inspector</a></b> <sup>PRO</sup><br>
 <sub>Daylight Swiss interactive TLS 1.3 handshake step-through and X.509 certificate chain debugger with SAN, OCSP, and OpenSSL export.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/tls-handshake-certificate-inspector?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/tls-handshake-certificate-inspector/prompt.md">Prompt</a></sub>
-</td>
-<td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/thermal-battery-industrial-heat-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/thermal-battery-industrial-heat-deck/fbc253cb-8a67-4e94-8eb6-03f3131c5a1c/shot_desktop.37bfae896a.webp" width="100%" alt="Thermal Battery Industrial Heat Deck website template — live demo built by Gemini 4 Neon"></a><br>
-<b><a href="../templates/thermal-battery-industrial-heat-deck">Thermal Battery Industrial Heat Deck</a></b> <sup>PRO</sup><br>
-<sub>Interactive 16:9 refractory brick thermal energy storage pitch deck with SVG kiln cutaway, LCOH $/MMBtu calculator, and speaker notes.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/thermal-battery-industrial-heat-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/thermal-battery-industrial-heat-deck/prompt.md">Prompt</a></sub>
 </td>
 </tr>
 </table>
@@ -179,8 +179,8 @@
 
 | Template | What it is | Built with | |
 |---|---|---|---|
+| [Thermal Battery Industrial Heat Deck](../templates/thermal-battery-industrial-heat-deck) <sup>PRO</sup> | Interactive 16:9 refractory brick thermal energy storage pitch deck with SVG kiln cutaway, LCOH $/MMBtu calculator, and speaker notes. | <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt=""> Gemini 4 Neon | [Live demo](https://vibefather.ai/templates/thermal-battery-industrial-heat-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles) · [Prompt](../templates/thermal-battery-industrial-heat-deck/prompt.md) |
 | [Vintage Aviation Flight Manual](../templates/vintage-aviation-flight-manual) | Golden-age transoceanic flight manual & horology club with Canvas artificial horizon, rotatable compass dial, and altimeter clicks. | <img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt=""> Claude Opus 5.6 | [Live demo](https://vibefather.ai/templates/vintage-aviation-flight-manual?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles) · [Prompt](../templates/vintage-aviation-flight-manual/prompt.md) |
-| [Code Diff Comparison Card Studio](../templates/code-diff-comparison-card-studio) <sup>PRO</sup> | Offline 2x PNG and vector SVG studio crafting syntax-highlighted before-and-after code diff cards for threads, docs, and slides. | <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt=""> Gemini 4 Neon | [Live demo](https://vibefather.ai/templates/code-diff-comparison-card-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles) · [Prompt](../templates/code-diff-comparison-card-studio/prompt.md) |
 
 ---
 

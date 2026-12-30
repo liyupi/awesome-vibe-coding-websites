@@ -27,24 +27,24 @@
 <sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <a href="https://vibefather.ai/templates/shared-powerbank-rental-map-mini-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/shared-powerbank-rental-map-mini-app/prompt.md">Prompt</a></sub>
 </td>
 <td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/swimming-pool-lane-pass-mini-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/swimming-pool-lane-pass-mini-app/f3afe35e-ab72-469a-aa6b-535b75b2ad2d/shot_desktop.18b79891e4.webp" width="100%" alt="Swimming Pool Lane &amp; Pass Mini-App website template — live demo built by Claude Opus 5.6"></a><br>
+<b><a href="../templates/swimming-pool-lane-pass-mini-app">Swimming Pool Lane &amp; Pass Mini-App</a></b> <sup>PRO</sup><br>
+<sub>Frosted aquatic center mini-app with 8-lane live occupancy diagram, 27.5°C water telemetry, 10-swim punch card, and locker QR.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/swimming-pool-lane-pass-mini-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/swimming-pool-lane-pass-mini-app/prompt.md">Prompt</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/community-group-buy-fresh-mini-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/community-group-buy-fresh-mini-app/ac00b0dd-a8c7-431d-a567-f502071299b2/shot_desktop.6f6e9fe97e.webp" width="100%" alt="Community Group Buy Fresh Mini App website template — live demo built by Claude Opus 5.6"></a><br>
 <b><a href="../templates/community-group-buy-fresh-mini-app">Community Group Buy Fresh Mini App</a></b> <sup>PRO</sup><br>
 <sub>Neighborhood farm-fresh group-buy mini-app with pickup hub switcher, flash deals, wholesale pools, and pickup QR.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/community-group-buy-fresh-mini-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/community-group-buy-fresh-mini-app/prompt.md">Prompt</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/mobile-intermittent-water-hydration-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/mobile-intermittent-water-hydration-app/79b47bb7-3273-40e3-b56c-6c40749fb6f6/shot_desktop.b52966b44a.webp" width="100%" alt="Mobile Intermittent Water Hydration App website template — live demo built by Claude Opus 5.6"></a><br>
 <b><a href="../templates/mobile-intermittent-water-hydration-app">Mobile Intermittent Water Hydration App</a></b><br>
 <sub>Frosted daylight mobile hydration tracker with live sloshing liquid wave tank, cup-size logging, caffeine offset, and 7-day streak.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/mobile-intermittent-water-hydration-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/mobile-intermittent-water-hydration-app/prompt.md">Prompt</a></sub>
-</td>
-<td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/swimming-pool-lane-pass-mini-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/swimming-pool-lane-pass-mini-app/f3afe35e-ab72-469a-aa6b-535b75b2ad2d/shot_desktop.18b79891e4.webp" width="100%" alt="Swimming Pool Lane &amp; Pass Mini-App website template — live demo built by Claude Opus 5.6"></a><br>
-<b><a href="../templates/swimming-pool-lane-pass-mini-app">Swimming Pool Lane &amp; Pass Mini-App</a></b> <sup>PRO</sup><br>
-<sub>Frosted aquatic center mini-app with 8-lane live occupancy diagram, 27.5°C water telemetry, 10-swim punch card, and locker QR.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/swimming-pool-lane-pass-mini-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/swimming-pool-lane-pass-mini-app/prompt.md">Prompt</a></sub>
 </td>
 </tr>
 <tr>

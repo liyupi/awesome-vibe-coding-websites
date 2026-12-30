@@ -7,30 +7,30 @@
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/ai-short-clip-repurposing-saas-landing?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/ai-short-clip-repurposing-saas-landing/473cbc65-31fa-4c27-bbd5-0cdae22f89de/shot_desktop.5fdbc9fb8e.webp" width="100%" alt="AI Short Clip Repurposing SaaS Landing website template — live demo built by Claude Opus 5.6"></a><br>
-<b><a href="../templates/ai-short-clip-repurposing-saas-landing">AI Short Clip Repurposing SaaS Landing</a></b> <sup>PRO</sup><br>
-<sub>Precision dark AI video clipping SaaS with live waveform studio, word-pop captions, and ROI calculator.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/ai-short-clip-repurposing-saas-landing?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/ai-short-clip-repurposing-saas-landing/prompt.md">Prompt</a></sub>
-</td>
-<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/new-year-okr-quarterly-war-room?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/new-year-okr-quarterly-war-room/9da80eab-5715-4b92-a505-f9e40cb3046b/shot_desktop.d8e413b074.webp" width="100%" alt="New Year OKR Quarterly War Room website template — live demo built by GPT-6.3 Astra"></a><br>
 <b><a href="../templates/new-year-okr-quarterly-war-room">New Year OKR Quarterly War Room</a></b> <sup>PRO</sup><br>
 <sub>Precision dark Q1-Q4 OKR war room with live KR sliders, confidence gauges, weekly check-ins, and exports.</sub><br>
 <sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <a href="https://vibefather.ai/templates/new-year-okr-quarterly-war-room?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/new-year-okr-quarterly-war-room/prompt.md">Prompt</a></sub>
 </td>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/ai-short-clip-repurposing-saas-landing?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/ai-short-clip-repurposing-saas-landing/473cbc65-31fa-4c27-bbd5-0cdae22f89de/shot_desktop.5fdbc9fb8e.webp" width="100%" alt="AI Short Clip Repurposing SaaS Landing website template — live demo built by Claude Opus 5.6"></a><br>
+<b><a href="../templates/ai-short-clip-repurposing-saas-landing">AI Short Clip Repurposing SaaS Landing</a></b> <sup>PRO</sup><br>
+<sub>Precision dark AI video clipping SaaS with live waveform studio, word-pop captions, and ROI calculator.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/ai-short-clip-repurposing-saas-landing?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/ai-short-clip-repurposing-saas-landing/prompt.md">Prompt</a></sub>
+</td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/mobile-fuel-mileage-car-log-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/mobile-fuel-mileage-car-log-app/d3a748eb-26ba-479c-8930-9a77131a3ef5/shot_desktop.29fae79c84.webp" width="100%" alt="Mobile Fuel Mileage Car Log App website template — live demo built by Claude Opus 5.6"></a><br>
-<b><a href="../templates/mobile-fuel-mileage-car-log-app">Mobile Fuel Mileage Car Log App</a></b><br>
-<sub>Industrial dark mobile car telemetry app with live MPG gauge, numeric fill-up logger, service rings, and fuel cost chart.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/mobile-fuel-mileage-car-log-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/mobile-fuel-mileage-car-log-app/prompt.md">Prompt</a></sub>
-</td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/realtime-feature-flag-experiment-saas?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/realtime-feature-flag-experiment-saas/2771213e-a6c6-4d39-8ebd-64cbdc51690f/shot_desktop.3ed2a0846b.webp" width="100%" alt="Realtime Feature Flag Experiment SaaS website template — live demo built by Claude Opus 5.6"></a><br>
 <b><a href="../templates/realtime-feature-flag-experiment-saas">Realtime Feature Flag Experiment SaaS</a></b> <sup>PRO</sup><br>
 <sub>Ship behind progressive feature flags, instant kill switches, and live statistical A/B experiments.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/realtime-feature-flag-experiment-saas?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/realtime-feature-flag-experiment-saas/prompt.md">Prompt</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/mobile-fuel-mileage-car-log-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/mobile-fuel-mileage-car-log-app/d3a748eb-26ba-479c-8930-9a77131a3ef5/shot_desktop.29fae79c84.webp" width="100%" alt="Mobile Fuel Mileage Car Log App website template — live demo built by Claude Opus 5.6"></a><br>
+<b><a href="../templates/mobile-fuel-mileage-car-log-app">Mobile Fuel Mileage Car Log App</a></b><br>
+<sub>Industrial dark mobile car telemetry app with live MPG gauge, numeric fill-up logger, service rings, and fuel cost chart.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/mobile-fuel-mileage-car-log-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/mobile-fuel-mileage-car-log-app/prompt.md">Prompt</a></sub>
 </td>
 </tr>
 <tr>
@@ -45,6 +45,20 @@
 <b><a href="../templates/mobile-sleep-snore-cycle-alarm-app">Mobile Sleep Snore Cycle Alarm App</a></b> <sup>PRO</sup><br>
 <sub>Nocturnal dark-glass smart sleep cycle alarm with circular arc dial, Web Audio soundscape mixer, and snore hypnogram.</sub><br>
 <sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <a href="https://vibefather.ai/templates/mobile-sleep-snore-cycle-alarm-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/mobile-sleep-snore-cycle-alarm-app/prompt.md">Prompt</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/ai-voice-agent-call-center-saas?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/ai-voice-agent-call-center-saas/f5b5cb33-78d9-4a14-a0ee-59520a8236e8/shot_desktop.71abe12ac8.webp" width="100%" alt="AI Voice Agent Call Center SaaS website template — live demo built by GPT-6.3 Astra"></a><br>
+<b><a href="../templates/ai-voice-agent-call-center-saas">AI Voice Agent Call Center SaaS</a></b> <sup>PRO</sup><br>
+<sub>Precision dark SaaS flagship for VoxRelay AI with live call-flow node simulator, sub-300ms latency waveform &amp; pricing slider.</sub><br>
+<sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <a href="https://vibefather.ai/templates/ai-voice-agent-call-center-saas?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/ai-voice-agent-call-center-saas/prompt.md">Prompt</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/3d-gaming-desk-setup-builder-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/3d-gaming-desk-setup-builder-studio/41dc0783-fd62-4ef7-a245-f44da7a50a88/shot_desktop.78f9de032e.webp" width="100%" alt="3D Gaming Desk Setup Builder Studio website template — live demo built by Claude Opus 5.6 and GPT-6.3 Astra"></a><br>
+<b><a href="../templates/3d-gaming-desk-setup-builder-studio">3D Gaming Desk Setup Builder Studio</a></b> <sup>PRO</sup><br>
+<sub>Interactive Three.js creator and gaming desk configurator with sit-stand height, RGB wall wash, and live gear cart.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <a href="https://vibefather.ai/templates/3d-gaming-desk-setup-builder-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/3d-gaming-desk-setup-builder-studio/prompt.md">Prompt</a></sub>
 </td>
 </tr>
 <tr>
@@ -69,10 +83,24 @@
 <sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <a href="https://vibefather.ai/templates/live-concert-seat-ticket-mini-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/live-concert-seat-ticket-mini-app/prompt.md">Prompt</a></sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/3d-gaming-desk-setup-builder-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/3d-gaming-desk-setup-builder-studio/41dc0783-fd62-4ef7-a245-f44da7a50a88/shot_desktop.78f9de032e.webp" width="100%" alt="3D Gaming Desk Setup Builder Studio website template — live demo built by Claude Opus 5.6 and GPT-6.3 Astra"></a><br>
-<b><a href="../templates/3d-gaming-desk-setup-builder-studio">3D Gaming Desk Setup Builder Studio</a></b> <sup>PRO</sup><br>
-<sub>Interactive Three.js creator and gaming desk configurator with sit-stand height, RGB wall wash, and live gear cart.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <a href="https://vibefather.ai/templates/3d-gaming-desk-setup-builder-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/3d-gaming-desk-setup-builder-studio/prompt.md">Prompt</a></sub>
+<a href="https://vibefather.ai/templates/ai-design-to-code-workspace-saas?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/ai-design-to-code-workspace-saas/fdfe3677-aa7d-455c-afb3-41f7bda8c0fc/shot_desktop.6681fe3ce9.webp" width="100%" alt="AI Design-to-Code Workspace SaaS website template — live demo built by Claude Opus 5.6"></a><br>
+<b><a href="../templates/ai-design-to-code-workspace-saas">AI Design-to-Code Workspace SaaS</a></b> <sup>PRO</sup><br>
+<sub>Precision dark glass developer SaaS landing page with live Wireframe, Glass UI &amp; TSX/Tailwind design-to-code split workbench.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/ai-design-to-code-workspace-saas?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/ai-design-to-code-workspace-saas/prompt.md">Prompt</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/ev-smart-car-remote-key-mobile-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/ev-smart-car-remote-key-mobile-app/84487125-c770-4955-a75a-d760b30593a3/shot_desktop.e8a5ab2411.webp" width="100%" alt="EV Smart Car Remote-Key Mobile App website template — live demo built by Claude Opus 5.6 and GPT-6.3 Astra"></a><br>
+<b><a href="../templates/ev-smart-car-remote-key-mobile-app">EV Smart Car Remote-Key Mobile App</a></b> <sup>PRO</sup><br>
+<sub>Industrial EV companion app with live remote key controls, climate airflow, charge arc dial, and sentry feed.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <a href="https://vibefather.ai/templates/ev-smart-car-remote-key-mobile-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/ev-smart-car-remote-key-mobile-app/prompt.md">Prompt</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/mobile-crypto-defi-swap-wallet-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/mobile-crypto-defi-swap-wallet-app/3a0c6d37-0054-4fcf-b3b6-a44b376c36a5/shot_desktop.66e2207cfa.webp" width="100%" alt="Mobile Crypto DeFi Swap Wallet App website template — live demo built by Claude Opus 5.6 and GPT-6.3 Astra"></a><br>
+<b><a href="../templates/mobile-crypto-defi-swap-wallet-app">Mobile Crypto DeFi Swap Wallet App</a></b> <sup>PRO</sup><br>
+<sub>Multi-chain portfolio &amp; instant swap mobile wallet with live routing, privacy mask, and biometric send.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <a href="https://vibefather.ai/templates/mobile-crypto-defi-swap-wallet-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/mobile-crypto-defi-swap-wallet-app/prompt.md">Prompt</a></sub>
 </td>
 </tr>
 <tr>
@@ -83,52 +111,38 @@
 <sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <a href="https://vibefather.ai/templates/new-year-side-hustle-launch-planner?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/new-year-side-hustle-launch-planner/prompt.md">Prompt</a></sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/ai-design-to-code-workspace-saas?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/ai-design-to-code-workspace-saas/fdfe3677-aa7d-455c-afb3-41f7bda8c0fc/shot_desktop.6681fe3ce9.webp" width="100%" alt="AI Design-to-Code Workspace SaaS website template — live demo built by Claude Opus 5.6"></a><br>
-<b><a href="../templates/ai-design-to-code-workspace-saas">AI Design-to-Code Workspace SaaS</a></b> <sup>PRO</sup><br>
-<sub>Precision dark glass developer SaaS landing page with live Wireframe, Glass UI &amp; TSX/Tailwind design-to-code split workbench.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/ai-design-to-code-workspace-saas?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/ai-design-to-code-workspace-saas/prompt.md">Prompt</a></sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/3d-acoustic-recording-studio-planner?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/3d-acoustic-recording-studio-planner/37235d60-6ca6-45d4-a38a-addd3d854180/shot_desktop.1e359d6b25.webp" width="100%" alt="3D Acoustic Recording Studio Planner website template — live demo built by GPT-6.3 Astra"></a><br>
 <b><a href="../templates/3d-acoustic-recording-studio-planner">3D Acoustic Recording Studio Planner</a></b> <sup>PRO</sup><br>
 <sub>Interactive Three.js 3D recording room acoustic treatment planner with live RT60 decay curves, room modes, and kit checkout.</sub><br>
 <sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <a href="https://vibefather.ai/templates/3d-acoustic-recording-studio-planner?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/3d-acoustic-recording-studio-planner/prompt.md">Prompt</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/zero-trust-api-gateway-security-saas?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/zero-trust-api-gateway-security-saas/5fc7ca88-ffde-4c23-b41a-550e6629de8f/shot_desktop.7a42d8a399.webp" width="100%" alt="Zero Trust API Gateway Security SaaS website template — live demo built by GPT-6.3 Astra"></a><br>
 <b><a href="../templates/zero-trust-api-gateway-security-saas">Zero Trust API Gateway Security SaaS</a></b> <sup>PRO</sup><br>
 <sub>Tactical dark zero-trust API gateway site with live threat-inspection console, WAF toggles, and policy workbench.</sub><br>
 <sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <a href="https://vibefather.ai/templates/zero-trust-api-gateway-security-saas?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/zero-trust-api-gateway-security-saas/prompt.md">Prompt</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/ai-agent-observability-trace-saas?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/ai-agent-observability-trace-saas/80a6fe07-4ded-452d-acf4-0baad4281c23/shot_desktop.51e2906440.webp" width="100%" alt="AI Agent Observability Trace SaaS website template — live demo built by GPT-6.3 Astra"></a><br>
 <b><a href="../templates/ai-agent-observability-trace-saas">AI Agent Observability Trace SaaS</a></b> <sup>PRO</sup><br>
 <sub>Precision dark developer SaaS landing page with live agent trace waterfall debugger, token-cost slider, and SDK tabs.</sub><br>
 <sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <a href="https://vibefather.ai/templates/ai-agent-observability-trace-saas?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/ai-agent-observability-trace-saas/prompt.md">Prompt</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/new-year-saas-annual-pricing-campaign?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/new-year-saas-annual-pricing-campaign/dfc833c4-2c42-41bf-99e2-e93f1b0badee/shot_desktop.b2a4c55c77.webp" width="100%" alt="New Year SaaS Annual Pricing Campaign website template — live demo built by GPT-6.3 Astra"></a><br>
 <b><a href="../templates/new-year-saas-annual-pricing-campaign">New Year SaaS Annual Pricing Campaign</a></b> <sup>PRO</sup><br>
 <sub>Obsidian and champagne-volt SaaS annual pricing campaign with live ROI seat calculator, 4-tier matrix, and quote preview.</sub><br>
 <sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <a href="https://vibefather.ai/templates/new-year-saas-annual-pricing-campaign?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/new-year-saas-annual-pricing-campaign/prompt.md">Prompt</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/q1-company-kickoff-all-hands-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/q1-company-kickoff-all-hands-deck/a2c38370-e0d1-43c4-bad8-cf8719bb6a66/shot_desktop.990090b7d1.webp" width="100%" alt="Q1 Company Kickoff All-Hands Deck website template — live demo built by GPT-6.3 Astra"></a><br>
 <b><a href="../templates/q1-company-kickoff-all-hands-deck">Q1 Company Kickoff All-Hands Deck</a></b> <sup>PRO</sup><br>
 <sub>12-slide 16:9 interactive Q1 kickoff and all-hands deck with live KPI scenario modeling and print PDF export.</sub><br>
 <sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <a href="https://vibefather.ai/templates/q1-company-kickoff-all-hands-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/q1-company-kickoff-all-hands-deck/prompt.md">Prompt</a></sub>
-</td>
-<td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/ai-voice-agent-call-center-saas?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/ai-voice-agent-call-center-saas/f5b5cb33-78d9-4a14-a0ee-59520a8236e8/shot_desktop.71abe12ac8.webp" width="100%" alt="AI Voice Agent Call Center SaaS website template — live demo built by GPT-6.3 Astra"></a><br>
-<b><a href="../templates/ai-voice-agent-call-center-saas">AI Voice Agent Call Center SaaS</a></b> <sup>PRO</sup><br>
-<sub>Precision dark SaaS flagship for VoxRelay AI with live call-flow node simulator, sub-300ms latency waveform &amp; pricing slider.</sub><br>
-<sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <a href="https://vibefather.ai/templates/ai-voice-agent-call-center-saas?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/ai-voice-agent-call-center-saas/prompt.md">Prompt</a></sub>
 </td>
 </tr>
 <tr>
@@ -159,28 +173,14 @@
 <sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <a href="https://vibefather.ai/templates/cloud-gpu-inference-cluster-saas?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/cloud-gpu-inference-cluster-saas/prompt.md">Prompt</a></sub>
 </td>
 </tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/qbr-enterprise-saas-board-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/qbr-enterprise-saas-board-deck/1a5e2795-b07c-44fa-89d9-74897396cb3d/shot_desktop.b2f29aff9e.webp" width="100%" alt="QBR Enterprise SaaS Board Deck website template — live demo built by Claude Opus 5.6"></a><br>
-<b><a href="../templates/qbr-enterprise-saas-board-deck">QBR Enterprise SaaS Board Deck</a></b> <sup>PRO</sup><br>
-<sub>12-slide enterprise SaaS QBR board deck with NRR heatmap, live ARR scenario sliders, notes, and PDF print.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/qbr-enterprise-saas-board-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/qbr-enterprise-saas-board-deck/prompt.md">Prompt</a></sub>
-</td>
-<td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/car-wash-detailing-booking-mini-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/car-wash-detailing-booking-mini-app/ed50ada3-5cc1-4e19-a5f7-a22f8c4d697f/shot_desktop.4b3cb8d7b9.webp" width="100%" alt="Car Wash Detailing Booking Mini-App website template — live demo built by GPT-6.3 Astra"></a><br>
-<b><a href="../templates/car-wash-detailing-booking-mini-app">Car Wash Detailing Booking Mini-App</a></b> <sup>PRO</sup><br>
-<sub>Precision dark mobile mini-app for car wash, ceramic coating, live bay tracking, and QR wash passes.</sub><br>
-<sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <a href="https://vibefather.ai/templates/car-wash-detailing-booking-mini-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/car-wash-detailing-booking-mini-app/prompt.md">Prompt</a></sub>
-</td>
-</tr>
 </table>
 
 ### More
 
 | Template | What it is | Built with | |
 |---|---|---|---|
-| [EV Smart Car Remote-Key Mobile App](../templates/ev-smart-car-remote-key-mobile-app) <sup>PRO</sup> | Industrial EV companion app with live remote key controls, climate airflow, charge arc dial, and sentry feed. | <img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt=""> Claude Opus 5.6, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture> GPT-6.3 Astra | [Live demo](https://vibefather.ai/templates/ev-smart-car-remote-key-mobile-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles) · [Prompt](../templates/ev-smart-car-remote-key-mobile-app/prompt.md) |
-| [Mobile Crypto DeFi Swap Wallet App](../templates/mobile-crypto-defi-swap-wallet-app) <sup>PRO</sup> | Multi-chain portfolio & instant swap mobile wallet with live routing, privacy mask, and biometric send. | <img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt=""> Claude Opus 5.6, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture> GPT-6.3 Astra | [Live demo](https://vibefather.ai/templates/mobile-crypto-defi-swap-wallet-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles) · [Prompt](../templates/mobile-crypto-defi-swap-wallet-app/prompt.md) |
+| [QBR Enterprise SaaS Board Deck](../templates/qbr-enterprise-saas-board-deck) <sup>PRO</sup> | 12-slide enterprise SaaS QBR board deck with NRR heatmap, live ARR scenario sliders, notes, and PDF print. | <img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt=""> Claude Opus 5.6 | [Live demo](https://vibefather.ai/templates/qbr-enterprise-saas-board-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles) · [Prompt](../templates/qbr-enterprise-saas-board-deck/prompt.md) |
+| [Car Wash Detailing Booking Mini-App](../templates/car-wash-detailing-booking-mini-app) <sup>PRO</sup> | Precision dark mobile mini-app for car wash, ceramic coating, live bay tracking, and QR wash passes. | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture> GPT-6.3 Astra | [Live demo](https://vibefather.ai/templates/car-wash-detailing-booking-mini-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles) · [Prompt](../templates/car-wash-detailing-booking-mini-app/prompt.md) |
 
 ---
 

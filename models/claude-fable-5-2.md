@@ -98,16 +98,16 @@
 <sub>Hearthstone Press — Illuminated 12 Days Folio for Amelia · Claude Code · <a href="https://vibefather.ai/templates/12-days-of-christmas-interactive-book?case=d2f26f42-6912-4ce4-bf64-cf7cd2e04331&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/svg-vector-icon-editor-studio?case=47b9d3c1-db7c-484c-b954-e0fcfa7bad5d&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/svg-vector-icon-editor-studio/47b9d3c1-db7c-484c-b954-e0fcfa7bad5d/shot_desktop.ca1f3436e1.webp" width="100%" alt="SVG Vector Icon Editor Studio built by Claude Fable 5.2 in Claude Code"></a><br>
-<b><a href="../templates/svg-vector-icon-editor-studio">SVG Vector Icon Editor Studio</a></b> <sup>PRO</sup><br>
-<sub>Vectra — Precision Icon Workbench · Claude Code · <a href="https://vibefather.ai/templates/svg-vector-icon-editor-studio?case=47b9d3c1-db7c-484c-b954-e0fcfa7bad5d&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
+<a href="https://vibefather.ai/templates/3d-global-wind-ocean-globe?case=e8b42974-ff43-479f-85fc-d656be39a595&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/3d-global-wind-ocean-globe/e8b42974-ff43-479f-85fc-d656be39a595/shot_desktop.d3acfff241.webp" width="100%" alt="3D Global Wind &amp; Ocean Globe built by Claude Fable 5.2 in Claude Code"></a><br>
+<b><a href="../templates/3d-global-wind-ocean-globe">3D Global Wind &amp; Ocean Globe</a></b> <sup>PRO</sup><br>
+<sub>Pelagic Atlas — Planetary Flow Observatory · Claude Code · <a href="https://vibefather.ai/templates/3d-global-wind-ocean-globe?case=e8b42974-ff43-479f-85fc-d656be39a595&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/3d-global-wind-ocean-globe?case=e8b42974-ff43-479f-85fc-d656be39a595&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/3d-global-wind-ocean-globe/e8b42974-ff43-479f-85fc-d656be39a595/shot_desktop.d3acfff241.webp" width="100%" alt="3D Global Wind &amp; Ocean Globe built by Claude Fable 5.2 in Claude Code"></a><br>
-<b><a href="../templates/3d-global-wind-ocean-globe">3D Global Wind &amp; Ocean Globe</a></b> <sup>PRO</sup><br>
-<sub>Pelagic Atlas — Planetary Flow Observatory · Claude Code · <a href="https://vibefather.ai/templates/3d-global-wind-ocean-globe?case=e8b42974-ff43-479f-85fc-d656be39a595&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
+<a href="https://vibefather.ai/templates/svg-vector-icon-editor-studio?case=47b9d3c1-db7c-484c-b954-e0fcfa7bad5d&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/svg-vector-icon-editor-studio/47b9d3c1-db7c-484c-b954-e0fcfa7bad5d/shot_desktop.ca1f3436e1.webp" width="100%" alt="SVG Vector Icon Editor Studio built by Claude Fable 5.2 in Claude Code"></a><br>
+<b><a href="../templates/svg-vector-icon-editor-studio">SVG Vector Icon Editor Studio</a></b> <sup>PRO</sup><br>
+<sub>Vectra — Precision Icon Workbench · Claude Code · <a href="https://vibefather.ai/templates/svg-vector-icon-editor-studio?case=47b9d3c1-db7c-484c-b954-e0fcfa7bad5d&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/3d-bespoke-eyewear-frame-studio?case=96aeb4eb-4d2d-4e88-a8b9-e0bb89427422&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/3d-bespoke-eyewear-frame-studio/96aeb4eb-4d2d-4e88-a8b9-e0bb89427422/shot_desktop.b4179f3912.webp" width="100%" alt="3D Bespoke Eyewear Frame Studio built by Claude Fable 5.2 in Claude Code"></a><br>
@@ -117,21 +117,21 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/koi-pond-web-toy?case=1db79b12-d8d9-490c-8d30-93389e2dd89d&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/koi-pond-web-toy/1db79b12-d8d9-490c-8d30-93389e2dd89d/shot_desktop.0c803d20a8.webp" width="100%" alt="Koi Pond Web Toy built by Claude Fable 5.2 in Claude Code"></a><br>
+<b><a href="../templates/koi-pond-web-toy">Koi Pond Web Toy</a></b><br>
+<sub>Autumn koi pond · Claude Code · <a href="https://vibefather.ai/templates/koi-pond-web-toy?case=1db79b12-d8d9-490c-8d30-93389e2dd89d&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
+</td>
+<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/3d-porcelain-tea-ceremony-pavilion?case=b1212553-5760-45a5-8617-ad9c26b38abb&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/3d-porcelain-tea-ceremony-pavilion/b1212553-5760-45a5-8617-ad9c26b38abb/shot_desktop.c2f2b4e523.webp" width="100%" alt="3D Porcelain Tea Ceremony Pavilion built by Claude Fable 5.2 in Claude Code"></a><br>
 <b><a href="../templates/3d-porcelain-tea-ceremony-pavilion">3D Porcelain Tea Ceremony Pavilion</a></b> <sup>PRO</sup><br>
 <sub>Seiran Pavilion — Winter Matcha Ritual for Hana · Claude Code · <a href="https://vibefather.ai/templates/3d-porcelain-tea-ceremony-pavilion?case=b1212553-5760-45a5-8617-ad9c26b38abb&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/3d-parisian-patisserie-holiday-window?case=bcebc129-59bd-43c8-99b2-6ce2b8a55204&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/3d-parisian-patisserie-holiday-window/bcebc129-59bd-43c8-99b2-6ce2b8a55204/shot_desktop.1cb8725650.webp" width="100%" alt="3D Parisian Patisserie Holiday Window built by Claude Fable 5.2 in Claude Code"></a><br>
 <b><a href="../templates/3d-parisian-patisserie-holiday-window">3D Parisian Patisserie Holiday Window</a></b> <sup>PRO</sup><br>
 <sub>Maison Étoile — Holiday Pastry Gift for Camille from Henri · Claude Code · <a href="https://vibefather.ai/templates/3d-parisian-patisserie-holiday-window?case=bcebc129-59bd-43c8-99b2-6ce2b8a55204&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/koi-pond-web-toy?case=1db79b12-d8d9-490c-8d30-93389e2dd89d&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/koi-pond-web-toy/1db79b12-d8d9-490c-8d30-93389e2dd89d/shot_desktop.0c803d20a8.webp" width="100%" alt="Koi Pond Web Toy built by Claude Fable 5.2 in Claude Code"></a><br>
-<b><a href="../templates/koi-pond-web-toy">Koi Pond Web Toy</a></b><br>
-<sub>Autumn koi pond · Claude Code · <a href="https://vibefather.ai/templates/koi-pond-web-toy?case=1db79b12-d8d9-490c-8d30-93389e2dd89d&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/3d-topographic-route-planner?case=9a43498c-9102-4b4b-abbe-e3c6ff751cb5&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/3d-topographic-route-planner/9a43498c-9102-4b4b-abbe-e3c6ff751cb5/shot_desktop.899345bfda.webp" width="100%" alt="3D Topographic Route Planner built by Claude Fable 5.2 in Claude Code"></a><br>
@@ -157,9 +157,9 @@
 
 | Template | Content | Tool | |
 |---|---|---|---|
-| [3D Victorian Glasshouse Conservatory](../templates/3d-victorian-glasshouse-conservatory) | Kensington Glasshouse No. 4 — Botanical Keepsake for Clara | Claude Code | [Live demo](https://vibefather.ai/templates/3d-victorian-glasshouse-conservatory?case=c6c25ce4-1189-4f03-bb26-b8be1f16c8c0&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model) |
 | [3D Modular Shelving Configurator](../templates/3d-modular-shelving-configurator) | Nordframe — System 01 Studio Wall | Claude Code | [Live demo](https://vibefather.ai/templates/3d-modular-shelving-configurator?case=68c819dc-b4dc-481e-988e-f5e95b59d6ee&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model) |
 | [Wireless Headphones Launch Keynote](../templates/wireless-headphones-launch-keynote) | Solis Audio — Reference One | Claude Code | [Live demo](https://vibefather.ai/templates/wireless-headphones-launch-keynote?case=2db98cab-cab3-4405-bc4b-9f6f123f57c1&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model) |
+| [3D Victorian Glasshouse Conservatory](../templates/3d-victorian-glasshouse-conservatory) | Kensington Glasshouse No. 4 — Botanical Keepsake for Clara | Claude Code | [Live demo](https://vibefather.ai/templates/3d-victorian-glasshouse-conservatory?case=c6c25ce4-1189-4f03-bb26-b8be1f16c8c0&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model) |
 | [WebGL Shader Art Wallpaper Studio](../templates/webgl-shader-art-wallpaper-studio) | ChromaGL — Procedural Shader Lab | Claude Code | [Live demo](https://vibefather.ai/templates/webgl-shader-art-wallpaper-studio?case=1a7b1ec4-c1f5-4850-93e2-dec1bae739d3&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model) |
 | [Kinetic Spatial Design Agency](../templates/kinetic-spatial-design-agency) | Forma Kinetic — Zurich Spatial Studio | Claude Code | [Live demo](https://vibefather.ai/templates/kinetic-spatial-design-agency?case=c00e8dda-269d-485b-885f-1d7c586e5815&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model) |
 | [Editorial Magazine Layout Studio](../templates/editorial-magazine-layout-studio) | Folio Press — Issue 09: Spatial Craft | Claude Code | [Live demo](https://vibefather.ai/templates/editorial-magazine-layout-studio?case=fb9f50d3-e99d-4ced-af29-007061b1e8d5&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model) |
@@ -167,12 +167,12 @@
 | [3D Apparel Mockup Studio](../templates/3d-apparel-mockup-studio) | Loomform — Heavyweight Drop 01 | Claude Code | [Live demo](https://vibefather.ai/templates/3d-apparel-mockup-studio?case=51904bbe-7274-4f07-a6ad-46c11dac2a02&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model) |
 | [3D Contemporary Sculpture Museum](../templates/3d-contemporary-sculpture-museum) | Fondazione Sol — Pavilion IV | Claude Code | [Live demo](https://vibefather.ai/templates/3d-contemporary-sculpture-museum?case=d538b18a-f79d-4320-a41e-a06199315384&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model) |
 | [3D Exhibition Booth Configurator](../templates/3d-exhibition-booth-configurator) | Standform — Hall B Pavilion | Claude Code | [Live demo](https://vibefather.ai/templates/3d-exhibition-booth-configurator?case=b357a222-afda-476d-af99-10abbc3493e6&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model) |
-| [3D Custom Sneaker Colorway Studio](../templates/3d-custom-sneaker-colorway-studio) | StrideLab — Aero Carbon V2 | Claude Code | [Live demo](https://vibefather.ai/templates/3d-custom-sneaker-colorway-studio?case=e47d46b8-e959-4488-b197-ae659af1cc13&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model) |
 | [3D Packaging Mockup Studio](../templates/3d-packaging-mockup-studio) | Foldform — Botanical Serum Packaging | Claude Code | [Live demo](https://vibefather.ai/templates/3d-packaging-mockup-studio?case=78adc0d8-902b-49c0-abac-4103c9c3f815&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model) |
+| [3D Custom Sneaker Colorway Studio](../templates/3d-custom-sneaker-colorway-studio) | StrideLab — Aero Carbon V2 | Claude Code | [Live demo](https://vibefather.ai/templates/3d-custom-sneaker-colorway-studio?case=e47d46b8-e959-4488-b197-ae659af1cc13&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model) |
 | [Annual Wrapped Impact Keynote](../templates/annual-wrapped-impact-keynote) | Kestrel Studio — Annual Edition IV | Claude Code | [Live demo](https://vibefather.ai/templates/annual-wrapped-impact-keynote?case=382ef4a9-3199-4692-a510-c4d27dc7e4d9&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model) |
 | [Interactive Mascot World Landing Page](../templates/interactive-mascot-world-landing-page) | Notes app | Claude Code | [Live demo](https://vibefather.ai/templates/interactive-mascot-world-landing-page?case=21db8525-4b34-43df-9df0-3d1694e46556&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model) |
-| [3D Studio Lighting Simulator](../templates/3d-studio-lighting-simulator) | LumenRig — Stage 04 Studio | Claude Code | [Live demo](https://vibefather.ai/templates/3d-studio-lighting-simulator?case=abb785e9-2975-4d1a-b9b5-aeb42a4b5c88&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model) |
 | [Papercraft 3D Landing Page](../templates/papercraft-3d-landing-page) | Slow-mail pen-pal app | Claude Code | [Live demo](https://vibefather.ai/templates/papercraft-3d-landing-page?case=0c7f1362-de37-4d80-b21a-867ad81767a7&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model) |
+| [3D Studio Lighting Simulator](../templates/3d-studio-lighting-simulator) | LumenRig — Stage 04 Studio | Claude Code | [Live demo](https://vibefather.ai/templates/3d-studio-lighting-simulator?case=abb785e9-2975-4d1a-b9b5-aeb42a4b5c88&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model) |
 | [Motion Graphics Explainer Landing Page](../templates/motion-graphics-explainer-landing-page) | Voice memo to-do app | Claude Code | [Live demo](https://vibefather.ai/templates/motion-graphics-explainer-landing-page?case=e0f3222a-8041-4f18-afe2-159db2f9ff4c&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model) |
 | [3D Portal Worlds Journey](../templates/3d-portal-worlds-journey) | Ambient visuals studio | Claude Code | [Live demo](https://vibefather.ai/templates/3d-portal-worlds-journey?case=358dc16a-c6f4-4ff9-9080-7d8ad849a2f1&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model) |
 

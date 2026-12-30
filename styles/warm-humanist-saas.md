@@ -13,24 +13,24 @@
 <sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <a href="https://vibefather.ai/templates/qr-table-ordering-restaurant-mini-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/qr-table-ordering-restaurant-mini-app/prompt.md">Prompt</a></sub>
 </td>
 <td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/global-payroll-contractor-eor-saas?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/global-payroll-contractor-eor-saas/2ec255eb-dbac-438f-a711-225fa0a350ae/shot_desktop.fb3e02ff8b.webp" width="100%" alt="Global Payroll Contractor EOR SaaS website template — live demo built by Claude Opus 5.6"></a><br>
+<b><a href="../templates/global-payroll-contractor-eor-saas">Global Payroll Contractor EOR SaaS</a></b> <sup>PRO</sup><br>
+<sub>Hire, pay, and stay compliant across 140+ countries with live EOR cost calculators and instant local rails.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/global-payroll-contractor-eor-saas?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/global-payroll-contractor-eor-saas/prompt.md">Prompt</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/creator-video-course-academy-storefront?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/creator-video-course-academy-storefront/30d5f199-8acb-42a0-9f91-e0fc521901a6/shot_desktop.582dbc3dc4.webp" width="100%" alt="Creator Video Course Academy Storefront website template — live demo built by Claude Opus 5.6"></a><br>
 <b><a href="../templates/creator-video-course-academy-storefront">Creator Video Course Academy Storefront</a></b><br>
 <sub>Warm editorial video academy storefront with live Canvas timeline, color scopes, and cohort enrollment.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/creator-video-course-academy-storefront?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/creator-video-course-academy-storefront/prompt.md">Prompt</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/ai-voice-dubbing-cloud-saas-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/ai-voice-dubbing-cloud-saas-website/fd49b2b1-13c3-4064-ba43-8cf9c02b18b1/shot_desktop.99181f4e66.webp" width="100%" alt="AI Voice Dubbing Cloud SaaS Website website template — live demo built by Claude Opus 5.6"></a><br>
 <b><a href="../templates/ai-voice-dubbing-cloud-saas-website">AI Voice Dubbing Cloud SaaS Website</a></b> <sup>PRO</sup><br>
 <sub>Warm humanist AI voice dubbing SaaS with live Web Audio synthesis, lip-sync scrubber, and usage calculator.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/ai-voice-dubbing-cloud-saas-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/ai-voice-dubbing-cloud-saas-website/prompt.md">Prompt</a></sub>
-</td>
-<td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/global-payroll-contractor-eor-saas?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/global-payroll-contractor-eor-saas/2ec255eb-dbac-438f-a711-225fa0a350ae/shot_desktop.fb3e02ff8b.webp" width="100%" alt="Global Payroll Contractor EOR SaaS website template — live demo built by Claude Opus 5.6"></a><br>
-<b><a href="../templates/global-payroll-contractor-eor-saas">Global Payroll Contractor EOR SaaS</a></b> <sup>PRO</sup><br>
-<sub>Hire, pay, and stay compliant across 140+ countries with live EOR cost calculators and instant local rails.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/global-payroll-contractor-eor-saas?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/global-payroll-contractor-eor-saas/prompt.md">Prompt</a></sub>
 </td>
 </tr>
 <tr>

@@ -125,18 +125,18 @@
 <sub><img src="https://vibefather.ai/icons/tools/deepseek.svg" width="12" height="12" alt="">&nbsp;DeepSeek V4.1 Flash · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.3 · <a href="https://vibefather.ai/zh/templates/startup-waitlist-landing-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=cat-launch">在线 Demo</a> · <a href="../templates/startup-waitlist-landing-page/prompt.zh-CN.md">提示词</a> · <a href="../templates/startup-waitlist-landing-page/DESIGN.zh-CN.md">设计规范</a></sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/zh/templates/brand-logo-motion-sting-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=cat-launch"><img src="https://media.vibefather.ai/t/brand-logo-motion-sting-studio/b0d1876b-0835-42a4-8bc9-f5b9f085c7b0/shot_desktop.9813bcc856.webp" width="100%" alt="品牌标志动态片头工作室 website template — live demo built by GPT-6.3 Astra"></a><br>
-<b><a href="../templates/brand-logo-motion-sting-studio">品牌标志动态片头工作室</a></b> <sup>PRO</sup><br>
-<sub>商用品牌标志片头片尾动态工作室，内置 8 种广播级揭示动画，支持自定义徽标或上传，配备音效提示音，并可导出 WebM。</sub><br>
-<sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <a href="https://vibefather.ai/zh/templates/brand-logo-motion-sting-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=cat-launch">在线 Demo</a> · <a href="../templates/brand-logo-motion-sting-studio/prompt.zh-CN.md">提示词</a> · <a href="../templates/brand-logo-motion-sting-studio/DESIGN.zh-CN.md">设计规范</a></sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
 <a href="https://vibefather.ai/zh/templates/podcast-audiogram-caption-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=cat-launch"><img src="https://media.vibefather.ai/t/podcast-audiogram-caption-studio/4113f43e-2719-4062-a390-6e40c4f87960/shot_desktop.6fc395b2c7.webp" width="100%" alt="播客音频波形字幕工作室 website template — live demo built by GPT-6.3 Astra"></a><br>
 <b><a href="../templates/podcast-audiogram-caption-studio">播客音频波形字幕工作室</a></b> <sup>PRO</sup><br>
 <sub>面向创作者的播客音频波形与动态字幕视频制作工具，内置 6 种 FFT 波形、卡拉 OK 逐词同步、本地音频导入和 WebM 导出。</sub><br>
 <sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <a href="https://vibefather.ai/zh/templates/podcast-audiogram-caption-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=cat-launch">在线 Demo</a> · <a href="../templates/podcast-audiogram-caption-studio/prompt.zh-CN.md">提示词</a> · <a href="../templates/podcast-audiogram-caption-studio/DESIGN.zh-CN.md">设计规范</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/zh/templates/brand-logo-motion-sting-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=cat-launch"><img src="https://media.vibefather.ai/t/brand-logo-motion-sting-studio/b0d1876b-0835-42a4-8bc9-f5b9f085c7b0/shot_desktop.9813bcc856.webp" width="100%" alt="品牌标志动态片头工作室 website template — live demo built by GPT-6.3 Astra"></a><br>
+<b><a href="../templates/brand-logo-motion-sting-studio">品牌标志动态片头工作室</a></b> <sup>PRO</sup><br>
+<sub>商用品牌标志片头片尾动态工作室，内置 8 种广播级揭示动画，支持自定义徽标或上传，配备音效提示音，并可导出 WebM。</sub><br>
+<sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <a href="https://vibefather.ai/zh/templates/brand-logo-motion-sting-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=cat-launch">在线 Demo</a> · <a href="../templates/brand-logo-motion-sting-studio/prompt.zh-CN.md">提示词</a> · <a href="../templates/brand-logo-motion-sting-studio/DESIGN.zh-CN.md">设计规范</a></sub>
 </td>
 </tr>
 </table>

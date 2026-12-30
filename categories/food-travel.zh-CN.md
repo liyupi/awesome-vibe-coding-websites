@@ -77,16 +77,16 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/zh/templates/gelato-shop-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=cat-food-travel"><img src="https://media.vibefather.ai/t/gelato-shop-website/2d868fd9-c951-4da6-8dff-195dda1677dd/shot_desktop.6d2bed276f.webp" width="100%" alt="冰淇淋店网站 website template — live demo built by DeepSeek V4.1 Flash and GLM-5.3"></a><br>
-<b><a href="../templates/gelato-shop-website">冰淇淋店网站</a></b><br>
-<sub>一个粉彩风格的冰淇淋店网站，包含口味墙、饮食筛选和可自建杯子的 SVG 配置器。</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/deepseek.svg" width="12" height="12" alt="">&nbsp;DeepSeek V4.1 Flash · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.3 · <a href="https://vibefather.ai/zh/templates/gelato-shop-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=cat-food-travel">在线 Demo</a> · <a href="../templates/gelato-shop-website/prompt.zh-CN.md">提示词</a> · <a href="../templates/gelato-shop-website/DESIGN.zh-CN.md">设计规范</a></sub>
-</td>
-<td width="50%" valign="top">
 <a href="https://vibefather.ai/zh/templates/editorial-restaurant-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=cat-food-travel"><img src="https://media.vibefather.ai/t/larder/f00ec6bf-1927-4e03-af39-033d97a6118e/shot_desktop.d0d5c59e88.webp" width="100%" alt="编辑风格餐厅网站 website template — live demo built by Claude Opus 5.5"></a><br>
 <b><a href="../templates/editorial-restaurant-website">编辑风格餐厅网站</a></b><br>
 <sub>编辑风格三页餐厅网站，大号衬线字体、视差图条、标价菜单和手绘地图。</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.5 · <a href="https://vibefather.ai/zh/templates/editorial-restaurant-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=cat-food-travel">在线 Demo</a> · <a href="../templates/editorial-restaurant-website/prompt.zh-CN.md">提示词</a> · <a href="../templates/editorial-restaurant-website/DESIGN.zh-CN.md">设计规范</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/zh/templates/gelato-shop-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=cat-food-travel"><img src="https://media.vibefather.ai/t/gelato-shop-website/2d868fd9-c951-4da6-8dff-195dda1677dd/shot_desktop.6d2bed276f.webp" width="100%" alt="冰淇淋店网站 website template — live demo built by DeepSeek V4.1 Flash and GLM-5.3"></a><br>
+<b><a href="../templates/gelato-shop-website">冰淇淋店网站</a></b><br>
+<sub>一个粉彩风格的冰淇淋店网站，包含口味墙、饮食筛选和可自建杯子的 SVG 配置器。</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/deepseek.svg" width="12" height="12" alt="">&nbsp;DeepSeek V4.1 Flash · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.3 · <a href="https://vibefather.ai/zh/templates/gelato-shop-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=cat-food-travel">在线 Demo</a> · <a href="../templates/gelato-shop-website/prompt.zh-CN.md">提示词</a> · <a href="../templates/gelato-shop-website/DESIGN.zh-CN.md">设计规范</a></sub>
 </td>
 </tr>
 <tr>
@@ -133,16 +133,16 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/zh/templates/artisanal-sourdough-bakery-mill-house?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=cat-food-travel"><img src="https://media.vibefather.ai/t/artisanal-sourdough-bakery-mill-house/9659af5d-7892-4ce7-89d1-80b1db2a786d/shot_desktop.06974bf10f.webp" width="100%" alt="手工酸种面包坊 Mill House website template — live demo built by GPT-6.2 Sol and Gemini 4 Neon"></a><br>
-<b><a href="../templates/artisanal-sourdough-bakery-mill-house">手工酸种面包坊 Mill House</a></b> <sup>PRO</sup><br>
-<sub>为石磨谷物酸种面包坊打造的日光编辑风网站，含 4 张实拍照片、实时出炉时间表和面包预购。</sub><br>
-<sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.2 Sol · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/zh/templates/artisanal-sourdough-bakery-mill-house?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=cat-food-travel">在线 Demo</a> · <a href="../templates/artisanal-sourdough-bakery-mill-house/prompt.zh-CN.md">提示词</a> · <a href="../templates/artisanal-sourdough-bakery-mill-house/DESIGN.zh-CN.md">设计规范</a></sub>
-</td>
-<td width="50%" valign="top">
 <a href="https://vibefather.ai/zh/templates/nordic-timber-sauna-bathhouse?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=cat-food-travel"><img src="https://media.vibefather.ai/t/nordic-timber-sauna-bathhouse/80f67754-a16b-4444-ba75-a508052ff01d/shot_desktop.885ba7df7c.webp" width="100%" alt="北欧木构桑拿浴场 website template — live demo built by GPT-6.2 Sol and Gemini 4 Neon"></a><br>
 <b><a href="../templates/nordic-timber-sauna-bathhouse">北欧木构桑拿浴场</a></b> <sup>PRO</sup><br>
 <sub>以建筑感雪松与峡湾石材打造的浴场旗舰模板，含 4 张 Nano Banana 照片、冷热对比规划器和预约功能。</sub><br>
 <sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.2 Sol · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/zh/templates/nordic-timber-sauna-bathhouse?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=cat-food-travel">在线 Demo</a> · <a href="../templates/nordic-timber-sauna-bathhouse/prompt.zh-CN.md">提示词</a> · <a href="../templates/nordic-timber-sauna-bathhouse/DESIGN.zh-CN.md">设计规范</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/zh/templates/artisanal-sourdough-bakery-mill-house?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=cat-food-travel"><img src="https://media.vibefather.ai/t/artisanal-sourdough-bakery-mill-house/9659af5d-7892-4ce7-89d1-80b1db2a786d/shot_desktop.06974bf10f.webp" width="100%" alt="手工酸种面包坊 Mill House website template — live demo built by GPT-6.2 Sol and Gemini 4 Neon"></a><br>
+<b><a href="../templates/artisanal-sourdough-bakery-mill-house">手工酸种面包坊 Mill House</a></b> <sup>PRO</sup><br>
+<sub>为石磨谷物酸种面包坊打造的日光编辑风网站，含 4 张实拍照片、实时出炉时间表和面包预购。</sub><br>
+<sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.2 Sol · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/zh/templates/artisanal-sourdough-bakery-mill-house?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=cat-food-travel">在线 Demo</a> · <a href="../templates/artisanal-sourdough-bakery-mill-house/prompt.zh-CN.md">提示词</a> · <a href="../templates/artisanal-sourdough-bakery-mill-house/DESIGN.zh-CN.md">设计规范</a></sub>
 </td>
 </tr>
 <tr>

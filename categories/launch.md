@@ -125,18 +125,18 @@
 <sub><img src="https://vibefather.ai/icons/tools/deepseek.svg" width="12" height="12" alt="">&nbsp;DeepSeek V4.1 Flash · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.3 · <a href="https://vibefather.ai/templates/startup-waitlist-landing-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=cat-launch">Live demo</a> · <a href="../templates/startup-waitlist-landing-page/prompt.md">Prompt</a></sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/brand-logo-motion-sting-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=cat-launch"><img src="https://media.vibefather.ai/t/brand-logo-motion-sting-studio/b0d1876b-0835-42a4-8bc9-f5b9f085c7b0/shot_desktop.9813bcc856.webp" width="100%" alt="Brand Logo Motion Sting Studio website template — live demo built by GPT-6.3 Astra"></a><br>
-<b><a href="../templates/brand-logo-motion-sting-studio">Brand Logo Motion Sting Studio</a></b> <sup>PRO</sup><br>
-<sub>Commercial brand logo intro &amp; outro sting studio with 8 broadcast reveals, custom emblem/upload support, sonic chimes and WebM export.</sub><br>
-<sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <a href="https://vibefather.ai/templates/brand-logo-motion-sting-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=cat-launch">Live demo</a> · <a href="../templates/brand-logo-motion-sting-studio/prompt.md">Prompt</a></sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/podcast-audiogram-caption-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=cat-launch"><img src="https://media.vibefather.ai/t/podcast-audiogram-caption-studio/4113f43e-2719-4062-a390-6e40c4f87960/shot_desktop.6fc395b2c7.webp" width="100%" alt="Podcast Audiogram Caption Studio website template — live demo built by GPT-6.3 Astra"></a><br>
 <b><a href="../templates/podcast-audiogram-caption-studio">Podcast Audiogram Caption Studio</a></b> <sup>PRO</sup><br>
 <sub>Creator podcast audiogram &amp; kinetic caption video maker with 6 FFT waveforms, karaoke word sync, local audio import and WebM export.</sub><br>
 <sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <a href="https://vibefather.ai/templates/podcast-audiogram-caption-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=cat-launch">Live demo</a> · <a href="../templates/podcast-audiogram-caption-studio/prompt.md">Prompt</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/brand-logo-motion-sting-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=cat-launch"><img src="https://media.vibefather.ai/t/brand-logo-motion-sting-studio/b0d1876b-0835-42a4-8bc9-f5b9f085c7b0/shot_desktop.9813bcc856.webp" width="100%" alt="Brand Logo Motion Sting Studio website template — live demo built by GPT-6.3 Astra"></a><br>
+<b><a href="../templates/brand-logo-motion-sting-studio">Brand Logo Motion Sting Studio</a></b> <sup>PRO</sup><br>
+<sub>Commercial brand logo intro &amp; outro sting studio with 8 broadcast reveals, custom emblem/upload support, sonic chimes and WebM export.</sub><br>
+<sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <a href="https://vibefather.ai/templates/brand-logo-motion-sting-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=cat-launch">Live demo</a> · <a href="../templates/brand-logo-motion-sting-studio/prompt.md">Prompt</a></sub>
 </td>
 </tr>
 </table>
