@@ -2,7 +2,7 @@
 
 > Gilded black-tie New Year gala electronic invitation with envelope reveal, lookbook, venue map, and scannable QR guest pass.
 
-<a href="https://vibefather.ai/templates/luxury-new-year-gala-rsvp-invitation?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/luxury-new-year-gala-rsvp-invitation/e9ed5890-e040-43b9-b1ed-7be6aeadb81f/webp.72a510faa3.webp" width="100%" alt="Luxury New Year Gala RSVP Invitation — Dark Gilded Gala Invitation &amp; QR RSVP built by Claude Opus 5.6"></a>
+<a href="https://vibefather.ai/templates/luxury-new-year-gala-rsvp-invitation?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/luxury-new-year-gala-rsvp-invitation/e9ed5890-e040-43b9-b1ed-7be6aeadb81f/webp.72a510faa3.webp" width="100%" alt="Luxury New Year Gala RSVP Invitation — Dark Gilded Gala Invitation &amp; QR RSVP built by Claude Opus 5.6 and GPT-6.3 Astra"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/luxury-new-year-gala-rsvp-invitation?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
@@ -16,7 +16,7 @@ Luxury New Year Gala RSVP Invitation is a high-craft black-tie event microsite b
 | Effects | Scroll Animation, Micro-interactions, Tactile Sound |
 | Stack | Vite 6 + React 19 + TypeScript + Tailwind CSS 3.4 + lucide-react + qrcode |
 | Pages | 1 |
-| Built with | <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Opus 5.6](../../models/claude-opus-5-6.md) in Claude Code |
+| Built with | <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Opus 5.6](../../models/claude-opus-5-6.md) in Claude Code, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.3 Astra](../../models/gpt-6-3-astra.md) in Codex |
 | Access | Pro — brief, stack and variables are public; [full prompt & source with VibeFather Pro](https://vibefather.ai/templates/luxury-new-year-gala-rsvp-invitation?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
 
 ## Live demos
@@ -27,6 +27,11 @@ Luxury New Year Gala RSVP Invitation is a high-craft black-tie event microsite b
 <a href="https://vibefather.ai/templates/luxury-new-year-gala-rsvp-invitation?case=e9ed5890-e040-43b9-b1ed-7be6aeadb81f&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/luxury-new-year-gala-rsvp-invitation/e9ed5890-e040-43b9-b1ed-7be6aeadb81f/shot_desktop.ae27866e32.webp" width="100%" alt="Luxury New Year Gala RSVP Invitation — Maison Aurelia black-tie gala, built by Claude Opus 5.6 in Claude Code"></a><br>
 <b>Maison Aurelia black-tie gala</b><br>
 <sub>Built by <img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 in Claude Code · <a href="https://vibefather.ai/templates/luxury-new-year-gala-rsvp-invitation?case=e9ed5890-e040-43b9-b1ed-7be6aeadb81f&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/luxury-new-year-gala-rsvp-invitation?case=c8b4d845-93a8-4e1c-864d-dd5a272d9fc7&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/luxury-new-year-gala-rsvp-invitation/c8b4d845-93a8-4e1c-864d-dd5a272d9fc7/shot_desktop.4c69f419f4.webp" width="100%" alt="Luxury New Year Gala RSVP Invitation — Grand Veridian Philharmonic banquet, built by GPT-6.3 Astra in Codex"></a><br>
+<b>Grand Veridian Philharmonic banquet</b><br>
+<sub>Built by <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra in Codex · <a href="https://vibefather.ai/templates/luxury-new-year-gala-rsvp-invitation?case=c8b4d845-93a8-4e1c-864d-dd5a272d9fc7&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
 </td>
 </tr>
 </table>
@@ -51,33 +56,33 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A private member club: set the brand to your house, rename the five acts to your annual dinner, and point the concierge email at your membership secretary.
-- A corporate annual banquet: replace the edition title with your company gala, swap the tasting menus for your catering options, and keep the QR pass for door check-in.
-- A cultural foundation fundraiser: rewrite the lookbook plates for your benefit theme and adjust the ballroom floor-plan zones to your venue's real seating wings.
-- A luxury hotel concierge team: set the venue and host city to your property, edit the arrival map notes, and use the print stylesheet for mailed keepsake invitations.
+- A private member club: set BRAND to your club name, replace the five-act programme with your annual dinner schedule, and point CONCIERGE_EMAIL at your membership office.
+- A cultural foundation gala: change EVENT_NAME and VENUE_NAME to your fundraiser, swap the tasting menu pairings for your caterer's courses, and keep the QR pass for door check-in.
+- A corporate annual banquet: set HOST_CITY and VENUE_NAME to your hotel, simplify the dress-code lookbook to business formal, and adjust seating wings to your department tables.
+- A luxury event agency pitching clients: duplicate the content module per client, set BRAND and CONCIERGE_EMAIL for each proposal, and demo the envelope reveal and QR pass live.
 
 ## FAQ
 
-### How does the gilded envelope reveal work on the Luxury New Year Gala RSVP Invitation?
-The Luxury New Year Gala RSVP Invitation opens on a ceremonial split hero with a three-dimensional gilded envelope and an embossed monogram wax seal. The envelope rests in an open state so the headline and RSVP call to action stay readable on arrival, and guests can click it to seal or unseal the flap with a soft chime. The animation never blocks the first screen, so the invitation reads as a formal card rather than a loading sequence.
+### How does the QR guest pass work on the Luxury New Year Gala RSVP Invitation?
+The Luxury New Year Gala RSVP Invitation mints a scannable QR guest pass the moment a guest submits the RSVP registry. The code is generated offline with the qrcode library, so no server or external API is involved. Guests can download the pass as a 2x retina PNG rendered locally on an HTML5 Canvas, or print a single-page keepsake through the dedicated print stylesheet. Every change to the RSVP form instantly updates the pass.
 
-### How do guests get a scannable QR guest pass after they RSVP?
-Once a guest submits the RSVP registry, the Luxury New Year Gala RSVP Invitation mints a gilded electronic guest pass carrying a genuine QR code generated offline. The pass reflects the honorific, seating wing, tasting menu and dietary notes the guest entered, and it persists in the browser so a refresh does not lose the record. Guests can download the pass as a retina PNG or print a keepsake through the dedicated print stylesheet.
+### Can I rebrand the Luxury New Year Gala RSVP Invitation for my own event without touching the layout?
+Yes. The Luxury New Year Gala RSVP Invitation keeps all editable event copy, the five-act schedule, dress-code lookbook plates, venue zones, tasting menus, seating wings and default guest details in one content module. Set BRAND, EVENT_NAME, VENUE_NAME, HOST_CITY and CONCIERGE_EMAIL to your own values, then rewrite the headlines and paragraphs to match. Layout, colors, typography and motion stay as designed, so an agency can swap a full gala identity quickly.
 
-### What can I change in the gala invitation without touching the design?
-All editable copy lives in one content module: the house monogram and brand, the gala edition title, the venue hall and address, the host city, the concierge email, the five-act evening programme, the dress-code lookbook plates and fabric swatches, the ballroom floor-plan zones, the tasting menus and the seating wings. Swapping those values rebrands the whole Luxury New Year Gala RSVP Invitation, including the guest pass header and footer.
+### What does the gilded envelope reveal do on the Luxury New Year Gala RSVP Invitation?
+The Luxury New Year Gala RSVP Invitation opens on a ceremonial split hero with a three-dimensional gilded envelope and an embossed monogram wax seal. The envelope arrives in a pre-opened resting state so the first screen stays readable, then unfolds and reseals on click with subtle acoustic chime cues synthesized in the browser. A Mute and Sound toggle sits in the top header so guests control the audio.
 
-### Does the Luxury New Year Gala RSVP Invitation store RSVPs on a server?
-No. The Luxury New Year Gala RSVP Invitation runs entirely in the browser with no backend, server code or external APIs. RSVP details are saved to localStorage on the guest's own device, which keeps the invitation private and lets it be hosted as static files. For a real guest list you would need to connect the RSVP form to your own collection endpoint or concierge inbox.
+### What sections does the Luxury New Year Gala RSVP Invitation include for guests?
+The Luxury New Year Gala RSVP Invitation is a single-page microsite with a gilded envelope hero, an interactive five-act evening programme, a black-tie dress-code lookbook with engraved tailoring plates and fabric swatches, and an architectural venue card that toggles between an engraved district arrival map and a ballroom floor plan. The RSVP registry captures honorifics, seating wing, tasting menu, dietary requirements and optional plus-one details.
 
-### Can I use the gala invitation for a client event if I am an agency?
-Agencies and event teams need a VibeFather Pro membership for commercial and client work, which also unlocks the full prompt and the demo source code. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use only. The Luxury New Year Gala RSVP Invitation is a Pro template, so the brief, stack and variables are public while the complete prompt is available to Pro members.
+### Can I use the Luxury New Year Gala RSVP Invitation for a client event or hospitality brand?
+The Luxury New Year Gala RSVP Invitation is a Pro template, so commercial and client work is covered under the Pro license. Its brief, stack and variables are public, and Pro members get the full prompt plus the demo source code. Hospitality houses, private member clubs, cultural foundations and event agencies can rebrand it for a banquet or gala and host the static build on any static host.
 
 ### How do I build a luxury new year gala RSVP invitation website template with AI?
-Copy the full prompt (Pro) from this page or run npx vibefather add luxury-new-year-gala-rsvp-invitation, replace [BRAND], [EVENT_NAME], [VENUE_NAME] and [HOST_CITY] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
+Copy the full prompt (Pro) from this page or run npx vibefather add luxury-new-year-gala-rsvp-invitation, replace [BRAND], [EVENT_NAME], [VENUE_NAME] and [HOST_CITY] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
 ### Which AI model built the Luxury New Year Gala RSVP Invitation website template demo?
-The Maison Aurelia black-tie gala case was built by Claude Opus 5.6 in Claude Code. Each build used the published prompt with nothing added.
+The Maison Aurelia black-tie gala case was built by Claude Opus 5.6 in Claude Code; the Grand Veridian Philharmonic banquet case was built by GPT-6.3 Astra in Codex. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Luxury New Year Gala RSVP Invitation website template use?
 Luxury New Year Gala RSVP Invitation is a single-page website template tailored for holidays & gifts and bookings & reservations, built with React and Tailwind CSS and scroll animation, micro-interactions and tactile sound. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.

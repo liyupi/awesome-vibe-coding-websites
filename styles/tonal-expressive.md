@@ -13,24 +13,10 @@
 <sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/ai-wardrobe-outfit-stylist-mobile-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/ai-wardrobe-outfit-stylist-mobile-app/prompt.md">Prompt</a></sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/kids-chore-allowance-family-mobile-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/kids-chore-allowance-family-mobile-app/19577844-91bf-4131-b1e0-752922241029/shot_desktop.8d02d7787d.webp" width="100%" alt="Kids Chore Allowance Family Mobile App website template — live demo built by Claude Opus 5.6"></a><br>
-<b><a href="../templates/kids-chore-allowance-family-mobile-app">Kids Chore Allowance Family Mobile App</a></b><br>
-<sub>Sunny cream family chore checklist &amp; animated Spend/Save/Give coin jars app with Kid View and Parent Approval.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/kids-chore-allowance-family-mobile-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/kids-chore-allowance-family-mobile-app/prompt.md">Prompt</a></sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/shared-powerbank-rental-map-mini-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/shared-powerbank-rental-map-mini-app/76d8cd0c-551c-42af-bbb6-420f9584122c/shot_desktop.223a5c4018.webp" width="100%" alt="Shared Powerbank Rental Map Mini-App website template — live demo built by GPT-6.3 Astra"></a><br>
 <b><a href="../templates/shared-powerbank-rental-map-mini-app">Shared Powerbank Rental Map Mini-App</a></b> <sup>PRO</sup><br>
 <sub>Frosted-daylight mobile mini-app for urban power-bank kiosk maps, animated slot-eject unlock, and live rental tracking.</sub><br>
 <sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <a href="https://vibefather.ai/templates/shared-powerbank-rental-map-mini-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/shared-powerbank-rental-map-mini-app/prompt.md">Prompt</a></sub>
-</td>
-<td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/swimming-pool-lane-pass-mini-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/swimming-pool-lane-pass-mini-app/f3afe35e-ab72-469a-aa6b-535b75b2ad2d/shot_desktop.18b79891e4.webp" width="100%" alt="Swimming Pool Lane &amp; Pass Mini-App website template — live demo built by Claude Opus 5.6"></a><br>
-<b><a href="../templates/swimming-pool-lane-pass-mini-app">Swimming Pool Lane &amp; Pass Mini-App</a></b> <sup>PRO</sup><br>
-<sub>Frosted aquatic center mini-app with 8-lane live occupancy diagram, 27.5°C water telemetry, 10-swim punch card, and locker QR.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/swimming-pool-lane-pass-mini-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/swimming-pool-lane-pass-mini-app/prompt.md">Prompt</a></sub>
 </td>
 </tr>
 <tr>
@@ -39,6 +25,20 @@
 <b><a href="../templates/community-group-buy-fresh-mini-app">Community Group Buy Fresh Mini App</a></b> <sup>PRO</sup><br>
 <sub>Neighborhood farm-fresh group-buy mini-app with pickup hub switcher, flash deals, wholesale pools, and pickup QR.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/community-group-buy-fresh-mini-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/community-group-buy-fresh-mini-app/prompt.md">Prompt</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/kids-chore-allowance-family-mobile-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/kids-chore-allowance-family-mobile-app/19577844-91bf-4131-b1e0-752922241029/shot_desktop.8d02d7787d.webp" width="100%" alt="Kids Chore Allowance Family Mobile App website template — live demo built by Claude Opus 5.6"></a><br>
+<b><a href="../templates/kids-chore-allowance-family-mobile-app">Kids Chore Allowance Family Mobile App</a></b><br>
+<sub>Sunny cream family chore checklist &amp; animated Spend/Save/Give coin jars app with Kid View and Parent Approval.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/kids-chore-allowance-family-mobile-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/kids-chore-allowance-family-mobile-app/prompt.md">Prompt</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/swimming-pool-lane-pass-mini-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/swimming-pool-lane-pass-mini-app/f3afe35e-ab72-469a-aa6b-535b75b2ad2d/shot_desktop.18b79891e4.webp" width="100%" alt="Swimming Pool Lane &amp; Pass Mini-App website template — live demo built by Claude Opus 5.6"></a><br>
+<b><a href="../templates/swimming-pool-lane-pass-mini-app">Swimming Pool Lane &amp; Pass Mini-App</a></b> <sup>PRO</sup><br>
+<sub>Frosted aquatic center mini-app with 8-lane live occupancy diagram, 27.5°C water telemetry, 10-swim punch card, and locker QR.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/swimming-pool-lane-pass-mini-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/swimming-pool-lane-pass-mini-app/prompt.md">Prompt</a></sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/mobile-intermittent-water-hydration-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/mobile-intermittent-water-hydration-app/79b47bb7-3273-40e3-b56c-6c40749fb6f6/shot_desktop.b52966b44a.webp" width="100%" alt="Mobile Intermittent Water Hydration App website template — live demo built by Claude Opus 5.6"></a><br>

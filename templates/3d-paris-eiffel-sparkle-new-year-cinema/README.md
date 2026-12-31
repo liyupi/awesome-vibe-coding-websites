@@ -2,7 +2,7 @@
 
 > Three.js 3D Parisian iron tower champagne-sparkle, Seine fireworks, live countdown, Web Audio, and export.
 
-<a href="https://vibefather.ai/templates/3d-paris-eiffel-sparkle-new-year-cinema?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-paris-eiffel-sparkle-new-year-cinema/75eabd43-98c2-410f-bc27-372c89338b9b/webp.2192bf0117.webp" width="100%" alt="3D Paris-Eiffel Sparkle New Year Cinema — 3D Paris Tower Sparkle &amp; Fireworks Show built by GPT-6.3 Astra"></a>
+<a href="https://vibefather.ai/templates/3d-paris-eiffel-sparkle-new-year-cinema?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-paris-eiffel-sparkle-new-year-cinema/d4821b46-da68-4b0d-b78a-561d71c70838/webp.7b7d659929.webp" width="100%" alt="3D Paris-Eiffel Sparkle New Year Cinema — 3D Paris Tower Sparkle &amp; Fireworks Show built by Claude Opus 5.6 and GPT-6.3 Astra"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-paris-eiffel-sparkle-new-year-cinema?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
@@ -16,13 +16,18 @@
 | Effects | 3D / WebGL, Tactile Sound, Generative / Canvas |
 | Stack | React 18 + Vite 5 + TypeScript + Tailwind CSS 3.4 + three + lucide-react |
 | Pages | 1 |
-| Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.3 Astra](../../models/gpt-6-3-astra.md) in Codex |
+| Built with | <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Opus 5.6](../../models/claude-opus-5-6.md) in Claude Code, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.3 Astra](../../models/gpt-6-3-astra.md) in Codex |
 | Access | Pro — brief, stack and variables are public; [full prompt & source with VibeFather Pro](https://vibefather.ai/templates/3d-paris-eiffel-sparkle-new-year-cinema?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
 
 ## Live demos
 
 <table>
 <tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/3d-paris-eiffel-sparkle-new-year-cinema?case=d4821b46-da68-4b0d-b78a-561d71c70838&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/3d-paris-eiffel-sparkle-new-year-cinema/d4821b46-da68-4b0d-b78a-561d71c70838/shot_desktop.18ba44838a.webp" width="100%" alt="3D Paris-Eiffel Sparkle New Year Cinema — Rive Gauche Atelier, built by Claude Opus 5.6 in Claude Code"></a><br>
+<b>Rive Gauche Atelier</b><br>
+<sub>Built by <img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 in Claude Code · <a href="https://vibefather.ai/templates/3d-paris-eiffel-sparkle-new-year-cinema?case=d4821b46-da68-4b0d-b78a-561d71c70838&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/3d-paris-eiffel-sparkle-new-year-cinema?case=75eabd43-98c2-410f-bc27-372c89338b9b&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/3d-paris-eiffel-sparkle-new-year-cinema/75eabd43-98c2-410f-bc27-372c89338b9b/shot_desktop.92608f814e.webp" width="100%" alt="3D Paris-Eiffel Sparkle New Year Cinema — Lumiere Seine Gala, built by GPT-6.3 Astra in Codex"></a><br>
 <b>Lumiere Seine Gala</b><br>
@@ -51,33 +56,33 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A luxury hotel or restaurant: set the brand to your house name, the edition label to your gala, and rewrite the default wish as your own greeting for a midnight event.
-- An event or wedding studio: change the sender credit to your atelier, then record a short WebM of the finale as a teaser for clients.
-- A marketing team: keep the four choreography suites but rewrite the sky wish as a campaign line and share the encoded link in email.
-- A personal greeting: set the headline and message to a friend's name, then export the 2x PNG poster with your signature as a keepsake.
+- A luxury hotel group: set BRAND to the property name, EDITION_LABEL to your gala night, and point the shared wish links at your reservations page.
+- An event agency selling New Year packages: rewrite the four sparkle suite names to your packages and use the 2x PNG poster as a client proposal cover.
+- A creative studio sending client greetings: set WISH_HEADLINE and WISH_SENDER per client, then send the encoded hash link instead of a static card.
+- A venue projecting a countdown on a big screen: keep the Rehearse Midnight button for staff and set BRAND to the room or bar name.
 
 ## FAQ
 
-### Can I change the greeting in the sky and share it with someone as a link?
-The 3D Paris-Eiffel Sparkle New Year Cinema includes a Sky Wish Studio where you type your own headline, message and sender, such as a name or a company greeting. The wish is projected into the night sky, encoded into a shareable link that carries the text in the address, and rendered onto exported 2x PNG keepsake posters. The default copy sits in one content file and the studio edits it live without touching the scene.
+### What can visitors actually do on the 3D Paris-Eiffel Sparkle New Year Cinema page?
+Visitors direct the midnight show from a frosted-glass console. They switch between four sparkle and pyrotechnic suites (Champagne Shimmer, Golden Wave Ascent, Velvet Rose Gala and Midnight Diamond Finale), adjust tempo, click or tap the night sky to launch fireworks mirrored in the Seine, and move between four camera perspectives: Seine Cruise Boat, Promenade Lawn, Aerial Orbit and Spire Sparkle. A live countdown to midnight and a ten-second Rehearse Midnight crescendo sit alongside.
 
-### How does the countdown know when midnight is without a hardcoded date?
-The 3D Paris-Eiffel Sparkle New Year Cinema calculates the time remaining from the visitor's own local clock, targeting the next midnight without any fixed calendar year or date written into the copy, the sky projection, the presets or the exported posters. A one-click Rehearse Midnight button plays a ten-second crescendo so you can preview the finale at any time of day.
+### How does the live midnight countdown work without a hardcoded year?
+The 3D Paris-Eiffel Sparkle New Year Cinema calculates the countdown from the visitor's own clock, targeting the next first of January at midnight local time. Nothing in the scene, the console, the sky greeting or the exported poster contains a fixed calendar year, so the same build works for any upcoming midnight. The Rehearse Midnight button runs a ten-second crescendo so you can preview the finale at any moment.
 
-### Can I download a video or a poster image of the fireworks?
-The 3D Paris-Eiffel Sparkle New Year Cinema exports watermark-free 60fps WebM recordings of the running scene and crisp 2x PNG keepsake posters straight from the browser, completely offline with no backend. The poster carries your brand name, edition label and sky wish. Recording captures the live tower sparkle, fireworks and river reflections exactly as they play on screen.
+### Can I put my own greeting in the Parisian sky and share it as a link?
+Yes. The Sky Wish Studio projects your headline, message and signature into the Parisian night sky, and the template ships with WISH_HEADLINE, WISH_MESSAGE, WISH_SENDER, BRAND and EDITION_LABEL as editable values. Once a visitor types a wish, the page encodes it into a shareable hash link, so you can send a personalised Parisian midnight greeting to a client or guest without any backend.
 
-### What can visitors control in the 3D Paris-Eiffel Sparkle New Year Cinema?
-Visitors pick from four choreography suites, Champagne Shimmer, Golden Wave Ascent, Velvet Rose Gala and Midnight Diamond Finale, adjust the tempo, click or tap anywhere in the night sky to launch fireworks mirrored on the Seine, and switch between four camera views: Seine Cruise Boat, Promenade Lawn, Aerial Orbit and Spire Sparkle. Turning on the audio layers procedural orchestral chimes and champagne sparkle after the first gesture.
+### Does the 3D Paris-Eiffel Sparkle New Year Cinema have sound, and can I export a video or poster?
+The 3D Paris-Eiffel Sparkle New Year Cinema layers procedural orchestral chimes and champagne sparkle audio through Web Audio, which starts after a visitor gesture. The same page exports watermark-free 60fps WebM cinema recordings and 2x PNG keepsake posters entirely offline in the browser, with no server involved. Both exports include your BRAND, sky headline and signature, so the files work as event keepsakes or client deliverables.
 
-### Can I use the 3D Paris-Eiffel Sparkle New Year Cinema for a client event or a brand campaign?
-The 3D Paris-Eiffel Sparkle New Year Cinema is a Pro template, so its full prompt and demo source code come with Pro membership and commercial or client use is covered. Pro members can set the brand name, edition label and default wish, then rebuild and host the static site for a gala, a hotel or a campaign. Free templates and every DESIGN.md are for personal, non-commercial use.
+### Who is the 3D Paris-Eiffel Sparkle New Year Cinema template built for, and what should I change first?
+The 3D Paris-Eiffel Sparkle New Year Cinema suits luxury hospitality houses, event directors, creative studios and anyone sending an interactive Parisian midnight greeting or projecting a countdown centrepiece. Start with BRAND, EDITION_LABEL, WISH_HEADLINE, WISH_MESSAGE and WISH_SENDER in the single content file, then reword the console labels and suite names to match your event. The full prompt and source come with Pro.
 
 ### How do I build a 3D Paris-Eiffel sparkle new year cinema website template with AI?
-Copy the full prompt (Pro) from this page or run npx vibefather add 3d-paris-eiffel-sparkle-new-year-cinema, replace [BRAND], [EDITION_LABEL], [WISH_HEADLINE] and [WISH_MESSAGE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
+Copy the full prompt (Pro) from this page or run npx vibefather add 3d-paris-eiffel-sparkle-new-year-cinema, replace [BRAND], [EDITION_LABEL], [WISH_HEADLINE] and [WISH_MESSAGE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
 ### Which AI model built the 3D Paris-Eiffel Sparkle New Year Cinema website template demo?
-The Lumiere Seine Gala case was built by GPT-6.3 Astra in Codex. Each build used the published prompt with nothing added.
+The Rive Gauche Atelier case was built by Claude Opus 5.6 in Claude Code; the Lumiere Seine Gala case was built by GPT-6.3 Astra in Codex. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the 3D Paris-Eiffel Sparkle New Year Cinema website template use?
 3D Paris-Eiffel Sparkle New Year Cinema is a single-page website template tailored for holidays & gifts and fun & play, built with React, Tailwind CSS and Three.js and 3d / webgl, tactile sound and generative / canvas. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.

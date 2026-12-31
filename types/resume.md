@@ -2,7 +2,7 @@
 
 > Interactive online resumes and CVs with clean A4/Letter print stylesheets so job seekers can share a live page and export a crisp ATS-ready PDF.
 
-29 templates, each with a live demo, the exact prompt and a DESIGN.md. [See them live on VibeFather →](https://vibefather.ai/tags/resume?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types)
+30 templates, each with a live demo, the exact prompt and a DESIGN.md. [See them live on VibeFather →](https://vibefather.ai/tags/resume?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types)
 
 <table>
 <tr>
@@ -63,24 +63,24 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/job-search-tracker-resume-tailor-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/job-search-tracker-resume-tailor-app/b6a73544-d855-44db-a009-2813887021ef/shot_desktop.df05d2a940.webp" width="100%" alt="Job Search Tracker Resume Tailor App website template — live demo built by MiniMax M4 and Gemini 4 Neon"></a><br>
+<b><a href="../templates/job-search-tracker-resume-tailor-app">Job Search Tracker Resume Tailor App</a></b> <sup>PRO</sup><br>
+<sub>Career workstation with 4-stage application Kanban, live JD keyword ATS match analyzer, prep notes, and printable CV.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/job-search-tracker-resume-tailor-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/job-search-tracker-resume-tailor-app/prompt.md">Prompt</a></sub>
+</td>
+<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/career-switcher-skills-first-resume?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/career-switcher-skills-first-resume/6b141bd6-0720-47a9-b111-0dcabb83c875/shot_desktop.d0a845c4e4.webp" width="100%" alt="Career Switcher Skills First Resume website template — live demo built by MiniMax M4 and Gemini 4 Neon"></a><br>
 <b><a href="../templates/career-switcher-skills-first-resume">Career Switcher Skills First Resume</a></b><br>
 <sub>Dual-mode interactive skills-first resume and ATS-printable PDF CV for career pivoters, with a Skill Bridge Mapper and Capstone Proofs.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/career-switcher-skills-first-resume?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/career-switcher-skills-first-resume/prompt.md">Prompt</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/minimalist-swiss-typography-cv?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/minimalist-swiss-typography-cv/993fb698-ed42-411a-a3fe-9f13418ad538/shot_desktop.b1b1a70292.webp" width="100%" alt="Minimalist Swiss Typography CV website template — live demo built by MiniMax M4, GPT-6.2 Sol and Gemini 4 Neon"></a><br>
 <b><a href="../templates/minimalist-swiss-typography-cv">Minimalist Swiss Typography CV</a></b> <sup>PRO</sup><br>
 <sub>International Typographic Style CV on a 12-column Swiss grid with 1/2-page density toggle, accents, and ATS A4 print CSS.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.2 Sol · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/minimalist-swiss-typography-cv?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/minimalist-swiss-typography-cv/prompt.md">Prompt</a></sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/job-search-tracker-resume-tailor-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/job-search-tracker-resume-tailor-app/b6a73544-d855-44db-a009-2813887021ef/shot_desktop.df05d2a940.webp" width="100%" alt="Job Search Tracker Resume Tailor App website template — live demo built by MiniMax M4 and Gemini 4 Neon"></a><br>
-<b><a href="../templates/job-search-tracker-resume-tailor-app">Job Search Tracker Resume Tailor App</a></b> <sup>PRO</sup><br>
-<sub>Career workstation with 4-stage application Kanban, live JD keyword ATS match analyzer, prep notes, and printable CV.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/job-search-tracker-resume-tailor-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/job-search-tracker-resume-tailor-app/prompt.md">Prompt</a></sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/student-grad-school-academic-cv?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/student-grad-school-academic-cv/18a01447-b93a-410f-b597-c3cb4afd6379/shot_desktop.25ed7b163e.webp" width="100%" alt="Student Grad School Academic CV website template — live demo built by MiniMax M4 and Kimi K3.1 Pro"></a><br>
@@ -125,10 +125,10 @@
 <sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/frontend-design-engineer-resume?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/frontend-design-engineer-resume/prompt.md">Prompt</a></sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/principal-product-designer-resume?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/principal-product-designer-resume/d8466171-dd38-46ea-9604-744fd501dcb9/shot_desktop.77afcb53ae.webp" width="100%" alt="Principal Product Designer Resume website template — live demo built by Gemini 4 Neon"></a><br>
-<b><a href="../templates/principal-product-designer-resume">Principal Product Designer Resume</a></b> <sup>PRO</sup><br>
-<sub>Dual-mode interactive editorial designer resume and clean 1-page ATS print CV with case-study metrics drawer and token inspector.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/principal-product-designer-resume?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/principal-product-designer-resume/prompt.md">Prompt</a></sub>
+<a href="https://vibefather.ai/templates/principal-game-engine-engineer-resume?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/principal-game-engine-engineer-resume/273b6afb-b52d-4fdf-91f1-038796c2d0c6/shot_desktop.53f8624b0a.webp" width="100%" alt="Principal Game Engine Engineer Resume website template — live demo built by Gemini 4 Neon"></a><br>
+<b><a href="../templates/principal-game-engine-engineer-resume">Principal Game Engine Engineer Resume</a></b> <sup>PRO</sup><br>
+<sub>Dual-mode interactive C++ and Vulkan rendering engineer dossier with GPU frame-budget inspector and print-clean single-column ATS resume.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/principal-game-engine-engineer-resume?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/principal-game-engine-engineer-resume/prompt.md">Prompt</a></sub>
 </td>
 </tr>
 <tr>
@@ -147,10 +147,10 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/principal-game-engine-engineer-resume?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/principal-game-engine-engineer-resume/273b6afb-b52d-4fdf-91f1-038796c2d0c6/shot_desktop.53f8624b0a.webp" width="100%" alt="Principal Game Engine Engineer Resume website template — live demo built by Gemini 4 Neon"></a><br>
-<b><a href="../templates/principal-game-engine-engineer-resume">Principal Game Engine Engineer Resume</a></b> <sup>PRO</sup><br>
-<sub>Dual-mode interactive C++ and Vulkan rendering engineer dossier with GPU frame-budget inspector and print-clean single-column ATS resume.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/principal-game-engine-engineer-resume?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/principal-game-engine-engineer-resume/prompt.md">Prompt</a></sub>
+<a href="https://vibefather.ai/templates/principal-product-designer-resume?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/principal-product-designer-resume/d8466171-dd38-46ea-9604-744fd501dcb9/shot_desktop.77afcb53ae.webp" width="100%" alt="Principal Product Designer Resume website template — live demo built by Gemini 4 Neon"></a><br>
+<b><a href="../templates/principal-product-designer-resume">Principal Product Designer Resume</a></b> <sup>PRO</sup><br>
+<sub>Dual-mode interactive editorial designer resume and clean 1-page ATS print CV with case-study metrics drawer and token inspector.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/principal-product-designer-resume?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/principal-product-designer-resume/prompt.md">Prompt</a></sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/vp-of-engineering-executive-resume?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/vp-of-engineering-executive-resume/f1ac171b-c262-4962-b025-97ba1c3661ed/shot_desktop.0d0c6e7fa2.webp" width="100%" alt="VP of Engineering Executive Resume website template — live demo built by Gemini 4 Neon"></a><br>
@@ -161,16 +161,16 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/quantitative-researcher-dual-mode-cv?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/quantitative-researcher-dual-mode-cv/8b62500f-bd3d-4c21-97a0-84c134d8cb20/shot_desktop.4054c8da30.webp" width="100%" alt="Quantitative Researcher Dual-Mode CV website template — live demo built by Gemini 4 Neon"></a><br>
-<b><a href="../templates/quantitative-researcher-dual-mode-cv">Quantitative Researcher Dual-Mode CV</a></b> <sup>PRO</sup><br>
-<sub>Swiss institutional quantitative researcher resume with interactive alpha track-record drawer, BibTeX papers, and 1-click ATS print mode.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/quantitative-researcher-dual-mode-cv?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/quantitative-researcher-dual-mode-cv/prompt.md">Prompt</a></sub>
-</td>
-<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/applied-cryptographer-research-cv?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/applied-cryptographer-research-cv/6748a72c-8d8c-40f1-b9b0-c2652e9ee66c/shot_desktop.f7522d715e.webp" width="100%" alt="Applied Cryptographer Research CV website template — live demo built by Gemini 4 Neon"></a><br>
 <b><a href="../templates/applied-cryptographer-research-cv">Applied Cryptographer Research CV</a></b> <sup>PRO</sup><br>
 <sub>Dual-mode interactive zero-knowledge and applied cryptography researcher dossier with proof benchmarks, BibTeX index, and print ATS CV.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/applied-cryptographer-research-cv?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/applied-cryptographer-research-cv/prompt.md">Prompt</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/quantitative-researcher-dual-mode-cv?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/quantitative-researcher-dual-mode-cv/8b62500f-bd3d-4c21-97a0-84c134d8cb20/shot_desktop.4054c8da30.webp" width="100%" alt="Quantitative Researcher Dual-Mode CV website template — live demo built by Gemini 4 Neon"></a><br>
+<b><a href="../templates/quantitative-researcher-dual-mode-cv">Quantitative Researcher Dual-Mode CV</a></b> <sup>PRO</sup><br>
+<sub>Swiss institutional quantitative researcher resume with interactive alpha track-record drawer, BibTeX papers, and 1-click ATS print mode.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/quantitative-researcher-dual-mode-cv?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/quantitative-researcher-dual-mode-cv/prompt.md">Prompt</a></sub>
 </td>
 </tr>
 </table>
@@ -180,10 +180,11 @@
 | Template | What it is | Built with | |
 |---|---|---|---|
 | [Aerospace Propulsion Engineer Resume](../templates/aerospace-propulsion-engineer-resume) <sup>PRO</sup> | Dual-mode interactive rocket propulsion engineer dossier with hot-fire campaign matrix, chamber curve, and print-clean ATS resume. | <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt=""> Gemini 4 Neon | [Live demo](https://vibefather.ai/templates/aerospace-propulsion-engineer-resume?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types) · [Prompt](../templates/aerospace-propulsion-engineer-resume/prompt.md) |
-| [Principal Robotics Perception Resume](../templates/principal-robotics-perception-resume) <sup>PRO</sup> | Swiss precision dual-mode web CV and A4 ATS printable resume for robotics, LiDAR, and SLAM engineers. | <img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt=""> Claude Opus 5.6 | [Live demo](https://vibefather.ai/templates/principal-robotics-perception-resume?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types) · [Prompt](../templates/principal-robotics-perception-resume/prompt.md) |
 | [New Year Career Pivot Bento Portfolio](../templates/new-year-career-pivot-bento-portfolio) <sup>PRO</sup> | Frosted-daylight Bento personal brand hub with 6-axis skill radar, 3 live skins, booking drawer, and printable resume. | <img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt=""> Claude Opus 5.6 | [Live demo](https://vibefather.ai/templates/new-year-career-pivot-bento-portfolio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types) · [Prompt](../templates/new-year-career-pivot-bento-portfolio/prompt.md) |
+| [Principal Robotics Perception Resume](../templates/principal-robotics-perception-resume) <sup>PRO</sup> | Swiss precision dual-mode web CV and A4 ATS printable resume for robotics, LiDAR, and SLAM engineers. | <img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt=""> Claude Opus 5.6 | [Live demo](https://vibefather.ai/templates/principal-robotics-perception-resume?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types) · [Prompt](../templates/principal-robotics-perception-resume/prompt.md) |
 | [Legal Counsel Attorney Resume](../templates/legal-counsel-attorney-resume) | Quiet-luxury editorial attorney resume with interactive case ledger, courtroom matrix, and printable A4/Letter dossier. | <img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt=""> Claude Opus 5.6 | [Live demo](https://vibefather.ai/templates/legal-counsel-attorney-resume?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types) · [Prompt](../templates/legal-counsel-attorney-resume/prompt.md) |
 | [Educator Instructional Designer Resume](../templates/educator-instructional-designer-resume) | Warm editorial educator CV with interactive course blueprints, SVG mastery charts, and A4 PDF export. | <img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt=""> Claude Opus 5.6 | [Live demo](https://vibefather.ai/templates/educator-instructional-designer-resume?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types) · [Prompt](../templates/educator-instructional-designer-resume/prompt.md) |
+| [Swiss Editorial Resume Atelier](../templates/browser-interactive-resume-cv-atelier) | Split-screen Swiss resume studio with four typography templates, live ATS coaching, and print-ready PDF. | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture> GPT-6.3 Astra | [Live demo](https://vibefather.ai/templates/browser-interactive-resume-cv-atelier?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types) · [Prompt](../templates/browser-interactive-resume-cv-atelier/prompt.md) |
 
 ---
 

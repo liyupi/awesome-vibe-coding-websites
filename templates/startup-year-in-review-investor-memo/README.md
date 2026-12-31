@@ -2,7 +2,7 @@
 
 > Swiss-editorial annual shareholder memo with live ARR & cohort charts, scenario toggles, and PDF export.
 
-<a href="https://vibefather.ai/templates/startup-year-in-review-investor-memo?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/startup-year-in-review-investor-memo/64e91368-8938-4015-9092-efda0e7b8644/webp.dc0b1e2edb.webp" width="100%" alt="Startup Year in Review Investor Memo — Swiss Editorial B2B Shareholder Report built by Claude Opus 5.6"></a>
+<a href="https://vibefather.ai/templates/startup-year-in-review-investor-memo?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/startup-year-in-review-investor-memo/64e91368-8938-4015-9092-efda0e7b8644/webp.dc0b1e2edb.webp" width="100%" alt="Startup Year in Review Investor Memo — Swiss Editorial B2B Shareholder Report built by Claude Opus 5.6 and GPT-6.3 Astra"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/startup-year-in-review-investor-memo?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
@@ -16,7 +16,7 @@ Startup Year in Review Investor Memo is an executive-grade B2B annual shareholde
 | Effects | Micro-interactions, Scroll Animation, Generative / Canvas |
 | Stack | Vite 6 + React 19 + TypeScript + Tailwind CSS v4 + lucide-react |
 | Pages | 1 |
-| Built with | <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Opus 5.6](../../models/claude-opus-5-6.md) in Claude Code |
+| Built with | <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Opus 5.6](../../models/claude-opus-5-6.md) in Claude Code, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.3 Astra](../../models/gpt-6-3-astra.md) in Codex |
 | Access | Pro — brief, stack and variables are public; [full prompt & source with VibeFather Pro](https://vibefather.ai/templates/startup-year-in-review-investor-memo?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
 
 ## Live demos
@@ -27,6 +27,11 @@ Startup Year in Review Investor Memo is an executive-grade B2B annual shareholde
 <a href="https://vibefather.ai/templates/startup-year-in-review-investor-memo?case=64e91368-8938-4015-9092-efda0e7b8644&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/startup-year-in-review-investor-memo/64e91368-8938-4015-9092-efda0e7b8644/shot_desktop.3762a1013a.webp" width="100%" alt="Startup Year in Review Investor Memo — Revenue analytics SaaS, built by Claude Opus 5.6 in Claude Code"></a><br>
 <b>Revenue analytics SaaS</b><br>
 <sub>Built by <img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 in Claude Code · <a href="https://vibefather.ai/templates/startup-year-in-review-investor-memo?case=64e91368-8938-4015-9092-efda0e7b8644&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/startup-year-in-review-investor-memo?case=07e62c53-156c-47fc-925c-f823960eced2&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/startup-year-in-review-investor-memo/07e62c53-156c-47fc-925c-f823960eced2/shot_desktop.57f3b5e7ec.webp" width="100%" alt="Startup Year in Review Investor Memo — Climate grid software, built by GPT-6.3 Astra in Codex"></a><br>
+<b>Climate grid software</b><br>
+<sub>Built by <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra in Codex · <a href="https://vibefather.ai/templates/startup-year-in-review-investor-memo?case=07e62c53-156c-47fc-925c-f823960eced2&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
 </td>
 </tr>
 </table>
@@ -52,33 +57,33 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A Series A SaaS founder: set the brand and stage, replace the sample ARR, cohort and shipping data with your own figures, and keep the Base versus Stretch toggle for board prep.
-- A CFO preparing a quarterly board packet: trim the gratitude wall and roadmap, tighten the capital efficiency and runway calculator to your burn, and print the memo to PDF.
-- An investor relations lead at a growth-stage company: rewrite the shareholder letter in your CEO's voice, swap the cohort heatmap for your own retention rows, and share the JSON snapshot with analysts.
-- A venture fund reporting to limited partners: set the brand to your fund, reframe the shipping ledger as portfolio milestones, and keep the print stylesheet for a formal annual packet.
+- A Series A climate software company: set BRAND and HQ_CITY, replace the ARR and cohort data with your own figures, and rewrite the founder letter around grid contracts.
+- A fractional CFO practice: use the template as a quarterly client briefing, swapping the shipping ledger for engagement milestones and the sensitivity calculator for budget scenarios.
+- An investor relations lead at a later-stage SaaS: keep the Base and Stretch switch, update SERIES_STAGE to your round, and trim the gratitude wall to a short board thank-you.
+- A founder preparing a fundraise: set PRIMARY_METRIC_HEADLINE to your topline number, replace the roadmap with use-of-funds milestones, and export the JSON snapshot for the data room.
 
 ## FAQ
 
 ### What does the Startup Year in Review Investor Memo template include for shareholders?
-The Startup Year in Review Investor Memo template is a single-page interactive annual report with an asymmetric Swiss cover, an Executive Telemetry Plate showing an ARR trajectory sparkline and Rule-of-40 gauges, a founder shareholder letter with vector signatures, a Quarterly ARR curve and Net Dollar Retention waterfall, a six-cohort retention heatmap, a Q1 through Q4 shipping ledger, a runway and burn-multiple sensitivity calculator, a team gratitude wall, and a next-cycle roadmap.
+The Startup Year in Review Investor Memo template is a single-page annual shareholder report with an asymmetric Swiss cover, an Executive Telemetry Plate showing an ARR trajectory sparkline and Rule-of-40 gauges, a founder letter with handwritten signatures, a quarterly ARR curve and Net Dollar Retention waterfall, a clickable six-cohort retention heatmap, a filterable Q1 through Q4 shipping ledger, a runway and burn-multiple sensitivity calculator, a department gratitude wall, and a next-cycle roadmap.
 
 ### How do I swap in my own company's ARR, cohort and shipping data?
-Every metric, cohort row, release, gratitude dispatch, roadmap milestone and narrative paragraph in the Startup Year in Review Investor Memo template sits in one typed content file, so you replace the sample figures for your company in one place without touching layout or chart components. The brand, funding stage, headquarters, founder and CFO names and headline metric are separate variables at the top of the brief.
+Every metric, release, cohort row and narrative paragraph in the Startup Year in Review Investor Memo template lives in one typed content file, so you replace the sample figures with your own numbers there and the charts, heatmap and ledger update without touching UI components. Set the BRAND, HQ_CITY, CFO_NAME, FOUNDER_NAME, SERIES_STAGE and PRIMARY_METRIC_HEADLINE variables first, then rewrite the headlines and paragraphs to match.
 
-### Can I print the investor memo as a PDF board packet?
-Yes. The Startup Year in Review Investor Memo template ships with a dedicated print stylesheet that formats the full memo as a clean US Letter or A4 board packet, hides navigation chrome and keeps charts and cards from breaking across pages. You can also export a JSON snapshot of the data or copy a Markdown summary straight from the page.
+### Can investors switch between base and stretch projections and take notes?
+Yes. The Startup Year in Review Investor Memo template has a global Base Plan versus Stretch Plan scenario switch that recalculates the ARR trajectory and gauges. Readers can bookmark sections, keep private diligence notes and endorse roadmap milestones, and those choices persist in the browser between visits. A JSON snapshot export and a Markdown summary copy are included for sharing figures outside the page.
 
-### What does the Base Plan versus Stretch Plan switch do on the investor memo?
-The scenario toggle on the Executive Telemetry Plate flips the ARR trajectory and related projections between a Base Plan and a Stretch Plan, so board directors can see both cases without leaving the page. The choice is saved in the browser along with bookmarked sections and private diligence notes, so a reader's review state survives a reload.
+### Does the Startup Year in Review Investor Memo print as a clean board packet PDF?
+The Startup Year in Review Investor Memo template ships with a dedicated print stylesheet that formats the whole memo as a US Letter or A4 executive board packet, hiding navigation and keeping charts and cards from splitting across pages. You can print straight from the browser with no backend or export service, and the interactive scenario switch still works on screen before you print.
 
-### Can I use the Startup Year in Review Investor Memo template for a client's annual report?
-The Startup Year in Review Investor Memo template is a Pro template, so commercial and client use is covered, and Pro members get the full prompt plus the demo source code. The brief, stack and variables are visible publicly so you can judge the fit first. The site is static with no backend, so it hosts anywhere as plain files.
+### Who is the Startup Year in Review Investor Memo template built for, and can I use it for clients?
+The Startup Year in Review Investor Memo template is designed for venture-backed founders, CFOs and investor relations leads preparing an annual cycle review for board directors and institutional shareholders. It is a Pro template, so commercial and client use is covered; the brief, stack and variables are public, while the full prompt and demo source code come with Pro membership.
 
 ### How do I build a startup year in review investor memo website template with AI?
-Copy the full prompt (Pro) from this page or run npx vibefather add startup-year-in-review-investor-memo, replace [BRAND], [SERIES_STAGE], [HQ_CITY] and [FOUNDER_NAME] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
+Copy the full prompt (Pro) from this page or run npx vibefather add startup-year-in-review-investor-memo, replace [BRAND], [SERIES_STAGE], [HQ_CITY] and [FOUNDER_NAME] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
 ### Which AI model built the Startup Year in Review Investor Memo website template demo?
-The Revenue analytics SaaS case was built by Claude Opus 5.6 in Claude Code. Each build used the published prompt with nothing added.
+The Revenue analytics SaaS case was built by Claude Opus 5.6 in Claude Code; the Climate grid software case was built by GPT-6.3 Astra in Codex. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Startup Year in Review Investor Memo website template use?
 Startup Year in Review Investor Memo is a single-page website template tailored for holidays & gifts and fundraising & pitches, built with React and Tailwind CSS and micro-interactions, scroll animation and generative / canvas. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.

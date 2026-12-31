@@ -2,7 +2,7 @@
 
 > Poetic Three.js 3D glowing sky-lantern wish studio with mulberry paper sketching, chimes, and video export.
 
-<a href="https://vibefather.ai/templates/3d-sky-lantern-new-year-wish-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-sky-lantern-new-year-wish-studio/934acedf-25c0-46e1-850b-55d9467643e9/webp.f38410a4c3.webp" width="100%" alt="3D Sky Lantern New Year Wish Studio — 3D Glowing Sky Lantern New Year Wish Studio built by GPT-6.3 Astra"></a>
+<a href="https://vibefather.ai/templates/3d-sky-lantern-new-year-wish-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-sky-lantern-new-year-wish-studio/cd5af700-9ff7-4aa5-99c0-be54e8995555/webp.cc1ecccb6e.webp" width="100%" alt="3D Sky Lantern New Year Wish Studio — 3D Glowing Sky Lantern New Year Wish Studio built by Claude Opus 5.6 and GPT-6.3 Astra"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-sky-lantern-new-year-wish-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
@@ -16,13 +16,18 @@ A serene, gallery-grade Three.js 3D New Year sky-lantern wish-release studio set
 | Effects | 3D / WebGL, Generative / Canvas, Tactile Sound |
 | Stack | Vite 6 + React 19 + TypeScript + Tailwind CSS 3.4 + three + lucide-react |
 | Pages | 1 |
-| Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.3 Astra](../../models/gpt-6-3-astra.md) in Codex |
+| Built with | <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Opus 5.6](../../models/claude-opus-5-6.md) in Claude Code, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.3 Astra](../../models/gpt-6-3-astra.md) in Codex |
 | Access | Pro — brief, stack and variables are public; [full prompt & source with VibeFather Pro](https://vibefather.ai/templates/3d-sky-lantern-new-year-wish-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
 
 ## Live demos
 
 <table>
 <tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/3d-sky-lantern-new-year-wish-studio?case=cd5af700-9ff7-4aa5-99c0-be54e8995555&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/3d-sky-lantern-new-year-wish-studio/cd5af700-9ff7-4aa5-99c0-be54e8995555/shot_desktop.af17a01d7e.webp" width="100%" alt="3D Sky Lantern New Year Wish Studio — Cedar River Lanterns, built by Claude Opus 5.6 in Claude Code"></a><br>
+<b>Cedar River Lanterns</b><br>
+<sub>Built by <img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 in Claude Code · <a href="https://vibefather.ai/templates/3d-sky-lantern-new-year-wish-studio?case=cd5af700-9ff7-4aa5-99c0-be54e8995555&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/3d-sky-lantern-new-year-wish-studio?case=934acedf-25c0-46e1-850b-55d9467643e9&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/3d-sky-lantern-new-year-wish-studio/934acedf-25c0-46e1-850b-55d9467643e9/shot_desktop.fbff62194c.webp" width="100%" alt="3D Sky Lantern New Year Wish Studio — Lantern Vale Atelier, built by GPT-6.3 Astra in Codex"></a><br>
 <b>Lantern Vale Atelier</b><br>
@@ -51,33 +56,33 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A boutique hotel or resort: set the studio name and valley subtitle to your property, change the default wish to your seasonal greeting, and send the share link in guest emails.
-- A cultural brand or museum: rename the studio for your exhibition, replace the default recipient and sender with your curators, and use the paper finishes to match your campaign palette.
-- A wedding or family gathering: set the recipient to the couple or the honoree, use the sender field for the family name, and hand out the keepsake poster as a printable favor.
-- A creative studio's own greeting: swap the default wish for your studio line, pick the Imperial Gold finish, and record the WebM release to post as a seasonal video.
+- A boutique hotel's New Year greeting: set the brand to the property, the valley name to your setting, and the default wish to your seasonal message, then share the #wish= link with guests.
+- A cultural festival or museum: set the brand to the event, replace the default recipient and sender with your program names, and use Rehearse Midnight during a live gathering.
+- A creative studio sending client gifts: set the sender to your studio name, write one wish per client in the wish text, and export the 2x PNG poster as the keepsake.
+- A wedding or anniversary keepsake page: set the recipient to the couple, the sender to the hosts, and invite guests to sketch brush strokes and release their own lanterns.
 
 ## FAQ
 
-### How do I change the studio name, valley name and default wish in the 3D Sky Lantern New Year Wish Studio?
-All of the wording lives in one content file, so you can set the studio name, the valley subtitle, the default recipient and sender, and the default wish text in a single place and the header, lantern, dedication ribbon and keepsake poster all follow. The template ships with placeholder values such as Lantern Vale Atelier and Moonlit Mist Valley; replace them with your own and the rest of the layout stays as described.
+### Can visitors draw their own calligraphy on the lantern before releasing it?
+Yes. The 3D Sky Lantern New Year Wish Studio includes a live mulberry-paper sketch pad where visitors draw freehand ink or gold brush strokes, and those strokes glow through the four facets of the hovering lantern alongside the typed wish, recipient and sender names. Visitors also pick one of four paper finishes: Warm Mulberry, Vermilion Silk, Moonlit Celadon or Imperial Gold.
 
-### Can visitors draw their own calligraphy on the lantern in the 3D Sky Lantern New Year Wish Studio?
-Yes. The 3D Sky Lantern New Year Wish Studio includes a live mulberry-paper sketch pad where visitors draw freehand ink or gold brush strokes, and those strokes glow through the four paper facets of the hovering lantern. Visitors also pick a paper finish and a vermilion chop seal, and the typed wish, recipient and sender are projected onto the lantern panels in the same way.
+### How do I share a lit lantern with someone as a link instead of a screenshot?
+After a visitor ignites and releases a lantern, the 3D Sky Lantern New Year Wish Studio writes a compact #wish= URL hash that recreates the lantern on the recipient's screen, including the wish text, paper finish, wax seal and a simplified version of the brush strokes, shown with a warm-paper dedication ribbon. The same studio also exports a 2x PNG keepsake poster and records an offline WebM video of the release.
 
-### How does the share link and the keepsake poster export work in the 3D Sky Lantern New Year Wish Studio?
-Releasing a lantern produces a compact link that recreates the sender's lit lantern, including the wish, paper finish, seal and simplified brush strokes, shown with a warm-paper dedication ribbon. The same studio exports a 2x high-DPI PNG keepsake poster and records an offline 60fps WebM video of the release. Both happen in the browser with no backend or external service involved.
+### Does the midnight countdown show a specific year or date that will be wrong next New Year?
+No. The 3D Sky Lantern New Year Wish Studio computes the remaining days, hours, minutes and seconds to the upcoming local midnight from the browser clock, and it never prints a calendar year or a fixed date, so the countdown stays correct whenever the site is opened. The Rehearse Midnight button runs a short chime countdown and releases a synchronized wave of lanterns for testing at any time.
 
-### Does the 3D Sky Lantern New Year Wish Studio have sound, and can visitors mute it?
-The 3D Sky Lantern New Year Wish Studio synthesizes its soundscape in the browser with no audio files: pentatonic bamboo and glass wind chimes, candle flame crackle, a soft valley night breeze, an ignition whoosh and a temple midnight bell. A mute toggle sits in the top bar so visitors can silence everything instantly, and the sound only starts once they interact with the page.
+### What sound does the lantern studio make, and can visitors mute it?
+The 3D Sky Lantern New Year Wish Studio synthesizes all of its audio with the Web Audio API and ships no audio files: pentatonic bamboo and glass wind chimes, warm candle flame crackle, a soft valley night breeze, an ignition whoosh and a temple midnight bell. A mute toggle sits in the top bar, so visitors can silence the soundscape at any point during the ritual.
 
-### What happens when a visitor presses Rehearse Midnight in the 3D Sky Lantern New Year Wish Studio?
-Rehearse Midnight runs a ten-second chime countdown, then releases a synchronized golden wave of 60 or more lanterns rising together across the glowing river. The studio also shows a live countdown to the next local midnight computed from the browser clock, and never displays a calendar year or fixed date, so the same build works for any New Year.
+### Can I use the 3D Sky Lantern New Year Wish Studio for a client campaign or a hotel's New Year greeting?
+The 3D Sky Lantern New Year Wish Studio is a Pro template, so commercial and client work is covered by Pro. Pro members get the full prompt and the demo source code, and the brief, stack and variables are public. For a hospitality or cultural brand campaign, set the brand name, valley name, default recipient, sender and wish text, then keep the rest of the ritual as designed.
 
 ### How do I build a 3D sky lantern new year wish studio website template with AI?
-Copy the full prompt (Pro) from this page or run npx vibefather add 3d-sky-lantern-new-year-wish-studio, replace [BRAND], [VALLEY_NAME], [RECIPIENT_NAME] and [SENDER_NAME] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
+Copy the full prompt (Pro) from this page or run npx vibefather add 3d-sky-lantern-new-year-wish-studio, replace [BRAND], [VALLEY_NAME], [RECIPIENT_NAME] and [SENDER_NAME] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
 ### Which AI model built the 3D Sky Lantern New Year Wish Studio website template demo?
-The Lantern Vale Atelier case was built by GPT-6.3 Astra in Codex. Each build used the published prompt with nothing added.
+The Cedar River Lanterns case was built by Claude Opus 5.6 in Claude Code; the Lantern Vale Atelier case was built by GPT-6.3 Astra in Codex. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the 3D Sky Lantern New Year Wish Studio website template use?
 3D Sky Lantern New Year Wish Studio is a single-page website template tailored for holidays & gifts and fun & play, built with React, Tailwind CSS and Three.js and 3d / webgl, generative / canvas and tactile sound. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.

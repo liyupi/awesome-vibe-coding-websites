@@ -21,10 +21,10 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/3d-modular-vinyl-hifi-turntable-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/3d-modular-vinyl-hifi-turntable-lab/db74d0a6-c7c6-46fd-984b-e8ca1a6fdb0b/shot_desktop.1d61708df5.webp" width="100%" alt="3D Modular Vinyl HiFi Turntable Lab website template — live demo built by Claude Opus 5.6"></a><br>
+<a href="https://vibefather.ai/templates/3d-modular-vinyl-hifi-turntable-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/3d-modular-vinyl-hifi-turntable-lab/db74d0a6-c7c6-46fd-984b-e8ca1a6fdb0b/shot_desktop.1d61708df5.webp" width="100%" alt="3D Modular Vinyl HiFi Turntable Lab website template — live demo built by Claude Opus 5.6 and GPT-6.3 Astra"></a><br>
 <b><a href="../templates/3d-modular-vinyl-hifi-turntable-lab">3D Modular Vinyl HiFi Turntable Lab</a></b> <sup>PRO</sup><br>
 <sub>Mid-century warm-paper Three.js 3D audiophile belt-drive turntable &amp; tube-amp configurator with Web Audio groove preview.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/3d-modular-vinyl-hifi-turntable-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/3d-modular-vinyl-hifi-turntable-lab/prompt.md">Prompt</a></sub>
+<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <a href="https://vibefather.ai/templates/3d-modular-vinyl-hifi-turntable-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/3d-modular-vinyl-hifi-turntable-lab/prompt.md">Prompt</a></sub>
 </td>
 </tr>
 </table>

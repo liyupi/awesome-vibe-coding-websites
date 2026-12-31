@@ -7,16 +7,16 @@
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/wabi-sabi-ceramic-atelier-specimen?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/wabi-sabi-ceramic-atelier-specimen/42f0b2f8-1e42-4abc-bb74-2e68fdbf51bc/shot_desktop.500943a4f3.webp" width="100%" alt="Wabi-Sabi Ceramic Atelier Specimen website template — live demo built by Claude Opus 5.6"></a><br>
-<b><a href="../templates/wabi-sabi-ceramic-atelier-specimen">Wabi-Sabi Ceramic Atelier Specimen</a></b><br>
-<sub>Tranquil Japanese stoneware studio specimen with live glaze-firing explorer, seasonal vessel archive, and ceramic chimes.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/wabi-sabi-ceramic-atelier-specimen?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/wabi-sabi-ceramic-atelier-specimen/prompt.md">Prompt</a></sub>
-</td>
-<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/3d-bespoke-ceramic-lamp-lighting-store?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/3d-bespoke-ceramic-lamp-lighting-store/4a7e111d-197e-4ef2-8e30-555b70f0b158/shot_desktop.ac845d7ecf.webp" width="100%" alt="3D Bespoke Ceramic Lamp Lighting Store website template — live demo built by Claude Opus 5.6"></a><br>
 <b><a href="../templates/3d-bespoke-ceramic-lamp-lighting-store">3D Bespoke Ceramic Lamp Lighting Store</a></b> <sup>PRO</sup><br>
 <sub>Wabi-sabi Three.js 3D sculptural ceramic lamp configurator with real-time Kelvin dimmer glow, kiln glazes &amp; brass hardware.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/3d-bespoke-ceramic-lamp-lighting-store?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/3d-bespoke-ceramic-lamp-lighting-store/prompt.md">Prompt</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/wabi-sabi-ceramic-atelier-specimen?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/wabi-sabi-ceramic-atelier-specimen/42f0b2f8-1e42-4abc-bb74-2e68fdbf51bc/shot_desktop.500943a4f3.webp" width="100%" alt="Wabi-Sabi Ceramic Atelier Specimen website template — live demo built by Claude Opus 5.6"></a><br>
+<b><a href="../templates/wabi-sabi-ceramic-atelier-specimen">Wabi-Sabi Ceramic Atelier Specimen</a></b><br>
+<sub>Tranquil Japanese stoneware studio specimen with live glaze-firing explorer, seasonal vessel archive, and ceramic chimes.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/wabi-sabi-ceramic-atelier-specimen?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/wabi-sabi-ceramic-atelier-specimen/prompt.md">Prompt</a></sub>
 </td>
 </tr>
 <tr>

@@ -14,16 +14,16 @@
 <sub>Glass room speaker · Cursor · <a href="https://vibefather.ai/templates/liquid-glass-product-page?case=89dc8bdc-f96b-411d-a68c-a0e7a4d82a34&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/y2k-chrome-fashion-drop-page?case=c2380ec9-9c0a-4c6f-80da-eb30533bc8fd&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/y2k-chrome-fashion-drop-page/c2380ec9-9c0a-4c6f-80da-eb30533bc8fd/shot_desktop.560e910a95.webp" width="100%" alt="Y2K Chrome Fashion Drop Page built by Gemini 4 Carbon in Cursor"></a><br>
-<b><a href="../templates/y2k-chrome-fashion-drop-page">Y2K Chrome Fashion Drop Page</a></b><br>
-<sub>Streetwear label capsule · Cursor · <a href="https://vibefather.ai/templates/y2k-chrome-fashion-drop-page?case=c2380ec9-9c0a-4c6f-80da-eb30533bc8fd&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
+<a href="https://vibefather.ai/templates/home-energy-dashboard?case=8582df9a-5a8e-42b4-adad-913ec0b7c6a0&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/home-energy-dashboard/8582df9a-5a8e-42b4-adad-913ec0b7c6a0/shot_desktop.c7f4210221.webp" width="100%" alt="Home Energy Dashboard built by Gemini 4 Carbon in Cursor"></a><br>
+<b><a href="../templates/home-energy-dashboard">Home Energy Dashboard</a></b><br>
+<sub>Household energy monitor · Cursor · <a href="https://vibefather.ai/templates/home-energy-dashboard?case=8582df9a-5a8e-42b4-adad-913ec0b7c6a0&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/home-energy-dashboard?case=8582df9a-5a8e-42b4-adad-913ec0b7c6a0&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/home-energy-dashboard/8582df9a-5a8e-42b4-adad-913ec0b7c6a0/shot_desktop.c7f4210221.webp" width="100%" alt="Home Energy Dashboard built by Gemini 4 Carbon in Cursor"></a><br>
-<b><a href="../templates/home-energy-dashboard">Home Energy Dashboard</a></b><br>
-<sub>Household energy monitor · Cursor · <a href="https://vibefather.ai/templates/home-energy-dashboard?case=8582df9a-5a8e-42b4-adad-913ec0b7c6a0&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
+<a href="https://vibefather.ai/templates/y2k-chrome-fashion-drop-page?case=c2380ec9-9c0a-4c6f-80da-eb30533bc8fd&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/y2k-chrome-fashion-drop-page/c2380ec9-9c0a-4c6f-80da-eb30533bc8fd/shot_desktop.560e910a95.webp" width="100%" alt="Y2K Chrome Fashion Drop Page built by Gemini 4 Carbon in Cursor"></a><br>
+<b><a href="../templates/y2k-chrome-fashion-drop-page">Y2K Chrome Fashion Drop Page</a></b><br>
+<sub>Streetwear label capsule · Cursor · <a href="https://vibefather.ai/templates/y2k-chrome-fashion-drop-page?case=c2380ec9-9c0a-4c6f-80da-eb30533bc8fd&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/bento-grid-saas-landing-page?case=83055d14-8919-423e-a3c8-8dbca3b1f008&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/bento-grid-saas-landing-page/83055d14-8919-423e-a3c8-8dbca3b1f008/shot_desktop.7cdfe15e49.webp" width="100%" alt="Bento Grid SaaS Landing Page built by Gemini 4 Carbon in Cursor"></a><br>
@@ -74,16 +74,16 @@
 <sub>Sorting index tiles · Cursor · <a href="https://vibefather.ai/templates/sorting-algorithms-visualizer?case=40ef5a2a-8c8c-4fa4-b215-cc9ea14eec89&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/3d-product-launch-page?case=0281f5ff-4fa7-444e-812f-7529d7ded48a&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/3d-product-launch-page/0281f5ff-4fa7-444e-812f-7529d7ded48a/shot_desktop.991782b253.webp" width="100%" alt="3D Product Launch Page built by Gemini 4 Carbon in Cursor"></a><br>
-<b><a href="../templates/3d-product-launch-page">3D Product Launch Page</a></b> <sup>PRO</sup><br>
-<sub>Indoor grow light · Cursor · <a href="https://vibefather.ai/templates/3d-product-launch-page?case=0281f5ff-4fa7-444e-812f-7529d7ded48a&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
+<a href="https://vibefather.ai/templates/arcade-game-studio-landing-page?case=2bd3687d-f73f-4118-a336-c77efb812591&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/arcade-game-studio-landing-page/2bd3687d-f73f-4118-a336-c77efb812591/shot_desktop.2156094387.webp" width="100%" alt="Arcade Game Studio Landing Page built by Gemini 4 Carbon in Cursor"></a><br>
+<b><a href="../templates/arcade-game-studio-landing-page">Arcade Game Studio Landing Page</a></b> <sup>PRO</sup><br>
+<sub>Retro arcade bar · Cursor · <a href="https://vibefather.ai/templates/arcade-game-studio-landing-page?case=2bd3687d-f73f-4118-a336-c77efb812591&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/arcade-game-studio-landing-page?case=2bd3687d-f73f-4118-a336-c77efb812591&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/arcade-game-studio-landing-page/2bd3687d-f73f-4118-a336-c77efb812591/shot_desktop.2156094387.webp" width="100%" alt="Arcade Game Studio Landing Page built by Gemini 4 Carbon in Cursor"></a><br>
-<b><a href="../templates/arcade-game-studio-landing-page">Arcade Game Studio Landing Page</a></b> <sup>PRO</sup><br>
-<sub>Retro arcade bar · Cursor · <a href="https://vibefather.ai/templates/arcade-game-studio-landing-page?case=2bd3687d-f73f-4118-a336-c77efb812591&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
+<a href="https://vibefather.ai/templates/3d-product-launch-page?case=0281f5ff-4fa7-444e-812f-7529d7ded48a&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/3d-product-launch-page/0281f5ff-4fa7-444e-812f-7529d7ded48a/shot_desktop.991782b253.webp" width="100%" alt="3D Product Launch Page built by Gemini 4 Carbon in Cursor"></a><br>
+<b><a href="../templates/3d-product-launch-page">3D Product Launch Page</a></b> <sup>PRO</sup><br>
+<sub>Indoor grow light · Cursor · <a href="https://vibefather.ai/templates/3d-product-launch-page?case=0281f5ff-4fa7-444e-812f-7529d7ded48a&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/habit-tracker-app-landing-page?case=815fadb1-5df9-4976-a5d7-69721ff4a748&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/habit-tracker-app-landing-page/815fadb1-5df9-4976-a5d7-69721ff4a748/shot_desktop.59a014c55f.webp" width="100%" alt="Habit Tracker App Landing Page built by Gemini 4 Carbon in Cursor"></a><br>

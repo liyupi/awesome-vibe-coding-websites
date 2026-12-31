@@ -21,16 +21,16 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/3d-modular-podcast-desk-mic-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/3d-modular-podcast-desk-mic-studio/552ddc1b-74b1-489e-b314-7fd5a8bda0eb/shot_desktop.2b46120964.webp" width="100%" alt="3D Modular Podcast Desk Mic Studio website template — live demo built by Claude Opus 5.6"></a><br>
-<b><a href="../templates/3d-modular-podcast-desk-mic-studio">3D Modular Podcast Desk Mic Studio</a></b> <sup>PRO</sup><br>
-<sub>3D modular podcast desk &amp; acoustic studio builder with boom mics, key lighting, and live reverb A/B.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/3d-modular-podcast-desk-mic-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/3d-modular-podcast-desk-mic-studio/prompt.md">Prompt</a></sub>
-</td>
-<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/bouldering-climbing-gym-pass-mini-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/bouldering-climbing-gym-pass-mini-app/da4814c0-f3f4-4fcb-b9fd-70a3e477a5de/shot_desktop.44e3580e4d.webp" width="100%" alt="Bouldering Climbing Gym Pass Mini-App website template — live demo built by Claude Opus 5.6"></a><br>
 <b><a href="../templates/bouldering-climbing-gym-pass-mini-app">Bouldering Climbing Gym Pass Mini-App</a></b> <sup>PRO</sup><br>
 <sub>Industrial warm-paper bouldering gym mini-app with interactive wall sector map, V0–V10 Flash/Send log, shoe rentals, and check-in QR.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/bouldering-climbing-gym-pass-mini-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/bouldering-climbing-gym-pass-mini-app/prompt.md">Prompt</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/3d-modular-podcast-desk-mic-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/3d-modular-podcast-desk-mic-studio/552ddc1b-74b1-489e-b314-7fd5a8bda0eb/shot_desktop.2b46120964.webp" width="100%" alt="3D Modular Podcast Desk Mic Studio website template — live demo built by Claude Opus 5.6"></a><br>
+<b><a href="../templates/3d-modular-podcast-desk-mic-studio">3D Modular Podcast Desk Mic Studio</a></b> <sup>PRO</sup><br>
+<sub>3D modular podcast desk &amp; acoustic studio builder with boom mics, key lighting, and live reverb A/B.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/3d-modular-podcast-desk-mic-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/3d-modular-podcast-desk-mic-studio/prompt.md">Prompt</a></sub>
 </td>
 </tr>
 </table>

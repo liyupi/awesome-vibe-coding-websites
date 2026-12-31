@@ -2,7 +2,7 @@
 
 > Interactive Three.js 3D gilded name nebula raffle stage with CSV rosters, prize tiers, and Web Audio fanfare.
 
-<a href="https://vibefather.ai/templates/3d-annual-gala-lucky-draw-stage?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-annual-gala-lucky-draw-stage/a1eb6f68-90a9-47d9-9370-d8e6d872a91e/webp.b5b7b9bbff.webp" width="100%" alt="3D Annual Gala Lucky Draw Stage — Luxury 3D Gala Sphere Raffle Web App built by GPT-6.3 Astra"></a>
+<a href="https://vibefather.ai/templates/3d-annual-gala-lucky-draw-stage?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-annual-gala-lucky-draw-stage/097af105-003b-4a84-a89c-eecf2ef4f39d/webp.9dfdc11b84.webp" width="100%" alt="3D Annual Gala Lucky Draw Stage — Luxury 3D Gala Sphere Raffle Web App built by Claude Opus 5.6 and GPT-6.3 Astra"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-annual-gala-lucky-draw-stage?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
@@ -16,13 +16,18 @@
 | Effects | 3D / WebGL, Tactile Sound, Confetti |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + three + lucide-react |
 | Pages | 1 |
-| Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.3 Astra](../../models/gpt-6-3-astra.md) in Codex |
+| Built with | <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Opus 5.6](../../models/claude-opus-5-6.md) in Claude Code, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.3 Astra](../../models/gpt-6-3-astra.md) in Codex |
 | Access | Pro — brief, stack and variables are public; [full prompt & source with VibeFather Pro](https://vibefather.ai/templates/3d-annual-gala-lucky-draw-stage?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
 
 ## Live demos
 
 <table>
 <tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/3d-annual-gala-lucky-draw-stage?case=097af105-003b-4a84-a89c-eecf2ef4f39d&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/3d-annual-gala-lucky-draw-stage/097af105-003b-4a84-a89c-eecf2ef4f39d/shot_desktop.ad04c6a701.webp" width="100%" alt="3D Annual Gala Lucky Draw Stage — Biotech summit celebration draw, built by Claude Opus 5.6 in Claude Code"></a><br>
+<b>Biotech summit celebration draw</b><br>
+<sub>Built by <img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 in Claude Code · <a href="https://vibefather.ai/templates/3d-annual-gala-lucky-draw-stage?case=097af105-003b-4a84-a89c-eecf2ef4f39d&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/3d-annual-gala-lucky-draw-stage?case=a1eb6f68-90a9-47d9-9370-d8e6d872a91e&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/3d-annual-gala-lucky-draw-stage/a1eb6f68-90a9-47d9-9370-d8e6d872a91e/shot_desktop.66a0973b60.webp" width="100%" alt="3D Annual Gala Lucky Draw Stage — Corporate banquet gala raffle, built by GPT-6.3 Astra in Codex"></a><br>
 <b>Corporate banquet gala raffle</b><br>
@@ -51,33 +56,33 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A startup hosting a team celebration: set the brand and host organization to your company, swap the prize tiers for your rewards, and paste your staff CSV before the party.
-- An HR team running a holiday raffle: replace the gala headline and venue subtitle with your event, adjust the four prize tiers, and export the winners ledger as CSV for records.
-- An event producer staging a client banquet: rebrand the stage name and host organization, rename the prize tiers to match the sponsor's gifts, and record WebM reveal clips for the client.
-- A founder running a remote all-hands draw: change the gala title to your celebration, load the team roster from CSV, and share the PNG winner certificates in chat afterwards.
+- A startup's end-of-year party: set HOST_ORG to your company, EVENT_TITLE to your celebration name, and paste your team roster CSV before the first draw.
+- A biotech summit celebration: change VENUE_SUBTITLE to the conference hall, adjust the four prize tiers to sponsor giveaways, and export the winners ledger as JSON for the events team.
+- An HR team running a charity raffle: replace the roster with donor names, rename the Grand and First tiers to auction prizes, and download 2x PNG certificates for each winner.
+- A wedding or family reunion host: set BRAND to your event name, swap the corporate prize descriptions for gift baskets, and use the fullscreen Stage Focus mode on a living-room projector.
 
 ## FAQ
 
-### How do I load my own employee roster into the 3D Annual Gala Lucky Draw Stage?
-The 3D Annual Gala Lucky Draw Stage opens with sixty fictional staff members across eight departments so you can test the draw immediately. To use your own people, paste your list or upload a CSV roster in the roster panel, and the names rebuild the floating gold plaque sphere. Each winner is locked out after being drawn, and the roster and results persist in the browser across reloads.
+### How do I load our own employee roster into the 3D Annual Gala Lucky Draw Stage?
+The 3D Annual Gala Lucky Draw Stage opens with sixty fictional staff members across eight departments so you can test the draw physics straight away. To use your own list, paste names directly or upload a CSV roster, and the names are arranged into the 3D Fibonacci sphere of floating plaques. You can replace the roster between draws without reloading the page.
 
-### Can the 3D Annual Gala Lucky Draw Stage run without an internet connection on a banquet hall laptop?
-The 3D Annual Gala Lucky Draw Stage is a static web application with no backend, server code or external APIs, so once it is built and loaded it runs entirely in the browser. That makes it practical for a venue with unreliable Wi-Fi. Project it onto an LED wall or run it from a laptop or phone, and use the Stage Focus hotkey to go fullscreen for the ceremony.
+### Can I run a multi-winner draw and keep winners from being picked twice?
+The 3D Annual Gala Lucky Draw Stage supports both single-winner spotlights and multi-winner batch draws across the Grand, First, Second and Third prize tiers. Selection uses cryptographically unbiased randomness, and duplicate-exclusion locks stop anyone from winning twice. Winners are saved in the browser, so the ledger survives a page reload.
 
-### How do I replace the company name, gala title and prize tiers with my own event details?
-All default copy, organization metadata, prize tiers and the sample roster live in a single content file, so rebranding the 3D Annual Gala Lucky Draw Stage takes about five minutes. Change the brand name, host organization, gala headline, venue subtitle and draw button label, then adjust the Grand, First, Second and Third prize tiers. The host organization can also be edited live inside the Studio drawer.
+### What can I export after the gala draw finishes?
+Organizers can export the live winners ledger as CSV or JSON, download crisp 2x PNG winner certificates and summary posters, or record 60fps WebM reveal clips right in the browser. The 3D Annual Gala Lucky Draw Stage keeps the export helpers offline, so nothing is uploaded to a server and the files are ready to share after the ceremony.
 
-### Can I export the winners list and record the reveal as a video?
-The 3D Annual Gala Lucky Draw Stage exports the live winners ledger as CSV or JSON, downloads 2x PNG winner certificates and summary posters, and records 60fps WebM reveal clips directly in the browser. The Web Audio fanfare, drumroll and confetti cannons are procedural, so the recorded clip carries the reveal visuals while the mute toggle keeps the room calm.
+### How do I rebrand the 3D Annual Gala Lucky Draw Stage for our company event?
+All company names, event titles, prize descriptions and roster defaults live in a single content file, so rebranding takes about five minutes. Set the brand, host organization, event title, venue subtitle and draw button copy to your own values, then replace the fictional roster with your staff CSV. Layout, colors, type and motion stay as designed.
 
-### Is the lucky draw selection fair, and can a person win more than once?
-The 3D Annual Gala Lucky Draw Stage uses cryptographically unbiased selection, so each remaining name has an equal chance on every draw. Strict duplicate-exclusion locks prevent anyone from winning twice. Each tier supports single-winner spotlights or multi-winner batch draws, and the winners ledger records every result so you can verify the order after the event.
+### Does the 3D Annual Gala Lucky Draw Stage need a backend or internet connection to run?
+The 3D Annual Gala Lucky Draw Stage runs entirely in the browser with no backend, server code or external APIs. You can project it onto a banquet hall LED wall or run draws from a laptop or phone, and the build produces static files that work from any subpath. Sound is synthesized in the browser, so no audio files need hosting.
 
 ### How do I build a 3D annual gala lucky draw stage website template with AI?
-Copy the full prompt (Pro) from this page or run npx vibefather add 3d-annual-gala-lucky-draw-stage, replace [BRAND], [HOST_ORG], [EVENT_TITLE] and [VENUE_SUBTITLE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
+Copy the full prompt (Pro) from this page or run npx vibefather add 3d-annual-gala-lucky-draw-stage, replace [BRAND], [HOST_ORG], [EVENT_TITLE] and [VENUE_SUBTITLE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
 ### Which AI model built the 3D Annual Gala Lucky Draw Stage website template demo?
-The Corporate banquet gala raffle case was built by GPT-6.3 Astra in Codex. Each build used the published prompt with nothing added.
+The Biotech summit celebration draw case was built by Claude Opus 5.6 in Claude Code; the Corporate banquet gala raffle case was built by GPT-6.3 Astra in Codex. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the 3D Annual Gala Lucky Draw Stage website template use?
 3D Annual Gala Lucky Draw Stage is a single-page website template tailored for holidays & gifts and events, built with React, Tailwind CSS and Three.js and 3d / webgl, tactile sound and confetti. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.

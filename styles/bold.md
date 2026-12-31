@@ -97,24 +97,24 @@
 <sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/voice-ai-contact-center-pitch-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/voice-ai-contact-center-pitch-deck/prompt.md">Prompt</a></sub>
 </td>
 <td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/swiss-kinetic-poster-foundry?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/swiss-kinetic-poster-foundry/3be49a9a-5094-4ce7-bad6-7be7a0b1e158/shot_desktop.15e6b7f964.webp" width="100%" alt="Swiss Kinetic Poster Foundry website template — live demo built by Claude Opus 5.6"></a><br>
+<b><a href="../templates/swiss-kinetic-poster-foundry">Swiss Kinetic Poster Foundry</a></b> <sup>PRO</sup><br>
+<sub>Zurich cultural exhibition hall on gallery white, Klein cobalt, and vermilion with a pointer-driven kinetic modular poster grid.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/swiss-kinetic-poster-foundry?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/swiss-kinetic-poster-foundry/prompt.md">Prompt</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/event-ticket-conference-badge-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/event-ticket-conference-badge-studio/107bd976-cf32-4dfe-8fdd-27ec1b7fe2ee/shot_desktop.129f17e664.webp" width="100%" alt="Event Ticket Conference Badge Studio website template — live demo built by MiniMax M4 and Gemini 4 Neon"></a><br>
 <b><a href="../templates/event-ticket-conference-badge-studio">Event Ticket Conference Badge Studio</a></b> <sup>PRO</sup><br>
 <sub>Offline physical conference badge &amp; event pass studio with 5 designer foil/grid themes, QR/barcode, and 2x Canvas PNG export.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/event-ticket-conference-badge-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/event-ticket-conference-badge-studio/prompt.md">Prompt</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/running-cycling-route-tracker-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/running-cycling-route-tracker-app/7a4910df-54ac-4da6-8d89-2e8a8ca850cc/shot_desktop.aa2a181a78.webp" width="100%" alt="Running Cycling Route Tracker App website template — live demo built by MiniMax M4 and Gemini 4 Neon"></a><br>
 <b><a href="../templates/running-cycling-route-tracker-app">Running Cycling Route Tracker App</a></b> <sup>PRO</sup><br>
 <sub>Mobile-first running &amp; cycling PWA with simulated live GPS map recorder, elevation profile, PR badges, and gear tracker.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/running-cycling-route-tracker-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/running-cycling-route-tracker-app/prompt.md">Prompt</a></sub>
-</td>
-<td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/swiss-kinetic-poster-foundry?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/swiss-kinetic-poster-foundry/3be49a9a-5094-4ce7-bad6-7be7a0b1e158/shot_desktop.15e6b7f964.webp" width="100%" alt="Swiss Kinetic Poster Foundry website template — live demo built by Claude Opus 5.6"></a><br>
-<b><a href="../templates/swiss-kinetic-poster-foundry">Swiss Kinetic Poster Foundry</a></b> <sup>PRO</sup><br>
-<sub>Zurich cultural exhibition hall on gallery white, Klein cobalt, and vermilion with a pointer-driven kinetic modular poster grid.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/swiss-kinetic-poster-foundry?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/swiss-kinetic-poster-foundry/prompt.md">Prompt</a></sub>
 </td>
 </tr>
 <tr>

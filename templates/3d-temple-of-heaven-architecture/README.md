@@ -2,7 +2,7 @@
 
 > Photorealistic 3D Temple of Heaven Hall of Prayer: triple cobalt roofs, 3-tier white marble altar, interactive timber cutaway X-ray.
 
-<a href="https://vibefather.ai/templates/3d-temple-of-heaven-architecture?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-temple-of-heaven-architecture/b13e1438-7bfc-4de4-9838-e8921371954f/webp.e3d870dc57.webp" width="100%" alt="3D Temple of Heaven Architecture — Interactive 3D Temple of Heaven Hall of Prayer &amp; Cutaway Model built by Claude Opus 5.6"></a>
+<a href="https://vibefather.ai/templates/3d-temple-of-heaven-architecture?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-temple-of-heaven-architecture/b13e1438-7bfc-4de4-9838-e8921371954f/webp.e3d870dc57.webp" width="100%" alt="3D Temple of Heaven Architecture — Interactive 3D Temple of Heaven Hall of Prayer &amp; Cutaway Model built by Claude Opus 5.6 and GPT-6.3 Astra"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-temple-of-heaven-architecture?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
@@ -16,7 +16,7 @@ Explore a museum-grade interactive Three.js 3D architectural reconstruction of B
 | Effects | 3D / WebGL, Tactile Sound, Generative / Canvas |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + three + lucide-react |
 | Pages | 1 |
-| Built with | <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Opus 5.6](../../models/claude-opus-5-6.md) in Cursor |
+| Built with | <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Opus 5.6](../../models/claude-opus-5-6.md) in Cursor, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.3 Astra](../../models/gpt-6-3-astra.md) in Codex |
 | Access | Pro — brief, stack and variables are public; [full prompt & source with VibeFather Pro](https://vibefather.ai/templates/3d-temple-of-heaven-architecture?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
 
 ## Live demos
@@ -27,6 +27,11 @@ Explore a museum-grade interactive Three.js 3D architectural reconstruction of B
 <a href="https://vibefather.ai/templates/3d-temple-of-heaven-architecture?case=b13e1438-7bfc-4de4-9838-e8921371954f&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/3d-temple-of-heaven-architecture/b13e1438-7bfc-4de4-9838-e8921371954f/shot_desktop.3a5bbead23.webp" width="100%" alt="3D Temple of Heaven Architecture — Temple of Heaven — Winter Snow Architectural Study, built by Claude Opus 5.6 in Cursor"></a><br>
 <b>Temple of Heaven — Winter Snow Architectural Study</b><br>
 <sub>Built by <img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 in Cursor · <a href="https://vibefather.ai/templates/3d-temple-of-heaven-architecture?case=b13e1438-7bfc-4de4-9838-e8921371954f&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/3d-temple-of-heaven-architecture?case=893e18dd-4a51-4d7c-a313-f5b9d6b15e34&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/3d-temple-of-heaven-architecture/893e18dd-4a51-4d7c-a313-f5b9d6b15e34/shot_desktop.8ab836687e.webp" width="100%" alt="3D Temple of Heaven Architecture — Qiniandian Golden Sunset — Timber Structure Monograph, built by GPT-6.3 Astra in Codex"></a><br>
+<b>Qiniandian Golden Sunset — Timber Structure Monograph</b><br>
+<sub>Built by <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra in Codex · <a href="https://vibefather.ai/templates/3d-temple-of-heaven-architecture?case=893e18dd-4a51-4d7c-a313-f5b9d6b15e34&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
 </td>
 </tr>
 </table>
@@ -49,33 +54,33 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A heritage or museum studio: set [MONUMENT_TITLE] to the site you study, rewrite [INSCRIPTION] as your research note, and keep the cutaway slider as the centrepiece.
-- An architecture portfolio: replace the monument with your own building study, reuse the five cinema cameras as project views and export 2x plates for case study pages.
-- A cultural gift or greeting page: set [DEDICATION] to a personal message, share the #gift= link, and let the recipient open on the Winter Snowfall atmosphere.
-- A classroom or lecture aid: use the annotation pins and cutaway slider to walk through the four season, twelve month and twelve hour pillars, then export a short film as a recap.
+- A museum exhibition landing page: set MONUMENT_TITLE to the show name, write INSCRIPTION as the curator's note, and use the 2x PNG plate export for printed wall labels.
+- A cultural heritage archive: keep the timber cutaway slider and annotation pins, and rewrite DEDICATION as a donor or restoration fund credit for the #gift= link.
+- An architecture studio portfolio piece: replace the Temple of Heaven values with your own project title and subtitle, then embed the 20-second WebM film in your case study.
+- A gift page for a history enthusiast: set DEDICATION to a personal message, share the #gift= link, and let them open the Imperial Axis view in Winter Snowfall.
 
 ## FAQ
 
-### What does the Timber Cutaway X-Ray slider in the 3D Temple of Heaven template actually reveal?
-The Cutaway X-Ray slider runs from 0% to 100% and smoothly clips away the front sector of the triple cobalt-blue roofs and the outer screen doors. What appears underneath is the nail-free timber frame: 4 central Dragon-Well pillars for the four seasons, 12 middle Golden Pillars for the months, 12 outer Eave Pillars for the hours, circular lintel beams, radiating rafters and a gilded caisson ceiling, with clickable annotation pins on the structural members.
+### How do I add a 3D Temple of Heaven architecture scene to my own site with AI?
+The 3D Temple of Heaven Architecture template is a single-page Three.js scene built with Vite, React and Tailwind CSS, so you can start from the published prompt and let an AI coding agent rebuild it with your own values. Set MONUMENT_TITLE, INSCRIPTION and DEDICATION first, then run the prompt in Cursor or Codex. The full prompt is available to Pro members, and you can add the project with npx vibefather add 3d-temple-of-heaven-architecture.
 
-### Can I export a still image or a short video from the 3D Temple of Heaven Architecture page?
-The 3D Temple of Heaven Architecture template exports a 2x architectural plate as a PNG, stamped with your monument title and inscription, and a 20-second film as a WebM. Both are rendered in the browser from the live scene, so you can pose the camera on any of the five cinema views, pick an atmosphere and capture it without any server or external service.
+### What does the interactive timber cutaway in the Temple of Heaven template actually show?
+Dragging the Cutaway X-Ray slider from 0% to 100% peels back the front 150-degree sector of the triple cobalt roofs and outer screen doors. Inside you see the nail-free mortise-and-tenon frame: 4 central Dragon-Well pillars for the four seasons, 12 middle Golden Pillars for the months, 12 outer Eave Pillars for the hours, circular lintel beams, radiating rafters and the golden caisson ceiling, with clickable annotation pins on the structure.
 
-### How does the #gift= dedication link work on this Temple of Heaven reconstruction?
-The dedication you type is encoded into a #gift= fragment in the page URL, so opening that link restores the same dedication on the header and the exported plate. It is a keepsake share link rather than an account or database, which fits the template's static build with no backend. The default dedication reads "For Yupi · Celestial Architecture" and you can change it in the content file.
+### Can I export a 3D Temple of Heaven scene as a PNG plate or a short film?
+The 3D Temple of Heaven Architecture template exports a 2x resolution architectural plate as a PNG and a 20-second film as a WebM file. Both exports use the current camera, atmosphere and cutaway position, so set the view you want first. The template also generates a shareable #gift= dedication link that carries your DEDICATION text and opens the scene at the same view.
 
-### What are the four atmospheres and five cinema cameras in the Temple of Heaven template?
-The template ships four atmospheres: Winter Snowfall, Golden Sunset, Imperial Azure and Lantern Twilight, the last lighting the vermilion colonnade with warm paper lanterns. Five damped cinema cameras frame the scene — Imperial Axis, Triple Eaves, Marble Danbi, Timber Cutaway and Aerial Mandala — alongside free orbit controls and an Auto-Director tour. Winter Snowfall is the default, with snow on the marble balustrades and roof eaves.
+### Which atmospheres and cameras does the Temple of Heaven 3D scene include?
+The 3D Temple of Heaven Architecture template ships four atmospheres: Winter Snowfall, Golden Sunset, Imperial Azure and Lantern Twilight, each with its own lighting, sky and snowfall or lantern effects. Five cinema cameras cover the Imperial Axis, Triple Eaves, Marble Danbi, Timber Cutaway and Aerial Mandala views, alongside free orbit controls and an auto-director tour. Procedural guqin and bronze bell audio plays with the scene.
 
-### Does the Temple of Heaven 3D page make sound, and where does the audio come from?
-The Temple of Heaven page generates its audio in the browser with the Web Audio API, so no sound files are downloaded. It plays procedural guqin pentatonic phrases, a resonant bronze bianzhong chime and wind-and-snow ambience, which suits the quiet museum-monograph tone. The same audio stream feeds the 20-second WebM film export, so the recorded clip carries the sound.
+### Can I use the Temple of Heaven 3D template for a client project or a launch page?
+Commercial and client use of the 3D Temple of Heaven Architecture template requires Pro. Pro membership gives you the full prompt, the source code of the demos and the right to use the build for paying work, while free templates and every DESIGN.md are limited to personal, non-commercial use. The page shows the brief, stack and variables publicly so you can judge the fit before upgrading.
 
 ### How do I build a 3D temple of heaven architecture website template with AI?
-Copy the full prompt (Pro) from this page or run npx vibefather add 3d-temple-of-heaven-architecture, replace [MONUMENT_TITLE], [INSCRIPTION] and [DEDICATION] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
+Copy the full prompt (Pro) from this page or run npx vibefather add 3d-temple-of-heaven-architecture, replace [MONUMENT_TITLE], [INSCRIPTION] and [DEDICATION] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
 ### Which AI model built the 3D Temple of Heaven Architecture website template demo?
-The Temple of Heaven — Winter Snow Architectural Study case was built by Claude Opus 5.6 in Cursor. Each build used the published prompt with nothing added.
+The Temple of Heaven — Winter Snow Architectural Study case was built by Claude Opus 5.6 in Cursor; the Qiniandian Golden Sunset — Timber Structure Monograph case was built by GPT-6.3 Astra in Codex. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the 3D Temple of Heaven Architecture website template use?
 3D Temple of Heaven Architecture is a single-page website template tailored for showcasing work and product launches, built with React, Three.js and Tailwind CSS and 3d / webgl, tactile sound and generative / canvas. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.

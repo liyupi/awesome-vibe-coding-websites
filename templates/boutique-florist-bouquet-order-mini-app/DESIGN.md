@@ -1,0 +1,91 @@
+---
+name: "Boutique Florist Bouquet Mini-App"
+rounded: "full"
+colors:
+  mulberry_paper: "#F5F0E8"
+  travertine_linen: "#ECE4D7"
+  espresso_ink: "#231F1C"
+  botanical_moss: "#344E41"
+  terracotta_rose: "#B86B52"
+  dusty_sage: "#7C9082"
+  warm_stone: "#6B6259"
+  hairline_parchment: "#D8CEC0"
+typography:
+  editorial_display_botanical_latin_italic: { family: "Cormorant Garamond", weights: [400, 500, 600, 700] }
+  interface_body_sans: { family: "Plus Jakarta Sans", weights: [400, 500, 600, 700] }
+  handwritten_calligraphic_gift_note: { family: "Caveat", weights: [400, 500, 600] }
+  prices_stem_counts_courier_windows: { family: "JetBrains Mono", weights: [400, 500] }
+spacing: "Fluid responsive shell filling 100% of the viewport with zero fake device borders: 16px horizontal padding on mobile (<768px) with 84px bottom clearance above the fixed 68px bottom tab bar; 256px–280px sticky left navigation rail on tablet/desktop (>=768px) beside a fluid workspace with 28px–44px padding and max-w-[1280px] inner rhythm. All interactive tap targets strictly >= 44px height."
+radius: "Soft archival paper geometry: 2px–4px on deckle-inspired gift-note cards and editorial photographic frames, 12px–16px on interactive cards and bottom sheets, 9999px pill controls for size selectors, mood presets, and stem steppers."
+---
+
+# Boutique Florist Bouquet Mini-App — Design System
+
+## Overview
+Build a luxury warm-paper editorial mobile-first web app for [BRAND], an independent botanical florist studio in [NEIGHBORHOOD], [CITY] led by head designer [CURATOR]. The mini-app enables customers to browse curated seasonal arrangements, compose bespoke hand-tied bouquets stem by stem with real-time color harmony analysis, pair Japanese linen or mulberry kraft wraps with silk ribbons, preview a handwritten calligraphic gift-note card, schedule same-day courier delivery or studio pickup, and manage orders in a localStorage-backed bag—rendered natively across mobile, tablet, and desktop viewports with zero fake phone frames.
+
+- Audience: Design-conscious gift givers, local hospitality hosts, and botanical enthusiasts ordering same-day bespoke hand-tied bouquets in [CITY].
+- Tone: Quiet, tactile, botanical-editorial luxury—warm and unhurried like a fine-paper florist monograph, grounded with crisp pricing, honest stem notes, and effortless interactive clarity.
+- Scope: Apply this design system to an existing project (colors, typography, surfaces, spacing, shapes and motion); for a greenfield build, use prompt.md.
+
+## Colors
+- **Mulberry Paper** `#F5F0E8` — Primary full-bleed warm handmade-paper app background with subtle organic grain texture.
+- **Travertine Linen** `#ECE4D7` — Elevated surface for left navigation rail, bouquet cards, bottom sheets, and summary panels.
+- **Espresso Ink** `#231F1C` — Primary editorial serif display headings, body typography, and high-contrast icons (>13:1 contrast on Mulberry Paper).
+- **Botanical Moss** `#344E41` — Primary hero anchor accent, active tab indicators, primary action buttons, and foliage harmony bar anchor.
+- **Terracotta Rose** `#B86B52` — Secondary warm editorial accent for hero framing stripes, seasonal harvest badges, petal tags, and ribbon accents.
+- **Dusty Sage** `#7C9082` — Eucalyptus tint for stem role pills, availability dots, and harmony gauge highlights.
+- **Warm Stone** `#6B6259` — Muted secondary captions, italic Latin botanical names, and courier window metadata (WCAG AA compliant on #F5F0E8).
+- **Hairline Parchment** `#D8CEC0` — 1px editorial divider rules, subtle card borders, and segmented tab rails.
+
+## Typography
+- **Editorial Display & Botanical Latin Italic** — Cormorant Garamond (OFL), weights 400/500/600/700. Self-host the font files.
+- **Interface & Body Sans** — Plus Jakarta Sans (OFL), weights 400/500/600/700. Self-host the font files.
+- **Handwritten Calligraphic Gift Note** — Caveat (OFL), weights 400/500/600. Self-host the font files.
+- **Prices, Stem Counts & Courier Windows** — JetBrains Mono (OFL), weights 400/500. Self-host the font files.
+
+## Layout
+- Spacing system: Fluid responsive shell filling 100% of the viewport with zero fake device borders: 16px horizontal padding on mobile (<768px) with 84px bottom clearance above the fixed 68px bottom tab bar; 256px–280px sticky left navigation rail on tablet/desktop (>=768px) beside a fluid workspace with 28px–44px padding and max-w-[1280px] inner rhythm. All interactive tap targets strictly >= 44px height.
+- Responsive discipline: Maintain balanced whitespace, clean 12-column desktop alignment and zero horizontal overflow on 390px mobile viewports.
+
+## Elevation and Depth
+- Hierarchy: Separate canvas, raised panels and interactive overlays using tonal surface contrast, crisp 1px hairline borders and restrained ambient shadows rather than heavy drop-shadows.
+- Imagery & atmosphere: Anchored by 3 cohesive medium-format editorial still-life photographs (generated by VibeFather, stored locally in public/images/) depicting blush garden roses, apricot ranunculus, cream sweet peas, silver-dollar eucalyptus, raw Japanese linen, silk ribbons, and stoneware vessels on warm mulberry paper and travertine limestone. In the Bouquet Composer, pair the studio flat-lay photography with a bespoke live layered botanical SVG bouquet visualization that dynamically renders individual blooms, foliage arcs, wrapping paper folds, and silk ribbon trails reacting in real time to every stem, wrap, and ribbon selection.
+
+## Shapes
+- Border radius: Soft archival paper geometry: 2px–4px on deckle-inspired gift-note cards and editorial photographic frames, 12px–16px on interactive cards and bottom sheets, 9999px pill controls for size selectors, mood presets, and stem steppers. (token: `full`)
+
+## Components
+- Adaptive Responsive Navigation Shell & Courier Masthead (Full-viewport CSS grid/flex shell (min-h-screen w-full bg-[#F5F0E8]). Left sticky rail (w-64 lg:w-72 border-r border-[#D8CEC0] bg-[#ECE4D7]/80) visible md:flex; fixed bottom nav (h-[68px] border-t border-[#D8CEC0] bg-[#F5F0E8]/95 backdrop-blur-md) visible md:hidden. NEVER wrap the app in a phone bezel or narrow desktop container.)
+- Editorial Botanical Hero Stage (Responsive 12-column asymmetric split inside the main workspace (7 cols visual / 5 cols typography on xl; stacked full-bleed photo-first editorial card on mobile so the visual anchor appears immediately above the fold at 390x844).)
+- Curated Seasonal Arrangements Gallery (Filter pill bar with horizontal overflow scroll on mobile (no page overflow) above a 1-col mobile / 2-col tablet / 3-col desktop card grid with 20px–24px gaps, clean 4:3 image frames, hairline parchment borders, and crisp JetBrains Mono pricing.)
+- Daily Stem Harvest Index (2-column compact specimen grid on mobile, 3-column on tablet, 6-column or 3x2 editorial ledger on desktop separated by hairline #D8CEC0 borders.)
+- Split Bouquet Preview & Real-Time Palette Harmony Stage (On desktop/tablet (>=1024px), sticky left preview column (5/12 width, top-6) alongside scrollable right customization studio (7/12 width). On mobile (<1024px), compact live visual stage + harmony bar sits cleanly at top above sticky sub-tab switcher ('1. Stems', '2. Wrap & Ribbon', '3. Gift Note') so mobile users compose effortlessly without excessive scrolling.)
+- Seasonal Stem Composer & Mood Presets (Grouped vertical list inside Travertine Linen (#ECE4D7) editorial cards with 1px Hairline Parchment dividers, generous padding, and tabular JetBrains Mono stem counters.)
+
+## Do's and Don'ts
+- Don't: NEVER draw a fake phone frame, smartphone bezel, status bar, notch, or centered narrow mobile simulator shell around the app on desktop—the viewport itself is the responsive mini-app.
+- Don't: NEVER include hardcoded calendar years (such as 2024, 2025, 2026, 2027) or specific calendar dates (such as 'May 14' or 'Oct 3') anywhere in UI copy, sample orders, dispatch slots, or copyright footers; use relative timing ('Today', 'Tomorrow', 'Afternoon Window', 'Delivered earlier today') instead.
+- Don't: NEVER mention real florist chains, luxury fashion houses, competing template libraries, or VibeFather inside the app copy (except the optional [CREDIT] footer link).
+- Don't: NEVER load fonts, scripts, stylesheets, or images from external CDNs or hotlink remote URLs at runtime; download all 3 media.vibefather.ai images locally into public/images/ and reference them via relative ./images/*.webp paths.
+- Don't: NEVER include backend servers, real payment processing, API calls, or forms that attempt network submission; persist all cart, recipe, and order state cleanly in localStorage via src/storage.ts.
+- Don't: NEVER leave any view (Atelier, Compose, Studio, or Bag) empty on first load; pre-populate realistic fictional bouquets, saved recipes, cart items, and one sample delivered studio order.
+- Don't: NEVER ship source maps in dist/ or break relative asset paths; keep vite.config.ts configured with base: './' and build.sourcemap: false.
+- Don't: NEVER hide sections behind opacity: 0 or clip-path scroll triggers that risk staying invisible; keep all content immediately visible and respect prefers-reduced-motion.
+- Don't: NEVER cause horizontal overflow at 390x844 mobile or 1440x900 desktop, and ensure every mobile bottom tab and interactive button meets >=44px touch target guidelines.
+
+## Motion
+- Smooth tab view transitions using subtle 220ms cubic-bezier(0.22, 1, 0.36, 1) opacity and 8px vertical settle; all content visible by default with zero hidden clip-path states.
+- Tactile spring detent on stem +/- buttons, wrap swatch selection, and Add to Bag confirmation pills (180ms scale 0.97 -> 1.00).
+- Live bouquet SVG bloom placement and palette harmony bar segment widths transition smoothly over 280ms ease-out whenever stems, wraps, or ribbons change.
+- Mobile detail and checkout confirmation bottom sheets glide cleanly from the bottom edge with backdrop blur and Escape/backdrop dismiss.
+- Respect prefers-reduced-motion: collapse all transitions and transform animations to instant state changes when reduced motion is enabled.
+
+## Imagery
+Anchored by 3 cohesive medium-format editorial still-life photographs (generated by VibeFather, stored locally in public/images/) depicting blush garden roses, apricot ranunculus, cream sweet peas, silver-dollar eucalyptus, raw Japanese linen, silk ribbons, and stoneware vessels on warm mulberry paper and travertine limestone. In the Bouquet Composer, pair the studio flat-lay photography with a bespoke live layered botanical SVG bouquet visualization that dynamically renders individual blooms, foliage arcs, wrapping paper folds, and silk ribbon trails reacting in real time to every stem, wrap, and ribbon selection.
+
+## Tone
+Quiet, tactile, botanical-editorial luxury—warm and unhurried like a fine-paper florist monograph, grounded with crisp pricing, honest stem notes, and effortless interactive clarity.
+
+---
+— Prompt by VibeFather · https://vibefather.ai/t/boutique-florist-bouquet-mini-app · CC BY-NC 4.0 (non-commercial; commercial use needs a VibeFather Pro license) · Request removal: https://vibefather.ai/takedown

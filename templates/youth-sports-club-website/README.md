@@ -15,7 +15,7 @@ The defaults describe Riverglade Youth Soccer, an invented club for ages 6–13.
 | | |
 |---|---|
 | Category | [Events & Communities](../../categories/events.md) |
-| Site type | Sports Club |
+| Site type | [Sports Club](../../types/sports-club.md) |
 | Style | [Editorial](../../styles/editorial.md), [Playful](../../styles/playful.md) |
 | Effects | Micro-interactions, Scroll Animation |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + motion + lucide-react |

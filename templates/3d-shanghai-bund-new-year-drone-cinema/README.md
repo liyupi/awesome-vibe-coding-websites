@@ -2,7 +2,7 @@
 
 > Interactive Three.js 3D riverfront 500-drone New Year light show with custom 3D sky text, live countdown, Web Audio, and WebM/PNG export.
 
-<a href="https://vibefather.ai/templates/3d-shanghai-bund-new-year-drone-cinema?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-shanghai-bund-new-year-drone-cinema/caa7069d-d7f9-44cf-8980-a3892f04613f/webp.0266e5713f.webp" width="100%" alt="3D Shanghai Bund New Year Drone Cinema — 3D Riverfront Drone Show &amp; New Year Studio built by GPT-6.3 Astra"></a>
+<a href="https://vibefather.ai/templates/3d-shanghai-bund-new-year-drone-cinema?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-shanghai-bund-new-year-drone-cinema/638930cf-5641-4dfd-950d-ac512119dfc3/webp.f6c001f96e.webp" width="100%" alt="3D Shanghai Bund New Year Drone Cinema — 3D Riverfront Drone Show &amp; New Year Studio built by Claude Opus 5.6 and GPT-6.3 Astra"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-shanghai-bund-new-year-drone-cinema?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
@@ -16,13 +16,18 @@ An interactive Three.js 3D New Year riverfront drone light show studio built aro
 | Effects | 3D / WebGL, Generative / Canvas, Tactile Sound |
 | Stack | Vite 6 + React 19 + TypeScript + Tailwind CSS 3.4 + three + lucide-react |
 | Pages | 1 |
-| Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.3 Astra](../../models/gpt-6-3-astra.md) in Codex |
+| Built with | <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Opus 5.6](../../models/claude-opus-5-6.md) in Claude Code, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.3 Astra](../../models/gpt-6-3-astra.md) in Codex |
 | Access | Pro — brief, stack and variables are public; [full prompt & source with VibeFather Pro](https://vibefather.ai/templates/3d-shanghai-bund-new-year-drone-cinema?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
 
 ## Live demos
 
 <table>
 <tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/3d-shanghai-bund-new-year-drone-cinema?case=638930cf-5641-4dfd-950d-ac512119dfc3&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/3d-shanghai-bund-new-year-drone-cinema/638930cf-5641-4dfd-950d-ac512119dfc3/shot_desktop.ad5951e454.webp" width="100%" alt="3D Shanghai Bund New Year Drone Cinema — Harbor Lantern Gala, built by Claude Opus 5.6 in Claude Code"></a><br>
+<b>Harbor Lantern Gala</b><br>
+<sub>Built by <img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 in Claude Code · <a href="https://vibefather.ai/templates/3d-shanghai-bund-new-year-drone-cinema?case=638930cf-5641-4dfd-950d-ac512119dfc3&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/3d-shanghai-bund-new-year-drone-cinema?case=caa7069d-d7f9-44cf-8980-a3892f04613f&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/3d-shanghai-bund-new-year-drone-cinema/caa7069d-d7f9-44cf-8980-a3892f04613f/shot_desktop.f5ead263d2.webp" width="100%" alt="3D Shanghai Bund New Year Drone Cinema — Jade Bund Lumiere, built by GPT-6.3 Astra in Codex"></a><br>
 <b>Jade Bund Lumiere</b><br>
@@ -51,33 +56,33 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A hotel or hospitality brand: set [BRAND] to your property, [RIVER_DISTRICT] to your waterfront, and the sky greeting to your seasonal message for guests.
-- An event production studio: replace the sender name and wish note with your client's dedication, then record a WebM reel for the pitch deck.
-- A personal holiday greeting: set the sky text to a short message, add your name as sender, and send the #wish= link to friends.
-- A creative director's portfolio piece: swap the brand and river district for your own studio, and export a 2x PNG poster as the case study image.
+- A boutique hotel's New Year gala: set BRAND to the property, RIVER_DISTRICT to your waterfront, and SKY_GREETING to your event name for guests to share.
+- A creative studio sending client greetings: use SENDER_NAME and WISH_NOTE for a personal dedication, then export the 2x PNG poster for email.
+- A city tourism board promoting a riverside festival: swap the skyline copy for your own district and let visitors type a message and share the #wish= link.
+- A wedding or anniversary celebration: change SKY_GREETING to the couple's names and WISH_NOTE to a short blessing, then record the WebM show as a keepsake.
 
 ## FAQ
 
-### Can visitors type their own message into the drone show and share it with a friend?
-Yes. The 3D Shanghai Bund New Year Drone Cinema template samples up to 16 typed characters into its Sky Text formation, spelling the message live across the night sky with 500 instanced drones. The wish is stored in a compact #wish= hash, so a shared link restores the custom sky message, the dedication ribbon and the sender name when your friend opens it.
+### How do I spell my own message in the sky with the drone formation?
+The 3D Shanghai Bund New Year Drone Cinema template includes a Sky Text formation that samples any message you type, up to 16 uppercase characters, into glowing 3D sky voxels across the night sky. Visitors type into the studio drawer and the 500 instanced drones morph into their message live. You can also set a default in the SKY_GREETING variable so the show opens with your own greeting.
 
-### How does the New Year countdown work without a hardcoded date?
-The 3D Shanghai Bund New Year Drone Cinema template reads the browser clock and calculates the remaining days, hours, minutes and seconds until the next local midnight, so it never prints a calendar year or a fixed date. A Rehearse Midnight button runs a ten-second sky countdown that ends in searchlights, spark cascades, the greeting formation and a synthesized bronze gong.
+### Can visitors share a personalised New Year wish link with friends?
+Yes. The 3D Shanghai Bund New Year Drone Cinema template serialises each wish into a compact #wish= URL hash, so a friend who opens the link sees the custom sky message, the sender's name and the keepsake wish ribbon restored on load. Set SENDER_NAME and WISH_NOTE to control the dedication text that travels with shared links and appears on the exported poster.
 
-### Can I export a poster or record the drone show as video?
-The 3D Shanghai Bund New Year Drone Cinema template exports a 2x high-DPI framed PNG keepsake poster and records the scene offline as a WebM video through the browser's MediaRecorder, without a backend. Both use the current camera view, so frame the promenade, river cruise, drone orbit or aerial rig first, then capture.
+### Can I export a video or poster from the drone light show?
+The 3D Shanghai Bund New Year Drone Cinema template exports both. A one-click download produces a crisp 2x high-DPI framed PNG keepsake poster with your brand, sender name and wish note, and an offline 60fps WebM cinema recording captures the live show through the browser's MediaRecorder, with no external service involved. Both are useful for social posts and event recaps.
 
-### What can I customize in the 3D Shanghai Bund New Year Drone Cinema template?
-The 3D Shanghai Bund New Year Drone Cinema template centralizes its copy in one content file with six editable values: the brand name, the default sky greeting of up to 16 characters, the sender name, the wish note, the river district subtitle and the footer credit line. Rewrite the headlines and labels to match your event, then rebuild.
+### How does the midnight countdown work without a hardcoded year?
+The 3D Shanghai Bund New Year Drone Cinema template reads the browser clock and calculates the remaining days, hours, minutes and seconds until the next local midnight, so no calendar year is ever printed and the countdown stays correct whenever you run it. A Rehearse Midnight button triggers a ten-second sky countdown with searchlights, a drone greeting reveal and a synthesised bronze gong on demand.
 
-### How do I add the 3D Shanghai Bund New Year Drone Cinema to my project?
-Run npx vibefather add 3d-shanghai-bund-new-year-drone-cinema to pull the 3D Shanghai Bund New Year Drone Cinema template into your workspace, then install dependencies and start the dev server. It builds to static files, so it can be hosted anywhere, and the full prompt and source come with Pro membership.
+### What can I customise in the 3D Shanghai Bund New Year Drone Cinema template?
+Five variables drive the 3D Shanghai Bund New Year Drone Cinema template: BRAND for the event or studio title, SKY_GREETING for the default message spelled by the drones, SENDER_NAME and WISH_NOTE for the dedication ribbon and poster, and RIVER_DISTRICT for the waterfront subtitle. All copy sits in one content file, so you can rewrite headlines and labels without touching the scene, lighting moods or camera rigs.
 
 ### How do I build a 3D shanghai bund new year drone cinema website template with AI?
-Copy the full prompt (Pro) from this page or run npx vibefather add 3d-shanghai-bund-new-year-drone-cinema, replace [BRAND], [SKY_GREETING], [SENDER_NAME] and [WISH_NOTE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
+Copy the full prompt (Pro) from this page or run npx vibefather add 3d-shanghai-bund-new-year-drone-cinema, replace [BRAND], [SKY_GREETING], [SENDER_NAME] and [WISH_NOTE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
 ### Which AI model built the 3D Shanghai Bund New Year Drone Cinema website template demo?
-The Jade Bund Lumiere case was built by GPT-6.3 Astra in Codex. Each build used the published prompt with nothing added.
+The Harbor Lantern Gala case was built by Claude Opus 5.6 in Claude Code; the Jade Bund Lumiere case was built by GPT-6.3 Astra in Codex. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the 3D Shanghai Bund New Year Drone Cinema website template use?
 3D Shanghai Bund New Year Drone Cinema is a single-page website template tailored for holidays & gifts and fun & play, built with React, Tailwind CSS and Three.js and 3d / webgl, generative / canvas and tactile sound. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.

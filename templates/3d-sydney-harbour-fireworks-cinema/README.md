@@ -2,7 +2,7 @@
 
 > Three.js 3D harbour bridge golden waterfall and fireworks symphony with countdown, Web Audio, and export.
 
-<a href="https://vibefather.ai/templates/3d-sydney-harbour-fireworks-cinema?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-sydney-harbour-fireworks-cinema/8ac75e3e-2adf-440a-8350-5957090b6334/webp.55b3f9a7a7.webp" width="100%" alt="3D Sydney Harbour Fireworks Cinema — 3D Harbour Bridge New Year Fireworks Show built by GPT-6.3 Astra"></a>
+<a href="https://vibefather.ai/templates/3d-sydney-harbour-fireworks-cinema?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-sydney-harbour-fireworks-cinema/d86a7e73-6a27-47bd-b578-99cd37464074/webp.2478e35d6b.webp" width="100%" alt="3D Sydney Harbour Fireworks Cinema — 3D Harbour Bridge New Year Fireworks Show built by Claude Opus 5.6 and GPT-6.3 Astra"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-sydney-harbour-fireworks-cinema?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
@@ -16,13 +16,18 @@
 | Effects | 3D / WebGL, Tactile Sound, Generative / Canvas |
 | Stack | React 18 + Vite 5 + TypeScript + Tailwind CSS 3.4 + three + lucide-react |
 | Pages | 1 |
-| Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.3 Astra](../../models/gpt-6-3-astra.md) in Codex |
+| Built with | <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Opus 5.6](../../models/claude-opus-5-6.md) in Claude Code, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.3 Astra](../../models/gpt-6-3-astra.md) in Codex |
 | Access | Pro — brief, stack and variables are public; [full prompt & source with VibeFather Pro](https://vibefather.ai/templates/3d-sydney-harbour-fireworks-cinema?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
 
 ## Live demos
 
 <table>
 <tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/3d-sydney-harbour-fireworks-cinema?case=d86a7e73-6a27-47bd-b578-99cd37464074&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/3d-sydney-harbour-fireworks-cinema/d86a7e73-6a27-47bd-b578-99cd37464074/shot_desktop.83c98cdd24.webp" width="100%" alt="3D Sydney Harbour Fireworks Cinema — Pacific Atelier Voyage, built by Claude Opus 5.6 in Claude Code"></a><br>
+<b>Pacific Atelier Voyage</b><br>
+<sub>Built by <img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 in Claude Code · <a href="https://vibefather.ai/templates/3d-sydney-harbour-fireworks-cinema?case=d86a7e73-6a27-47bd-b578-99cd37464074&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/3d-sydney-harbour-fireworks-cinema?case=8ac75e3e-2adf-440a-8350-5957090b6334&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/3d-sydney-harbour-fireworks-cinema/8ac75e3e-2adf-440a-8350-5957090b6334/shot_desktop.439292c476.webp" width="100%" alt="3D Sydney Harbour Fireworks Cinema — Cove Sovereign Gala, built by GPT-6.3 Astra in Codex"></a><br>
 <b>Cove Sovereign Gala</b><br>
@@ -51,33 +56,33 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A luxury hotel New Year gala: set the brand to your property, rewrite the wish message for guests, and share the hash link in invitations.
-- A creative agency pitching a waterfront event: swap the sky headline for the client name and export a 2x PNG poster as the cover slide.
-- A wedding or anniversary celebration: change the wish headline and sender line to the couple, then let guests launch shells and record a WebM keepsake.
-- A retailer running a midnight sale: adjust the brand emblem and countdown rehearsal, then embed the page as a full-screen display in store.
+- A hotel or resort hosting a midnight gala: set BRAND to the property, EDITION_LABEL to the event name, and put the booking link in the console footer.
+- A creative agency sending a client greeting: set WISH_HEADLINE and WISH_MESSAGE to the client's name, then share the #wish link by email.
+- An event producer running a live countdown screen: set BRAND to the venue, rehearse the Grand Finale Barrage, and record a 60fps WebM clip for social posts.
+- A couple or family sharing a personal wish: set WISH_SENDER to your names, write a short WISH_MESSAGE, and export a 2x PNG poster as a keepsake.
 
 ## FAQ
 
-### How do I personalize the sky greeting in the 3D Sydney Harbour Fireworks Cinema?
-The 3D Sydney Harbour Fireworks Cinema keeps all editable copy in one content file, including the sky headline, waterfront wish message and sender signature. Change those defaults to your own greeting, then visitors can also type a live wish in the Wish Studio, which projects it across the night sky and encodes it into a shareable hash link. The same text appears on exported posters.
+### How do I change the fireworks greeting, headline and sender name in the 3D Sydney Harbour Fireworks Cinema?
+Edit the WISH_HEADLINE, WISH_MESSAGE and WISH_SENDER variables in the single content file, and set BRAND and EDITION_LABEL to your host name and ceremonial label. The sky projection above the bridge arch, the waterfront wish line and the exported 2x PNG poster all read from those values, so one edit updates the whole scene. Visitors can still type their own wish live in the Wish Studio.
 
-### Can the 3D Sydney Harbour Fireworks Cinema record a video or save a poster without any backend?
-The 3D Sydney Harbour Fireworks Cinema exports watermark-free 60fps WebM recordings and crisp 2x PNG commemorative posters entirely offline. Capture runs in the browser, so no server, account or external API is involved. The renderer keeps its drawing buffer so frames and posters do not come out blank, and the exported poster carries your brand name and sky wish.
+### Can I record the fireworks as a video or download a poster image?
+The 3D Sydney Harbour Fireworks Cinema exports watermark-free 60fps WebM cinema recordings and crisp 2x PNG commemorative posters, both generated offline in the browser with no backend. Recording uses the live WebGL canvas, so keep the choreography console open while the finale plays. The exported poster carries your BRAND, WISH_HEADLINE, WISH_MESSAGE and WISH_SENDER values.
 
-### What fireworks palettes and cameras can visitors control in the harbour scene?
-Visitors to the 3D Sydney Harbour Fireworks Cinema choose from four palettes: Champagne Gold, Vermilion Peony, Starlight Willow and Grand Finale Barrage. They can adjust tempo, tap anywhere in the sky to launch a shell, and move between three cameras: Yacht Deck, Helicopter Aerial and Waterfront Promenade. A ten-second midnight finale rehearsal sits beside a countdown calculated from the visitor's own clock.
+### How does the shareable #wish link work when someone sends the greeting to a friend?
+The Wish Studio encodes the sender, headline and message into the URL hash, so the greeting travels inside the link itself. Opening the link replays that sky banner over the harbour without any account or server. Copy the link from the console after typing your wish, and the recipient sees your message projected above the bridge arch.
 
-### Does the harbour fireworks site make sound, and can visitors turn it off?
-The 3D Sydney Harbour Fireworks Cinema layers procedural Web Audio mortar thumps and crackles over the scene. Sound starts only after a visitor gesture, so browsers do not block it, and the console includes a toggle for pyrotechnic audio. No audio files are downloaded, because every thump and crackle is synthesized in the browser alongside the fireworks.
+### What can visitors actually control in the fireworks choreography console?
+Visitors pick one of four fireworks palettes (Champagne Gold, Vermilion Peony, Starlight Willow or Grand Finale Barrage), adjust tempo, click or tap the night sky to launch custom shells, and glide between the Yacht Deck, Helicopter Aerial and Waterfront Promenade cameras. A one-click ten-second rehearsal triggers the midnight finale, and the countdown to midnight is calculated from the visitor's own clock.
 
-### Can I use the 3D Sydney Harbour Fireworks Cinema for a client event or brand campaign?
-Commercial and client use of the 3D Sydney Harbour Fireworks Cinema needs VibeFather Pro. Pro templates show the brief, stack and variables publicly, while the full prompt and the demo source code come with Pro membership. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use only. The site is in English and runs as a single page.
+### Is the sound on the fireworks cinema automatic, and can I use this for a client event?
+Procedural Web Audio mortar thumps and crackles start only after a visitor gesture, which browsers require, and can be toggled from the console. Commercial and client use of the 3D Sydney Harbour Fireworks Cinema needs a VibeFather Pro membership, which includes the full prompt and demo source code; free templates' prompts are for personal, non-commercial use only.
 
 ### How do I build a 3D sydney harbour fireworks cinema website template with AI?
-Copy the full prompt (Pro) from this page or run npx vibefather add 3d-sydney-harbour-fireworks-cinema, replace [BRAND], [EDITION_LABEL], [WISH_HEADLINE] and [WISH_MESSAGE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
+Copy the full prompt (Pro) from this page or run npx vibefather add 3d-sydney-harbour-fireworks-cinema, replace [BRAND], [EDITION_LABEL], [WISH_HEADLINE] and [WISH_MESSAGE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
 ### Which AI model built the 3D Sydney Harbour Fireworks Cinema website template demo?
-The Cove Sovereign Gala case was built by GPT-6.3 Astra in Codex. Each build used the published prompt with nothing added.
+The Pacific Atelier Voyage case was built by Claude Opus 5.6 in Claude Code; the Cove Sovereign Gala case was built by GPT-6.3 Astra in Codex. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the 3D Sydney Harbour Fireworks Cinema website template use?
 3D Sydney Harbour Fireworks Cinema is a single-page website template tailored for holidays & gifts and fun & play, built with React, Tailwind CSS and Three.js and 3d / webgl, tactile sound and generative / canvas. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.

@@ -35,10 +35,10 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/startup-year-in-review-investor-memo?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/startup-year-in-review-investor-memo/64e91368-8938-4015-9092-efda0e7b8644/shot_desktop.3762a1013a.webp" width="100%" alt="Startup Year in Review Investor Memo website template — live demo built by Claude Opus 5.6"></a><br>
+<a href="https://vibefather.ai/templates/startup-year-in-review-investor-memo?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/startup-year-in-review-investor-memo/64e91368-8938-4015-9092-efda0e7b8644/shot_desktop.3762a1013a.webp" width="100%" alt="Startup Year in Review Investor Memo website template — live demo built by Claude Opus 5.6 and GPT-6.3 Astra"></a><br>
 <b><a href="../templates/startup-year-in-review-investor-memo">Startup Year in Review Investor Memo</a></b> <sup>PRO</sup><br>
 <sub>Swiss-editorial annual shareholder memo with live ARR &amp; cohort charts, scenario toggles, and PDF export.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/startup-year-in-review-investor-memo?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/startup-year-in-review-investor-memo/prompt.md">Prompt</a></sub>
+<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <a href="https://vibefather.ai/templates/startup-year-in-review-investor-memo?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/startup-year-in-review-investor-memo/prompt.md">Prompt</a></sub>
 </td>
 </tr>
 </table>

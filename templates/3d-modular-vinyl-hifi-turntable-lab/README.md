@@ -2,7 +2,7 @@
 
 > Mid-century warm-paper Three.js 3D audiophile belt-drive turntable & tube-amp configurator with Web Audio groove preview.
 
-<a href="https://vibefather.ai/templates/3d-modular-vinyl-hifi-turntable-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-modular-vinyl-hifi-turntable-lab/db74d0a6-c7c6-46fd-984b-e8ca1a6fdb0b/webp.d1ec008207.webp" width="100%" alt="3D Modular Vinyl HiFi Turntable Lab — 3D Mid-Century Turntable &amp; Amp Configurator built by Claude Opus 5.6"></a>
+<a href="https://vibefather.ai/templates/3d-modular-vinyl-hifi-turntable-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-modular-vinyl-hifi-turntable-lab/db74d0a6-c7c6-46fd-984b-e8ca1a6fdb0b/webp.d1ec008207.webp" width="100%" alt="3D Modular Vinyl HiFi Turntable Lab — 3D Mid-Century Turntable &amp; Amp Configurator built by Claude Opus 5.6 and GPT-6.3 Astra"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-modular-vinyl-hifi-turntable-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
@@ -16,7 +16,7 @@ An interactive Three.js 3D audiophile belt-drive turntable and Class-A tube phon
 | Effects | 3D / WebGL, Tactile Sound, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + three + lucide-react |
 | Pages | 1 |
-| Built with | <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Opus 5.6](../../models/claude-opus-5-6.md) in Claude Code |
+| Built with | <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Opus 5.6](../../models/claude-opus-5-6.md) in Claude Code, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.3 Astra](../../models/gpt-6-3-astra.md) in Codex |
 | Access | Pro — brief, stack and variables are public; [full prompt & source with VibeFather Pro](https://vibefather.ai/templates/3d-modular-vinyl-hifi-turntable-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
 
 ## Live demos
@@ -27,6 +27,11 @@ An interactive Three.js 3D audiophile belt-drive turntable and Class-A tube phon
 <a href="https://vibefather.ai/templates/3d-modular-vinyl-hifi-turntable-lab?case=db74d0a6-c7c6-46fd-984b-e8ca1a6fdb0b&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/3d-modular-vinyl-hifi-turntable-lab/db74d0a6-c7c6-46fd-984b-e8ca1a6fdb0b/shot_desktop.1d61708df5.webp" width="100%" alt="3D Modular Vinyl HiFi Turntable Lab — PlinthAudio Reference belt-drive, built by Claude Opus 5.6 in Claude Code"></a><br>
 <b>PlinthAudio Reference belt-drive</b><br>
 <sub>Built by <img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 in Claude Code · <a href="https://vibefather.ai/templates/3d-modular-vinyl-hifi-turntable-lab?case=db74d0a6-c7c6-46fd-984b-e8ca1a6fdb0b&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/3d-modular-vinyl-hifi-turntable-lab?case=2218a72b-4928-476c-a27c-753e121f3aeb&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/3d-modular-vinyl-hifi-turntable-lab/2218a72b-4928-476c-a27c-753e121f3aeb/shot_desktop.332593ddba.webp" width="100%" alt="3D Modular Vinyl HiFi Turntable Lab — Kestrel Acoustics walnut deck, built by GPT-6.3 Astra in Codex"></a><br>
+<b>Kestrel Acoustics walnut deck</b><br>
+<sub>Built by <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra in Codex · <a href="https://vibefather.ai/templates/3d-modular-vinyl-hifi-turntable-lab?case=2218a72b-4928-476c-a27c-753e121f3aeb&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
 </td>
 </tr>
 </table>
@@ -51,33 +56,33 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A bespoke acoustic workshop: set the brand and deck model to your own bench builds, price each plinth and tonearm upgrade in your currency, and point the checkout drawer at your commission process.
-- A mid-century furniture and audio brand: keep the warm-paper palette, rename the plinth finishes to your timber range, and swap the tube phono stage for a matching speaker or console add-on.
-- A vinyl pressing studio: repurpose the three pressings as your label's colorways, set the workshop city to your plant, and lead with the groove preview so collectors hear the pressing before they order.
-- An industrial design portfolio: replace the deck model and checkout accessories with your own prototype project, and use the orbit view and VU meters to present the hardware case study.
+- For a custom turntable workshop: set BRAND and DECK_MODEL to your own deck, then rewrite the plinth finish notes and price deltas for the woods and metals you actually machine.
+- For a boutique hi-fi retailer: keep the 3D configurator and checkout drawer, and set WORKSHOP_CITY and LEAD_TIME to your showroom and delivery window so the spec sheet reads like your bench.
+- For an industrial design studio: replace the vinyl pressings and tube phono stage toggle with your own product variants, keeping the orbit view, telemetry bar and warm-paper gallery layout.
+- For a record label or listening bar: set BRAND to your space, swap the three pressings for your own releases, and point the checkout drawer at a pre-order or reservation request.
 
 ## FAQ
 
-### What can visitors actually customize on the 3D Modular Vinyl HiFi Turntable Lab?
-Visitors orbit a procedurally modeled belt-drive turntable and companion tube phono stage, then choose one of three plinth finishes (Oiled American Walnut, Bead-Blasted Anodized Silver, Smoked Nordic Ash), three tonearm assemblies, three counterweight and clamp options, and three vinyl pressings. They can toggle the Class-A tube phono stage, switch between 33.3 and 45 RPM, and adjust tube warmth before opening the spec checkout drawer.
+### What can visitors actually customize on the 3D turntable configurator?
+Visitors orbit a procedurally modeled belt-drive turntable and choose from three plinth finishes (Oiled American Walnut, Bead-Blasted Anodized Silver, Smoked Nordic Ash), three tonearm assemblies, and three counterweight and clamp options. They also pick a vinyl pressing, toggle the companion tube phono stage, switch between 33.3 and 45 RPM, and adjust tube warmth. Each choice updates the 3D model and the live total deck mass, wow-and-flutter tolerance, and price in the top telemetry bar.
 
-### How does the turntable sound preview work without any audio files?
-The 3D Modular Vinyl HiFi Turntable Lab synthesizes its groove preview locally with the Web Audio API. Tapping Drop Needle pivots the 3D tonearm onto the vinyl, brightens the glass tube filaments, and starts a warm analog electric-piano chord progression with gentle tube saturation, a low-pass tone filter, subtle surface dust ambience, and dual analog VU meters. Audio only starts after that explicit gesture and begins muted on load.
+### Does the turntable configurator make any sound, and how does the groove preview work?
+The 3D Modular Vinyl HiFi Turntable Lab template includes a local Web Audio groove preview. Tapping Drop Needle pivots the 3D tonearm onto the vinyl, brightens the tube filaments, and starts a warm analog chord groove with gentle tube saturation and animated dual analog VU meters. Audio only starts on that explicit gesture and begins muted on load, so nothing plays until a visitor asks for it.
 
-### Can I use the 3D Modular Vinyl HiFi Turntable Lab for a client storefront?
-Commercial and client use of the 3D Modular Vinyl HiFi Turntable Lab requires Pro. The template is a Pro template, so the brief, stack and variables are public while the full prompt and the demo source code come with Pro membership. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use only.
+### How do I change the workshop name, turntable model and currency in this template?
+Set BRAND, DECK_MODEL, WORKSHOP_CITY, CURRENCY_SYMBOL and LEAD_TIME in the template's single content file. BRAND appears in the header, plinth badge and spec checkout; DECK_MODEL shows in the top studio bar and itemized build sheet; WORKSHOP_CITY is the studio subtitle; CURRENCY_SYMBOL prefixes the base deck price, component upgrades and checkout total; LEAD_TIME is the hand-assembly turnaround note in the checkout drawer.
 
-### Where do I change the workshop name, model, city and currency in this template?
-All brand copy for the 3D Modular Vinyl HiFi Turntable Lab lives in one centralized content file. Set the brand name, deck model, workshop city, currency symbol and bench turnaround there, and rewrite the headlines and paragraphs to match. Plinth finishes, tonearms, counterweights, pressings, the tube phono stage toggle and checkout accessories are defined in the same place, so pricing and labels stay consistent.
+### Can I use the 3D turntable template for a client hi-fi storefront?
+Commercial and client work needs Pro. The 3D Modular Vinyl HiFi Turntable Lab is a Pro template: its brief, stack and variables are public, the full prompt is available to Pro members, and Pro includes the demo source code. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0, so a paid client storefront is outside that license.
 
-### Does the turntable configurator remember a visitor's build between visits?
-The 3D Modular Vinyl HiFi Turntable Lab saves the plinth finish, tonearm, counterweight and clamp, vinyl pressing, tube phono stage toggle, RPM speed, tube warmth level and checkout accessories in localStorage under the brand name. A returning visitor sees their previous configuration restored, and the checkout drawer also offers one-click spec copy so a collector can send the build sheet to the workshop.
+### Does the configurator remember a visitor's build, and can they copy the spec?
+The 3D Modular Vinyl HiFi Turntable Lab template saves plinth finish, tonearm, counterweight and clamp, vinyl pressing, tube phono stage toggle, RPM speed, tube warmth and checkout accessories in localStorage, keyed by your BRAND value, so a build survives a reload. The slide-over studio spec checkout drawer includes one-click spec copy and optional brass clamp and balanced interconnect add-ons.
 
 ### How do I build a 3D modular vinyl HiFi turntable lab website template with AI?
-Copy the full prompt (Pro) from this page or run npx vibefather add 3d-modular-vinyl-hifi-turntable-lab, replace [BRAND], [DECK_MODEL], [WORKSHOP_CITY] and [CURRENCY_SYMBOL] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
+Copy the full prompt (Pro) from this page or run npx vibefather add 3d-modular-vinyl-hifi-turntable-lab, replace [BRAND], [DECK_MODEL], [WORKSHOP_CITY] and [CURRENCY_SYMBOL] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
 ### Which AI model built the 3D Modular Vinyl HiFi Turntable Lab website template demo?
-The PlinthAudio Reference belt-drive case was built by Claude Opus 5.6 in Claude Code. Each build used the published prompt with nothing added.
+The PlinthAudio Reference belt-drive case was built by Claude Opus 5.6 in Claude Code; the Kestrel Acoustics walnut deck case was built by GPT-6.3 Astra in Codex. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the 3D Modular Vinyl HiFi Turntable Lab website template use?
 3D Modular Vinyl HiFi Turntable Lab is a single-page website template tailored for selling online and product launches, built with React, Tailwind CSS and Three.js and 3d / webgl, tactile sound and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.

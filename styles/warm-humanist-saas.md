@@ -27,18 +27,18 @@
 <sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/creator-video-course-academy-storefront?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/creator-video-course-academy-storefront/prompt.md">Prompt</a></sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/ai-voice-dubbing-cloud-saas-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/ai-voice-dubbing-cloud-saas-website/fd49b2b1-13c3-4064-ba43-8cf9c02b18b1/shot_desktop.99181f4e66.webp" width="100%" alt="AI Voice Dubbing Cloud SaaS Website website template — live demo built by Claude Opus 5.6"></a><br>
-<b><a href="../templates/ai-voice-dubbing-cloud-saas-website">AI Voice Dubbing Cloud SaaS Website</a></b> <sup>PRO</sup><br>
-<sub>Warm humanist AI voice dubbing SaaS with live Web Audio synthesis, lip-sync scrubber, and usage calculator.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/ai-voice-dubbing-cloud-saas-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/ai-voice-dubbing-cloud-saas-website/prompt.md">Prompt</a></sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/veterinary-telehealth-triage-mini-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/veterinary-telehealth-triage-mini-app/480e2f6d-f695-4611-a58a-fd295416d752/shot_desktop.c7d9c64527.webp" width="100%" alt="Veterinary Telehealth Triage Mini-App website template — live demo built by GPT-6.3 Astra"></a><br>
 <b><a href="../templates/veterinary-telehealth-triage-mini-app">Veterinary Telehealth Triage Mini-App</a></b> <sup>PRO</sup><br>
 <sub>Calm frosted veterinary clinic &amp; pet tele-triage mini-app with urgency checklist, weight dosing card, and 24/7 vet queue.</sub><br>
 <sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <a href="https://vibefather.ai/templates/veterinary-telehealth-triage-mini-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/veterinary-telehealth-triage-mini-app/prompt.md">Prompt</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/ai-voice-dubbing-cloud-saas-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/ai-voice-dubbing-cloud-saas-website/fd49b2b1-13c3-4064-ba43-8cf9c02b18b1/shot_desktop.99181f4e66.webp" width="100%" alt="AI Voice Dubbing Cloud SaaS Website website template — live demo built by Claude Opus 5.6"></a><br>
+<b><a href="../templates/ai-voice-dubbing-cloud-saas-website">AI Voice Dubbing Cloud SaaS Website</a></b> <sup>PRO</sup><br>
+<sub>Warm humanist AI voice dubbing SaaS with live Web Audio synthesis, lip-sync scrubber, and usage calculator.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/ai-voice-dubbing-cloud-saas-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/ai-voice-dubbing-cloud-saas-website/prompt.md">Prompt</a></sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/3d-modular-glass-sunroom-planner?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/3d-modular-glass-sunroom-planner/2a5e0ab7-194e-4cbd-9901-aa84fd4bbcd5/shot_desktop.3d94d5b192.webp" width="100%" alt="3D Modular Glass Sunroom Planner website template — live demo built by Claude Opus 5.6"></a><br>
@@ -49,10 +49,10 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/kids-chore-allowance-family-mobile-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/kids-chore-allowance-family-mobile-app/19577844-91bf-4131-b1e0-752922241029/shot_desktop.8d02d7787d.webp" width="100%" alt="Kids Chore Allowance Family Mobile App website template — live demo built by Claude Opus 5.6"></a><br>
-<b><a href="../templates/kids-chore-allowance-family-mobile-app">Kids Chore Allowance Family Mobile App</a></b><br>
-<sub>Sunny cream family chore checklist &amp; animated Spend/Save/Give coin jars app with Kid View and Parent Approval.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/kids-chore-allowance-family-mobile-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/kids-chore-allowance-family-mobile-app/prompt.md">Prompt</a></sub>
+<a href="https://vibefather.ai/templates/community-group-buy-fresh-mini-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/community-group-buy-fresh-mini-app/ac00b0dd-a8c7-431d-a567-f502071299b2/shot_desktop.6f6e9fe97e.webp" width="100%" alt="Community Group Buy Fresh Mini App website template — live demo built by Claude Opus 5.6"></a><br>
+<b><a href="../templates/community-group-buy-fresh-mini-app">Community Group Buy Fresh Mini App</a></b> <sup>PRO</sup><br>
+<sub>Neighborhood farm-fresh group-buy mini-app with pickup hub switcher, flash deals, wholesale pools, and pickup QR.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/community-group-buy-fresh-mini-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/community-group-buy-fresh-mini-app/prompt.md">Prompt</a></sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/3d-rooftop-terrace-garden-planner?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/3d-rooftop-terrace-garden-planner/9b87df03-c898-4158-8629-52a2d292d034/shot_desktop.e776aa820e.webp" width="100%" alt="3D Rooftop Terrace Garden Planner website template — live demo built by Claude Opus 5.6"></a><br>
@@ -63,16 +63,16 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/kids-chore-allowance-family-mobile-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/kids-chore-allowance-family-mobile-app/19577844-91bf-4131-b1e0-752922241029/shot_desktop.8d02d7787d.webp" width="100%" alt="Kids Chore Allowance Family Mobile App website template — live demo built by Claude Opus 5.6"></a><br>
+<b><a href="../templates/kids-chore-allowance-family-mobile-app">Kids Chore Allowance Family Mobile App</a></b><br>
+<sub>Sunny cream family chore checklist &amp; animated Spend/Save/Give coin jars app with Kid View and Parent Approval.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/kids-chore-allowance-family-mobile-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/kids-chore-allowance-family-mobile-app/prompt.md">Prompt</a></sub>
+</td>
+<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/boardgame-cafe-table-lobby-mini-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/boardgame-cafe-table-lobby-mini-app/ad90b835-db89-45a6-ad24-c558afe25cbf/shot_desktop.8a91906bd3.webp" width="100%" alt="Boardgame Cafe Table Lobby Mini-App website template — live demo built by GPT-6.3 Astra"></a><br>
 <b><a href="../templates/boardgame-cafe-table-lobby-mini-app">Boardgame Cafe Table Lobby Mini-App</a></b> <sup>PRO</sup><br>
 <sub>Warm tactile tabletop lounge mini-app with filterable game library, open-seat lobby, booth timer, and snack pill.</sub><br>
 <sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <a href="https://vibefather.ai/templates/boardgame-cafe-table-lobby-mini-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/boardgame-cafe-table-lobby-mini-app/prompt.md">Prompt</a></sub>
-</td>
-<td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/community-group-buy-fresh-mini-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/community-group-buy-fresh-mini-app/ac00b0dd-a8c7-431d-a567-f502071299b2/shot_desktop.6f6e9fe97e.webp" width="100%" alt="Community Group Buy Fresh Mini App website template — live demo built by Claude Opus 5.6"></a><br>
-<b><a href="../templates/community-group-buy-fresh-mini-app">Community Group Buy Fresh Mini App</a></b> <sup>PRO</sup><br>
-<sub>Neighborhood farm-fresh group-buy mini-app with pickup hub switcher, flash deals, wholesale pools, and pickup QR.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/community-group-buy-fresh-mini-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/community-group-buy-fresh-mini-app/prompt.md">Prompt</a></sub>
 </td>
 </tr>
 <tr>

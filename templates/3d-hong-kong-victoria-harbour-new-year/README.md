@@ -2,7 +2,7 @@
 
 > Three.js 3D Victoria Harbour twin-skyline LED countdown, ferry bow view, golden waterfalls, audio & export.
 
-<a href="https://vibefather.ai/templates/3d-hong-kong-victoria-harbour-new-year?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-hong-kong-victoria-harbour-new-year/0b30eeba-3b3b-45c3-9f7e-f09b36f07f4f/webp.8fd9f2166a.webp" width="100%" alt="3D Hong Kong Victoria Harbour New Year — 3D Victoria Harbour Skyline &amp; Fireworks Show built by GPT-6.3 Astra"></a>
+<a href="https://vibefather.ai/templates/3d-hong-kong-victoria-harbour-new-year?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-hong-kong-victoria-harbour-new-year/648ecb1b-2b25-4056-ba41-e0bc372a0d13/webp.63c7987bc0.webp" width="100%" alt="3D Hong Kong Victoria Harbour New Year — 3D Victoria Harbour Skyline &amp; Fireworks Show built by Claude Opus 5.6 and GPT-6.3 Astra"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-hong-kong-victoria-harbour-new-year?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
@@ -16,13 +16,18 @@
 | Effects | 3D / WebGL, Tactile Sound, Generative / Canvas |
 | Stack | Vite 6 + React 19 + TypeScript + Tailwind CSS 3.4 + three + lucide-react |
 | Pages | 1 |
-| Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.3 Astra](../../models/gpt-6-3-astra.md) in Codex |
+| Built with | <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Opus 5.6](../../models/claude-opus-5-6.md) in Claude Code, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.3 Astra](../../models/gpt-6-3-astra.md) in Codex |
 | Access | Pro — brief, stack and variables are public; [full prompt & source with VibeFather Pro](https://vibefather.ai/templates/3d-hong-kong-victoria-harbour-new-year?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
 
 ## Live demos
 
 <table>
 <tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/3d-hong-kong-victoria-harbour-new-year?case=648ecb1b-2b25-4056-ba41-e0bc372a0d13&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/3d-hong-kong-victoria-harbour-new-year/648ecb1b-2b25-4056-ba41-e0bc372a0d13/shot_desktop.355d5a5dbd.webp" width="100%" alt="3D Hong Kong Victoria Harbour New Year — Jade Crossing Pavilion, built by Claude Opus 5.6 in Claude Code"></a><br>
+<b>Jade Crossing Pavilion</b><br>
+<sub>Built by <img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 in Claude Code · <a href="https://vibefather.ai/templates/3d-hong-kong-victoria-harbour-new-year?case=648ecb1b-2b25-4056-ba41-e0bc372a0d13&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/3d-hong-kong-victoria-harbour-new-year?case=0b30eeba-3b3b-45c3-9f7e-f09b36f07f4f&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/3d-hong-kong-victoria-harbour-new-year/0b30eeba-3b3b-45c3-9f7e-f09b36f07f4f/shot_desktop.5779499611.webp" width="100%" alt="3D Hong Kong Victoria Harbour New Year — Harbour Meridian Gala, built by GPT-6.3 Astra in Codex"></a><br>
 <b>Harbour Meridian Gala</b><br>
@@ -51,33 +56,33 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A waterfront hotel or rooftop bar: set the brand to your venue, point the wish headline at your gala name, and screen the Ferry Bow camera on the bar's projector.
-- A corporate events team: replace the sender signature with your company name and send clients #wish= links carrying your own greeting on the LED facade walls.
-- A wedding or private party host: set the wish headline to the couple's names and the message to your own toast, then export the 2x PNG poster as a keepsake.
-- A creative agency pitching a festive campaign: change the brand crest and pyromusical suites in the content file, then record a WebM clip of the Rehearse Midnight finale for the pitch deck.
+- A waterfront hotel or gala venue: set [BRAND] to the property, change [WISH_HEADLINE] to your event greeting and show the Rehearse Midnight finale on a lobby screen.
+- A corporate team sending season's greetings: set [BRAND] to the company, write [WISH_MESSAGE] and [WISH_SENDER], then share the #wish= link by email.
+- A creative agency pitching a pyromusical event: set [BRAND] and [EDITION_LABEL] to the client's gala, then export the WebM video and 2x PNG poster as the pitch.
+- A couple or family sharing a personal message: put your names in [WISH_SENDER], write [WISH_MESSAGE], and send the #wish= link with the PNG poster.
 
 ## FAQ
 
-### What can visitors actually do on the 3D Hong Kong Victoria Harbour New Year page?
-Visitors switch between four director camera modes: Kowloon Pier, Ferry Bow, Peak Overlook and Harbour Aerial. They can also direct the pyromusical suites, tap the open sky to launch mortar shells, trigger the tiered golden waterfall fireworks, and watch the skyscraper LED facade walls display a live midnight countdown. The page runs entirely in the browser with no backend or external APIs.
+### Can I put my own name and message on the skyscraper LED walls?
+Yes. The 3D Hong Kong Victoria Harbour New Year template lights your text across the towering architectural LED facade walls. Set [WISH_HEADLINE], [WISH_MESSAGE] and [WISH_SENDER] in the content file, or type a new wish live in Skyline Wish Studio. The same wording appears on the secondary facade wall and in the exported 2x PNG poster.
 
-### How do I put my own name or company message on the skyscraper LED facades?
-The 3D Hong Kong Victoria Harbour New Year template keeps its copy in one editable content file. Set the brand name, the wish headline, the greeting message and the sender signature there, and the LED facade walls, the hero waterfront skyscrapers and the exported poster all pick them up. Visitors can also type a personal wish live in the Skyline Wish Studio.
+### How does the countdown work if I open the page in a different month?
+The 3D Hong Kong Victoria Harbour New Year template computes the midnight countdown from your browser clock, targeting the next first of January, so no calendar year is hardcoded in the scene, the LED walls, the interface or the exported poster. For a preview at any time of year, the Rehearse Midnight control runs a ten-second skyscraper-facade countdown with the grand finale.
 
-### Can I share a personalised New Year greeting link built with this template?
-Yes. The 3D Hong Kong Victoria Harbour New Year template encodes the wish headline, message and sender into a shareable #wish= URL, so whoever opens the link sees that greeting lit across the skyscraper LED facade walls. The message is also editable live in the Skyline Wish Studio, and the same wording is stamped onto the exported 2x PNG keepsake poster.
+### Can I record the fireworks as a video or save a poster to send to someone?
+The 3D Hong Kong Victoria Harbour New Year template captures the scene as a WebM video and exports a 2x PNG keepsake poster with your brand name, wish and sender signature. Both exports run in the browser without a backend. You can also copy a #wish= link that carries your message and opens the same personalised harbour scene for whoever receives it.
 
-### Does the countdown show the correct year, and can I preview midnight before it happens?
-The 3D Hong Kong Victoria Harbour New Year template computes the countdown from the visitor's own browser clock, so it always targets the next midnight without any hardcoded year or date. A one-click Rehearse Midnight button runs a ten-second skyscraper-facade countdown and the grand finale, which is useful for testing the show or screening it at an event.
+### What are the camera modes and pyromusical suites in this harbour scene?
+The 3D Hong Kong Victoria Harbour New Year template offers four director cameras: Kowloon Pier, Ferry Bow on the heritage double-decker ferry, Peak Overlook and Harbour Aerial. Visitors switch between four pyromusical suites, trigger tiered golden waterfall fireworks off the barges, and tap the open sky to launch mortar shells. Sound is a procedural Web Audio synth with firework crackles and a mute control.
 
-### Can I record the fireworks show as a video or save a poster image?
-The 3D Hong Kong Victoria Harbour New Year template includes real 60fps WebM video capture through the browser's MediaRecorder and a 2x PNG keepsake poster export, both working offline with no external services. Sound is a procedural Web Audio pyromusical synth with firework crackles and a mute control, so nothing needs to be downloaded or licensed separately.
+### How do I turn this into a New Year greeting link for my company or event?
+Set [BRAND] to your company or venue name, [EDITION_LABEL] to your event subtitle, and [WISH_HEADLINE], [WISH_MESSAGE] and [WISH_SENDER] to your greeting. The 3D Hong Kong Victoria Harbour New Year template then shows that wording on the LED facades, in the top crest and on the exported poster, and the #wish= link you copy shares the personalised scene.
 
 ### How do I build a 3D hong kong victoria harbour new year website template with AI?
-Copy the full prompt (Pro) from this page or run npx vibefather add 3d-hong-kong-victoria-harbour-new-year, replace [BRAND], [EDITION_LABEL], [WISH_HEADLINE] and [WISH_MESSAGE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
+Copy the full prompt (Pro) from this page or run npx vibefather add 3d-hong-kong-victoria-harbour-new-year, replace [BRAND], [EDITION_LABEL], [WISH_HEADLINE] and [WISH_MESSAGE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
 ### Which AI model built the 3D Hong Kong Victoria Harbour New Year website template demo?
-The Harbour Meridian Gala case was built by GPT-6.3 Astra in Codex. Each build used the published prompt with nothing added.
+The Jade Crossing Pavilion case was built by Claude Opus 5.6 in Claude Code; the Harbour Meridian Gala case was built by GPT-6.3 Astra in Codex. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the 3D Hong Kong Victoria Harbour New Year website template use?
 3D Hong Kong Victoria Harbour New Year is a single-page website template tailored for holidays & gifts and fun & play, built with React, Tailwind CSS and Three.js and 3d / webgl, tactile sound and generative / canvas. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.

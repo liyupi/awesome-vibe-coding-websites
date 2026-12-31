@@ -2,7 +2,7 @@
 
 > Dual-world Three.js Tokyo New Year shrine bell, omikuji, and neon crossing with audio and export.
 
-<a href="https://vibefather.ai/templates/3d-tokyo-shibuya-shrine-new-year-sim?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-tokyo-shibuya-shrine-new-year-sim/563809b2-46d4-4360-a22e-79d93de00bc5/webp.843db3646a.webp" width="100%" alt="3D Tokyo Shibuya Shrine New Year Sim — 3D Tokyo Shrine Bell &amp; Neon Crossing Sim built by GPT-6.3 Astra"></a>
+<a href="https://vibefather.ai/templates/3d-tokyo-shibuya-shrine-new-year-sim?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-tokyo-shibuya-shrine-new-year-sim/3995b44f-1433-4586-b932-6e2a48790a7a/webp.fb63fe3246.webp" width="100%" alt="3D Tokyo Shibuya Shrine New Year Sim — 3D Tokyo Shrine Bell &amp; Neon Crossing Sim built by Claude Opus 5.6 and GPT-6.3 Astra"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-tokyo-shibuya-shrine-new-year-sim?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
@@ -16,13 +16,18 @@
 | Effects | 3D / WebGL, Tactile Sound, Generative / Canvas |
 | Stack | React 18 + Vite 5 + TypeScript + Tailwind CSS 3.4 + three + lucide-react |
 | Pages | 1 |
-| Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.3 Astra](../../models/gpt-6-3-astra.md) in Codex |
+| Built with | <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Opus 5.6](../../models/claude-opus-5-6.md) in Claude Code, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.3 Astra](../../models/gpt-6-3-astra.md) in Codex |
 | Access | Pro — brief, stack and variables are public; [full prompt & source with VibeFather Pro](https://vibefather.ai/templates/3d-tokyo-shibuya-shrine-new-year-sim?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
 
 ## Live demos
 
 <table>
 <tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/3d-tokyo-shibuya-shrine-new-year-sim?case=3995b44f-1433-4586-b932-6e2a48790a7a&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/3d-tokyo-shibuya-shrine-new-year-sim/3995b44f-1433-4586-b932-6e2a48790a7a/shot_desktop.8f28dbabeb.webp" width="100%" alt="3D Tokyo Shibuya Shrine New Year Sim — Kurogane Horizon Gala, built by Claude Opus 5.6 in Claude Code"></a><br>
+<b>Kurogane Horizon Gala</b><br>
+<sub>Built by <img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 in Claude Code · <a href="https://vibefather.ai/templates/3d-tokyo-shibuya-shrine-new-year-sim?case=3995b44f-1433-4586-b932-6e2a48790a7a&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/3d-tokyo-shibuya-shrine-new-year-sim?case=563809b2-46d4-4360-a22e-79d93de00bc5&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/3d-tokyo-shibuya-shrine-new-year-sim/563809b2-46d4-4360-a22e-79d93de00bc5/shot_desktop.8704d4c273.webp" width="100%" alt="3D Tokyo Shibuya Shrine New Year Sim — Akari Midnight Sanctuary, built by GPT-6.3 Astra in Codex"></a><br>
 <b>Akari Midnight Sanctuary</b><br>
@@ -51,33 +56,33 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A hotel or restaurant group: set the brand to your property, write the wish message as your New Year greeting, and hand guests a #wish= link.
-- A creative studio or agency: put your own name in the brand and edition label, then export 2x PNG posters from the shrine courtyard as client cards.
-- An event director running a venue screen: use Rehearse Midnight to time the ten-second finale and pick a director camera angle for the crossing plaza.
-- A cultural brand or sake house: rewrite the fortune slips and blessing poetry for your own seasonal lines and keep the lantern plaque headline in your voice.
+- A hotel or restaurant group: set BRAND to the property name, write WISH_MESSAGE as your seasonal greeting, and share the #wish= link with guests.
+- An event or venue team: run the crossing plaza full screen as a midnight countdown display and export the 2x PNG poster as a printed keepsake.
+- A creative studio: swap WISH_SENDER for your studio signature, change EDITION_LABEL, and send clients a personalized greeting link.
+- A cultural brand or shrine shop: rewrite the fortune slip blessings in the content file to match your own seasonal poems and products.
 
 ## FAQ
 
 ### What can visitors actually do in the 3D Tokyo Shibuya Shrine New Year Sim?
-Visitors start in a snow-dusted hillside shrine courtyard, where clicking the bronze temple bell or pressing Space swings a suspended wooden beam into it, releasing shockwave rings, embers, layered bell harmonics and a counter climbing toward all 108 midnight chimes. A cedar fortune-stick shaker beside the stone steps draws illustrated washi blessing slips. One click on the portal control carries the camera through the glowing torii into a rain-slick neon crossing plaza with skyscraper LED billboards and aerial fireworks.
+Visitors start in a snow-dusted shrine courtyard with amber paper lanterns, a vermilion torii and a cast-bronze temple bell. Clicking the bell or pressing Space swings a physics-driven wooden beam to strike it, releasing shockwave rings and layered Web Audio bell tones while a counter climbs toward 108 chimes. A cedar fortune-stick shaker draws illustrated washi blessing slips, and one click on the portal moves the camera through the torii into a rain-slick neon crossing with LED billboards and fireworks.
 
-### How do I add my own New Year greeting to the skyscraper billboards and share it as a link?
-Open Wish Studio in the 3D Tokyo Shibuya Shrine New Year Sim and edit the wish headline, message and sender signature; the curved crossing LED billboards, the shrine lantern plaque and the LED footer ticker update live as you type. The same values are encoded into a #wish= URL, so copying the address bar gives you a shareable link that opens on your greeting. The defaults for all three live in the single content file, where you can also set the brand name and the evergreen edition label.
+### How do I put my own company greeting on the skyscraper billboards and share it as a link?
+The 3D Tokyo Shibuya Shrine New Year Sim template stores all editable copy in one content file, where BRAND, WISH_HEADLINE, WISH_MESSAGE, WISH_SENDER and EDITION_LABEL set the defaults for the curved LED billboards, the shrine plaque and the exported poster. Visitors can also edit the message in the Wish Studio panel, and the page encodes it into a #wish= URL that reproduces the same greeting when reopened.
 
-### Can I record the midnight finale as a video or save a poster image?
-The 3D Tokyo Shibuya Shrine New Year Sim records a WebM video of the running scene and exports a 2x PNG keepsake poster, both generated offline in the browser with no server or external service. A one-click Rehearse Midnight finale plays the full ten-second sequence so you can capture it without waiting for the clock, and four director camera angles let you pick the framing before you export. The live countdown is computed from the visitor's local clock.
+### Can I record a video or save a poster of the midnight celebration?
+The 3D Tokyo Shibuya Shrine New Year Sim template records the running scene to a WebM video and exports a 2x PNG keepsake poster, both handled in the browser with no backend or external service. A one-click Rehearse Midnight control runs a short finale so you can capture the fireworks and billboard greeting without waiting for the clock, and four director camera angles give you different framing for the recording.
 
-### Does the bell and fortune slip audio need any sound files, and can visitors turn it off?
-No audio files are shipped with the 3D Tokyo Shibuya Shrine New Year Sim. The bronze bell harmonics, the rattle of the cedar fortune-stick shaker and the crossing ambience are synthesized in the browser with Web Audio, so the whole experience runs offline. Sound can be toggled from the on-screen controls, and the 390px mobile drawer keeps the same controls reachable on a phone.
+### How does the countdown know when midnight arrives, and can I run it as a live display?
+The countdown is computed from the visitor's local clock and targets the next new year at midnight, with no calendar year written into the copy, billboards or exported posters. That makes the 3D Tokyo Shibuya Shrine New Year Sim template reusable for any year. Event directors and hospitality brands can open it full screen as a live midnight display, and the Rehearse Midnight control previews the finale on demand.
 
-### Can I use the 3D Tokyo Shibuya Shrine New Year Sim for a client campaign or a brand's New Year page?
-Commercial and client use of the 3D Tokyo Shibuya Shrine New Year Sim requires Pro, which also unlocks the full prompt and the demo source code; free prompts and every DESIGN.md are licensed for personal, non-commercial use only. For a brand, set the brand name, edition label and wish headline, message and sender in the content file, then hand out #wish= links or run the page as a live midnight countdown display.
+### Does the bell and fortune-stick audio need sound files, and how do I change the shrine copy?
+The bronze bell harmonics, the fortune-stick rattle and the ambient sound are synthesized in the browser with Web Audio, so the 3D Tokyo Shibuya Shrine New Year Sim template ships no audio files and works offline. To change the wording on the lantern plaque, the billboard headline and the fortune slips, edit the copy in the single content file rather than the scene code, then rebuild the static site.
 
 ### How do I build a 3D tokyo shibuya shrine new year sim website template with AI?
-Copy the full prompt (Pro) from this page or run npx vibefather add 3d-tokyo-shibuya-shrine-new-year-sim, replace [BRAND], [EDITION_LABEL], [WISH_HEADLINE] and [WISH_MESSAGE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
+Copy the full prompt (Pro) from this page or run npx vibefather add 3d-tokyo-shibuya-shrine-new-year-sim, replace [BRAND], [EDITION_LABEL], [WISH_HEADLINE] and [WISH_MESSAGE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
 ### Which AI model built the 3D Tokyo Shibuya Shrine New Year Sim website template demo?
-The Akari Midnight Sanctuary case was built by GPT-6.3 Astra in Codex. Each build used the published prompt with nothing added.
+The Kurogane Horizon Gala case was built by Claude Opus 5.6 in Claude Code; the Akari Midnight Sanctuary case was built by GPT-6.3 Astra in Codex. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the 3D Tokyo Shibuya Shrine New Year Sim website template use?
 3D Tokyo Shibuya Shrine New Year Sim is a single-page website template tailored for holidays & gifts and fun & play, built with React, Tailwind CSS and Three.js and 3d / webgl, tactile sound and generative / canvas. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.

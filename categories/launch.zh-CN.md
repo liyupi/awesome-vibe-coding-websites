@@ -2,7 +2,7 @@
 
 > 单页新品发布、候补名单（Waitlist）、路演展示与营销活动页。
 
-本分类共收录 **19 个原创网站模板**，每个都附带在线 Demo、原版中英提示词与 `DESIGN.md`。[在 VibeFather 官网在线浏览 →](https://vibefather.ai/zh/templates?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=cat-launch) · [English](launch.md)
+本分类共收录 **20 个原创网站模板**，每个都附带在线 Demo、原版中英提示词与 `DESIGN.md`。[在 VibeFather 官网在线浏览 →](https://vibefather.ai/zh/templates?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=cat-launch) · [English](launch.md)
 
 <table>
 <tr>
@@ -21,16 +21,16 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/zh/templates/biotech-startup-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=cat-launch"><img src="https://media.vibefather.ai/t/biotech-startup-website/3ff723b7-612b-43d1-a47b-ad45a0a3b32f/shot_desktop.74ff81be43.webp" width="100%" alt="生物科技初创公司网站 website template — live demo built by DeepSeek V4.1 Flash and GLM-5.3"></a><br>
-<b><a href="../templates/biotech-startup-website">生物科技初创公司网站</a></b><br>
-<sub>实验室风格、干净利落的生物科技平台网站，带有旋转的代码绘制分子、研发管线表格和冷静的科学动效。</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/deepseek.svg" width="12" height="12" alt="">&nbsp;DeepSeek V4.1 Flash · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.3 · <a href="https://vibefather.ai/zh/templates/biotech-startup-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=cat-launch">在线 Demo</a> · <a href="../templates/biotech-startup-website/prompt.zh-CN.md">提示词</a> · <a href="../templates/biotech-startup-website/DESIGN.zh-CN.md">设计规范</a></sub>
-</td>
-<td width="50%" valign="top">
 <a href="https://vibefather.ai/zh/templates/3d-skeleton-perpetual-watch-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=cat-launch"><img src="https://media.vibefather.ai/t/3d-skeleton-perpetual-watch-lab/7a5b2a4c-b3ed-4b66-b1da-461b34a802c1/shot_desktop.e9f9004b31.webp" width="100%" alt="3D 镂空万年历腕表实验室 website template — live demo built by Claude Opus 5.6 and GPT-6.3 Astra"></a><br>
 <b><a href="../templates/3d-skeleton-perpetual-watch-lab">3D 镂空万年历腕表实验室</a></b> <sup>PRO</sup><br>
 <sub>Three.js 3D 镂空陀飞轮腕表：齿轮啮合、爆炸式 X 光景深滑块、4 种表壳合金、擒纵滴答音效与微距视角。</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <a href="https://vibefather.ai/zh/templates/3d-skeleton-perpetual-watch-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=cat-launch">在线 Demo</a> · <a href="../templates/3d-skeleton-perpetual-watch-lab/prompt.zh-CN.md">提示词</a> · <a href="../templates/3d-skeleton-perpetual-watch-lab/DESIGN.zh-CN.md">设计规范</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/zh/templates/biotech-startup-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=cat-launch"><img src="https://media.vibefather.ai/t/biotech-startup-website/3ff723b7-612b-43d1-a47b-ad45a0a3b32f/shot_desktop.74ff81be43.webp" width="100%" alt="生物科技初创公司网站 website template — live demo built by DeepSeek V4.1 Flash and GLM-5.3"></a><br>
+<b><a href="../templates/biotech-startup-website">生物科技初创公司网站</a></b><br>
+<sub>实验室风格、干净利落的生物科技平台网站，带有旋转的代码绘制分子、研发管线表格和冷静的科学动效。</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/deepseek.svg" width="12" height="12" alt="">&nbsp;DeepSeek V4.1 Flash · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.3 · <a href="https://vibefather.ai/zh/templates/biotech-startup-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=cat-launch">在线 Demo</a> · <a href="../templates/biotech-startup-website/prompt.zh-CN.md">提示词</a> · <a href="../templates/biotech-startup-website/DESIGN.zh-CN.md">设计规范</a></sub>
 </td>
 </tr>
 <tr>
@@ -69,18 +69,18 @@
 <sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="12" height="12" alt=""></picture>&nbsp;Kimi K3.1 Pro · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.1 Sol · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.3 · <a href="https://vibefather.ai/zh/templates/quirky-gadget-product-launch-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=cat-launch">在线 Demo</a> · <a href="../templates/quirky-gadget-product-launch-page/prompt.zh-CN.md">提示词</a> · <a href="../templates/quirky-gadget-product-launch-page/DESIGN.zh-CN.md">设计规范</a></sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/zh/templates/coming-soon-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=cat-launch"><img src="https://media.vibefather.ai/t/coming-soon-page/ec9127f6-c0e8-4765-af09-42ba03954ce0/shot_desktop.690bd6006e.webp" width="100%" alt="即将上线页 website template — live demo built by DeepSeek V4.1 Flash and GLM-5.3"></a><br>
-<b><a href="../templates/coming-soon-page">即将上线页</a></b><br>
-<sub>单屏即将上线页，带漂移的 CSS 极光、实时倒计时、诚实的邮箱收集和三功能预告。</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/deepseek.svg" width="12" height="12" alt="">&nbsp;DeepSeek V4.1 Flash · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.3 · <a href="https://vibefather.ai/zh/templates/coming-soon-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=cat-launch">在线 Demo</a> · <a href="../templates/coming-soon-page/prompt.zh-CN.md">提示词</a> · <a href="../templates/coming-soon-page/DESIGN.zh-CN.md">设计规范</a></sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
 <a href="https://vibefather.ai/zh/templates/animal-shelter-adoption-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=cat-launch"><img src="https://media.vibefather.ai/t/animal-shelter-adoption-website/3cffce88-073c-469e-9e30-933bbd9f251a/shot_desktop.fa45e86a38.webp" width="100%" alt="动物收容所领养网站 website template — live demo built by DeepSeek V4.1 Flash and GLM-5.3"></a><br>
 <b><a href="../templates/animal-shelter-adoption-website">动物收容所领养网站</a></b><br>
 <sub>两页式收容所网站，包含可筛选的待领养宠物网格、宠物故事、领养申请表以及捐赠/志愿者板块。</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/deepseek.svg" width="12" height="12" alt="">&nbsp;DeepSeek V4.1 Flash · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.3 · <a href="https://vibefather.ai/zh/templates/animal-shelter-adoption-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=cat-launch">在线 Demo</a> · <a href="../templates/animal-shelter-adoption-website/prompt.zh-CN.md">提示词</a> · <a href="../templates/animal-shelter-adoption-website/DESIGN.zh-CN.md">设计规范</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/zh/templates/coming-soon-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=cat-launch"><img src="https://media.vibefather.ai/t/coming-soon-page/ec9127f6-c0e8-4765-af09-42ba03954ce0/shot_desktop.690bd6006e.webp" width="100%" alt="即将上线页 website template — live demo built by DeepSeek V4.1 Flash and GLM-5.3"></a><br>
+<b><a href="../templates/coming-soon-page">即将上线页</a></b><br>
+<sub>单屏即将上线页，带漂移的 CSS 极光、实时倒计时、诚实的邮箱收集和三功能预告。</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/deepseek.svg" width="12" height="12" alt="">&nbsp;DeepSeek V4.1 Flash · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.3 · <a href="https://vibefather.ai/zh/templates/coming-soon-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=cat-launch">在线 Demo</a> · <a href="../templates/coming-soon-page/prompt.zh-CN.md">提示词</a> · <a href="../templates/coming-soon-page/DESIGN.zh-CN.md">设计规范</a></sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/zh/templates/webinar-registration-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=cat-launch"><img src="https://media.vibefather.ai/t/webinar-registration-page/34470f64-0dec-4e05-930e-19f09ad53b53/shot_desktop.c7cf30ac81.webp" width="100%" alt="网络研讨会报名页 website template — live demo built by DeepSeek V4.1 Flash and GLM-5.3"></a><br>
@@ -111,18 +111,18 @@
 <sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.4 · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.2 Sol · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="12" height="12" alt=""></picture>&nbsp;Kimi K3.1 Pro · <a href="https://vibefather.ai/zh/templates/architectural-thermal-spa-retreat?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=cat-launch">在线 Demo</a> · <a href="../templates/architectural-thermal-spa-retreat/prompt.zh-CN.md">提示词</a> · <a href="../templates/architectural-thermal-spa-retreat/DESIGN.zh-CN.md">设计规范</a></sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/zh/templates/meal-kit-subscription-landing-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=cat-launch"><img src="https://media.vibefather.ai/t/meal-kit-subscription-landing-page/eb2e44a1-d3aa-4a50-ab62-f994aa2fe072/shot_desktop.6fe4d0c65f.webp" width="100%" alt="餐包订阅落地页 website template — live demo built by GLM-5.3"></a><br>
-<b><a href="../templates/meal-kit-subscription-landing-page">餐包订阅落地页</a></b><br>
-<sub>厨房新鲜风格的餐包页面，带有实时人数 × 餐数方案选择器、每周菜单和客户端注册。</sub><br>
-<sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.3 · <a href="https://vibefather.ai/zh/templates/meal-kit-subscription-landing-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=cat-launch">在线 Demo</a> · <a href="../templates/meal-kit-subscription-landing-page/prompt.zh-CN.md">提示词</a> · <a href="../templates/meal-kit-subscription-landing-page/DESIGN.zh-CN.md">设计规范</a></sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
 <a href="https://vibefather.ai/zh/templates/startup-waitlist-landing-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=cat-launch"><img src="https://media.vibefather.ai/t/startup-waitlist-landing-page/25bc60c6-da2f-46f8-a17b-df524aba8514/shot_desktop.75cd790a66.webp" width="100%" alt="创业公司等候名单落地页 website template — live demo built by DeepSeek V4.1 Flash and GLM-5.3"></a><br>
 <b><a href="../templates/startup-waitlist-landing-page">创业公司等候名单落地页</a></b><br>
 <sub>极简等候名单页，包含邮箱收集、排队位置计数器、推荐模拟和简短 FAQ。</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/deepseek.svg" width="12" height="12" alt="">&nbsp;DeepSeek V4.1 Flash · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.3 · <a href="https://vibefather.ai/zh/templates/startup-waitlist-landing-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=cat-launch">在线 Demo</a> · <a href="../templates/startup-waitlist-landing-page/prompt.zh-CN.md">提示词</a> · <a href="../templates/startup-waitlist-landing-page/DESIGN.zh-CN.md">设计规范</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/zh/templates/meal-kit-subscription-landing-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=cat-launch"><img src="https://media.vibefather.ai/t/meal-kit-subscription-landing-page/eb2e44a1-d3aa-4a50-ab62-f994aa2fe072/shot_desktop.6fe4d0c65f.webp" width="100%" alt="餐包订阅落地页 website template — live demo built by GLM-5.3"></a><br>
+<b><a href="../templates/meal-kit-subscription-landing-page">餐包订阅落地页</a></b><br>
+<sub>厨房新鲜风格的餐包页面，带有实时人数 × 餐数方案选择器、每周菜单和客户端注册。</sub><br>
+<sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.3 · <a href="https://vibefather.ai/zh/templates/meal-kit-subscription-landing-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=cat-launch">在线 Demo</a> · <a href="../templates/meal-kit-subscription-landing-page/prompt.zh-CN.md">提示词</a> · <a href="../templates/meal-kit-subscription-landing-page/DESIGN.zh-CN.md">设计规范</a></sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/zh/templates/podcast-audiogram-caption-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=cat-launch"><img src="https://media.vibefather.ai/t/podcast-audiogram-caption-studio/4113f43e-2719-4062-a390-6e40c4f87960/shot_desktop.6fc395b2c7.webp" width="100%" alt="播客音频波形字幕工作室 website template — live demo built by GPT-6.3 Astra"></a><br>
@@ -137,6 +137,12 @@
 <b><a href="../templates/brand-logo-motion-sting-studio">品牌标志动态片头工作室</a></b> <sup>PRO</sup><br>
 <sub>商用品牌标志片头片尾动态工作室，内置 8 种广播级揭示动画，支持自定义徽标或上传，配备音效提示音，并可导出 WebM。</sub><br>
 <sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <a href="https://vibefather.ai/zh/templates/brand-logo-motion-sting-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=cat-launch">在线 Demo</a> · <a href="../templates/brand-logo-motion-sting-studio/prompt.zh-CN.md">提示词</a> · <a href="../templates/brand-logo-motion-sting-studio/DESIGN.zh-CN.md">设计规范</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/zh/templates/3d-luxury-private-jet-cabin-configurator?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=cat-launch"><img src="https://media.vibefather.ai/t/3d-luxury-private-jet-cabin-configurator/cc1b7a08-407f-4f58-8dae-ea254e00a551/shot_desktop.d126cac78e.webp" width="100%" alt="3D 豪华私人飞机客舱配置器 website template — live demo built by Claude Opus 5.6 and GPT-6.3 Astra"></a><br>
+<b><a href="../templates/3d-luxury-private-jet-cabin-configurator">3D 豪华私人飞机客舱配置器</a></b> <sup>PRO</sup><br>
+<sub>基于 Three.js 的交互式 3D 公务机内饰配置器，支持昼夜节律照明、饰面和航程地图。</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <a href="https://vibefather.ai/zh/templates/3d-luxury-private-jet-cabin-configurator?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=cat-launch">在线 Demo</a> · <a href="../templates/3d-luxury-private-jet-cabin-configurator/prompt.zh-CN.md">提示词</a> · <a href="../templates/3d-luxury-private-jet-cabin-configurator/DESIGN.zh-CN.md">设计规范</a></sub>
 </td>
 </tr>
 </table>

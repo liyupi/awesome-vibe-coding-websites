@@ -2,7 +2,7 @@
 
 > Sculptural Three.js 3D brushed-brass bell tower & mechanical split-flap midnight countdown with Web Audio & export.
 
-<a href="https://vibefather.ai/templates/3d-brass-new-year-countdown-bell-tower?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-brass-new-year-countdown-bell-tower/c755e358-5955-4c4b-9995-eb1d08b4028b/webp.816961cf26.webp" width="100%" alt="3D Brass New Year Countdown Bell Tower — 3D Brass Bell Tower &amp; Split-Flap Countdown built by GPT-6.3 Astra"></a>
+<a href="https://vibefather.ai/templates/3d-brass-new-year-countdown-bell-tower?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-brass-new-year-countdown-bell-tower/e2d69621-4df9-4338-8687-383d0415928c/webp.a2e1f1b6f1.webp" width="100%" alt="3D Brass New Year Countdown Bell Tower — 3D Brass Bell Tower &amp; Split-Flap Countdown built by Claude Opus 5.6 and GPT-6.3 Astra"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-brass-new-year-countdown-bell-tower?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文提示词](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md) · [中文设计规范](DESIGN.zh-CN.md)
 
@@ -16,13 +16,18 @@
 | Effects | 3D / WebGL, Tactile Sound, Generative / Canvas |
 | Stack | React 18 + Vite 5 + TypeScript + Tailwind CSS 3.4 + three + lucide-react |
 | Pages | 1 |
-| Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.3 Astra](../../models/gpt-6-3-astra.md) in Codex |
+| Built with | <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Opus 5.6](../../models/claude-opus-5-6.md) in Claude Code, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.3 Astra](../../models/gpt-6-3-astra.md) in Codex |
 | Access | Pro — brief, stack and variables are public; [full prompt & source with VibeFather Pro](https://vibefather.ai/templates/3d-brass-new-year-countdown-bell-tower?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
 
 ## Live demos
 
 <table>
 <tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/3d-brass-new-year-countdown-bell-tower?case=e2d69621-4df9-4338-8687-383d0415928c&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/3d-brass-new-year-countdown-bell-tower/e2d69621-4df9-4338-8687-383d0415928c/shot_desktop.2904b3cd92.webp" width="100%" alt="3D Brass New Year Countdown Bell Tower — Solstice Horology Belfry, built by Claude Opus 5.6 in Claude Code"></a><br>
+<b>Solstice Horology Belfry</b><br>
+<sub>Built by <img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 in Claude Code · <a href="https://vibefather.ai/templates/3d-brass-new-year-countdown-bell-tower?case=e2d69621-4df9-4338-8687-383d0415928c&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/3d-brass-new-year-countdown-bell-tower?case=c755e358-5955-4c4b-9995-eb1d08b4028b&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/3d-brass-new-year-countdown-bell-tower/c755e358-5955-4c4b-9995-eb1d08b4028b/shot_desktop.e8311e2568.webp" width="100%" alt="3D Brass New Year Countdown Bell Tower — Aurelia Foundry Bell Tower, built by GPT-6.3 Astra in Codex"></a><br>
 <b>Aurelia Foundry Bell Tower</b><br>
@@ -51,33 +56,33 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A luxury hotel lounge screening midnight: set [BRAND] to the property, [EDITION_LABEL] to your celebration label, and pick the camera perspective that frames the belfry behind the bar.
-- A watchmaker or design studio: replace [MARQUEE_HEADLINE] with your house greeting, write a [WISH_MESSAGE] about craft, and export the 2x PNG poster as a client keepsake.
-- An event producer running a gala: set [WISH_SENDER] to the host, copy the #wish= link into invitations, and record the Rehearse Midnight finale as a WebM loop for the stage screen.
-- A couple or family hosting a private countdown: put your names in [BRAND], a short personal line in [WISH_MESSAGE], and share the wish link with guests in other time zones.
+- For a luxury hotel lounge hosting a midnight party: set BRAND to the venue, WISH_MESSAGE to your guests' toast and EDITION_LABEL to the evening's name.
+- For a watchmaker or horology studio: replace the marquee headline with a product launch line and point the Ring Bell control at a new collection reveal.
+- For an event producer selling countdown screens: keep the Rehearse Midnight finale, swap WISH_SENDER for your studio name and export a 2x PNG poster as the pitch asset.
+- For a couple or family sending New Year wishes: set WISH_MESSAGE to a personal note, WISH_SENDER to your names and share the #wish= link instead of a card.
 
 ## FAQ
 
-### How does the countdown on the 3D Brass New Year Countdown Bell Tower know when midnight is?
-The 3D Brass New Year Countdown Bell Tower reads the visitor's own browser clock and calculates the remaining days, hours, minutes and seconds to the next midnight New Year, so the split-flap board stays correct in any time zone without a server. No calendar year is hardcoded anywhere, so the same page keeps working for every year that follows.
+### How does the countdown clock know when New Year arrives?
+The 3D Brass New Year Countdown Bell Tower reads the visitor's own browser clock and calculates the remaining days, hours, minutes and seconds toward the next midnight New Year, so the split-flap board is always live with nothing hardcoded. When the count reaches zero, the flaps cascade, the bronze bell swings twelve strikes, amber belfry lights flare and gold-leaf confetti falls.
 
-### Can I put my own name and message on the bell tower countdown and send it as a link?
-Yes. The 3D Brass New Year Countdown Bell Tower has a Marquee & Wish Studio where you type your split-flap headline, blessing message and sender signature. The page encodes those values into a shareable link that carries your wish, so whoever opens it sees your greeting and the same brass lighting mood you chose.
+### Can I send a personalized New Year greeting to someone with this template?
+Yes. The 3D Brass New Year Countdown Bell Tower has a Marquee & Wish Studio where you edit the celebration message and sender signature, then copy a shareable #wish= link that carries that state. Set BRAND, EDITION_LABEL, MARQUEE_HEADLINE, WISH_MESSAGE and WISH_SENDER in the content file so your default greeting appears on the marquee and the exported poster.
 
-### Does the bell tower countdown need audio files or an internet connection to ring the bell?
-The 3D Brass New Year Countdown Bell Tower synthesizes every sound in the browser with no audio files at all: the split-flap clacks, the escapement ticks and the inharmonic bronze bell strikes are generated procedurally. A mute switch sits in the top bar, and the ten-second Rehearse Midnight sequence, camera switching and video export all run offline once the page has loaded.
+### Can I record a video or save a poster of the bell tower countdown?
+The 3D Brass New Year Countdown Bell Tower exports an offline 60fps WebM video of the scene and a crisp 2x PNG keepsake poster, both generated in the browser with no server involved. Trigger Rehearse Midnight for a ten-second finale, pick one of the four director camera perspectives, then record or export the frame you want to keep.
 
-### Can I record the midnight finale as a video or save a poster of the countdown?
-The 3D Brass New Year Countdown Bell Tower exports an offline WebM video of the scene and a 2x PNG keepsake poster that includes your brand name, marquee headline and sender signature. Trigger Rehearse Midnight to run the ten-second flap cascade, twelve bell strikes, amber belfry flares and gold-leaf confetti, then record it or capture the poster.
+### Does the bell tower make sound, and can visitors mute it?
+The 3D Brass New Year Countdown Bell Tower synthesizes all of its audio procedurally with Web Audio, so there are no audio files to host. It produces mechanical split-flap clacks, horological escapement ticks and inharmonic bronze bell strikes, and a mute switch in the top bar lets visitors silence everything. A Ring Bell control lets them strike the bell on demand.
 
-### Which parts of the 3D Brass New Year Countdown Bell Tower should I change first for my own event?
-Start in the content file with [BRAND], [EDITION_LABEL], [MARQUEE_HEADLINE], [WISH_MESSAGE] and [WISH_SENDER] so the header emblem, split-flap marquee and exported poster all carry your event name. Then try the four director camera perspectives and the brass foundry lighting moods to pick the view that suits a lounge screen or a live midnight projection.
+### Can I use this bell tower template for a client event or commercial project?
+The 3D Brass New Year Countdown Bell Tower is a Pro template. Pro members see the full prompt and get the demo source code, and commercial or client use requires Pro. Free prompts and DESIGN.md files on VibeFather are licensed for personal, non-commercial use only. The stack is React, Vite, TypeScript, Tailwind CSS and Three.js, so it deploys as static files.
 
 ### How do I build a 3D brass new year countdown bell tower website template with AI?
-Copy the full prompt (Pro) from this page or run npx vibefather add 3d-brass-new-year-countdown-bell-tower, replace [BRAND], [EDITION_LABEL], [MARQUEE_HEADLINE] and [WISH_MESSAGE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
+Copy the full prompt (Pro) from this page or run npx vibefather add 3d-brass-new-year-countdown-bell-tower, replace [BRAND], [EDITION_LABEL], [MARQUEE_HEADLINE] and [WISH_MESSAGE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
 ### Which AI model built the 3D Brass New Year Countdown Bell Tower website template demo?
-The Aurelia Foundry Bell Tower case was built by GPT-6.3 Astra in Codex. Each build used the published prompt with nothing added.
+The Solstice Horology Belfry case was built by Claude Opus 5.6 in Claude Code; the Aurelia Foundry Bell Tower case was built by GPT-6.3 Astra in Codex. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the 3D Brass New Year Countdown Bell Tower website template use?
 3D Brass New Year Countdown Bell Tower is a single-page website template tailored for holidays & gifts and fun & play, built with React, Tailwind CSS and Three.js and 3d / webgl, tactile sound and generative / canvas. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
