@@ -41,18 +41,18 @@
 <sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="12" height="12" alt=""></picture>&nbsp;Kimi K3.1 Pro · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.3 · <a href="https://vibefather.ai/templates/hvac-heating-and-cooling-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/hvac-heating-and-cooling-website/prompt.md">Prompt</a></sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/self-storage-facility-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/self-storage-facility-website/abb7b5cc-f968-46d9-b62c-8eec1e8bd3d8/shot_desktop.ce6d05aade.webp" width="100%" alt="Self Storage Facility Website website template — live demo built by Kimi K3.1 Pro and GLM-5.3"></a><br>
-<b><a href="../templates/self-storage-facility-website">Self Storage Facility Website</a></b><br>
-<sub>A bright, friendly storage site with a drawn-to-scale size guide and a no-payment reservation flow.</sub><br>
-<sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="12" height="12" alt=""></picture>&nbsp;Kimi K3.1 Pro · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.3 · <a href="https://vibefather.ai/templates/self-storage-facility-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/self-storage-facility-website/prompt.md">Prompt</a></sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/commercial-print-shop-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/commercial-print-shop-website/14d1e0ad-7f87-4e6f-afb3-fd05c9ab3151/shot_desktop.a25a7e5730.webp" width="100%" alt="Commercial Print Shop Website website template — live demo built by Kimi K3.1 Pro and GLM-5.3"></a><br>
 <b><a href="../templates/commercial-print-shop-website">Commercial Print Shop Website</a></b><br>
 <sub>A process-color print shop site with an instant quote calculator that shows its per-unit math on screen.</sub><br>
 <sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="12" height="12" alt=""></picture>&nbsp;Kimi K3.1 Pro · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.3 · <a href="https://vibefather.ai/templates/commercial-print-shop-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/commercial-print-shop-website/prompt.md">Prompt</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/self-storage-facility-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/self-storage-facility-website/abb7b5cc-f968-46d9-b62c-8eec1e8bd3d8/shot_desktop.ce6d05aade.webp" width="100%" alt="Self Storage Facility Website website template — live demo built by Kimi K3.1 Pro and GLM-5.3"></a><br>
+<b><a href="../templates/self-storage-facility-website">Self Storage Facility Website</a></b><br>
+<sub>A bright, friendly storage site with a drawn-to-scale size guide and a no-payment reservation flow.</sub><br>
+<sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="12" height="12" alt=""></picture>&nbsp;Kimi K3.1 Pro · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.3 · <a href="https://vibefather.ai/templates/self-storage-facility-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/self-storage-facility-website/prompt.md">Prompt</a></sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/pre-seed-startup-teaser-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/pre-seed-startup-teaser-deck/68bc785c-5fff-42c3-a61c-c617a2bd5b85/shot_desktop.1fa9a96591.webp" width="100%" alt="Pre Seed Startup Teaser Deck website template — live demo built by MiniMax M4 and Gemini 4 Neon"></a><br>
@@ -69,18 +69,18 @@
 <sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="12" height="12" alt=""></picture>&nbsp;Kimi K3.1 Pro · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.3 · <a href="https://vibefather.ai/templates/martial-arts-dojo-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/martial-arts-dojo-website/prompt.md">Prompt</a></sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/music-festival-companion-mobile-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/music-festival-companion-mobile-app/d2162bc7-92d2-46aa-803e-a0c26ccdd886/shot_desktop.7e54cd9d16.webp" width="100%" alt="Music Festival Companion Mobile App website template — live demo built by MiniMax M4 and Gemini 4 Neon"></a><br>
-<b><a href="../templates/music-festival-companion-mobile-app">Music Festival Companion Mobile App</a></b><br>
-<sub>Zero-bezel mobile-first festival PWA with multi-stage timetable, clash detector, My Lineup builder, SVG grounds map, and offline save.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/music-festival-companion-mobile-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/music-festival-companion-mobile-app/prompt.md">Prompt</a></sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/social-media-carousel-slide-designer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/social-media-carousel-slide-designer/f2584341-702f-4627-9a86-9c4cbc85d624/shot_desktop.6bef03edec.webp" width="100%" alt="Social Media Carousel Slide Designer website template — live demo built by MiniMax M4 and Gemini 4 Neon"></a><br>
 <b><a href="../templates/social-media-carousel-slide-designer">Social Media Carousel Slide Designer</a></b> <sup>PRO</sup><br>
 <sub>Offline 4:5 &amp; 1:1 social carousel studio with 6 designer themes, live multi-slide editor, and crisp 2x HTML Canvas PNG export.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/social-media-carousel-slide-designer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/social-media-carousel-slide-designer/prompt.md">Prompt</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/music-festival-companion-mobile-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/music-festival-companion-mobile-app/d2162bc7-92d2-46aa-803e-a0c26ccdd886/shot_desktop.7e54cd9d16.webp" width="100%" alt="Music Festival Companion Mobile App website template — live demo built by MiniMax M4 and Gemini 4 Neon"></a><br>
+<b><a href="../templates/music-festival-companion-mobile-app">Music Festival Companion Mobile App</a></b><br>
+<sub>Zero-bezel mobile-first festival PWA with multi-stage timetable, clash detector, My Lineup builder, SVG grounds map, and offline save.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/music-festival-companion-mobile-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/music-festival-companion-mobile-app/prompt.md">Prompt</a></sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/feature-release-announcement-card-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/feature-release-announcement-card-studio/ae46d110-b113-4dba-8a0a-b5959c6135cd/shot_desktop.c59ae87f85.webp" width="100%" alt="Feature Release Announcement Card Studio website template — live demo built by GLM-5.4 and Gemini 4 Neon"></a><br>

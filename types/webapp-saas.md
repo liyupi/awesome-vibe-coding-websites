@@ -55,24 +55,10 @@
 <sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.2 Sol · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/api-webhook-inspector-replay-console?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/api-webhook-inspector-replay-console/prompt.md">Prompt</a></sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/cloud-finops-kubernetes-cost-dashboard?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/cloud-finops-kubernetes-cost-dashboard/2ebcd8f7-be25-4945-842d-56ccc8561869/shot_desktop.1d889b46ec.webp" width="100%" alt="Cloud FinOps Kubernetes Cost Dashboard website template — live demo built by GPT-6.2 Sol and Gemini 4 Neon"></a><br>
-<b><a href="../templates/cloud-finops-kubernetes-cost-dashboard">Cloud FinOps Kubernetes Cost Dashboard</a></b> <sup>PRO</sup><br>
-<sub>B2B Kubernetes FinOps console with interactive namespace cost-vs-waste treemap, right-sizing &amp; spot sliders, and live savings queue.</sub><br>
-<sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.2 Sol · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/cloud-finops-kubernetes-cost-dashboard?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/cloud-finops-kubernetes-cost-dashboard/prompt.md">Prompt</a></sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/ai-token-cache-finops-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/ai-token-cache-finops-studio/c317fbb5-5e0f-472b-92d9-bf4b9383422a/shot_desktop.71184242c0.webp" width="100%" alt="AI Token Cache FinOps Studio website template — live demo built by Gemini 4 Neon"></a><br>
 <b><a href="../templates/ai-token-cache-finops-studio">AI Token Cache FinOps Studio</a></b> <sup>PRO</sup><br>
 <sub>Daylight Swiss AI FinOps console modeling multi-turn prompt cache savings, batch 50% pricing, token ratios, and self-hosted GPU breakeven.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/ai-token-cache-finops-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/ai-token-cache-finops-studio/prompt.md">Prompt</a></sub>
-</td>
-<td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/feature-flag-rollout-control-console?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/feature-flag-rollout-control-console/fdef7b19-b614-4c87-a0ed-87de06024aab/shot_desktop.9f40935136.webp" width="100%" alt="Feature Flag Rollout Control Console website template — live demo built by Gemini 4 Neon"></a><br>
-<b><a href="../templates/feature-flag-rollout-control-console">Feature Flag Rollout Control Console</a></b> <sup>PRO</sup><br>
-<sub>B2B DevOps feature flag SaaS console with multi-env kill switches, percentage rollout sliders, targeting rules, and SDK sandbox.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/feature-flag-rollout-control-console?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/feature-flag-rollout-control-console/prompt.md">Prompt</a></sub>
 </td>
 </tr>
 <tr>
@@ -83,24 +69,38 @@
 <sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/kubernetes-pod-scheduling-simulator?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/kubernetes-pod-scheduling-simulator/prompt.md">Prompt</a></sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/dns-propagation-record-inspector?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/dns-propagation-record-inspector/f6af8a50-d556-4698-a02a-0fea81579393/shot_desktop.b8c9e25a59.webp" width="100%" alt="DNS Propagation Record Inspector website template — live demo built by Gemini 4 Neon"></a><br>
-<b><a href="../templates/dns-propagation-record-inspector">DNS Propagation Record Inspector</a></b> <sup>PRO</sup><br>
-<sub>Daylight Swiss interactive DNS resolver tracer and zone-file workbench with recursive hop waterfall, SPF/DMARC lint, and PoP matrix.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/dns-propagation-record-inspector?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/dns-propagation-record-inspector/prompt.md">Prompt</a></sub>
+<a href="https://vibefather.ai/templates/cloud-finops-kubernetes-cost-dashboard?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/cloud-finops-kubernetes-cost-dashboard/2ebcd8f7-be25-4945-842d-56ccc8561869/shot_desktop.1d889b46ec.webp" width="100%" alt="Cloud FinOps Kubernetes Cost Dashboard website template — live demo built by GPT-6.2 Sol and Gemini 4 Neon"></a><br>
+<b><a href="../templates/cloud-finops-kubernetes-cost-dashboard">Cloud FinOps Kubernetes Cost Dashboard</a></b> <sup>PRO</sup><br>
+<sub>B2B Kubernetes FinOps console with interactive namespace cost-vs-waste treemap, right-sizing &amp; spot sliders, and live savings queue.</sub><br>
+<sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.2 Sol · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/cloud-finops-kubernetes-cost-dashboard?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/cloud-finops-kubernetes-cost-dashboard/prompt.md">Prompt</a></sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/rag-chunking-retrieval-sandbox?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/rag-chunking-retrieval-sandbox/e0cc04e4-df65-4a7b-abf9-8aeb6672bc44/shot_desktop.22cb5fd8af.webp" width="100%" alt="RAG Chunking &amp; Retrieval Sandbox website template — live demo built by Gemini 4 Neon"></a><br>
-<b><a href="../templates/rag-chunking-retrieval-sandbox">RAG Chunking &amp; Retrieval Sandbox</a></b> <sup>PRO</sup><br>
-<sub>Daylight Swiss AI engineering workbench debugging document chunk windows, overlap bands, live cosine Top-K ranking, and 2D cluster scatter.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/rag-chunking-retrieval-sandbox?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/rag-chunking-retrieval-sandbox/prompt.md">Prompt</a></sub>
+<a href="https://vibefather.ai/templates/feature-flag-rollout-control-console?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/feature-flag-rollout-control-console/fdef7b19-b614-4c87-a0ed-87de06024aab/shot_desktop.9f40935136.webp" width="100%" alt="Feature Flag Rollout Control Console website template — live demo built by Gemini 4 Neon"></a><br>
+<b><a href="../templates/feature-flag-rollout-control-console">Feature Flag Rollout Control Console</a></b> <sup>PRO</sup><br>
+<sub>B2B DevOps feature flag SaaS console with multi-env kill switches, percentage rollout sliders, targeting rules, and SDK sandbox.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/feature-flag-rollout-control-console?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/feature-flag-rollout-control-console/prompt.md">Prompt</a></sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/postgres-migration-lock-analyzer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/postgres-migration-lock-analyzer/9f6c7b36-54fa-46a8-bb48-c20021687605/shot_desktop.c2963b9ad9.webp" width="100%" alt="Postgres Migration Lock Analyzer website template — live demo built by GPT-6.3 Astra and Gemini 4 Neon"></a><br>
 <b><a href="../templates/postgres-migration-lock-analyzer">Postgres Migration Lock Analyzer</a></b> <sup>PRO</sup><br>
 <sub>Daylight Swiss Postgres DDL safety console analyzing ACCESS EXCLUSIVE lock queues, QPS contention timelines, and safe SQL rewrites.</sub><br>
 <sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/postgres-migration-lock-analyzer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/postgres-migration-lock-analyzer/prompt.md">Prompt</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/dns-propagation-record-inspector?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/dns-propagation-record-inspector/f6af8a50-d556-4698-a02a-0fea81579393/shot_desktop.b8c9e25a59.webp" width="100%" alt="DNS Propagation Record Inspector website template — live demo built by Gemini 4 Neon"></a><br>
+<b><a href="../templates/dns-propagation-record-inspector">DNS Propagation Record Inspector</a></b> <sup>PRO</sup><br>
+<sub>Daylight Swiss interactive DNS resolver tracer and zone-file workbench with recursive hop waterfall, SPF/DMARC lint, and PoP matrix.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/dns-propagation-record-inspector?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/dns-propagation-record-inspector/prompt.md">Prompt</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/rag-chunking-retrieval-sandbox?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/rag-chunking-retrieval-sandbox/e0cc04e4-df65-4a7b-abf9-8aeb6672bc44/shot_desktop.22cb5fd8af.webp" width="100%" alt="RAG Chunking &amp; Retrieval Sandbox website template — live demo built by Gemini 4 Neon"></a><br>
+<b><a href="../templates/rag-chunking-retrieval-sandbox">RAG Chunking &amp; Retrieval Sandbox</a></b> <sup>PRO</sup><br>
+<sub>Daylight Swiss AI engineering workbench debugging document chunk windows, overlap bands, live cosine Top-K ranking, and 2D cluster scatter.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/rag-chunking-retrieval-sandbox?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/rag-chunking-retrieval-sandbox/prompt.md">Prompt</a></sub>
 </td>
 </tr>
 <tr>

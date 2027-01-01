@@ -83,18 +83,18 @@
 <sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · <a href="https://vibefather.ai/templates/blog-cms-admin-panel?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/blog-cms-admin-panel/prompt.md">Prompt</a></sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/editorial-magazine-layout-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/editorial-magazine-layout-studio/cca811e8-e9a8-4f3c-b2aa-036707775a8d/shot_desktop.4852a36793.webp" width="100%" alt="Editorial Magazine Layout Studio website template — live demo built by GLM-5.4 and Claude Fable 5.2"></a><br>
-<b><a href="../templates/editorial-magazine-layout-studio">Editorial Magazine Layout Studio</a></b> <sup>PRO</sup><br>
-<sub>Swiss editorial print layout workbench with live two-page spreads, baseline/column grids, paper stocks and print PDF/2x PNG export.</sub><br>
-<sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.4 · <img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Fable 5.2 · <a href="https://vibefather.ai/templates/editorial-magazine-layout-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/editorial-magazine-layout-studio/prompt.md">Prompt</a></sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/product-review-blog?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/product-review-blog/a92f24f9-c4c0-4342-95b0-06dc830b03c6/shot_desktop.3baef20246.webp" width="100%" alt="Product Review Blog website template — live demo built by DeepSeek V4.1 Flash and GLM-5.3"></a><br>
 <b><a href="../templates/product-review-blog">Product Review Blog</a></b><br>
 <sub>Trusted-review template with a sortable comparison table, score badges, and verdict-driven review pages.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/deepseek.svg" width="12" height="12" alt="">&nbsp;DeepSeek V4.1 Flash · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.3 · <a href="https://vibefather.ai/templates/product-review-blog?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/product-review-blog/prompt.md">Prompt</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/editorial-magazine-layout-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/editorial-magazine-layout-studio/cca811e8-e9a8-4f3c-b2aa-036707775a8d/shot_desktop.4852a36793.webp" width="100%" alt="Editorial Magazine Layout Studio website template — live demo built by GLM-5.4 and Claude Fable 5.2"></a><br>
+<b><a href="../templates/editorial-magazine-layout-studio">Editorial Magazine Layout Studio</a></b> <sup>PRO</sup><br>
+<sub>Swiss editorial print layout workbench with live two-page spreads, baseline/column grids, paper stocks and print PDF/2x PNG export.</sub><br>
+<sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.4 · <img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Fable 5.2 · <a href="https://vibefather.ai/templates/editorial-magazine-layout-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/editorial-magazine-layout-studio/prompt.md">Prompt</a></sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/podcast-show-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/podcast-show-website/07c2ec35-2ca8-48ad-9b41-8794965ac301/shot_desktop.738dbe9d66.webp" width="100%" alt="Podcast Show Website website template — live demo built by Kimi K3.1 Pro and DeepSeek V4.1 Flash"></a><br>

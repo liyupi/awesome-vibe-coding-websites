@@ -41,52 +41,38 @@
 <sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/ai-voice-dubbing-cloud-saas-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/ai-voice-dubbing-cloud-saas-website/prompt.md">Prompt</a></sub>
 </td>
 <td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/kids-chore-allowance-family-mobile-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/kids-chore-allowance-family-mobile-app/19577844-91bf-4131-b1e0-752922241029/shot_desktop.8d02d7787d.webp" width="100%" alt="Kids Chore Allowance Family Mobile App website template — live demo built by Claude Opus 5.6"></a><br>
+<b><a href="../templates/kids-chore-allowance-family-mobile-app">Kids Chore Allowance Family Mobile App</a></b><br>
+<sub>Sunny cream family chore checklist &amp; animated Spend/Save/Give coin jars app with Kid View and Parent Approval.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/kids-chore-allowance-family-mobile-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/kids-chore-allowance-family-mobile-app/prompt.md">Prompt</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/3d-modular-glass-sunroom-planner?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/3d-modular-glass-sunroom-planner/2a5e0ab7-194e-4cbd-9901-aa84fd4bbcd5/shot_desktop.3d94d5b192.webp" width="100%" alt="3D Modular Glass Sunroom Planner website template — live demo built by Claude Opus 5.6"></a><br>
 <b><a href="../templates/3d-modular-glass-sunroom-planner">3D Modular Glass Sunroom Planner</a></b> <sup>PRO</sup><br>
 <sub>Interactive Three.js architectural conservatory configurator with live daylight simulation and itemized quoting.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/3d-modular-glass-sunroom-planner?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/3d-modular-glass-sunroom-planner/prompt.md">Prompt</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/community-group-buy-fresh-mini-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/community-group-buy-fresh-mini-app/ac00b0dd-a8c7-431d-a567-f502071299b2/shot_desktop.6f6e9fe97e.webp" width="100%" alt="Community Group Buy Fresh Mini App website template — live demo built by Claude Opus 5.6"></a><br>
 <b><a href="../templates/community-group-buy-fresh-mini-app">Community Group Buy Fresh Mini App</a></b> <sup>PRO</sup><br>
 <sub>Neighborhood farm-fresh group-buy mini-app with pickup hub switcher, flash deals, wholesale pools, and pickup QR.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/community-group-buy-fresh-mini-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/community-group-buy-fresh-mini-app/prompt.md">Prompt</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/3d-rooftop-terrace-garden-planner?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/3d-rooftop-terrace-garden-planner/9b87df03-c898-4158-8629-52a2d292d034/shot_desktop.e776aa820e.webp" width="100%" alt="3D Rooftop Terrace Garden Planner website template — live demo built by Claude Opus 5.6"></a><br>
 <b><a href="../templates/3d-rooftop-terrace-garden-planner">3D Rooftop Terrace Garden Planner</a></b> <sup>PRO</sup><br>
 <sub>Interactive Three.js rooftop landscape configurator with solar shadow simulation and live BOM pricing.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/3d-rooftop-terrace-garden-planner?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/3d-rooftop-terrace-garden-planner/prompt.md">Prompt</a></sub>
 </td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/kids-chore-allowance-family-mobile-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/kids-chore-allowance-family-mobile-app/19577844-91bf-4131-b1e0-752922241029/shot_desktop.8d02d7787d.webp" width="100%" alt="Kids Chore Allowance Family Mobile App website template — live demo built by Claude Opus 5.6"></a><br>
-<b><a href="../templates/kids-chore-allowance-family-mobile-app">Kids Chore Allowance Family Mobile App</a></b><br>
-<sub>Sunny cream family chore checklist &amp; animated Spend/Save/Give coin jars app with Kid View and Parent Approval.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/kids-chore-allowance-family-mobile-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/kids-chore-allowance-family-mobile-app/prompt.md">Prompt</a></sub>
-</td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/boardgame-cafe-table-lobby-mini-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/boardgame-cafe-table-lobby-mini-app/ad90b835-db89-45a6-ad24-c558afe25cbf/shot_desktop.8a91906bd3.webp" width="100%" alt="Boardgame Cafe Table Lobby Mini-App website template — live demo built by GPT-6.3 Astra"></a><br>
 <b><a href="../templates/boardgame-cafe-table-lobby-mini-app">Boardgame Cafe Table Lobby Mini-App</a></b> <sup>PRO</sup><br>
 <sub>Warm tactile tabletop lounge mini-app with filterable game library, open-seat lobby, booth timer, and snack pill.</sub><br>
 <sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <a href="https://vibefather.ai/templates/boardgame-cafe-table-lobby-mini-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/boardgame-cafe-table-lobby-mini-app/prompt.md">Prompt</a></sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/ai-customer-support-inbox-agent-saas?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/ai-customer-support-inbox-agent-saas/964833c8-0c6a-4ceb-b181-a74e48ec7801/shot_desktop.6f4ce31930.webp" width="100%" alt="AI Customer Support Inbox Agent SaaS website template — live demo built by GPT-6.3 Astra"></a><br>
-<b><a href="../templates/ai-customer-support-inbox-agent-saas">AI Customer Support Inbox Agent SaaS</a></b> <sup>PRO</sup><br>
-<sub>Warm humanist SaaS landing page with an interactive AI support inbox simulator, verified lookups and ROI calculator.</sub><br>
-<sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <a href="https://vibefather.ai/templates/ai-customer-support-inbox-agent-saas?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/ai-customer-support-inbox-agent-saas/prompt.md">Prompt</a></sub>
-</td>
-<td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/custom-cake-bakery-preorder-mini-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/custom-cake-bakery-preorder-mini-app/b478768a-50a6-4d25-8362-7abd694596e7/shot_desktop.852dd2cf19.webp" width="100%" alt="Custom Cake Bakery Preorder Mini-App website template — live demo built by GPT-6.3 Astra"></a><br>
-<b><a href="../templates/custom-cake-bakery-preorder-mini-app">Custom Cake Bakery Preorder Mini-App</a></b> <sup>PRO</sup><br>
-<sub>Warm alabaster patisserie mini-app with live SVG cake studio, plaque inscription preview, and store pickup.</sub><br>
-<sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <a href="https://vibefather.ai/templates/custom-cake-bakery-preorder-mini-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/custom-cake-bakery-preorder-mini-app/prompt.md">Prompt</a></sub>
 </td>
 </tr>
 <tr>
@@ -101,6 +87,20 @@
 <b><a href="../templates/pet-grooming-spa-booking-mini-app">Pet Grooming Spa Booking Mini-App</a></b> <sup>PRO</sup><br>
 <sub>Cheerful mobile-first pet spa mini-app with multi-pet profiles, package builder, and live 5-step grooming tracker.</sub><br>
 <sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <a href="https://vibefather.ai/templates/pet-grooming-spa-booking-mini-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/pet-grooming-spa-booking-mini-app/prompt.md">Prompt</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/ai-customer-support-inbox-agent-saas?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/ai-customer-support-inbox-agent-saas/964833c8-0c6a-4ceb-b181-a74e48ec7801/shot_desktop.6f4ce31930.webp" width="100%" alt="AI Customer Support Inbox Agent SaaS website template — live demo built by GPT-6.3 Astra"></a><br>
+<b><a href="../templates/ai-customer-support-inbox-agent-saas">AI Customer Support Inbox Agent SaaS</a></b> <sup>PRO</sup><br>
+<sub>Warm humanist SaaS landing page with an interactive AI support inbox simulator, verified lookups and ROI calculator.</sub><br>
+<sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <a href="https://vibefather.ai/templates/ai-customer-support-inbox-agent-saas?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/ai-customer-support-inbox-agent-saas/prompt.md">Prompt</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/custom-cake-bakery-preorder-mini-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/custom-cake-bakery-preorder-mini-app/b478768a-50a6-4d25-8362-7abd694596e7/shot_desktop.852dd2cf19.webp" width="100%" alt="Custom Cake Bakery Preorder Mini-App website template — live demo built by GPT-6.3 Astra"></a><br>
+<b><a href="../templates/custom-cake-bakery-preorder-mini-app">Custom Cake Bakery Preorder Mini-App</a></b> <sup>PRO</sup><br>
+<sub>Warm alabaster patisserie mini-app with live SVG cake studio, plaque inscription preview, and store pickup.</sub><br>
+<sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <a href="https://vibefather.ai/templates/custom-cake-bakery-preorder-mini-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/custom-cake-bakery-preorder-mini-app/prompt.md">Prompt</a></sub>
 </td>
 </tr>
 </table>

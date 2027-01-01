@@ -27,18 +27,18 @@
 <sub><img src="https://vibefather.ai/icons/tools/deepseek.svg" width="12" height="12" alt="">&nbsp;DeepSeek V4.1 Flash · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.3 · <a href="https://vibefather.ai/templates/personal-resume-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/personal-resume-website/prompt.md">Prompt</a></sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/creative-director-interactive-resume?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/creative-director-interactive-resume/6cb7c52c-85ff-48bb-b7be-5c81b2c05f97/shot_desktop.13bf0e9b64.webp" width="100%" alt="Creative Director Interactive Resume website template — live demo built by MiniMax M4, Gemini 4 Neon and Claude Opus 5.5"></a><br>
-<b><a href="../templates/creative-director-interactive-resume">Creative Director Interactive Resume</a></b> <sup>PRO</sup><br>
-<sub>Swiss editorial Creative Director dual-mode resume with slide-over campaign drawers, code-drawn specimens and A4 PDF print.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.5 · <a href="https://vibefather.ai/templates/creative-director-interactive-resume?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/creative-director-interactive-resume/prompt.md">Prompt</a></sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/resume-builder-web-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/resume-builder-web-app/3b5a0820-594d-48f7-bc52-d273200581dc/shot_desktop.2b334e68af.webp" width="100%" alt="Resume Builder Web App website template — live demo built by Gemini 4 Neon and GPT-6 Astra"></a><br>
 <b><a href="../templates/resume-builder-web-app">Resume Builder Web App</a></b><br>
 <sub>Edit your experience beside the printed page, check its reading order, and save a copy to take with you.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6 Astra · <a href="https://vibefather.ai/templates/resume-builder-web-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/resume-builder-web-app/prompt.md">Prompt</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/creative-director-interactive-resume?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/creative-director-interactive-resume/6cb7c52c-85ff-48bb-b7be-5c81b2c05f97/shot_desktop.13bf0e9b64.webp" width="100%" alt="Creative Director Interactive Resume website template — live demo built by MiniMax M4, Gemini 4 Neon and Claude Opus 5.5"></a><br>
+<b><a href="../templates/creative-director-interactive-resume">Creative Director Interactive Resume</a></b> <sup>PRO</sup><br>
+<sub>Swiss editorial Creative Director dual-mode resume with slide-over campaign drawers, code-drawn specimens and A4 PDF print.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.5 · <a href="https://vibefather.ai/templates/creative-director-interactive-resume?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/creative-director-interactive-resume/prompt.md">Prompt</a></sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/healthcare-medical-practitioner-cv?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/healthcare-medical-practitioner-cv/02edb8b1-d8f4-48c9-a3c1-34aca80bb902/shot_desktop.f74a3b1384.webp" width="100%" alt="Healthcare Medical Practitioner CV website template — live demo built by Claude Opus 5.6"></a><br>
@@ -97,18 +97,18 @@
 <sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="12" height="12" alt=""></picture>&nbsp;Kimi K3.1 Pro · <a href="https://vibefather.ai/templates/executive-finance-ats-resume?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/executive-finance-ats-resume/prompt.md">Prompt</a></sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/data-scientist-ml-engineer-resume?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/data-scientist-ml-engineer-resume/5d7ab1a3-104e-496c-b244-8fb620fad778/shot_desktop.65cd9dc982.webp" width="100%" alt="Data Scientist ML Engineer Resume website template — live demo built by Gemini 4 Neon"></a><br>
-<b><a href="../templates/data-scientist-ml-engineer-resume">Data Scientist ML Engineer Resume</a></b><br>
-<sub>Dual-mode ATS-printable and interactive ML Engineer resume with model benchmarks and skill filter.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/data-scientist-ml-engineer-resume?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/data-scientist-ml-engineer-resume/prompt.md">Prompt</a></sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/freelance-fullstack-consultant-cv?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/freelance-fullstack-consultant-cv/6caaaeab-a4ee-40b0-9a22-140edf0687da/shot_desktop.77212ec16b.webp" width="100%" alt="Freelance Fullstack Consultant CV website template — live demo built by MiniMax M4 and Gemini 4 Neon"></a><br>
 <b><a href="../templates/freelance-fullstack-consultant-cv">Freelance Fullstack Consultant CV</a></b> <sup>PRO</sup><br>
 <sub>Dual-mode full-stack engineering consultant CV &amp; booking brief with sprint availability, day-rate packages, and ATS PDF.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/freelance-fullstack-consultant-cv?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/freelance-fullstack-consultant-cv/prompt.md">Prompt</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/data-scientist-ml-engineer-resume?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/data-scientist-ml-engineer-resume/5d7ab1a3-104e-496c-b244-8fb620fad778/shot_desktop.65cd9dc982.webp" width="100%" alt="Data Scientist ML Engineer Resume website template — live demo built by Gemini 4 Neon"></a><br>
+<b><a href="../templates/data-scientist-ml-engineer-resume">Data Scientist ML Engineer Resume</a></b><br>
+<sub>Dual-mode ATS-printable and interactive ML Engineer resume with model benchmarks and skill filter.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/data-scientist-ml-engineer-resume?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/data-scientist-ml-engineer-resume/prompt.md">Prompt</a></sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/staff-ai-systems-engineer-resume?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/staff-ai-systems-engineer-resume/ed000586-bd48-46e0-88d6-2a463b0fb470/shot_desktop.8179a5f1bf.webp" width="100%" alt="Staff AI Systems Engineer Resume website template — live demo built by Gemini 4 Neon"></a><br>

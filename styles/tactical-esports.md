@@ -35,10 +35,10 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/ski-lift-pass-trail-map-mobile-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/ski-lift-pass-trail-map-mobile-app/cd66e9b4-066b-44f4-af9e-2246fe15f978/shot_desktop.9950161c4f.webp" width="100%" alt="Ski Lift-Pass &amp; Trail-Map Mobile App website template — live demo built by GPT-6.3 Astra"></a><br>
-<b><a href="../templates/ski-lift-pass-trail-map-mobile-app">Ski Lift-Pass &amp; Trail-Map Mobile App</a></b> <sup>PRO</sup><br>
-<sub>Alpine ski lift pass wallet, live gondola queue wait board, vector piste map, powder telemetry, and vertical-meter tracker.</sub><br>
-<sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <a href="https://vibefather.ai/templates/ski-lift-pass-trail-map-mobile-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/ski-lift-pass-trail-map-mobile-app/prompt.md">Prompt</a></sub>
+<a href="https://vibefather.ai/templates/go-kart-racing-track-pass-mini-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/go-kart-racing-track-pass-mini-app/19f23986-498c-45e2-b4e6-600464da365f/shot_desktop.b4bb4871d9.webp" width="100%" alt="Go-Kart Racing Track Pass Mini-App website template — live demo built by Claude Opus 5.6"></a><br>
+<b><a href="../templates/go-kart-racing-track-pass-mini-app">Go-Kart Racing Track Pass Mini-App</a></b> <sup>PRO</sup><br>
+<sub>Dark electric go-kart mini-app with SVG corner telemetry map, heat booking, PB delta leaderboard, and group pass.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/go-kart-racing-track-pass-mini-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/go-kart-racing-track-pass-mini-app/prompt.md">Prompt</a></sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/commercial-3d-film-production-house?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/commercial-3d-film-production-house/9fdacacf-b42e-427f-a6b0-e3956ee0aff4/shot_desktop.04790a6f69.webp" width="100%" alt="Commercial 3D Film Production House website template — live demo built by Claude Opus 5.6"></a><br>
@@ -49,24 +49,24 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/ski-lift-pass-trail-map-mobile-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/ski-lift-pass-trail-map-mobile-app/cd66e9b4-066b-44f4-af9e-2246fe15f978/shot_desktop.9950161c4f.webp" width="100%" alt="Ski Lift-Pass &amp; Trail-Map Mobile App website template — live demo built by GPT-6.3 Astra"></a><br>
+<b><a href="../templates/ski-lift-pass-trail-map-mobile-app">Ski Lift-Pass &amp; Trail-Map Mobile App</a></b> <sup>PRO</sup><br>
+<sub>Alpine ski lift pass wallet, live gondola queue wait board, vector piste map, powder telemetry, and vertical-meter tracker.</sub><br>
+<sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <a href="https://vibefather.ai/templates/ski-lift-pass-trail-map-mobile-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/ski-lift-pass-trail-map-mobile-app/prompt.md">Prompt</a></sub>
+</td>
+<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/live-concert-seat-ticket-mini-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/live-concert-seat-ticket-mini-app/b8ad86f8-a191-48fc-aede-c4d36fdafbcf/shot_desktop.4afcbb323d.webp" width="100%" alt="Live Concert Seat Ticket Mini-App website template — live demo built by Claude Opus 5.6 and GPT-6.3 Astra"></a><br>
 <b><a href="../templates/live-concert-seat-ticket-mini-app">Live Concert Seat Ticket Mini-App</a></b> <sup>PRO</sup><br>
 <sub>Mobile-first arena seat picker with stage sightline previews, seat lock timer, and holographic QR pass.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <a href="https://vibefather.ai/templates/live-concert-seat-ticket-mini-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/live-concert-seat-ticket-mini-app/prompt.md">Prompt</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/zero-trust-api-gateway-security-saas?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/zero-trust-api-gateway-security-saas/5fc7ca88-ffde-4c23-b41a-550e6629de8f/shot_desktop.7a42d8a399.webp" width="100%" alt="Zero Trust API Gateway Security SaaS website template — live demo built by GPT-6.3 Astra"></a><br>
 <b><a href="../templates/zero-trust-api-gateway-security-saas">Zero Trust API Gateway Security SaaS</a></b> <sup>PRO</sup><br>
 <sub>Tactical dark zero-trust API gateway site with live threat-inspection console, WAF toggles, and policy workbench.</sub><br>
 <sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <a href="https://vibefather.ai/templates/zero-trust-api-gateway-security-saas?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/zero-trust-api-gateway-security-saas/prompt.md">Prompt</a></sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/go-kart-racing-track-pass-mini-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/go-kart-racing-track-pass-mini-app/19f23986-498c-45e2-b4e6-600464da365f/shot_desktop.b4bb4871d9.webp" width="100%" alt="Go-Kart Racing Track Pass Mini-App website template — live demo built by Claude Opus 5.6"></a><br>
-<b><a href="../templates/go-kart-racing-track-pass-mini-app">Go-Kart Racing Track Pass Mini-App</a></b> <sup>PRO</sup><br>
-<sub>Dark electric go-kart mini-app with SVG corner telemetry map, heat booking, PB delta leaderboard, and group pass.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/go-kart-racing-track-pass-mini-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/go-kart-racing-track-pass-mini-app/prompt.md">Prompt</a></sub>
 </td>
 </tr>
 </table>

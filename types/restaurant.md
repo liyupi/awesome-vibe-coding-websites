@@ -105,24 +105,24 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/velvet-luxury-private-club-site?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/velvet-luxury-private-club-site/33b5d6bc-d605-400c-9031-2fe8bb6ecf33/shot_desktop.310da43b0e.webp" width="100%" alt="Velvet Luxury Private Club Site website template — live demo built by Claude Opus 5.6"></a><br>
-<b><a href="../templates/velvet-luxury-private-club-site">Velvet Luxury Private Club Site</a></b> <sup>PRO</sup><br>
-<sub>Sumptuous dark-burgundy velvet listening salon with pointer light sheen, rose-brass serifs, booth bookings, and warm chord audio.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/velvet-luxury-private-club-site?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/velvet-luxury-private-club-site/prompt.md">Prompt</a></sub>
-</td>
-<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/artisan-gelato-pastry-maison-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/artisan-gelato-pastry-maison-website/091eb9a2-a70f-4308-9221-c8f254610dc9/shot_desktop.13fc5cb02f.webp" width="100%" alt="Artisan Gelato Pastry Maison Website website template — live demo built by Claude Opus 5.6"></a><br>
 <b><a href="../templates/artisan-gelato-pastry-maison-website">Artisan Gelato Pastry Maison Website</a></b> <sup>PRO</sup><br>
 <sub>Sunlit alabaster gelato and pastry storefront with a flavor box builder, allergen notes, and salon booking.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/artisan-gelato-pastry-maison-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/artisan-gelato-pastry-maison-website/prompt.md">Prompt</a></sub>
 </td>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/hotpot-broth-table-order-mini-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/hotpot-broth-table-order-mini-app/830f91f3-5e37-40b2-99bb-0d0be830f612/shot_desktop.e3179388d0.webp" width="100%" alt="Hotpot Broth &amp; Table Order Mini-App website template — live demo built by GPT-6.3 Astra"></a><br>
+<b><a href="../templates/hotpot-broth-table-order-mini-app">Hotpot Broth &amp; Table Order Mini-App</a></b> <sup>PRO</sup><br>
+<sub>Tactile Neo-Chinese hotpot table ordering app with split-pot customizer, boil timers, sauce bar, and bill splitting.</sub><br>
+<sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <a href="https://vibefather.ai/templates/hotpot-broth-table-order-mini-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/hotpot-broth-table-order-mini-app/prompt.md">Prompt</a></sub>
+</td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/boardgame-cafe-table-lobby-mini-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/boardgame-cafe-table-lobby-mini-app/ad90b835-db89-45a6-ad24-c558afe25cbf/shot_desktop.8a91906bd3.webp" width="100%" alt="Boardgame Cafe Table Lobby Mini-App website template — live demo built by GPT-6.3 Astra"></a><br>
-<b><a href="../templates/boardgame-cafe-table-lobby-mini-app">Boardgame Cafe Table Lobby Mini-App</a></b> <sup>PRO</sup><br>
-<sub>Warm tactile tabletop lounge mini-app with filterable game library, open-seat lobby, booth timer, and snack pill.</sub><br>
-<sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <a href="https://vibefather.ai/templates/boardgame-cafe-table-lobby-mini-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/boardgame-cafe-table-lobby-mini-app/prompt.md">Prompt</a></sub>
+<a href="https://vibefather.ai/templates/velvet-luxury-private-club-site?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/velvet-luxury-private-club-site/33b5d6bc-d605-400c-9031-2fe8bb6ecf33/shot_desktop.310da43b0e.webp" width="100%" alt="Velvet Luxury Private Club Site website template — live demo built by Claude Opus 5.6"></a><br>
+<b><a href="../templates/velvet-luxury-private-club-site">Velvet Luxury Private Club Site</a></b> <sup>PRO</sup><br>
+<sub>Sumptuous dark-burgundy velvet listening salon with pointer light sheen, rose-brass serifs, booth bookings, and warm chord audio.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/velvet-luxury-private-club-site?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/velvet-luxury-private-club-site/prompt.md">Prompt</a></sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/neo-chinese-contemporary-tea-house-salon?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/neo-chinese-contemporary-tea-house-salon/4ed89ee5-cfe1-40d9-8975-e3894a89c0fa/shot_desktop.a848cc0dbd.webp" width="100%" alt="Neo-Chinese Contemporary Tea House Salon website template — live demo built by Claude Opus 5.6"></a><br>
@@ -133,10 +133,10 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/hotpot-broth-table-order-mini-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/hotpot-broth-table-order-mini-app/830f91f3-5e37-40b2-99bb-0d0be830f612/shot_desktop.e3179388d0.webp" width="100%" alt="Hotpot Broth &amp; Table Order Mini-App website template — live demo built by GPT-6.3 Astra"></a><br>
-<b><a href="../templates/hotpot-broth-table-order-mini-app">Hotpot Broth &amp; Table Order Mini-App</a></b> <sup>PRO</sup><br>
-<sub>Tactile Neo-Chinese hotpot table ordering app with split-pot customizer, boil timers, sauce bar, and bill splitting.</sub><br>
-<sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <a href="https://vibefather.ai/templates/hotpot-broth-table-order-mini-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/hotpot-broth-table-order-mini-app/prompt.md">Prompt</a></sub>
+<a href="https://vibefather.ai/templates/boardgame-cafe-table-lobby-mini-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/boardgame-cafe-table-lobby-mini-app/ad90b835-db89-45a6-ad24-c558afe25cbf/shot_desktop.8a91906bd3.webp" width="100%" alt="Boardgame Cafe Table Lobby Mini-App website template — live demo built by GPT-6.3 Astra"></a><br>
+<b><a href="../templates/boardgame-cafe-table-lobby-mini-app">Boardgame Cafe Table Lobby Mini-App</a></b> <sup>PRO</sup><br>
+<sub>Warm tactile tabletop lounge mini-app with filterable game library, open-seat lobby, booth timer, and snack pill.</sub><br>
+<sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <a href="https://vibefather.ai/templates/boardgame-cafe-table-lobby-mini-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/boardgame-cafe-table-lobby-mini-app/prompt.md">Prompt</a></sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/restaurant-live-queue-waitlist-mini-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/restaurant-live-queue-waitlist-mini-app/109f85b9-3468-46ee-9b8e-25138c26cb98/shot_desktop.8bc1fe70ec.webp" width="100%" alt="Restaurant Live Queue Waitlist Mini-App website template — live demo built by GPT-6.3 Astra"></a><br>

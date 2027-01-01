@@ -97,20 +97,6 @@
 <sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.5 · <a href="https://vibefather.ai/zh/templates/nonprofit-donation-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=cat-launch">在线 Demo</a> · <a href="../templates/nonprofit-donation-page/prompt.zh-CN.md">提示词</a> · <a href="../templates/nonprofit-donation-page/DESIGN.zh-CN.md">设计规范</a></sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/zh/templates/crowdfunding-campaign-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=cat-launch"><img src="https://media.vibefather.ai/t/crowdfunding-campaign-page/1c5a3de8-266b-4be2-b477-e9a3d243284f/shot_desktop.429cc40e90.webp" width="100%" alt="众筹活动页 website template — live demo built by DeepSeek V4.1 Flash and GLM-5.3"></a><br>
-<b><a href="../templates/crowdfunding-campaign-page">众筹活动页</a></b><br>
-<sub>一个温馨的桌游众筹页面，包含示例进度、支持档位、解锁目标和常见问题。</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/deepseek.svg" width="12" height="12" alt="">&nbsp;DeepSeek V4.1 Flash · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.3 · <a href="https://vibefather.ai/zh/templates/crowdfunding-campaign-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=cat-launch">在线 Demo</a> · <a href="../templates/crowdfunding-campaign-page/prompt.zh-CN.md">提示词</a> · <a href="../templates/crowdfunding-campaign-page/DESIGN.zh-CN.md">设计规范</a></sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://vibefather.ai/zh/templates/architectural-thermal-spa-retreat?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=cat-launch"><img src="https://media.vibefather.ai/t/architectural-thermal-spa-retreat/dcb57b2e-2389-4358-a9f9-a060f63a123f/shot_desktop.eab5bbd1f4.webp" width="100%" alt="建筑温泉疗养度假村 website template — live demo built by MiniMax M4, GLM-5.4, GPT-6.2 Sol and Kimi K3.1 Pro"></a><br>
-<b><a href="../templates/architectural-thermal-spa-retreat">建筑温泉疗养度假村</a></b> <sup>PRO</sup><br>
-<sub>北欧日式建筑温泉浴场，以氛围感玄武岩与雪松摄影、互动式温泉流程规划器和预订功能为特色。</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.4 · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.2 Sol · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="12" height="12" alt=""></picture>&nbsp;Kimi K3.1 Pro · <a href="https://vibefather.ai/zh/templates/architectural-thermal-spa-retreat?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=cat-launch">在线 Demo</a> · <a href="../templates/architectural-thermal-spa-retreat/prompt.zh-CN.md">提示词</a> · <a href="../templates/architectural-thermal-spa-retreat/DESIGN.zh-CN.md">设计规范</a></sub>
-</td>
-<td width="50%" valign="top">
 <a href="https://vibefather.ai/zh/templates/startup-waitlist-landing-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=cat-launch"><img src="https://media.vibefather.ai/t/startup-waitlist-landing-page/25bc60c6-da2f-46f8-a17b-df524aba8514/shot_desktop.75cd790a66.webp" width="100%" alt="创业公司等候名单落地页 website template — live demo built by DeepSeek V4.1 Flash and GLM-5.3"></a><br>
 <b><a href="../templates/startup-waitlist-landing-page">创业公司等候名单落地页</a></b><br>
 <sub>极简等候名单页，包含邮箱收集、排队位置计数器、推荐模拟和简短 FAQ。</sub><br>
@@ -119,10 +105,24 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="https://vibefather.ai/zh/templates/crowdfunding-campaign-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=cat-launch"><img src="https://media.vibefather.ai/t/crowdfunding-campaign-page/1c5a3de8-266b-4be2-b477-e9a3d243284f/shot_desktop.429cc40e90.webp" width="100%" alt="众筹活动页 website template — live demo built by DeepSeek V4.1 Flash and GLM-5.3"></a><br>
+<b><a href="../templates/crowdfunding-campaign-page">众筹活动页</a></b><br>
+<sub>一个温馨的桌游众筹页面，包含示例进度、支持档位、解锁目标和常见问题。</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/deepseek.svg" width="12" height="12" alt="">&nbsp;DeepSeek V4.1 Flash · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.3 · <a href="https://vibefather.ai/zh/templates/crowdfunding-campaign-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=cat-launch">在线 Demo</a> · <a href="../templates/crowdfunding-campaign-page/prompt.zh-CN.md">提示词</a> · <a href="../templates/crowdfunding-campaign-page/DESIGN.zh-CN.md">设计规范</a></sub>
+</td>
+<td width="50%" valign="top">
 <a href="https://vibefather.ai/zh/templates/meal-kit-subscription-landing-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=cat-launch"><img src="https://media.vibefather.ai/t/meal-kit-subscription-landing-page/eb2e44a1-d3aa-4a50-ab62-f994aa2fe072/shot_desktop.6fe4d0c65f.webp" width="100%" alt="餐包订阅落地页 website template — live demo built by GLM-5.3"></a><br>
 <b><a href="../templates/meal-kit-subscription-landing-page">餐包订阅落地页</a></b><br>
 <sub>厨房新鲜风格的餐包页面，带有实时人数 × 餐数方案选择器、每周菜单和客户端注册。</sub><br>
 <sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.3 · <a href="https://vibefather.ai/zh/templates/meal-kit-subscription-landing-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=cat-launch">在线 Demo</a> · <a href="../templates/meal-kit-subscription-landing-page/prompt.zh-CN.md">提示词</a> · <a href="../templates/meal-kit-subscription-landing-page/DESIGN.zh-CN.md">设计规范</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/zh/templates/architectural-thermal-spa-retreat?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=cat-launch"><img src="https://media.vibefather.ai/t/architectural-thermal-spa-retreat/dcb57b2e-2389-4358-a9f9-a060f63a123f/shot_desktop.eab5bbd1f4.webp" width="100%" alt="建筑温泉疗养度假村 website template — live demo built by MiniMax M4, GLM-5.4, GPT-6.2 Sol and Kimi K3.1 Pro"></a><br>
+<b><a href="../templates/architectural-thermal-spa-retreat">建筑温泉疗养度假村</a></b> <sup>PRO</sup><br>
+<sub>北欧日式建筑温泉浴场，以氛围感玄武岩与雪松摄影、互动式温泉流程规划器和预订功能为特色。</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.4 · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.2 Sol · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="12" height="12" alt=""></picture>&nbsp;Kimi K3.1 Pro · <a href="https://vibefather.ai/zh/templates/architectural-thermal-spa-retreat?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=cat-launch">在线 Demo</a> · <a href="../templates/architectural-thermal-spa-retreat/prompt.zh-CN.md">提示词</a> · <a href="../templates/architectural-thermal-spa-retreat/DESIGN.zh-CN.md">设计规范</a></sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/zh/templates/podcast-audiogram-caption-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=cat-launch"><img src="https://media.vibefather.ai/t/podcast-audiogram-caption-studio/4113f43e-2719-4062-a390-6e40c4f87960/shot_desktop.6fc395b2c7.webp" width="100%" alt="播客音频波形字幕工作室 website template — live demo built by GPT-6.3 Astra"></a><br>

@@ -97,18 +97,18 @@
 <sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/swiss-kinetic-poster-foundry?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/swiss-kinetic-poster-foundry/prompt.md">Prompt</a></sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/luxury-new-year-gala-rsvp-invitation?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/luxury-new-year-gala-rsvp-invitation/e9ed5890-e040-43b9-b1ed-7be6aeadb81f/shot_desktop.ae27866e32.webp" width="100%" alt="Luxury New Year Gala RSVP Invitation website template — live demo built by Claude Opus 5.6 and GPT-6.3 Astra"></a><br>
-<b><a href="../templates/luxury-new-year-gala-rsvp-invitation">Luxury New Year Gala RSVP Invitation</a></b> <sup>PRO</sup><br>
-<sub>Gilded black-tie New Year gala electronic invitation with envelope reveal, lookbook, venue map, and scannable QR guest pass.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <a href="https://vibefather.ai/templates/luxury-new-year-gala-rsvp-invitation?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/luxury-new-year-gala-rsvp-invitation/prompt.md">Prompt</a></sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/mobile-concert-festival-lineup-planner?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/mobile-concert-festival-lineup-planner/d3524cd2-67ef-411b-8695-ca65c6deff51/shot_desktop.0fb6632770.webp" width="100%" alt="Concert &amp; Festival Lineup Planner App website template — live demo built by GPT-6.3 Astra"></a><br>
 <b><a href="../templates/mobile-concert-festival-lineup-planner">Concert &amp; Festival Lineup Planner App</a></b><br>
 <sub>Dark cinematic mobile-first festival timetable with glowing clash radar, walking map, #lineup= squad sync, and 9:16 lockscreen PNG.</sub><br>
 <sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <a href="https://vibefather.ai/templates/mobile-concert-festival-lineup-planner?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/mobile-concert-festival-lineup-planner/prompt.md">Prompt</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/luxury-new-year-gala-rsvp-invitation?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/luxury-new-year-gala-rsvp-invitation/e9ed5890-e040-43b9-b1ed-7be6aeadb81f/shot_desktop.ae27866e32.webp" width="100%" alt="Luxury New Year Gala RSVP Invitation website template — live demo built by Claude Opus 5.6 and GPT-6.3 Astra"></a><br>
+<b><a href="../templates/luxury-new-year-gala-rsvp-invitation">Luxury New Year Gala RSVP Invitation</a></b> <sup>PRO</sup><br>
+<sub>Gilded black-tie New Year gala electronic invitation with envelope reveal, lookbook, venue map, and scannable QR guest pass.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <a href="https://vibefather.ai/templates/luxury-new-year-gala-rsvp-invitation?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/luxury-new-year-gala-rsvp-invitation/prompt.md">Prompt</a></sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/escape-room-mystery-booking-mini-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/escape-room-mystery-booking-mini-app/c55e46db-08b8-45e7-881e-2d60608fff9f/shot_desktop.a944c7a0a1.webp" width="100%" alt="Escape Room Mystery Booking Mini-App website template — live demo built by GPT-6.3 Astra"></a><br>
@@ -147,24 +147,24 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/new-year-conference-kickoff-event-site?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/new-year-conference-kickoff-event-site/21b55618-0dac-4959-933f-d27ff0b1d9a4/shot_desktop.1e54bc0112.webp" width="100%" alt="New Year Conference Kickoff Event Site website template — live demo built by GPT-6.3 Astra"></a><br>
+<b><a href="../templates/new-year-conference-kickoff-event-site">New Year Conference Kickoff Event Site</a></b> <sup>PRO</sup><br>
+<sub>Editorial dark Swiss kickoff summit site with live countdown, multi-track agenda builder, pass calculator, and venue map.</sub><br>
+<sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <a href="https://vibefather.ai/templates/new-year-conference-kickoff-event-site?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/new-year-conference-kickoff-event-site/prompt.md">Prompt</a></sub>
+</td>
+<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/new-year-hotel-rooftop-countdown-booking?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/new-year-hotel-rooftop-countdown-booking/79797426-acd2-48b9-b072-1912bae8c291/shot_desktop.fb4f99a29b.webp" width="100%" alt="New Year Hotel Rooftop Booking Site website template — live demo built by GPT-6.3 Astra"></a><br>
 <b><a href="../templates/new-year-hotel-rooftop-countdown-booking">New Year Hotel Rooftop Booking Site</a></b> <sup>PRO</sup><br>
 <sub>Luxury rooftop New Year gala booking site with interactive SVG floorplan, sightlines, tasting menus, and 2x PNG QR passes.</sub><br>
 <sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <a href="https://vibefather.ai/templates/new-year-hotel-rooftop-countdown-booking?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/new-year-hotel-rooftop-countdown-booking/prompt.md">Prompt</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/client-new-year-thank-you-microsite?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/client-new-year-thank-you-microsite/9d5b78a8-7084-426a-b317-1dff8c19d20e/shot_desktop.b74837bd17.webp" width="100%" alt="Client New Year Thank You Microsite website template — live demo built by Claude Opus 5.6"></a><br>
 <b><a href="../templates/client-new-year-thank-you-microsite">Client New Year Thank You Microsite</a></b> <sup>PRO</sup><br>
 <sub>Warm cotton-paper studio client thank-you site with #client personalization, Q1–Q4 milestones, and 2x PNG voucher.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/client-new-year-thank-you-microsite?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/client-new-year-thank-you-microsite/prompt.md">Prompt</a></sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/new-year-conference-kickoff-event-site?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/new-year-conference-kickoff-event-site/21b55618-0dac-4959-933f-d27ff0b1d9a4/shot_desktop.1e54bc0112.webp" width="100%" alt="New Year Conference Kickoff Event Site website template — live demo built by GPT-6.3 Astra"></a><br>
-<b><a href="../templates/new-year-conference-kickoff-event-site">New Year Conference Kickoff Event Site</a></b> <sup>PRO</sup><br>
-<sub>Editorial dark Swiss kickoff summit site with live countdown, multi-track agenda builder, pass calculator, and venue map.</sub><br>
-<sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <a href="https://vibefather.ai/templates/new-year-conference-kickoff-event-site?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/new-year-conference-kickoff-event-site/prompt.md">Prompt</a></sub>
 </td>
 </tr>
 </table>

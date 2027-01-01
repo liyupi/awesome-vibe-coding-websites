@@ -13,18 +13,18 @@
 <sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <a href="https://vibefather.ai/templates/3d-limited-sneaker-customizer-drop-store?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/3d-limited-sneaker-customizer-drop-store/prompt.md">Prompt</a></sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/private-aviation-jet-charter-booking?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/private-aviation-jet-charter-booking/b05549ab-6ac6-4dab-8e19-2697ad757f93/shot_desktop.2d0443424e.webp" width="100%" alt="Private Aviation Jet Charter Booking website template — live demo built by GPT-6.3 Astra"></a><br>
-<b><a href="../templates/private-aviation-jet-charter-booking">Private Aviation Jet Charter Booking</a></b> <sup>PRO</sup><br>
-<sub>Dark editorial private jet charter site with vector route planner, cabin seating blueprints, and empty-leg desk.</sub><br>
-<sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <a href="https://vibefather.ai/templates/private-aviation-jet-charter-booking?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/private-aviation-jet-charter-booking/prompt.md">Prompt</a></sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/bespoke-tailored-menswear-atelier-site?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/bespoke-tailored-menswear-atelier-site/799735e8-1b80-4942-a55a-4a8805ad99da/shot_desktop.d4204a25b5.webp" width="100%" alt="Bespoke Tailored Menswear Atelier Site website template — live demo built by Claude Opus 5.6"></a><br>
 <b><a href="../templates/bespoke-tailored-menswear-atelier-site">Bespoke Tailored Menswear Atelier Site</a></b> <sup>PRO</sup><br>
 <sub>Runway lookbook menswear atelier with fabric swatch loupe, lapel &amp; monogram builder, and fitting booking.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/bespoke-tailored-menswear-atelier-site?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/bespoke-tailored-menswear-atelier-site/prompt.md">Prompt</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/private-aviation-jet-charter-booking?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/private-aviation-jet-charter-booking/b05549ab-6ac6-4dab-8e19-2697ad757f93/shot_desktop.2d0443424e.webp" width="100%" alt="Private Aviation Jet Charter Booking website template — live demo built by GPT-6.3 Astra"></a><br>
+<b><a href="../templates/private-aviation-jet-charter-booking">Private Aviation Jet Charter Booking</a></b> <sup>PRO</sup><br>
+<sub>Dark editorial private jet charter site with vector route planner, cabin seating blueprints, and empty-leg desk.</sub><br>
+<sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <a href="https://vibefather.ai/templates/private-aviation-jet-charter-booking?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/private-aviation-jet-charter-booking/prompt.md">Prompt</a></sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/3d-luxury-yacht-charter-deck-explorer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/3d-luxury-yacht-charter-deck-explorer/c4222404-3cbc-4891-b385-b946f7f5e125/shot_desktop.9886d8d00f.webp" width="100%" alt="3D Luxury Yacht Charter Deck Explorer website template — live demo built by Claude Opus 5.6 and GPT-6.3 Astra"></a><br>

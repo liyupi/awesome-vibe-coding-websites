@@ -41,18 +41,18 @@
 <sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/zh/templates/chalkboard-cafe-studio-menu?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=cat-food-travel">在线 Demo</a> · <a href="../templates/chalkboard-cafe-studio-menu/prompt.zh-CN.md">提示词</a> · <a href="../templates/chalkboard-cafe-studio-menu/DESIGN.zh-CN.md">设计规范</a></sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/zh/templates/nordic-wooden-clinker-boatyard-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=cat-food-travel"><img src="https://media.vibefather.ai/t/nordic-wooden-clinker-boatyard-deck/89c84ca4-7141-4520-a249-4526af3a0d16/shot_desktop.2467e4170a.webp" width="100%" alt="北欧木制搭接船船坞甲板 website template — live demo built by GPT-6.2 Sol and Gemini 4 Neon"></a><br>
-<b><a href="../templates/nordic-wooden-clinker-boatyard-deck">北欧木制搭接船船坞甲板</a></b> <sup>PRO</sup><br>
-<sub>真实照片 16:9 北欧搭接橡木船坞传承甲板，带交互式搭接船体曲线和定制委托预算器。</sub><br>
-<sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.2 Sol · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/zh/templates/nordic-wooden-clinker-boatyard-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=cat-food-travel">在线 Demo</a> · <a href="../templates/nordic-wooden-clinker-boatyard-deck/prompt.zh-CN.md">提示词</a> · <a href="../templates/nordic-wooden-clinker-boatyard-deck/DESIGN.zh-CN.md">设计规范</a></sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
 <a href="https://vibefather.ai/zh/templates/dark-sky-observatory-lodge-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=cat-food-travel"><img src="https://media.vibefather.ai/t/dark-sky-observatory-lodge-website/706868f5-9149-466a-a447-1696073431a5/shot_desktop.ef3950f141.webp" width="100%" alt="暗夜天文台旅舍网站 website template — live demo built by Claude Opus 5.6 and GPT-6.3 Astra"></a><br>
 <b><a href="../templates/dark-sky-observatory-lodge-website">暗夜天文台旅舍网站</a></b> <sup>PRO</sup><br>
 <sub>豪华暗夜旅舍网站，内置实时 Bortle 1 级夜空模拟器、四季星历和住宿配置器。</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <a href="https://vibefather.ai/zh/templates/dark-sky-observatory-lodge-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=cat-food-travel">在线 Demo</a> · <a href="../templates/dark-sky-observatory-lodge-website/prompt.zh-CN.md">提示词</a> · <a href="../templates/dark-sky-observatory-lodge-website/DESIGN.zh-CN.md">设计规范</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/zh/templates/nordic-wooden-clinker-boatyard-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=cat-food-travel"><img src="https://media.vibefather.ai/t/nordic-wooden-clinker-boatyard-deck/89c84ca4-7141-4520-a249-4526af3a0d16/shot_desktop.2467e4170a.webp" width="100%" alt="北欧木制搭接船船坞甲板 website template — live demo built by GPT-6.2 Sol and Gemini 4 Neon"></a><br>
+<b><a href="../templates/nordic-wooden-clinker-boatyard-deck">北欧木制搭接船船坞甲板</a></b> <sup>PRO</sup><br>
+<sub>真实照片 16:9 北欧搭接橡木船坞传承甲板，带交互式搭接船体曲线和定制委托预算器。</sub><br>
+<sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.2 Sol · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/zh/templates/nordic-wooden-clinker-boatyard-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=cat-food-travel">在线 Demo</a> · <a href="../templates/nordic-wooden-clinker-boatyard-deck/prompt.zh-CN.md">提示词</a> · <a href="../templates/nordic-wooden-clinker-boatyard-deck/DESIGN.zh-CN.md">设计规范</a></sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/zh/templates/restaurant-qr-menu-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=cat-food-travel"><img src="https://media.vibefather.ai/t/restaurant-qr-menu-page/6503b8cd-d92e-43d7-8c9b-de6d87ea5386/shot_desktop.9d89c8b47a.webp" width="100%" alt="餐厅扫码点餐页 website template — live demo built by DeepSeek V4.1 Flash and GLM-5.3"></a><br>
@@ -63,16 +63,16 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/zh/templates/ski-resort-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=cat-food-travel"><img src="https://media.vibefather.ai/t/ski-resort-website/1c38fc44-3da0-4d1a-93c0-6dd8ffcc4e74/shot_desktop.fb15454ae4.webp" width="100%" alt="滑雪场网站 website template — live demo built by Gemini 4 Neon, Kimi K3.1 Pro and DeepSeek V4.1 Flash"></a><br>
-<b><a href="../templates/ski-resort-website">滑雪场网站</a></b> <sup>PRO</sup><br>
-<sub>滑雪场网站，包含示例雪况、交互式雪道地图、缆车票、课程和住宿。</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="12" height="12" alt=""></picture>&nbsp;Kimi K3.1 Pro · <img src="https://vibefather.ai/icons/tools/deepseek.svg" width="12" height="12" alt="">&nbsp;DeepSeek V4.1 Flash · <a href="https://vibefather.ai/zh/templates/ski-resort-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=cat-food-travel">在线 Demo</a> · <a href="../templates/ski-resort-website/prompt.zh-CN.md">提示词</a> · <a href="../templates/ski-resort-website/DESIGN.zh-CN.md">设计规范</a></sub>
-</td>
-<td width="50%" valign="top">
 <a href="https://vibefather.ai/zh/templates/campground-and-rv-park-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=cat-food-travel"><img src="https://media.vibefather.ai/t/campground-and-rv-park-website/c63c517c-06cb-4283-b5df-ecbf728a728d/shot_desktop.4865217ea8.webp" width="100%" alt="露营地和房车公园网站 website template — live demo built by Kimi K3.1 Pro and DeepSeek V4.1 Flash"></a><br>
 <b><a href="../templates/campground-and-rv-park-website">露营地和房车公园网站</a></b><br>
 <sub>一个带交互式地图、日期可用性、步道和预订请求的露营地网站。</sub><br>
 <sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="12" height="12" alt=""></picture>&nbsp;Kimi K3.1 Pro · <img src="https://vibefather.ai/icons/tools/deepseek.svg" width="12" height="12" alt="">&nbsp;DeepSeek V4.1 Flash · <a href="https://vibefather.ai/zh/templates/campground-and-rv-park-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=cat-food-travel">在线 Demo</a> · <a href="../templates/campground-and-rv-park-website/prompt.zh-CN.md">提示词</a> · <a href="../templates/campground-and-rv-park-website/DESIGN.zh-CN.md">设计规范</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/zh/templates/ski-resort-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=cat-food-travel"><img src="https://media.vibefather.ai/t/ski-resort-website/1c38fc44-3da0-4d1a-93c0-6dd8ffcc4e74/shot_desktop.fb15454ae4.webp" width="100%" alt="滑雪场网站 website template — live demo built by Gemini 4 Neon, Kimi K3.1 Pro and DeepSeek V4.1 Flash"></a><br>
+<b><a href="../templates/ski-resort-website">滑雪场网站</a></b> <sup>PRO</sup><br>
+<sub>滑雪场网站，包含示例雪况、交互式雪道地图、缆车票、课程和住宿。</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="12" height="12" alt=""></picture>&nbsp;Kimi K3.1 Pro · <img src="https://vibefather.ai/icons/tools/deepseek.svg" width="12" height="12" alt="">&nbsp;DeepSeek V4.1 Flash · <a href="https://vibefather.ai/zh/templates/ski-resort-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=cat-food-travel">在线 Demo</a> · <a href="../templates/ski-resort-website/prompt.zh-CN.md">提示词</a> · <a href="../templates/ski-resort-website/DESIGN.zh-CN.md">设计规范</a></sub>
 </td>
 </tr>
 <tr>

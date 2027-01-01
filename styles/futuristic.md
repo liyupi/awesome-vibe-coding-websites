@@ -21,16 +21,16 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/liquid-glass-spatial-app-showcase?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/liquid-glass-spatial-app-showcase/81857d7c-bd4f-4f28-9ddd-68a6e828843b/shot_desktop.73367fc308.webp" width="100%" alt="Liquid Glass Spatial App Showcase website template — live demo built by MiniMax M4 and Gemini 4 Neon"></a><br>
-<b><a href="../templates/liquid-glass-spatial-app-showcase">Liquid Glass Spatial App Showcase</a></b> <sup>PRO</sup><br>
-<sub>Spatial showcase with cursor-reactive refractive glass panels, magnifying dock, live tint &amp; blur lab, and Web Audio detents.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/liquid-glass-spatial-app-showcase?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/liquid-glass-spatial-app-showcase/prompt.md">Prompt</a></sub>
-</td>
-<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/3d-isometric-smart-factory-digital-twin?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/3d-isometric-smart-factory-digital-twin/04f879a0-8169-433a-ba6c-ff95b67e2685/shot_desktop.6486088223.webp" width="100%" alt="3D Isometric Smart Factory Digital Twin website template — live demo built by Claude Opus 5.6 and GPT-6.3 Astra"></a><br>
 <b><a href="../templates/3d-isometric-smart-factory-digital-twin">3D Isometric Smart Factory Digital Twin</a></b> <sup>PRO</sup><br>
 <sub>Interactive 3D isometric smart factory digital twin with thermal/X-Ray modes, OEE telemetry &amp; fault rerouting.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <a href="https://vibefather.ai/templates/3d-isometric-smart-factory-digital-twin?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/3d-isometric-smart-factory-digital-twin/prompt.md">Prompt</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/liquid-glass-spatial-app-showcase?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/liquid-glass-spatial-app-showcase/81857d7c-bd4f-4f28-9ddd-68a6e828843b/shot_desktop.73367fc308.webp" width="100%" alt="Liquid Glass Spatial App Showcase website template — live demo built by MiniMax M4 and Gemini 4 Neon"></a><br>
+<b><a href="../templates/liquid-glass-spatial-app-showcase">Liquid Glass Spatial App Showcase</a></b> <sup>PRO</sup><br>
+<sub>Spatial showcase with cursor-reactive refractive glass panels, magnifying dock, live tint &amp; blur lab, and Web Audio detents.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/liquid-glass-spatial-app-showcase?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/liquid-glass-spatial-app-showcase/prompt.md">Prompt</a></sub>
 </td>
 </tr>
 <tr>
@@ -39,20 +39,6 @@
 <b><a href="../templates/3d-orbital-satellite-constellation-tracker">3D Satellite Constellation Tracker</a></b> <sup>PRO</sup><br>
 <sub>Interactive Three.js 3D LEO constellation command center with 96 satellites, laser ISLs, and live telemetry.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <a href="https://vibefather.ai/templates/3d-orbital-satellite-constellation-tracker?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/3d-orbital-satellite-constellation-tracker/prompt.md">Prompt</a></sub>
-</td>
-<td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/spatial-computing-os-keynote-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/spatial-computing-os-keynote-deck/a1a283e8-62c2-440f-90c2-29817ebacff1/shot_desktop.775440d80d.webp" width="100%" alt="Spatial Computing OS Keynote Deck website template — live demo built by GPT-6.2 Sol and Gemini 4 Neon"></a><br>
-<b><a href="../templates/spatial-computing-os-keynote-deck">Spatial Computing OS Keynote Deck</a></b> <sup>PRO</sup><br>
-<sub>16:9 interactive spatial-OS hardware &amp; operating system keynote with optical depth demo, PPD slider, and BOM teardown SVG.</sub><br>
-<sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.2 Sol · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/spatial-computing-os-keynote-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/spatial-computing-os-keynote-deck/prompt.md">Prompt</a></sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/y2k-liquid-chrome-synth-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/y2k-liquid-chrome-synth-studio/66f0304e-df9a-4174-b6b3-d6c4ef0885cd/shot_desktop.cbda91d6f2.webp" width="100%" alt="Y2K Liquid Chrome Synth Studio website template — live demo built by Claude Opus 5.6"></a><br>
-<b><a href="../templates/y2k-liquid-chrome-synth-studio">Y2K Liquid Chrome Synth Studio</a></b><br>
-<sub>Iridescent liquid-chrome Y2K studio with live Canvas metallic blob shader, glossy gel-pill Web Audio arpeggiator, and chrome badge lab.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/y2k-liquid-chrome-synth-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/y2k-liquid-chrome-synth-studio/prompt.md">Prompt</a></sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/browser-regex-visual-railroad-debugger?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/browser-regex-visual-railroad-debugger/87972317-24ea-4cc9-9ff4-b59ce49e7905/shot_desktop.4168fc1d6e.webp" width="100%" alt="Browser Regex Railroad Visual Debugger website template — live demo built by Claude Opus 5.6 and GPT-6.3 Astra"></a><br>
@@ -69,6 +55,20 @@
 <sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <a href="https://vibefather.ai/templates/browser-sql-er-schema-visualizer-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/browser-sql-er-schema-visualizer-studio/prompt.md">Prompt</a></sub>
 </td>
 <td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/spatial-computing-os-keynote-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/spatial-computing-os-keynote-deck/a1a283e8-62c2-440f-90c2-29817ebacff1/shot_desktop.775440d80d.webp" width="100%" alt="Spatial Computing OS Keynote Deck website template — live demo built by GPT-6.2 Sol and Gemini 4 Neon"></a><br>
+<b><a href="../templates/spatial-computing-os-keynote-deck">Spatial Computing OS Keynote Deck</a></b> <sup>PRO</sup><br>
+<sub>16:9 interactive spatial-OS hardware &amp; operating system keynote with optical depth demo, PPD slider, and BOM teardown SVG.</sub><br>
+<sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.2 Sol · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/spatial-computing-os-keynote-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/spatial-computing-os-keynote-deck/prompt.md">Prompt</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/y2k-liquid-chrome-synth-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/y2k-liquid-chrome-synth-studio/66f0304e-df9a-4174-b6b3-d6c4ef0885cd/shot_desktop.cbda91d6f2.webp" width="100%" alt="Y2K Liquid Chrome Synth Studio website template — live demo built by Claude Opus 5.6"></a><br>
+<b><a href="../templates/y2k-liquid-chrome-synth-studio">Y2K Liquid Chrome Synth Studio</a></b><br>
+<sub>Iridescent liquid-chrome Y2K studio with live Canvas metallic blob shader, glossy gel-pill Web Audio arpeggiator, and chrome badge lab.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/y2k-liquid-chrome-synth-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/y2k-liquid-chrome-synth-studio/prompt.md">Prompt</a></sub>
+</td>
+<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/3d-singapore-marina-bay-new-year-cinema?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/3d-singapore-marina-bay-new-year-cinema/a537a9ef-e49c-4743-a37b-8ea99a9e1085/shot_desktop.2aef3197ff.webp" width="100%" alt="3D Singapore Marina Bay New Year Cinema website template — live demo built by GPT-6.3 Astra"></a><br>
 <b><a href="../templates/3d-singapore-marina-bay-new-year-cinema">3D Singapore Marina Bay New Year Cinema</a></b> <sup>PRO</sup><br>
 <sub>Three.js 3D Marina Bay sky-garden skyline, floating wish spheres, laser-fountain countdown, audio &amp; export.</sub><br>
@@ -77,16 +77,16 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/3d-dubai-burj-skyline-laser-new-year?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/3d-dubai-burj-skyline-laser-new-year/f33baba3-bb25-4668-bb90-0ebb0e7ff52c/shot_desktop.b77d8109c4.webp" width="100%" alt="3D Dubai-Skyline Laser New Year Show website template — live demo built by GPT-6.3 Astra"></a><br>
-<b><a href="../templates/3d-dubai-burj-skyline-laser-new-year">3D Dubai-Skyline Laser New Year Show</a></b> <sup>PRO</sup><br>
-<sub>Three.js 3D supertall glass spire LED facade, sky lasers, dancing fountains, countdown, audio, and export.</sub><br>
-<sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <a href="https://vibefather.ai/templates/3d-dubai-burj-skyline-laser-new-year?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/3d-dubai-burj-skyline-laser-new-year/prompt.md">Prompt</a></sub>
-</td>
-<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/holographic-iridescent-foil-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/holographic-iridescent-foil-studio/18966e14-4a1a-4e09-82df-cd9422ef1ab5/shot_desktop.7ef4b20be0.webp" width="100%" alt="Holographic Iridescent Foil Studio website template — live demo built by Claude Opus 5.6"></a><br>
 <b><a href="../templates/holographic-iridescent-foil-studio">Holographic Iridescent Foil Studio</a></b> <sup>PRO</sup><br>
 <sub>Prismatic optical foil studio with pointer-reactive caustic sheen, custom collector-seal lab, and PNG export.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/holographic-iridescent-foil-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/holographic-iridescent-foil-studio/prompt.md">Prompt</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/3d-dubai-burj-skyline-laser-new-year?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/3d-dubai-burj-skyline-laser-new-year/f33baba3-bb25-4668-bb90-0ebb0e7ff52c/shot_desktop.b77d8109c4.webp" width="100%" alt="3D Dubai-Skyline Laser New Year Show website template — live demo built by GPT-6.3 Astra"></a><br>
+<b><a href="../templates/3d-dubai-burj-skyline-laser-new-year">3D Dubai-Skyline Laser New Year Show</a></b> <sup>PRO</sup><br>
+<sub>Three.js 3D supertall glass spire LED facade, sky lasers, dancing fountains, countdown, audio, and export.</sub><br>
+<sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <a href="https://vibefather.ai/templates/3d-dubai-burj-skyline-laser-new-year?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/3d-dubai-burj-skyline-laser-new-year/prompt.md">Prompt</a></sub>
 </td>
 </tr>
 <tr>
