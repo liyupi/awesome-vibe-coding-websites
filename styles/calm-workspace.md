@@ -27,18 +27,18 @@
 <sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <a href="https://vibefather.ai/templates/coworking-meeting-room-booking-mini-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/coworking-meeting-room-booking-mini-app/prompt.md">Prompt</a></sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/smart-parking-garage-finder-mini-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/smart-parking-garage-finder-mini-app/c64c70d8-2793-4246-8b15-f9b6df501052/shot_desktop.99f48bde87.webp" width="100%" alt="Smart Parking Garage Finder Mini-App website template — live demo built by GPT-6.3 Astra"></a><br>
-<b><a href="../templates/smart-parking-garage-finder-mini-app">Smart Parking Garage Finder Mini-App</a></b><br>
-<sub>Frosted daylight smart parking mini-app with B1/B2 vector map, reverse car locator, coupons, and 1-tap exit pay.</sub><br>
-<sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <a href="https://vibefather.ai/templates/smart-parking-garage-finder-mini-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/smart-parking-garage-finder-mini-app/prompt.md">Prompt</a></sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/mobile-flash-receipt-ocr-scanner-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/mobile-flash-receipt-ocr-scanner-app/2d70426a-c97f-4e62-99c5-8ade48e28dea/shot_desktop.50a22cdca8.webp" width="100%" alt="Mobile Flash Receipt OCR Scanner App website template — live demo built by Claude Opus 5.6"></a><br>
 <b><a href="../templates/mobile-flash-receipt-ocr-scanner-app">Mobile Flash Receipt OCR Scanner App</a></b> <sup>PRO</sup><br>
 <sub>Swiss minimal mobile receipt OCR scanner, auto-categorized expense ledger, cycle budget donut, and one-tap batch submit app.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/mobile-flash-receipt-ocr-scanner-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/mobile-flash-receipt-ocr-scanner-app/prompt.md">Prompt</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/smart-parking-garage-finder-mini-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/smart-parking-garage-finder-mini-app/c64c70d8-2793-4246-8b15-f9b6df501052/shot_desktop.99f48bde87.webp" width="100%" alt="Smart Parking Garage Finder Mini-App website template — live demo built by GPT-6.3 Astra"></a><br>
+<b><a href="../templates/smart-parking-garage-finder-mini-app">Smart Parking Garage Finder Mini-App</a></b><br>
+<sub>Frosted daylight smart parking mini-app with B1/B2 vector map, reverse car locator, coupons, and 1-tap exit pay.</sub><br>
+<sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <a href="https://vibefather.ai/templates/smart-parking-garage-finder-mini-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/smart-parking-garage-finder-mini-app/prompt.md">Prompt</a></sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/year-in-pixels-365-habit-mosaic-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/year-in-pixels-365-habit-mosaic-app/b0b655e6-868d-4ba1-bf6b-181444e3b47b/shot_desktop.0f2cc4e4fe.webp" width="100%" alt="Year in Pixels 365 Habit Mosaic App website template — live demo built by GPT-6.3 Astra"></a><br>
@@ -69,38 +69,38 @@
 <sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/mobile-travel-packing-checklist-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/mobile-travel-packing-checklist-app/prompt.md">Prompt</a></sub>
 </td>
 <td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/infinite-canvas-team-whiteboard-saas?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/infinite-canvas-team-whiteboard-saas/7c6daa9d-ca8a-49e2-b557-a574dfe10fd4/shot_desktop.89aed37289.webp" width="100%" alt="Infinite Canvas Team Whiteboard SaaS website template — live demo built by Claude Opus 5.6"></a><br>
+<b><a href="../templates/infinite-canvas-team-whiteboard-saas">Infinite Canvas Team Whiteboard SaaS</a></b> <sup>PRO</sup><br>
+<sub>Calm modular whiteboard SaaS with a live draggable infinite canvas, connector arrows, and teammate cursors.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/infinite-canvas-team-whiteboard-saas?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/infinite-canvas-team-whiteboard-saas/prompt.md">Prompt</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/ai-sql-bi-analytics-copilot-saas?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/ai-sql-bi-analytics-copilot-saas/3b47ffb7-2024-4d0c-b06d-9c7ee320410e/shot_desktop.ff992aa16c.webp" width="100%" alt="AI SQL BI Analytics Copilot SaaS website template — live demo built by GPT-6.3 Astra"></a><br>
 <b><a href="../templates/ai-sql-bi-analytics-copilot-saas">AI SQL BI Analytics Copilot SaaS</a></b> <sup>PRO</sup><br>
 <sub>Precision dark SaaS landing page with live interactive AI SQL workbench, switchable BI charts, semantic layer, and pricing.</sub><br>
 <sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <a href="https://vibefather.ai/templates/ai-sql-bi-analytics-copilot-saas?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/ai-sql-bi-analytics-copilot-saas/prompt.md">Prompt</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/dental-clinic-appointment-mini-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/dental-clinic-appointment-mini-app/37fd79a1-1b21-45ae-9216-73f5eec446c1/shot_desktop.e235315833.webp" width="100%" alt="Dental Clinic Appointment Mini-App website template — live demo built by Claude Opus 5.6"></a><br>
 <b><a href="../templates/dental-clinic-appointment-mini-app">Dental Clinic Appointment Mini-App</a></b> <sup>PRO</sup><br>
 <sub>Calm frosted-daylight mobile mini-app for dental booking, interactive tooth-chart triage, aligner tracking, and QR check-in.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/dental-clinic-appointment-mini-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/dental-clinic-appointment-mini-app/prompt.md">Prompt</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/dry-cleaning-shoe-care-pickup-mini-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/dry-cleaning-shoe-care-pickup-mini-app/a56f6942-3e69-4ea7-a4e3-655b2329eaad/shot_desktop.324fb7f8a1.webp" width="100%" alt="Dry Cleaning Shoe Care Pickup Mini-App website template — live demo built by Claude Opus 5.6"></a><br>
 <b><a href="../templates/dry-cleaning-shoe-care-pickup-mini-app">Dry Cleaning Shoe Care Pickup Mini-App</a></b> <sup>PRO</sup><br>
 <sub>Frosted-daylight dry-cleaning, tailored pressing, and suede sneaker care mini-app with stain pinning and live order tracking.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/dry-cleaning-shoe-care-pickup-mini-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/dry-cleaning-shoe-care-pickup-mini-app/prompt.md">Prompt</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/infinite-canvas-team-whiteboard-saas?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/infinite-canvas-team-whiteboard-saas/7c6daa9d-ca8a-49e2-b557-a574dfe10fd4/shot_desktop.89aed37289.webp" width="100%" alt="Infinite Canvas Team Whiteboard SaaS website template — live demo built by Claude Opus 5.6"></a><br>
-<b><a href="../templates/infinite-canvas-team-whiteboard-saas">Infinite Canvas Team Whiteboard SaaS</a></b> <sup>PRO</sup><br>
-<sub>Calm modular whiteboard SaaS with a live draggable infinite canvas, connector arrows, and teammate cursors.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/infinite-canvas-team-whiteboard-saas?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/infinite-canvas-team-whiteboard-saas/prompt.md">Prompt</a></sub>
-</td>
-<td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/co-study-quiet-desk-pass-mini-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/co-study-quiet-desk-pass-mini-app/4788f0a1-3614-47cd-83f3-a4cb4c2b72b2/shot_desktop.8c21500b21.webp" width="100%" alt="Co-Study Quiet Desk Pass Mini-App website template — live demo built by Claude Opus 5.6"></a><br>
-<b><a href="../templates/co-study-quiet-desk-pass-mini-app">Co-Study Quiet Desk Pass Mini-App</a></b> <sup>PRO</sup><br>
-<sub>Warm paper 24h quiet study cabin mini-app with interactive floorplan map, pass cards, QR unlock, and locker PIN.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/co-study-quiet-desk-pass-mini-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/co-study-quiet-desk-pass-mini-app/prompt.md">Prompt</a></sub>
+<a href="https://vibefather.ai/templates/ai-customer-support-inbox-agent-saas?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/ai-customer-support-inbox-agent-saas/964833c8-0c6a-4ceb-b181-a74e48ec7801/shot_desktop.6f4ce31930.webp" width="100%" alt="AI Customer Support Inbox Agent SaaS website template — live demo built by GPT-6.3 Astra"></a><br>
+<b><a href="../templates/ai-customer-support-inbox-agent-saas">AI Customer Support Inbox Agent SaaS</a></b> <sup>PRO</sup><br>
+<sub>Warm humanist SaaS landing page with an interactive AI support inbox simulator, verified lookups and ROI calculator.</sub><br>
+<sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <a href="https://vibefather.ai/templates/ai-customer-support-inbox-agent-saas?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/ai-customer-support-inbox-agent-saas/prompt.md">Prompt</a></sub>
 </td>
 </tr>
 <tr>
@@ -111,18 +111,18 @@
 <sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/mobile-fridge-pantry-expiry-mini-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/mobile-fridge-pantry-expiry-mini-app/prompt.md">Prompt</a></sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/ride-hailing-carpool-mobile-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/ride-hailing-carpool-mobile-app/aa0f4e75-a4c1-42ac-840a-63742c0b8f52/shot_desktop.a0d25ca8f3.webp" width="100%" alt="Ride-Hailing &amp; Carpool Mobile App website template — live demo built by Claude Opus 5.6 and GPT-6.3 Astra"></a><br>
-<b><a href="../templates/ride-hailing-carpool-mobile-app">Ride-Hailing &amp; Carpool Mobile App</a></b> <sup>PRO</sup><br>
-<sub>Monochrome obsidian-and-white ride-hailing and carpool mobile app with interactive vector map, fare sheet, and live driver tracking.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <a href="https://vibefather.ai/templates/ride-hailing-carpool-mobile-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/ride-hailing-carpool-mobile-app/prompt.md">Prompt</a></sub>
+<a href="https://vibefather.ai/templates/co-study-quiet-desk-pass-mini-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/co-study-quiet-desk-pass-mini-app/4788f0a1-3614-47cd-83f3-a4cb4c2b72b2/shot_desktop.8c21500b21.webp" width="100%" alt="Co-Study Quiet Desk Pass Mini-App website template — live demo built by Claude Opus 5.6"></a><br>
+<b><a href="../templates/co-study-quiet-desk-pass-mini-app">Co-Study Quiet Desk Pass Mini-App</a></b> <sup>PRO</sup><br>
+<sub>Warm paper 24h quiet study cabin mini-app with interactive floorplan map, pass cards, QR unlock, and locker PIN.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/co-study-quiet-desk-pass-mini-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/co-study-quiet-desk-pass-mini-app/prompt.md">Prompt</a></sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/ai-customer-support-inbox-agent-saas?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/ai-customer-support-inbox-agent-saas/964833c8-0c6a-4ceb-b181-a74e48ec7801/shot_desktop.6f4ce31930.webp" width="100%" alt="AI Customer Support Inbox Agent SaaS website template — live demo built by GPT-6.3 Astra"></a><br>
-<b><a href="../templates/ai-customer-support-inbox-agent-saas">AI Customer Support Inbox Agent SaaS</a></b> <sup>PRO</sup><br>
-<sub>Warm humanist SaaS landing page with an interactive AI support inbox simulator, verified lookups and ROI calculator.</sub><br>
-<sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <a href="https://vibefather.ai/templates/ai-customer-support-inbox-agent-saas?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/ai-customer-support-inbox-agent-saas/prompt.md">Prompt</a></sub>
+<a href="https://vibefather.ai/templates/ride-hailing-carpool-mobile-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/ride-hailing-carpool-mobile-app/aa0f4e75-a4c1-42ac-840a-63742c0b8f52/shot_desktop.a0d25ca8f3.webp" width="100%" alt="Ride-Hailing &amp; Carpool Mobile App website template — live demo built by Claude Opus 5.6 and GPT-6.3 Astra"></a><br>
+<b><a href="../templates/ride-hailing-carpool-mobile-app">Ride-Hailing &amp; Carpool Mobile App</a></b> <sup>PRO</sup><br>
+<sub>Monochrome obsidian-and-white ride-hailing and carpool mobile app with interactive vector map, fare sheet, and live driver tracking.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <a href="https://vibefather.ai/templates/ride-hailing-carpool-mobile-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/ride-hailing-carpool-mobile-app/prompt.md">Prompt</a></sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/self-service-laundry-dryer-mini-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/self-service-laundry-dryer-mini-app/15a3ddac-3b93-4a27-84ff-13e1ca2ca8b4/shot_desktop.7b878f6152.webp" width="100%" alt="Self-Service Laundry Dryer Mini App website template — live demo built by Claude Opus 5.6"></a><br>

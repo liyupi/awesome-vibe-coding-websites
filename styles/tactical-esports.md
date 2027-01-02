@@ -13,18 +13,18 @@
 <sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <a href="https://vibefather.ai/templates/3d-limited-sneaker-customizer-drop-store?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/3d-limited-sneaker-customizer-drop-store/prompt.md">Prompt</a></sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/3d-compact-home-gym-space-planner?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/3d-compact-home-gym-space-planner/332139b5-a8ea-4c6c-aa86-1f8de974c570/shot_desktop.777f379c6c.webp" width="100%" alt="3D Compact Home Gym Space Planner website template — live demo built by Claude Opus 5.6"></a><br>
-<b><a href="../templates/3d-compact-home-gym-space-planner">3D Compact Home Gym Space Planner</a></b> <sup>PRO</sup><br>
-<sub>Interactive Three.js dark tactical strength-room planner with snap-to-grid racks, clearance alerts, and equipment BOM.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/3d-compact-home-gym-space-planner?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/3d-compact-home-gym-space-planner/prompt.md">Prompt</a></sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/3d-gaming-desk-setup-builder-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/3d-gaming-desk-setup-builder-studio/41dc0783-fd62-4ef7-a245-f44da7a50a88/shot_desktop.78f9de032e.webp" width="100%" alt="3D Gaming Desk Setup Builder Studio website template — live demo built by Claude Opus 5.6 and GPT-6.3 Astra"></a><br>
 <b><a href="../templates/3d-gaming-desk-setup-builder-studio">3D Gaming Desk Setup Builder Studio</a></b> <sup>PRO</sup><br>
 <sub>Interactive Three.js creator and gaming desk configurator with sit-stand height, RGB wall wash, and live gear cart.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <a href="https://vibefather.ai/templates/3d-gaming-desk-setup-builder-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/3d-gaming-desk-setup-builder-studio/prompt.md">Prompt</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/3d-compact-home-gym-space-planner?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/3d-compact-home-gym-space-planner/332139b5-a8ea-4c6c-aa86-1f8de974c570/shot_desktop.777f379c6c.webp" width="100%" alt="3D Compact Home Gym Space Planner website template — live demo built by Claude Opus 5.6"></a><br>
+<b><a href="../templates/3d-compact-home-gym-space-planner">3D Compact Home Gym Space Planner</a></b> <sup>PRO</sup><br>
+<sub>Interactive Three.js dark tactical strength-room planner with snap-to-grid racks, clearance alerts, and equipment BOM.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/3d-compact-home-gym-space-planner?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/3d-compact-home-gym-space-planner/prompt.md">Prompt</a></sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/boutique-cinema-snack-seat-mini-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/boutique-cinema-snack-seat-mini-app/1ea4129d-170e-44b4-94db-c04a60e23217/shot_desktop.940bc2d309.webp" width="100%" alt="Boutique Cinema Snack &amp; Seat Mini-App website template — live demo built by Claude Opus 5.6 and GPT-6.3 Astra"></a><br>

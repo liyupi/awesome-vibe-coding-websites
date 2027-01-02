@@ -49,52 +49,52 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/new-year-savings-net-worth-goal-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/new-year-savings-net-worth-goal-lab/5ece40ea-fcc8-442a-9c13-410badc8e041/shot_desktop.56a5f4d415.webp" width="100%" alt="New Year Savings Net Worth Goal Lab website template — live demo built by GPT-6.3 Astra"></a><br>
+<b><a href="../templates/new-year-savings-net-worth-goal-lab">New Year Savings Net Worth Goal Lab</a></b> <sup>PRO</sup><br>
+<sub>Frosted-daylight 52-week savings ladder, liquid goal jars, compound-growth curve lab, and offline CSV/JSON/PNG export.</sub><br>
+<sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <a href="https://vibefather.ai/templates/new-year-savings-net-worth-goal-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/new-year-savings-net-worth-goal-lab/prompt.md">Prompt</a></sub>
+</td>
+<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/veterinary-telehealth-triage-mini-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/veterinary-telehealth-triage-mini-app/480e2f6d-f695-4611-a58a-fd295416d752/shot_desktop.c7d9c64527.webp" width="100%" alt="Veterinary Telehealth Triage Mini-App website template — live demo built by GPT-6.3 Astra"></a><br>
 <b><a href="../templates/veterinary-telehealth-triage-mini-app">Veterinary Telehealth Triage Mini-App</a></b> <sup>PRO</sup><br>
 <sub>Calm frosted veterinary clinic &amp; pet tele-triage mini-app with urgency checklist, weight dosing card, and 24/7 vet queue.</sub><br>
 <sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <a href="https://vibefather.ai/templates/veterinary-telehealth-triage-mini-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/veterinary-telehealth-triage-mini-app/prompt.md">Prompt</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/realtime-collaborative-spreadsheet-saas?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/realtime-collaborative-spreadsheet-saas/6e5102ed-42df-46ee-8a31-daa46bd6fec6/shot_desktop.65e2049c59.webp" width="100%" alt="Realtime Collaborative Spreadsheet SaaS website template — live demo built by GPT-6.3 Astra"></a><br>
 <b><a href="../templates/realtime-collaborative-spreadsheet-saas">Realtime Collaborative Spreadsheet SaaS</a></b> <sup>PRO</sup><br>
 <sub>Frosted-daylight B2B SaaS landing page with a genuinely editable multiplayer financial spreadsheet and live sparklines.</sub><br>
 <sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <a href="https://vibefather.ai/templates/realtime-collaborative-spreadsheet-saas?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/realtime-collaborative-spreadsheet-saas/prompt.md">Prompt</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/shared-powerbank-rental-map-mini-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/shared-powerbank-rental-map-mini-app/76d8cd0c-551c-42af-bbb6-420f9584122c/shot_desktop.223a5c4018.webp" width="100%" alt="Shared Powerbank Rental Map Mini-App website template — live demo built by GPT-6.3 Astra"></a><br>
 <b><a href="../templates/shared-powerbank-rental-map-mini-app">Shared Powerbank Rental Map Mini-App</a></b> <sup>PRO</sup><br>
 <sub>Frosted-daylight mobile mini-app for urban power-bank kiosk maps, animated slot-eject unlock, and live rental tracking.</sub><br>
 <sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <a href="https://vibefather.ai/templates/shared-powerbank-rental-map-mini-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/shared-powerbank-rental-map-mini-app/prompt.md">Prompt</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/new-year-career-pivot-bento-portfolio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/new-year-career-pivot-bento-portfolio/b0212a6c-fb53-4336-affd-db9e7d6231bf/shot_desktop.34c2d5652e.webp" width="100%" alt="New Year Career Pivot Bento Portfolio website template — live demo built by Claude Opus 5.6"></a><br>
 <b><a href="../templates/new-year-career-pivot-bento-portfolio">New Year Career Pivot Bento Portfolio</a></b> <sup>PRO</sup><br>
 <sub>Frosted-daylight Bento personal brand hub with 6-axis skill radar, 3 live skins, booking drawer, and printable resume.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/new-year-career-pivot-bento-portfolio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/new-year-career-pivot-bento-portfolio/prompt.md">Prompt</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/mobile-intermittent-water-hydration-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/mobile-intermittent-water-hydration-app/79b47bb7-3273-40e3-b56c-6c40749fb6f6/shot_desktop.b52966b44a.webp" width="100%" alt="Mobile Intermittent Water Hydration App website template — live demo built by Claude Opus 5.6"></a><br>
 <b><a href="../templates/mobile-intermittent-water-hydration-app">Mobile Intermittent Water Hydration App</a></b><br>
 <sub>Frosted daylight mobile hydration tracker with live sloshing liquid wave tank, cup-size logging, caffeine offset, and 7-day streak.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/mobile-intermittent-water-hydration-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/mobile-intermittent-water-hydration-app/prompt.md">Prompt</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/new-year-job-offer-negotiation-planner?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/new-year-job-offer-negotiation-planner/cfb300f3-deda-484b-a41a-cdd9c1239eeb/shot_desktop.5d2ab18700.webp" width="100%" alt="New Year Job Offer Negotiation Planner website template — live demo built by Claude Opus 5.6"></a><br>
 <b><a href="../templates/new-year-job-offer-negotiation-planner">New Year Job Offer Negotiation Planner</a></b><br>
 <sub>Swiss job offer total-comp comparator with 0.7x-1.5x equity toggle, commute-adjusted hourly rate, SVG chart, and CSV export.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/new-year-job-offer-negotiation-planner?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/new-year-job-offer-negotiation-planner/prompt.md">Prompt</a></sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/new-year-savings-net-worth-goal-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/new-year-savings-net-worth-goal-lab/5ece40ea-fcc8-442a-9c13-410badc8e041/shot_desktop.56a5f4d415.webp" width="100%" alt="New Year Savings Net Worth Goal Lab website template — live demo built by GPT-6.3 Astra"></a><br>
-<b><a href="../templates/new-year-savings-net-worth-goal-lab">New Year Savings Net Worth Goal Lab</a></b> <sup>PRO</sup><br>
-<sub>Frosted-daylight 52-week savings ladder, liquid goal jars, compound-growth curve lab, and offline CSV/JSON/PNG export.</sub><br>
-<sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <a href="https://vibefather.ai/templates/new-year-savings-net-worth-goal-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/new-year-savings-net-worth-goal-lab/prompt.md">Prompt</a></sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/bike-scooter-dock-rental-mini-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/bike-scooter-dock-rental-mini-app/76b33435-ff48-4a0a-ac94-2c82208b6e1f/shot_desktop.6cd1717b14.webp" width="100%" alt="Bike-Scooter Dock Rental Mini-App website template — live demo built by GPT-6.3 Astra"></a><br>
@@ -111,18 +111,18 @@
 <sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/mobile-travel-packing-checklist-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/mobile-travel-packing-checklist-app/prompt.md">Prompt</a></sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/scroll-driven-acoustic-earbuds-launch?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/scroll-driven-acoustic-earbuds-launch/6717f84a-6b4b-4f30-ba56-da835cd7f6af/shot_desktop.7230465e0e.webp" width="100%" alt="Scroll-Driven Acoustic Earbuds Launch website template — live demo built by Claude Opus 5.6"></a><br>
-<b><a href="../templates/scroll-driven-acoustic-earbuds-launch">Scroll-Driven Acoustic Earbuds Launch</a></b> <sup>PRO</sup><br>
-<sub>Hardware launch site with scroll-driven 3D cutaway, live Web Audio ANC lab, and colorway configurator.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/scroll-driven-acoustic-earbuds-launch?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/scroll-driven-acoustic-earbuds-launch/prompt.md">Prompt</a></sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/sports-physio-recovery-book-mini-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/sports-physio-recovery-book-mini-app/aa10a868-8d0c-4613-aa65-229a3287d5ef/shot_desktop.b71c283474.webp" width="100%" alt="Sports Physio Recovery Book Mini-App website template — live demo built by Claude Opus 5.6"></a><br>
 <b><a href="../templates/sports-physio-recovery-book-mini-app">Sports Physio Recovery Book Mini-App</a></b> <sup>PRO</sup><br>
 <sub>Clinical frosted sports physio mini-app with SVG body-zone tension map, Deep Tissue/Mobility/Cryo cards, and pack pass.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/sports-physio-recovery-book-mini-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/sports-physio-recovery-book-mini-app/prompt.md">Prompt</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/scroll-driven-acoustic-earbuds-launch?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/scroll-driven-acoustic-earbuds-launch/6717f84a-6b4b-4f30-ba56-da835cd7f6af/shot_desktop.7230465e0e.webp" width="100%" alt="Scroll-Driven Acoustic Earbuds Launch website template — live demo built by Claude Opus 5.6"></a><br>
+<b><a href="../templates/scroll-driven-acoustic-earbuds-launch">Scroll-Driven Acoustic Earbuds Launch</a></b> <sup>PRO</sup><br>
+<sub>Hardware launch site with scroll-driven 3D cutaway, live Web Audio ANC lab, and colorway configurator.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/scroll-driven-acoustic-earbuds-launch?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/scroll-driven-acoustic-earbuds-launch/prompt.md">Prompt</a></sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/ski-lift-pass-trail-map-mobile-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/ski-lift-pass-trail-map-mobile-app/cd66e9b4-066b-44f4-af9e-2246fe15f978/shot_desktop.9950161c4f.webp" width="100%" alt="Ski Lift-Pass &amp; Trail-Map Mobile App website template — live demo built by GPT-6.3 Astra"></a><br>

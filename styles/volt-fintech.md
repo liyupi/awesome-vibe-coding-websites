@@ -7,24 +7,24 @@
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/personal-wealth-net-worth-tracker-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/personal-wealth-net-worth-tracker-app/ba34b53e-5e64-4491-854b-89461a6dcbd2/shot_desktop.0dfd026c5a.webp" width="100%" alt="Personal Wealth Net Worth Tracker App website template — live demo built by Claude Opus 5.6"></a><br>
+<b><a href="../templates/personal-wealth-net-worth-tracker-app">Personal Wealth Net Worth Tracker App</a></b> <sup>PRO</sup><br>
+<sub>A dark electric-volt mobile-first wealth PWA for net worth, asset allocation, and compound growth modeling.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/personal-wealth-net-worth-tracker-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/personal-wealth-net-worth-tracker-app/prompt.md">Prompt</a></sub>
+</td>
+<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/new-year-side-hustle-launch-planner?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/new-year-side-hustle-launch-planner/c7b11a9f-7a18-4358-a687-72cec8f809f0/shot_desktop.767224b83f.webp" width="100%" alt="New Year Side Hustle Launch Planner website template — live demo built by GPT-6.3 Astra"></a><br>
 <b><a href="../templates/new-year-side-hustle-launch-planner">New Year Side Hustle Launch Planner</a></b> <sup>PRO</sup><br>
 <sub>90-day side hustle launchpad with 12-week Gantt roadmap, reverse MRR calculator, and Markdown export.</sub><br>
 <sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <a href="https://vibefather.ai/templates/new-year-side-hustle-launch-planner?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/new-year-side-hustle-launch-planner/prompt.md">Prompt</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/developer-year-in-code-wrapped-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/developer-year-in-code-wrapped-studio/02380832-fc63-4d42-9097-e057a1562ece/shot_desktop.04a2d4cb41.webp" width="100%" alt="Developer Year in Code Wrapped Studio website template — live demo built by GPT-6.3 Astra"></a><br>
 <b><a href="../templates/developer-year-in-code-wrapped-studio">Developer Year in Code Wrapped Studio</a></b> <sup>PRO</sup><br>
 <sub>Interactive 3D contribution terrain, wrapped story, shareable hash URL, WebM orbit video, and 2x PNG flex cards.</sub><br>
 <sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <a href="https://vibefather.ai/templates/developer-year-in-code-wrapped-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/developer-year-in-code-wrapped-studio/prompt.md">Prompt</a></sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/personal-wealth-net-worth-tracker-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/personal-wealth-net-worth-tracker-app/ba34b53e-5e64-4491-854b-89461a6dcbd2/shot_desktop.0dfd026c5a.webp" width="100%" alt="Personal Wealth Net Worth Tracker App website template — live demo built by Claude Opus 5.6"></a><br>
-<b><a href="../templates/personal-wealth-net-worth-tracker-app">Personal Wealth Net Worth Tracker App</a></b> <sup>PRO</sup><br>
-<sub>A dark electric-volt mobile-first wealth PWA for net worth, asset allocation, and compound growth modeling.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/personal-wealth-net-worth-tracker-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/personal-wealth-net-worth-tracker-app/prompt.md">Prompt</a></sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/bike-scooter-dock-rental-mini-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/bike-scooter-dock-rental-mini-app/76b33435-ff48-4a0a-ac94-2c82208b6e1f/shot_desktop.6cd1717b14.webp" width="100%" alt="Bike-Scooter Dock Rental Mini-App website template — live demo built by GPT-6.3 Astra"></a><br>

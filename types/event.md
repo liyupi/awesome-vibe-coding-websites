@@ -91,16 +91,16 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/swiss-kinetic-poster-foundry?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/swiss-kinetic-poster-foundry/3be49a9a-5094-4ce7-bad6-7be7a0b1e158/shot_desktop.15e6b7f964.webp" width="100%" alt="Swiss Kinetic Poster Foundry website template — live demo built by Claude Opus 5.6"></a><br>
-<b><a href="../templates/swiss-kinetic-poster-foundry">Swiss Kinetic Poster Foundry</a></b> <sup>PRO</sup><br>
-<sub>Zurich cultural exhibition hall on gallery white, Klein cobalt, and vermilion with a pointer-driven kinetic modular poster grid.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/swiss-kinetic-poster-foundry?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/swiss-kinetic-poster-foundry/prompt.md">Prompt</a></sub>
-</td>
-<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/mobile-concert-festival-lineup-planner?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/mobile-concert-festival-lineup-planner/d3524cd2-67ef-411b-8695-ca65c6deff51/shot_desktop.0fb6632770.webp" width="100%" alt="Concert &amp; Festival Lineup Planner App website template — live demo built by GPT-6.3 Astra"></a><br>
 <b><a href="../templates/mobile-concert-festival-lineup-planner">Concert &amp; Festival Lineup Planner App</a></b><br>
 <sub>Dark cinematic mobile-first festival timetable with glowing clash radar, walking map, #lineup= squad sync, and 9:16 lockscreen PNG.</sub><br>
 <sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <a href="https://vibefather.ai/templates/mobile-concert-festival-lineup-planner?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/mobile-concert-festival-lineup-planner/prompt.md">Prompt</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/swiss-kinetic-poster-foundry?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/swiss-kinetic-poster-foundry/3be49a9a-5094-4ce7-bad6-7be7a0b1e158/shot_desktop.15e6b7f964.webp" width="100%" alt="Swiss Kinetic Poster Foundry website template — live demo built by Claude Opus 5.6"></a><br>
+<b><a href="../templates/swiss-kinetic-poster-foundry">Swiss Kinetic Poster Foundry</a></b> <sup>PRO</sup><br>
+<sub>Zurich cultural exhibition hall on gallery white, Klein cobalt, and vermilion with a pointer-driven kinetic modular poster grid.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/swiss-kinetic-poster-foundry?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/swiss-kinetic-poster-foundry/prompt.md">Prompt</a></sub>
 </td>
 </tr>
 <tr>

@@ -41,18 +41,18 @@
 <sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <a href="https://vibefather.ai/templates/3d-orbital-satellite-constellation-tracker?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/3d-orbital-satellite-constellation-tracker/prompt.md">Prompt</a></sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/browser-regex-visual-railroad-debugger?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/browser-regex-visual-railroad-debugger/87972317-24ea-4cc9-9ff4-b59ce49e7905/shot_desktop.4168fc1d6e.webp" width="100%" alt="Browser Regex Railroad Visual Debugger website template — live demo built by Claude Opus 5.6 and GPT-6.3 Astra"></a><br>
-<b><a href="../templates/browser-regex-visual-railroad-debugger">Browser Regex Railroad Visual Debugger</a></b> <sup>PRO</sup><br>
-<sub>Live browser regex railroad visualizer, match inspector, ReDoS risk analyzer, and multi-language exporter.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <a href="https://vibefather.ai/templates/browser-regex-visual-railroad-debugger?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/browser-regex-visual-railroad-debugger/prompt.md">Prompt</a></sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/browser-sql-er-schema-visualizer-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/browser-sql-er-schema-visualizer-studio/a3ec11e5-948c-4aa2-b954-254c825a402b/shot_desktop.9976267ade.webp" width="100%" alt="SQL &amp; ER Schema Visualizer Studio website template — live demo built by GPT-6.3 Astra"></a><br>
 <b><a href="../templates/browser-sql-er-schema-visualizer-studio">SQL &amp; ER Schema Visualizer Studio</a></b> <sup>PRO</sup><br>
 <sub>Design relational schemas on an infinite ER canvas with live Postgres DDL, Drizzle TS, and Prisma codegen.</sub><br>
 <sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <a href="https://vibefather.ai/templates/browser-sql-er-schema-visualizer-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/browser-sql-er-schema-visualizer-studio/prompt.md">Prompt</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/browser-regex-visual-railroad-debugger?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/browser-regex-visual-railroad-debugger/87972317-24ea-4cc9-9ff4-b59ce49e7905/shot_desktop.4168fc1d6e.webp" width="100%" alt="Browser Regex Railroad Visual Debugger website template — live demo built by Claude Opus 5.6 and GPT-6.3 Astra"></a><br>
+<b><a href="../templates/browser-regex-visual-railroad-debugger">Browser Regex Railroad Visual Debugger</a></b> <sup>PRO</sup><br>
+<sub>Live browser regex railroad visualizer, match inspector, ReDoS risk analyzer, and multi-language exporter.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <a href="https://vibefather.ai/templates/browser-regex-visual-railroad-debugger?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/browser-regex-visual-railroad-debugger/prompt.md">Prompt</a></sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/spatial-computing-os-keynote-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/spatial-computing-os-keynote-deck/a1a283e8-62c2-440f-90c2-29817ebacff1/shot_desktop.775440d80d.webp" width="100%" alt="Spatial Computing OS Keynote Deck website template — live demo built by GPT-6.2 Sol and Gemini 4 Neon"></a><br>
@@ -77,24 +77,24 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/browser-motion-timeline-keyframe-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/browser-motion-timeline-keyframe-studio/2864817e-13f0-4376-87c6-fffc574ef36d/shot_desktop.0f123ce6ba.webp" width="100%" alt="Browser Motion Timeline Keyframe Studio website template — live demo built by GPT-6.3 Astra"></a><br>
+<b><a href="../templates/browser-motion-timeline-keyframe-studio">Browser Motion Timeline Keyframe Studio</a></b> <sup>PRO</sup><br>
+<sub>Browser keyframe motion studio with cubic-bezier curve editor, starter presets, and 60fps WebM export.</sub><br>
+<sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <a href="https://vibefather.ai/templates/browser-motion-timeline-keyframe-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/browser-motion-timeline-keyframe-studio/prompt.md">Prompt</a></sub>
+</td>
+<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/holographic-iridescent-foil-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/holographic-iridescent-foil-studio/18966e14-4a1a-4e09-82df-cd9422ef1ab5/shot_desktop.7ef4b20be0.webp" width="100%" alt="Holographic Iridescent Foil Studio website template — live demo built by Claude Opus 5.6"></a><br>
 <b><a href="../templates/holographic-iridescent-foil-studio">Holographic Iridescent Foil Studio</a></b> <sup>PRO</sup><br>
 <sub>Prismatic optical foil studio with pointer-reactive caustic sheen, custom collector-seal lab, and PNG export.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.6 · <a href="https://vibefather.ai/templates/holographic-iridescent-foil-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/holographic-iridescent-foil-studio/prompt.md">Prompt</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/3d-dubai-burj-skyline-laser-new-year?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/3d-dubai-burj-skyline-laser-new-year/f33baba3-bb25-4668-bb90-0ebb0e7ff52c/shot_desktop.b77d8109c4.webp" width="100%" alt="3D Dubai-Skyline Laser New Year Show website template — live demo built by GPT-6.3 Astra"></a><br>
 <b><a href="../templates/3d-dubai-burj-skyline-laser-new-year">3D Dubai-Skyline Laser New Year Show</a></b> <sup>PRO</sup><br>
 <sub>Three.js 3D supertall glass spire LED facade, sky lasers, dancing fountains, countdown, audio, and export.</sub><br>
 <sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <a href="https://vibefather.ai/templates/3d-dubai-burj-skyline-laser-new-year?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/3d-dubai-burj-skyline-laser-new-year/prompt.md">Prompt</a></sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/browser-motion-timeline-keyframe-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/browser-motion-timeline-keyframe-studio/2864817e-13f0-4376-87c6-fffc574ef36d/shot_desktop.0f123ce6ba.webp" width="100%" alt="Browser Motion Timeline Keyframe Studio website template — live demo built by GPT-6.3 Astra"></a><br>
-<b><a href="../templates/browser-motion-timeline-keyframe-studio">Browser Motion Timeline Keyframe Studio</a></b> <sup>PRO</sup><br>
-<sub>Browser keyframe motion studio with cubic-bezier curve editor, starter presets, and 60fps WebM export.</sub><br>
-<sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <a href="https://vibefather.ai/templates/browser-motion-timeline-keyframe-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/browser-motion-timeline-keyframe-studio/prompt.md">Prompt</a></sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/climate-fusion-energy-series-a-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/climate-fusion-energy-series-a-deck/25363f0e-a0fb-484b-93aa-3d9794449572/shot_desktop.08972408a7.webp" width="100%" alt="Fusion Energy Series A Scientific Deck website template — live demo built by GPT-6.3 Astra"></a><br>
